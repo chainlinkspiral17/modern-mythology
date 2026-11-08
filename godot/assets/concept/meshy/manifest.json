@@ -35563,5 +35563,147 @@
     "kind": "art",
     "input": "godot/assets/concept/meshy/new_orleans_apartment_window_e/front.png",
     "output": "godot/assets/art/hero/new_orleans_apartment_window_e.png"
+  },
+  {
+    "at": "2026-11-08T21:58:44+00:00",
+    "stage": "art",
+    "slug": "portland_bookstore_corner_sign",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/portland_bookstore_corner_sign/front.png",
+    "output": "godot/assets/art/hero/portland_bookstore_corner_sign.png"
+  },
+  {
+    "at": "2026-11-08T22:01:43+00:00",
+    "stage": "image",
+    "slug": "vol5_prelude_crystal_lattice",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes inside the doohickey's crystal: the lattice like this: Sitting at the water\u2019s edge, having gotten some distance from the frog, the youth polishes the crystal, real careful like sonic cleaner, sun scatter revealing enfolded intricacies within the ball itself. The child goes lost, holding the crystal ball up to an eye, squinting in with the other. Inside, something more than all the collected wonder and beauty of the known universe, just possibly maybe. Additional direction: The view inside a small dark crystal sphere, held up to the light at a river's edge in late sun: a deep, luminous void of lattices \u2014 webs and tendrils of light floating at many depths, geometric and organic shapes drifting and meeting, blooms of colour like slow fireworks, all enfolded within the sphere's curve. The polished rim of the crystal frames the vision; sun glints off the mudflat beyond. Wonder. No people, no text.\nA single full-screen still for a literary visual novel set in the Gulf Coast of Texas and Louisiana: inside the doohickey's crystal: the lattice. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol5_prelude_crystal_lattice/vol5_prelude_crystal_lattice_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:01:48+00:00",
+    "stage": "scene2d",
+    "slug": "vol5_prelude_crystal_lattice",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol5_prelude_crystal_lattice/front.png",
+    "output": "godot/assets/cg/vol5_prelude_crystal_lattice.jpg"
+  },
+  {
+    "at": "2026-11-08T22:02:05+00:00",
+    "stage": "image",
+    "slug": "vol5_prelude_gallery_paper",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the sheet of paper above the lit crystal in the gallery like this: The child goes to the crystal ball, when it lights up, the portraits sitting idly in the gallery, shimmer with activity, but remain dim and shadowy. Above the crystal ball shines a piece of paper. The child goes up to read it. Additional direction: In a dim, tiered portrait gallery like the decks of an old steamship, a crystal ball on a brass stand has just lit up from within; above it a single sheet of old paper floats in the air, glowing softly, its writing shown as faint unreadable lines. Behind, rows of framed portraits at many levels shimmer faintly but stay dim and shadowy. Hushed and mysterious, the moment before reading. No people, no readable text.\nA single full-screen still for a literary visual novel set in the Gulf Coast of Texas and Louisiana: the sheet of paper above the lit crystal in the gallery. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol5_prelude_gallery_paper/vol5_prelude_gallery_paper_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:02:10+00:00",
+    "stage": "scene2d",
+    "slug": "vol5_prelude_gallery_paper",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol5_prelude_gallery_paper/front.png",
+    "output": "godot/assets/cg/vol5_prelude_gallery_paper.jpg"
+  },
+  {
+    "at": "2026-11-08T22:03:45+00:00",
+    "stage": "image",
+    "slug": "vol1_joan_painted_back",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Paint me how you see me like this: He traces a faint line with his fingernail, etching in basic lines. Additional direction: A quiet room by day, window light. On a wooden table: open jars of warm, strong paint, a palette smeared with ochre, red and umber, a jar of brushes. A man's hand holds a coarse brush loaded with colour, lifted mid-stroke, the bristles wet; beside it a fingertip has scratched faint guide lines into a dried test swatch of the same design, bold and fierce, half finished. Patient, tender, an artist about to begin. Only the hand, the brush and the paints are in frame: no other body, no faces.\nA single full-screen still for a literary visual novel set in an American city: Paint me how you see me. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nThe reference images are the story's own people and things (image 1: Joan; image 2: Faust). Every person in the picture who is one of them is THAT person: the same face, age, build, skin, hair and, unless the text says otherwise, clothes. Draw them as the scene needs them (pose, angle, light), never as a copy of the reference's pose; anyone else in the picture is someone new.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol1_joan_painted_back/vol1_joan_painted_back_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:03:53+00:00",
+    "stage": "scene2d",
+    "slug": "vol1_joan_painted_back",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol1_joan_painted_back/front.png",
+    "output": "godot/assets/cg/vol1_joan_painted_back.jpg"
+  },
+  {
+    "at": "2026-11-08T22:04:09+00:00",
+    "stage": "image",
+    "slug": "alex_daycare",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Alex (the beach daycare story) like this: The scarf around his neck was tight and made him sweat in the southern California heat. Alex spread out on a sleeping mat, his back on the floor, chewing nails as stillness descended. Additional direction: Alex, about six, a boy at a southern California beach-house daycare: a scarf tight around his neck in the heat, a striped t-shirt, shorts, sneakers, nails bitten; watchful, a little scared, brave.\nFull-body concept render of Alex (the beach daycare story), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:05:00+00:00",
+    "stage": "image",
+    "slug": "alex_daycare",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Alex (the beach daycare story) like this: The scarf around his neck was tight and made him sweat in the southern California heat. Alex spread out on a sleeping mat, his back on the floor, chewing nails as stillness descended. Additional direction: Alex, about six, a boy at a southern California beach-house daycare: a scarf tight around his neck in the heat, a striped t-shirt, shorts, sneakers, nails bitten; watchful, a little scared, brave.\nFull-body concept render of Alex (the beach daycare story), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:06:07+00:00",
+    "stage": "image",
+    "slug": "imaginary_friend",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes the I.F. (the imaginary friend) like this: The Imaginary Friend is a cloud of colorful images and strange particle effects. suddenly snaps into focus, a strange neon outline of a person. Additional direction: The Imaginary Friend: a person-shaped cloud of colourful images and strange particle effects that snaps into focus as a strange neon outline of a person \u2014 glowing line-work edges, translucent inside, shy posture.\nFull-body concept render of the I.F. (the imaginary friend), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
