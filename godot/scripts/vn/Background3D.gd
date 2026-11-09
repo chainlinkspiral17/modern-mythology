@@ -33,6 +33,8 @@ const HeroArtScript := preload("res://scripts/vn/HeroArt.gd")
 ## glass is glass (2026-10-02) — preloaded, not by class_name: a fresh pull
 ## has no global-class cache entry for it until the editor rescans
 const GlassPass := preload("res://scripts/LocaleGlass.gd")
+const VoidPass := preload("res://scripts/LocaleVoid.gd")
+const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 const CAMERA_PRESETS := {
 	"diner_interior": {
 		"scene": "res://scenes/locales/diner.tscn",
@@ -2263,9 +2265,10 @@ const CAMERA_PRESETS := {
 	"meadowlark_circle": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
-		# The street runs E-W along blender y=0 from x=-30 to the bulb at
-		# x=22; lots 1402..1428 on the north side (houses at y 12.5), the
-		# Miller house at x=20 with the cracked head at (16.4, 5.6). Dawn:
+		# The street runs E-W along blender y=0 from x=-80 to the bulb at
+		# x=46; lots 1402..1428 on the north side, 18 m apart (houses at
+		# y 19.5, 2026-11-08: Texas lawns), the Miller house at x=34 with
+		# the cracked head at (25.9, 5.5). Dawn:
 		# camera in the street at the west end (blender -22, -1.5) looking
 		# EAST down the block — sprinkler fans lot by lot, the bulb and
 		# the Geller house closing the view, the water tower off right.
@@ -2278,11 +2281,11 @@ const CAMERA_PRESETS := {
 	"meadowlark_circle_night": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
-		# Midnight in mid-August, from the bulb (blender 24, 4) looking
+		# Midnight in mid-August, from the bulb (blender 48, 4) looking
 		# WEST back down the block: porch lights, the lit Salinas kitchen
 		# window south, the white sedan at the curb near-left, streetlamps
 		# receding. Scenes carry [mood:night]; the practicals do the rest.
-		"camera_origin": Vector3(24.0, 1.6, -4.0),
+		"camera_origin": Vector3(48.0, 1.6, -4.0),
 		"camera_rotation": Vector3(-0.02, 1.5708, 0.0),
 		"fov": 62.0,
 		# (pass 62) the circle at night, on the day sky added to the set
@@ -3125,6 +3128,22 @@ const CAMERA_PRESETS := {
 		# photo wall NW; the Sasquatch on the W wall; the jukebox on the E
 		# wall by the door. Camera just inside the door looking NW across
 		# the room: "You step in out of the rain."
+		"camera_origin": Vector3(3.60, 1.65, -0.90),
+		"camera_rotation": Vector3(-0.089, deg_to_rad(50.0), 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"missing_link_interior_noon": {
+		"scene": "res://scenes/locales/missing_link_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/missing_link_interior.glb",
+		# (2026-11-09) THE SAME DINER AT NOON: vol 7 ch16 ("He went to the
+		# Missing Link at noon", Saturday-busy). Vol 1 and vol 7's Tuesday
+		# night (ch9) keep the key above: rain on the glass, the lit pumps
+		# and the far streetlight in the windows. Here the four front panes
+		# carry the rainy-overcast DAY views (missing_link_interior_window_1-4,
+		# the night views skip this preset), the night street spill is
+		# suffixed to the key above, and a grey daylight comes in at the
+		# front windows (Daylight_Front__missing_link_interior_noon).
 		"camera_origin": Vector3(3.60, 1.65, -0.90),
 		"camera_rotation": Vector3(-0.089, deg_to_rad(50.0), 0.0),
 		"fov": 64.0,
@@ -5996,6 +6015,7 @@ const TRIP_PAINT_UNDER: float = 0.85
 func _ready() -> void:
 	custom_minimum_size = Vector2(BG_W, BG_H)
 	_add_painted_pass()
+	_add_art_mask()
 	# (2026-11-08) THE SET AT THE SCREEN'S OWN RESOLUTION. A SubViewport
 	# sized in canvas units renders 1280x720 and the window stretches it —
 	# soft at 1440p. _fit_native sizes it in real pixels and scales the
@@ -6140,6 +6160,19 @@ func _add_painted_pass() -> void:
 	vp.add_child(layer)
 
 
+## (2026-11-09) ART CLARITY: the pictures' mask (scripts/vn/ArtMask.gd) —
+## the painted pass, the trip and the locale's post shaders step back over
+## the pictures instead of washing them into the wall.
+func _add_art_mask() -> void:
+	var vp: SubViewport = get_node_or_null("SubViewport") as SubViewport
+	if vp == null:
+		return
+	var am: Node = ArtMaskScript.new()
+	am.name = "ArtMask"
+	vp.add_child(am)
+	am.call("setup", vp)
+
+
 ## The volume's paper (GameEngine, on every 3D bg). 0 = the default stock.
 func set_paper_for_volume(vol: int) -> void:
 	if _painted_mat == null:
@@ -6265,6 +6298,9 @@ func load_location(preset_id: String) -> bool:
 	# HERO ART (2026-10-12): the installed pictures (the alley mural, the
 	# photo in Diego's mirror ...) laid on their surfaces, stand-ins hidden.
 	HeroArtScript.apply(_location_instance, String(spec.get("scene", "")).get_file().get_basename(), preset_id)
+	# (2026-11-08) the substrate's holes are holes: Mural_Patch* / Void_*
+	# parts become unlit black with a far starfield and a shimmer at the edge
+	VoidPass.apply(_location_instance)
 	# PER-PRESET LIGHTS (2026-10-08), the markers' convention carried to
 	# lights: a Light3D named `<name>__<preset_id>` belongs to that preset's
 	# AREA of a shared set and is dropped, before it enters the tree (so the

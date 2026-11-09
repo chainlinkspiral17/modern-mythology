@@ -3835,6 +3835,137 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-09 · pass 314: the roster loads again; the suite reports every failure.**
+- Pass 307 emptied three art entries' `apply` (the sanderling patch made a
+  void; the Shanghai far cards and the barn's old high panel removed from
+  their builders) — `meshy_pipeline.load_roster` exits on an art entry with
+  no surface, so the Hero Studio could not load the roster from 6b7e3159
+  until 334a939f. Restored: the patch and the Shanghai cards keep rows OFF
+  in every view (`not_presets`); crumpled_barn_sign_2 re-laid on the rebuilt
+  sign's surf relief.
+- Why it got out: `run_all_audits.sh` stopped at its first failing gate, and
+  the loader's gate (prop_budget) is near the end. Now all 38 gates DEFER to
+  the end and the last line names every failure; only the Drive gates stop
+  the run.
+
+**2026-11-09 · pass 313: the trip, read — vol 7 and vol 6's flagged scenes (16 locks).**
+- Phase 3 of the VN plan, draft 2: the word-count direction read against the
+  prose where counts mislead most (grief words in backstory; "dream" and
+  "substrate" in TALK about the substrate).
+- Vol 7, 15 locks: up — ch18_pool 1.0 → 1.4 (Finn inside the Tideline stick),
+  ch11_kestrel 1.2 → 1.4 (inside Kestrel Mountain), ch20_each 1.0 → 1.4 (the
+  figure at the door is several people; Per sees his father), ch20_wall
+  1.0 → 1.2; down — ch12_kai, ch12_lena, ch13_cale, ch18_home 1.4 → 1.2 (talk,
+  not vision); ch10_cabin vigil → the volume's own (a bakery conversation);
+  ch22_floors plain/vigil → MEMORY 1.0 (Dean's life in photographs); kept as
+  read — ch11_per, ch18_stick (vigil), ch11_bowl 1.4, ch11_stick, ch21_leaving.
+- **A scorer bug:** `=bill` counted Bill Kowalski as a bill — six Kowalski
+  scenes read as paperwork (ch13_home, ch19_chains 0.5 → 1.0; ch19_depthchart,
+  ch23_sleep, ch23_sunday 0.75 → 1.0; ch8_kowalski_kitchen 0.5 → 0.75).
+  `NAME_NOT_WORD` drops capitalised "Bill" (the only true name/word clash in
+  the corpus; Judge, Nurse, DJ, The Demon mean what they say).
+- vol6_ch10_home locked 1.0 with one beat: the trip swells for the dream of
+  the dock and the haze (13 lines), not the whole homecoming.
+- **Vols 5 → 1, the flagged scenes, and vol 1's 1.0s (5 more locks):** a
+  second scorer bug — `judge` matched "Judgement" (the Tarot card, Faust's
+  car Judgement Day): now the person only (=judge, =judges); six scenes
+  freed. Vol 1 writes its visions in PLAIN words the count cannot see —
+  locked: ch10_longboat 0.5 → 1.4 (the car becomes a boat), ch12_history
+  0.75 → 1.4 (the hangar the size of a sky, the faceless clerks),
+  ch14_painting 1.0 → 1.4 (inside the canvas), ch15_river_turn and ch9_street
+  1.0 → 1.2; vol2_ch9_flotsam (a ghost narrating her own death) 0.75 → 1.2.
+  A third scorer narrowing: `court` matched courtesy / courted / courtyard —
+  now court, courts, courtroom, courthouse. Vol 5's flagged scenes read right
+  as counted. 22 locks in all.
+- **Draft 3 targets:** vol 7's remaining 1.0 scenes read in full (the ch6 Cale
+  chain, ch8's apartment chain); vols 2–4 in full (vol 4's prose-poem
+  stories, vol 3's couch and binder); MEMORY for the flashbacks the text
+  names.
+
+**2026-11-09 · pass 312: portraits SLIDE between slots; `hide center` works on 3D sets.**
+- Phase 5 of the VN plan, draft 2. Two runtime faults under the 32 "jumps":
+  (1) a character re-shown at another slot faded out at one edge while a NEW
+  portrait faded in at the other; (2) over a 3D set a "center" show stands at
+  an edge slot (CharLayer.show_character), so a script's `hide center` found
+  nothing and the portrait stayed up — the "lingering, then vanishing".
+- CharLayer now: a portrait leaving a slot (hide, or another character taking
+  the slot) fades but is HELD for DISPLACE_LINES (2) lines; shown again in that
+  time — a hide-and-reshow, a solo shot opening into a two-shot, a held show —
+  the same portrait SLIDES from where it stood (SLIDE_RATE, ~0.5 s) and fades
+  back up. A visible character shown at a new slot slides too. `hide center`
+  finds the portrait the script put at centre (slot "asked"). Unit test
+  (CharLayer alone, special-2D stand-ins): same node back, slides, held 2
+  lines then freed, scene change clears all — 10/10.
+- `tools/audit/portrait_motion_audit.py` (report): simulates the new stage.
+  Jumps 32 → 4 (43 moves now slide); POPS (on screen one line or less) 84.
+- **Draft 3 targets:** the POPS read by hand — most are the director following
+  the narration (vol6_ch23_sunday's arrivals: nine people through three slots,
+  one per line; the stockroom's goodbye round; vol1_ch3_club's INTERCUT) —
+  decide per scene: hold a core cast and let the box name the walk-ons, or keep
+  the parade; the Deck read of the slide speed at 21:9.
+
+**2026-11-09 · pass 311: the 14 duplicate window pictures — one per surface, or one per time of day.**
+- The user ("Are the pictures by day or night? ... I'll just let you decide"):
+  a contact sheet of the 23 pictures read from the Drive (read-only), then
+  the picks, made from the chapters that play in each room. A losing picture
+  is OFF by the established form (`not_presets` = every preset of its room);
+  no picture or file is deleted, each row's notes say why.
+- **Kept both, split by time:** MISSING LINK — night views (pumps, road) on
+  `missing_link_interior` (vol 1, vol 7 ch9 Tuesday night); the four day panes
+  on the NEW preset `missing_link_interior_noon` (vol 7 ch16 "at noon", its bg
+  repointed; the night street spill suffixed to the night key, a grey
+  `Daylight_Front__missing_link_interior_noon` through the front windows).
+  HOSPICE — the pre-dawn lot on `hospice_room_night` (ch13, canon), the garden
+  at first light on `hospice_room` (ch20, 10:47 AM).
+- **One kept:** Daily Grind — the per-pane views (win_s_0..2, win_w_0/1), not
+  the one view stretched over every pane; Kowalski + Roberts — the clean
+  views (the `_view` ones paint a window frame into the picture; Roberts' also
+  has a wooden fence for the builder's limestone); Sam — sam_bedroom_window
+  (ch0's cracked sprinkler jet); Montreal — the sunlit `_view` (the snow came
+  from a builder docstring, not the text: ch14 is "late-morning sunlight").
+- hero_art_placement_audit: DUPLICATE 14 → 0.
+- **Read in the room (renders with the pictures copied in, uncommitted):** two
+  window inserts were aimed wrong before any of this — vol 1's
+  `[shot:insert glass]` (shot_insert_glass__missing_link_interior) saw a grey
+  pane edge-on; now it stands at the west pane with the pumps, the bench and
+  the rain filling the frame. Vol 7 ch2's "stood at the window looking out
+  at the slate-gray light over Main" (daily_grind_interior shot_insert_window)
+  looked 50° down at the floor; now level, out across Main.
+- **The full suite's one failure, fixed:** winding_audit REGRESSION
+  meadowlark_circle 6 (baseline 2) — `_props/buildings.py`'s foundation
+  shrubs: a lathe whose centre was its own bottom tip, so every bottom face's
+  plane held the centre and `_fix_winding` tossed a coin on rounding; moving
+  the Meadowlark houses flipped four more. Centre moved to the shrub's middle
+  (same shape). 998 → 992 inside-out, baseline lowered. Deck --stale rebuilds
+  meadowlark_circle, new_auburn_road, small_wood_road (the helper's users).
+- **The scoped suite's support_audit, fixed (my pass 309 moves):** Thomas's
+  photo (caldwell_radio_room_night) had leaned on the lamp's base; moved
+  clear of it, it hung 2 cm over the desk — seated (its roster row follows,
+  z 0.85 → 0.83). Vol 4's sale banners, brought out from behind the fascia,
+  hung 30 cm from any shell — two `Sale_Banner_Clip_{k}_±1` per banner hook
+  them under the fascia (named OUT of the `Sale_Banner_Hang_k` prefix: HeroArt
+  hides prefixed parts under a picture). Deck rebuilds both via --stale.
+- **Draft 2 targets:** a night picture for the Kowalski kitchen window (ch7
+  hospital night plays there with a daytime yard) and a
+  `kowalski_kitchen_night` key — to LIST for the user to generate, not made;
+  Sam's room also plays at 6:13 dawn and in rain on one key; the noon Missing
+  Link's daylight read on the Deck (the room's key/fill are still the night
+  diner's warm fluorescents).
+
+**2026-11-09 · pass 310: the VN plan, and its first drafts — art clarity, the director on the art, scene registers, portraits held.**
+- **The plan:** `lore/_VN_IMPROVEMENT_PLAN_2026_11.md` (five phases with gates; status at its foot).
+- **Shipped:** ArtMask (the renderer steps back over pictures: 58 % → 91 % detail); art focus + ambient focus + wider noticing; registers memory / broadcast / vigil, art breath, the void on the beat; portrait_staging_fix (76 flickers retired in place; the `retired` node type).
+- **Draft N+1:** see the plan's status section.
+
+**2026-11-09 · pass 309: the audit learned to see what the Deck saw — pictures, stand-ins, the patch, the street.**
+- **The user:** "texture art badly placed all over"; "placeholders are obstructing the art, like this board"; "a black box by the L in the sign"; "isn't the patch supposed to be a black void, maybe have a starfield shimmer"; "a sprinkler in the middle of the sidewalk … texas lawns are sprawling"; "the audit has been awful. need to go through and fix EVERYTHING."
+- **Root causes found (all invisible to the old gates):** (1) HeroArt hid a stand-in's pieces "under the picture" by NODE ORIGIN, and every builder part's origin is the world origin — no piece was ever under any picture, so frames, lettering and pinned cards stood in front of their pictures (Sam's corkboard frame, the Missing Link figure's head). Now the mesh's AABB centre. (2) Pictures for other views (`slug__<preset>`) were laid in every view — the strip ran before HeroArt. (3) 47 pictures faced INTO their objects (pump screens, Graustark storefront signs, the Kwik Stop brand inside its wall). (4) Pictures on one plane z-fought; now stacked smaller-over-larger. (5) Meadowlark's lawn boxes ran over the sidewalk, so its sprinkler heads stood on it; lots 11 m apart.
+- **Shipped:** hero_art_placement_audit (FACES-IN, LEFTOVER, DUPLICATE, view-aware) + hero_art_fix (turn, post-mount, hide leftovers); LocaleVoid (Mural_Patch*/Void_*: unlit black, starfield, edge shimmer); Meadowlark draft 3 (18 m lots, 10.5 m lawns, heads in the grass, a curbed bulb); marker_aim (a thing's pole is not the thing; 13 re-aimed); builders: kwik_stop, elicia_apartment, caldwell_radio_room_night, graustark, board_lords_interior, meadowlark_circle, sam_bedroom.
+- **For the user to choose:** 14 surfaces have TWO pictures (window vs window_view pairs: daily grind ×5, missing link ×4, hospice, kowalski, montreal, roberts, sam) — the later in the roster shows; delete the apply row of the one you don't want.
+- **Later the same night (new gates, all at zero):** PIERCE and BURIED in prop_overlap_audit (contents through boards; details wholly inside solids — 23 + 158 found, fixed or judged); sign_roof_audit (53 sign parts inside roofs, parapets, awnings — Pasadena's 40 storefronts, the ICE letters, the nightclub neon); hero_art_placement_audit --gate. Fixed in 30+ builders (see the commits of 2026-11-09).
+- **Also:** pictures every camera sees from behind (Lena's canvas on the far side of her wall, the pharmacy's office corkboard on the store side, the El Rancho sign on its board's back) — the host exemption tightened, `camera_side` keeps a picture on the only side cameras see; a 21:9 side-band scan of every preset (the ultrawide's ~108° horizontal view): 0 sets show void below the horizon or look out past their walls.
+- **Draft N+1:** the 170 COVERED reads (most natural — bins, spinners, curtains; the remaining structural ones: the Caldwell porch's wall over the facade picture); the void's rim in the scene's trip register; Meadowlark's van/tower inserts; the Deck read of every rebuilt set with the user's installed pictures (the hero pictures are not in this container).
+
 **2026-11-08 · WIDE SCREENS, draft 1: the VN on the 3440x1440 Steam Machine.**
 - **The rule (user):** the side space is the WORLD's — panoramic backgrounds; text in the centre; portraits at the edges of the centre band; paintings extended past their edges with a blurred, feathered, psychedelic halo; UI upscaled properly.
 - **Shipped:** ScreenMgr (per-surface opt-in to fill the screen's shape; everything else pillarboxed as before; center_band; px_scale global shader uniform); Settings (1440p, ULTRAWIDE 3440x1440, WIDE SCREENS fill/pillarbox, 3D DETAIL native/balanced/fast); the VN wide-ready (3D sets at native pixels and wider, paintings whole + painting_halo.gdshader, text and portraits in the band); px_scale in eleven pixel-measuring shaders. Rendered at 3440x1440 and 1280x720.

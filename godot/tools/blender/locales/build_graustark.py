@@ -1770,6 +1770,8 @@ def _build_justice_courthouse():
                 t = -1 + 2 * c / 4
                 wx = cx + t * (W / 2 - 1.5)
                 wz = gz + 3.0 + r * 3.0
+                if side_sgn == -1 and r == 0 and c == 2:
+                    continue   # the front doors stand here (2026-11-09: the window was inside them)
                 # Limestone frame
                 ht._make_box_local(
                     f"Justice_Court_WinFrame_{side_sgn:+d}_R{r}C{c}",
@@ -1923,6 +1925,8 @@ def _build_death_hospital():
             for c in range(7):
                 tt = -1 + 2 * c / 6
                 wx_ = cx + tt * (W / 2 - 2.0)
+                if side_sgn == -1 and r == 0 and c == 3:
+                    continue   # the front doors stand here (2026-11-09: the window was inside them)
                 ht._make_box_local(
                     f"Death_Hosp_Win_{side_sgn:+d}_R{r}C{c}",
                     (wx_, side_y, gz + 2.0 + r * 3.0),
@@ -2180,11 +2184,12 @@ def _build_star_iceco():
     ht._make_box_local("Star_IceCo_Parapet",
                        (cx, cy - D / 2 + 0.05, gz + H + 1.4),
                        (W * 0.9, 0.4, 2.8), COL_CONCRETE)
-    # Big "ICE" letters — 3 dark blocks on the parapet
+    # Big "ICE" letters — 3 dark blocks ON the parapet's face (2026-11-09:
+    # at cy - D/2 + 0.10 they stood 15 cm inside the 40 cm parapet, unseen)
     for i, t in enumerate([-1, 0, 1]):
         ht._make_box_local(
             f"Star_IceCo_Letter_{i}",
-            (cx + t * 3.5, cy - D / 2 + 0.10, gz + H + 1.4),
+            (cx + t * 3.5, cy - D / 2 - 0.15 - 0.10, gz + H + 1.4),
             (2.5, 0.20, 2.0), (0.20, 0.40, 0.62, 1.0))
     # Glass retail storefront on the front
     ht._make_box_local("Star_IceCo_Storefront",
@@ -3096,9 +3101,10 @@ def _build_town_square_statue():
                        (sx, sy - 0.40, fig_z + 1.6),
                        (0.16, 0.80, 0.18),
                        (0.42, 0.30, 0.18, 1.0))
-    # Inscription plate on the plinth
+    # Inscription plate on the plinth: ON its face (2026-11-08: at
+    # sy - 1.10 it sat 7.5 cm inside the 2.4 m plinth, never seen)
     ht._make_box_local("Graustark_Statue_Plaque",
-                       (sx, sy - 1.10, gz + 0.6),
+                       (sx, sy - 1.225, gz + 0.6),
                        (1.2, 0.05, 0.40),
                        (0.36, 0.26, 0.16, 1.0))
 

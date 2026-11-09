@@ -143,6 +143,7 @@ def record_builder(path):
     _props helpers (via the audit stubs) and vendored local
     make_box/make_cyl definitions (by rebinding build_* globals)."""
     A.BOXES.clear()
+    A.TRUE_BOXES.clear()
     MESH_NAMES.clear()
     SPHERES.clear()
     src = open(path).read()
@@ -159,6 +160,7 @@ def record_builder(path):
     def rec_box(name, center, size, base_color=None, *a, **k):
         A.BOXES.append((str(name), tuple(float(c) for c in center),
                         tuple(abs(float(s)) / 2.0 for s in size)))
+        A.TRUE_BOXES.add(str(name))
         return A._obj_stub(name)
 
     def rec_cyl(name, center, radius, height, base_color=None,
@@ -717,6 +719,95 @@ EXCLUSIVE = {
 _STRIP_OK = {}
 
 
+# (2026-11-09) PIERCE: a thing's CONTENTS through a thin board. Maya's
+# books stood through their shelf, the bindery's top row through the case
+# top, a box through the closet's lowest shelf — and none of them was
+# ever reported: a book crossing a 2 cm board overlaps it by the board's
+# thickness, under every depth floor above (4 cm; 10 cm for anything named
+# shelf). This asks the other question: does the part come out of BOTH
+# faces of the board, inside its outline?
+PIERCE_PLATE = re.compile(r"shelf|shelv|board|plank|tray|sill|_top\b|top$|_top_|tabletop|counter|lid|deck", re.I)
+PIERCE_CONTENT = re.compile(r"book|binder|box|game|record|album|bottle|can_|_can|jar|cup|mug|vase|toy|jug|"
+                            r"carton|tin_|folder|magazine|comic|paperback|vhs|tape|cassette|cd_|dvd|photo|"
+                            r"figurine|trophy|candle|plant|pot_|_pot|basket|bin_", re.I)
+PIERCE_NOT = re.compile(r"wear_|cloth|vine|twine|liquid|tint|crown|outlet|wheel|case\b|_case|bookcase|"
+                        r"bookshelf|back$|_back\b|body|cabinet|rack|kiosk|frame|head|foot|end|lid|outline|"
+                        r"stock_game_box|wall|floor|ceil|post|pole|leg|rail|bracket|support|side|cord|wire|"
+                        r"cable|pipe|tube|rope|strap|chain", re.I)
+
+
+def pierces(boxes):
+    out = []
+    plates = [b for b in boxes if PIERCE_PLATE.search(b[0]) and not b[0].startswith("Wear_")
+              and not re.search(r"wall|floor|ground|road|roof", b[0], re.I)]
+    contents = [b for b in boxes if PIERCE_CONTENT.search(b[0]) and not PIERCE_NOT.search(b[0])]
+    for p in plates:
+        pc, ph = p[1], p[2]
+        t = min(range(3), key=lambda i: ph[i])
+        others = [i for i in range(3) if i != t]
+        if ph[t] > 0.03 or any(ph[i] < 3 * ph[t] for i in others):
+            continue
+        lo, hi = pc[t] - ph[t], pc[t] + ph[t]
+        for b in contents:
+            if b is p:
+                continue
+            bc, bh = b[1], b[2]
+            if max(bh) >= 1.0 or not (bc[t] - bh[t] < lo - 0.01 and bc[t] + bh[t] > hi + 0.01):
+                continue
+            ov = 1.0
+            for i in others:
+                o = min(pc[i] + ph[i], bc[i] + bh[i]) - max(pc[i] - ph[i], bc[i] - bh[i])
+                if o <= 0.005:
+                    ov = 0.0
+                    break
+                ov *= o
+            if ov >= 0.3 * (2 * bh[others[0]]) * (2 * bh[others[1]]):
+                d = min(lo - (bc[t] - bh[t]), (bc[t] + bh[t]) - hi)
+                out.append((d, p[0], b[0], ["pierces"]))
+    return out
+
+
+# (2026-11-09) BURIED: a thin detail — a sign, poster, plaque, letter,
+# frame, clock hand — wholly inside another solid is never seen from
+# anywhere. 158 were (the Kwik Stop and Gas&Go brand panels inside their
+# walls, a riverboat's 32 saloon windows, a studio's 46 photo books inside
+# a solid "shelf", the diner's door plaques inside their lintels). Read
+# between plain boxes only: a cylinder's, sphere's or sloped quad's box is
+# only its bounds.
+BURY_DETAIL = re.compile(r"poster|sign|letter|text|label|decal|photo|picture|frame|plaque|placard|calendar|"
+                         r"menu|map|print|flyer|note|sticker|logo|neon|number|clock|mirror|painting|banner", re.I)
+BURY_HOSTNOT = re.compile(r"glass|pane|window|water|liquid|fog|glow|light|beam|shaft|ray|haze|sky|cloud|wear_|"
+                          r"case\b|_case|cabinet|fridge|freezer|cooler|box\b|_box|drawer|bag|crate|bin\b|_bin|"
+                          r"tank|trunk|chest|closet|cab\b|_body|interior|room|zone|outline|volume|stock|terrain|"
+                          r"ground|hill|ridge|band|berm|mound|foliage|crown|canopy|leaf|tree|bush|hedge", re.I)
+
+
+# a part MADE to go into its host: a hook's mount, a cabinet's back, a bolt
+BURY_MOUNT = re.compile(r"hook|mount|bracket|anchor|screw|nail|bolt|_back\b|back$|cabinet", re.I)
+
+
+def buried(boxes, true_boxes):
+    out = []
+    hosts = [b for b in boxes if b[0] in true_boxes and min(b[2]) >= 0.04 and not BURY_HOSTNOT.search(b[0])]
+    for d in boxes:
+        if d[0] not in true_boxes or not BURY_DETAIL.search(d[0]) or d[0].startswith("Wear_") \
+                or BURY_MOUNT.search(d[0]):
+            continue
+        dc, dh = d[1], d[2]
+        if min(dh) > 0.02 or max(dh) > 4.0:
+            continue
+        for h in hosts:
+            if h is d:
+                continue
+            hc, hh = h[1], h[2]
+            # inside by more than 2 mm on every side: a face-mounted part
+            # (its back on the wall's face) is not buried
+            if all(hc[i] - hh[i] < dc[i] - dh[i] - 0.002 and hc[i] + hh[i] > dc[i] + dh[i] + 0.002 for i in range(3)):
+                out.append((min(dh), h[0], d[0], ["buried"]))
+                break
+    return out
+
+
 def _strips(view, prefix):
     """True when Background3D's preset `view` strips names starting with
     `prefix` (an EXCLUSIVE entry is honoured only then)."""
@@ -765,6 +856,8 @@ def main():
         if err:
             print("%-32s (partial: %s)" % (name, err))
         hits = overlaps([b for b in boxes if b[0] not in MESH_NAMES])
+        hits += pierces([b for b in boxes if b[0] not in MESH_NAMES])
+        hits += buried(boxes, A.TRUE_BOXES)
         hits = [h for h in hits if not _exclusive(name, h[1], h[2])]
         per[name] = len(hits)
         if hits:

@@ -43,6 +43,12 @@ shader_type canvas_item;
 // (2026-11-08) window pixels per canvas unit (ScreenMgr): pixel lengths below stay in
 // design pixels, so a cell / brush / dither keeps its size at 1440p
 global uniform float px_scale;
+global uniform sampler2D art_mask;
+global uniform float art_keep;
+global uniform float art_focus;
+// set only on the 3D view's own material (GameEngine): the art mask is drawn
+// for that surface's UV and no other
+uniform bool art_aware = false;
 
 uniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear;
 uniform bool use_screen = true;
@@ -179,6 +185,24 @@ vec3 aura_color(float hue, float kick) {
                      smoothstep(0.0, 0.5, w));
         c = mix(c, vec3(1.00, 0.88, 0.72), smoothstep(0.5, 1.0, w));
         return mix(c, vec3(1.0, 0.94, 0.86), kick * 0.25);
+    } else if (palette_mode == 6) {
+        // MEMORY (2026-11-09): a remembered scene as an old print — gold
+        // through rose to a faded teal, all of it low and sun-bleached
+        float w = fract(hue);
+        vec3 c = mix(vec3(1.00, 0.84, 0.55), vec3(0.96, 0.70, 0.66), smoothstep(0.0, 0.45, w));
+        c = mix(c, vec3(0.62, 0.80, 0.78), smoothstep(0.45, 0.85, w));
+        c = mix(c, vec3(1.00, 0.84, 0.55), smoothstep(0.85, 1.0, w));
+        return mix(c, vec3(1.0, 0.96, 0.88), kick * 0.30);
+    } else if (palette_mode == 7) {
+        // BROADCAST (2026-11-09): the studio's light — a clean LED cyan to
+        // white, magenta only on the kick (current hardware: no phosphor)
+        vec3 c = mix(vec3(0.30, 0.85, 1.00), vec3(0.92, 0.97, 1.00), 0.5 + 0.5 * sin(hue * 6.2831));
+        return mix(c, vec3(1.00, 0.30, 0.78), kick * 0.55);
+    } else if (palette_mode == 8) {
+        // VIGIL (2026-11-09): a night watch, a grief — deep indigo, one
+        // candle-warm note when the kick lands
+        vec3 c = mix(vec3(0.24, 0.22, 0.62), vec3(0.42, 0.34, 0.78), 0.5 + 0.5 * sin(hue * 6.2831));
+        return mix(c, vec3(1.00, 0.70, 0.40), kick * 0.40);
     }
     return hsv2rgb(vec3(hue, 0.88, 1.0));
 }
@@ -203,6 +227,19 @@ float sobel(sampler2D scr, sampler2D tex, vec2 uv, vec2 px) {
     float gx = -l00 - 2.0 * l01 - l02 + l20 + 2.0 * l21 + l22;
     float gy = -l00 - 2.0 * l10 - l20 + l02 + 2.0 * l12 + l22;
     return sqrt(gx * gx + gy * gy);
+}
+
+
+// (2026-11-09) ART CLARITY (scripts/vn/ArtMask.gd): white where a generated
+// picture is on screen. Feathered over a few taps: the mask is quarter-size.
+float art_mask_at(vec2 uv, vec2 px) {
+    vec2 d = px * 6.0;
+    float m = texture(art_mask, uv).r * 0.4;
+    m += texture(art_mask, uv + vec2(d.x, 0.0)).r * 0.15;
+    m += texture(art_mask, uv - vec2(d.x, 0.0)).r * 0.15;
+    m += texture(art_mask, uv + vec2(0.0, d.y)).r * 0.15;
+    m += texture(art_mask, uv - vec2(0.0, d.y)).r * 0.15;
+    return clamp(m, 0.0, 1.0);
 }
 
 void fragment() {
@@ -330,6 +367,19 @@ void fragment() {
             col += vec3(g) * 0.05 * grain_amount * amount;
         }
 
+        // (2026-11-09) ART CLARITY: over a generated picture the trip steps
+        // back to a breath of its colour (the picture keeps its own)
+        if (art_aware && art_keep > 0.001) {
+            float am = art_mask_at(UV, TEXTURE_PIXEL_SIZE);
+            vec3 base = tap(SCREEN_TEXTURE, TEXTURE, uv);
+            col = mix(col, base, am * clamp(art_keep + 0.15 * art_focus, 0.0, 0.92));
+            // ART BREATH: a picture the director holds on breathes with the
+            // music — its edge (the mask's feather) takes a faint aura in the
+            // register's hue, lifting on the beat. Light only; nothing moves.
+            float band = clamp(4.0 * am * (1.0 - am), 0.0, 1.0);
+            vec3 breath = aura_color(hue_base, pulse) * band * art_focus * (0.18 + 0.30 * pulse) * amount;
+            col = 1.0 - (1.0 - col) * (1.0 - clamp(breath, 0.0, 1.0));
+        }
         COLOR = vec4(clamp(col, 0.0, 1.0), src_a) * v_mod;
     }
 }
