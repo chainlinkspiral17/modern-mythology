@@ -35705,5 +35705,47 @@
       "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_side_openai_gpt-image-2.5-sunburst_01.png",
       "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_back_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-11-08T22:06:49+00:00",
+    "stage": "image",
+    "slug": "video_test_woman",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes the young woman (video tests) like this: A young woman is accompanied by her imaginary friend, strolling through a vacant lot. They stop near a stump, the young woman sits and takes a picture of her friend. Additional direction: A young woman in her early twenties from a set of short video tests: thoughtful, playful, a small camera in her hands; a long olive coat, a striped shirt, jeans, ankle boots, a metal key on a cord around her neck.\nFull-body concept render of the young woman (video tests), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:07:32+00:00",
+    "stage": "image",
+    "slug": "all_smiles",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes All Smiles like this: The girl who is ALL SMILES comes up and dances. A cut-out of Carrie's head is worn like a mask over ALL SMILES' face. Glitter is stuck to it in fact. Additional direction: All Smiles, a girl around twenty dancing at a party, a paper cut-out of another girl's face (Carrie's) worn like a mask over her own, glitter stuck to it; her eyes show through; a sequined party dress.\nFull-body concept render of All Smiles, a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/all_smiles/all_smiles_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/all_smiles/all_smiles_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/all_smiles/all_smiles_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
