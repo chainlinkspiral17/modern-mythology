@@ -166,6 +166,32 @@ that nobody needs it.
 
 ## Recent lessons
 
+### 2026-11-09 · a wide screen holds the composed width (it does not widen the lens)
+
+- **What happened:** the first wide frames went out Hor+ — the camera kept
+  its vertical field, so 21:9 saw 110 degrees across where 94 was composed.
+  The user, of the Hendersons' garage: "it also shows the garage is a
+  side-set, and breaks the illusion, need to reframe." Every set was
+  dressed, edge-treated and audited at the 16:9 frame's width.
+- **Rule:** on a screen wider than 16:9 the 3D view HOLDS its composed
+  width: Background3D keeps the SubViewport 16:9 — as wide as the screen,
+  taller than it, centred (`_fit_native`) — so the screen shows the composed
+  frame's middle band at native resolution. No camera, marker, insert or
+  director move changes meaning; nothing new appears at the sides. A view
+  whose set runs past the wide frame opts in: `"wide": "expand"` on its
+  preset (a number is the hold: 0 expands, 1 holds).
+- **Rule:** a view earns `expand` by being LOOKED AT wide (ScreenProbe on a
+  1720x720 screen) or by an audit of its side bands — never by default.
+- **The audit** (pass 322): `tools/audit/wide_frame_audit.py --write` casts
+  the bands for every view and every marker and writes
+  `resources/vn/wide_views.json` (183 of 423 cleared); the suite's `--gate`
+  re-reads the cleared ones. Void (a ray below the horizon that meets
+  nothing) is the sure sign of a set edge; sky is compared with the frame's
+  own. It is blind to a band that hits the WRONG thing — pin `"wide":
+  "hold"` on the preset when the Deck shows one. A tscn node line contains
+  `]` inside `groups=["vn_shot"]`: a marker regex that stops at the first
+  `]` parses no markers and passes everything (the first run cleared 333).
+
 ### 2026-11-09 · what cannot be reproduced is made impossible, and made to speak
 
 - **What happened:** with the pick fixed the user sent a fullscreen

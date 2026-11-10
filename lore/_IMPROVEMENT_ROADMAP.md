@@ -3835,6 +3835,174 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-10 · pass 324: lena_apartment draft 8 — what the text names and the room lacked, and her walls.**
+- First of the backgrounds queue (941 lines on 645 parts). Read from the
+  twenty scenes that play there, not from the builder. The room had no
+  bathroom door ("Tem went into the bathroom at six-forty"), no kitchen
+  doors or drawers ("the second drawer down", "the kitchen drawer"), no
+  shelf over the stove or cabinet (ch10), no closet or ceiling crack (ch8),
+  no sketchbook (interlude ii), no boots or apron (ch12), no lamp on the
+  hall table (ch10), a radiator pipe with no radiator (ch3) — and two
+  thermostats where the text has one, with the `insert thermostat` shot on
+  the wrong one. All built / corrected (build_draft8_2026_11): 645 → 788
+  parts.
+- **Her walls:** five studies pinned up, each a sheet with tape and a roster
+  art row (lena_apartment_study_octopus / _kite / _tidepool / _mural /
+  _swatches) — the painter's home had not one of her pictures in it.
+- **Edges:** the alley wall ran 6.5 m and stopped at the apartment's floor
+  level, upstairs; it is the building opposite now, from the alley's floor
+  to a storey above the window, with the alley floor and her own building's
+  wall under the window.
+- **Shots:** the radiator insert framed a pipe on a bare wall (re-framed on
+  the radiator); the nightstand and thermostat inserts re-authored; the
+  preset's comment still described the 5 x 5 dorm studio.
+- **Found:** `marker_reaim.py --tight` re-aimed two "table" inserts at the
+  SIDE table (the text's is the kitchen table) — restored by hand; a part
+  named `…_Sink_…` hijacks the `insert sink` subject (renamed Basin).
+- **Draft 9 targets** (in the builder's docstring): the D2 pass proper (the
+  walls are still one flat peach each — picture rail, two tones, the
+  ceiling's own); the bathroom behind its door; the stair landing; the two
+  bedroom posters as pictures; D4 on the counter; a bedroom-doorway camera;
+  the window chair from the kit; Deck: do the studies read at their sizes.
+
+**2026-11-10 · THE BACKGROUNDS, MEASURED (the user: "Background models still need a lot of work.").**
+- `lore/_BACKGROUND_STATUS_2026_11.md`: all 116 sets by lines played, with
+  views, markers, lights, parts, held views (edges) and empty pictures.
+  Half of the VN's 19,240 3D lines play in 15 sets; most of those have
+  350–900 parts against the model chapters' 2,000–6,500.
+- **The next passes, in order:** lena_apartment → miller_kitchen →
+  hans_bakery_back_kitchen → board_lords_interior → henderson_kitchen →
+  finn_apartment, each to the model-chapter method in that file (read the
+  scenes, SCALE, EDGES, the D2–D6 detail pass, pictures, contact sheet).
+
+**2026-11-10 · pass 323: the first three households' pictures (28 rows from the empty-frame queue).**
+- The Miller house (7 photos, applied to both builds of the kitchen), Graciela's
+  house (the Guadalupe, the Sacred Heart, the wedding photograph, four family
+  photos, Diego's eleven school pictures; the two prints again in her
+  bedroom), the Foxhole (the flyer ch14 quotes word for word, posted four
+  times, and two house flyers). Every placement read by
+  hero_art_placement_audit (0 mechanical findings). The queue: 537 → 449
+  pictures (and the audit no longer counts mirrors, cabinet sides, a bike's
+  frame). `lore/_EMPTY_FRAMES_2026_11.md` lists what is written and what is
+  left.
+- **Found:** Graciela's dresser photos face the wall in the model; the Miller
+  sideboard photos are tilted boxes HeroArt cannot lay a quad on; calendars
+  are dates and wait for the timeline.
+- **Draft 2 targets:** the next households by how much they are seen
+  (roberts_kitchen's gallery wall, the Henderson house, cosmic_comics'
+  posters, the diner's chalkboard); turn Graciela's dresser photos round in
+  the builder; an upright option for the tilted sideboard frames; the 24
+  arcade screens of club_sharp and the 24 lab screens of small_wood_high as
+  ONE picture each posted many times (the Foxhole flyer pattern).
+
+**2026-11-09 · pass 322: the panorama, earned view by view (wide_frame_audit).**
+- Pass 321 made every view hold its composed 16:9 width on a wide screen (the
+  garage's outer wall); only the Meadowlark street expanded, by hand.
+  `wide_frame_audit.py` now reads all 423 views: rays through the 16:9 frame
+  and through the two side bands a 21:9 screen adds, for the establishing
+  frame and every shot marker that plays in the view. Below the horizon and
+  meeting nothing = the VOID (the set's ground has run out); above it and
+  meeting nothing = open SKY. A view expands when its bands open no void
+  (+2 %) and no more sky than the frame has (+10 %).
+- **183 views may expand, 240 hold** (91 on the establishing frame, 149 on
+  a marker). `resources/vn/wide_views.json`; Background3D reads it (a
+  preset's own `"wide"` key wins). The Hendersons' garage: void 0 → 15 %,
+  sky 12 → 62 % — held. Looked at wide (ScreenProbe `--node N --once`, 1720
+  x 720, openbox): the diner, the Miller kitchen, the Henderson kitchen,
+  Sam's bedroom, the cathedral — set to both edges.
+- **Suite gate** (`--gate`): every cleared view is re-read; a set that
+  changes under one fails until it is re-written and looked at.
+- **The plate with portraits** (pass 320's target): read on three lines; a
+  centre portrait still has the plate across its chest (the column is
+  centred when the only figure is) — draft 3: the plate below a centre
+  figure's collar, or to its side.
+- **Draft 3 targets:** the audit cannot see a band that HITS something wrong
+  (another room's back, an unfinished wall) — read the cleared views on the
+  Deck, chapter by chapter, and pin `"wide": "hold"` on any that show it; the
+  240 held views are a list of sets whose edges stop at the 16:9 frame —
+  build them out (SCALE + EDGES) and they clear themselves; the marker test
+  holds a whole view for one marker — a per-shot rule would let the wide
+  establish expand and only the insert hold.
+
+**2026-11-09 · pass 321: six reads from the wide screen (cars, couches, the crow, the three-shot, the side-set, the empty frames).**
+- **The Harmony Creek opening** ("all the cars need to be off the street, in
+  their parking lots"): the street had ONE state — ch5's rainy-night curb
+  (Ben's truck, the Corolla, the patrol vehicle) and ch2's vigil sedan stood
+  in the Sunday-dawn prelude. Cars belong to views now
+  (build_meadowlark_circle VIEW_GROUPS, the Kwik Stop's Peugeot mechanism):
+  the curb cars in the Henderson and night views, the sedan in the night
+  views and the new `meadowlark_circle_storm` (ch4, whose `insert sedan`
+  frames it), and at dawn the cars at home in their drives — the Corolla at
+  the Millers', Jim's truck at the Hendersons', Ben's at the Kowalskis', a
+  neighbour's car at 1408 and 1420 (canon lines in the builder).
+- **The Dabney game room** ("the couches should be arranged so people are
+  watching the tvs or playing games on them, not off to the side"): the two
+  arms of the U faced EACH OTHER from the room's sides, 6.6 m apart. All
+  three face the wall of screens now, the arms forward (2.4 m off the
+  shelf), the carved one behind on the aisle; controllers at their feet.
+- **The crow in the rail:** HeroProp's `seat_center` took the lowest vertex
+  in the middle of the bounding box — a crow's box is stretched by tail and
+  beak, so that was the belly. It takes the lowest vertex under the TORSO
+  (the centroid of the upper 60 %), a fifth of the length either way.
+  UNVERIFIED on the model: crow.glb lives on the Steam Machine.
+- **Three on screen** ("characters aren't turning to face the character they
+  are talking to"): a centre SPEAKER faced forward. They face the one they
+  are talking to — a character named in the line, else the last other
+  speaker on screen. CharLayerStageTest 19/19.
+- **The side-set** (the Hendersons' garage at 21:9 showed its outer wall and
+  the bare horizon): on a wide screen a view now HOLDS its composed 16:9
+  width — the SubViewport stays 16:9, as wide as the screen, taller,
+  centred — unless its preset says `"wide": "expand"` (the Meadowlark
+  street does). Nothing new to either side; cameras, markers and director
+  moves keep their meaning. Cost: 34 % more 3D pixels than shown at 21:9.
+- **Empty frames** ("lots of frames still showing as empty"):
+  `empty_frame_audit.py` — thin slabs named frame / poster / photo / screen
+  … with no roster art row. Draft 1 reads 1,081 across 101 sets, most of it
+  noise still (seat monitors, stock, window frames, the parts of one
+  procedural poster counted separately). Rows written for Spencer's three
+  small frames (the two-girls snapshot the text names; a sprite sheet and a
+  game map, proposed).
+- **The steamboat model** ("riverboat model looks all messed up in the
+  renderer ... may need to declutter the noise around it"): the painted
+  pass, the post shaders and the trip washed its fine generated texture into
+  shards. A HeroProp now carries an unshaded twin on the art mask's layer
+  (`clarity`, 0.8 of a picture's), so those passes step back over a model as
+  they do over a picture, and a model the frame is about draws the rack
+  focus (ArtMask `_prop_centered`: the room softens and darkens round it).
+  Tested with a stand-in GLB; steamboat_model.glb is on the Steam Machine.
+- **The queue:** `lore/_EMPTY_FRAMES_2026_11.md` — 537 empty pictures in 100
+  sets (draft 1), by set.
+- **Draft 2 targets:**
+  - wide: a `wide_frame_audit` (cast the side bands of a 21:9 frame against
+    the set's boxes: where the 16:9 frame is enclosed and the bands are too,
+    the view may expand) so interiors earn the panorama one by one; inserts
+    and closeups lose 13 % top and bottom when held — read them on the Deck;
+  - empty frames: group a picture's parts by stem, drop the noise stems,
+    then write rows set by set from the text (nick_house, graustark, the
+    kitchens, the school first);
+  - cars: the Chief's vehicle at home; cars for the night view's west end;
+  - three-shot: an edge speaker addressing the OTHER edge across the centre
+    already faces inward — check the centre listener turns to the speaker,
+    not the addressee, on the Deck;
+  - the crow: look at it on the Deck; if it still sinks, send the
+    `[HeroProp] … stands N %` log line.
+
+**2026-11-09 · pass 320: the text's ground is the size of the text (the user: "the white box is obscuring too much, it should just be behind the text with a bit of edge buffer. i keep saying this, I want to feature the assets and art, the text is important, but everything is important.").**
+- **THE PLATE** (DialogueBox, all three skins): the standard skin's reading
+  band — the skin's ground faded across the whole width of the bottom third,
+  over the set and the portraits' shoulders — is gone. The ground is a
+  soft-edged plate the size of THIS line's text (plus the speaker's name)
+  and a 26 / 14 / 18 px buffer. A hidden twin of the body holds the whole
+  line, so the plate has its final size from the first character. The
+  terminal (vol 3) and paper (vol 4) panels hug the text the same way; the
+  paper's tape rides the sheet's corner, the terminal's rule its top edge;
+  the advance cursor sits in the plate's corner.
+- **Draft 2 targets:** read every skin on the Deck with portraits up (the
+  plate beside a portrait, the plate under a three-shot); the plate's
+  opacity per skin against bright sets (0.88 of the skin's ground now); the
+  choice menu and the backlog in the same language; a line that changes
+  column side mid-exchange slides its plate — check it does not swim.
+
 **2026-11-09 · pass 319: "give me a copy paste that opens a game that works" — the wide fill, unreproduced, made impossible to lose and loud when lost.**
 - The user's third screenshot: fullscreen 3440x1440, the chapter still in a
   16:9 frame. Here it fills — Godot 4.6 and 4.7.2, openbox, fullscreen

@@ -2294,8 +2294,23 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(-22.0, 1.6, 1.5),
 		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
 		"fov": 60.0,
+		"wide": "expand",          # the street runs past a 21:9 frame on both sides
 		"suppress_input": true,
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	# (2026-11-09) THE SAME FRAME IN CHAPTER 4's STORM. The street's cars
+	# belong to views now (the builder's VIEW_GROUPS): the prelude's Sunday
+	# dawn has every car in its driveway and no vigil; the storm has the cars
+	# at home AND the white sedan its `insert sedan` frames.
+	"meadowlark_circle_storm": {
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		"camera_origin": Vector3(-22.0, 1.6, 1.5),
+		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
+		"fov": 60.0,
+		"wide": "expand",          # the street runs past a 21:9 frame on both sides
+		"suppress_input": true,
+		"far": 650.0,
 	},
 	"meadowlark_circle_night": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
@@ -3104,11 +3119,16 @@ const CAMERA_PRESETS := {
 	"lena_apartment": {
 		"scene": "res://scenes/locales/lena_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
-		# Studio apartment 5×5 (godot x∈[-2.5,2.5], z∈[0,-5], ceil 2.6). Bed
-		# on the W side (godot -1.25,-2.5), desk + laptop on the E (godot
-		# 1.25,-1.5), packed bookshelf on the E wall (godot 2.3,-3.8), rug
-		# centre, fairy lights on the N wall. Camera SE corner just inside
-		# the door looking NW across the rug to the bed, window/lights beyond.
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
@@ -3123,11 +3143,16 @@ const CAMERA_PRESETS := {
 		# suffixed to lena_apartment; this preset brings the street lamp's spill
 		# through the window and a night env; the floor lamp and the fairy
 		# lights serve both.
-		# Studio apartment 5×5 (godot x∈[-2.5,2.5], z∈[0,-5], ceil 2.6). Bed
-		# on the W side (godot -1.25,-2.5), desk + laptop on the E (godot
-		# 1.25,-1.5), packed bookshelf on the E wall (godot 2.3,-3.8), rug
-		# centre, fairy lights on the N wall. Camera SE corner just inside
-		# the door looking NW across the rug to the bed, window/lights beyond.
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
@@ -6082,15 +6107,73 @@ func _fit_native() -> void:
 		return
 	custom_minimum_size = Vector2.ZERO
 	set_anchors_preset(Control.PRESET_TOP_LEFT)
-	position = Vector2.ZERO
+	# THE COMPOSED WIDTH ON A WIDE SCREEN (2026-11-09, the user, of the
+	# Hendersons' garage at 21:9: "it also shows the garage is a side-set,
+	# and breaks the illusion, need to reframe."). The camera keeps its
+	# vertical field, so a screen wider than 16:9 saw MORE to either side —
+	# 110 degrees across where 94 was composed — past the door frame to the
+	# set's outer wall and the bare horizon beside it. Every set was dressed,
+	# edge-treated and audited for the 16:9 frame's width. So on a wide
+	# screen the view HOLDS that width: the SubViewport stays 16:9, as wide
+	# as the screen and taller than it, centred — the screen shows the
+	# composed frame's middle band at native resolution, nothing new to
+	# either side, and no camera, marker or director move changes meaning.
+	# A view whose set runs past the wide frame opts in to the panorama:
+	# `"wide": "expand"` on its preset (a number is the hold itself: 0
+	# expands, 1 holds, 0.5 gives half of each).
+	var view_h: float = area.y
+	if sm != null and sm.has_method("is_wide_active") and bool(sm.call("is_wide_active")) \
+			and sm.has_method("canvas_size") and (sm.call("canvas_size") as Vector2).is_equal_approx(area):
+		var composed_h: float = area.x * float(BG_H) / float(BG_W)
+		if composed_h > area.y:
+			view_h = lerpf(area.y, composed_h, _wide_hold())
+	position = Vector2(0.0, (area.y - view_h) * 0.5)
 	scale = Vector2(1.0 / k, 1.0 / k)
-	size = (area * k).round()
+	size = (Vector2(area.x, view_h) * k).round()
 	var st: Node = get_node_or_null("/root/Settings")
 	if _viewport != null:
 		var rs: float = 1.0
 		if st != null and st.has_method("get_3d_scale"):
 			rs = float(st.call("get_3d_scale"))
 		_viewport.scaling_3d_scale = rs
+
+
+## How far the loaded view holds its composed 16:9 width on a wider screen:
+## 1 = holds it (the default), 0 = expands to the sides (`"wide": "expand"`).
+## Which views have EARNED the panorama: resources/vn/wide_views.json, written
+## by tools/audit/wide_frame_audit.py (their 21:9 side bands open no void and
+## no more sky than the composed frame, for the establishing frame and every
+## shot marker). A preset's own "wide" key wins over the list.
+const WIDE_VIEWS := "res://resources/vn/wide_views.json"
+static var _wide_expand: Dictionary = {}
+static var _wide_loaded: bool = false
+
+
+static func _load_wide_views() -> void:
+	_wide_loaded = true
+	if not FileAccess.file_exists(WIDE_VIEWS):
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(WIDE_VIEWS))
+	if not (parsed is Dictionary):
+		return
+	var data: Dictionary = parsed
+	var names: Array = data.get("expand", [])
+	for n: Variant in names:
+		_wide_expand[String(n)] = true
+
+
+func _wide_hold() -> float:
+	if _loaded_preset == "" or not CAMERA_PRESETS.has(_loaded_preset):
+		return 1.0
+	var spec: Dictionary = CAMERA_PRESETS[_loaded_preset]
+	if not spec.has("wide"):
+		if not _wide_loaded:
+			_load_wide_views()
+		return 0.0 if _wide_expand.has(_loaded_preset) else 1.0
+	var w: Variant = spec["wide"]
+	if w is String:
+		return 0.0 if String(w) == "expand" else 1.0
+	return clampf(float(w), 0.0, 1.0) if (w is float or w is int) else 1.0
 
 
 func _process(_delta: float) -> void:
@@ -6368,6 +6451,7 @@ func load_location(preset_id: String) -> bool:
 	_camera.make_current()
 	_start_camera_track(spec)
 	_loaded_preset = preset_id
+	_fit_native_deferred()       # the view's `wide` rule sizes the viewport
 	_hide_missing_notice()
 	# Re-apply any user-stamped MoodCycler overrides for this preset.
 	# Deferred a frame so the locale's PostProcess _ready has run and
