@@ -344,6 +344,21 @@ const IDLE_PHASE  := {"left": 0.0, "center": 0.85, "right": 1.7}
 ## (2026-11-09) how fast a portrait slides to a new slot (per second, an
 ## exponential ease: ~90 % of the way in 0.5 s — one move with the line)
 const SLIDE_RATE  := 4.6
+# FEATURED (2026-11-12, the user: "Portraits still aren't being featured" —
+# "too small / at the edges"). A [shot:closeup X] moved only the set's
+# camera; X's cut-out stayed the same size at its flank. While the camera
+# holds X's close-up, X steps in: larger about the eye line (the face stays
+# level — the 11-01 note against faces bobbing between lines — and the body
+# grows under the text band) and across toward the middle of the frame.
+# Eased in with the cut, out when the camera leaves.
+const FEATURE_GROW  := 0.30      # scale +30 % at full feature
+const FEATURE_SHIFT := 0.55      # of the way from a flank slot to the frame's middle
+const FEATURE_EYE_Y := 0.26      # the pivot: the eye line, as a fraction of the slot's height
+const FEATURE_RATE  := 3.2
+# (2026-11-12, pass 349) one figure alone on screen is the scene's subject:
+# it stands half-featured — a held place, not a per-line move — and a
+# close-up of it takes the rest of the step.
+const LONE_FEATURE  := 0.5
 
 # Parallax: portraits counter-drift the bg sway (GameEngine drives the
 # bg with the same SWAY_PERIOD). Small amplitude to sell depth without
@@ -746,6 +761,11 @@ func occupied_slots() -> Array[String]:
 		var node: Control = (slot as Dictionary).get("node") as Control
 		if node != null and is_instance_valid(node) and node.visible:
 			out.append(pos)
+			# (2026-11-12, pass 352) a figure featured in from a flank stands in
+			# the middle too: the text column must give way to it
+			if pos != "center" and _featured_key != "" and _is_featured(String((slot as Dictionary).get("name", ""))) \
+					and not out.has("center"):
+				out.append("center")
 	return out
 
 
@@ -794,6 +814,7 @@ var _bust_blinkers: Array = []
 # DialogueBox reference is cached lazily (it lives in GameEngine's
 # tree, a sibling subtree of ours).
 var _active_speaker_key: String = ""
+var _featured_key: String = ""
 var _dlg_ref: Node = null
 var _talk_flip: float = 0.0
 
@@ -870,6 +891,7 @@ func _process(delta: float) -> void:
 	var sway_phase: float = _t * TAU / PARALLAX_PERIOD
 	var pdx: float = -sin(sway_phase) * PARALLAX_X_AMP
 	var pdy: float = -cos(sway_phase * 0.7) * PARALLAX_Y_AMP
+	var lone: bool = _present_count() == 1 and not _insert_quiet
 	for pos: String in _slots:
 		var slot = _slots[pos]
 		if slot == null:
@@ -892,7 +914,17 @@ func _process(delta: float) -> void:
 				slide_x = 0.0
 			else:
 				node.set_meta("slide_x", slide_x)
-		node.position = _slot_pos(pos) + Vector2(pdx + slide_x, idle_y + pdy + entrance_y)
+		# (2026-11-12) the featured figure eases toward the frame's middle
+		var feat: float = float(node.get_meta("feature")) if node.has_meta("feature") else 0.0
+		var feat_goal: float = 1.0 if (_featured_key != "" and _is_featured(String(slot["name"]))) \
+				else (LONE_FEATURE if lone else 0.0)
+		if absf(feat - feat_goal) > 0.001:
+			feat = lerpf(feat, feat_goal, 1.0 - exp(-FEATURE_RATE * delta))
+			if absf(feat - feat_goal) < 0.002:
+				feat = feat_goal
+			node.set_meta("feature", feat)
+		var feat_dx: float = (_slot_pos("center").x - _slot_pos(pos).x) * FEATURE_SHIFT * feat
+		node.position = _slot_pos(pos) + Vector2(pdx + slide_x + feat_dx, idle_y + pdy + entrance_y)
 		# ── Subtle breath: ±1% scale on the tint_holder, longer period
 		# than position sway so the two motions don't beat against each
 		# other. Reads as the figure inhaling.
@@ -918,8 +950,16 @@ func _process(delta: float) -> void:
 				# write the meta and this is the sole read site.
 				if node.has_meta("kind") and String(node.get_meta("kind")) == "composition":
 					flip_x = 1.0
-				tint_holder.pivot_offset = tint_holder.size * 0.5
-				tint_holder.scale = Vector2(flip_x * breath_s, breath_s)
+				# a figure the portrait camera already holds close (the bust and
+				# in) grows less: its face is large, and +30 % put the chin
+				# under the text band (pass 349, Antonio's narration)
+				var sz: String = String(node.get_meta("shot_size")) if node.has_meta("shot_size") else "wide"
+				var grow_max: float = FEATURE_GROW if (sz == "wide" or sz == "medium") else FEATURE_GROW * 0.35
+				var grow: float = 1.0 + grow_max * feat
+				tint_holder.pivot_offset = Vector2(tint_holder.size.x * 0.5, tint_holder.size.y * (FEATURE_EYE_Y if feat > 0.0 else 0.5))
+				tint_holder.scale = Vector2(flip_x * breath_s * grow, breath_s * grow)
+				# the featured figure in front of anyone it now overlaps
+				node.z_index = 2 if feat > 0.5 else node.z_index
 		# Blink overlay disabled — was a fixed-anchor dark band at
 		# slot y=30-42%, which only aligned with eye-level when the
 		# portrait was a tight face crop centered in the slot.
@@ -961,13 +1001,54 @@ func _fire_blink(node: Control) -> void:
 # to cover).
 var bg_is_3d: bool = false
 
+# (2026-11-10, the user: "Text box still obstructing art, so maybe direct and
+# move Frasier to the left.") A lone figure over a 3D set always took the
+# RIGHT flank, so the text always took the lower LEFT of the picture —
+# whatever the view had there. Which flank a lone figure takes is DIRECTION,
+# per view: resources/vn/portrait_sides.json names the views where the
+# figure stands left (and the text, opposite it, sits lower right).
+# GameEngine sets this with bg_is_3d on every background change.
+var lone_side: String = "right"
+
 
 # (2026-10-28) while the director holds an insert on a narrated line the
 # portraits step back (fade out) so the object is the picture; they return on
 # the next line that is not one, or when someone speaks.
 var _insert_quiet: bool = false
-const INSERT_QUIET_ALPHA := 0.32
+const INSERT_QUIET_ALPHA := 0.0     # (pass 383) was 0.32: see set_insert_quiet
 var _quiet_tw: Tween = null
+
+
+## (2026-11-12) the character the scene camera holds in close-up ("" = none).
+## Figures on screen and not leaving.
+func _present_count() -> int:
+	var n: int = 0
+	for pos: String in _slots:
+		var slot = _slots[pos]
+		if slot == null:
+			continue
+		var nd: Variant = slot["node"]
+		if nd != null and is_instance_valid(nd) and not (nd as Control).has_meta("fading"):
+			n += 1
+	return n
+
+
+func set_featured(key: String) -> void:
+	_featured_key = key.strip_edges().to_lower()
+
+
+## Does this slot's figure answer the close-up's name? The marker ids are
+## short ("sam", "mrs_miller", "dean"); the cast keys are the speaker
+## names ("sam", "linda_caldwell", "chief_miller"): a whole key, or its
+## first or last word.
+func _is_featured(slot_name: String) -> bool:
+	var k: String = char_key(slot_name)
+	if k == _featured_key:
+		return true
+	var parts: PackedStringArray = k.split("_", false)
+	if parts.is_empty():
+		return false
+	return parts[0] == _featured_key or parts[parts.size() - 1] == _featured_key
 
 
 func set_insert_quiet(on: bool) -> void:
@@ -983,8 +1064,17 @@ func set_insert_quiet(on: bool) -> void:
 	# eased, slowly enough to read as one move with the cut; the cast stands
 	# at the edges of the centre band, so the object in the middle stays
 	# clear.
+	# (pass 383) The step back to 32 % was tuned while the 3D portrait's
+	# shader was dropping it — nobody had seen it. Seen (vol 5 ch0, the
+	# notebook on the diner counter): two ghost faces lying across the
+	# tabletop, worse than the figures in or out. The fade is real now, so
+	# the cast steps all the way OUT for the look at the object and back
+	# in after: an eased 0.6 s out and 0.5 s in, one move with the cut —
+	# not the 0.25 s blink the 11-08 note was written against (which, on a
+	# 3D portrait, had been a pop).
+	var quiet_to: float = INSERT_QUIET_ALPHA
 	_quiet_tw = create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	_quiet_tw.tween_property(self, "modulate:a", INSERT_QUIET_ALPHA if on else 1.0, 0.6 if on else 0.5)
+	_quiet_tw.tween_property(self, "modulate:a", quiet_to if on else 1.0, 0.6 if on else 0.5)
 
 
 func show_character(char_name: String, expr: String, pos: String, facing: String = "") -> void:
@@ -993,12 +1083,15 @@ func show_character(char_name: String, expr: String, pos: String, facing: String
 	var asked_pos: String = pos
 	if bg_is_3d and pos == "center":
 		var k := char_key(char_name)
-		var right_slot: Variant = _slots.get("right")
-		var left_slot: Variant = _slots.get("left")
-		if right_slot == null or (right_slot is Dictionary and right_slot["name"] == k):
-			pos = "right"
-		elif left_slot == null or (left_slot is Dictionary and left_slot["name"] == k):
-			pos = "left"
+		# the flank this view gives a lone figure first (lone_side), then the other
+		var first: String = "left" if lone_side == "left" else "right"
+		var second: String = "right" if first == "left" else "left"
+		var first_slot: Variant = _slots.get(first)
+		var second_slot: Variant = _slots.get(second)
+		if first_slot == null or (first_slot is Dictionary and first_slot["name"] == k):
+			pos = first
+		elif second_slot == null or (second_slot is Dictionary and second_slot["name"] == k):
+			pos = second
 	# Store the slug, not the raw display name, so identity checks work
 	# regardless of casing/spacing in scene JSON ("The Demon" vs "the demon").
 	var key := char_key(char_name)
@@ -1335,6 +1428,14 @@ func activate_speaker(char_name: String) -> void:
 			target_mod   = Color(0.74, 0.77, 0.84, INACTIVE_ALPHA)
 			target_scale = INACTIVE_SCALE
 			node.z_index = 0
+		# (pass 380) A 3D figure's shader threw every modulate away until
+		# now, so the listener's dim (and its 55 % alpha: the room showing
+		# through a figure with no card behind it) has never been seen on
+		# the painted cast. The shader keeps modulate now, for the fades;
+		# the look the cast has had stays as it was — no dim, fully solid.
+		# Whether a listener should recede is the user's call.
+		if node.has_meta("portrait3d"):
+			target_mod = Color(1.0, 1.0, 1.0, 1.0)
 		node.pivot_offset = Vector2(SPRITE_W * 0.5, SPRITE_H * 0.5)
 		# Target figure_holder (not the wrapper) so the dimming only
 		# affects the figure — the static backdrop and scrim behind it
@@ -1440,7 +1541,7 @@ func direct_line(char_name: String, text: String, expr: String, kind: String = "
 		var p3d: Node = node.get_meta("portrait3d")
 		if p3d == null or not is_instance_valid(p3d) or not p3d.has_method("set_shot"):
 			continue
-		entries.append({"key": char_key(str(slot["name"])), "p3d": p3d})
+		entries.append({"key": char_key(str(slot["name"])), "p3d": p3d, "node": node})
 	var speaker_size: String = "mcu" if reg == "intimate" else "wide"
 	# the speaker first, so listeners can size off them
 	for e_v: Variant in entries:
@@ -1465,6 +1566,7 @@ func direct_line(char_name: String, text: String, expr: String, kind: String = "
 		if not _scene_light.is_empty():
 			p3d.call("set_scene_light", _scene_light)
 		p3d.call("set_shot", speaker_size, String(pick["angle"]), take)
+		(e["node"] as Control).set_meta("shot_size", speaker_size)
 		_shot_memory[speaker] = {"size": speaker_size, "score": int(pick.get("score", 0)), "register": reg}
 	for e_v: Variant in entries:
 		var e: Dictionary = e_v
@@ -1477,6 +1579,7 @@ func direct_line(char_name: String, text: String, expr: String, kind: String = "
 		if not _scene_light.is_empty():
 			p3d2.call("set_scene_light", _scene_light)
 		p3d2.call("set_shot", String(pick2["size"]), String(pick2["angle"]))
+		(e["node"] as Control).set_meta("shot_size", String(pick2["size"]))
 		_shot_memory.erase(k)        # a listener who speaks next starts fresh
 	_last_speaker_key = speaker
 	_portrait_override = {}
@@ -2186,6 +2289,15 @@ func _apply_texture_tint(wrapper: Control, expr: String) -> void:
 		return
 	var tint_holder: Control = wrapper.get_meta("tint") as Control
 	if tint_holder == null:
+		return
+	if wrapper.has_meta("portrait3d"):
+		# (pass 380) the flat colour per expression (sad 0.72/0.82/1.00,
+		# angry 1.00/0.55/0.50) was made for the mono card portraits. It was
+		# layered on the 3D render "for consistency" and never showed (the
+		# portrait shader dropped modulate). Now that it would: Portrait3D's
+		# own mood table already carries the expression in light, camera
+		# and motion, and a watercolour face multiplied to red is not that.
+		tint_holder.modulate = Color.WHITE
 		return
 	tint_holder.modulate = EXPR_TINTS.get(expr, EXPR_TINTS["neutral"])
 

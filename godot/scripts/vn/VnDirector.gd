@@ -22,6 +22,9 @@
 # ════════════════════════════════════════════════════════════════
 extends Node
 
+## (2026-11-12) the close-up subject changed (GameEngine → CharLayer.set_featured)
+signal featured_changed(key: String)
+
 # Preload-by-path: HeroImage's class_name may miss the first editor
 # scan after a pull; the explicit path always resolves.
 const HeroImageScript := preload("res://scenes/games/estuary_3/HeroImage.gd")
@@ -86,6 +89,12 @@ var _overlay_parent: Control = null
 # read), then the room comes back (consider_line).
 const INSERT_HOLD := 3
 var _insert_left: int = 0
+## (pass 369) a resume's insert, with the lines of hold it has left (resume_shot)
+var _resume_spec: String = ""
+var _resume_left: int = 0
+## (2026-11-12) whose close-up the camera holds ("" = the room, an insert,
+## a picture): CharLayer features that figure (GameEngine hands it on).
+var _featured: String = ""
 var _insert_words: PackedStringArray = PackedStringArray()
 var _panel_words: PackedStringArray = PackedStringArray()
 
@@ -160,6 +169,9 @@ func on_locale_changed() -> void:
 	_dismiss_panel()
 	_panel_words = PackedStringArray()
 	_insert_left = 0
+	if _featured != "":
+		_featured = ""
+		featured_changed.emit("")
 	# a new room: its pictures are new to the eye
 	ArtMaskScript.focus_target = 0.0
 	_art_used.clear()
@@ -293,9 +305,12 @@ func _rotation_marker() -> Node3D:
 	# shot_establish marker if present, else null meaning "the
 	# Background3D preset vantage". Alternates extend the deck; they
 	# never evict the original framing from rotation.
-	var variants: Array = [_bg3d.find_shot_marker("shot_establish")]
+	# (2026-11-10) find_establish_marker: a preset in a second area of the
+	# set never rotates through the first area's plain establishing frames
+	var finder: String = "find_establish_marker" if _bg3d.has_method("find_establish_marker") else "find_shot_marker"
+	var variants: Array = [_bg3d.call(finder, "shot_establish")]
 	for suffix in ["b", "c", "d", "e"]:
-		var m: Node3D = _bg3d.find_shot_marker("shot_establish_" + suffix)
+		var m: Node3D = _bg3d.call(finder, "shot_establish_" + suffix)
 		if m != null:
 			variants.append(m)
 	if variants.size() <= 1 or scene_key == "":
@@ -329,6 +344,62 @@ func apply_shot(spec: String) -> void:
 	_try_apply_shot()
 
 
+## A RESUME SEES WHAT PLAY SAW (pass 369, 2026-11-13). GameEngine's replay
+## re-applied the last [shot:] however long ago it was cued. In play an
+## insert is a glance (INSERT_HOLD lines, longer while the lines name it);
+## a save loaded eight lines after vol 3 ch11's "[shot:insert pillow]"
+## opened on the pillow — a white slab through the scene's hardest lines —
+## where play had been back in the room for five. `texts_since`: the uncued
+## lines played since the cue. The room if the hold has run out; else the
+## insert, with what it has left.
+func resume_shot(spec: String, texts_since: Array) -> void:
+	var s: String = spec.strip_edges()
+	if s.ends_with("~"):
+		s = s.substr(0, s.length() - 1).strip_edges()
+	if s.to_lower().begins_with("insert "):
+		var left: int = insert_left_after(s, texts_since)
+		if left <= 0:
+			apply_shot("establish")
+			return
+		_resume_spec = s
+		_resume_left = left
+	apply_shot(spec)
+
+
+## The lines of hold an insert has left after `texts_since` (0: the room is
+## back) — _hold_or_leave_insert's count, without the camera.
+static func insert_left_after(spec: String, texts_since: Array) -> int:
+	var parts: PackedStringArray = spec.strip_edges().split(" ", false)
+	if parts.size() < 2:
+		return 0
+	var words: PackedStringArray = _line_words(String(parts[1]).to_lower().replace("_", " "))
+	var left: int = INSERT_HOLD
+	for tv: Variant in texts_since:
+		# a line is its text, or {text, kind} (GameEngine's replay, pass 383)
+		var line: String = ""
+		var kind: String = "narrate"
+		if tv is Dictionary:
+			var td: Dictionary = tv
+			line = String(td.get("text", ""))
+			kind = String(td.get("kind", "narrate"))
+		else:
+			line = String(tv)
+		var named: bool = false
+		for w: String in _line_words(line):
+			if w in words:
+				named = true
+				break
+		if named:
+			left = INSERT_HOLD
+			continue
+		if kind == "say":
+			return 0            # someone spoke: play went back to the room
+		left -= 1
+		if left <= 0:
+			return 0
+	return left
+
+
 func _try_apply_shot() -> void:
 	if _pending_shot == "":
 		return
@@ -355,6 +426,19 @@ func _try_apply_shot() -> void:
 		return
 	_pending_shot = ""
 	_insert_left = INSERT_HOLD if shot_type == "insert" else 0
+	if _resume_spec != "":
+		if shot_type == "insert" and _resume_spec == spec and _resume_left > 0:
+			_insert_left = _resume_left
+		_resume_spec = ""
+	# the close-up's subject: the named figure, or the speaker for the
+	# generic face pair; every other cut features no one
+	var was_featured: String = _featured
+	if shot_type == "closeup":
+		_featured = _pending_speaker if (shot_id == "person" or shot_id == "person_b" or shot_id == "") else shot_id
+	else:
+		_featured = ""
+	if _featured != was_featured:
+		featured_changed.emit(featured_key())
 	_insert_words = _line_words(shot_id.replace("_", " ")) if shot_type == "insert" else PackedStringArray()
 
 	var marker: Node3D = null
@@ -701,6 +785,30 @@ func _dismiss_panel() -> void:
 	_panel_card = null
 
 
+## (pass 398) The installed hero-art picture a panel's JSON names with
+## `"art": "<roster key>"` ("" when it names none or none is installed).
+func _panel_art_picture(json_path: String) -> String:
+	if not FileAccess.file_exists(json_path):
+		return ""
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(json_path))
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return ""
+	var spec: Dictionary = parsed
+	var key: String = String(spec.get("art", ""))
+	if key == "":
+		return ""
+	if _hero_art_files.is_empty():
+		var d: DirAccess = DirAccess.open(HERO_ART_DIR)
+		if d == null:
+			return ""
+		_hero_art_files = d.get_files()
+	for f0: String in _hero_art_files:
+		var f: String = f0.trim_suffix(".import").trim_suffix(".remap")
+		if (f.ends_with(".png") or f.ends_with(".jpg")) and f.get_basename() == key:
+			return HERO_ART_DIR + f
+	return ""
+
+
 func _build_panel_card(id: String) -> Control:
 	var card := PanelContainer.new()
 	var st := StyleBoxFlat.new()
@@ -721,6 +829,14 @@ func _build_panel_card(id: String) -> Control:
 	# scene2d `panel_<id>`, installed at assets/cg/panel_<id>.jpg) replaces
 	# the old pixel document when it is there
 	var pic_path: String = "res://assets/cg/panel_%s.jpg" % id
+	# (pass 398) or the hero-art picture the panel names (`"art": <key>`):
+	# a thing the text describes where the camera cannot see it — Jesse's
+	# corridor map is "in his glove compartment" (vol 6 ch14), and the
+	# picture made for it when it lay on the dash shows here instead
+	if not ResourceLoader.exists(pic_path):
+		var art_pic: String = _panel_art_picture(path)
+		if art_pic != "":
+			pic_path = art_pic
 	if ResourceLoader.exists(pic_path):
 		var tex: Texture2D = load(pic_path) as Texture2D
 		var pr := TextureRect.new()
@@ -927,8 +1043,20 @@ static func _line_words(text: String) -> PackedStringArray:
 ## text is describing"; a portrait card stood over the object the insert was
 ## cut to show (vol 5 ch16: the recording camera behind a portrait). GameEngine
 ## asks after each line and the portraits step back while it holds.
+func featured_key() -> String:
+	if insert_showing():
+		return ""
+	return _featured
+
+
 func insert_showing() -> bool:
-	return _insert_left > 0 or not _art_return.is_empty()
+	# (pass 380) an insert cut still waiting on the set to load is an insert
+	# too: the first line under a new background asked before the cut
+	# landed, was told "no", and the portraits stood at full strength over
+	# the object the line cut to (vol 5 ch18: the crow on the traffic light,
+	# behind Natalie)
+	return _insert_left > 0 or not _art_return.is_empty() \
+		or _pending_shot.to_lower().begins_with("insert")
 
 
 ## Every text line passes here before it shows (GameEngine). `cued`: the
@@ -936,7 +1064,7 @@ func insert_showing() -> bool:
 func consider_line(text: String, kind: String, cued: bool, speaker: String = "") -> void:
 	_hold_line(kind, speaker, cued)
 	if _insert_left > 0 and not cued:
-		_hold_or_leave_insert(text)
+		_hold_or_leave_insert(text, kind)
 	if not _art_return.is_empty():
 		if not cued:
 			_restore_frame(_art_return)
@@ -1137,8 +1265,9 @@ func _ease_hold() -> void:
 		print("[VnDirector] HOLD → back to the room's wide")
 		return
 	if _bg3d.has_method("find_shot_marker"):
+		var hold_finder: String = "find_establish_marker" if _bg3d.has_method("find_establish_marker") else "find_shot_marker"
 		for marker_name: String in ["shot_establish_b", "shot_establish"]:
-			var m: Node3D = _bg3d.call("find_shot_marker", marker_name) as Node3D
+			var m: Node3D = _bg3d.call(hold_finder, marker_name) as Node3D
 			if m == null:
 				continue
 			var tf: Transform3D = m.global_transform
@@ -1189,7 +1318,7 @@ func _lens_push(cam: Camera3D, to_fov: float) -> void:
 
 ## One more line on an insert: kept while the line names its subject or an
 ## open panel shows it, else counted down; at zero the room's wide returns.
-func _hold_or_leave_insert(text: String) -> void:
+func _hold_or_leave_insert(text: String, kind: String = "narrate") -> void:
 	var named: bool = false
 	for w: String in _line_words(text):
 		if w in _insert_words:
@@ -1202,6 +1331,16 @@ func _hold_or_leave_insert(text: String) -> void:
 				break
 	if named:
 		_insert_left = INSERT_HOLD
+		return
+	if kind == "say":
+		# (pass 383) Someone speaks and the line is not about the object:
+		# the look is over. The hold kept the tabletop for two more lines
+		# whoever spoke, and the cast comes back when someone speaks — so
+		# they stood, full size, over a close-up of a notebook (vol 5 ch0).
+		# A speaker stands in the room.
+		_insert_left = 0
+		apply_shot("establish")
+		print("[VnDirector] someone speaks → the room")
 		return
 	_insert_left -= 1
 	if _insert_left <= 0:

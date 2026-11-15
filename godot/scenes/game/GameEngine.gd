@@ -86,6 +86,30 @@ var _auto_chip: Label = null
 # AUTO_CG_S and dismissed.
 const AUTO_CHOICE_S := 2.5
 const AUTO_CG_S := 4.0
+# (2026-11-10, the user: "auto-play isn't working ... it's taking a long time
+# between continuing.") Three things were wrong. A title card with no
+# duration of its own ("A chirp", most of them) waited for a key for ever:
+# auto-play simply stopped there. The pause after a line was 2.2 – 7 s
+# counted from the END of the typing, as if nobody had read a word while it
+# typed. And AUTO ADVANCE (1 / 3 / 5 s) ran its own clock from the START of
+# the line, whose only effect was to snap a long line's typing shut — then
+# the 7 s began. Now there is one pause, counted once:
+#   · AUTO ADVANCE set  → exactly that long after the line has finished;
+#   · AUTO ADVANCE off  → a reading pace for the whole line, less the time
+#     it took to type (AUTO_READ_CPS), never under AUTO_MIN_S;
+#   · a voiced line     → AUTO_VOICE_TAIL_S after the voice ends;
+#   · a title card      → AUTO_CARD_S, then it turns itself.
+# AUTO ADVANCE on its own (auto-play off) turns the pages the same way but
+# leaves the choices to the reader.
+const AUTO_CARD_S := 2.4
+const AUTO_READ_CPS := 24.0
+const AUTO_MIN_S := 0.9
+const AUTO_MAX_S := 4.5
+const AUTO_VOICE_TAIL_S := 0.7
+var _auto_line_t: float = 0.0
+var _auto_from_setting: bool = false
+var _auto_voiced: bool = false
+var _auto_voice_cap: float = 0.0
 var _auto_user_off: bool = false
 var _auto_wait_t: float = 0.0
 var _choice_key: String = ""
@@ -260,6 +284,8 @@ func _build_layers() -> void:
 
 	_chars = CHAR_SCENE.instantiate()
 	_chars.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	# (2026-11-12) the close-up's subject steps in the moment the cut lands
+	_director.connect("featured_changed", Callable(_chars, "set_featured"))
 	# Portrait layer sits ABOVE the background but strictly BELOW the
 	# dialogue/UI band (UI_Z=100). Must be < UI_Z so activate_speaker's
 	# per-portrait z_index bump (active speaker = +1, relative to this
@@ -718,6 +744,9 @@ func _fast_forward_to(target: int) -> void:
 	var last_trip: String = "reset"
 	var last_register: String = "reset"
 	var last_shot: String = ""
+	# (pass 369) the uncued lines played since that cue: an insert is held
+	# INSERT_HOLD of them in play, then the room returns (VnDirector.resume_shot)
+	var since_shot: Array = []
 	# (2026-10-27) a page panel open at the save point is open after the resume
 	# too: the last [panel:id] not closed by a [panel:off] or a new bg
 	var last_panel: String = ""
@@ -750,12 +779,22 @@ func _fast_forward_to(target: int) -> void:
 				last_env[String(n.get("t", ""))] = i
 				if String(n.get("t", "")) == "bg":
 					last_panel = ""
+					# (2026-11-12, pass 347) a new room starts at its own
+					# frame, as it does in play (VnDirector.on_locale_changed
+					# clears the shot): a resume after a bg cut replayed the
+					# PREVIOUS room's last [shot:] in the new one — vol7 ch1's
+					# "She got up." opened the day room on the bed view's
+					# "insert cedar" (a table edge), ch18's stockroom on the
+					# break room's coffee.
+					last_shot = ""
+					since_shot.clear()
 			"narrate", "say", "think", "interlude":
 				# Remember only the last mood/shot direction seen.
 				# "interlude" is in this list because its title text
 				# carries directives too (see _dispatch) — a resume
 				# past a title card must not lose its mood.
 				var text: String = _s(n, "text")
+				var had_shot: bool = false
 				if text.begins_with("["):
 					while true:
 						var m := _direct_rx.search(text)
@@ -764,11 +803,21 @@ func _fast_forward_to(target: int) -> void:
 						var arg: String = m.get_string(2).strip_edges()
 						match m.get_string(1):
 							"mood": last_mood = arg
-							"shot": last_shot = arg
+							"shot":
+								last_shot = arg
+								had_shot = true
 							"trip": last_trip = arg
 							"register": last_register = arg
 							"panel": last_panel = "" if arg.to_lower() == "off" else arg
 						text = text.substr(m.get_end(0))
+				# the lines the director sees (consider_line): not a title card
+				if String(n.get("t", "")) != "interlude":
+					if had_shot:
+						since_shot.clear()
+					elif last_shot != "":
+						# with its kind: a spoken line ends an insert's hold
+						# in play (VnDirector, pass 383), so it must on resume
+						since_shot.append({"text": text, "kind": String(n.get("t", ""))})
 			_:
 				pass
 	# Environment nodes in original relative order.
@@ -784,7 +833,7 @@ func _fast_forward_to(target: int) -> void:
 	if _director != null:
 		if last_shot != "":
 			_director.call("set_line_speaker", "")
-			_director.call("apply_shot", last_shot)
+			_director.call("resume_shot", last_shot, since_shot)
 		if last_mood != "":
 			_director.call("apply_mood", last_mood)
 		if last_panel != "":
@@ -1143,6 +1192,7 @@ func _do_narrate(n: Dictionary) -> void:
 	_push_scene_light()
 	_chars.call("direct_line", "", text, "", "narrate")
 	_chars.call("set_insert_quiet", _director != null and bool(_director.call("insert_showing")))
+	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_narrate", text)
 	AudioMgr.play_voice(_s(n, "voice"))
@@ -1186,8 +1236,13 @@ func _do_say(n: Dictionary) -> void:
 	if via == "" or bool(_chars.call("has_character", char_name)):
 		_chars.call("activate_speaker", char_name.to_lower())
 	_push_scene_light()
-	_chars.call("set_insert_quiet", false)
+	# (pass 383) the cast is back when the camera is back. A spoken line
+	# that names the object keeps the look (VnDirector) and is heard over
+	# it; any other has already cut to the room. `false` here put both
+	# figures, full size, over the close-up the line was still holding.
+	_chars.call("set_insert_quiet", _director != null and bool(_director.call("insert_showing")))
 	_chars.call("direct_line", char_name.to_lower(), text, expr, "say")
+	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_say", char_name, text)
 	if via == "text":
@@ -1211,8 +1266,11 @@ func _do_think(n: Dictionary) -> void:
 	AudioMgr.duck()
 	_chars.call("activate_speaker", char_name.to_lower())
 	_push_scene_light()
-	_chars.call("set_insert_quiet", false)
+	# (pass 383) as for a spoken line: a thought over an object the camera
+	# still holds is heard over it, the thinker's figure not laid across it
+	_chars.call("set_insert_quiet", _director != null and bool(_director.call("insert_showing")))
 	_chars.call("direct_line", char_name.to_lower(), _s(n, "text"), expr, "think")
+	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_think", char_name, _s(n, "text"))
 	AudioMgr.play_voice(_s(n, "voice"))
@@ -1987,11 +2045,32 @@ func _apply_bg_3d(preset_id: String) -> bool:
 		_director.call("on_locale_changed")
 	if _chars != null:
 		_chars.set("bg_is_3d", true)   # portraits flank, center stays clear
+		_chars.set("lone_side", _portrait_side_for(preset_id))
 	if _bg_3d_node.has_method("queue_load"):
 		_bg_3d_node.call("queue_load", preset_id)
 	else:
 		_bg_3d_node.call_deferred("load_location", preset_id)
 	return true
+
+# The flank a lone figure takes in this view (the text sits opposite it):
+# resources/vn/portrait_sides.json, "presets": {"<preset id>": "left"}; a
+# view not named there takes the file's "default" (right).
+const PORTRAIT_SIDES := "res://resources/vn/portrait_sides.json"
+var _portrait_sides: Dictionary = {}
+var _portrait_sides_read: bool = false
+
+
+func _portrait_side_for(preset_id: String) -> String:
+	if not _portrait_sides_read:
+		_portrait_sides_read = true
+		if FileAccess.file_exists(PORTRAIT_SIDES):
+			var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(PORTRAIT_SIDES))
+			if parsed is Dictionary:
+				_portrait_sides = parsed
+	var presets: Dictionary = _portrait_sides.get("presets", {})
+	var side: String = String(presets.get(preset_id, _portrait_sides.get("default", "right")))
+	return "left" if side == "left" else "right"
+
 
 func _clear_bg_3d() -> void:
 	# Leaving the locale: crossfade the ambient bed back out and let
@@ -2136,8 +2215,10 @@ func _do_videoscene(_n: Dictionary) -> void:
 
 func _wait() -> void:
 	_waiting = true
-	var ms: int = Settings.auto_advance_ms
-	_auto_timer = ms / 1000.0 if ms > 0 else 0.0
+	# the pause after a line is _tick_reading_comfort's alone (see AUTO_CARD_S)
+	_auto_timer = 0.0
+	_auto_line_t = 0.0
+	_auto_voiced = false
 
 
 func _process(delta: float) -> void:
@@ -2186,9 +2267,9 @@ func _auto_pick_choice() -> void:
 	_choices.call("_on_chosen", idx)
 
 
-func _toggle_auto_mode() -> void:
+func _toggle_auto_mode(quiet: bool = false) -> void:
 	_auto_mode = not _auto_mode
-	if Settings.auto_play:
+	if Settings.auto_play or Settings.auto_advance_ms > 0:
 		_auto_user_off = not _auto_mode
 	_auto_read_t = 0.0
 	if _auto_chip == null:
@@ -2205,6 +2286,8 @@ func _toggle_auto_mode() -> void:
 		_auto_chip.add_to_group("ui")
 		add_child(_auto_chip)
 	_auto_chip.visible = _auto_mode
+	if quiet:
+		return
 	var sb := get_node_or_null("/root/SFXBank")
 	if sb: sb.play("blip", 0.3)
 
@@ -2219,18 +2302,35 @@ func _tick_reading_comfort(delta: float) -> void:
 			and Input.get_mouse_mode() == Input.MOUSE_MODE_VISIBLE \
 			and get_tree().get_first_node_in_group("vn_input_blocker") == null:
 		Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
-	if Settings.auto_play and not _auto_mode and not _auto_user_off and not _transition_lock:
-		_toggle_auto_mode()
+	var auto_set: bool = Settings.auto_play or Settings.auto_advance_ms > 0
+	if auto_set and not _auto_mode and not _auto_user_off and not _transition_lock:
+		_toggle_auto_mode(true)
+		_auto_from_setting = true
+	elif not auto_set and _auto_mode and _auto_from_setting:
+		# switched off in the options: AUTO goes off with it
+		_auto_from_setting = false
+		_toggle_auto_mode(true)
 	# hands-free page turn: a beat after the typewriter rests,
 	# scaled to how much was just read
 	if not _auto_mode or _transition_lock or _photo_on \
-			or _backlog_overlay != null or _interlude.visible \
+			or _backlog_overlay != null \
 			or get_tree().get_first_node_in_group("vn_input_blocker") != null:
 		_auto_read_t = 0.0
 		_auto_wait_t = 0.0
 		return
+	if _interlude.visible:
+		# a title card with no duration of its own waited for a key for ever
+		_auto_read_t = 0.0
+		_auto_wait_t += delta
+		if _auto_wait_t >= AUTO_CARD_S:
+			_auto_wait_t = 0.0
+			_interlude.call("try_advance")
+		return
 	if _choices.visible:
 		_auto_read_t = 0.0
+		if not Settings.auto_play:
+			_auto_wait_t = 0.0      # the choice is the reader's
+			return
 		_auto_wait_t += delta
 		if _auto_wait_t >= AUTO_CHOICE_S:
 			_auto_wait_t = 0.0
@@ -2243,23 +2343,45 @@ func _tick_reading_comfort(delta: float) -> void:
 			_cg.call("_dismiss")
 		return
 	_auto_wait_t = 0.0
-	if _dlg == null or not _dlg.visible or bool(_dlg.call("is_typing")):
+	if _dlg == null or not _dlg.visible or not _waiting:
+		_auto_read_t = 0.0
+		return
+	_auto_line_t += delta           # since the line began to appear
+	if bool(_dlg.call("is_typing")):
 		_auto_read_t = 0.0
 		return
 	# a voiced line plays out before the page turns — unless the next page
 	# is the same passage's unvoiced continuation (the recording spans it)
-	if AudioMgr.is_voice_playing() and not _next_is_voiceless_text():
-		_auto_read_t = 0.0
-		return
+	if AudioMgr.is_voice_playing():
+		if not _auto_voiced:
+			_auto_voiced = true
+			# the longest this line's voice can hold the page: what it has
+			# left to say, and a second. A player that never reports its end
+			# (no audio device, a stalled stream) does not stop the story.
+			_auto_voice_cap = _auto_line_t + AudioMgr.voice_time_left() + 1.0
+		if not _next_is_voiceless_text() and _auto_line_t < _auto_voice_cap:
+			_auto_read_t = 0.0
+			return
 	_auto_read_t += delta
+	if _auto_read_t >= _auto_hold():
+		_auto_read_t = 0.0
+		_advance()
+
+
+## The pause between a line coming to rest and the page turning (AUTO).
+func _auto_hold() -> float:
+	var ms: int = Settings.auto_advance_ms
+	if ms > 0:
+		return float(ms) / 1000.0
+	if _auto_voiced and (not AudioMgr.is_voice_playing() or _auto_line_t >= _auto_voice_cap):
+		return AUTO_VOICE_TAIL_S
 	var chars: int = 0
 	var bl: Array = _dlg.get("backlog")
 	if not bl.is_empty():
 		chars = String((bl[bl.size() - 1] as Dictionary).get("text", "")).length()
-	var hold: float = clampf(1.3 + float(chars) * 0.03, 2.2, 7.0)
-	if _auto_read_t >= hold:
-		_auto_read_t = 0.0
-		_advance()
+	# the whole line at a reading pace, less the time it has been on screen
+	var typed_s: float = _auto_line_t - _auto_read_t
+	return clampf(0.6 + float(chars) / AUTO_READ_CPS - typed_s, AUTO_MIN_S, AUTO_MAX_S)
 
 
 # Background idle motion. Bg now displays in fit-mode (whole image

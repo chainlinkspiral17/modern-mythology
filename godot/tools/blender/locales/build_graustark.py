@@ -4330,6 +4330,18 @@ TIER_1_LABELS = {
 # Spawn list — every entry is (label, x, y, facing, body_type).
 # Palette is picked from position seed so the layout is
 # deterministic. Total ~28 humans distributed across town zones.
+# (pass 376) THE GATES COULD NOT SEE THESE PEOPLE. human_sculpt builds a
+# figure straight on bpy, past the audits' recorders: with them recorded
+# the overlap gate found eight standing inside a building's box or to the
+# knees in a deck. A label here stands ON something: (x, y) of the thing's
+# own ground reference, and its height above that ground.
+NPC_STAND_ON = {
+    "Band_horn": (-150.0, 120.0, 0.50),         # the bandstand's deck (they stood through it)
+    "Band_bass": (-150.0, 120.0, 0.50),
+    "Band_drums": (-150.0, 120.0, 0.50),
+    "Star_IceCo_worker": (180.0, -300.0, 1.20),  # the ice plant's truck dock
+}
+
 NPC_SPAWNS = [
     # ── Town square (courthouse + bandstand + sun garden) ──
     ("TS_visitor_1",     -130.0, +230.0, '-Y', 'male_avg'),
@@ -4371,13 +4383,15 @@ NPC_SPAWNS = [
     # quarter, out of Joanna's frames (she lives alone with the animals).
     ("Hermit_keeper",    +24.0, -388.0,  '+X', 'elderly'),
     # ── Daigle's roadhouse patrons (outside) ──
-    ("Daigle_patron1",   +256.0, -384.0, '+Y', 'male_heavy'),
-    ("Daigle_patron2",   +264.0, -384.0, '+Y', 'male_tall'),
+    # (pass 376) outside, either side of the door: at y -384.0 they stood half a metre INSIDE
+    # the bar's wall, behind its windows' pictures, and were never seen
+    ("Daigle_patron1",   +258.3, -385.5, '+X', 'male_heavy'),
+    ("Daigle_patron2",   +261.6, -385.7, '-X', 'male_tall'),
     # ── Drive-in lot ──
     ("DriveIn_couple_1", -500.0, +192.0, '+Y', 'male_avg'),
     ("DriveIn_couple_2", -498.0, +192.0, '+Y', 'female_avg'),
     # ── Carnival caretaker ──
-    ("Carnival_caretaker", -474.0, +400.0, '+X', 'elderly'),
+    ("Carnival_caretaker", -472.2, +400.0, '+X', 'elderly'),     # (pass 376) beside the booth: he stood inside its solid box
     # ── Magician cathedral approach ──
     ("Cath_visitor",      +318.5, +372.0, '-X', 'male_avg'),
     # ── Church entrance ──
@@ -4389,7 +4403,7 @@ NPC_SPAWNS = [
     ("Church_priest",    -202.0, +178.1, '-Y', 'elderly'),
     ("Church_attendee",  -197.6, +178.1, '-X', 'female_avg'),
     # ── Frog shop owner ──
-    ("Frog_owner",       +152.0, +296.0, '-Y', 'male_heavy'),
+    ("Frog_owner",       +151.3, +294.5, '-Y', 'male_heavy'),    # (pass 376) outside by his door (he stood in the shop's wall)
     # ── Gas station attendant + customer ──
     ("Garage_attendant", -180.0, -158.0, '+Y', 'male_avg'),
     ("Garage_customer",  -178.0, -166.0, '-Y', 'female_slim'),
@@ -4405,8 +4419,11 @@ NPC_SPAWNS = [
     ("Cath_Frasier",     +318.5, +376.0, '-X', 'male_tall'),
     ("Cath_apprentice",  +318.5, +379.0, '-X', 'teen'),
     # ── Suburban kids playing on the SW residential road ──
-    ("Suburb_kid_1",     -480.0, +220.0, '+X', 'child'),
-    ("Suburb_kid_2",     -478.0, +220.0, '-X', 'child'),
+    # (pass 394) in the front yard, beside the walk: at y 220 they stood
+    # INSIDE West House R2 C1 (its slab runs y 216.3 - 223.7; the front
+    # door is at 216.5), feet 10 cm in its floor
+    ("Suburb_kid_1",     -478.6, +212.6, '+X', 'child'),
+    ("Suburb_kid_2",     -476.6, +212.6, '-X', 'child'),
     ("Suburb_parent",    -474.0, +218.0, '+Y', 'female_avg'),
     # ── Cane field worker ──
     ("Cane_field_1",     -580.0, -160.0, '-Y', 'male_heavy'),
@@ -4414,7 +4431,7 @@ NPC_SPAWNS = [
     ("Montreal_walker1", +480.0, +320.0, '-Y', 'female_slim'),
     ("Montreal_walker2", +486.0, +318.0, '-Y', 'elderly'),
     # ── Ice plant worker on the dock ──
-    ("Star_IceCo_worker", +186.0, -304.0, '-X', 'male_avg'),
+    ("Star_IceCo_worker", +186.0, -308.0, '-Y', 'male_avg'),     # (pass 376) on the truck dock (NPC_STAND_ON); he stood 2 m inside the plant's wall
     # ── Old Armory steps ──
     ("Armory_visitor",   +200.0, -322.0, '+Y', 'male_avg'),
     # ── Boat dock / RF parking lot (extras for atmosphere) ──
@@ -4792,6 +4809,9 @@ def build_district_characters_and_props():
     placed_hero = placed_planar = placed_prim = failed = 0
     for label, x, y, facing, body_type in NPC_SPAWNS:
         z = RUIN_FILL_Z if _in_ruin_fill(x, y) else graustark_elevation(x, y)
+        if label in NPC_STAND_ON:
+            _rx, _ry, _hh = NPC_STAND_ON[label]
+            z = graustark_elevation(_rx, _ry) + _hh
         try:
             # 1. Hero GLB
             if label in HERO_GLB_PATHS:
@@ -4837,6 +4857,10 @@ def export_glb():
     out_path = os.path.join(out_dir, OUTPUT_NAME)
     print(f"\n[graustark] exporting to {out_path}")
     print(f"[graustark] scene objects: {len(bpy.context.scene.objects)}")
+    # (pass 379) every closed shell wound inward is turned outward at this
+    # last step: wheels, ferns, roofs, berms (see turn_closed_meshes_outward)
+    from _props.geometry import turn_closed_meshes_outward
+    turn_closed_meshes_outward()
     bpy.ops.object.select_all(action='SELECT')
     base = {
         'filepath': out_path, 'export_format': 'GLB',
@@ -5956,7 +5980,7 @@ def build_st_jude_sunday_2026_10():
     exhaust in the heat, two parked cars, the fellowship table on the
     lawn (cloth, the lemonade dispenser, the cup stack, cookies), the
     trash can on the sidewalk with a cup in it, the parish sign, a live
-    oak with moss, four parishioners in Sunday clothes.
+    oak with moss, thirteen parishioners in Sunday clothes (pass 377).
 
     Draft 2: heat shimmer (a post-process for `lunch`); the priest's
     figure at the door is the district hero — check its framing."""
@@ -6011,17 +6035,44 @@ def build_st_jude_sunday_2026_10():
              seed=oi + 3, squash=0.7)
     for mi, (mx, my) in enumerate(((-1.6, -1.4), (1.2, -1.8), (-2.4, 0.2), (2.4, 0.6))):
         _mb(f"StJude_Oak_Moss_{mi}", (-213.5 + mx, 180.5 + my, 3.9), (0.22, 0.10, 1.0), (0.56, 0.58, 0.48, 1.0))
-    # the small crowd leaving the service
-    # (2026-11-04, pass 292) the two women who stood at the lemonade table
-    # are 3 m up the lawn toward the steps: Maya's closeup is at that table,
-    # and a figure beside a portrait reads as a double.
-    for fi, (fx, fy, face, body, jacket, pants, hair) in enumerate((
-            (-192.4, 184.9, '-X', 'female_avg', (0.62, 0.30, 0.44, 1.0), (0.62, 0.30, 0.44, 1.0), (0.82, 0.72, 0.52, 1.0)),
-            (-196.9, 184.9, '+X', 'female_slim', (0.30, 0.42, 0.62, 1.0), (0.30, 0.42, 0.62, 1.0), (0.66, 0.62, 0.58, 1.0)),
-            (-203.9, 178.6, '+X', 'male_avg', (0.16, 0.16, 0.20, 1.0), (0.16, 0.16, 0.20, 1.0), (0.20, 0.16, 0.12, 1.0)),
-            (-209.8, 179.2, '+Y', 'male_heavy', (0.40, 0.36, 0.30, 1.0), (0.22, 0.22, 0.26, 1.0), (0.42, 0.40, 0.38, 1.0)))):
-        human_figure(f"StJude_Parishioner_{fi}", base_x=fx, base_y=fy, base_z=0.02, scale=1.0, facing=face,
+    # THE SMALL CROWD LEAVING THE SERVICE (pass 377; it was four people and
+    # none of them the ones the text names). "Daddy was talking to some men
+    # near the church steps" · "The ladies with tight smiles and too much
+    # hairspray" · "His eyes swept over the small crowd leaving the service"
+    # · "Mr. Paul stopped near Daddy. Clapped one of the other men on the
+    # shoulder". Thirteen: Daddy and three men in a knot west of the steps;
+    # four ladies on the lawn east of the portico (the two of pass 292 are
+    # still 3 m up the lawn from the lemonade table: Maya's closeup is at
+    # that table, and a figure beside a portrait reads as a double); the
+    # man under the oak; an old couple going west along the sidewalk; a
+    # mother and her boy coming down the lawn. Mr. Paul and Maya are the
+    # portraits. Names say who: `insert daddy` and `insert lady` find them.
+    dark_suit = (0.16, 0.16, 0.20, 1.0)
+    people = (
+        # the men at the steps
+        ("StJude_Daddy", -204.0, 178.8, '-X', 'male_avg', (0.30, 0.34, 0.44, 1.0), (0.22, 0.22, 0.26, 1.0), (0.20, 0.16, 0.12, 1.0)),
+        ("StJude_Man_0", -205.3, 178.7, '+X', 'male_avg', dark_suit, dark_suit, (0.20, 0.16, 0.12, 1.0)),
+        ("StJude_Man_1", -204.6, 179.7, '-Y', 'male_heavy', (0.46, 0.40, 0.32, 1.0), (0.30, 0.26, 0.22, 1.0), (0.52, 0.50, 0.48, 1.0)),
+        ("StJude_Man_2", -204.7, 177.9, '+Y', 'male_tall', (0.24, 0.30, 0.26, 1.0), (0.18, 0.18, 0.20, 1.0), (0.10, 0.09, 0.09, 1.0)),
+        ("StJude_Man_3", -209.8, 179.2, '+Y', 'male_heavy', (0.40, 0.36, 0.30, 1.0), (0.22, 0.22, 0.26, 1.0), (0.42, 0.40, 0.38, 1.0)),
+        # the ladies, one knot (a frame of four people spread over five metres has no middle)
+        ("StJude_Lady_0", -193.5, 184.5, '-X', 'female_avg', (0.62, 0.30, 0.44, 1.0), (0.62, 0.30, 0.44, 1.0), (0.82, 0.72, 0.52, 1.0)),
+        ("StJude_Lady_1", -195.9, 184.9, '+X', 'female_slim', (0.30, 0.42, 0.62, 1.0), (0.30, 0.42, 0.62, 1.0), (0.66, 0.62, 0.58, 1.0)),
+        ("StJude_Lady_2", -194.2, 185.0, '-Y', 'female_avg', (0.80, 0.74, 0.50, 1.0), (0.80, 0.74, 0.50, 1.0), (0.90, 0.86, 0.74, 1.0)),
+        ("StJude_Lady_3", -195.2, 184.3, '+X', 'elderly', (0.36, 0.52, 0.46, 1.0), (0.36, 0.52, 0.46, 1.0), (0.84, 0.84, 0.86, 1.0)),
+        # leaving
+        ("StJude_Couple_0", -207.6, 176.4, '-X', 'elderly', (0.34, 0.32, 0.30, 1.0), (0.24, 0.24, 0.26, 1.0), (0.80, 0.80, 0.80, 1.0)),
+        ("StJude_Couple_1", -208.5, 176.6, '-X', 'female_avg', (0.50, 0.30, 0.34, 1.0), (0.50, 0.30, 0.34, 1.0), (0.78, 0.76, 0.74, 1.0)),
+        ("StJude_Mother", -195.6, 179.0, '-Y', 'female_slim', (0.86, 0.80, 0.66, 1.0), (0.86, 0.80, 0.66, 1.0), (0.24, 0.16, 0.10, 1.0)),
+        ("StJude_Boy", -194.9, 178.8, '-Y', 'child', (0.86, 0.86, 0.84, 1.0), (0.20, 0.22, 0.30, 1.0), (0.24, 0.16, 0.10, 1.0)),
+    )
+    for fi, (nm, fx, fy, face, body, jacket, pants, hair) in enumerate(people):
+        # (pass 394) the leaving couple stand ON the north sidewalk (its top
+        # is 0.12); at 0.02 their shoes were 10 cm inside the concrete
+        _on_walk = -236.0 <= fx <= -183.2 and 175.2 <= fy <= 177.6
+        human_figure(nm, base_x=fx, base_y=fy, base_z=0.12 if _on_walk else 0.02, scale=1.0, facing=face,
                      body_type=body, skin_color=(0.74, 0.58, 0.46, 1.0) if fi % 2 else (0.58, 0.42, 0.32, 1.0),
+                     hair_style='bowl' if 'Lady' in nm or nm in ('StJude_Couple_1', 'StJude_Mother') else 'short',
                      hair_color=hair, jacket_color=jacket, pants_color=pants, shoe_color=(0.12, 0.10, 0.09, 1.0))
 
 

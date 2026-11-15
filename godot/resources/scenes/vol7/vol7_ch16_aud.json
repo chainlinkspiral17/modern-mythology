@@ -475,7 +475,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:board_lords_interior",
+      "src": "3d:board_lords_interior_late",
       "t": "bg"
     },
     {
@@ -885,7 +885,7 @@
       "t": "narrate"
     },
     {
-      "text": "He sat at the kitchen table with a glass of water.",
+      "text": "[shot:insert kitchen]He sat at the kitchen table with a glass of water.",
       "t": "narrate"
     },
     {

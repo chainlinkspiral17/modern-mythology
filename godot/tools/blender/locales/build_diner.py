@@ -53,6 +53,7 @@ D_D = 12.0   # north-south
 D_H = 3.4    # ceiling height
 WEST_EXT_W = 6.0   # portside extension width (X=-15..-9)
 WEST_EXT_DOOR_W = 2.0   # opening from main floor → west extension corridor
+JUKEBOX_XY = (-7.55, 5.70)   # (pass 391) the main room's NW corner — build_jukebox and its quarters
 
 # the back hallway (a small corridor at +Y end, containing payphone + bathroom + card wall)
 HALL_W = 5.0   # east-west span of the hallway
@@ -495,11 +496,11 @@ def build_counter():
                  (-2.0 + s * 0.18, cy - 0.40, 1.30),
                  (0.06, 0.06, 0.18), COL_BRASS)
     # The call bell on the counter (kitchen side)
-    make_box("CallBell", (-4.5, cy, 1.12),
+    make_box("CallBell", (-4.5, cy, 1.14),
              (0.10, 0.10, 0.08), COL_BRASS)
 
 
-BOOTH_POSITIONS = []   # (prefix, table_center_x, table_center_y) — filled by builders, used by build_table_dressings
+BOOTH_POSITIONS = []   # (prefix, table_center_x, table_center_y, long axis, half length) — filled by builders, used by build_table_dressings
 
 
 # ── booth dimensions (a real diner-comfortable design) ──
@@ -944,12 +945,12 @@ def build_rush_and_service_dressing():
                  segments=4, axis='Z')
 
     # ── Quarters stack on the jukebox top ──
-    # Jukebox is at (-10.5, +5.0) per build_jukebox.
+    # on the jukebox (JUKEBOX_XY)
     jb_top_z = 1.3611  # ON the marquee top (1.36) — 2026-09-22: they hovered 9 cm over it
     # A small stack of 6 quarters
     for q in range(6):
         make_cyl("Jukebox_Quarter_%d" % q,
-                 (-10.40, 5.20 - 0.10, jb_top_z + q * 0.0025),
+                 (JUKEBOX_XY[0] + 0.10, JUKEBOX_XY[1] - 0.10, jb_top_z + q * 0.0025),
                  0.012, 0.0022,
                  (0.74, 0.72, 0.68, 1.0),
                  segments=8, axis='Z')
@@ -958,9 +959,8 @@ def build_rush_and_service_dressing():
 def build_jukebox(cx, cy, base_z=0.0):
     """A standing diner-style jukebox · the Wurlitzer-shaped silhouette
     referenced in setup_evening_service.json ("the jukebox skipping")
-    and the host script SPACE_MAP 'jukebox' vantage at (-10.5, +5.0).
-    Stands ~1.5m tall, faces SOUTH so the patron reads the marquee
-    walking up from the bar room's south doorway.
+    and the host script SPACE_MAP 'jukebox' vantage (DinerGauntletHost).
+    Stands ~1.5m tall, faces SOUTH into the dining room.
     """
     # Base cabinet — wood with rounded shoulders. Three stacked boxes
     # of decreasing width fake the Wurlitzer shoulder curve.
@@ -1465,20 +1465,20 @@ def build_west_extension():
              (sb_x - 0.10, sb_y - 1.0, 1.18),
              0.08, 0.32, (0.74, 0.60, 0.32, 1.0), segments=8, axis='Z')
     make_cyl("WestFormal_Candelabra",
-             (sb_x - 0.10, sb_y, 1.20),
+             (sb_x - 0.10, sb_y, 1.22),    # (pass 388) on the sideboard (1.02), not 2 cm in it
              0.025, 0.40, COL_BRASS, segments=6, axis='Z')
     make_cyl("WestFormal_Candelabra_Crown",   # the arms' ring the candles sit in (2026-09-22)
-             (sb_x - 0.10, sb_y, 1.35), 0.15, 0.02, COL_BRASS, segments=8, axis='Z')
+             (sb_x - 0.10, sb_y, 1.37), 0.15, 0.02, COL_BRASS, segments=8, axis='Z')
     for cnd in range(3):
         ang = math.radians(cnd * 120 - 60)
         cx_off = 0.12 * math.cos(ang)
         cy_off = 0.12 * math.sin(ang)
         make_cyl(f"WestFormal_Candle_{cnd}",
-                 (sb_x - 0.10 + cx_off, sb_y + cy_off, 1.41),
+                 (sb_x - 0.10 + cx_off, sb_y + cy_off, 1.43),
                  0.020, 0.18, (0.96, 0.92, 0.82, 1.0),
                  segments=4, axis='Z')
         make_sphere_low(f"WestFormal_CandleFlame_{cnd}",
-                        (sb_x - 0.10 + cx_off, sb_y + cy_off, 1.54),   # on the wick
+                        (sb_x - 0.10 + cx_off, sb_y + cy_off, 1.56),   # on the wick
                         0.04, (0.98, 0.78, 0.32, 1.0),
                         rings=2, segments=4)
     for g in range(4):
@@ -1659,7 +1659,7 @@ def build_alcove_booths():
                  (0.07, 0.07, 0.005), COL_BRASS)
 
         # Register for table dressings
-        BOOTH_POSITIONS.append((prefix, table_cx, by, 'X'))
+        BOOTH_POSITIONS.append((prefix, table_cx, by, 'X', table_sz / 2.0))
 
 
 def build_freestanding_tables():
@@ -1710,7 +1710,7 @@ def build_freestanding_tables():
             make_box(f"{prefix}_chair_{label}_back_top",
                      (cx, cy + back_dy, 1.06),
                      (0.30, 0.05, 0.04), COL_WOOD_TRIM)
-        BOOTH_POSITIONS.append((prefix, tx, ty, 'Y'))
+        BOOTH_POSITIONS.append((prefix, tx, ty, 'Y', 0.36))   # a round top, r 0.42: what a square group can use
 
 
 # ────────────────────────────────────────────────────────────────
@@ -1954,9 +1954,11 @@ def build_riverboat_galley():
                  (gx, line_cy, line_top_z + 0.05),
                  (0.04, line_d - 0.10, 0.012),
                  (0.10, 0.08, 0.06, 1.0))
+        # (pass 386) the glow shows BETWEEN the bars, on the plate: it was
+        # inside the plate (0..0.04 over line_top_z) and under each bar
         make_box(f"Galley_Charbroil_Glow_{g}",
-                 (gx, line_cy, line_top_z + 0.03),
-                 (0.04, line_d - 0.15, 0.008),
+                 (gx + 0.09, line_cy, line_top_z + 0.0425),
+                 (0.04, line_d - 0.15, 0.004),
                  (0.78, 0.32, 0.18, 1.0))
     for k in range(3):
         kx = -5.30 + k * 0.50
@@ -2293,7 +2295,7 @@ def build_riverboat_galley():
         (+2.6, (0.86, 0.74, 0.50, 1.0)),
     ]):
         make_cyl(f"Galley_ExpoPlate_{p_i}",
-                 (px, expo_cy, expo_top_z + 0.006),   # on the expo (2026-09-22: 5 cm up)
+                 (px, expo_cy, expo_top_z + 0.046),   # (pass 386) ON the expo: expo_top_z + 0.006 is inside its 4 cm top
                  0.14, 0.012, (0.92, 0.90, 0.84, 1.0),
                  segments=10, axis='Z')
         make_sphere_low(f"Galley_ExpoPlate_Food_{p_i}",
@@ -3408,6 +3410,13 @@ def build_hull_extensions():
     # ── New North-Annex Bar: X=-9..-2.5, Y=+6..+10 ──
     BX_W, BX_E = -D_W / 2, -HALL_W / 2
     BY_S, BY_N = D_D / 2, D_D / 2 + 4.0
+    # (pass 391) its FLOOR and ceiling: the main room's north bar door
+    # (x -6.7..-5.3) opened onto skins with nothing under them — a hole,
+    # seen past the jukebox in its corner beside the door
+    make_box("Hull_BarAnnex_Floor", ((BX_W + BX_E) / 2, (BY_S + BY_N) / 2, -0.05),
+             (BX_E - BX_W, BY_N - BY_S, 0.10), COL_FLOOR_TILE, open_faces={'-Z'})
+    make_box("Hull_BarAnnex_Ceiling", ((BX_W + BX_E) / 2, (BY_S + BY_N) / 2, D_H + 0.05),
+             (BX_E - BX_W, BY_N - BY_S, 0.10), COL_CEILING, open_faces={'+Z'})
     # West skin (river side — covered separately by bar room's
     # picture window. Skin around the window)
     bar_win_base = 0.9
@@ -3598,11 +3607,14 @@ def build_storage_closet_and_bbs():
     desk_x = cl_x_max - 0.45
     desk_y = cl_cy
     desk_top_z = 0.72
-    make_box("ClosetDesk_Top", (desk_x, desk_y, desk_top_z),
-             (0.50, cl_d - 0.30, 0.04), COL_WOOD_TRIM)
+    # (pass 384) 0.50 m deep, the top held the terminal and nothing else:
+    # the keyboard in front of it lay 13 of its 16 cm past the edge. The
+    # top runs 0.74 m out from the wall now, its front panel with it.
+    make_box("ClosetDesk_Top", (desk_x - 0.12, desk_y, desk_top_z),
+             (0.74, cl_d - 0.30, 0.04), COL_WOOD_TRIM)
     # Front and side panels
     make_box("ClosetDesk_Front",
-             (desk_x - 0.24, desk_y, 0.36),
+             (desk_x - 0.47, desk_y, 0.36),
              (0.04, cl_d - 0.30, 0.70), COL_BAR_WOOD)
     make_box("ClosetDesk_Back",
              (desk_x + 0.24, desk_y, 0.36),
@@ -3640,7 +3652,7 @@ def build_storage_closet_and_bbs():
     # Tarot card sleeve next to keyboard — a stack of pulled cards
     # waiting to be entered into the BBS log
     make_box("BBS_CardStack_Diner",
-             (crt_x - 0.10, crt_y + 0.20, desk_top_z + 0.022),
+             (crt_x - 0.10, crt_y + 0.20, desk_top_z + 0.04),    # (pass 388) on the top (desk_top_z + 0.02)
              (0.08, 0.14, 0.04), COL_CARD_PAPER)
     make_box("BBS_CardStack_Top",
              (crt_x - 0.10, crt_y + 0.20, desk_top_z + 0.045),
@@ -4011,102 +4023,78 @@ def build_table_dressings():
     """Salt + pepper + napkin dispenser + sugar caddy + ketchup bottle
     on every booth table. Reads from the BOOTH_POSITIONS list populated
     by the booth builders so this stays in sync."""
-    table_z = TABLE_TOP_Z
-    for i, (prefix, tx, ty, axis_along) in enumerate(BOOTH_POSITIONS):
-        # Use the table's two principal axes:
-        #   axis_long = bench axis (table's long dimension)
-        #   axis_short = the leg-gap axis (table's short dimension)
-        # We arrange condiments AT THE FAR END of the table (away from
-        # players sitting across), grouped tight.
+    # (pass 384) The user: "What's the thing sticking out from the end of the
+    # table, hovering in the air?" The napkin dispenser. This group was laid
+    # out in a line for a long table — shakers 0.28 m from the centre, the
+    # dispenser 0.10 m past them — and the booth tables are 0.70 m square:
+    # the dispenser's outer 11 cm (of 16) and one of its end caps stood past
+    # the aisle edge of all six booths, 4 cm past the three bistro tops.
+    # And TABLE_TOP_Z is the top's CENTRE (0.72..0.76): everything sat 2 cm
+    # into the formica, the saucers wholly inside it.
+    #
+    # Now measured from the table's own edge, on its surface: the dispenser
+    # turned across the end, 3 cm in from the edge, salt and pepper either
+    # side of it, ketchup and sugar in front.
+    surf = TABLE_TOP_Z + 0.02
+    for i, (prefix, tx, ty, axis_along, half) in enumerate(BOOTH_POSITIONS):
         if axis_along == 'Y':
-            long_axis_off = lambda d: (0.0, d, 0.0)
-            short_axis_off = lambda d: (d, 0.0, 0.0)
+            def at(d_long, d_short, _tx=tx, _ty=ty):
+                return (_tx + d_short, _ty + d_long)
         else:
-            long_axis_off = lambda d: (d, 0.0, 0.0)
-            short_axis_off = lambda d: (0.0, d, 0.0)
-        # Anchor at one end of the long axis (~0.30m from table center)
-        anchor_long = +0.28
-        anchor = (tx + long_axis_off(anchor_long)[0],
-                  ty + long_axis_off(anchor_long)[1])
-        # Salt shaker
-        sx_off = short_axis_off(+0.08)
-        make_box(f"Salt_{i}", (anchor[0] + sx_off[0], anchor[1] + sx_off[1], table_z + 0.07),
-                 (0.06, 0.06, 0.12), COL_SALT)
-        make_box(f"Salt_Cap_{i}", (anchor[0] + sx_off[0], anchor[1] + sx_off[1], table_z + 0.14),
-                 (0.05, 0.05, 0.025), COL_BRASS)
-        # Pepper shaker (paired next to salt)
-        px_off = short_axis_off(-0.08)
-        make_box(f"Pepper_{i}", (anchor[0] + px_off[0], anchor[1] + px_off[1], table_z + 0.07),
-                 (0.06, 0.06, 0.12), COL_PEPPER)
-        make_box(f"Pepper_Cap_{i}", (anchor[0] + px_off[0], anchor[1] + px_off[1], table_z + 0.14),
-                 (0.05, 0.05, 0.025), COL_BRASS)
-        # Napkin dispenser — chrome retro (rebuilt 2026-07-12). A
-        # curved-top box is fine; the tell is the twin domed sides
-        # + the fanned napkin sheaf poking out the slot + the
-        # reflective chrome band. Long/short vary with table axis.
-        nd_long = long_axis_off(+0.10)
-        ndx = anchor[0] + nd_long[0]; ndy = anchor[1] + nd_long[1]
-        wide = axis_along != 'Y'   # slot faces across the short axis
-        w_x = 0.16 if wide else 0.09
-        w_y = 0.09 if wide else 0.16
+            def at(d_long, d_short, _tx=tx, _ty=ty):
+                return (_tx + d_long, _ty + d_short)
+        end = half - 0.03                      # nothing nearer the edge than this
+        # Salt and pepper, either side of the dispenser
+        for nm, cap_col, body_col, side in (("Salt", COL_BRASS, COL_SALT, +0.15), ("Pepper", COL_BRASS, COL_PEPPER, -0.15)):
+            sx, sy = at(end - 0.04, side)
+            make_box(f"{nm}_{i}", (sx, sy, surf + 0.06), (0.06, 0.06, 0.12), body_col)
+            make_box(f"{nm}_Cap_{i}", (sx, sy, surf + 0.1325), (0.05, 0.05, 0.025), cap_col)
+        # Napkin dispenser — chrome retro (rebuilt 2026-07-12): the twin
+        # domed sides, the fanned napkin sheaf out of the slot, the chrome
+        # band. Its long side lies ACROSS the table's end.
+        ndx, ndy = at(end - 0.045, 0.0)
+        across_x = axis_along == 'Y'           # the table's short axis is X
+        w_x = 0.16 if across_x else 0.09
+        w_y = 0.09 if across_x else 0.16
         chrome = (0.66, 0.68, 0.71, 1.0)
         chrome_dk = (0.42, 0.44, 0.47, 1.0)
-        # Base body + darker recessed slot band
-        make_box(f"NapkinDispenser_{i}",
-                 (ndx, ndy, table_z + 0.075), (w_x, w_y, 0.15), chrome)
-        make_box(f"NapkinDispenser_Slot_{i}",
-                 (ndx, ndy, table_z + 0.09),
+        make_box(f"NapkinDispenser_{i}", (ndx, ndy, surf + 0.075), (w_x, w_y, 0.15), chrome)
+        make_box(f"NapkinDispenser_Slot_{i}", (ndx, ndy, surf + 0.09),
                  (w_x - 0.03, w_y - 0.03, 0.11), chrome_dk)
-        # Domed chrome caps on the two ends (the retro shoulders)
         for sgn in (-1, +1):
-            off = (sgn * (w_x / 2), 0, 0) if wide else (0, sgn * (w_y / 2), 0)
+            off = (sgn * (w_x / 2), 0) if across_x else (0, sgn * (w_y / 2))
             make_cyl(f"NapkinDisp_Dome_{i}_{sgn:+d}",
-                     (ndx + off[0], ndy + off[1], table_z + 0.075),
+                     (ndx + off[0], ndy + off[1], surf + 0.075),
                      0.075, 0.02, chrome,
-                     segments=8, axis='X' if wide else 'Y')
-        # Fanned napkin sheaf poking up out of the slot
+                     segments=8, axis='X' if across_x else 'Y')
         for k in range(3):
             lean = (k - 1) * 0.018
             make_box(f"Napkins_{i}_{k}",
-                     (ndx + (lean if wide else 0), ndy + (0 if wide else lean),
-                      table_z + 0.165 + 0.004 * k),
-                     (w_x - 0.06 if wide else 0.02,
-                      0.02 if wide else w_y - 0.06, 0.05),
+                     (ndx + (lean if across_x else 0), ndy + (0 if across_x else lean),
+                      surf + 0.165 + 0.004 * k),
+                     (w_x - 0.06 if across_x else 0.02,
+                      0.02 if across_x else w_y - 0.06, 0.05),
                      COL_NAPKIN)
-        # Ketchup bottle — squat red cylinder with darker cap
-        kt_off = long_axis_off(-0.08)
-        make_cyl(f"Ketchup_Body_{i}",
-                 (anchor[0] + kt_off[0], anchor[1] + kt_off[1], table_z + 0.06),
+        # Ketchup bottle — squat red cylinder with darker cap — in front
+        kx, ky = at(end - 0.16, +0.05)
+        make_cyl(f"Ketchup_Body_{i}", (kx, ky, surf + 0.06),
                  0.030, 0.12, (0.72, 0.18, 0.14, 1.0), segments=8, axis='Z')
-        make_cyl(f"Ketchup_Neck_{i}",
-                 (anchor[0] + kt_off[0], anchor[1] + kt_off[1], table_z + 0.14),
+        make_cyl(f"Ketchup_Neck_{i}", (kx, ky, surf + 0.14),
                  0.018, 0.04, (0.72, 0.18, 0.14, 1.0), segments=6, axis='Z')
-        make_cyl(f"Ketchup_Cap_{i}",
-                 (anchor[0] + kt_off[0], anchor[1] + kt_off[1], table_z + 0.17),
+        make_cyl(f"Ketchup_Cap_{i}", (kx, ky, surf + 0.17),
                  0.020, 0.025, (0.96, 0.94, 0.88, 1.0), segments=6, axis='Z')
-        # Sugar caddy (glass jar with metal lid)
-        sg_off = (long_axis_off(-0.08)[0] + short_axis_off(-0.10)[0],
-                  long_axis_off(-0.08)[1] + short_axis_off(-0.10)[1])
-        make_box(f"Sugar_Jar_{i}",
-                 (anchor[0] + sg_off[0], anchor[1] + sg_off[1], table_z + 0.06),
-                 (0.07, 0.07, 0.12), (0.92, 0.86, 0.68, 1.0))
-        make_box(f"Sugar_Lid_{i}",
-                 (anchor[0] + sg_off[0], anchor[1] + sg_off[1], table_z + 0.13),
-                 (0.075, 0.075, 0.020), COL_BRASS)
+        # Sugar caddy (glass jar with metal lid) beside it
+        gx, gy = at(end - 0.16, -0.06)
+        make_box(f"Sugar_Jar_{i}", (gx, gy, surf + 0.06), (0.07, 0.07, 0.12), (0.92, 0.86, 0.68, 1.0))
+        make_box(f"Sugar_Lid_{i}", (gx, gy, surf + 0.13), (0.075, 0.075, 0.020), COL_BRASS)
         # Coffee cup on a saucer on the OTHER end of the table (suggests a seated diner)
-        cup_long = long_axis_off(-0.22)
-        cup_short = short_axis_off(+0.10)
-        cup_x = anchor[0] - long_axis_off(anchor_long)[0] + cup_long[0] + cup_short[0]
-        cup_y = anchor[1] - long_axis_off(anchor_long)[1] + cup_long[1] + cup_short[1]
-        make_cyl(f"Saucer_{i}",
-                 (cup_x, cup_y, table_z + 0.01),
+        cup_x, cup_y = at(-0.22, +0.10)
+        make_cyl(f"Saucer_{i}", (cup_x, cup_y, surf + 0.005),
                  0.07, 0.010, (0.96, 0.92, 0.84, 1.0), segments=10, axis='Z')
-        make_cyl(f"CoffeeCup_{i}",
-                 (cup_x, cup_y, table_z + 0.05),
+        make_cyl(f"CoffeeCup_{i}", (cup_x, cup_y, surf + 0.045),
                  0.040, 0.07, (0.96, 0.92, 0.84, 1.0), segments=8, axis='Z')
         # Coffee liquid (dark disc at cup top)
-        make_cyl(f"CoffeeLiquid_{i}",
-                 (cup_x, cup_y, table_z + 0.085),
+        make_cyl(f"CoffeeLiquid_{i}", (cup_x, cup_y, surf + 0.078),
                  0.034, 0.004, (0.18, 0.10, 0.06, 1.0), segments=8, axis='Z')
 
 
@@ -4239,9 +4227,11 @@ def build_wall_decor():
         make_box(f"WallPhoto_Frame_{i}",
                  (+4.93, fy, 2.40),
                  (0.04, 0.55, 0.42), COL_PHOTO_FRAME)
+        # (pass 373) proud of the frame's face (they shared it, and the
+        # roster's picture stood 8 mm inside the frame's slab: never seen)
         make_box(f"WallPhoto_Image_{i}",
-                 (+4.92, fy, 2.40),
-                 (0.02, 0.45, 0.34), COL_NAPKIN)
+                 (+4.906, fy, 2.40),
+                 (0.008, 0.45, 0.34), COL_NAPKIN)
     # Neon "OPEN" sign in the front window (south of front-door area —
     # still on south wall above galley, high enough to clear the hood)
     make_box("NeonOpenSign",
@@ -4303,12 +4293,12 @@ def build_entry_props():
     # Menus stacked at the back-right corner (no longer the loud
     # bright-red read — brown leather binders).
     make_box("Menus_Stack",
-             (px + 0.28, py + 0.15, pod_top_z + 0.08),
+             (px + 0.28, py + 0.15, pod_top_z + 0.10),    # (pass 388) the stand's top is pod_top_z + 0.05
              (0.18, 0.14, 0.10), (0.30, 0.18, 0.10, 1.0))
     # Pen cup at the FRONT-RIGHT corner (was back-left, overlapped
     # the lamp).
     make_cyl("Pen_Cup",
-             (px + 0.28, py - 0.15, pod_top_z + 0.06),
+             (px + 0.28, py - 0.15, pod_top_z + 0.085),
              0.028, 0.07, COL_BRASS, segments=6, axis='Z')
     # Four small brass signs on the FRONT face of the base (was a
     # floating row above the top — moved down so the top reads
@@ -4323,13 +4313,13 @@ def build_entry_props():
     # podium surface stays clear. Smaller shade too.
     lamp_x, lamp_y = px - 0.28, py + 0.18
     make_box("HostessLamp_Base",
-             (lamp_x, lamp_y, pod_top_z + 0.04),
+             (lamp_x, lamp_y, pod_top_z + 0.07),
              (0.09, 0.09, 0.04), COL_BRASS)
     make_cyl("HostessLamp_Post",
-             (lamp_x, lamp_y, pod_top_z + 0.16),
+             (lamp_x, lamp_y, pod_top_z + 0.19),
              0.012, 0.20, COL_BRASS, segments=4, axis='Z')
     make_box("HostessLamp_Shade",
-             (lamp_x, lamp_y, pod_top_z + 0.285),   # on the post
+             (lamp_x, lamp_y, pod_top_z + 0.315),   # on the post
              (0.16, 0.12, 0.05),
              (0.20, 0.34, 0.18, 1.0))   # green banker's shade, dimmer
 
@@ -4620,13 +4610,13 @@ def build_gauntlet_decor():
     # A patron-left coffee cup beside the cards (suggests a player
     # mid-game)
     make_cyl("Gauntlet_PatronCup_Saucer",
-             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.015),
+             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.0565),   # (pass 386) on the counter's surface (+0.05): the saucer was inside the top
              0.08, 0.012, COL_NAPKIN, segments=10, axis='Z')
     make_cyl("Gauntlet_PatronCup_Body",
-             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.06),
+             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.1025),
              0.045, 0.08, COL_NAPKIN, segments=8, axis='Z')
     make_cyl("Gauntlet_PatronCup_Coffee",
-             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.10),
+             (deck_x - 0.20, cy + 0.18, counter_top_z + 0.1415),
              0.040, 0.004, (0.18, 0.10, 0.06, 1.0), segments=8, axis='Z')
     # ── Three framed arcana prints relocated to the east-annex
     # partition wall (south wall is now the galley). Each lives in a
@@ -5772,6 +5762,10 @@ def export_glb():
     print(f"\n[build_diner] exporting to {out_path}")
     print(f"[build_diner] scene objects: {len(bpy.context.scene.objects)}")
 
+    # (pass 379) every closed shell wound inward is turned outward at this
+    # last step: wheels, ferns, roofs, berms (see turn_closed_meshes_outward)
+    from _props.geometry import turn_closed_meshes_outward
+    turn_closed_meshes_outward()
     bpy.ops.object.select_all(action='SELECT')
     base = {
         'filepath': out_path, 'export_format': 'GLB',
@@ -6076,11 +6070,11 @@ def build_dambrosios_dressing_2026_08():
     for bi, byo in enumerate([-0.28, -0.10, 0.10, 0.28]):
         _sb_col = [(0.30, 0.16, 0.12, 1.0), (0.16, 0.26, 0.18, 1.0),
                    (0.62, 0.50, 0.28, 1.0), (0.24, 0.18, 0.30, 1.0)][bi]
-        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Body", (-9.30, -1.52 + byo, 1.22),
+        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Body", (-9.30, -1.52 + byo, 1.235),
                  0.040, 0.18, _sb_col, segments=6, axis='Z')
-        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Neck", (-9.30, -1.52 + byo, 1.355),
+        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Neck", (-9.30, -1.52 + byo, 1.37),
                  0.016, 0.09, _sb_col, segments=6, axis='Z')
-        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Cap", (-9.30, -1.52 + byo, 1.41),
+        make_cyl(f"Damb_ServiceBar_Bottle_{bi}_Cap", (-9.30, -1.52 + byo, 1.425),
                  0.018, 0.02, (0.18, 0.16, 0.14, 1.0), segments=6, axis='Z')
     # Nicola's stack of WINE LISTS on the service bar's front corner.
     for wi in range(5):
@@ -6101,7 +6095,7 @@ def build_formal_note_2026_09():
     make_cyl("Fool_Notebook_Pen", (-8.05, 3.80, 0.778), 0.005, 0.12, (0.20, 0.22, 0.30, 1.0), segments=6, axis='X')
     # (2026-10-03: on TABLE 14 — the banquet table it lay on is a floor of tables now)
     make_box("Folded_Note", (-10.15, -5.42, 0.759), (0.10, 0.07, 0.006), (0.92, 0.90, 0.84, 1.0))
-    make_box("Table14_Hundred", (-10.02, -5.30, 0.757), (0.14, 0.064, 0.002), (0.60, 0.66, 0.56, 1.0))
+    make_box("Table14_Hundred", (-10.02, -5.30, 0.7615), (0.14, 0.064, 0.002), (0.60, 0.66, 0.56, 1.0))   # (pass 386) on the cloth (0.76), not under it
 
 
 def build_far_town_2026_09():
@@ -6163,7 +6157,12 @@ def main():
     # in the west-extension bar room. Per setup_evening_service.json
     # flavor: "the jukebox skipping". Facing south so the marquee
     # reads from the bar's south doorway approach.
-    build_jukebox(-10.5, 5.20)   # clear of the bar top (2026-09-22: its base sat 10 cm inside the counter)
+    # (pass 391) "a jukebox in the corner" (vol 1, vol 5 ch0): the main
+    # room's NW corner, against the north wall, by the doorway into the bar
+    # ("at the dark end of the bar"). At (-10.5, 5.20) it stood in the
+    # bartender's aisle between the bar and the back-bar, and the close-up
+    # saw its marquee over the bar top.
+    build_jukebox(*JUKEBOX_XY)
     # Scene-description specifics from setup_the_leap.json — the
     # Booth_6 fluorescent, the brass plaque, John Frank's rag, the
     # empty mug and the ring it left, the brass door bell. Always

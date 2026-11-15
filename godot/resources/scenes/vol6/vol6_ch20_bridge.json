@@ -94,7 +94,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert snare]Practice today is at his garage. Carl pulled up with the snare at four-forty-eight. Nate came over with the bass at four-fifty-two.",
+      "text": "[shot:establish]Practice today is at his garage. Carl pulled up with the snare at four-forty-eight. Nate came over with the bass at four-fifty-two.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/018.mp3"
     },
     {
@@ -488,7 +488,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck]He goes inside. He eats a sandwich his mother had left in the fridge for him.",
+      "text": "[shot:establish]He goes inside. He eats a sandwich his mother had left in the fridge for him.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/085.mp3"
     },
     {
@@ -589,7 +589,7 @@
     },
     {
       "t": "narrate",
-      "text": "The room, when he steps inside, is in the small magic-hour state of a venue being rehearsed in.",
+      "text": "[shot:insert stage]The room, when he steps inside, is in the small magic-hour state of a venue being rehearsed in.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/105.mp3"
     },
     {
@@ -599,7 +599,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The lights are doing — Jesse registers, standing at the door — a slow specific cycle of deep blue into deep purple into a small magenta, with a single white spike at the end of the cycle that comes and goes in maybe two seconds.",
+      "text": "[shot:insert stage]The lights are doing — Jesse registers, standing at the door — a slow specific cycle of deep blue into deep purple into a small magenta, with a single white spike at the end of the cycle that comes and goes in maybe two seconds.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/107.mp3"
     },
     {

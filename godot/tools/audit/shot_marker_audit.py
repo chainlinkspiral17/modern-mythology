@@ -143,6 +143,9 @@ EXCLUDE = {
 SYNONYMS = {
     # (2026-11-04) "He looks at the paper": the folded Newspaper (one CamelCase word)
     "paper": ["paper", "newspaper"],
+    # (pass 388) restaurant tables named by their seats: El Rancho's
+    # SixTop_* / TwoTop_* (the brawl's "tables and counters", vol 4)
+    "tables": ["table", "six_top", "two_top", "four_top"],
     "door": ["door", "doorway"],
     # 2026-09-07 · the position-form markers came into the audit and
     # sixteen insert cues had no geometry answering to their names
@@ -171,6 +174,10 @@ SYNONYMS = {
     "notebook": ["notebook", "note", "journal", "ledger"],
     "window": ["window", "win_", "sash", "pane"],
     "tide_pool": ["tide", "pool", "anemone"],
+    # (2026-11-11, pass 343) the New Orleans office: the warehouse a storey down
+    # through the lookout (the cypress beam is its centre), Jimmy's window unit
+    "warehouse": ["warehouse", "cypress", "sawhorse"],
+    "air_conditioner": ["ac_unit", "air_conditioner", "aircon"],
     "cedar": ["cedar"], "stick": ["stick", "cart", "sleeve"],
     "hexagon": ["hex"], "patch": ["patch", "salal", "moss"],
     "canvas": ["canvas", "easel", "painting"],

@@ -323,6 +323,276 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-11-15 · a cue word can be a verb: "register" (pass 388)
+
+- **What happened:** "Mark and Lucy, at the table, *register* Stan's
+  comment" and "she *registers* the shape of a person's situation" both
+  cut to the Kwik Stop's cash register. Of fourteen `insert register`
+  cues, eight framed the till on a line about something else: a man
+  coming in, Sam taking out her phone, Sam not crying at the counter.
+- **Why:** the cues were placed from the noun's presence in the room, not
+  from what the line is ABOUT. The same trap waits for "watch", "check",
+  "file", "case", "box", "light", "plant", "stand", "table" (to table a
+  motion), "set".
+- **Rule:** before cueing an insert, say the line's subject in one word.
+  If it is a person, the frame is that person (or the room); if it is a
+  thing, it is the thing the line handles ("her phone, on the counter
+  beside the register" is the phone). A thing named in passing is the
+  set, not the shot.
+
+### 2026-11-15 · cut to a thing when the text has it in the room (pass 387)
+
+- **What happened:** vol 6 ch14 cued `insert flyer` on "The kid coming up
+  the driveway is… with a stack of paper flyers held against his chest"
+  — seven lines before the kid hands Jesse one — and the set kept the
+  flyer pinned by the door, where the text never puts it ("He sets the
+  flyer on the workbench"). The cut showed an object the scene did not
+  have yet, in a place it never is.
+- **Rule:** a cue's object word is not enough; ask WHO HOLDS IT on that
+  line. Before the hand-over the picture is the kid and the driveway;
+  after it, the flyer. And the prop stands where the text last leaves it.
+- **Same pass:** "The garage door is open because…" framed a jamb and a
+  shelf (a marker written from the word "door", aimed at the nearest
+  part named Door_*). The line's picture is the open garage; it is taken
+  from the driveway now. A sentence about a whole thing wants the whole
+  thing in the frame.
+
+### 2026-11-14 · a frame's name is not its picture: read what it frames, then read the frame (pass 380)
+- Before giving a line an unused insert, ask the aim gate what the marker
+  frames (`subject` of the part it resolves to) and read the builder's
+  comment for the line it was made for. "bag" was a paper bag from ch18,
+  not the duffel; "crow" in the Subaru set was the crow on the gas
+  station's light, a line played in another set; "five" was a
+  five-dollar bill; "hands" is the worn patch on a table.
+- Then render it. Of 28 cued, 3 were too dark to read and 3 framed the
+  wrong part of the right thing (a bed leg; a scoreboard from 3 m). A
+  cue to a murky frame is worse than no cue.
+- Do not cue a prop the text does not have (a sandwich on the table of a
+  man who has forgotten to eat) or one that contradicts it (a crow on
+  the roof for "on the dashboard"). List them; they are set notes.
+- An insert holds while the following lines keep naming its subject. When
+  the subject LEAVES in the text ("Then it took off"), cut back wide on
+  that line or it sits there for three more.
+- (pass 383) The whole cast steps OUT for an insert — a translucent face
+  over a tabletop is worse than in or out — and a spoken line that does
+  not name the object ends the look: the speaker stands in the room.
+  **The user, 2026-11-15: "No ghosts on objects."** Settled: nothing
+  translucent of a person is ever laid over an object the camera has
+  cut to. Do not bring back a partial step-back.
+  Read a rule as a RUN of lines (room · object · room · object · room),
+  not as one frame.
+
+### 2026-11-14 · a group needs a middle; a child's line wants a child's lens (passes 377-378)
+- An `insert` of several people is judged like any insert: the nearest
+  one's cluster must be on the axis. Four ladies spread over five metres
+  have no middle — stand them in one knot (within a metre and a half) and
+  aim at it. People named in a line stand TOGETHER in the set.
+- Vol 5 ch5 §I is told by a seven-year-old: the frames of the grown-ups
+  are from 1.15 to 1.2 m, looking up. Take the lens's height from who is
+  looking.
+- A face frame for someone who ENTERS looks at where they enter from (the
+  church's doors), not at the room behind the speaker: "Mr. Quentin Paul"
+  had been a parked car.
+- When every person in a stretch of lines is walking, the view of it has
+  their things and not them (the arrival at the wall).
+
+### 2026-11-14 · look for the crowd the text names; change a view in place when the chapter already cuts there (pass 375)
+- A scan found the Foxhole: every line with crowd words ("a room of about
+  a hundred and ten people") against the figures in that line's view. Run
+  it after any pass that adds a view; read the hits, the word list is
+  noisy ("packed a bag").
+- If the chapter already has a `bg` node where the state changes, change
+  that node's view and add nothing: voice files, trip beats and saves are
+  keyed to node indexes. Insert a node only when the change falls inside
+  a run of lines.
+- A room of a hundred needs LANES before it needs people: mark where each
+  lens stands and the line it looks along, and generate the crowd around
+  them. Over-the-heads frames want the lens at 2.1 m or more and no raised
+  arm within a metre.
+- A club from the back wall is silhouettes against the stage. Give the
+  dark side of a room its own practical (a neon over the high-tops) before
+  cutting to someone standing there.
+- Do not name a figure for a cast member unless a `closeup <name>` frame
+  in that view is meant for it: a part called Chess became the subject of
+  the room's `closeup chess` frame, 164 degrees behind it.
+
+### 2026-11-14 · a morning is several views; say who is in which with one letter each (pass 374)
+- The vigil's morning is five views of one alley (6:59, 7:15, 10:45,
+  11:00, 11:30). The builder's table gives every figure and prop the
+  letters of the views it is in ("gvab"); a helper turns that into the
+  view's tag or a view group's. Reading the table against the text is the
+  staging check: who has arrived, who has gone, what is in whose hands.
+- Before a `bg` node goes into a chapter, check what is keyed to its node
+  indexes: VOICE FILES (`assets/audio/voice/<scene>/<NNN>`), trip beats,
+  jumps and choices. None for ch20 and ch21; a chapter with voice lines
+  needs its files renumbered with it.
+- When a cue is removed, look at what it leaves: the alley's `seat` frame
+  had one cue, on "the passenger seat" of a wagon. The frame went with it.
+- A person who stands in the line of sight of their own prop hides it:
+  the crow on Finn's right shoulder was behind his head from every frame
+  on the alley's side. Put the thing on the camera's side of the person.
+
+### 2026-11-14 · a crowd is a VIEW with its own frames, staged by the clock (pass 373)
+- When the text fills a place ("perhaps thirty-five people in the
+  alley"), build the people as a view of the set (`<set>_<state>`, parts
+  tagged for it) and switch with a `bg` node at the line. Check first
+  what is keyed to node indexes (trip beats, jumps, choices) — two
+  inserted nodes moved a trip beat.
+- The plain view's frames are authored for the empty place: a crowd view
+  takes its own closeup pair (over the heads, from a wall), its own wides
+  (pin them: `[shot:establish b]`, a bare `[shot:establish]` picks ONE
+  variant per chapter by hash), and its own inserts. Leave the ground in
+  front of the subject open — nobody stands with their back to the
+  picture — and put the lenses there.
+- Stage by the clock. A figure standing at the crate from the first line
+  of the view is there before the line that walks her down the alley. If
+  one view must cover the arrivals, leave out the person the lines are
+  still bringing in; her portrait is the picture of her.
+- A frame of forearms from the side reads as nothing. The object the
+  hands hold, or the place it left (the row on the crate with a gap), is
+  the frame.
+- Read EVERY cue of the chapter, not only the new ones: the pass found
+  the face's eyes cropped at the line where they open, a wall insert that
+  looked at the wrong wall, and a coffee cue on another coffee.
+
+### 2026-11-13 · a resume must replay the director's STATE, not the last cue (pass 369)
+
+- **What happened.** `_fast_forward_to` remembered "the last [shot:] seen"
+  and applied it. That is right for a close-up (held until the next cue)
+  and wrong for an insert, which play leaves after INSERT_HOLD lines. A
+  save loaded eight lines after an insert opened on the insert.
+- **How it was found.** VnLineShot jumps to a line the way a load does, so
+  every set-reading render since pass 347 has been a RESUME render. A
+  frame that looks wrong for its line is either a wrong cut or a replay
+  that differs from play — check which before touching the marker.
+- **The rule.** Anything the director decides line by line (an insert's
+  hold, a long-hold cut-away, a noticing shot) is state. The replay either
+  simulates it from the lines it skipped, with the director's own counting
+  function, or the resume shows a frame play never did.
+- **A removed prop has dependents.** Deleting the Pit Stop's indoor prints
+  broke two roster pictures that hid them; hero_art_placement_audit said
+  so (NO-STANDIN). Grep the roster (`"hide"`), the .tscn markers and the
+  audits' kept-lists for a part's name before deleting it.
+
+### 2026-11-13 · cueing by the word is a proposal; one in four fails when read (pass 367)
+
+- **What happened.** 52 uncued lines named the object of an orphan insert
+  marker. Every one passed shot_marker_audit, wrong_room_audit and
+  marker_aim. Rendered and read, 13 were wrong: six too dark to read, four
+  where the WORD matched and the object did not (`lids` = eyelids, not can
+  lids; `paint` = the painted face, not the cans; the crow on a car roof,
+  not the crow on the traffic light; the dog "at Bill's feet" shown on the
+  couch), a blank elevator wall, an abstract top-down bed, and two frames
+  so tight they were unreadable (fixed by re-aiming).
+- **The rule.** A word match is a candidate list. The cut exists when the
+  frame has been rendered ON ITS LINE and read against the sentence: is it
+  this object, at this moment of the scene, lit enough to see? Keep a
+  count of what was tried and dropped; it is the honest measure of the
+  pass.
+- **Order of objects in a scene matters.** A prop is modelled in ONE state
+  (the packet already on the seat; the dog already on the couch). An
+  insert may only be cued from the line where the text puts the object in
+  that state — earlier lines show the future.
+- **After moving a prop for a gate, re-render the whole set.** Pass 364
+  moved a truck out of the travel lane and into another insert's
+  foreground; marker_aim and vantage_obstruction stayed green (the
+  subject was still on axis, the camera still clear) while the frame
+  became a black flank. Found a day later by the dark-frame sweep.
+
+### 2026-11-13 · an insert can land in the wrong room too; a marker with no cue is a frame nobody sees (pass 366)
+
+- **What happened.** wrong_room_audit checked closeups and exempted
+  inserts: "an insert IS a cut to wherever the object is." Nine inserts
+  cut to the wrong room for months with every gate green: a bathroom line
+  ("razors found behind the mirror") to another room's dresser mirror, an
+  upstairs bedroom to the living room's television a floor down, a
+  parking-lot van to a different van 275 m away, a tower's ground doors
+  to its fourth-floor landing.
+- **Why.** One .tscn holds several rooms; a cue resolves by marker NAME.
+  The first pass to need "a mirror" authors the plain `shot_insert_mirror`
+  in ITS room; a later chapter in another room of the same file cues
+  `insert mirror`, shot_marker_audit finds a marker (not blind), and the
+  cut goes to the first room.
+- **The rule.** In a .tscn that serves more than one preset, an object
+  marker is authored for its preset: `shot_insert_<id>__<preset>`. A
+  plain marker is for an object every preset of the file can honestly cut
+  to. wrong_room_audit now reports a plain-marker insert that stands in
+  another preset's area or on another storey; each is read by render and
+  either fixed or recorded in KEPT_INSERT with the reason.
+- **Found the same way: frames nobody sees.** The motel pool ("Red silt
+  settles on the skin of the water"), the motel television and the gas
+  station's ice chest each had a marker, authored for a line, and no cue
+  on that line — while a WRONG line elsewhere cued the pool. 223 insert
+  markers in 86 scenes are reached by no cue. Authoring a marker is half
+  the job: cue the line in the same pass, and read the frame.
+- **How the sweep found it.** The dark-frame sweep listed a TV in a dark
+  room under a bedroom preset. The frame was dark because it was the
+  wrong room. A dark frame is a question about the cut before it is a
+  question about the light.
+
+### 2026-11-10 · a probe that calls the function has not pressed the button (pass 327)
+
+- **What happened.** "making choices in the menu still breaks the game."
+  Pass 326 found two real breaks (the choice list off the bottom, TEXT SIZE
+  emptying the box) and neither was it. The options panel opened UNDER the
+  pause menu while taking its clicks, and Escape left it over a running
+  story. The probe written for pass 326 opened the panel by calling
+  `_open_settings()` and pressed options by emitting `pressed`: layering,
+  hit-testing and Escape never ran.
+- **Rules.**
+  1. A UI probe moves the pointer and clicks (`push_input`, canvas
+     coordinates), asks what is under the pointer before it clicks
+     (`gui_get_hovered_control`), and presses the keys a reader presses.
+     Calling the handler tests the handler.
+  2. A panel opened from another panel rises over it when it opens and
+     takes Escape first. z_index decides what is SEEN, tree order decides
+     what is CLICKED: when they disagree, one panel is visible and another
+     is live.
+  3. When a fix tests right and the user still sees the fault, the next
+     question is "is the fix on that machine?" — and the game must be able
+     to answer it on its own screen (the build line), not the user.
+  4. A pixel test must first be made deaf to everything that is not the
+     subject: five of five first findings in `VnRevealTest` were its own.
+  5. What worked before is the first candidate for the fix. The riverboat
+     "used to be a functional model": restore the path that made it, before
+     inventing a new one.
+  6. Which flank a lone figure takes is direction, per view
+     (`resources/vn/portrait_sides.json`): the text sits opposite, so name
+     the views whose lower left is the picture.
+
+### 2026-11-10 · the text box is laid out ONCE, before the first character (pass 326)
+
+- **What happened.** A half-typed word ran past the plate's right edge and
+  then dropped a line; a four-line passage lost its last line off the bottom
+  of the screen; TEXT SIZE in the options emptied the box; auto-play stopped
+  at every title card and waited up to 12 s after a long line.
+- **Rules.**
+  1. The body holds the WHOLE line and reveals it (`visible_characters`,
+     after shaping). Never set a label to a growing substring: wrapping is
+     decided by what is in the label.
+  2. Nothing that decides the layout may still be moving when the fit is
+     measured. The column snaps; only the plate glides. A tween on a
+     label's width is a re-wrap on every frame.
+  3. The box grows before the type shrinks; the fit is measured on the
+     hidden twin, never on the body.
+  4. A rebuilt text box takes its line back (`_rebuild_keeping_line`).
+  5. Timing follows the clock: characters per frame, not one a frame.
+  6. AUTO has one pause, counted once (`_auto_hold`), and every state that
+     waits for a key needs an AUTO way out (the title card had none).
+  6b. A list is fitted to the screen it is on. A Control placed with
+     PRESET_CENTER and no height grows DOWN from the centre
+     (`grow_vertical` defaults to END): set GROW_DIRECTION_BOTH, and give a
+     list of unknown length a fit ladder and a scroll of last resort. The
+     choice column ran off the bottom for any hub over five options.
+  7. Test what the reader sees happen (`VnChoiceProbe` clicks the first and
+     last option of every choice in the game): `VnTypeTest` checks every FRAME of
+     the typing, `VnAutoPlayProbe` reads a scene on the clock,
+     `VnOptionsProbe` presses every option over a line. A rested-line
+     screenshot (VnLineShot) cannot see any of these.
+  8. A headless run's delta is capped and its audio and frame-post-draw
+     never finish: time by the game's own clock, and do not read a stall
+     behind a voice or a dissolve there as a bug.
+
 ### 2026-11-09 · a portrait that moves is the same portrait; hide where the show stood (pass 312)
 
 - **What happened:** the user kept seeing portraits "cutting out and not

@@ -67,7 +67,7 @@
     {
      "t": "narrate",
      "when_not_flag": "item:two Powerades",
-     "text": "Jesse has brought nothing. He leans against the dumpster, which he has never leaned against before, because Jesse has a fastidious relationship to surfaces that his leaning against it now, Ben registers, is its own kind of tell."
+     "text": "[shot:insert dumpster]Jesse has brought nothing. He leans against the dumpster, which he has never leaned against before, because Jesse has a fastidious relationship to surfaces that his leaning against it now, Ben registers, is its own kind of tell."
     },
     {
       "t": "narrate",
@@ -676,7 +676,7 @@
     },
     {
       "t": "narrate",
-      "text": "He crushed the Powerade bottle one more time, for good measure, and walked to his truck.",
+      "text": "[shot:insert truck]He crushed the Powerade bottle one more time, for good measure, and walked to his truck.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/104.mp3"
     },
     {

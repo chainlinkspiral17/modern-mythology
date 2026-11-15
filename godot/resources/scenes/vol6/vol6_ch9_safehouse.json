@@ -76,7 +76,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sits in the chair beside the bed.",
+      "text": "[shot:insert bed]She sits in the chair beside the bed.",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/014.mp3"
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:miller_kitchen"
+      "src": "3d:miller_kitchen_ch9"
     },
     {
       "t": "interlude",

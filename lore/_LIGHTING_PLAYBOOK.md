@@ -151,6 +151,43 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-11-15 · a copied view carries the rig of the view it was copied from (pass 399)
+
+**What happened.** Pass 397 made `finn_apartment_stick` and
+`finn_apartment_night_stick` — the same cameras as `finn_apartment` and
+`finn_apartment_night`, with ch18's stick on the table. The room's lights
+were named for the originals (`Key__finn_apartment`,
+`Moon_Window__finn_apartment_night`), and Background3D strips a tagged
+light from every view it does not name: the copies ran with no key, fill,
+back or moon. The same had happened in pass 168 to two Chau house views,
+which kept no light at all.
+
+**The rule.** A light tag names the HOUR, not the view: when a view is
+copied to carry chapter state, put the copy in the rig's tag — a
+VIEW_GROUPS group (`fa_base`, `fa_day`, `fa_night`, `chau_day`) is the
+tidy way. `tools/audit/rig_twin_audit.py` (in the suite) fails a view that
+keeps no light while a sibling does, or no directional while its twin
+(same camera origin) keeps a tagged one.
+
+### 2026-11-10 · read a set in the mood its lines PLAY in (Board Lords, pass 329)
+
+- **What happened.** Board Lords had been through four drafts of props and
+  wear and nobody had looked at a `day_bright` line in it: the ambient was a
+  saturated purple at 0.75 under purple fog, two of three ceiling tubes had
+  no light, and a shop on Main at ten in the morning played as dusk.
+- **Rules.**
+  1. Render a set with `VnLineShot` on real lines (their own `[mood:]`),
+     not only with `TripPaintTest` — the palette a set was authored in is
+     not the mood its scenes ask for.
+  2. A set's colour identity lives in its Back light and post tint. The
+     AMBIENT is the time of day: keep it near neutral and bright enough
+     that a "bright" mood is bright.
+  3. One light per visible fixture, AT the fixture (`orphan_practical_audit`
+     checks names, not that a fixture has a light at all — count them).
+  4. A window or glass door onto daylight gets a daylight spot through it.
+  5. "Glass" laid on a solid slab shows the slab. A glazed door is a frame
+     with alpha panes and something modelled beyond it.
+
 ### 2026-11-09 · a ceiling fixture belongs to the ceiling's grid (pass 316)
 
 - **What happened:** the user: "the lights on the roof need to be arranged

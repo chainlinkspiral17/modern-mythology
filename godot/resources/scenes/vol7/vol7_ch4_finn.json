@@ -6,7 +6,7 @@
   "title": "Tem at the Cabin — Afternoon",
   "nodes": [
     {
-      "src": "3d:cabin_interior_day",
+      "src": "3d:cabin_interior_day_package",
       "t": "bg"
     },
     {
@@ -781,7 +781,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/127.mp3"
     },
     {
-      "src": "3d:cabin_interior",
+      "src": "3d:cabin_interior_eddvard",
       "t": "bg"
     },
     {

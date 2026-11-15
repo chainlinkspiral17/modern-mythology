@@ -263,6 +263,27 @@ def best_subject(hits, pos, fwd):
     return best_name, cen, ang, dist
 
 
+def in_view(name, view):
+    """(pass 373) Is the part `name` in the view `view`? A part tagged
+    `__<preset>[__<preset>…]` (or with a view group, pass 374) exists only
+    in those views, and a view's `strip` prefixes leave it (Background3D).
+    A marker's subject is a part of ITS view: the office's `closeup petra`
+    was judged against a mug that stands in the alley only in the two crowd
+    views of vol 7 ch20."""
+    import view_tags
+    return view_tags.in_view(name, view)
+
+
+def in_plain_view(name, marker, marker_names):
+    """A PLAIN marker serves every view of its scene that has no
+    `<marker>__<view>` of its own, so a part tagged for such a view can be
+    its subject (the stockroom's `smear` exists in the one view that cues
+    it); a part whose every view overrides the marker cannot."""
+    import view_tags
+    owners = view_tags.owners(name)
+    return owners is None or any((marker + "__" + o) not in marker_names for o in owners)
+
+
 def angle_to(pos, fwd, target):
     dx = target[0] - pos[0]
     dy = target[1] - pos[1]
@@ -291,6 +312,7 @@ def main():
         geo = geometry_godot(locale)
         if not geo:
             continue
+        marker_names = {mk[0] for mk in markers}
         for name, pos, rot in markers:
             fwd = yxz_forward(*rot)
             m = re.match(r"shot_(insert|closeup)_(\w+)$", name)
@@ -300,9 +322,22 @@ def main():
                 # person frame; the subject is still "person"
                 cue_id = m.group(2).split("__")[0]
                 hits = matches_for(cue_id, geo)
+                # (pass 373) only the parts of this marker's view
+                if "__" in m.group(2):
+                    view = m.group(2).split("__", 1)[1]
+                    hits = [h for h in hits if in_view(h[0], view)]
+                else:
+                    hits = [h for h in hits if in_plain_view(h[0], name, marker_names)]
                 if m.group(1) == "closeup" and cue_id in PERSON_CUES:
                     # her things are not her (Lena_Phone_Screen)
                     hits = []
+                if m.group(1) == "closeup":
+                    # (pass 376) a face frame's subject stands in front of it: a
+                    # part of that name across town is someone else (the frog's
+                    # closeup "aimed" at the frog shop's owner, 438 m away, once
+                    # the stubs recorded Graustark's street people)
+                    hits = [h for h in hits
+                            if sum((a - b) ** 2 for a, b in zip(h[1], pos)) ** 0.5 <= 30.0]
                 if "__" in m.group(2):
                     # A per-preset marker frames its preset's AREA. The
                     # ruins' `child` frame is a face at the ruins; the

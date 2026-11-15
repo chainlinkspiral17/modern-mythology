@@ -94,7 +94,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:foxhole_bar"
+   "src": "3d:foxhole_check"
   },
   {
    "t": "narrate",
@@ -126,7 +126,7 @@
   },
   {
    "t": "narrate",
-   "text": "Chess is at the small DJ booth at the side of the stage with her laptop open and Ramón at her elbow.",
+   "text": "[shot:insert booth]Chess is at the small DJ booth at the side of the stage with her laptop open and Ramón at her elbow.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/024.mp3"
   },
   {
@@ -335,7 +335,7 @@
   },
   {
    "t": "narrate",
-   "text": "The dressing room is, by Foxhole standard, a storage closet with two folding chairs and a clothing rack and a sign on the door that says DRESSING ROOM in marker. The fluorescent overhead has a slow buzz.",
+   "text": "[shot:insert folding]The dressing room is, by Foxhole standard, a storage closet with two folding chairs and a clothing rack and a sign on the door that says DRESSING ROOM in marker. The fluorescent overhead has a slow buzz.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/061.mp3"
   },
   {
@@ -427,7 +427,7 @@
   {
    "t": "say",
    "char": "Em",
-   "text": "The song is yours. The room is mine. We are going to play the songs we have practiced. The bridge is the bridge. Carl is going to play the kit. Nate is going to play the bass. I am going to sing.",
+   "text": "[shot:insert setlist]The song is yours. The room is mine. We are going to play the songs we have practiced. The bridge is the bridge. Carl is going to play the kit. Nate is going to play the bass. I am going to sing.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/075.mp3"
   },
@@ -486,7 +486,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:foxhole_stage"
+   "src": "3d:foxhole_show"
   },
   {
    "t": "hide",
@@ -512,7 +512,7 @@
   },
   {
    "t": "narrate",
-   "text": "The crowd noise rises and then dips and then rises again — the standard pre-show shift of a room of about a hundred and ten people deciding to give the next forty-five minutes of their attention to the band that is about to come on.",
+   "text": "[shot:establish b]The crowd noise rises and then dips and then rises again — the standard pre-show shift of a room of about a hundred and ten people deciding to give the next forty-five minutes of their attention to the band that is about to come on.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/091.mp3"
   },
   {
@@ -528,12 +528,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert setlist]He gets to his position. The Telecaster is on the strap. The amp is at his right. The cord is at his left.",
+   "text": "He gets to his position. The Telecaster is on the strap. The amp is at his right. The cord is at his left.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/094.mp3"
   },
   {
    "t": "narrate",
-   "text": "The set list — written on the back of the same flyer the bridge is on — is at his feet, taped to the floor with masking tape Ricky put down at six forty-eight.",
+   "text": "[shot:insert setlist]The set list — written on the back of the same flyer the bridge is on — is at his feet, taped to the floor with masking tape Ricky put down at six forty-eight.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/095.mp3"
   },
   {
@@ -576,7 +576,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Carl counts off.",
+   "text": "[shot:establish b]Carl counts off.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/103.mp3"
   },
   {
@@ -586,7 +586,7 @@
   },
   {
    "t": "narrate",
-   "text": "The room moves. Not all of the room. Most of the room is standing and bobbing and listening — the standard middle bell of a small Texas venue audience.",
+   "text": "[shot:establish d]The room moves. Not all of the room. Most of the room is standing and bobbing and listening — the standard middle bell of a small Texas venue audience.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/105.mp3"
   },
   {
@@ -596,7 +596,7 @@
   },
   {
    "t": "narrate",
-   "text": "At the front of the stage against the lip is one kid. The kid is twenty-five, six-two, in a black T-shirt for a band Jesse does not recognize, with hair down to his shoulders. The kid is at the rail. By the second verse the kid is fully headbanging.",
+   "text": "[shot:insert kid]At the front of the stage against the lip is one kid. The kid is twenty-five, six-two, in a black T-shirt for a band Jesse does not recognize, with hair down to his shoulders. The kid is at the rail. By the second verse the kid is fully headbanging.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/107.mp3"
   },
   {
@@ -638,7 +638,7 @@
   },
   {
    "t": "narrate",
-   "text": "He plays it now in the room, with the amp through the PA, with a hundred and ten people in front of him — and the figure sounds different.",
+   "text": "[shot:establish d]He plays it now in the room, with the amp through the PA, with a hundred and ten people in front of him — and the figure sounds different.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/115.mp3"
   },
   {
@@ -668,7 +668,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The first chorus comes. The room has stopped moving. The kid at the rail is still headbanging. The rest of the room is heavy.",
+   "text": "[shot:establish c]The first chorus comes. The room has stopped moving. The kid at the rail is still headbanging. The rest of the room is heavy.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/121.mp3"
   },
   {
@@ -723,7 +723,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]and the small late evening, in mid-august",
+   "text": "[shot:establish b]and the small late evening, in mid-august",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/132.mp3"
   },
   {
@@ -748,7 +748,7 @@
   },
   {
    "t": "narrate",
-   "text": "The room, on the last line, does the thing.",
+   "text": "[shot:establish d]The room, on the last line, does the thing.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/137.mp3"
   },
   {
@@ -763,7 +763,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Carl rolls the high-hat. Nate walks the root down. Em comes back in on the third verse. Jesse plays the lead break clean for the first time in twelve playings.",
+   "text": "[shot:establish b]Carl rolls the high-hat. Nate walks the root down. Em comes back in on the third verse. Jesse plays the lead break clean for the first time in twelve playings.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/140.mp3"
   },
   {
@@ -778,7 +778,7 @@
   },
   {
    "t": "narrate",
-   "text": "The kid at the rail, for the first time in the set, has both his hands on the rail and is breathing.",
+   "text": "[shot:insert kid]The kid at the rail, for the first time in the set, has both his hands on the rail and is breathing.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/143.mp3"
   },
   {
@@ -971,7 +971,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:foxhole_stage"
+   "src": "3d:foxhole_after"
   },
   {
    "t": "hide",
@@ -979,7 +979,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:foxhole_bar"
+   "src": "3d:foxhole_after"
   },
   {
    "t": "show",
@@ -1014,17 +1014,17 @@
   },
   {
    "t": "narrate",
-   "text": "Carl is at the front by the rail with two girls from Selma who came up for the show. Nate is at the door of the venue with his phone, on a call with somebody who is probably his girlfriend.",
+   "text": "[shot:establish b]Carl is at the front by the rail with two girls from Selma who came up for the show. Nate is at the door of the venue with his phone, on a call with somebody who is probably his girlfriend.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/184.mp3"
   },
   {
    "t": "narrate",
-   "text": "Em is at the booth talking to Chess about a song they have been talking about for a month.",
+   "text": "[shot:insert booth]Em is at the booth talking to Chess about a song they have been talking about for a month.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/185.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert rail]Jesse watches the room. The kid who had been at the rail is now talking to a different kid who he had apparently come with. The two of them are at a high-top to the left of the stage. The kid is gesturing.",
+   "text": "[shot:insert high_top]Jesse watches the room. The kid who had been at the rail is now talking to a different kid who he had apparently come with. The two of them are at a high-top to the left of the stage. The kid is gesturing.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/186.mp3"
   },
   {
@@ -1183,7 +1183,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup jesse]Jesse, at the kitchen doorway, does not, at twelve thirty-one in the morning after a forty-five-minute set at the venue across the lot from the unit, fully know what to say.",
+   "text": "[shot:closeup doorway]Jesse, at the kitchen doorway, does not, at twelve thirty-one in the morning after a forty-five-minute set at the venue across the lot from the unit, fully know what to say.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/217.mp3"
   },
   {

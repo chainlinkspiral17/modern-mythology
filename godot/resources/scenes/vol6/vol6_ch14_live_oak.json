@@ -366,7 +366,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert driveway]He pulls into his driveway at ten forty-eight. His parents' house is mostly dark. The kitchen light is on \u2014 his mother has, all summer, been leaving the kitchen light on for him on practice nights.",
+      "text": "[shot:wide driveway]He pulls into his driveway at ten forty-eight. His parents' house is mostly dark. The kitchen light is on \u2014 his mother has, all summer, been leaving the kitchen light on for him on practice nights.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/062.ogg"
     },
     {
@@ -642,7 +642,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:jesse_bedroom"
+      "src": "3d:jesse_bedroom_late"
     },
     {
       "t": "narrate",
@@ -691,7 +691,7 @@
     },
     {
       "t": "narrate",
-      "text": "He puts the notebook back in the desk drawer. He gets undressed. He gets in bed. He sets the alarm for nine, because tomorrow morning is the diner \u2014 he has his Pit Stop shift, eleven to seven \u2014 and he wants the morning to write.",
+      "text": "[shot:insert desk]He puts the notebook back in the desk drawer. He gets undressed. He gets in bed. He sets the alarm for nine, because tomorrow morning is the diner \u2014 he has his Pit Stop shift, eleven to seven \u2014 and he wants the morning to write.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/114.mp3"
     },
     {
@@ -835,7 +835,7 @@
     },
     {
       "t": "narrate",
-      "text": "The cicadas, in the cedar across the cul-de-sac, are loud.",
+      "text": "[shot:insert cedar]The cicadas, in the cedar across the cul-de-sac, are loud.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/141.mp3"
     },
     {

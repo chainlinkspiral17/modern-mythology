@@ -403,12 +403,6 @@ position = Vector3(0.750, 1.400, -7.550)
 rotation = Vector3(-0.5635, -0.6119, 0.0)
 metadata/fov = 42.0
 
-; insert: three eight-by-tens from the paper bag
-[node name="shot_insert_prints" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, 1.4, -4.0)
-rotation = Vector3(-0.5323, -0.1041, 0.0)
-metadata/fov = 42.0
-
 ; practicals authored by practical_author.py (2026-09-11):
 ; every visible fixture is also a light (_LIGHTING_PLAYBOOK.md)
 [node name="Pendant_4_Bulb_Practical" type="OmniLight3D" parent="."]
@@ -516,13 +510,11 @@ rotation = Vector3(-0.0552, -2.3874, 0.0)
 metadata/fov = 45.0
 
 
-
 ; the back lot's closeup frame: toward the kitchen's back door (pass 292: the dumpster's side filled the old frame)
 [node name="shot_closeup_person__pit_stop_back_lot" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.500, 1.550, -14.500)
 rotation = Vector3(-0.0552, -2.3874, 0.0)
 metadata/fov = 45.0
-
 
 
 ; closeup: Jesse in the back lot, the pickup three-quarter and the lot behind him, from 5.7 m (pass 292: the dumpster's corner filled the old frame; at 2.6 m the truck filled this one)
@@ -532,13 +524,11 @@ rotation = Vector3(-0.0963, -0.5344, 0.0)
 metadata/fov = 45.0
 
 
-
 ; the back lot's reverse closeup frame: toward the pickup and the lot (pass 292: the dumpster's corner filled the old frame)
 [node name="shot_closeup_person_b__pit_stop_back_lot" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.500, 1.550, -12.600)
 rotation = Vector3(-0.0963, -0.5344, 0.0)
 metadata/fov = 45.0
-
 
 
 ; establish (back lot): from the back door, the enclosure and the lot
@@ -554,10 +544,11 @@ rotation = Vector3(-0.2697, 2.4201, 0.0)
 metadata/fov = 42.0
 
 ; insert (back lot): Ben's truck in the employee spots
+; (pass 391) east of the grease bin, which stood in front of the truck
 [node name="shot_insert_truck__pit_stop_back_lot" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.600, 1.500, -13.200)
-rotation = Vector3(-0.1354, -0.6889, 0.0)
-metadata/fov = 42.0
+position = Vector3(4.800, 1.650, -12.600)
+rotation = Vector3(-0.1610, 0.3081, 0.0)
+metadata/fov = 44.0
 
 ; ── named closeups (pass 93): the back corner booth and the kitchen line, per preset
 ; closeup: Eileen in the back corner booth, from the aisle
@@ -579,11 +570,20 @@ rotation = Vector3(-0.0906, 0.9576, 0.0)
 metadata/fov = 42.0
 
 
+; (pass 366) "Jesse opens the paper bag. He takes out three eight-by-tens": the prints fanned on
+; the bread rack's top tray by the back door, the bag beside them — the plain `prints` is the
+; lunch counter's, indoors, and all three of ch2's print inserts cut there from the dumpster
+[node name="shot_insert_prints__pit_stop_back_lot" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.450, 1.950, -12.350)
+rotation = Vector3(-0.6960, 2.9563, 0.0)
+metadata/fov = 40.0
+
 ; insert: the dumpster Jesse leans on, whole, from across the back lot (2026-11-04: it looked down at a skid and its side filled the frame)
+; (pass 391) into the enclosure's open (south) side: from the east it looked through its wall
 [node name="shot_insert_dumpster__pit_stop_back_lot" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.600, 1.500, -12.200)
-rotation = Vector3(-0.1962, 1.1071, 0.0)
-metadata/fov = 44.0
+position = Vector3(0.550, 1.620, -11.450)
+rotation = Vector3(-0.2525, 0.5462, 0.0)
+metadata/fov = 46.0
 
 [node name="shot_insert_station__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.194, 1.727, -5.044)
@@ -598,6 +598,6 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_coffee__pit_stop_back_booth" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.000, 2.118, -3.924)
-rotation = Vector3(-0.5100, -0.6567, 0.0)
-metadata/fov = 35.0
+position = Vector3(-4.200, 1.220, -0.230)
+rotation = Vector3(-0.4545, 0.7324, 0.0)
+metadata/fov = 34.0

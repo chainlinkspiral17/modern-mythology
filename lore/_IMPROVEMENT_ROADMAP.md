@@ -3835,6 +3835,2873 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-15 · pass 407: Board Lords and the sanderling, chapter by chapter.**
+- The same reading (node-cited, spot-checked) for Kai's shop and Main
+  Street across from it, seven interior segments and ten street ones. The
+  patch grows by the calendar, so the mural takes the views:
+  - `board_lords_interior_early` / `main_street_early` (ch2 Friday): "a
+    flat black square in the center of its body about three feet on a
+    side" — a 0.92 m patch, the bird whole around it.
+  - the base views (ch5-ch12): the patch as it was built, body and head.
+  - `board_lords_interior_late` / `main_street_late` (ch16 Saturday): "The
+    sanderling's bird-shape was gone." The bird leaves; the beach bands
+    stay. (A bare-brick panel in its place stood 4-8 cm in front of your
+    wet-band picture and tripped FACES-IN; the late wall wants a picture
+    instead — see the list below.)
+- Gone: the crow on the truck's cab roof (the text has it on Finn's
+  shoulder, on the road, on the dashboard, never on a roof); old Tess in
+  the rack (she comes in under Mateo's arm in ch9 and goes home with him);
+  the drone wrapped in its view (at the downspout Tuesday only).
+- ch16's opener "[shot:insert ring]" cut to the clothes rounder's steel
+  ring; the line is "The bell rang when he unlocked it". It cuts to the
+  door bell now, and the rounder's two frames are gone (orphans 102).
+- The bakery (pass 406's set): the bowl shelf on the W wall ran 0.28 m
+  across the back door's opening at 1.7 m since pass 69 — pass 406's shut
+  leaf brought the door's clearance check to it — and its bowls hung off
+  a 10 cm board. Now 54 cm of shelf, 28 cm deep, between the window's
+  casing and the door's S jamb, two bowls standing on it. (The shelf is
+  authored in the old 6 x 5 plan inside `_in(SH_W)`; a first move in the
+  new plan's numbers landed in the doorway again.)
+- NEXT: the taped note (made ch10 n64, gone ch16 n9), the Closed sign on
+  the street side (ch5_cabin n92), the bread and its cloth (ch9 n53+,
+  ch10); the kettle on the burner by segment; the broken and new decks on
+  the counter (ch2 n98/106); Mateo's Tess clamped on the bench (ch9). A
+  picture-with-a-hole rule in hero_art so a bird picture can stand behind
+  the patch. For Andy (do not fix): the mural 2048 (ch2 n120) vs '46
+  (ch16 n14); brick wall vs small window; kettle in the back room vs under
+  the counter; the "Tuesday note" written on Wednesday (ch10); the shop
+  open Thursday (ch12) vs ch16's dates; four vs three kids (ch9 n30/31);
+  Hans 68 and a baker since 1991 in 2052.
+- To generate (you make these; Claude does not): `board_lords_interior_
+  sanderling_bird` — the painted sanderling itself, the bird alone on the
+  wet band (it is a chamfered box now and does not read as a bird); and
+  `board_lords_interior_bare_brick` — ch16's cleared section, the brick
+  under the patch bare where the bird was. Both need the hole rule above
+  before they can go in the roster.
+- Deck must REBUILD board_lords_interior, hans_bakery_back_kitchen.
+
+**2026-11-15 · pass 406: Hans's bakery, chapter by chapter.**
+- The same reading (node-cited, spot-checked) for vol 7's bakery, eight
+  segments (ch10's ovens, ch15 Saturday, ch17 Sunday, ch18's back door).
+  Twins of `hans_bakery_back_kitchen` (view_twin.py):
+  - `hans_bakery_breakfast` (ch15's breakfast): "coffee in a press for the
+    table", the basket of brötchen "in the center of the table", the plum
+    preserves, the butter. ch15's loft hour and the wagon line ("The dining
+    table had to be cleared") see the table bare.
+  - `hans_bakery_sunday` (ch17 bakery, Roy): the brioche "made
+    specifically for today", the press, the box "on the long table at the
+    end nearest the back door" — the bowls still inside it.
+  - `hans_bakery_bowls` (ch17, Aria): the four bowls IN A ROW, as the text
+    lays them — "Roy's at the head, Marit's beside it, then the
+    substrate-bowl, then Marina's grandfather's bowl" (they stood in a
+    loose cluster), the substrate-bowl "the size of his palm", the crow on
+    its rim, the cups by the kitchenette sink.
+- Gone or moved: floured hand-prints no line names (the touch was at
+  another seat); Greta's cloth sticking out of its drawer (she "folded the
+  cloth back into the drawer"); the back door standing open in every view
+  (shut inside now; open in ch18's back-door view only); Finn's truck,
+  the wagon and the paper bag on ch18's view only (ch15 has Cale's F-150 and
+  Kai's truck). The canvas bag on the door bench stays as plain dressing
+  (your picture of it) — the bag Tem hands Finn is paper.
+- Cues read for meaning: ch17's "The crow on Kai's shoulder tapped" and
+  "Aud put her hand briefly on Marit's hand" (people, not a close-up);
+  "the dish towels Greta had set out" (none built); Roy's "I opened the
+  box at six. The bowl was inside" cuts to the box.
+- `Views.tagged()` (_props/view_tags) tags every part a shared helper
+  builds inside the block — how a whole car takes a view.
+- NEXT: Roy's box with its spiral lid (ch17_roy n14/29) and Per's coat on
+  the peg (ch10); the place settings (ten Saturday, thirteen Sunday); the
+  seeded rye and the dark country; the folder and the chapbook "Bowls";
+  the window onto the street and the Daily Grind across it (B87-88: the
+  set shows a hemlock and houses); Tem's and Roy's chairs at the same end
+  (K96, R22); the clock at 6:01 in every segment. For Andy (do not
+  fix): Per's coat on vs off (ch10 n7/n24); the 6:06 / 6:12 arrivals;
+  Marina's seat (K93 vs K97); the "four young people" with three named;
+  the eighth poem (R59 vs B51/K109); 31 vs 53 years (K73 vs A177); the
+  wagon at the cabin vs with Tem (L32 vs W16); ch18 "Sunday Afternoon" vs
+  "eight-thirty on a Sunday morning".
+- Deck must REBUILD hans_bakery_back_kitchen.
+
+**2026-11-15 · pass 405: the Miller kitchen, chapter by chapter.**
+- The same reading (node-cited, spot-checked) for vol 6's Miller kitchen,
+  17 segments. Every chapter's moment stood in all of them; each is on its
+  own twin of `miller_kitchen` now (view_twin.py, eight runs):
+  - ch0 (`_ch0`): Mike's coffee at the counter at 6:24.
+  - ch3 (`_ch3`): the Sentinel at Mike's end ("the sports page of the New
+    Auburn Sentinel"), the paper on the island, the bowl and his mug in the
+    drying rack.
+  - ch4 (`_ch4`): the uniform on its hanger, the duty belt, his boots —
+    group `mk_mike` (ch0-ch5 and ch2's night; ch8: "a house her father does
+    not, today, live in").
+  - ch5 (`_ch5`): the photographs "on the counter … pulled, over the course
+    of the afternoon, from the album".
+  - ch9 (`_ch9`): the spiral notebook at Sam's place, before "She takes the
+    notebook upstairs". Your picture of it skips the other views.
+  - ch11 (`_ch11`): the French toast; ch11 with Eileen (`_ch11e`): the
+    cinnamon roll on "the small plate", the bakery bag.
+  - ch17 (`_ch17`): the three kolaches, Anita's "small white bakery bag",
+    and the peach jar ON THE COUNTER ("a peach jar on the counter"; it stood
+    on the table).
+  - ch2's night (`miller_kitchen_night`): the white sedan at the curb.
+- The room is shared with `bianca_kitchen_morning` (the dawn kitchen): a
+  tag that names miller_kitchen's views would strip the part from Bianca's
+  set, so the shared module tags only in the family variant (`_ft()`), and
+  the French toast / four-thirty table take their tags as arguments.
+- Cues read for meaning: ch4's two "insert sedan" lines put the sedan "in
+  the Kwik Stop parking lot half a mile away" — the cues went (and the
+  sedan frame with them).
+- NEXT: the wall clock reads 6:24 in every chapter (ch0's minute; ch3 says
+  07:14, ch4 seven-oh-four, ch22 ten-fourteen …) — hands per view, or a
+  clock the frame does not read; the meals the text cooks and the set lacks
+  (meatloaf ch2, cacciatore ch4-5, the cast-iron chicken ch6, pot roast ch8,
+  the soup ch9, the coffee cake and the French press ch17, the kouglof
+  ch22). For Andy (do not fix): the notebook goes upstairs in ch9 [86] and
+  is underlined and handed over after [117]-[122]; Mike's chair long side
+  vs short side (ch11); the robe's hook (bedroom door ch11 vs back door
+  ch22); "Chief Dale Miller" (ch0) vs "Mike".
+- Deck must REBUILD miller_kitchen, bianca_kitchen_morning.
+
+**2026-11-15 · pass 404: the cabin's bowls by count.**
+- Pass 402 took Olaf's two bowls off the table before ch11; the text then
+  adds and takes them chapter by chapter (node-cited reading, spot-checked):
+  - ch11-ch13: Marit's and the substrate-bowl, Per's box "at his elbow".
+  - ch13's night: + Marina's grandfather's ("a rough triangle … Marit's
+    bowl in the middle. The substrate-bowl to the left. Marina's
+    grandfather's bowl now to the right"), Marina's box.
+  - ch14-ch17: the three — view `cabin_interior_three`.
+  - ch19-ch20: + Roy's (Olaus's), the cedar bell-piece "beside the four
+    bowls", Brandon's notebook "beside the cedar", Roy's box — views
+    `cabin_interior_four`, `cabin_interior_day_four`.
+  - ch21 on: "The two remaining bowls — Lindholm-Marina's and
+    Eddvard's-by-Tem", the bell-piece — on the ch21 views, where the two
+    stood before (so ch21's "insert bowls" frames them).
+- The objects from their words: every bowl cedar, "the size of two cupped
+  hands", spiral and flame-mark; the substrate-bowl "the size of his palm"
+  (it stood at Marit's size); the bell-piece "The size of his thumb. Cedar",
+  an open palm-up hand holding "a bell the size of a thimble"; the notebook
+  "leather-bound, palm-sized", with its pencil; the boxes "about a foot long
+  and six inches deep, with a hinged lid", a spiral on the lid, Per's with
+  "A pale stripe down one side". The water in the substrate-bowl was
+  invented — gone. One `olaf_bowl()` builds them all.
+- Close-up subjects are found by NAME, and a person's frame reads a
+  surname too: `shot_closeup_marina` aimed at "Bowl_Lindholm" and at the
+  group tag `__cab_marina`. Parts and groups never carry a character's name
+  (the bowl is `Bowl_Third`, the group `cab_third`; Roy's are `Olaus`).
+- ch22's "[shot:insert substrate]The substrate at the tower forty-three
+  miles north …" (the idea) lost its cue; three substrate frames no cue
+  reached went.
+- NEXT: the figures risen on the bowls' spirals (the crow on its
+  fencepost, the octopus, the ferret, the hooded woman — the substrate's
+  in a yellow slicker; the bearded man with his piece of wood on Marina's)
+  and the face inside Marit's; ch11_per has Marit's alone (the substrate's
+  comes in ch11_bowl). For Andy (do not fix): Roy's bowl cedar (ch17) vs
+  walnut (ch20); boxed by Tem vs brought by Roy; Per's lid hinged vs by
+  weight; the substrate-bowl's tower six vs seven floors; the fourth bowl
+  at the crate (ch20) vs Eddvard's (ch21); Eddvard's carved by Olaf vs by
+  Eddvard; Marit's bowl at Hans's vs the cabin; from her mother 2003 vs
+  Olaf 2006; the bell-piece in Finn's pocket vs on the table; the kitchen
+  vs the dining table (ch21-22).
+- Deck must REBUILD cabin_interior.
+
+**2026-11-15 · pass 403: Lena's apartment, chapter by chapter.**
+- A reader (node-cited, spot-checked) set the room's dressing against its
+  ~20 segments. What the text contradicted:
+  - THE STICK on the side table in every chapter. The text keeps Estuary 7
+    in her coat — "in the inside pocket of the coat hanging on the hook by
+    the door" (ch8) — and sets it on the side table once, in a memory. Gone;
+    her phone lies there now ("Lena looked at her phone on the side table").
+    The memory line cuts to `shot_insert_side_table`; ch8's dark line to the
+    coat on the hook (a night frame for it); "sitting in her coat pocket
+    against her hip" lost its cue.
+  - THE LETTER to Jorgen, its pens and cup, on the table in every chapter:
+    it is there ch6's Sunday, until she "slid the sheet … into the kitchen
+    drawer" — view `lena_apartment_letter`. Your picture of it
+    (`lena_apartment_jorgen_letter`) skips the other views.
+  - ONE BOWL "at the east place": ch8's supper has "four bowls and four
+    spoons" — view `lena_apartment_supper`, Tem's "an inch away".
+  - FOUR COATS on four hooks always: the row "had, in three years, never
+    had more than one coat on it at a time. Four hooks, four coats" — one
+    coat now; three more in ch8's views (group la_coats4).
+  - CHARCOAL letters on the duvet and a charcoal smudge on the wall:
+    "There is no charcoal in the apartment" (interlude ii). Gone, with the
+    charcoal close-up (the letters are on her thigh — a person, not a frame).
+- Staged by chapter (view_twin.py, five twins): the bread on its board (ch8
+  cuts it, ch10 finishes the heel: la_bread), the apron over the chair
+  (ch12), Kai's folded floor bed (ch10 only: he "had not, in three years,
+  slept on the floor"). Rigs on groups la_day / la_night first.
+- The coffee frames aimed at the letter's cup; the lines make coffee ("She
+  made the coffee"): the pour-over cone. marker_reaim.py --tight swung the
+  kitchen-table frames onto the side table again — splice only the frames
+  you mean.
+- Kept although the text never names them (no line contradicts them, and
+  several carry your pictures): the easel and canvases, the five pinned
+  studies, the boots' tray.
+- The two older ch7 files (not in index.json, superseded by ch6/ch8) still
+  cue the bowls, bread and stick; shot_marker_audit reads them: they play
+  on the supper / night-ch8 twins now, with the frames they cue.
+- NEXT: the stick's line "sitting in her coat pocket against her hip" (she
+  wears it); ch10 runs 5:40-6:51 a.m. on the night view; the end table by
+  the couch (ch3), the soup pot (ch8), the cast iron (ch10) are named and
+  not built. For Andy (do not fix): ch8_kitchen #18's line is Tem's in the
+  older ch7 file; ch10 #10-11 vs #96 (midnight); ch10 #169 vs ch21_cabin
+  #47 (three weeks / August); the ch8 files are titled "Ch 7".
+- Deck must REBUILD lena_apartment.
+
+**2026-11-15 · pass 402: no carved bowl on the cabin table before ch11.**
+- Olaf's two bowls (Marit's, the substrate's) stood on Tem's table from
+  vol 7 ch1. The text: Marit's comes out of Per's box in ch11 (ch11_per),
+  the substrate's after it (ch11_bowl); the only carved bowl before that is
+  Eddvard's, ch4's night: "She took down the small cedar bowl from the
+  shelf above the kerosene lamp and set it on the table where the wood had
+  been … It was warm."
+- Olaf's bowls belong to group `cab_bowls` (the ch11-on views). Three more
+  twins carry the early chapters: `cabin_interior_day_early` (ch1's
+  afternoon, ch2's morning), `cabin_interior_early` (ch4, Tem alone),
+  `cabin_interior_eddvard` (ch4's night: Eddvard's bowl, smaller and
+  plainer, at the wood's place; its own `insert bowl` frame). With pass
+  401's four early twins (breakfast, piece, package, sticks) no view before
+  ch11 shows them.
+- A cue read for what it meant: ch4's "[shot:insert substrate]Substrate
+  did not respect interior walls" (the substrate as an idea; an auto pass
+  aimed it at the bowl by the word) — cue gone.
+- view_twin.py's builder listing read `__cabin_interior_day_breakfast` as a
+  `cabin_interior_day` tag; a tag now ends at a quote, a brace or `__`.
+- NEXT (bowls, draft 2): three bowls ch13-17 (Marina's grandfather's), four
+  ch19-20 (Olaus's/Roy's), two from ch21 (not Marit's: "Lindholm-Marina's
+  and Eddvard's-by-Tem", a contradiction with ch20's list — Andy); the
+  boxes (Per's, Marina's, Roy's), the bell-piece, Brandon's notebook; the
+  shelf above the lamp holds Eddvard's bowl in the other views.
+- Deck must REBUILD cabin_interior.
+
+**2026-11-15 · pass 401: Tem's cabin table, chapter by chapter.**
+- The cabin is vol 7's home base (~30 segments). Its table held every
+  chapter's things at once: the three sticks, ch4's package, ch1's eggs,
+  the ch13 hexagon, the ch21 disc-case, the epilogue's headset. A reader
+  (cited by node, spot-checked) set each against the text; each now stands
+  in its own twin views (tools/view_twin.py, eight runs):
+  - `cabin_interior_day_breakfast` (ch1 morning): the three sticks
+    ("On the table … three SCUMM sticks") and the eggs in the skillet on
+    the folded towel ("brought the skillet to the table").
+  - `cabin_interior_day_sticks` (ch10, ch11's morning): the sticks.
+  - `cabin_interior_day_package` (ch4): the wax paper opened on the three
+    pieces ("Finn looked at the three pieces"; Charred_Wood3).
+  - `cabin_interior_piece` (ch1's night): the one piece "on the small
+    folded cloth Tem had set down for it".
+  - `cabin_interior_day_hexagon` / `cabin_interior_hexagon` (ch13): the
+    hexagon (`_props/charred_wood`), until Lena takes the bag in ch14.
+  - `cabin_interior_day_disc` (ch21-22) and `_headset` (the epilogue): the
+    disc-case; the headset "beside the disc-case".
+  - Groups: cab_sticks, cab_hex, cab_disc; the rigs on cab_day / cab_night
+    so every twin keeps its hour's light.
+- Gone (invented): the package's twine (it is "wax-paper"); the worn "hand
+  patch" on the table — her hand on his was at the daybed (ch11, Tem "in
+  the chair beside the daybed"): the hand close-up looks there now.
+- Cues read for what they meant: ch1's "charred_wood" lines were the wood
+  stove ("The wood stove … had banked"; the bed view's frame was already
+  the stove's ember glow — renamed `shot_insert_stove`; Tem's "went to the
+  wood stove and put the kettle back on" cuts to the kettle). ch13 and
+  ch15's "insert stick" on lines about PLAYING one cut to an empty table
+  spot: the cue is gone, and the plain stick frame with it.
+- view_twin.py also copies a frame's half-hidden judgement (it is the same
+  frame).
+- A scan for more of the fault — untagged parts whose builder comment
+  cites one chapter, in sets several chapters use — found 45 in 18 sets,
+  nearly all architecture or standing fixtures citing the chapter that
+  justified them (walls, windows, a kettle). Left to read: Natalie's phone
+  (ch12 comment, three chapters use the room) and Jesse's Telecaster in the
+  Henderson garage (ch14). The scan is too noisy to keep as a tool.
+- The stove door's ember glow (ch1's "The wood stove … had banked") is a
+  flat red panel: a grate and a firebox read for draft 2.
+- NEXT (the cabin table, draft 2): the bowls — the text has none before
+  ch11 (but Eddvard's, ch4's night), two in ch11-ch13, three ch13-17, four
+  ch19-20, two (not Marit's) from ch21; the builder shows Marit's and the
+  substrate bowl in every chapter, and lacks Eddvard's, Marina's
+  grandfather's and Olaus's bowls, Per's, Marina's and Roy's boxes, the
+  cedar bell-piece and Brandon's notebook. The lamp is lit in ch1's
+  morning ("The lamp was not lit"). Contradictions to flag for Andy (do not
+  fix): ch10 n99 "between the bowls" before any bowl; ch19_roy n7 "four
+  bowls" vs n78 "the other three"; ch21_cabin n33's two bowls vs ch20's
+  list; ch22 n92 "dining table" vs "kitchen table".
+- Deck must REBUILD cabin_interior.
+
+**2026-11-15 · pass 400: the hexagon in the other rooms.**
+- Pass 399's NEXT. Finn's assembled hexagon stood in four more rooms in
+  every chapter that uses them; the text puts it in each for one stretch:
+  - Lena's kitchen table — vol 7 ch12 only ("He laid the eight pieces on
+    her kitchen table"): new view `lena_apartment_hexagon` for ch12_lena.
+    It had a NINTH piece ("Eighth_Piece", beside the centre one that IS
+    the eighth — gone), and it hung off the table's north edge (cloth at
+    y 1.90-2.26, the top ending at 1.96): on the south half now, clear of
+    the letter, cup, phone and bowl. Both close-ups re-aimed and tagged.
+  - Devon's desk in the Board Lords back office — tagged to
+    `board_lords_office` (ch12 only), and drawn at its real size: it was
+    twice the "about ten inches", on a cloth 0.6 m wide.
+  - The Cape Perpetua overlook — ch12's morning there (the canvas bag on
+    the bench, the hexagon at his feet, the boot prints) is tagged to the
+    base view; Interlude II's walk ("Cape Perpetua trail, 6:42 AM") has its
+    own view, `cape_perpetua_trail`, without them.
+  - (The cabin: pass 401.)
+- ONE LOOK: `_props/charred_wood.py` builds the wood in every room —
+  `make_hexagon` (the ring of six charred sides, the eighth piece with
+  Aria's carved face in the hole, AR I A beside) and `make_charred_pieces`
+  (a stage before it: Finn's three and five). Names keep the close-ups'
+  subject words (Hexagon_*, Hexagon_Eighth_Piece, Charred_Wood*).
+- The recorder STUBS every `_props` module it does not run for real: the
+  helper's parts were invisible to every gate (the hexagon close-ups read
+  as "the cloth fills the frame"). `charred_wood` is on
+  locale_geometry_audit's real-module list — a new shared prop module must
+  be added there, or nothing it builds is audited.
+- NEW TOOL `godot/tools/view_twin.py FROM TO --scenes file:node --note …`:
+  the chapter-state view copy, done one way — the preset on its own lines
+  after FROM's, the ambient bed and wide-view entry, `__TO` added to every
+  tscn node tagged FROM (the rig, practicals), FROM's establishing and face
+  frames copied, inserts only when a moved segment cues them, the bg nodes
+  re-pointed, builder parts tagged FROM listed for a hand tag. Passes
+  396-399 made those copies by hand and each lost something.
+- PICTURES SKIP VIEWS BY NAME. A hero-art row's `not_presets` lists the
+  views it skips: the night window pictures skipped `finn_apartment` and
+  `finn_apartment_day`, so every twin of those views showed the night
+  picture over the day one — Finn's ch18 afternoon (pass 397's twin) had
+  the night windows since that pass (hero_art DUPLICATE, 2 → 5 with this
+  pass's twins). Ten rows now name the twins; the canvas bag's picture
+  skips the trail. view_twin.py adds TO wherever a row skips FROM.
+- NEXT: Lena's table carries more chapter state (the letter to Jorgen, its
+  pens, her phone and cup, the Estuary 7 stick on the side table) — read
+  them by chapter; the crow on Finn's cloth in ch12 (node 106).
+- Deck must REBUILD lena_apartment, board_lords_interior,
+  cape_perpetua_overlook, finn_apartment.
+
+**2026-11-15 · pass 399: Finn's wood counts the chapters; views that lost their lights.**
+- THE WOOD. Finn's kitchen table held five charred pieces on one cloth
+  AND the finished hexagon on another, in all six chapters. The text
+  counts it: three pieces in ch5 ("He could see the joins"), five in ch9
+  ("a rough irregular hexagon about ten inches across … open at three
+  corners"), the assembled hexagon in ch12 ("six in a ring, one in the
+  center, and one extra"), nothing in ch18 ("the stick and the sleeve and
+  the crow"). One cloth now (`Wood_Cloth__fa_wood`); the stages are view
+  tags — `Charred_Wood3_*__finn_apartment_day` (ch5),
+  `Charred_Wood5_*__finn_apartment` (ch9), `Hexagon_*__fa_hex` (ch12's
+  night and the new `finn_apartment_hexagon`, the day view ch12 moved to so
+  ch5 keeps its three). The pieces are what ch1 says: charred black with
+  the yellow grain showing in the unburnt part; ring pieces are the sides
+  of a hexagon ~25 cm across; the eighth piece fills the hole, its cedar
+  face carved (closed eyes, the curling hair); AR I A beside it.
+- The new view was first spliced onto the previous preset's closing line
+  (`},\t"finn_apartment_hexagon": {`): Godot parsed it, and every
+  line-based audit (vn_story, view_tags, rig_twin) could not see it. The
+  next pass's copies go through tools/view_twin.py.
+- Close-up subjects are found by NAME: the obstruction gate matched
+  `shot_insert_charred_wood` / `_hexagon` against part names, and parts
+  renamed Wood3/Hex read as clutter in front of the lens. Keep a
+  close-up's subject word in its parts' names.
+- THE LIGHTS. Pass 397 copied Finn's base and night views to carry the
+  stick (`finn_apartment_stick`, `finn_apartment_night_stick`). The rig was
+  tagged to the original views (`Key__finn_apartment`,
+  `Moon_Window__finn_apartment_night`), so the copies kept no key, fill,
+  back or moon: ch18 ran on practicals. Pass 168's two vol 3 ch8 Chau house
+  views (Steven's desk, Mrs. Chau's room) kept NO light — the house rig
+  named the six views before them. Groups now: `fa_base`, `fa_day`,
+  `fa_night`, `chau_day`. Rendered: both Chau frames sunlit; ch18 lit.
+- New gate `rig_twin_audit.py` (in run_all_audits): a view that keeps no
+  light while a sibling does, or no directional while its TWIN (same
+  camera origin) keeps a tagged one. It reads the four on the old tree
+  and zero now. Six views at their own cameras with only practicals (a
+  dark room, a TV-lit living room, a beam out of the dark) are choices.
+- NEXT: the hexagon in the other rooms — Lena's kitchen table in ~18
+  chapter segments (ch12_lena only), the cabin table in ~30 (unwrapped
+  there in ch13), Devon's desk (ch12 office), the overlook (ch12, and
+  interlude_ii's visit without it); the cabin table's three sticks and
+  the package likely the same. The crow on the cloth (ch12 node 106: "on
+  the cloth, between the AR I A piece and the eighth piece's empty hole")
+  stands on the chair back.
+- Deck must REBUILD finn_apartment.
+
+**2026-11-15 · pass 398: the map on every truck's dashboard.**
+- The vehicle cab's base view is every truck in vol 6 (ch8 the Millers',
+  ch14 Jesse's, ch18, ch19, ch22 Diego's). A "ch14" pass laid Jesse's
+  corridor map, a folded sheet, on its dash over the glove box — on all
+  of their dashboards. The text: "The map is in his glove compartment."
+  The sheet is gone; the line looks at the closed glove box from Jesse's
+  seat (`shot_insert_glovebox`), which has a latch now so it reads as one.
+- The map is a MAP CARD now: ch14's description of it ("The map is a
+  single folded sheet …" to "The van leaves") shows it over the drive —
+  panel `vol6_jesse_map`, whose JSON names the hero-art picture made for
+  it on the dash (`"art": "vehicle_cab_map"`; VnDirector
+  `_panel_art_picture`). The user's picture serves as it is; a pixel sheet
+  (grid, creek, highway, fourteen black circles, four red, one blue ring at
+  the strip mall) stands in where it is not installed. The roster row is
+  the card's picture now (scene2d, cg/panel_vol6_jesse_map.jpg — an `art`
+  row with no `apply` stops the roster loader, so Hero Studio would not
+  start; the scoped suite caught it through prop_budget_audit). Same slug,
+  same front image: installing it in Hero Studio puts the existing picture
+  where the card looks first. Its prompt drops "on a dashboard".
+- The Altima's and the Corolla's maps were clones of the truck's and went
+  with it; no line contradicts them and each has its own picture
+  (vehicle_cab_altima_map, vehicle_cab_corolla_map): back on their own
+  dashes (`_sedan_map`, inside each sedan's plan.shifted block). The
+  hero-art gate caught the three placements left hiding parts that were
+  gone (NO-STANDIN) — the reason to run it before deleting a part.
+- NEXT: install vehicle_cab_map in Hero Studio (it lands as the card);
+  a remake as the sheet opened flat is the user's call (listed).
+- Deck must REBUILD vehicle_cab.
+
+**2026-11-15 · pass 397: Finn's table had a plate nobody served and a stick that had not come yet.**
+- Pass 396's lesson, applied: a scan of shared sets for dressing a
+  builder comment ties to one chapter. Finn's apartment (vol 7, six
+  chapters) had, on the kitchen table in all of them:
+  - a plate with a sandwich, "the plate Kai put in front of him (ch9)".
+    The text: Finn has "forgot to eat since yesterday morning" and Kai
+    takes him OUT ("Get up … they went down to the truck"). Invented;
+    gone, with its orphan frame.
+  - the stick in its waxed-paper sleeve and Hans's brown paper bag, which
+    reach the table in ch18 ("He set the bag on the kitchen table … The
+    stick was inside"), months after ch5, ch9 and ch12. They are tagged to
+    two ch18 views (`finn_apartment_stick`, `finn_apartment_night_stick`,
+    group `fa_stick`); ch18's afternoon and night open on them. The ch18
+    frames (stick, bag, sleeve, blanket, crow, and a copy of the table)
+    moved with them.
+- Orphan frames 104 → 103 (ceiling ratchets).
+- NEXT: the charred wood on Finn's cloth is the same in every chapter
+  (the text counts it: three pieces in ch5, five in ch9, the assembled
+  hexagon of eight in ch12) — views per stage; the vehicle cab's folded
+  map (commented "ch14") in all fifteen cab chapters — read whether it
+  stays on Ben's dash.
+- Deck must REBUILD finn_apartment.
+
+**2026-11-15 · pass 396: the Hendersons' supper was on the table in every chapter.**
+- The pot roast, the four place settings and the table mug (dressing for
+  vol 6 ch7: "She sets the table for four" … "She sets it on the table")
+  stood on the Henderson kitchen table in all seven chapters that use the
+  room — ch3, ch14, ch20's morning coffee over the contact prints, ch22.
+  Only two are suppers: ch7 and ch23 ("Eileen has made a pot roast …
+  halfway through his second helping").
+- New view `henderson_kitchen_supper` (same camera; its ambient bed and
+  panorama entry copied); the supper parts are tagged to it
+  (`__henderson_kitchen_supper`). ch7 and ch23's supper open on it; ch23's
+  11:18 PM return (lights going off) keeps the cleared table. The fork and
+  pot-roast close-ups moved to the supper view with their subjects.
+- **vol 6 ch20 node 32 "He turns one of the contact prints toward Jesse"
+  cut to the dutch oven** (`insert pot`): the pot is in the PHOTOGRAPH —
+  "the small empty terra-cotta pot Eileen had put there in 2019". It cuts
+  to the prints; the dead pot frame is gone.
+- Still not right in ch7: the pot roast is on the table from the first
+  line, but it is in the oven until node 53 ("She gets the pot roast from
+  the oven"). A view change mid-scene needs a `bg` node, and inserting a
+  node renumbers the voiced lines after it (voice files are named by
+  node). NEXT: an inline view change on a line (`[view:…]`) so a voiced
+  chapter can change its room's state without new nodes.
+- Deck must REBUILD henderson_kitchen.
+
+**2026-11-15 · pass 395: the set list under a wedge; the patch above the window; the windshield's line.**
+- **The Foxhole set list** ("at his feet, taped to the floor with masking
+  tape") lay under Jesse's floor wedge — the close-up saw four bits of
+  tape — and its "lines" were one solid dark box covering most of the
+  sheet, so even uncovered it read as an empty white frame (the bridge
+  lyrics' sheet beside it the same). Beside the wedge now, with five
+  lines of songs (the lyrics with seven); the cue moved from "He gets to
+  his position" to the line that names the set list.
+- **Lena's mural patch** ("The fourth one", vol 7 ch8): the lens sat in
+  the wall's top corner above the window head and the lintel hid the
+  mural; it looks through the window at eye height now.
+- **"The morning sun through the windshield"** (vol 6 ch22, Diego's drive
+  home) had no cut; it cuts to the windshield frame, which holds through
+  "He pulls the visor down."
+- Left on the half-hidden list: three frames no line reaches (the Cosmic
+  safe ×2, the editing suite's cables).
+- Deck must REBUILD foxhole_bar.
+
+**2026-11-15 · pass 394: thirteen more people stood inside floors; a gate for it.**
+- Pass 393 seated Harmony's shop staff. Measured over every set (a
+  person's leg bottom vs the flat box under it): 13 more —
+  - Harmony Creek's shop CUSTOMERS (the arcade kid, a diner patron, a
+    comics browser, three Kwik Shop customers) and the taqueria's cook
+    and drive-thru orderer, 7.5 - 10 cm down in their floors; two
+    ambient townspeople in a garage slab and in the minimart's floor —
+    and the minimart is built AFTER the ambient people, so `stand_z()`
+    could not see its floor: the ambient people are placed last now.
+  - Graustark: two "suburb kids" stood INSIDE West House R2 C1, 3.7 m
+    behind its front door (in the front yard now); the St. Jude couple
+    leaving the service, 10 cm inside the north sidewalk (on it now).
+- **New gate `figure_floor_audit`** (zero, no baseline): a figure's leg
+  more than 2 cm below the top of a flat exact box under it.
+- The Graustark post office's "halfway to the door" frame looks at the
+  open door from inside by the counter (it framed the lettering on the
+  door's outside face, through the lintel).
+- Deck must REBUILD harmony_terrain and graustark.
+- NEXT: the six listed frames no line reaches (cosmic safe ×2, editing
+  suite cables, Foxhole set list, Lena's patch, the cab windshield): cue
+  or delete; the cue-subject reading (pass 393's note).
+
+**2026-11-15 · pass 393: Harmony Creek's shopkeepers stood inside their shop floors; buried flats 314 → 0.**
+- The strip-mall shopkeepers (Sam at the Kwik Shop register, the arcade
+  attendant, the comics clerk, the laundromat clerk, the diner's cook and
+  waiter, Skip, Diego, Roy) and their stand discs used `mesh_z()`, the
+  ground UNDER the shop: the shops stand on 10 cm floor slabs, so every
+  one of them stood 6 - 8 cm down inside the floor. A floor registry
+  now: every `*Slab` box records its footprint and top as it is made,
+  and `stand_z(x, y)` is the ground or the slab over it, whichever is
+  higher. The cast and the discs stand on it.
+  - The recorder REPLACES `_make_box_local`, so it skipped the
+    registration and every gate measured the cast at ground level. It
+    now keeps that one side effect (`_keep_slabs`), for the set and for
+    builders that import it (Graustark).
+- The rest of the 23: the Kwik Shop had two entry mats under one name,
+  one inside the floor under the other (the plain one is gone; the
+  branded mat and its border lie on the floor); the clerk's mat; Sam's
+  phone, 3.4 cm inside the counter; the coffee pots' lids inside the
+  brew head; Cosmic Comics' DO NOT SORT YET piles; the NexCorp HQ door
+  mat inside its plaza.
+- **Buried flats: 314 in 49 sets (pass 386) → 0.** The baseline is empty.
+- Deck must REBUILD harmony_terrain and graustark.
+- NEXT: read the Kwik Shop through its glass at the overworld's shop
+  frames (Sam at the register now stands on her floor); the same
+  slab-aware height for the ambient NPCs and the cars in shop lots.
+- NEXT (direction): **237 insert cues whose object word is not in their
+  own line** (scan written in pass 393, not yet a gate). Read four with
+  their neighbours: most are RIGHT — "The motion was denied." cuts to the
+  monitor Erica reads it on one line later; "His name was Arthur Finch"
+  to the deejay's decks; "the husband father was not a bad man" to his
+  recliner (the object standing for the absent man). So the scan is
+  noisy and its cases are judgment calls, not defects by rule; read the
+  rest by volume for the pass-388 kind only (a cut on a VERB, or on a
+  thing the line's person is merely near), and leave deliberate
+  cutaways alone.
+
+**2026-11-15 · pass 392: the riverfront's park was on River Road.**
+- Rendered (pass 391): the "chipped park bench" stood on River Road's
+  asphalt by the lane line, the bandstand straddled the sidewalk and the
+  road. An August pass laid a park "in the green buffer between River
+  Road (x=-55) and the lot curb (x=-41)" — x −55 is the road's CENTRE
+  LINE; its east lane, its east sidewalk and the driveway aprons are
+  that "buffer". Its draft 2 added a hedge, an iron fence (on the centre
+  line), lamp posts and trees, all in the road.
+- And it was the wrong park. The bench, the bandstand, the long black car
+  and John's notebook are vol 5 ch5 §IV (the Hierophant), which plays in
+  its own set, `graustark_armory_park`. The riverfront park view is
+  played (through bg_places) by vol 1's grandparents montage and vol 4's
+  "park, square and dead"; vol 1's jog itself plays in houston_park_day.
+- The riverfront already had a park: west of the road and south (PARK_X
+  −77.2, PARK_Y −70), lawn, picnic table, swing set, a bench, oaks and
+  cypresses with moss. The view looks at it now, from the lawn's SE
+  corner, and it has a jogging path (a loop 1.5 m inside the lawn,
+  clear of the trees, swings, bench and sign). Its two close-up frames
+  moved with it as a pair. The road copy is gone (its duplicate part
+  names — `Park_Lawn`, `Park_Bench_*`, `Park_Tree_*` — with it); the
+  armory and church silhouettes and the skyline stay as far scenery.
+- Buried flats 32 → 23 (Harmony Creek's shops only); orphan frames 105 →
+  104 (the notebook frame; the ceiling ratchets).
+- Deck must REBUILD riverfront.
+- NEXT: Harmony Creek's shop floors (slab-aware heights for the
+  shopkeepers, their stand discs and the dressing); read the new park
+  view wide on the Deck.
+
+**2026-11-15 · pass 391: six close-ups that framed the wrong thing, re-taken and read.**
+- **The jukebox** ("in the corner … blinking through its red eye", vol 1
+  and vol 5 ch0) stood in the bartender's aisle between the west bar and
+  its back-bar; the close-up saw its marquee over the bar top. It stands
+  in the main room's NW corner now, against the north wall beside the
+  doorway into the bar (the gauntlet's "dark end of the bar" still
+  holds; `DinerGauntletHost` SPACE_MAP and the board's standalone mirror
+  in `TarotGauntletGame` moved with it; the quarters on its top follow
+  `JUKEBOX_XY`). Its wrong-room exception is gone.
+  - Found by the wide-frame gate on the new frame: **the main room's north
+    "bar door" opened onto the North-Annex hull with no floor and no
+    ceiling** — a hole past the doorway. The annex has both now.
+- **"Jessa is at the back office"** framed the foot of the office's steel
+  column and the checkouts: it looks up at the mezzanine office's
+  blinded window now.
+- **The dumpster** frame looked through its enclosure's wall; it looks in
+  through the open side. And the line that plays when the player has NOT
+  brought the Powerades (node 11) had no cue at all — only the
+  Powerade branch (node 10) did. Both cut to the dumpster.
+- **The truck** was half behind the grease bin; the lens is east of it.
+- **"a flame-shape pressed into the wood with a heated iron"** framed the
+  kettle on the stove (aimed at a marking iron on the wall). The line is
+  about the MARK on the bowl's base: it cuts to the bowl. The iron frame
+  is gone.
+- **The crow on Finn's dashboard** stood behind his phone in its cradle:
+  taken from the passenger side. **The wagon** that "came up the road"
+  was behind a porch post from every point inside the window that could
+  see it: taken from the porch, where Tem steps out three sentences on.
+- Left on the list: the Graustark post-office door (vol 5 ch20: a door
+  too close), and six frames no line reaches.
+- KNOT for Andy (not fixed): vol 6 ch2 node 11 reads "…because Jesse has
+  a fastidious relationship to surfaces that his leaning against it now,
+  Ben registers, is its own kind of tell." — node 10's clause and node
+  12's sentence look merged; node 12 then repeats it.
+- Deck must REBUILD diner.
+- NEXT: **the riverfront park** (rendered: the "chipped bench" stands on
+  River Road's asphalt by the lane line, the bandstand straddles the
+  sidewalk and the road — the August park was laid on the road's centre
+  line, x −55, as if it were its edge); Harmony Creek's shop floors.
+
+**2026-11-15 · pass 390: the coffees at the corner booth; the half-hidden frames read; four buried sets closed.**
+- **The Pit Stop's corner booth had no coffee.** "Eileen orders the
+  egg-white scramble and a coffee. Ben orders the short stack and a
+  coffee"; "Lydia pours"; "She drinks her coffee" — that close-up looked
+  across the room at the pots behind the pie case (half behind it). Two
+  diner mugs on saucers now, one at each bench, and the close-up is
+  Eileen's mug with Ben's beyond it. (The mugs are named by BENCH: named
+  `…_Ben_…`, the close-up tools took a mug for Ben.)
+- **The half-hidden frames, read by render** (pass 387's list): the
+  Foxhole stage, the Galactus floor bars, the cabin blanket and both coat
+  frames read and are kept (`judged`, with the reason, in
+  `half_hidden_baseline.json`). Wrong, for pass 391: the jukebox is behind
+  the bar top ("blinking through its red eye" — only its marquee shows);
+  "He leans against the dumpster" frames no dumpster; "Jessa is at the
+  back office" frames the checkouts; "a flame-shape pressed into the wood
+  with a heated iron" frames the kettle on the stove (the line's subject
+  is the MARK on the bowl's base); the crow on Finn's dashboard is behind
+  his phone; the wagon "came up the road" is lost in the window.
+- **Buried flats 59 → 23** (Harmony Creek's shops only):
+  - The pharmacy's Purgatory dock (10) was a false reading: its parts hang
+    under an empty tagged for that one view, which strips the lot.
+    `view_tags` now reads a builder's tagged PARENT empty (the prefix it
+    takes), so every gate knows those parts are in that view only.
+  - The casino's serviced wheel (9): the bearing cage, bearings and
+    spindle of the service call lay ON the assembled wheel (inside its
+    brass). On the open felt now, the cage a ring the bearings sit in.
+  - Vol 3's party (4): a plate pile stood in the middle of a pizza; the
+    piles are at the tables' ends.
+  - Louisiana (4): the east grass strip ran 1.5 m over the swamp pools;
+    it ends at the swamp floor, the pools and pads lie on it.
+- Riverfront (9) is not a lift: **the August park was laid out as if
+  River Road's centre line (x −55) were its edge.** The bench, half the
+  bandstand and the jogging path stand in the road's east lane, the lawn
+  covers the east sidewalk. Wants the park moved into the real buffer
+  (5.8 m between the sidewalk and the lot curb) or the road narrowed
+  there — read the park view first.
+- Deck must REBUILD pit_stop_interior, le_roulant_casino, vol3_rooms,
+  louisiana_road.
+- NEXT: the six frames above; Harmony Creek's shops (a slab-aware floor
+  height for the shopkeepers, their stand discs and the interior dressing:
+  all sit at ground level under a 10 cm shop floor); the riverfront park.
+
+**2026-11-15 · pass 389: 42 things standing inside the furniture they stand on.**
+- The THICK half of pass 386's question, as a gate (`sunk_thing_audit`,
+  below). Asked of every set: 42 loose things in 20 sets stood 1.5 - 6 cm
+  into the table, counter, desk or shelf they were set on — the same root
+  as 386, a surface constant that was the slab's centre:
+  - Montreal: the drip coffee maker and its carafe, 6 cm into the counter
+    ("the gurgle of the coffee maker", vol 5 ch14); the dish rack.
+  - Ember & Ash: the rotary phone, the voicemail box, the ashtray and the
+    rolodex, all 2 cm into the desk (`desk_top_z` is the top's centre;
+    they sit on `DSURF` now), the bourbon glass 1 cm.
+  - The riverboat: Cat's ringing phone, 3 cm into her desk (vol 5 ch4).
+  - The diner: the D'Ambrosio's four service-bar bottles, the call bell,
+    the hostess stand's menus, pen cup and banker's lamp, the formal
+    room's candelabra, the BBS card stack.
+  - The Roberts' coffee maker (4 cm), Simon's, the Hans bakery mixer, the
+    Lacombe toolbox (4 cm) and vise, the WGUR terminal, Cedar Tower's dish
+    rack, the casino count room's banker's trays, El Rancho's salsa pans
+    and napkin holders, Aaron's toy robot and castle, June's sweaters, a
+    solder stand, a skateboard truck, the ice tongs.
+  - The shared sugar caddy (`food_service.make_sugar_creamer_caddy`)
+    centred its 8 cm tray ON the surface it was given: half inside every
+    counter it stood on (the Pit Stop, the Roberts' island). Fixed in the
+    helper.
+- 42 → 0; the baseline is empty.
+- El Rancho's `insert tables` frame looked at the salsa bar from 0.5 m (the
+  lifted salsa then stood in front of it). The synonym table did not know
+  a six-top is a table; it does now (`six_top`, `two_top`, `four_top`), and
+  the frame looks across both six-tops. (No line reaches it: the brawl it
+  was written for plays over a painted background.)
+- Deck must REBUILD the 20 sets edited (the `--stale` rebuild owed covers
+  them; `_props/food_service.py` changed too).
+- NEXT: the same reading for things on FLOORS and on the ground (a crate
+  sunk into a floor slab) wants its own exemptions (walls, posts, columns
+  are built into floors on purpose); things on SEATS and in BASKETS (the
+  Kwik Stop's mint tubes stand 7 cm into a solid wire basket).
+
+**2026-11-15 · pass 388: the Kwik Stop's register cut on the verb, and its hot case stood in the counter.**
+- **"Mark and Lucy, at the table, register Stan's comment"** cut to the
+  cash register. So did "she registers the shape of a person's situation".
+  Of fourteen `insert register` cues, eight showed the wrong thing: a man
+  described (Mark coming in), Sam taking out her phone, Sam not crying at
+  the counter, her phone "beside the register". Re-cued: the phone where
+  the line is about the phone, Sam's close-up where she thinks, the table
+  where the table reacts, the door where she stares at it. Six that are
+  about the till keep it.
+- **The hot case stood 7 cm inside the counter top** (centred at 1.30 when
+  the top's surface is 1.07) and **the pizza warmer 8 cm**; Sam's phone
+  "on the counter beside the register" lay through the hot case's side
+  wall; the receipt printer floated 6 cm over the counter on a 16 cm paper
+  "curl" block driven into it (a second curl already came off its top).
+  All seated; the phone is on Sam's side of the register.
+- **An open till nobody opens.** A cash tray stood open all day, west of
+  the register (toward the customers; the clerk works the east side), its
+  floor 9 cm inside the counter body. The text never opens the drawer:
+  ch15's two `insert cash` lines are the till ("the tips Jen runs through
+  the till") and Sam's wallet. Gone; the first line cuts to the register,
+  the second to Sam.
+- **"She gets a Post-it from the small pad by the register"** — there was
+  no pad. A yellow pad by her hand, and a frame from her side
+  (`shot_insert_postit__kwik_stop_hood`).
+- **The roller grill** ("the ghost of every hot dog that has ever sweated
+  on the roller grill") was two thick brown rods running front to back
+  in the hot case; the only frame that sees in (through the open front)
+  saw their ends, two logs. Seven steel rollers run across the case now,
+  three hot dogs on them, and the frame stands in front of the opening.
+- **New gate, `sunk_thing_audit`:** a loose thing (thicker than 3 cm, at
+  most 0.8 m tall) whose underside is more than 1.5 cm inside a raised
+  furniture top it stands on. Exact shapes only. Construction joints
+  (walls in floor slabs, columns in a stage, chair backs in seats) are
+  not asked: hosts are tops, counters, desks, tables, benches, shelves.
+- Deck must REBUILD kwik_stop.
+- NEXT: the Kwik Stop's "establish" for "He is tall. He is thin." is the
+  whole store — Mark's close-up would be better if `closeup person` frames
+  him on that view; `insert phone` is tight and dark.
+
+**2026-11-15 · pass 387: the Foxhole flyer, by the text; the Hendersons' forks; a frame that passed its gate half hidden.**
+- Found reading pass 386's own check renders (the suite had failed two
+  sightlines after the pot roast and the amps moved):
+  - **The flyer (vol 6 ch14).** The text: *"Half-letter, photocopied, two
+    colors — black ink on a paper that is, today, a faded mustard
+    yellow"*, the venue name in block lettering across the top, and *"He
+    sets the flyer on the workbench."* The set had a cream LETTER-size
+    slab 2 cm thick pinned by the door jamb with a steel band; its
+    close-up read as a switch plate. It is a mustard half-letter sheet on
+    the workbench beside the map now (title block, four print lines), and
+    the same sheet in Nate's garage (its back, the five songs of the set
+    order). The generated flyer art (`henderson_garage_flyer`, 4:5) lies
+    flat over it on the bench (roster: facing `up`); the sheet is the
+    art's 4:5 at half-letter height (17.2 x 21.6 cm) so the picture is
+    not stretched. Half-letter proper is nearer 2:3 — if the user wants
+    it exact, the art would be made again at 2:3 (theirs to make).
+  - **Node 12 cut to the flyer before Jesse had it** ("The kid coming up
+    the driveway is…"). It cuts to the driveway now, out the open door
+    from where he sits (`shot_insert_driveway__henderson_garage`, new).
+  - **"The garage door is open…" (node 7)** framed a door jamb and a
+    shelf from outside. It is the open garage from the foot of the
+    driveway now: the door panels up under the ceiling, the kit, the
+    bench, the dusk.
+  - **Nate's set order was half behind the second amp.** Re-framed from
+    between the amps.
+  - **The Hendersons' table.** The mug stood ON the head setting's fork
+    and plate rim, 1.5 cm into the top; all four forks lay 15 cm west of
+    their plate whichever way the seat faced, 8 mm in the air, each a
+    bare bar. Each fork lies to its own diner's left now, on the top,
+    with a shoulder and four tines; the mug above the plate on the right;
+    "sets down his fork" frames the head setting's fork.
+- **Why the gate passed a half-hidden frame:** `vantage_obstruction`
+  asks five rays at the subject cluster's centre, 6 cm apart. After pass
+  386 lifted the amp, I lifted the tape with it, three rays cleared the
+  amp in front and the gate went green with the lower half of the sheet
+  behind that amp. New reading, **HALF HIDDEN**: every part of an
+  insert's subject is sampled across its own face (centre + four points
+  70% out); 40% blocked fails.
+- Deck must REBUILD henderson_kitchen, henderson_garage, nate_garage
+  (covered by the `--stale` rebuild already owed).
+- NEXT: the pot roast is on the table from the chapter's first line (the
+  text serves it at node 53: it wants a view tag); Ben's truck stands at
+  the Hendersons' curb in every chapter; the flyer lies on the bench
+  before the kid hands it over (same); the kitchen's plates are bare.
+
+**2026-11-15 · pass 386: 314 flat things lay INSIDE the surface they were put on — never drawn.**
+- The user, 2026-11-15, on the cast over object close-ups: *"No ghosts on
+  objects."* Settled (see pass 383); recorded in the direction playbook.
+- From pass 384's saucers (wholly inside the diner's tabletops): asked of
+  every set, **314 flat things in 49 sets** lay inside the slab they were
+  set on, most because a constant named `top` or `*_TOP_Z` was the slab's
+  centre or underside. No camera has ever seen them:
+  - **Dean's hundred and his note**, 3 cm inside Table 14 on the riverboat;
+    the hundred on the D'Ambrosio's table; the hospice's unsent envelope;
+    Miller's checkbook; the Henderson garage's map; Ember & Ash's papers.
+  - Board Lords' whole counter (`top = 0.95` was its underside): phone,
+    bread board, knife, bearings tray buried; loaf, mug and bearing sets
+    up to their waists. The Kwik Stop's pizzas. Lena's stove burners.
+  - **The riverboat's card tables were leather lids**: the "rail" was a
+    solid disc over the whole felt, deck and chips inside it. Rings now.
+    The Hendersons' dutch oven had the same disc for a rim.
+  - The bungalow's living-room rug (inside the floorboards) and **all
+    eleven gauntlet zone stencils** — the roof's had been painted under
+    the room below and has never been on the roof. Cedar tower's wear
+    marks, eight car floor mats, the Roberts' door mat, garden path seams,
+    cemetery lamp pools, the carnival wagon's feed, cables in Nate's
+    carpet, six sinks sharing their counter's plane (flicker).
+  - Two layout faults it exposed: the asylum's chart binder sat ON the
+    Bishop's letter; the Hendersons' pot roast stood on a place setting
+    (it is in the middle of the table now, the napkin holder and the salt
+    and pepper moved aside).
+- A frame for a line that never had one: "The man left a folded note on
+  the table. He left a hundred-dollar bill weighted on top of it" (vol 5
+  ch4) cuts to the note and the bill on Table 14 (`insert hundred`).
+- **`buried_flat_audit`** (new gate, 10 s): both the thing and its host
+  must be a plain box or an upright cylinder, so the planes are exact;
+  INSIDE (top below the host's top) and FLUSH (top in its plane). Marks
+  under a covering or under furniture are not judged. The recorder now
+  remembers upright cylinders (`Z_CYLS`).
+- 314 → 59, held under a baseline. What is left wants a decision each,
+  not a lift: the pharmacy's lot slab lies over its dock (10 plank
+  seams); the riverfront's park lawn over the east sidewalk (9); the
+  roulette wheel's bearings inside its bowl (9); Louisiana's lily pads
+  under the grass bank (4); vol 3's pepperoni under a plate pile (4);
+  harmony_terrain's shop shells (23: mats, a phone, NPC plates).
+- Deck must REBUILD the 27 sets edited (the full `--stale` rebuild
+  already owed from pass 379 covers them).
+- NEXT: the same question for THICK things — a loaf sunk 6 cm into a
+  counter is not flat and is not asked yet (a SUNK reading for rigid
+  slabs); the 59; the asylum's letter and binder ride 2.6 cm above the
+  nurse counter (`desk_z` 1.15, top 1.13) — held by something, read it.
+
+**2026-11-15 · pass 385: booth six's coffee cup, from over the bench.**
+- Pass 384 put the napkin dispenser on the aisle end of the table, which
+  is where the cup's close-up was looking from: it framed the cup across
+  the dispenser's back. The frame is taken from over the south bench now
+  (the cup and its place setting, the condiments at the edge). Read by
+  render.
+- NEXT: it is a steep look down at a small cup; "still steaming" has no
+  steam.
+
+**2026-11-15 · pass 384: "the thing sticking out from the end of the table, hovering in the air".**
+- The user, of a frame of booth six: *"What's the thing sticking out from
+  the end of the table, hovering in the air?"* The napkin dispenser. The
+  table dressing was laid out in a line for a long table (shakers 0.28 m
+  from the centre, the dispenser 0.10 m past them) and the booth tables
+  are 0.70 m square: 11 of the dispenser's 16 cm, and one of its end
+  caps, stood past the aisle edge of all six booths; 4 cm past the three
+  bistro tops. And `TABLE_TOP_Z` is the top's centre, so everything sat
+  2 cm into the formica — the saucers wholly inside it.
+  - The group is measured from the table's own edge now, on its surface:
+    the dispenser turned across the end 3 cm in, salt and pepper either
+    side, ketchup and sugar in front.
+- **Why no gate said so:** it touches the table, so `support_audit` holds
+  it; it clips nothing, so `prop_overlap` is silent. **`overhang_audit`**
+  (new gate): a small thing rests on a surface when its underside is at
+  the surface's top and their footprints overlap; it OVERHANGS when its
+  centre is past the surface's edge. Parts of assemblies (a seat's back,
+  a lid, a bracket) and coverings (a rug, a blanket) are not judged. On
+  the diner as it was: 13 hits. On everything else it found five more,
+  all real, all fixed:
+  - Cosmic Comics: **the grail under its glass dome** stood in the air
+    30 cm off the register counter's face (`cx - 0.7` took the counter
+    to run along X; it runs along Y).
+  - the darkroom's tongs hung 11 cm above the bench in front of the tray;
+  - the dean's console keyboard, all but 2.5 cm past the desk's front;
+  - the diner closet's BBS keyboard, 13 of 16 cm off a desk too shallow
+    for it (the desk is 0.74 m deep now);
+  - the Missing Link's tip jar, off the end of the counter.
+  The gate reads 0 in 169 sets; the baseline is empty.
+- Moving the grail broke a chain the support gate had been trusting:
+  **Cosmic's landline** ("he picks up the store's landline phone", vol 6
+  ch1) hung in the air 20 cm off the same counter face and 5 cm low,
+  "held" only by touching the grail's base, itself off the counter. On
+  the counter now, its cord a coil on the top; both its frames re-aimed.
+  And the tip jar's label had stayed behind when the jar moved.
+  - One cue taken out: "Maya's phone, in her back pocket, buzzes" cut to
+    the shop's landline (`insert phone` resolves to it in that view).
+- Deck must REBUILD diner, cosmic_comics_interior, darkroom,
+  dean_offices, missing_link_interior.
+- NEXT: a round top is read by its bounding box, so a thing past the arc
+  but inside the box is not seen; the tutorial lobby (dean_offices)
+  renders as a white room with a pale couch — read it against its text.
+
+**2026-11-14 · pass 383: a look at an object is the object; a speaker stands in the room.**
+- Pass 380 made the cast's fades real. Reading what that showed, on the
+  diner counter (vol 5 ch0, two figures at the sides):
+  - "He tapped the cover of his notebook": the step back to 32 % put two
+    ghost faces across the tabletop — worse than the figures in or out.
+    That number was tuned (11-08) while the shader was dropping it;
+    nobody had seen it. **The cast steps all the way out for an insert**
+    and back in after, eased (0.6 s / 0.5 s).
+  - The next line is Frasier speaking. The insert held its tabletop for
+    two more lines whoever spoke, and the cast returns when someone
+    speaks — so both stood, full size, over a close-up of a notebook.
+    **A spoken line that does not name the object ends the look**: the
+    room returns ("someone speaks → the room"). A resumed save follows
+    the same rule (the replay now carries each line's kind).
+  - Read as a run of five lines: room · notebook · room (Frasier) ·
+    phone · room (Frasier).
+  - A spoken or thought line brought the cast back whatever the camera
+    was doing. Now the cast is back when the camera is: a thought over
+    an object the camera still holds is heard over it (booth six's
+    coffee cup, then "He had not, he was almost certain, told the man
+    it was night" — no figure across the table).
+- **The user's calls:** (1) cast fully out on an object close-up, or a
+  faint presence kept? — ANSWERED 2026-11-15: "No ghosts on objects."
+  Fully out stays. (2) should whoever is listening recede a little
+  when another speaks (off today; it never rendered on the 3D cast)? —
+  still open.
+- NEXT: the insert still holds through NARRATED lines that keep naming
+  its subject after the subject has left the text ("Then it took off");
+  three frames want light before they can be cued (the barn's lean,
+  Nick's recliner, Finn's nightstand).
+
+**2026-11-14 · pass 382: the big outdoor sets draw in a fifth of the calls (Harmony Creek 3,837 → 699).**
+- The owed perf pass on harmony_terrain (recorded at 3,837 draw calls in
+  pass 376, the heaviest set in the game, under every Harmony exterior and
+  six highway views). PerfProbe: StaticMerge had folded its 22,102 parts
+  into 2,034 chunks on a 12 m grid, with 516 left loose. The grid grows
+  with the set — a sixteenth of its longer side — but was capped at 12 m,
+  which any set over 192 m across hits. A kilometre of town at 12 m.
+- Measured at five caps (worst of four views; draw calls / triangles):
+  12 m 3,837 / 761 k · 48 m 909 / 816 k · 64 m 699 / 819 k · 96 m 487 /
+  859 k; Graustark 1,254 → 440 → 368 → 330. Bigger chunks cull less and it
+  costs 8 % more triangles for five times fewer calls. The cap is 64 m.
+  Also: riverfront 471 → 161, small_wood_road 802 → 208, highway_101
+  808 → 158, the school field 410 → 130.
+- The picture is the same: the lamp rule is unchanged (a chunk more lamps
+  reach than the renderer lights still halves), transparent parts are
+  never merged. Seven sets rendered at both caps; the difference between
+  them is smaller than between two runs at the same cap (animated grain,
+  water). Read side by side.
+- `MM_MERGE_CELL_MAX=<m>` is a measuring knob for PerfProbe. All 109
+  baselines re-recorded: 86 rooms down, 16 the same, the sum of every
+  room's worst view 41,034 → 32,845 calls. Seven went UP and were read:
+  each measures the same or higher at the old cap, so none is from this
+  pass — they had grown since their last recording, which the gate
+  allows under 2,000 (the NexCorp fuelling station 174 → 580, the copy
+  shop 100 → 194). The probe itself wanders by about 30 calls between
+  runs on a room with animated parts (missing_link_interior 96 / 124).
+- No rebuild on the Deck: this is the game's own load-time step.
+- NEXT: 349 chunks + 29 loose parts still make 699 calls — the sun's
+  shadow passes draw the casters again (objects 1,559); a set this size
+  wants its far half out of the shadow range. Frame TIME is not measured
+  here (software renderer): read Steam's overlay on Harmony Creek and
+  Graustark before and after.
+
+**2026-11-14 · pass 381: the suite in 13 minutes, not two hours; a gate for shaders that drop fades.**
+- The scoped suite had grown from about 80 minutes to over two hours
+  ("audit taking over an hour for simple fixes", 10-13 — and it had crept
+  back). Every gate header now prints the suite's elapsed seconds, which
+  showed the whole of it: `vantage_obstruction_audit --markers` alone was
+  forty minutes. Its ray cast ran two pattern matches on every box for
+  every ray (200 rays a marker, 3,000 boxes in a crowded set, 4,000
+  markers), and the crowds of passes 373–378 had multiplied the boxes.
+  The boxes a ray can hit are now worked out once per set with their
+  bounds: 142 s for every set, output byte-identical on six sets read
+  both ways. The full suite: 766 s.
+- **`shader_modulate_audit`** (new gate): a canvas shader that assigns
+  COLOR must carry the vertex colour (`v_mod`) or be listed as a screen
+  pass with what it is drawn on. 22 shaders read; 15 are full-screen
+  passes nothing fades by modulate (listed, each with its surface); the
+  portrait shader (fixed in 380) and one more were the real ones —
+  `painting_halo`: on a wide screen the halo round a picture panel popped
+  while the panel faded. Fixed. The gate flags the old portrait shader
+  (checked by putting the flaw back).
+- NEXT: the slowest gates left are furniture_grammar (171 s), the
+  sightlines (141 s), the dry run (133 s), doorways (58 s); perf_gate's
+  Godot runs when builders change are the next long pole and are not
+  stamped yet (they run in the scoped pre-phase).
+
+**2026-11-14 · pass 380: 3D portraits never faded or stepped back; 25 more frames given their line.**
+- **The cast's shader threw away every fade.** Reading the frame for "The
+  crow landed, instead, on the traffic light" (vol 5 ch18): Nicola's
+  portrait stood at full strength over the crow. The layer WAS at 32 %
+  (pass 10-28's "portraits step back on an insert") — the portrait did
+  not care. `portrait_demon_static.gdshader` writes COLOR on all three of
+  its paths, which drops the node's modulate and everything above it. So
+  on a 3D portrait nothing the game set by modulate has ever shown: not
+  the 0.35 s fade in, not the fade out, not the step back. They popped in,
+  popped out, and stood over every insert — the user's "portraits still
+  just cutting out and not transitioning smoothly" (11-08) and "a portrait
+  card stood over the object" (10-28) were this, both times answered by
+  changing tween numbers that could not be seen.
+  - The shader carries the modulate across now (`v_mod`, as
+    `trip_sync.gdshader` already did).
+  - What that would ALSO have switched on, and is kept off: the flat
+    colour wash per expression (angry = ×(1.00, 0.55, 0.50), made for the
+    mono card portraits) and the listener's dim to 55 % alpha. Neither
+    has ever been seen on the painted cast; the look stays as it was.
+    **The user's call:** should a listener recede (a cool tint, solid)?
+  - A figure in the CENTRE slot steps all the way out for an insert (at
+    32 % its face lay across the object); side figures stay at 32 %.
+  - An insert cut still waiting on its set to load counts as an insert
+    (`insert_showing`), so the first line under a new background quiets
+    the cast too.
+- **Frames nobody saw (draft 4 of that sweep): 130 → 105.** 28 lines read
+  for the frames built for them; each rendered and read; 25 kept:
+  the jukebox (ch0), the set list taped up at the Foxhole, the wall of
+  decks, three kitchens' tables where a hand takes a hand, the one-way
+  glass at Cosmic, Jesse's desk drawer, the creek stones on the cabin
+  road, the grandmother's lit window and her quilt, Sam's bed, the
+  scoreboard, the picnic table at the lay-by, the five Doug pushes across,
+  Centro's meat case and back office, the Hendersons' basement door, the
+  blanket Petra brings, the dumpster, Coach K's curtain, Graciela's
+  curtain and crucifix, the Frog's tobacco tin, Finn's paper bag, and the
+  crow on the traffic light (moved from a line where it had already flown;
+  the next line cuts back wide).
+  - Three re-aimed: Sam's bed (it framed a bed leg), the scoreboard (four
+    orange blocks from 3 m; now the whole board from the field), the
+    dumpster (two green planes; pulled back).
+  - Three cues taken back out, frames too dark to read: the crumpled
+    barn's lean, Nick's grandma's recliner, Finn's nightstand at 4:42.
+- Not cued, and why: the Board Lords crow rides the truck's cab roof but
+  the text has it "on the dashboard" (the kit truck is a solid body: no
+  cab to put it in); Finn's plate and sandwich are on his table in a
+  chapter where he has forgotten to eat and Kai takes him out (a prop the
+  text does not have); the "second letter" on the grandmother's table is
+  thought about at Centro, never laid down in the kitchen; Lena's easel
+  canvas against "It's a big piece. Six by eight." in "your studio".
+- NEXT: 105 frames left (about 45 belong to chapters not on this branch);
+  the three dark frames want light, not a cue; an insert holds while the
+  next lines still name its subject — after "Then it took off" the crow
+  would have sat there three more lines without the cut back (a rule for
+  the hold: leave when the line says the subject left); Deck-check the
+  fades at speed (skip mode kills tweens — does a portrait ever stay at
+  alpha 0 now that alpha counts?).
+
+**2026-11-14 · pass 379: parts drawn inside-out — 3,963 of them, in 117 of 169 sets.**
+- Pass 377's figures (torso and skull wound inward) were one case of a
+  class the winding gate had held under a baseline since pass 254: 841
+  closed meshes in 29 sets, each drawn by its far inner faces and lit from
+  behind. Reading the names: every car wheel and hub in Graustark and the
+  riverfront, the four church and house roofs and both water-tower roofs,
+  the forest berms round the cabin and 106 of its ferns, a river bank, the
+  crumpled barn's hill, the sea cave's riverbed, 68 window arches, the
+  diner's booth lamps and register keys, the Kwik Stop's crown moulding
+  and peg hooks, raised sidewalks in Harmony Creek, three car bodies.
+- They came from some two hundred call sites of helpers that decide a
+  face's side by a centre test (wrong for any shape whose centre lies
+  outside it) or by the handedness of an axis pair (wrong for half the
+  axes). Fixed once, at the last step, instead of helper by helper:
+  `_props.geometry.turn_closed_meshes_outward()` runs before every export
+  (the shared exporter and the eleven builders that export on their own)
+  and before `join_prefix`. A shell every edge of which is shared by
+  exactly two faces has an inside; its signed volume says which way it is
+  wound; a shell whose faces disagree with each other is first made to
+  agree. Open sheets and planes are not touched. Glass is drawn two-sided
+  (LocaleGlass), so domes and panes are unaffected.
+- **The gate was reading too little.** It asked for the whole mesh to be
+  closed and its total volume negative. That missed every shell with only
+  SOME faces inward (a turned chair leg with rings missing from outside:
+  2,804 parts in the 144 sets measured before their rebuild), every cone
+  (a collapsed tip read as an open edge), and an inward shell joined to a
+  larger outward one. `winding_audit` now reads per shell and keeps a
+  second count, "some faces inward". Both are 0 in all 169 sets and the
+  baseline is empty: any new one fails the suite.
+- All 169 sets rebuilt here (23 min); harmony_district and harmony_terrain
+  import no `_props` of their own and needed the path added.
+- Read by render (sixteen views across the sets that changed most): the
+  church roof, the barn's hill, the cabin's ferns, chair and table legs,
+  lamp shades all read as solids lit from outside; nothing went dim.
+- Found while reading those frames: **the cabin road's mist was two
+  boxes** — a glass crate across the road at 14 m. Now nine flattened
+  drifts (on the creek, between the trunks, up in the boughs) at half the
+  alpha, and `shade_smooth()` on mist blobs there and at both falls: lit
+  facet by facet, mist read as cut glass and the outline pass drew every
+  facet. Still geometry, still faintly lined where drifts overlap; the
+  cabin road's "Clearing_Glow" is a pale 5 m panel standing in the trees.
+- The dry-run gate stopped the suite: its stand-in `bpy` had no `bmesh`,
+  and under it every object was "not a mesh", so the new step would have
+  run on nothing. The stand-in now carries vertex positions (read and
+  written in place), says which objects are meshes, and has a small
+  `bmesh`; the dry run turns the same 31 parts in Finn's apartment that
+  Blender does. The step is the last thing before the export — an
+  exception there leaves no GLB on the Deck — and it is now exercised on
+  all 169 builders in 70 s.
+- Deck must REBUILD every set (the shared helper changed, so `--stale`
+  picks them all up; allow an hour or two).
+- NEXT: lamps whose light sits inside a shade that is now a solid from
+  outside — read the lamp-heavy rooms again (diner booths, Daily Grind,
+  the Chau house) for any that went dim; StaticMerge bakes a mirrored
+  part's transform without checking its handedness (not measured); the
+  five builders outside `locales/` (cathedral, workbench, dioramas,
+  figurines, atmosphere) export without the step and are not read by the
+  gate.
+
+**2026-11-14 · pass 378: the wall chapter's first 32 lines — 6:43, the seven's things in the alley.**
+- A sixth view, `salty_tome_arrive`, for vol7_ch20_wall from its first
+  line to "Margaret came at six fifty-nine" (the chapter's own first `bg`
+  node changes view; nothing is added). Those lines played on the plain
+  alley: ch21's bowls on the asphalt three metres from the crate while
+  "She took the four bowls out one at a time and arranged them on the
+  crate in the order they had been at the bakery"; no thermos when "She
+  set the thermos on the asphalt by the dumpster"; an empty street past
+  the mouth. Now: the FOUR bowls on the crate (Marit's in the row until
+  she lifts it), the cedar and the notebook, Petra's thermos and mugs,
+  the wagon and the trucks at the mouth. No figures: every one of the
+  seven is walking in these lines, and the portraits are the picture of
+  them. Its own closeup pair, the entrance wide, `insert bowls` (the row
+  on the crate) and `insert thermos` (new cue on Petra's line).
+- The STRIPPED gate of pass 374 did its job on the first new view: the
+  canvas bag's picture would have hung in it. One roster row.
+- NEXT: the seven themselves (six standing a little back from the wall
+  would be wrong for most of these lines — stage by the line, or leave
+  them the portraits); the things arrive by the line (the bowls are on
+  the crate three lines before Tem carries them to it).
+
+**2026-11-14 · pass 377: St. Jude's on a Sunday — the small crowd leaving the service (vol 5 ch5).**
+- §I of the Hierophant is seven-year-old Maya outside the church: "Daddy
+  was talking to some men near the church steps", "The ladies with tight
+  smiles and too much hairspray", "His eyes swept over the small crowd
+  leaving the service", "Mr. Paul stopped near Daddy. Clapped one of the
+  other men on the shoulder", "Strode toward a long black car idling by
+  the curb". Read by render: the establishing frame was the steeple and
+  the sky with the steps under the text box; the lawn had four
+  parishioners and none of the groups the text names; **"Mr. Quentin
+  Paul" cut to a red parked car** (the face frame looked away from the
+  church, down the street); the black car was never on screen.
+  - Thirteen people (the set's own figures): Daddy and three men in a knot
+    west of the steps, four ladies in a knot on the lawn (still 3 m up
+    from the lemonade table, pass 292's reason), the man under the oak, an
+    old couple going west along the sidewalk, a mother and her boy.
+  - The view tilts down from the steeple to the people. `closeup paul`
+    looks up the front walk at the steps, the portico and the dark of the
+    doors. New frames from a seven-year-old's height: `insert lady`,
+    `insert daddy`; and `insert car` for the black car and its exhaust.
+- **Every person from the second figure helper was inside-out.** The suite
+  stopped this pass on `winding_audit` (graustark 281 against 263): each
+  `human_sculpt` figure's torso and skull were closed meshes wound inward,
+  so the renderer drew the far inner faces of a chest and a head, lit from
+  behind. Nine new parishioners added eighteen. Fixed in the helper, not
+  in the count: `_wound_outward()` measures a closed mesh's signed volume
+  and reverses its faces when negative, whatever basis the figure's
+  facing picks. graustark 263 → 181, harmony_terrain 98 → 30,
+  new_orleans_office 1 → 0 (75 people turned right side out); baselines
+  lowered. What is left in graustark (181) and harmony_terrain (30) is
+  roofs, raised sidewalks and bridge approaches — owed.
+- Deck must REBUILD graustark, harmony_terrain, new_orleans_office.
+- NEXT: the ladies are four colours in a row (hats, handbags, one turned
+  to another); Daddy is told from the other men only by his coat; Mr.
+  Paul walks through an empty doorway (the portrait is him); heat shimmer
+  ("The heat shimmered off the asphalt like angry ghosts") is still not
+  drawn; the idling car's exhaust is one puff.
+
+**2026-11-14 · pass 376: the people the gates could not see — eight of them were inside walls.**
+- `human_sculpt.human_figure` (Graustark's street people and band, the
+  parishioners at St. Jude, Harmony Creek's neighbours, the New Orleans
+  office) builds a person straight on bpy, past every recorder the
+  audits have. No gate had ever seen one of them: a figure in front of a
+  lens, in a doorway or inside a wall was nobody's finding. The audit
+  stubs now record each as a standing person (two legs, a torso, a head).
+- With them recorded the overlap gate found, in Graustark: the two patrons
+  of Daigle's half a metre INSIDE the bar's wall (never seen — now either
+  side of its door, clear of the window pictures); the ice plant's worker
+  two metres inside the plant (now on its truck dock); the carnival's
+  caretaker inside his ticket booth's solid box (beside it); the frog
+  shop's owner in the shop's wall (outside by his door); and the
+  bandstand's three players standing THROUGH its deck to the shin (on it
+  now — `NPC_STAND_ON`, for a figure that stands on something). In Harmony
+  Creek: the diner's patron stood through a stool, Maya in the copier.
+  Overlap 30 + 3 → 0.
+- No frame was blocked by one of them (aim and sightlines over all 1,922
+  frames: clean). One false subject: the frog's `closeup` "aimed" at the
+  frog shop's owner 438 m away once he was recorded — a face frame's
+  subject is now looked for within 30 m.
+- The crowd report (crowd_line_audit) counts these people too now, so
+  St. Jude reads its four parishioners.
+- **harmony_terrain was never under the draw-call gate and is at 3,837
+  (the cap is 2,000).** Touching its builder put it in front of the gate
+  for the first time. Six vol 6 views use it. Its number is recorded as
+  its baseline so it cannot grow, which is not the same as fixed: a perf
+  pass is owed (16,584 parts; what the load-time merge leaves separate
+  and why — the Foxhole's answer was one mesh a figure).
+- Rebuilding harmony_terrain here for the first time since 11-09 showed
+  one more inside-out mesh than its baseline: the diner's wall clock, from
+  the Y-axis disc helper written that day (the circle put in XZ mirrors
+  it; the upright cylinder's face order turned it inside-out). Rewound.
+  The baseline had held because the set file here was older than the
+  builder: **a gate that reads GLBs is only as current as the last
+  rebuild** — rebuild a set when its builder changes, in the same pass.
+- Deck must REBUILD graustark and harmony_terrain.
+- NEXT: the recorder knows `pose='standing'` only (a seated or leaning
+  human_figure is recorded upright); St. Jude's "small crowd leaving the
+  service" is four people and Maya's father "talking to some men near the
+  church steps" is not among them; Graustark's 37 extras have never been
+  read by render where a vol 5 frame can see them.
+
+**2026-11-14 · pass 375: THE SHOW — a hundred and ten people at The Foxhole; the audits had been building the room without them.**
+- Found by a scan made for it: every line that names a crowd, against the
+  figures in its view. vol6_ch22_foxhole — "a room of about a hundred and
+  ten people", "the kid at the rail", the band, Ricky at the board — played
+  in a venue with no one in it (the builder's own notes had "the gig crowd
+  for ch22" as a target since October).
+  - **Three views of the venue by the clock** (the plain foxhole_bar and
+    foxhole_stage stay the empty room of vol 1 and ch20): `foxhole_check`
+    (5:45, sound check: Em at her mic, Carl at the kit, Nate at his rig,
+    Chess and Ramón at the booth, Ricky at the board), `foxhole_show`
+    (9:00: about a hundred on the floor — five packed rows behind the rail,
+    a looser middle, the bar and the door — a third of the front with an
+    arm up, the kid stooped at the rail, the bartender) and `foxhole_after`
+    (10:00, Chess's set: most of the room still there; Carl at the rail
+    with the two girls from Selma, Nate at the door, Em at the booth, the
+    kid and his friend at the high-top).
+  - The show's vantage is Jesse's, from his mic over the room ("with a
+    hundred and ten people in front of him"); pinned wides from the back
+    wall and the west wall; Em at the mic from either wing; the kid from
+    the stage. "The house lights dim": the two crowd views are dim and
+    blue, with a low wash over the floor. 16 frames across the three views.
+  - **No node was added to the chapter** — its four `bg` nodes changed
+    view in place, so voice files and saves keep their indexes. That is
+    the method when the chapter already cuts where the state changes.
+  - Fixed on the way: the kit stood where a seated drummer's shins are
+    (moved a quarter metre down the riser, the throne where it was); each
+    mic cord was one tube from the mic to the back of the stage, boxing in
+    the place a singer stands (now a drop and a floor run); the room's
+    west side had no light — "at a high-top to the left of the stage"
+    played in the dark (a beer sign's neon on the west wall); `insert
+    rail` on the kid who has left the rail for the high-top.
+- **THE AUDITS HAD BUILT THE ROOM WITHOUT THE CROWD.** The builders' new
+  shared helper (`_props/view_tags.py`: the letters-to-tag table the Tome
+  had inline) was not on the audit stubs' list of modules to run for
+  real. Stubbed, its context manager raised, the builder stopped at the
+  first figure, and overlap, support and the frame gates all passed on an
+  empty venue (the suite fails a `partial` build, so it would not have
+  shipped — but four quick gates had told me it was clean). On the list
+  now. With the crowd recorded the gates found the cords and a frame
+  blocked by a figure.
+- **A hundred people were 2,650 draw calls** (3,340 for the room; the cap
+  is 2,000). The stage and the floor are reached by more lamps than the
+  renderer lights per object, so the load-time merge leaves every part
+  there separate — thirteen a figure. Each figure is now joined into ONE
+  mesh at build (`_props.geometry.join_prefix`; the gates still read the
+  thirteen parts): 956 draw calls, and the GLB a megabyte smaller. (The
+  Tome's alley merges at load and did not need it: 388.) I had first
+  "recorded" the 3,340 as the new baseline; a baseline is not a fix.
+- `tools/audio/assign_chapter_beds.py` knows the eight new views of
+  passes 373-375 (the ambient gate failed the Foxhole's three: a vol 1
+  bed in a vol 6 chapter needs its row).
+- Read by render: 23 lines of ch22 across the three views, twice.
+- Deck must REBUILD foxhole_bar.
+- DRAFT 2 targets (the show): from the back wall the room is silhouettes
+  against the stage — right for a club, but the wides read dark on the
+  Deck's screen until a hazer and the tower fixtures' beams exist ("a
+  single white spike at the end of the cycle"); drinks in hands and on
+  the high-tops, phones up; Nate's phone; the bass frame at sound check is
+  an amp and a shoulder; the vestibule past the glass and the lot (the
+  Tacoma, the Civic); ch20's visit and vol 1's two nights have no one
+  either.
+- THE SCAN (worth keeping as a tool): the other views where the text
+  names a crowd and the set has no figures — el_rancho_taqueria (vol 4:
+  "a large crowd of them beating each other up"), pit_stop_kitchen (vol 6
+  ch2: "The small crowd had gotten larger"), small_wood_field_night (vol
+  2: "The crowd was electric", one figure), small_wood_high_class (vol 4:
+  "a packed assembly hall").
+
+**2026-11-14 · pass 374: THE LEAVING — ch21's crowd thins by the clock; view groups; pictures left hanging where their stand-in is stripped.**
+- vol7_ch21_leaving (136 lines) and the first 30 of ch21_cabin open on the
+  same crowd — "The crowd in the alley had been at the wall for nearly two
+  hours when the leaving began" — and still played on the empty alley.
+  Draft 2 of the vigil: **three more views**, by the clock.
+  - `salty_tome_leaving` (10:45): the vigil's crowd less the first to go;
+    Marit "seated on the milk crate with her bowl in her lap" (the second
+    crate, "from inside the bookstore"), Per behind her with his hand at
+    her shoulder; Marina at the wall.
+  - `salty_tome_thinning` (11:00): those still there; Roy and Aud, "Olaus's
+    bowl in the canvas bag at his feet at the wall".
+  - `salty_tome_twelve` (11:30, and ch21_cabin): "perhaps twelve people,
+    mostly older townspeople" — ten of the 7:15 crowd come up to the wall,
+    Jameson and Hannes who never left it; Lena, Finn with the crow, Kai;
+    on the crate "now two" bowls, Marina's "wrapped in the cloth".
+  - **The street past the entrance, in all five crowd views**: the wagon's
+    tail at the alley's mouth ("Tem stood at the entrance of the alley
+    with the wagon"), a pickup ahead and one behind, "Hans parked at the
+    entrance behind the trucks" — his van, shut until 11:30, then "the
+    van's open back door", the baskets "in stacks", the rye "wrapped in
+    linen on the wooden tray", Greta and Hans either side.
+  - 22 frames across the three views (each its own closeup pair and
+    pinned wides; Marit seated, the crate, the bowl in her lap, the bag,
+    the crow, the two bowls, the twelve along the wall, the wagon, the
+    tray). ch21_leaving switches view at 10:45, at "Marina came to Tem"
+    and at "Lena, Finn, Kai were at the wall" (two bg nodes; no voice
+    files, trip beats or jumps are keyed to its indexes).
+  - Cues fixed while reading: `insert seat` on "She got in the wagon. Kai
+    got in the passenger seat" cut to the alley crate (the word, not the
+    thing — it cuts to the wagon; the frame's only cue, so the frame is
+    deleted); `insert face` on Roy's canvas bag; `insert notebook` twice
+    on a notebook that is in Cale's coat; `insert wall` on "the remaining
+    twelve townspeople at the wall" (the mural frame); the line that seats
+    Marit had no frame of her.
+- **VIEW GROUPS.** A part of three views overran Blender's 63-character
+  names (`…__salty_tome_gather__salty_tome_vigil__salty_tome_leaving`). A
+  tag may now be a group — `Vg_Roy_Torso__st_gvab` — that stands for a
+  list of views (`Background3D.VIEW_GROUPS`). The builder checks every
+  group it uses against that table (a tag that named nothing would put a
+  crowd in every view of the set). **One rule for the gates**: a new
+  `tools/audit/view_tags.py` answers "which views is this part in" (tags,
+  groups, strips) for the obstruction, aim, wide-frame, portrait-side,
+  overlap and placement audits; the overlap gate no longer reports two
+  parts no view shows together (the 7:15 crowd and the 11:30 crowd stand
+  on the same asphalt).
+- **A new gate, STRIPPED** (hero_art_placement_audit): a view lays a
+  picture although every part it replaces is gone from that view. Found:
+  the canvas bag's picture in the alley's crowd views (mine, from pass
+  373 — it hung where Marina stands), and **the night ridges and the
+  moonlit cloud in the farmhouse's DAY view** (`little_switzerland`, vol 2
+  ch1's arrival): 360 m of night valley behind a summer pasture, for
+  anyone who has those two pictures. Six rows take `not_presets`. The
+  audit also stops judging a picture against parts that share no view
+  with it.
+- A car built under a view tag keeps its audit body (vehicles._audit_body
+  matched the untagged name only).
+- KNOT, flagged not fixed: ch20 has Finn set the cedar bell-piece "on the
+  crate beside the bowls"; ch21_cabin has it "in Finn's coat pocket since
+  Sunday afternoon". The set shows it on the crate in ch20's two views
+  and not in ch21's three.
+- Read by render: 27 frames of ch21 across the three views, re-read after
+  each restage (the crow moved to Finn's left shoulder — his own head hid
+  it from the south; the van's back restaged so the tray shows between
+  Greta and Hans).
+- Deck must REBUILD salty_tome_interior.
+- DRAFT 3 targets (the vigil and the leaving): each leave-taking as its
+  own state (Roy and Aud stand at the wall 40 lines after they drive off;
+  the van stays after "They drove back to the bakery"; the two bowls stay
+  after they are packed); ch20 line 27 has Petra set the thermos down six
+  lines before the view that has it; lines 0-32 still show ch21's bowls
+  on the asphalt; Finn's Toyota and Aud's car; Marina kneeling with her
+  hand ON the bowl; hoods and umbrellas (it is raining); the foot of the
+  wall is dark in every low frame (a practical for the crate); a lock on
+  the farmhouse's service door.
+
+**2026-11-14 · pass 373: THE VIGIL — the town stands in the alley for vol 7's last morning; the Starfish Nebula was inside the wall.**
+- Found reading vol7_ch20_wall line by line. The text fills the alley
+  ("People started arriving at six fifty-six ... By seven-fifteen the
+  alley was — Tem registered, standing back — full. Perhaps thirty people
+  ... the perhaps thirty-five people in the alley") and every one of its
+  137 lines played on empty asphalt.
+  - **Two new views of the same alley** (draft 1), so ch14/16/18 keep the
+    empty one: `salty_tome_gather` (6:59, sixteen at the wall, Petra among
+    them) and `salty_tome_vigil` (7:15, twenty more: the town behind them
+    in three rows, the mechanic, the bakery woman, three teenagers, two
+    drone-tenders in wax canvas, Soren, Bernie Lund, Frog Petersen; Marit
+    at the crate "with her bowl held in both hands", Marina stooped beside
+    it, Petra back at her door "with her arms crossed"). Figures are
+    `_props.figures` — coats, heights, hair, each turned toward the face;
+    the portraits stay the faces. The half-circle in front of the face and
+    the crate is left open.
+  - In both views: Petra's thermos and four mugs "on the asphalt by the
+    dumpster"; on the crate the three bowls left in the bakery's order
+    (Marit's place empty), the cedar bell-piece "at the center", the
+    notebook; Finn's crow "on his shoulder" (the crow model over a
+    stand-in). Vigil only: Greta's baskets of brioche and rye. The views
+    strip ch14's brush jar and cup, ch21's bowls on the asphalt, the
+    dumpster's crow.
+  - **Each view has its own frames** (the plain alley's are authored for an
+    empty alley): the vigil's vantage is Tem's, "at the entrance of the
+    alley with the wagon"; over-the-heads closeups from the store's wall;
+    three pinned wides (`establish b` toward the face, `c` from the
+    laundromat's end, `d` the entrance); the face, the crate, Marit with
+    her bowl (a level closeup: from above she read as coats), the mural
+    along its foot, the notebook, the baskets. The chapter
+    switches view at "Margaret came at six fifty-nine" and at "The town
+    kept coming" (two `bg` nodes; the trip beat two nodes on moved with
+    them). Marit's figure is the vigil's only: she walks down the alley
+    for ten lines of the gather, and standing at the crate from its first
+    line she was there before she arrived.
+  - Cues fixed while reading: "the face on the wall opened its eyes"
+    played on a frame that ended UNDER the eyes (`closeup face`,
+    `insert face` re-aimed, in every alley chapter); `insert wall`
+    looked SOUTH at the store's lamp-lit back wall (nine lines about the
+    mural wall on blank brick; ch14's laundromat line gets its own
+    `insert laundromat`); `insert coffee` on Marina's "one stop in Salem
+    for coffee" cut to the cup on the crate (removed).
+- **THE STARFISH NEBULA WAS INSIDE THE WALL.** The brick's face is 12 cm
+  off the wall's centre; the mural's ground was built 1.5 cm BEHIND it,
+  two of its bands 2 cm, the patch 1 mm — and the roster's picture of the
+  mural 6 mm. "The Starfish Nebula mural Lena had painted across two
+  months in the spring of 2050" has been bare brick with a rose block and
+  a yellow square since September, with or without the picture. Brought
+  out in layers (ground, sweeps, star and patch, then the face); the patch
+  is the text's ("the size of her torso"; "The substrate had eaten the
+  paint and had not ... touched the brick": bare brick, it was a 2.2 m
+  black square); the face's hair gets the brick it is painted "against".
+- **A new gate, SUNK** (hero_art_placement_audit): a wall-hung picture
+  whose own plane lies inside a solid that covers it. OFF-FACE passed
+  these (the stand-in was sunk the same way) and COVERED starts looking
+  1 cm out. It found, besides the mural: **the diner's five framed
+  photographs** (8 mm inside their frames' slabs), **the Kowalskis'
+  kitchen window from the yard** (the pane inside the frame), **Little
+  Switzerland's sign** (its trim stood in front of its panel: a blank
+  board), **the flyer on Nate's amp** (the row never followed pass 371's
+  move). All five fixed; the gate is at 0.
+- Two gates learn VIEWS: marker_aim judged a frame against every part of
+  the set, whatever view the part belongs to (the office's `closeup petra`
+  "aimed" at a mug that stands in the alley in two views); it reads only
+  the frame's own view now — and found that vol 2's `insert door` on "She
+  walked to the service porch ... unlocked the door" framed the FRONT
+  door (re-aimed at the service door; the cue on the bedroom door
+  upstairs, a shell, removed). furniture_grammar no longer reads a
+  turned figure's arm as poking through its waist (the recorder keeps
+  bounds, not the turn). The mural's parts are Field / Sweep / Tone (they
+  were Ground / Band, names the camera gates skip as terrain: a frame of
+  the mural read as a frame of bare wall, and passed or failed on the
+  median of five rays).
+- Read by render: all 25 cued lines of ch20 across four rounds, ch14's
+  wall, patch and laundromat lines, ch16's face, the farmhouse door, the
+  Kowalski yard, Little Switzerland's sign.
+- Deck must REBUILD salty_tome_interior, diner, kowalski_backyard,
+  little_switzerland.
+- DRAFT 2 targets (the vigil): ch21 opens on the same crowd ("The
+  thirty-five people had eaten and drunk"; "The remaining twelve
+  townspeople at the wall") and still plays on the empty alley; Hans's
+  van, the trucks and Tem's wagon at the entrance; Marina kneeling with
+  her hand ON the bowl; Per's arm round Cale, Aud's hand on Roy's arm;
+  mugs in hands; hoods and umbrellas (it is raining); ch20's first 32
+  lines still show ch21's bowls on the asphalt (they go on the crate at
+  line 13); the mural's other three patches and ch16's eaten "bottom-left
+  quadrant"; a frame of the diner's photo wall (no marker looks at it).
+- OPEN, for Andy: ch14 says of the face "The closed eyes were at the
+  height of her chest" and the hair "came down to about the height of her
+  waist"; the stand-in's eyes are at 2.1 m and the picture's centre at
+  1.6 m. Lower the face to the text's height, or is it right as it
+  stands? (The vigil's frames work at either.)
+
+**2026-11-14 · pass 372: the Gas & Go hand-off — the white van and its two men exist; cars are recorded as they stand.**
+- Found reading the fourteenth six (nexcorp_gas_go, vol 6 ch1). Lines
+  12–16 are the chapter's event: "At 15:11, a white NexCorp Residential
+  Solutions van enters the lot and parks next to the Louisiana pickup.
+  Two men get out. They are wearing navy polo shirts ... One of them taps
+  twice on the driver's window." The back lot held a black box "pickup"
+  and nothing else from 15:04 to the end; the frame for the van's line
+  was the pickup alone.
+  - The pickup is the shared pickup in black (vehicles.make_car), nose
+    north, its tail and Louisiana plate to the lot; the envelope in its
+    bed.
+  - **A new view, `nexcorp_gas_go_handoff`** (same store, same camera):
+    the white van parked a man's width east of the pickup, and the two
+    men — one at the driver's window, one between the vehicles. Every
+    part is suffixed for that view, so the lot is the pickup's alone
+    before 15:11 and after the van pulls out. The chapter switches view
+    at 15:11 and back at "The pickup stays." (two `bg` nodes; the
+    chapter has no index jumps, its voice files are named per node).
+  - `insert van` from the lot to the south: the pickup's tail, the van's,
+    the man between them. `insert pickup` in the hand-off view shows the
+    man at the window. Read by render at 15:04, 15:11, 15:14, 15:17.
+- THE AUDITS READ A CAR AS A BRICK. A prism is recorded as its bounding
+  box; over a pickup's bed or a sedan's hood that is air up to the roof.
+  The envelope "flat in the pickup's bed" read as inside the truck, the
+  camera over the bed as inside it (pass 364 deleted a phone from a hood
+  for the same reason). vehicles.make_car now records its body under the
+  audit stubs as a low box the whole length plus the roof's span between
+  the glass. Support and overlap re-read over every set: 0 and 0. The
+  first suite run caught three consequences, all fixed: the roster's
+  picture of the envelope floated over the lower bed (moved, and it
+  hides the stand-in now); a greenhouse box drawn pillar-foot to
+  pillar-foot hid the cab set's own windshield insert (narrowed to the
+  roof span); and furniture_grammar read `…_Hand_L__<preset>` as a part
+  called "handoff" — it strips a `__<preset>` suffix before reading a
+  name's words now.
+- The fourteenth six, read by render, three lines each: nexcorp_gas_go,
+  bindery, missing_link_exterior, cliffside_circus (cyan line on navy is
+  its 1902 mood), bus_station, small_wood_police — all hold but the
+  above. OPEN from it: the bus's window ("The window throws the city
+  across both their faces, a frame at a time") is a blank pale panel —
+  a picture for Andy to generate, or a moving strip.
+- The fifteenth six, read by render, three lines each: miller_office,
+  sea_cave, oregon_lighthouse (its "looking up in darkness" frame is
+  judged dark), pit_stop_office, portland_downtown, county_line_station
+  — all hold.
+- The sixteenth six, read the same way: bar_exterior, small_wood_field,
+  small_wood_rec_center, louisiana_road, smolvud_coop, lena_studio — all
+  hold. Next by lines played: coach_k_bedroom, ben_bedroom,
+  vol4_apartments, dean_house_1994, skatepark, riverfront, kai_apartment.
+- NEXT for the lot: the car wash tunnel it is "behind" (the pad stands
+  in open ground east of the store); the van's sliding door; the men's
+  logo patches; the driver, a figure at the pickup's wheel.
+
+**2026-11-14 · pass 371: details buried in thin slabs — the gate learns thin hosts; eight brought out.**
+- Pass 370's flyer had lain INSIDE its amp's grille since it was built.
+  prop_overlap's `buried` check only took hosts 8 cm thick or more, so a
+  sheet inside a 2 cm slab was nobody's finding. Hosts from 8 mm count
+  now (0.5 mm margin in a thin one). Run over all 169 builders it found
+  eight, all brought out:
+  - the Pit Stop kitchen's hand-wash sign, inside the 1 cm wall panel
+    (on it now, with its red band);
+  - Frog Knows Best: the calendar inside the west pegboard (on its face)
+    and the wall clock at the board's top edge, its lower half behind
+    it (on the wall above);
+  - the Static Drive-In's cassettes "labeled with broadcast dates": each
+    label lay flat between its cassette and the next (on the spines);
+  - Grunion Beach: the last footprint of the walk, under the wet sand
+    band's top.
+  The gate reads the old flyer and sign as buried and the fixed ones as
+  clear (checked on the recorded boxes); 0 across the repo.
+- NEXT: the same question for parts under buried()'s name filter
+  (BURY_DETAIL: posters, signs, labels, flyers ...): a cup inside a
+  shelf board is `pierces`' job; a part of ANY name wholly inside
+  another solid is still unlisted — count them before gating.
+
+**2026-11-13 · pass 370: three frames that needed light (or to exist) before their cut.**
+- From pass 367's "too dark to read" list, each fixed at the set, then
+  cued and read:
+  - **Nate's garage, the flyer** (vol 6 ch14 "with the order written on
+    the back of the flyer in Nate's handwriting"): the sheet had been
+    modelled INSIDE the amp's grille slab — 4 mm of paper at y 5.835 in a
+    grille spanning 5.83..5.85 — and had never been visible in any
+    frame. It is taped ON the grille now, with five ballpoint lines of
+    set order; the insert stands square to it (it was 62° off the
+    sheet's face).
+  - **Nate's driveway, the Civic** ("He gets in the Civic. He drives
+    home."): the insert stood 3 m off the car's unlit east flank — a
+    black slab. From the lawn on the street lamp's side: the lit flank,
+    the open bay and the house beyond.
+  - **The Dabney game room, the controllers** (vol 3 ch6 "Controllers
+    strewn about"): near-black pads on a dark carpet. Console grey with
+    a D-pad, the two at the couches' feet trailing cables to the decks
+    (the builder's comment said "their cables toward the decks"; there
+    were none); the screens' spill on the carpet; the insert looks down
+    from the left couch's edge with the pad clear of the text box.
+- LESSON (geometry audits): a thin sheet fully inside a thicker slab is
+  invisible to prop_overlap (both under the depth floor) and to the
+  marker gates (the subject is "on axis" and nothing stands in front of
+  it — it is inside the thing in front). Only the render shows it.
+  Candidate gate: a part whose box lies wholly inside another part's
+  box, neither named as its container.
+- Ratchet 133 → 130.
+- NEXT: the Tome alley's dumpster and the Altima's picnic table (both
+  night, both dark); a "buried part" audit per the lesson.
+
+**2026-11-13 · pass 369: a resume sees what play saw — a loaded save no longer reopens on an insert the scene had left.**
+- Found reading the thirteenth six (lake_house, vol 3 ch11): the frame
+  for "I don't know what to say ... 'I'm sorry, I'm sorry'" was a white
+  slab — the `pillow` insert cued EIGHT lines earlier. In play an insert
+  is a glance (three lines, longer while the lines name it; pass 190);
+  GameEngine's replay re-applied the last `[shot:]` however old, so a
+  save loaded anywhere in those lines opened on the pillow and held it
+  three lines more, through the hardest lines of the scene.
+- THE FIX: the replay collects the uncued lines played since the cue;
+  VnDirector.resume_shot counts the hold the way play does
+  (insert_left_after) and applies the room when it has run out, or the
+  insert with the lines it has left. Read by render at +0, +1, +2 (the
+  pillow), +3 and +8 (the room); a close-up resume is unchanged.
+- The pillow insert itself was 0.6 m off a white box: pulled back to the
+  cot's head, the pillow, the unzipped sleeping bag. "He sobs in his
+  pillow" is CHRIS's pillow — the cue showed the narrator's cot; Chris's
+  bed has its own frame (`insert bed`) now.
+- The thirteenth six, read by render, three lines each: small_wood_road,
+  lake_house, tideline_survey_second, foxhole_dressing_room,
+  honolulu_highrise, small_wood_backyard — all hold but the above.
+- NEXT: a resume does not replay the director's LONG-HOLD cut-away
+  (_hold_line) or a noticing shot; a probe that plays a chapter straight
+  and compares each line's camera to a resume at that line would gate
+  the whole class.
+
+**2026-11-13 · pass 368: the orphans, second batch — 12 more lines cut to their frame; 42 dead markers deleted.**
+- The markers whose NAME differs from the text's word (searched by the
+  phrase their comment quotes, and by synonym). 12 cued, all 12 rendered
+  and read, all 12 kept: the crack through the post office's tiles
+  ("cracked in a single precise line"), the Frog's paddlewheel cover,
+  Elicia at the window over Montreal's lights, the COMPUTER GAMES sign,
+  the Missing Link's jukebox and its wall of square photographs, the
+  stadium lights in the haze, the noon news with the sound off, the hot
+  sauce cabinet, Eileen asleep, Maya's hands on the closed laptop, the
+  hand across the café table.
+- DELETED, 42 markers no line can reach: cabin_interior_bed.tscn's 26
+  (a copy of the cabin's whole set in a file only the bed preset uses),
+  miller_back_porch.tscn's five vol 7 leftovers, and eleven authored by
+  word for the wrong sense or doubled by a better frame (a "window" of
+  time, eyelids as can lids, a key ring beside the `keys` frame, "five
+  weeks" as an abstract dash shot, the diner radio for "static between
+  radio stations", the Missing Link window beside `glass`, the dark
+  turnout).
+- The Pit Stop's lunch counter carried the three prints and the paper
+  bag in EVERY interior scene of the book (built 2026-09 for a chapter
+  that has played at the dumpster since pass 65). Removed with their
+  marker; the back lot's set (pass 366) is the scene's.
+  hero_art_placement_audit caught what that broke: the roster's two
+  pictures for them (the third print — "A man in a charcoal suit,
+  looking directly at the camera" — and the crumpled bag) hid stand-ins
+  that no longer existed. Both placements moved to the rack's set
+  (back-lot view only); the third print lies square for its picture.
+- Ratchet: 186 → 133.
+- NEXT: the 133 left are mostly (a) sets with no line for the object any
+  more (cabin_road's mile marker, salal and creek stones; the carnival
+  lot; the parish cemetery's four) — read the chapters for the passage
+  before deleting; (b) frames that need light first (dabney_game_room,
+  nate_garage, nate_driveway, the Tome's alley dumpster, the Altima's
+  picnic table); (c) first-inserts from marker_author (2026-09-10) that
+  frame furniture nobody mentions.
+
+**2026-11-13 · pass 367: frames nobody saw — 39 authored inserts get their line; the sweep is read to the end.**
+- THE ORPHANS. 223 insert markers were reached by no cue (pass 366's
+  open item). For each, the uncued lines that name its object were
+  listed (orphan_marker_audit.py --lines); 52 confident matches were
+  cued, ALL 52 rendered and read. 39 kept: the green robe on the hook by
+  the back door, the lathe Kai wakes, the brochure rack and the feather
+  at Briar Falls, the crow on Finn's dashboard, Maya's bike at the porch,
+  the iced tea, the sharpie face on the after-party mirror, the squat
+  rack's missing bolt, the cordless on Graciela's table, the loose
+  board, the fridge and its papers, Diego's cot, the ceiling fan Sam
+  counts, the church across the street, the Missing Link's sign and
+  menu … 13 dropped after reading:
+  - too dark to read (the sets need light before the cut): the Dabney
+    game room's controllers, Nick's grandmother's recliner, the flyer
+    on Nate's amp, the Civic in Nate's drive, the Altima's turnout, the
+    Tome's dumpster;
+  - the WORD matched, not the object: `lids` (the mural's eyelids —
+    the marker frames paint-can lids), `paint` (the painted face — the
+    marker frames cans), the crow "on the roof" of a moving car (the
+    marker is the crow on a traffic light), Daisy "at Bill's feet" /
+    "under the table" (the dog is modelled on the couch — cued on "He
+    sits with Daisy on the couch" instead);
+  - a blank frame: the elevator; an abstract one: Sam's bed from above.
+  Fixed on reading: the bike insert was two black wheel discs at 1 m
+  (pulled back to the whole bike on the rail); "On the floor by the
+  door: a pair of slippers" framed the door's window at head height
+  (renamed `slippers`, aimed at them; the under-cabinet light now
+  reaches the door).
+- THE GATE: orphan_marker_audit.py — a ratchet (ceiling 186, from 223):
+  a new marker ships with its cue. Wired into run_all_audits.sh.
+- THE SWEEP, read to the end (326 presets, 1,495 frames). 82 frames
+  below the line are dark because the text is (night porches, cars at
+  night, the Foxhole, Club Sharp's line-on-black, "lit only by the
+  small under-cabinet light") — each recorded in JUDGED_DARK with its
+  reason; the sweep now reports 0 to read. Fixed from its last stretch:
+  - the Altima at four-fifteen AM: the dome light they eat by, 0.45 →
+    0.80 (the leaking packet on the driver's seat read 13/255). The
+    packet insert on "Diego pours one of the green-sauce packets" showed
+    the RED packet on the seat ten lines before it lands there: that cue
+    removed, the open flauta box cued where BT opens it.
+  - MY OWN REGRESSION (pass 364): parking the father's truck at the
+    curb EAST of Ben's put its black flank across `insert truck` ("Ben
+    gets up. He walks to his truck"). The father's truck stands west,
+    under the live oak; Ben's in front of the walk in the streetlamp's
+    pool; the insert sees its lit end. LESSON: after moving a prop to
+    satisfy one gate, re-render every frame of the set, not only the
+    frame the gate named.
+- OPEN:
+  - 186 orphans left. ~25 are dead duplicates in copied scene files
+    (cabin_interior_bed.tscn carries the cabin's whole marker set;
+    miller_back_porch.tscn carries vol 7's porch markers) — delete.
+    The rest want light or a line: next batch.
+  - Sets too dark for a cut that the text asks for: dabney_game_room
+    (controllers), nick_living_night (the recliner in the television's
+    light), nate_garage / nate_driveway at night, the Tome's alley
+    dumpster.
+  - MONTAGE lines that play on another character's room (for Andy):
+    vol6_ch19_chains:234 "Maya, in her bed at her grandmother's, is
+    asleep" on Coach K's bedroom (and its bed insert);
+    vol6_ch7_hospital:96 the Hendersons' couch on the Kowalskis'.
+  - A bike's wheels are solid black discs (caldwell porch): rims and
+    spokes that read.
+
+**2026-11-13 · pass 366: wrong-room INSERTS — nine cues cut to another area of a shared set; the gate learns them.**
+- From the sweep: the narrator's upstairs bedroom (vol 2) cued `insert tv`
+  twice and cut a floor DOWN to the living room's television, in the
+  dark, on lines that are about reading. wrong_room_audit had checked
+  closeups only ("an insert IS a cut to wherever the object is"). That
+  holds until two rooms of one .tscn each have an object of the same
+  name. A scan by distance and storey, every hit read by render, found
+  nine wrong cuts:
+  - ranch_bedroom_night / _lamp `tv` → `paperback` (the nightstand under
+    the reading lamp, the clock radio's red face), own markers.
+  - cedar_tower_exterior `door` → the fourth-floor landing's door, 14 m
+    up. Now `insert panel`: the text's "small black panel beside the
+    right-hand door at chest height ... A small green LED at the panel's
+    corner lit up" did not exist — built (Palm_Panel + LED).
+  - new_auburn_strip_mall `van` → the storm's transport van on the
+    two-lane, 275 m off, for "a smaller cargo van with a logo on the side
+    that says RAMÓN VARGAS LIGHTING". The lot's own marker now (the
+    Tacoma's tail at frame left, the van's logo side square on).
+  - new_auburn_two_lane `sedan` (vol 4 "chimes") → the strip mall lot's
+    sedan; now the sedan on that road from behind. Its `marquee` cue (a
+    line about a television show) removed.
+  - desert_gas_station `pool` → the motel's pool, 802 m off, on a line
+    about the highway: now `establish`. The motel's pool and television
+    markers and the station's ice chest had NO cue anywhere: cued on the
+    lines they were built for ("Red silt settles on the skin of the
+    water"; "the television on"; "reaches into an outdoor ice cooler").
+  - amanda_fort_close `candy_dish` (the hall's, on a dream line with no
+    candy) and afterparty_room `dryer` (the sister's house, on "Carrie is
+    standing there, smiling at him"): cues removed.
+  - chau_bath `mirror` → Mrs. Chau's dresser mirror, for "disposable
+    razors found behind the mirror": the bath's own marker on the mirror
+    cabinet, its door ajar, the razors on the shelf.
+  - pit_stop_back_lot `prints` ×3 → the lunch counter INDOORS (built
+    before the back lot existed). The prints lie fanned on the bread
+    rack's top tray by the back door now, the bag beside them (suffixed
+    props), with the lot's own marker.
+- THE GATE: wrong_room_audit reports an `insert` / `wide` cue on a plain
+  marker that stands > 8 m off AND in another preset's area (that
+  preset's camera at under half the distance), or > 2.2 m above or below
+  the camera. 44 such cuts were read and are right (KEPT_INSERT, each
+  with its reason: the tower on the hill, the bus across the lot, the
+  table indoors a porch line remembers); a kept entry that no longer
+  applies fails as STALE. 0 unjudged.
+- OPEN, found on the way (next passes):
+  - **223 insert markers no cue reaches** (86 scenes;
+    scratch scan, to promote): frames authored for lines that never got
+    the cue — miller_office (bills, cabinet, laptop, window),
+    kai_apartment (chair, desk, futon, kitchen, window), sam_bedroom,
+    parish_cemetery, the Salty Tome's alley … Read each against its
+    chapter and cue the line that names it, or delete the marker.
+  - vol5_ch21_world 137–143: Sofia in Rio de Janeiro plays on the
+    Graustark wreck (her dream is of Graustark; her apartment has no
+    set). The notebook insert borrows the shotgun house's. For Andy.
+  - the Chaus' mirror cabinet is a solid box (no interior, no shelf
+    depth; the razors sit in its face); the fogged door has no wiped
+    streak (the builder's own draft 5 list).
+  - the tower's doors do not open on "The double-doors eased open".
+
+**2026-11-13 · pass 365: Natalie's night floor — the streetlight beam the text gives; the deck reads as cards.**
+- From the sweep: natalie_apartment_night `insert deck` (vol 5 ch12 "She
+  did not, however, put the card back in the deck" / "She shuffled the
+  rest of the deck") read 24/255: a dark purple slab on a dark rug.
+- The text has the light: the Hanged Man "lay face up, catching a stray
+  beam of streetlight". A warm spot from the west window's blinds lies
+  across the rug where the two face-up cards and the deck are (night
+  preset only). The deck's stack is card-cream at the edges with a worn
+  lavender back on top; the insert frames the deck and both cards.
+- Draft 6 of the room's night. Next: the beam's slat shadows (it is a
+  plain cone; the blinds would rule it); the Wheel of Fortune on top of
+  the deck after "She allowed it the third time".
+
+**2026-11-13 · pass 364: the Henderson front yard — three box vehicles become cars; the truck on the street.**
+- From the sweep: henderson_porch_front's driveway and truck inserts. All
+  three vehicles were boxes (the Civic in the drive, "Jim's" truck nose-in
+  behind it, Ben's at the curb, Ben's reddish where Meadowlark's is green).
+  Now the shared helper (vehicles.make_car): the Civic as a sedan, Ben's
+  the green pickup, and his father's truck ON THE STREET — the text: "His
+  father's truck is on the street, where Bill parks on Fridays"; a real
+  pickup does not fit the 3 m of drive behind the Civic. Renamed
+  Father_Truck (no character names in props: closeup jim / bill exist).
+  It stood in the travel lane first (furniture_grammar LANE): now at the
+  north curb nose to tail with Ben's, clear of the streetlamp pole.
+- The phone on the old car's hood (and its insert) existed for "In the
+  truck, before he starts it, his phone buzzes" — which plays in the
+  vehicle cab; no chapter cues a phone insert here. Removed; shot_marker
+  audit: 0 blind cues.
+- ch14 "He pulls into his driveway at ten forty-eight. His parents' house
+  is mostly dark. The kitchen light is on" was a wheel in close-up: now
+  `wide driveway` from the front walk (the Civic, the lit garage, the
+  porch and its lamp) — an insert's 8° rule would centre the concrete.
+  "Ben gets up. He walks to his truck" stood 0.6 m off the bumper: now from
+  up the sidewalk under the streetlamp.
+- LESSON (prop_overlap / vantage audits): make_car bodies are prisms read
+  as boxes — a thing lying on a hood is "inside" the body's box. Name it
+  in the car's family (`Car_Hood_*`) or put it elsewhere.
+
+**2026-11-13 · pass 363: Ben's truck at the Hendersons' curb — a pickup, lit by the garage.**
+- From the sweep: henderson_garage `insert truck` (vol 6 ch5 "They walk to
+  the curb. Ben's truck. Bench seat. Four people.") read as a black blob.
+  Three faults: the truck was four boxes in a reddish brown (Meadowlark
+  Circle builds Ben's truck as the shared green pickup, vehicles.make_car;
+  the text gives no colour, so the established look wins); the insert
+  pointed south-west and 30° down at a wheel; the flank toward the house
+  had no light (the dusk key is low from the west, behind it).
+- make_car("Ben_Truck", pickup) at the same curb spot; the insert aims at
+  the cab (54° lens); `Garage_Mouth_Spill__henderson_garage`, the bare
+  bulb's warm light out the open bay (an omni — a spot drew a hard disc on
+  the door).
+- The sweep (at 153 / 326 so far) otherwise confirms night the text asks
+  for: the Foxhole at night, the Grunion beach, the night cab, "the glass
+  holds the whole dark Pacific".
+
+**2026-11-13 · pass 362: the dark-frame sweep, first reads — two afternoon arrivals on the night porch.**
+- dark_frame_sweep running over all 326 presets (scratch; ~5 h). First
+  ninety read: most frames under the reading line are the text's own night
+  (Small Wood road "EXT. DRIVING AROUND — NIGHT", the after-party stools,
+  the night cab, the cabin porch at 10:50 PM by the kerosene lamp).
+- cabin_porch (the night porch) carried two AFTERNOONS: vol 7 ch13 Cale
+  ("Cale drove up at four-forty" — late August) and ch19 Roy ("Roy came up
+  the road at four-twelve"); every closeup and insert of both read
+  red-black. Both bg nodes → cabin_porch_day (it has every marker they
+  cue: cale, roy, tem, person / person_b, cedar, crow, truck). ch13
+  Marina ("driving in at ten", "rain ... since seven") and ch13 Porch
+  (10:50 PM) stay at night.
+
+**2026-11-13 · pass 361: Jesse's room at two hours — the hall light under the door is the evening's.**
+- A correction to pass 355. dark_frame_sweep's JUDGED_DARK had kept
+  jesse_bedroom's door insert dark on purpose — vol 6 ch14 (10:48 PM):
+  "His parents' bedroom door is closed. The light under the door is off",
+  "He thinks, in the dark: the door was open two inches." Pass 355 lit
+  the threshold for ch3's evening ("He opens his bedroom door. He goes
+  downstairs to say goodnight to his mother") without reading that list,
+  so ch14 showed a lit gap under a dark house's door.
+- The room now plays at two hours: `jesse_bedroom` (the evening — the
+  hall light, `Hall_Spill_Under_Door__jesse_bedroom`) and
+  `jesse_bedroom_late` (ch14 node 105 on: the night rig, renamed
+  `__jesse_bedroom__jesse_bedroom_late`, no hall light). Its ambient bed
+  added; JUDGED_DARK keys the late view.
+- LESSON: before lighting a dark frame, read dark_frame_sweep.JUDGED_DARK
+  — a frame may be dark because the text says so.
+
+**2026-11-13 · pass 360: Kestrel Mountain walked out in the golden light.**
+- Pass 359's N+1. vol 7 ch11 from node 203 walks the same path back
+  down: "The town in the valley below was lit now ... with a low golden
+  light", "a stone hut on the side of a mountain in late afternoon light",
+  "in the descending light", and at the square "The fountain at this
+  angle, in the golden light". The scene had one rig, the morning's cool
+  high key (a comment pointed at a golden mood "at node 133" that no
+  longer exists). New preset `kestrel_mountain_golden` (the climb's
+  camera) and the square both carry a low-sun env; the morning key is
+  `Key_High__kestrel_mountain`, and `Key_Golden__kestrel_mountain_golden__
+  kestrel_mountain_square` is a warm sun low from the west. Node 203's bg
+  → the golden view; its ambient bed added (locale_ambient_audit caught
+  the gap). "He went down the path" → establish (the bowl insert had held
+  over the hut).
+- **Draft N+1 targets.** Long shadows (the key is shadowless — the
+  compatibility renderer's budget); the cloud cap catching the sunset.
+- Eleventh six read, no change: kowalski_backyard (Ben's grandmother's
+  house), briar_falls (vol 2 — red edges on black is the deliberate
+  `lithograph` mood, "concept-art match: pure black + warm red", on all
+  eight Briar Falls chapters), nexcorp_fueling_station, miriam_subaru
+  (Nicola featured), smolvud_jetty.
+- Twelfth six read, no change: gym_weight_room (vol 6 ch13),
+  new_orleans_room (vol 5 ch20; John and Antonio featured),
+  cape_perpetua_overlook (vol 7 ch12 night), caldwell_radio_room_night
+  (vol 6 ch2), grunion_beach (vol 2 interlude, dusk). Next by lines
+  played: lake_house, small_wood_road, foxhole_dressing_room and the sets
+  under 40 lines.
+
+**2026-11-12 · pass 359: the ninth and tenth sixes — read; Kestrel Mountain shows its town.**
+- Ninth six: montreal_apartment (Faust's painting), lake_palestine,
+  riverboat_interior (Dante, the D. Dean card), faust_apartment (Elicia),
+  meadowlark_circle, bungalow. Tenth six: nate_garage, kestrel_mountain,
+  equipment_shed, ramos_kitchen_morning, safehouse_bedroom,
+  houston_design_studio. READ by render, three lines each; all hold but
+  Kestrel.
+- kestrel_mountain (vol 7 ch11): "He looked down the path ... He could
+  see, far below, a town in a valley" and "The town in the valley below
+  was lit now" played on the path's foot looking UP the mountain — the
+  town was never in a frame. New `shot_wide_town` (a wide, not an insert:
+  the town is the view, 60 m off) from the bend high on the path back down
+  to the square, the fountain and the church spire; both lines directed.
+  The bowl insert stood 1.7 m off a palm-sized bowl (a red ring in a
+  corner): half a metre now, a tighter lens.
+- **Draft N+1 targets.** The bowl's carved figures ("an octopus at the
+  rim with what looked like seven and a half arms") are not modelled — a
+  hero-art slot for the bowl's face; the town's "low golden light" at the
+  exit is the noon sky.
+
+**2026-11-12 · pass 358: the eighth six — read; Club Sharp's faces against the lit cage.**
+- The eighth six: daily_grind_interior, elicia_apartment, roberts_kitchen,
+  club_sharp, grandmother_kitchen_morning, new_auburn_road. READ by
+  render: Daily Grind in the rain, Elicia's apartment (featured by 348),
+  the Roberts and grandmother kitchens hold.
+- club_sharp (vol 1 ch8): every closeup (Dickens, Faust, Jacob) falls back
+  to closeup_person / person_b, and closeup_person faced the black back
+  wall under the # neon — Dickens Dean's lines played on darkness. Raw the
+  club is right ("lit like a stage in the middle of a bar": the cage in its
+  spot, the dance floor). closeup_person looks back at the lit cage and
+  floor from beyond it; person_b looks from the cage's side toward the #
+  across the floor, clear of the bars.
+- **Draft N+1 targets.** Closeup markers of the club's own (dickens, faust,
+  jacob) with their own grounds; new_auburn_road's lines are few in the
+  sample — read the ch14 / ch22 drives.
+
+**2026-11-12 · pass 357: the cedar tower's fourth-floor landing gets a light.**
+- Pass 356's N+1. The portal landing (vol 7 ch22: "The door was unmarked.
+  It was cedar. Above the door's handle was a window, six inches by six")
+  read near black: raw, the four Portal_Sconce practicals stand INSIDE the
+  portal room past the door, and the landing had no light of its own.
+  `Landing_Glow` (warm, over the landing): the door, its handle and the
+  milky window ("as if its glass had been replaced by a single thick layer
+  of frosted substrate") read under the dream mood.
+- **Draft N+1 targets.** "She looked through. The portal room was sixty
+  feet by sixty" stays on the frosted pane — a view through it into the
+  room (the smart-glass wall, Aria at the far door) would answer the line;
+  a fixture for the landing light (a cedar sconce) so it is a practical.
+
+**2026-11-12 · pass 356: the seventh six — read; the cedar tower's clearing in afternoon light.**
+- The seventh six by lines played (kwik_stop and the diner are model
+  chapters; graustark and the grocery aisle are large builds read
+  separately): school_field_evening, new_orleans_bar, cabin_road,
+  cedar_tower, new_orleans_apartment, missing_link_interior. READ by render,
+  three lines each; the apartment, the bar, the field, the Missing Link hold.
+- cedar_tower_exterior (vol 7 ch22: "at three forty-three on a September
+  Monday afternoon", "the late-afternoon light") had no env and built its
+  sky from the scene's flat brown background: the clearing and the tower
+  read red-black. A late-afternoon coastal sky and ambient; the tower
+  stands whole against it.
+- A scan for first-lines-in-a-room tagged to an insert found 125; most
+  are deliberate (the alarm on waking, the door as one steps in, the
+  sprinklers at dawn) — left to the per-set reads, not rewritten.
+- **Draft N+1 targets.** The portal landing (dream_blur + arcana_warm) is
+  near black — read it against the text ("the six-by-six translucent
+  window"); cabin_road frames the wagon's dark interior.
+
+**2026-11-12 · pass 355: the sixth six — read; Jesse's door gets the hall light.**
+- The sixth six by lines over parts: jesse_bedroom, diego_bedroom,
+  maya_bedroom, accretion_basement, el_rancho_taqueria, cafe_olimpico. READ
+  by render, three lines each: Café Olímpico (John and Elicia featured by
+  pass 348), Diego's room, El Rancho, Maya's floor and the basement stair
+  hold.
+- jesse_bedroom: "He gets up. He puts the Telecaster back in its case. He
+  opens his bedroom door" — the door insert read BLACK at night (the lamps
+  are at the room's far end). `Hall_Spill_Under_Door`: the hall light along
+  the floor inside the threshold; the door and its knob read.
+- **Draft N+1 targets.** The accretion basement is grey-dark (vol 7 ch11
+  Kestrel); El Rancho's booth insert is a red slab close-up; Maya's rug
+  insert from straight above.
+
+**2026-11-12 · pass 354: the Henderson garage, Sam's bedroom, the Pit Stop — read; two lines directed.**
+- The rest of the fifth six's reads (henderson_garage incl. its day view,
+  sam_bedroom, pit_stop_interior): eighteen + ten lines; they hold.
+- vol 6 ch20: the first line in the garage by day, "Practice today is at
+  his garage", opened on the snare insert → establish; "He goes inside. He
+  eats a sandwich" was tagged to the truck → establish.
+- **Draft N+1 targets.** The Pit Stop's "At 15:15 he gets up. He leaves a
+  ten-dollar bill on the table" plays on the griddle (there is no dining
+  room in the set); ch15 "He sleeps when the street sounds ..." plays in
+  Sam's room (whose "he"? — a montage line, recorded).
+
+**2026-11-12 · pass 353: the fifth six, first reads — the nightmare cell lit; the tide pools and the hospice hold.**
+- The fifth six by lines over parts: nightmare_cell → tideline_survey →
+  hospice_room → henderson_garage → sam_bedroom → pit_stop_interior.
+  READ by render on eighteen lines across the first three.
+- nightmare_cell (vol 6 ch9, 127 lines) read BLACK on every line — Sam,
+  Boyd, Diego, "The door, when it opens, is opened by a man named Doyle".
+  The text: "The room has one fluorescent overhead, set behind a wire
+  cage ... The bulb in the cage stays on." A 09-24 pass had kept "the
+  cell dark"; raw (no trip, no post) the walls were near black, the tube
+  lighting only the ceiling round it. Tube 2.6 → 4.2 (range 9), the faint
+  key 0.2 → 0.5, ambient 1.0 → 1.55: cold green-grey concrete under the
+  tube; the device's red LED still reads in its corner.
+- tideline_survey (vol 7 ch18, the first and second pools) and
+  hospice_room (vol 5 ch13 night, ch20 day): read; they hold.
+- **Draft N+1 targets.** The cell's closeups (Sam, Boyd, Diego) frame bare
+  wall: the cot, the table and the door as their grounds; the second
+  pool's old man; the hospice's TV slab.
+
+**2026-11-12 · pass 352: the text gives way to a figure in the middle.**
+- Pass 349's N+1. A centre-slot figure alone counted as no side, so a
+  long line's box was centred over it (Elicia's "I am broke, I am evicted
+  in twenty-three days ..." covered all but her head); a figure featured in
+  from a flank was not reported as standing in the middle at all.
+- CharLayer.occupied_slots reports "center" while a figure is featured in
+  from a flank; DialogueBox: when the middle is taken (and not all three
+  slots), the column takes the free side and narrows (58 % → 44 % of the
+  band); a centre figure alone puts the text on the left.
+- Read by render: Elicia's long line (a narrow column, her face clear and
+  featured), Antonio's narration close-up, John / Elicia, Nicola.
+- **Draft N+1 targets.** Three on screen with the middle featured leaves no
+  free side: the box should drop a line of height (smaller measure) rather
+  than cover; read on the Deck 1280x800 and 21:9.
+
+**2026-11-12 · pass 351: Cosmic Comics and the vehicle cab — read; two lines directed.**
+- Fourth and fifth of the fourth six. Cosmic Comics (cosmic_comics_interior +
+  back_office, 660 lines, vol 6 ch1-4, 12, 21): eighteen lines read — the
+  store, the counter, the back office and the spiral-notebook art hold.
+  "She has, at this moment, Rick notes, a small sedimentary smile" held the
+  previous line's one-way-mirror insert (dark glass): → closeup maya (she
+  is the line; pass 348 features her). "The wanderer blinks again. He looks
+  around." was tagged to the till: → establish.
+- vehicle_cab (441 lines, its night / rear / side / corolla / altima
+  presets): eighteen lines read; the shared cab holds. No change.
+- **Draft N+1 targets.** Cosmic: "The keys are heavy" — the keys insert is
+  a dark counter; the store's purple wash under the night trip. Cab: the
+  world through the windshield is blocky blue; the El Rancho drive-thru's
+  orange wall is a flat slab.
+
+**2026-11-12 · pass 350: the Salty Tome — the alley's sky was a clear noon.**
+- Third of the fourth six (salty_tome_interior and its alley / kitchenette
+  / office presets: ~860 lines across vol 7 ch8, 14, 16, 18, 20, 21). READ
+  by render on eighteen lines.
+- The alley presets (`salty_tome_alley`, `salty_tome_alley_patch`) had no
+  env and took the bookstore's clear blue sky — under "the gray-blue of
+  late August on the Oregon coast at the hour before the sun", "dim — rain
+  on the asphalt", "the gray-blue going to dark". Both carry an overcast
+  coastal grey now (sky, a cooler ambient at 0.85, grey fog).
+- The face on the wall renders as its block stand-in in this container (the
+  painting is the user's hero art, not in the checkout) — read it on the
+  Deck.
+- **Draft N+1 targets.** "Lena lay on the couch" frames the office lamp, not
+  the couch; the alley at 7:50 ("The streetlights had come on") has no
+  streetlight practical; rain on the asphalt (a wet sheen, puddles); the
+  crowd of ch21 ("The crowd in the alley had been at the wall for nearly
+  two hours") — no one is there.
+
+**2026-11-12 · pass 349: a lone figure is the subject; the step-in follows the framing.**
+- Pass 348's N+1: lines with no close-up left the cast at the flanks. One
+  figure alone on screen (and no insert holding) now stands HALF-featured
+  (LONE_FEATURE 0.5: +15 % about the eye line, a quarter of the way in) — a
+  held place for the scene, not a per-line move; a close-up of it takes
+  the rest of the step.
+- The step-in follows the portrait camera: a figure already framed at the
+  bust or closer (PortraitDirector mcu / cu / ecu — narration over one
+  person alone) grows a third as much. At the full +30 % Antonio's
+  narration close-up put his chin under the text band; it sits clear now.
+  CharLayer records each figure's framing as `shot_size` meta in
+  direct_line.
+- Read by render: Alberto, Nicola, Frasier, Dante alone; Antonio on his
+  narration and his close-ups; John and Elicia as a pair.
+- **Draft N+1 targets.** A long line's box over a centre figure (Elicia);
+  the phone-call box (Frasier's call) stands over the caller's figure;
+  read on the Deck at 1280x800 and a 21:9 screen.
+
+**2026-11-12 · pass 348: portraits FEATURED — the close-up's subject steps in.**
+- The user: "Portraits still aren't being featured" → (asked) "too small / at
+  the edges". Read by render on nine lines with local heroes (Alberto,
+  Nicola, Elicia, John, Dante, Antonio, Frasier): every figure stood
+  torso-up in its flank slot, the head an eighth of the frame, and a
+  [shot:closeup X] moved only the SET's camera — X's cut-out kept its size
+  and its edge. Nothing tied the scene camera to the cast.
+- VnDirector records whose close-up the camera holds (the named figure;
+  the speaker for the generic person / person_b pair; an insert, a wide,
+  a picture or a new room clears it) and emits `featured_changed`;
+  GameEngine hands it to CharLayer (signal + every say / think / narrate).
+  CharLayer.set_featured: that figure eases (rate 3.2) to +30 % about its
+  EYE LINE — the face holds its height (the 11-01 note against faces
+  bobbing between lines), the body grows under the text band — and 55 % of
+  the way from its flank to the frame's middle, in front of anyone it now
+  overlaps; it eases back when the camera leaves. Names match a whole key
+  or its first / last word ("sam", "dean", "mrs_miller").
+- The talking-distance grammar (PortraitDirector, 10-19) is unchanged: the
+  portrait camera still frames torso-up in conversation; the cut-out
+  itself is what grows.
+- Shot-tool note: a VnLineShot frame resumes on a replayed [shot:] with no
+  speaker, so a replayed closeup person features no one; in play the cut
+  lands on the speaker's line.
+- **Draft N+1 targets.** Lines with no close-up (narration over the room,
+  the wide) still stand the cast at the flanks: a lone figure on the wide
+  could take the third nearest the text's far side; a long line's text box
+  covers a centre figure (Elicia) — the box should give way to a featured
+  figure; check on the Deck at 1280x800 and on a 21:9 screen.
+
+**2026-11-12 · pass 347: the cabin — vol 7's mornings were orange; a resume replayed the last room's shot.**
+- First of the fourth six (cabin_interior: 2,144 lines over thirty
+  chapter runs, the most-played set in vol 7). READ by render on eighteen
+  lines across ch1, ch4, ch11, ch13, ch15, ch19, ch20.
+- "Lena woke at the cabin in the gray hour before the rain became
+  visible" and the whole morning (cabin_interior_day, 272 lines in ch1
+  alone) read deep orange and dark. Traced: not the post stack (the old
+  film / liminal tints are at strength 0) — MM_NO_POST showed the same;
+  an ambient ×4 test turned the walls BRIGHT orange: the wall albedo
+  itself (0.62 / 0.46 / 0.32) read as orange paint. The text: "the cedar
+  wall of the cabin". Walls and roof planks to aged cedar (0.52 / 0.42 /
+  0.33); the day preset's ambient is an overcast grey-blue at 1.60 (was a
+  near-white 0.95) with a grey sky; the night rig's ambient 0.55 → 0.68
+  to hold its level on the darker wood. The bed view (cabin_interior_bed,
+  "the gray hour") had no env at all — it took the night rig's lamp
+  ambient with neither rig's directionals: first-light grey now.
+- ENGINE: a resume (a loaded save, and every VnLineShot frame) replayed
+  the last [shot:] seen before the line — across a bg cut. "She got up."
+  opened the day room on the bed view's "insert cedar" (a table edge);
+  ch18's stockroom opened on the break room's coffee. GameEngine's replay
+  clears the shot at every bg node, as VnDirector.on_locale_changed does
+  in play.
+- **Draft N+1 targets.** The night frames (ch11 Per / Bowl) are red-black
+  under the trip: read them with the trip at its chapter level and give
+  the table its lamp pool; the closeup tem frame is the kitchen window
+  under the loft for every Tem line — her own corners (the stove, the
+  rocker); the dust motes read as snow at 1280.
+
+**2026-11-11 · pass 346: the Centro stockroom — two AM showed the dawn.**
+- Sixth of the third six (vol 6 ch18, 46 lines). READ by render on
+  sixteen lines. The room (racks both walls, the pallet and jack, the
+  baler, the open roll-up) holds. What did not:
+- "By two AM Diego is in the stockroom" — through the open dock door the
+  DOCK preset's pre-dawn showed: the rust thermal smear and a pink
+  horizon (ch10 / ch16's dawn, the same GLB). The `centro_stockroom`
+  preset now strips `Sky_Thermal_Smear_` and carries a night sky env;
+  `centro_dock` keeps its dawn.
+- "The bale is at the corner" was a tan slab 0.8 m off the bale's side —
+  and the chapter's first lines inherited it. The bale insert stands back
+  in the aisle (the strapped bale and the baler beside it, the rack's end
+  at the frame edge); "The second half of the shift" → establish.
+- **Draft N+1 targets.** "The bale's wire-tying device is on the floor
+  beside the bale" — not built; the gloves drawer ("Jessa keeps in the
+  stockroom drawer"); the pile of pallets he folds (nine) by the bale; the
+  dock's sodium lamp out on the apron at night.
+
+**2026-11-11 · pass 345: the hospital room — Linda's closeups never held the bed.**
+- Fifth of the third six (vol 6 ch8, 121 + 6 lines). READ by render on
+  eighteen lines. The room (the bed at the headwall, the curtain, the IV,
+  the window, the sink by the door) holds; the wides were right.
+- Every closeup of Linda ("Linda Caldwell is sitting up", "Linda's face
+  changes") and Maya fell back to `closeup_person`, which framed the
+  window, the vitals monitor and the TV — no bed. It is on the bed's head
+  now (headwall, pillow, window light), and the room has its own
+  `closeup_linda`, `closeup_maya` (at the bedside, from the head of the
+  bed) and `closeup_gracie` ("the visitor's chair, which is too large for
+  her").
+- "When Maya comes through the door, with Anita and Gracie behind her"
+  framed a black void past the open leaf. The third-floor corridor is
+  built: 2.4 m, the length of both rooms, vinyl and its stripe, the
+  handrail and bumper on the far wall, two doors across, 318's number
+  plate, three troffers with their practicals.
+- **Draft N+1 targets.** The TV's screen; the window's view three storeys
+  up (pale haze — the lot and the hospital's wing across); a nurses'
+  station at the corridor's end.
+
+**2026-11-11 · pass 344: the New Auburn courtroom — the car was a frame of slabs; the doors and the bench were black.**
+- Fourth of the third six (vol 6 ch8, 165 lines). READ by render on
+  eighteen lines. The room (16 x 22 m, coffered ceiling, two banks of
+  pews, the well, the bench, the jury box) holds. What did not:
+- "a 2009 Subaru wagon, dark green, immaculate" was a hollow frame —
+  pan, two side slabs, a block hood, a roof — that read as a box truck.
+  Rebuilt as a wagon: raked hood and windshield, the long roof with its
+  rails, glass all round, pillars, mirrors, lamps, bumpers, hubs, a dash
+  and wheel, front seats and the rear bench. It faces WEST now, so the
+  open door at the curb is the passenger's (Miriam "at the wheel"), and
+  the quilt's outline lies on that seat. The curb insert is a front
+  three-quarter from the sidewalk; the quilt insert looks in through the
+  open door.
+- A downtown block across the street (five brick storefronts, awnings,
+  shop glass, upper windows): the curb shot ended in grey.
+- "She takes the bench" was a black slab: a can over the bench
+  (`Bench_Can_Practical`) and the insert raised to the seal and flags.
+- "escorted out the side door" looked at the BACK doors in shadow: the
+  door insert is on the side door now, under a new exit sign with its
+  practical. "He sits at the defense table" looked at the prosecution
+  chairs' backs: the table insert is on the defense table.
+- The globes brighter and wider (1.0 / 6.5 → 1.8 / 8.5): the gallery sat
+  dark under a lit ceiling.
+- Staging: ch8's close ("But the house, when they walk through the door,
+  will smell of the cooking ... Pot roast") played in the courtroom. A
+  `bg 3d:miller_kitchen` before "The house, for the first time in nine
+  years" (vn_insert_node; no gotos or beats moved) and "set the third
+  plate" → insert table.
+- **Draft N+1 targets.** The twelve and the press row as figures; the
+  hallway past the back doors; sun bars through the blinds on the pews;
+  the 15:04 dusk variant; the pews and wainscot still read olive in the
+  arcana_cool lines.
+
+**2026-11-11 · pass 343: the New Orleans office — the world past the glass was green.**
+- Third of the third six (198 lines, vol 5 ch5 / ch7 / ch20). READ by
+  render on eighteen lines. Draft 4's canon-scale room (twelve by ten, the
+  AC, the leaded window, the lookout, the warehouse and the Marigny a
+  storey down) holds. What did not:
+- The scene's KEY was a green DirectionalLight3D named Key_BankerGreen — a
+  sun coloured like a desk lamp — and it lit the street, the cottages and
+  the whole warehouse green. Now Key_Sun, the August afternoon. The glass
+  in the lookout and the leaded window (0.18 / 0.22 alpha, green-grey) put
+  a second olive wash over both views: thinned to 0.08 / 0.10, neutral.
+- "The warehouse below the office" and "It smelled of old wood" played on
+  the desk lamp and the clock wall. New `insert warehouse` (through the
+  lookout, down onto the floor: brick, graffiti, ladders, the work light)
+  and `insert beam` ("The hammer had been hanging the same thing — a
+  section of reclaimed cypress beam"); lines 34 / 35 / 39 directed.
+- "The office was hot ... the window air-conditioning unit Jimmy had
+  installed" cut to the leaded window: new `insert air_conditioner`.
+- "Across the street, an older man ... leaning against a streetlight" — the
+  window insert looked level, at the cottages' upper floor; the man was a
+  storey down and never in it. It looks down now; he and the streetlight
+  are in the frame.
+- shot_marker_audit SYNONYMS: `warehouse` (cypress / sawhorse) and
+  `air_conditioner` (AC_Unit — "ac" is under the three-letter stem floor).
+- Shot-tool note: VnLineShot jumps to a line while the set loads, so an
+  insert's portrait step-back (CharLayer INSERT_QUIET_ALPHA) never shows in
+  its frames; in play the cut lands first and the portrait dims.
+- **Knot (staging, not canon):** ch20 118-119 "In Houston, his older son
+  Alberto received a phone call ... He walked to his window" plays here —
+  there is no Alberto set (houston_office is Erica's PetroTex tower).
+- **Draft N+1 targets.** Alberto's Houston office; the warehouse's high
+  dark given a light to be lost from; the crew radio practical; the iron
+  stair; the cigarette's ember.
+
+**2026-11-11 · pass 342: the Foxhole — the camera stood in the dark at the back; now it stands at the door.**
+- Second of the third six (214 lines). READ by render on eighteen lines.
+  The room (12 x 16 m black box, the stage across the north end, the rail,
+  FOH mid-room, the bar on the back wall) holds. The shots and the light:
+- ch20 "The room, when he steps inside" → "The lights are doing — Jesse
+  registers, standing at the door" played on the WORK LIGHT and the exit
+  sign in the dark (the door insert, held from the line outside). New
+  `insert stage`: Jesse just inside the entrance, the floor, FOH and the
+  lit stage up the far end; 106 and 108 directed to it. The door insert
+  looks at the doors from closer in.
+- The entrance glass sat BEHIND its own leaves (y 0.03 against a leaf at
+  0.035-0.085): from inside the doors were two black slabs. The glass now
+  runs through the leaf, sodium-coloured, the street spill raised.
+- "The stage at the front is lit ... by six programmable LED fixtures":
+  the scene lit four. All six now, energies up (12 / 9), and two lip-pipe
+  cans washing the backdrop purple and blue — the stage read small and dim
+  from the back wall.
+- The booth insert was a black tabletop from above: now a medium on the
+  booth from the floor (the east truss tower framing its left edge). The
+  beer insert pulls back to the bar with the back bar's bottles behind the
+  bottle; the cooler insert stands off Ricky's stool (it shot through it)
+  and the board has its glow (`FOH_Console_Practical`).
+- ch22: "Chess is at the small DJ booth" (24) and "Em is at the booth
+  talking to Chess" (187) → `insert booth`; "Carl is at the front by the
+  rail ... Nate is at the door" (186) held on the beer bottle → establish.
+- Parts unchanged (659).
+- **Draft N+1 targets.** The gig crowd for ch22 ("a hundred and ten people
+  in front of him" — the floor is empty at ten o'clock); the street past
+  the glass (the lot, the Tacoma, the Civic) instead of a black vestibule;
+  the white spike at the end of the light cycle as a cue; a reverse on the
+  booth from the restroom wall (needs the PA moved).
+
+**2026-11-11 · pass 341: the Centro break room — the room holds; the shots were held over from the line before.**
+- First of the third six (234 lines). READ by render on eighteen lines:
+  draft 3's room (the crew table, Doug's chair against the back wall, the
+  kitchenette, lockers, the corridor to the dock) is right. The shots:
+- ch10's tour of the room — "There is a microwave ... There is a
+  refrigerator with a sign that says LABEL YOUR FOOD OR IT GETS THROWN
+  OUT ... There is a bulletin board with a printed schedule" — played on
+  the DOCK DOOR, held from the line before. New `insert fridge` /
+  `insert board` / `insert microwave` (with the radio above it) and the
+  three lines directed. The fridge SIGN is built (it was a 16 cm note):
+  taped copy paper, the words in marker, the last line red.
+- "Doug, on his chair against the wall" and "Doug is in his standard
+  break-room position — the chair against the back wall, thermos at his
+  feet" showed the book lying on the floor (right for ch22, where "he sets
+  it on the floor beside his chair", not here). New `insert thermos`: his
+  chair and the thermos at its feet; two lines directed.
+- "He sits at the table across from Doug" was a wall of chair backs from
+  knee height: `insert table` is above the table now.
+- 432 → 439 parts.
+- **Draft 5 targets.** The crew's names on tape on the lockers; the dock
+  door lit by the dock's sodium lamp through its wire glass; the bulletin
+  board's notices (a roster slot exists: `centro_break_room_bulletinboard`).
+
+**2026-11-11 · pass 340: the Houston office — Houston was not out the window.**
+- Last of the six (242 lines: Wheel, Justice, Judgement). READ by render:
+  the room holds (draft 4's corner office). What the lines look at did not.
+- **Past the glass** "Houston in late afternoon" was a grey horizon over a
+  grey plane that read as sea: seven towers 95 - 140 m out, lost in the
+  fog, nothing between them and the freeway. The blocks between the
+  streets are built out now (low and mid rises, rooftop plant, mullion
+  bands, kept out of the towers' and the hawk's footprints), a second
+  ring of lighter glass towers stands N and W from 55 m, the fog is
+  0.0015 (it was 0.004).
+- **"Outside her window ... the freeway traffic doing its slow desperate
+  ballet ... twelve stories below"** played on `establish_b` — a view of
+  the FILES and the door, its back to the glass (and six other lines with
+  it). It stands at the N glass looking down at the freeway between the
+  towers now.
+- **The monitors** were blank white: the inbox (the motion's subject line
+  open, a red verdict line) on the first, a page of the settlement on the
+  second, named under `Monitor_Screen` so the user's monitor picture hides
+  them when it exists.
+- **Her mother's photograph** was a 12 cm card turned 20 degrees that no
+  art plane could face: squared to her chair, and a new roster slot,
+  `houston_office_mother_photo` (to generate).
+- 577 → 1,007 parts.
+- **Seen, not mine:** the portrait shown for `erica` in this checkout is a
+  stand-in (a man in sunglasses) — `erica_campbell.glb` is not in the
+  checkout, so the fallback shows; on the Deck the real model should load.
+  Worth a look there.
+- **Draft 6 targets.** Wheel's end at DUSK ("The Houston dusk was now full
+  color ... a light came on in an office"): a dusk twin with lit windows
+  and the freeway's lights; `insert monitor` frames the second monitor —
+  the inbox wants its own insert for "the email notification"; `Hall_Art`
+  is an empty picture; the hawk at insert scale.
+
+**2026-11-11 · pass 339: the Miller back porch — the crepe myrtle filled the frame; her chair was never in the view.**
+- Fifth of the next six sets (255 lines, nearly all in the morning view).
+  READ by render on eighteen real lines:
+- **THE CREPE MYRTLE** — seven lines name it — was one 2 m pink blob 2.4 m
+  off the screen: every frame it was in was a wall of magenta. "The crepe
+  myrtle in the corner is in late bloom": it stands in the yard's corner,
+  9 m out — five smooth pale trunks splaying from one base, a green crown,
+  thirty pink panicles over its top and edge, petals on the grass.
+- **The morning view** stood beside her chair looking at the yard, so "a
+  wicker chair ... against the back wall" was in none of its frames. It
+  stands at the west end now: the wicker, the table beside it and the
+  house door on the left, the screens and the yard on the right.
+- **"The small table beside her"** with "the second pot of coffee" and the
+  cordless (ch22) stood by the rocker 1.5 m away: it is at the wicker's
+  arm, with a carafe on a trivet; the cordless / phone / coffee inserts
+  re-authored on it (the pot was moved once — it hid the phone).
+- **THE SCREENS** (a 30 % alpha sheet) did not read at all: a frame of
+  battens, a top rail and a sill on the knee walls. "It is screened in"
+  reads now.
+- `insert porch` aimed at the hanging lamp (the only part with "porch" in
+  its name): the steps are `Porch_Step_*` and the shot is the porch from
+  the yard. `insert door` ("The door closes", Sam going in) is the house
+  door. The myrtle's blooms are `Myrtle_Crown_Bloom_*` — named as foliage,
+  or support_audit reads them as floating.
+- 367 → 417 parts.
+- **Draft 5 targets.** The yard is a flat plane with brown boxes (a
+  heightfield, the patches following it); the fence's wires; the
+  sprinklers ("Friday is a sprinkler day"); DON GELLER'S HOUSE over the
+  fence — the porch light Bianca watches is his, and `insert porch_light`
+  points at her own lamp; `closeup bianca` / `person` look out from her
+  chair at the yard and the lamp (her POV — check against the portrait);
+  the night view (ch22 Sunday) as its own pass.
+
+**2026-11-11 · pass 338: the Caldwell porch at night — past the railing there was nothing.**
+- Fourth of the next six sets (221 lines: ch12, ch21, ch19, ch23, ch14).
+  READ by render: the porch itself holds (the wicker, the second chair,
+  the tea table, the lamp). The night past the railing was a flat black
+  band under the sky. "The cul-de-sac is quiet", "The cicadas, in the
+  cedar across the cul-de-sac, are loud", "Don Geller's porch light, three
+  doors down ... is also on", "A car comes down the street at nine
+  fifty-three" all looked at 12 m of lawn and street, two blank roofline
+  cards 11 and 18 m out (in the street), and a streetlamp with no light.
+- **THE CUL-DE-SAC** (`build_culdesac_2026_11`): lawn and street 80 m
+  long, the far sidewalk and lawns, four houses across with doors,
+  garages, driveways, mailboxes, two lit windows and two porch lights on
+  (Don Geller's the far one), THE CEDAR, the bulb at the west end with two
+  more houses, the neighbour's house on this side with a lit window,
+  three streetlamps that light the ground (night-tagged practicals), the
+  roofline cards moved 34 and 44 m back. The hedge blob across the porch's
+  own door gap is gone; a front walk runs to the curb.
+- **Shots.** `insert table` ("a glass of iced tea on the small table")
+  showed chair legs: re-aimed. `insert cedar` is new (ch14:143). The bike
+  was `MayaBike_*` and the re-aim tool turned `closeup maya` onto its
+  handlebars: it is `Porch_Bike_*` now.
+- Caught before and by the suite, all mine: four driveways built with a
+  negative length came out inside-out (winding_audit); the first cedar
+  shot looked through a conduit's bounding box, the second through the
+  screen door (vantage_obstruction_audit) — it looks over the railing
+  between two posts now.
+- 500 → 589 parts. Both views stay held at 16:9 (open sky past the
+  porch roof, as before).
+- **Draft 7 targets.** (1) THE PORCH HAS NO STEPS — its floor is at grade,
+  and "Ben climbs the porch steps" / "She climbs the porch steps": raise
+  the porch 0.45 m or drop the yard (the day view's lawn party stands on
+  the same grade). (2) The houses are boxes with cards for doors and
+  windows: porches, shutters, a car in a driveway. (3) The cedar is four
+  blobs. (4) "She turns off the porch light" has no dark state. (5) The
+  radio is a box with a panel.
+
+**2026-11-11 · pass 337: ChillWave's back room — 117 lines of one conversation played on a wall of shelves.**
+- Third of the next six sets. The count in the status table (267) held a
+  dead scene file (`vol7_ch6_cale`, not in the index, a copy of the seven
+  split scenes): 151 lines really play here, 117 of them in the back room.
+- READ by render: the back room's wide — the frame under "I knew Nate
+  Dean", "Yours. Bench behind you", "She sat with her hands in her lap" —
+  was two walls of shelves from the doorway. No bench, no chairs.
+  `insert workbench` ("He was at the workbench") looked straight down at a
+  box stool's seat. The room was 7.0 x 3.4 m.
+- **Rebuilt to the text.** "There was a chair. She sat. He unplugged the
+  soldering iron from the strip on the wall ... pulled a second chair over
+  from the corner, and sat" · "a folding metal one" · "The transformer on
+  the wall hummed" · "Bench behind you, third slot in the wooden box":
+  the room is 7.0 x 5.4 (ROOM_D 10); a free-standing double row of cedar
+  shelving with an aisle behind it; her FOLDING METAL CHAIR with its back
+  to the bench, Cale's chair facing her; THE WOODEN BOX on the bench (it
+  stood on its own table across the room); the transformer and the power
+  strip on the wall over the bench, the iron's plug pulled.
+- **Camera.** The back-room view stands at the west shelves looking east
+  (both chairs, the bench, the rows at frame left); `closeup lena` has the
+  bench and the box behind her, `closeup cale` the shelves; `insert
+  workbench` / `transformer` / `chair` re-authored; nate:16 ("His thumb
+  went still on the table") goes to the workbench — there is no table.
+- 601 → 741 parts.
+- Suite: one real failure, mine — the stick box was a solid block with a
+  lid and its three sticks pierced the lid (prop_overlap_audit, once I had
+  renamed them off the box's prefix for the shot audit). It is an open
+  box now, floor, walls and dividers, the sticks standing in it. The gates
+  that read this room were re-run after it, not the whole suite.
+- **Next draft.** The sticks are 10 cm boxes in rows: sleeves with spine
+  labels, gaps, one lying flat; the folding chair is dark against the
+  bench in the wide; the closet it came out of; a back door (he smokes
+  "on his back porch"); `closeup tem` is used on Cale's lines in three
+  scenes (a cue name left from another draft — check the speaker);
+  the dead `vol7_ch6_cale.json` wants removing or indexing (ask).
+
+**2026-11-11 · pass 336: Natalie's apartment, draft 6 — the room holds; six shots did not show what their lines say.**
+- Second of the next six sets (294 lines, nearly all at night). READ by
+  render on eighteen real lines: draft 5's plan (the futon facing the
+  window, the reading table, the record player in the corner) is right.
+  What failed is what the camera was given:
+- "Her apartment ... a nest woven from discarded dance shoes ... stacks of
+  books leaning at precarious Borgesian angles" played on a DOOR SLAB
+  filling the frame (`insert door` held from two lines before, from 0.6 m).
+  `insert door` stepped back to the door, the hooks and her shoes;
+  `insert books` is new (the leaning stacks, the stool, the dance shoes).
+- "She hung the uniform on the back of the bathroom door" — the same slab,
+  and no uniform anywhere. Built (maroon, cream collar, the name tag) on an
+  over-door hook on the face the room sees; `insert uniform` is new.
+- THE WINDOWSILL was never framed, though the Hanged Man "watches" from it
+  through both chapters: "She set it face-up on the windowsill" played on
+  a near-black floor. `insert sill` is new (the card, the herb teacups,
+  the window over them) and five lines are directed to it.
+- THE DUAL was a black cut-out in the night view (`insert tonearm`,
+  `record_player`, `platter`: seven lines): walnut plinth, aluminium
+  platter. Her phone "rang" as a black slab on a dark counter: its screen
+  is lit.
+- Her bedroom window 1.10 x 1.20 → 1.50 x 1.48, its curtains with it.
+- **Draft 7 targets.** The Hanged Man card is 10 cm on a 1.9 m sill — a
+  closer `insert card` variant for the sill lines; the streetlight
+  "flickering in patterns" has no fixture outside the W window; the
+  bathroom past its door is unbuilt (the uniform hangs on the room side);
+  `insert blinds` is a tight crop of one slat edge; the nest corner is
+  dark at night.
+
+**2026-11-10 · pass 335: WINDOWS, a second read at 1.36 m — Lena's, the Kowalski east window, the Henderson sink window.**
+- The tool's SMALL line (1.00 x 1.10) misses the windows that are merely
+  short. Read again for anything under 1.36 m tall in the sets with the
+  most lines: lena_apartment (948 lines) FRONT window 1.00 x 1.20 →
+  1.60 x 1.44 over the radiator, KITCHEN window 1.10 x 1.10 → 1.50 x 1.30
+  (to the upper cabinet); kowalski_kitchen's EAST window by the table
+  1.10 → 1.40 tall, sill 0.75; henderson_kitchen's SINK window 1.20 x
+  0.92 → 1.50 x 1.06 (the uppers step back 0.2 m each side). Five picture
+  rows moved (Lena's front window day / night, the Kowalski window x 3).
+- Looked at and LEFT: roberts_kitchen's sink window (set above the tile
+  band after a Deck note, "rack or window overlapping tile") and its
+  living window (the sofa and the painted panel hold it); nate_garage
+  (foam panels both sides); the bungalow and farmhouse sink windows
+  (0.1 - 0.2 m to gain).
+- Still short, by lines: salty_tome_interior's kitchenette window,
+  miller_kitchen / bianca_kitchen (one template: sink 1.15, east 1.25),
+  hans_bakery Win_W, pit_stop_interior's kitchen window, natalie's bed
+  window (with her pass), missing_link's four, the street sets' house
+  windows (new_auburn_road, meadowlark_circle: 1.42 x 1.12 on every lot).
+
+**2026-11-10 · pass 334: WINDOWS, the cabin (2,165 lines) and the safehouse bedroom.**
+- Six of the cabin's windows, each to what its wall allows: the KITCHEN
+  window 0.95 → 1.20 tall (to the loft deck above it; its outside casing
+  follows); SOUTH-WEST 1.00 → 1.50 tall, sill 0.80 ("the chair by the
+  south window"); WEST 1.00 x 1.00 → 1.20 x 1.15 (over the counter, under
+  the loft ledger); the EAST BEDROOM's 1.02 → 1.40 tall, sill 0.95 over
+  the bed ("the window above the bed gave her the gray-green of cedars");
+  the main room's EAST window 1.24 x 0.94 → 1.40 x 1.40, its curtains
+  with it; NORTH-EAST by the stove, sill 1.30 → 1.05. Twelve picture rows
+  (day and night) re-set to the new glass.
+- safehouse_bedroom's E window 0.80 x 1.10 → 1.30 x 1.44 (its head kept
+  under the picture rail).
+- The tool still counts 83 (25 sets): its SMALL line is 1.00 x 1.10 and
+  the cabin's loft, gable, shop and south-east windows are under it; the
+  six enlarged ones are over it now. Left in the cabin: the SOUTH-EAST window (the cedar
+  shelf over the desk runs ACROSS it at mid-height — a plan fault to
+  settle with the text first), the loft and gable windows (high, small on
+  purpose), Olaf's shop window; the cabin's porch build shows the old
+  sizes from outside.
+- Next on the list: roberts_kitchen (a sink window with its sill at 1.5 m),
+  bungalow, nate_garage, small_wood_farmhouse, lake_house, coach_k_bedroom.
+
+**2026-11-10 · pass 333: WINDOWS — "Look at windows, if they are too small." They were.**
+- The user, mid-pass. Measured first: `tools/audit/window_size_audit.py`
+  groups every window's frame parts and reports width, height, sill and
+  head (`--plan` also reads what stands under and beside each one and says
+  how far it can grow). **323 windows in 88 sets; 98 in 34 sets were under
+  a house window's size**, and the pattern is one thing: HEIGHT. The room
+  template cuts a 1.2 x 1.0 m window with its sill at 1.0 m — a kitchen
+  sink window — and it was in the bedrooms, the apartments, the garage. A
+  bedroom double-hung is about 1.5 m tall with its sill at 0.7.
+- **Enlarged this pass (ten sets, 98 → 84):** sam_bedroom 1.30 x 1.10 →
+  1.70 x 1.48; diego_bedroom 1.20 x 1.10 → 1.60 x 1.48; maya_bedroom N
+  1.20 x 1.00 → 1.60 x 1.30 (her headboard holds the sill; the fairy
+  lights and their light went above the head); jesse_bedroom N → 1.50 x
+  1.30, W 1.10 x 1.10 → 1.60 x 1.48; finn_apartment kitchen 1.10 x 1.00 →
+  1.50 x 1.25 (the sink holds the sill), S 0.90 x 0.95 → 1.50 x 1.48, N
+  1.30 x 1.10 → 1.70 x 1.48; henderson_garage 1.10 x 0.90 → 1.50 x 1.24
+  and 0.95 x 0.80 → 1.30 x 1.20; ben_bedroom 1.00 x 0.92 → 1.50 x 1.48;
+  kai_apartment 1.20 x 1.00 → 1.50 x 1.30; pit_stop_office 0.90 x 1.00 →
+  1.40 x 1.48; the lit kitchen window on the Henderson house front 0.90 x
+  1.05 → 1.10 x 1.25. Sills lowered wherever nothing stands under them.
+- **Pictures moved with their windows.** Nine roster rows (the user's
+  window pictures in Sam's, Diego's, Finn's and Kai's rooms) were re-set
+  to the new glass, centre and size; HeroArt never stretches, it shows the
+  picture's middle band where the shape changed.
+- Suite: two real failures, both from making windows bigger. (a) Sam's
+  curtains carry three picture rows too and grew with the window —
+  hero_art_placement_audit MISFIT; rows re-set. (b) Finn's S window, now
+  a real window, put open sky in the wide view's side bands
+  (wide_frame_audit --gate): Cape Perpetua stood 11 m high behind the
+  town; a 240 m headland fills the top of a south window, so it is 24 m
+  at 74 m now. The gates that read those rooms were re-run, not the suite.
+- **Draft targets (the rest of the list, by lines played).**
+  (1) **cabin_interior** — ten of its eleven windows are ~1.0 m tall under
+  a 3.4 m ceiling, 2,165 lines play there, and it carries 19 window
+  picture rows and 108 markers: a pass of its own, with renders. `--plan`
+  gives: EBed 1.60 x 1.09 → 1.60 x 1.58; Window_E 1.40 x 1.02 → 1.44 x
+  1.48; South_W 1.88 x 1.10 → 2.11 x 1.48; South_E, Shop, Kitchen and
+  North_E to 1.25 - 1.36 tall.
+  (2) roberts_kitchen (sink 0.94, living 1.10 tall), bungalow kitchen,
+  nate_garage (foam panels hold both), safehouse_bedroom E (0.80 wide),
+  coach_k_bedroom (curtained), small_wood_farmhouse and wagner_home
+  kitchens, lake_house, caldwell_kitchen_night, graustark's shotgun
+  windows (0.85 x 1.20: a shotgun house's are tall).
+  (3) Small on purpose, leave: portholes, the tugboat, the equipment
+  shed, new_orleans_office's AC sash and leaded window (read the text
+  first), basement windows.
+  (4) The thresholds flag only under 1.00 wide / 1.10 tall; a second read
+  at 1.30 tall would catch the 1.1 - 1.25 m living-room windows.
+  (5) Make the template's default a bedroom window so new rooms start right.
+
+**2026-11-10 · pass 332: Kowalski kitchen, draft 6 — the stairs the text climbs.**
+- First of the next six sets (296 lines). READ by render on eighteen real
+  lines: the kitchen and family room hold up; three things did not.
+- **"Nothing in the prose climbs a stair here"** (draft 5's note) is wrong.
+  "There's a bed downstairs ... Maya goes downstairs" and "He goes upstairs
+  to bed" (ch7), "She goes upstairs. The kitchen is full" (ch8, up from
+  the basement), "He kisses her cheek. He goes upstairs" (ch19) all played
+  on a kitchen wide. The hall was a 2.4 x 1.3 m stub behind a 1 m slot.
+  It is a STAIR HALL now (3.7 x 3.4) behind a 1.8 m cased opening: the
+  flight up climbing west along its back wall into a dark well (newel,
+  rail, a baluster a tread), THE BASEMENT DOOR under the flight's top,
+  ajar, a real flight going down beneath the upper one with a bulb at its
+  foot, the parents' bedroom door shut on the W wall, a runner, a light.
+  `insert stair` and `insert basement` are new and four lines are directed
+  to them. The hall photo's roster row moved with its wall.
+- **Four closeups were the same picture** (bill, person, person_b, ben all
+  look west over the table at the family room). `closeup door` is new for
+  "At the door he pauses" (the garage door, the boots, Bill's jacket);
+  `closeup gracie` looked at the bare S wall and now holds the counter and
+  the sink window; `insert garage` stood at 2.3 m looking down the door
+  and is a level view of the door corner.
+- The basement door took three tries: hinged west it hid its own opening;
+  hinged east and seen from the hall's far side the landing read as a
+  closet; the flight now starts inside the door's width, so the shot
+  shows the first step down into the dark. It still does not read
+  plainly as a staircase.
+- **Draft 7 targets.** (1) The S wall between the garage door and the hall
+  is 3 m of blank plaster in three shots; (2) `closeup person` /
+  `person_b` / `bill` still share one background — give Bill's the kitchen
+  run behind him; (3) ch8:5-8 (Maya waking in the basement) plays on the
+  kitchen: a basement bedroom is a set of its own; (4) "The garage is
+  open" (ch13:7) wants the driveway side; (5) upper cabinet doors, the
+  dish rack, the couch's throw (draft 5's list).
+
+**2026-11-10 · pass 331: Finn's apartment, draft 5 — the crow was in the wrong room; the radio, the closet, the town.**
+- Last of the backgrounds queue (307 lines over three views). READ by
+  render on eighteen real lines first:
+- **Every kitchen crow line cut to the bed.** "The crow was on the back of
+  the chair across from him" (ch5, ch9) is the kitchen; "the chair beside
+  the bed" (ch12, ch18) is the bedroom. One crow was built, by the bed.
+  `Kitchen_Crow` (and its hero-prop node) perches on the N kitchen chair;
+  the DAY view strips the bedroom bird, the NIGHT view strips the kitchen
+  one, the dusk view keeps both (no lens there sees the two at once), and
+  `insert crow` has day and dusk markers on the kitchen chair.
+- **The set's most-used closeup looked at a bare wall** (`closeup person`,
+  18 lines: the partition behind the table). THE RADIO — "He could hear the
+  radio going faintly through the door" (ch5), lost in draft 4's rebuild —
+  is back: a taped portable on a small console on that wall, its log
+  notebook, pencil, tape roll, batteries. The cap on its peg by the door.
+- **"His own wax canvas coat was on the hook"** (ch18) played on a bare
+  wall: there was no closet. Built east of the bedroom doorway, one leaf
+  open on the coat (the notebook's corner out of the right pocket), the
+  other shut on the rail; the dresser moved north, clear of the leaves.
+  `insert coat` is new and the line is directed to it.
+- **South.** "The kitchen window faced south. South was the direction of
+  Cape Perpetua ... the tower on the bluff ... The face was looking out at
+  the town" (ch12_kai) played on the bare partition; past the S window was
+  one flat roofline and a band of sea (the sea is west). Town roofs
+  stepping down, the bluff, the tower with its lit top floor, the cape;
+  `insert window` is new; ch12_kai:82 / :84 / :88 are directed (hexagon,
+  window, the bedroom).
+- `insert heater` looked at the heater's blank side from 1.3 m (a black
+  slab): re-authored on its grille and glow from across the corner.
+- **KNOT, left as it is.** The text has ONE kitchen window — it "faced
+  south" and he "stood at the kitchen window looking down at the alley".
+  The set has the sink window over the alley on the W wall and a S window
+  to the town, and since pass 203 the roster gives each its own picture
+  (day and night). Re-planning the compass would orphan four of the
+  user's pictures for no gain on screen.
+- 614 → 729 parts. support / overlap / furniture grammar / doorway /
+  window backing / walkway / marker aim: 0.
+- Suite: one real failure, mine — the closet's two leaves read to
+  placement_audit as free-standing wall slabs (I had renamed them off
+  "door" to quiet doorway_audit, which had flagged the dresser 0.47 m in
+  front of them: that one was real and the dresser moved). They are
+  `Closet_Wardrobe_Door_*` now, which both audits read as furniture
+  doors. The gates that read this room were re-run after it, not the
+  whole suite. The coat took three colours: anything under about a third
+  of the wall's light in linear terms is a black cut-out in the night view.
+- **Draft 6 targets.** (1) A PRE-DAWN twin of the night view for
+  ch12_morning: its five kitchen `insert crow` lines still cut to the
+  bedroom bird (the night view is also ch18_home, where "the crow was
+  still in the bedroom"); the twin needs the night window pictures' roster
+  rows too. (2) ch12_kai's six kitchen lines show the kitchen crow though
+  the bird "went to the back of the chair in the bedroom". (3) `insert
+  cedar` (ch18_home:17, in the bedroom, the cedar on his palm) shows the
+  kitchen desk. (4) The notebook to palm size (roster note). (5) A
+  bathroom door; the dish rack; the crates' contents; rain in the alley.
+  (6) Poster_W is an empty picture.
+
+**2026-11-10 · pass 330: Henderson kitchen, draft 5 — the front wall was a hole; the house around the kitchen.**
+- Fifth of the backgrounds queue (322 lines: ch7 the confession dinner,
+  ch20 the prints, ch22 after the Foxhole, ch23 the piano). READ by render
+  on twelve real lines first:
+- **The kitchen's front wall had a 2 m x 2 m open hole** (x -1..1) straight
+  onto the lawn and the houses across Magnolia. Establishing shots turned
+  south showed the street; `closeup person` ("Yeah, Mom. It is.") looked
+  out of it; `[shot:insert door~]` on "At seven oh-eight the basement door
+  opens" framed the hole's lintel, not the basement door. Three stub treads
+  under the front window were the stairs.
+- **The text has a house.** "He opens the front door quietly ... Jesse, at
+  the kitchen doorway" (ch22); "He goes upstairs to shower. He comes down"
+  (ch7); "The dining room has been, for fourteen years, the room where the
+  small table that holds the lamp lives" (ch23). The porch build's front is
+  flat: the door, the kitchen window east of it. So the S wall is CLOSED
+  (the front window widened to 1.5 m, an oak sideboard, fruit, cookbooks on
+  the long wall; the guitar in the corner with its face to the room), and
+  the doorway is a cased opening in the W wall onto:
+  - **the front hall** (2.2 m clear, oak boards): the six-panel front door,
+    hooks and two coats, a full thirteen-riser stair up along the shared
+    wall into a dark well (ceiling cut for headroom, newel, rail, a baluster
+    a tread), a back door;
+  - **the dining room** across the hall (4.2 x 4.6, sage, carpet with
+    vacuum lanes): a brass chandelier hung where a table would stand and
+    nothing under it, the front window in curtains, and THE SMALL TABLE
+    WITH THE LAMP against the far wall, lit — on the line of sight from the
+    kitchen through both openings.
+- **Shots.** `insert door` re-authored on the basement door from the SE
+  corner, looking into the crack (the door got two sunk panels and a
+  lighter brown: it read as a black card in every low mood; the stair bulb
+  reaches the landing now). New `insert doorway` (ch20 "He goes to the
+  door. He turns.") and `closeup doorway` (ch22 "Jesse, at the kitchen
+  doorway") hold the doorway with the hall and the lamp past it;
+  `establish_c` ("He goes upstairs") is a wide from the fridge corner across
+  the table to the doorway. New `closeup eileen` (across the table) and
+  `closeup mrs_henderson` (at the sink) — both cues had no marker.
+  `insert table` stepped inside the room (it stood in the hole).
+- 636 → 918 parts. support / overlap / furniture grammar / doorway /
+  window backing / walkway / marker aim: 0.
+- **Audit.** `wide_frame_audit` counted a ray that landed on a STREET as
+  void (it skipped everything on the obstruction audit's PASSABLE list,
+  which names streets): a flat slab of 16 m² or more is ground now. 17
+  more views would clear; none is added to `wide_views.json` unseen.
+  `closeup jesse` turned from the front window to the sideboard and guitar
+  corner (the wider window put open sky in its side bands).
+- Suite: one real failure, mine — the fruit bowl's lathe was a deep hollow
+  and came out inside-out (winding_audit); a shallow dish now. The gates
+  that read this room were re-run after it (winding, support, overlap,
+  furniture grammar, marker aim, wide frame, perf), not the whole suite.
+- **Draft 6 targets.** (1) A second camera area for the hall
+  (`henderson_hall`: the stair from its foot, the front door from inside)
+  so "He goes upstairs" and "He opens the front door quietly" can be SEEN;
+  (2) the two house fronts do not agree in metres (porch build: kitchen
+  window 2.5 m east of the door; here 5.9 m) — re-plan the porch build's
+  front to this plan, with the dining window lit by the lamp; (3) hall
+  D2/D3 (wear at the door, outlets, the return-air grille, a runner on the
+  stair), the upstairs landing past the well; (4) the directional lights
+  have no shadows, so hall and dining are as bright as the kitchen: a
+  dimmer far room wants shadowed keys or per-room light masks; (5) the
+  Calendar is an empty picture; cabinet doors ajar; the coffee maker's
+  cord; (6) the living room ("Through the wall he can hear his parents in
+  the living room", ch23) is nowhere yet.
+
+**2026-11-10 · pass 329: Board Lords, draft 5 — daylight, a glass door, the office as a room, four shots that looked at nothing.**
+- Fourth of the backgrounds queue (598 lines in the shop, 66 in the office).
+  The plan agreed with the text; what the READ by render found did not:
+- **It was dusk at ten in the morning.** The set's ambient was a saturated
+  purple (0.62, 0.46, 0.74) at 0.75 under a purple fog, one of three ceiling
+  tubes had a light, and that one stood 0.3 m off its fixture: every
+  `day_bright` line played dim and violet. Ambient to a pale daylight, fog
+  thinned, a light per tube, two daylight spots through the front window and
+  the door. The set's purple stays in the Back light and the post tint.
+- **The glass door was a slab.** One 1.9 m box with a "glass" panel laid on
+  its face: the glass showed the slab, and a shop on Main had no Main in its
+  door. A glazed pair in a frame now (real alpha), Main Street through it;
+  the OPEN card, the taped note and the street-side CLOSED card sit on the
+  glass where they were (their art rows have not moved).
+- **The back office was a 1.9 x 1.4 m nook** behind a partition, with no
+  door, for a 66-line scene in which Finn sits at the desk, lays the hexagon
+  on it, and "Kai came in ... closed the door behind him ... sat down on the
+  box of bearings". It is a room (3.1 x 3.1) north of the shop through the
+  door that used to be "the alley door"; the alley door is in the office's
+  own N wall. The HEXAGON lay on the shop's counter: it is on Devon's desk.
+  A tool board, a parts shelf, a stock shelf behind the counter where the
+  nook was. Two full-height wall slivers were standing inside the old nook
+  (an infill hard-coded to y 7.0 from before the building was deepened).
+- **Shots.** `insert door` (four of its six lines are "the bell rang")
+  stopped below the header: it holds the bell now, and `insert bell` is new
+  (ch5_roy 16). `insert counter` sat 0.5 m off the floor behind the stool
+  looking at a wall — the counter was NAMED "Register", so the cue resolved
+  to the only part with the word in it, the stool. `insert deckwall` looked
+  37 degrees up at the ceiling grid. `insert bearings` (three shop lines
+  about customers buying bearings) showed Devon's cartons in the office:
+  there is a tray of boxed sets on the counter. `insert hexagon` follows the
+  hexagon. The truck is `Toyota_Truck` (it answered `closeup finn`).
+- **A director fix found here:** a preset that lives in a second area of a
+  set (the office, the bakery's back kitchen) rotated `[shot:establish]`
+  through the FIRST area's plain `shot_establish_b / _c`: "The back office
+  was the back office" played on the shop floor.
+  `Background3D.find_establish_marker` — such a preset takes its own
+  establishing markers or its preset vantage.
+- 862 → 1,002 parts, 180 draw calls.
+- **Draft 6 targets:** the kettle knot stands (ch5 "in the back room" / ch16
+  "from under the counter") — the user's call; D2 on the shop's walls (one
+  flat field behind the repair bench and above the deck wall), the drop-tile
+  ceiling (reads as an office); the office's window and the alley beyond its
+  door; the note and sign as readable cards; `shot_establish_b` and the
+  `main_street` preset on a Deck; the three kids on the parents' bench.
+
+**2026-11-10 · pass 328: the bakery, draft 6 — a PLAN pass (the main room, the front of it, the back kitchen).**
+- Third of the backgrounds queue (`lore/_BACKGROUND_STATUS_2026_11.md`): 695
+  lines on one preset called `hans_bakery_back_kitchen`, 664 of them at the
+  dining table. Read for the bones first (the pass-324 rule): the text has a
+  MAIN ROOM ("three long tables: the worktable, the cooling rack table, and
+  the dining table"), whose back door and FRONT are both in it ("the bell
+  rang at the front of the bakery ... She walked to the front of the room.
+  Greta came out from behind the front counter ... went to the door ... He
+  looked across the room at the ten at the table"), a kettle with "Hans's
+  wedding-photo on the wall behind her", a kitchenette sink — and a BACK
+  KITCHEN next door ("Per came in from the back kitchen"; "on the bench in
+  the back kitchen"; "at the floured board ... Hans was at the stove. He had
+  two trays out of the oven"; the coat's peg and "the bench by the door").
+  The set had one room with the dining table and the ovens in it and the
+  front of house behind a wall with a pass window.
+- **Built** (`build_hans_bakery_back_kitchen.py`, 870 → 1,140 parts, 104
+  draw calls): the south wall and its pass window are gone — the room runs
+  from the street wall (the belled door on the table's axis, the front
+  window as the roster's picture, the front counter with its case of "two
+  loaves of the rye and the country and twelve Sunday rolls", bread shelves,
+  a waiting bench) under a header to the kitchenette wall (the sink, the
+  kettle on a sideboard under the wedding photograph, the doorway). The
+  third long table (the cooling rack table) on the E wall; the worktable is
+  draft 5's baker's bench. THE BACK KITCHEN is a room (5.4 x 4.8): the deck
+  oven, proofer, mixer, speed rack, flour and the door bench moved into it
+  by `shifted()`, plus the stove, the island (the floured board, the two
+  trays), a steel counter. New preset `hans_bakery_ovens` (ch10's 31 lines).
+- **Shots:** `[shot:insert box]` (8 uses) aimed at Per's box on the door
+  bench while its lines are about the box on the TABLE — there is one now.
+  `insert sill` aimed at the pass window's sill; the line is at the Hemlock
+  window. `insert bakery_light` played an interior shade for "the bakery's
+  back-kitchen light was on" (seen from the street) and for the BELL — now
+  `insert back_light` (the wall-pack over the back door, from the lot) and
+  `insert bell`. New: `insert counter`, `insert kettle`, `insert photo`,
+  and the back kitchen's four. Five scene lines re-directed.
+- Both views pass the wide-frame read and take the panorama.
+- **To generate:** `hans_bakery_wedding_photo` (the photograph: Greta's
+  brown eyes, forty-five years married; the church and clothes are
+  proposed). `hans_bakery_front_window` is unchanged and still outstanding.
+- **Draft 7 targets:** the front end's D2/D3 (price rail, till cord, wear
+  along the counter, the window's display ledge); the back kitchen's D2–D4
+  and a window; the loft stair ("He came down at five-thirty"); the
+  kitchenette as a real unit; lathed scored loaves; `Calendar` and
+  `Poster_E` are empty pictures; a Deck read of `shot_establish_b` (the
+  whole length of the room to the street door) and of `shot_insert_back_light`
+  (the hemlock's canopy fills its right edge); `closeup greta` at the
+  counter and `closeup roy` at the door.
+
+**2026-11-10 · pass 327: "Keep digging." — the options under the pause menu, the riverboat kept whole, Frasier to the left, the build that says which it is.**
+- The user, on pass 326: "That wasn't what caused my glitch. Keep digging.
+  It types outside the box and then moved the too long word to the next
+  line. That wasnt what the model looked like. It used to be a functional
+  model. Text box still obstructing art, so maybe direct and move Frasier to
+  the left. Still looks exploded".
+- **The menu glitch** (`VnMenuFlowProbe`, a REAL mouse: MENU, SETTINGS, an
+  option, ✕, RESUME, Escape). SETTINGS and MUSIC PLAYER opened UNDER the
+  pause menu (z 101 under 120) while, later in the tree, they took every
+  click; Escape closed the pause menu, un-paused the story and left the
+  options over it (the user's own screenshot: the options over a line still
+  typing). Both panels rise over whatever is up when they open; Escape
+  closes them first. Pass 326's `VnOptionsProbe` called the open functions
+  and emitted `pressed` itself and so saw none of it — the lesson of pass
+  319 (press the actual button) learned a second time.
+- **The riverboat.** It was a working model until 2026-10-27, when the
+  reducer gained a fallback that forced an uncuttable model to its budget.
+  Pass 326 replaced that fallback with a rebuild — a different model, by
+  default. Now a model the locked cut cannot bring to budget KEEPS ITS
+  SHAPE (over_budget, `.kept.json`, maps held at 2048); the rebuild is only
+  for `slim --rebuild` or a cut in shards.
+- **The typing.** `VnRevealTest` compares every typing frame pixel by pixel
+  with the finished line — the box alone at each column, and the real
+  engine flow (set and cast hidden) — on Godot 4.6 and 4.7.2, ultrawide: no
+  word moves. Every first "finding" was the test's own (THE TRIP's glow,
+  the cursor, the name plate's pop, a window still resizing, a portrait's
+  step-back tween). So the fix of pass 326 holds wherever it can be run;
+  whether it is RUNNING on the user's machine was not knowable — hence:
+- **Which build.** `ScreenMgr.build_stamp()` (commit + last pull, read from
+  .git) in Settings under SCREEN SIZE and in the log; `play.sh` prints the
+  build and is loud about a half-finished pull, conflicts, or a checkout
+  behind the server.
+- **Direction: the lone figure's flank.** A lone figure over a 3D set always
+  stood RIGHT, so the text always took the picture's lower LEFT.
+  `resources/vn/portrait_sides.json` names the views where the figure
+  stands left (text lower right); the warehouse is the first. CharLayer
+  `lone_side`, set by GameEngine with `bg_is_3d`.
+- **Later the same pass** (the user: "Continue"):
+  - `VnRevealTest` across every text box (vols 1–7: standard, terminal,
+    paper, cream) and TEXT SIZE 0.82 / 1.0 / 1.3, with an italic line and a
+    named speaker: 0 findings. (A paper or cream box is dark ink on a light
+    plate; the test reads those now.)
+  - `VnMenuFlowProbe --main 1`: the main menu's SETTINGS, MUSIC PLAYER and
+    GALLERY open on top and take their own clicks; Escape closes the first
+    two and now the save panel. The GALLERY keeps its ✕ only — it hosts
+    games and viewers that take Escape themselves.
+  - `portrait_side_audit.py`: ADVICE for the hand-written flanks (it reads
+    the set's boxes through each view's text and figure zones). It writes
+    nothing: most of the cast's models are not in a checkout, so its calls
+    could not be checked against pictures. It agrees with the user on the
+    warehouse (left 1.32 / right 1.38) and is confident about the garage
+    (0.52 / 1.07) — a candidate for the user's eye. `--check` is a gate.
+  - seen while testing: with NO figure up, narration is a centred 980 px
+    column — in the garage it sits on the drum kit. Draft 3: narration with
+    nobody on screen takes a side column too, the side the view directs.
+- **Draft 2 targets:**
+  - the user reads the build line and the riverboat after
+    `slim steamboat_model --force`; if the typing still breaks on a build
+    that carries pass 326, the stamp says so and the cause is on that
+    machine (settings.cfg, text scale, the Godot build) — ask for those.
+  - the lone figure's flank chosen by the PICTURE: project the set's art
+    rows and hero props through each view's camera and keep the text off
+    them (a generated table under the hand-written one); decided when the
+    shot lands, not when the `show` runs (the show precedes its closeup).
+  - `VnMenuFlowProbe` for the main menu's overlays and the MUSIC PLAYER;
+    a pad's B button through the same flow.
+  - the pause menu's settings as a page of the pause menu, not a second
+    panel over it.
+
+**2026-11-10 · pass 326: the text box that broke on screen, auto-play that stopped, the options that wiped the line, the riverboat in shards.**
+- Four reports in one evening, each with a cause that was in the code or the
+  file and none in the place first looked:
+- **"text is partially rendering outside the background box on the right
+  before it continues to the next line" / "make the text work. don't break
+  it on screen like this."** Three causes. (1) The typewriter set the body
+  to the typed SUBSTRING each tick, so a half-typed word fitted on the upper
+  line, ran past the plate (sized to the whole line), then dropped. THE
+  REVEAL: the body holds the whole line and shows it with
+  `visible_characters` (counted after shaping). (2) `_anchor_to` SLID the
+  column to its place over 0.25 s while `_fit_body_size` had already fitted
+  the font at the old, wider column; the passage then wrapped to a line more
+  than the box holds (the user's screenshot: a fourth line cut off at the
+  screen edge). The column is in place before the first character. (3) the
+  box was a fixed 31 % of the screen: three lines at reading size. A long
+  passage now gets a taller box (up to 46 %) before its type shrinks.
+  Typing also follows the clock, not the frame rate (one character a frame
+  was the ceiling: FAST could not beat 16.7 ms).
+- **"auto-play isn't working ... it's taking a long time between
+  continuing."** A title card with no duration of its own waited for a key
+  for ever: auto-play stopped at every "A chirp". The pause after a line was
+  2.2 – 7 s counted from the END of the typing; AUTO ADVANCE ran a second
+  clock from the START of the line that only snapped the typing shut. One
+  pause now (GameEngine `_auto_hold`): AUTO ADVANCE's seconds when set, else
+  a reading pace for the whole line less the time it took to type; a voiced
+  line turns 0.7 s after its voice, and a voice that never reports its end
+  cannot hold the page (`AudioMgr.voice_time_left`). AUTO ADVANCE alone now
+  turns pages too and leaves the choices to the reader.
+- **"making choices in the menu still breaks the game."** Two breaks, each
+  reproduced by a probe that does what a reader does. (1) THE CHOICE MENU:
+  its column hung from the screen's centre DOWNWARD (top at mid-screen), so
+  every option pushed the list toward the bottom edge. Five reached it; the
+  hubs have 7, 10, 13, 21 and 31. `VnChoiceProbe` lays out all 163 choices
+  and clicks the first and last option of each: 98 findings before. Now the
+  column grows both ways from the centre and the list is fitted
+  (`_fit_options`: reading size → tighter → two columns → scroll); a long
+  option wraps instead of widening the column off the right edge. 0
+  findings, none scroll. (2) THE OPTIONS: `VnOptionsProbe` presses every
+  option over a line — TEXT SIZE rebuilt the text box EMPTY and the line
+  vanished until the next page. The rebuilt box takes the line back; a
+  resize under a line re-places and re-fits it. Found on the way: `VnPortraitDebugOverlay`, hidden, rebuilt its whole
+  panel twice a second for the length of every scene and threw a script
+  error on each pass when a portrait shader had an unwritten uniform.
+- **"riverboat model still broken looking. thought this was fixed."** It was
+  never the renderer. Pass 318 gave props a "renderer steps back" treatment
+  tested on a different model; the steamboat's FILE was in shards:
+  `slim_model.py`'s fallback (seams released, collapse anyway) had cut the
+  106 MB original to 10,000 triangles in 2,884 loose pieces, 68 % of edges
+  open. Fetched the game copy read-only from the user's Drive to see it.
+  THE REBUILD replaces that fallback: weld, fuse into one skin when it is a
+  pile of parts, cut, NEW texture coordinates, colour / metal-roughness / a
+  normal map baked from the original. `meshy_integrity.py` (no Blender)
+  measures loose pieces and open edges; `slim` re-cuts a shattered model
+  from its original (fetched from the Drive when the machine lacks it),
+  never takes a shattered file for an original, never installs a shattered
+  cut. Tested on a stand-in with every triangle its own UV island (the old
+  cut loses the hull; the new one is whole, 0 % open) — NOT on the real
+  original (106 MB, over the connector's limit) and only on Blender 4.2.
+- **Draft 2 targets:**
+  - the user re-cuts the steamboat (`meshy_pipeline.py slim`) and looks at
+    it in the warehouse; if Blender 5 rejects a call in the rebuild, fix it
+    from the message. Then `meshy_integrity.py` over every installed model.
+  - rebuild: the last black specks (texels under deck clutter), a cage from
+    the low mesh's own normals, a per-part budget so small parts keep shape.
+  - text: the plate's own grow-with-the-box motion on a long passage; the
+    speaker name on a grown box against a portrait's chin; `VnTypeTest` in
+    the suite (it needs a renderer-free canvas wider than 16:9).
+  - auto-play: an AUTO PACE option (slower / reading / brisk) in place of
+    the two rows; a voiced passage whose pages run ahead of the voice.
+  - choices: column-major numbering in two columns (1–16 down the left),
+    keys for options past 9, the scrim across the whole screen (it covers
+    the middle 80 % × 70 % only), `VnChoiceProbe` on a wide canvas.
+
+**2026-11-10 · pass 325: the Miller house draft 3 — the mudroom, the stair, the closet, the porch.**
+- Second of the backgrounds queue (800 lines as miller_kitchen, 259 as
+  bianca_kitchen_morning: one build). Read for the bones first (the pass-324
+  rule). The text has: "He goes to the mudroom. Sam hears him put on his
+  uniform. Sam hears him leave through the garage. The garage door motor
+  hums" (ch4); "He comes downstairs at 07:14" / "feet on the floor above";
+  "the album in the hall closet" (ch5); "puts it in the drying rack next to
+  her father's mug" (ch3); "Bianca is at the back porch with the wicker
+  chair" (ch15). The house had no mudroom and a garage across a drive, a
+  stair of nine risers that stopped 1.7 m up under a flat ceiling (a level
+  handrail, balusters of negative height), no closet, no rack, and a back
+  door whose window was a grey pane on a solid slab.
+- **Built** (`_props/miller_kitchen.py`, both locales; 719 → 862 parts): the
+  mudroom through a cased doorway in the E wall — tile, the bench, the hooks
+  with his uniform shirt and duty belt, his boots, the door to the garage
+  straight ahead, its own light; the garage attached on the street side;
+  fifteen risers to the floor above with a raked rail and a dark well; the
+  hall closet under the upper flight; the drying rack (her bowl and his mug
+  in the family mornings); the back door as stiles, rails and clear glass;
+  the porch slab and the wicker chair; the side yard to a fence and the
+  neighbour's wall.
+- **Draft 4 targets** (in the module's docstring): the upstairs landing; the
+  garage behind its door (ch1); the front door's glass and a porch (ch22);
+  the family room's evening practicals; the D2 pass; the sideboard photos
+  as upright frames; a mudroom window; a marker for the mudroom doorway
+  ("He goes to the mudroom") and one up the stair.
+
 **2026-11-10 · pass 324: lena_apartment draft 8 — what the text names and the room lacked, and her walls.**
 - First of the backgrounds queue (941 lines on 645 parts). Read from the
   twenty scenes that play there, not from the builder. The room had no

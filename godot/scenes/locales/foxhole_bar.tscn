@@ -210,7 +210,7 @@ shadow_enabled = false
 position = Vector3(-4.150, 3.000, -12.100)
 rotation = Vector3(-0.3478, -1.2240, 0)
 light_color = Color(0.62, 0.26, 0.86, 1)
-light_energy = 8.0
+light_energy = 12.0
 spot_range = 12.00
 spot_angle = 40.0
 shadow_enabled = false
@@ -219,7 +219,7 @@ shadow_enabled = false
 position = Vector3(4.150, 3.000, -12.100)
 rotation = Vector3(-0.3478, 1.2240, 0)
 light_color = Color(0.26, 0.55, 0.96, 1)
-light_energy = 8.0
+light_energy = 12.0
 spot_range = 12.00
 spot_angle = 40.0
 shadow_enabled = false
@@ -228,7 +228,7 @@ shadow_enabled = false
 position = Vector3(-4.150, 3.800, -12.100)
 rotation = Vector3(-0.7645, -1.9068, 0)
 light_color = Color(0.86, 0.62, 0.22, 1)
-light_energy = 5.0
+light_energy = 9.0
 spot_range = 12.00
 spot_angle = 40.0
 shadow_enabled = false
@@ -237,7 +237,7 @@ shadow_enabled = false
 position = Vector3(4.150, 2.000, -12.100)
 rotation = Vector3(-0.2437, 0.8999, 0)
 light_color = Color(0.86, 0.26, 0.60, 1)
-light_energy = 5.0
+light_energy = 9.0
 spot_range = 10.00
 spot_angle = 30.0
 shadow_enabled = false
@@ -246,7 +246,7 @@ shadow_enabled = false
 position = Vector3(-0.550, 3.700, -12.150)
 rotation = Vector3(-1.2056, -0.4825, 0)
 light_color = Color(1.00, 0.86, 0.66, 1)
-light_energy = 6.0
+light_energy = 9.0
 spot_range = 8.00
 spot_angle = 30.0
 shadow_enabled = false
@@ -255,9 +255,57 @@ shadow_enabled = false
 position = Vector3(0.550, 3.700, -12.150)
 rotation = Vector3(-1.0815, -0.0303, 0)
 light_color = Color(0.96, 0.70, 0.52, 1)
-light_energy = 5.0
+light_energy = 8.0
 spot_range = 8.00
 spot_angle = 30.0
+shadow_enabled = false
+
+; (pass 342) the other two of the six tower fixtures, and two cans on the lip pipe
+; washing the backdrop: the stage read small and dim purple from the back wall
+[node name="Truss_0_LED_0_Practical" type="SpotLight3D" parent="."]
+position = Vector3(-4.150, 2.000, -12.100)
+rotation = Vector3(-0.2437, -0.8999, 0)
+light_color = Color(0.30, 0.40, 0.98, 1)
+light_energy = 9.0
+spot_range = 10.00
+spot_angle = 30.0
+shadow_enabled = false
+
+[node name="Truss_1_LED_2_Practical" type="SpotLight3D" parent="."]
+position = Vector3(4.150, 3.800, -12.100)
+rotation = Vector3(-0.7645, 1.9068, 0)
+light_color = Color(0.78, 0.26, 0.90, 1)
+light_energy = 9.0
+spot_range = 12.00
+spot_angle = 40.0
+shadow_enabled = false
+
+[node name="Par_Light_0_Practical" type="SpotLight3D" parent="."]
+position = Vector3(-2.750, 3.700, -12.200)
+rotation = Vector3(-0.4850, 0.0, 0)
+light_color = Color(0.46, 0.24, 0.92, 1)
+light_energy = 6.0
+spot_range = 7.00
+spot_angle = 38.0
+shadow_enabled = false
+
+[node name="Par_Light_5_Practical" type="SpotLight3D" parent="."]
+position = Vector3(2.750, 3.700, -12.200)
+rotation = Vector3(-0.4850, 0.0, 0)
+light_color = Color(0.30, 0.30, 0.96, 1)
+light_energy = 6.0
+spot_range = 7.00
+spot_angle = 38.0
+shadow_enabled = false
+
+; (pass 342) the board's own glow — the console's meters and the clip-on desk lamp a
+; sound man keeps on the board; "Ricky drinks Topo Chico from the cooler under the board"
+; rendered the desk as a black slab
+[node name="FOH_Console_Practical" type="OmniLight3D" parent="."]
+position = Vector3(2.600, 1.550, -6.500)
+light_color = Color(1.00, 0.84, 0.62, 1)
+light_energy = 2.60
+omni_range = 2.80
 shadow_enabled = false
 
 ; (pass 306) the exit sign over the entrance doors — the only light on that
@@ -274,7 +322,7 @@ shadow_enabled = false
 [node name="Entrance_Street_Spill" type="OmniLight3D" parent="."]
 position = Vector3(3.800, 1.900, 1.100)
 light_color = Color(1.0, 0.72, 0.42, 1)
-light_energy = 0.8
+light_energy = 1.4
 omni_range = 3.6
 shadow_enabled = false
 
@@ -463,7 +511,7 @@ metadata/fov = 40.0
 
 [node name="shot_insert_setlist" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.250, 1.400, -11.850)
-rotation = Vector3(-0.7964, 0.4636, 0)
+rotation = Vector3(-0.7965, 0.1289, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_closeup_person__foxhole_stage" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -478,16 +526,25 @@ metadata/fov = 48.0
 
 ; the DJ booth (vol6: "Chess winks at Jesse from the booth on her way to the first drop")
 [node name="shot_insert_booth__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(4.500, 1.650, -11.700)
-rotation = Vector3(-0.5397, -0.4964, 0.0)
-metadata/fov = 38.0
+position = Vector3(3.900, 1.650, -10.200)
+rotation = Vector3(-0.1660, -0.4330, 0.0)
+metadata/fov = 40.0
 
-; insert: the ENTRANCE doors (Jesse at the door) — not the restroom door the text pass found nearest
+; insert: the ENTRANCE doors (Jesse at the door), the street's sodium in their glass
+; (pass 342: closer — it read as the work light and the exit sign in the dark)
 [node name="shot_insert_door__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.500, 1.600, -5.000)
-rotation = Vector3(-0.0394, -2.8805, 0.0)
+position = Vector3(2.6, 1.6, -3.6)
+rotation = Vector3(-0.08, -2.817, 0.0)
 metadata/fov = 45.0
 
+
+; (pass 342) the room from the door: Jesse just inside the entrance, the floor and
+; the lit stage up the far end ("The room, when he steps inside" · "The lights are
+; doing — Jesse registers, standing at the door — a slow specific cycle")
+[node name="shot_insert_stage__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.600, 1.650, -0.900)
+rotation = Vector3(-0.0120, 0.2040, 0.0)
+metadata/fov = 55.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_bass__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -498,17 +555,134 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_cooler__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.749, 0.788, -5.791)
-rotation = Vector3(-0.2618, -0.2692, 0.0)
-metadata/fov = 35.0
+position = Vector3(3.9, 1.3, -4.7)
+rotation = Vector3(-0.33, 0.423, 0.0)
+metadata/fov = 45.0
 
 [node name="shot_insert_beer__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.263, 1.432, -1.855)
-rotation = Vector3(-0.2618, 1.0494, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.0, 1.55, -3.6)
+rotation = Vector3(-0.138, 2.176, 0.0)
+metadata/fov = 45.0
 
 ; insert: the stage-lip rail the kids stand at — not the bar's foot rail
 [node name="shot_insert_rail__foxhole_bar" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.350, -9.900)
 rotation = Vector3(-0.3554, 0.5555, 0.0)
 metadata/fov = 38.0
+
+; ══ SOUND CHECK (pass 375, vol 6 ch22 5:45): the frames of `foxhole_check` ══
+; "Nate is plugging the bass into the house DI": Nate at his rig, from the stage
+[node name="shot_insert_bass__foxhole_check" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 2.000, -12.900)
+rotation = Vector3(-0.3245, -0.9561, 0.0)
+metadata/fov = 46.0
+
+; "Chess is at the small DJ booth at the side of the stage with her laptop open and Ramón at her elbow"
+[node name="shot_insert_booth__foxhole_check" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.600, 1.650, -10.400)
+rotation = Vector3(-0.1957, -0.5376, 0.0)
+metadata/fov = 42.0
+
+; "Ricky drinks Topo Chico from the cooler under the board": the cooler, Ricky at the desk over it
+[node name="shot_insert_cooler__foxhole_check" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.900, 1.300, -4.700)
+rotation = Vector3(-0.3295, 0.4229, 0.0)
+metadata/fov = 45.0
+
+; ══ THE SET (pass 375, vol 6 ch22 9:00): the frames of `foxhole_show` ══
+; Em at the mic from Jesse's side of the stage, the room past her
+[node name="shot_closeup_person__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.300, 2.150, -12.450)
+rotation = Vector3(-0.0425, -1.3567, 0.0)
+metadata/fov = 45.0
+
+[node name="shot_closeup_person_b__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.300, 2.150, -12.450)
+rotation = Vector3(-0.0425, 1.3567, 0.0)
+metadata/fov = 45.0
+
+; "Carl counts off": from the back of the room, over a hundred heads to the lit stage
+[node name="shot_establish_b__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.800, 2.600, -3.200)
+rotation = Vector3(-0.0711, -0.0815, 0.0)
+metadata/fov = 62.0
+
+; "The room has stopped moving. The kid at the rail is still headbanging": the room from the west wall, the rail and the lip
+[node name="shot_establish_c__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 2.250, -8.600)
+rotation = Vector3(-0.1057, -1.1008, 0.0)
+metadata/fov = 60.0
+
+; "with a hundred and ten people in front of him": the view's own vantage, Jesse's, so a line can ask for it
+[node name="shot_establish_d__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.900, 2.350, -13.150)
+rotation = Vector3(-0.1122, -2.8177, 0.0)
+metadata/fov = 64.0
+
+; "At the front of the stage against the lip is one kid ... The kid is at the rail": from the stage, the room behind him
+[node name="shot_insert_kid__foxhole_show" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.950, -12.250)
+rotation = Vector3(-0.2604, 2.2997, 0.0)
+metadata/fov = 42.0
+
+; ══ CHESS'S SET (pass 375, vol 6 ch22 10:00): the frames of `foxhole_after` ══
+; at the bar's east end, along the bar to the bartender and the neon
+[node name="shot_closeup_person__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.650, -2.950)
+rotation = Vector3(-0.0360, 1.8070, 0.0)
+metadata/fov = 45.0
+
+[node name="shot_closeup_person_b__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.700, 1.650, -3.100)
+rotation = Vector3(-0.0340, -1.7415, 0.0)
+metadata/fov = 45.0
+
+; "Carl is at the front by the rail with two girls from Selma": from the back, over the room to the rail and the empty stage
+[node name="shot_establish_b__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.800, 2.600, -3.200)
+rotation = Vector3(-0.0711, -0.0815, 0.0)
+metadata/fov = 62.0
+
+; "Chess winks at Jesse from the booth" / "Em is at the booth talking to Chess": over the heads to the booth
+[node name="shot_insert_booth__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.900, 2.200, -10.400)
+rotation = Vector3(-0.3455, -0.4315, 0.0)
+metadata/fov = 42.0
+
+; "The bartender slides him the bottle. He drinks.": the bottle on the bar's east end
+[node name="shot_insert_beer__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.000, 1.550, -3.600)
+rotation = Vector3(-0.1383, 2.1763, 0.0)
+metadata/fov = 45.0
+
+; "The two of them are at a high-top to the left of the stage. The kid is gesturing."
+[node name="shot_insert_high_top__foxhole_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.200, 1.500, -9.000)
+rotation = Vector3(-0.1932, 1.1989, 0.0)
+metadata/fov = 50.0
+
+; (pass 375) "The house lights dim": a low blue wash over the floor in the two crowd views, so the
+; room is a hundred heads and shoulders and not a black field under the stage light
+[node name="House_Wash__fx_st" type="OmniLight3D" parent="."]
+position = Vector3(0.000, 4.000, -7.600)
+light_color = Color(0.36, 0.44, 0.82, 1)
+light_energy = 2.20
+shadow_enabled = false
+omni_range = 9.50
+omni_attenuation = 1.30
+
+; (pass 375) the bridge lyrics by Jesse's amp, for the sound-check view (the plain frame is 13 m
+; from that view's camera, by the show's)
+[node name="shot_insert_lyrics__foxhole_check" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.550, 1.450, -13.050)
+rotation = Vector3(-0.7448, -0.7086, 0)
+metadata/fov = 40.0
+
+; (pass 375) the beer sign's neon over the west wall's high-tops
+[node name="West_Wall_Neon_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-5.550, 2.300, -8.600)
+light_color = Color(1.0, 0.66, 0.42, 1)
+light_energy = 4.20
+shadow_enabled = false
+omni_range = 5.20
+omni_attenuation = 1.20

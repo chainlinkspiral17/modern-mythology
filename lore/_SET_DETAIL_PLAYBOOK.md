@@ -84,6 +84,127 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-11-15 · a home base's table is a TIMELINE: read it chapter by chapter, then twin the views (passes 397 - 401)
+
+- **What happened:** pass 396's rule, applied room by room, kept finding
+  the same thing: Finn's table (a plate, a stick, the wood at every
+  stage), the truck dash (a map that is "in his glove compartment"), Lena's
+  table and Tem's cabin table (the hexagon, three sticks, a package, eggs,
+  a disc-case, a headset — ~30 segments, everything at once). A room many
+  chapters return to accumulates each pass's "this chapter needs X".
+- **Rule:** for a room the story returns to, list its segments in order
+  and what the text puts on each surface (a reader agent with node
+  citations is fine; spot-check its quotes). Then one view per state with
+  `godot/tools/view_twin.py FROM TO --scenes file:node` — it copies the
+  preset, ambient, wide entry, rig, frames, picture skip lists and judged
+  frames the same way every time (each hand copy in 396-399 lost one) —
+  and tag the state's parts to it (a VIEW_GROUP when two views share one).
+  Put the rig on a group first (`cab_day`), so every twin keeps its hour.
+- Read a cue for what it MEANT before keeping its frame: ch1's
+  "charred_wood" lines were the wood stove; "insert stick" on a line about
+  playing one framed an empty table.
+
+### 2026-11-15 · one chapter's moment belongs to that chapter's VIEW, not to the set (pass 396)
+
+- **What happened:** the Hendersons' pot roast, the four place settings
+  and the table mug — vol 6 ch7's supper — stood on the kitchen table in
+  every chapter that uses the room (seven), among them ch20's morning
+  coffee over the contact prints. ch23 is the only other supper.
+- **Rule:** when dressing is for one moment (a meal, a delivery, a mess,
+  a car in the lot, a crowd), give it a view: tag the parts
+  (`__<view>`, or a VIEW_GROUP for several) and point those chapters'
+  `bg` at that view; everything else sees the room as it usually is.
+  Copy the view's ambient bed and panorama entry with it. Before dressing
+  a shared set, list the chapters that use it (`grep -l 3d:<view>`).
+- A frame whose subject is that moment's dressing moves to the view with
+  it (`shot_insert_fork__henderson_kitchen_supper`), or every other
+  chapter's gate sees a frame aimed at nothing.
+
+### 2026-11-15 · a prop the text describes is built from the text's words; a setting faces its diner (pass 387)
+
+- **The flyer:** the text gives its size, stock and ink ("Half-letter,
+  photocopied, two colors — black ink on a paper that is, today, a faded
+  mustard yellow") and where it ends up ("on the workbench"). The prop
+  was letter-size, cream, 2 cm thick, on the door jamb. Grep the chapter
+  for the prop's noun BEFORE modelling it: size, colour, material and
+  resting place are usually all there.
+- **Paper is 2 - 4 mm in this pipeline**, never 2 cm: a sheet with a
+  visible edge reads as a plate or a box in any raking frame.
+- **The table:** a loop that lays every place setting with the same
+  offset is right for one seat in four. A setting is laid from its
+  diner: fork to their left pointing up the table, cup above the plate
+  on their right. And a utensil that a close-up names needs its
+  silhouette (shoulder + tines), not a bar.
+
+### 2026-11-10 · a window is sized for its ROOM, not copied from the kitchen (pass 333)
+
+- **What happened.** The user: "Look at windows, if they are too small."
+  98 windows in 34 sets were — nearly all the same 1.2 x 1.0 m opening
+  with its sill at 1.0 m, the template's kitchen-sink window, in bedrooms,
+  apartments and a garage. Short windows high in a wall are a large part
+  of why a room reads as a box.
+- **Rules.**
+  1. Sizes to start from (clear opening): bedroom / living double-hung
+     1.5 - 1.8 wide x 1.45 - 1.5 tall, sill 0.70, head 2.15 - 2.2; over a
+     counter or sink the sill stays at the backsplash (1.05) and the
+     window grows UP and WIDE (1.5 x 1.25); a garage 1.3 - 1.5 x 1.2; a
+     picture window 2.0+ wide. Under a tall ceiling the head goes up with it.
+  2. `python3 godot/tools/audit/window_size_audit.py --plan <set>` before
+     cutting: it reads what stands under the sill (a headboard, a mini
+     fridge) and what hangs beside it, and gives the room it has.
+  3. A window moves with everything hung on it: curtains and rods, the
+     stool, string lights over its head, the practical light tied to
+     them, markers aimed at it — and the ROSTER'S PICTURE ROW (centre and
+     size; scratch `refit_rows.py`). An old-sized picture in a bigger
+     opening leaves a gap of nothing around it.
+  4. The exterior build of the same house gets the same window.
+
+### 2026-11-10 · the brief is a guess until the frames are read (Board Lords, pass 329)
+
+- **What happened.** The brief, written from the text and the builder's
+  docstring, said "the plan agrees; a detail pass; add the bell". The bell
+  was already there. The first contact sheet showed what the brief could
+  not: dusk lighting, an opaque glass door, an office too small to stand in,
+  and four shots framed on a ceiling, a wall, a stool and the wrong boxes.
+- **Rules.**
+  1. A pass starts with a contact sheet of the set's presets AND its most
+     used shots, on real lines. The brief is revised from that.
+  2. Name a part for what a line will call it. The counter was "Register":
+     `[shot:insert counter]` found the stool. A cue resolves to the NEAREST
+     part carrying its word — keep the word off hardware (the door's push
+     bar), off other rooms' props (Devon's bearings), off a character's
+     belongings (the truck).
+  3. A scene of two people in a room needs a room: a desk, a chair, where
+     the second one sits, a door to close, and a wall behind each of them
+     that is not bare. 1.9 x 1.4 m is a cupboard.
+  4. After moving a wall, look for what hung on it (six new decks were left
+     in mid-air) and for old patches built to hard-coded coordinates (two
+     wall slivers at the N wall's former line).
+
+### 2026-11-10 · when the text names two rooms, a detail pass on one is the wrong pass (the bakery, pass 328)
+
+- **What happened.** Five drafts had detailed a "back kitchen" — wear, wiring,
+  kit chairs, lathed bowls — in which a dining table for thirteen stood beside
+  a deck oven, with the shop behind a wall. The text has a main room (three
+  long tables, the front counter and the belled door at one end, the back
+  door at the other) and a back kitchen next to it. No amount of detail makes
+  the wrong plan right; `Build BIG` had already enlarged it once.
+- **Rules.**
+  1. Before a detail pass, list from the text every ROOM the scenes name and
+     which lines happen in which. A preset whose id names one room and whose
+     lines happen in another is a plan defect, however good the props.
+  2. A plan pass moves whole areas, not parts: `plan.shifted()` carries an
+     area's furniture, wear and wiring to its new room in one line.
+  3. A marker's name is a promise. `insert box` aimed at the wrong box,
+     `insert sill` at the wrong sill, `insert bakery_light` at a shade indoors
+     for a light seen from the street: after a plan pass run
+     `marker_aim_audit` and READ each cue's lines, not only its geometry.
+  4. A removed part can be another row's anchor: the canvas bag's art row
+     moved with its bench; the front window kept its pane's name, place and
+     size so the user's picture still fits. Grep the roster first.
+  5. A picture window gets a real hole in its wall even when a painting will
+     fill it (`window_backing_audit`).
+
 ### 2026-11-10 · lena_apartment draft 8 · the text has a floor plan in it: list the DOORS and the STORAGE first
 
 - **What happened:** eight drafts in, the apartment had no bathroom door,

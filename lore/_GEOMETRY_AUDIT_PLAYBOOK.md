@@ -158,6 +158,354 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-11-15 · inside shifted(), a number is in the OLD plan (pass 407)
+
+**What happened.** The bakery's bowl shelf ran 0.28 m across the back
+door's opening at 1.7 m from pass 69 on. Nothing saw it while the leaf
+stood open outside; pass 406's shut leaf brought the door's clearance
+check indoors and it reported `BowlShelf`. The first fix moved the shelf
+"north of the door" in the new 9 x 7.6 room's numbers. But the function
+runs inside `_in(SH_W)`: `ROOM_D` there is the old plan's 5.0 and the block
+is moved by (-1.5, +1.2). The shelf landed in the doorway again. The same
+check showed its bowls hanging 25 cm off a 10 cm board; no gate had read
+the shelf as their surface.
+
+**The rule.** Before moving a part, find the `with _in(...)` / `shifted()`
+block its function is called from, and work in that plan. Then read where
+it really landed from the recorder (`P.record_builder(...)`), never from
+the source line. A wall fixture is placed between the openings on its
+wall (window casing, door jambs), with the gap measured in the plan the
+part is built in.
+
+### 2026-11-15 · a cue word can name a part of another thing (pass 407)
+
+**What happened.** ch16's "[shot:insert ring]" sat on the line "The bell
+rang when he unlocked it". The set had a `shot_insert_ring` frame, aimed
+at the clothes rounder's `Rounder_Ring`. The aim, obstruction and
+blind-cue gates all passed: the frame saw a ring. The render showed a
+steel hoop over a rack of decks.
+
+**The rule.** A gate can confirm that a frame sees its subject word. It
+cannot confirm that the word means that thing in that line. Read the
+cue's own sentence for its verb and object ("rang" → the bell). When the
+word is a verb or a sound, cue the thing that makes it.
+
+### 2026-11-15 · a part never carries a character's name, not even in its tag (pass 404)
+
+**What happened.** Marina's grandfather's bowl was built as `Bowl_Marina`,
+then `Bowl_Lindholm`, tagged to the group `cab_marina`. Each time the aim
+gate sent `shot_closeup_marina` — her FACE frame — to the bowl, 133° off
+axis: close-up subjects are matched by name, a person's frame reads her
+surname as a synonym, and the matcher splits the `__group` suffix too.
+
+**The rule.** Name a thing for what it is or where it sits (`Bowl_Third`,
+`Box_Olaus` for a bowl's maker, `cab_third` for a group), never for a
+character the set has a face frame for — part name, family name or tag.
+
+### 2026-11-15 · a new shared prop module is invisible until the recorder runs it (pass 400)
+
+**What happened.** Pass 400 moved Finn's hexagon into a shared helper,
+`_props/charred_wood.py`, so five rooms build it one way. The obstruction
+gate at once called both hexagon close-ups "the cloth fills the frame": the
+recorder STUBS every `_props` module except the ones on
+locale_geometry_audit's real-module list (detail, creatures, figures,
+furniture …), and a stubbed `make_hexagon` records nothing — no subject for
+the close-up, no part for the overlap, sunk, buried or overhang gates.
+
+**The rule.** A new `_props` module that builds geometry goes on the
+real-module list in `install_stubs()` in the same commit. Check it the way
+pass 400 did: record the builder and print the helper's parts (a shared
+helper that records zero parts is stubbed). Once it ran for real, the
+overhang gate found Lena's hexagon hanging off her table's north edge — as
+it had for weeks under the old hand-built version.
+
+### 2026-11-15 · a height function only knows what is built before it is called (passes 393 - 394)
+
+- **What happened:** Harmony Creek's people were placed at `mesh_z()`,
+  the terrain, and stood inside their shop floors. `stand_z()` (terrain
+  or the slab over it) fixed the shop staff — and missed a clerk,
+  because her minimart is built AFTER `build_ambient_npcs()`; the
+  registry was empty there when she was placed. And the audit recorder
+  replaced the helper that registers slabs, so every gate measured the
+  cast at ground level until it learned to keep that side effect.
+- **Rules:** (1) things that stand ON the world are placed after the
+  world (people, cars and dressing go last in `main()`); (2) when a
+  builder helper has a side effect other code reads, the recorder that
+  replaces the helper must keep it (`_keep_slabs`); (3) "touches the
+  floor" is not "stands on the floor" — feet in a floor needed their own
+  question (`figure_floor_audit`), like flats (`buried_flat`) and thick
+  things (`sunk_thing`) before them.
+
+### 2026-11-15 · a part's view can come from its PARENT (pass 390)
+
+- **What happened:** buried_flat_audit held ten plank seams of the
+  pharmacy's Purgatory dock "inside" the parking lot. The dock exists
+  only in `drugstore_purgatory`, and that view strips the lot — but the
+  dock's parts carry no `__view` tag: the builder hangs every `Purg_*`
+  object under ONE empty named `Purgatory__drugstore_purgatory`, and
+  Background3D hides the empty (and its children) elsewhere.
+- **Fix:** `view_tags._parented()` reads builders for
+  `objects.new("<Name>__<views>", None)` followed by a
+  `name.startswith("<Prefix>")` loop; `owners()` gives an untagged part
+  with that prefix the empty's views. Every gate that asks "is this part
+  there?" now agrees with the engine for parented groups.
+- **Rule:** a finding on a part that "can't be there" in some view is a
+  view-tag question before it is a geometry one.
+
+### 2026-11-15 · the thick half: a thing standing IN the top it stands on (passes 388 - 389)
+
+- **What happened:** the Kwik Stop's hot case stood 7 cm inside its
+  counter (centred at 1.30 when the top's surface is 1.07); a phone lay
+  through its wall. Asked of every set, 42 loose things in 20 sets stood
+  1.5 - 6 cm into the table, counter or desk under them. Every gate passed
+  them: they touch their host (held), and prop_overlap asks named
+  dressing strictly inside.
+- **The reading (`sunk_thing_audit`):** both shapes exact (TRUE_BOXES /
+  Z_CYLS); the host a raised FURNITURE surface (name says top, counter,
+  desk, table, bench, shelf…; its top ≥ 0.30 m; at most 10 cm thick); the
+  thing loose (3 cm - 0.8 m tall, not a leg, post, panel, rail, clamp,
+  lip, sink or hob); SUNK when its underside is > 1.5 cm below the host's
+  top and its top is above it.
+- **Why furniture only:** the unscoped first try found 937, nearly all
+  construction joints — walls and columns built into floor slabs, chair
+  backs into seats, rods into racks — which are right. A positive list of
+  host names is narrower than a list of exemptions, and says what it asks.
+- **Rule (again, after 386):** a surface constant is a centre until the
+  builder says otherwise. Name it for what it is (`DSURF`, `cnt_surf`) at
+  the top of the block and put things ON it.
+
+### 2026-11-15 · a gate you nudged green has not looked at the frame (pass 387)
+
+- **What happened:** pass 386 lifted Nate's amps 2.4 cm onto the carpet;
+  `vantage_obstruction` then said the second amp stood between the lens
+  and the set order's tape. I lifted the sheet with its amp (right, it is
+  taped to it), three of the gate's five rays cleared the amp in front,
+  and the gate went green. The render showed the lower half of the sheet
+  behind that amp. It had been so before the pass too.
+- **Why:** the gate asked five rays at the subject cluster's CENTRE,
+  6 cm apart. A subject 28 cm tall whose top clears an obstacle passes.
+- **The reading:** `HALF HIDDEN` (inserts): each part of the subject
+  cluster is sampled across its own face (centre and four points 70% of
+  the way to its edges, on its two longest axes); 40% of the points
+  blocked by something that is not the subject, its mount or a thing
+  standing on it fails.
+- **Rule:** when a gate fails and a small move makes it pass, render the
+  frame before believing it. A pass bought with a nudge is the case the
+  gate's sample was too coarse to see.
+
+### 2026-11-15 · a thing inside a slab passes every contact gate; ask where its TOP is (pass 386)
+- Buried is the quietest fault there is: the part touches its host
+  (held), clips nothing it is not part of, and prop_overlap's `buried`
+  lets off anything sharing a face with its host — which a thing set on
+  the slab's underside does. 314 of them. Ask the plain question: is its
+  top above the top of what it lies on?
+- Read exact planes only. A recorded box is an AABB: a blanket, a blob,
+  a sloped road and a ring all "contain" what lies on them. The recorder
+  knows which parts are plain boxes (`TRUE_BOXES`) and upright cylinders
+  (`Z_CYLS`); judge only pairs of those. The first scan, without that,
+  said 1,487.
+- A hit is sometimes the HOST's fault: a "rail" or a "rim" modelled as a
+  solid disc lids everything inside it. Lifting the chips onto the lid
+  would have passed the gate and kept the leather table.
+- When a lift breaks a neighbour (the pot roast onto the napkin holder,
+  the grail off the landline's chain), that neighbour was wrong too.
+  Run overlap and support on every set a lift touches.
+
+### 2026-11-15 · "held" is not "on": touching a surface and resting on it are different questions (pass 384)
+- `support_audit` asks whether a thing is connected to the room. A
+  napkin dispenser with a third of its base on a table and two thirds in
+  the air is connected. `overhang_audit` asks the other question: is its
+  centre over what it rests on?
+- When the user names one thing, run the question over every set before
+  fixing the one: six booths had it, and five other props in five other
+  sets (among them a hero prop under a glass dome, floating off its
+  counter since it was built).
+- A layout written as offsets from a centre knows nothing of the edge.
+  Measure small things from the EDGE of what they stand on
+  (`end = half - 0.03`), and from its SURFACE — a `*_TOP_Z` constant is
+  as often the slab's centre as its top.
+- Prove a new gate on the fault that prompted it: put the old file back,
+  run the gate (13 hits), restore.
+
+### 2026-11-14 · a suite nobody can time grows until nobody runs it (pass 381)
+- The suite's log had no clock. One gate went from a few minutes to
+  forty as the crowd passes multiplied its boxes, and the only sign was
+  "the suite takes two hours now". `run_all_audits.sh` stamps every
+  header with `t+${SECONDS}s`; read the gaps after any pass that adds
+  geometry in bulk.
+- In a per-ray, per-box loop, nothing but arithmetic: name tests
+  (`IGNORE.search`, `PASSABLE.search`) belong in a list built once per
+  box list (`_solid`), keyed by the list's identity and length.
+- Prove a speed-up changes nothing: run the old file and the new one
+  with `--all` on several sets and `cmp` the output.
+
+### 2026-11-14 · a face gate reads per shell, and a baseline is a list to read, not a number to hold (pass 379)
+- `winding_audit` asked for the WHOLE mesh to be closed and its total
+  volume negative. Three blind spots, each large: a shell with only some
+  faces inward (2,804 parts — the total volume stays positive), a cone
+  (the collapsed tip's degenerate triangles read as open edges, so the
+  mesh was skipped), and an inward shell joined to a bigger outward one.
+  It now welds positions, splits each primitive into shells, drops
+  collapsed triangles, and reports two counts: wound inward, and "some
+  faces inward" (an edge both of whose triangles run it the same way).
+- Both counts are 0 everywhere and the baseline is empty. Keep it empty:
+  a new one means a builder exporting without
+  `turn_closed_meshes_outward()`, or a GLB that was not rebuilt.
+- The gate reads GLBs, so its answer is as old as the last rebuild. After
+  a helper change, rebuild every set before believing a zero.
+- A stand-in that answers anything hides code that asks. Under the dry
+  run's permissive `bpy`, `o.type != 'MESH'` was always true and
+  `o.get("inward")` always truthy: a step written against real objects
+  silently did nothing there. When a step reads objects, give the
+  stand-in real answers (`type`, `get`, `vertices`, `as_pointer`) and
+  check a count from it (`STATS["turned_meshes"]`).
+
+### 2026-11-14 · anything built straight on bpy is invisible until the stubs record it (pass 376)
+- The recorders stand in for `_props` helpers. A module that makes meshes
+  with `bpy.data.meshes.new` itself (human_sculpt) leaves nothing in
+  BOXES: thirty-odd people in three sets had never been in any gate's
+  list. `install_stubs` gives such a module a recorder of its own (a
+  person as legs, torso, head). When a builder imports a helper from
+  outside `_props`, check that something records what it makes.
+- The first run of a gate over newly recorded parts is a find list, not a
+  regression: eight figures had stood inside walls and a deck since they
+  were placed. Read each; they are real.
+- A face frame's subject is near the lens. A cue's name can match a part
+  across a 900 m set; closeups look within 30 m.
+
+### 2026-11-14 · a gate that passes on what it did not build has told you nothing (pass 375)
+- A new `_props` module that a builder CALLS INTO (a context manager, a
+  class, anything that is not a `make_*` recorder) must be on
+  `locale_geometry_audit.install_stubs`'s real-module list. Stubbed, it
+  raises inside the builder; the recorder keeps what was made before the
+  line and reports the set `partial` — and overlap, support and the frame
+  gates then pass on that part. The Foxhole "passed" with none of its
+  hundred figures.
+- So after adding parts, read the gate's own count: `clean (1233
+  objects)` for a room that had just gained 1,300 parts was the tell. A
+  `partial:` line in any gate's output is the first thing to fix, before
+  reading any other result.
+- One tube is one box to the gates: a mic cord from the capsule to the
+  back of the stage boxed in the singer's place. A cable that changes
+  direction is two parts (the drop, the run).
+
+### 2026-11-14 · "is this part there?" has one answer: view_tags (pass 374)
+- A part is in the views its name tags (`__<view>`), or a VIEW GROUP's
+  (`__st_gvab`, `Background3D.VIEW_GROUPS`), and leaves a view that strips
+  its prefix. Six audits each had their own half of that rule; all ask
+  `tools/audit/view_tags.py` now (`owners`, `in_view`, `never_together`).
+  A new gate that reads part names calls it, never `split("__")`.
+- A group tag that is not in the engine's table is not a tag: the part
+  would be in EVERY view. The builder that uses groups asserts each one
+  against Background3D.gd at build time.
+- Two more classes found by asking the question per view: parts that no
+  view shows together are not clips; a picture whose stand-in a view
+  strips hangs on nothing there unless the row's `not_presets` names the
+  view (STRIPPED) — the farmhouse's night ridges were laid in its day
+  view.
+- A helper that looks a part up BY NAME (vehicles._audit_body) must allow
+  for the tag on the end.
+
+### 2026-11-14 · "on the wall" is a number: a stand-in sunk in its host takes its picture with it (pass 373)
+- The Starfish Nebula was built at `wall_centre - 0.105` on a wall whose
+  face is at `- 0.12`: 1.5 cm inside the brick. Nothing reported it for
+  ten weeks — `buried()` reads only parts NAMED like a detail (poster,
+  sign, print ...), the placement audit compared the picture with a
+  stand-in that was sunk the same way, and COVERED starts 1 cm out.
+- The check that found it asks the renderer's question: does the quad's
+  own plane lie inside a solid that covers it (SUNK). Five sets had one.
+  When a class turns up by reading a frame, scan every set for it before
+  fixing the one.
+- A part's NAME decides whether the camera gates can see it: IGNORE skips
+  `ground` and `band` as terrain. A mural made of `Nebula_Ground` and
+  `Nebula_Band_*` was invisible to them, so a frame of the mural was
+  judged as a frame of bare wall — and passed or failed on the median
+  distance of five rays. Name a painted plane for what it is (Field,
+  Sweep, Tone), never for a word the gates read as land.
+- A gate that reads names must read them PER VIEW: a part tagged
+  `__<view>` is not in the other views. marker_aim matched a mug in the
+  alley's crowd views as the subject of the office's `closeup petra`.
+- AABBs lie about turned things: a figure's arm "pokes through" its waist
+  at 45 degrees. Thirty-six figures each turned to the face found it.
+
+### 2026-11-14 · a helper that knows its shape should tell the audits (pass 372)
+
+- **What happened.** `make_prism` is recorded as its bounding box. For a
+  wall or a kerb that is the shape; for a car's side profile it is a brick
+  as tall as the roof over the hood and the bed. Twice the brick decided
+  what could be in a set: a phone could not lie on a hood (pass 364,
+  deleted), an envelope could not be framed in a pickup's bed (pass 372).
+- **The rule.** When a kit helper builds a shape whose box is mostly air,
+  the HELPER records the honest boxes under the stubs (it knows its own
+  profile): `vehicles._audit_body` replaces the prism's entry with a low
+  box and a greenhouse box, as `_placed()` in the farmhouse builder already
+  rewrites recorded boxes. Do not teach each audit about cars.
+- **Check the whole repo after changing what a helper records.** The first
+  version ended the low box 5 cm short of the nose and started the
+  greenhouse after the rear glass: every bumper, grille, headlight and
+  rear window on a Y-aligned car "floated" (52 across two sets). support
+  and prop_overlap over all builders, before the suite.
+
+### 2026-11-14 · a floor on the HOST hid a whole class: sheets inside thin slabs (pass 371)
+
+- **What happened.** The Foxhole flyer "taped to the amp's grille" was a
+  4 mm box at y 5.835 inside a grille spanning 5.83..5.85. Every gate was
+  green for a month: `buried` took only hosts 8 cm thick or more; the
+  overlap pass skips parts under its depth floor; marker_aim found the
+  subject on axis; vantage_obstruction found nothing in FRONT of it (it
+  was inside the thing in front). The insert that cut to it showed an
+  amp.
+- **The rule.** When a check has a size floor, ask what lives under the
+  floor. Paper, labels, signs and decals are the thinnest parts in a set
+  and the ones the text points at. A thin part is placed by its FACE:
+  host face ± (its own half thickness + 1 mm), computed from the host's
+  box, never typed as a bare coordinate.
+- **Verify a widened gate both ways.** Feed it the old boxes (it must
+  fire) and the fixed ones (it must not) before trusting a zero.
+
+### 2026-11-11 · part names are read by FOUR tools: say what the part is, and nothing else (passes 331 - 338)
+
+- **What happened, four times in a week.** A closet's leaves named `*_Door_*`
+  were "blocked doorways" (doorway_audit); renamed `*_Leaf_*` they were
+  "free-standing wall slabs" (placement_audit). A uniform hanging on a door
+  "blocked" it until it carried the door's own prefix. Sticks renamed off
+  their box's prefix for the shot tool then "clipped" the box
+  (prop_overlap_audit). A bike named `MayaBike_*` took the `closeup maya`
+  cue and `marker_reaim.py` turned her closeup onto its handlebars.
+- **Rules.**
+  1. A thing that belongs to a host takes the host's PREFIX
+     (`Bath_Door_Uniform_*`, `StickBox_Stick_*`): the overlap and doorway
+     audits read a shared prefix as one assembly.
+  2. A furniture door is `*_Wardrobe_Door_*` / `*_Cabinet_Door_*`: "door"
+     keeps it out of the slab hunt, the furniture word out of the doorway hunt.
+  3. No character's name in a prop's name. `marker_reaim.py` without
+     `--tight` re-aims CLOSEUPS too: run it with `--tight`, or on a set
+     whose prop names you have read, and diff the .tscn afterwards.
+  4. A cue word matches at a word boundary (`_Stick_`, not `StickBox`):
+     name the part the line names.
+
+### 2026-11-10 · one audit's "passable" is not another's "nothing" (wide_frame_audit, pass 330)
+
+- **What happened.** A new wide in the Henderson kitchen was HELD on
+  ultrawide: "void 2 % → 8 %". The rays that "met nothing" landed in the
+  middle of Magnolia Street, through the front window.
+- **Cause.** `wide_frame_audit` borrowed `vantage_obstruction_audit`'s
+  PASSABLE list to skip glass. That list also names streets and roads —
+  right for "does anything stand in the lens's way", wrong for "did the
+  ray run off the set". Every view with a street beyond a window was
+  counting the street as void.
+- **Rules.**
+  1. A name list borrowed from another audit is re-read against THIS
+     audit's question before it is trusted. Here: a flat slab of 16 m² or
+     more is ground whatever it is called.
+  2. Before changing a set to satisfy a gate, dump the offending rays and
+     see where they land (`W.hit` per ray, print the ground point). The
+     first fix here was a far-ground slab that changed nothing, because
+     the miss was never past the far lawn.
+  3. Loosening a ray test changes what the whole list would clear (185 →
+     202 views pass): the gate re-reads only the views already listed, and
+     nothing is added to `wide_views.json` without a look at it wide.
+
 ### 2026-11-09 · a suite that stops at its first failure hides every gate after it (pass 314)
 
 - **What happened:** three art entries lost all their surfaces in pass 307,

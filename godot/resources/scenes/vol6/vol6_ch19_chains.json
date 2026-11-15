@@ -1187,7 +1187,7 @@
   },
   {
    "t": "narrate",
-   "text": "He kisses her cheek. He goes upstairs.",
+   "text": "[shot:insert stair]He kisses her cheek. He goes upstairs.",
    "voice": "assets/audio/voice/vol6_ch19_chains/205.mp3"
   },
   {
@@ -1268,7 +1268,7 @@
   },
   {
    "t": "narrate",
-   "text": "Eileen is asleep.",
+   "text": "[shot:insert sleeper]Eileen is asleep.",
    "voice": "assets/audio/voice/vol6_ch19_chains/222.mp3"
   },
   {
@@ -1318,7 +1318,7 @@
   },
   {
    "t": "narrate",
-   "text": "The cicadas, in the late August Texas night, are loud.",
+   "text": "[shot:insert curtain]The cicadas, in the late August Texas night, are loud.",
    "voice": "assets/audio/voice/vol6_ch19_chains/232.mp3"
   },
   {

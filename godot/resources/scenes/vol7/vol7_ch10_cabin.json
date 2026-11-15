@@ -6,7 +6,7 @@
   "title": "Wednesday — The Cabin",
   "nodes": [
     {
-      "src": "3d:hans_bakery_back_kitchen",
+      "src": "3d:hans_bakery_ovens",
       "t": "bg"
     },
     {
@@ -432,7 +432,7 @@
       "t": "hide"
     },
     {
-      "text": "The rain stayed steady through the second creek crossing. The road came up out of the alders into the Sitka stand.",
+      "text": "[shot:insert stones]The rain stayed steady through the second creek crossing. The road came up out of the alders into the Sitka stand.",
       "t": "narrate"
     },
     {
@@ -478,7 +478,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:cabin_interior_day",
+      "src": "3d:cabin_interior_day_sticks",
       "t": "bg"
     },
     {

@@ -75,6 +75,7 @@ import math as _m
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_chair, make_table, make_bed
+from _props.charred_wood import make_hexagon, make_charred_pieces
 from _props import palette as P
 from _props.geometry import (make_taper_cyl, clear_scene, make_box, make_cyl, make_lathe,
                              make_chamfer_box, make_tube, make_rot_box, make_prism, make_heightfield, make_blob, export_glb)
@@ -105,7 +106,7 @@ OLD_W = 6.0; OLD_D = 6.0
 # the stove, the south-west window widened to a pair.
 LOFT_Z = 2.30      # the loft deck's underside — "the cedar ceiling above the kitchen"
 ANNEX_CEIL = 2.60  # the east room's ceiling
-PAL_WALL = {"wall": (0.62, 0.46, 0.32, 1.0), "baseboard": (0.32, 0.22, 0.14, 1.0)}
+PAL_WALL = {"wall": (0.52, 0.42, 0.33, 1.0), "baseboard": (0.32, 0.22, 0.14, 1.0)}   # (pass 347) aged cedar ("the cedar wall of the cabin"); 0.62/0.46/0.32 read as orange paint
 COL_FLOOR = (0.42, 0.30, 0.20, 1.0); COL_SEAM = (0.22, 0.14, 0.10, 1.0)
 COL_WOOD = (0.42, 0.30, 0.18, 1.0)
 COL_WOOD_DK = (0.34, 0.24, 0.15, 1.0)
@@ -190,17 +191,17 @@ def build_shell():
                palette={"vinyl": COL_FLOOR, "seam": COL_SEAM}, style="plank")
     # (2026-10-07, window_backing_audit) the loop unrolled: Wall_E is cut
     # (draft 10) a window in the W wall NORTH of Olaf's shop (the shop abuts y 0.4..6.1)
-    make_wall_with_openings("Wall_W", (-ROOM_W/2.0, ROOM_D/2.0, 0), length=ROOM_D+0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(7.10, 1.55, 1.00, 1.00)])
-    make_wall_with_openings("Wall_E", (+ROOM_W/2.0, ROOM_D/2.0, 0), length=ROOM_D+0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=-1, openings=[(1.450, 1.750, 1.460, 1.020), (6.200, 1.600, 1.240, 0.940)])   # (draft 14: the bed window a third larger)   # (2026-10-09) the main room's E window with the stove corner (+2)
+    make_wall_with_openings("Wall_W", (-ROOM_W/2.0, ROOM_D/2.0, 0), length=ROOM_D+0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(7.10, 1.625, 1.20, 1.15)])
+    make_wall_with_openings("Wall_E", (+ROOM_W/2.0, ROOM_D/2.0, 0), length=ROOM_D+0.4, height=CEIL, axis='Y', palette=PAL_WALL, baseboard_face_sign=-1, openings=[(1.450, 1.650, 1.460, 1.400), (6.200, 1.650, 1.400, 1.400)])   # (draft 14: the bed window a third larger)   # (2026-10-09) the main room's E window with the stove corner (+2)
     # the N wall built round a REAL opening for the kitchen window
     # (2026-09-23: the wall was solid, so the crow "seen through the
     # glass" on the outside sill was never in any frame)
-    kw_x0, kw_x1, kw_z0, kw_z1 = -3.40, -1.80, 1.005, 1.955   # (draft 14: a pair, 1.60) (2026-10-09) with the kitchen, -1 m
+    kw_x0, kw_x1, kw_z0, kw_z1 = -3.40, -1.80, 1.005, 2.205   # (draft 14: a pair, 1.60) (2026-10-09) with the kitchen, -1 m
     wn_x0, wn_x1 = -(ROOM_W + 0.2) / 2.0, (ROOM_W + 0.4) / 2.0   # west end flush with Wall_W's outer face: Olaf's shop abuts it (2026-10-08)
     wcol = PAL_WALL["wall"]
     # (draft 10) the N wall east of the kitchen window is cut for a SECOND window
     # by the stove (x 1.40..2.50, z 1.30..2.30), between the antlers and the pipe
-    ne_x0, ne_x1, ne_z0, ne_z1 = 1.40, 2.50, 1.30, 2.30
+    ne_x0, ne_x1, ne_z0, ne_z1 = 1.40, 2.50, 1.05, 2.30   # 2026-11-10: sill 1.05 (was 1.30)
     make_box("Wall_N", ((kw_x1 + ne_x0) / 2.0, ROOM_D, CEIL / 2.0), (ne_x0 - kw_x1, 0.20, CEIL), wcol)
     make_box("Wall_N_E", ((ne_x1 + wn_x1) / 2.0, ROOM_D, CEIL / 2.0), (wn_x1 - ne_x1, 0.20, CEIL), wcol)
     make_box("Wall_N_E_Sill", ((ne_x0 + ne_x1) / 2.0, ROOM_D, ne_z0 / 2.0), (ne_x1 - ne_x0, 0.20, ne_z0), wcol)
@@ -217,7 +218,7 @@ def build_shell():
     make_box("Wall_N_Base", (0.0, ROOM_D - 0.106, 0.08), (ROOM_W + 0.4, 0.012, 0.16), PAL_WALL["baseboard"])
     # the outside sill the crow stands on
     make_box("Kitchen_Window_OutSill", ((kw_x0 + kw_x1) / 2.0, ROOM_D + 0.275, 1.04), (1.70, 0.35, 0.04), wcol)
-    make_wall_with_openings("Wall_S_W", (-(ROOM_W/4.0+0.5), 0.0, 0), length=ROOM_W/2.0-1.0, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(-2.000, 1.450, 1.700, 1.000)])   # (draft 10: a pair, 1.70) cut 2026-10-07 (window_backing_audit): the window was a pane on a solid wall
+    make_wall_with_openings("Wall_S_W", (-(ROOM_W/4.0+0.5), 0.0, 0), length=ROOM_W/2.0-1.0, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(-2.000, 1.550, 1.700, 1.500)])   # (draft 10: a pair, 1.70) cut 2026-10-07 (window_backing_audit): the window was a pane on a solid wall
     make_wall_with_openings("Wall_S_E", (+(ROOM_W/4.0+0.5), 0.0, 0), length=ROOM_W/2.0-1.0, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(2.250, 1.450, 0.950, 0.950)])   # (2026-10-09: with the east room's desk, +0.25) cut 2026-10-07 (window_backing_audit): the window was a pane on a solid wall
     make_box("Wall_S_AboveDoor", (0.0, 0.0, CEIL-0.45), (2.0, 0.20, 0.90), PAL_WALL["wall"])
     # (draft 10) no flat ceiling: the room is open to the roof — see
@@ -314,7 +315,7 @@ def build_kitchen():
     # see_through (2026-09-24): the crow on the OUTSIDE sill is the reason
     # this window exists, and the glass + warm pane render opaque — the
     # crow insert was filming a grey pane
-    make_window("Kitchen_Window", (-1.6, ROOM_D - 0.10, 1.48), width=1.60, height=0.95,
+    make_window("Kitchen_Window", (-1.6, ROOM_D - 0.10, 1.605), width=1.60, height=1.20,   # 2026-11-10: 1.20 tall, to the loft deck (was 0.95)
                 see_through=True)
     # …and the black rotary phone on a small table beside it
     make_box("Phone_Table", (-2.60, 5.35, 0.30), (0.45, 0.45, 0.60), COL_WOOD)
@@ -581,38 +582,84 @@ def build_table():
     cedar_dk = (0.44, 0.29, 0.18, 1.0)   # shadowed inside
     char = (0.20, 0.13, 0.09, 1.0)       # the heated-iron flame-mark
     top_z = 0.785
-    for bi, bx_off in enumerate((-0.22, +0.22)):
-        bx, by = tx + bx_off, ty - 0.06
-        pfx = "Bowl_%s" % ("Marit" if bi == 0 else "Substrate")
-        # Foot ring — a turned bowl sits on a small ring, not flat
-        make_cyl(f"{pfx}_Foot", (bx, by, top_z + 0.012),
-                 0.052, 0.024, cedar_dk, segments=14)
-        # The flame-mark, pressed into the base beside the foot
-        make_cyl(f"{pfx}_FlameMark", (bx, by, top_z + 0.003),
-                 0.026, 0.004, char, segments=8)
-        # Body: flares from foot to rim (the bowl silhouette)
-        make_taper_cyl(f"{pfx}_Body", (bx, by, top_z + 0.072),
-                       0.058, 0.115, 0.096, cedar_md, segments=16)
-        # THE SPIRAL, cut into the outside — three shallow relief
-        # bands at rising radius read as one turned spiral at
-        # insert distance ("the depth of the spiral was the same").
-        for si, (sz, sr) in enumerate(((0.040, 0.079), (0.072, 0.098),
-                                       (0.104, 0.114))):
-            make_cyl(f"{pfx}_Spiral_{si}", (bx, by, top_z + sz),
-                     sr, 0.007, cedar_dk, segments=16)
-        # Rim lip as a RING on the body's top, the hollow a darker disc
-        # inside it (2026-09-25: the rim was a solid disc and the hollow
-        # sat under it, inside the body — the bowls read as flat-topped
-        # cylinders and the water lay buried)
-        make_lathe(f"{pfx}_Rim", (bx, by, top_z + 0.120),
-                   [(0.104, 0.0), (0.122, 0.0), (0.122, 0.020), (0.104, 0.020), (0.104, 0.0)],
+    # (pass 404) THE BOWLS BY COUNT. The text adds and takes them chapter by
+    # chapter (node-cited reading, lore note in the roadmap):
+    #   ch11-ch13: Marit's and the substrate-bowl (+ Per's box)      cab_bowls
+    #   ch13 night: + Marina's grandfather's ("a rough triangle … Marit's
+    #     bowl in the middle. The substrate-bowl to the left. Marina's
+    #     grandfather's bowl now to the right") (+ Marina's box)     cab_third
+    #   ch14-ch17: the three; ch19-ch20: + Roy's (Olaus's), the cedar
+    #     bell-piece "beside the four bowls" and Brandon's notebook "beside
+    #     the cedar" (+ Roy's box)                                     cab_ch19
+    #   ch21 on: "The two remaining bowls — Lindholm-Marina's and
+    #     Eddvard's-by-Tem" and the bell-piece                         cab_late
+    # Each is cedar, "the size of two cupped hands", the spiral on the
+    # outside and the flame-mark on the base — but the substrate-bowl is "the
+    # size of his palm" (it stood here at Marit's size). The water in it was
+    # invented (no line puts water in a bowl).
+    def olaf_bowl(pfx, bx, by, tag, s=1.0, mark=True):
+        T_ = lambda nm: "%s_%s__%s" % (pfx, nm, tag)
+        make_cyl(T_("Foot"), (bx, by, top_z + 0.012 * s), 0.052 * s, 0.024 * s, cedar_dk, segments=14)
+        if mark:
+            make_cyl(T_("FlameMark"), (bx, by, top_z + 0.003), 0.026 * s, 0.004, char, segments=8)
+        make_taper_cyl(T_("Body"), (bx, by, top_z + 0.072 * s), 0.058 * s, 0.115 * s, 0.096 * s, cedar_md, segments=16)
+        for si, (sz, sr) in enumerate(((0.040, 0.079), (0.072, 0.098), (0.104, 0.114))):
+            make_cyl(T_("Spiral_%d" % si), (bx, by, top_z + sz * s), sr * s, 0.007 * s, cedar_dk, segments=16)
+        make_lathe(T_("Rim"), (bx, by, top_z + 0.120 * s),
+                   [(0.104 * s, 0.0), (0.122 * s, 0.0), (0.122 * s, 0.020 * s), (0.104 * s, 0.020 * s), (0.104 * s, 0.0)],
                    cedar_lt, segments=16)
-        make_cyl(f"{pfx}_Hollow", (bx, by, top_z + 0.121),
-                 0.104, 0.002, cedar_dk, segments=16)
-    # One bowl holds a little water from the wash; the other is dry —
-    # the difference the chapter turns on, stated in one highlight.
-    make_cyl("Bowl_Substrate_Water", (tx + 0.22, ty - 0.06, top_z + 0.124),
-             0.094, 0.004, (0.58, 0.62, 0.60, 0.85), segments=14)
+        make_cyl(T_("Hollow"), (bx, by, top_z + 0.121 * s), 0.104 * s, 0.002, cedar_dk, segments=16)
+
+    def eddvard_bowl(pfx, ex, ey, tag):
+        # Eddvard's: "the small cedar bowl" — smaller and plainer than Olaf's
+        make_cyl("%s_Foot__%s" % (pfx, tag), (ex, ey, top_z + 0.008), 0.036, 0.016, cedar_dk, segments=12)
+        make_taper_cyl("%s_Body__%s" % (pfx, tag), (ex, ey, top_z + 0.044), 0.042, 0.078, 0.056, cedar_md, segments=14)
+        make_lathe("%s_Rim__%s" % (pfx, tag), (ex, ey, top_z + 0.072),
+                   [(0.068, 0.0), (0.080, 0.0), (0.080, 0.012), (0.068, 0.012), (0.068, 0.0)], cedar_lt, segments=14)
+        make_cyl("%s_Hollow__%s" % (pfx, tag), (ex, ey, top_z + 0.073), 0.068, 0.002, cedar_dk, segments=14)
+
+    # From the room's camera, as the text lays them: "Marit's bowl on the
+    # right. The substrate-bowl on the left" (ch13); then "Marit's bowl in the
+    # middle. The substrate-bowl to the left. Marina's grandfather's bowl now
+    # to the right" — Marit's at the apex of the triangle; Roy's in front.
+    olaf_bowl("Bowl_Marit", tx, ty + 0.16, "cab_bowls")
+    olaf_bowl("Bowl_Substrate", tx - 0.24, ty - 0.06, "cab_bowls", s=0.62)
+    olaf_bowl("Bowl_Third", tx + 0.24, ty - 0.06, "cab_third")
+    olaf_bowl("Bowl_Olaus", tx, ty - 0.32, "cab_ch19")
+    # ch21 on: the two that stay, on the two front places
+    olaf_bowl("Bowl_Third_Late", tx + 0.24, ty - 0.06, "cab_late")
+    eddvard_bowl("Bowl_Eddvard_Late", tx - 0.24, ty - 0.06, "cab_late")
+    # (pass 402) EDDVARD'S BOWL, ch4's night only: "She took down the small
+    # cedar bowl from the shelf above the kerosene lamp and set it on the
+    # table where the wood had been" (the package's place, south-west).
+    eddvard_bowl("Bowl_Eddvard", tx - 0.45, ty - 0.55, "cabin_interior_eddvard")
+    # THE BELL-PIECE: "The size of his thumb. Cedar" — an open hand, "The
+    # palm was up", holding "a bell the size of a thimble" (ch18); "beside
+    # the four bowls" (ch19), "beside the two bowls" (ch21). cab_bell
+    bpx, bpy = tx + 0.30, ty + 0.22
+    make_box("Cedar_Bell_Palm__cab_bell", (bpx, bpy, top_z + 0.007), (0.030, 0.024, 0.014), cedar_lt)
+    for fi, fx in enumerate((-0.009, -0.003, 0.003, 0.009)):
+        make_box("Cedar_Bell_Finger_%d__cab_bell" % fi, (bpx + fx, bpy + 0.019, top_z + 0.006), (0.005, 0.016, 0.009), cedar_lt)
+    make_cyl("Cedar_Bell_Thimble__cab_bell", (bpx, bpy, top_z + 0.0185), 0.0065, 0.009, cedar_md, segments=8)
+    # BRANDON'S NOTEBOOK: "leather-bound, palm-sized", with its pencil,
+    # "beside the cedar" (ch19-20; Cale keeps it in ch21). cab_ch19
+    make_box("Brandon_Notebook__cab_ch19", (tx + 0.40, ty + 0.40, top_z + 0.009), (0.090, 0.130, 0.018), (0.30, 0.20, 0.13, 1.0))
+    make_box("Brandon_Notebook_Band__cab_ch19", (tx + 0.40, ty + 0.40, top_z + 0.0185), (0.091, 0.008, 0.001), (0.18, 0.12, 0.08, 1.0))
+    make_cyl("Brandon_Notebook_Pencil__cab_ch19", (tx + 0.46, ty + 0.40, top_z + 0.004), 0.0035, 0.15, (0.80, 0.62, 0.20, 1.0), axis='Y', segments=6)
+    # THE BOXES the bowls came in: Per's "about a foot long and six inches
+    # deep, with a hinged lid … a spiral carved into" it, "A pale stripe down
+    # one side" (ch10); Marina's "the size of Per's wooden box" (ch13); Roy's
+    # "the size of Per's box … a spiral carved into the lid" (ch17). Per's at
+    # his elbow at the head (ch13: "Per at the head, with the wooden box at
+    # his elbow"); each on its own chapters, in the same place.
+    for bxn, btag, stripe in (("Box_Per", "cabin_interior", True), ("Box_Third", "cabin_interior_hexagon", False),
+                              ("Box_Olaus", "cab_ch19", False)):
+        cx_, cy_ = tx - 0.52, ty + 0.30
+        make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.065), (0.30, 0.16, 0.130), cedar_md)
+        make_box("%s_Lid__%s" % (bxn, btag), (cx_, cy_, top_z + 0.139), (0.31, 0.17, 0.018), cedar_lt)
+        make_cyl("%s_Lid_Spiral__%s" % (bxn, btag), (cx_, cy_, top_z + 0.1485), 0.045, 0.001, cedar_dk, segments=14)
+        if stripe:
+            make_box("%s_Stripe__%s" % (bxn, btag), (cx_, cy_ - 0.0805, top_z + 0.065), (0.30, 0.001, 0.022), (0.84, 0.70, 0.52, 1.0))
 
     # Braided oval rug under the table
     for i, (rr, col) in enumerate([(1.6, (0.46, 0.30, 0.24, 1.0)),
@@ -652,8 +699,8 @@ def build_daybed():
     # Chair by the SOUTH window, main room ("The chair by the south
     # window" / "Finn on the floor by the south window")
     # anchored on the wall's room face, built toward the room (2026-09-23: the glass was inside the wall)
-    make_window("South_Window_W", (-2.0, 0.10, 1.45), width=1.70, height=1.00, room_dir=+1)   # (draft 10: a pair, was 1.10)
-    make_box("South_Window_W_Mullion", (-2.0, 0.155, 1.45), (0.06, 0.07, 1.00), COL_WOOD_DK)
+    make_window("South_Window_W", (-2.0, 0.10, 1.55), width=1.70, height=1.50, room_dir=+1)   # 2026-11-10 ("look at windows, if they are too small"): 1.50 tall, sill 0.80 (was 1.00)   # (draft 10: a pair, was 1.10)
+    make_box("South_Window_W_Mullion", (-2.0, 0.155, 1.55), (0.06, 0.07, 1.50), COL_WOOD_DK)
     make_chair("SWChair", -1.70, 0.95, yaw=3.1416, wood=COL_WOOD, w=0.44)
 
 
@@ -674,13 +721,14 @@ def build_east_room():
         # The window above the bed (E wall) — cedars beyond
         # on the wall's room face, glass in front of the frame (2026-09-24: frame and glass
         # were offset from the wall's CENTRE line — inside the wall, never visible)
-        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.75), (0.04, 1.60, 1.15), COL_WOOD_DK)
+        # (2026-11-10: 1.40 tall, sill 0.95 over the bed — it was 1.02 with its sill at 1.24)
+        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.65), (0.04, 1.60, 1.53), COL_WOOD_DK)
         # "the window above the bed gave her the gray-green of cedars" (ch1):
         # the glass was a dark solid pane with nothing behind it (sheet 42) —
         # it is the cedars' grey-green now, with a cross of glazing bars
-        make_box("EBed_Win_Glass", (2.85, 1.45, 1.75), (0.02, 1.46, 1.02), (0.50, 0.58, 0.52, 1.0))
-        make_box("EBed_Win_Muntin_V", (2.835, 1.45, 1.75), (0.01, 0.04, 1.02), COL_WOOD_DK)
-        make_box("EBed_Win_Muntin_H", (2.835, 1.45, 1.75), (0.01, 1.46, 0.04), COL_WOOD_DK)
+        make_box("EBed_Win_Glass", (2.85, 1.45, 1.65), (0.02, 1.46, 1.40), (0.50, 0.58, 0.52, 1.0))
+        make_box("EBed_Win_Muntin_V", (2.835, 1.45, 1.65), (0.01, 0.04, 1.40), COL_WOOD_DK)
+        make_box("EBed_Win_Muntin_H", (2.835, 1.45, 1.65), (0.01, 1.46, 0.04), COL_WOOD_DK)
     with _shift(0.25, 0.0):   # the desk under its S window (+0.25)
         # Writing desk against the S wall + the south window over it —
         # the kit table: turned legs, an apron, a stretcher (draft 5)
@@ -744,11 +792,12 @@ def build_wall_dressing():
     with _shift(1.0, 2.0):   # the main room's E window, by the stove
         # Curtained E window in the main… now inside the east room wall
         # segment north of the partition (main room's east outlook)
-        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.6), (0.04, 1.4, 1.1), COL_WOOD_DK, bar=0.08)
-        make_box("Window_E_Glass", (2.85, 4.2, 1.6), (0.02, 1.24, 0.94), COL_GLASS)
+        # (2026-11-10: 1.40 x 1.40 — it was 1.24 x 0.94)
+        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.65), (0.04, 1.56, 1.56), COL_WOOD_DK, bar=0.08)
+        make_box("Window_E_Glass", (2.85, 4.2, 1.65), (0.02, 1.40, 1.40), COL_GLASS)
         for sgn in (-1, +1):
-            make_box("Window_E_Curtain_%+d" % sgn, (2.815, 4.2 + sgn * 0.55, 1.6),
-                     (0.05, 0.34, 1.14), (0.60, 0.28, 0.24, 1.0))
+            make_box("Window_E_Curtain_%+d" % sgn, (2.815, 4.2 + sgn * 0.63, 1.65),
+                     (0.05, 0.34, 1.60), (0.60, 0.28, 0.24, 1.0))
 
 
 def build_runner_2026_10():
@@ -833,7 +882,7 @@ def build_architecture_2026_10():
     ridge_y = ROOM_D / 2.0
     ridge_z = under_s(ridge_y)
     under_n = lambda y: ridge_z - pitch * (y - ridge_y)
-    plank, timber = (0.60, 0.45, 0.30, 1.0), (0.38, 0.27, 0.17, 1.0)
+    plank, timber = (0.50, 0.40, 0.31, 1.0), (0.38, 0.27, 0.17, 1.0)   # (pass 347) aged cedar, with the walls
     # the roof's underside, planked (a hair under the slabs so it does not fight them)
     def plank_piece(name, ya, yb, under, x0, x1):
         _prism_ccw(name, ((x0 + x1) / 2.0, 0.0, 0.0),
@@ -870,17 +919,18 @@ def build_architecture_2026_10():
         make_box(f"Gable_{nm}_Win_Muntin_V", (fx - e * 0.015, 4.0, 4.75), (0.01, 0.04, 0.86), COL_WOOD_DK)
         make_box(f"Gable_{nm}_Win_Muntin_H", (fx - e * 0.015, 4.0, 4.75), (0.01, 1.16, 0.04), COL_WOOD_DK)
     # the west window north of the shop (opening y 6.60..7.60, z 1.05..2.05)
-    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.55), (0.04, 1.10, 1.10), COL_WOOD_DK)
-    make_box("West_Window_Glass", (-ROOM_W / 2.0 + 0.15, 7.10, 1.55), (0.02, 0.96, 0.96), glass)
-    make_box("West_Window_Muntin_V", (-ROOM_W / 2.0 + 0.135, 7.10, 1.55), (0.01, 0.04, 0.96), COL_WOOD_DK)
-    make_box("West_Window_Muntin_H", (-ROOM_W / 2.0 + 0.135, 7.10, 1.55), (0.01, 0.96, 0.04), COL_WOOD_DK)
-    make_box("West_Window_Sill", (-ROOM_W / 2.0 + 0.16, 7.10, 1.02), (0.14, 1.16, 0.04), COL_WOOD_DK)
+    # (2026-11-10: 1.20 x 1.15 over the counter, to the loft ledger — it was 1.00 x 1.00)
+    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.625), (0.04, 1.30, 1.25), COL_WOOD_DK)
+    make_box("West_Window_Glass", (-ROOM_W / 2.0 + 0.15, 7.10, 1.625), (0.02, 1.16, 1.11), glass)
+    make_box("West_Window_Muntin_V", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 0.04, 1.11), COL_WOOD_DK)
+    make_box("West_Window_Muntin_H", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 1.16, 0.04), COL_WOOD_DK)
+    make_box("West_Window_Sill", (-ROOM_W / 2.0 + 0.16, 7.10, 1.02), (0.14, 1.36, 0.04), COL_WOOD_DK)
     # the second north window, by the stove (opening x 1.40..2.50, z 1.30..2.30)
-    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.80), (1.20, 0.04, 1.10), COL_WOOD_DK)
-    make_box("North_Window_E_Glass", (1.95, ROOM_D - 0.15, 1.80), (1.06, 0.02, 0.96), glass)
-    make_box("North_Window_E_Muntin_V", (1.95, ROOM_D - 0.135, 1.80), (0.04, 0.01, 0.96), COL_WOOD_DK)
-    make_box("North_Window_E_Muntin_H", (1.95, ROOM_D - 0.135, 1.80), (1.06, 0.01, 0.04), COL_WOOD_DK)
-    make_box("North_Window_E_Sill", (1.95, ROOM_D - 0.16, 1.27), (1.26, 0.14, 0.04), COL_WOOD_DK)
+    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.675), (1.20, 0.04, 1.35), COL_WOOD_DK)
+    make_box("North_Window_E_Glass", (1.95, ROOM_D - 0.15, 1.675), (1.06, 0.02, 1.21), glass)
+    make_box("North_Window_E_Muntin_V", (1.95, ROOM_D - 0.135, 1.675), (0.04, 0.01, 1.21), COL_WOOD_DK)
+    make_box("North_Window_E_Muntin_H", (1.95, ROOM_D - 0.135, 1.675), (1.06, 0.01, 0.04), COL_WOOD_DK)
+    make_box("North_Window_E_Sill", (1.95, ROOM_D - 0.16, 1.02), (1.26, 0.14, 0.04), COL_WOOD_DK)
     # ── the annex's ceiling: the east room under its own low cedar lid ──
     make_box("East_Room_Ceil", (2.65, 1.50, ANNEX_CEIL + 0.03), (2.50, 2.80, 0.06), (0.52, 0.38, 0.25, 1.0))   # inside the walls' faces (x 1.4..3.9, y 0.1..2.9)
     for ji, jy in enumerate((0.90, 2.00)):
@@ -1046,8 +1096,8 @@ def build_draft13_2026_10():
             make_box(f"Tie_Beam_{bi}_Brace_{nm}_Leaf_Vein", (e * 3.46, by - 0.06 - 0.012, 2.86), (0.006, 0.004, 0.18), timber)
     # the sills' end-blocks
     for e in (-1, 1):
-        make_box(f"West_Window_Sill_Block_{'S' if e < 0 else 'N'}", (-ROOM_W / 2.0 + 0.17, 7.10 + e * 0.61, 1.03), (0.16, 0.06, 0.06), COL_WOOD_DK)
-        make_box(f"North_Window_E_Sill_Block_{'W' if e < 0 else 'E'}", (1.95 + e * 0.66, ROOM_D - 0.17, 1.28), (0.06, 0.16, 0.06), COL_WOOD_DK)
+        make_box(f"West_Window_Sill_Block_{'S' if e < 0 else 'N'}", (-ROOM_W / 2.0 + 0.17, 7.10 + e * 0.71, 1.03), (0.16, 0.06, 0.06), COL_WOOD_DK)
+        make_box(f"North_Window_E_Sill_Block_{'W' if e < 0 else 'E'}", (1.95 + e * 0.66, ROOM_D - 0.17, 1.03), (0.06, 0.16, 0.06), COL_WOOD_DK)
         make_box(f"Loft_Window_Sill_Block_{'W' if e < 0 else 'E'}", (-2.60 + e * 0.51, ROOM_D - 0.17, 2.53), (0.06, 0.16, 0.06), COL_WOOD_DK)
     # the gable windows' outside casing
     for e, nm in ((-1, "W"), (1, "E")):
@@ -1070,8 +1120,8 @@ def build_draft15_2026_10():
     targets: a window seat where the south chair stands (the chair is canon —
     the seat would take its place); the tie beams' ends shaped; the gable
     windows' muntins as a sash; the stove's thimble plate carved."""
-    kw_x0, kw_x1, kw_z0, kw_z1 = -3.40, -1.80, 1.005, 1.955
-    make_frame_ring("Kitchen_Window_Casing", ((kw_x0 + kw_x1) / 2.0, ROOM_D + 0.13, (kw_z0 + kw_z1) / 2.0 + 0.02), (1.80, 0.04, 1.10), (0.46, 0.34, 0.22, 1.0))
+    kw_x0, kw_x1, kw_z0, kw_z1 = -3.40, -1.80, 1.005, 2.205
+    make_frame_ring("Kitchen_Window_Casing", ((kw_x0 + kw_x1) / 2.0, ROOM_D + 0.13, (kw_z0 + kw_z1) / 2.0 + 0.02), (1.80, 0.04, kw_z1 - kw_z0 + 0.15), (0.46, 0.34, 0.22, 1.0))
     make_box("Loft_Footboard", (-3.25, 7.00 - 0.95 - 0.03, LOFT_Z + 0.10 + 0.20), (1.34, 0.04, 0.40), COL_WOOD_DK)
     make_box("East_Room_Door_Lintel", (1.975, 2.90 - 0.10 - 0.025, 2.13), (1.02, 0.05, 0.14), (0.38, 0.27, 0.17, 1.0))
     for ci, cx_ in enumerate([1.975 - 0.40 + 0.16 * i for i in range(6)]):
@@ -1364,51 +1414,59 @@ def build_hero_props_2026_09():
     cedar_dk = (0.44, 0.30, 0.20, 1.0)
     waxpaper = (0.88, 0.84, 0.72, 1.0)
     T = 0.785   # table top
+    # (pass 401) the wood (_props/charred_wood), outside the shift: places given
+    # shifted (+1.0 in y). The hexagon ch13 (cab_hex); ch4's three on the wax
+    # paper; ch1's one piece on its cloth.
+    make_hexagon(0.0, 4.40, T + 0.004, tag="cab_hex", aria=(0.155, -0.145))
+    make_charred_pieces("Charred_Wood3", "cabin_interior_day_package", -0.45, 3.30, T + 0.003,
+                        ((0, 0.004, 0.04), (1, 0.0, 0.0), (2, 0.003, -0.05)))
+    make_charred_pieces("Charred_Wood1", "cabin_interior_piece", -0.45, 3.245, T + 0.008, ((1, 0.0, 0.25),))
     with _shift(0.0, 1.0):   # the table and everything on it
-        # ── THE HEXAGON · table north ──
+        # (pass 401) THE TABLE BY CHAPTER. Every chapter's things stood here in
+        # all ~30 cabin segments. Each now stands in the views (twins of
+        # cabin_interior_day / cabin_interior) whose chapters put it here:
+        # the sticks ch1's morning, ch10, ch11 (cab_sticks); the eggs ch1's
+        # morning; the package ch4; the one piece ch1's night; the hexagon
+        # ch13 (cab_hex); the disc-case ch21 on (cab_disc); the headset the
+        # epilogue. The hexagon is _props/charred_wood's (below, outside the
+        # shift). Gone: the package's twine (it is "wax-paper", ch4) and the
+        # "hand patch" — her hand on his was at the daybed (ch11_stick).
         hx, hy = 0.0, 3.40
-        make_box("Hexagon_Cloth", (hx, hy, T + 0.002), (0.40, 0.36, 0.004), (0.78, 0.74, 0.64, 1.0))
-        for hi in range(6):
-            ang = _m.pi / 3.0 * hi + _m.pi / 6.0
-            make_box(f"Hexagon_Ring_{hi}", (hx + 0.13 * _m.cos(ang), hy + 0.13 * _m.sin(ang), T + 0.013),
-                     (0.085, 0.085, 0.018), cedar)
-        make_cyl("Hexagon_Center_Face", (hx, hy, T + 0.012), 0.055, 0.016, cedar_dk, segments=12)
-        make_cyl("Hexagon_Face_Inlay", (hx, hy, T + 0.0215), 0.030, 0.003, (0.62, 0.46, 0.32, 1.0), segments=10)
-        make_box("Hexagon_Aria_Piece", (0.155, 3.255, T + 0.014), (0.070, 0.050, 0.020), cedar)
+        make_box("Hexagon_Cloth__cab_hex", (hx, hy, T + 0.002), (0.40, 0.36, 0.004), (0.78, 0.74, 0.64, 1.0))
         # ── THE THREE STICKS · table west ──
         for si2, sy2 in enumerate((2.75, 2.90, 3.05)):
-            make_box(f"Stick_Sleeve_{si2}", (-0.50, sy2, T + 0.010), (0.26, 0.09, 0.020), waxpaper)
-            make_box(f"Stick_Label_{si2}", (-0.50, sy2, T + 0.021), (0.10, 0.05, 0.002), (0.96, 0.95, 0.92, 1.0))
-        # ── THE PACKAGE · table south-west ──
-        make_box("Charred_Package", (-0.45, 2.35, T + 0.040), (0.22, 0.16, 0.080), (0.66, 0.56, 0.42, 1.0))
-        make_box("Package_Twine", (-0.45, 2.35, T + 0.0815), (0.24, 0.012, 0.003), (0.42, 0.36, 0.26, 1.0))
+            make_box(f"Stick_Sleeve_{si2}__cab_sticks", (-0.50, sy2, T + 0.010), (0.26, 0.09, 0.020), waxpaper)
+            make_box(f"Stick_Label_{si2}__cab_sticks", (-0.50, sy2, T + 0.021), (0.10, 0.05, 0.002), (0.96, 0.95, 0.92, 1.0))
+        # ── THE PACKAGE · table south-west: ch4, opened on the three pieces
+        # ("He wrapped the three pieces back in the wax paper") ──
+        make_box("Charred_Package__cabin_interior_day_package", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
+        # ── THE ONE PIECE · ch1's night, on "the small folded cloth" ──
+        make_box("Charred_Wood_Cloth__cabin_interior_piece", (-0.45, 2.35, T + 0.004), (0.22, 0.18, 0.008), (0.78, 0.74, 0.64, 1.0))
         # ── THE CUP · table north-east ──
         make_cyl("Ceramic_Cup", (0.58, 3.30, T + 0.050), 0.045, 0.100, (0.52, 0.44, 0.36, 1.0), segments=10)
         make_cyl("Ceramic_Cup_Coffee", (0.58, 3.30, T + 0.1015), 0.036, 0.003, (0.24, 0.16, 0.10, 1.0), segments=10)
         # ── THE DISC-CASE · table east ──
-        make_box("Disc_Case", (0.72, 2.90, T + 0.0075), (0.14, 0.125, 0.015), (0.18, 0.18, 0.20, 1.0))
-        make_box("Disc_Case_Label", (0.72, 2.90, T + 0.0158), (0.10, 0.06, 0.001), (0.82, 0.80, 0.74, 1.0))
+        make_box("Disc_Case__cab_disc", (0.72, 2.90, T + 0.0075), (0.14, 0.125, 0.015), (0.18, 0.18, 0.20, 1.0))
+        make_box("Disc_Case_Label__cab_disc", (0.72, 2.90, T + 0.0158), (0.10, 0.06, 0.001), (0.82, 0.80, 0.74, 1.0))
         # ── THE HEADSET · beside the disc-case (vol7 epilogue, The Submission:
         # "Tem took off the headset. She set it on the kitchen table beside
         # the disc-case.") Visor down, strap arms back, the lens plate dark.
-        make_box("Headset_Visor", (0.50, 3.05, T + 0.045), (0.18, 0.10, 0.09), (0.16, 0.16, 0.18, 1.0))
-        make_box("Headset_Front_Plate", (0.50, 2.999, T + 0.045), (0.16, 0.002, 0.07), (0.08, 0.09, 0.11, 1.0))
-        make_box("Headset_Foam", (0.50, 3.1005, T + 0.045), (0.17, 0.001, 0.08), (0.30, 0.28, 0.26, 1.0))
+        make_box("Headset_Visor__cabin_interior_day_headset", (0.50, 3.05, T + 0.045), (0.18, 0.10, 0.09), (0.16, 0.16, 0.18, 1.0))
+        make_box("Headset_Front_Plate__cabin_interior_day_headset", (0.50, 2.999, T + 0.045), (0.16, 0.002, 0.07), (0.08, 0.09, 0.11, 1.0))
+        make_box("Headset_Foam__cabin_interior_day_headset", (0.50, 3.1005, T + 0.045), (0.17, 0.001, 0.08), (0.30, 0.28, 0.26, 1.0))
         for sgn, nm in ((1, "R"), (-1, "L")):
-            make_box(f"Headset_Strap_{nm}", (0.50 + sgn * 0.0975, 3.17, T + 0.045), (0.015, 0.14, 0.03), (0.20, 0.20, 0.22, 1.0))
-        make_box("Headset_Strap_Back", (0.50, 3.2475, T + 0.045), (0.21, 0.015, 0.03), (0.20, 0.20, 0.22, 1.0))
-        make_box("Headset_Cable", (0.50, 3.34, T + 0.003), (0.008, 0.17, 0.006), (0.12, 0.12, 0.13, 1.0))
+            make_box(f"Headset_Strap_{nm}__cabin_interior_day_headset", (0.50 + sgn * 0.0975, 3.17, T + 0.045), (0.015, 0.14, 0.03), (0.20, 0.20, 0.22, 1.0))
+        make_box("Headset_Strap_Back__cabin_interior_day_headset", (0.50, 3.2475, T + 0.045), (0.21, 0.015, 0.03), (0.20, 0.20, 0.22, 1.0))
+        make_box("Headset_Cable__cabin_interior_day_headset", (0.50, 3.34, T + 0.003), (0.008, 0.17, 0.006), (0.12, 0.12, 0.13, 1.0))
         # ── THE EGGS · skillet on the folded towel, table north-west ──
-        make_box("Trivet_Towel", (-0.45, 3.40, T + 0.004), (0.30, 0.30, 0.008), (0.70, 0.62, 0.50, 1.0))
-        make_cyl("Egg_Skillet", (-0.45, 3.40, T + 0.0255), 0.140, 0.035, (0.16, 0.16, 0.17, 1.0), segments=12)
-        make_box("Egg_Skillet_Handle", (-0.67, 3.40, T + 0.028), (0.16, 0.03, 0.012), (0.14, 0.14, 0.15, 1.0))
+        make_box("Trivet_Towel__cabin_interior_day_breakfast", (-0.45, 3.40, T + 0.004), (0.30, 0.30, 0.008), (0.70, 0.62, 0.50, 1.0))
+        make_cyl("Egg_Skillet__cabin_interior_day_breakfast", (-0.45, 3.40, T + 0.0255), 0.140, 0.035, (0.16, 0.16, 0.17, 1.0), segments=12)
+        make_box("Egg_Skillet_Handle__cabin_interior_day_breakfast", (-0.67, 3.40, T + 0.028), (0.16, 0.03, 0.012), (0.14, 0.14, 0.15, 1.0))
         for ei, (ex2, ey2) in enumerate(((-0.50, 3.35), (-0.40, 3.35), (-0.50, 3.45), (-0.40, 3.45))):
-            make_cyl(f"Egg_White_{ei}", (ex2, ey2, T + 0.049), 0.030, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
-            make_cyl(f"Egg_Yolk_{ei}", (ex2, ey2, T + 0.058), 0.013, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
-        # ── THE HAND · worn patch at the west chair place ──
-        make_box("Hand_Table_Patch", (-0.75, 2.90, T + 0.001), (0.12, 0.14, 0.002), (0.50, 0.40, 0.28, 1.0))
+            make_cyl(f"Egg_White_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.049), 0.030, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
+            make_cyl(f"Egg_Yolk_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.058), 0.013, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
         # ── THE FACE · relief inside Marit's bowl, flush on the rim disc ──
-        make_cyl("Bowl_Face_Inlay", (-0.22, 2.84, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
+        make_cyl("Bowl_Face_Inlay__cab_bowls", (0.0, 3.06, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
     with _shift(-1.0, 0.6):   # the daybed
         # ── THE CAP · folded on the daybed bolster (top 0.73) ──
         make_box("Fabric_Cap", (-2.78, 1.55, 0.7425), (0.14, 0.18, 0.025), (0.62, 0.30, 0.28, 1.0))

@@ -452,7 +452,7 @@
     },
     {
       "t": "narrate",
-      "text": "Doug is in his standard break-room position — the chair against the back wall, thermos at his feet, The Brothers Karamazov open on his lap. By the page Diego can see, Doug is in Book Three.",
+      "text": "[shot:insert thermos]Doug is in his standard break-room position — the chair against the back wall, thermos at his feet, The Brothers Karamazov open on his lap. By the page Diego can see, Doug is in Book Three.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/083.mp3"
     },
     {
@@ -677,7 +677,7 @@
     },
     {
       "t": "narrate",
-      "text": "The second half of the shift is the second half of the shift.",
+      "text": "[shot:establish]The second half of the shift is the second half of the shift.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/122.mp3"
     },
     {
@@ -788,7 +788,7 @@
     },
     {
       "t": "narrate",
-      "text": "He is at the bale at the eighth pallet's lid when his hands stop.",
+      "text": "[shot:insert hands]He is at the bale at the eighth pallet's lid when his hands stop.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/144.mp3"
     },
     {

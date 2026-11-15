@@ -128,6 +128,7 @@ DELIBERATE_MARKERS = {
     # (2026-10-10) the Altima's dash from the driver's eye: an abstract cue, the dash IS the frame
     ("vehicle_cab", "shot_insert_five__vehicle_cab_altima"),
     ("salty_tome_interior", "shot_closeup_lena__salty_tome_office"),   # Lena asleep on the couch: the couch is the frame
+    ("salty_tome_interior", "shot_closeup_face__salty_tome_vigil"),    # "the face on the wall opened its eyes": the face painted on the mural wall is the frame
     ("board_lords_interior", "shot_closeup_kai__board_lords_office"),   # a 1.5 m nook: the desk and the chair are the frame
     ("board_lords_interior", "shot_closeup_person_b__board_lords_office"),
     ("hans_bakery_back_kitchen", "shot_closeup_finn__hans_bakery_back_door"),   # Finn beside his pickup: the truck is the frame
@@ -302,32 +303,76 @@ def ray_dir(pitch, yaw, dh, dv):
     return (fg[0], -fg[2], fg[1])
 
 
+_SOLID = {}
+
+
+def _solid(boxes, ignore):
+    """The boxes a ray can hit, with their bounds worked out once (pass 381).
+    cast() ran two pattern matches on every box for every ray — 200 rays a
+    marker, 3,000 boxes in a crowded set, 4,000 markers: most of the gate's
+    forty minutes was re.search. Same boxes, same order, same answers."""
+    key = (id(boxes), ignore.pattern)
+    hit = _SOLID.get(key)
+    if hit is not None and hit[0] is boxes and hit[1] == len(boxes):
+        return hit[2]
+    if len(_SOLID) > 48:
+        _SOLID.clear()
+    out = [(name, c[0] - h[0], c[0] + h[0], c[1] - h[1], c[1] + h[1], c[2] - h[2], c[2] + h[2])
+           for name, c, h in boxes if not (ignore.search(name) or PASSABLE.search(name))]
+    _SOLID[key] = (boxes, len(boxes), out)
+    return out
+
+
 def cast(origin_b, d, boxes, ignore=None):
     """Nearest slab hit along d from origin_b. Returns (t, name)."""
     best, who = None, None
     ox, oy, oz = origin_b
     if ignore is None:
         ignore = IGNORE
-    for name, c, h in boxes:
-        if ignore.search(name) or PASSABLE.search(name):
-            continue
+    dx, dy, dz = d
+    ax, ay, az = abs(dx) < 1e-9, abs(dy) < 1e-9, abs(dz) < 1e-9
+    for name, x0, x1, y0, y1, z0, z1 in _solid(boxes, ignore):
         tmin, tmax = 0.0, 1e9
-        ok = True
-        for o, dd, cc, hh in ((ox, d[0], c[0], h[0]), (oy, d[1], c[1], h[1]), (oz, d[2], c[2], h[2])):
-            lo, hi = cc - hh, cc + hh
-            if abs(dd) < 1e-9:
-                if o < lo or o > hi:
-                    ok = False
-                    break
+        if ax:
+            if ox < x0 or ox > x1:
                 continue
-            t1, t2 = (lo - o) / dd, (hi - o) / dd
+        else:
+            t1, t2 = (x0 - ox) / dx, (x1 - ox) / dx
             if t1 > t2:
                 t1, t2 = t2, t1
-            tmin, tmax = max(tmin, t1), min(tmax, t2)
+            if t1 > tmin:
+                tmin = t1
+            if t2 < tmax:
+                tmax = t2
             if tmin > tmax:
-                ok = False
-                break
-        if ok and tmin > 0.02 and (best is None or tmin < best):
+                continue
+        if ay:
+            if oy < y0 or oy > y1:
+                continue
+        else:
+            t1, t2 = (y0 - oy) / dy, (y1 - oy) / dy
+            if t1 > t2:
+                t1, t2 = t2, t1
+            if t1 > tmin:
+                tmin = t1
+            if t2 < tmax:
+                tmax = t2
+            if tmin > tmax:
+                continue
+        if az:
+            if oz < z0 or oz > z1:
+                continue
+        else:
+            t1, t2 = (z0 - oz) / dz, (z1 - oz) / dz
+            if t1 > t2:
+                t1, t2 = t2, t1
+            if t1 > tmin:
+                tmin = t1
+            if t2 < tmax:
+                tmax = t2
+            if tmin > tmax:
+                continue
+        if tmin > 0.02 and (best is None or tmin < best):
             best, who = tmin, name
     return best, who
 
@@ -458,6 +503,72 @@ def _occlusion(origin_b, target_b, boxes, subj):
     return None
 
 
+HALF_HIDDEN = 0.40
+_HALF_KNOWN = None
+
+
+def _half_known():
+    """half_hidden_baseline.json: the frames the reading flagged on the day
+    it was written (pass 387), each still to be READ by render: fixed, or
+    judged and noted. A list to read down, not a number to hold: a frame
+    leaves it when it is fixed, and nothing is ever added to it."""
+    global _HALF_KNOWN
+    if _HALF_KNOWN is None:
+        import json as _j
+        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "half_hidden_baseline.json")
+        try:
+            _d = _j.load(open(fp))
+            _HALF_KNOWN = set(_d.get("to_read", [])) | set(_d.get("judged", {}))
+        except (OSError, ValueError):
+            _HALF_KNOWN = set()
+    return _HALF_KNOWN
+
+
+def _hidden_share(origin_b, pos_g, hits, boxes, subj):
+    """(pass 387) How much of the subject can the lens SEE? `_occlusion`
+    asks five rays at the cluster's centre, 6 cm apart, and passes when
+    three arrive. Nate's set order (vol 6 ch14) is a sheet taped to an
+    amp's grille with a second amp standing 0.7 m in front of it: the
+    rays at the tape cleared that amp's top and the gate passed, with the
+    lower half of the sheet behind the amp in the frame. Here every part
+    of the subject cluster is sampled across its own face (centre and
+    four points 70% of the way to its edges); returns (blocked, asked,
+    the commonest blocker)."""
+    import marker_aim_audit as M
+    byname = {b[0]: b for b in boxes}
+    def gd(a, b):
+        return sum((x - y) ** 2 for x, y in zip(a, b)) ** 0.5
+    nearest = min(hits, key=lambda h: gd(h[1], pos_g))
+    r = M.cluster_radius(gd(nearest[1], pos_g))
+    parts = [h[0] for h in hits if gd(h[1], nearest[1]) < r]
+    subj_boxes = [byname[x] for x in subj if x in byname]
+    asked, blocked, who_n = 0, 0, {}
+    for nm in parts:
+        b = byname.get(nm)
+        if b is None:
+            continue
+        c, h = b[1], b[2]
+        ax = sorted(range(3), key=lambda i: -h[i])[:2]
+        pts = [tuple(c)]
+        for sa in (-0.7, 0.7):
+            for sb in (-0.7, 0.7):
+                q = list(c)
+                q[ax[0]] += sa * h[ax[0]]
+                q[ax[1]] += sb * h[ax[1]]
+                pts.append(tuple(q))
+        for q in pts:
+            v = tuple(q[i] - origin_b[i] for i in range(3))
+            vl = math.sqrt(sum(a * a for a in v)) or 1e-6
+            t, who = cast(origin_b, tuple(a / vl for a in v), boxes)
+            asked += 1
+            if t is not None and who not in subj and t < vl - EMBED_TOL and not _holds(who, subj) \
+                    and not _rests_on(byname.get(who), subj_boxes):
+                blocked += 1
+                who_n[who] = who_n.get(who, 0) + 1
+    top = max(who_n, key=who_n.get) if who_n else None
+    return blocked, asked, top
+
+
 def _near_fraction_owned(origin_b, pitch, yaw, fov, boxes, subj):
     vf = math.radians(fov)
     hf = 2.0 * math.atan(math.tan(vf / 2.0) * ASPECT)
@@ -473,8 +584,10 @@ def _near_fraction_owned(origin_b, pitch, yaw, fov, boxes, subj):
 
 
 def _in_view(name, view):
-    owners = [p for p in name.split("__")[1:] if p in PRESET_IDS]
-    return not owners or view in owners
+    # (pass 374) the one rule, shared with the engine: tags and VIEW GROUPS
+    import view_tags
+    own = view_tags.owners(name)
+    return own is None or view in own
 
 
 PRESET_IDS = set()
@@ -506,6 +619,7 @@ def markers_pass(only, show_all):
     PRESET_IDS.update(p[0] for p in presets())
     STRIPS.update(_strips())
     flagged = []
+    known = []
     n = 0
     for fn in sorted(os.listdir(M.LOCALES_TSCN)):
         if not fn.endswith(".tscn"):
@@ -563,6 +677,15 @@ def markers_pass(only, show_all):
                 occl = _occlusion(o_b, (tgt_g[0], -tgt_g[2], tgt_g[1]), boxes, subj)
                 if occl:
                     why.append("OCCLUDED: %s stands between the lens and %s" % (occl, anchor_name))
+                elif name.startswith("shot_insert_"):
+                    hb, ha, hw = _hidden_share(o_b, pos, hits, boxes, subj)
+                    # three points at least: two corners of a one-part subject
+                    # (a water tower's leg behind a fence rail) is a foreground
+                    if ha >= 5 and hb >= 3 and hb >= HALF_HIDDEN * ha:
+                        if "%s:%s" % (locale, name) in _half_known():
+                            known.append((locale, name, hw, hb, ha, anchor_name))
+                        else:
+                            why.append("HALF HIDDEN: %s covers %d of %d points of %s" % (hw, hb, ha, anchor_name))
                 if st["escape"] >= EMPTY_FRAC and glb not in NO_EMPTY:
                     why.append("EMPTY: %.0f%% of the frame sees only sky" % (st["escape"] * 100))
             else:
@@ -574,6 +697,8 @@ def markers_pass(only, show_all):
             if why or show_all:
                 flagged.append((locale, name, why, st))
     print("vantage_obstruction_audit --markers · %d marker(s) cast" % n)
+    for locale, name, hw, hb, ha, an in known:
+        print("to read    %-22s %-30s HALF HIDDEN (listed): %s covers %d of %d points of %s" % (locale, name, hw, hb, ha, an))
     bad = 0
     for locale, name, why, st in flagged:
         if why:

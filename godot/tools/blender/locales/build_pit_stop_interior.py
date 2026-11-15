@@ -49,7 +49,7 @@ if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_table, make_chair
 from _props import palette as P
 from _props.vehicles import make_car
-from _props.geometry import make_blob, make_lathe,  clear_scene, make_box, make_cyl, make_tube, export_glb
+from _props.geometry import make_blob, make_lathe,  clear_scene, make_box, make_cyl, make_tube, export_glb, make_rot_box
 from _props.views import make_view
 from _props.structure import make_frame_ring,  make_floor, make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings
 from _props.store_fixtures import (make_counter, make_counter_bullnose, make_register,
@@ -143,6 +143,19 @@ def _booth(tag, by, corner=False):
         # check folder Lydia leaves without being asked.
         make_cyl(f"Booth_{tag}_WaterGlass", (bx+0.35, by+0.20, 0.82), 0.04, 0.13, (0.80, 0.86, 0.88, 0.7), segments=8)
         make_box(f"Booth_{tag}_CheckFolder", (bx+0.30, by-0.22, 0.775), (0.16, 0.22, 0.015), (0.16, 0.16, 0.18, 1.0))
+        # (pass 390) the two coffees (vol 6 ch7: "Eileen orders the egg-white
+        # scramble and a coffee. Ben orders the short stack and a coffee";
+        # "Lydia arrives with the coffee … Lydia pours"; "She drinks her
+        # coffee"). There were none: that close-up looked across the room at
+        # the pots behind the pie case. A diner mug on a saucer at each bench
+        # (the top's surface is 0.765), Eileen's south. (Parts are named by
+        # BENCH: a person's name in a part name is read as that person by the
+        # close-up tools — shot_closeup_ben aimed at "…_Ben_Handle".)
+        for k, (who, cy_) in enumerate((("S", by - 0.18), ("N", by + 0.18))):
+            make_cyl(f"Booth_{tag}_Coffee_{who}_Saucer", (bx + 0.05, cy_, 0.769), 0.075, 0.008, (0.94, 0.92, 0.86, 1.0), segments=14)
+            make_cyl(f"Booth_{tag}_Coffee_{who}_Cup", (bx + 0.05, cy_, 0.813), 0.042, 0.08, (0.94, 0.92, 0.86, 1.0), segments=12)
+            make_cyl(f"Booth_{tag}_Coffee_{who}_Surface", (bx + 0.05, cy_, 0.8535), 0.036, 0.001, (0.22, 0.13, 0.08, 1.0), segments=12)
+            make_box(f"Booth_{tag}_Coffee_{who}_Handle", (bx + 0.05 + 0.050, cy_, 0.815), (0.016, 0.010, 0.045), (0.94, 0.92, 0.86, 1.0))
 
 
 def build_booths():
@@ -331,7 +344,8 @@ def build_kitchen():
     make_cyl("Hand_Sink_Faucet", (-3.2, KN - 0.04, 1.00), 0.015, 0.10, steel, segments=6)
     make_box("Hand_Sink_Spout", (-3.2, KN - 0.10, 1.045), (0.025, 0.12, 0.02), steel)
     make_box("Hand_Sink_Soap", (-2.92, KN - 0.025, 1.02), (0.08, 0.05, 0.12), (0.90, 0.88, 0.84, 1.0))
-    make_box("Hand_Sink_Sign", (-3.62, KN - 0.006, 1.00), (0.18, 0.004, 0.12), (0.92, 0.92, 0.88, 1.0))
+    make_box("Hand_Sink_Sign", (-3.62, KN - 0.013, 1.00), (0.18, 0.004, 0.12), (0.92, 0.92, 0.88, 1.0))   # ON the FRP panel (pass 371: it lay inside its 1 cm)
+    make_box("Hand_Sink_Sign_Band", (-3.62, KN - 0.0155, 1.035), (0.16, 0.001, 0.03), (0.70, 0.16, 0.14, 1.0))
     # ── W end: the walk-in (door E, the milk crates beside it) ──
     make_box("WalkIn_Body", (-4.55, 7.45, 1.30), (1.70, 2.50, 2.60), (0.60, 0.62, 0.64, 1.0))
     make_box("WalkIn_Door", (-3.68, 7.05, 1.05), (0.06, 0.90, 2.10), steel)
@@ -614,7 +628,12 @@ def build_back_lot_2026_10():
     lot's north edge. Draft 2 targets: the dumpster's stencil and sliding
     side door; the screen door's spring and the latch; the kitchen's exhaust
     fan over the window; a delivery truck's tire marks; the heat shimmer
-    (a mood); the lot at night for the ch4 rain scene if it ever cuts out."""
+    (a mood); the lot at night for the ch4 rain scene if it ever cuts out.
+    PASS 366 (2026-11-13): the three prints and the bag lie on the bread
+    rack's top tray in this preset (build_prints_2026_09); ch2's print
+    inserts had cut indoors. Next: the prints as pictures (the dreadlocked
+    woman, the small figure in the hat, the man in the charcoal suit) —
+    three hero-art entries for Andy to generate."""
     steel, steel_dk = (0.60, 0.62, 0.64, 1.0), (0.30, 0.31, 0.34, 1.0)
     dmx, dmy = -1.0, ROOM_D + 3.0
     # ── the back door: steel leaf open outward on its W hinge, the screen door shut in the opening ──
@@ -646,7 +665,7 @@ def build_back_lot_2026_10():
     make_box("Lot_Recycling_Lid", (dmx + 3.6, dmy, 1.13), (1.45, 1.05, 0.06), (0.14, 0.18, 0.30, 1.0))
     make_box("Grease_Bin", (dmx + 2.3, dmy + 0.2, 0.50), (0.80, 0.80, 1.00), (0.20, 0.18, 0.14, 1.0))
     make_box("Grease_Bin_Lid", (dmx + 2.3, dmy + 0.2, 1.03), (0.84, 0.84, 0.06), (0.14, 0.12, 0.10, 1.0))
-    make_box("Grease_Bin_Stain", (dmx + 2.3, dmy - 0.5, -0.015), (0.9, 0.6, 0.01), (0.20, 0.18, 0.14, 1.0))
+    make_box("Grease_Bin_Stain", (dmx + 2.3, dmy - 0.5, 0.0015), (0.9, 0.6, 0.003), (0.20, 0.18, 0.14, 1.0))   # (pass 386) on the asphalt, not under it
     # the crushed Powerade bottle by the dumpster's foot; the butt can by the door
     make_cyl("Powerade_Bottle", (dmx + 0.6, dmy - 0.85, 0.03), 0.034, 0.20, (0.30, 0.46, 0.80, 0.8), segments=8, axis='X')
     make_cyl("Butt_Can", (1.7, ROOM_D + 0.30, 0.08), 0.07, 0.16, (0.72, 0.60, 0.42, 1.0), segments=10)
@@ -726,11 +745,25 @@ def build_hero_props_2026_09():
 
 def build_prints_2026_09():
     """THE PRINTS ("Jesse opens the paper bag. He takes out three
-    eight-by-tens. He hands them to Ben.") — the bag and the three
-    prints fanned on the lunch counter west of the card terminal."""
-    for pi, (dx, dy) in enumerate(((0.0, 0.0), (0.035, 0.02), (0.07, 0.04))):
-        make_box(f"Print_8x10_{pi}", (2.80 + dx, 4.52 + dy, 1.0118 + pi * 0.0015), (0.20, 0.25, 0.0015), (0.30, 0.30, 0.32, 1.0))   # on the lunch table's top (2026-09-25: 5 mm inside it)
-    make_box("Prints_Paper_Bag", (2.95, 4.82, 1.115), (0.16, 0.10, 0.22), (0.72, 0.60, 0.42, 1.0))
+    eight-by-tens. He hands them to Ben.") — in the back lot, where the
+    scene plays. (pass 368) The 2026-09 set on the lunch counter indoors is
+    gone: it predated the back lot, no line cut to it any more, and it lay
+    on the counter in every other Pit Stop scene of the book."""
+    # (pass 366) vol6 ch2 plays at the dumpster, and its three `insert prints`
+    # cut INDOORS to the lunch counter. In the back lot the prints lie
+    # fanned on the bread rack's top tray by the back door ("Ben takes out
+    # his phone. He photographs all three"), the bag beside them. Suffixed:
+    # the lot's rack is bare in every other view.
+    # (pass 368) the roster lays the third print's picture on print 2 and the
+    # bag's on the bag's north face (meshy_roster: pit_stop_interior_print /
+    # _prints, back-lot view only): print 2 lies square, the bag broad to the lot.
+    ry, rz = ROOM_D + 0.55, 1.26
+    for pi, (px, yaw) in enumerate(((2.07, 0.10), (2.20, -0.06), (2.33, 0.0))):
+        make_rot_box(f"Lot_Print_8x10_{pi}__pit_stop_back_lot", (px, ry + 0.01 * pi, rz + 0.00075 + pi * 0.0016),
+                     (0.20, 0.25, 0.0015), (0.30, 0.30, 0.32, 1.0), yaw=yaw)
+        make_rot_box(f"Lot_Print_8x10_{pi}_Border__pit_stop_back_lot", (px, ry + 0.01 * pi, rz + 0.0003 + pi * 0.0016),
+                     (0.215, 0.265, 0.0006), (0.92, 0.91, 0.88, 1.0), yaw=yaw)
+    make_box("Lot_Prints_Paper_Bag__pit_stop_back_lot", (2.52, ry - 0.05, rz + 0.11), (0.16, 0.10, 0.22), (0.72, 0.60, 0.42, 1.0))
 
 
 def main():

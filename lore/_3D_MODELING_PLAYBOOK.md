@@ -399,6 +399,172 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-11-15 · name the SURFACE, and measure small things from it (pass 386)
+- `top = 0.95`, `desk_top_z`, `TABLE_TOP_Z`, `floor_z=5.02`: in a third
+  of the sets the constant a prop is placed from is the slab's centre or
+  underside. Define the surface where the slab is made
+  (`surf = centre_z + thickness / 2`) and place from that; a helper that
+  takes `floor_z` wants the floor's TOP.
+- A flat thing's centre is `surf + its_thickness / 2`, plus half a
+  millimetre so it does not share the plane. A drop-in sink's rim stands
+  1.5 mm proud of its counter.
+- A rail round a table, a rim round a pot: a RING (`make_lathe` with a
+  four-point profile), never a disc.
+- Reusing another builder's kit in a room with a carpet (or a deck, or
+  a porch): lift the whole kit by that floor's thickness.
+
+### 2026-11-14 · a cap chosen for rooms was costing the towns five times their draw calls (pass 382)
+- StaticMerge's cell grows with the set but was capped at 12 m — set
+  when the biggest sets were a block wide. Measure before trusting a
+  constant: PerfProbe with `MM_MERGE_CELL_MAX=<m>` at several values,
+  draw calls AND triangles. Culling "staying useful" was worth 8 % of the
+  triangles; the calls were worth 5×.
+- To claim "the picture is the same", render both ways and diff — and
+  render the same way TWICE first. The post stack animates (grain,
+  water); two runs at one setting differ in 8–12 % of pixels. A diff is
+  only evidence against that floor.
+- `perf_gate.py --update` records and does not judge: after a change
+  meant to lower counts, diff the baseline file and read every room
+  that went UP.
+
+### 2026-11-14 · winding is settled at the export, once, for every closed shell (pass 379)
+- Do not reason about winding in a helper. `turn_closed_meshes_outward()`
+  (`_props.geometry`) runs before every export and before `join_prefix`:
+  each closed shell is made to agree with itself and then turned outward
+  by its signed volume. A new builder that exports on its own must call
+  it (see the eleven that do); the shared `export_glb` already does.
+- What it does not touch: open sheets, planes, anything with an edge used
+  once or three times. A wall quad or a ground plane is still wound by
+  whoever made it — face it at the camera.
+- Opt out with the custom property `inward` on the object, for a shell
+  that really is meant to be seen from inside. None exists today: rooms
+  are slabs, the sky is not a mesh, glass is drawn two-sided.
+- `_fix_winding(verts, faces, center)` is still there for open shapes. For
+  a closed one it is right only when `center` is inside every face's
+  plane — not for an L, an arch, a sagging tube or a fern.
+- A count held under a baseline had 841; the real number was 3,963. When a
+  gate says "N known, don't add more", list the N and read what the rule
+  that counts them cannot see.
+
+### 2026-11-14 · a lofted closed mesh is wound by its basis; measure the volume, don't reason about it (pass 377)
+- `human_sculpt` lofts a torso and a skull as rings round an axis from a
+  (side, forward) pair that the figure's `facing` picks. Which way the
+  quads face depends on that pair's handedness, and for every facing in
+  use they faced inward: 75 people across three sets were drawn by the
+  inner far side of their own chest and head. Nobody saw it as "inside
+  out" — it read as figures that were dark on the sunny side.
+- Do not fix this by swapping the index order in the loop (right for one
+  facing, wrong for a mirrored one). Finish every closed part through a
+  check: `_wound_outward(verts, faces)` sums the signed volume and
+  reverses the faces when it is negative. Use it for any new lofted or
+  capped mesh.
+- `winding_audit` reads the GLBs, so it is only as current as the last
+  rebuild, and its baseline had recorded these as normal for months. A
+  ceiling that only stops things getting worse is not a statement that
+  what is under it is right: `--list <set>` and read the names.
+
+### 2026-11-14 · a crowd is one mesh a person, and its room is measured before it is called built (pass 375)
+- `_props.figures` makes a person from thirteen parts. Where few lamps
+  reach (the Tome's alley) StaticMerge folds them at load; in a venue with
+  twenty lamps it cannot (a chunk may not take more lamps than the
+  renderer lights per object), and a hundred people were 2,650 draw calls.
+  Join each figure at build: `join_prefix("<prefix>")` after the figure is
+  made (it keeps the view tag and the vertex colours; under the audit
+  stubs it does nothing, so the gates still see every part).
+- Run `perf_gate.py <room>` after any pass that adds hundreds of parts,
+  BEFORE `--update`. `--update` records; it does not judge. If the number
+  is over the cap, the pass is not built yet.
+- Parts for a set's other states carry the letters of the views they are
+  in (`_props/view_tags.Views`): `V.tag("st")`, `with V.tagged("s", FIG):`,
+  `V.check()` last. The group must be in `Background3D.VIEW_GROUPS`.
+
+### 2026-11-10 · a companion that moves between rooms is TWO props, one per view (Finn's crow, pass 331)
+
+- **What happened.** Finn's crow is on "the back of the chair across from
+  him" in the kitchen for two chapters and on "the chair beside the bed"
+  for two more. One crow was built, by the bed; `insert crow` on a kitchen
+  line cut to the bedroom, bed in frame.
+- **Rules.**
+  1. For a thing the text MOVES (an animal, a bag, a coat), list where it
+     is line by line before building it. Each resting place gets its own
+     copy; a view's `"strip"` removes the copies that view's chapters do
+     not have (`"strip": ["Kitchen_Crow_", "HP_Kitchen_Crow"]`), and the
+     cue's marker is tagged per view (`shot_insert_crow__<view>`).
+  2. Two copies may share a view only when no marker and no wide can see
+     both (here: the partition between them) — and say so in the builder.
+  3. A hero-prop node (`HP_*`) is a copy too: one node per resting place,
+     each hiding its own stand-in prefix.
+  4. When one view holds chapters that disagree, the view needs a twin; a
+     twin also needs the roster rows laid "only in" its sibling. That is a
+     pass of its own — record it, do not half-do it.
+  5. READ THE ROSTER before re-planning a set's windows: a window with a
+     picture row is the user's composition. (The compass re-plan drafted
+     for this set would have orphaned four pictures.)
+
+### 2026-11-10 · an opening is SOMEBODY'S doorway, and the room is one room of a house (Henderson kitchen, pass 330)
+
+- **What happened.** The Henderson kitchen's front wall had a 2 m x 2 m
+  hole in it, with a lintel over it and the front lawn beyond. Every wide
+  that turned south showed the street; "At seven oh-eight the basement door
+  opens" framed the hole; three stub treads under the front window were
+  "the stairs". The builder's own notes called the hole "the front door".
+- **Cause.** A one-room template: four walls, and a gap wherever the room
+  was entered from. Nobody had asked what the gap was. The text names two
+  different things ("He opens the front door quietly ... Jesse, at the
+  kitchen doorway") and a house around them (stairs up, a dining room
+  nobody dines in, a living room heard through a wall), and the porch
+  build draws the house front flat: the door, the kitchen window east of it.
+- **Rules.**
+  1. Every opening in a shell is named for what it is — a cased doorway to
+     a built room, a door in its frame, a window with a view — before the
+     wall is cut. A gap onto the view kit is a missing wall.
+  2. Before a room's plan is touched, grep the text for the HOUSE: front
+     door, doorway, stairs, hall, the other rooms by name. Then open the
+     exterior build of the same house; the two fronts must agree on what is
+     left and right of the door.
+  3. The rooms next door are built as far as a lens can see into them, and
+     one prose-anchored thing is put on the line of sight (here the lamp on
+     its small table, 13 m from the camera through two openings). A doorway
+     onto a lit room is the cheapest depth a kitchen can have.
+  4. A shared wall's far face needs its own paint and baseboard
+     (`make_wall` gives one side); a cased opening is cut one casing-bar
+     bigger a side and the jambs line the cut (`_cased` in the builder).
+  5. A stair is a full flight into a dark well with its ceiling cut for
+     headroom — never three treads. A stub is a stump.
+
+### 2026-11-10 · look at the FILE before blaming the renderer (the riverboat in shards, pass 326)
+
+- **What happened.** "riverboat model looks all messed up in the renderer."
+  The model was not in the checkout, so the fix was made blind: props got a
+  "renderer steps back" treatment, tested on a different model, and it was
+  reported as addressed. The user: "riverboat model still broken looking.
+  thought this was fixed." The file was the problem: 10,000 triangles in
+  2,884 loose pieces, 68 % of its edges open.
+- **Cause.** `slim_model.py` cuts a model to its budget with the texture
+  seams locked; when that missed the budget its fallback released the seams
+  and collapsed anyway. On a generated model whose atlas is thousands of
+  tiny islands, the mesh is split at every island's edge — the collapse
+  tore each island from its neighbours. The gate afterwards was a triangle
+  count, which a pile of shards passes.
+- **Rules.**
+  1. A model that looks wrong is opened and MEASURED first:
+     `python3 godot/tools/meshy_integrity.py <file>` (loose pieces, open
+     edges; no Blender). A user's model that is not in the checkout is
+     fetched read-only from their Drive before any fix is written — a fix
+     tested on a stand-in for a file nobody looked at is a guess.
+  2. A reduction never collapses across released seams. Over budget with
+     the seams locked → the model KEEPS ITS SHAPE, heavier than its class
+     (pass 327: "It used to be a functional model" — it was, at 12 MB, until
+     a budget line was enforced on it). THE REBUILD (weld, fuse, cut, new
+     texture coordinates, baked maps) makes a different-looking model and is
+     only for `slim --rebuild` or a cut that comes out in shards.
+  3. A cut is judged by what it IS (in one piece), not by its count. `slim`
+     re-cuts a shattered model, refuses a shattered result, and never takes
+     a shattered file for an original.
+  4. Say what was not tested. The rebuild was proven on a stand-in (every
+     triangle its own island) with Blender 4.2 — not on the 106 MB original
+     and not on the user's Blender.
+
 ### 2026-11-09 · a set has STATES: a story's props belong to the views its text puts them in
 
 - **What happened:** the user, of the prelude's street: "all the cars need

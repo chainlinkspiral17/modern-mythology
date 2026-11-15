@@ -378,9 +378,9 @@ def build_draft2_density_2026_08():
     make_box("Q_Guitar_Neck", (-4.35, 6.88, z0 + 0.75), (0.06, 0.05, 0.55), CEDAR_DK)
     # Kitchen life: kettle on the stove, dish rack, mug pegs, pot rail.
     make_cyl("Q_Kettle", (5.0, 6.6, z0 + 0.92), 0.11, 0.16, (0.74, 0.76, 0.78, 1.0), segments=10)
-    make_box("Q_DishRack", (5.05, 2.9, z0 + 0.98), (0.45, 0.32, 0.10), (0.62, 0.64, 0.66, 1.0))
+    make_box("Q_DishRack", (5.05, 2.9, z0 + 1.015), (0.45, 0.32, 0.10), (0.62, 0.64, 0.66, 1.0))
     for di2 in range(4):
-        make_box(f"Q_Dish_{di2}", (5.05, 2.80 + di2 * 0.07, z0 + 1.06), (0.30, 0.015, 0.16),
+        make_box(f"Q_Dish_{di2}", (5.05, 2.80 + di2 * 0.07, z0 + 1.095), (0.30, 0.015, 0.16),
                  (0.88, 0.86, 0.80, 1.0))
     for mi in range(5):
         make_cyl(f"Q_MugPeg_{mi}", (5.52, 2.6 + mi * 0.28, z0 + 1.55), 0.015, 0.06,   # on the cabinets' face (2026-09-22)
@@ -441,7 +441,11 @@ def build_draft2_density_2026_08():
 def build_exterior():
     """The clearing at x≈+45: gravel, the wagon, the tower — seven
     floors of cedar band + glass band, the seventh running the
-    garden."""
+    garden. PASS 366 (2026-11-13): the palm panel and its green LED beside
+    the right-hand door (vol 7 ch22). Next: the doors as "cedar,
+    hand-built ... the kind of doors a fishing-cabin had, scaled up"
+    (planks, strap hinges — they are two flat slabs); a variant with the
+    doors open for "The three of them stood at the open doorway"."""
     X = 45.0
     make_box("Ext_Gravel", (X, -9.0, 0.0), (30.0, 48.0, 0.06), GRAVEL)   # the clearing runs south under the establish (2026-09-30; to y -33 for the 37 m lens, 2026-10-21)
     # The tower: SEVENTY FEET ON A SIDE (canon: "seventy feet on a side at
@@ -476,6 +480,12 @@ def build_exterior():
         # 2.5 m their tops ran into the glass band above, so the doorway
         # gate could not read the tower as their wall)
         make_box(f"Tower_Door_{sgn:+d}", (X + sgn * 0.5, TY - TS / 2.0 - 0.06, 1.05), (0.95, 0.06, 2.10), CEDAR_DK)
+    # (pass 366) "There was no handle. No doorknob. A small black panel beside
+    # the right-hand door at chest height — the size of a deck of cards ... A
+    # small green LED at the panel's corner lit up." The doors had nothing
+    # beside them. (Named for its cue, `panel`; no `door` / `tower` in the name.)
+    make_box("Palm_Panel", (X + 1.15, TY - TS / 2.0 - 0.012, 1.30), (0.065, 0.024, 0.09), (0.05, 0.05, 0.06, 1.0))
+    make_box("Palm_Panel_LED", (X + 1.15 + 0.022, TY - TS / 2.0 - 0.026, 1.30 + 0.034), (0.012, 0.006, 0.012), GREEN_LED)
     # The wagon in the clearing
     wx, wy = X - 6.0, 2.5
     make_box("Wagon_Body", (wx, wy, 0.95), (1.95, 4.4, 1.15), (0.36, 0.40, 0.38, 1.0))
@@ -545,7 +555,7 @@ def build_wear_personality_2026_08():
     # ── LOBBY (z 0) · one line, door to stairs ──
     make_traffic_wear("Wear_Lobby_Line",
                       [(0.0, 0.8), (1.2, 3.0), (2.5, 5.2)],
-                      width=0.5, floor_z=0.02, tint=cedar_dk)
+                      width=0.5, floor_z=0.05, tint=cedar_dk)   # (pass 386) the floor's TOP: 0.02 is inside the slab
     # Dust band on the empty reception desk — no chair, no hands.
     make_box("Wear_Reception_Dust", (0.0, 5.2, 1.155), (2.6, 0.7, 0.004),
              (0.58, 0.45, 0.32, 1.0))
@@ -560,7 +570,7 @@ def build_wear_personality_2026_08():
                                          (-0.75, 0.5), (0.75, 0.5))):
             make_floor_stain("Wear_Studio_Chair_%d_%d" % (ci, di),
                              (cx2 + dx2, cy2 + dy2 - 0.65), radius=0.24,
-                             floor_z=5.02, tint=cedar_dk, segments=8)
+                             floor_z=5.05, tint=cedar_dk, segments=8)
     # One desk carries coffee rings; the others don't — one person
     # on the crew drinks at their desk, and everyone knows who.
     for ri2, (rx2, ry2) in enumerate(((-2.95, 3.55), (-2.88, 3.75), (-3.05, 3.68))):
@@ -569,14 +579,14 @@ def build_wear_personality_2026_08():
     # The service line along the racks — feet that tend machines.
     make_traffic_wear("Wear_Rack_Line",
                       [(-4.6, 7.9), (0.0, 7.9), (4.6, 7.9)],
-                      width=0.4, floor_z=5.02, tint=cedar_dk)
+                      width=0.4, floor_z=5.05, tint=cedar_dk)
     # ── QUARTERS (z 10) · a table for twelve, a crew of five ──
     # Five seats worn, seven clean: the table was built for the
     # company they hoped for.
     for si2, (sx2, sy2) in enumerate(((-1.4, 3.2), (-0.7, 3.2), (0.0, 3.2),
                                       (0.7, 3.2), (-1.4, 4.4))):
         make_floor_stain("Wear_Seat_%d" % si2, (sx2, sy2), radius=0.17,
-                         floor_z=10.02, tint=cedar_dk, segments=8)
+                         floor_z=10.05, tint=cedar_dk, segments=8)
     # Kettle ring on the wood-stove top (a different household's
     # kettle than the cabin's, same physics).
     make_cyl("Wear_QStove_Ring", (5.0, 6.6, 10.8374), 0.095, 0.004,

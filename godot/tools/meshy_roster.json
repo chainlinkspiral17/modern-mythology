@@ -8271,7 +8271,7 @@
           ],
           "facing": "-y",
           "hide": [
-            "Face_Band_",
+            "Face_Tone_",
             "Face_Eye_",
             "Face_Mouth",
             "Face_Hair_"
@@ -8450,11 +8450,11 @@
           "center": [
             3.85,
             1.45,
-            1.75
+            1.65
           ],
           "size": [
             1.46,
-            1.02
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -8464,7 +8464,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         },
         {
@@ -8473,11 +8479,11 @@
           "center": [
             3.85,
             1.45,
-            1.75
+            1.65
           ],
           "size": [
             1.46,
-            1.02
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -8685,11 +8691,11 @@
           "center": [
             1.95,
             7.85,
-            1.8
+            1.675
           ],
           "size": [
             1.06,
-            0.96
+            1.21
           ],
           "facing": "-y",
           "hide": [
@@ -8699,7 +8705,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -8730,11 +8742,11 @@
           "center": [
             3.85,
             6.2,
-            1.6
+            1.65
           ],
           "size": [
-            1.24,
-            0.94
+            1.4,
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -8744,7 +8756,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -9029,7 +9047,13 @@
           "not_presets": [
             "blue_heron_1997",
             "blue_heron_1997_lounge",
-            "blue_heron_1997_sea_wall"
+            "blue_heron_1997_sea_wall",
+            "salty_tome_gather",
+            "salty_tome_vigil",
+            "salty_tome_leaving",
+            "salty_tome_thinning",
+            "salty_tome_twelve",
+            "salty_tome_arrive"
           ]
         }
       ],
@@ -9111,7 +9135,7 @@
           "label": "Nebula_*",
           "center": [
             -0.85,
-            11.888,
+            11.874,
             1.85
           ],
           "size": [
@@ -9120,10 +9144,10 @@
           ],
           "facing": "-y",
           "hide": [
-            "Nebula_Band_Rose",
-            "Nebula_Band_Teal",
-            "Nebula_Band_Violet",
-            "Nebula_Ground"
+            "Nebula_Sweep_Rose",
+            "Nebula_Sweep_Teal",
+            "Nebula_Sweep_Violet",
+            "Nebula_Field"
           ],
           "not_presets": [
             "blue_heron_1997",
@@ -9159,7 +9183,7 @@
           "label": "Nebula_*",
           "center": [
             2.2,
-            11.877,
+            11.866,
             2.45
           ],
           "size": [
@@ -9203,8 +9227,8 @@
           "locale": "hans_bakery_back_kitchen",
           "label": "Canvas",
           "center": [
-            1.62,
-            0.42,
+            1.37,
+            8.02,
             0.669
           ],
           "size": [
@@ -11822,7 +11846,11 @@
           "not_presets": [
             "board_lords_interior",
             "board_lords_office",
-            "main_street"
+            "main_street",
+            "board_lords_interior_early",
+            "board_lords_interior_late",
+            "main_street_early",
+            "main_street_late"
           ]
         }
       ],
@@ -12691,7 +12719,7 @@
       "prompt": "The top face of a countertop heated pizza display case in a Gulf Coast gas station, seen from directly above. A square brand-red printed panel: a big round pepperoni pizza illustration with one slice pulled out and cheese strings, the word PIZZA in bold cream-yellow capitals arcing over it and HOT · BY THE SLICE underneath. Grease spots, a faint ring where a cup was set on it, heat-faded red. Flat, square, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder: red Pizza_Sign 'PIZZA label, on the case top' (faces up); tagline invented (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder: red Pizza_Sign 'PIZZA label, on the case top' (faces up); tagline invented (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-11-15, pass 388) up 8 cm with the warmer, which stood with its floor inside the counter top.",
       "art_cat": "SIGN",
       "score_lines": 537,
       "score_mentions": 1,
@@ -12702,7 +12730,7 @@
           "center": [
             5.0,
             5.2,
-            1.43
+            1.51
           ],
           "size": [
             0.5,
@@ -14591,17 +14619,17 @@
     },
     {
       "slug": "vehicle_cab_map",
-      "kind": "art",
-      "name": "the folded, annotated corridor map on the truck's dash",
-      "file": "vehicle_cab_map.png",
+      "kind": "scene2d",
+      "name": "Jesse's folded, annotated corridor map (the ch14 map card)",
+      "file": "cg/panel_vol6_jesse_map.jpg",
       "vol": [
         6
       ],
       "keys": [
         "vehicle_cab_map"
       ],
-      "tag": "picture · vehicle_cab · 0.22 x 0.16 m · 441 lines play here, 8 mention it",
-      "prompt": "Top-down flat view of a single sheet of white printer paper folded in half, lying on a dashboard. Printed from a road-atlas PDF: a grey-and-pale-yellow street map of a small Texas suburban corridor at 1:12,000, fine printed street names, small but readable, a highway in orange, a creek in blue, the curving cul-de-sacs of a planned subdivision. Hand annotations in three ballpoint colors: about fourteen small black circles with tiny addresses, four in red, and one emphatic blue ring around a building at the back of a strip mall. Fold crease down the center, soft wear. 1.4:1.",
+      "tag": "vol6 · INSERT (the map card, panel vol6_jesse_map) · vol6_ch14_substation_nine",
+      "prompt": "Top-down flat view of a single sheet of white printer paper folded in half, opened out flat. Printed from a road-atlas PDF: a grey-and-pale-yellow street map of a small Texas suburban corridor at 1:12,000, fine printed street names, small but readable, a highway in orange, a creek in blue, the curving cul-de-sacs of a planned subdivision. Hand annotations in three ballpoint colors: about fourteen small black circles with tiny addresses, four in red, and one emphatic blue ring around a building at the back of a strip mall. Fold crease down the center, soft wear. 1.4:1.",
       "canon": [
         {
           "src": "godot/resources/scenes/vol6/vol6_ch14_substation_nine.json",
@@ -14617,31 +14645,13 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Jesse's map (ch14), dressed on the pickup's dash in the builder (pass 71). Street names deliberately illegible. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'too small to read'; wrote the map's printed labels (canon street names) and Jesse's three-colour annotations to the text's counts and meanings; house numbers and red dates invented.",
-      "art_cat": "PICTURE",
-      "score_lines": 441,
-      "score_mentions": 8,
-      "apply": [
-        {
-          "locale": "vehicle_cab",
-          "label": "Map",
-          "center": [
-            0.46,
-            1.1,
-            1.186
-          ],
-          "size": [
-            0.22,
-            0.16
-          ],
-          "facing": "up",
-          "hide": [
-            "Map_Folded"
-          ]
-        }
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Jesse's map (ch14), dressed on the pickup's dash in the builder (pass 71). Street names deliberately illegible. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'too small to read'; wrote the map's printed labels (canon street names) and Jesse's three-colour annotations to the text's counts and meanings; house numbers and red dates invented. (2026-11-15, pass 398) OFF THE DASH: \"The map is in his glove compartment\" (ch14), and the cab is every truck in vol 6, so the sheet lay on all their dashboards. The picture is now the map CARD: ch14's description of it (\"The map is a single folded sheet …\" to the van) shows it over the drive (resources/vn/panels/vol6_jesse_map.json, `art`: this key). The roster row is the CARD now (scene2d, cg/panel_vol6_jesse_map.jpg — a picture with no place in the room cannot stay `art`, which needs an apply list): installing it puts the picture already made (same slug, same front image) where the card looks first. Until then the card finds the old install, art/hero/vehicle_cab_map.png, by the panel's `art` key. A remake drops the dashboard.",
+      "text_body": "Printed header strip: New Auburn – Harmony Creek Estates, TX · Scale 1:12,000 · Rand McNally\nPrinted street and place labels: GALLATIN AVE · FIFTH ST · LIVE OAK ST · OAK ST · MEADOWLARK CIR · ASHBERRY DR · VERBENA WAY · ANTONIO RD · I-10 (orange) · Harmony Creek (blue) · HARMONY CREEK ESTATES · Water Tower · Substation\nPrinted footer: © Rand McNally · For personal use · Page 1 of 1\nBlack ballpoint, fourteen small circles each with an address in Jesse's small print: 114 Meadowlark · 131 Meadowlark · 7 Verbena · 22 Verbena · 409 Ashberry · 417 Ashberry · 1200 Gallatin · 1316 Gallatin · Gas & Go (Gallatin/5th) · 88 Oak · 240 Antonio · 255 Antonio · 61 Live Oak · 75 Live Oak\nRed ballpoint, four of those circled again with dates: 131 Meadowlark — chg 7/2 · 1316 Gallatin — chg 7/9 · 240 Antonio — chg 7/20 · 88 Oak — chg 8/3\nBlue ballpoint, one hard ring around the back of the strip mall on Live Oak: REAR UNIT (old payday loan) — white van 1–3 AM, stays 40–90 min — window re-papered x2 (early July, early Aug) — no sign, no permit\nBeside it, black: Foxhole → across lot\nMargin key in black: BLK = registered · RED = changed (6 wks) · BLUE = ACTIVE",
+      "role": "cg",
+      "scenes": [
+        "vol6_ch14_substation_nine"
       ],
-      "inspect": true,
-      "text_body": "Printed header strip: New Auburn – Harmony Creek Estates, TX · Scale 1:12,000 · Rand McNally\nPrinted street and place labels: GALLATIN AVE · FIFTH ST · LIVE OAK ST · OAK ST · MEADOWLARK CIR · ASHBERRY DR · VERBENA WAY · ANTONIO RD · I-10 (orange) · Harmony Creek (blue) · HARMONY CREEK ESTATES · Water Tower · Substation\nPrinted footer: © Rand McNally · For personal use · Page 1 of 1\nBlack ballpoint, fourteen small circles each with an address in Jesse's small print: 114 Meadowlark · 131 Meadowlark · 7 Verbena · 22 Verbena · 409 Ashberry · 417 Ashberry · 1200 Gallatin · 1316 Gallatin · Gas & Go (Gallatin/5th) · 88 Oak · 240 Antonio · 255 Antonio · 61 Live Oak · 75 Live Oak\nRed ballpoint, four of those circled again with dates: 131 Meadowlark — chg 7/2 · 1316 Gallatin — chg 7/9 · 240 Antonio — chg 7/20 · 88 Oak — chg 8/3\nBlue ballpoint, one hard ring around the back of the strip mall on Live Oak: REAR UNIT (old payday loan) — white van 1–3 AM, stays 40–90 min — window re-papered x2 (early July, early Aug) — no sign, no permit\nBeside it, black: Foxhole → across lot\nMargin key in black: BLK = registered · RED = changed (6 wks) · BLUE = ACTIVE"
+      "aspect": "4:3"
     },
     {
       "slug": "vehicle_cab_mile_marker_sign",
@@ -15516,19 +15526,22 @@
           "locale": "pit_stop_interior",
           "label": "Print",
           "center": [
-            2.835,
-            4.54,
-            1.013
+            2.33,
+            11.57,
+            1.2655
           ],
           "size": [
-            0.27,
-            0.29
+            0.215,
+            0.265
           ],
           "facing": "up",
           "hide": [
-            "Print_8x10_0",
-            "Print_8x10_1",
-            "Print_8x10_2"
+            "Lot_Print_8x10_2"
+          ],
+          "not_presets": [
+            "pit_stop_interior",
+            "pit_stop_kitchen",
+            "pit_stop_back_booth"
           ]
         }
       ],
@@ -15563,17 +15576,22 @@
           "locale": "pit_stop_interior",
           "label": "Prints",
           "center": [
-            2.95,
-            4.77,
-            1.115
+            2.52,
+            11.55,
+            1.37
           ],
           "size": [
             0.16,
             0.22
           ],
-          "facing": "-y",
+          "facing": "+y",
           "hide": [
-            "Prints_Paper_Bag"
+            "Lot_Prints_Paper_Bag"
+          ],
+          "not_presets": [
+            "pit_stop_interior",
+            "pit_stop_kitchen",
+            "pit_stop_back_booth"
           ]
         }
       ],
@@ -15699,11 +15717,11 @@
           "center": [
             0.0,
             7.6,
-            1.55
+            1.46
           ],
           "size": [
-            1.16,
-            0.96
+            1.56,
+            1.34
           ],
           "facing": "-y",
           "hide": [
@@ -15828,11 +15846,11 @@
           "center": [
             4.857,
             3.8,
-            1.55
+            1.45
           ],
           "size": [
             1.5,
-            1.1
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -15879,11 +15897,11 @@
           "center": [
             4.857,
             3.8,
-            1.55
+            1.45
           ],
           "size": [
             1.5,
-            1.1
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -16912,7 +16930,7 @@
     {
       "slug": "henderson_garage_flyer",
       "kind": "art",
-      "name": "the Foxhole flyer pinned by the garage door jamb",
+      "name": "the Foxhole flyer on the garage workbench",
       "file": "henderson_garage_flyer.png",
       "vol": [
         6
@@ -16920,7 +16938,7 @@
       "keys": [
         "henderson_garage_flyer"
       ],
-      "tag": "picture · henderson_garage · 0.22 x 0.28 m · 179 lines play here, 10 mention it",
+      "tag": "picture · henderson_garage · 0.17 x 0.22 m · 179 lines play here, 10 mention it",
       "prompt": "Straight-on view of a half-letter photocopied gig flyer, black ink on faded mustard-yellow paper. Top: THE FOXHOLE in chunky hand-drawn block lettering with a little fox head. Below in typewriter- style type: SATURDAY 8/22 — DOORS 8 PM // 21+ // CASH BAR, then 9 PM: SUBURBAN BLIGHT (NEW AUBURN'S OWN) and 11 PM: DJ CHESS (SAN ANTONIO). Slightly crooked photocopy, toner speckle, a corner torn by a thumbtack. Portrait format, evenly lit.",
       "canon": [
         {
@@ -16933,7 +16951,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read: ch14 prose verbatim. Builder colour is cream (0.90,0.88,0.80); prose says mustard yellow — prose followed. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read: ch14 prose verbatim. Builder colour is cream (0.90,0.88,0.80); prose says mustard yellow — prose followed. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-11-15, pass 387) moved by the text: \"He sets the flyer on the workbench.\" It lies flat on the bench beside the map now (facing up, top toward the pegboard); the stand-in is the art's 4:5 at half-letter height, 0.172 x 0.216 m.",
       "art_cat": "PICTURE",
       "score_lines": 179,
       "score_mentions": 10,
@@ -16942,15 +16960,15 @@
           "locale": "henderson_garage",
           "label": "Flyer",
           "center": [
-            2.69,
-            0.35,
-            1.45
+            1.45,
+            5.36,
+            0.9275
           ],
           "size": [
-            0.22,
-            0.28
+            0.172,
+            0.216
           ],
-          "facing": "-x",
+          "facing": "up",
           "hide": [
             "Flyer"
           ]
@@ -20477,13 +20495,13 @@
           "locale": "sam_bedroom",
           "label": "Curtain_*",
           "center": [
-            -0.79,
+            -0.99,
             5.4,
-            1.249
+            1.324
           ],
           "size": [
             0.34,
-            1.9
+            2.048
           ],
           "facing": "-y",
           "hide": [
@@ -20517,13 +20535,13 @@
           "locale": "sam_bedroom",
           "label": "Curtain_*",
           "center": [
-            0.79,
+            0.99,
             5.4,
-            1.249
+            1.324
           ],
           "size": [
             0.34,
-            1.9
+            2.048
           ],
           "facing": "-y",
           "hide": [
@@ -20557,13 +20575,13 @@
           "locale": "sam_bedroom",
           "label": "Curtain_*",
           "center": [
-            0.55,
+            0.75,
             5.37,
-            1.549
+            1.624
           ],
           "size": [
             0.26,
-            1.3
+            1.448
           ],
           "facing": "-y",
           "hide": [
@@ -20608,11 +20626,11 @@
           "center": [
             0.0,
             5.6,
-            1.5
+            1.46
           ],
           "size": [
-            1.16,
-            0.96
+            1.56,
+            1.34
           ],
           "facing": "-y",
           "hide": [
@@ -20824,11 +20842,11 @@
           "center": [
             0.0,
             4.8,
-            1.5
+            1.46
           ],
           "size": [
-            1.06,
-            0.96
+            1.46,
+            1.34
           ],
           "facing": "-y",
           "hide": [
@@ -21362,7 +21380,7 @@
           "label": "Flyer",
           "center": [
             -2.05,
-            5.835,
+            5.823,
             0.3
           ],
           "size": [
@@ -21945,6 +21963,9 @@
           "facing": "up",
           "hide": [
             "Canvas_Bag"
+          ],
+          "not_presets": [
+            "cape_perpetua_trail"
           ]
         }
       ],
@@ -25498,9 +25519,9 @@
           "locale": "kowalski_kitchen",
           "label": "Hall_Photo",
           "center": [
-            -1.1,
-            -1.381,
-            1.55
+            -0.3,
+            -3.484,
+            2.0
           ],
           "size": [
             0.36,
@@ -25909,7 +25930,7 @@
           "locale": "diner",
           "label": "WallPhoto",
           "center": [
-            4.92,
+            4.902,
             1.5,
             2.4
           ],
@@ -25926,7 +25947,7 @@
           "locale": "diner",
           "label": "WallPhoto",
           "center": [
-            4.92,
+            4.902,
             2.6,
             2.4
           ],
@@ -25943,7 +25964,7 @@
           "locale": "diner",
           "label": "WallPhoto",
           "center": [
-            4.92,
+            4.902,
             3.7,
             2.4
           ],
@@ -25960,7 +25981,7 @@
           "locale": "diner",
           "label": "WallPhoto",
           "center": [
-            4.92,
+            4.902,
             4.8,
             2.4
           ],
@@ -25977,7 +25998,7 @@
           "locale": "diner",
           "label": "WallPhoto",
           "center": [
-            4.92,
+            4.902,
             5.5,
             2.4
           ],
@@ -29886,7 +29907,7 @@
           "label": "KWin_Glass",
           "center": [
             2.4,
-            0.08,
+            0.098,
             1.55
           ],
           "size": [
@@ -48937,7 +48958,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the insert cue and its scene) The one word and the dried pen are the text's (the same lines appear in vol7_ch6_cale_opening.json); ink colour and the cup ring are invented. Merged rows: shot_insert_paper + shot_insert_letter both frame this sheet (the audit's 'letter' subject Letter_Coffee_Cup was the wrong part). Continuity: the text puts the sheet in the kitchen drawer after that morning; the set leaves it on the table.",
+      "notes": "(2026-10-19, written from the insert cue and its scene) The one word and the dried pen are the text's (the same lines appear in vol7_ch6_cale_opening.json); ink colour and the cup ring are invented. Merged rows: shot_insert_paper + shot_insert_letter both frame this sheet (the audit's 'letter' subject Letter_Coffee_Cup was the wrong part). Continuity: the text puts the sheet in the kitchen drawer after that morning; the set leaves it on the table. (2026-11-15, pass 403) The letter is on the table on ch6's Sunday only (\"slid the sheet with the one word into the kitchen drawer\"): the picture skips every other view of the room.",
       "art_cat": "PICTURE",
       "apply": [
         {
@@ -48956,6 +48977,15 @@
           "hide": [
             "Letter_Paper",
             "Letter_Name_Line"
+          ],
+          "not_presets": [
+            "lena_apartment",
+            "lena_apartment_ch8",
+            "lena_apartment_supper",
+            "lena_apartment_hexagon",
+            "lena_apartment_night",
+            "lena_apartment_night_ch8",
+            "lena_apartment_night_ch10"
           ]
         }
       ],
@@ -49089,7 +49119,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the insert cue and its scene) The text quotes none of what Diego writes (the dream, Boyd's last visit, the device on the wall, the room), so the writing is illegible; the unsteadiness is the text's. Same physical notebook as safehouse_bedroom_kwik_stop_notebook (its cover), here months later and full. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'entirely illegible': the page is the last of 'the room' (written last, finished in October at Sam's kitchen table) ending on the canon Strength line he underlines; every fact in the page is the chapter's own.",
+      "notes": "(2026-10-19, written from the insert cue and its scene) The text quotes none of what Diego writes (the dream, Boyd's last visit, the device on the wall, the room), so the writing is illegible; the unsteadiness is the text's. Same physical notebook as safehouse_bedroom_kwik_stop_notebook (its cover), here months later and full. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'entirely illegible': the page is the last of 'the room' (written last, finished in October at Sam's kitchen table) ending on the canon Strength line he underlines; every fact in the page is the chapter's own. (2026-11-15, pass 405) The notebook is on the kitchen table in ch9's coda only (\"She takes the notebook upstairs\"): the picture skips the other views of the room.",
       "art_cat": "PICTURE",
       "apply": [
         {
@@ -49107,6 +49137,17 @@
           "facing": "up",
           "hide": [
             "Notebook_Spiral_Page"
+          ],
+          "not_presets": [
+            "miller_kitchen",
+            "miller_kitchen_ch0",
+            "miller_kitchen_ch11",
+            "miller_kitchen_ch11e",
+            "miller_kitchen_ch17",
+            "miller_kitchen_ch3",
+            "miller_kitchen_ch4",
+            "miller_kitchen_ch5",
+            "miller_kitchen_night"
           ]
         }
       ],
@@ -49250,14 +49291,16 @@
           "center": [
             8.6,
             0.1,
-            1.0835
+            1.0105
           ],
           "size": [
             0.24,
             0.16
           ],
           "facing": "up",
-          "hide": []
+          "hide": [
+            "Pickup_Bed_Manila_Envelope"
+          ]
         }
       ]
     },
@@ -55092,7 +55135,10 @@
           "hide": [
             "Far_Ridge_Band_0"
           ],
-          "fit": "tile"
+          "fit": "tile",
+          "not_presets": [
+            "little_switzerland"
+          ]
         },
         {
           "locale": "small_wood_farmhouse",
@@ -55110,7 +55156,10 @@
           "hide": [
             "Far_Ridge_Band_1"
           ],
-          "fit": "tile"
+          "fit": "tile",
+          "not_presets": [
+            "little_switzerland"
+          ]
         },
         {
           "locale": "small_wood_farmhouse",
@@ -55128,7 +55177,10 @@
           "hide": [
             "Far_Ridge_Band_2"
           ],
-          "fit": "tile"
+          "fit": "tile",
+          "not_presets": [
+            "little_switzerland"
+          ]
         },
         {
           "locale": "small_wood_farmhouse",
@@ -55146,7 +55198,10 @@
           "hide": [
             "Far_Ridge_Band_3"
           ],
-          "fit": "tile"
+          "fit": "tile",
+          "not_presets": [
+            "little_switzerland"
+          ]
         }
       ]
     },
@@ -55191,7 +55246,10 @@
           "hide": [
             "Far_Cloud_Band_Moonlit"
           ],
-          "fit": "tile"
+          "fit": "tile",
+          "not_presets": [
+            "little_switzerland"
+          ]
         }
       ]
     },
@@ -57087,11 +57145,11 @@
           "center": [
             4.858,
             3.8,
-            1.55
+            1.45
           ],
           "size": [
             1.5,
-            1.1
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -57495,11 +57553,11 @@
           "center": [
             0.0,
             5.6,
-            1.5
+            1.46
           ],
           "size": [
-            1.16,
-            0.96
+            1.56,
+            1.34
           ],
           "facing": "-y",
           "hide": [
@@ -60729,11 +60787,11 @@
           "center": [
             -2.0,
             0.1225,
-            1.45
+            1.55
           ],
           "size": [
             1.78,
-            1.06
+            1.56
           ],
           "facing": "+y",
           "hide": [
@@ -60744,7 +60802,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -60795,7 +60859,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -60835,11 +60905,11 @@
           "center": [
             -2.6,
             7.93,
-            1.48
+            1.605
           ],
           "size": [
             1.68,
-            1.01
+            1.26
           ],
           "facing": "-y",
           "hide": [],
@@ -60847,7 +60917,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -60878,11 +60954,11 @@
           "center": [
             -3.85,
             7.1,
-            1.55
+            1.625
           ],
           "size": [
-            0.96,
-            0.96
+            1.16,
+            1.11
           ],
           "facing": "+x",
           "hide": [
@@ -60892,7 +60968,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -60937,7 +61019,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -60982,7 +61070,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -61032,7 +61126,13 @@
             "cabin_interior",
             "cabin_porch",
             "cabin_porch_dawn",
-            "cabin_porch_day"
+            "cabin_porch_day",
+            "cabin_interior_hexagon",
+            "cabin_interior_piece",
+            "cabin_interior_early",
+            "cabin_interior_eddvard",
+            "cabin_interior_three",
+            "cabin_interior_four"
           ]
         }
       ]
@@ -61066,18 +61166,20 @@
           "locale": "lena_apartment",
           "label": "lena_apartment_front_window",
           "center": [
-            2.0,
+            2.05,
             0.07,
-            1.42
+            1.5
           ],
           "size": [
-            1.08,
-            1.26
+            1.68,
+            1.5
           ],
           "facing": "+y",
           "hide": [],
           "not_presets": [
-            "lena_apartment_night"
+            "lena_apartment_night",
+            "lena_apartment_night_ch8",
+            "lena_apartment_night_ch10"
           ]
         }
       ]
@@ -61117,7 +61219,9 @@
           "facing": "-y",
           "hide": [],
           "not_presets": [
-            "lena_apartment_night"
+            "lena_apartment_night",
+            "lena_apartment_night_ch8",
+            "lena_apartment_night_ch10"
           ]
         }
       ]
@@ -61157,7 +61261,9 @@
           "facing": "-y",
           "hide": [],
           "not_presets": [
-            "lena_apartment_night"
+            "lena_apartment_night",
+            "lena_apartment_night_ch8",
+            "lena_apartment_night_ch10"
           ]
         }
       ]
@@ -61289,6 +61395,97 @@
       ]
     },
     {
+      "slug": "hans_bakery_wedding_photo",
+      "kind": "art",
+      "name": "Hans's wedding photograph, on the bakery wall",
+      "file": "hans_bakery_wedding_photo.png",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "hans_bakery_wedding_photo"
+      ],
+      "tag": "picture · hans_bakery_back_kitchen · 0.32 x 0.42 m",
+      "aspect": "3:4",
+      "prompt": "A framed wedding photograph seen flat and straight-on, filling the frame edge to edge: a young couple on their wedding day standing close outside a small wooden church, the bride in a plain white dress with brown eyes looking straight at the camera, the groom in a dark suit beside her, both in their early twenties, a little stiff, a little amused. Overcast daylight, the soft colour and slight fade of a print that has hung on a kitchen wall for decades.",
+      "canon": [
+        {
+          "src": "vol7/vol7_ch15_loft.json",
+          "text": "Greta was at the kettle. Sixty-six. The kind of woman who had been keeping a house and a bakery and a Swiss husband running for forty-five years by being competent at every job nobody had thought to thank her for."
+        },
+        {
+          "src": "vol7/vol7_ch15_loft.json",
+          "text": "She had a wool sweater on under the apron. She had the same brown eyes as Hans's wedding-photo on the wall behind her. She turned when Marina came in."
+        }
+      ],
+      "prompt_mode": "append",
+      "notes": "(2026-11-10, bakery draft 6) The text gives the photograph, the wall behind the kettle, Greta's brown eyes in it and forty-five years of marriage. The church, the dress and the suit are proposed; change them freely. Hangs on the main room's north wall over the sideboard where the kettle stands.",
+      "art_cat": "PICTURE",
+      "apply": [
+        {
+          "locale": "hans_bakery_back_kitchen",
+          "label": "Wedding_Photo_Print",
+          "center": [
+            -0.9,
+            7.47,
+            1.62
+          ],
+          "size": [
+            0.32,
+            0.42
+          ],
+          "facing": "-y",
+          "hide": [
+            "Wedding_Photo_Print"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "houston_office_mother_photo",
+      "kind": "art",
+      "name": "Erica's photograph of her mother in Galveston, on the corner of her desk",
+      "file": "houston_office_mother_photo.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "houston_office_mother_photo"
+      ],
+      "tag": "picture · houston_office · 0.16 x 0.12 m · insert",
+      "aspect": "4:3",
+      "prompt": "A small framed snapshot seen flat and straight-on, filling the frame edge to edge: a Black woman of fifty-one in a wide sun hat on the beach at Galveston in 1996, smiling warmly at someone just outside the frame, the Gulf and a pale summer sky behind her, wind in the hat brim. The colour and soft grain of a 1990s drugstore print, a little faded.",
+      "canon": [
+        {
+          "src": "vol5/vol5_ch11_justice.json",
+          "text": "She looked at the small framed photograph on the corner of the desk, the only personal item in the office — her mother, age fifty-one, in a sun hat in Galveston in 1996, smiling at someone outside the frame whose identity Erica had never been told."
+        }
+      ],
+      "prompt_mode": "append",
+      "notes": "(2026-11-11, Houston office draft 5) The age, the sun hat, Galveston, 1996 and the smile at someone outside the frame are the text's. That she is Black follows the roster's Erica Campbell entry; the beach behind her is proposed. The frame was turned 20 degrees on the desk and is square to Erica's chair now so the picture can lie on it.",
+      "art_cat": "PICTURE",
+      "apply": [
+        {
+          "locale": "houston_office",
+          "label": "Mother_Photo_Galveston_Print",
+          "center": [
+            0.92,
+            5.2135,
+            0.865
+          ],
+          "size": [
+            0.16,
+            0.12
+          ],
+          "facing": "+y",
+          "hide": [
+            "Mother_Photo_Galveston_Print",
+            "Mother_Photo_Galveston_Hat"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "finn_apartment_south_window",
       "kind": "art",
       "name": "the town to the south from Finn's kitchen window",
@@ -61317,20 +61514,21 @@
           "locale": "finn_apartment",
           "label": "finn_apartment_south_window",
           "center": [
-            1.8,
+            1.85,
             0.0,
-            1.55
+            1.46
           ],
           "size": [
-            0.76,
-            0.81
+            1.36,
+            1.34
           ],
           "facing": "+y",
           "hide": [
             "S_Window_Glass"
           ],
           "not_presets": [
-            "finn_apartment_night"
+            "finn_apartment_night",
+            "finn_apartment_night_stick"
           ]
         }
       ]
@@ -61365,19 +61563,20 @@
           "label": "finn_apartment_alley_window",
           "center": [
             -4.2,
-            2.2,
-            1.55
+            2.22,
+            1.675
           ],
           "size": [
-            0.96,
-            0.86
+            1.36,
+            1.11
           ],
           "facing": "+x",
           "hide": [
             "Kitchen_Window_Glass"
           ],
           "not_presets": [
-            "finn_apartment_night"
+            "finn_apartment_night",
+            "finn_apartment_night_stick"
           ]
         }
       ]
@@ -61901,11 +62100,11 @@
           "center": [
             0.0,
             4.93,
-            1.5
+            1.57
           ],
           "size": [
-            1.28,
-            1.06
+            1.58,
+            1.36
           ],
           "facing": "-y",
           "hide": []
@@ -61951,11 +62150,11 @@
           "center": [
             -2.0,
             0.1225,
-            1.45
+            1.55
           ],
           "size": [
             1.78,
-            1.06
+            1.56
           ],
           "facing": "+y",
           "hide": [
@@ -61967,7 +62166,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62027,7 +62234,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62071,11 +62286,11 @@
           "center": [
             -2.6,
             7.93,
-            1.48
+            1.605
           ],
           "size": [
             1.68,
-            1.01
+            1.26
           ],
           "facing": "-y",
           "hide": [],
@@ -62084,7 +62299,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62128,11 +62351,11 @@
           "center": [
             -3.85,
             7.1,
-            1.55
+            1.625
           ],
           "size": [
-            0.96,
-            0.96
+            1.16,
+            1.11
           ],
           "facing": "+x",
           "hide": [
@@ -62143,7 +62366,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62202,7 +62433,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62261,7 +62500,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62320,7 +62567,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62364,11 +62619,11 @@
           "center": [
             1.95,
             7.85,
-            1.8
+            1.675
           ],
           "size": [
             1.06,
-            0.96
+            1.21
           ],
           "facing": "-y",
           "hide": [
@@ -62379,7 +62634,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62423,11 +62686,11 @@
           "center": [
             3.85,
             6.2,
-            1.6
+            1.65
           ],
           "size": [
-            1.24,
-            0.94
+            1.4,
+            1.4
           ],
           "facing": "-x",
           "hide": [
@@ -62438,7 +62701,15 @@
             "cabin_porch",
             "cabin_porch_dawn",
             "cabin_porch_day",
-            "cabin_interior_bed"
+            "cabin_interior_bed",
+            "cabin_interior_day_breakfast",
+            "cabin_interior_day_sticks",
+            "cabin_interior_day_package",
+            "cabin_interior_day_hexagon",
+            "cabin_interior_day_disc",
+            "cabin_interior_day_headset",
+            "cabin_interior_day_early",
+            "cabin_interior_day_four"
           ]
         }
       ]
@@ -62476,18 +62747,22 @@
           "locale": "lena_apartment",
           "label": "lena_apartment_front_window",
           "center": [
-            2.0,
+            2.05,
             0.07,
-            1.42
+            1.5
           ],
           "size": [
-            1.08,
-            1.26
+            1.68,
+            1.5
           ],
           "facing": "+y",
           "hide": [],
           "not_presets": [
-            "lena_apartment"
+            "lena_apartment",
+            "lena_apartment_hexagon",
+            "lena_apartment_letter",
+            "lena_apartment_ch8",
+            "lena_apartment_supper"
           ]
         }
       ]
@@ -62536,7 +62811,11 @@
           "facing": "-y",
           "hide": [],
           "not_presets": [
-            "lena_apartment"
+            "lena_apartment",
+            "lena_apartment_hexagon",
+            "lena_apartment_letter",
+            "lena_apartment_ch8",
+            "lena_apartment_supper"
           ]
         }
       ]
@@ -62585,7 +62864,11 @@
           "facing": "-y",
           "hide": [],
           "not_presets": [
-            "lena_apartment"
+            "lena_apartment",
+            "lena_apartment_hexagon",
+            "lena_apartment_letter",
+            "lena_apartment_ch8",
+            "lena_apartment_supper"
           ]
         }
       ]
@@ -62859,13 +63142,13 @@
           "locale": "finn_apartment",
           "label": "finn_apartment_south_window",
           "center": [
-            1.8,
+            1.85,
             0.0,
-            1.55
+            1.46
           ],
           "size": [
-            0.76,
-            0.81
+            1.36,
+            1.34
           ],
           "facing": "+y",
           "hide": [
@@ -62873,7 +63156,9 @@
           ],
           "not_presets": [
             "finn_apartment",
-            "finn_apartment_day"
+            "finn_apartment_day",
+            "finn_apartment_hexagon",
+            "finn_apartment_stick"
           ]
         }
       ]
@@ -62908,12 +63193,12 @@
           "label": "finn_apartment_alley_window",
           "center": [
             -4.2,
-            2.2,
-            1.55
+            2.22,
+            1.675
           ],
           "size": [
-            0.96,
-            0.86
+            1.36,
+            1.11
           ],
           "facing": "+x",
           "hide": [
@@ -62921,7 +63206,9 @@
           ],
           "not_presets": [
             "finn_apartment",
-            "finn_apartment_day"
+            "finn_apartment_day",
+            "finn_apartment_hexagon",
+            "finn_apartment_stick"
           ]
         }
       ]

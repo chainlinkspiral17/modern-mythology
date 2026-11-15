@@ -65,7 +65,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert flyer]The kid coming up the driveway is — Jesse, looking up from the strings — fourteen, maybe fifteen, on a skateboard, with a stack of paper flyers held against his chest under one elbow. Jesse knows the kid by face but not by name.",
+   "text": "[shot:insert driveway]The kid coming up the driveway is — Jesse, looking up from the strings — fourteen, maybe fifteen, on a skateboard, with a stack of paper flyers held against his chest under one elbow. Jesse knows the kid by face but not by name.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/012.ogg"
   },
   {
@@ -227,12 +227,12 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:arcana][shot:insert map]The map is in his glove compartment.",
+   "text": "[mood:arcana][shot:insert glovebox]The map is in his glove compartment.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/043.ogg"
   },
   {
    "t": "narrate",
-   "text": "The map is a single folded sheet of printer paper from a Rand McNally pdf he had downloaded in early June, with the local New Auburn-Harmony Creek Estates corridor printed at one-to-twelve-thousand scale,",
+   "text": "[panel:vol6_jesse_map]The map is a single folded sheet of printer paper from a Rand McNally pdf he had downloaded in early June, with the local New Auburn-Harmony Creek Estates corridor printed at one-to-twelve-thousand scale,",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/044.ogg"
   },
   {
@@ -267,7 +267,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert window]The van leaves. There is no signage on the unit. There is no permit displayed in the window.",
+   "text": "[panel:off][shot:insert window]The van leaves. There is no signage on the unit. There is no permit displayed in the window.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/051.ogg"
   },
   {
@@ -738,7 +738,7 @@
   },
   {
    "t": "narrate",
-   "text": "Jesse, in the garage, with the order written on the back of the flyer in Nate's handwriting, registers — with the small careful attention that he has, all summer, been giving to things that are not, technically,",
+   "text": "[shot:insert flyer]Jesse, in the garage, with the order written on the back of the flyer in Nate's handwriting, registers — with the small careful attention that he has, all summer, been giving to things that are not, technically,",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/130.ogg"
   },
   {
@@ -906,7 +906,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets in the Civic. He drives home.",
+   "text": "[shot:insert civic]He gets in the Civic. He drives home.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/160.mp3"
   },
   {
