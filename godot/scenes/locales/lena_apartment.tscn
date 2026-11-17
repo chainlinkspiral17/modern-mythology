@@ -402,7 +402,13 @@ metadata/fov = 42.0
 
 ; insert: Lena's phone, Tem's twelve-fourteen message (ch6)
 ; (pass 403) her phone is on the side table ("her phone on the side table", ch8)
-[node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_phone__lena_apartment_letter" type="Marker3D" parent="." groups=["vn_shot"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.200, 1.050, -0.850)
+rotation = Vector3(-0.7014, -0.8208, 0.0)
+metadata/fov = 42.0
+
+; (pass 414) the phone lies on the side table in these two views only (la_phone)
+[node name="shot_insert_phone__lena_apartment_night_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.200, 1.050, -0.850)
 rotation = Vector3(-0.7014, -0.8208, 0.0)
 metadata/fov = 42.0
@@ -539,23 +545,17 @@ metadata/fov = 42.0
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_couch__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.623, 0.965, -2.469)
-rotation = Vector3(-0.2899, -0.1914, 0.0)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
 ; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch10
 [node name="shot_insert_couch__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.623, 0.965, -2.469)
-rotation = Vector3(-0.2899, -0.1914, 0.0)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_door__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
-
-; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch10
-[node name="shot_insert_door__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.205, 1.662, -1.688)
 rotation = Vector3(-0.3347, 2.4158, 0.0)
 metadata/fov = 35.0
@@ -609,9 +609,12 @@ rotation = Vector3(-0.2618, -0.2663, 0.0)
 metadata/fov = 35.0
 
 ; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch10
+; (pass 426) ch10_morning n61 "Kai poured himself a cup and sat at the table. Lena moved over from the
+; chair. Finn brought his plate" — the kitchen table from the living room, through the kitchen's opening,
+; not the side table by the chair. (From 3.5 m: the aim gate's "table" still counts its feet on the floor.)
 [node name="shot_insert_table__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.390, 0.650, -0.296)
-rotation = Vector3(-0.2618, -0.2663, 0.0)
+position = Vector3(2.200, 1.300, -0.900)
+rotation = Vector3(-0.2493, 1.4175, 0.0)
 metadata/fov = 35.0
 
 ; (2026-11-10) "The thermostat above the bed read sixty-one" (ch3): it framed a
@@ -634,11 +637,13 @@ position = Vector3(1.390, 0.650, -0.296)
 rotation = Vector3(-0.2618, -0.2663, 0.0)
 metadata/fov = 35.0
 
-; (view_twin) lena_apartment's frame in lena_apartment_supper
+; (pass 425) every supper cue is the kitchen table ("Kai brought the soup to the small kitchen
+; table", "The four chairs were not a matched set"): from the kitchen's south-east corner over it,
+; the counter and fridge behind — this frame had looked at the living room's side table
 [node name="shot_insert_table__lena_apartment_supper" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.390, 0.650, -0.296)
-rotation = Vector3(-0.2618, -0.2663, 0.0)
-metadata/fov = 35.0
+position = Vector3(-0.250, 1.550, -0.350)
+rotation = Vector3(-0.5156, 0.6759, 0.0)
+metadata/fov = 42.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 ; (pass 403) "She made the coffee": the pour-over cone on the counter (the
@@ -695,22 +700,46 @@ metadata/fov = 35.0
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_couch__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.623, 0.965, -2.469)
-rotation = Vector3(-0.2899, -0.1914, 0.0)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
 ; (pass 403) the older ch7 six o'clock file plays on the supper view
 [node name="shot_insert_couch__lena_apartment_supper" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.623, 0.965, -2.469)
-rotation = Vector3(-0.2899, -0.1914, 0.0)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
 ; (view_twin) lena_apartment's frame in lena_apartment_ch8
 [node name="shot_insert_couch__lena_apartment_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.623, 0.965, -2.469)
-rotation = Vector3(-0.2899, -0.1914, 0.0)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
 [node name="shot_insert_kettle__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.157, 1.263, -0.414)
 rotation = Vector3(-0.2618, 1.6489, 0.0)
 metadata/fov = 35.0
+
+; (pass 425) "She went to the front window and looked down. Three of them got out" (vol 7 ch8_six_oclock
+; n11), after "she heard Finn's truck on Hemlock" (n10): down through the front window's right pane onto
+; Finn's truck at the near curb, the crow on the cab roof ("The crow had stayed at the truck", n12) —
+; the cue had cut to the kitchen window over the alley
+[node name="shot_insert_truck__lena_apartment_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.250, 1.620, -0.620)
+rotation = Vector3(-0.7185, 3.0592, 0.0)
+metadata/fov = 40.0
+
+; (pass 426) ch10_morning n11 "Lena had been at the bedroom door for a beat looking back at the three of
+; them": from the kitchen, the bedroom door — the cue had cut to the front door
+[node name="shot_insert_bedroom_door__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -1.600)
+rotation = Vector3(-0.2577, 0.2003, 0.0)
+metadata/fov = 40.0
+
+; (pass 426) ch10_morning n51 "She came into the kitchen, saw the cup outside the bedroom door, picked it
+; up, walked to the chair by the window, sat down, drank": the chair by the FRONT window, the window behind
+; it — the plain frame is the kitchen window over the alley
+[node name="shot_insert_window__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 1.050, -3.400)
+rotation = Vector3(0.0610, -2.9259, 0.0)
+metadata/fov = 40.0

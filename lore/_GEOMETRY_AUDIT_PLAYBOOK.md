@@ -158,6 +158,203 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-11-17 · a lathe is wound by its profile (pass 435, the bowl rims)
+**What happened:** the user: "Chairs visible through rim of bowls." Every
+make_lathe face was turned away from the lathe's centre on its axis. An
+inner wall's outward side faces the axis, so every rim, ring, catwalk and
+cup had its inside turned out and culled: the far rim showed the room behind
+it. The winding gate reads only CLOSED meshes; a lathe whose profile repeats
+its first point leaves a seam ring unwelded, so the gate never saw one.
+**Rule:** orient a surface of revolution by the section's 2D winding (signed
+area in r, z; an open profile closes along the axis), never by a centre
+point; a centre-point rule is only right for convex solids around that
+point. When a gate cannot read a class of mesh, a close-up render looking
+INTO the thing (a bowl from above, a ring from the side) is the check.
+
+### 2026-11-17 · a view tag is not part of a thing's name (pass 435)
+**What happened:** the aim gate split a part's whole name into words, its
+`__<view or group>` tag included. A twin view named for Roy made every part
+tagged to it match `shot_closeup_roy`; every part tagged to the group
+`cab_crow_t` matched the cue "crow"; and caltech's "hallways" frame passed
+for months on an open door tagged `__caltech_hallway_1945` — the frame
+looked through that door from 0.27 m off a wall, and the aquariums its line
+names were never built.
+**Rule:** match cue words against the name BEFORE `__`. When a fix to a
+gate turns a frame red, read the frame by render before teaching the gate
+a synonym: the gate may have been passing a frame that never showed its
+line's subject, and the honest fix is the set.
+
+### 2026-11-17 · a box floor is not the bowl (pass 434, the water towers)
+**What happened:** the user: "Tank not connected to leg supports." Both
+water towers' legs stopped 0.25-0.4 m under the tank. The gates record a
+lathe as its axis-aligned box; the box's floor is the bowl's lowest point,
+on the axis, and the leg tops met it — so every support check passed while
+the bowl, curving up toward the rim, hung clear of the legs at their radius.
+**Rule:** when a part meets a CURVED surface (a lathe bowl, a dome, a raked
+roof), compute the meeting height from the profile at the part's own radius
+(its outer edge), and carry the part a few centimetres into the shell — a
+joint, not a clip. Legs of a tank go to its equator or into its flare; check
+by render from below.
+
+### 2026-11-17 · ray-cast the frame before blaming the subject (pass 434)
+**What happened:** pass 431 gave up on the crow on Kai's dash ("the cowl
+hides her, a black bird in a dark cab does not read") and moved her to the
+cowl, against the text. Pass 434 cast rays from the frame's camera to points
+on her body in Blender: every ray reached her (window glass, windshield,
+crow). The muddle in the frame was a SECOND crow (ch15's porch-rail bird,
+untagged, in every view) two metres from a 9° lens, and her own mid-dash
+spot, where her head met the raked glass. Back at the dash's rear edge, with
+a tan cab behind her, she reads.
+**Rule:** when a subject "can't be seen" from its frame, cast rays from the
+camera to it and list what each hits before moving the subject or the
+camera: the occluder is often something nobody meant to be there. An
+untagged creature or object the text moves between chapters is a
+contradiction waiting in every view but the one it was built for. Two
+gates that judge one frame must judge the SAME subject: the obstruction
+gate took the part nearest the lens (twice: once for occlusion, once
+inside its half-hidden sampler) while the aim gate took the one nearest
+the axis; both now share best_subject's anchor.
+**And for the text:** before calling two lines a contradiction, read their
+flags. vol6_ch2_dumpster's "Jesse has brought nothing" looked like a stray
+draft of the line before it; it is the `when_not_flag` branch for a player
+who bought no Powerades. A retired node there would have cut a path.
+
+### 2026-11-17 · a kit's output is read once, in a close-up (pass 432)
+**What happened:** make_wall_clock had drawn every clock in the game wrong
+since it was written (hands as offset squares, up/down swapped, left/right
+swapped on two facings) — only a close-up whose line states the time shows
+it, and no gate compared the two. Fixing it, a local `from .geometry import
+make_rot_box` inside the kit function escaped the view-tag wrapper (which
+patches the module's own names): both views' hands landed untagged, and
+ch6's morning clock showed the evening's time over its own.
+**Rule:** when a line states what a thing shows (a time, a number, a word),
+read the thing in its frame — a kit that draws it is checked once, by
+render, at every orientation it supports. In a `_props` module, import the
+geometry helpers at module level, never inside a function, or view tags
+miss what it makes.
+**Where it lives:** _props/decor.make_wall_clock; pass 432 entry.
+
+### 2026-11-17 · the text's spot is not always where the frame can see it (passes 429-431)
+**What happened:** ch17's crow is "standing on the dashboard" of Kai's truck,
+seen by Finn from the cabin's south window. The kit's cab was one solid prism,
+so pass 429 stood her on the cowl. Pass 431 opened the cab (make_car
+open_cab: a beltline profile, roof on A pillars, C posts, dash, seat; the
+audit records the low body and the roof, not a solid cab box) and moved her
+onto the dash — where, from the window 8 m off, the windshield's lower frame
+and the cowl hid her, and a black bird in a dark cab at dawn was invisible.
+Back on the cowl she read at once, in silhouette against the open cab.
+**Rule:** build the place the text names, then check from the frame that
+plays it; when the text's exact spot cannot be seen from there, stage the
+nearest spot that reads, and record the staging call for Andy (it is not a
+canon change). A part the audit records as a box must be recorded as the
+shape it really is when something goes inside it (an open cab, a hollow
+crate), or every prop inside reads as a clip.
+**Where it lives:** _props/vehicles make_car(open_cab); build_cabin_interior
+build_crow_on_truck_2026_11; passes 429-431 entries.
+
+### 2026-11-17 · a subject's legs pull a frame to the floor (pass 428)
+**What happened:** the aim gate's subject for a table, bench, bed or desk was
+the cluster of every part named for it — legs and feet included — so the
+re-aim tool had aimed 22 frames between the tabletop and the floor (the
+overlook bench's frame looked at its legs). Taking the legs out exposed the
+next pull: a table's pendant lamp (`Table_Pendant_*`) lifted its subject onto
+another table 9 m away, and the bakery's three table frames had been aimed at
+the pendants all along.
+**Rule:** a cue's subject is the thing's body: its legs, feet, posts and the
+lamp hanging over it are not (SUPPORT_WORDS, EXCLUDE). When the subject rule
+changes, re-aim only the frames the gate now fails and put back everything
+else marker_reaim --tight touches in those sets.
+**Where it lives:** marker_aim_audit SUPPORT_WORDS; shot_marker_audit EXCLUDE.
+
+### 2026-11-17 · a part's name decides what its cue frames (pass 427)
+**What happened:** the drugstore's new reception desk was one family of
+`Purg_Reception_Counter_*` parts. The counter frame's subject became the
+desk's south end panel (nearest the lens), which the cat carrier hides — the
+obstruction gate failed it. The desk frame from Faust's side could not see
+the work surface at all: the raised ledge hides it, as a real one does.
+**Rule:** name the parts by what the text calls them, because the cue's
+subject follows the name: the line's "reception desk" is `Desk_*` (body,
+surface), "the counter beside her keyboard" / the ledge over the register is
+`Counter_*`. Stage a desk frame from the side that works at it (over the
+worker's chair) when a ledge or screen faces the customer.
+**Where it lives:** build_pharmacy `build_purgatory_2026_11`; pass 427 entry.
+
+### 2026-11-17 · a word in the line is not the thing in the frame (pass 425)
+**What happened:** the text pass cued `insert door` on every line naming a
+door; thirteen named a door the frame does not show (a garage door heard from
+a car's back seat, a front door from the back office, "the clock by the
+office door"). Dropping one of those cues left its frame cued by nothing, and
+the orphan gate went one over its ceiling. The cue-meaning scan also flagged
+a correct new cue: "Don's porch" did not match `dons_porch`.
+**Rule:** read a generic-surface cue (door, window, table) for WHICH one the
+line means, and which the frame shows — the head noun, its possessor, the
+room. When dropping a cue orphans the frame authored for it, delete the frame
+(the orphan gate names it). Text matchers fold possessives (`'s` → `s`).
+Never name a prop for a cast member (`Finn_Truck`): the aim gate matches a
+portrait close-up (`shot_closeup_finn`) to any part whose name holds the name,
+and judged Finn's close-up against his truck's wheel. Name it for its place
+(`Hemlock_Truck`).
+**Where it lives:** the pass 425 roadmap entry; `cue_meaning_scan.has()`.
+
+### 2026-11-17 · tagging a part takes it out of the merge; the re-aim tool knows no views (pass 423)
+
+**What happened.** Hiding the cabin's sill crow from three views meant
+tagging it, and a tagged part is not merged at load (StaticMerge): its 23
+parts, and the 50 of the two new crows, were drawn again in every lamp's
+shadow pass — 10,514 draw calls, over the room's cap. Then
+`marker_reaim.py --tight`, run for three misaimed frames, re-aimed six
+(every insert over 6°) and aimed the chair-crow frame at the table crow: it
+does not read view tags.
+
+**The rule.** A multi-part prop that gets a view tag is joined to one object
+(`join_prefix(<its prefix>)`). After `marker_reaim.py`, diff the .tscn and
+keep only the re-aims of the frames that failed; aim a view's own frame by
+hand (author the position, compute the aim from the part's recorded
+centre). And re-import after rebuilding a set you measured from another
+build: the renders read Godot's import cache, not the GLB on disk.
+
+### 2026-11-17 · a gate that reads boxes must know which boxes lie (pass 422)
+
+**What happened.** With Harmony's curbs cut and its drives straightened,
+`driveway_audit` still reported 20: drives "sunk" up to 71 mm under the walk
+and curbs "across" drives on the East CDS collector. Every one was a box:
+the walk and drive strips are single quads draped on sloped ground (a box
+spans the whole slope), and the collector runs diagonally (a strip's box
+covers metres of lawn and road). Judging the whole set away would have hidden
+the real ones underneath — there were three (drive ends 15-20 mm under the
+walk, an apron past a second road's curb).
+
+**The rule.** Record which parts' boxes are not their shape
+(`locale_geometry_audit.box_is_shape`; the cache keeps the list,
+`vantage_obstruction_audit.imprecise_for`) and let a box-reading gate skip a
+pair it cannot judge, never a whole set. Then check the parts it skipped
+some other way: Harmony's cuts were verified from the builder's own curb
+pieces (no strip passes any of the 40 mouths).
+
+### 2026-11-16 · a raw-mesh prop module is invisible until the recorder records its meshes (pass 421)
+
+**What happened.** `_props.streets` builds curbs, walks, drives and lawns
+with `_finalize_mesh`. Stubbed as an unknown `_props` module, Meadowlark
+would have recorded no street edge at all, and every gate would have passed
+it. It is now in the recorder's real-module list, and its `_finalize_mesh`
+is rebound to a bounding-box recorder (`RAW_MESH_MODULES`); it builds its
+strips in pieces of at most 12 m or 18° of curve so those boxes stay tight.
+
+**The rule.** A new `_props` module that draws through `_finalize_mesh` goes
+in both lists in `locale_geometry_audit.py` the day it is written. Check by
+recording one builder and counting its pieces. And a defect gate should be
+proven on the OLD builder (`git show HEAD:… > build_zzold_x.py`, run, delete)
+before it is trusted: `driveway_audit` found four mouths the first scan
+missed (a drive that stops at the walk overlaps no curb; the curb is PAST
+its end).
+
+A curved piece's box is not its shape: Miller's drive follows the walk's
+curve exactly, and prop_overlap read four 7 cm clips between their boxes.
+`_rec_raw_mesh` marks a piece exact only when every vertex sits on its
+box's outline in plan and at its top or base; the rest (curves, skewed
+edges, ramps) go into `RAW_IMPRECISE`, which prop_overlap treats like its
+other raw meshes (not judged by box). Straight curbs and walks stay checked.
+
 ### 2026-11-15 · inside shifted(), a number is in the OLD plan (pass 407)
 
 **What happened.** The bakery's bowl shelf ran 0.28 m across the back
@@ -176,6 +373,63 @@ it really landed from the recorder (`P.record_builder(...)`), never from
 the source line. A wall fixture is placed between the openings on its
 wall (window casing, door jambs), with the gap measured in the plan the
 part is built in.
+
+### 2026-11-16 · a picture is its head noun, not where it hangs (pass 416)
+
+**What happened.** The director's NOTICE cuts to a picture when a line
+names it, and HeroArt took a picture's words from its whole name. "The
+west drape at Sam's window" answered to "window", so "Sam Miller turns
+away from the window" cut to a drape. Every picture in Cosmic Comics
+answered to "comic", because the locale's own name is in each slug. In
+the same sweep, an authored `door` frame was built from "my sis is out the
+door" (the car's door) and shot the house's screen door.
+
+**The rule.** A name's object is its head: the words before "at / on / in
+/ by / over …" or a comma, and the slug after the locale prefix. When a
+word in a line belongs to a different object in that same line ("out the
+door" of the car that "pulls in"), it is not a cue for the set's door.
+Read the whole line before authoring a frame from one of its words.
+
+### 2026-11-16 · a frame whose subject has a view needs the view in its name (passes 412, 414)
+
+**What happened.** Pass 412 tagged Hans's bread to its two views, and
+pass 414 tagged Lena's phone to its two. Each time, the obstruction gate
+flagged the plain frame (`shot_insert_bread`, `shot_insert_phone`): "fills
+78% at 0.8 m". A plain frame is judged in the set's base view, where the
+subject was now stripped, so the gate saw only the table top.
+
+**The rule.** When a frame's subject moves to a view or group, rename the
+frame for each view that cues it (`shot_insert_phone__lena_apartment_
+letter`, `…__lena_apartment_night_ch8`) and drop the plain one. The
+director then finds it by view, and the gates judge it with its subject
+in place.
+
+### 2026-11-16 · a node inserted mid-chapter moves every target after it (pass 411)
+
+**What happened.** To make Per's box appear when he sets it down, a bg
+node went into ch10_cabin before n99. The chapter's verb-coin choice
+("Per's box") and its two jumps aim at nodes by index. They kept their
+old numbers, so the first option pointed at the choice itself, an
+endless loop. vn_target_audit caught it.
+
+**The rule.** Insert nodes only with `godot/tools/scene_insert_node.py`:
+it moves every `goto` / `pass` / `fail` at or past the insert, keeps the
+file's layout, refuses voiced chapters and lists the trip beats to move.
+Then run vn_target_audit and vn_story_audit before anything else.
+
+### 2026-11-16 · every synonym is a subject the aim gate will accept (pass 409)
+
+**What happened.** The cabin's two charred-wood frames showed a glowing
+red square: the stove's `Stove_EmberGlow`. `charred_wood`'s synonyms
+include "ember". The aim gate splits CamelCase, found "ember" in the
+stove, and called the frame aimed. The three pieces on the table were
+2.6 m away.
+
+**The rule.** When you add a synonym, find every part in the sets that
+carries the word as a name part (grep the builders), and add an `EXCLUDE`
+entry for each one that is not the subject (`charred_wood: stove, glow,
+cigarette, wear`). When a frame passes and the render shows something
+else, look first at which word the gate matched.
 
 ### 2026-11-15 · a cue word can name a part of another thing (pass 407)
 

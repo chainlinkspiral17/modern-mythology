@@ -24,7 +24,7 @@
 # ground_z   where the ground is relative to the room's floor (an upstairs
 #            room: about -2.9)
 # ════════════════════════════════════════════════════════════════
-from .geometry import make_box, make_cyl, make_blob, make_taper_cyl, make_gable
+from .geometry import make_box, make_cyl, make_blob, make_taper_cyl, make_gable, make_wedge
 
 GRASS = (0.38, 0.50, 0.28, 1.0)
 CONCRETE = (0.62, 0.60, 0.56, 1.0)
@@ -59,7 +59,7 @@ def _box(F, name, u, v, z, su, sv, sz, col):
     make_box(name, F.p(u, v, z), F.sz(su, sv, sz), col)
 
 
-def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room=True):
+def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room=True, garage=False):
     """The house across the street / over the fence (draft 2, 2026-10-20).
 
     The Deck: "interiors need more windows, as do exteriors" / "still in the
@@ -83,6 +83,9 @@ def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room
     door_u = u + 0.4
     slots = [u - w / 2.0 + 1.3 + k * 2.1 for k in range(int((w - 2.0) / 2.1) + 1)]
     slots = [su for su in slots if not door or abs(su - door_u) > 1.25]
+    gu = u + w / 2.0 - 1.4                  # (pass 421) the garage at the +u end of the front
+    if garage:
+        slots = [su for su in slots if abs(su - gu) > 1.95]
     shutters = (rnd % 3) == 0
     shutter_col = ((0.20, 0.30, 0.26, 1.0), (0.30, 0.18, 0.16, 1.0), (0.18, 0.22, 0.32, 1.0))[rnd % 3]
     for k, su in enumerate(slots):
@@ -104,6 +107,15 @@ def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room
         _box(F, f"{pre}_Porch_Roof", door_u, v - 0.62, 2.48, 1.9, 1.30, 0.10, ROOF)
         for sg in (-1, 1):
             make_cyl(f"{pre}_Porch_Post_{sg:+d}", F.p(door_u + sg * 0.80, v - 1.12, 1.29), 0.05, 2.30, trim, segments=8)
+    if garage:
+        # an attached garage's door, its header and four panel courses (pass
+        # 421: the houses across had no garage and no drive)
+        gcol = (0.86, 0.84, 0.80, 1.0)
+        _box(F, f"{pre}_Garage_Header", gu, face - 0.01, 2.34, 2.60, 0.05, 0.14, trim)   # under the porch roof's edge (2.43)
+        _box(F, f"{pre}_Garage_Door", gu, face - 0.02, 1.12, 2.40, 0.04, 2.24, gcol)
+        for gi in range(4):
+            _box(F, f"{pre}_Garage_Panel_{gi}", gu, face - 0.045, 0.34 + gi * 0.54, 2.24, 0.01, 0.40,
+                 (0.78, 0.76, 0.72, 1.0))
     if porch_light:
         _box(F, f"{pre}_Porch_Light_Bracket", u + 1.05, face - 0.02, 2.22, 0.06, 0.04, 0.06, (0.20, 0.20, 0.22, 1.0))
         make_cyl(f"{pre}_Porch_Light", F.p(u + 1.05, face - 0.06, 2.10), 0.06, 0.12, (0.98, 0.86, 0.56, 1.0), segments=8)
@@ -114,23 +126,76 @@ def _tree(F, pre, u, v, h=4.5, r=1.6, col=(0.30, 0.44, 0.24, 1.0), seed=0):
     make_blob(f"{pre}_Canopy", F.p(u, v, h * 0.75), r, col, noise=0.24, seed=seed, squash=0.8)
 
 
-def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=24.0, seed=0, logo_mailbox=False):
+def _curb_run(F, name, v, sv, z0, top, span, gaps, col, lip):
+    """The near curb of a view, with a curb cut at each driveway mouth
+    (pass 421: it ran on across the house's own drive); `lip` is the cut's
+    top, 2 cm over the street."""
+    from .streets import cut_pieces
+    # +u is world +x (N), -x (S), -y (E), +y (W): the wedge's high end in world terms
+    hi_minus = {"N": "-X", "S": "+X", "E": "+Y", "W": "-Y"}[F.side]
+    hi_plus = {"N": "+X", "S": "-X", "E": "-Y", "W": "+Y"}[F.side]
+    named = False
+    for k, (kind, s, e) in enumerate(cut_pieces(-span / 2.0, span / 2.0, gaps)):
+        um, su = (s + e) / 2.0, e - s
+        nm = name if (kind == "full" and not named) else f"{name}_{k}"
+        named = named or kind == "full"
+        if kind == "full":
+            _box(F, nm, um, v, (z0 + top) / 2.0, su, sv, top - z0, col)
+        elif kind == "lip":
+            _box(F, nm, um, v, (z0 + lip) / 2.0, su, sv, lip - z0, col)
+        else:
+            _box(F, nm + "_Base", um, v, (z0 + lip) / 2.0, su, sv, lip - z0, col)
+            make_wedge(nm, F.p(um, v, (lip + top) / 2.0), F.sz(su, sv, top - lip), col,
+                       high_end=hi_minus if kind == "down" else hi_plus)
+
+
+def _mouths(drives):
+    """drives: u of a driveway's centre (a house drive, 3.5 m with its
+    flare), or (u, half-width) for a lot's entrance."""
+    out = []
+    for d in drives:
+        u, hw = (d if isinstance(d, (tuple, list)) else (d, 1.75))
+        out.append((u - hw, u + hw))
+    return out
+
+
+def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=24.0, seed=0, logo_mailbox=False,
+              drives=(), parked=(-4.0, 5.0)):
+    """drives (kind 'front' / 'street'): where the near curb is cut — u of
+    each driveway's centre, or (u, half-width) for a lot's entrance (the
+    drive itself is the builder's: a house's runs to the walk's back edge
+    at v 8.3)."""
     F = _Frame(side, wall_line, center, ground_z)
     gz = -0.03
     if kind == "front":
         _box(F, f"{prefix}_Ground_Lawn", 0.0, 4.3, gz, span, 8.0, 0.05, GRASS)
         _box(F, f"{prefix}_Ground_Walk", 0.0, 8.9, gz + 0.01, span, 1.2, 0.05, CONCRETE)
-        _box(F, f"{prefix}_Ground_Curb", 0.0, 9.6, gz + 0.04, span, 0.15, 0.12, (0.56, 0.54, 0.50, 1.0))
+        if drives:
+            _curb_run(F, f"{prefix}_Ground_Curb", 9.6, 0.15, gz + 0.04 - 0.06, gz + 0.04 + 0.06, span,
+                      _mouths(drives), (0.56, 0.54, 0.50, 1.0), gz + 0.025 + 0.02)
+        else:
+            _box(F, f"{prefix}_Ground_Curb", 0.0, 9.6, gz + 0.04, span, 0.15, 0.12, (0.56, 0.54, 0.50, 1.0))
         _box(F, f"{prefix}_Ground_Street", 0.0, 13.2, gz, span, 7.0, 0.05, ASPHALT)
-        _box(F, f"{prefix}_Ground_Curb_Far", 0.0, 16.8, gz + 0.04, span, 0.15, 0.12, (0.56, 0.54, 0.50, 1.0))
+        # (pass 421) each house across has its garage and its drive, out to
+        # the far walk; the far curb is cut at each (it ran unbroken past
+        # houses that had no way to park)
+        across = (-9.0, 0.5, 10.0)
+        garages = [du + 8.0 / 2.0 - 1.4 for du in across]
+        _curb_run(F, f"{prefix}_Ground_Curb_Far", 16.8, 0.15, gz + 0.04 - 0.06, gz + 0.04 + 0.06, span,
+                  [(gu - 1.75, gu + 1.75) for gu in garages], (0.56, 0.54, 0.50, 1.0), gz + 0.025 + 0.02)
         _box(F, f"{prefix}_Ground_Walk_Far", 0.0, 17.5, gz + 0.01, span, 1.2, 0.05, CONCRETE)
         _box(F, f"{prefix}_Ground_Lawn_Far", 0.0, 22.0, gz, span, 7.8, 0.05, GRASS)
-        for k, du in enumerate((-9.0, 0.5, 10.0)):
-            _house(F, f"{prefix}_House_{k}", du, 24.0, 8.0, 7.0, 3.4, HOUSE_COLS[(k + seed) % 4], porch_light=True)
-            make_cyl(f"{prefix}_House_{k}_Mailbox_Post", F.p(du + 2.6, 18.3, 0.55), 0.05, 1.10, (0.30, 0.30, 0.32, 1.0), segments=6)
-            _box(F, f"{prefix}_House_{k}_Mailbox", du + 2.6, 18.3, 1.18, 0.48, 0.22, 0.24, (0.20, 0.20, 0.22, 1.0))
+        for k, du in enumerate(across):
+            _house(F, f"{prefix}_House_{k}", du, 24.0, 8.0, 7.0, 3.4, HOUSE_COLS[(k + seed) % 4], porch_light=True, garage=True)
+            gu = garages[k]
+            a0, a1 = max(gu - 1.4, -span / 2.0), min(gu + 1.4, span / 2.0)     # the drive, within the street's run
+            if a1 - a0 > 0.5:
+                _box(F, f"{prefix}_House_{k}_Driveway", (a0 + a1) / 2.0, (18.1 + 24.0) / 2.0, gz + 0.015, a1 - a0, 24.0 - 18.1, 0.03, CONCRETE)
+            mu = gu - 1.9                         # the mailbox beside the drive's mouth (it stood where the drive goes)
+            make_cyl(f"{prefix}_House_{k}_Mailbox_Post", F.p(mu, 18.3, 0.55), 0.05, 1.10, (0.30, 0.30, 0.32, 1.0), segments=6)
+            _box(F, f"{prefix}_House_{k}_Mailbox", mu, 18.3, 1.18, 0.48, 0.22, 0.24, (0.20, 0.20, 0.22, 1.0))
             if logo_mailbox:
-                _box(F, f"{prefix}_House_{k}_Mailbox_Logo", du + 2.6, 18.18, 1.18, 0.20, 0.004, 0.08, (0.16, 0.32, 0.56, 1.0))
+                _box(F, f"{prefix}_House_{k}_Mailbox_Logo", mu, 18.18, 1.18, 0.20, 0.004, 0.08, (0.16, 0.32, 0.56, 1.0))
         _tree(F, f"{prefix}_Front_Tree", -4.5, 4.5, h=5.0, r=1.8, seed=seed)
         for k, du in enumerate((-2.0, 2.5)):
             make_cyl(f"{prefix}_Sprinkler_{k}", F.p(du, 3.0, 0.03), 0.03, 0.07, (0.30, 0.32, 0.30, 1.0), segments=6)
@@ -158,7 +223,11 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
         _box(F, f"{prefix}_AC_Unit", -3.0, 3.8, 0.38, 0.80, 0.70, 0.70, (0.66, 0.66, 0.64, 1.0))
     else:   # street
         _box(F, f"{prefix}_Ground_Walk", 0.0, 1.2, gz + 0.01, span, 2.4, 0.05, CONCRETE)
-        _box(F, f"{prefix}_Ground_Curb", 0.0, 2.45, gz + 0.04, span, 0.15, 0.12, (0.56, 0.54, 0.50, 1.0))
+        if drives:     # a lot's entrances onto the street (pass 421)
+            _curb_run(F, f"{prefix}_Ground_Curb", 2.45, 0.15, gz + 0.04 - 0.06, gz + 0.04 + 0.06, span,
+                      _mouths(drives), (0.56, 0.54, 0.50, 1.0), gz + 0.025 + 0.02)
+        else:
+            _box(F, f"{prefix}_Ground_Curb", 0.0, 2.45, gz + 0.04, span, 0.15, 0.12, (0.56, 0.54, 0.50, 1.0))
         _box(F, f"{prefix}_Ground_Street", 0.0, 6.5, gz, span, 8.0, 0.05, ASPHALT)
         for k in range(int(span / 6)):
             _box(F, f"{prefix}_Ground_Street_Dash_{k}", -span / 2.0 + 3.0 + k * 6.0, 6.5, gz + 0.03, 2.0, 0.12, 0.005, (0.92, 0.88, 0.70, 1.0))
@@ -168,7 +237,9 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
             _box(F, f"{prefix}_Facade_{k}", du, 15.0, 2.4, 7.8, 4.0, 4.8, col)
             _box(F, f"{prefix}_Facade_{k}_Glass", du, 12.98, 1.5, 5.0, 0.04, 1.8, (0.26, 0.32, 0.36, 1.0))
             _box(F, f"{prefix}_Facade_{k}_Sign", du, 12.96, 3.6, 4.0, 0.06, 0.6, ((0.70, 0.20, 0.16, 1.0), (0.20, 0.36, 0.56, 1.0), (0.86, 0.66, 0.24, 1.0))[(k + seed) % 3])
-        for k, du in enumerate((-4.0, 5.0)):
+        # parked (kind 'street', pass 425): u of the two parked cars' centres —
+        # Lena's street opens the space under her window for Finn's truck
+        for k, du in enumerate(parked):
             _box(F, f"{prefix}_Parked_Car_{k}_Body", du, 3.6, 0.62, 4.2, 1.7, 0.60, ((0.62, 0.64, 0.66, 1.0), (0.40, 0.18, 0.16, 1.0))[k])
             _box(F, f"{prefix}_Parked_Car_{k}_Cabin", du - 0.2, 3.6, 1.12, 2.2, 1.5, 0.42, (0.24, 0.28, 0.30, 1.0))
             for e, (wu, wv) in enumerate(((-1.4, -0.86), (1.4, -0.86), (-1.4, 0.86), (1.4, 0.86))):

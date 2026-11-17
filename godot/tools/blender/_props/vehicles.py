@@ -16,7 +16,7 @@ bumper step; hatches a fastback profile; the light bar stays.
              light_bar=False, along="X", z0=0.0, glass_col=None)
 
 `along` is the axis the car's length runs on ("X" or "Y"); the nose
-is toward +axis. `z0` is the ground the wheels stand on. Names keep
+is toward +axis ("-X" / "-Y": toward -axis). `z0` is the ground the wheels stand on. Names keep
 the DRAFT 1 parts (Body, Cabin→now part of the Body profile but a
 "Cabin" glass band remains, Windshield, Rear_Glass, Side_Glass_L/R,
 Wheel_0..3) so every existing marker and synonym still lands.
@@ -41,6 +41,12 @@ def _frame(cx, cy, along):
         def P(u, v, z): return (cx + u, cy + v, z)
         def S(l, w, h): return (l, w, h)
         return P, S, "Y", "Y"
+    # (pass 425) "-X": along X with the nose toward -x (Finn's truck at the
+    # near curb of Hemlock, parked with the traffic)
+    if along == "-X":
+        def P(u, v, z): return (cx - u, cy - v, z)
+        def S(l, w, h): return (l, w, h)
+        return P, S, "Y", "Y"
     def P(u, v, z): return (cx + v, cy + u, z)
     def S(l, w, h): return (w, l, h)
     return P, S, "X", "X"
@@ -51,7 +57,7 @@ def _wheel(prefix, P, cx, cy, u, v, z0, along, r=0.33, w=0.24):
     # the lathe revolves about Z; a wheel needs its axis across the
     # car, so it is built as a short cylinder stack instead: tire
     # (rubber), a slightly narrower shoulder, the dished rim, the hub.
-    axis = "Y" if along == "X" else "X"
+    axis = "Y" if along in ("X", "-X") else "X"
     make_cyl(f"{prefix}_Tire", P(u, v, z0 + r), r, w, RUBBER, axis=axis, segments=14)
     off = (w / 2.0 + 0.004) * (1 if v > 0 else -1)
     make_cyl(f"{prefix}_Rim", P(u, v + off, z0 + r), r * 0.62, 0.008, RIM, axis=axis, segments=10)
@@ -71,7 +77,7 @@ def curb_park(road_c, road_half_w, along, side, u, gap=0.12):
     (cx, cy) for make_car(..., along=along). Feed the result to
     make_car so the LANE check in furniture_grammar_audit stays quiet."""
     across = road_c + side * (road_half_w - gap - CAR_HALF_W)
-    if along == "X":
+    if along in ("X", "-X"):
         return (u, across)
     return (across, u)
 
@@ -86,7 +92,7 @@ def bulb_park(bulb_cx, bulb_cy, bulb_r, angle_deg, along, gap=0.12):
     return (bulb_cx + math.cos(a) * rr, bulb_cy + math.sin(a) * rr)
 
 
-def _audit_body(prefix, P, S, nose, tail, hw, z0, cab_u0, cab_u1, roof, deck):
+def _audit_body(prefix, P, S, nose, tail, hw, z0, cab_u0, cab_u1, roof, deck, open_cab=False):
     """THE AUDITS READ A PRISM AS ITS BOUNDING BOX (pass 372). Over a pickup's
     bed or a sedan's hood that box is air up to the roof line: anything lying
     there read as "inside the body", and a camera above the bed as inside the
@@ -114,11 +120,15 @@ def _audit_body(prefix, P, S, nose, tail, hw, z0, cab_u0, cab_u1, roof, deck):
     # lamps sit ON the nose face and must still touch it
     boxes.append((name + tag, P((nose + tail) / 2.0 + 0.05, 0.0, z0 + (0.42 + deck) / 2.0),
                   half(S((nose - tail - 0.10) / 2.0, hw - 0.02, (deck - 0.42) / 2.0))))
+    if open_cab:
+        # (pass 431) the open cab: its roof slab is recorded by its own part
+        return
     boxes.append((name + "_Cab" + tag, P((cab_u0 + cab_u1) / 2.0, 0.0, z0 + (deck + roof) / 2.0),
                   half(S(abs(cab_u1 - cab_u0) / 2.0, hw - 0.02, (roof - deck) / 2.0))))
 
 
-def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=False, along="X", z0=0.0, glass_col=None):
+def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=False, along="X", z0=0.0, glass_col=None,
+             open_cab=False):
     glass = glass_col or GLASS_DK
     P, S, side_axis, wheel_axis = _frame(cx, cy, along)
     L = length
@@ -127,7 +137,13 @@ def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=F
     # ── the body: a side profile (u along the length, w up) extruded across the width
     #    z values are relative to z0; the pan sits at 0.30..0.42
     nose, tail = L / 2.0, -L / 2.0
-    if pickup:
+    if pickup and open_cab:
+        # (pass 431) the cab OPEN above the beltline: roof, pillars, dash and
+        # seat are their own parts, so a crow on the dashboard is IN the cab
+        prof = [(tail + 0.10, 0.42), (nose - 0.05, 0.42), (nose, 0.62), (nose - 0.08, 0.98),
+                (nose - 1.55, 1.02), (nose - 1.85, 1.10), (nose - 3.45, 1.10), (nose - 3.45, 1.02),
+                (tail + 0.10, 0.98)]
+    elif pickup:
         # hood to a cab, then the bed
         prof = [(tail + 0.10, 0.42), (nose - 0.05, 0.42), (nose, 0.62), (nose - 0.08, 0.98),
                 (nose - 1.55, 1.02), (nose - 1.85, 1.10), (nose - 2.25, 1.62), (nose - 2.40, 1.70),
@@ -141,7 +157,7 @@ def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=F
                 (nose - 1.10, 0.96), (nose - 1.70, 1.42), (nose - 1.95, 1.46), (tail + 1.35, 1.46),
                 (tail + 1.15, 1.42), (tail + 0.55, 1.02), (tail + 0.10, 0.98)]
     prof_abs = [(u, z0 + z) for (u, z) in prof]
-    if along == "-Y":
+    if along in ("-Y", "-X"):
         # the prism lays its profile along +y whatever P does: mirror it so the
         # hood is at the nose (2026-10-30: Judgement Day on the turn had its
         # body facing north and its grille and headlights hanging off the tail)
@@ -170,12 +186,14 @@ def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=F
     # own window insert read as hidden behind the car.
     gh0, gh1 = (nose - 3.44, nose - 2.19) if pickup else ((tail + 0.84, nose - 1.79) if hatch else (tail + 1.09, nose - 1.64))
     _audit_body(prefix, P, S, nose, tail, hw, z0, gh0, gh1,
-                1.70 if pickup else (1.48 if hatch else 1.46), 1.04 if pickup else 1.00)
+                1.70 if pickup else (1.48 if hatch else 1.46),
+                (1.10 if open_cab else 1.04) if pickup else 1.00,     # an open cab's body ends at its beltline
+                open_cab=bool(pickup and open_cab))
     # (2026-11-01) the glass LIES ON the body's rake: a vertical plate half
     # buried in the slope read, from above and in front, as a board stood
     # up on the hood (the curtain call's por puesto, every parked sedan).
     # Each pane follows its profile segment (u, z rel. z0), 2.5 cm proud.
-    yaw_u = {"X": 0.0, "Y": math.pi / 2.0, "-Y": -math.pi / 2.0}.get(along, math.pi / 2.0)
+    yaw_u = {"X": 0.0, "-X": math.pi, "Y": math.pi / 2.0, "-Y": -math.pi / 2.0}.get(along, math.pi / 2.0)
     def raked(nm, a, b, width, keep=0.86):
         (ua, za), (ub, zb) = a, b
         slope = (zb - za) / (ub - ua)
@@ -186,7 +204,8 @@ def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=F
         make_rot_box(nm, P(cu, 0.0, z0 + cz), (ln * keep, width, 0.02), glass, yaw=yaw_u, pitch=-math.atan(slope))
     if pickup:
         raked(f"{prefix}_Windshield", (nose - 1.85, 1.10), (nose - 2.25, 1.62), 2 * hw - 0.40)
-        make_box(f"{prefix}_Rear_Glass", P(nose - 3.44, 0.0, z0 + 1.36), S(0.03, 2 * hw - 0.44, 0.44), glass)   # the cab's back is upright
+        # the cab's back is upright (an open cab's spans its beltline to its roof)
+        make_box(f"{prefix}_Rear_Glass", P(nose - 3.44, 0.0, z0 + 1.36), S(0.03, 2 * hw - 0.44, 0.52 if open_cab else 0.44), glass)
     elif hatch:
         raked(f"{prefix}_Windshield", (nose - 1.10, 0.96), (nose - 1.85, 1.44), 2 * hw - 0.40)
         raked(f"{prefix}_Rear_Glass", (tail + 0.20, 1.10), (tail + 0.90, 1.44), 2 * hw - 0.44)
@@ -213,6 +232,28 @@ def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=F
         # on the body's rear face (the profiles end at tail + 0.10; the
         # lights used to sit 10 cm behind it, in the air)
         make_box(f"{prefix}_Taillight_{nm}", P(tail + 0.10 - 0.006, sgn * 0.62, z0 + 0.82), S(0.012, 0.28, 0.14), (0.78, 0.14, 0.10, 1.0))
+    if pickup and open_cab:
+        # (pass 431) the open cab's frame round its glass — the roof slab, the A
+        # pillars along the windshield's rake, the C posts at the back corners —
+        # and inside it the dash under the windshield and the bench seat
+        ru0, ru1 = nose - 3.45, nose - 2.25
+        make_box(f"{prefix}_Cab_Roof", P((ru0 + ru1) / 2.0, 0.0, z0 + 1.66), S(ru1 - ru0 + 0.06, 2 * hw - 0.04, 0.08), col)
+        (ua, za), (ub, zb) = (nose - 1.85, 1.10), (nose - 2.27, 1.64)
+        aln, aslope = math.hypot(ub - ua, zb - za), (zb - za) / (ub - ua)
+        for sgn, nm in ((1, "L"), (-1, "R")):
+            v = sgn * (hw - 0.07)
+            make_rot_box(f"{prefix}_Cab_PillarA_{nm}", P((ua + ub) / 2.0, v, z0 + (za + zb) / 2.0), (aln, 0.08, 0.07), col,
+                         yaw=yaw_u, pitch=-math.atan(aslope))
+            make_box(f"{prefix}_Cab_PillarC_{nm}", P(nose - 3.40, v, z0 + 1.38), S(0.08, 0.08, 0.56), col)
+        # (pass 434) a tan vinyl interior, as the era's pickups had: a black bird on
+        # the dash reads against the seat back behind her (the body-colour seat at
+        # half value and a near-black dash swallowed her at dawn)
+        # (pass 435) 0.62 deep (nose - 1.91 .. nose - 2.53), as a pickup's dash runs: a crow
+        # standing on it stands behind the windshield's rake, not under it
+        make_box(f"{prefix}_Dash", P(nose - 2.22, 0.0, z0 + 1.15), S(0.62, 2 * hw - 0.16, 0.10), (0.40, 0.35, 0.29, 1.0))   # top z0 + 1.20
+        seat = (0.60, 0.51, 0.38, 1.0)
+        make_box(f"{prefix}_Cab_Seat", P(nose - 3.02, 0.0, z0 + 1.16), S(0.52, 2 * hw - 0.22, 0.12), seat)
+        make_box(f"{prefix}_Cab_Seat_Back", P(nose - 3.32, 0.0, z0 + 1.40), S(0.12, 2 * hw - 0.22, 0.40), seat)
     # ── nose: grille slats, plate, bumpers
     for gi in range(4):
         make_box(f"{prefix}_Grille_{gi}", P(nose + 0.004, 0.0, z0 + 0.60 + gi * 0.06), S(0.008, 0.90, 0.025), DARK)

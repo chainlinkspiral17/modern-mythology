@@ -43,6 +43,11 @@ const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## their groups against this table (a tag that names nothing would put the
 ## part in EVERY view); tools/audit/view_tags.py reads it for the gates.
 const VIEW_GROUPS := {
+	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
+	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed"],
+	# (pass 427) the all-night drugstore (vol1 ch11): the waterfront and the reception desk, and the stretch
+	# with the gray cat out of her carrier
+	"purg": ["drugstore_purgatory", "drugstore_purgatory_cat"],
 	# (pass 397) Finn's table once the stick has come home (vol 7 ch18)
 	"fa_stick": ["finn_apartment_stick", "finn_apartment_night_stick"],
 	# (pass 399) the wood on Tem's cloth: the cloth in ch5, ch9, ch12; the
@@ -57,18 +62,31 @@ const VIEW_GROUPS := {
 	# (pass 401) TEM'S CABIN TABLE by chapter: each state its own view (twins of
 	# cabin_interior_day / cabin_interior, made by tools/view_twin.py); the
 	# rigs belong to every twin of their hour
-	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four"],
-	"cab_night": ["cabin_interior", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_early", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_four"],
+	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow"],
+	"cab_night": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_early", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_four_perch", "cabin_interior_four_crow"],
 	# (pass 404) the bowls by count (pass 402: none before ch11). Marit's and
 	# the substrate-bowl ch11-ch20; Marina's grandfather's from ch13's night;
 	# Roy's, the notebook and Roy's box ch19-20; the bell-piece ch19-22; ch21
 	# on, "Lindholm-Marina's and Eddvard's-by-Tem"
-	"cab_bowls": ["cabin_interior", "cabin_interior_hexagon", "cabin_interior_day_hexagon", "cabin_interior_three", "cabin_interior_four", "cabin_interior_day_four"],
-	"cab_third": ["cabin_interior_hexagon", "cabin_interior_three", "cabin_interior_four", "cabin_interior_day_four"],
-	"cab_ch19": ["cabin_interior_four", "cabin_interior_day_four"],
-	"cab_bell": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_day", "cabin_interior_day_disc"],
+	"cab_bowls": ["cabin_interior", "cabin_interior_hexagon", "cabin_interior_day_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	# (pass 408) Marit's bowl comes out of Per's box in ch11_per, before the
+	# substrate-bowl comes out of Kai's shirt pocket (ch11_bowl n21-22): ch11_per is
+	# its own view. Per's box stands at his elbow in both (ch10-ch13).
+	"cab_marit": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_day_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	"cab_box": ["cabin_interior", "cabin_interior_marit", "cabin_interior_day_sticks"],
+	# (pass 408) EDDVARD'S BOWL on "the shelf above the kerosene lamp" (ch4_finn
+	# n43/n132), "where Eddvard's bowl has been since '11" (ch17_aria n118):
+	# every view of the cabin but ch4's night (on the table, n132-137) and ch21
+	# on, when it is one of "The two remaining bowls" on the table (cab_late)
+	"cab_shelf": ["cabin_interior", "cabin_interior_marit", "cabin_interior_four", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_early",
+		"cabin_interior_piece", "cabin_interior_hexagon", "cabin_interior_day_four", "cabin_interior_day_early",
+		"cabin_interior_day_hexagon", "cabin_interior_day_package", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_breakfast",
+		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	"cab_third": ["cabin_interior_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	"cab_ch19": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	"cab_bell": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_day", "cabin_interior_day_disc", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_late": ["cabin_interior_day", "cabin_interior_day_disc", "cabin_interior_day_headset"],
-	"cab_sticks": ["cabin_interior_day_breakfast", "cabin_interior_day_sticks"],
+	"cab_sticks": ["cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival"],
 	"cab_hex": ["cabin_interior_day_hexagon", "cabin_interior_hexagon"],
 	"cab_disc": ["cabin_interior_day_disc", "cabin_interior_day_headset"],
 	# (pass 403) LENA'S APARTMENT by chapter (twins of lena_apartment /
@@ -78,6 +96,9 @@ const VIEW_GROUPS := {
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10"],
 	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8"],
 	"la_bread": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_night_ch10"],
+	# (pass 414) her phone on the side table: ch6's morning ("reached for her phone")
+	# and ch7-8's night ("Lena looked at her phone on the side table")
+	"la_phone": ["lena_apartment_letter", "lena_apartment_night_ch8"],
 	# (pass 405) THE MILLER KITCHEN by chapter (twins of miller_kitchen by
 	# tools/view_twin.py); the rigs; Mike's things before he leaves (ch8:
 	# "a house her father does not, today, live in")
@@ -95,10 +116,16 @@ const VIEW_GROUPS := {
 	# sanderling's body" (ch2, ch6); "taken the head this week" (ch9-ch12, the
 	# base views); "The sanderling's bird-shape was gone. The brick under the
 	# patch was bare" (ch16)
-	"bl_bird": ["board_lords_interior", "main_street", "board_lords_interior_early", "main_street_early"],
-	"bl_mid": ["board_lords_interior", "main_street"],
+	# (pass 411) Small Wood's night road: the night car, its spill, the town far up
+	"swr_night": ["small_wood_road_night", "small_wood_road_christmas"],
+	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early"],
+	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street"],
 	"bl_early": ["board_lords_interior_early", "main_street_early"],
-	"bl_late": ["board_lords_interior_late", "main_street_late"],
+	"bl_late": ["board_lords_interior_late", "board_lords_interior_late_note", "main_street_late"],
+	# (pass 412) Kai's counter and door by the clock: Hans's bread (ch9 n53+, ch10
+	# n12+) and the Tuesday note taped to the door (ch10 n65 to ch16 n8)
+	"bl_bread": ["board_lords_interior_bread", "board_lords_interior_closed"],
+	"bl_note": ["board_lords_interior_closed", "board_lords_interior_note", "board_lords_interior_late_note"],
 	# (pass 399) the Chau house by day, its two vol 3 ch8 views included
 	"chau_day": ["chau_hall_noon", "chau_entry_morning", "chau_living", "chau_bath", "chau_game_room",
 		"chau_steven_room", "chau_steven_desk", "chau_mom_room"],
@@ -122,6 +149,20 @@ const VIEW_GROUPS := {
 	"fx_ks": ["foxhole_check", "foxhole_show"],
 	"fx_st": ["foxhole_show", "foxhole_after"],
 	"fx_kst": ["foxhole_check", "foxhole_show", "foxhole_after"],
+	# (pass 423) ch19-20, the crow INSIDE: on the table beside the bell-piece,
+	# on the back of a table chair, the perch in the kitchen corner — and the
+	# kitchen window's outside-sill crow everywhere else (it is the same bird)
+	"cab_crow_t": ["cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+	"cab_crow_p": ["cabin_interior_four_perch"],
+	"cab_perch": ["cabin_interior_four_perch", "cabin_interior_four_crow"],
+	# (pass 435) the crow on the dash of the truck in the turnaround (Finn's Toyota,
+	# or Kai's — the set's one truck): ch17's dawn from the window ("standing on
+	# the dashboard"), and the porch views where ch1 (n28), ch4 (n6, until it flies
+	# at n126), ch13 (cale n11, marina, porch n13) and ch16 (Kai's, ch17 n40 "since
+	# I left her there last night") have her there. The kitchen-sill crow that
+	# stood in 21 views (cab_wcrow, "which is where it always is") had no line
+	# behind it — the text never sets the crow on the cabin's sill — and is gone.
+	"cab_dash": ["cabin_interior_three_dawn", "cabin_porch_day", "cabin_porch"],
 }
 
 const CAMERA_PRESETS := {
@@ -2649,7 +2690,7 @@ const CAMERA_PRESETS := {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# Midnight in mid-August, from the bulb (blender 48, 4) looking
-		# WEST back down the block: porch lights, the lit Salinas kitchen
+		# WEST back down the block: porch lights, the lit Marin kitchen
 		# window south, the white sedan at the curb near-left, streetlamps
 		# receding. Scenes carry [mood:night]; the practicals do the rest.
 		"camera_origin": Vector3(48.0, 1.6, -4.0),
@@ -3062,6 +3103,23 @@ const CAMERA_PRESETS := {
 	# vol6 · New Auburn, Texas
 	"new_auburn_strip_mall": {
 		"scene": "res://scenes/locales/new_auburn_road.tscn",
+		# (pass 433) the chalk placeholder strips leave: the marquee's Label3D reads the words
+		"strip": ["Marquee_Chalk_Line"],
+		"requires_glb": "res://assets/3d/locales/new_auburn_road.glb",
+		# Night. Jesse's vantage from the Civic's nose at the south-west
+		# corner of the back lot (blender 6.6, 41.5), eye 1.35 — seated —
+		# NNE at the unit's back door in the dark, the flood at the far
+		# end, the mall's parapet over it. (ch14, ch20, ch22)
+		"camera_origin": Vector3(6.6, 1.35, -41.5),
+		"camera_rotation": Vector3(-0.02, -1.215, 0.0),   # (2026-10-10: re-aimed at the unit, now two doors down from the Foxhole's)
+		"fov": 58.0,
+		"suppress_input": true,
+		"far": 750.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"new_auburn_strip_mall_early": {
+		# (pass 433) ch14: the chalk insert's first wording, "SAT 8/22 — SUBURBAN BLIGHT // DJ CHESS — DOORS 8" (ch20 rewrites it)
+		"scene": "res://scenes/locales/new_auburn_road.tscn",
+		"strip": ["Marquee_Chalk_Line"],
 		"requires_glb": "res://assets/3d/locales/new_auburn_road.glb",
 		# Night. Jesse's vantage from the Civic's nose at the south-west
 		# corner of the back lot (blender 6.6, 41.5), eye 1.35 — seated —
@@ -3178,6 +3236,22 @@ const CAMERA_PRESETS := {
 		"far": 1100.0,   # the hills, 300-1000 m out
 		"suppress_input": true,
 	},
+	"small_wood_road_christmas": {
+		# (pass 411) vol2 ch4, December: the night road with the Christmas lights on the small house
+		"scene": "res://scenes/locales/small_wood_road.tscn",
+		"requires_glb": "res://assets/3d/locales/small_wood_road.glb",
+		# Night, driving around. The car's hood (eye 1.0) on the
+		# centerline, the dashes running into the firs, the town's
+		# lights far up. (vol1 ch3) (2026-10-31) a night sky of its own.
+		"camera_origin": Vector3(0.9, 1.0, 18.8),
+		"camera_rotation": Vector3(0.02, 0.0, 0.0),
+		"fov": 70.0,
+		"env": {"sky_top": Color(0.03, 0.04, 0.09, 1), "sky_horizon": Color(0.13, 0.13, 0.20, 1),
+			"ground_horizon": Color(0.06, 0.07, 0.08, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.40, 0.56, 1), "ambient_energy": 0.40, "fog_color": Color(0.10, 0.11, 0.16, 1)},
+		"far": 1100.0,   # the hills, 300-1000 m out
+		"suppress_input": true,
+	},
 	"small_wood_roadside": {
 		"scene": "res://scenes/locales/small_wood_road.tscn",
 		"requires_glb": "res://assets/3d/locales/small_wood_road.glb",
@@ -3271,7 +3345,77 @@ const CAMERA_PRESETS := {
 		"fov": 66.0,
 		"suppress_input": true,
 	},
+	"board_lords_interior_note": {
+		# (pass 412) ch12, Thursday: the Tuesday note still on the door (it is there Saturday, ch16)
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_closed": {
+		# (pass 412) ch10 at nine-fifty: the bread, and the note taped to the inside of the door
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_bread": {
+		# (pass 412) Hans's bread on the counter: ch9 from "He set it on the counter", ch10 from "He had bread in the cloth"
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
 	"board_lords_interior_late": {
+		# (pass 407) the shop in ch16: the patch stopped, "The sanderling's bird-shape was gone.
+		# The brick under the patch was bare."
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_late_note": {
+		# (pass 412) ch16 until "He pulled it off": the note on the door
 		# (pass 407) the shop in ch16: the patch stopped, "The sanderling's bird-shape was gone.
 		# The brick under the patch was bare."
 		"scene": "res://scenes/locales/board_lords_interior.tscn",
@@ -3936,7 +4080,62 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"cabin_interior_marit": {
+		# (pass 408) ch11_per: Per's box and Marit's bowl alone — the substrate-bowl comes out of Kai's shirt pocket in ch11_bowl (n21-22)
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"cabin_interior_four": {
+		# (pass 404) the cabin at night with FOUR bowls (ch19-20): + Roy's, the
+		# bell-piece "beside the four bowls", Brandon's notebook "beside the cedar".
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"cabin_interior_four_crow": {
+		# (pass 423) from ch19's ring, when the crow walks across the table to the bell-piece (n76), through ch20: the crow on the table beside the bell-piece, the perch in the kitchen corner
+		# (pass 404) the cabin at night with FOUR bowls (ch19-20): + Roy's, the
+		# bell-piece "beside the four bowls", Brandon's notebook "beside the cedar".
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"cabin_interior_four_perch": {
+		# (pass 423) ch19's night until the crow walks to the bell-piece: the crow on the back of a table chair, the perch Lena brought in the kitchen corner (ch19_ring n6, n55)
 		# (pass 404) the cabin at night with FOUR bowls (ch19-20): + Roy's, the
 		# bell-piece "beside the four bowls", Brandon's notebook "beside the cedar".
 		"scene": "res://scenes/locales/cabin_interior.tscn",
@@ -3959,6 +4158,31 @@ const CAMERA_PRESETS := {
 		# substrate-bowl, Marina's grandfather's.
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"cabin_interior_three_dawn": {
+		# (pass 429) ch17 dawn: the crow on Kai's truck in the turnaround, seen from the south window; the warm night panes left out
+		# (pass 404) the cabin at night with THREE bowls (ch14-ch17): Marit's, the
+		# substrate-bowl, Marina's grandfather's.
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 429) dawn from inside: the south windows' warm night panes (lit
+		# windows seen from the porch) would tint the turnaround orange.
+		# (pass 434) and the porch-rail crow (ch15's, untagged): at dawn in ch17 the
+		# one crow is on Kai's dash ("since I left her there last night") — the rail
+		# crow stood two metres from the window frame, a second bird in the shot
+		"strip": ["South_Window_W_Warm", "South_Window_E_Warm", "Porch_Crow"],
 		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
 		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
 		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
@@ -4077,6 +4301,39 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"cabin_interior_day_four": {
+		# (pass 404) the cabin by day in ch19: the four bowls, the bell-piece, the notebook.
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_interior_day_four_crow": {
+		# (pass 423) ch19_cedar from n31: the crow walks from Finn's shoulder to the table and stays beside the cedar bell-piece
 		# (pass 404) the cabin by day in ch19: the four bowls, the bell-piece, the notebook.
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
@@ -4304,6 +4561,40 @@ const CAMERA_PRESETS := {
 		"style_pack": "raw_observation",
 		"suppress_input": true,
 	},
+	"cabin_interior_day_arrival": {
+		# (pass 411) ch10's morning before Per sets the wooden box on the table (n99)
+		# (pass 401) the three sticks on the cabin table: ch10 ("on the table") and ch11's
+		# morning, when Tem picks up "the one in the middle".
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
 	"cabin_interior_day_breakfast": {
 		# (pass 401) the cabin table on ch1's morning: three SCUMM sticks in waxed paper
 		# sleeves ("On the table … were three SCUMM sticks"), and Tem's eggs in the skillet
@@ -4374,6 +4665,39 @@ const CAMERA_PRESETS := {
 	"cabin_porch_day": {
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_roy": {
+		# (pass 435) ch19 Roy: his F-100 comes up and parks beside Tem's wagon; the crow is inside on the table, not on the Toyota's dash
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_rail": {
+		# (pass 435) ch15 the wagon: the crow on the porch railing (it rode back up in the wagon; Finn took Kai's truck to town) — the rail crow is here only, and the truck is gone
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		"strip": ["Toyota_Truck"],
 		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
 		# the wagon — the same camera in the turnaround, the interior-day sky and
 		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
@@ -6404,6 +6728,41 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"kwik_stop_morning": {
+		# (pass 432) ch6: Sam's Monday morning shift — the office clock reads 06:58
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		# SAM'S POV — behind the east-wall counter looking west into
+		# the store. Counter is at Blender X=+5, Y∈[3,7]; Sam stands
+		# at X≈+5.5 (just east of counter), Y≈+5 (mid-run), 1.65m
+		# eye-level. Looking west (-X) sees: register edge in the
+		# near foreground, aisles running E-W down the middle, the
+		# coffee/slurpee station on the far west wall, and the front
+		# door at south-left framing in some streetlight.
+		# Counter front box spans Blender X∈[+4.5,+5.5] — camera must
+		# sit EAST of that edge (clerk-side aisle, X∈[+5.5,+6.0]) or
+		# we render from inside the counter geometry. Use +5.78 so
+		# we're firmly in Sam's stance band but still ~12cm from the
+		# east wall at +5.9 (WALL_THICK=0.20, wall centered at +6.0).
+		# Camera height 2.05m — Sam-on-a-rubber-mat eye level, lifted
+		# so she looks DOWN over the counter top (top at Z≈1.0)
+		# instead of having the counter-front face fill mid-frame
+		# (that was the "pink box" — counter formica catching warm
+		# ambient + saturation adjustment, reading as a flat panel).
+		# Pitch is positive-ish (+0.04 rad slight UP) so the gaze
+		# clears the counter top and lands on the aisles + west wall.
+		# Blender (+5.78, +5.0, 2.05) → Godot (+5.78, 2.05, -5.0).
+		# +90° Y rotation swings default -Z gaze to -X (west, into
+		# the store). (Right-hand rule around +Y: -Z → -X under +π/2.
+		# The diner_interior preset uses -π/2 because its "front
+		# door" actually faces +X-out; the kwik_stop east wall is a
+		# solid backing for Sam, so the camera looks the OTHER way.)
+		# RE-VANTAGED 2026-09-03: vantage_obstruction_audit --propose (the register edge filled a third of frame within 1 m)
+		"camera_origin": Vector3(5.28, 2.05, -3.00),
+		"camera_rotation": Vector3(0.04, 1.178, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	# (2026-10-27) THE RED PEUGEOT in the lot — the same store, the same
 	# vantage, with the car in the far corner (vol6 ch15, 9:47 until the
 	# tow at 11:28). Parts named `…__kwik_stop_peugeot` exist only here.
@@ -6627,6 +6986,19 @@ const CAMERA_PRESETS := {
 	# vantage as pharmacy_floor, night; the lot is water (the Purg_ waterfront,
 	# tagged to this view; the lot, its cars and the street stripped)
 	"drugstore_purgatory": {
+		"scene": "res://scenes/locales/pharmacy.tscn",
+		"requires_glb": "res://assets/3d/locales/pharmacy.glb",
+		"camera_origin": Vector3(1.20, 2.10, -15.98),
+		"camera_rotation": Vector3(-0.050, -3.123, 0.0),
+		"fov": 64.0,
+		"strip": ["Out_Lot", "Out_Car_", "Out_Stall", "Out_Fire_Lane", "Out_Corral", "View_S", "Sun_Storefront"],
+		"env": {"sky_top": Color(0.03, 0.04, 0.08, 1), "sky_horizon": Color(0.12, 0.12, 0.18, 1),
+			"ground_horizon": Color(0.06, 0.07, 0.10, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1)},
+		"far": 600.0,
+		"suppress_input": true,
+	},
+	"drugstore_purgatory_cat": {
+		# (pass 427) n26-n34: the gray cat out of the carrier, on the reception counter's ledge facing Faust, until he carries her out
 		"scene": "res://scenes/locales/pharmacy.tscn",
 		"requires_glb": "res://assets/3d/locales/pharmacy.glb",
 		"camera_origin": Vector3(1.20, 2.10, -15.98),

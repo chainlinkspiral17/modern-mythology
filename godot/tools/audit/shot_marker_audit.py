@@ -114,12 +114,16 @@ NOT_PROPS = {
 # re-aimed onto a fridge door 0.5 m away; a "photograph" onto a door
 # frame. Any hit whose name carries one of these words is dropped.
 EXCLUDE = {
+    # (pass 428) the lamp over a table (Table_Pendant_*) or on it is not the table
+    "table": ["pendant", "lamp"],
     # (2026-10-27) the lot frame looks for the car in its corner, not the
     # copy on the tow truck's deck (Car_PeugeotTowed_*)
     "lot": ["towed"],
     "door": ["fridge", "cabinet", "cab", "oven", "microwave", "dishwasher", "stall", "car", "truck", "van", "locker", "safe", "bell"],
     # (2026-11-04) the rug in front of the sink is not the sink
     "sink": ["rug", "ring"],
+    # (pass 409) the cabin's charred-wood frame aimed at Stove_EmberGlow ("ember")
+    "charred_wood": ["stove", "glow", "cigarette", "wear"],
     # (2026-11-04) "He looks at the paper" is the newspaper
     "paper": ["towel", "magnet", "board"],
     # (2026-11-04) the substation is its building, not its lot's stripes
@@ -141,6 +145,11 @@ EXCLUDE = {
 }
 
 SYNONYMS = {
+    # (pass 435) vol3 ch6 "The hallways leading to the lab are lined by long empty
+    # aquariums": the frame's subject is what lines them (built pass 435). It had
+    # matched only by accident, through a door's `__caltech_hallway_1945` view tag,
+    # until view tags left name matching
+    "hallways": ["aquarium"], "hallway": ["aquarium"],
     # (2026-11-04) "He looks at the paper": the folded Newspaper (one CamelCase word)
     "paper": ["paper", "newspaper"],
     # (pass 388) restaurant tables named by their seats: El Rancho's
@@ -161,7 +170,8 @@ SYNONYMS = {
     "ceiling_fan": ["fan", "blade"], "bourbon": ["bourbon", "bottle", "whiskey"],
     "longboxes": ["longbox", "long_box"], "scoreboard": ["score_panel", "score", "scoreboard"],
     "bleachers": ["bleacher", "bench", "stand"], "radio": ["radio", "receiver", "transceiver", "morse_key", "freq_card", "reel"],
-    "bowls": ["bowl"], "phone": ["phone", "handset", "landline"],
+    "bowls": ["bowl"], "substrate_bowl": ["bowl_substrate"],   # (pass 408) the palm-size bowl Kai brings out of the substrate
+    "phone": ["phone", "handset", "landline"],
     # (2026-10-10) the prose says "porch light"; the porch builders name it PorchLamp
     "porch_light": ["porch_light", "porch_lamp", "porchlamp"],
     "charred_wood": ["char", "burn", "ember", "ash"],

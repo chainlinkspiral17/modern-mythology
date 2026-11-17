@@ -25,7 +25,23 @@
       "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
       "gain": 0.82
     },
+    "board_lords_interior_note": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.82
+    },
+    "board_lords_interior_closed": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.82
+    },
+    "board_lords_interior_bread": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.82
+    },
     "board_lords_interior_late": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.82
+    },
+    "board_lords_interior_late_note": {
       "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
       "gain": 0.82
     },
@@ -85,6 +101,14 @@
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.82
     },
+    "cabin_porch_day_roy": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.82
+    },
+    "cabin_porch_day_rail": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.82
+    },
     "caldwell_yard_afternoon": {
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
       "gain": 0.82
@@ -98,6 +122,10 @@
       "gain": 0.9
     },
     "kwik_stop_interior": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.82
+    },
+    "kwik_stop_morning": {
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.82
     },
@@ -393,11 +421,27 @@
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
+    "cabin_interior_marit": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
     "cabin_interior_four": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
+    "cabin_interior_four_crow": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
+    "cabin_interior_four_perch": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
     "cabin_interior_three": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
+    "cabin_interior_three_dawn": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
@@ -425,6 +469,10 @@
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
+    "cabin_interior_day_four_crow": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
     "cabin_interior_day_early": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
@@ -446,6 +494,10 @@
       "gain": 0.9
     },
     "cabin_interior_day_sticks": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
+    "cabin_interior_day_arrival": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
@@ -809,6 +861,10 @@
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.62
     },
+    "new_auburn_strip_mall_early": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.62
+    },
     "new_auburn_lot": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.66
@@ -830,6 +886,10 @@
       "gain": 0.6
     },
     "small_wood_road_night": {
+      "bed": "assets/audio/bgm/vol1_drive_night.wav",
+      "gain": 0.5
+    },
+    "small_wood_road_christmas": {
       "bed": "assets/audio/bgm/vol1_drive_night.wav",
       "gain": 0.5
     },
@@ -1082,6 +1142,14 @@
       "gain": 0.82
     },
     "pharmacy_floor": {
+      "bed": "assets/audio/bgm/vol1_pharmacy.wav",
+      "gain": 0.82
+    },
+    "drugstore_purgatory": {
+      "bed": "assets/audio/bgm/vol1_pharmacy.wav",
+      "gain": 0.82
+    },
+    "drugstore_purgatory_cat": {
       "bed": "assets/audio/bgm/vol1_pharmacy.wav",
       "gain": 0.82
     },

@@ -235,6 +235,11 @@ def build_shell():
     # over the door showed the thermometer from the porch)
     make_box("Wall_S_DoorHead", (0.0, 0.0, 2.30), (0.951, 0.20, 0.40), PAL_WALL["wall"])
     make_cyl("Door_Latch", (0.36, 0.10, 1.02), 0.025, 0.04, COL_IRON, axis='Y', segments=8)
+    # (pass 409) the knob on it: "The doorknob was the cedar knob Eddvard had
+    # carved in '11. The knob was warm" (ch20_door n32) — turned cedar on the
+    # iron rose, into the room
+    make_cyl("Door_Knob_Stem", (0.36, 0.13, 1.02), 0.011, 0.022, (0.62, 0.43, 0.26, 1.0), axis='Y', segments=10)
+    make_blob("Door_Knob", (0.36, 0.163, 1.02), 0.026, (0.72, 0.52, 0.32, 1.0), noise=0.04, seed=11, rings=6, segments=12, squash=0.85)
     # its OUTSIDE (2026-10-08, the porch): a board-and-batten door — four
     # boards with their seams, the Z-brace, two strap hinges and the
     # thumb-latch's handle. A flat dark slab under the porch sun was one
@@ -584,6 +589,9 @@ def build_table():
     top_z = 0.785
     # (pass 404) THE BOWLS BY COUNT. The text adds and takes them chapter by
     # chapter (node-cited reading, lore note in the roadmap):
+    #   ch11_per: Marit's alone, out of Per's box (+ the box)        cab_marit
+    #     (pass 408; the substrate-bowl comes out of Kai's shirt
+    #     pocket in ch11_bowl n22)
     #   ch11-ch13: Marit's and the substrate-bowl (+ Per's box)      cab_bowls
     #   ch13 night: + Marina's grandfather's ("a rough triangle … Marit's
     #     bowl in the middle. The substrate-bowl to the left. Marina's
@@ -593,37 +601,70 @@ def build_table():
     #     the cedar" (+ Roy's box)                                     cab_ch19
     #   ch21 on: "The two remaining bowls — Lindholm-Marina's and
     #     Eddvard's-by-Tem" and the bell-piece                         cab_late
+    #   Eddvard's small bowl, the rest of the time, on "the shelf above the
+    #     kerosene lamp" (ch4_finn n132) — on the table ch4's night  cab_shelf
     # Each is cedar, "the size of two cupped hands", the spiral on the
     # outside and the flame-mark on the base — but the substrate-bowl is "the
     # size of his palm" (it stood here at Marit's size). The water in it was
     # invented (no line puts water in a bowl).
-    def olaf_bowl(pfx, bx, by, tag, s=1.0, mark=True):
+    def olaf_bowl(pfx, bx, by, tag, s=1.0, mark=True, slicker=False, phase=None):
         T_ = lambda nm: "%s_%s__%s" % (pfx, nm, tag)
         make_cyl(T_("Foot"), (bx, by, top_z + 0.012 * s), 0.052 * s, 0.024 * s, cedar_dk, segments=14)
         if mark:
             make_cyl(T_("FlameMark"), (bx, by, top_z + 0.003), 0.026 * s, 0.004, char, segments=8)
         make_taper_cyl(T_("Body"), (bx, by, top_z + 0.072 * s), 0.058 * s, 0.115 * s, 0.096 * s, cedar_md, segments=16)
-        for si, (sz, sr) in enumerate(((0.040, 0.079), (0.072, 0.098), (0.104, 0.114))):
-            make_cyl(T_("Spiral_%d" % si), (bx, by, top_z + sz * s), sr * s, 0.007 * s, cedar_dk, segments=16)
+        # (pass 408) THE SPIRAL is one carved line, not three rings: "A spiral
+        # was cut into the outside that ran from the rim down to the base in a
+        # single continuous curve" (ch11_per n13), two and a half turns here.
+        # The figures are "Risen" (n14): three totems a quarter-turn apart from
+        # the rim — "A crow on a fencepost at the level of the rim … An octopus
+        # a quarter of the way around … A ferret on a stair-rail another
+        # quarter around" (n15-16) — and "Between the totems other figures,
+        # smaller" (n17). At this size, reliefs the light catches.
+        def r_at(h):              # the body's outer radius, h (scaled) above its foot
+            return (0.058 + 0.057 * h / (0.096 * s)) * s
+        ph = (bx * 7.0 + by * 3.0) % 6.2832 if phase is None else phase
+        sl = max(s, 0.85)          # the carving does not shrink with a palm-size bowl
+        pts = []
+        for k in range(41):
+            u = k / 40.0
+            h = (0.088 - 0.076 * u) * s
+            a = ph + u * 2.5 * 6.2832
+            r = r_at(h) + 0.0010 * s
+            pts.append((bx + r * _m.cos(a), by + r * _m.sin(a), top_z + 0.024 * s + h))
+        make_tube(T_("Spiral"), pts, 0.0030 * sl, cedar_dk, segments=5)
+        for fi, (u, rr) in enumerate(((0.02, 0.0095), (0.12, 0.0095), (0.22, 0.0095),
+                                      (0.07, 0.0060), (0.17, 0.0060), (0.27, 0.0060))):
+            h = (0.088 - 0.076 * u) * s
+            a = ph + u * 2.5 * 6.2832
+            r = r_at(h) + 0.0015 * s
+            # the substrate-bowl's young woman: "the woman's slicker was the
+            # yellow of a slicker Kai had not … seen carved into any bowl"
+            # (ch11_bowl n55) — the small figure between the 2nd and 3rd totems
+            rcol = (0.88, 0.72, 0.18, 1.0) if (slicker and fi == 4) else cedar_lt
+            make_blob(T_("Relief_%d" % fi), (bx + r * _m.cos(a), by + r * _m.sin(a), top_z + 0.024 * s + h - 0.006 * s),
+                      rr * sl, rcol, noise=0.25, seed=31 + fi, rings=4, segments=7, squash=1.0)
         make_lathe(T_("Rim"), (bx, by, top_z + 0.120 * s),
                    [(0.104 * s, 0.0), (0.122 * s, 0.0), (0.122 * s, 0.020 * s), (0.104 * s, 0.020 * s), (0.104 * s, 0.0)],
                    cedar_lt, segments=16)
         make_cyl(T_("Hollow"), (bx, by, top_z + 0.121 * s), 0.104 * s, 0.002, cedar_dk, segments=16)
 
-    def eddvard_bowl(pfx, ex, ey, tag):
+    def eddvard_bowl(pfx, ex, ey, tag, z0=None):
         # Eddvard's: "the small cedar bowl" — smaller and plainer than Olaf's
-        make_cyl("%s_Foot__%s" % (pfx, tag), (ex, ey, top_z + 0.008), 0.036, 0.016, cedar_dk, segments=12)
-        make_taper_cyl("%s_Body__%s" % (pfx, tag), (ex, ey, top_z + 0.044), 0.042, 0.078, 0.056, cedar_md, segments=14)
-        make_lathe("%s_Rim__%s" % (pfx, tag), (ex, ey, top_z + 0.072),
+        z0 = top_z if z0 is None else z0
+        make_cyl("%s_Foot__%s" % (pfx, tag), (ex, ey, z0 + 0.008), 0.036, 0.016, cedar_dk, segments=12)
+        make_taper_cyl("%s_Body__%s" % (pfx, tag), (ex, ey, z0 + 0.044), 0.042, 0.078, 0.056, cedar_md, segments=14)
+        make_lathe("%s_Rim__%s" % (pfx, tag), (ex, ey, z0 + 0.072),
                    [(0.068, 0.0), (0.080, 0.0), (0.080, 0.012), (0.068, 0.012), (0.068, 0.0)], cedar_lt, segments=14)
-        make_cyl("%s_Hollow__%s" % (pfx, tag), (ex, ey, top_z + 0.073), 0.068, 0.002, cedar_dk, segments=14)
+        make_cyl("%s_Hollow__%s" % (pfx, tag), (ex, ey, z0 + 0.073), 0.068, 0.002, cedar_dk, segments=14)
 
     # From the room's camera, as the text lays them: "Marit's bowl on the
     # right. The substrate-bowl on the left" (ch13); then "Marit's bowl in the
     # middle. The substrate-bowl to the left. Marina's grandfather's bowl now
     # to the right" — Marit's at the apex of the triangle; Roy's in front.
-    olaf_bowl("Bowl_Marit", tx, ty + 0.16, "cab_bowls")
-    olaf_bowl("Bowl_Substrate", tx - 0.24, ty - 0.06, "cab_bowls", s=0.62)
+    olaf_bowl("Bowl_Marit", tx, ty + 0.16, "cab_marit")     # (pass 408) alone in ch11_per
+    # (its hooded woman turned to the substrate-bowl frame, south-west of it)
+    olaf_bowl("Bowl_Substrate", tx - 0.24, ty - 0.06, "cab_bowls", s=0.62, slicker=True, phase=1.43)
     olaf_bowl("Bowl_Third", tx + 0.24, ty - 0.06, "cab_third")
     olaf_bowl("Bowl_Olaus", tx, ty - 0.32, "cab_ch19")
     # ch21 on: the two that stay, on the two front places
@@ -633,6 +674,19 @@ def build_table():
     # cedar bowl from the shelf above the kerosene lamp and set it on the
     # table where the wood had been" (the package's place, south-west).
     eddvard_bowl("Bowl_Eddvard", tx - 0.45, ty - 0.55, "cabin_interior_eddvard")
+    # (pass 408) …and where it lives: "the shelf above the kerosene lamp"
+    # (ch4_finn n132; "You're looking at the shelf above the lamp", n43),
+    # "where Eddvard's bowl has been since '11" (ch17_aria n118). The lamp
+    # stands on the table, so the shelf is the bare stretch of N wall that
+    # shows above it from the room's lens (between the framed print and the
+    # antlers; this block is built 1.0 m south of where it lands). It holds
+    # the bowl in every chapter but ch4's night and ch21 on (cab_shelf).
+    shx, shy, shz = 0.06, 6.81, 1.55
+    make_box("Cedar_Wall_Shelf", (shx, shy, shz), (0.44, 0.18, 0.03), cedar_md)
+    for bk, bxo in enumerate((-0.16, 0.16)):   # L-brackets on the wall: a plate up the logs, an arm under the board
+        make_box("Cedar_Wall_Shelf_Bracket_%d" % bk, (shx + bxo, shy + 0.0825, shz - 0.085), (0.022, 0.015, 0.14), cedar_dk)
+        make_box("Cedar_Wall_Shelf_Bracket_%d_Arm" % bk, (shx + bxo, shy + 0.01, shz - 0.022), (0.022, 0.13, 0.014), cedar_dk)
+    eddvard_bowl("Bowl_Eddvard_Shelf", shx, shy, "cab_shelf", z0=shz + 0.015)
     # THE BELL-PIECE: "The size of his thumb. Cedar" — an open hand, "The
     # palm was up", holding "a bell the size of a thimble" (ch18); "beside
     # the four bowls" (ch19), "beside the two bowls" (ch21). cab_bell
@@ -651,8 +705,10 @@ def build_table():
     # one side" (ch10); Marina's "the size of Per's wooden box" (ch13); Roy's
     # "the size of Per's box … a spiral carved into the lid" (ch17). Per's at
     # his elbow at the head (ch13: "Per at the head, with the wooden box at
-    # his elbow"); each on its own chapters, in the same place.
-    for bxn, btag, stripe in (("Box_Per", "cabin_interior", True), ("Box_Third", "cabin_interior_hexagon", False),
+    # his elbow"); each on its own chapters, in the same place. (pass 408:
+    # Per's from ch10_cabin n99, "Per set the wooden box on the table" —
+    # cab_box; the cabin's `shot_insert_wooden_box` frames the place.)
+    for bxn, btag, stripe in (("Box_Per", "cab_box", True), ("Box_Third", "cabin_interior_hexagon", False),
                               ("Box_Olaus", "cab_ch19", False)):
         cx_, cy_ = tx - 0.52, ty + 0.30
         make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.065), (0.30, 0.16, 0.130), cedar_md)
@@ -1225,14 +1281,55 @@ def build_solar_roof_2026_10():
     make_box("Loft_LED_Switch", (-3.85, 6.60, 1.50), (0.03, 0.07, 0.11), (0.90, 0.90, 0.88, 1.0))
 
 
-def build_crow_2026_08():
-    """THE CROW at the cabin's kitchen window (north wall), seen
-    through the glass from inside — the vol 7 motif made physical.
-    Kitchen_Window sits at (-1.6, ROOM_D-0.04); the bird stands on
-    the outside sill, which is where it always is.
-    """
+# (pass 435) build_crow_2026_08 — "THE CROW at the cabin's kitchen window ... on
+# the outside sill, which is where it always is" — is gone: no line sets the crow
+# on the cabin's sill. Across vol 7 it is on Finn's dash, his shoulder, Lena's or
+# Kai's, the porch rail once (ch15), the table inside (ch19-20) — and in 21 views
+# the sill bird stood beside those, a second crow (ch19_per: "The crow's at
+# Lena's apartment"; ch21_cabin: "The crow was with Lena in town").
+
+
+def build_crow_inside_2026_11():
+    """THE CROW INSIDE (pass 423), at the room's real coordinates. It came
+    in on Finn's shoulder; "The crow walked from his shoulder to the table
+    … stopped at the cedar piece. The crow stood beside the cedar" (ch19_cedar
+    n31), and it stays there, "the crow on the table beside the cedar" (n71,
+    n85, n123; ch20_door n11, ch20_each n29) — cab_crow_t. At the start of
+    the night (ch19_ring) it is "on the back of the chair Lena had brought
+    the perch in for — the perch was in the corner of the kitchen and the
+    crow had not yet decided to use it" (n6), "looking at the bowls on the
+    table" (n55), until "The crow walked from the back of the chair across
+    the table to the cedar bell-piece" (n76) — cab_crow_p. The perch (Finn's,
+    "Lena and Kai brought it in anyway", ch19_cedar n123) — cab_perch."""
     from _props.creatures import make_crow
-    make_crow("Crow", -1.6, ROOM_D + 0.30, 1.06, facing=1.0)
+    from _props import creatures as _cr
+    from _props.view_tags import Views
+    V = Views("cab", {"t": "cab_crow_t", "p": "cab_crow_p", "h": "cab_perch"})
+    top_z = 0.785                       # the round table's top (build_table)
+    # beside the bell-piece (real 0.30, 4.12), on its far side from the
+    # close-up's lens, looking down at it ("stood beside the cedar and
+    # looked at it"), clear of Marit's bowl and Brandon's notebook
+    with V.tagged("t", _cr):
+        make_crow("Crow_Table", 0.26, 4.40, top_z, facing=1.0, scale=0.92)
+    # on the top rail of the cushioned chair at the table's north side
+    # (Chair_2: real -0.276, 5.088; its back rail at -0.316, 5.258, top 0.905),
+    # looking south across the table at the bowls
+    with V.tagged("p", _cr):
+        make_crow("Crow_Chair", -0.316, 5.258, 0.905, facing=1.0, scale=0.92)
+    # Finn's perch in the kitchen corner, against the west wall between the
+    # loft ladder and the counter: a weighted round base, a turned post and
+    # a T-bar, a seed cup
+    px, py = -3.62, 5.00
+    wood, dark = (0.46, 0.33, 0.20, 1.0), (0.24, 0.18, 0.12, 1.0)
+    make_cyl("Crow_Perch_Base" + V.tag("h"), (px, py, 0.02), 0.20, 0.04, dark, segments=16)
+    make_lathe("Crow_Perch_Post" + V.tag("h"), (px, py, 0.04),
+               [(0.035, 0.0), (0.024, 0.06), (0.020, 0.60), (0.024, 0.98), (0.018, 1.02), (0.0, 1.03)], wood, segments=10)
+    make_cyl("Crow_Perch_Bar" + V.tag("h"), (px, py, 1.06), 0.016, 0.40, wood, segments=8, axis='Y')
+    make_cyl("Crow_Perch_Cup" + V.tag("h"), (px, py + 0.21, 1.075), 0.035, 0.035, (0.70, 0.70, 0.68, 1.0), segments=10)
+    V.check()
+    from _props.geometry import join_prefix     # one object each (perf_gate)
+    for pfx in ("Crow_Table", "Crow_Chair", "Crow_Perch"):
+        join_prefix(pfx)
 
 
 def build_wear_personality_2026_08():
@@ -1466,7 +1563,7 @@ def build_hero_props_2026_09():
             make_cyl(f"Egg_White_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.049), 0.030, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
             make_cyl(f"Egg_Yolk_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.058), 0.013, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
         # ── THE FACE · relief inside Marit's bowl, flush on the rim disc ──
-        make_cyl("Bowl_Face_Inlay__cab_bowls", (0.0, 3.06, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
+        make_cyl("Bowl_Face_Inlay__cab_marit", (0.0, 3.06, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
     with _shift(-1.0, 0.6):   # the daybed
         # ── THE CAP · folded on the daybed bolster (top 0.73) ──
         make_box("Fabric_Cap", (-2.78, 1.55, 0.7425), (0.14, 0.18, 0.025), (0.62, 0.30, 0.28, 1.0))
@@ -1489,7 +1586,9 @@ def build_hero_props_2026_09():
     for wi, off in enumerate((0.75, 2.05)):
         trk = [(-1.3 + off - 0.16, -9.0), (-1.3 + off + 0.16, -9.0), (-4.4 + off * 1.2 + 0.16, -17.9), (-4.4 + off * 1.2 - 0.16, -17.9)]
         _prism_ccw_z(f"Gravel_Road_Track_{wi}", trk, YARD_Z + 0.0085, 0.001, (0.29, 0.27, 0.22, 1.0))
-    make_car("Toyota_Truck", -6.6, -6.2, 4.8, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    # (pass 429) glass with alpha: the engine's GlassPass makes it see-through
+    make_car("Toyota_Truck", -6.6, -6.2, 4.8, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y", z0=YARD_Z,
+             glass_col=(0.72, 0.78, 0.82, 0.18), open_cab=True)   # (pass 431) an open cab: the crow stands on its dash
     make_car("Station_Wagon", 3.7, -5.9, 5.0, (0.48, 0.36, 0.26, 1.0), along="Y", z0=YARD_Z)
     # the wagon's roof rack, on the roofline (z0 + 1.46)
     make_box("Station_Wagon_Rack", (3.7, -6.2, YARD_Z + 1.48), (1.20, 1.40, 0.04), (0.30, 0.30, 0.32, 1.0))
@@ -1920,9 +2019,18 @@ def build_porch_2026_10():
     make_cyl("Porch_Cigarette_Ash", (tx, ty, CAP + 0.008), 0.040, 0.004, (0.36, 0.35, 0.33, 1.0), segments=10)
     make_cyl("Porch_Cigarette_Butt", (tx + 0.005, ty + 0.01, CAP + 0.016), 0.0045, 0.030, (0.90, 0.86, 0.76, 1.0), axis='X', segments=6)
     make_cyl("Porch_Cigarette_Butt_Filter", (tx - 0.014, ty + 0.01, CAP + 0.016), 0.0046, 0.010, (0.80, 0.56, 0.32, 1.0), axis='X', segments=6)
-    # the crow, on the west rail
-    from _props.creatures import make_crow
-    make_crow("Porch_Crow", post_xs[0], -1.05, CAP, facing=1.0)
+    # the crow, on the west rail — ch15 only ("The crow was on the porch railing",
+    # vol7_ch15_wagon n46): (pass 435) tagged to that chapter's twin of the porch
+    # view; untagged it stood on the rail in every view, beside the crow the text
+    # had on a dash, a shoulder or a table. A module-level call so the tag wraps it
+    from _props import creatures as _crr
+    from _props.view_tags import Views as _Vr
+    from _props.geometry import join_prefix as _jp
+    _VR = _Vr("cab", {"r": "cabin_porch_day_rail"})
+    with _VR.tagged("r", _crr):
+        _crr.make_crow("Porch_Crow", post_xs[0], -1.05, CAP, facing=1.0)
+    _VR.check()
+    _jp("Porch_Crow")
     # ── against the wall ──
     # the bench under the west window
     bx = -2.00
@@ -1963,12 +2071,61 @@ def build_porch_2026_10():
         make_rot_box(f"Chopping_Block_Split_{ci}", (sx2, sy2, YARD_Z + 0.05), (0.36, 0.10, 0.10), COL_WOOD, yaw=syaw)
 
 
+def build_crow_on_truck_2026_11():
+    """THE CROW ON KAI'S TRUCK (pass 429), vol7 ch17_dawn: "Finn rolled off the
+    floor at five twenty-two and went to the south window to look at his crow
+    on Kai's truck" (n34); "The crow was on the truck" (n37); "The crow has
+    been on Kai's truck since I left her there last night ... by the way the
+    crow is standing on the dashboard" (n40-41). The truck's cab is open (pass 431)
+    and its glass clear; she stands on the dash, facing the cabin, at its back edge
+    where her head clears the raked glass (pass 434). In the cab_dash views
+    (pass 435): ch17's dawn and the porch views whose chapters have her there."""
+    from _props import creatures as _cr
+    from _props.view_tags import Views
+    from _props.geometry import join_prefix
+    # (pass 435) the cab_dash group: ch17's dawn and the porch views where ch1, ch4,
+    # ch13 and ch16 have her on the dash
+    V = Views("cab", {"d": "cab_dash"})
+    with V.tagged("d", _cr):
+        # the truck runs along Y, nose +y at y -3.8; the dash (top z0 + 1.20) spans
+        # u = nose - 1.91 .. nose - 2.45 under the raked windshield (foot u nose - 1.85
+        # at z0 + 1.10, head u nose - 2.25 at z0 + 1.62)
+        # (pass 434, Andy: fix the contradiction) ON THE DASHBOARD, as n41 and the
+        # road (n48) have her: at its back edge, under the roof's front, so her head
+        # (u nose - 2.21, top z0 + 1.47) clears the glass (z0 + 1.57 there). Pass 431
+        # stood her mid-dash, where her head met the rake and the windshield's foot
+        # hid her body; the cab's tan interior (the kit, pass 434) is what she reads
+        # against now, not a near-black dash
+        # (pass 435) at nose - 2.47 on the deepened dash: at nose - 2.40 her beak went 8 cm
+        # through the raked glass (prop_overlap measures the pane exactly)
+        _cr.make_crow("Truck_Crow", -6.6 + 0.30, -6.2 + 2.4 - 2.47, YARD_Z + 1.20, facing=-1.0)
+    V.check()
+    join_prefix("Truck_Crow")
+
+
+def build_roy_f100_2026_11():
+    """ROY'S F-100 (pass 435), vol7 ch19_roy n46-48: "Roy came up the road at
+    four-twelve. His F-100 — the only one still on the road in town, by Per's
+    count ... The F-100 came up to the clearing and parked beside Tem's wagon."
+    The porch's truck insert showed the set's one truck, the Toyota, on that
+    line. Beside the wagon (x 3.7), nose to the cabin like the others; the
+    paint is invented (a faded red, the text names none). Only in ch19_roy's
+    twin of the porch view. Named Ford_Truck: the line's cue is "insert truck",
+    and the gates find a frame's subject by its parts' names (not "Roy_":
+    that matched his close-up frame)."""
+    from _props import vehicles as _veh
+    from _props.view_tags import Views
+    V = Views("cab", {"r": "cabin_porch_day_roy"})
+    with V.tagged("r", _veh):
+        _veh.make_car("Ford_Truck", 6.25, -6.0, 4.9, (0.52, 0.25, 0.19, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    V.check()
+
+
 def main():
     clear_scene()
     build_shell()
     with _shift(-1.0, 2.0):
         build_kitchen()
-        build_crow_2026_08()
     build_loft()                      # (draft 10) actual coordinates
     build_architecture_2026_10()
     build_nature_let_in_2026_10()
@@ -1992,6 +2149,9 @@ def main():
     build_exterior_2026_10()
     build_shop_wing_2026_10()
     build_porch_2026_10()
+    build_crow_inside_2026_11()       # (pass 423) actual coordinates
+    build_crow_on_truck_2026_11()     # (pass 429) ch17 dawn
+    build_roy_f100_2026_11()          # (pass 435) ch19 Roy
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/cabin_interior.glb"))
     build_door_infill_front_door_2026_09()

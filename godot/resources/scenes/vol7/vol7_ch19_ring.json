@@ -5,7 +5,7 @@
   "type": "scene",
   "nodes": [
     {
-      "src": "3d:cabin_interior_four",
+      "src": "3d:cabin_interior_four_perch",
       "t": "bg"
     },
     {
@@ -231,7 +231,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]The bell-piece at the bottom of a tide pool in a substrate experience designed by a Danish man in 2018. The bell-piece on the table at the cabin tonight, brought back by a young man with a crow.",
+      "text": "[shot:insert cedar]The bell-piece at the bottom of a tide pool in a substrate experience designed by a Danish man in 2018. The bell-piece on the table at the cabin tonight, brought back by a young man with a crow.",
       "t": "narrate"
     },
     {
@@ -261,7 +261,7 @@
       "t": "narrate"
     },
     {
-      "text": "The crow on the back of the chair was awake — by what Per could see at this distance, the crow was looking at the bowls on the table.",
+      "text": "[shot:insert crow]The crow on the back of the chair was awake — by what Per could see at this distance, the crow was looking at the bowls on the table.",
       "t": "narrate"
     },
     {
@@ -339,12 +339,17 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]The cast at three-oh-one on the morning of the first of September of 2052 was at the cabin in the bedclothes they had been in, standing in a row at the table, looking at the bowls.",
+      "text": "[shot:insert bowls]The cast at three-oh-one on the morning of the first of September of 2052 was at the cabin in the bedclothes they had been in, standing in a row at the table, looking at the bowls.",
       "t": "narrate"
     },
     {
       "text": "The bowls were still.",
       "t": "narrate"
+    },
+    {
+      "t": "bg",
+      "src": "3d:cabin_interior_four_crow",
+      "transition": "dissolve"
     },
     {
       "text": "[mood:dream_blur][shot:insert crow~]The crow walked from the back of the chair across the table to the cedar bell-piece. The crow stood beside the bell-piece. The crow opened its beak.",

@@ -69,6 +69,17 @@ EMBED_TOL = 0.18
 # sky rule and is right to (2026-09-10; each read by hand).
 DELIBERATE_MARKERS = {
     ("cabin_road", "shot_insert_drone"), ("cabin_road", "shot_insert_crow"),
+    # (pass 434) read by render when the gate began judging the aim gate's subject
+    # (the part nearest the AXIS, not the lens): vol6 ch20 n106 the stage reads past
+    # the rail, which clips the deck's front edge only; vol7 ch14_figure n39 the
+    # laundromat's brick wall at the alley's end, framed between the alley's walls;
+    # vol7 ch21_leaving n22 Per's mother sits on the crate Lena brought (the text's
+    # staging: the figure IS on the subject); vol6 ch15 n38 the red Peugeot reads
+    # through the window under its neon signs (a clearer pane is a next-draft aim)
+    ("foxhole_bar", "shot_insert_stage__foxhole_bar"),
+    ("salty_tome_interior", "shot_insert_laundromat__salty_tome_alley"),
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_leaving"),
+    ("kwik_stop", "shot_insert_lot"),
     # (2026-11-04) "standing by the meat counter": the lens looks at the meat
     # case's cuts under the glass; the back counter behind it is the audit's
     # name match, and the case in front of it IS the view
@@ -252,6 +263,37 @@ def _builder_sig(path):
     return _shared_sig + _sig_files(deps)
 
 
+_imprecise = {}
+
+
+def imprecise_for(locale):
+    """The recorded parts of `locale` whose box is not their shape — the
+    clipping and contact gates should not judge them by box. Re-records a
+    set whose cache predates the list."""
+    if locale in _imprecise:
+        return _imprecise[locale]
+    import json as _j
+    import hashlib
+    for cand in (os.path.join(P.A.LOCALES, "build_%s.py" % locale),
+                 os.path.join(BLENDER_ALT, "build_%s.py" % locale)):
+        if os.path.exists(cand):
+            sig = hashlib.sha1(_builder_sig(cand).encode()).hexdigest()
+            cf = os.path.join(DISK_CACHE, "%s.%s.json" % (locale, sig[:16]))
+            rf = cf[:-5] + ".raw.json"
+            if os.path.exists(rf):
+                try:
+                    _imprecise[locale] = set(_j.load(open(rf)))
+                    return _imprecise[locale]
+                except Exception:
+                    pass
+            if os.path.exists(cf):
+                os.remove(cf)
+            _cache.pop(locale, None)
+            boxes_for(locale)
+            return _imprecise.get(locale, set())
+    return set()
+
+
 def boxes_for(locale):
     if locale in _cache:
         return _cache[locale]
@@ -277,15 +319,20 @@ def boxes_for(locale):
                 P.A.install_stubs()
             bx, _err = P.record_builder(cand)
             _cache[locale] = bx or []
+            names = {n for n, _c, _h in (bx or [])}
+            _imprecise[locale] = set(P.A.RAW_IMPRECISE) & names
             if bx:
                 try:
                     os.makedirs(DISK_CACHE, exist_ok=True)
                     for old_f in os.listdir(DISK_CACHE):
-                        if old_f.startswith(locale + ".") and old_f.count(".") == 2:
+                        if old_f.startswith(locale + ".") and (old_f.count(".") == 2 or old_f.endswith(".raw.json")):
                             os.remove(os.path.join(DISK_CACHE, old_f))
                     tmp = cf + ".tmp"
                     _j.dump([[n, list(c), list(h)] for n, c, h in bx], open(tmp, "w"))
                     os.replace(tmp, cf)
+                    # (pass 422) the parts whose box is not their shape (a
+                    # curve, a diagonal strip, a ribbon on sloped ground)
+                    _j.dump(sorted(_imprecise[locale]), open(cf[:-5] + ".raw.json", "w"))
                 except OSError:
                     pass
             return _cache[locale]
@@ -524,7 +571,7 @@ def _half_known():
     return _HALF_KNOWN
 
 
-def _hidden_share(origin_b, pos_g, hits, boxes, subj):
+def _hidden_share(origin_b, pos_g, hits, boxes, subj, anchor=None):
     """(pass 387) How much of the subject can the lens SEE? `_occlusion`
     asks five rays at the cluster's centre, 6 cm apart, and passes when
     three arrive. Nate's set order (vol 6 ch14) is a sheet taped to an
@@ -538,7 +585,11 @@ def _hidden_share(origin_b, pos_g, hits, boxes, subj):
     byname = {b[0]: b for b in boxes}
     def gd(a, b):
         return sum((x - y) ** 2 for x, y in zip(a, b)) ** 0.5
-    nearest = min(hits, key=lambda h: gd(h[1], pos_g))
+    # (pass 434) sample the cluster the gate judged (`anchor`, from best_subject),
+    # not the matching part nearest the lens — they differ when the frame looks
+    # past a near one (the cabin's dawn crow frame and the loft newel's crow)
+    named = [h for h in hits if h[0] == anchor]
+    nearest = named[0] if named else min(hits, key=lambda h: gd(h[1], pos_g))
     r = M.cluster_radius(gd(nearest[1], pos_g))
     parts = [h[0] for h in hits if gd(h[1], nearest[1]) < r]
     subj_boxes = [byname[x] for x in subj if x in byname]
@@ -673,12 +724,17 @@ def markers_pass(only, show_all):
                 # question — can the lens see the thing? — not by how
                 # much of the frame the thing (or its table) fills.
                 subj = {h[0] for h in hits}
-                anchor_name, tgt_g = M.subject_target(hits, pos)
+                # (pass 434) the aim gate's subject (best_subject: nearest the lens,
+                # unless another same-cue cluster sits closer to the axis), not the
+                # part nearest the lens alone: the cabin's dawn crow frame looks out
+                # at the truck's crow and was judged on the loft newel's carved crow
+                # behind the camera's shoulder once the rail crow was stripped
+                anchor_name, tgt_g, _a, _d = M.best_subject(hits, pos, M.yxz_forward(*rot))
                 occl = _occlusion(o_b, (tgt_g[0], -tgt_g[2], tgt_g[1]), boxes, subj)
                 if occl:
                     why.append("OCCLUDED: %s stands between the lens and %s" % (occl, anchor_name))
                 elif name.startswith("shot_insert_"):
-                    hb, ha, hw = _hidden_share(o_b, pos, hits, boxes, subj)
+                    hb, ha, hw = _hidden_share(o_b, pos, hits, boxes, subj, anchor_name)
                     # three points at least: two corners of a one-part subject
                     # (a water tower's leg behind a fence rail) is a foreground
                     if ha >= 5 and hb >= 3 and hb >= HALF_HIDDEN * ha:

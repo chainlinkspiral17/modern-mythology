@@ -145,6 +145,7 @@ def record_builder(path):
     A.BOXES.clear()
     A.TRUE_BOXES.clear()
     MESH_NAMES.clear()
+    A.RAW_IMPRECISE.clear()
     SPHERES.clear()
     # (2026-11-09) the ceiling grids fixtures snap to (safety.on_ceiling_grid)
     # are this builder's alone — one set's grid leaked into the next
@@ -209,6 +210,8 @@ def record_builder(path):
         h = (max(0.005, (max(xs) - min(xs)) / 2.0), max(0.005, (max(ys) - min(ys)) / 2.0), max(0.005, (max(zs) - min(zs)) / 2.0))
         A.BOXES.append((str(name), c, h))
         MESH_NAMES.add(str(name))
+        if not A.box_is_shape(verts):          # (pass 422) for the gates that read the cache
+            A.RAW_IMPRECISE.add(str(name))
         return A._obj_stub(name)
 
     if "make_box" in g:
@@ -292,6 +295,7 @@ def record_builder(path):
                     _rebound(fn)()
                 except Exception:
                     pass
+    MESH_NAMES.update(A.RAW_IMPRECISE)     # (pass 421) a curved street piece's box is not its shape
     return list(A.BOXES), err
 
 

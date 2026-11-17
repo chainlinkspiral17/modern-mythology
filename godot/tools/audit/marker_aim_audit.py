@@ -91,7 +91,7 @@ TR_RE = re.compile(r'transform = Transform3D\(([^)]+)\)')
 ROT_RE = re.compile(r'rotation = Vector3\(([^)]+)\)')
 POS_RE = re.compile(r'position = Vector3\(([^)]+)\)')
 FOV_RE = re.compile(r'metadata/fov = ([\d.]+)')
-CAMEL_RE = re.compile(r'(?<=[a-z])(?=[A-Z])')
+CAMEL_RE = re.compile(r'(?<=[a-z])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])')
 
 
 def yxz_forward(rx, ry, rz):
@@ -182,7 +182,10 @@ def geometry_godot(locale):
     return out
 
 
-SUPPORT_WORDS = {"pole", "poles", "post", "posts", "pylon", "bracket", "brackets", "pedestal", "footing"}
+# (pass 428) legs and feet too, as the note below always said: Lena's kitchen
+# table's four feet on the floor dragged its subject 0.6 m down (pass 426)
+SUPPORT_WORDS = {"pole", "poles", "post", "posts", "pylon", "bracket", "brackets", "pedestal", "footing",
+                 "leg", "legs", "foot", "feet"}
 
 
 def matches_for(cue_id, geo):
@@ -200,14 +203,18 @@ def matches_for(cue_id, geo):
         # not the sofa; the text pass aimed an insert at one.
         if name.startswith("Wear_") or "_Wear_" in name:
             continue
+        # (pass 435) a view tag (`__<view or group>`) names where the part is,
+        # not what it is: `Ford_Truck_Taillight__cabin_porch_day_roy` matched the
+        # `roy` close-up and every part tagged `__cab_crow_t` matched "crow"
+        base = name.split("__")[0]
         if excl:
-            low_parts = CAMEL_RE.sub("_", name).lower().split("_")
+            low_parts = CAMEL_RE.sub("_", base).lower().split("_")
             if any(p == e for p in low_parts for e in excl):
                 continue
         # CamelCase parts split too: "WallClock_Face" → wall, clock,
         # face — "clock" must find the clock (2026-09-07).
-        parts = CAMEL_RE.sub("_", name).lower().split("_")
-        flat = name.lower().replace("_", "")
+        parts = CAMEL_RE.sub("_", base).lower().split("_")
+        flat = base.lower().replace("_", "")
         if any(p == w or p == w + "s" for p in parts for w in words) or \
                 any(f in flat for f in flats):
             hits.append((name, pos))
