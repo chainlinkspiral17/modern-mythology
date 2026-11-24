@@ -118,9 +118,17 @@ def build_desk():
     make_box("Laptop_Lid", (dx - 0.35, dy + 0.115, top_z + 0.20), (0.42, 0.03, 0.28), COL_LAPTOP)
     make_box("Laptop_Screen", (dx - 0.35, dy + 0.09, top_z + 0.20), (0.36, 0.02, 0.22), COL_SCREEN)
     # Two phones — personal (upright) + the other FACE-DOWN
-    make_box("Phone_Personal", (dx + 0.30, dy - 0.30, top_z + 0.04), (0.09, 0.17, 0.02), COL_PHONE)
-    make_box("Phone_FaceDown", (dx + 0.55, dy + 0.10, top_z + 0.03), (0.09, 0.17, 0.015), COL_PHONE)
-    make_box("Phone_FaceDown_Back", (dx + 0.55, dy + 0.10, top_z + 0.038), (0.06, 0.10, 0.004), COL_SCANNER)
+    # (pass 440) ON the desk top (top_z + 0.03): both were centred at its
+    # surface, half sunk, and under the lamp the work phone read as an outline
+    desk_top = top_z + 0.03
+    make_box("Phone_Personal", (dx + 0.30, dy - 0.30, desk_top + 0.01), (0.09, 0.17, 0.02), COL_PHONE)
+    # the work phone in a grey rugged case (a department phone): near-black on
+    # the walnut, the chapter's trip paint drew the two as one tone (pass 441)
+    make_box("Phone_FaceDown", (dx + 0.55, dy + 0.10, desk_top + 0.0075), (0.09, 0.17, 0.015), (0.56, 0.58, 0.61, 1.0))
+    make_box("Phone_FaceDown_Back", (dx + 0.55, dy + 0.10, desk_top + 0.017), (0.06, 0.10, 0.004), (0.40, 0.42, 0.45, 1.0))
+    # its camera, a lens in a raised square at the top end: a phone's back
+    make_box("Phone_FaceDown_CamBump", (dx + 0.575, dy + 0.165, desk_top + 0.0175), (0.028, 0.030, 0.005), (0.04, 0.04, 0.05, 1.0))
+    make_cyl("Phone_FaceDown_Lens", (dx + 0.575, dy + 0.168, desk_top + 0.021), 0.007, 0.002, (0.30, 0.34, 0.40, 1.0), segments=10)
     # Green banker's lamp
     make_box("Lamp_Base", (dx + 0.72, dy + 0.20, top_z + 0.04), (0.20, 0.12, 0.03), COL_BRASS)
     make_cyl("Lamp_Stem", (dx + 0.72, dy + 0.20, top_z + 0.18), 0.012, 0.26, COL_BRASS, segments=6)
@@ -311,14 +319,14 @@ def build_bianca_office_2026_10():
     # the master bedroom past the doorway: its carpet, the bed's corner, the dresser
     make_wall("Bianca_Bedroom_Wall_W", (x0 - 3.0, B_D / 2.0, 0), length=B_D + 0.4, height=B_CEIL, axis='Y', palette=wp, baseboard_face_sign=+1)
     make_box("Bianca_Bedroom_Carpet", (x0 - 1.5, B_D / 2.0, 0.005), (2.9, B_D - 0.2, 0.01), (0.70, 0.66, 0.60, 1.0))
-    make_box("Bianca_Bedroom_Bed_Frame", (x0 - 1.4, 2.2, 0.25), (1.60, 1.60, 0.50), (0.40, 0.30, 0.22, 1.0))
-    make_box("Bianca_Bedroom_Bed_Spread", (x0 - 1.4, 2.2, 0.53), (1.64, 1.64, 0.06), (0.62, 0.70, 0.76, 1.0))
+    make_box("Bianca_Bedroom_Bed_Frame", (x0 - 1.7, 2.2, 0.25), (1.60, 1.60, 0.50), (0.40, 0.30, 0.22, 1.0))
+    make_box("Bianca_Bedroom_Bed_Spread", (x0 - 1.7, 2.2, 0.53), (1.64, 1.64, 0.06), (0.62, 0.70, 0.76, 1.0))
     make_box("Bianca_Bedroom_Dresser", (x0 - 2.7, 0.70, 0.45), (0.50, 1.00, 0.90), (0.40, 0.30, 0.22, 1.0))
     # (2026-10-12) the bed as a bed: the headboard against the N wall side, two pillows,
     # the nightstand at its E side with the bee-balm book and the reading lamp (vol6 ch23:
     # "Bianca is in her bed at eleven-oh-two. The book ... is on the nightstand")
-    make_box("Bianca_Bedroom_Headboard", (x0 - 1.4, 3.05, 0.70), (1.66, 0.06, 0.90), (0.36, 0.27, 0.20, 1.0))
-    for pi_, px in enumerate((x0 - 1.80, x0 - 1.00)):
+    make_box("Bianca_Bedroom_Headboard", (x0 - 1.7, 3.05, 0.70), (1.66, 0.06, 0.90), (0.36, 0.27, 0.20, 1.0))
+    for pi_, px in enumerate((x0 - 2.10, x0 - 1.30)):   # (pass 437) clear of the doorway (doorway_audit's open-doorway pass): the bed 0.3 m west, its foot out of the doorway
         make_chamfer_box(f"Bianca_Bedroom_Pillow_{pi_}", (px, 2.78, 0.62), (0.62, 0.36, 0.12), (0.94, 0.94, 0.92, 1.0), chamfer=0.04)
     nx_, ny_ = x0 - 0.30, 2.70
     make_box("Bianca_Bedroom_Nightstand", (nx_, ny_, 0.28), (0.40, 0.40, 0.56), (0.40, 0.30, 0.22, 1.0))

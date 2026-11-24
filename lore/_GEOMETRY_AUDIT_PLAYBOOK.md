@@ -158,6 +158,116 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-11-22 · a gate's word list steers the tools that obey it (pass 450)
+
+- **What happened:** the Kwik Stop's "table by the window" close-up showed
+  a chair back and floor. Nobody aimed it there: the aim gate's synonym
+  for "window" was `win_`, matched as the substring "win", so WinChair was
+  "the window nearest the lens" and `marker_reaim --tight` turned three
+  window inserts 28-50 degrees down onto furniture — and the gate, reading
+  the same list, passed them. A hand note from October ("it was pitched 56
+  degrees down into the tables; the wall is cut now") had already fixed
+  this frame once; the tool undid it.
+- **Why:** a matcher that is too generous does not only miss faults, it
+  MAKES them, because the re-aim and seeding tools trust it. And its
+  errors are invisible to it by construction.
+- **Rule:** a synonym matches a name PART, never a substring; a stem that
+  ends in "_" says so. When a frame is wrong and its gate is green, read
+  what the gate thinks the subject is (`best_subject`) before touching the
+  marker — the answer here was a chair.
+- **Rule:** a gate must read every way a builder says "this part is in
+  these views". view_tags knew name tags, groups and one parent-empty
+  idiom; a TABLE of groups in two builders was unread, and every gate took
+  a tow truck for scenery in all seven Kwik Stop views. When a builder
+  invents a way to scope parts, the same pass teaches view_tags to read it.
+- **Rule:** a prefix is only a name inside its own set ("Home_" is cars at
+  home on Meadowlark and home plate at the ballfield): scope group
+  prefixes by set, and ignore the ambiguous ones when the set is unknown.
+- **Rule:** `marker_reaim.py <locale> --tight` re-aims EVERY insert in the
+  locale past the tight angle, not the one you were thinking of (it changed
+  three hand-judged bakery frames; `--help` is not a flag and ran the whole
+  corpus). Take the one rotation you wanted from its output and restore the
+  file.
+
+### 2026-11-21 · the gates pass a frame for reasons the line does not share (passes 439–446)
+
+- **What happened:** eight playtest batches (about 120 random lines, read by
+  render) found a broken frame in most batches, each one clean on every gate:
+  the pizza party's `insert plate` aimed dead-on at a DIFFERENT plate pile
+  4 m off behind a pizza (the aim gate matched the name); Miller's `insert
+  phone` framed his other phone; the video store's `insert counter` framed
+  the counter's front panel when the line's subject was the tape ON it; the
+  Briar Falls list of brochures played over a frame 76° off their faces
+  because the cue named the alcove; vol7 ch8 opened on black from a load
+  because its first lines precede its first bg node.
+- **The rule:** a cue word is matched by name, and the line means one
+  instance, one object, one face. When reading a frame ask what the LINE is
+  about, then check the cue names that thing and the marker stands where
+  that instance is. New standing gates from the batch: EDGE-ON (readable
+  plates, now brochures too), `partition_window_audit`, `scene_open_bg_audit`
+  (a scene whose lines precede its bg names a `bg_in`).
+- **Also:** read the text for a list before dressing a prop — the rack's
+  three titles and the flyer were in the scene all along. A translucent
+  pane in front of a picture is COVER to hero_art (37 %); keep clear plastic
+  to a lip. And when a frame stays flat after its light is fixed, the
+  chapter's GRADE may be the limiter (Jiggles' cabinet under silent_film):
+  a light that changes nothing in the render is removed, not kept.
+- **And the text box is the director's job:** VnDirector tilts every insert
+  so its marker's centre sits 36 % from the top (INSERT_CENTER), clear of
+  the reading box. Aim the marker at the subject's centre and choose the
+  lens so the subject fits ~58 % of the frame's height (letterbox above,
+  box below). Two hand-tilted tries at the brochure rack each lost a row.
+
+### 2026-11-18 · in line and unblocked is not seen (pass 438)
+
+- **What happened:** Elicia's plaster insert stood 5 cm off the wall looking
+  along it at a peel strip on the same wall. The aim gate (subject on the
+  axis) and the obstruction gate (nothing between lens and subject) both
+  passed it: the subject WAS in line and nothing WAS in the way. A face
+  turned 86° from the lens shows a sliver. Three more inserts had the same
+  fault (photographs from 14 cm over a tabletop, a mural from along its own
+  wall, a banner from its own line).
+- **The rule:** a flat subject that carries what the line names is judged on
+  the ANGLE to its face as well as the line to it. EDGE-ON in
+  vantage_obstruction --markers: plate-shaped parts (thinnest half-extent under
+  a tenth of the next) of a readable subject seen more than 80° off-normal
+  fail, taking the best face among the subject's parts within 0.6 m (text
+  strips on a screen lie edge-on while the screen faces the lens).
+- **Also:** read the subject's neighbourhood, not only the frame — the peel
+  strip sat on a partition's end, and the partition ran through a window
+  (now `partition_window_audit.py`: 0 across every set).
+  And a "recessed" door built as one solid block in front of the wall hid the
+  door it was recessing, through every pass that framed the bar: a recess is
+  jambs and a head round a gap.
+
+### 2026-11-17 · a gate's exemption is a class it cannot see (pass 437)
+**What happened:** two faults the user saw had passed their gates for
+months. doorway_audit read only door LEAVES, so an open doorway (a lintel,
+no leaf) with booths or a sideboard across it was invisible; prop_overlap
+excused every riverboat part from every other ("one machine"), so the
+paddle wheel turned through its own deck. Adding the missing class found
+ten blocked doorways in eight sets.
+**Rule:** when the user finds a fault a gate passed, find the RULE that
+passed it (an exemption, a name filter, a class the gate never reads), not
+just the instance; widen the rule to the class and run it over every set
+before fixing the one the user saw. Tune a new pass to "really blocks"
+(depth and coverage thresholds) by reading its first findings, not by
+raising a count until it is quiet.
+
+### 2026-11-17 · a model is placed by its stand-in, and outlives it (pass 436)
+**What happened:** the user: "crow still clipping through rail". Every crow
+model lay across its perch: the kit's stand-ins run along Z and the models
+were left "as built", so the feet missed a 12 cm rail and hung behind it.
+Two crow models still loaded where passes had removed their stand-ins, and
+one untagged model showed in every view of its set.
+**Rule:** a hero model takes its stand-in's axis, facing and view tags; when
+a pass removes or retags a stand-in, grep the set's `.tscn` for the HP_ node
+over it (hero_prop_standin_audit now fails a model with no stand-in under
+it). A part behind an occluder can still show through screen-space passes
+that read a mask drawn without occluders.
+**And:** read a gate's sudden jump before acting on it: 27 NO-STANDIN in one
+set came from a half-written box cache, not from the set.
+
 ### 2026-11-17 · a lathe is wound by its profile (pass 435, the bowl rims)
 **What happened:** the user: "Chairs visible through rim of bowls." Every
 make_lathe face was turned away from the lathe's centre on its axis. An

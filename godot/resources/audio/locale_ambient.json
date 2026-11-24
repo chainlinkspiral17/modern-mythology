@@ -21,6 +21,10 @@
       "bed": "assets/audio/bgm/vol5_cicadas_dusk.ogg",
       "gain": 0.95
     },
+    "graustark_ruins_hermit": {
+      "bed": "assets/audio/bgm/vol5_cicadas_dusk.ogg",
+      "gain": 0.95
+    },
     "board_lords_interior": {
       "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
       "gain": 0.82
@@ -122,6 +126,10 @@
       "gain": 0.9
     },
     "kwik_stop_interior": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.82
+    },
+    "kwik_stop_after": {
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.82
     },
@@ -245,6 +253,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "miller_kitchen_ch4_late": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "ramos_kitchen_morning": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -282,6 +294,10 @@
       "gain": 0.85
     },
     "diego_bedroom_night": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "diego_bedroom_blackout": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -669,6 +685,10 @@
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.7
     },
+    "centro_dock_dream": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.7
+    },
     "ben_bedroom": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.7
@@ -746,6 +766,10 @@
       "gain": 0.85
     },
     "meadowlark_circle": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.72
+    },
+    "meadowlark_circle_day": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.72
     },
@@ -1078,6 +1102,10 @@
       "gain": 0.82
     },
     "nexcorp_gas_go": {
+      "bed": "assets/audio/bgm/vol6_gas_and_go_interior.wav",
+      "gain": 0.82
+    },
+    "nexcorp_gas_go_dream": {
       "bed": "assets/audio/bgm/vol6_gas_and_go_interior.wav",
       "gain": 0.82
     },

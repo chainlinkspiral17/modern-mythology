@@ -44,7 +44,10 @@ const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## part in EVERY view); tools/audit/view_tags.py reads it for the gates.
 const VIEW_GROUPS := {
 	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
-	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed"],
+	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after"],
+	# (pass 450) vol 6 ch15: Mark and Lucy's table by the window — the two water bottles and her brochure,
+	# from the hood going up to Sam's lunch at that table after they have gone
+	"ks_htda": ["kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after"],
 	# (pass 427) the all-night drugstore (vol1 ch11): the waterfront and the reception desk, and the stretch
 	# with the gray cat out of her carrier
 	"purg": ["drugstore_purgatory", "drugstore_purgatory_cat"],
@@ -103,8 +106,8 @@ const VIEW_GROUPS := {
 	# tools/view_twin.py); the rigs; Mike's things before he leaves (ch8:
 	# "a house her father does not, today, live in")
 	"mk_day": ["miller_kitchen", "miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_ch9", "miller_kitchen_ch11", "miller_kitchen_ch11e", "miller_kitchen_ch17"],
-	"mk_night": ["miller_kitchen_night"],
-	"mk_mike": ["miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_night"],
+	"mk_night": ["miller_kitchen_night", "miller_kitchen_ch4_late"],
+	"mk_mike": ["miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_night", "miller_kitchen_ch4_late"],
 	# (pass 406) HANS'S BAKERY by chapter (twins of hans_bakery_back_kitchen):
 	# the coffee press at Saturday's breakfast and on Sunday, the box from
 	# Sunday at six on; the back door shut except in ch18's view
@@ -465,6 +468,27 @@ const CAMERA_PRESETS := {
 		"far": 1200.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"graustark_ruins": {
+		"scene": "res://scenes/locales/graustark.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
+		# sinkhole (10,−300), chalked wall (44,−374), rubble field
+		# (46,−368), cottage (50,−380), skyline shells + leaning
+		# chimneys ringing it. The old vantage stood at the
+		# riverfront ORIGIN looking west: 350m from every chapter's
+		# staging, i.e. flat brown dirt ("world/judgement/star all
+		# same plain brown"). Now SE of the quarter looking NW:
+		# rubble + chalked wall near-right, fallen arch mid, broken
+		# rooflines and chimneys on the skyline.
+		# blender cam (66, −390, 2.4) → godot (66, 2.4, +390);
+		# aim at shells (18,−335,4): yaw=atan2(48,55), slight down.
+		"camera_origin": Vector3(63.50, 3.20, 393.50),
+		"camera_rotation": Vector3(-0.037, 0.653, 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+		"far": 1100.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"graustark_ruins_hermit": {
+		# vol5 ch9 at the sinkhole: Joanna's animals with her (Rumpus, the calico, the crow on the fence post behind her — 'The crow, behind her, took flight')
 		"scene": "res://scenes/locales/graustark.tscn",
 		"requires_glb": "res://assets/3d/locales/graustark.glb",
 		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
@@ -1079,6 +1103,24 @@ const CAMERA_PRESETS := {
 			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
 		"suppress_input": true,
 	},
+	"miller_kitchen_ch4_late": {
+		# MIDNIGHT (vol 6 ch4 n88, pass 452): 'At twelve-oh-eleven, he goes inside. His wife is awake. His wife is in the kitchen. There is coffee. There is, on the kitchen table, the blue tin from his sock drawer.' The night kitchen with the tin and two cups on the table (parts of this view); the white sedan is not at the curb tonight — it is following the van.
+		"scene": "res://scenes/locales/miller_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/miller_kitchen.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the family room side of the wide opening, looking N across the island to the sink window (the cul-de-sac), the range, the fridge; the breakfast table at right.
+		# (2026-10-11, pass 61) THE SAME PLACE at the other hour: ch2 (the kitchen table at night, after the Gas & Go lot) on the day
+		# key through the sink window.
+		# The authored rig is suffixed to miller_kitchen; this twin has its own lights and env.
+		"camera_origin": Vector3(1.60, 1.65, 0.50),
+		"camera_rotation": Vector3(-0.061, 0.391, 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
 	"centro_grocery_aisle": {
 		"scene": "res://scenes/locales/centro_grocery_aisle.tscn",
 		"requires_glb": "res://assets/3d/locales/centro_grocery_aisle.glb",
@@ -1443,6 +1485,32 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 550.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"centro_dock_dream": {
+		# Diego's DREAM of the dock (vol 6 ch10 / ch16): 'the rust-colored haze, in the dream, is closer than it is in life ... only a few miles out ... moving toward him.' The dock as it is, and the haze bank (Dream_Haze_*, this view only) risen over the cedar.
+		# Cut to by an inline [view:] on the line itself — both chapters are voiced.
+		"scene": "res://scenes/locales/centro_stockroom.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_stockroom.glb",
+		# Same GLB, outside — Diego's second break (ch10 / ch16 dawn).
+		# Camera on the EMPTY apron (drops 1.1 below dock floor),
+		# looking back SE at the open roll-up: fluorescent light
+		# spilling out over the dock edge and bumpers, the warm dock
+		# lamp above, pre-dawn blue everywhere else. The truck has not
+		# come yet.
+		# (2026-10-05) at the dock's edge where Diego stands with his coffee,
+		# looking out over the apron and the cedar at the pre-dawn sky and the
+		# smear — it looked back into the stockroom from the black apron.
+		# (2026-10-08) tilted down 12 degrees: the contact sheet showed
+		# only sky and a black tree line — the dock edge, its bumpers and
+		# the apron's lane stripes are the foreground now, the horizon and
+		# the smear in the upper third.
+		"camera_origin": Vector3(-0.90, 1.62, -7.70),
+		# (pass 447) the dream looks UP from the dock's edge at what is coming:
+		# the horizon just above the text box, the bank over it to the top
+		"camera_rotation": Vector3(-0.060, -0.053, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+		"far": 550.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"darkroom": {
 		"scene": "res://scenes/locales/darkroom.tscn",
 		"requires_glb": "res://assets/3d/locales/darkroom.glb",
@@ -1733,6 +1801,29 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
 			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
 			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
+	"diego_bedroom_blackout": {
+		# THE BLACKOUT CURTAINS DRAWN (pass 448): he sleeps the day behind them — 'The blackout curtains are drawn. The room is dark.' (vol 6 ch10, ch16, ch22, ch23). The night view's room with the blackout pair across the glass (Curtain_BlackDrawn_*, this view only), the desk lamp off, the day a thin line at the curtain's edges.
+		"scene": "res://scenes/locales/diego_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
+		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
+		# (godot x in [-2.2,2.2], z in [0,-4.8]) — plain, as the prose says:
+		# the twin bed W, the small desk E under the periodic table, the
+		# dresser + mirror (Sam's photo) by the door, the window's two
+		# curtains N, the fan. Camera inside the door looking NW at the bed.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch23 Sleep (ten PM at the desk), ch23 Sunday (mood:night, the blackout
+		# curtains), ch16 Dawn and ch22 Inventory (he sleeps the day behind the
+		# blackout curtains) on the day rig and its day sky.
+		# The authored rig is suffixed to diego_bedroom; this twin has its own lights and env.
+		"camera_origin": Vector3(1.20, 1.58, -0.70),
+		"camera_rotation": Vector3(-0.156, deg_to_rad(36.9), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.30, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		# the pushed-aside pair is the drawn one here (Curtain_BlackDrawn_*)
+		"strip": ["Curtain_Blackout_Panel", "Curtain_Blackout_TieBack"],
 		"suppress_input": true,
 	},
 	# ── VOL 6/7/8 — batch 2 additions ────────────────────
@@ -2668,6 +2759,27 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(-22.0, 1.6, 1.5),
 		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
 		"fov": 60.0,
+		"wide": "expand",          # the street runs past a 21:9 frame on both sides
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"meadowlark_circle_day": {
+		# MID-MORNING (vol 6 ch17 n76-80, pass 451): the cul-de-sac by day for the Friday montage — 'Linda, at her own porch, is watching the morning do its morning thing.' The dawn view's street under a day sky and a high sun (Sun_Day); the cars that are home at dawn are out.
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		# The street runs E-W along blender y=0 from x=-80 to the bulb at
+		# x=46; lots 1402..1428 on the north side, 18 m apart (houses at
+		# y 19.5, 2026-11-08: Texas lawns), the Miller house at x=34 with
+		# the cracked head at (25.9, 5.5). Dawn:
+		# camera in the street at the west end (blender -22, -1.5) looking
+		# EAST down the block — sprinkler fans lot by lot, the bulb and
+		# the Geller house closing the view, the water tower off right.
+		"camera_origin": Vector3(-22.0, 1.6, 1.5),
+		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.58, 0.84, 1), "sky_horizon": Color(0.88, 0.86, 0.78, 1),
+			"ground_horizon": Color(0.62, 0.60, 0.52, 1), "ground_bottom": Color(0.30, 0.30, 0.26, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 0.95, "fog_color": Color(0.82, 0.80, 0.74, 1)},
 		"wide": "expand",          # the street runs past a 21:9 frame on both sides
 		"suppress_input": true,
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
@@ -6728,6 +6840,41 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"kwik_stop_after": {
+		# AFTER (vol 6 ch15 n274-, pass 450): the store once Mark and Lucy have gone — 'The two empty water bottles are on the table. The brochure-fan is on the table.' The plain view with their table as they left it (ML_* parts).
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		# SAM'S POV — behind the east-wall counter looking west into
+		# the store. Counter is at Blender X=+5, Y∈[3,7]; Sam stands
+		# at X≈+5.5 (just east of counter), Y≈+5 (mid-run), 1.65m
+		# eye-level. Looking west (-X) sees: register edge in the
+		# near foreground, aisles running E-W down the middle, the
+		# coffee/slurpee station on the far west wall, and the front
+		# door at south-left framing in some streetlight.
+		# Counter front box spans Blender X∈[+4.5,+5.5] — camera must
+		# sit EAST of that edge (clerk-side aisle, X∈[+5.5,+6.0]) or
+		# we render from inside the counter geometry. Use +5.78 so
+		# we're firmly in Sam's stance band but still ~12cm from the
+		# east wall at +5.9 (WALL_THICK=0.20, wall centered at +6.0).
+		# Camera height 2.05m — Sam-on-a-rubber-mat eye level, lifted
+		# so she looks DOWN over the counter top (top at Z≈1.0)
+		# instead of having the counter-front face fill mid-frame
+		# (that was the "pink box" — counter formica catching warm
+		# ambient + saturation adjustment, reading as a flat panel).
+		# Pitch is positive-ish (+0.04 rad slight UP) so the gaze
+		# clears the counter top and lands on the aisles + west wall.
+		# Blender (+5.78, +5.0, 2.05) → Godot (+5.78, 2.05, -5.0).
+		# +90° Y rotation swings default -Z gaze to -X (west, into
+		# the store). (Right-hand rule around +Y: -Z → -X under +π/2.
+		# The diner_interior preset uses -π/2 because its "front
+		# door" actually faces +X-out; the kwik_stop east wall is a
+		# solid backing for Sam, so the camera looks the OTHER way.)
+		# RE-VANTAGED 2026-09-03: vantage_obstruction_audit --propose (the register edge filled a third of frame within 1 m)
+		"camera_origin": Vector3(5.28, 2.05, -3.00),
+		"camera_rotation": Vector3(0.04, 1.178, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	"kwik_stop_morning": {
 		# (pass 432) ch6: Sam's Monday morning shift — the office clock reads 06:58
 		"scene": "res://scenes/locales/kwik_stop.tscn",
@@ -7128,9 +7275,12 @@ const CAMERA_PRESETS := {
 		# the door and the window filled the frame with no street under them.
 		# "Jacob and Emily are talking outside" — the sidewalk, the sedan at the
 		# curb, the lamp.
-		"camera_origin": Vector3(0.9, 1.65, 3.4),
-		"camera_rotation": Vector3(-0.02, 0.098, 0.0),
-		"fov": 62.0,
+		# (2026-11-18, draft 2) the street at real size: from the far parking
+		# lane, the whole frontage with the alley and both neighbours, the
+		# double yellow line under it.
+		"camera_origin": Vector3(0.9, 1.65, 8.4),
+		"camera_rotation": Vector3(0.035, 0.1004, 0.0),
+		"fov": 40.0,
 		"suppress_input": true,
 		"far": 600.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
@@ -7529,6 +7679,30 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(3.00, 1.70, -5.50),
 		"camera_rotation": Vector3(-0.161, -3.049, 0.0),
 		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"nexcorp_gas_go_dream": {
+		# Diego's DREAM in the cell (vol 6 ch9, pass 449): 'In the dream he is back at the Gas & Go. It is night. He is alone behind the counter. The lot is empty.' The same store from the same place, at night: the daylight rig is the day views' own, the pickup and Skip's things are gone, the canopy and the street light are what is lit outside.
+		"scene": "res://scenes/locales/nexcorp_gas_go.tscn",
+		"requires_glb": "res://assets/3d/locales/nexcorp_gas_go.glb",
+		# The Harmony Creek Gas & Go (Skip's shift) — interior 12×9,
+		# pumps + canopy beyond the south glass, locker room back-NW
+		# (#4 is Skip's). (2026-10-06: the camera stood 1.5 m from the
+		# aisle and saw only shelving.) From the store's east side by
+		# the office looking S over Skip's side of the counter — his
+		# stool, the register, the pump controller — to the door and the
+		# pumps under the canopy through the south glass.
+		"camera_origin": Vector3(3.00, 1.70, -5.50),
+		"camera_rotation": Vector3(-0.161, -3.049, 0.0),
+		"fov": 62.0,
+		# night: a dark sky and a low ambient; the store's tubes, the canopy
+		# and one street light do the rest (the .tscn's Night_* lights)
+		"env": {"sky_top": Color(0.03, 0.04, 0.09, 1), "sky_horizon": Color(0.10, 0.10, 0.16, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.08, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.34, 0.38, 0.52, 1), "ambient_energy": 0.32, "fog_color": Color(0.08, 0.09, 0.13, 1)},
+		# "The lot is empty." · "He is alone behind the counter." (Skip's
+		# phone, vape and cooler are Skip's shift, not the dream's)
+		"strip": ["Pickup", "Skip_Phone", "Skip_Vape", "Skip_Cooler"],
 		"suppress_input": true,
 	},
 	"nexcorp_gas_go_handoff": {

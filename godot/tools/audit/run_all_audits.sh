@@ -706,6 +706,36 @@ echo ""
 # every placed hero prop has a roster entry, a tier that carries the size
 # it is placed at, and a set's prop models together stay under two
 # characters' video memory. Nonzero fails.
+echo "── hero_prop_standin_audit.py ── t+${SECONDS}s"
+python3 hero_prop_standin_audit.py 2>/dev/null || { echo "REGRESSION  hero_prop_standin_audit (ceiling 0)"; DEFERRED="$DEFERRED hero_prop_standin_audit"; }
+echo ""
+
+# partition_window_audit (pass 438): an inside wall that runs into the middle
+# of a window (Elicia's bathroom partition through the living-room window).
+echo "── partition_window_audit.py ── t+${SECONDS}s"
+python3 partition_window_audit.py || { echo "REGRESSION  partition_window_audit (ceiling 0)"; DEFERRED="$DEFERRED partition_window_audit"; }
+echo ""
+
+# scene_open_bg_audit (pass 442): no chapter's first lines play before any
+# bg without a "bg_in" (vol7 ch8 Roy opened on black from a load).
+echo "── scene_open_bg_audit.py ── t+${SECONDS}s"
+python3 scene_open_bg_audit.py || { echo "REGRESSION  scene_open_bg_audit (ceiling 0)"; DEFERRED="$DEFERRED scene_open_bg_audit"; }
+echo ""
+
+# inline_view (pass 447): a line that changes the room itself ([view:preset])
+# — the tag is FIRST in its text, names a real camera preset, and sits only
+# on a line (a tag after a [shot:] would cut the room out from under it).
+echo "── inline_view.py ── t+${SECONDS}s"
+python3 inline_view.py || { echo "REGRESSION  inline_view (ceiling 0)"; DEFERRED="$DEFERRED inline_view"; }
+echo ""
+
+# dream_place_audit (pass 449): a dream that starts in the narration ("he
+# dreams of the dock") changes the room there, or is judged (five of Diego's
+# dreams played over the room he was asleep in).
+echo "── dream_place_audit.py ── t+${SECONDS}s"
+python3 dream_place_audit.py || { echo "REGRESSION  dream_place_audit (ceiling 0)"; DEFERRED="$DEFERRED dream_place_audit"; }
+echo ""
+
 echo "── prop_budget_audit.py ── t+${SECONDS}s"
 python3 prop_budget_audit.py || { echo "REGRESSION  prop_budget_audit (ceiling 0)"; DEFERRED="$DEFERRED prop_budget_audit"; }
 echo ""

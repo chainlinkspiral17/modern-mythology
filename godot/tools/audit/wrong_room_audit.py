@@ -42,6 +42,9 @@ in KEPT_INSERT with the reason, or fixed: the preset's own marker
 Gate at zero.
 """
 import os as _os, sys as _sys
+_sys.path.append(_os.path.join(_os.path.dirname(_os.path.abspath(__file__))))
+import inline_view as IV   # a line can change the room itself: [view:preset] (pass 447)
+import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import bg_resolve
 import glob
@@ -80,7 +83,10 @@ KEPT_INSERT = {
     ("graustark_wreck", "shot_insert_notebook"): "Sofia's notebook in Rio — no set of its own; the shotgun house's notebook stands in",
     ("graustark_wreck", "shot_insert_smoke_ring"): "the Frog on the bank over the wreck",
     ("graustark_ruins", "shot_insert_sinkhole"): "the sinkhole, across the ruins",
+    ("graustark_ruins_hermit", "shot_insert_sinkhole"): "the sinkhole, across the ruins (the hermit's twin, pass 441)",
     ("graustark_chalk_wall", "shot_wide_threshold"): "the shotgun house's threshold, from the wall",
+    # (pass 446) the alcove IS the building's east end ("A brochure rack just inside the alcove")
+    ("briar_falls_building", "shot_insert_flyer"): "the flyer taped inside the same alcove",
     ("graustark_cottage", "shot_insert_herbs"): "Joanna's herb patch outside",
     ("highway_101", "shot_insert_marker"): "the mile marker up the road",
     ("new_auburn_cedar_route", "shot_insert_cypress"): "the Cypress's sign, passed on the ride",
@@ -195,7 +201,7 @@ def insert_areas(pre, show_all):
             continue
         sid = j.get("id", os.path.basename(f)[:-5])
         pid = None
-        for i, n in enumerate(j.get("nodes", [])):
+        for i, n in IV.walk(j.get("nodes", [])):
             if n.get("t") == "bg":
                 pid = bg_resolve.preset_of(n.get("src"), sid)
             if pid not in pre:
@@ -238,7 +244,7 @@ def main():
         j = json.load(open(f, encoding="utf-8"))
         sid = j.get("id", os.path.basename(f)[:-5])
         pid = None
-        for i, n in enumerate(j.get("nodes", [])):
+        for i, n in IV.walk(j.get("nodes", [])):
             if n.get("t") == "bg":
                 # the engine's reading: a painting bg_places swaps for a set
                 pid = bg_resolve.preset_of(n.get("src"), sid)

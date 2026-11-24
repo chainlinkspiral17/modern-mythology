@@ -28,6 +28,9 @@ Usage:
     python3 godot/tools/audit/shot_marker_audit.py --all    # every gap
 """
 import os as _os, sys as _sys
+_sys.path.append(_os.path.join(_os.path.dirname(_os.path.abspath(__file__))))
+import inline_view as IV   # a line can change the room itself: [view:preset] (pass 447)
+import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import bg_resolve
 import collections
@@ -131,7 +134,9 @@ EXCLUDE = {
     # (2026-11-04) the Frog is a speaker (the VN's portrait, out of the set
     # since pass 292); the Frog Knows Best shop across town is not him
     "frog": ["shop"],
-    "window": ["car", "truck", "van", "cab"],
+    # (pass 450) a window's furniture is not the window: WinChair, WinTable
+    # (the Kwik Stop's "tables by the window"), an oven's window, a news rack's
+    "window": ["car", "truck", "van", "cab", "chair", "table", "oven", "rack", "dial"],
     "photograph": ["door", "window"],
     "phone": ["booth"],
     "cooler": ["novelty", "souvenir", "toy"],
@@ -150,6 +155,7 @@ SYNONYMS = {
     # matched only by accident, through a door's `__caltech_hallway_1945` view tag,
     # until view tags left name matching
     "hallways": ["aquarium"], "hallway": ["aquarium"],
+    "chandelier": ["chand"],
     # (2026-11-04) "He looks at the paper": the folded Newspaper (one CamelCase word)
     "paper": ["paper", "newspaper"],
     # (pass 388) restaurant tables named by their seats: El Rancho's
@@ -182,7 +188,9 @@ SYNONYMS = {
     "lot": ["car_peugeot"],
     "crow": ["crow", "bird", "corvid"],
     "notebook": ["notebook", "note", "journal", "ledger"],
-    "window": ["window", "win_", "sash", "pane"],
+    # ("win_" is a name PART — Win_LR, Facade_LitWin — never a substring:
+    # marker_aim_audit.matches_for, pass 450)
+    "window": ["window", "win_", "sash", "pane", "windshield", "windscreen"],
     "tide_pool": ["tide", "pool", "anemone"],
     # (2026-11-11, pass 343) the New Orleans office: the warehouse a storey down
     # through the lookout (the cypress beam is its centre), Jimmy's window unit
@@ -277,7 +285,7 @@ def main():
                 continue
             cur = ""
             sid_ = j.get("id", fn[:-5]) if isinstance(j, dict) else fn[:-5]
-            for n in j.get("nodes", []):
+            for n in IV.nodes(j.get("nodes", [])):
                 if n.get("t") == "bg":
                     # the engine's reading: a painting bg_places swaps for a set
                     cur = bg_resolve.preset_of(n.get("src"), sid_) or ""
