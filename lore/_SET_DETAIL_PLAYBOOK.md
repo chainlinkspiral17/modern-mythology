@@ -98,9 +98,12 @@ line that failed, leaving it empty (rebuilt from git with the two edits).
 
 **The rules.**
 - Before shifting a region, LIST what references it: markers and lights
-  (`grep 'name="' *.tscn` with positions), roster `apply` centers for the
-  locale, far bands, wear paths, and parts that lean on another part for
-  support. Move them with the same delta in the same pass.
+  (`grep 'name="' *.tscn` with positions), hero-prop instances (`HP_*`
+  nodes in the .tscn — pass 481 left the six shelf figures and both Speak
+  & Spells 8 m from their stand-ins; hero_prop_standin_audit caught it),
+  roster `apply` centers for the locale, far bands, wear paths, and parts
+  that lean on another part for support. Move them with the same delta in
+  the same pass.
 - Shift literals in the builder, not objects after the build: the
   audits record the builder's calls, so a post-build move desyncs them.
 - A second view of the same set: `view_twin.py FROM TO --scenes …`

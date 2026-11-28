@@ -181,21 +181,21 @@ shadow_enabled = false
 
 ; moved onto its fixture by orphan_practical_audit (2026-09-18): the light stood off its tube
 [node name="Fluor_1_Tube_Practical" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000, 2.640, -5.500)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.200, 2.640, -5.600)
 light_color = Color(0.94, 0.94, 0.98, 1)
 light_energy = 1.6
 omni_range = 7.0
 shadow_enabled = false
 
-[node name="Practical_Fluor_Front" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, -1.8)
+[node name="Fluor_0_Tube_Practical" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.200, 2.640, -2.400)
 light_color = Color(0.94, 0.94, 0.98, 1)
 light_energy = 1.3
 omni_range = 6.0
 shadow_enabled = false
 
 [node name="Practical_KeyWallGlow" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0, 1.7, -7.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.000, 1.700, -15.500)
 light_color = Color(1.0, 0.86, 0.56, 1)
 light_energy = 1.0
 omni_range = 3.2
@@ -216,25 +216,25 @@ shadow_enabled = false
 ; ── vn_shot wave (2026-08-19) · positions authored, aim by
 ; marker_reaim.py
 [node name="shot_insert_landline" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.98, 1.49, -5.63)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.680, 1.490, -3.530)
 rotation = Vector3(-0.2571, -0.8378, 0.0)
 
 ; (pass 453) "She counts the till ... She runs the register report": the register from the cashier's side — its
 ; keys, read-out and drawer. It stood 0.69 m from the counter's bullnose and looked down at that; and the
 ; register itself was four dark boxes (the user: "That doesn't read as a register" — _props.make_register).
 [node name="shot_insert_till" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.520, -5.800)
+position = Vector3(4.300, 1.520, -3.700)
 rotation = Vector3(-0.3390, 1.0808, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_insert_twenty" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.197, 1.248, -6.917)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.897, 1.248, -4.817)
 rotation = Vector3(-0.2715, 3.0027, 0.0)
 
 [node name="shot_insert_keys" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.450, 1.420, -5.450)
-rotation = Vector3(-0.5041, 0.3430, 0.0)
-metadata/fov = 32.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.900, 1.450, 0.500)
+rotation = Vector3(-0.3280, 0.0000, 0.0)
+metadata/fov = 24.0
 
 ; (pass 454) the whole front door from the first aisle: leaf, pull, deadbolt,
 ; bottom lock, chain, the card, the bell over it. It stood high by the display
@@ -368,7 +368,7 @@ script = ExtResource("14_dbgm")
 ; ── vn_shot coverage (2026-08-08 directing pass 3) ────────
 ; rotation B: register POV down the longbox bins to the front door
 [node name="shot_establish_b" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.6, 1.7, -6.6)
+position = Vector3(3.300, 1.700, -4.500)
 rotation = Vector3(-0.188417, 2.55359, 0)
 metadata/fov = 58.0
 
@@ -386,19 +386,19 @@ metadata/fov = 42.0
 
 ; insert: the Speak & Spell from under the register
 [node name="shot_insert_speak_and_spell" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.750, 0.750, -6.050)
+position = Vector3(4.450, 0.750, -3.950)
 rotation = Vector3(-0.2241, 0.7892, 0.0)
 metadata/fov = 40.0
 
 ; insert: the Speak & Spell, one second to decide
 [node name="shot_insert_speak_spell" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.750, 0.750, -6.050)
+position = Vector3(4.450, 0.750, -3.950)
 rotation = Vector3(-0.2241, 0.7892, 0.0)
 metadata/fov = 40.0
 
 ; insert: the phone rings
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, 1.35, -5.85)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.000, 1.350, -3.750)
 rotation = Vector3(-0.2291, -0.7993, 0.0)
 metadata/fov = 42.0
 
@@ -419,7 +419,7 @@ metadata/fov = 45.0
 ; ── draft 4 (2026-09-18): the corner CRT the blue fill has been standing in for ──
 ; CRT_Screen at blender (4.42, 7.42, 1.99) → godot (4.42, 1.99, -7.42). Cool phosphor.
 [node name="CRT_Screen_Practical" type="OmniLight3D" parent="."]
-position = Vector3(4.420, 1.990, -7.420)
+position = Vector3(4.420, 1.990, -15.420)
 light_color = Color(0.420, 0.620, 0.960, 1)
 light_energy = 0.80
 shadow_enabled = false
@@ -429,19 +429,19 @@ omni_range = 3.20
 ; Its markers and its rig, carried from the office set and translated (office x+3.6, z-8.0);
 ; every one suffixed for the preset, so the shop's own presets never see them.
 [node name="Key_BareBulb__cosmic_comics_back_office" type="DirectionalLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.5, 0.866, 0, -0.866, 0.5, 0, 6, 0)
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866, 0, -0.866, 0.5, 0.000, 6.000, -8.000)
 light_color = Color(0.96, 0.86, 0.46, 1)
 light_energy = 0.55
 shadow_enabled = false
 
 [node name="Fill_Desk__cosmic_comics_back_office" type="DirectionalLight3D" parent="."]
-transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 3, -2)
+transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0.000, 3.000, -10.000)
 light_color = Color(0.96, 0.78, 0.42, 1)
 light_energy = 0.25
 shadow_enabled = false
 
 [node name="Back_Stack__cosmic_comics_back_office" type="DirectionalLight3D" parent="."]
-transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 3, 3)
+transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0.000, 3.000, -5.000)
 light_color = Color(0.42, 0.32, 0.22, 1)
 light_energy = 0.15
 shadow_enabled = false
@@ -449,100 +449,100 @@ shadow_enabled = false
 ; ── vn_shot wave (2026-08-19) · positions authored, aim by
 ; marker_reaim.py
 [node name="shot_insert_speak_spell__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.79, 2.1, -9.74)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.790, 2.100, -17.740)
 rotation = Vector3(-0.4098, 2.4286, 0.0)
 
 [node name="shot_insert_phone__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.500, 1.250, -11.850)
+position = Vector3(3.500, 1.250, -19.850)
 rotation = Vector3(-0.4352, -0.3152, 0.0)
 metadata/fov = 32.0
 
 [node name="shot_insert_coffee__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.550, 1.150, -11.950)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.550, 1.150, -19.950)
 rotation = Vector3(-0.5002, -0.6747, 0.0)
 metadata/fov = 34.0
 
 ; ── vn_shot coverage (2026-08-08 directing pass 3) ────────
 ; rotation B: reverse from the service door - desk, filing cabinets, office door
 [node name="shot_establish_b__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(4.200, 1.650, -12.400)
+position = Vector3(4.200, 1.650, -20.400)
 rotation = Vector3(-0.179934, 2.89661, 0)
 metadata/fov = 56.0
 
 ; rotation C: over the light table toward the longbox stacks and mini fridge
 [node name="shot_establish_c__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.100, 1.500, -11.500)
+position = Vector3(2.100, 1.500, -19.500)
 rotation = Vector3(-0.296132, -1.94564, 0)
 metadata/fov = 58.0
 
 ; insert: the corkboard over the desk
 [node name="shot_insert_corkboard__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.600, 1.550, -11.500)
+position = Vector3(3.600, 1.550, -19.500)
 rotation = Vector3(0.0378607, 0, 0)
 metadata/fov = 40.0
 
 ; insert: Rick's spiral notebook, open, kept since Sunday
 [node name="shot_insert_notebook__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.359, 1.202, -11.776)
+position = Vector3(3.359, 1.202, -19.776)
 rotation = Vector3(-0.5236, 0.5014, 0.0)
 metadata/fov = 42.0
 
 ; insert: the list on its standard page
 [node name="shot_insert_note__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.343, 1.184, -11.778)
+position = Vector3(3.343, 1.184, -19.778)
 rotation = Vector3(-0.5236, 0.5049, 0.0)
 metadata/fov = 42.0
 
 ; insert: the Speak & Spell on the shelf above the file cabinet, not glowing
 [node name="shot_insert_speak_and_spell__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.65, 1.6, -9.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.650, 1.600, -17.500)
 rotation = Vector3(0.0921, 2.3581, 0.0)
 metadata/fov = 42.0
 
 ; ── vn_shot · vol6 ch3_coda re-homed 2026-09-03: the folder's three things ──
 ; insert: the hand-drawn map of the east side, one building circled in red ink
 [node name="shot_insert_map__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.722, 1.027, -11.421)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.722, 1.027, -19.421)
 rotation = Vector3(-0.2618, 0.5236, 0.0)
 metadata/fov = 42.0
 
 ; insert: the 1974 Polaroid of Thomas in front of the Graustark storefront
 [node name="shot_insert_polaroid__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.450, 1.120, -11.850)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.450, 1.120, -19.850)
 rotation = Vector3(-0.7243, 0.3617, 0.0)
 metadata/fov = 28.0
 
 ; insert: F.T.'s note folded back into its envelope, bound for the fireproof box
 [node name="shot_insert_envelope__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.673, 1.029, -11.486)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.673, 1.029, -19.486)
 rotation = Vector3(-0.2618, 0.5236, 0.0)
 metadata/fov = 42.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):
 ; every closeup of a person cued here cuts to it (the scene had no closeup marker)
 [node name="shot_closeup_person__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.986, 1.612, -9.810)
+position = Vector3(3.986, 1.612, -17.810)
 rotation = Vector3(-0.2618, 0.7854, 0.0)
 metadata/fov = 45.0
 
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.074, 1.612, -11.722)
+position = Vector3(2.074, 1.612, -19.722)
 rotation = Vector3(-0.2618, -2.3562, 0.0)
 metadata/fov = 45.0
 
 ; practicals authored by practical_author.py (2026-09-11):
 ; every visible fixture is also a light (_LIGHTING_PLAYBOOK.md)
 [node name="BO_Bulb_Glass_Practical" type="OmniLight3D" parent="."]
-position = Vector3(3.600, 1.740, -10.500)
+position = Vector3(3.600, 1.740, -18.500)
 light_color = Color(0.950, 0.780, 0.500, 1)
 light_energy = 1.30
 shadow_enabled = false
 omni_range = 3.48
 
 [node name="BO_DeskLamp_Head_Practical" type="OmniLight3D" parent="."]
-position = Vector3(2.930, 1.100, -12.800)
+position = Vector3(2.930, 1.100, -20.800)
 light_color = Color(0.950, 0.820, 0.580, 1)
 light_energy = 1.10
 shadow_enabled = false
@@ -551,14 +551,14 @@ omni_range = 1.76
 ; ── named closeups (pass 87): the counter (register at (2.5, 6.5), 2.4 x 1.0, the clerk north of it), the front door (0, 0)
 ; closeup: Maya at the counter's customer face ("stands at the counter for a moment"), from the south-west
 [node name="shot_closeup_maya" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.350, 1.550, -4.850)
+position = Vector3(2.050, 1.550, -2.750)
 rotation = Vector3(-0.0655, -0.8551, 0.0)
 metadata/fov = 42.0
 
 ; closeup: Rick on his stool at the register (3.30, 5.55), from the west
 [node name="shot_closeup_rick" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.900, 1.550, -5.050)
-rotation = Vector3(-0.1991, -1.2278, 0.0)
+position = Vector3(1.400, 1.550, -4.600)
+rotation = Vector3(-0.1000, -1.3000, 0.0)
 metadata/fov = 42.0
 
 ; closeup: Curtis a step inside the front door, from beside the glass front looking west (the door itself filled a frame taken from the floor)
@@ -567,7 +567,7 @@ position = Vector3(-1.250, 1.550, -0.700)
 rotation = Vector3(-0.0860, -1.4411, 0.0)
 metadata/fov = 42.0
 [node name="shot_closeup_rick__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.986, 1.612, -9.810)
+position = Vector3(3.986, 1.612, -17.810)
 rotation = Vector3(-0.2618, 0.7854, 0.0)
 metadata/fov = 45.0
 
@@ -576,7 +576,7 @@ metadata/fov = 45.0
 
 ; closeup: Maya in the back office doorway, named for the cue
 [node name="shot_closeup_maya__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.074, 1.612, -11.722)
+position = Vector3(2.074, 1.612, -19.722)
 rotation = Vector3(-0.2618, -2.3562, 0.0)
 metadata/fov = 45.0
 
@@ -586,7 +586,7 @@ metadata/fov = 45.0
 ; HERO PROPS (2026-10-27) — Hero Studio models over the box stand-ins, fitted at runtime by HeroProp;
 ; a missing GLB (no drive-pull) leaves the stand-in exactly as built.
 [node name="HP_Figure_Shelf_0" type="Node3D" parent="."]
-position = Vector3(-3.482, 1.045, -7.700)
+position = Vector3(-3.482, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_1.glb"
 size_m = 0.407
@@ -596,7 +596,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Statue_0_")
 
 [node name="HP_Figure_Shelf_1" type="Node3D" parent="."]
-position = Vector3(-2.883, 1.045, -7.700)
+position = Vector3(-2.883, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_2.glb"
 size_m = 0.407
@@ -606,7 +606,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Statue_1_")
 
 [node name="HP_Figure_Shelf_2" type="Node3D" parent="."]
-position = Vector3(-2.283, 1.045, -7.700)
+position = Vector3(-2.283, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_3.glb"
 size_m = 0.407
@@ -616,7 +616,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Statue_2_")
 
 [node name="HP_Figure_Shelf_3" type="Node3D" parent="."]
-position = Vector3(-1.683, 1.045, -7.700)
+position = Vector3(-1.683, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_4.glb"
 size_m = 0.407
@@ -626,7 +626,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Statue_3_")
 
 [node name="HP_Figure_Shelf_4" type="Node3D" parent="."]
-position = Vector3(-1.083, 1.045, -7.700)
+position = Vector3(-1.083, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_5.glb"
 size_m = 0.407
@@ -636,7 +636,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Statue_4_")
 
 [node name="HP_Figure_Shelf_5" type="Node3D" parent="."]
-position = Vector3(-0.482, 1.045, -7.700)
+position = Vector3(-0.482, 1.045, -15.700)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/comic_figure_6.glb"
 size_m = 0.407
@@ -726,7 +726,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("WinStatue_1_")
 
 [node name="HP_SpeakSpell_Register" type="Node3D" parent="."]
-position = Vector3(3.200, 0.000, -6.400)
+position = Vector3(3.900, 0.000, -4.300)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/speak_and_spell.glb"
 size_m = 0.250
@@ -735,7 +735,7 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("SpeakSpell_Body", "SpeakSpell_Keys", "SpeakSpell_Display", "SpeakSpell_Grille", "SpeakSpell_Crack")
 
 [node name="HP_SpeakSpell_BackOffice" type="Node3D" parent="."]
-position = Vector3(2.148, 1.638, -9.000)
+position = Vector3(2.148, 1.638, -17.000)
 script = ExtResource("hp_hero_prop")
 glb_path = "res://assets/3d/props/speak_and_spell.glb"
 size_m = 0.265
@@ -744,37 +744,37 @@ stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("BO_SpeakSpell_Body", "BO_SpeakSpell_Keys", "BO_SpeakSpell_Grille", "BO_SpeakSpell_Crack")
 
 [node name="shot_insert_drawer__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.500, 1.150, -11.300)
+position = Vector3(2.500, 1.150, -19.300)
 rotation = Vector3(-0.4227, -1.0050, 0.0)
 metadata/fov = 30.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_register__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.286, 1.660, -3.720)
+position = Vector3(3.986, 1.660, -1.620)
 rotation = Vector3(-0.1761, 0.2631, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_counter__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.300, 1.357, -4.036)
+position = Vector3(2.000, 1.357, -1.936)
 rotation = Vector3(-0.2890, -0.3225, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_notebook__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.094, 1.202, -11.690)
+position = Vector3(3.094, 1.202, -19.690)
 rotation = Vector3(-0.5236, 0.1256, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_book__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.500, 1.500, -6.860)
+position = Vector3(4.200, 1.500, -4.760)
 rotation = Vector3(-0.6200, 1.5708, 0.0)
 metadata/fov = 32.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_bars__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+; (view_twin) cosmic_comics_interior's frame in cosmic_comics_interior_morning
+[node name="shot_insert_bars__cosmic_comics_interior_morning" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.611, 0.640, -0.559)
 rotation = Vector3(-0.2991, 0.9764, 0.0)
 metadata/fov = 35.0
@@ -786,14 +786,63 @@ rotation = Vector3(-0.2618, 0.7831, 0.0)
 metadata/fov = 35.0
 
 [node name="shot_insert_rack__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-2.300, 1.500, -3.900)
-rotation = Vector3(-0.3638, 2.3562, 0.0)
+position = Vector3(-0.800, 1.450, -6.400)
+rotation = Vector3(-0.2820, 2.4670, 0.0)
 metadata/fov = 40.0
 
 
 ; (pass 425) "Maya, at the back-office door" (vol 6 ch12) / "The back-office door is open" (ch21):
 ; from the shop floor past the register, the open office doorway — both cues had cut to the front door
 [node name="shot_insert_office_door" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.100, 1.620, -4.000)
-rotation = Vector3(-0.1386, -0.1536, 0.0)
-metadata/fov = 40.0
+position = Vector3(2.500, 1.600, -6.600)
+rotation = Vector3(-0.0420, -0.1164, 0.0)
+metadata/fov = 22.0
+
+; (pass 481) the shop runs 16 m: four banks of two fluorescents ("She turns off the back fluorescents in sections, leaving the front bank for last")
+[node name="FluorB_0_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(2.200, 2.640, -2.400)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+[node name="FluorB_1_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(2.200, 2.640, -5.600)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+[node name="Fluor_2_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-2.200, 2.640, -9.600)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+[node name="FluorB_2_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(2.200, 2.640, -9.600)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+[node name="Fluor_3_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-2.200, 2.640, -13.400)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+[node name="FluorB_3_Tube_Practical" type="OmniLight3D" parent="."]
+position = Vector3(2.200, 2.640, -13.400)
+light_color = Color(0.94, 0.94, 0.98, 1)
+light_energy = 1.4
+omni_range = 6.5
+shadow_enabled = false
+
+; (pass 481) "Wren closes the door." (ch12, in the office): the office door from inside (the plain insert framed the shop's front door 15 m off)
+[node name="shot_insert_door__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.000, 1.550, -18.400)
+rotation = Vector3(-0.2733, -2.5889, 0.0)
+metadata/fov = 45.0

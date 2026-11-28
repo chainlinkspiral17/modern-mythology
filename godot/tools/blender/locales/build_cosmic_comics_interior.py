@@ -22,6 +22,23 @@ cord, the corner CRT the blue fill has lit since the rig pass — now
 built, plugged in, and glowing); D5 (sidewalk, curb, a parked car, a
 streetlamp, the storefronts across). The .tscn gains the CRT's glow.
 
+DRAFT 6 (2026-11-28, pass 481) — BUILD BIG, by the text: 16 m deep (it
+was 10 x 8 for a floor that holds fifteen people); the counter at the
+front east with its staff side (cubby, Rick's Sentinel shelf, the
+under-shelf, thermos, bin, the register's cord to the east wall), the
+case continuing its line; the new-arrivals wall (build_front_floor_2026_11)
+and the indie rack as a double-sided gondola of face-out books on the
+front floor; the back-issue rows, the manga wall (6 m), the YA shelf and
+the Pokemon endcap in the back half; the office 8 m further back; four
+banks of fluorescents; the purple bars only in the morning view
+(cosmic_comics_interior_morning); the six keys and the COSMIC tab
+hanging from the key in the front door's deadbolt (build_keys_2026_11).
+DRAFT 7 targets: the back-issue boxes as boxes (comic-filled longboxes on
+the bin tables, the dividers' tabs); the manga wall's spines read as
+spines; customers with a pose; the walls less purple-dark (the post
+stack + the purple paint read as one colour); the bench by the window in
+a frame.
+
 DRAFT 5 targets: the bins as real bins (a front lip, dividers that
 read, comics at a lean); the key-wall bags as a lathe-less relief (a
 raised rim); statues with a pose each; the pegwall's figures as
@@ -59,14 +76,22 @@ def make_mini_statue(prefix, anchor, *, h=0.34, body_col=None, accent_col=None):
     make_box(f"{prefix}_Arm", (cx+0.10, cy, bz+0.04+h*0.78), (0.05, 0.05, h*0.34), body_col)
     make_box(f"{prefix}_Cape", (cx, cy+0.06, bz+0.04+h*0.60), (0.14, 0.03, h*0.50), body_col)
 
-ROOM_W = 10.0; ROOM_D = 8.0; CEIL = 2.8
+# DRAFT 6 (2026-11-28, pass 481) — BUILD BIG. It was a 10 x 8 m box for a
+# shop with "fifteen people simultaneously" on its floor: the new arrivals,
+# the back issues, the manga wall, the Pokemon section, the YA section, the
+# bench by the window. A strip-mall bay runs deep: 16 m now, the counter at
+# the FRONT ("Maya, at the counter, has the front of the shop"; "She crosses
+# to the front"), the back-issue floor behind it, the office at the back.
+ROOM_W = 10.0; ROOM_D = 16.0; CEIL = 2.8
+# the counter group's move from the back (x 2.5, y 6.5) to the front east
+CDX, CDY = 0.7, -2.1
 # THE BIN ROWS (y, length, centre x). 2026-10-21, the Deck: "poorly arranged
 # and cramped": the three rows stood at y 2.75 / 4.0 / 5.4 with 0.75 m and
 # 0.9 m aisles between them — single file, sideways past a customer — and the
 # New Arrivals table stood in the door's own lane. 1.4 m aisles now (CLAUDE.md:
 # "1.4 m+ between store fixtures"); the back row is shorter so it clears the
 # glass case.
-ROWS = ((2.40, 5.0, 0.0), (4.30, 5.0, 0.0), (6.20, 2.6, -1.5))
+ROWS = ((8.40, 5.0, -0.5), (10.30, 5.0, -0.5), (12.20, 5.0, -0.5))   # draft 6: the back-issue floor, the back half
 PAL_WALL = {"wall": (0.42, 0.32, 0.46, 1.0), "baseboard": (0.18, 0.12, 0.20, 1.0)}
 COL_FLOOR = (0.32, 0.28, 0.32, 1.0); COL_SEAM = (0.18, 0.16, 0.20, 1.0); COL_WOOD = (0.42, 0.30, 0.52, 1.0)
 COL_ACCENT = (0.78, 0.42, 0.86, 1.0)
@@ -111,7 +136,7 @@ def build_bins():
 
 def build_second_spinner():
     # A second revolving spinner rack on the west floor.
-    rx, ry = -3.6, 4.0
+    rx, ry = -1.5, 3.2      # draft 6: the front floor, west of the door's lane
     make_cyl("Spin2_Base", (rx, ry, 0.06), 0.46, 0.12, P.METAL_BLACK, segments=16)
     make_cyl("Spin2_Pole", (rx, ry, 0.98), 0.045, 1.84, P.METAL_STEEL, segments=8)
     for tier, tz in enumerate([0.66, 1.16, 1.66]):
@@ -170,15 +195,17 @@ def build_back_issues():
     # Floor stacks of cardboard back-issue longboxes (lidded).
     def longbox_stack(pfx, bx, by, n):
         for li in range(n):
-            make_chamfer_box(f"{pfx}_Box_{li}", (bx, by, 0.14 + li*0.24), (0.42, 0.74, 0.22), (0.72, 0.62, 0.44, 1.0), chamfer=0.008)
-            make_chamfer_box(f"{pfx}_Lid_{li}", (bx, by, 0.25 + li*0.24), (0.44, 0.76, 0.03), (0.60, 0.50, 0.34, 1.0), chamfer=0.006)
-            make_box(f"{pfx}_Lid_{li}_Label", (bx - 0.22 - 0.002, by, 0.14 + li*0.24), (0.002, 0.30, 0.10), (0.92, 0.90, 0.82, 1.0))
-    longbox_stack("LB_E0", ROOM_W/2.0-0.75, 5.2, 3)
-    longbox_stack("LB_E1", ROOM_W/2.0-0.75, 6.2, 2)
-    longbox_stack("LB_SW", -ROOM_W/2.0+0.75, 1.6, 3)
+            # (draft 6) on the floor — the bottom box stood 3 cm up
+            make_chamfer_box(f"{pfx}_Box_{li}", (bx, by, 0.11 + li*0.24), (0.42, 0.74, 0.22), (0.72, 0.62, 0.44, 1.0), chamfer=0.008)
+            make_chamfer_box(f"{pfx}_Lid_{li}", (bx, by, 0.22 + li*0.24), (0.44, 0.76, 0.03), (0.60, 0.50, 0.34, 1.0), chamfer=0.006)
+            make_box(f"{pfx}_Lid_{li}_Label", (bx - 0.22 - 0.002, by, 0.11 + li*0.24), (0.002, 0.30, 0.10), (0.92, 0.90, 0.82, 1.0))
+    # draft 6: the back corners (they stood in the front by the door)
+    longbox_stack("LB_E0", ROOM_W/2.0-0.45, ROOM_D-1.30, 3)
+    longbox_stack("LB_E1", ROOM_W/2.0-0.45, ROOM_D-0.52, 2)
+    longbox_stack("LB_SW", -ROOM_W/2.0+0.70, 12.80, 3)
 
 def build_register_counter():
-    cx, cy = ROOM_W/4.0, ROOM_D-1.5
+    cx, cy = ROOM_W/4.0 + CDX, 6.5 + CDY      # draft 6: at the front, east of the door
     top_z = make_counter("Register", (cx, cy, 0.0), length=2.40, depth=1.00, height=0.95,
                          palette={"formica": (0.42, 0.30, 0.52, 1.0), "top": (0.18, 0.12, 0.20, 1.0), "kick": (0.18, 0.12, 0.20, 1.0)})
     make_counter_bullnose("Register", (cx-0.55, cy, top_z), length=2.40,
@@ -189,14 +216,7 @@ def build_register_counter():
     from _props.objects import make_notebook
     make_notebook("Paperback_Book", cx+0.28, cy+0.36, top_z, yaw=math.pi / 2.0, w=0.115, l=0.185, state="open",
                   cover=(0.72, 0.26, 0.18, 1.0), pen=False)
-    # THE SHOP KEYS on the counter by the register (2026-10-26: "the keys are
-    # heavy in a way Maya had not, at sixteen, expected keys to be heavy" —
-    # the cue had been matching the Key Issues wall rack by name)
-    make_lathe("Shop_Keys_Ring", (cx-0.30, cy-0.35, top_z), [(0.017, 0.0), (0.024, 0.0), (0.024, 0.004), (0.017, 0.004)],
-               (0.62, 0.60, 0.58, 1.0), segments=14)
-    for ki, (ang, col) in enumerate(((0.35, (0.70, 0.66, 0.42, 1.0)), (0.05, (0.62, 0.60, 0.58, 1.0)), (-0.30, (0.56, 0.54, 0.52, 1.0)))):
-        make_rot_box(f"Shop_Keys_Key_{ki}", (cx-0.30 + 0.045*math.cos(ang), cy-0.35 + 0.045*math.sin(ang), top_z + 0.0015 + ki*0.001),
-                     (0.058, 0.018, 0.002), col, yaw=ang)
+    # (draft 6) the shop keys are in the front door's lock: build_keys_2026_11
     # The GRAIL BOOK — a single high-grade slab under a glass dome, lit.
     # (pass 384) on the counter. `cx - 0.7` took the counter to run along X;
     # it runs along Y (1.0 m deep in X, x 1.95..3.05), so the dome and its
@@ -238,11 +258,10 @@ def build_rack():
             make_box(f"Spinner_Comic_{tier}_{pk}", (rx+ox, ry+oy, tz+0.02), (0.22, 0.03, 0.30), tint)
 
 def build_posters():
-    for pi in range(3):
-        py = 1.0 + pi*2.0
+    for pi, py in enumerate((7.0, 11.2, 13.4)):   # draft 6: clear of the new-arrivals wall and the YA shelf
         make_faded_poster(f"Poster_W_{pi}", (-ROOM_W/2.0+0.05 + 0.0535, py, 1.70), palette={"body": COL_ACCENT}, into_room=+1)
     # Two more posters flanking the counter on the east wall
-    for pi, py in enumerate([6.6, 7.2]):   # (2026-10-09: the first hung behind the manga wall)
+    for pi, py in enumerate([6.6, 7.3]):   # (2026-10-09: the first hung behind the manga wall) · draft 6: between the counter's cubby and the manga wall
         make_faded_poster(f"Poster_E_{pi}", (ROOM_W/2.0-0.05 - 0.0535, py, 1.80),
                           palette={"body": HERO_COLS[pi % len(HERO_COLS)]}, into_room=-1)
 
@@ -268,16 +287,18 @@ def build_floor_tiles():
             make_box(f"Tile_{i}_{j}", (tx, ty, 0.006), (0.98, 0.98, 0.001), (0.22, 0.18, 0.26, 1.0))
 
 def build_banner():
-    make_hanging_banner("Banner", (0.0, 3.0, CEIL), width=3.60, height=0.44,
+    make_hanging_banner("Banner", (0.0, 7.0, CEIL), width=3.60, height=0.44,
                         bg_color=(0.52, 0.26, 0.62, 1.0))
 
 def build_drop():
     pass  # ceiling already added in build_shell
 
 def build_ceiling_infra():
-    for j in range(2):
-        ypos = ROOM_D * (0.30 + j * 0.40)
-        make_fluorescent_tube_fixture(f"Fluor_{j}", (0.0, ypos, CEIL), length=1.40, width=0.34)
+    # draft 6: four banks down the 16 m ("She turns off the back fluorescents
+    # in sections, leaving the front bank for last")
+    for j, ypos in enumerate((2.4, 5.6, 9.6, 13.4)):
+        make_fluorescent_tube_fixture(f"Fluor_{j}", (-2.2, ypos, CEIL), length=1.40, width=0.34)
+        make_fluorescent_tube_fixture(f"FluorB_{j}", (2.2, ypos, CEIL), length=1.40, width=0.34)
     make_smoke_detector("Smoke", (0.0, ROOM_D/2.0, CEIL))
     make_hvac_vent("HVAC", (-ROOM_W/4.0, ROOM_D-0.5, CEIL), width=0.80, depth=0.40)
 
@@ -286,16 +307,17 @@ def build_dressing():
     the register, an action-figure pegwall on the east wall, a cardboard
     standee, and a stool behind the counter."""
     # Glass display case beside the register
-    dx, dy = ROOM_W/4.0 - 1.7, ROOM_D - 1.5
-    make_chamfer_box("Case_Body", (dx, dy, 0.45), (1.20, 0.60, 0.90), COL_WOOD)
-    make_box("Case_Glass", (dx, dy, 1.06), (1.16, 0.56, 0.32), (0.70, 0.80, 0.92, 0.35))
+    # draft 6: the case continues the counter's line north (it stood in the floor)
+    dx, dy = ROOM_W/4.0 + CDX, 6.5 + CDY + 1.92
+    make_chamfer_box("Case_Body", (dx, dy, 0.45), (0.60, 1.20, 0.90), COL_WOOD)
+    make_box("Case_Glass", (dx, dy, 1.06), (0.56, 1.16, 0.32), (0.70, 0.80, 0.92, 0.35))
     for gi in range(5):
-        make_box(f"Case_Slab_{gi}", (dx-0.48+gi*0.24, dy, 0.96), (0.16, 0.30, 0.02),
+        make_box(f"Case_Slab_{gi}", (dx, dy-0.48+gi*0.24, 0.96), (0.30, 0.16, 0.02),
                  P.SNACK_TINTS[gi % len(P.SNACK_TINTS)])
     # Action-figure pegwall, east wall (blister cards + figure bodies)
     for r in range(3):
         for c in range(4):
-            px = ROOM_W/2.0 - 0.10; py = 2.0 + c * 0.55; pz = 1.2 + r * 0.5
+            px = ROOM_W/2.0 - 0.10; py = ROOM_D - 1.85 + c * 0.30; pz = 1.2 + r * 0.5   # draft 6: over the back longboxes (it hung behind the counter), clear of the corner CRT
             make_box(f"Peg_{r}_{c}_Card", (px, py, pz), (0.02, 0.22, 0.30), (0.86, 0.78, 0.42, 1.0))
             make_cyl(f"Peg_{r}_{c}_Fig", (px-0.08, py, pz), 0.05, 0.20,
                      P.SNACK_TINTS[(r + c) % len(P.SNACK_TINTS)], axis='X', segments=8)
@@ -306,7 +328,7 @@ def build_dressing():
     make_box("Standee_Board", (-ROOM_W/2.0 + 0.9, 0.9, 0.98), (0.55, 0.05, 1.92), COL_ACCENT)
     make_box("Standee_Foot", (-ROOM_W/2.0 + 0.9, 1.05, 0.03), (0.55, 0.30, 0.03), (0.30, 0.22, 0.14, 1.0))
     # Stool behind the register
-    make_stool("Stool", 3.30, 5.55, h=0.60, wood=(0.30, 0.26, 0.30, 1.0))   # draft 4: the kit stool · draft 5: BEHIND the counter (it stood on the customer side)
+    make_stool("Stool", 3.30 + CDX, 5.55 + CDY, h=0.60, wood=(0.30, 0.26, 0.30, 1.0))   # draft 4: the kit stool · draft 5: BEHIND the counter (it stood on the customer side)
 
 def build_hero_props():
     """2026-08-03 hero-prop pass — the props the vol6 comics-floor
@@ -319,9 +341,14 @@ def build_hero_props():
     make_box("Galactus_Paint", (-3.0, 0.0955, 1.55), (2.50, 0.01, 1.40), (0.44, 0.26, 0.58, 0.55))
     make_box("Galactus_Helm", (-3.0, 0.1055, 2.05), (1.30, 0.01, 0.55), (0.34, 0.18, 0.48, 0.7))
     make_box("Galactus_Face", (-3.0, 0.1155, 1.70), (0.70, 0.01, 0.50), (0.62, 0.48, 0.72, 0.7))
-    for bi in range(4):
-        make_box(f"Galactus_FloorBar_{bi}", (-4.1 + bi * 0.72, 1.7, 0.012),
-                 (0.34, 2.6, 0.006), (0.46, 0.30, 0.58, 0.30))
+    # draft 6: the bars are the MORNING's ("the slanting ten-AM light"; "The
+    # Galactus light on the floor shifts as the morning sun moves") — laid only
+    # in the morning view, slanting in from the window, long
+    for bi, x0 in enumerate((-3.6, -3.1, -2.6, -2.1, -1.6)):
+        L, th = 3.0, 0.293
+        make_rot_box(f"Galactus_FloorBar_{bi}__cosmic_comics_interior_morning",
+                     (x0 - math.sin(th) * L / 2.0, 0.15 + math.cos(th) * L / 2.0, 0.012),
+                     (0.32, L, 0.006), (0.52, 0.32, 0.70, 0.40), yaw=th)
     # THE FRONT DOOR (pass 454). It was one 1.9 m slab with its glass buried
     # inside it, a brass box for a deadbolt and a grey bar for a chain: the
     # eleven "insert door" lines framed a dark panel. The text walks the
@@ -384,8 +411,8 @@ def build_hero_props():
     # Back-office doorway + the one-way mirror beside it (N wall)
     from _props.structure import make_frame_ring
     make_frame_ring("Office_Doorframe", (3.6, ROOM_D - 0.13, 1.05), (1.10, 0.06, 2.12), wood, bar=0.075)
-    make_box("OneWay_Frame", (2.05, 7.87, 1.70), (1.30, 0.06, 1.00), (0.30, 0.26, 0.22, 1.0))   # x = the office's mirror (2026-10-09)
-    make_box("OneWay_Mirror", (2.05, 7.835, 1.70), (1.20, 0.04, 0.90), (0.46, 0.52, 0.56, 1.0))
+    make_box("OneWay_Frame", (2.05, ROOM_D - 0.13, 1.70), (1.30, 0.06, 1.00), (0.30, 0.26, 0.22, 1.0))   # x = the office's mirror (2026-10-09)
+    make_box("OneWay_Mirror", (2.05, ROOM_D - 0.165, 1.70), (1.20, 0.04, 0.90), (0.46, 0.52, 0.56, 1.0))
     # The small bench by the front window (Rick, 2018, for waiting kids)
     make_chamfer_box("Window_Bench", (-3.0, 1.05, 0.42), (1.60, 0.42, 0.06), wood)
     for lx in (-3.65, -2.35):
@@ -393,31 +420,55 @@ def build_hero_props():
     make_tube("Window_Bench_Stretcher", [(-3.65, 1.05, 0.12), (-2.35, 1.05, 0.12)], 0.014, (0.32, 0.22, 0.14, 1.0), segments=5)
     # Shelf under the register (the Speak & Spell + Maya's wallet
     # ride here) + the small waste bin
-    make_box("Register_UnderShelf", (2.5, 6.7, 0.55), (2.20, 0.70, 0.04), wood)
-    make_box("Register_Bin", (3.4, 6.8, 0.18), (0.30, 0.30, 0.36), (0.34, 0.36, 0.38, 1.0))
-    # The floor census sections: manga wall (E), YA shelf (W),
-    # Pokemon endcap, indie rack, new-arrivals table
-    make_box("Manga_Wall", (4.80, 5.0, 1.10), (0.20, 2.60, 2.20), wood)   # panel on the E wall, BEHIND the books (2026-09-22: they stood 6 cm inside it)
-    for r_ in range(4):      # boards the manga rows stand on (2026-09-08)
-        make_box(f"Manga_Board_{r_}", (4.55, 5.0, 0.17 + r_ * 0.52), (0.28, 2.60, 0.02), wood)
+    make_box("Register_UnderShelf", (2.5 + CDX, 6.7 + CDY, 0.55), (2.20, 0.70, 0.04), wood)
+    make_box("Register_Bin", (3.42 + CDX, 6.8 + CDY, 0.18), (0.30, 0.30, 0.36), (0.34, 0.36, 0.38, 1.0))
+    # The floor census sections (draft 6: each its own place down the 16 m —
+    # "three at the new arrivals shelf, four at the back issues, two at the
+    # manga wall, two at the Pokemon section, two at the YA section, one at
+    # the small bench by the front window"): the MANGA WALL the length of the
+    # east wall behind the counter's case, the YA shelf on the west wall, the
+    # Pokemon endcap on the middle row's west end, the indie rack on the
+    # front floor beside the new-arrivals wall
+    MY0, MY1 = 8.0, 14.0
+    mlen = MY1 - MY0
+    make_box("Manga_Wall", (4.80, (MY0 + MY1) / 2.0, 1.10), (0.20, mlen, 2.20), wood)
+    for r_ in range(4):
+        make_box(f"Manga_Board_{r_}", (4.55, (MY0 + MY1) / 2.0, 0.17 + r_ * 0.52), (0.28, mlen, 0.02), wood)
     for r in range(4):
-        for c in range(8):
-            make_box(f"Manga_{r}_{c}", (4.55, 3.85 + c * 0.30, 0.35 + r * 0.52),
+        for c in range(19):
+            make_box(f"Manga_{r}_{c}", (4.55, MY0 + 0.30 + c * 0.30, 0.35 + r * 0.52),
                      (0.16, 0.24, 0.34), [(0.86, 0.80, 0.72, 1.0), (0.74, 0.30, 0.30, 1.0),
                                           (0.30, 0.44, 0.62, 1.0)][(r + c) % 3])
-    make_chamfer_box("YA_Shelf", (-4.72, 2.4, 0.90), (0.30, 1.80, 1.80), wood)
+    YY = 9.4
+    make_chamfer_box("YA_Shelf", (-4.72, YY, 0.90), (0.30, 1.80, 1.80), wood)
     for r_ in range(3):
-        make_box(f"YA_Board_{r_}", (-4.55, 2.4, 0.18 + r_ * 0.55), (0.28, 1.80, 0.02), wood)
+        make_box(f"YA_Board_{r_}", (-4.55, YY, 0.18 + r_ * 0.55), (0.28, 1.80, 0.02), wood)
     for r in range(3):
         for c in range(6):
-            make_box(f"YA_{r}_{c}", (-4.55, 1.62 + c * 0.28, 0.35 + r * 0.55),
+            make_box(f"YA_{r}_{c}", (-4.55, YY - 0.78 + c * 0.28, 0.35 + r * 0.55),
                      (0.16, 0.22, 0.32), [(0.62, 0.24, 0.24, 1.0), (0.24, 0.42, 0.52, 1.0),
                                           (0.72, 0.62, 0.30, 1.0)][(r * 2 + c) % 3])
-    make_chamfer_box("Pokemon_Endcap", (-2.6, 1.2, 0.65), (0.80, 0.45, 1.30), (0.72, 0.20, 0.20, 1.0))
-    make_box("Pokemon_Topper", (-2.6, 1.2, 1.38), (0.60, 0.35, 0.16), (0.94, 0.82, 0.24, 1.0))
-    make_chamfer_box("Indie_Rack", (-3.6, 2.6, 0.62), (0.90, 0.60, 1.24), wood)
+    px_, py_ = ROWS[1][2] - ROWS[1][1] / 2.0 - 0.255, ROWS[1][0]
+    make_chamfer_box("Pokemon_Endcap", (px_, py_, 0.65), (0.45, 0.80, 1.30), (0.72, 0.20, 0.20, 1.0))
+    make_box("Pokemon_Topper", (px_, py_, 1.38), (0.35, 0.60, 0.16), (0.94, 0.82, 0.24, 1.0))
+    # the INDIE RACK (draft 6): a double-sided gondola of small-press books
+    # face-out on sloped ledges both faces ("re-alphabetizing the indie rack";
+    # "the spines of a short run of small-press books") — it was a plain box
+    ix, iy = -2.2, 4.6
+    RL = 1.40
+    make_chamfer_box("Indie_Rack", (ix, iy, 0.70), (RL, 0.12, 1.40), wood)
+    make_box("Indie_Rack_Base", (ix, iy, 0.08), (RL + 0.04, 0.56, 0.16), wood)
+    for sgn, nm in ((-1, "S"), (1, "N")):
+        for t in range(3):
+            zt = 0.36 + t * 0.36
+            make_box(f"Indie_Rack_Ledge_{nm}{t}", (ix, iy + sgn * 0.13, zt), (RL - 0.04, 0.14, 0.02), wood)
+            make_box(f"Indie_Rack_Lip_{nm}{t}", (ix, iy + sgn * 0.195, zt + 0.03), (RL - 0.04, 0.01, 0.04), wood)
+            for c in range(5):
+                col = [(0.86, 0.80, 0.70, 1.0), (0.30, 0.30, 0.34, 1.0), (0.62, 0.26, 0.22, 1.0), (0.34, 0.50, 0.42, 1.0), (0.84, 0.66, 0.30, 1.0)][(t * 2 + c + (sgn > 0)) % 5]
+                make_rot_box(f"Indie_Rack_Book_{nm}{t}_{c}", (ix - RL / 2.0 + 0.16 + c * (RL - 0.32) / 4.0, iy + sgn * 0.12, zt + 0.135),
+                             (0.17, 0.012, 0.24), col, roll=-sgn * 0.18)
     for ti in range(3):
-        make_box(f"Indie_Talker_{ti}", (-3.85 + ti * 0.25, 2.28, 1.30), (0.16, 0.02, 0.10),
+        make_box(f"Indie_Talker_{ti}", (ix - 0.45 + ti * 0.45, iy - 0.20, 0.36 + 0.36 + 0.03), (0.16, 0.004, 0.06),
                  (0.94, 0.90, 0.78, 1.0))
     # (2026-10-21: E of the entry lane, between the statue tower and the
     # first row — it stood in the door's own lane)
@@ -435,7 +486,7 @@ def build_landline_and_twenty_2026_08():
     counter phone by the register (a comics shop in this world
     keeps its landline); the twenty lies ON the till, mid-
     transaction — the shot is about the money changing hands."""
-    cx, cy = ROOM_W/4.0, ROOM_D-1.5
+    cx, cy = ROOM_W/4.0 + CDX, 6.5 + CDY
     beige = (0.80, 0.76, 0.66, 1.0)
     # (pass 384) ON the counter. `cx - 0.85` took the counter to run along X
     # (it runs along Y: x 1.95..3.05), so the phone hung in the air 20 cm
@@ -473,7 +524,7 @@ def build_hero_props_2026_09():
     # (pass 468) ON "the shelf under the register" (vol 6 ch21), the part of the
     # under-shelf that stands out past the counter on the staff side — it lay
     # on the floor at the counter's foot, where no frame found it
-    make_speak_spell("SpeakSpell", 3.30, 6.50, 0.57, yaw=-1.5708)
+    make_speak_spell("SpeakSpell", 3.30 + CDX, 6.50 + CDY, 0.57, yaw=-1.5708)
 
 
 def build_draft4_2026_09():
@@ -497,11 +548,13 @@ def build_draft4_2026_09():
     wood_dk = (0.32, 0.22, 0.14, 1.0)
     # ── WEAR ──
     # the worn lines round the rows' ends (2026-10-21: they ran through a row)
-    make_traffic_wear("Wear_Path_Entry_A", [(0.0, 0.6), (-0.8, 1.8), (-2.8, 2.0), (-2.85, 3.35)], width=0.55, tint=tile_dk)
-    make_traffic_wear("Wear_Path_B", [(-2.85, 3.35), (0.0, 3.35), (2.85, 3.35), (2.9, 4.95)], width=0.50, tint=tile_dk)
-    make_traffic_wear("Wear_Path_C", [(-2.85, 3.35), (-2.95, 5.25)], width=0.36, tint=tile_dk)
-    make_box("Wear_Elbow_Strip", (ROOM_W/4.0 - 0.2, ROOM_D - 1.5 - 0.50, 0.952), (1.40, 0.06, 0.004), (0.24, 0.18, 0.26, 1.0))
-    make_floor_stain("Wear_Ring_Behind", (3.30, 5.55), radius=0.26, tint=tile_dk, segments=10)
+    # draft 6: door -> the counter's face; door -> down the floor -> the
+    # back issues -> the office door; the spur to the new-arrivals wall
+    make_traffic_wear("Wear_Path_Entry_A", [(0.5, 0.6), (0.7, 2.6), (2.25, 3.9)], width=0.55, tint=tile_dk)
+    make_traffic_wear("Wear_Path_B", [(0.7, 2.6), (0.6, 6.6), (2.6, 7.6), (2.6, 13.8), (3.6, 15.2)], width=0.50, tint=tile_dk)
+    make_traffic_wear("Wear_Path_C", [(0.6, 6.6), (-3.6, 6.6), (-3.9, 4.8)], width=0.36, tint=tile_dk)
+    make_box("Wear_Elbow_Strip", (ROOM_W/4.0 - 0.2 + CDX, 6.0 + CDY, 0.952), (1.40, 0.06, 0.004), (0.24, 0.18, 0.26, 1.0))
+    make_floor_stain("Wear_Ring_Behind", (3.30 + CDX, 5.55 + CDY), radius=0.26, tint=tile_dk, segments=10)
     for ji, (ay, row_w, row_x) in enumerate(ROWS):
         make_scuff_band(f"Wear_Kick_Row_{ji}", (row_x, ay - 0.26), row_w - 0.3, axis='X', height=0.06, band_z=0.04, tint=(0.22, 0.16, 0.10, 1.0))
     make_box("Wear_Push_Plate", (0.90, 0.0535, 1.00), (0.085, 0.002, 0.30), (0.34, 0.31, 0.28, 1.0))   # (pass 454) the hand-worn patch, on the new leaf's latch stile behind the pull
@@ -509,11 +562,13 @@ def build_draft4_2026_09():
         make_box(f"Wear_TapeGhost_{ti}", (tx, 0.1015, tz), (0.05, 0.002, 0.05), (0.62, 0.60, 0.52, 0.5))   # on the window paint
     # ── D3 ──
     make_light_switch("Switch_Door", (1.30, 0.0), axis='X', face_sign=1, z=1.20, aged=True)
-    make_wall_outlet("Outlet_N_1", (2.80, ROOM_D), axis='X', face_sign=-1, z=0.30, aged=True)
-    # down the register's back face, then along the floor to the
-    # outlet (2026-09-22: one diagonal that passed through the counter)
-    make_cord_run("Cord_1A", (2.80, ROOM_D - 0.29, 0.94), (2.80, ROOM_D - 0.29, 0.30), sag=0.0)
-    make_cord_run("Cord_1B", (2.80, ROOM_D - 0.29, 0.30), (2.80, ROOM_D - 0.12, 0.30), sag=0.0)
+    # draft 6: the counter is at the front now — the register's cord down its
+    # staff face, along the floor to the east wall's outlet
+    rcx, rcy = ROOM_W/4.0 + CDX + 0.53, 6.5 + CDY - 0.30
+    make_wall_outlet("Outlet_E_Counter", (ROOM_W/2.0, rcy), axis='Y', face_sign=-1, z=0.30, aged=True)
+    make_cord_run("Cord_1A", (rcx, rcy, 0.94), (rcx, rcy, 0.012), sag=0.0)
+    make_cord_run("Cord_1B", (rcx, rcy, 0.012), (ROOM_W/2.0 - 0.115, rcy, 0.012), sag=0.0)
+    make_cord_run("Cord_1C", (ROOM_W/2.0 - 0.115, rcy, 0.012), (ROOM_W/2.0 - 0.115, rcy, 0.30), sag=0.0)
     # the CRT on its bracket in the NE corner, angled at the floor
     make_box("CRT_Bracket_Arm", (ROOM_W/2.0 - 0.30, ROOM_D - 0.30, 2.10), (0.40, 0.06, 0.06), P.METAL_BLACK)
     make_rot_box("CRT_Body", (ROOM_W/2.0 - 0.42, ROOM_D - 0.42, 2.02), (0.44, 0.40, 0.36), (0.30, 0.30, 0.32, 1.0), yaw=0.78, pitch=0.20)
@@ -556,19 +611,21 @@ def build_draft5_2026_10():
     # not a glimpse — 2026-10-09)
     # ── the staff side ──
     # the employee cubby east of the office door, a bag in one hole
-    kx, ky = 4.45, ROOM_D - 0.10 - 0.18
-    make_chamfer_box("Cubby_Carcass", (kx, ky, 0.55), (0.66, 0.36, 1.10), wood, chamfer=0.008)
+    # draft 6: on the EAST wall behind the counter (the counter came to the front)
+    kx, ky = ROOM_W/2.0 - 0.10 - 0.18, 6.5 + CDY + 0.80
+    make_chamfer_box("Cubby_Carcass", (kx, ky, 0.55), (0.36, 0.66, 1.10), wood, chamfer=0.008)
     for r in range(2):
         for c in range(2):
-            make_box(f"Cubby_Hole_{r}_{c}", (kx - 0.16 + c * 0.32, ky - 0.181, 0.30 + r * 0.50), (0.28, 0.004, 0.42), (0.12, 0.10, 0.08, 1.0))
-    make_chamfer_box("Cubby_Wren_Bag", (kx - 0.16, ky - 0.10, 0.70), (0.26, 0.16, 0.30), (0.62, 0.38, 0.30, 1.0), chamfer=0.03)
-    # Rick's small shelf west of the door, the Sentinel folded on it, a mug
-    make_box("Register_Shelf", (2.70, ROOM_D - 0.10 - 0.10, 1.45), (0.70, 0.20, 0.03), wood)
-    make_box("Register_Shelf_Sentinel", (2.62, ROOM_D - 0.10 - 0.10, 1.475), (0.30, 0.17, 0.02), (0.86, 0.84, 0.78, 1.0))
-    make_box("Register_Shelf_Sentinel_Masthead", (2.62, ROOM_D - 0.10 - 0.17, 1.4855), (0.26, 0.03, 0.002), (0.18, 0.18, 0.20, 1.0))
-    make_lathe("Register_Shelf_Mug", (2.95, ROOM_D - 0.10 - 0.10, 1.465), [(0.04, 0.0), (0.042, 0.01), (0.044, 0.10), (0.0, 0.095)], (0.82, 0.78, 0.70, 1.0), segments=10)
+            make_box(f"Cubby_Hole_{r}_{c}", (kx - 0.181, ky - 0.16 + c * 0.32, 0.30 + r * 0.50), (0.004, 0.28, 0.42), (0.12, 0.10, 0.08, 1.0))
+    make_chamfer_box("Cubby_Wren_Bag", (kx - 0.10, ky - 0.16, 0.70), (0.16, 0.26, 0.30), (0.62, 0.38, 0.30, 1.0), chamfer=0.03)
+    # Rick's small shelf on the wall behind the register, the Sentinel folded on it, a mug
+    shx, shy = ROOM_W/2.0 - 0.10 - 0.10, 6.5 + CDY - 0.55
+    make_box("Register_Shelf", (shx, shy, 1.45), (0.20, 0.70, 0.03), wood)
+    make_box("Register_Shelf_Sentinel", (shx, shy - 0.08, 1.475), (0.17, 0.30, 0.02), (0.86, 0.84, 0.78, 1.0))
+    make_box("Register_Shelf_Sentinel_Masthead", (shx - 0.07, shy - 0.08, 1.4855), (0.03, 0.26, 0.002), (0.18, 0.18, 0.20, 1.0))
+    make_lathe("Register_Shelf_Mug", (shx, shy + 0.25, 1.465), [(0.04, 0.0), (0.042, 0.01), (0.044, 0.10), (0.0, 0.095)], (0.82, 0.78, 0.70, 1.0), segments=10)
     # Curtis's thermos, under the register on the staff side
-    make_lathe("Thermos", (3.20, 6.85, 0.0), [(0.045, 0.0), (0.045, 0.24), (0.035, 0.27), (0.035, 0.31), (0.0, 0.31)], (0.24, 0.36, 0.30, 1.0), segments=12)
+    make_lathe("Thermos", (3.20 + CDX, 6.85 + CDY - 0.12, 0.0), [(0.045, 0.0), (0.045, 0.24), (0.035, 0.27), (0.035, 0.31), (0.0, 0.31)], (0.24, 0.36, 0.30, 1.0), segments=12)
     # ── the bins' lips and Tuesday's shelf-talkers ──
     for ji, (ay, row_w, row_x) in enumerate(ROWS):
         for e, nm in ((-1, "F"), (1, "B")):
@@ -621,6 +678,68 @@ def build_window_east_2026_10():
     make_box("WinE_PullList_Text", (3.85, 0.1105, 1.98), (0.28, 0.004, 0.05), (0.52, 0.26, 0.62, 1.0))
 
 
+def build_keys_2026_11():
+    """THE KEYS (draft 6). "There are six of them on the ring, plus the green
+    plastic tab that says COSMIC in Rick's handwriting from sometime in the
+    late 1990s. The keys are — front door, back door, register drawer, safe
+    in the back office, long-box storage room, mailbox at the end of the
+    strip. The mailbox key is the smallest. The safe key is the longest."
+    (ch12) — "She has been at the door for forty seconds. ... She turns the
+    key." The ring hangs from the key in the deadbolt's outside cylinder:
+    the ring of three keys lay on the counter, read from no frame."""
+    brass, steel, nickel = (0.74, 0.60, 0.30, 1.0), (0.66, 0.68, 0.70, 1.0), (0.80, 0.80, 0.78, 1.0)
+    green = (0.20, 0.62, 0.30, 1.0)
+    kx, face = 0.90, 0.0075            # the latch stile; the leaf's outside face
+    make_cyl("Door_Deadbolt_Cyl_Out", (kx, face - 0.006, 1.34), 0.026, 0.012, brass, segments=12, axis='Y')
+    make_box("Keys_Front_Shank", (kx, face - 0.018, 1.34), (0.003, 0.014, 0.008), brass)
+    make_box("Keys_Front_Bow", (kx, face - 0.036, 1.338), (0.004, 0.024, 0.026), brass)
+    # the ring through the bow's hole, hanging flat against the door (the keys
+    # dangle in the door's plane: from outside, the faces, not the edges)
+    rc_y, rc_z, rr = face - 0.034, 1.300, 0.032
+    pts = [(kx + rr * math.sin(2 * math.pi * k / 16.0), rc_y, rc_z + rr * math.cos(2 * math.pi * k / 16.0)) for k in range(17)]
+    make_tube("Keys_Ring", pts, 0.0022, steel, segments=5)
+    # the other five keys and the tab, hung round the ring's lower arc
+    hung = (("Back", 0.050, steel), ("Register", 0.046, nickel), ("Safe", 0.074, brass),
+            ("Storage", 0.052, nickel), ("Mailbox", 0.038, steel))
+    for k, (nm, L, col) in enumerate(hung):
+        a = math.radians(128 + k * 26)          # round the bottom of the ring
+        px, pz = kx + rr * math.sin(a), rc_z + rr * math.cos(a)
+        phi = (k - 2) * 0.16                    # a small fan
+        cx, cz = px - L / 2.0 * math.sin(phi), pz - L / 2.0 * math.cos(phi)
+        make_rot_box(f"Keys_{nm}_Key", (cx, rc_y, cz), (0.012, 0.003, L), col, pitch=phi)
+        make_rot_box(f"Keys_{nm}_Bow", (px - 0.010 * math.sin(phi), rc_y, pz - 0.010 * math.cos(phi)), (0.022, 0.0035, 0.020), col, pitch=phi)
+    a = math.radians(180)
+    px, pz = kx + rr * math.sin(a), rc_z + rr * math.cos(a)
+    make_box("Keys_Tab_Cosmic", (px + 0.004, rc_y, pz - 0.030), (0.030, 0.003, 0.052), green)
+
+
+def build_front_floor_2026_11():
+    """THE NEW-ARRIVALS WALL (draft 6): "three at the new arrivals shelf";
+    "The customer at the new-arrivals shelf nods"; "Maya is at the indie rack
+    putting up the new-arrivals shelf-talkers". The week's books face-out on
+    five sloped ledges down the front of the west wall, beside the indie rack."""
+    wood = (0.42, 0.30, 0.18, 1.0)
+    y0, y1 = 3.3, 6.4
+    L = y1 - y0
+    cy = (y0 + y1) / 2.0
+    make_box("NewArrivals_Wall_Back", (-ROOM_W/2.0 + 0.12, cy, 1.10), (0.04, L, 2.20), wood)
+    make_box("NewArrivals_Wall_Plinth", (-ROOM_W/2.0 + 0.28, cy, 0.12), (0.30, L, 0.24), wood)
+    for sgn, yy in ((-1, y0), (1, y1)):
+        make_box(f"NewArrivals_Wall_Side_{'S' if sgn < 0 else 'N'}", (-ROOM_W/2.0 + 0.27, yy - sgn * 0.015, 1.10), (0.34, 0.03, 2.20), wood)
+    for t in range(5):
+        zt = 0.40 + t * 0.36
+        make_box(f"NewArrivals_Wall_Ledge_{t}", (-ROOM_W/2.0 + 0.21, cy, zt), (0.14, L - 0.06, 0.02), wood)
+        make_box(f"NewArrivals_Wall_Lip_{t}", (-ROOM_W/2.0 + 0.275, cy, zt + 0.03), (0.01, L - 0.06, 0.04), wood)
+        for c in range(8):
+            col = HERO_COLS[(t * 3 + c) % len(HERO_COLS)] if (t + c) % 3 else P.SNACK_TINTS[(t + c) % len(P.SNACK_TINTS)]
+            make_rot_box(f"NewArrivals_Wall_Book_{t}_{c}", (-ROOM_W/2.0 + 0.215, y0 + 0.22 + c * (L - 0.44) / 7.0, zt + 0.165),
+                         (0.012, 0.22, 0.30), col, pitch=-0.18)
+        # the week's shelf-talkers on the ledge lips
+        if t in (1, 3):
+            for c in (1, 5):
+                make_box(f"NewArrivals_Wall_Talker_{t}_{c}", (-ROOM_W/2.0 + 0.283, y0 + 0.22 + c * (L - 0.44) / 7.0, zt + 0.03), (0.004, 0.14, 0.05), (0.96, 0.92, 0.74, 1.0))
+
+
 def main():
     clear_scene()
     build_shell()
@@ -648,6 +767,8 @@ def main():
     build_draft5_2026_10()
     build_back_office_2026_10()
     build_window_east_2026_10()
+    build_keys_2026_11()
+    build_front_floor_2026_11()
     export_glb(out)
 
 if __name__ == "__main__":

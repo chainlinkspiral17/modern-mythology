@@ -3835,6 +3835,51 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-28 · pass 481: Cosmic Comics runs 16 m, the counter at the front, the keys in the door (cosmic_comics_interior draft 6).**
+The second most-played set (≈400 lines in the shop, ≈260 in its office,
+7 chapters), read by render: dim purple close-ups; "re-alphabetizing the
+indie rack" and "one at the manga wall" landed on a counter corner; "There
+are six of them on the ring" showed one key on a dark counter; the ten-AM
+"long purple bars" were not on the floor; and the counter stood at the
+BACK by the office door though "Maya, at the counter, has the front of the
+shop" and "She crosses to the front".
+- BUILD BIG: 10 x 8 m → 10 x 16 m (a strip-mall bay; "the floor is at
+  fifteen people simultaneously — three at the new arrivals shelf, four at
+  the back issues, two at the manga wall, two at the Pokémon section, two
+  at the YA section, one at the small bench by the front window").
+- THE FRONT: the counter at the front east with its staff side (the
+  employee cubby, Rick's shelf with the Sentinel, the shelf under the
+  register with the Speak & Spell, the thermos, the bin, the register's
+  cord to the east wall), the graded-slab case continuing its line; a
+  NEW-ARRIVALS WALL (five sloped ledges face-out, shelf-talkers) and the
+  INDIE RACK as a double-sided gondola of face-out small-press books (it
+  was a plain box); the second spinner; the bench by the window.
+- THE BACK HALF: the three bin rows full length, the manga wall 6 m down
+  the east wall, the YA shelf, the Pokémon endcap on the middle row's
+  end, the longboxes and pegwall at the back corners, the spinner and the
+  key wall at the north wall; the office 8 m further back (its markers,
+  lights and pictures moved with it); four banks of fluorescents ("She
+  turns off the back fluorescents in sections, leaving the front bank").
+- THE KEYS: the six keys and the green COSMIC tab hang from the key in the
+  front door's deadbolt (ch12: "She has been at the door for forty
+  seconds ... She turns the key"; the safe key longest, the mailbox key
+  smallest), framed from the sidewalk; the counter's three keys gone.
+- THE BARS: the purple bars laid only in the morning view
+  (cosmic_comics_interior_morning, view_twin.py: ch12 n18-21, ch21 n9-14),
+  five, slanting in from the painted window; ch12 n19 cued insert bars.
+- Frames: the office-door insert from the counter's end down the floor to
+  the doorway; "Wren closes the door" (in the office) gets the office's own
+  door frame (it framed the shop's front door 15 m off); the indie rack
+  insert; ch2 n7 cued insert rack, ch21 n51 the establish; Rick's close-up
+  from the customer side.
+- Gates: support 0, prop_overlap 0 (1,594), furniture 0, walkway 0,
+  marker aim 0/42, vantage 0, wrong_room 0, hero_art 0 (the bin comics,
+  key wall, spinners and office pictures re-laid).
+NEXT (draft 7): the back-issue boxes as comic-filled longboxes on the bin
+tables; the manga spines as spines; customers with a pose; the purple
+walls and the post stack read as one dark colour — lift the walls; the
+bench by the window in a frame.
+
 **2026-11-28 · pass 480: the school field gets its track; ch13's lot at five fifty-three (school_field draft 6).**
 Picked by render: the opening frames of the 14 most-played sets read; the
 school field (240 lines, 5 chapters) was the weakest — a bare field, an

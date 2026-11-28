@@ -94,12 +94,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The brass bell above the door — the one from the 1994 estate sale that the previous owner had, Rick says, heard something in — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
+      "text": "[view:cosmic_comics_interior_morning][shot:insert door]The brass bell above the door — the one from the 1994 estate sale that the previous owner had, Rick says, heard something in — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/018.ogg"
     },
     {
       "t": "narrate",
-      "text": "The light in the shop is the slanting ten-AM light coming through the painted Galactus on the front window and laying the painted Galactus across the floor in long purple bars.",
+      "text": "[shot:insert bars]The light in the shop is the slanting ten-AM light coming through the painted Galactus on the front window and laying the painted Galactus across the floor in long purple bars.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/019.ogg"
     },
     {

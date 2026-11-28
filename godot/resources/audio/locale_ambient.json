@@ -577,6 +577,10 @@
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.82
     },
+    "cosmic_comics_interior_morning": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.82
+    },
     "cosmic_comics_back_office": {
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.8

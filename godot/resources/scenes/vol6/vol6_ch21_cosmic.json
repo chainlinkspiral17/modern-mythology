@@ -49,7 +49,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:cosmic_comics_interior"
+      "src": "3d:cosmic_comics_interior_morning"
     },
     {
       "t": "narrate",
@@ -288,7 +288,7 @@
     },
     {
       "t": "narrate",
-      "text": "By twelve forty-five the shop has had twenty-two customers and the floor is at fifteen people simultaneously — three at the new arrivals shelf, four at the back issues, two at the manga wall, two at the Pokémon section, two at the YA section,",
+      "text": "[shot:establish]By twelve forty-five the shop has had twenty-two customers and the floor is at fifteen people simultaneously — three at the new arrivals shelf, four at the back issues, two at the manga wall, two at the Pokémon section, two at the YA section,",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/051.mp3"
     },
     {

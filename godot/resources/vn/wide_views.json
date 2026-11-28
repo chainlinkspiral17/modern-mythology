@@ -297,6 +297,7 @@
   "copy_shop_wastebasket": "shot_insert_wastebasket__copy_shop_wastebasket: void 1%→6%, sky 9%→50%",
   "cosmic_comics_back_office": "shot_insert_tower: void 5%→11%, sky 27%→50%",
   "cosmic_comics_interior": "shot_insert_tower: void 5%→11%, sky 27%→50%",
+  "cosmic_comics_interior_morning": "shot_insert_tower: void 5%→11%, sky 27%→50%",
   "county_line_station": "shot_closeup_person: void 11%→20%, sky 80%→91%",
   "courthouse_chamber": "shot_insert_quilt: void 0%→0%, sky 73%→100%",
   "crumpled_barn_ext": "the frame: void 0%→0%, sky 38%→50%",

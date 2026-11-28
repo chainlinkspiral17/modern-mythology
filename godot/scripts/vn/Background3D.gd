@@ -1222,6 +1222,36 @@ const CAMERA_PRESETS := {
 	"cosmic_comics_interior": {
 		"scene": "res://scenes/locales/cosmic_comics_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cosmic_comics_interior.glb",
+		# (pass 481, draft 6) the shop runs 16 m now (godot x∈[-5,5], z∈[0,-16],
+		# ceil 2.8, purple walls): the counter at the FRONT east (godot
+		# 2.7..3.7, z -3.2..-5.6), the new-arrivals wall and the indie rack on
+		# the front floor, the back-issue rows, manga wall, YA and Pokemon in
+		# the back half, the office through the N wall at z -16. The notes
+		# below are the 10 x 8 draft's.
+		# Comic-shop back-issue floor 10×8 (godot x∈[-5,5], z∈[0,-8], ceil
+		# 2.8, purple walls). Two long back-issue bins run E-W mid-room
+		# (blender y=2.8 & 5.2 → godot z=-2.8 & -5.2, x∈[-2.5,2.5]),
+		# register counter NE (blender 2.5,6.5 → godot 2.5,-6.5), revolving
+		# spinner rack NW corner, action-figure pegwall E wall. Camera in
+		# the SE quadrant just inside the door looking NW across the bins
+		# toward the spinner: bins mid-frame, register at right, wide FOV.
+		# RE-VANTAGED 2026-09-03 by vantage_obstruction_audit --propose
+		# (user: "another establishing shot that is 90 percent wall").
+		"camera_origin": Vector3(4.50, 1.68, -0.55),
+		"camera_rotation": Vector3(-0.05, 0.785, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"cosmic_comics_interior_morning": {
+		# the shop at ten AM: the painted Galactus laid across the floor in long purple bars
+		"scene": "res://scenes/locales/cosmic_comics_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cosmic_comics_interior.glb",
+		# (pass 481, draft 6) the shop runs 16 m now (godot x∈[-5,5], z∈[0,-16],
+		# ceil 2.8, purple walls): the counter at the FRONT east (godot
+		# 2.7..3.7, z -3.2..-5.6), the new-arrivals wall and the indie rack on
+		# the front floor, the back-issue rows, manga wall, YA and Pokemon in
+		# the back half, the office through the N wall at z -16. The notes
+		# below are the 10 x 8 draft's.
 		# Comic-shop back-issue floor 10×8 (godot x∈[-5,5], z∈[0,-8], ceil
 		# 2.8, purple walls). Two long back-issue bins run E-W mid-room
 		# (blender y=2.8 & 5.2 → godot z=-2.8 & -5.2, x∈[-2.5,2.5]),
@@ -1245,7 +1275,8 @@ const CAMERA_PRESETS := {
 		# the `__cosmic_comics_back_office` ones in the shop scene. Camera
 		# just inside the doorway looking NW across the office: filing
 		# cabinets frame-left, the desk + monitor at the N end.
-		"camera_origin": Vector3(5.10, 1.60, -8.60),
+		# (pass 481) the shop runs 16 m now: the office stands 8 m further back
+		"camera_origin": Vector3(5.10, 1.60, -16.60),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
 		"fov": 60.0,
 		"suppress_input": true,
