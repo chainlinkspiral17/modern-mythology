@@ -77,6 +77,14 @@ PLANS = {
               ("eggs", "butter", "eggs"), ("yogurt", "cheese", "yogurt")),
     "grocery": (("cans", "cans", "jars"), ("cans", "pasta", "cans"), ("cereal", "pasta", "cereal"),
                 ("cereal", "cereal", "pasta"), ("bottles", "jars", "bottles")),
+    # (2026-11-29) one aisle's own goods, for a store that names its aisles
+    # (Centro Foods: "Aisle Seven" canned vegetables, "cereal", "dry pasta",
+    # "canned soup") — bottom shelf first
+    "canned": (("cans", "cans"), ("cans", "cans", "cans"), ("cans", "jars", "cans"), ("cans", "cans"), ("cans", "cans", "jars")),
+    "pasta": (("pasta", "pasta"), ("pasta", "jars", "pasta"), ("pasta", "pasta"), ("jars", "pasta"), ("pasta", "pasta", "jars")),
+    "cereal": (("cereal", "cereal"), ("cereal", "cereal", "cereal"), ("cereal", "cereal"), ("cereal", "cereal"), ("cereal", "cereal")),
+    "sauces": (("jars", "bottles"), ("jars", "jars"), ("bottles", "jars", "bottles"), ("jars", "jars"), ("bottles", "bottles")),
+    "drinks": (("bottles", "bottles"), ("jug", "bottles"), ("bottles", "bottles", "jug"), ("bottles", "bottles"), ("bottles", "bottles")),
 }
 
 
@@ -293,12 +301,17 @@ def stock_gondola(prefix, anchor, *, length, levels, plan="convenience", sides=(
     top = max(levels) + 0.38
     make_box(f"{prefix}_Base", (cx, cy, bz + 0.10), (length, depth, 0.20), base_col)
     make_box(f"{prefix}_Shelving_Spine", (cx, cy, (bz + 0.20 + top) / 2.0), (length, 0.06, top - bz - 0.20), metal)
-    rows = PLANS.get(plan, PLANS["convenience"])
+    # `plan` is one plan for both faces, or a pair (the -1 face's, the +1 face's)
+    if isinstance(plan, (tuple, list)):
+        rows_by = {-1: PLANS.get(plan[0], PLANS["convenience"]), 1: PLANS.get(plan[1], PLANS["convenience"])}
+    else:
+        rows_by = {-1: PLANS.get(plan, PLANS["convenience"]), 1: PLANS.get(plan, PLANS["convenience"])}
     nsec = max(1, int(round(length / 0.50)))
     w = length / nsec
     for sh, z in enumerate(levels):
-        row = rows[min(sh, len(rows) - 1)]
         for sgn in sides:
+            rows = rows_by[1 if sgn > 0 else -1]
+            row = rows[min(sh, len(rows) - 1)]
             front = cy + sgn * half
             make_box(f"{prefix}_Shelf_{sh}_y{sgn:+d}", (cx, cy + sgn * (half + 0.03) / 2.0, z), (length, half - 0.03, 0.03), metal)
             make_box(f"{prefix}_PriceStrip_{sh}_y{sgn:+d}", (cx, front + sgn * 0.003, z), (length, 0.006, 0.04), tag_col)

@@ -14739,7 +14739,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Bakery_Sign",
           "center": [
-            14.87,
+            22.67,
             13.8,
             3.2
           ],
@@ -14779,7 +14779,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Bread_Sign",
           "center": [
-            -14.87,
+            -25.27,
             16.5,
             3.2
           ],
@@ -14900,7 +14900,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Deli_Sign",
           "center": [
-            14.859,
+            22.659,
             9.6,
             3.2
           ],
@@ -15024,7 +15024,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Frozen_Sign",
           "center": [
-            14.87,
+            22.67,
             17.5,
             3.2
           ],
@@ -15105,7 +15105,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Produce_Sign",
           "center": [
-            -10.0,
+            -20.4,
             6.47,
             3.4
           ],
@@ -15187,7 +15187,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Service_Desk_Sign",
           "center": [
-            13.27,
+            21.07,
             3.75,
             3.3
           ],
@@ -24881,7 +24881,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Calendar",
           "center": [
-            14.896,
+            22.696,
             5.4,
             1.7
           ],
@@ -24924,7 +24924,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Office_Corkboard",
           "center": [
-            13.85,
+            21.65,
             0.12,
             4.45
           ],
@@ -24974,7 +24974,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Office_Corkboard",
           "center": [
-            13.4,
+            21.2,
             0.132,
             4.35
           ],
@@ -25016,7 +25016,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Office_Corkboard",
           "center": [
-            14.28,
+            22.08,
             0.132,
             4.35
           ],
@@ -25063,7 +25063,7 @@
           "locale": "centro_grocery_aisle",
           "label": "Office_Monitor",
           "center": [
-            12.9,
+            20.7,
             0.82,
             3.95
           ],

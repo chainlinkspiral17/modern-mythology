@@ -121,7 +121,7 @@
     },
     {
       "t": "narrate",
-      "text": "The fluorescent over Aisle Seven hums.",
+      "text": "[shot:insert fluorescent]The fluorescent over Aisle Seven hums.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/021.mp3"
     },
     {
@@ -310,7 +310,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]In dairy, where the cooler door has been propped open with a milk crate because the lock has been sticking since July and the maintenance ticket has been sitting in the manager's office unread, Doug is restocking the half-gallons.",
+      "text": "[shot:insert cooler]In dairy, where the cooler door has been propped open with a milk crate because the lock has been sticking since July and the maintenance ticket has been sitting in the manager's office unread, Doug is restocking the half-gallons.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/058.mp3"
     },
     {

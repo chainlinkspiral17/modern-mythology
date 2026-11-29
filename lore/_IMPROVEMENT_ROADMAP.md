@@ -3835,6 +3835,47 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-29 · pass 482: Centro Foods has its twelve aisles; Russell's thermometer is in the produce cooler (centro_grocery_aisle draft 7).**
+The most-played set (428 lines, 6 chapters), read by render: the stocked
+aisles held, but the floor was Aisles 5-9 of the "all twelve aisles" Jessa
+walks (ch10) — the rest "implied past the frame edges" — and five lines
+(the hum over Aisle Seven, the stewed tomatoes, dairy, canned soup) played
+on one view down one aisle; "The temperature in the produce cooler is
+thirty-six degrees ... the thermometer Russell mounted inside the cooler
+door" (ch18) framed a dial built on the dairy case's propped door.
+- TWELVE AISLES: 30 → 48 m wide. Four gondolas west (Aisles 1-4), three
+  east (10-12); Aisles 5-9, Aisle Seven's pallet and every frame there
+  unmoved. Each gondola face stocked by the aisle it faces (merch.py:
+  `plan` may be a pair, and new plans canned / pasta / cereal / sauces /
+  drinks): AISLE SEVEN canned vegetables one side ("stewed tomatoes"), dry
+  pasta the other ("Down the aisle, Russell is in dry pasta"); Aisle 4
+  cereal ("BT is in cereal"); Aisle 8 canned soup. The blades read 1-12
+  (two digits for 10-12). Six checkout lanes.
+- The produce side 10.4 m west (the wet wall, five islands — two more
+  across the front of Aisles 1-3 — the scale, the bins under a third run of
+  storefront glass, the wet-floor cone); the deli, bakery, frozen bank,
+  service desk and the manager's office with its stair 7.8 m east; more
+  fluorescent runs and practicals for the new floor; the hero-art signs,
+  calendar and office pictures moved with them.
+- THE PRODUCE COOLER (new): a walk-in through the north wall behind the
+  produce side — the insulated door standing open, the strip curtain, the
+  cases of greens on wire racks under its own light ("He pulls the next
+  case of romaine"; "gone to the back to get the second box from the
+  cooler") — and Russell's dial on the door's inside face, on 36. The
+  dairy door keeps its milk crate.
+- Frames: ch10 n21 "The fluorescent over Aisle Seven hums" looks up at
+  Aisle Seven's strip (the strips are named by aisle now); ch10 n58 "In
+  dairy, where the cooler door has been propped open with a milk crate"
+  frames the door and crate (it was the establish); the thermometer frame
+  at the cooler door.
+- Gates: support 0, prop_overlap 0 (37,417 objects), furniture 0, walkway
+  0, case_access 0, marker aim 0/20, vantage 0, wrong_room 0, hero_art 0.
+NEXT (draft 8): the new aisles carry 2x the primitives (~47 MB GLB) — the
+far aisles' stock as simpler blocks past ~15 m, or the merge pass, before
+the Deck feels it; the reach-in coolers' contents; the bread racks and the
+deli as the text's places (Marisol at the deli case); the dock door and
+receiving seen from the floor; customers' carts at the 6 AM prep.
+
 **2026-11-28 · pass 481: Cosmic Comics runs 16 m, the counter at the front, the keys in the door (cosmic_comics_interior draft 6).**
 The second most-played set (≈400 lines in the shop, ≈260 in its office,
 7 chapters), read by render: dim purple close-ups; "re-alphabetizing the

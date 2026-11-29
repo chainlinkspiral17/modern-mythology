@@ -1128,6 +1128,11 @@ const CAMERA_PRESETS := {
 	"centro_grocery_aisle": {
 		"scene": "res://scenes/locales/centro_grocery_aisle.tscn",
 		"requires_glb": "res://assets/3d/locales/centro_grocery_aisle.glb",
+		# (pass 482, draft 7) TWELVE AISLES: 48 m wide now (godot x -25.4..22.8);
+		# Aisles 1-4 west and 10-12 east of the old floor, the produce side
+		# 10.4 m west, the deli/bakery/frozen/service desk/office 7.8 m east,
+		# the produce walk-in through the north wall behind produce. This lens
+		# and Aisles 5-9 did not move.
 		# Centro Foods' sales floor at supermarket scale (2026-10-07: was a
 		# 10 x 8 m box). 30 x 22 m under a 5.4 m structure: checkouts and the
 		# service desk at the front, produce and its wet wall west, six
