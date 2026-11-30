@@ -949,7 +949,7 @@
     },
     {
       "t": "narrate",
-      "text": "It picks up, on its preset stations, the New Auburn AM news loop, the Tejano station out of San Antonio, and — on a frequency that should not, by any FCC allocation, exist — a faint patient hum on what the dial reads as approximately 1776 kHz, between two assigned bands.",
+      "text": "[shot:insert radio]It picks up, on its preset stations, the New Auburn AM news loop, the Tejano station out of San Antonio, and — on a frequency that should not, by any FCC allocation, exist — a faint patient hum on what the dial reads as approximately 1776 kHz, between two assigned bands.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/171.ogg"
     },
     {
@@ -969,7 +969,7 @@
     },
     {
       "t": "narrate",
-      "text": "The hum hums.",
+      "text": "[shot:insert radio]The hum hums.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/175.mp3"
     },
     {

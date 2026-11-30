@@ -3835,6 +3835,42 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-30 · pass 485: the preserves, the kettle, Linda's radio (three lines that framed the wrong thing, read by render).**
+Batch v485a (twelve more opening frames: the New Orleans apartment,
+Elicia's, Bianca's kitchen, the Kwik Stop, Grandmother's kitchen, the
+Altima at night, the Henderson supper, Room 318, the courtroom, the Board
+Lords bread night, Hans's breakfast, the bowls): the sets held; three
+places did not show what the line says.
+- vol7 ch15_bread n9 "a jar of plum preserves Greta had put up in '49 ...
+  small dishes of honey from a hive ... in Yachats" held the loaf insert.
+  The jar was one translucent 8-sided column a centimetre off the table
+  and there was no honey. hans_bakery_back_kitchen: a shouldered jar on
+  the table (plum through the glass, a paper label in Greta's hand, a
+  gingham cap tied with string), its spoon on a saucer, two earthenware
+  dishes of honey with wooden spoons either side of the basket (all
+  __hans_bakery_breakfast); [shot:insert preserves] with a marker for
+  that preset.
+- vol6 ch23_sleep n10/n11 (the flag-alternate kettle lines: "on the
+  clean burner where Jesse left it Thursday night" / "cold, on the burner
+  nobody uses") held the table insert: [shot:insert kettle] on both; the
+  kettle marker was henderson_kitchen-only, so a twin for
+  henderson_kitchen_supper.
+- vol6 ch8_courthouse n172 "It picks up, on its preset stations ... what
+  the dial reads as approximately 1776 kHz" — Room 318 had no radio and no
+  bedside cabinet; the frame was the window. hospital_room: a bedside
+  locker at the bed's head (E side) and the hospital radio on it (ivory
+  case, grille, the lit dial with its needle past the top of the AM band,
+  two knobs, the handle), its cord down the locker's back to a new N-wall
+  outlet; the call-button cord rerouted down the gap between bed and
+  locker. [shot:insert radio] on n172 and on n176 "The hum hums."
+  (A [shot:closeup linda] on n173 was tried and dropped: no portrait is up
+  there, so it framed an empty pillow; the radio holds instead.)
+NEXT: the courtroom from the gallery reads dark in its lower half (the
+pews and the green wainscot go to black under the bright yellow upper
+wall) — a fill by the lighting playbook, not a brighter grade; the
+cabin at three in the morning near-black round the crow; the held
+portrait across a bg change (John, vol5 ch20) wants a director rule.
+
 **2026-11-30 · pass 484: five lines that framed the wrong thing (read by render across the next twelve most-played sets).**
 One opening frame each from twelve more of the most-played sets (Natalie's
 night, the New Orleans office, the Centro break room, the Miller back porch

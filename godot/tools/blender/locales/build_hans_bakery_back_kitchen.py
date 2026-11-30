@@ -435,7 +435,42 @@ def build_communal_table():
     make_rot_box("Loaf_White_Slice_0__hans_bakery_breakfast", (bdx + 0.10, bdy - 0.06, top + 0.006), (0.100, 0.095, 0.012), white_crumb, yaw=-0.30)
     make_rot_box("Bread_Knife_Blade__hans_bakery_breakfast", (bdx + 0.02, bdy - 0.095, top + 0.002), (0.20, 0.022, 0.003), (0.80, 0.80, 0.82, 1.0), yaw=0.05)
     make_rot_box("Bread_Knife_Handle__hans_bakery_breakfast", (bdx + 0.165, bdy - 0.088, top + 0.008), (0.10, 0.024, 0.016), (0.22, 0.16, 0.12, 1.0), yaw=0.05)
-    make_cyl("Preserve_Jar__hans_bakery_breakfast", (0.28, 2.45, 0.85), 0.045, 0.12, (0.48, 0.22, 0.30, 0.9), segments=8)
+    # (pass 485) "a jar of plum preserves Greta had put up in '49 ... small
+    # dishes of honey from a hive Hans's son-in-law's brother kept in
+    # Yachats" (ch15_bread n9). The jar was one translucent 8-sided column a
+    # centimetre off the table and the honey was not on it, so the line
+    # framed the loaves. Now a shouldered jar on the table (dark plum
+    # through the glass, a paper label in Greta's hand, a gingham cap tied
+    # with string), its spoon on a saucer, and two shallow earthenware
+    # dishes of honey, one at each side of the basket.
+    plum, plum_hi = (0.40, 0.10, 0.22, 1.0), (0.56, 0.18, 0.30, 1.0)
+    jx, jy, jz = 0.26, 2.47, 0.78
+    make_lathe("Preserve_Jar__hans_bakery_breakfast", (jx, jy, jz),
+               [(0.040, 0.0), (0.046, 0.008), (0.047, 0.070), (0.042, 0.092), (0.034, 0.102), (0.034, 0.112), (0.0, 0.112)],
+               plum, segments=12)
+    make_cyl("Preserve_Jar_Glint__hans_bakery_breakfast", (jx - 0.020, jy - 0.040, jz + 0.050), 0.004, 0.050, plum_hi, segments=4)
+    make_cyl("Preserve_Jar_Label__hans_bakery_breakfast", (jx, jy, jz + 0.042), 0.0475, 0.034, (0.90, 0.86, 0.74, 1.0), segments=12)
+    # Greta's hand on the label, on the face toward the room's long side
+    # (tangent to the band, so the strokes do not stand off the curve)
+    import math as _m
+    lt = -0.74
+    for ln, (lw, lz) in (("Ink", (0.026, 0.046)), ("Year", (0.014, 0.035))):
+        make_rot_box(f"Preserve_Jar_Label_{ln}__hans_bakery_breakfast", (jx + 0.0478 * _m.cos(lt), jy + 0.0478 * _m.sin(lt), jz + lz),
+                     (lw, 0.001, 0.004), (0.24, 0.20, 0.26, 1.0), yaw=lt + _m.pi / 2.0)
+    make_cyl("Preserve_Jar_Cap__hans_bakery_breakfast", (jx, jy, jz + 0.115), 0.050, 0.008, (0.72, 0.22, 0.20, 1.0), segments=12)
+    make_cyl("Preserve_Jar_Cap_Skirt__hans_bakery_breakfast", (jx, jy, jz + 0.102), 0.044, 0.016, (0.86, 0.82, 0.78, 1.0), segments=12)
+    make_cyl("Preserve_Jar_String__hans_bakery_breakfast", (jx, jy, jz + 0.100), 0.0452, 0.004, (0.86, 0.80, 0.66, 1.0), segments=12)
+    make_cyl("Preserve_Saucer__hans_bakery_breakfast", (jx + 0.085, jy - 0.090, jz + 0.005), 0.050, 0.010, (0.90, 0.88, 0.82, 1.0), segments=12)
+    make_rot_box("Preserve_Spoon__hans_bakery_breakfast", (jx + 0.085, jy - 0.090, jz + 0.0115), (0.095, 0.012, 0.003), (0.78, 0.78, 0.80, 1.0), yaw=0.6)
+    make_rot_box("Preserve_Spoon_Smear__hans_bakery_breakfast", (jx + 0.064, jy - 0.105, jz + 0.0135), (0.022, 0.016, 0.002), plum, yaw=0.6)
+    honey, ware = (0.86, 0.54, 0.12, 1.0), (0.82, 0.76, 0.62, 1.0)
+    for hi, (hx, hy) in enumerate(((0.20, 2.66), (-0.24, 1.86))):
+        make_lathe(f"Honey_Dish_{hi}__hans_bakery_breakfast", (hx, hy, jz),
+                   [(0.034, 0.0), (0.040, 0.004), (0.056, 0.022), (0.058, 0.026), (0.0, 0.026)], ware, segments=12)
+        make_cyl(f"Honey_Dish_{hi}_Rim__hans_bakery_breakfast", (hx, hy, jz + 0.0255), 0.0585, 0.003, (0.36, 0.44, 0.52, 1.0), segments=12)
+        make_cyl(f"Honey_{hi}__hans_bakery_breakfast", (hx, hy, jz + 0.0270), 0.049, 0.002, honey, segments=12)
+        make_rot_box(f"Honey_{hi}_Spoon__hans_bakery_breakfast", (hx + 0.030, hy + 0.012, jz + 0.031), (0.090, 0.011, 0.003),
+                     (0.66, 0.50, 0.30, 1.0), yaw=0.35 + hi * 1.4)
     make_box("Butter_Dish__hans_bakery_breakfast", (-0.28, 2.45, 0.80), (0.16, 0.10, 0.06), (0.90, 0.88, 0.80, 1.0))
     make_box("Butter_Pat__hans_bakery_breakfast", (-0.28, 2.45, 0.83 + 0.013), (0.075, 0.050, 0.028), (0.96, 0.86, 0.48, 1.0))
 

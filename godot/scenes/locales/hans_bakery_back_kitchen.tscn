@@ -671,6 +671,11 @@ position = Vector3(0.634, 1.052, -2.825)
 rotation = Vector3(-0.2618, 0.9273, 0.0)
 metadata/fov = 35.0
 
+[node name="shot_insert_preserves__hans_bakery_breakfast" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.800, 1.140, -3.180)
+rotation = Vector3(-0.3940, 0.7950, 0.0)
+metadata/fov = 38.0
+
 ; (view_twin) hans_bakery_back_kitchen's frame in hans_bakery_breakfast
 [node name="shot_insert_sill__hans_bakery_breakfast" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.900, 1.500, -4.600)

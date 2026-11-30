@@ -84,6 +84,32 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-11-30 · a builder's literal is not the world position; a cord is a box to the gate (pass 485)
+
+**What happened.** Three lines framed the wrong thing (the preserves, the
+kettle, Linda's radio); building the props was quick. The cameras were
+not. Hans's table props are written at the old 5 x 5 plan's literals and
+moved by `shifted()` (SH_TABLE = (0, 1.2)), so a marker placed from the
+builder's (0.26, 2.47) looked at an empty stretch 1.2 m short of the jar;
+marker_aim_audit caught it ("36° off, 1.6 m"). In Room 318 the new radio
+lens sat inside the call-button cord's bounding box — the obstruction gate
+reads a tube as its box, so one long diagonal cord blocked every lens on
+that side of the bed though it crossed none of them. And a closeup cued on
+Linda where no portrait is up framed an empty pillow.
+
+**The rules.**
+- Before placing a camera from builder numbers, grep the builder for
+  `shifted(` / `SH_` and add the region's shift. Then let the aim audit
+  confirm; `marker_reaim.py --tight <locale>` re-aims OTHER markers in the
+  room too — restore the ones you did not mean to move (`git diff`).
+- Route cords and cables along edges (down a gap, up a wall) rather than
+  across a volume: shorter boxes, and the frame reads cleaner anyway.
+- A per-preset marker (`shot_insert_kettle__henderson_kitchen`) serves only
+  that preset; a twin view (`henderson_kitchen_supper`) needs its own.
+- `[shot:closeup <name>]` only where that character's portrait is up; with
+  nobody shown, hold the object that carries the moment (the radio).
+- Flag-alternate lines (`when_flag` / `when_not_flag`) both need the cue.
+
 ### 2026-11-28 · a re-layout moves everything that points at the moved thing (pass 480)
 
 **What happened.** The school field gained its track, which pushed the
