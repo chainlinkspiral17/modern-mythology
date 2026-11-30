@@ -807,6 +807,14 @@ position = Vector3(0.500, 1.500, 2.300)
 rotation = Vector3(-0.1936, 0.2196, 0)
 metadata/fov = 55.0
 
+; (pass 486) "The light from the cabin's south window threw a square of yellow
+; onto the porch boards" (ch13_marina n80): from the yard, over the rail and
+; under the eave, to the west window and its spill on the deck
+[node name="shot_insert_window__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.450, 1.500, 1.500)
+rotation = Vector3(0.0300, 0.3030, 0.0)
+metadata/fov = 52.0
+
 [node name="shot_closeup_person__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)

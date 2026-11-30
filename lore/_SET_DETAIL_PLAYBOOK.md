@@ -84,6 +84,32 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-11-30 · read the WIDE frames for the world's edge, and check the resume before blaming the director (pass 486)
+
+**What happened.** Three sets showed an empty plain and the horizon from
+inside: Cafe Olimpico past the end of the facade across the street, the
+Montreal flat through its own front doorway (a 2 m opening onto nothing)
+and past the ends of a 7 m alley wall. Each was built for the one frame
+someone looked through when it was made; a closeup or a new establish from
+another corner looked past the edge. And a portrait from New Orleans stood
+in the Roberts bungalow: not a director problem, the resume walk.
+
+**The rules.**
+- Every opening in a set's shell leads somewhere: a doorway gets the room
+  or hall behind it (with its far wall closed by a door), a window gets a
+  view that runs past every lens that can see through it — size street
+  rows and alley walls from the widest angle in the room, not the main
+  camera (72 m of street, a 26 m alley wall).
+- A line about light needs the light: if the text says "a shaft of
+  late-morning sunlight", the set is lit for late morning (a shadowed spot
+  through the window, so the mullions draw the shaft on what it hits), not
+  the mood the set was first built in.
+- Things the text names that are tiny (dust motes) must be big enough to
+  reach a pixel at the insert's distance.
+- When a frame shows someone who should not be there, render it from a
+  resume AND play to it before changing the scene: VnLineShot frames go
+  through the save-resume walk, which can differ from play.
+
 ### 2026-11-30 · a builder's literal is not the world position; a cord is a box to the gate (pass 485)
 
 **What happened.** Three lines framed the wrong thing (the preserves, the

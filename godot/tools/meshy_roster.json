@@ -57664,7 +57664,8 @@
             "Window_E_Glass"
           ],
           "not_presets": [
-            "roberts_kitchen"
+            "roberts_kitchen",
+            "roberts_kitchen_ch20"
           ]
         }
       ]

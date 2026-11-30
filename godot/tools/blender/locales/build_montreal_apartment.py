@@ -214,9 +214,17 @@ def build_hero_props():
     make_box("Dish_Rack", (2.35, 4.75, 1.005), (0.30, 0.26, 0.05), (0.60, 0.62, 0.63, 1.0))
     # THE ALLEY beyond the N window: opposite brick, moss, the
     # graffiti-scarred drainpipe, recycling bins
-    make_box("Alley_Brick", (0.0, 7.4, 1.8), (7.0, 0.2, 3.6), (0.42, 0.30, 0.26, 1.0))
+    # (pass 486) the building across the alley runs past every frame and
+    # rises three storeys: at 7 m wide and 3.6 m tall the side views out of
+    # the window ran off its ends onto an empty plain.
+    make_box("Alley_Brick", (0.0, 7.4, 4.5), (26.0, 0.2, 9.0), (0.42, 0.30, 0.26, 1.0))
+    for r, wz in enumerate((4.4, 7.2)):
+        for c in range(6):
+            make_box(f"Alley_Brick_Win_{r}_{c}", (-7.0 + c * 3.0, 7.29, wz), (0.90, 0.02, 1.30), (0.24, 0.28, 0.32, 1.0))
+            make_box(f"Alley_Brick_Win_{r}_{c}_Sill", (-7.0 + c * 3.0, 7.27, wz - 0.70), (1.04, 0.06, 0.06), (0.66, 0.62, 0.56, 1.0))
+    make_box("Alley_Ground", (0.0, 6.25, -0.02), (26.0, 2.1, 0.04), (0.40, 0.39, 0.37, 1.0))
     make_box("Alley_Moss", (-1.2, 7.28, 0.9), (1.6, 0.03, 1.2), (0.30, 0.40, 0.26, 1.0))
-    make_cyl("Alley_Drainpipe", (1.4, 7.25, 1.8), 0.06, 3.6, (0.36, 0.38, 0.40, 1.0), segments=8)
+    make_cyl("Alley_Drainpipe", (1.4, 7.25, 4.5), 0.06, 9.0, (0.36, 0.38, 0.40, 1.0), segments=8)
     make_box("Drainpipe_Graffiti", (1.33, 7.20, 1.3), (0.02, 0.03, 0.35), (0.72, 0.32, 0.52, 1.0))
     for bi, bx in enumerate((-0.8, 0.2)):
         make_box(f"Alley_Bin_{bi}", (bx, 6.6, 0.55), (0.55, 0.5, 1.1), (0.26, 0.40, 0.52, 1.0))
@@ -298,7 +306,7 @@ def build_hero_props_2026_09():
             (0.15, 4.40, 1.55), (-0.20, 4.20, 1.35), (0.05, 4.00, 1.70),
             (0.30, 4.30, 1.20), (-0.10, 4.50, 1.05), (0.20, 4.10, 0.90),
             (-0.30, 4.35, 1.50))):
-        make_cyl(f"Dust_Mote_{mi}", (mx2, my2, mz2), 0.006, 0.006,
+        make_cyl(f"Dust_Mote_{mi}", (mx2, my2, mz2), 0.010, 0.008,   # (pass 486) 2 cm across: at 6 mm they were not in the frame at all (under 1 cm tall: a mote, not a prop, to the float gate)
                  (0.96, 0.92, 0.80, 0.75), segments=6)
 
 
@@ -421,6 +429,47 @@ def build_archive_of_selves_2026_10():
 LIVING_ZONE = [(-1.70, 0.60, 0.40, 2.85, 0.0, 0.45)]
 
 
+def build_entry_hall_2026_11():
+    """THE ENTRY HALL (pass 486). The S wall's 2 m doorway (x -1..1) opened
+    onto nothing: the establishing frame looked through it at a flat plain
+    and the sky. A Mile End flat's front room opens onto its hall: 3 m of
+    it, the planks running on, the plaster walls, the ceiling, a flush
+    light; at its end the flat's own front door (panelled, the deadbolt,
+    the peephole, a chain) with John's coat and scarf on the hooks beside
+    it, his boots on a tray, a runner down the middle. Built outside the
+    living zone: it does not move with the sofa."""
+    wood_dk = (0.30, 0.20, 0.12, 1.0)
+    make_floor("Hall_Floor", (0.0, -1.75, 0.0), size_x=2.2, size_y=3.1, palette={"vinyl": COL_FLOOR, "seam": COL_SEAM}, style="plank")
+    make_wall("Hall_Wall_W", (-1.10, -1.65, 0), length=3.1, height=CEIL, axis='Y', palette=PAL, baseboard_face_sign=+1)
+    make_wall("Hall_Wall_E", (+1.10, -1.65, 0), length=3.1, height=CEIL, axis='Y', palette=PAL, baseboard_face_sign=-1)
+    make_wall("Hall_Wall_S", (0.0, -3.30, 0), length=2.4, height=CEIL, axis='X', palette=PAL, baseboard_face_sign=+1)
+    make_ceiling("Hall_Ceil", (0.0, -1.75, CEIL), size_x=2.2, size_y=3.1, with_grid=False)
+    make_cyl("Hall_Light_Base", (0.0, -1.70, CEIL - 0.02), 0.16, 0.03, (0.80, 0.78, 0.72, 1.0), segments=12)
+    make_cyl("Hall_Light_Dome", (0.0, -1.70, CEIL - 0.07), 0.13, 0.08, (0.98, 0.94, 0.84, 1.0), segments=12)
+    # the front door, on the hall's end wall (face y -3.20)
+    fy = -3.20
+    make_box("Hall_Door", (0.0, fy + 0.03, 1.03), (0.90, 0.05, 2.05), (0.46, 0.32, 0.22, 1.0))
+    for pi, (pz, ph) in enumerate(((0.55, 0.70), (1.50, 0.80))):
+        make_box(f"Hall_Door_Panel_{pi}", (0.0, fy + 0.058, pz), (0.62, 0.006, ph), (0.40, 0.27, 0.18, 1.0))
+    for sgn in (-1, 1):
+        make_box(f"Hall_Door_Casing_{'W' if sgn < 0 else 'E'}", (sgn * 0.50, fy + 0.02, 1.06), (0.08, 0.04, 2.12), wood_dk)
+    make_box("Hall_Door_Casing_Head", (0.0, fy + 0.02, 2.14), (1.08, 0.04, 0.08), wood_dk)
+    make_cyl("Hall_Door_Knob", (0.34, fy + 0.075, 1.00), 0.028, 0.04, (0.72, 0.64, 0.42, 1.0), axis='Y', segments=10)
+    make_box("Hall_Door_Deadbolt", (0.34, fy + 0.060, 1.22), (0.06, 0.012, 0.08), (0.72, 0.64, 0.42, 1.0))
+    make_cyl("Hall_Door_Peephole", (0.0, fy + 0.060, 1.55), 0.012, 0.012, (0.72, 0.64, 0.42, 1.0), axis='Y', segments=8)
+    make_box("Hall_Door_Chain_Track", (0.30, fy + 0.058, 1.38), (0.10, 0.008, 0.02), (0.72, 0.64, 0.42, 1.0))
+    # the hooks beside it on the W wall, his coat and a scarf; boots on a tray
+    make_box("Hall_Hook_Rail", (-0.99, -2.70, 1.70), (0.02, 0.60, 0.08), wood_dk)
+    for hi, hy in enumerate((-2.90, -2.70, -2.50)):
+        make_box(f"Hall_Hook_{hi}", (-0.96, hy, 1.70), (0.05, 0.02, 0.02), (0.30, 0.30, 0.32, 1.0))
+    make_box("Hall_Coat", (-0.90, -2.90, 1.22), (0.16, 0.46, 0.92), (0.26, 0.28, 0.30, 1.0))
+    make_box("Hall_Scarf", (-0.95, -2.50, 1.38), (0.05, 0.14, 0.62), (0.62, 0.20, 0.18, 1.0))
+    make_box("Hall_Boot_Tray", (-0.70, -2.85, 0.01), (0.36, 0.56, 0.02), (0.18, 0.18, 0.20, 1.0))
+    make_box("Hall_Boot_L", (-0.76, -2.92, 0.13), (0.11, 0.28, 0.22), (0.20, 0.16, 0.12, 1.0))
+    make_box("Hall_Boot_R", (-0.62, -2.78, 0.13), (0.11, 0.28, 0.22), (0.20, 0.16, 0.12, 1.0))
+    make_box("Hall_Runner", (0.0, -1.60, 0.006), (0.80, 2.40, 0.008), (0.44, 0.22, 0.20, 1.0))
+
+
 def main():
     from _props.plan import zoned
     clear_scene(); build_shell()
@@ -431,6 +480,7 @@ def main():
         build_use_states_d4()
         build_hero_props_2026_09()
         build_archive_of_selves_2026_10()
+    build_entry_hall_2026_11()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../assets/3d/locales/montreal_apartment.glb"))
     print(f"\n[build_montreal_apartment] exporting to {out}")
     export_glb(out)

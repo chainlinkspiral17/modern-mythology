@@ -657,6 +657,37 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"roberts_kitchen_ch20": {
+		# (pass 486) the Roberts kitchen in the earthquake, vol5 ch20: the tomato seedlings on the east sill ("The tomato seedlings shed their leaves in a single small gasp", n204), parts tagged __roberts_kitchen_ch20
+		"scene": "res://scenes/locales/roberts_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/roberts_kitchen.glb",
+		# SURVEYED: the old yaw-180 vantage faced the SOUTH wall from
+		# 1.5m (comment said north; rotation said south). Now from
+		# the SE open floor looking NW across the island to the sink
+		# corner (faucet blender (-2.0,5.4)) — the Lovers chapter's
+		# whole geography (sink, island, doorway) in one wide.
+		# RE-VANTAGED 2026-10-02 (the Deck: "direction still isn't strong
+		# at all, vol 5. camera and director attention not where they
+		# should be"): from just inside the FRONT DOOR looking north
+		# across the island to the sink, where Philip is under it with
+		# the faucet — the coffee pots and the returned casserole on the
+		# island, the dish rack and the open cabinet behind, the loom in
+		# the west corner, the east window at the frame's right. The
+		# 09-03 vantage from the SE corner put all of it out of frame.
+		# (2026-10-21) THE HOUSE GREW: 11×7.2 (godot x∈[-5.5,5.5], z∈[0,-7.2]),
+		# re-planned by zones (plan.zoned) — the living room 1.5 m W, the
+		# dining room 1.5 m E, the kitchen run 1.2 m N, the island 0.6 m N;
+		# the foyer and this vantage stay. The island no longer fills the lens.
+		# (2026-10-29, vol 5 pass) from the front door the lens looked down the
+		# island's long axis through the foyer's cased opening: the header,
+		# a post and the island's end filled the near frame. From the SE of
+		# the kitchen it looks NW across the island (a stool at its side) to
+		# the sink under the window, the hood, the uppers and the fridge.
+		"camera_origin": Vector3(2.80, 1.62, -2.10),
+		"camera_rotation": Vector3(-0.09, 0.798, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	# ── VOL 5 — Empress — Natalie's San Francisco apartment ──────
 	"natalie_apartment": {
 		"scene": "res://scenes/locales/natalie_apartment.tscn",

@@ -3835,6 +3835,81 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-30 · pass 486: a resume that kept the last room's cast; eight lines and three set edges (read by render across twelve more sets).**
+Batch v486a (Cafe Olimpico, the cabin porch at night, the Daily Grind, the
+Roberts bungalow, Board Lords late, Sam's bedroom, Diego's cell, the Miller
+kitchen, the Pit Stop kitchen, the hospice, Montreal, Lena's night).
+- ENGINE: the save-resume fast-forward (GameEngine._fast_forward_to)
+  replayed every `show` from the top and never cleared on a change of
+  place; in play _do_bg clears the cast when the place changes. A resumed
+  save (and every VnLineShot frame) past a place change carried the last
+  room's portraits into the next — vol5 ch20 n204 opened the Roberts
+  bungalow with Antonio from New Orleans in it (pass 484's "John still up
+  at n117" was the same bug, not a director rule). The walk now clears the
+  cast at each change of place (bg nodes and inline [view:] lines), as
+  play does.
+- vol5 ch20 n204 "The tomato seedlings shed their leaves": no seedlings.
+  A seed flat on the foyer bench by the front door (Mackenzie's gloves
+  and trowel are on the mat), two pots still in leaf, two bare with the
+  leaves down; tagged to a new twin view roberts_kitchen_ch20 (view_twin)
+  so ch6 and ch21 do not have them. [shot:insert seedlings].
+- vol6 ch15_home n17 "Bianca is at the back porch with the wicker chair"
+  held the table: [shot:insert porch], from beside the back door down
+  through its glass to the wicker chair (the builder had made the pane
+  clear for this line on 11-10; no camera looked through it). The pane is
+  named Back_Door_Glass so the gates see through it as the render does.
+- vol6 ch0_prelude n18 "She lies on her back. The ceiling fan turns." cued
+  closeup sam — her desk frame (the doors): [shot:insert fan].
+- vol6 ch9_room n12 "one fluorescent overhead, set behind a wire cage":
+  [shot:insert bulb] (it was on n13).
+- vol7 ch16_aud n101 "At three forty-five Wren came in." held the bearings
+  insert: [shot:establish] (n104's door insert is her entrance).
+- vol7 ch13_marina n80 "The light from the cabin's south window threw a
+  square of yellow onto the porch boards" opened on the cabin front from
+  the turnaround, the boards under the reading box: [shot:insert window]
+  — a new porch frame in front of the lit west window.
+- CAFE OLIMPICO: John's back-corner closeup looked south-east past the end
+  of the one 26 m facade across Saint-Viateur onto an empty plain. The
+  street runs 120 m. The 26 m straight across stays the Hero Studio
+  picture's (cafe_olimpico_out_facade, generated 10-14; its stand-in
+  Out_Facade unchanged); from its ends the far side runs on as Mile End
+  walk-ups (brick in five colours, shopfronts and awnings, two or three
+  storeys of windows, cornices, the outside iron stairs to second-storey
+  balconies on every other house; the first east of the picture is the
+  bagel shop, "The bagel shop across the street began its lunch rush",
+  its window warm), the far curb and sidewalk; neighbours on the cafe's
+  own side; the cafe's own upper storeys; across a lane to the west, the
+  next building's side wall fills the W windows. The parked car moved to
+  the curb (the narrower street put it in the travel lane).
+- MONTREAL (Temperance): the room was lit as a snowy winter flat, which
+  the text never says; "the shaft of late-morning Montreal sunlight
+  slicing through his apartment window" is the chapter's first image. A
+  warm shadowed spot comes over the alley wall through the window's upper
+  half (the mullions and the radiator fins cut it); the key is daylight.
+  The dust insert moved to the kitchen side, across the shaft; the motes
+  are 2 cm (at 6 mm they did not reach a pixel). The S doorway opened on
+  nothing (the establishing frame saw a plain and the sky): an entry hall
+  behind it with the flat's front door, hooks with his coat and scarf,
+  boots, a runner and a flush light. The building across the alley is 26 m
+  wide and three storeys (7 x 3.6 m let the side views run off its ends).
+Found on the way: vol7_ch6_cale, ch6_sunday, ch7_bridge, ch7_night and
+ch7_six_oclock are not in index.json (the chapter was split into the
+ch8_* scenes); they are unreachable drafts, still counted by line tallies.
+NEXT: the courtroom's lower half (pews, wainscot) dark under the bright
+upper wall; Saint-Viateur's far sidewalk trees, parked cars and a cross
+street; the Miller porch frame shows more door than porch (a wider lens
+from further back, or the door open in ch15); the cabin at three in the
+morning; the resume also ignores the cast's idle step-out (six lines
+unnamed) — a long resume can show someone play would have let go.
+PERF NOTE: cabin_interior draws 10,094 calls in its worst view against a
+cap of 10,103 (baseline 8,786): the growth predates this pass (one marker
+here), but the next cabin prop pass will trip the gate. Merge or FAR-block
+before adding.
+SUITE NOTE: VnMenuFlowProbe --main fails on a fresh user profile (a new
+container): the title theme's one-time "unlocked" card covers the menu
+buttons. A second run passes. The probe should mark music:title_theme seen
+(or dismiss the card) before it clicks.
+
 **2026-11-30 · pass 485: the preserves, the kettle, Linda's radio (three lines that framed the wrong thing, read by render).**
 Batch v485a (twelve more opening frames: the New Orleans apartment,
 Elicia's, Bianca's kitchen, the Kwik Stop, Grandmother's kitchen, the

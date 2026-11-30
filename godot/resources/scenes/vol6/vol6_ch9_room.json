@@ -66,7 +66,7 @@
     },
     {
       "t": "narrate",
-      "text": "The room has one fluorescent overhead, set behind a wire cage. The cage is, he thinks, less to protect the bulb than to protect the room from him.",
+      "text": "[shot:insert bulb]The room has one fluorescent overhead, set behind a wire cage. The cage is, he thinks, less to protect the bulb than to protect the room from him.",
       "voice": "assets/audio/voice/vol6_ch9_room/012.mp3"
     },
     {

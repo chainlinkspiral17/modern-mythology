@@ -464,3 +464,15 @@ metadata/fov = 50.0
 position = Vector3(0.000, 1.600, 1.000)
 rotation = Vector3(-0.0907, -3.1416, 0.0)
 metadata/fov = 45.0
+
+; (view_twin) roberts_kitchen's frame in roberts_kitchen_ch20
+[node name="shot_closeup_doug__roberts_kitchen_ch20" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.000, 1.600, 1.000)
+rotation = Vector3(-0.0907, -3.1416, 0.0)
+metadata/fov = 45.0
+
+; (pass 486) the tomato seedlings by the front door, ch20 n204
+[node name="shot_insert_seedlings__roberts_kitchen_ch20" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.200, 1.450, -1.750)
+rotation = Vector3(-0.6500, -2.3060, 0.0)
+metadata/fov = 40.0

@@ -1043,7 +1043,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:roberts_kitchen"
+      "src": "3d:roberts_kitchen_ch20"
     },
     {
       "t": "narrate",
@@ -1052,7 +1052,7 @@
     },
     {
       "t": "narrate",
-      "text": "The tomato seedlings shed their leaves in a single small gasp.",
+      "text": "[shot:insert seedlings]The tomato seedlings shed their leaves in a single small gasp.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/190.ogg"
     },
     {

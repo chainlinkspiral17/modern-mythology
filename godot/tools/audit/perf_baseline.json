@@ -49,6 +49,11 @@
   "prims": 350408,
   "objects": 6396
  },
+ "cafe_olimpico": {
+  "draw": 140,
+  "prims": 45496,
+  "objects": 310
+ },
  "caldwell_porch_night": {
   "draw": 226,
   "prims": 102200,
@@ -310,9 +315,9 @@
   "objects": 294
  },
  "miller_kitchen": {
-  "draw": 88,
-  "prims": 33980,
-  "objects": 106
+  "draw": 116,
+  "prims": 40804,
+  "objects": 286
  },
  "miller_office": {
   "draw": 76,
@@ -325,9 +330,9 @@
   "objects": 114
  },
  "montreal_apartment": {
-  "draw": 28,
-  "prims": 43120,
-  "objects": 46
+  "draw": 411,
+  "prims": 29648,
+  "objects": 934
  },
  "natalie_apartment": {
   "draw": 186,
@@ -418,6 +423,11 @@
   "draw": 161,
   "prims": 206950,
   "objects": 1001
+ },
+ "roberts_kitchen": {
+  "draw": 90,
+  "prims": 60908,
+  "objects": 260
  },
  "safehouse_bedroom": {
   "draw": 64,

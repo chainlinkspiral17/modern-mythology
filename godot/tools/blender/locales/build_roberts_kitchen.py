@@ -22,7 +22,7 @@ Run:
 Output:
     godot/assets/3d/locales/roberts_kitchen.glb
 """
-import os, sys
+import math, os, sys
 _BLENDER_TOOLS = os.path.normpath(
     os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BLENDER_TOOLS not in sys.path:
@@ -30,7 +30,7 @@ if _BLENDER_TOOLS not in sys.path:
 
 from _props.furniture import make_table, make_chair, make_bench, make_lamp, make_pendant
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box, make_dome, make_taper_cyl, make_lathe
+from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box, make_dome, make_taper_cyl, make_lathe, make_rot_box
 from _props.structure import (
     make_floor, make_wall, make_wall_with_openings, make_ceiling, make_window,
     make_crown_molding, make_door_hinges,
@@ -326,6 +326,31 @@ def build_hero_props():
         make_cyl(f"Sill_Radio_Knob_{i}", (ROOM_W/2.0-0.275, oy, 1.00), 0.012, 0.012, (0.16, 0.16, 0.18, 1.0), segments=8, axis='X')
     make_cyl("Sill_Radio_Aerial", (ROOM_W/2.0-0.16, 3.20, 1.30), 0.003, 0.34, P.METAL_STEEL, segments=5)
     make_cyl("Sill_Driftwood", (ROOM_W/2.0-0.20, 3.95, 1.00), 0.05, 0.30, (0.62, 0.55, 0.44, 1.0), segments=7, axis='Y')
+    # (pass 486) THE TOMATO SEEDLINGS, ch20 only (__roberts_kitchen_ch20): "The
+    # tomato seedlings shed their leaves in a single small gasp" (n204). A
+    # seed flat set down on the foyer bench by the front door, where her
+    # garden gloves and trowel are (build_proof_of_life: "Mackenzie's garden
+    # came in with her"), four peat pots, the stems; two still in leaf, the
+    # other two bare, their leaves down on the soil and the tray.
+    sx, sy, sz = 1.03, 1.00, 0.495
+    T = "__roberts_kitchen_ch20"
+    leaf = (0.36, 0.56, 0.26, 1.0)
+    make_box(f"Seedlings_Tray{T}", (sx, sy, sz + 0.010), (0.13, 0.48, 0.020), (0.20, 0.20, 0.22, 1.0))
+    for wi, wy in enumerate((-0.235, 0.235)):
+        make_box(f"Seedlings_Tray_End_{wi}{T}", (sx, sy + wy, sz + 0.030), (0.13, 0.010, 0.040), (0.20, 0.20, 0.22, 1.0))
+    for pi, py in enumerate((-0.18, -0.06, 0.06, 0.18)):
+        cy = sy + py
+        make_cyl(f"Seedlings_Pot_{pi}{T}", (sx, cy, sz + 0.055), 0.045, 0.070, (0.50, 0.36, 0.24, 1.0), segments=10)
+        make_cyl(f"Seedlings_Soil_{pi}{T}", (sx, cy, sz + 0.0905), 0.040, 0.003, (0.24, 0.18, 0.12, 1.0), segments=10)
+        make_cyl(f"Seedlings_Stem_{pi}{T}", (sx, cy, sz + 0.132), 0.003, 0.080, (0.40, 0.52, 0.28, 1.0), segments=4)
+        if pi in (0, 2):
+            for li, ang in enumerate((0.5, 0.5 + math.pi)):
+                make_rot_box(f"Seedlings_Leaf_{pi}_{li}{T}", (sx + 0.020 * math.cos(ang), cy + 0.020 * math.sin(ang), sz + 0.168),
+                             (0.040, 0.018, 0.003), leaf, yaw=ang)
+        else:
+            # the leaves that came down
+            make_rot_box(f"Seedlings_Fallen_{pi}_0{T}", (sx + 0.010, cy + 0.030, sz + 0.0925), (0.040, 0.018, 0.003), leaf, yaw=1.1 + pi)
+            make_rot_box(f"Seedlings_Fallen_{pi}_1{T}", (sx - 0.050, cy - 0.020, sz + 0.0215), (0.040, 0.018, 0.003), leaf, yaw=0.3 * pi)
     # The small table by the door: keys, unopened mail, pinecones,
     # and the Polaroid the scene ends on
     # (2026-10-03: along the FOYER's west wall — "the small table by the

@@ -144,7 +144,7 @@ def build_shell():
     make_box("Back_Door_Rail_Top", (X1, DOOR_E_Y, 1.985), (0.05, 0.86, 0.17), door_col)            # z 1.90 .. 2.07
     for sgn in (-1, 1):
         make_box(f"Back_Door_Stile_{sgn:+d}", (X1, DOOR_E_Y + sgn * 0.34, 1.55), (0.05, 0.18, 0.70), door_col)
-    make_box("Back_Door_Window", (X1, DOOR_E_Y, 1.55), (0.006, 0.50, 0.70), (0.62, 0.70, 0.74, 0.28))
+    make_box("Back_Door_Glass", (X1, DOOR_E_Y, 1.55), (0.006, 0.50, 0.70), (0.62, 0.70, 0.74, 0.28))   # (pass 486) named glass: the gates see through it, as the render does
     make_cyl("Back_Door_Knob", (X1 - 0.045, DOOR_E_Y - 0.33, 1.00), 0.028, 0.04, (0.70, 0.66, 0.58, 1.0), axis='X', segments=8)
     # THE GREEN TERRYCLOTH ROBE on its hook by the back door
     make_cyl("Robe_Hook", (XE - 0.03, DOOR_E_Y + 0.80, 1.62), 0.015, 0.06, (0.30, 0.28, 0.26, 1.0), axis='X', segments=6)

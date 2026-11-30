@@ -224,26 +224,132 @@ def build_front_and_street_2026_10():
     make_box("Front_Sign_Band", (0.0, -0.11, 2.70), (4.0, 0.02, 0.50), (0.16, 0.30, 0.28, 1.0))
     make_box("Front_Sign_Text", (0.0, -0.125, 2.70), (1.80, 0.01, 0.22), (0.92, 0.88, 0.70, 1.0))
     # the street
-    make_box("Ground_Sidewalk", (0.0, -2.2, -0.03), (24.0, 4.4, 0.06), (0.60, 0.58, 0.54, 1.0))
-    for i in range(1, 12):
-        make_box(f"Sidewalk_Joint_{i}", (-12.0 + i * 2.0, -2.2, 0.001), (0.012, 4.4, 0.004), (0.46, 0.44, 0.40, 1.0))
-    make_box("Curb", (0.0, -4.45, -0.06), (24.0, 0.14, 0.14), (0.68, 0.66, 0.62, 1.0))
-    make_box("Ground_Street", (0.0, -10.0, -0.14), (24.0, 11.0, 0.06), (0.30, 0.30, 0.31, 1.0))
-    make_box("Street_Centreline", (0.0, -10.0, -0.108), (24.0, 0.10, 0.004), (0.86, 0.78, 0.40, 1.0))
-    make_box("Out_Facade", (0.0, -16.0, 5.0), (26.0, 0.6, 10.0), (0.62, 0.46, 0.34, 1.0))
-    for r in range(3):
-        for c in range(9):
-            make_box(f"Out_Facade_Win_{r}_{c}", (-10.0 + c * 2.5, -15.69, 2.2 + r * 2.9), (1.1, 0.02, 1.6), (0.26, 0.30, 0.36, 1.0))
-    make_box("Out_Facade_Shopfront", (0.0, -15.6, 1.4), (26.0, 0.2, 2.8), (0.30, 0.26, 0.24, 1.0))
+    # (pass 486) the street runs past every frame: SV_W x 120 m (it was 24,
+    # and John's closeup from the back corner looked south-east past the
+    # opposite facade's end onto an empty plain and the horizon).
+    SV_W = 120.0   # (pass 486) 72 m still showed the horizon down the street at a grazing angle
+    make_box("Ground_Sidewalk", (0.0, -2.2, -0.03), (SV_W, 4.4, 0.06), (0.60, 0.58, 0.54, 1.0))
+    for i in range(1, int(SV_W / 2.0)):
+        make_box(f"Sidewalk_Joint_{i}", (-SV_W / 2.0 + i * 2.0, -2.2, 0.001), (0.012, 4.4, 0.004), (0.46, 0.44, 0.40, 1.0))
+    make_box("Curb", (0.0, -4.45, -0.06), (SV_W, 0.14, 0.14), (0.68, 0.66, 0.62, 1.0))
+    make_box("Ground_Street", (0.0, -8.96, -0.14), (SV_W, 8.88, 0.06), (0.30, 0.30, 0.31, 1.0))
+    make_box("Street_Centreline", (0.0, -8.96, -0.108), (SV_W, 0.10, 0.004), (0.86, 0.78, 0.40, 1.0))
+    build_saint_viateur_2026_11(SV_W)
     # a lamp post, a parked car, a street tree
     make_cyl("Lamp_Post", (-3.2, -4.1, 2.0), 0.06, 4.0, (0.20, 0.22, 0.24, 1.0), segments=8)
     make_cyl("Lamp_Post_Arm", (-3.2, -4.5, 3.9), 0.03, 0.8, (0.20, 0.22, 0.24, 1.0), segments=6, axis='Y')
     make_box("Lamp_Post_Head", (-3.2, -4.9, 3.85), (0.30, 0.50, 0.14), (0.92, 0.88, 0.70, 1.0))
     from _props.vehicles import make_car
-    make_car("Parked_Car", 3.0, -6.2, 4.4, (0.30, 0.34, 0.46, 1.0), along="X", z0=-0.11)
+    make_car("Parked_Car", 3.0, -5.55, 4.4, (0.30, 0.34, 0.46, 1.0), along="X", z0=-0.11)   # (pass 486) at the curb: the street is 8.9 m now, and at -6.2 it stood in the travel lane
     from _props.trees import make_broadleaf
     make_broadleaf("Street_Tree", 5.5, -2.6, 6.0, (0.36, 0.48, 0.26, 1.0), (0.36, 0.28, 0.20, 1.0))
     make_box("Tree_Grate", (5.5, -2.6, 0.001), (1.2, 1.2, 0.004), (0.26, 0.26, 0.28, 1.0))
+
+
+def build_saint_viateur_2026_11(SV_W):
+    """SAINT-VIATEUR (pass 486). "John Frank was at Café Olimpico on
+    Saint-Viateur" (vol5 ch19); "the small round metal table in the back
+    corner, under the window" (n12). The opposite side was one 26 m slab,
+    so every lens that looked along the street saw its end and the world's
+    edge. Now the far side runs x -60..60 with Mile End walk-ups: brick
+    in five reds and buffs, a shopfront and awning at the sidewalk, two or
+    three storeys of windows, a pale cornice, and on every other house the
+    Montreal outside stair, black iron, up to a second-storey balcony; the
+    far curb and sidewalk. On the cafe's own side, neighbours run east and
+    west of its front; west of the cafe, across a lane, the side wall of
+    the next building fills the W windows (they looked onto nothing).
+    NEXT: the far sidewalk's trees and parked cars; a cross street's mouth
+    at one end so the block reads as a block."""
+    import random as _r
+    rng = _r.Random(486)
+    bricks = [(0.56, 0.30, 0.22, 1.0), (0.66, 0.50, 0.36, 1.0), (0.50, 0.34, 0.28, 1.0),
+              (0.72, 0.60, 0.46, 1.0), (0.46, 0.26, 0.20, 1.0), (0.62, 0.44, 0.32, 1.0)]
+    shops = [(0.18, 0.30, 0.28, 1.0), (0.42, 0.16, 0.14, 1.0), (0.20, 0.22, 0.30, 1.0), (0.26, 0.22, 0.18, 1.0)]
+    awnings = [(0.62, 0.18, 0.16, 1.0), (0.16, 0.36, 0.30, 1.0), (0.80, 0.72, 0.46, 1.0), (0.20, 0.24, 0.40, 1.0)]
+    trim, iron, pane = (0.86, 0.84, 0.78, 1.0), (0.10, 0.10, 0.11, 1.0), (0.26, 0.30, 0.36, 1.0)
+    FY = -16.0                       # the far facades' centre line (face at -15.7)
+    make_box("Far_Curb", (0.0, -13.47, -0.06), (SV_W, 0.14, 0.14), (0.68, 0.66, 0.62, 1.0))
+    make_box("Far_Sidewalk", (0.0, -14.59, -0.03), (SV_W, 2.22, 0.06), (0.60, 0.58, 0.54, 1.0))
+    # The central 26 m straight across is the Hero Studio picture's
+    # (cafe_olimpico_out_facade, generated 10-14): its stand-in stays exactly
+    # as it was (the roster hides Out_Facade under the picture); the 3D
+    # walk-ups run on from its ends, east and west.
+    make_box("Out_Facade", (0.0, -16.0, 5.0), (26.0, 0.6, 10.0), (0.62, 0.46, 0.34, 1.0))
+    for r in range(3):
+        for c in range(9):
+            make_box(f"Out_Facade_Win_{r}_{c}", (-10.0 + c * 2.5, -15.69, 2.2 + r * 2.9), (1.1, 0.02, 1.6), (0.26, 0.30, 0.36, 1.0))
+    make_box("Out_Facade_Shopfront", (0.0, -15.6, 1.4), (26.0, 0.2, 2.8), (0.30, 0.26, 0.24, 1.0))
+    spans = ((-SV_W / 2.0, -13.0), (13.0, SV_W / 2.0))
+    i = 0
+    for x0, x1 in spans:
+      x = x0
+      while x < x1 - 0.5:
+        w = min(rng.choice((6.0, 6.5, 7.0, 7.5, 8.0)), x1 - x)
+        h = rng.choice((8.6, 9.2, 9.8, 11.2))
+        cx = x + w / 2.0
+        b = f"SV_House_{i}"
+        make_box(b, (cx, FY, h / 2.0), (w - 0.04, 0.6, h), bricks[i % len(bricks)])
+        make_box(f"{b}_Cornice", (cx, FY + 0.34, h - 0.22), (w - 0.04, 0.10, 0.30), trim)
+        make_box(f"{b}_Shopfront", (cx, FY + 0.40, 1.40), (w - 0.60, 0.20, 2.80), shops[i % len(shops)])
+        # "The bagel shop across the street began its lunch rush" (ch19): the
+        # first house east of the picture, its window warm with the oven
+        lit = x0 > 0 and x == x0
+        make_box(f"{b}_Shop_Glass", (cx, FY + 0.51, 1.30), (w - 1.40, 0.02, 1.90),
+                 (0.98, 0.80, 0.50, 1.0) if lit else (0.58, 0.64, 0.62, 1.0))
+        make_box(f"{b}_Awning", (cx, FY + 0.85, 2.95), (w - 0.80, 1.10, 0.08), awnings[(i * 3) % len(awnings)])   # off the brick face
+        nwin = max(2, int((w - 1.0) // 2.0))
+        floors = [z for z in (4.4, 7.2, 10.0) if z + 0.95 < h - 0.4]
+        for f, z in enumerate(floors):
+            for c in range(nwin):
+                wx = cx - (nwin - 1) * 1.0 + c * 2.0
+                make_box(f"{b}_Win_{f}_{c}", (wx, FY + 0.31, z), (1.00, 0.02, 1.50), pane)
+                make_box(f"{b}_Win_{f}_{c}_Sill", (wx, FY + 0.35, z - 0.80), (1.16, 0.08, 0.06), trim)
+        if i % 2 == 0 and w >= 6.5:
+            # the outside stair: twelve treads up the sidewalk's back edge to
+            # the second-storey balcony, a stringer of posts, the balcony rail
+            sx, sy = cx - w / 2.0 + 0.6, FY + 0.80
+            for k in range(12):
+                make_box(f"{b}_Stair_Tread_{k}", (sx + k * 0.20 + 0.10, sy, 0.275 * (k + 1)), (0.22, 0.90, 0.04), iron)
+                if k < 11:   # the riser plate up to the next tread (the treads hung on nothing)
+                    make_box(f"{b}_Stair_Riser_{k}", (sx + (k + 1) * 0.20, sy, 0.275 * (k + 1) + 0.1375), (0.02, 0.90, 0.235), iron)
+            for k in (0, 6, 11):
+                pz = 0.275 * (k + 1)
+                make_box(f"{b}_Stair_Post_{k}", (sx + k * 0.20 + 0.10, sy - 0.46, pz / 2.0 + 0.45), (0.04, 0.04, pz + 0.90), iron)
+            bz = 0.275 * 12
+            make_box(f"{b}_Balcony", (cx + 0.6, FY + 0.80, bz), (w - 2.6, 1.00, 0.08), iron)
+            make_box(f"{b}_Balcony_Rail", (cx + 0.6, FY + 1.28, bz + 0.50), (w - 2.6, 0.04, 0.04), iron)
+            for k in range(int((w - 2.6) // 0.6) + 1):
+                make_box(f"{b}_Balcony_Post_{k}", (cx + 0.6 - (w - 2.6) / 2.0 + k * 0.6, FY + 1.28, bz + 0.26), (0.03, 0.03, 0.50), iron)
+            make_box(f"{b}_Balcony_Door", (cx + 0.6, FY + 0.31, bz + 1.05), (0.90, 0.02, 2.00), (0.36, 0.22, 0.16, 1.0))
+        x += w
+        i += 1
+    # the cafe's own side: neighbours either side of its front (x -4.2..4.2)
+    for side, (x0, x1) in (("W", (-SV_W / 2.0, -9.6)), ("E", (4.25, SV_W / 2.0))):
+        x, k = x0, 0
+        while x < x1 - 0.5:
+            w = min(rng.choice((6.0, 7.0, 8.0)), x1 - x)
+            h = rng.choice((8.6, 9.8, 11.2))
+            cx = x + w / 2.0
+            b = f"Near_{side}_House_{k}"
+            make_box(b, (cx, 0.40, h / 2.0), (w - 0.04, 0.60, h), bricks[(k + 2) % len(bricks)])
+            make_box(f"{b}_Cornice", (cx, 0.06, h - 0.22), (w - 0.04, 0.10, 0.30), trim)
+            make_box(f"{b}_Shopfront", (cx, 0.04, 1.40), (w - 0.60, 0.12, 2.80), shops[(k + 1) % len(shops)])
+            for c in range(max(2, int((w - 1.0) // 2.0))):
+                make_box(f"{b}_Win_{c}", (cx - w / 2.0 + 1.2 + c * 2.0, 0.09, 4.6), (1.0, 0.02, 1.5), pane)
+            x += w
+            k += 1
+    # west of the cafe, across a lane: the side wall of the next building
+    make_box("Lane_W_Wall", (-9.30, 6.05, 5.0), (0.60, 11.9, 10.0), bricks[3])
+    for r, z in enumerate((1.6, 4.6, 7.4)):
+        for c in range(4):
+            make_box(f"Lane_W_Win_{r}_{c}", (-8.99, 1.5 + c * 2.8, z), (0.02, 1.0, 1.4), pane)
+    make_box("Lane_Ground", (-6.55, 6.05, -0.03), (4.90, 11.9, 0.06), (0.44, 0.43, 0.41, 1.0))
+    # the cafe is the ground floor of a walk-up too: its upper storeys
+    make_box("Cafe_Upper_Storeys", (0.0, 0.40, 6.15), (8.40, 0.60, 6.10), bricks[1])
+    make_box("Cafe_Upper_Cornice", (0.0, 0.06, 9.0), (8.40, 0.10, 0.30), trim)
+    for r, z in enumerate((4.6, 7.4)):
+        for c in range(3):
+            make_box(f"Cafe_Upper_Win_{r}_{c}", (-2.5 + c * 2.5, 0.09, z), (1.0, 0.02, 1.5), pane)
 
 
 def build_olimpico_2026_10():
