@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-29 · pass 483: Centro's twelve aisles at a weight the Deck can carry (centro_grocery_aisle draft 7.1).**
+Pass 482's widened floor measured 1.2 M primitives in its worst view (the
+30 m floor's baseline 709 k), 76 MB of buffers, a 31 s load (the other big
+rooms load in 10-15 s). merch.py gains a FAR gondola (`stock_gondola(...,
+far=True)`): each shelf section is one block in its brand colour with the
+band and the items' seams, not a mesh per can. The outer six gondolas —
+Aisles 1-3 and 11-12, seen only across the store, no frame in them — are
+stocked that way; Aisles 4-10 keep every can. Now 961 k primitives, 62 MB,
+19 s; draw calls unchanged (288, cap 2,000). perf_baseline.json records
+centro_grocery_aisle and, from passes 479-481, cosmic_comics_interior,
+school_field_evening and salty_tome_interior.
+NEXT: if the Deck still stutters on load, Aisles 4 and 10 far too, and the
+dairy case's jugs as blocks past the propped door.
+
 **2026-11-29 · pass 482: Centro Foods has its twelve aisles; Russell's thermometer is in the produce cooler (centro_grocery_aisle draft 7).**
 The most-played set (428 lines, 6 chapters), read by render: the stocked
 aisles held, but the floor was Aisles 5-9 of the "all twelve aisles" Jessa

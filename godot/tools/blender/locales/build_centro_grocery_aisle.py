@@ -93,6 +93,7 @@ G_Y0, G_Y1 = 7.50, 16.50                      # front-to-back runs
 G_LEVELS = [0.34 + k * 0.40 for k in range(5)]
 LANE_XS = [(a + b) / 2.0 for a, b in zip(GONDOLA_XS, GONDOLA_XS[1:])]   # aisles 1..12
 AISLE_7_X = LANE_XS[6]
+FAR_GONDOLAS = (0, 1, 2, 10, 11, 12)          # pass 483: stocked as blocks (see build_aisles)
 # each gondola's two faces: (its EAST face — the aisle east of it, its WEST
 # face — the aisle west of it), by the text where it names them
 GONDOLA_PLANS = (("sauces", "chips"),        # g0: Aisle 1 (baking) | the produce lane
@@ -327,8 +328,11 @@ def _digit(prefix, x, y, z, n, h=0.30, col=(0.96, 0.96, 0.92, 1.0)):
 def build_aisles():
     for k, gx in enumerate(GONDOLA_XS):
         # the gondola's -1 face is its EAST face (the run is turned onto Y)
+        # (pass 483) the outer six — Aisles 1-3 and 11-12, seen only across
+        # the store — stocked as blocks: the widened floor had doubled the
+        # primitives (1.2 M in its worst view, a 31 s load)
         stock_gondola(f"Aisle_{k}", (gx, (G_Y0 + G_Y1) / 2.0, 0.0), length=G_Y1 - G_Y0, levels=G_LEVELS,
-                      plan=GONDOLA_PLANS[k], seed=k * 5, axis='Y', base_col=DARK, metal=STEEL, tag_col=PAPER, lean=True)
+                      plan=GONDOLA_PLANS[k], far=k in FAR_GONDOLAS, seed=k * 5, axis='Y', base_col=DARK, metal=STEEL, tag_col=PAPER, lean=True)
         # the end cap on the south end, faced to the action alley
         make_endcap(f"EndCap_{k}", (gx, G_Y0 - 0.42, 0.0), palette={"header": COL_ACCENT})
         # SHELF TALKERS (2026-10-07): the flags that stick out of the price

@@ -80,9 +80,9 @@
   "objects": 234
  },
  "centro_grocery_aisle": {
-  "draw": 220,
-  "prims": 708792,
-  "objects": 390
+  "draw": 288,
+  "prims": 960580,
+  "objects": 458
  },
  "centro_stockroom": {
   "draw": 88,
@@ -108,6 +108,11 @@
   "draw": 194,
   "prims": 41668,
   "objects": 364
+ },
+ "cosmic_comics_interior": {
+  "draw": 394,
+  "prims": 74016,
+  "objects": 564
  },
  "crumpled_barn": {
   "draw": 108,
@@ -420,9 +425,9 @@
   "objects": 82
  },
  "salty_tome_interior": {
-  "draw": 360,
-  "prims": 205444,
-  "objects": 378
+  "draw": 266,
+  "prims": 222968,
+  "objects": 436
  },
  "sam_bedroom": {
   "draw": 90,
@@ -433,6 +438,11 @@
   "draw": 68,
   "prims": 28840,
   "objects": 86
+ },
+ "school_field_evening": {
+  "draw": 240,
+  "prims": 268116,
+  "objects": 410
  },
  "sea_cave": {
   "draw": 60,
