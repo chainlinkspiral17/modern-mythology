@@ -425,3 +425,10 @@ position = Vector3(1.750, 1.100, -2.200)
 rotation = Vector3(-0.2910, 0.2596, 0.0)
 metadata/fov = 36.0
 
+; (pass 487) "The Telecaster is plugged in. The amp is at three-quarter
+; volume." (vol6 ch14 n8): the guitar on its stand, the cable to the amp
+[node name="shot_insert_telecaster" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.600, 1.200, -1.250)
+rotation = Vector3(-0.3449, -0.8335, 0.0)
+metadata/fov = 42.0
+

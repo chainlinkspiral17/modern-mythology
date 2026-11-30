@@ -25,7 +25,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_tube, export_glb
 from _props.structure import make_floor, make_wall, make_ceiling, make_wall_with_openings, make_window
 from _props.views import make_view
 
@@ -201,14 +201,17 @@ def build_band_gear():
 
     # ── Telecaster on a stand (butterscotch, the ch14 hero) ──
     gx, gy = -1.55, 2.2
-    make_box("Tele_Body", (gx, gy, 0.42), (0.30, 0.05, 0.38), COL_TELE)
-    make_box("Tele_Guard", (gx - 0.05, gy - 0.028, 0.40), (0.16, 0.006, 0.24), COL_TELE_GUARD)
-    make_box("Tele_Neck", (gx + 0.02, gy, 0.82), (0.055, 0.04, 0.46), COL_BENCH)
-    make_box("Tele_Head", (gx + 0.02, gy, 1.10), (0.08, 0.035, 0.14), COL_TELE)
-    # the stand's uprights under the body (2026-09-23: 4 cm behind it)
-    make_box("GStand_Leg_A", (gx - 0.10, gy + 0.02, 0.22), (0.03, 0.03, 0.45), COL_STEEL_DK)
-    make_box("GStand_Leg_B", (gx + 0.10, gy + 0.02, 0.22), (0.03, 0.03, 0.45), COL_STEEL_DK)
-    make_box("GStand_Foot", (gx, gy - 0.02, 0.015), (0.30, 0.26, 0.03), COL_STEEL_DK)
+    # (pass 487) "The Telecaster is plugged in. The amp is at three-quarter
+    # volume." (ch14 n8): it was four boxes on two posts with no cord; now
+    # the kit guitar (single cutaway, guard, bridge, control plate, the
+    # six-in-line head) on its A-frame stand, butterscotch with the black
+    # guard, and its cable down to the floor and up into the near amp.
+    from _props.objects import make_electric_guitar
+    make_electric_guitar("Telecaster", gx, gy, 0.0, yaw=0.0, body=COL_TELE, guard=COL_TELE_GUARD,
+                         neck=(0.86, 0.74, 0.50, 1.0))
+    make_tube("Telecaster_Cable", [(gx - 0.17, gy - 0.01, 0.38), (gx - 0.24, gy - 0.05, 0.12), (gx - 0.30, gy - 0.10, 0.008),
+                                   (-1.92, 2.36, 0.008), (-1.92, 2.41, 0.30), (-1.92, 2.425, 0.52)], 0.005, (0.10, 0.10, 0.11, 1.0))
+    make_cyl("Telecaster_Cable_Plug", (-1.92, 2.425, 0.52), 0.009, 0.04, (0.70, 0.72, 0.74, 1.0), axis='Y', segments=8)
     # Bass on a stand by the bass rig
     make_box("Bass_Body", (1.55, 2.4, 0.44), (0.28, 0.05, 0.40), COL_BASS)
     make_box("Bass_Neck", (1.57, 2.4, 0.92), (0.05, 0.04, 0.56), COL_BENCH_DK)
@@ -370,10 +373,12 @@ def build_fathers_garage_2026_10():
         # in their bags, lying on the bench's lower shelf
         make_chamfer_box(f"Camp_Chair_Folded_{ci}", (0.95 + ci * 0.80, 5.50, 0.315 + 0.09 + ci * 0.0), (0.72, 0.20, 0.18), ((0.20, 0.36, 0.30, 1.0), (0.70, 0.30, 0.18, 1.0))[ci], chamfer=0.03)
     # Nate's cooler by the amp, the cans on its lid
-    make_chamfer_box("Cooler_Nate", (-1.55, 1.90, 0.20), (0.56, 0.36, 0.40), (0.24, 0.42, 0.70, 1.0), chamfer=0.03)
-    make_box("Cooler_Nate_Lid", (-1.55, 1.90, 0.415), (0.58, 0.38, 0.03), (0.92, 0.92, 0.88, 1.0))
+    # (pass 487) half a metre east: in front of the Telecaster's stand it hid
+    # the guitar and its cable from every lens on the amp side
+    make_chamfer_box("Cooler_Nate", (-0.95, 1.80, 0.20), (0.56, 0.36, 0.40), (0.24, 0.42, 0.70, 1.0), chamfer=0.03)
+    make_box("Cooler_Nate_Lid", (-0.95, 1.80, 0.415), (0.58, 0.38, 0.03), (0.92, 0.92, 0.88, 1.0))
     for k in range(3):
-        make_cyl(f"Cooler_Nate_Can_{k}", (-1.72 + k * 0.12, 1.92, 0.49), 0.033, 0.12, (0.44, 0.72, 0.24, 1.0), segments=10)
+        make_cyl(f"Cooler_Nate_Can_{k}", (-1.12 + k * 0.12, 1.82, 0.49), 0.033, 0.12, (0.44, 0.72, 0.24, 1.0), segments=10)
     # the mower in the NW corner
     mx, my = -2.15, 5.30
     make_chamfer_box("Mower_Deck", (mx, my, 0.24), (0.55, 0.55, 0.16), (0.70, 0.16, 0.12, 1.0), chamfer=0.04)

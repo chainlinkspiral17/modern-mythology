@@ -188,6 +188,57 @@ shadow_enabled = false
 
 ; the globes
 ; (pass 344) the can over the bench and the exit sign over the side door
+; (pass 487) THE WEST WINDOWS: the hearing is at two in the afternoon and
+; the tall windows are on the W wall, so the sun comes in low through them
+; and across the gallery; shadows on, so the blinds lay their bars on the
+; pews and the aisle (pass 344's next-pass target). The gallery read black
+; under a lit ceiling: the dark wood stays dark ("The wood is darker"), but
+; it is lit wood now.
+[node name="West_Window_0_Sun" type="SpotLight3D" parent="."]
+position = Vector3(-11.500, 6.500, -5.000)
+rotation = Vector3(-0.6560, -1.6950, 0.0)
+light_color = Color(1.0, 0.86, 0.66, 1)
+light_energy = 14.0
+shadow_enabled = true
+shadow_bias = 0.05
+spot_range = 20.0
+spot_angle = 18.0
+spot_attenuation = 0.7
+metadata/daylight = true
+
+[node name="West_Window_1_Sun" type="SpotLight3D" parent="."]
+position = Vector3(-11.500, 6.500, -9.500)
+rotation = Vector3(-0.6560, -1.6950, 0.0)
+light_color = Color(1.0, 0.86, 0.66, 1)
+light_energy = 14.0
+shadow_enabled = true
+shadow_bias = 0.05
+spot_range = 20.0
+spot_angle = 18.0
+spot_attenuation = 0.7
+metadata/daylight = true
+
+[node name="West_Window_2_Sun" type="SpotLight3D" parent="."]
+position = Vector3(-11.500, 6.500, -14.000)
+rotation = Vector3(-0.6560, -1.6950, 0.0)
+light_color = Color(1.0, 0.86, 0.66, 1)
+light_energy = 14.0
+shadow_enabled = true
+shadow_bias = 0.05
+spot_range = 20.0
+spot_angle = 18.0
+spot_attenuation = 0.7
+metadata/daylight = true
+
+; the back wall's bounce: the light off the pale plaster over the doors,
+; on the pew backs that face the gallery's camera
+[node name="Gallery_Bounce" type="OmniLight3D" parent="."]
+position = Vector3(0.000, 3.500, -1.000)
+light_color = Color(1.0, 0.94, 0.84, 1)
+light_energy = 2.4
+omni_range = 16.0
+shadow_enabled = false
+
 [node name="Bench_Can_Practical" type="SpotLight3D" parent="."]
 position = Vector3(0.000, 5.820, -20.100)
 rotation = Vector3(-1.4800, 0.0, 0.0)

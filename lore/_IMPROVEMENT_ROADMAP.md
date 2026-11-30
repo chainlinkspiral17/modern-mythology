@@ -3835,6 +3835,41 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-30 · pass 487: the teacup, the Telecaster, the thermos, the Star's moon; west light in the courtroom; the menu probe on a new machine.**
+Batch v487a (thirteen more sets: D'Ambrosio's kitchen clock and dining
+room, the bungalow, the cathedral, Foxhole, the Henderson garage, El
+Rancho, Lake Palestine, the Centro dock, the Pit Stop booth, Graustark's
+wall on the Star's night, the courtroom, the Accretion basement).
+- vol5 ch2 n7 "A teacup that had belonged to her mother": [shot:insert
+  teacup] on the counter by the sink; the cup (a ten-sided can) is a
+  footed bowl with a gold rim, a band of roses, a loop handle, the gilt
+  saucer.
+- vol6 ch14 n8 "The Telecaster is plugged in. The amp is at three-quarter
+  volume." played on the garage from the drive: [shot:insert telecaster].
+  The Telecaster (four boxes on two posts) is the kit guitar on its
+  stand with its cable to the near amp; Nate's cooler moved half a metre
+  east (it hid the guitar from the amp side).
+- vol6 ch8 n28-30 "He hands her the thermos ... He sets the cup down on
+  the wood between them": the green thermos, its stopper, his cup on the
+  plank at the dock's end; [shot:insert thermos] on n28 and n30.
+- vol5 ch17 n8 "The moon tonight was a shard of broken mirror stuck in the
+  bruised velvet throat of the Graustark sky": the Star's night had the
+  moon's light and no moon. A pale disc along the moon key, lit from in
+  front, and [shot:insert moon] from the wall (28 m out at two degrees:
+  the gates look for a view's subject within 30 m).
+- COURTROOM: afternoon sun through the three west windows (shadowed
+  spots: the blinds lay bars on the pew tops) and the back wall's bounce
+  on the pew backs. Modest: the camera sees the pews' backs, which face
+  away from both; the near gallery is still dark ("The wood is darker").
+- VnMenuFlowProbe --main waits out the one-time title-theme unlock card
+  (it passes on a fresh profile now).
+Not a bug: the Magician n8 rendered black here because this container has
+no cathedral_interior.glb (its builder lives outside locales/); the Deck
+has it.
+NEXT: the courtroom gallery wants a reverse frame (from the well, facing
+the pews' lit fronts) for its gallery lines, or practicals on the side
+walls; the cabin at three in the morning; Saint-Viateur's trees and cars.
+
 **2026-11-30 · pass 486: a resume that kept the last room's cast; eight lines and three set edges (read by render across twelve more sets).**
 Batch v486a (Cafe Olimpico, the cabin porch at night, the Daily Grind, the
 Roberts bungalow, Board Lords late, Sam's bedroom, Diego's cell, the Miller

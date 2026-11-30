@@ -498,6 +498,14 @@ position = Vector3(2.8, 1.45, -4.9)
 rotation = Vector3(-0.3380, -0.0012, 0.0)
 metadata/fov = 30.0
 
+; (pass 487) "A teacup that had belonged to her mother and that she had,
+; three times in the last week, picked up and put down without packing"
+; (vol5 ch2 n7): on the counter by the sink
+[node name="shot_insert_teacup" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.500, 1.450, -4.750)
+rotation = Vector3(-0.4110, -0.5630, 0.0)
+metadata/fov = 34.0
+
 [node name="shot_closeup_elicia_desk" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.35, 1.7, -1.2)
 rotation = Vector3(0, 1.5708, 0)

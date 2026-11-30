@@ -45,7 +45,7 @@
   },
   {
    "t": "narrate",
-   "text": "The Telecaster is plugged in. The amp is at three-quarter volume.",
+   "text": "[shot:insert telecaster]The Telecaster is plugged in. The amp is at three-quarter volume.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/008.ogg"
   },
   {

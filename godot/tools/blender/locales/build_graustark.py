@@ -5162,6 +5162,24 @@ def build_world_shore_2026_09():
         (0.88, 0.52, 0.62, 1.0), segments=8)
 
 
+def build_star_moon_2026_11():
+    """THE STAR'S MOON (pass 487). "The moon tonight was a shard of broken
+    mirror stuck in the bruised velvet throat of the Graustark sky" (ch17
+    n8), and "Joanna LeMoine felt its borrowed light scrape against her
+    skin" (n9): the Star's night had the moon's light (Moon_Key, from the
+    west-south-west, 30 degrees up) and no moon. A pale full disc along
+    that light, behind the wall's camera — 28 m out at 0.48 m, the same two
+    degrees of sky as anything farther (and inside the 30 m the gates give
+    a view's subject); graustark.tscn lights its face (Moon_Face_Light).
+    The Star's view only."""
+    from _props.geometry import make_lathe as _ml
+    import math as _m
+    # godot (36, 1.6, 371) + 28 m toward (-0.814, 0.5, 0.294) -> godot (13.21, 15.6, 379.23)
+    mx, my, mz = 13.21, -379.23, 15.6
+    prof = [(0.48 * _m.sin(a * _m.pi / 10.0), -0.48 * _m.cos(a * _m.pi / 10.0)) for a in range(11)]
+    _ml("Moon_Disc__graustark_chalk_wall_star", (mx, my, mz), prof, (0.96, 0.96, 0.90, 1.0), segments=20)
+
+
 def build_chalk_wall_2026_09():
     """HERO PROPS FOR THE BLIND CUES (shot_marker_audit, 2026-09-01).
 
@@ -6320,6 +6338,7 @@ def main():
     build_star_night_2026_09()
     build_world_shore_2026_09()
     build_chalk_wall_2026_09()
+    build_star_moon_2026_11()
     build_sinkhole_bowl_2026_10()
     build_hermit_sinkhole_animals_2026_11()
     build_haberdashery_2026_10()

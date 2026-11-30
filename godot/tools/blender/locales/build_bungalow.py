@@ -979,17 +979,24 @@ def build_kitchen():
     # ── Mother's teacup — sits on the counter near the sink ──
     # (picked up and put down three times this week)
     tc_x, tc_y = +2.1, counter_y + 0.10
-    make_cyl("Kitchen_Teacup_Body",
-             (tc_x, tc_y, 0.96),
-             0.038, 0.06, (0.95, 0.92, 0.88, 1.0), segments=10)
-    # Saucer
+    # (pass 487) her mother's cup, not a ten-sided can: a footed bowl that
+    # flares to a gold rim, a band of painted roses, a loop handle, on its
+    # saucer (vol5 ch2 n7 frames it now)
+    china = (0.95, 0.92, 0.88, 1.0)
     make_cyl("Kitchen_Teacup_Saucer",
              (tc_x, tc_y, 0.932),
-             0.064, 0.006, (0.90, 0.86, 0.82, 1.0), segments=12)
-    # Handle (cube approx)
-    make_box("Kitchen_Teacup_Handle",
-             (tc_x + 0.052, tc_y, 0.98),
-             (0.010, 0.020, 0.030), (0.95, 0.92, 0.88, 1.0))
+             0.064, 0.006, (0.90, 0.86, 0.82, 1.0), segments=16)
+    make_lathe("Kitchen_Teacup_Saucer_Rim", (tc_x, tc_y, 0.9345), [(0.060, 0.0), (0.0648, 0.0), (0.0648, 0.0025), (0.060, 0.0025)],
+               (0.84, 0.68, 0.30, 1.0), segments=16, loop=True)   # a ring (a disc gilded the whole saucer)
+    make_lathe("Kitchen_Teacup_Body", (tc_x, tc_y, 0.935),
+               [(0.022, 0.0), (0.024, 0.006), (0.030, 0.016), (0.040, 0.034), (0.046, 0.050), (0.048, 0.058), (0.042, 0.056), (0.0, 0.050)],
+               china, segments=16)
+    make_lathe("Kitchen_Teacup_Rim", (tc_x, tc_y, 0.935 + 0.0555), [(0.0455, 0.0), (0.0490, 0.0), (0.0490, 0.0035), (0.0455, 0.0035)],
+               (0.84, 0.68, 0.30, 1.0), segments=16, loop=True)
+    make_lathe("Kitchen_Teacup_Roses", (tc_x, tc_y, 0.935 + 0.036), [(0.0418, 0.0), (0.0448, 0.0), (0.0448, 0.008), (0.0418, 0.008)],
+               (0.86, 0.52, 0.58, 1.0), segments=16, loop=True)
+    make_tube("Kitchen_Teacup_Handle", [(tc_x + 0.040, tc_y, 0.982), (tc_x + 0.060, tc_y, 0.980), (tc_x + 0.063, tc_y, 0.966),
+                                        (tc_x + 0.054, tc_y, 0.956), (tc_x + 0.034, tc_y, 0.957)], 0.004, china)
     # Steam rising — a few tiny rising boxes
     for i in range(3):
         make_box(f"Kitchen_Teacup_Steam_{i}",   # named as steam, so the support gate reads it as vapour

@@ -151,6 +151,32 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-11-30 · light the faces the camera sees, and light the line's light (passes 486-487)
+
+**What happened.** Three sets were lit for something other than the
+line. The Montreal flat was a snowy winter room under "a shaft of
+late-morning Montreal sunlight". The Graustark wall on the Star's night
+had the moon's light and no moon in the sky. The New Auburn courtroom
+gallery read black under a bright ceiling. West-window suns added in
+pass 487 lit the pew tops and the floor between the rows. The gallery
+camera looks up the aisle, though, and sees the pews' BACKS, which face
+away from both the windows and the pendants.
+
+**The rules.**
+- When a line names a light (a shaft, a moon, a square of yellow, the
+  way the light hits a drainpipe), the light is a fixture of the set:
+  a shadowed spot through the window, so the frame cuts it; a patch on
+  the named thing; the moon itself as a disc, lit from in front. A
+  distant sky object needs a small omni just in front of it, or it
+  shows its dark side.
+- Check which faces the lens sees before adding light. A side light
+  never reaches faces turned toward the camera. Light those with a
+  bounce behind the lens (the back wall's plaster) or cut to a reverse
+  frame that sees the lit side.
+- A daylight-tagged light (metadata/daylight) follows the mood's time of
+  day (MoodCycler DAYLIGHT_BY_MOOD), so a sun through a window goes down
+  with a night mood.
+
 ### 2026-11-15 · a copied view carries the rig of the view it was copied from (pass 399)
 
 **What happened.** Pass 397 made `finn_apartment_stick` and
