@@ -3835,6 +3835,34 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-30 · pass 488: the first plate, the hall upstairs, the knock, the chairs by the stove.**
+Batch v488a (twelve more sets: the diner counter, Smolvud's mural wall,
+Lena's hexagon day, the cabin at dawn and its cedar box, the second pool,
+the coach's office, the Kwik Stop after, the Miller ch11 kitchen,
+Jesse's room, the Graustark chalk wall at dusk).
+- vol6 ch11 n95/n97 "Bianca brings the first plate over ... She sets the
+  plate in front of Sam" / "Sam looks at the plate" framed the skillet.
+  A twin view, miller_kitchen_ch11_plate, switched in on n95 ([view:]):
+  the plate of French toast with its powdered sugar, the syrup jug and
+  the fork at Sam's place, so the plate is not there before she brings
+  it; the skillet, the challah and the eggs carry both views' tags, the
+  skillet and pantry frames copied. [shot:insert plate] on both lines.
+- vol6 ch14 n106 "He goes upstairs. His parents' bedroom door is closed.
+  The light under the door is off." played in Jesse's room; his door
+  opened onto nothing. jesse_bedroom grows the upstairs hall: 1.2 m wide,
+  the stair rail and newel at the west end, a runner, two family
+  pictures, a nightlight at the baseboard (a practical), and the parents'
+  painted door at the east end, closed, the gap under it dark.
+  [shot:insert parents_door].
+- vol7 ch12 n10 "He went up the stairs. He knocked." held the hexagon:
+  [shot:insert door] (a door frame for lena_apartment_hexagon).
+- vol7 ch14 n12 "Per was asleep in the chair by the wood stove ... Cale
+  was asleep in the other chair" held the bowl: [shot:insert armchair],
+  the two chairs at the potbelly.
+NEXT: the hall at night is lit only by its nightlight — the stair from
+below (a light left on in the kitchen?) is the text's to say; Saint-
+Viateur's trees and cars; the courtroom reverse; the cabin at three.
+
 **2026-11-30 · pass 487: the teacup, the Telecaster, the thermos, the Star's moon; west light in the courtroom; the menu probe on a new machine.**
 Batch v487a (thirteen more sets: D'Ambrosio's kitchen clock and dining
 room, the bungalow, the cathedral, Foxhole, the Henderson garage, El

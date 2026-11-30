@@ -108,7 +108,7 @@ const VIEW_GROUPS := {
 	# (pass 405) THE MILLER KITCHEN by chapter (twins of miller_kitchen by
 	# tools/view_twin.py); the rigs; Mike's things before he leaves (ch8:
 	# "a house her father does not, today, live in")
-	"mk_day": ["miller_kitchen", "miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_ch9", "miller_kitchen_ch11", "miller_kitchen_ch11e", "miller_kitchen_ch17"],
+	"mk_day": ["miller_kitchen", "miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_ch9", "miller_kitchen_ch11", "miller_kitchen_ch11e", "miller_kitchen_ch17", "miller_kitchen_ch11_plate"],
 	"mk_night": ["miller_kitchen_night", "miller_kitchen_ch4_late"],
 	"mk_mike": ["miller_kitchen_ch0", "miller_kitchen_ch3", "miller_kitchen_ch4", "miller_kitchen_ch5", "miller_kitchen_night", "miller_kitchen_ch4_late"],
 	# (pass 406) HANS'S BAKERY by chapter (twins of hans_bakery_back_kitchen):
@@ -1044,6 +1044,20 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"miller_kitchen_ch11": {
+		# (pass 405) ch11: the French toast — "She goes back to the pan" … "She puts the
+		# French toast pan in the sink to soak".
+		"scene": "res://scenes/locales/miller_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/miller_kitchen.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the family room side of the wide opening, looking N across the island to the sink window (the cul-de-sac), the range, the fridge; the breakfast table at right.
+		"camera_origin": Vector3(1.60, 1.65, 0.50),
+		"camera_rotation": Vector3(-0.061, 0.391, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"miller_kitchen_ch11_plate": {
+		# (pass 488) the ch11 kitchen once Bianca brings Sam the first plate (n95: "Two slices of French toast, with the powdered sugar and the small jug of warmed maple syrup ... She sets the plate in front of Sam"): the plate and the syrup jug at Sam's place (parts tagged __miller_kitchen_ch11_plate); the skillet, the bread and the eggs carry both views' tags
 		# (pass 405) ch11: the French toast — "She goes back to the pan" … "She puts the
 		# French toast pan in the sink to soak".
 		"scene": "res://scenes/locales/miller_kitchen.tscn",

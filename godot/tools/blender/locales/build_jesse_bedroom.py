@@ -203,6 +203,53 @@ def build_door_infill_bedroom_door_2026_09():
     make_wall("Wall_Fill_Bedroom_Door_W", (-0.720, 0.000, 0), length=0.560, height=2.000, axis='X', palette=PAL_WALL, baseboard_face_sign=+1)
     make_wall("Wall_Fill_Bedroom_Door_E", (0.720, 0.000, 0), length=0.560, height=2.000, axis='X', palette=PAL_WALL, baseboard_face_sign=+1)
 
+def build_upstairs_hall_2026_11():
+    """THE UPSTAIRS HALL (pass 488). "He goes upstairs. His parents' bedroom
+    door is closed. The light under the door is off. His father snores in
+    the cadence his father has snored in for as long as Jesse has known
+    what snoring is." (vol6 ch14 n106), then "Jesse goes to his own room.
+    He closes the door." His door opened onto nothing. The hall outside it
+    runs east-west, 1.2 m wide: the stair rail and newel at the west end
+    (he has come up), the runner, two family pictures, a nightlight at the
+    baseboard, and at the east end his parents' door, closed, the gap
+    under it dark."""
+    wall = PAL_WALL
+    hall = {"wall": (0.70, 0.66, 0.58, 1.0), "baseboard": (0.40, 0.32, 0.24, 1.0)}
+    wood = (0.44, 0.32, 0.22, 1.0); wood_dk = (0.30, 0.22, 0.15, 1.0)
+    HY0, HY1 = -1.40, -0.10            # the hall between its S wall's face and the bedroom wall
+    make_floor("Hall_Floor", (0.0, (HY0 + HY1) / 2.0 - 0.05, 0.0), size_x=7.2, size_y=1.20,
+               palette={"vinyl": (0.40, 0.30, 0.22, 1.0), "seam": (0.30, 0.22, 0.16, 1.0)}, style="plank")
+    make_wall("Hall_Wall_S", (0.0, HY0 - 0.10, 0), length=7.6, height=CEIL, axis='X', palette=hall, baseboard_face_sign=+1)
+    make_wall("Hall_Wall_E", (3.70, (HY0 + HY1) / 2.0, 0), length=1.50, height=CEIL, axis='Y', palette=hall, baseboard_face_sign=-1)
+    make_wall("Hall_Wall_W", (-3.70, (HY0 + HY1) / 2.0, 0), length=1.50, height=CEIL, axis='Y', palette=hall, baseboard_face_sign=+1)
+    for nm, cx in (("Hall_Wall_N_E", 3.05), ("Hall_Wall_N_W", -3.05)):   # from the bedroom's side walls (x 2.5) to the hall's ends
+        make_wall(nm, (cx, 0.0, 0), length=1.10, height=CEIL, axis='X', palette=hall, baseboard_face_sign=-1)
+    make_ceiling("Hall_Ceil", (0.0, (HY0 + HY1) / 2.0, CEIL), size_x=7.6, size_y=1.50, with_grid=False)
+    make_cyl("Hall_Light_Dome", (0.6, (HY0 + HY1) / 2.0, CEIL - 0.034), 0.14, 0.07, (0.92, 0.90, 0.84, 1.0), segments=12)
+    make_box("Hall_Runner", (0.2, (HY0 + HY1) / 2.0, 0.006), (5.6, 0.62, 0.008), (0.36, 0.22, 0.20, 1.0))
+    # his parents' door at the east end, closed; the dark gap under it
+    ex = 3.60 - 0.025
+    door_paint, door_panel = (0.86, 0.84, 0.78, 1.0), (0.76, 0.74, 0.68, 1.0)   # the house's painted doors (stained, it read as a hole)
+    make_box("Parents_Door", (ex, -0.75, 1.02), (0.05, 0.86, 2.04), door_paint)
+    for k, (pz, ph) in enumerate(((0.55, 0.70), (1.50, 0.80))):
+        make_box(f"Parents_Door_Panel_{k}", (ex - 0.028, -0.75, pz), (0.006, 0.62, ph), door_panel)
+    for sgn in (-1, 1):
+        make_box(f"Parents_Door_Casing_{'S' if sgn < 0 else 'N'}", (3.585, -0.75 + sgn * 0.47, 1.06), (0.03, 0.08, 2.12), (0.80, 0.78, 0.72, 1.0))
+    make_box("Parents_Door_Casing_Head", (3.585, -0.75, 2.14), (0.03, 1.02, 0.08), (0.80, 0.78, 0.72, 1.0))
+    make_cyl("Parents_Door_Knob", (ex - 0.045, -0.43, 1.00), 0.028, 0.04, (0.66, 0.52, 0.24, 1.0), axis='X', segments=8)
+    make_box("Parents_Door_Gap", (ex - 0.026, -0.75, 0.008), (0.004, 0.80, 0.012), (0.03, 0.03, 0.03, 1.0))
+    # the stair he came up: the newel and the rail at the west end
+    make_box("Hall_Stair_Newel", (-2.90, -1.22, 0.55), (0.10, 0.10, 1.10), wood_dk)
+    make_box("Hall_Stair_Rail", (-3.30, -1.22, 0.95), (0.80, 0.06, 0.06), wood_dk)
+    for b in range(5):
+        make_box(f"Hall_Stair_Baluster_{b}", (-3.60 + b * 0.16, -1.22, 0.46), (0.03, 0.03, 0.92), wood_dk)
+    # two family pictures on the S wall; the nightlight at the baseboard
+    for k, (fx, fz, fw, fh) in enumerate(((0.10, 1.55, 0.40, 0.30), (1.10, 1.50, 0.30, 0.40))):
+        make_box(f"Hall_Photo_{k}_Frame", (fx, HY0 + 0.015, fz), (fw, 0.02, fh), wood_dk)
+        make_box(f"Hall_Photo_{k}_Print", (fx, HY0 + 0.026, fz), (fw - 0.06, 0.003, fh - 0.06), (0.66, 0.58, 0.50, 1.0))
+    make_box("Hall_Nightlight", (-0.80, HY0 + 0.02, 0.32), (0.06, 0.03, 0.08), (1.0, 0.86, 0.56, 1.0))
+
+
 def main():
     clear_scene()
     build_shell()
@@ -219,6 +266,7 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/jesse_bedroom.glb"))
     build_door_infill_bedroom_door_2026_09()
+    build_upstairs_hall_2026_11()
     print(f"\n[build_jesse_bedroom] exporting to {out}")
     export_glb(out)
 

@@ -437,6 +437,12 @@ position = Vector3(-2.000, 1.550, -5.700)
 rotation = Vector3(-0.5590, 0.5912, 0.0)
 metadata/fov = 40.0
 
+; (pass 488) the same frame in the plate twin
+[node name="shot_insert_french_toast__miller_kitchen_ch11_plate" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.550, -5.700)
+rotation = Vector3(-0.5590, 0.5912, 0.0)
+metadata/fov = 40.0
+
 ; insert: the sink window — the front yard, the cul-de-sac
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.600, 1.550, -5.400)
@@ -579,6 +585,19 @@ metadata/fov = 32.0
 position = Vector3(-2.600, 1.450, -3.400)
 rotation = Vector3(-0.1933, 1.0066, 0.0)
 metadata/fov = 40.0
+
+; (pass 488) the same frame in the plate twin
+[node name="shot_insert_pantry__miller_kitchen_ch11_plate" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.600, 1.450, -3.400)
+rotation = Vector3(-0.1933, 1.0066, 0.0)
+metadata/fov = 40.0
+
+; (pass 488) "She sets the plate in front of Sam" / "Sam looks at the plate"
+; (ch11 n95, n97): Sam's place at the table's head, the plate, the jug
+[node name="shot_insert_plate__miller_kitchen_ch11_plate" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.950, 1.250, -2.950)
+rotation = Vector3(-0.6320, 0.9210, 0.0)
+metadata/fov = 38.0
 
 
 

@@ -815,6 +815,14 @@ position = Vector3(-1.450, 1.500, 1.500)
 rotation = Vector3(0.0300, 0.3030, 0.0)
 metadata/fov = 52.0
 
+; (pass 488) "Per was asleep in the chair by the wood stove with the wool
+; blanket pulled up to his shoulders. Cale was asleep in the other chair"
+; (vol7 ch14 n12): the two armchairs pulled to the potbelly
+[node name="shot_insert_armchair" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.400, 1.500, -4.900)
+rotation = Vector3(-0.3480, -0.7600, 0.0)
+metadata/fov = 46.0
+
 [node name="shot_closeup_person__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)

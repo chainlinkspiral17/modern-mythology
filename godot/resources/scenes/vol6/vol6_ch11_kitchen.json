@@ -483,7 +483,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert french_toast]Bianca brings the first plate over. Two slices of French toast, with the powdered sugar and the small jug of warmed maple syrup that she had pulled out of the back of the pantry. She sets the plate in front of Sam. She kisses the top of Sam's head.",
+      "text": "[view:miller_kitchen_ch11_plate][shot:insert plate]Bianca brings the first plate over. Two slices of French toast, with the powdered sugar and the small jug of warmed maple syrup that she had pulled out of the back of the pantry. She sets the plate in front of Sam. She kisses the top of Sam's head.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/094.mp3"
     },
     {
@@ -493,7 +493,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam looks at the plate.",
+      "text": "[shot:insert plate]Sam looks at the plate.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/096.mp3"
     },
     {

@@ -597,7 +597,24 @@ def dress_family():
     make_box("Notebook_Spiral_Page__miller_kitchen_ch9", (TX - 0.50, TY - 0.35, 0.783), (0.19, 0.25, 0.002), (0.94, 0.94, 0.90, 1.0))
     make_cyl("Notebook_Spiral_Coil__miller_kitchen_ch9", (TX - 0.50 - 0.10, TY - 0.35, 0.779), 0.006, 0.26, (0.70, 0.70, 0.72, 1.0), axis='Y', segments=6)
     top = 0.77
-    dress_french_toast("__miller_kitchen_ch11")
+    dress_french_toast("__miller_kitchen_ch11__miller_kitchen_ch11_plate")
+    # (pass 488) the first plate at Sam's place, from n95 on (the twin view
+    # miller_kitchen_ch11_plate: "Bianca brings the first plate over. Two
+    # slices of French toast, with the powdered sugar and the small jug of
+    # warmed maple syrup ... She sets the plate in front of Sam"). At the
+    # table's head, on the runner, in front of Sammy's chair (east of the
+    # napkin holder at TX - 0.45).
+    T = "__miller_kitchen_ch11_plate"
+    px, py, pz = TX - 0.25, TY - 0.02, 0.7730
+    make_lathe("Ch11_Plate" + T, (px, py, pz), [(0.070, 0.0), (0.076, 0.004), (0.104, 0.010), (0.114, 0.016), (0.0, 0.012)],
+               (0.94, 0.93, 0.90, 1.0), segments=18)
+    for si, (ox, oy, yaw) in enumerate(((-0.030, 0.022, 0.25), (0.034, -0.026, -0.35))):
+        make_rot_box(f"Ch11_Plate_Toast_{si}" + T, (px + ox, py + oy, pz + 0.024), (0.100, 0.085, 0.022), (0.80, 0.60, 0.34, 1.0), yaw=yaw)
+        make_rot_box(f"Ch11_Plate_Toast_{si}_Sugar" + T, (px + ox, py + oy, pz + 0.0355), (0.080, 0.064, 0.002), (0.97, 0.96, 0.94, 1.0), yaw=yaw + 0.2)
+    make_lathe("Ch11_Syrup_Jug" + T, (TX - 0.45, TY + 0.24, 0.77), [(0.030, 0.0), (0.036, 0.020), (0.032, 0.060), (0.026, 0.075), (0.030, 0.085), (0.0, 0.085)],
+               (0.90, 0.88, 0.82, 1.0), segments=12)
+    make_cyl("Ch11_Syrup_Jug_Syrup" + T, (TX - 0.45, TY + 0.24, 0.77 + 0.084), 0.026, 0.003, (0.52, 0.26, 0.08, 1.0), segments=10)
+    make_rot_box("Ch11_Plate_Fork" + T, (px, TY - 0.165, 0.7715), (0.19, 0.020, 0.003), (0.78, 0.78, 0.80, 1.0), yaw=0.0)
     # her cereal bowl and her father's mug in the drying rack (ch3)
     make_cyl("Rack_Mug_Dad__miller_kitchen_ch3", (0.52, YN - 0.36, TOP_Z + 0.012 + 0.048), 0.04, 0.095, (0.24, 0.30, 0.44, 1.0), segments=10)
     make_taper_cyl("Rack_Bowl__miller_kitchen_ch3", (0.50, YN - 0.24, TOP_Z + 0.012 + 0.035), 0.045, 0.075, 0.07, (0.92, 0.90, 0.84, 1.0), segments=12)

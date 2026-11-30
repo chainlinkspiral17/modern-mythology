@@ -729,6 +729,13 @@ position = Vector3(2.205, 1.662, -1.688)
 rotation = Vector3(-0.3347, 2.4158, 0.0)
 metadata/fov = 35.0
 
+; (pass 488) ch12 n10, "He went up the stairs. He knocked." — the hexagon
+; view's door (the plain apartment's frame)
+[node name="shot_insert_door__lena_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.205, 1.662, -1.688)
+rotation = Vector3(-0.3347, 2.4158, 0.0)
+metadata/fov = 35.0
+
 ; (pass 403) the older ch7 six o'clock file plays on the supper view
 [node name="shot_insert_door__lena_apartment_supper" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.205, 1.662, -1.688)

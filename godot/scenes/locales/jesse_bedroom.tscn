@@ -432,3 +432,20 @@ position = Vector3(0.700, 1.550, -1.700)
 rotation = Vector3(-0.3760, 2.9014, 0.0)
 metadata/fov = 46.0
 
+; (pass 488) "He goes upstairs. His parents' bedroom door is closed. The light
+; under the door is off." (vol6 ch14 n106): from the top of the stair, down
+; the hall to their door
+[node name="shot_insert_parents_door" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.800, 1.600, 0.750)
+rotation = Vector3(-0.1000, -1.5708, 0.0)
+metadata/fov = 50.0
+
+; (pass 488) the hall's nightlight at the baseboard (Hall_Nightlight): the
+; only light on the upstairs hall at night
+[node name="Hall_Nightlight_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-0.800, 0.330, 1.350)
+light_color = Color(1.0, 0.80, 0.50, 1)
+light_energy = 0.9
+omni_range = 4.0
+shadow_enabled = false
+
