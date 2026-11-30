@@ -49437,7 +49437,8 @@
             "lena_apartment_hexagon",
             "lena_apartment_night",
             "lena_apartment_night_ch8",
-            "lena_apartment_night_ch10"
+            "lena_apartment_night_ch10",
+            "lena_apartment_night_ch10_floor"
           ]
         }
       ],
@@ -61677,7 +61678,8 @@
           "not_presets": [
             "lena_apartment_night",
             "lena_apartment_night_ch8",
-            "lena_apartment_night_ch10"
+            "lena_apartment_night_ch10",
+            "lena_apartment_night_ch10_floor"
           ]
         }
       ]
@@ -61719,7 +61721,8 @@
           "not_presets": [
             "lena_apartment_night",
             "lena_apartment_night_ch8",
-            "lena_apartment_night_ch10"
+            "lena_apartment_night_ch10",
+            "lena_apartment_night_ch10_floor"
           ]
         }
       ]
@@ -61761,7 +61764,8 @@
           "not_presets": [
             "lena_apartment_night",
             "lena_apartment_night_ch8",
-            "lena_apartment_night_ch10"
+            "lena_apartment_night_ch10",
+            "lena_apartment_night_ch10_floor"
           ]
         }
       ]

@@ -427,6 +427,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.700, 1.320, -1.660)
 rotation = Vector3(-0.5964, 0.7945, 0.0)
 metadata/fov = 36.0
 
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_bread__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.700, 1.320, -1.660)
+rotation = Vector3(-0.5964, 0.7945, 0.0)
+metadata/fov = 36.0
+
 ; (pass 403) the bread in ch8's views (the older ch7 files cue it)
 [node name="shot_insert_bread__lena_apartment_night_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.700, 1.320, -1.660)
@@ -555,6 +561,12 @@ position = Vector3(1.623, 0.965, -2.469)
 rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_couch__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.623, 0.965, -2.469)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_door__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.205, 1.662, -1.688)
@@ -579,6 +591,12 @@ position = Vector3(-2.000, 1.450, -1.000)
 rotation = Vector3(-0.4296, 1.3135, 0.0)
 metadata/fov = 36.0
 
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_sink__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.450, -1.000)
+rotation = Vector3(-0.4296, 1.3135, 0.0)
+metadata/fov = 36.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_grinder__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.376, 1.303, -2.011)
@@ -587,6 +605,12 @@ metadata/fov = 35.0
 
 ; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch10
 [node name="shot_insert_grinder__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.376, 1.303, -2.011)
+rotation = Vector3(-0.2618, 1.2446, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_grinder__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.376, 1.303, -2.011)
 rotation = Vector3(-0.2618, 1.2446, 0.0)
 metadata/fov = 35.0
@@ -604,10 +628,16 @@ position = Vector3(-1.050, 1.350, -2.450)
 rotation = Vector3(-0.3373, 0.8753, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_lamp__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 1.350, -2.450)
+rotation = Vector3(-0.3373, 0.8753, 0.0)
+metadata/fov = 45.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_table__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.390, 0.650, -0.296)
-rotation = Vector3(-0.2618, -0.2663, 0.0)
+rotation = Vector3(-0.1307, -0.2661, 0.0)
 metadata/fov = 35.0
 
 ; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch10
@@ -615,6 +645,12 @@ metadata/fov = 35.0
 ; chair. Finn brought his plate" — the kitchen table from the living room, through the kitchen's opening,
 ; not the side table by the chair. (From 3.5 m: the aim gate's "table" still counts its feet on the floor.)
 [node name="shot_insert_table__lena_apartment_night_ch10" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.200, 1.300, -0.900)
+rotation = Vector3(-0.2493, 1.4175, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_table__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.200, 1.300, -0.900)
 rotation = Vector3(-0.2493, 1.4175, 0.0)
 metadata/fov = 35.0
@@ -648,7 +684,7 @@ metadata/fov = 40.0
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_table__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.390, 0.650, -0.296)
-rotation = Vector3(-0.2618, -0.2663, 0.0)
+rotation = Vector3(-0.1307, -0.2661, 0.0)
 metadata/fov = 35.0
 
 ; (pass 425) every supper cue is the kitchen table ("Kai brought the soup to the small kitchen
@@ -750,6 +786,12 @@ position = Vector3(-0.900, 1.550, -1.600)
 rotation = Vector3(-0.2577, 0.2003, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_bedroom_door__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -1.600)
+rotation = Vector3(-0.2577, 0.2003, 0.0)
+metadata/fov = 40.0
+
 ; (pass 426) ch10_morning n51 "She came into the kitchen, saw the cup outside the bedroom door, picked it
 ; up, walked to the chair by the window, sat down, drank": the chair by the FRONT window, the window behind
 ; it — the plain frame is the kitchen window over the alley
@@ -757,3 +799,15 @@ metadata/fov = 40.0
 position = Vector3(1.200, 1.050, -3.400)
 rotation = Vector3(0.0610, -2.9259, 0.0)
 metadata/fov = 40.0
+
+; (view_twin) lena_apartment_night_ch10's frame in lena_apartment_night_ch10_floor
+[node name="shot_insert_window__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 1.050, -3.400)
+rotation = Vector3(0.0610, -2.9259, 0.0)
+metadata/fov = 40.0
+
+; (pass 484) "He had put the braided rag rug from in front of the sink under his hip and a rolled-up sweater under his neck and the wool blanket" (ch10 n7): the floor bed laid out before the couch
+[node name="shot_insert_floorbed__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.200, 1.400, -2.400)
+rotation = Vector3(-0.6100, 1.1550, 0.0)
+metadata/fov = 45.0

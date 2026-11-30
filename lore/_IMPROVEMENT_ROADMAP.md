@@ -3835,6 +3835,45 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-11-30 · pass 484: five lines that framed the wrong thing (read by render across the next twelve most-played sets).**
+One opening frame each from twelve more of the most-played sets (Natalie's
+night, the New Orleans office, the Centro break room, the Miller back porch
+at morning, the Caldwell porch, the Kwik Stop hood, the ch17 Miller
+kitchen, Lena's ch10, the Salty Tome alley, the cabin with four bowls, the
+cabin breakfast, the ChillWave back room): the sets held; five lines did
+not show what they say.
+- vol5 ch20 n119 "He walked to his window. He looked east, toward
+  Graustark" — Alberto, in Houston — held the phone insert (and the set is
+  Antonio's New Orleans office; there is no Alberto office, and
+  houston_office is Erica Campbell's): now [shot:insert window], an
+  object's frame that names no city and keeps the riverboat's John off it.
+- vol6 ch10 n100 "Russell is at the card table eating a banana and reading
+  a folded section of yesterday's San Antonio Express-News" held the
+  bulletin board: [shot:insert table] (the paper is on it).
+- vol6 ch11 n7/n8 — Eileen's porch at 8:03: the doorbell's door insert held
+  over "She is not ... expecting anybody" (a dark corner): n7 the
+  establish, n8 "She puts the coffee cup down on the wicker chair's arm"
+  [shot:insert coffee].
+- vol7 ch10 n7 "He had put the braided rag rug from in front of the sink
+  under his hip and a rolled-up sweater under his neck and the wool
+  blanket ... over the rest of him" played on the couch; the set had only
+  the bed already folded. KAI'S FLOOR BED laid out before the couch (the
+  rug, an oatmeal wool blanket thrown back, the sweater roll) in a twin
+  view lena_apartment_night_ch10_floor (view_twin.py; it strips the sink's
+  rug) from waking until n18 "He stood up. He folded ... the blanket",
+  which returns to lena_apartment_night_ch10 (the bed folded by the arm).
+  [shot:insert floorbed] on n7.
+- vol7 ch19 n76-77 "The crow walked ... to the cedar bell-piece ... The
+  crow made a sound": the coffee pot stood between the lens and the crow
+  (the crow was a dark shape behind it — the obstruction gate passes a
+  part-hidden subject). The frame moved to the table's east side, looking
+  west across the bell-piece.
+NEXT: the cabin at three in the morning reads near-black round the crow —
+a practical on the table (the kerosene lamp the text lights?) by the
+lighting playbook; a two-cast scene's held portrait across a bg change
+(John at n110 of ch20 is still up at n117) wants a director rule, not a
+cue.
+
 **2026-11-29 · pass 483: Centro's twelve aisles at a weight the Deck can carry (centro_grocery_aisle draft 7.1).**
 Pass 482's widened floor measured 1.2 M primitives in its worst view (the
 30 m floor's baseline 709 k), 76 MB of buffers, a 31 s load (the other big

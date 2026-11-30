@@ -629,6 +629,23 @@ def build_wear_personality_2026_08():
                  (0.50, 0.44, 0.36, 1.0))
         make_box("Wear_FloorBed_Pillow__lena_apartment_night_ch10", (1.55, 2.55, 0.225), (0.42, 0.30, 0.09),
                  (0.82, 0.78, 0.70, 1.0))
+    # (pass 484) KAI'S FLOOR BED, LAID OUT — ch10 from waking until "He stood
+    # up. He folded the blanket" (n18): "He had put the braided rag rug from
+    # in front of the sink under his hip and a rolled-up sweater under his
+    # neck and the wool blanket Lena had pulled from the closet over the rest
+    # of him." In front of the couch, along it. The ch10_floor view strips
+    # the sink's rug (it is here).
+    T = "__lena_apartment_night_ch10_floor"
+    make_cyl("Kai_Floorbed_Rug" + T, (1.62, 3.18, 0.006), 0.42, 0.006, COL_ACCENT, segments=14)
+    make_cyl("Kai_Floorbed_Rug_Ring" + T, (1.62, 3.18, 0.0105), 0.30, 0.005, (0.66, 0.44, 0.40, 1.0), segments=14)
+    wool, wool_dk = (0.80, 0.74, 0.62, 1.0), (0.70, 0.64, 0.52, 1.0)   # oatmeal wool: the dark one vanished on the floor
+    from _props.geometry import make_rot_box as _mrb
+    _mrb("Kai_Floorbed_Blanket" + T, (1.78, 3.22, 0.030), (1.30, 0.95, 0.020), wool, yaw=0.06)
+    _mrb("Kai_Floorbed_Blanket_Turned" + T, (1.20, 3.10, 0.048), (0.42, 0.98, 0.022), wool_dk, yaw=0.10)   # thrown back at the head end
+    _mrb("Kai_Floorbed_Blanket_Ruck" + T, (2.20, 3.26, 0.050), (0.30, 0.80, 0.026), wool_dk, yaw=0.04)
+    for k in range(3):
+        _mrb(f"Kai_Floorbed_Blanket_Stripe_{k}" + T, (1.62 + k * 0.34, 3.22, 0.041), (0.04, 0.92, 0.002), (0.62, 0.20, 0.18, 1.0), yaw=0.06)
+    make_cyl("Kai_Floorbed_Sweater" + T, (0.78, 3.14, 0.075), 0.075, 0.46, (0.40, 0.52, 0.64, 1.0), segments=10, axis='Y')
 
 
 def build_hero_props_2026_09():

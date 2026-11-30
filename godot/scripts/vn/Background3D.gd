@@ -99,9 +99,9 @@ const VIEW_GROUPS := {
 	# _night by tools/view_twin.py): the rigs, ch8's four coats ("Four hooks,
 	# four coats"), the bread ch8 cuts and ch10 finishes
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper"],
-	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10"],
+	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
 	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8"],
-	"la_bread": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_night_ch10"],
+	"la_bread": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
 	# (pass 414) her phone on the side table: ch6's morning ("reached for her phone")
 	# and ch7-8's night ("Lena looked at her phone on the side table")
 	"la_phone": ["lena_apartment_letter", "lena_apartment_night_ch8"],
@@ -4221,6 +4221,37 @@ const CAMERA_PRESETS := {
 	"lena_apartment_night_ch10": {
 		# (pass 403) ch10 at 5:40: Kai's floor bed, folded ("had not, in three years, slept on
 		# the floor" — this night only); the heel of the loaf.
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-10-10) THE SAME ROOM AFTER DARK: ch7 Night, the ch8 chain after
+		# nine (dark, goodnight, the_vessel, roy) and ch10 Morning at 5:40 played
+		# on the day key. The daylight rig and the kitchen-window practical are
+		# suffixed to lena_apartment; this preset brings the street lamp's spill
+		# through the window and a night env; the floor lamp and the fairy
+		# lights serve both.
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		"camera_origin": Vector3(1.5, 1.58, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.12, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1),
+			"ground_horizon": Color(0.10, 0.09, 0.11, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.34, 0.44, 1), "ambient_energy": 0.52, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_night_ch10_floor": {
+		# ch10 from waking (5:40) until Kai stands and folds the blanket (n18): the floor bed laid out, the sink's rug under it
+		# (pass 403) ch10 at 5:40: Kai's floor bed, folded ("had not, in three years, slept on
+		# the floor" — this night only); the heel of the loaf.
+		"strip": ["Sink_Rug"],   # (pass 484) the braided rug is under Kai
 		"scene": "res://scenes/locales/lena_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
 		# (2026-10-10) THE SAME ROOM AFTER DARK: ch7 Night, the ch8 chain after

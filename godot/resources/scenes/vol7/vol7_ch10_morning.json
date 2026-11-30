@@ -6,7 +6,7 @@
   "title": "Wednesday Morning",
   "nodes": [
     {
-      "src": "3d:lena_apartment_night_ch10",
+      "src": "3d:lena_apartment_night_ch10_floor",
       "t": "bg"
     },
     {
@@ -38,7 +38,7 @@
       "t": "narrate"
     },
     {
-      "text": "He had put the braided rag rug from in front of the sink under his hip and a rolled-up sweater under his neck and the wool blanket Lena had pulled from the closet over the rest of him. He had slept five hours.",
+      "text": "[shot:insert floorbed]He had put the braided rag rug from in front of the sink under his hip and a rolled-up sweater under his neck and the wool blanket Lena had pulled from the closet over the rest of him. He had slept five hours.",
       "t": "narrate"
     },
     {
@@ -82,7 +82,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert sink]He sat up. The light at five-forty through the kitchen window made the apartment look like the apartment of a person he did not know. He stood up. He folded the rug back to its place in front of the sink. He folded the blanket.",
+      "text": "[view:lena_apartment_night_ch10][shot:insert sink]He sat up. The light at five-forty through the kitchen window made the apartment look like the apartment of a person he did not know. He stood up. He folded the rug back to its place in front of the sink. He folded the blanket.",
       "t": "narrate"
     },
     {

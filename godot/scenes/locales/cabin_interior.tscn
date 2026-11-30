@@ -250,8 +250,8 @@ metadata/fov = 46.0
 
 ; (pass 423) ring n76: the crow walks across the table to the bell-piece — the bell-piece in front, the crow behind it
 [node name="shot_insert_crow__cabin_interior_four_crow" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.150, 1.250, -3.420)
-rotation = Vector3(-0.2531, 0.7797, 0.0)
+position = Vector3(1.300, 1.300, -4.700)
+rotation = Vector3(-0.3430, 1.7880, 0.0)
 metadata/fov = 34.0
 
 [node name="shot_insert_cedar__cabin_interior_four" type="Marker3D" parent="." groups=["vn_shot"]]

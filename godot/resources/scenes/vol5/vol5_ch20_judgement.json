@@ -610,7 +610,7 @@
     },
     {
       "t": "narrate",
-      "text": "He walked to his window. He looked east, toward Graustark. He did not, for some time, move.",
+      "text": "[shot:insert window]He walked to his window. He looked east, toward Graustark. He did not, for some time, move.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/111.ogg"
     },
     {
