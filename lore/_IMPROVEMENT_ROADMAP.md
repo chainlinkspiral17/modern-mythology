@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-01 · pass 492: the kit-wide figure join, measured and not kept.**
+Joining every stand-in figure in `_props/figures.py` (20 builders
+rebuilt) changed nothing in nine measured rooms: StaticMerge already
+merges figure parts at load except in lamp-crowded cells, where the
+courtroom keeps its explicit join (pass 491). Reverted; the lesson is in
+the 3D modeling playbook. The day's measurements also showed every room
++28 to +60 draw calls over its recorded baseline, touched or not — not
+from this work; re-baseline only what you change.
+
 **2026-12-01 · pass 491: the twelve as twelve meshes.**
 The courtroom's gallery figures were ~25 parts each; each is joined into
 one mesh at the end of the build (join_prefix, as the Foxhole crowd and

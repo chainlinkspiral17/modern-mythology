@@ -399,6 +399,30 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-01 · join parts only where the load-time merge cannot (passes 489-492)
+
+**What happened.** The courtroom's twelve seated figures (about 25 parts
+each) took the room from 158 to 1,499 draw calls, with pass 487's three
+shadowed window suns. Unshadowing the suns gave 862. Joining each figure
+into one mesh (`join_prefix`) gave 584. The same join written into
+`_props/figures.py` for every set measured NO change in nine other rooms
+(Little League, Tulsa, Pasadena, the cab, the gas station, Foxhole …),
+so it was reverted. StaticMerge (scripts/StaticMerge.gd) already folds a
+figure's parts in with same-material neighbours at load. It cannot do
+that where a cell holds more lamps than the renderer lights per object,
+and the courtroom's pendants plus window suns are such a cell.
+
+**The rules.**
+- Measure (`perf_gate.py <room>`) before and after any join. Join where
+  the room is lamp-crowded (the courtroom, Foxhole); elsewhere the merge
+  already did it.
+- A shadowed light costs a shadow pass over everything in its reach. In a
+  furnished room, prefer unshadowed fill unless the shadow is the point
+  (the mullions of a sun shaft).
+- The baselines drift: today every room measured +28 to +60 over its
+  recorded number whether or not it was touched. Compare against a
+  measurement taken the same day, and re-baseline only rooms you changed.
+
 ### 2026-11-15 · a scale parameter scales every term, including the ones you divide by (pass 408)
 
 **What happened.** The cabin's bowl helper takes `s` (the substrate-bowl
