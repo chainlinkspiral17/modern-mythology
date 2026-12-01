@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-01 · pass 489: the gallery's twelve, Sam's shelf, the street's trees, two crows.**
+Batch v489a (twelve more sets: the New Orleans bar, the Houston design
+studio, the Smolvud jetty, Diego's room, the Kowalski kitchen, the
+Miller ch17 and ch9 kitchens, Finn's night, the cabin road, Hans's on
+Sunday, the cabin's breakfast, the Salty Tome vigil).
+- COURTROOM (vol6 ch8): "There are — Sam counts — twelve other people in
+  the gallery besides her group" (n21) and "The man in the charcoal suit,
+  in the second row of the prosecution side" (n138) over empty pews. Twelve
+  seated stand-ins (_props/figures) facing the bench, the charcoal suit in
+  the prosecution side's second row, Sam's row and Miriam's across it left
+  for the portraits; tagged to new_auburn_courtroom only. "The courtroom
+  rises and disperses" (n140) switches to a twin, new_auburn_courtroom_empty
+  ([view:]), which the afternoon outside (n177) uses too. n21 takes
+  [shot:establish_b], the frame from the well that faces the gallery.
+- vol6 ch9's coda (n86-92): "She takes the notebook upstairs. She places
+  it on the shelf above her desk, beside her grandmother's bayou
+  photograph and the cracked mirror shard" played in the kitchen on the
+  notebook on the TABLE. Sam's room gains the shelf above the desk (over
+  the corkboard) with the bayou photograph in its frame; the shard and the
+  notebook in a twin, sam_bedroom_ch9, entered at n86 ([view:] + [shot:
+  insert shelf]) and left at n93 "The soup is ready." ([view:
+  miller_kitchen_ch9]); n92 "Sam closes the bedroom door" [insert door].
+- vol7 ch15_loft n62 "The crow rode on Kai's dashboard" and vol7
+  ch12_morning n17 "The crow ... tapped the back of the chair": [shot:
+  insert crow] (both sets had the crow and its frame).
+- CAFE OLIMPICO: "the Montreal street with its trees beginning to go into
+  their full green": street trees every 12 m in their grates on both
+  sidewalks (none in front of the facade picture's 26 m), six more cars.
+NEXT: the mirror shard reads as a grey slab (a cracked triangle, its
+silvering); the hall upstairs at Jesse's; the cabin at three.
+
 **2026-11-30 · pass 488: the first plate, the hall upstairs, the knock, the chairs by the stove.**
 Batch v488a (twelve more sets: the diner counter, Smolvud's mural wall,
 Lena's hexagon day, the cabin at dawn and its cedar box, the second pool,

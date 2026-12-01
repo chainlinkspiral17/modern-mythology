@@ -235,6 +235,7 @@ def build_front_and_street_2026_10():
     make_box("Ground_Street", (0.0, -8.96, -0.14), (SV_W, 8.88, 0.06), (0.30, 0.30, 0.31, 1.0))
     make_box("Street_Centreline", (0.0, -8.96, -0.108), (SV_W, 0.10, 0.004), (0.86, 0.78, 0.40, 1.0))
     build_saint_viateur_2026_11(SV_W)
+    build_saint_viateur_trees_2026_12(SV_W)
     # a lamp post, a parked car, a street tree
     make_cyl("Lamp_Post", (-3.2, -4.1, 2.0), 0.06, 4.0, (0.20, 0.22, 0.24, 1.0), segments=8)
     make_cyl("Lamp_Post_Arm", (-3.2, -4.5, 3.9), 0.03, 0.8, (0.20, 0.22, 0.24, 1.0), segments=6, axis='Y')
@@ -350,6 +351,34 @@ def build_saint_viateur_2026_11(SV_W):
     for r, z in enumerate((4.6, 7.4)):
         for c in range(3):
             make_box(f"Cafe_Upper_Win_{r}_{c}", (-2.5 + c * 2.5, 0.09, z), (1.0, 0.02, 1.5), pane)
+
+
+def build_saint_viateur_trees_2026_12(SV_W):
+    """THE STREET'S TREES AND CARS (pass 489). "out the window, at the
+    Montreal street with its trees beginning to go into their full green, at
+    the ordinary Tuesday commerce of Saint-Viateur" (ch19). Street trees
+    every twelve metres in their grates along both sidewalks — on the far
+    side not in front of the picture's 26 m (cafe_olimpico_out_facade), on
+    the near side clear of the cafe's front and its own tree — and cars at
+    both curbs."""
+    from _props.trees import make_broadleaf
+    from _props.vehicles import make_car
+    leaf = [(0.40, 0.56, 0.28, 1.0), (0.46, 0.60, 0.30, 1.0), (0.36, 0.52, 0.26, 1.0)]
+    bark = (0.34, 0.28, 0.22, 1.0)
+    half = SV_W / 2.0 - 4.0
+    k = 0
+    for side, y, skip in (("Far", -13.95, 15.0), ("Near", -3.90, 9.0)):
+        x = -half
+        while x <= half:
+            if abs(x) > skip:
+                make_broadleaf(f"SV_Tree_{side}_{k}", x, y, 6.5 + (k % 3) * 0.8, leaf[k % 3], bark, crown=0.36)
+                make_box(f"SV_Tree_{side}_{k}_Grate", (x, y, 0.001), (1.1, 1.1, 0.004), (0.26, 0.26, 0.28, 1.0))
+                k += 1
+            x += 12.0
+    cars = [("Far", -31.0, (0.62, 0.60, 0.58, 1.0)), ("Far", -19.5, (0.30, 0.18, 0.16, 1.0)), ("Far", 18.5, (0.20, 0.30, 0.36, 1.0)),
+            ("Far", 33.0, (0.80, 0.78, 0.72, 1.0)), ("Near", -15.5, (0.16, 0.16, 0.18, 1.0)), ("Near", 21.0, (0.52, 0.12, 0.10, 1.0))]
+    for ci, (side, x, col) in enumerate(cars):
+        make_car(f"SV_Car_{ci}", x, -12.55 if side == "Far" else -5.55, 4.4, col, along="X", z0=-0.11)
 
 
 def build_olimpico_2026_10():

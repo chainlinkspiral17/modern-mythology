@@ -112,7 +112,7 @@
     },
     {
       "t": "narrate",
-      "text": "The smell is of old varnish and the specific brand of carpet shampoo that municipal facilities have been using since the nineteen-eighties. There are — Sam counts — twelve other people in the gallery besides her group.",
+      "text": "[shot:establish_b]The smell is of old varnish and the specific brand of carpet shampoo that municipal facilities have been using since the nineteen-eighties. There are — Sam counts — twelve other people in the gallery besides her group.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/021.ogg"
     },
     {
@@ -778,7 +778,7 @@
     },
     {
       "t": "narrate",
-      "text": "The courtroom rises and disperses.",
+      "text": "[view:new_auburn_courtroom_empty]The courtroom rises and disperses.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/140.mp3"
     },
     {
@@ -974,7 +974,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:new_auburn_courtroom"
+      "src": "3d:new_auburn_courtroom_empty"
     },
     {
       "t": "narrate",

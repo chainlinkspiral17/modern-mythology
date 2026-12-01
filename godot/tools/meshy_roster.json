@@ -58023,7 +58023,8 @@
             "Window_Glass"
           ],
           "not_presets": [
-            "sam_bedroom"
+            "sam_bedroom",
+            "sam_bedroom_ch9"
           ]
         }
       ],

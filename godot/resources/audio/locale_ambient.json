@@ -341,6 +341,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
+    "sam_bedroom_ch9": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
     "safehouse_bedroom": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
@@ -626,6 +630,10 @@
       "gain": 0.8
     },
     "new_auburn_courtroom": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.8
+    },
+    "new_auburn_courtroom_empty": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.8
     },

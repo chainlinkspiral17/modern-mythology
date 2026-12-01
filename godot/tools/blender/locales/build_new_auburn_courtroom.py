@@ -135,6 +135,42 @@ def build_gallery():
     make_box("Bar_Gate_R", (0.30, BAR_Y, 0.50), (0.60, 0.05, 0.80), DARK2)
 
 
+def build_gallery_twelve_2026_12():
+    """THE TWELVE (pass 489). "There are — Sam counts — twelve other people in
+    the gallery besides her group" (ch8 n21), and "The man in the charcoal
+    suit, in the second row of the prosecution side, gathers his folders"
+    (n138). The gallery was empty pews. Twelve seated stand-ins facing the
+    bench (backs to the gallery's camera): the charcoal suit in the
+    prosecution side's second row (the gallery's left), the rest spread
+    through the rows; Sam's row (left, third) and the row across from it
+    (Miriam's, after the recess) left open for the portraits. Tagged to
+    new_auburn_courtroom only: from "The courtroom rises and disperses"
+    (n140) the view is new_auburn_courtroom_empty."""
+    from _props import figures as FIG
+    from _props.view_tags import Views
+    V = Views("nac", {"c": "new_auburn_courtroom"})
+    rows = [BAR_Y - 1.4 - r * 1.15 for r in range(8)]
+    SEAT = 0.48
+    coats = [(0.30, 0.32, 0.38, 1.0), (0.44, 0.30, 0.26, 1.0), (0.26, 0.34, 0.30, 1.0), (0.54, 0.50, 0.46, 1.0),
+             (0.20, 0.22, 0.30, 1.0), (0.46, 0.40, 0.30, 1.0), (0.34, 0.26, 0.34, 1.0), (0.60, 0.58, 0.54, 1.0)]
+    hairs = [(0.20, 0.16, 0.12, 1.0), (0.10, 0.09, 0.08, 1.0), (0.48, 0.36, 0.22, 1.0), (0.62, 0.60, 0.58, 1.0),
+             (0.30, 0.20, 0.14, 1.0)]
+    people = [(-1.60, 1, "suit"), (2.20, 0, None), (4.60, 0, None), (-3.80, 0, None), (1.60, 1, None), (5.80, 1, None),
+              (-5.00, 1, None), (3.00, 3, None), (-2.80, 3, None), (5.20, 4, None), (-4.40, 5, None), (2.40, 6, None)]
+    with V.tagged("c", FIG):
+        for k, (x, r, kind) in enumerate(people):
+            y = rows[r] - 0.04
+            if kind == "suit":
+                FIG.make_seated_figure("Gallery_Suit", x, y, heading=0.0, seat_h=SEAT, h=1.80,
+                                       coat=(0.24, 0.24, 0.26, 1.0), pants=(0.22, 0.22, 0.24, 1.0), hair=hairs[1])
+                continue
+            dress = coats[(k * 3) % len(coats)] if k % 4 == 2 else None
+            FIG.make_seated_figure(f"Gallery_P{k}", x, y, heading=0.0, seat_h=SEAT, h=1.62 + (k % 3) * 0.08,
+                                   coat=coats[k % len(coats)], hair=hairs[k % len(hairs)], dress=dress,
+                                   arms="folded" if k % 5 == 0 else "lap")
+    V.check()
+
+
 def build_well():
     """The counsel tables, the lectern, the bench, the clerk, the witness
     box, the jury box, the seal and the flags."""
@@ -303,7 +339,7 @@ def build_curb():
 
 def main():
     clear_scene()
-    build_shell(); build_gallery(); build_well(); build_outside(); build_curb()
+    build_shell(); build_gallery(); build_gallery_twelve_2026_12(); build_well(); build_outside(); build_curb()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../assets/3d/locales/new_auburn_courtroom.glb"))
     print(f"\n[build_new_auburn_courtroom] exporting to {out}")
     export_glb(out)

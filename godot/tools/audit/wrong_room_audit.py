@@ -80,6 +80,8 @@ _DIORAMA = "the Estuary 7 diorama: its parts, from above"
 _KESTREL = "Kestrel Mountain is one walk on several terraces"
 # (preset, marker): why — each read by render (pass 366) and kept.
 KEPT_INSERT = {
+    # (pass 489) the convoy down the road: the line is Kai's dashboard, in his truck's area
+    ("cabin_road", "shot_insert_crow"): "\"The crow rode on Kai's dashboard\" — from the road to the truck in the convoy (vol7 ch15_loft)",
     # (pass 480) the field's day view looking at the lot past the track: the line is the lot
     ("school_field_day", "shot_insert_truck"): "\"The Civic is parked four spaces down from Coach K's truck\" — the lot, from the field (ch13's end)",
     ("school_field_day", "shot_insert_corkboard"): "\"The corkboard is outside the field-house door\" — the field house by the lot (ch19)",

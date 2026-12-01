@@ -1698,6 +1698,20 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"new_auburn_courtroom_empty": {
+		# (pass 489) the courtroom after "The courtroom rises and disperses" (ch8 n140, an inline [view:]) and for the afternoon outside (n177): the gallery's twelve (parts tagged __new_auburn_courtroom) are gone
+		"scene": "res://scenes/locales/new_auburn_courtroom.tscn",
+		"requires_glb": "res://assets/3d/locales/new_auburn_courtroom.glb",
+		# vol6 ch8 (2026-10-10): the New Auburn County courtroom, "bigger
+		# than she had expected. The wood is darker." It played on the
+		# Graustark parish small-claims room (the Gauntlet's Justice board).
+		# 16 x 22 (godot x in [-8,8], z in [0,-22]), the bench N. Camera in
+		# the centre aisle among the gallery's rows, looking up to the bench.
+		"camera_origin": Vector3(0.00, 1.75, -5.00),
+		"camera_rotation": Vector3(0.012, -0.000, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"courthouse_chamber": {
 		"scene": "res://scenes/locales/courthouse_chamber.tscn",
 		"requires_glb": "res://assets/3d/locales/courthouse_chamber.glb",
@@ -2186,6 +2200,21 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"sam_bedroom": {
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"sam_bedroom_ch9": {
+		# (pass 489) Sam's room in October (vol6 ch9's coda, inline from n86 to n92): the notebook on the shelf above the desk beside the bayou photograph and the cracked mirror shard (parts tagged __sam_bedroom_ch9)
 		"scene": "res://scenes/locales/sam_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
 		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
