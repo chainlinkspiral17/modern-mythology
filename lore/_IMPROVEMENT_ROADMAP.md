@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-01 · pass 490: the courtroom's weight; the photographs hold; the shard.**
+Batch v490a (twelve more sets: the Missing Link booth, Miriam's Subaru at
+sunrise, the Ramos kitchen, the school lot at dawn, the cab on the back
+roads, the Centro stockroom, Foxhole's show, Diego's blackout dream,
+Meadowlark Circle at night, Lena's ch10 floor, the cabin's bowl night,
+Board Lords early): the sets held but one.
+- PERF: the courtroom measured 1,499 draw calls with the twelve (pass
+  489) and pass 487's three SHADOWED west-window suns (each a shadow
+  pass over the room). The suns are unshadowed now (the blinds' bars
+  barely read): 862, the new baseline; the twelve are the rest (~25
+  parts each). perf baselines recorded for the courtroom, the cafe and
+  Sam's room.
+- vol1 link_booth n4, the third photograph ("A boy of fourteen or fifteen
+  at a workbench"): the wall-of-photographs insert had lapsed to the room
+  after three lines; re-cued so it holds through the sixth.
+- vol6 ch9: the mirror shard reads as a shard now (a jagged silvered
+  triangle with its dark backing at the broken edge), not a grey slab.
+Read and held: the 3 AM crow at the bell-piece (vol7 ch19 n76-77) is
+legible now — pass 484's frame plus the cabin's lamplight.
+NEXT: the figure kit as one mesh per figure (twelve people should not
+cost 700 draw calls); more of the most-played sets' lines by render.
+
 **2026-12-01 · pass 489: the gallery's twelve, Sam's shelf, the street's trees, two crows.**
 Batch v489a (twelve more sets: the New Orleans bar, the Houston design
 studio, the Smolvud jetty, Diego's room, the Kowalski kitchen, the

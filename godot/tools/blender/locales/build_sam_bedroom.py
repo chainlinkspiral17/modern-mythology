@@ -206,7 +206,12 @@ def build_desk():
     make_rot_box("Bayou_Photo_Print", (XE - 0.063, dy - 0.24, sz + 0.0125 + 0.11), (0.004, 0.21, 0.16), (0.46, 0.50, 0.38, 1.0), roll=-0.10)
     make_rot_box("Bayou_Photo_Water", (XE - 0.066, dy - 0.24, sz + 0.0125 + 0.07), (0.003, 0.20, 0.05), (0.32, 0.40, 0.38, 1.0), roll=-0.10)
     T = "__sam_bedroom_ch9"
-    make_rot_box("Mirror_Shard" + T, (XE - 0.09, dy + 0.02, sz + 0.0125 + 0.035), (0.012, 0.11, 0.07), (0.78, 0.82, 0.86, 1.0), roll=-0.25)
+    # the shard: a jagged silvered triangle leaning on the wall (two
+    # overlapping slivers), its back's dark paint showing at the broken edge
+    silver = (0.88, 0.92, 0.96, 1.0)
+    make_rot_box("Mirror_Shard" + T, (XE - 0.075, dy + 0.01, sz + 0.0125 + 0.040), (0.006, 0.075, 0.075), silver, yaw=0.0, roll=0.75)
+    make_rot_box("Mirror_Shard_Sliver" + T, (XE - 0.075, dy + 0.055, sz + 0.0125 + 0.026), (0.006, 0.050, 0.046), silver, roll=-0.40)
+    make_rot_box("Mirror_Shard_Back" + T, (XE - 0.070, dy + 0.01, sz + 0.0125 + 0.040), (0.003, 0.079, 0.079), (0.20, 0.20, 0.22, 1.0), roll=0.75)
     make_box("Oct_Notebook" + T, (XE - 0.11, dy + 0.30, sz + 0.0125 + 0.006), (0.15, 0.21, 0.012), (0.30, 0.30, 0.34, 1.0))
     make_box("Oct_Notebook_Page" + T, (XE - 0.11, dy + 0.30, sz + 0.0125 + 0.0125), (0.13, 0.19, 0.001), (0.94, 0.94, 0.90, 1.0))
     make_cyl("Oct_Notebook_Coil" + T, (XE - 0.19, dy + 0.30, sz + 0.0125 + 0.008), 0.006, 0.20, (0.70, 0.70, 0.72, 1.0), axis='Y', segments=6)

@@ -50,9 +50,9 @@
   "objects": 6396
  },
  "cafe_olimpico": {
-  "draw": 140,
-  "prims": 45496,
-  "objects": 310
+  "draw": 142,
+  "prims": 57992,
+  "objects": 312
  },
  "caldwell_porch_night": {
   "draw": 226,
@@ -345,9 +345,9 @@
   "objects": 164
  },
  "new_auburn_courtroom": {
-  "draw": 158,
-  "prims": 27648,
-  "objects": 176
+  "draw": 862,
+  "prims": 39060,
+  "objects": 1032
  },
  "new_auburn_road": {
   "draw": 308,
@@ -440,9 +440,9 @@
   "objects": 436
  },
  "sam_bedroom": {
-  "draw": 90,
-  "prims": 25072,
-  "objects": 108
+  "draw": 130,
+  "prims": 28140,
+  "objects": 300
  },
  "sapo_falls": {
   "draw": 68,

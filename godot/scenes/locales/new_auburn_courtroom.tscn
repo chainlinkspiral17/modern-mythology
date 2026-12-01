@@ -190,8 +190,9 @@ shadow_enabled = false
 ; (pass 344) the can over the bench and the exit sign over the side door
 ; (pass 487) THE WEST WINDOWS: the hearing is at two in the afternoon and
 ; the tall windows are on the W wall, so the sun comes in low through them
-; and across the gallery; shadows on, so the blinds lay their bars on the
-; pews and the aisle (pass 344's next-pass target). The gallery read black
+; and across the gallery (pass 344's next-pass target). Unshadowed (pass
+; 489): three shadowed spots drew the room three more times — 1,499 draw
+; calls with the gallery's twelve — and the blinds' bars barely read. The gallery read black
 ; under a lit ceiling: the dark wood stays dark ("The wood is darker"), but
 ; it is lit wood now.
 [node name="West_Window_0_Sun" type="SpotLight3D" parent="."]
@@ -199,8 +200,7 @@ position = Vector3(-11.500, 6.500, -5.000)
 rotation = Vector3(-0.6560, -1.6950, 0.0)
 light_color = Color(1.0, 0.86, 0.66, 1)
 light_energy = 14.0
-shadow_enabled = true
-shadow_bias = 0.05
+shadow_enabled = false
 spot_range = 20.0
 spot_angle = 18.0
 spot_attenuation = 0.7
@@ -211,8 +211,7 @@ position = Vector3(-11.500, 6.500, -9.500)
 rotation = Vector3(-0.6560, -1.6950, 0.0)
 light_color = Color(1.0, 0.86, 0.66, 1)
 light_energy = 14.0
-shadow_enabled = true
-shadow_bias = 0.05
+shadow_enabled = false
 spot_range = 20.0
 spot_angle = 18.0
 spot_attenuation = 0.7
@@ -223,8 +222,7 @@ position = Vector3(-11.500, 6.500, -14.000)
 rotation = Vector3(-0.6560, -1.6950, 0.0)
 light_color = Color(1.0, 0.86, 0.66, 1)
 light_energy = 14.0
-shadow_enabled = true
-shadow_bias = 0.05
+shadow_enabled = false
 spot_range = 20.0
 spot_angle = 18.0
 spot_attenuation = 0.7
