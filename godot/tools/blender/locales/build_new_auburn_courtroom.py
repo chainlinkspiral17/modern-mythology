@@ -168,6 +168,12 @@ def build_gallery_twelve_2026_12():
             FIG.make_seated_figure(f"Gallery_P{k}", x, y, heading=0.0, seat_h=SEAT, h=1.62 + (k % 3) * 0.08,
                                    coat=coats[k % len(coats)], hair=hairs[k % len(hairs)], dress=dress,
                                    arms="folded" if k % 5 == 0 else "lap")
+    # (pass 491) one mesh per person: at ~25 parts each the twelve were ~700
+    # of the room's draw calls (join_prefix, as the Foxhole crowd)
+    from _props.geometry import join_prefix
+    join_prefix("Gallery_Suit")
+    for k in range(1, len(people)):
+        join_prefix(f"Gallery_P{k}")
     V.check()
 
 

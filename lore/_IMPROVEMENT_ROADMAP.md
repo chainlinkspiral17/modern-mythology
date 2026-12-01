@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-01 · pass 491: the twelve as twelve meshes.**
+The courtroom's gallery figures were ~25 parts each; each is joined into
+one mesh at the end of the build (join_prefix, as the Foxhole crowd and
+the cabin's dishes). The courtroom's worst view: 1,499 draw calls (489)
+-> 862 (490, the suns unshadowed) -> 584 (491); the new baseline. The
+gates read the builder's part names, so nothing they measure changed;
+the gallery frame renders the same.
+NEXT: any set that stages figures without join_prefix (grep the
+builders for make_seated_figure / make_standing_figure).
+
 **2026-12-01 · pass 490: the courtroom's weight; the photographs hold; the shard.**
 Batch v490a (twelve more sets: the Missing Link booth, Miriam's Subaru at
 sunrise, the Ramos kitchen, the school lot at dawn, the cab on the back
