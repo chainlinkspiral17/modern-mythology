@@ -360,7 +360,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben's mother has, in the time since, made up the bed in the basement. Ben's mother has, in the time since, set out a clean towel and a toothbrush still in its package.",
+   "text": "[shot:insert basement]Ben's mother has, in the time since, made up the bed in the basement. Ben's mother has, in the time since, set out a clean towel and a toothbrush still in its package.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/058.ogg"
   },
   {

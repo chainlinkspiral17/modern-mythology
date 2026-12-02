@@ -823,6 +823,13 @@ position = Vector3(0.400, 1.500, -4.900)
 rotation = Vector3(-0.3480, -0.7600, 0.0)
 metadata/fov = 46.0
 
+; (pass 493) "The cabin was at fifty-five by the thermometer" (vol7 ch17 n7):
+; the thermometer over the door, nailed there in 1979
+[node name="shot_insert_thermometer" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.900, -2.200)
+rotation = Vector3(0.3130, 2.8610, 0.0)
+metadata/fov = 36.0
+
 [node name="shot_closeup_person__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)

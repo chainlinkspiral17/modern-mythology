@@ -31825,17 +31825,17 @@
           "locale": "nexcorp_gas_go",
           "label": "Pump_Display",
           "center": [
-            -1.5,
-            -4.28,
-            1.4
+            0.737,
+            -4.32,
+            1.56
           ],
           "size": [
-            0.5,
-            0.3
+            0.42,
+            0.28
           ],
-          "facing": "-y",
+          "facing": "-x",
           "hide": [
-            "Pump_0_Display"
+            "Pump_3_0_Display_W"
           ]
         }
       ],
@@ -31866,17 +31866,17 @@
           "locale": "nexcorp_gas_go",
           "label": "Pump_Display",
           "center": [
-            1.5,
-            -4.28,
-            1.4
+            -3.737,
+            -4.32,
+            1.56
           ],
           "size": [
-            0.5,
-            0.3
+            0.42,
+            0.28
           ],
-          "facing": "-y",
+          "facing": "+x",
           "hide": [
-            "Pump_1_Display"
+            "Pump_2_0_Display_E"
           ]
         }
       ],

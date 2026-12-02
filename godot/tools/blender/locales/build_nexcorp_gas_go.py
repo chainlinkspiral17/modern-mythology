@@ -591,37 +591,95 @@ def build_skips_side_2026_10():
 # EXTERIOR HINT — pump canopy + 2 pumps visible through south window
 # ════════════════════════════════════════════════════════════════
 def build_pump_canopy():
-    # The canopy is OUTSIDE (south of the building) — show through window
-    cy = -4.0
-    # Canopy slab
-    make_box("Canopy_Roof", (0.0, cy, 4.50),
-             (10.0, 5.0, 0.30), (0.42, 0.44, 0.48, 1.0))
-    # NexCorp brand band on canopy edge (visible through window)
-    make_box("Canopy_Band", (0.0, cy - 2.40, 4.30),
-             (10.2, 0.10, 0.40), COL_WALL_NEXCORP)
-    # 4 support columns
-    for sx in (-3.5, +3.5):
-        for sy in (cy - 2.0, cy + 2.0):
-            make_cyl(f"Canopy_Post_{sx}_{sy}", (sx, sy, 2.20),
-                     0.20, 4.40, (0.62, 0.62, 0.60, 1.0))
-    # 2 fuel pumps (between the columns)
-    for i, px in enumerate([-1.5, +1.5]):
-        # Body
-        make_box(f"Pump_{i}_Body", (px, cy, 1.00),
-                 (0.60, 0.50, 2.00), (0.32, 0.34, 0.38, 1.0))
-        # Display
-        make_box(f"Pump_{i}_Display", (px, cy - 0.26, 1.40),
-                 (0.50, 0.04, 0.30), (0.42, 0.62, 0.88, 1.0))
-        # Hose holster
-        make_cyl(f"Pump_{i}_Hose", (px - 0.20, cy - 0.16, 0.80),
-                 0.04, 0.40, COL_METAL_BLACK)
-        # Nozzle
-        make_box(f"Pump_{i}_Nozzle", (px - 0.20, cy - 0.20, 0.50),
-                 (0.06, 0.18, 0.14), COL_METAL_BLACK)
-    # Asphalt slab visible through window (the lot in front)
-    make_box("Lot_Asphalt", (0.0, cy, -0.05),
-             (10.0, 5.0, 0.10), (0.20, 0.20, 0.22, 1.0))
+    """THE FORECOURT (pass 493). "It has eight pumps and a car wash in the
+    rear — the full automated tunnel kind" (vol6 ch1 n3), and the pickup
+    "pulls around to the lot behind the car wash, which is technically for
+    employee parking and which is not visible from the street or from the
+    counter window" (n10). The canopy held two pumps and there was no car
+    wash. Now: a canopy across the store's front, 21 x 8.8 m, its band in
+    NexCorp blue, light panels under it, four concrete islands each with two
+    dispensers (eight pumps) and a post at each end — the thermometer on the
+    post nearest the door; and east of the forecourt the car wash, a 15 m
+    tunnel running east-west with its entry arch, pay kiosk, brushes and
+    dryer, its north wall the screen in front of the back pad where the
+    pickup parks."""
+    cy = -6.0                                   # the canopy's middle (y -1.6 .. -10.4)
+    cx = -6.5                                   # x -17 .. 4: clear of the ice merchandiser's doors by the store door
+    steel = (0.62, 0.62, 0.60, 1.0)
+    make_box("Canopy_Roof", (cx, cy, 4.50), (21.0, 8.8, 0.30), (0.42, 0.44, 0.48, 1.0))
+    make_box("Canopy_Band", (cx, cy - 4.45, 4.30), (21.2, 0.10, 0.40), COL_WALL_NEXCORP)
+    make_box("Canopy_Band_N", (cx, cy + 4.45, 4.30), (21.2, 0.10, 0.40), COL_WALL_NEXCORP)
+    for nm, bx in (("W", cx - 10.55), ("E", cx + 10.55)):
+        make_box(f"Canopy_Band_{nm}", (bx, cy, 4.30), (0.10, 8.8, 0.40), COL_WALL_NEXCORP)
+    xs = (-14.0, -9.0, -4.0, 1.0)               # the four islands
+    for i, x in enumerate(xs):
+        make_box(f"Island_{i}", (x, cy, 0.08), (1.10, 8.40, 0.16), (0.66, 0.66, 0.64, 1.0))
+        for k, sy in enumerate((cy + 4.0, cy - 4.0)):
+            make_cyl(f"Canopy_Post_{i}_{k}", (x, sy, 2.28), 0.20, 4.24, steel)
+        for pj, py in enumerate((cy + 1.5, cy - 1.5)):
+            n = f"Pump_{i}_{pj}"
+            make_box(f"{n}_Body", (x, py, 0.16 + 0.95), (0.50, 1.00, 1.90), (0.32, 0.34, 0.38, 1.0))
+            make_box(f"{n}_Topper", (x, py, 0.16 + 2.00), (0.54, 1.04, 0.20), COL_WALL_NEXCORP)
+            for sd in (-1, 1):
+                make_box(f"{n}_Display_{'W' if sd < 0 else 'E'}", (x + sd * 0.256, py + 0.18, 0.16 + 1.40), (0.012, 0.42, 0.28), (0.42, 0.62, 0.88, 1.0))
+                make_box(f"{n}_Nozzle_{'W' if sd < 0 else 'E'}", (x + sd * 0.27, py - 0.28, 0.16 + 0.85), (0.04, 0.14, 0.20), COL_METAL_BLACK)
+        for lj, ly in enumerate((cy + 1.5, cy - 1.5)):
+            make_box(f"Canopy_Light_{i}_{lj}", (x, ly, 4.335), (0.70, 1.40, 0.03), (0.98, 0.96, 0.90, 1.0))
+    make_box("Island_1_Bin", (xs[1], cy - 3.0, 0.16 + 0.40), (0.42, 0.42, 0.80), (0.20, 0.24, 0.30, 1.0))
+    make_cyl("Island_1_Squeegee_Bucket", (xs[1], cy + 3.0, 0.16 + 0.30), 0.16, 0.60, (0.26, 0.40, 0.58, 1.0), segments=10)
+    # Asphalt slab visible through window (the lot in front, under the canopy)
+    make_box("Lot_Asphalt", (-5.75, -4.0, -0.05), (22.5, 5.0, 0.10), (0.20, 0.20, 0.22, 1.0))
+    build_car_wash_2026_12()
     build_street_2026_10()
+
+
+def build_car_wash_2026_12():
+    """The car wash in the rear (pass 493): the automated tunnel, 15 m east-
+    west, between the forecourt and the back pad (its north wall hides the
+    pad from the street and the counter window)."""
+    wx0, wx1, wy0, wy1, wh = 6.5, 21.5, -6.4, -2.2, 4.0
+    mx, my, ln, dp = (wx0 + wx1) / 2.0, (wy0 + wy1) / 2.0, wx1 - wx0, wy1 - wy0
+    wall = (0.88, 0.88, 0.86, 1.0)
+    make_box("CarWash_Floor", (mx, my, -0.03), (ln, dp, 0.06), (0.36, 0.36, 0.38, 1.0))
+    for nm, y in (("S", wy0 + 0.10), ("N", wy1 - 0.10)):
+        make_box(f"CarWash_Wall_{nm}", (mx, y, wh / 2.0), (ln, 0.20, wh), wall)
+        make_box(f"CarWash_Wall_{nm}_Band", (mx, y + (-0.11 if nm == "S" else 0.11), wh - 0.35), (ln, 0.02, 0.50), COL_WALL_NEXCORP)
+    make_box("CarWash_Roof", (mx, my, wh + 0.10), (ln + 0.4, dp + 0.4, 0.20), (0.50, 0.52, 0.56, 1.0))
+    # the entry arch at the west end: the sign band, the opening
+    make_box("CarWash_Entry_Sign", (wx0 - 0.06, my, wh - 0.30), (0.12, dp, 0.60), COL_WALL_NEXCORP)
+    make_box("CarWash_Entry_Sign_Text", (wx0 - 0.125, my, wh - 0.30), (0.01, dp * 0.6, 0.24), (0.94, 0.94, 0.92, 1.0))
+    make_box("CarWash_Exit_Sign", (wx1 + 0.06, my, wh - 0.30), (0.12, dp, 0.60), COL_WALL_NEXCORP)
+    # the pay kiosk at the entry
+    make_box("CarWash_Kiosk_Post", (wx0 - 1.2, wy0 + 0.6, 0.60), (0.30, 0.30, 1.20), (0.40, 0.42, 0.46, 1.0))
+    make_box("CarWash_Kiosk_Head", (wx0 - 1.2, wy0 + 0.6, 1.45), (0.50, 0.40, 0.60), COL_WALL_NEXCORP)
+    make_box("CarWash_Kiosk_Screen", (wx0 - 1.2 + 0.26, wy0 + 0.6, 1.50), (0.01, 0.30, 0.22), (0.42, 0.62, 0.88, 1.0))
+    # inside: the guide rail, two pairs of upright brushes, the top brush, the dryer arch
+    make_box("CarWash_Guide_Rail", (mx, my - 0.70, 0.08), (ln - 1.0, 0.12, 0.16), (0.70, 0.70, 0.72, 1.0))
+    for bi, bx in enumerate((wx0 + 3.5, wx0 + 6.5)):
+        for sd, by in (("S", wy0 + 0.75), ("N", wy1 - 0.75)):
+            make_cyl(f"CarWash_Brush_{bi}_{sd}", (bx, by, 1.45), 0.42, 2.50, ((0.22, 0.40, 0.78, 1.0) if bi == 0 else (0.80, 0.24, 0.22, 1.0)), segments=12)
+            make_cyl(f"CarWash_Brush_{bi}_{sd}_Axle", (bx, by, 3.35), 0.06, 1.30, (0.60, 0.60, 0.62, 1.0), segments=6)   # up to the roof
+    make_cyl("CarWash_Top_Brush", (wx0 + 9.5, my, 2.40), 0.40, dp - 1.0, (0.24, 0.56, 0.40, 1.0), axis='Y', segments=12)
+    make_cyl("CarWash_Top_Brush_Axle", (wx0 + 9.5, my, 2.40), 0.06, dp - 0.4, (0.60, 0.60, 0.62, 1.0), axis='Y', segments=6)
+    for k, (fy, fz, fw, fh) in enumerate(((wy0 + 0.35, 1.8, 0.30, 3.2), (wy1 - 0.35, 1.8, 0.30, 3.2))):
+        make_box(f"CarWash_Dryer_Leg_{k}", (wx0 + 12.5, fy, fz), (0.40, fw, fh), (0.70, 0.70, 0.72, 1.0))
+    make_box("CarWash_Dryer_Head", (wx0 + 12.5, my, 3.55), (0.60, dp - 0.4, 0.40), (0.70, 0.70, 0.72, 1.0))
+    # the lot's east edge (the forecourt frame looked past the wash onto an
+    # empty plain): a chain-link fence, a tire-and-lube shop on the next
+    # parcel with its roll-up doors, a row of live oaks behind
+    make_box("East_Lot_Ground", (32.0, -2.0, -0.05), (20.0, 26.0, 0.10), (0.30, 0.30, 0.31, 1.0))
+    make_box("East_Fence", (22.6, -2.0, 0.90), (0.04, 22.0, 1.80), (0.62, 0.64, 0.66, 1.0))
+    for k in range(12):
+        make_cyl(f"East_Fence_Post_{k}", (22.6, -12.5 + k * 1.9, 0.95), 0.03, 1.90, (0.56, 0.58, 0.60, 1.0), segments=6)
+    make_box("Lube_Shop", (33.0, 2.0, 2.6), (16.0, 10.0, 5.2), (0.84, 0.80, 0.70, 1.0))
+    make_box("Lube_Shop_Fascia", (33.0, -3.05, 4.6), (16.2, 0.12, 0.9), (0.70, 0.16, 0.12, 1.0))
+    for k in range(3):
+        make_box(f"Lube_Shop_Door_{k}", (27.5 + k * 5.0, -3.04, 1.6), (3.6, 0.06, 3.2), (0.66, 0.68, 0.70, 1.0))
+        for r in range(6):
+            make_box(f"Lube_Shop_Door_{k}_Rib_{r}", (27.5 + k * 5.0, -3.075, 0.3 + r * 0.55), (3.6, 0.01, 0.04), (0.52, 0.54, 0.56, 1.0))
+    from _props.trees import make_broadleaf
+    for k in range(6):
+        make_broadleaf(f"East_Oak_{k}", 24.0 + k * 4.5, 11.5 + (k % 2) * 1.5, 8.5, (0.30, 0.42, 0.24, 1.0), (0.36, 0.28, 0.20, 1.0), crown=0.42)
 
 
 def build_street_2026_10():
@@ -632,8 +690,7 @@ def build_street_2026_10():
     watching the Gas & Go through her windshield"."""
     asphalt, line = (0.24, 0.24, 0.26, 1.0), (0.92, 0.90, 0.80, 1.0)
     make_box("Lot_Apron", (0.0, -10.0, -0.05), (34.0, 7.0, 0.10), asphalt)
-    for k in range(6):
-        make_box(f"Lot_Apron_Stripe_{k}", (-12.0 + k * 2.6, -9.0, 0.002), (0.10, 4.0, 0.004), line)
+    # (pass 493) the parking-stall stripes lay where the pump islands stand now
     # (pass 421) the lot's two driveways onto Gallatin: the curb and the walk
     # ran unbroken along the lot's whole front, so nothing could drive in
     # (the van's hand-off in this lot) — cut down to a 2 cm lip, a metre of
@@ -777,9 +834,11 @@ def build_hero_props_2026_09():
     make_box("Pickup_Bed_Manila_Envelope", (8.6, 0.10, 1.0415), (0.24, 0.16, 0.003), manila)
     build_handoff_2026_11()
     # ── THE THERMOMETER · on the SW canopy post ──
-    make_cyl("Lot_Thermometer", (-3.5, -1.78, 1.70), 0.09, 0.030,
+    # (pass 493) the canopy's posts moved with its islands: the one nearest
+    # the door is at x -4.0 now (it was -3.5)
+    make_cyl("Lot_Thermometer", (-4.0, -1.78, 1.70), 0.09, 0.030,
              (0.92, 0.90, 0.85, 1.0), axis='Y', segments=10)
-    make_box("Thermometer_Needle_97", (-3.53, -1.760, 1.72), (0.050, 0.006, 0.008),
+    make_box("Thermometer_Needle_97", (-4.03, -1.760, 1.72), (0.050, 0.006, 0.008),
              (0.80, 0.22, 0.18, 1.0))
     # ── THE FOLDER · PENDING — R, on the office desk (top 0.76) ──
     make_box("Pending_Folder", (4.05, 8.30, 0.766), (0.24, 0.32, 0.010), manila)   # ON the desk (2026-09-22: 0.6 m south of it)

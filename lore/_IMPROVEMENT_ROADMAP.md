@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-02 · pass 493: the Gas & Go's eight pumps and its car wash; three more lines.**
+Batch v493a (fifteen more sets: the Kestrel headland, the Graustark ruins,
+the safehouse, the cedar tower door, the strip mall at dawn, Kai's truck,
+Lena's ch8, the weight room, the Kowalski kitchen at night, the Gas & Go,
+Board Lords, the Salty Tome alley patch, Bianca's Sunday kitchen, the
+bindery, the cabin at dawn).
+- NEXCORP GAS & GO (vol6 ch1): "It has eight pumps and a car wash in the
+  rear — the full automated tunnel kind" (n3); the pickup "pulls around to
+  the lot behind the car wash, which is ... not visible from the street or
+  from the counter window" (n10). The set had two pumps and no car wash.
+  The forecourt is a 21 x 8.8 m canopy (NexCorp-blue band, light panels)
+  over four islands of two dispensers each, posts at the island ends (the
+  97-degree thermometer moved with the post nearest the door; the islands
+  sit at x -14..1 so no post stands in front of the ice merchandiser's
+  doors by the store door — case_access_audit); the user's two
+  pump-display pictures (Hero Studio, 10-14) now hide the side displays
+  of the two dispensers nearest the door (roster apply moved); the car
+  wash is a 15 m tunnel east of it (entry arch and sign, pay kiosk, two
+  pairs of brushes, the top brush, the dryer arch), its north wall the
+  screen in front of the back pad; past it a fence, a tire-and-lube shop
+  with its roll-up doors, live oaks. The old parking stripes under the
+  islands are gone. [shot:insert pump] on n3 from the Gallatin side. The
+  hand-off van frame (its camera stood inside the new tunnel) looks at
+  the van's nose from the pad's north end now.
+- vol6 ch7_hospital n59 "made up the bed in the basement": [shot:insert
+  basement] (the Kowalski basement door).
+- vol7 ch14_painting n89 "She set the cedar on the milk crate in front of
+  the cup": [shot:insert crate].
+- vol7 ch17_dawn n7 "The cabin was at fifty-five by the thermometer": a
+  thermometer frame on the one over the door ("nailed there in 1979").
+NEXT: the Gas & Go at dusk/night (the canopy lights as practicals); the
+car wash's tunnel lights; Lena's sweater over the chair (ch8 n6).
+
 **2026-12-01 · pass 492: the kit-wide figure join, measured and not kept.**
 Joining every stand-in figure in `_props/figures.py` (20 builders
 rebuilt) changed nothing in nine measured rooms: StaticMerge already
