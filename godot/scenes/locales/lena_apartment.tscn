@@ -772,6 +772,19 @@ position = Vector3(1.623, 0.965, -2.469)
 rotation = Vector3(-0.2240, -0.0061, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) lena_apartment_ch8's frame in lena_apartment_ch8_sweater
+[node name="shot_insert_couch__lena_apartment_ch8_sweater" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.623, 0.965, -2.469)
+rotation = Vector3(-0.2240, -0.0061, 0.0)
+metadata/fov = 35.0
+
+; (pass 494) "He took the wool sweater off and hung it over the back of the
+; kitchen chair" (vol7 ch8_kitchen n6): from across the table to the west chair
+[node name="shot_insert_sweater__lena_apartment_ch8_sweater" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.700, 1.350, -0.900)
+rotation = Vector3(-0.3900, 1.2130, 0.0)
+metadata/fov = 38.0
+
 [node name="shot_insert_kettle__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.157, 1.263, -0.414)
 rotation = Vector3(-0.2618, 1.6489, 0.0)

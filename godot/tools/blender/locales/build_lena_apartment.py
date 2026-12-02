@@ -298,6 +298,18 @@ def build_kitchen_table():
             back_dy = -0.20 if cy < ty else (0.20 if cy > ty else 0.0)
             import math as _mm
             make_chair(f"KChair_{ci}", cx, cy - 0.150, yaw=_mm.atan2(back_dx, -back_dy) if (back_dx or back_dy) else 0.0, wood=wood, w=0.42)
+        # (pass 494) "He took the wool sweater off and hung it over the back of
+        # the kitchen chair." (vol7 ch8_kitchen n6): Kai's sweater over the
+        # west chair's top rail, through supper and the night (__la_sweater)
+        T = "__la_sweater"
+        wool, wool_dk = (0.40, 0.52, 0.64, 1.0), (0.32, 0.42, 0.52, 1.0)
+        rx, ry = tx - 0.78 - 0.185, ty - 0.150
+        make_box("Kai_Sweater_Fold" + T, (rx, ry, 0.925), (0.09, 0.40, 0.04), wool)
+        make_box("Kai_Sweater_Front" + T, (rx + 0.035, ry, 0.765), (0.02, 0.38, 0.30), wool)
+        make_box("Kai_Sweater_Back" + T, (rx - 0.040, ry, 0.715), (0.02, 0.40, 0.40), wool)
+        for sk, sy in enumerate((-0.15, 0.15)):
+            make_box(f"Kai_Sweater_Sleeve_{sk}" + T, (rx - 0.058, ry + sy, 0.66), (0.02, 0.08, 0.42), wool_dk)
+            make_box(f"Kai_Sweater_Cuff_{sk}" + T, (rx - 0.058, ry + sy, 0.465), (0.022, 0.082, 0.04), wool_dk)
 
 
 def build_front_room():

@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-02 · pass 494: Kai's sweater on the chair; the Gas & Go's night lights over the new islands.**
+- vol7 ch8_kitchen n6 "He took the wool sweater off and hung it over the
+  back of the kitchen chair" played on the room. Kai's blue-grey wool
+  sweater (the one he rolls under his head in ch10) over the west chair's
+  top rail — fold, front and back panels, the sleeves hanging — tagged to
+  a new view group la_sweater: a twin, lena_apartment_ch8_sweater,
+  entered at n6 ([view:] + [shot:insert sweater]) and kept for ch8's
+  the_daughter (bg retargeted), then supper and the night (the sweater
+  stays on the chair the rest of the evening); the arrival
+  (ch8_six_oclock) and the kitchen's first lines keep lena_apartment_ch8,
+  with him still wearing it.
+- The Gas & Go dream (vol6 ch9 n106, night): the two canopy lights hung
+  where the old pumps stood; four now, over the new islands.
+NEXT: the Gas & Go dream's frame sees the store, not the empty lot the line
+names ("The lot is empty") — a frame through the door onto the lit,
+empty canopy.
+
 **2026-12-02 · pass 493: the Gas & Go's eight pumps and its car wash; three more lines.**
 Batch v493a (fifteen more sets: the Kestrel headland, the Graustark ruins,
 the safehouse, the cedar tower door, the strip mall at dawn, Kai's truck,

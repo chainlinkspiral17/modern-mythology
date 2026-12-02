@@ -227,17 +227,33 @@ light_color = Color(0.46, 0.54, 0.80, 1)
 light_energy = 0.18
 shadow_enabled = false
 
+; (pass 493/494) over the islands of the new canopy (x -14, -9, -4, 1; its
+; middle at blender y -6): the canopy's light panels are their fixtures
 [node name="Night_Canopy_W__nexcorp_gas_go_dream" type="OmniLight3D" parent="."]
-position = Vector3(-1.500, 4.100, 4.000)
+position = Vector3(-4.000, 4.100, 6.000)
 light_color = Color(0.86, 0.92, 1.00, 1)
 light_energy = 1.8
 shadow_enabled = false
 omni_range = 7.0
 
 [node name="Night_Canopy_E__nexcorp_gas_go_dream" type="OmniLight3D" parent="."]
-position = Vector3(1.500, 4.100, 4.000)
+position = Vector3(1.000, 4.100, 6.000)
 light_color = Color(0.86, 0.92, 1.00, 1)
 light_energy = 1.8
+shadow_enabled = false
+omni_range = 7.0
+
+[node name="Night_Canopy_FW__nexcorp_gas_go_dream" type="OmniLight3D" parent="."]
+position = Vector3(-9.000, 4.100, 6.000)
+light_color = Color(0.86, 0.92, 1.00, 1)
+light_energy = 1.6
+shadow_enabled = false
+omni_range = 7.0
+
+[node name="Night_Canopy_FFW__nexcorp_gas_go_dream" type="OmniLight3D" parent="."]
+position = Vector3(-14.000, 4.100, 6.000)
+light_color = Color(0.86, 0.92, 1.00, 1)
+light_energy = 1.6
 shadow_enabled = false
 omni_range = 7.0
 

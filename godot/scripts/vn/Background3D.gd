@@ -98,10 +98,12 @@ const VIEW_GROUPS := {
 	# (pass 403) LENA'S APARTMENT by chapter (twins of lena_apartment /
 	# _night by tools/view_twin.py): the rigs, ch8's four coats ("Four hooks,
 	# four coats"), the bread ch8 cuts and ch10 finishes
-	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper"],
+	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
-	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8"],
-	"la_bread": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
+	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_ch8_sweater"],
+	# (pass 494) Kai's wool sweater on the kitchen chair, from vol7 ch8_kitchen n6 through the night
+	"la_sweater": ["lena_apartment_ch8_sweater", "lena_apartment_supper", "lena_apartment_night_ch8"],
+	"la_bread": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_ch8_sweater"],
 	# (pass 414) her phone on the side table: ch6's morning ("reached for her phone")
 	# and ch7-8's night ("Lena looked at her phone on the side table")
 	"la_phone": ["lena_apartment_letter", "lena_apartment_night_ch8"],
@@ -4204,6 +4206,27 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"lena_apartment_ch8": {
+		# (pass 403) ch8's evening before supper: "Four hooks, four coats" (la_coats4), the
+		# bread on the board (la_bread).
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		"camera_origin": Vector3(1.5, 1.58, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"lena_apartment_ch8_sweater": {
+		# (pass 494) Lena's ch8 evening once Kai has taken the wool sweater off ("He took the wool sweater off and hung it over the back of the kitchen chair", vol7 ch8_kitchen n6, an inline [view:]): the sweater on the west chair through supper and the night (parts tagged __la_sweater)
 		# (pass 403) ch8's evening before supper: "Four hooks, four coats" (la_coats4), the
 		# bread on the board (la_bread).
 		"scene": "res://scenes/locales/lena_apartment.tscn",
