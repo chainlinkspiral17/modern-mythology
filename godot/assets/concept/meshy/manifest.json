@@ -35747,5 +35747,30 @@
       "godot/assets/concept/meshy/all_smiles/all_smiles_side_openai_gpt-image-2.5-sunburst_01.png",
       "godot/assets/concept/meshy/all_smiles/all_smiles_back_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-03T14:26:48+00:00",
+    "stage": "image",
+    "slug": "salty_tome_sign",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "21:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Salty Tome's hanging sign, 2052, like this: The bookstore was on the ground floor of the same building. Petra's front door was on Hemlock. Additional direction: A hand-painted hanging wooden sign inside a small second-hand bookstore on the Oregon coast: a long cedar board painted deep sea-green, the shop's name in cream serif letters, a small painted open book at the left with a curl of surf rising off its pages, the paint a little worn at the edges from years over the door. Wide, flat-on, evenly lit.\nSIZE: the real object is 1.90 m wide by 40 cm tall, narrower than this 21:9 image, so the game shows only a horizontal strip through the middle 49% of the image's height. Put the whole design inside that strip; let the background simply continue beyond it.\nA single flat image of the Salty Tome's hanging sign, 2052, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE SALTY TOME. Spell it exactly so. The rest of the writing on it, in full, readable, spelled exactly: Small under the name: SMOLVUD \u00b7 HEMLOCK STREET No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/salty_tome_sign/salty_tome_sign_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T14:26:58+00:00",
+    "stage": "art",
+    "slug": "salty_tome_sign",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/salty_tome_sign/front.png",
+    "output": "godot/assets/art/hero/salty_tome_sign.png"
   }
 ]
