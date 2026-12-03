@@ -745,6 +745,17 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 # gallery — is skipped. Saved flags stay authoritative: values loaded
 # from the save are re-asserted after the replay so a replayed early
 # `flag` node can't undo what a later choice set.
+## The resume's change of place (pass 486): what _do_bg does in play — a
+## different place clears the cast — for the walk to the save point.
+## Returns the place now walked into.
+func _ff_place_change(ff_place: String, src: String) -> String:
+	var place: String = _place_of(src)
+	if ff_place != "" and place != ff_place and _chars != null:
+		_chars.call("hide_all")
+		_cast_seen.clear()
+	return place
+
+
 func _fast_forward_to(target: int) -> void:
 	var nodes: Array = _scene_data.get("nodes", [])
 	var authoritative: Dictionary = _flags.duplicate()
@@ -770,6 +781,14 @@ func _fast_forward_to(target: int) -> void:
 	# vol 6 ch16's `dawn_warm` (set at the dock, node 6) came back over
 	# Diego's bedroom 145 nodes and four rooms later.
 	var cur_bg: String = ""
+	# (pass 486) the PLACE the walk is in: in play a change of place clears
+	# the cast (_do_bg → hide_all) and a scene's next `show` brings its own
+	# people in. The resume replayed every `show` since the top and never
+	# cleared, so a save past a place change carried the last room's
+	# portraits into the next — vol5 ch20 n204, the Roberts bungalow, came
+	# back with Antonio from the New Orleans office beside the tomato
+	# seedlings.
+	var ff_place: String = ""
 	var limit: int = mini(target, nodes.size())
 	_replaying = true
 	for i in limit:
@@ -802,6 +821,7 @@ func _fast_forward_to(target: int) -> void:
 					if bsrc != cur_bg:
 						last_mood = ""
 					cur_bg = bsrc
+					ff_place = _ff_place_change(ff_place, bsrc)
 					last_panel = ""
 					# (2026-11-12, pass 347) a new room starts at its own
 					# frame, as it does in play (VnDirector.on_locale_changed
@@ -831,6 +851,7 @@ func _fast_forward_to(target: int) -> void:
 								if String(view_src[i]) != cur_bg:
 									last_mood = ""
 								cur_bg = String(view_src[i])
+								ff_place = _ff_place_change(ff_place, cur_bg)
 								last_env["bg"] = i
 								last_panel = ""
 								last_shot = ""

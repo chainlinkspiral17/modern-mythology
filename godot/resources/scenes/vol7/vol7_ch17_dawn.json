@@ -37,7 +37,7 @@
       "t": "narrate"
     },
     {
-      "text": "The cabin was at fifty-five by the thermometer. The stove had banked at midnight.",
+      "text": "[shot:insert thermometer]The cabin was at fifty-five by the thermometer. The stove had banked at midnight.",
       "t": "narrate"
     },
     {
@@ -81,7 +81,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert sweater]She put on the wool sweater. She put on the jeans. She tied the dreadlocks back with the leather thong.",
+      "text": "She put on the wool sweater. She put on the jeans. She tied the dreadlocks back with the leather thong.",
       "t": "narrate"
     },
     {
@@ -220,7 +220,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert windshields]The three vehicles went down the cabin road in the gray-before-dawn. The rain on the windshields was steady.",
+      "text": "The three vehicles went down the cabin road in the gray-before-dawn. The rain on the windshields was steady.",
       "t": "narrate"
     },
     {

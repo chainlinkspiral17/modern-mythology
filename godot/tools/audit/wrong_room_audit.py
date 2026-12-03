@@ -80,6 +80,12 @@ _DIORAMA = "the Estuary 7 diorama: its parts, from above"
 _KESTREL = "Kestrel Mountain is one walk on several terraces"
 # (preset, marker): why — each read by render (pass 366) and kept.
 KEPT_INSERT = {
+    # (pass 489) the convoy down the road: the line is Kai's dashboard, in his truck's area
+    ("cabin_road", "shot_insert_crow"): "\"The crow rode on Kai's dashboard\" — from the road to the truck in the convoy (vol7 ch15_loft)",
+    # (pass 480) the field's day view looking at the lot past the track: the line is the lot
+    ("school_field_day", "shot_insert_truck"): "\"The Civic is parked four spaces down from Coach K's truck\" — the lot, from the field (ch13's end)",
+    ("school_field_day", "shot_insert_corkboard"): "\"The corkboard is outside the field-house door\" — the field house by the lot (ch19)",
+    ("school_field_day", "shot_insert_bus"): "\"The Vinton bus pulls into the lot at four oh-three\" — the lot, from the field (ch22)",
     ("graustark_wreck", "shot_insert_notebook"): "Sofia's notebook in Rio — no set of its own; the shotgun house's notebook stands in",
     ("graustark_wreck", "shot_insert_smoke_ring"): "the Frog on the bank over the wreck",
     ("graustark_ruins", "shot_insert_sinkhole"): "the sinkhole, across the ruins",
@@ -88,8 +94,6 @@ KEPT_INSERT = {
     # (pass 446) the alcove IS the building's east end ("A brochure rack just inside the alcove")
     ("briar_falls_building", "shot_insert_flyer"): "the flyer taped inside the same alcove",
     ("graustark_cottage", "shot_insert_herbs"): "Joanna's herb patch outside",
-    ("highway_101", "shot_insert_marker"): "the mile marker up the road",
-    ("new_auburn_cedar_route", "shot_insert_cypress"): "the Cypress's sign, passed on the ride",
     # (pass 433) ch14 plays in its twin now
     ("new_auburn_strip_mall_early", "shot_insert_sedan"): "the white sedan in the FRONT lot (this camera is the back lot's)",
     ("daily_grind_interior", "shot_insert_tower"): "the tower on the hill, seen from town",
@@ -99,7 +103,6 @@ KEPT_INSERT = {
     ("meadowlark_circle", "shot_insert_sprinklers"): "the lawns down the circle",
     ("small_wood_roadside", "shot_insert_coop"): "the coop beside the house up the road",
     ("small_wood_roadside", "shot_insert_house"): "the lit house up the road",
-    ("small_wood_roadside", "shot_insert_fallen_house"): "the fallen-in house off the road",
     ("small_wood_road", "shot_insert_fallen_house"): "the fallen-in house off the road",
     ("lake_palestine_dock", "shot_insert_cooler"): "the cooler on the shore, from the dock",
     ("accretion_corridor", "shot_insert_door"): "the door at the corridor's far end",

@@ -632,7 +632,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bridge]He thinks: the bridge is going to be hard.",
+      "text": "He thinks: the bridge is going to be hard.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/103.mp3"
     },
     {
@@ -642,11 +642,11 @@
     },
     {
       "t": "bg",
-      "src": "3d:jesse_bedroom_late"
+      "src": "3d:jesse_bedroom"
     },
     {
       "t": "narrate",
-      "text": "He goes upstairs. His parents' bedroom door is closed. The light under the door is off. His father snores in the cadence his father has snored in for as long as Jesse has known what snoring is.",
+      "text": "[shot:insert parents_door]He goes upstairs. His parents' bedroom door is closed. The light under the door is off. His father snores in the cadence his father has snored in for as long as Jesse has known what snoring is.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/105.mp3"
     },
     {
@@ -696,7 +696,7 @@
     },
     {
       "t": "narrate",
-      "text": "He turns off the lamp.",
+      "text": "[view:jesse_bedroom_late]He turns off the lamp.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/115.mp3"
     },
     {
@@ -710,7 +710,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]He thinks, in the dark: the door was open two inches.",
+      "text": "He thinks, in the dark: the door was open two inches.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/118.mp3"
     },
     {

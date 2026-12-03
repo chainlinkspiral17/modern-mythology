@@ -49,6 +49,11 @@
   "prims": 350408,
   "objects": 6396
  },
+ "cafe_olimpico": {
+  "draw": 142,
+  "prims": 57992,
+  "objects": 312
+ },
  "caldwell_porch_night": {
   "draw": 226,
   "prims": 102200,
@@ -80,9 +85,9 @@
   "objects": 234
  },
  "centro_grocery_aisle": {
-  "draw": 220,
-  "prims": 708792,
-  "objects": 390
+  "draw": 288,
+  "prims": 960580,
+  "objects": 458
  },
  "centro_stockroom": {
   "draw": 88,
@@ -108,6 +113,11 @@
   "draw": 194,
   "prims": 41668,
   "objects": 364
+ },
+ "cosmic_comics_interior": {
+  "draw": 394,
+  "prims": 74016,
+  "objects": 564
  },
  "crumpled_barn": {
   "draw": 108,
@@ -305,9 +315,9 @@
   "objects": 294
  },
  "miller_kitchen": {
-  "draw": 88,
-  "prims": 33980,
-  "objects": 106
+  "draw": 116,
+  "prims": 40804,
+  "objects": 286
  },
  "miller_office": {
   "draw": 76,
@@ -320,9 +330,9 @@
   "objects": 114
  },
  "montreal_apartment": {
-  "draw": 28,
-  "prims": 43120,
-  "objects": 46
+  "draw": 411,
+  "prims": 29648,
+  "objects": 934
  },
  "natalie_apartment": {
   "draw": 186,
@@ -335,9 +345,9 @@
   "objects": 164
  },
  "new_auburn_courtroom": {
-  "draw": 158,
-  "prims": 27648,
-  "objects": 176
+  "draw": 584,
+  "prims": 39060,
+  "objects": 754
  },
  "new_auburn_road": {
   "draw": 308,
@@ -365,9 +375,9 @@
   "objects": 598
  },
  "nexcorp_gas_go": {
-  "draw": 150,
-  "prims": 38784,
-  "objects": 168
+  "draw": 196,
+  "prims": 47660,
+  "objects": 366
  },
  "nick_house": {
   "draw": 62,
@@ -414,25 +424,35 @@
   "prims": 206950,
   "objects": 1001
  },
+ "roberts_kitchen": {
+  "draw": 90,
+  "prims": 60908,
+  "objects": 260
+ },
  "safehouse_bedroom": {
   "draw": 64,
   "prims": 21420,
   "objects": 82
  },
  "salty_tome_interior": {
-  "draw": 360,
-  "prims": 205444,
-  "objects": 378
+  "draw": 266,
+  "prims": 222968,
+  "objects": 436
  },
  "sam_bedroom": {
-  "draw": 90,
-  "prims": 25072,
-  "objects": 108
+  "draw": 130,
+  "prims": 28140,
+  "objects": 300
  },
  "sapo_falls": {
   "draw": 68,
   "prims": 28840,
   "objects": 86
+ },
+ "school_field_evening": {
+  "draw": 240,
+  "prims": 268116,
+  "objects": 410
  },
  "sea_cave": {
   "draw": 60,

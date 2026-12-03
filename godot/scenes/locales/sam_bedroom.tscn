@@ -411,3 +411,16 @@ metadata/fov = 42.0
 position = Vector3(1.923, 1.313, -2.224)
 rotation = Vector3(-0.2618, -0.2160, 0.0)
 metadata/fov = 35.0
+
+; (pass 489) October (vol6 ch9 n86-92): the shelf above the desk — the bayou
+; photograph, the mirror shard, the notebook; the plain notebook frame is the
+; dream notebook on the nightstand, so this view has its own
+[node name="shot_insert_shelf__sam_bedroom_ch9" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.350, 2.400, -2.750)
+rotation = Vector3(-0.2500, -1.6200, 0.0)
+metadata/fov = 40.0
+
+[node name="shot_insert_notebook__sam_bedroom_ch9" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.550, 2.380, -3.050)
+rotation = Vector3(-0.3000, -1.6200, 0.0)
+metadata/fov = 32.0

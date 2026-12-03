@@ -58,6 +58,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_chair, make_lamp, make_bed, make_sofa
+from _props.objects import make_smartphone
 from _props import palette as P
 from _props.geometry import (clear_scene, make_box, make_cyl, make_lathe, make_chamfer_box,
                              make_tube, make_rot_box, export_glb)
@@ -297,6 +298,18 @@ def build_kitchen_table():
             back_dy = -0.20 if cy < ty else (0.20 if cy > ty else 0.0)
             import math as _mm
             make_chair(f"KChair_{ci}", cx, cy - 0.150, yaw=_mm.atan2(back_dx, -back_dy) if (back_dx or back_dy) else 0.0, wood=wood, w=0.42)
+        # (pass 494) "He took the wool sweater off and hung it over the back of
+        # the kitchen chair." (vol7 ch8_kitchen n6): Kai's sweater over the
+        # west chair's top rail, through supper and the night (__la_sweater)
+        T = "__la_sweater"
+        wool, wool_dk = (0.40, 0.52, 0.64, 1.0), (0.32, 0.42, 0.52, 1.0)
+        rx, ry = tx - 0.78 - 0.185, ty - 0.150
+        make_box("Kai_Sweater_Fold" + T, (rx, ry, 0.925), (0.09, 0.40, 0.04), wool)
+        make_box("Kai_Sweater_Front" + T, (rx + 0.035, ry, 0.765), (0.02, 0.38, 0.30), wool)
+        make_box("Kai_Sweater_Back" + T, (rx - 0.040, ry, 0.715), (0.02, 0.40, 0.40), wool)
+        for sk, sy in enumerate((-0.15, 0.15)):
+            make_box(f"Kai_Sweater_Sleeve_{sk}" + T, (rx - 0.058, ry + sy, 0.66), (0.02, 0.08, 0.42), wool_dk)
+            make_box(f"Kai_Sweater_Cuff_{sk}" + T, (rx - 0.058, ry + sy, 0.465), (0.022, 0.082, 0.04), wool_dk)
 
 
 def build_front_room():
@@ -368,7 +381,14 @@ def build_bedroom():
                    (0.66, 0.52, 0.24, 1.0), segments=8)
         make_box("Clock", (bx+0.95, by+0.7, 0.66), (0.16, 0.10, 0.10), P.METAL_BLACK)
         # Thermostat above the bed (reads 61)
-        make_box("Thermostat", (bx, ROOM_D-0.125, 1.85), (0.14, 0.05, 0.10), (0.88, 0.86, 0.82, 1.0))
+        # (pass 473) "The thermostat above the bed read sixty-one" (ch3_apartment
+        # n5): a beige box. The round dial thermostat on its wall plate, the
+        # ring, the small display — its "61" a Label3D in lena_apartment.tscn
+        # (Thermostat_Reading)
+        make_box("Thermostat_Plate", (bx, ROOM_D-0.11, 1.85), (0.13, 0.02, 0.13), (0.86, 0.84, 0.80, 1.0))
+        make_cyl("Thermostat", (bx, ROOM_D-0.135, 1.85), 0.050, 0.03, (0.90, 0.88, 0.84, 1.0), axis='Y', segments=20)
+        make_cyl("Thermostat_Ring", (bx, ROOM_D-0.153, 1.85), 0.044, 0.006, (0.70, 0.68, 0.64, 1.0), axis='Y', segments=20)
+        make_box("Thermostat_Display", (bx, ROOM_D-0.157, 1.862), (0.044, 0.004, 0.022), (0.16, 0.20, 0.18, 1.0))
     with shifted(globals(), -1.0, 0.55, ROOM_W=OLD_W, ROOM_D=OLD_D):   # by the bedroom door
         # The small side table just OUTSIDE the bedroom door (Kai's cup)
         make_box("Hall_Table", (-1.05, 2.78, 0.34), (0.36, 0.30, 0.68), COL_WOOD)   # west of the door, on the partition (2026-09-25: it stood in the door's swing)
@@ -621,6 +641,23 @@ def build_wear_personality_2026_08():
                  (0.50, 0.44, 0.36, 1.0))
         make_box("Wear_FloorBed_Pillow__lena_apartment_night_ch10", (1.55, 2.55, 0.225), (0.42, 0.30, 0.09),
                  (0.82, 0.78, 0.70, 1.0))
+    # (pass 484) KAI'S FLOOR BED, LAID OUT — ch10 from waking until "He stood
+    # up. He folded the blanket" (n18): "He had put the braided rag rug from
+    # in front of the sink under his hip and a rolled-up sweater under his
+    # neck and the wool blanket Lena had pulled from the closet over the rest
+    # of him." In front of the couch, along it. The ch10_floor view strips
+    # the sink's rug (it is here).
+    T = "__lena_apartment_night_ch10_floor"
+    make_cyl("Kai_Floorbed_Rug" + T, (1.62, 3.18, 0.006), 0.42, 0.006, COL_ACCENT, segments=14)
+    make_cyl("Kai_Floorbed_Rug_Ring" + T, (1.62, 3.18, 0.0105), 0.30, 0.005, (0.66, 0.44, 0.40, 1.0), segments=14)
+    wool, wool_dk = (0.80, 0.74, 0.62, 1.0), (0.70, 0.64, 0.52, 1.0)   # oatmeal wool: the dark one vanished on the floor
+    from _props.geometry import make_rot_box as _mrb
+    _mrb("Kai_Floorbed_Blanket" + T, (1.78, 3.22, 0.030), (1.30, 0.95, 0.020), wool, yaw=0.06)
+    _mrb("Kai_Floorbed_Blanket_Turned" + T, (1.20, 3.10, 0.048), (0.42, 0.98, 0.022), wool_dk, yaw=0.10)   # thrown back at the head end
+    _mrb("Kai_Floorbed_Blanket_Ruck" + T, (2.20, 3.26, 0.050), (0.30, 0.80, 0.026), wool_dk, yaw=0.04)
+    for k in range(3):
+        _mrb(f"Kai_Floorbed_Blanket_Stripe_{k}" + T, (1.62 + k * 0.34, 3.22, 0.041), (0.04, 0.92, 0.002), (0.62, 0.20, 0.18, 1.0), yaw=0.06)
+    make_cyl("Kai_Floorbed_Sweater" + T, (0.78, 3.14, 0.075), 0.075, 0.46, (0.40, 0.52, 0.64, 1.0), segments=10, axis='Y')
 
 
 def build_hero_props_2026_09():
@@ -672,8 +709,7 @@ def build_hero_props_2026_09():
         # door" (ch8) — and lays it here once, in a memory.
         # (pass 414) so it lies here in the two views whose lines go to it:
         # ch6's morning ("reached for her phone") and ch7-8's night (la_phone)
-        make_box("Lena_Phone__la_phone", (1.40, 0.95, 0.546), (0.070, 0.140, 0.012), (0.16, 0.16, 0.18, 1.0))
-        make_box("Lena_Phone_Screen__la_phone", (1.40, 0.95, 0.553), (0.058, 0.124, 0.002), (0.30, 0.36, 0.44, 1.0))
+        make_smartphone("Lena_Phone__la_phone", 1.40, 0.95, (0.546) - 0.006, state="text", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
     # (pass 400) the hexagon itself: _props/charred_wood (outside the shift,
     # so its place is given shifted: the cloth's centre, (-0.90, 0.85) + (-0.3, 0.3))
@@ -706,10 +742,16 @@ def build_hero_props_2026_09():
     with shifted(globals(), -1.0, 0.0, ROOM_W=OLD_W, ROOM_D=OLD_D):   # the counter
         # ── THE BREAD · counter between drainer and grinder ──
         make_box("Bread_Board__la_bread", (-2.14, 2.08, 0.935), (0.30, 0.20, 0.018), COL_WOOD)
-        make_box("Bread_Loaf__la_bread", (-2.18, 2.10, 0.979), (0.150, 0.095, 0.070),
-                 (0.76, 0.58, 0.34, 1.0))
-        make_box("Bread_Slice__la_bread", (-2.03, 2.04, 0.951), (0.020, 0.090, 0.014),
-                 (0.88, 0.78, 0.58, 1.0))
+        # (pass 456) a LOAF: it was a tan brick. A round-topped crust (two
+        # lathes on their side would need a helper: a low lathe dome over a
+        # base), its cut face pale, and two slices fallen from it.
+        make_chamfer_box("Bread_Loaf__la_bread", (-2.19, 2.10, 0.966), (0.150, 0.100, 0.044), (0.66, 0.44, 0.22, 1.0), chamfer=0.014)
+        make_cyl("Bread_Loaf_Crown__la_bread", (-2.19, 2.10, 0.986), 0.050, 0.150, (0.72, 0.50, 0.26, 1.0), segments=12, axis='X')
+        make_cyl("Bread_Loaf_Face__la_bread", (-2.113, 2.10, 0.984), 0.046, 0.003, (0.93, 0.86, 0.68, 1.0), segments=12, axis='X')
+        make_box("Bread_Loaf_Face_Low__la_bread", (-2.111, 2.10, 0.965), (0.008, 0.088, 0.040), (0.93, 0.86, 0.68, 1.0))   # 8 mm: a 3 mm box chamfered to nothing and drew black
+        for _si, (_sx, _sy, _sz) in enumerate(((-2.050, 2.055, 0.951), (-2.045, 2.125, 0.963))):
+            make_cyl(f"Bread_Slice_{_si}__la_bread", (_sx, _sy, _sz), 0.046, 0.012, (0.93, 0.86, 0.68, 1.0), segments=12)
+            make_cyl(f"Bread_Slice_{_si}_Crust__la_bread", (_sx, _sy, _sz - 0.0005), 0.050, 0.010, (0.72, 0.50, 0.26, 1.0), segments=12)
         make_box("Bread_Knife__la_bread", (-2.10, 1.99, 0.947), (0.190, 0.024, 0.006), COL_STEEL)
         make_box("Bread_Knife_Handle__la_bread", (-1.985, 1.99, 0.947), (0.040, 0.028, 0.014), COL_WOOD)
 

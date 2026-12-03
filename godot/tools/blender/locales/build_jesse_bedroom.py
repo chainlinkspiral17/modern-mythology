@@ -10,6 +10,7 @@ _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
 from _props.geometry import clear_scene, make_box, make_cyl, export_glb
+from _props.objects import make_smartphone, make_electric_guitar
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings
 from _props.views import make_view
 from _props.store_fixtures import make_counter, make_counter_bullnose, make_register
@@ -102,7 +103,7 @@ def build_win():
 def build_ceiling_infra():
     # Teen bedroom: one warm ceiling fixture; the bedside lamp is
     # the scene light ("He turns off the lamp. / The room is dark.")
-    make_cyl("Ceiling_Dome", (0.0, 2.25, CEIL-0.10), 0.15, 0.14, (0.94, 0.88, 0.70, 1.0), segments=12)
+    make_cyl("Ceiling_Dome", (0.0, 2.25, CEIL - 0.070), 0.15, 0.14, (0.94, 0.88, 0.70, 1.0), segments=12)
     make_smoke_detector("Smoke", (0.8, 2.25, CEIL))
 
 
@@ -115,26 +116,17 @@ def build_dressing():
     make_box("Nightstand", (bx+0.95, by+0.7, 0.29), (0.40, 0.40, 0.58), COL_WOOD)
     make_box("Clock", (bx+1.06, by+0.84, 0.63), (0.15, 0.10, 0.10), P.METAL_BLACK)   # back corner, on the top (2026-09-23: 1 cm over it)
     # Guitar on an A-frame stand, SE corner
-    gx, gy = ROOM_W/2.0-0.5, 0.9
-    for ss in (-1, +1):
-        make_cyl(f"GuitarStand_Leg_{ss:+d}", (gx+ss*0.12, gy, 0.30), 0.02, 0.60, P.METAL_BLACK, segments=6)
-    make_cyl("GuitarStand_Cross", (gx, gy, 0.20), 0.02, 0.24, P.METAL_BLACK, axis='X', segments=6)
-    # THE TELECASTER (draft 5, 2026-10-10: the prose names it every time —
-    # "his Telecaster unplugged in his lap"; it was a round-bodied guitar):
-    # the single-cut slab in butterscotch, the black pickguard, the chrome
-    # control plate, the maple neck and its six-in-line headstock
-    from _props.geometry import make_chamfer_box
-    tele = (0.86, 0.60, 0.26, 1.0); maple = (0.88, 0.76, 0.52, 1.0)
-    make_chamfer_box("Guitar_Telecaster_Body", (gx, gy-0.04, 0.52), (0.32, 0.045, 0.40), tele, chamfer=0.02)
-    make_chamfer_box("Guitar_Telecaster_Horn", (gx-0.10, gy-0.04, 0.75), (0.11, 0.045, 0.08), tele, chamfer=0.02)
-    make_box("Guitar_Pickguard", (gx-0.03, gy-0.064, 0.56), (0.20, 0.003, 0.24), (0.08, 0.08, 0.09, 1.0))
-    make_box("Guitar_Control_Plate", (gx+0.10, gy-0.064, 0.42), (0.06, 0.003, 0.16), (0.78, 0.80, 0.82, 1.0))
-    make_box("Guitar_Bridge", (gx, gy-0.064, 0.38), (0.10, 0.004, 0.06), (0.78, 0.80, 0.82, 1.0))
-    make_box("Guitar_Neck", (gx, gy-0.04, 1.06), (0.055, 0.035, 0.68), maple)
-    make_box("Guitar_Fretboard", (gx, gy-0.059, 1.06), (0.05, 0.004, 0.66), maple)
-    make_box("Guitar_Head", (gx+0.015, gy-0.04, 1.49), (0.085, 0.025, 0.20), maple)
-    for ti in range(6):
-        make_cyl(f"Guitar_Tuner_{ti}", (gx+0.065, gy-0.04, 1.41 + ti*0.03), 0.008, 0.03, (0.78, 0.80, 0.82, 1.0), axis='X', segments=6)
+    # (pass 462) It stood in the SE corner FACING THE SOUTH WALL, its back to
+    # the room, and its pickguard, plates and fretboard were 3 mm boxes that
+    # drew black: the close-up was an orange slab. Now the shared guitar,
+    # turned to face the room (west), every part 8 mm or thicker.
+    #   THE TELECASTER (draft 5, 2026-10-10: the prose names it every time —
+    #   "his Telecaster unplugged in his lap"): the single-cut slab in
+    #   butterscotch, the black pickguard, the chrome control plate, the maple
+    #   neck and its six-in-line headstock
+    import math
+    gx, gy = ROOM_W/2.0-0.40, 0.79
+    make_electric_guitar("Guitar_Telecaster", gx, gy, 0.0, yaw=-math.pi / 2.0)
     # Practice amp next to the guitar
     ax, ay = ROOM_W/2.0-0.35, 1.7
     make_box("Amp_Cab", (ax, ay, 0.28), (0.44, 0.36, 0.56), (0.16, 0.14, 0.14, 1.0))
@@ -178,14 +170,17 @@ def build_hero_props():
     # Bedside lamp on the nightstand (2026-09-23: the lamp and both
     # notebooks stayed at y 2.95 when the bed and nightstand moved to the
     # N wall on 09-10 — on nothing, 1.2 m from the table they belong on)
-    make_cyl("Bedside_Lamp_Base", (-ROOM_W/4.0 + 0.83, ROOM_D - 0.25, 0.595),   # on the nightstand, room-relative (2026-09-24)
+    make_cyl("Bedside_Lamp_Base", (-ROOM_W/4.0 + 0.83 + 0.08, ROOM_D - 0.25 + 0.08, 0.595),   # on the nightstand, room-relative (2026-09-24)
              0.07, 0.03, wood, segments=10)
-    make_cyl("Bedside_Lamp_Post", (-ROOM_W/4.0 + 0.83, ROOM_D - 0.25, 0.71), 0.014, 0.20, (0.20, 0.19, 0.20, 1.0), segments=6)
-    make_cyl("Bedside_Lamp_Shade", (-ROOM_W/4.0 + 0.83, ROOM_D - 0.25, 0.86), 0.10, 0.14, (0.86, 0.76, 0.58, 1.0), segments=10)
+    make_cyl("Bedside_Lamp_Post", (-ROOM_W/4.0 + 0.83 + 0.08, ROOM_D - 0.25 + 0.08, 0.71), 0.014, 0.20, (0.20, 0.19, 0.20, 1.0), segments=6)
+    make_cyl("Bedside_Lamp_Shade", (-ROOM_W/4.0 + 0.83 + 0.08, ROOM_D - 0.25 + 0.08, 0.86), 0.10, 0.14, (0.86, 0.76, 0.58, 1.0), segments=10)
     # The bridge notebook + the songwriting notebook
     # the two notebooks stacked at the front of the top
-    make_box("Bridge_Notebook", (-0.08, 4.04, 0.5875), (0.15, 0.21, 0.015), (0.30, 0.44, 0.62, 1.0))
-    make_box("Song_Notebook", (-0.06, 4.05, 0.6025), (0.15, 0.21, 0.015), (0.62, 0.30, 0.26, 1.0))
+    # (pass 475) ON the nightstand's top, in front of the lamp: they were at
+    # (-0.08, 4.04), half a metre up beside the bed on nothing
+    nlx, nly = -ROOM_W/4.0 + 0.83 - 0.09, ROOM_D - 0.25 - 0.07
+    make_box("Bridge_Notebook", (nlx, nly, 0.5875), (0.15, 0.21, 0.015), (0.30, 0.44, 0.62, 1.0))
+    make_box("Song_Notebook", (nlx + 0.02, nly + 0.01, 0.6025), (0.15, 0.21, 0.015), (0.62, 0.30, 0.26, 1.0))
     # Narrow the garage-sized S gap and hang the CLOSED door
     make_box("Door_Jamb_W", (-0.72, 0.0, 1.15), (0.56, 0.20, 2.30), PAL_WALL["wall"])
     make_box("Door_Jamb_E", (0.72, 0.0, 1.15), (0.56, 0.20, 2.30), PAL_WALL["wall"])
@@ -198,7 +193,7 @@ def build_hero_props():
     make_box("Guitar_Case_Ridge", (1.33, 0.35, 0.17), (0.92, 0.28, 0.03), (0.22, 0.19, 0.17, 1.0))
     # The carpet (the phone lands face-down on it) + the phone
     make_cyl("Carpet", (-0.4, 2.0, 0.010), 1.05, 0.008, (0.46, 0.40, 0.34, 1.0), segments=16)
-    make_box("Phone_Facedown", (-0.55, 1.9, 0.024), (0.08, 0.16, 0.012), (0.14, 0.14, 0.16, 1.0))
+    make_smartphone("Phone_Facedown", -0.55, 1.9, (0.024) - 0.006, state="text", along="Y", w=0.080, l=0.160)   # (pass 458) FACE-UP and lit: "His phone pings" (ch3 n8) comes before "He puts the phone face-down on the carpet"
 
 
 
@@ -207,6 +202,53 @@ def build_door_infill_bedroom_door_2026_09():
     "doorways ... misaligned"): close the gap to the door and its frame."""
     make_wall("Wall_Fill_Bedroom_Door_W", (-0.720, 0.000, 0), length=0.560, height=2.000, axis='X', palette=PAL_WALL, baseboard_face_sign=+1)
     make_wall("Wall_Fill_Bedroom_Door_E", (0.720, 0.000, 0), length=0.560, height=2.000, axis='X', palette=PAL_WALL, baseboard_face_sign=+1)
+
+def build_upstairs_hall_2026_11():
+    """THE UPSTAIRS HALL (pass 488). "He goes upstairs. His parents' bedroom
+    door is closed. The light under the door is off. His father snores in
+    the cadence his father has snored in for as long as Jesse has known
+    what snoring is." (vol6 ch14 n106), then "Jesse goes to his own room.
+    He closes the door." His door opened onto nothing. The hall outside it
+    runs east-west, 1.2 m wide: the stair rail and newel at the west end
+    (he has come up), the runner, two family pictures, a nightlight at the
+    baseboard, and at the east end his parents' door, closed, the gap
+    under it dark."""
+    wall = PAL_WALL
+    hall = {"wall": (0.70, 0.66, 0.58, 1.0), "baseboard": (0.40, 0.32, 0.24, 1.0)}
+    wood = (0.44, 0.32, 0.22, 1.0); wood_dk = (0.30, 0.22, 0.15, 1.0)
+    HY0, HY1 = -1.40, -0.10            # the hall between its S wall's face and the bedroom wall
+    make_floor("Hall_Floor", (0.0, (HY0 + HY1) / 2.0 - 0.05, 0.0), size_x=7.2, size_y=1.20,
+               palette={"vinyl": (0.40, 0.30, 0.22, 1.0), "seam": (0.30, 0.22, 0.16, 1.0)}, style="plank")
+    make_wall("Hall_Wall_S", (0.0, HY0 - 0.10, 0), length=7.6, height=CEIL, axis='X', palette=hall, baseboard_face_sign=+1)
+    make_wall("Hall_Wall_E", (3.70, (HY0 + HY1) / 2.0, 0), length=1.50, height=CEIL, axis='Y', palette=hall, baseboard_face_sign=-1)
+    make_wall("Hall_Wall_W", (-3.70, (HY0 + HY1) / 2.0, 0), length=1.50, height=CEIL, axis='Y', palette=hall, baseboard_face_sign=+1)
+    for nm, cx in (("Hall_Wall_N_E", 3.05), ("Hall_Wall_N_W", -3.05)):   # from the bedroom's side walls (x 2.5) to the hall's ends
+        make_wall(nm, (cx, 0.0, 0), length=1.10, height=CEIL, axis='X', palette=hall, baseboard_face_sign=-1)
+    make_ceiling("Hall_Ceil", (0.0, (HY0 + HY1) / 2.0, CEIL), size_x=7.6, size_y=1.50, with_grid=False)
+    make_cyl("Hall_Light_Dome", (0.6, (HY0 + HY1) / 2.0, CEIL - 0.034), 0.14, 0.07, (0.92, 0.90, 0.84, 1.0), segments=12)
+    make_box("Hall_Runner", (0.2, (HY0 + HY1) / 2.0, 0.006), (5.6, 0.62, 0.008), (0.36, 0.22, 0.20, 1.0))
+    # his parents' door at the east end, closed; the dark gap under it
+    ex = 3.60 - 0.025
+    door_paint, door_panel = (0.86, 0.84, 0.78, 1.0), (0.76, 0.74, 0.68, 1.0)   # the house's painted doors (stained, it read as a hole)
+    make_box("Parents_Door", (ex, -0.75, 1.02), (0.05, 0.86, 2.04), door_paint)
+    for k, (pz, ph) in enumerate(((0.55, 0.70), (1.50, 0.80))):
+        make_box(f"Parents_Door_Panel_{k}", (ex - 0.028, -0.75, pz), (0.006, 0.62, ph), door_panel)
+    for sgn in (-1, 1):
+        make_box(f"Parents_Door_Casing_{'S' if sgn < 0 else 'N'}", (3.585, -0.75 + sgn * 0.47, 1.06), (0.03, 0.08, 2.12), (0.80, 0.78, 0.72, 1.0))
+    make_box("Parents_Door_Casing_Head", (3.585, -0.75, 2.14), (0.03, 1.02, 0.08), (0.80, 0.78, 0.72, 1.0))
+    make_cyl("Parents_Door_Knob", (ex - 0.045, -0.43, 1.00), 0.028, 0.04, (0.66, 0.52, 0.24, 1.0), axis='X', segments=8)
+    make_box("Parents_Door_Gap", (ex - 0.026, -0.75, 0.008), (0.004, 0.80, 0.012), (0.03, 0.03, 0.03, 1.0))
+    # the stair he came up: the newel and the rail at the west end
+    make_box("Hall_Stair_Newel", (-2.90, -1.22, 0.55), (0.10, 0.10, 1.10), wood_dk)
+    make_box("Hall_Stair_Rail", (-3.30, -1.22, 0.95), (0.80, 0.06, 0.06), wood_dk)
+    for b in range(5):
+        make_box(f"Hall_Stair_Baluster_{b}", (-3.60 + b * 0.16, -1.22, 0.46), (0.03, 0.03, 0.92), wood_dk)
+    # two family pictures on the S wall; the nightlight at the baseboard
+    for k, (fx, fz, fw, fh) in enumerate(((0.10, 1.55, 0.40, 0.30), (1.10, 1.50, 0.30, 0.40))):
+        make_box(f"Hall_Photo_{k}_Frame", (fx, HY0 + 0.015, fz), (fw, 0.02, fh), wood_dk)
+        make_box(f"Hall_Photo_{k}_Print", (fx, HY0 + 0.026, fz), (fw - 0.06, 0.003, fh - 0.06), (0.66, 0.58, 0.50, 1.0))
+    make_box("Hall_Nightlight", (-0.80, HY0 + 0.02, 0.32), (0.06, 0.03, 0.08), (1.0, 0.86, 0.56, 1.0))
+
 
 def main():
     clear_scene()
@@ -224,6 +266,7 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/jesse_bedroom.glb"))
     build_door_infill_bedroom_door_2026_09()
+    build_upstairs_hall_2026_11()
     print(f"\n[build_jesse_bedroom] exporting to {out}")
     export_glb(out)
 

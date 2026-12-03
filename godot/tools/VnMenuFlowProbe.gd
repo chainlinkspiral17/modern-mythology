@@ -140,6 +140,16 @@ func _run_main() -> void:
 	var menu: Control = load("res://scenes/menu/MainMenu.tscn").instantiate()
 	get_tree().root.add_child(menu)
 	await _frames(40)
+	# (pass 487) a fresh profile's first menu shows the title theme's one-time
+	# unlock card over the buttons; it goes by itself in about four seconds (or
+	# at a click). A player waits for it, so the probe does too — on a new
+	# machine it read the card as "under the pointer is not the button".
+	var uo: Variant = menu.get("_unlock_overlay")
+	if uo is Control:
+		var card: Control = uo
+		var t0: int = Time.get_ticks_msec()
+		while card.visible and Time.get_ticks_msec() - t0 < 8000:
+			await get_tree().process_frame
 	var btns: Array = []
 	_all_buttons(menu, btns)
 	var names: Array = []

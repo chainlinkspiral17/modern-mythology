@@ -9,9 +9,9 @@ third-floor corridor is built (handrail, doors across, troffers, 318's
 number plate).
 NEXT-PASS TARGETS: the TV's screen (a picture, not a black slab); the view
 from the window three storeys up reads as pale haze — the street below with
-its parking lot and the hospital's own wing across; Linda's radio? (she
-"learned the radio" — at home, not here); a nurse's station glimpsed at
-the corridor's end.
+its parking lot and the hospital's own wing across; a nurse's station
+glimpsed at the corridor's end. (Pass 485: the bedside locker and the
+hospital radio, ch8 courthouse n171-172.)
 """
 import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -325,8 +325,57 @@ def build_room_318_lived_in_2026_10():
     make_box("Tray_Tissues", (0.92, 2.10, 0.94), (0.18, 0.12, 0.08), (0.60, 0.74, 0.84, 1.0))
     # the call button clipped to the bed's rail; a pillow on the visitor's chair
     make_box("Call_Button", (0.32, 3.30, 0.62), (0.03, 0.08, 0.04), grey)
-    make_tube("Call_Button_Cord", [(0.32, 3.34, 0.60), (0.40, 3.70, 0.45), (0.45, 4.40, 0.80), (BED_X + 0.45, NF - 0.08, 1.30)], 0.004, grey)
+    # (pass 485) down the gap between the bed and the new bedside locker and
+    # up the headwall to the call box — it looped up across the locker top
+    make_tube("Call_Button_Cord", [(0.32, 3.34, 0.60), (0.36, 3.90, 0.48), (0.36, 4.55, 0.60), (0.30, 4.78, 0.98), (BED_X + 0.45, NF - 0.08, 1.30)], 0.004, grey)
     make_chamfer_box("Visitor_Pillow", (-1.70, 1.66, 0.52), (0.36, 0.24, 0.12), (0.82, 0.86, 0.88, 1.0), chamfer=0.03)
+
+def build_bedside_radio_2026_11():
+    """THE BEDSIDE RADIO (pass 485). Ch8 (courthouse n171-172): "Linda
+    Caldwell turns on the small bedside radio that Anita has, before leaving
+    with Gracie at noon, plugged in for her. The radio is not the shortwave
+    at home. It is a hospital radio." / "It picks up, on its preset
+    stations ... what the dial reads as approximately 1776 kHz". There was
+    no radio and no bedside cabinet, so the dial line framed the window.
+    Now the bedside locker at the head of the bed (E side, under the sill),
+    the radio on it facing the room — ivory hospital plastic, the speaker
+    grille, the lit dial window with its needle low on the AM scale, two
+    knobs, the carry handle — and its cord down the locker's back to a new
+    outlet on the N wall. It is the hospital's, so it is in the room in the
+    morning chapter too (unplugged then; the cord is the same)."""
+    from _props.geometry import make_chamfer_box, make_tube
+    lam, lam_dk = (0.80, 0.74, 0.62, 1.0), (0.56, 0.50, 0.42, 1.0)
+    cx, cy = 0.68, 4.36
+    make_chamfer_box("Bedside_Locker", (cx, cy, 0.38), (0.44, 0.42, 0.76), lam, chamfer=0.012)
+    make_box("Bedside_Locker_Top", (cx, cy, 0.77), (0.46, 0.44, 0.02), (0.88, 0.86, 0.80, 1.0))
+    make_box("Bedside_Locker_Drawer_Line", (cx, cy - 0.211, 0.60), (0.40, 0.002, 0.006), lam_dk)
+    make_box("Bedside_Locker_Drawer_Pull", (cx, cy - 0.214, 0.66), (0.12, 0.008, 0.016), (0.62, 0.64, 0.66, 1.0))
+    make_box("Bedside_Locker_Door_Seam", (cx, cy - 0.211, 0.32), (0.002, 0.002, 0.50), lam_dk)
+    make_box("Bedside_Locker_Door_Pull", (cx + 0.05, cy - 0.214, 0.48), (0.010, 0.008, 0.10), (0.62, 0.64, 0.66, 1.0))
+    make_box("Bedside_Locker_Kick", (cx, cy - 0.205, 0.025), (0.42, 0.012, 0.05), lam_dk)
+    ivory, dk = (0.86, 0.82, 0.70, 1.0), (0.20, 0.19, 0.18, 1.0)
+    rx, ry, rz = cx + 0.04, cy - 0.02, 0.78
+    make_chamfer_box("Bedside_Radio_Body", (rx, ry, rz + 0.065), (0.24, 0.10, 0.13), ivory, chamfer=0.012)
+    make_box("Bedside_Radio_Grille", (rx - 0.055, ry - 0.0505, rz + 0.062), (0.100, 0.002, 0.090), (0.30, 0.28, 0.26, 1.0))
+    for gi in range(6):
+        make_box(f"Bedside_Radio_Grille_Slat_{gi}", (rx - 0.055, ry - 0.0520, rz + 0.025 + gi * 0.015), (0.096, 0.002, 0.005), (0.62, 0.60, 0.54, 1.0))
+    make_box("Bedside_Radio_Dial", (rx + 0.060, ry - 0.0505, rz + 0.082), (0.090, 0.002, 0.040), (0.98, 0.88, 0.62, 1.0))
+    for ti in range(7):
+        make_box(f"Bedside_Radio_Dial_Tick_{ti}", (rx + 0.022 + ti * 0.0125, ry - 0.0520, rz + 0.094), (0.0015, 0.001, 0.008 if ti % 2 else 0.012), dk)
+    make_box("Bedside_Radio_Dial_Needle", (rx + 0.094, ry - 0.0525, rz + 0.082), (0.002, 0.001, 0.034), (0.82, 0.12, 0.10, 1.0))
+    for ki, kx in enumerate((0.030, 0.090)):
+        make_cyl(f"Bedside_Radio_Knob_{ki}", (rx + kx, ry - 0.056, rz + 0.038), 0.014, 0.012, dk, axis='Y', segments=10)
+    make_box("Bedside_Radio_Power_Lamp", (rx + 0.060, ry - 0.0515, rz + 0.050), (0.006, 0.002, 0.006), (1.0, 0.62, 0.20, 1.0))
+    for hi, hx in enumerate((-0.09, 0.09)):
+        make_box(f"Bedside_Radio_Handle_Post_{hi}", (rx + hx, ry, rz + 0.140), (0.012, 0.016, 0.022), dk)
+    make_box("Bedside_Radio_Handle", (rx, ry, rz + 0.154), (0.192, 0.018, 0.010), dk)
+    # the cord Anita plugged in: off the radio's back, over the locker's
+    # back edge, down to the N-wall outlet
+    make_tube("Bedside_Radio_Cord", [(rx + 0.08, ry + 0.052, rz + 0.020), (rx + 0.09, cy + 0.20, rz + 0.004),
+                                     (rx + 0.09, cy + 0.225, 0.70), (rx + 0.10, cy + 0.26, 0.40), (rx + 0.10, ROOM_D - 0.125, 0.31)],
+              0.0035, (0.86, 0.84, 0.80, 1.0))
+    make_wall_outlet("Outlet_N_Bedside", (rx + 0.10, ROOM_D), axis='X', face_sign=-1, aged=True)
+
 
 def build_corridor_2026_11():
     """THE CORRIDOR (pass 344, 2026-11-11). Room 318's door and the waiting
@@ -380,6 +429,7 @@ def main():
     build_detail_pass_2026_08()
     build_hero_props_2026_09()
     build_room_318_lived_in_2026_10()
+    build_bedside_radio_2026_11()
     # what is outside the window (2026-10-07, _props/views.py)
     make_view("View_N", "N", ROOM_D, 1.3, kind="street", ground_z=-9.0, seed=2)
     make_view("Wait_View_W", "W", WX0, 2.5, kind="street", ground_z=-9.0, span=8.0, seed=30)   # the waiting room's window, three storeys up

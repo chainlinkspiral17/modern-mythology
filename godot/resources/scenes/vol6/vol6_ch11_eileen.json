@@ -40,12 +40,12 @@
     },
     {
       "t": "narrate",
-      "text": "She is not, at eight oh-three on a Monday morning, expecting anybody.",
+      "text": "[shot:establish]She is not, at eight oh-three on a Monday morning, expecting anybody.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "She gets up. She puts the coffee cup down on the wicker chair's arm. She crosses through the kitchen to the front of the house. She opens the door.",
+      "text": "[shot:insert coffee]She gets up. She puts the coffee cup down on the wicker chair's arm. She crosses through the kitchen to the front of the house. She opens the door.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/008.mp3"
     },
     {

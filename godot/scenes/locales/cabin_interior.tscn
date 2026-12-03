@@ -195,8 +195,9 @@ shadow_enabled = false
 ; (pass 435) the kitchen-window crow's frame is gone with that crow
 ; Desk notebook: blender (1.72, 0.52, 0.775) → godot (1.72, 0.775, -0.52).
 [node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.970, 1.220, -1.080)
-rotation = Vector3(-0.6715, -3.1416, 0.0)
+position = Vector3(0.950, 1.200, -3.750)
+rotation = Vector3(-0.4748, 0.7854, 0.0)
+metadata/fov = 30.0
 
 ; (pass 401) ch1's one piece / ch4's three
 ; (pass 409) on the one piece on its cloth; it looked at the stove's ember glow
@@ -225,9 +226,9 @@ rotation = Vector3(-0.4252, -0.8622, 0.0)
 ; (pass 404) ch19's "the cedar" is the bell-piece Finn unwraps from the
 ; handkerchief and sets "beside the four bowls" (godot 0.30, 0.80, -4.12)
 [node name="shot_insert_cedar__cabin_interior_day_four" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.620, 1.150, -3.780)
-rotation = Vector3(-0.6430, 0.7550, 0.0)
-metadata/fov = 30.0
+position = Vector3(0.120, 0.930, -3.940)
+rotation = Vector3(-0.4722, -0.7854, 0.0)
+metadata/fov = 22.0
 
 ; (pass 414) the same, at night: ch19's "The bell-piece on the table at the cabin tonight"
 ; (pass 423) the crow on the table beside the bell-piece, both in frame —
@@ -249,27 +250,27 @@ metadata/fov = 46.0
 
 ; (pass 423) ring n76: the crow walks across the table to the bell-piece — the bell-piece in front, the crow behind it
 [node name="shot_insert_crow__cabin_interior_four_crow" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.150, 1.250, -3.420)
-rotation = Vector3(-0.2531, 0.7797, 0.0)
+position = Vector3(1.300, 1.300, -4.700)
+rotation = Vector3(-0.3430, 1.7880, 0.0)
 metadata/fov = 34.0
 
 [node name="shot_insert_cedar__cabin_interior_four" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.620, 1.150, -3.780)
-rotation = Vector3(-0.6430, 0.7550, 0.0)
-metadata/fov = 30.0
+position = Vector3(0.120, 0.930, -3.940)
+rotation = Vector3(-0.4722, -0.7854, 0.0)
+metadata/fov = 22.0
 
 ; (view_twin) cabin_interior_four's frame in cabin_interior_four_crow
 ; (pass 423) ring n76: the crow walks to the bell-piece and stands beside it — both in frame
 [node name="shot_insert_cedar__cabin_interior_four_crow" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.150, 1.250, -3.420)
-rotation = Vector3(-0.3906, 0.8731, 0.0)
-metadata/fov = 34.0
+position = Vector3(0.120, 0.930, -3.940)
+rotation = Vector3(-0.4722, -0.7854, 0.0)
+metadata/fov = 22.0
 
 ; (view_twin) cabin_interior_four's frame in cabin_interior_four_perch
 [node name="shot_insert_cedar__cabin_interior_four_perch" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.620, 1.150, -3.780)
-rotation = Vector3(-0.6430, 0.7550, 0.0)
-metadata/fov = 30.0
+position = Vector3(0.120, 0.930, -3.940)
+rotation = Vector3(-0.4722, -0.7854, 0.0)
+metadata/fov = 22.0
 
 ; ── THE DAY (2026-10-11, preset cabin_interior_day): ch1 Morning ("the light at this hour
 ; in this room"), ch1 Finn (ten-thirty to two), ch2 (Finn at the cabin until eleven), ch10
@@ -510,9 +511,9 @@ metadata/fov = 52.0
 
 ; insert: the phone table
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-2.994, 1.307, -6.300)
-rotation = Vector3(-0.5236, 0.5236, 0.0)
-metadata/fov = 36.0
+position = Vector3(-1.850, 1.250, -4.750)
+rotation = Vector3(-0.5201, 0.8961, 0.0)
+metadata/fov = 32.0
 
 ; (pass 408) the wooden box at the head of the table, Per's elbow (ch13_cale:
 ; "Per at the head, with the wooden box at his elbow"): Per's (ch10-13),
@@ -546,11 +547,22 @@ metadata/fov = 36.0
 position = Vector3(-0.320, 1.060, -3.420)
 rotation = Vector3(-0.2726, -0.4636, 0.0)
 
-; [shot:insert coffee] (3x) — the stove-side table where the pot sits
+; [shot:insert coffee] (13x) — (pass 454) the enamel pot on the folded towel
+; and the mug beside it, from the table's east side
 [node name="shot_insert_coffee" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.050, 1.250, -3.850)
-rotation = Vector3(-0.5400, 0.8071, 0.0)
-metadata/fov = 34.0
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.350, 1.300, -3.450)
+rotation = Vector3(-0.3896, 0.8823, 0.0)
+metadata/fov = 28.0
+
+; (pass 457) the lamp's bounce on the door wall, the night views: "He looked at
+; the door. The cedar Olaf had milled" (ch19_ring n64) framed black
+[node name="Fill_Door_Bounce__cab_night" type="OmniLight3D" parent="."]
+position = Vector3(0.250, 1.450, -1.350)
+light_color = Color(1.00, 0.80, 0.52, 1)
+light_energy = 2.20
+omni_range = 3.40
+omni_attenuation = 1.2
+shadow_enabled = false
 
 ; [shot:insert door] (4x) — the south door + its iron latch
 [node name="shot_insert_door" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -771,9 +783,9 @@ rotation = Vector3(-0.0639, 1.2548, 0)
 metadata/fov = 56.0
 
 [node name="shot_insert_cedar__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 1.300, 1.250)
-rotation = Vector3(-0.5251, 2.7150, 0)
-metadata/fov = 35.0
+position = Vector3(-1.180, 1.080, 1.560)
+rotation = Vector3(-0.4646, 2.6606, 0.0)
+metadata/fov = 22.0
 
 [node name="shot_insert_cigarette__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.850, 1.400, 1.000)
@@ -794,6 +806,29 @@ metadata/fov = 42.0
 position = Vector3(0.500, 1.500, 2.300)
 rotation = Vector3(-0.1936, 0.2196, 0)
 metadata/fov = 55.0
+
+; (pass 486) "The light from the cabin's south window threw a square of yellow
+; onto the porch boards" (ch13_marina n80): from the yard, over the rail and
+; under the eave, to the west window and its spill on the deck
+[node name="shot_insert_window__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.450, 1.500, 1.500)
+rotation = Vector3(0.0300, 0.3030, 0.0)
+metadata/fov = 52.0
+
+; (pass 488) "Per was asleep in the chair by the wood stove with the wool
+; blanket pulled up to his shoulders. Cale was asleep in the other chair"
+; (vol7 ch14 n12): the two armchairs pulled to the potbelly
+[node name="shot_insert_armchair" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.400, 1.500, -4.900)
+rotation = Vector3(-0.3480, -0.7600, 0.0)
+metadata/fov = 46.0
+
+; (pass 493) "The cabin was at fifty-five by the thermometer" (vol7 ch17 n7):
+; the thermometer over the door, nailed there in 1979
+[node name="shot_insert_thermometer" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.900, -2.200)
+rotation = Vector3(0.3130, 2.8610, 0.0)
+metadata/fov = 36.0
 
 [node name="shot_closeup_person__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
@@ -1007,9 +1042,9 @@ rotation = Vector3(-0.1987, 1.0122, 0)
 metadata/fov = 40.0
 
 [node name="shot_insert_cedar__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 1.300, 1.250)
-rotation = Vector3(-0.5251, 2.7150, 0)
-metadata/fov = 35.0
+position = Vector3(-1.180, 1.080, 1.560)
+rotation = Vector3(-0.4646, 2.6606, 0.0)
+metadata/fov = 22.0
 
 [node name="shot_insert_cigarette__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.850, 1.400, 1.000)
@@ -1257,9 +1292,9 @@ rotation = Vector3(-0.0639, 1.2548, 0)
 metadata/fov = 56.0
 
 [node name="shot_insert_cedar__cabin_porch_dawn" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 1.300, 1.250)
-rotation = Vector3(-0.5251, 2.7150, 0)
-metadata/fov = 35.0
+position = Vector3(-1.180, 1.080, 1.560)
+rotation = Vector3(-0.4646, 2.6606, 0.0)
+metadata/fov = 22.0
 
 [node name="shot_insert_cigarette__cabin_porch_dawn" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.850, 1.400, 1.000)
@@ -1438,21 +1473,21 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_kerosene__cabin_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.238, 0.540, -0.713)
-rotation = Vector3(-0.2618, 1.9048, 0.0)
-metadata/fov = 35.0
+position = Vector3(0.950, 1.150, -3.050)
+rotation = Vector3(-0.2409, 0.8288, 0.0)
+metadata/fov = 30.0
 
 ; (view_twin) cabin_interior's frame in cabin_interior_four
 [node name="shot_insert_kerosene__cabin_interior_four" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.238, 0.540, -0.713)
-rotation = Vector3(-0.2618, 1.9048, 0.0)
-metadata/fov = 35.0
+position = Vector3(0.950, 1.150, -3.050)
+rotation = Vector3(-0.2409, 0.8288, 0.0)
+metadata/fov = 30.0
 
 ; (view_twin) cabin_interior_four's frame in cabin_interior_four_perch
 [node name="shot_insert_kerosene__cabin_interior_four_perch" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.238, 0.540, -0.713)
-rotation = Vector3(-0.2618, 1.9048, 0.0)
-metadata/fov = 35.0
+position = Vector3(0.950, 1.150, -3.050)
+rotation = Vector3(-0.2409, 0.8288, 0.0)
+metadata/fov = 30.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_kettle__cabin_interior" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -1500,23 +1535,6 @@ metadata/fov = 35.0
 [node name="shot_insert_coat__cabin_interior_three" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.165, 1.921, -0.812)
 rotation = Vector3(-0.2618, 2.1466, 0.0)
-metadata/fov = 35.0
-
-[node name="shot_insert_sweater__cabin_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.725, 2.501, -4.824)
-rotation = Vector3(-0.0873, 0.4765, 0.0)
-metadata/fov = 35.0
-
-; (view_twin) cabin_interior's frame in cabin_interior_three
-[node name="shot_insert_sweater__cabin_interior_three" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.725, 2.501, -4.824)
-rotation = Vector3(-0.0873, 0.4765, 0.0)
-metadata/fov = 35.0
-
-; (view_twin) cabin_interior_three's frame in cabin_interior_three_dawn
-[node name="shot_insert_sweater__cabin_interior_three_dawn" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.725, 2.501, -4.824)
-rotation = Vector3(-0.0873, 0.4765, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it

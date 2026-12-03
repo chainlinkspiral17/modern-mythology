@@ -344,6 +344,14 @@ position = Vector3(-0.048, 0.832, 15.262)
 rotation = Vector3(-0.2618, -2.3747, 0.0)
 metadata/fov = 42.0
 
+; (pass 487) "He hands her the thermos. / She pours coffee for both of them.
+; / He drinks. He sets the cup down on the wood between them." (vol6 ch8
+; n28-30): the thermos and his cup on the plank between them
+[node name="shot_insert_thermos" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.150, 14.600)
+rotation = Vector3(-0.3930, 2.1486, 0.0)
+metadata/fov = 40.0
+
 ; insert: the sandwiches in the cooler in the bed
 [node name="shot_insert_cooler" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.371, 1.675, -8.776)

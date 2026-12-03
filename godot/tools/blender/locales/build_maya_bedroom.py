@@ -102,8 +102,11 @@ def build_desk_lamp():
     make_lathe("Lamp_Head", (dx-0.20, dy+0.20, 1.10), [(0.0, 0.0), (0.03, 0.0), (0.065, 0.10), (0.06, 0.11), (0.0, 0.11)], COL_ACCENT, segments=10)
     make_lathe("Lamp_Bulb", (dx-0.20, dy+0.20, 1.11), [(0.0, 0.0), (0.02, 0.005), (0.024, 0.03), (0.0, 0.05)], (0.98, 0.94, 0.80, 1.0), segments=8)
     # A laptop, open, on the desk
-    make_box("Laptop_Base", (dx+0.16, dy+0.06, 0.77), (0.34, 0.24, 0.03), P.METAL_STEEL)
-    make_box("Laptop_Screen", (dx+0.16, dy+0.18, 0.90), (0.34, 0.02, 0.24), (0.62, 0.80, 0.92, 1.0))
+    # (pass 458) THE THINKPAD: keys, trackpad, the red dot, and the chat
+    # window lit on its screen ("The message from F.T. sits at the top of
+    # the chat window") — it was a grey slab and a pale-blue slab
+    from _props.objects import make_laptop
+    make_laptop("Laptop", dx+0.16, dy+0.06, 0.76, screen="chat")
     # A little stack of paperbacks
     for bi in range(3):
         make_box(f"Desk_Book_{bi}", (dx-0.36, dy-0.14+bi*0.05, 0.79+bi*0.05), (0.16, 0.24, 0.05),
@@ -142,7 +145,7 @@ def build_win():
 def build_ceiling_infra():
     # A 1991 bedroom: one dome fixture, no shop tubes (lamp is the
     # scene light — "She turns off the lamp.")
-    make_cyl("Ceiling_Dome", (0.0, 2.5, CEIL-0.10), 0.16, 0.16, (0.96, 0.90, 0.72, 1.0), segments=12)
+    make_cyl("Ceiling_Dome", (0.0, 2.5, CEIL - 0.080), 0.16, 0.16, (0.96, 0.90, 0.72, 1.0), segments=12)
     make_smoke_detector("Smoke", (0.9, ROOM_D/2.0, CEIL))
     make_hvac_vent("HVAC", (-ROOM_W/4.0, ROOM_D-0.5, CEIL), width=0.80, depth=0.40)
 
@@ -258,8 +261,16 @@ def build_hero_props():
     # ON the desk, at its free front edge (2026-09-23: the notebook and
     # the four supply packs stayed where the desk stood before 09-07 —
     # off its W end, in the air); the packs in a stack at the E end
-    make_box("Spiral_Notebook", (1.50, 1.32, 0.766), (0.26, 0.20, 0.012), (0.30, 0.44, 0.62, 1.0))
-    make_cyl("Spiral_Coil", (1.50, 1.415, 0.772), 0.008, 0.25, (0.60, 0.62, 0.64, 1.0), axis='X', segments=6)
+    # (pass 466) "a spiral notebook open ... her rapid, cramped hand": OPEN,
+    # two ruled pages filled, the wire coil down the gutter, a pen across it —
+    # it was a closed blue slab the size of the books beside it
+    from _props.objects import make_notebook
+    # (at 1.50, 1.32 it lay UNDER the stack of books on the desk's west end:
+    # no frame ever showed it. On the clear front strip, between the books
+    # and the laptop.)
+    make_notebook("Spiral_Notebook", 1.70, 1.325, 0.760, w=0.15, l=0.21, state="open", cover=(0.30, 0.44, 0.62, 1.0))
+    for k in range(9):
+        make_box(f"Spiral_Coil_{k}", (1.70, 1.325 - 0.092 + k * 0.023, 0.774), (0.016, 0.008, 0.012), (0.62, 0.64, 0.66, 1.0))
     for si, col in enumerate(((0.62, 0.24, 0.24, 1.0), (0.24, 0.42, 0.52, 1.0),
                               (0.72, 0.62, 0.30, 1.0), (0.86, 0.82, 0.72, 1.0))):
         make_box(f"Pack_Supply_{si}", (1.80, 1.32, 0.775 + si * 0.03), (0.14, 0.10, 0.03), col)

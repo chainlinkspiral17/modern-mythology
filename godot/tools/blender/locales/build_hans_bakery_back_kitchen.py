@@ -383,13 +383,96 @@ def build_communal_table():
     # for the table", "set the basket in the center of the table", the plum
     # preserves, the butter) on hans_bakery_breakfast; the press on Sunday too
     # (hb_press). ch15's wagon line clears it: "The dining table had to be cleared".
-    make_cyl("Coffee_Press__hb_press", (0.0, 2.7, 0.90), 0.06, 0.24, (0.55, 0.62, 0.66, 0.6), segments=10)
-    make_cyl("Press_Plunger", (0.0, 2.7, 1.04), 0.012, 0.08, (0.20, 0.19, 0.20, 1.0), segments=6)
-    make_chamfer_box("Brotchen_Basket__hans_bakery_breakfast", (0.0, 2.1, 0.84), (0.34, 0.28, 0.12), (0.62, 0.46, 0.26, 1.0))
-    for bi in range(3):
-        make_cyl(f"Brotchen_{bi}__hans_bakery_breakfast", (-0.08 + bi * 0.09, 2.1, 0.92), 0.05, 0.07, (0.80, 0.62, 0.36, 1.0), segments=8)
-    make_cyl("Preserve_Jar__hans_bakery_breakfast", (0.28, 2.45, 0.85), 0.045, 0.12, (0.48, 0.22, 0.30, 0.9), segments=8)
+    # (pass 472) the press stood in the row of bowls (x 0, beside the
+    # substrate-bowl's row at x -0.2) — in the ch17 "four crows" frame it
+    # was a glass column in front of them — and its plunger carried no view
+    # tag, so wherever the press was hidden the plunger hung over the table
+    # on nothing. The press at the west edge by the near end; the plunger
+    # goes where the press goes.
+    make_cyl("Coffee_Press__hb_press", (-0.42, 2.60, 0.90), 0.06, 0.24, (0.55, 0.62, 0.66, 0.6), segments=10)
+    make_cyl("Press_Plunger__hb_press", (-0.42, 2.60, 1.04), 0.012, 0.08, (0.20, 0.19, 0.20, 1.0), segments=6)
+    # (pass 471) THE BREAD. "Hans had cut a loaf of the seeded rye and a loaf
+    # of the morning's white. He had set out a pat of butter" (ch15_bread n8)
+    # and "a basket of the morning's brötchen ... in the center of the table"
+    # (n11): the basket was a chamfered slab with three upright cylinders in
+    # it — an orange box. Now a woven basket (floor, four walls, the weave as
+    # dark bands, a cloth over the rim) of round scored rolls; a breadboard
+    # with the two loaves cut, slices fanned, the bread knife; the butter pat
+    # on its dish.
+    wick, wick_dk = (0.70, 0.52, 0.30, 1.0), (0.46, 0.32, 0.18, 1.0)
+    kx, ky, kz = 0.0, 2.1, 0.78
+    make_box("Brotchen_Basket_Floor__hans_bakery_breakfast", (kx, ky, kz + 0.006), (0.30, 0.24, 0.012), wick_dk)
+    for wn, (cx_, cy_, sx_, sy_) in {"N": (0.0, 0.114, 0.30, 0.012), "S": (0.0, -0.114, 0.30, 0.012),
+                                      "E": (0.144, 0.0, 0.012, 0.24), "W": (-0.144, 0.0, 0.012, 0.24)}.items():
+        make_box(f"Brotchen_Basket_Wall_{wn}__hans_bakery_breakfast", (kx + cx_, ky + cy_, kz + 0.0325), (sx_, sy_, 0.065), wick)
+        for bn, bz in enumerate((0.020, 0.045)):
+            make_box(f"Brotchen_Basket_Weave_{wn}_{bn}__hans_bakery_breakfast", (kx + cx_ * 1.03, ky + cy_ * 1.03, kz + bz),
+                     (sx_ + (0.004 if sy_ > 0.1 else 0.0) + (0.0 if sy_ > 0.1 else 0.004), sy_ + (0.004 if sx_ < 0.1 else 0.0), 0.010), wick_dk)
+        make_box(f"Brotchen_Basket_Rim_{wn}__hans_bakery_breakfast", (kx + cx_, ky + cy_, kz + 0.068), (sx_ + 0.008, sy_ + 0.008, 0.010), wick_dk)
+    make_box("Brotchen_Basket_Cloth__hans_bakery_breakfast", (kx - 0.04, ky - 0.123, kz + 0.046), (0.20, 0.006, 0.052), (0.92, 0.90, 0.84, 1.0))
+    make_box("Brotchen_Basket_Cloth_Check__hans_bakery_breakfast", (kx - 0.04, ky - 0.1265, kz + 0.046), (0.20, 0.001, 0.012), (0.66, 0.20, 0.18, 1.0))
+    for bi, (rx_, ry_) in enumerate(((-0.075, -0.045), (0.0, -0.050), (0.075, -0.040), (-0.040, 0.045), (0.040, 0.050))):
+        make_blob(f"Brotchen_{bi}__hans_bakery_breakfast", (kx + rx_, ky + ry_, kz + 0.037 + (0.012 if bi > 2 else 0.0)), 0.042,
+                  (0.80, 0.58, 0.32, 1.0), noise=0.08, seed=70 + bi, rings=5, segments=10, squash=0.62)
+        make_box(f"Brotchen_{bi}_Score__hans_bakery_breakfast", (kx + rx_, ky + ry_, kz + 0.037 + (0.012 if bi > 2 else 0.0) + 0.025),
+                 (0.050, 0.006, 0.004), (0.56, 0.36, 0.18, 1.0))
+    # the breadboard: the seeded rye and the white, each cut, the slices fanned
+    bdx, bdy, bdz = 0.0, 1.52, 0.78
+    make_box("Bread_Board__hans_bakery_breakfast", (bdx, bdy, bdz + 0.011), (0.46, 0.26, 0.022), (0.74, 0.58, 0.38, 1.0))
+    make_box("Bread_Board_Groove__hans_bakery_breakfast", (bdx, bdy - 0.110, bdz + 0.0225), (0.42, 0.008, 0.001), (0.52, 0.38, 0.22, 1.0))
+    rye, rye_crumb = (0.36, 0.24, 0.16, 1.0), (0.60, 0.48, 0.34, 1.0)
+    white, white_crumb = (0.84, 0.62, 0.34, 1.0), (0.94, 0.90, 0.80, 1.0)
+    top = bdz + 0.022
+    make_cyl("Loaf_Rye__hans_bakery_breakfast", (bdx - 0.13, bdy + 0.04, top + 0.050), 0.050, 0.16, rye, axis='X', segments=10)
+    make_cyl("Loaf_Rye_Cut__hans_bakery_breakfast", (bdx - 0.049, bdy + 0.04, top + 0.050), 0.046, 0.002, rye_crumb, axis='X', segments=10)
+    for sd, (sx2, sy2) in enumerate(((-0.02, 0.02), (0.01, 0.0), (0.04, -0.015))):
+        make_box(f"Loaf_Rye_Seed_{sd}__hans_bakery_breakfast", (bdx - 0.047, bdy + 0.04 + sx2, top + 0.050 + sy2), (0.001, 0.006, 0.004), (0.22, 0.16, 0.10, 1.0))
+    for si in range(2):
+        make_rot_box(f"Loaf_Rye_Slice_{si}__hans_bakery_breakfast", (bdx - 0.03 + si * 0.035, bdy - 0.06, top + 0.006 + si * 0.012),
+                     (0.090, 0.090, 0.012), rye_crumb, yaw=0.35 + si * 0.25)
+    make_cyl("Loaf_White__hans_bakery_breakfast", (bdx + 0.13, bdy + 0.05, top + 0.055), 0.055, 0.15, white, axis='X', segments=10)
+    make_cyl("Loaf_White_Cut__hans_bakery_breakfast", (bdx + 0.206, bdy + 0.05, top + 0.055), 0.051, 0.002, white_crumb, axis='X', segments=10)
+    make_rot_box("Loaf_White_Slice_0__hans_bakery_breakfast", (bdx + 0.10, bdy - 0.06, top + 0.006), (0.100, 0.095, 0.012), white_crumb, yaw=-0.30)
+    make_rot_box("Bread_Knife_Blade__hans_bakery_breakfast", (bdx + 0.02, bdy - 0.095, top + 0.002), (0.20, 0.022, 0.003), (0.80, 0.80, 0.82, 1.0), yaw=0.05)
+    make_rot_box("Bread_Knife_Handle__hans_bakery_breakfast", (bdx + 0.165, bdy - 0.088, top + 0.008), (0.10, 0.024, 0.016), (0.22, 0.16, 0.12, 1.0), yaw=0.05)
+    # (pass 485) "a jar of plum preserves Greta had put up in '49 ... small
+    # dishes of honey from a hive Hans's son-in-law's brother kept in
+    # Yachats" (ch15_bread n9). The jar was one translucent 8-sided column a
+    # centimetre off the table and the honey was not on it, so the line
+    # framed the loaves. Now a shouldered jar on the table (dark plum
+    # through the glass, a paper label in Greta's hand, a gingham cap tied
+    # with string), its spoon on a saucer, and two shallow earthenware
+    # dishes of honey, one at each side of the basket.
+    plum, plum_hi = (0.40, 0.10, 0.22, 1.0), (0.56, 0.18, 0.30, 1.0)
+    jx, jy, jz = 0.26, 2.47, 0.78
+    make_lathe("Preserve_Jar__hans_bakery_breakfast", (jx, jy, jz),
+               [(0.040, 0.0), (0.046, 0.008), (0.047, 0.070), (0.042, 0.092), (0.034, 0.102), (0.034, 0.112), (0.0, 0.112)],
+               plum, segments=12)
+    make_cyl("Preserve_Jar_Glint__hans_bakery_breakfast", (jx - 0.020, jy - 0.040, jz + 0.050), 0.004, 0.050, plum_hi, segments=4)
+    make_cyl("Preserve_Jar_Label__hans_bakery_breakfast", (jx, jy, jz + 0.042), 0.0475, 0.034, (0.90, 0.86, 0.74, 1.0), segments=12)
+    # Greta's hand on the label, on the face toward the room's long side
+    # (tangent to the band, so the strokes do not stand off the curve)
+    import math as _m
+    lt = -0.74
+    for ln, (lw, lz) in (("Ink", (0.026, 0.046)), ("Year", (0.014, 0.035))):
+        make_rot_box(f"Preserve_Jar_Label_{ln}__hans_bakery_breakfast", (jx + 0.0478 * _m.cos(lt), jy + 0.0478 * _m.sin(lt), jz + lz),
+                     (lw, 0.001, 0.004), (0.24, 0.20, 0.26, 1.0), yaw=lt + _m.pi / 2.0)
+    make_cyl("Preserve_Jar_Cap__hans_bakery_breakfast", (jx, jy, jz + 0.115), 0.050, 0.008, (0.72, 0.22, 0.20, 1.0), segments=12)
+    make_cyl("Preserve_Jar_Cap_Skirt__hans_bakery_breakfast", (jx, jy, jz + 0.102), 0.044, 0.016, (0.86, 0.82, 0.78, 1.0), segments=12)
+    make_cyl("Preserve_Jar_String__hans_bakery_breakfast", (jx, jy, jz + 0.100), 0.0452, 0.004, (0.86, 0.80, 0.66, 1.0), segments=12)
+    make_cyl("Preserve_Saucer__hans_bakery_breakfast", (jx + 0.085, jy - 0.090, jz + 0.005), 0.050, 0.010, (0.90, 0.88, 0.82, 1.0), segments=12)
+    make_rot_box("Preserve_Spoon__hans_bakery_breakfast", (jx + 0.085, jy - 0.090, jz + 0.0115), (0.095, 0.012, 0.003), (0.78, 0.78, 0.80, 1.0), yaw=0.6)
+    make_rot_box("Preserve_Spoon_Smear__hans_bakery_breakfast", (jx + 0.064, jy - 0.105, jz + 0.0135), (0.022, 0.016, 0.002), plum, yaw=0.6)
+    honey, ware = (0.86, 0.54, 0.12, 1.0), (0.82, 0.76, 0.62, 1.0)
+    for hi, (hx, hy) in enumerate(((0.20, 2.66), (-0.24, 1.86))):
+        make_lathe(f"Honey_Dish_{hi}__hans_bakery_breakfast", (hx, hy, jz),
+                   [(0.034, 0.0), (0.040, 0.004), (0.056, 0.022), (0.058, 0.026), (0.0, 0.026)], ware, segments=12)
+        make_cyl(f"Honey_Dish_{hi}_Rim__hans_bakery_breakfast", (hx, hy, jz + 0.0255), 0.0585, 0.003, (0.36, 0.44, 0.52, 1.0), segments=12)
+        make_cyl(f"Honey_{hi}__hans_bakery_breakfast", (hx, hy, jz + 0.0270), 0.049, 0.002, honey, segments=12)
+        make_rot_box(f"Honey_{hi}_Spoon__hans_bakery_breakfast", (hx + 0.030, hy + 0.012, jz + 0.031), (0.090, 0.011, 0.003),
+                     (0.66, 0.50, 0.30, 1.0), yaw=0.35 + hi * 1.4)
     make_box("Butter_Dish__hans_bakery_breakfast", (-0.28, 2.45, 0.80), (0.16, 0.10, 0.06), (0.90, 0.88, 0.80, 1.0))
+    make_box("Butter_Pat__hans_bakery_breakfast", (-0.28, 2.45, 0.83 + 0.013), (0.075, 0.050, 0.028), (0.96, 0.86, 0.48, 1.0))
 
 
 def build_window_corner():
@@ -484,23 +567,58 @@ def build_hero_props_2026_09():
     # in the box". IN A ROW from Roy's chair at the far head: "Roy's at the
     # head, Marit's beside it, then the substrate-bowl, then Marina's
     # grandfather's bowl" — the substrate-bowl "the size of his palm".
-    bowl_row = ((-0.12, 3.55, 1.0), (-0.12, 3.32, 1.0), (-0.12, 3.10, 0.62), (-0.12, 2.88, 1.0))
-    for bi, (bx, by, sc) in enumerate(bowl_row):
-        # (draft 4: a bellied lathe on a foot, not a puck)
-        make_lathe(f"Cedar_Bowl_{bi}__hans_bakery_bowls", (bx, by, 0.78),
-                   [(0.040 * sc, 0.0), (0.040 * sc, 0.006 * sc), (0.072 * sc, 0.02 * sc), (0.085 * sc, 0.04 * sc), (0.085 * sc, 0.055 * sc)], cedar, segments=12)
-        make_cyl(f"Cedar_Bowl_Rim_{bi}__hans_bakery_bowls", (bx, by, 0.78 + 0.0575 * sc), 0.068 * sc, 0.005,
-                 cedar_dk, segments=12)
+    # (pass 454) THE SAME BOWLS AS THE CABIN'S (_props/cedar_bowls): they were
+    # four plain lathes 17 cm across with a crow made of two boxes standing
+    # on one for the whole segment — the fifteen "insert bowl / bowls" lines
+    # framed shallow dishes round a dark block. Now Olaf's bowl four times
+    # (the spiral, the three totems, the rim; the substrate-bowl palm-size,
+    # its young woman in the yellow slicker), the totems NAMED so "the crow
+    # on Roy's bowl" (n21-24) has its subject; and Kai's crow is a crow, and
+    # only there for the lines it is (n76-87): "The crow walked across the
+    # table to the substrate-bowl. The crow stood on the rim of the
+    # substrate-bowl and looked down at the young woman inside it" — the
+    # twin view hans_bakery_bowls_crow, cut to by an inline [view:].
+    # DRAFT 2 targets: the figures that MOVE (the totems turn, the eyes
+    # open) as a per-line twin or an art layer; the crow on Kai's shoulder
+    # for the rest of the segment is the portrait's job.
+    from _props.cedar_bowls import make_olaf_bowl, _KIT
+    g = globals()
+    kit = {n: g[n] for n in _KIT if n in g}
+    BX = -0.20
+    bowl_row = ((3.70, 1.0, False, None), (3.41, 1.0, False, None), (3.10, 0.62, True, 1.43), (2.79, 1.0, False, None))
+    for bi, (by, sc, slk, ph) in enumerate(bowl_row):
+        make_olaf_bowl(f"Cedar_Bowl_{bi}", BX, by, 0.78, "hb_bowls", s=sc, slicker=slk, phase=ph,
+                       kit=kit, totem_names=True, crow_look=(0.0 - BX, 4.15 - by))   # each crow's beak on ONE point: Roy's chair at the head (0, 4.15)
 
-    # ── THE CROW · on the substrate-bowl's rim (bowl 1) ──
-    make_cyl("Crow_Leg_0__hans_bakery_bowls", (-0.084, 3.064, 0.8205), 0.004, 0.005, crow_black, segments=6)
-    make_cyl("Crow_Leg_1__hans_bakery_bowls", (-0.074, 3.052, 0.8205), 0.004, 0.005, crow_black, segments=6)
-    make_box("Crow_Body__hans_bakery_bowls", (-0.079, 3.058, 0.8540), (0.055, 0.095, 0.062), crow_black)
-    make_box("Crow_Head__hans_bakery_bowls", (-0.107, 3.086, 0.9020), (0.036, 0.036, 0.034),
-             (0.12, 0.12, 0.14, 1.0))
-    make_box("Crow_Beak__hans_bakery_bowls", (-0.140, 3.086, 0.8940), (0.030, 0.024, 0.012),
-             (0.16, 0.15, 0.14, 1.0))
-    make_box("Crow_Tail__hans_bakery_bowls", (-0.021, 3.058, 0.8630), (0.060, 0.040, 0.014), crow_black)
+    # (pass 457) THE CHAPBOOK and THE FOLDER. "insert chapbook" framed a
+    # drawer front: "She read the closing lines ... She closed the chapbook"
+    # (ch17_aria n132, n145) and "He came back with a folder. He set the
+    # folder on the dining table at his end and opened it" (ch15_bread n48)
+    # had nothing on the table to show. A stapled booklet by the bowls; a
+    # manila folder, open, a sheet in it, at the head of the table.
+    make_rot_box("Chapbook__hb_bowls", (0.27, 3.32, 0.784), (0.14, 0.21, 0.008), (0.88, 0.84, 0.72, 1.0), yaw=-0.2)
+    make_rot_box("Chapbook_Title__hb_bowls", (0.275, 3.36, 0.7885), (0.09, 0.022, 0.001), (0.22, 0.20, 0.20, 1.0), yaw=-0.2)
+    make_rot_box("Chapbook_Rule__hb_bowls", (0.268, 3.325, 0.7885), (0.06, 0.004, 0.001), (0.50, 0.20, 0.16, 1.0), yaw=-0.2)
+    make_rot_box("Chapbook_Spine__hb_bowls", (0.203, 3.306, 0.7885), (0.006, 0.21, 0.001), (0.60, 0.56, 0.48, 1.0), yaw=-0.2)
+    for _k, _st in enumerate((-0.06, 0.06)):
+        make_rot_box(f"Chapbook_Staple_{_k}__hb_bowls", (0.203 + _st * 0.2, 3.306 + _st, 0.789), (0.004, 0.012, 0.001), (0.70, 0.70, 0.72, 1.0), yaw=-0.2)
+    manila = (0.84, 0.72, 0.46, 1.0)
+    make_box("Chapbook_Folder__hans_bakery_breakfast", (0.0, 0.86, 0.782), (0.50, 0.33, 0.004), manila)
+    make_box("Chapbook_Folder_Tab__hans_bakery_breakfast", (0.16, 1.035, 0.782), (0.10, 0.02, 0.004), manila)
+    make_box("Chapbook_Folder_Sheet__hans_bakery_breakfast", (0.125, 0.86, 0.7855), (0.215, 0.28, 0.003), (0.95, 0.94, 0.90, 1.0))
+    for _k in range(6):
+        make_box(f"Chapbook_Folder_Line_{_k}__hans_bakery_breakfast", (0.125, 0.96 - _k * 0.035, 0.7875), (0.16 if _k % 3 else 0.11, 0.005, 0.001), (0.26, 0.26, 0.30, 1.0))
+
+    # ── KAI'S CROW · on the substrate-bowl's west rim, looking down into it ──
+    # make_crow faces -Y; three quarter-turns about its feet face it +X, across
+    # the row, its tail over the open table (along the row it lay on the
+    # next bowl). The block shifts make_crow itself, so the PIVOT is given
+    # in the room's own (shifted) coordinates and the bird in the block's.
+    import _props.creatures as _C
+    rim_z = 0.78 + 0.140 * 0.62
+    fx, fy = BX - 0.070, 3.10      # the west rim, facing east: the room's close-ups stand east of the table and see its face over the bowl
+    with _C.quarter_turn(fx + SH_TABLE[0], fy + SH_TABLE[1], quarters=3, tag="__hans_bakery_bowls_crow"):
+        _C.make_crow("Crow_Live", fx, fy, rim_z, facing=1.0, scale=0.80)
 
     # ── 2026-09-01 second pass: the three cues the first wave's
     # truncated listing hid (brioche / coffee / bag; coffee aims
@@ -638,7 +756,11 @@ def build_back_door_2026_10():
     make_box("Hemlock_Lot_Gravel", (-7.2, 5.0, -0.02), (5.2, 11.6, 0.03), (0.52, 0.50, 0.44, 1.0))
     with _VT.tagged("d", _VEH):        # (pass 406) ch18's lot only
         make_car("Pickup_Toyota", -8.6, 7.0, 4.9, (0.56, 0.54, 0.48, 1.0), pickup=True, along="Y")
-    make_box("Paper_Bag__hans_bakery_back_door", (-4.92, 7.4, 0.67), (0.16, 0.12, 0.22), (0.72, 0.60, 0.42, 1.0))   # on the bread crates by the door
+    # (pass 473) "a brown paper bag in her hand" (ch18_stick n8, n17): it was a
+    # plain box on the crates — a stranger read a box. The shared paper bag:
+    # rolled cuff, centre fold, gusset creases.
+    from _props.objects import make_paper_bag
+    make_paper_bag("Paper_Bag__hans_bakery_back_door", -4.92, 7.4, 0.56, w=0.16, d=0.12, h=0.22, color=(0.72, 0.60, 0.42, 1.0))   # on the bread crates by the door
     # the sidewalk, the curb, Hemlock Street with the wagon at the curb, Cale's empty spot, the houses across
     make_box("Hemlock_Sidewalk", (-10.4, 4.0, -0.02), (1.4, 40.0, 0.04), (0.60, 0.59, 0.58, 1.0))
     make_box("Hemlock_Curb", (-11.2, 4.0, -0.03), (0.2, 40.0, 0.10), (0.58, 0.57, 0.55, 1.0))
@@ -776,7 +898,7 @@ def build_main_room_2026_11():
     make_cyl("Kitchenette_Faucet", (sx, ccy + 0.25, top + 0.11), 0.014, 0.22, steel, segments=6)
     make_box("Kitchenette_Spout", (sx, ccy + 0.165, top + 0.21), (0.024, 0.18, 0.02), steel)
     for k in range(3):
-        make_cyl(f"Kitchenette_Cup_{k}__hans_bakery_bowls", (sx - 0.42 - k * 0.11, ccy - 0.12 + (k % 2) * 0.10, top + 0.045), 0.038, 0.09, (0.90, 0.88, 0.82, 1.0), segments=8)
+        make_cyl(f"Kitchenette_Cup_{k}__hb_bowls", (sx - 0.42 - k * 0.11, ccy - 0.12 + (k % 2) * 0.10, top + 0.045), 0.038, 0.09, (0.90, 0.88, 0.82, 1.0), segments=8)
     # ── THE WEDDING PHOTOGRAPH: on plaster, east of the tile, at eye height ──
     py = ROOM_D - 0.10                               # the N wall's room face
     make_box("Wedding_Photo_Frame", (-0.9, py - 0.012, 1.62), (0.40, 0.024, 0.50), wood_dk)

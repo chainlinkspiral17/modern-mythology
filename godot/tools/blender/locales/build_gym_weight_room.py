@@ -70,7 +70,18 @@ def build_shell():
     for s in range(5):
         make_box(f"Stair_{s}", (2.6, 0.25 + s * 0.30, (1.10 - s * 0.21) / 2.0),
                  (1.6, 0.32, 1.10 - s * 0.21), COL_STEP)   # solid to the floor (2026-09-08)
-    make_box("Stair_Rail", (1.85, 0.9, 1.15), (0.06, 1.6, 0.06), COL_RACK)
+    # (pass 475) the rail RAKES with the flight (it was a level bar 5 cm over
+    # the top step, held by nothing), on the WALL side on three brackets: on
+    # posts along the open edge it stood in the bench and platform close-ups
+    import math as _m
+    from _props.geometry import make_rot_box
+    ry0, rz0, ry1, rz1 = 0.10, 1.10 + 0.88, 1.55, 0.26 + 0.88
+    ang = _m.atan2(rz0 - rz1, ry1 - ry0)
+    RX = ROOM_W / 2.0 - 0.10 - 0.07          # 7 cm off the east wall's face
+    make_rot_box("Stair_Rail", (RX, (ry0 + ry1) / 2.0, (rz0 + rz1) / 2.0), (0.05, _m.hypot(ry1 - ry0, rz0 - rz1), 0.05), COL_RACK, roll=-ang)
+    for pk, py_ in enumerate((0.30, 0.85, 1.40)):
+        rz = rz0 - (py_ - ry0) * _m.tan(ang)
+        make_box(f"Stair_Rail_Bracket_{pk}", (RX + 0.045, py_, rz - 0.035), (0.04, 0.03, 0.03), COL_RACK)
     # Exposed ceiling pipe run (basement)
     make_cyl("Pipe", (-1.2, ROOM_D / 2.0, CEIL - 0.12), 0.07, ROOM_D, COL_FIXTURE,
              segments=8, axis='Y')
@@ -169,17 +180,17 @@ def build_dumbbells_and_plates():
     # Two-tier rack — with the end frames the shelves stand on
     # (2026-09-23: two shelves at 0.35 and 0.75 on nothing)
     for ey_ in (1.325, 3.575):
-        make_box(f"DB_Rack_End_{ey_:.1f}", (dx, ey_, 0.39), (0.50, 0.05, 0.78), COL_RACK)
+        make_box(f"Dumbbell_Rack_End_{ey_:.1f}", (dx, ey_, 0.39), (0.50, 0.05, 0.78), COL_RACK)
     for tier, tz in ((0, 0.35), (1, 0.75)):
-        make_box(f"DB_Shelf_{tier}", (dx, 2.4, tz), (0.5, 2.4, 0.06), COL_RACK)
+        make_box(f"Dumbbell_Shelf_{tier}", (dx, 2.4, tz), (0.5, 2.4, 0.06), COL_RACK)
         for i in range(6):
             dy = 1.45 + i * 0.4
             r = 0.055 + 0.012 * ((i + tier * 3) % 4)
-            make_cyl(f"DB_{tier}_{i}_L", (dx - 0.12, dy, tz + 0.09), r, 0.07,
+            make_cyl(f"Dumbbell_{tier}_{i}_L", (dx - 0.12, dy, tz + 0.09), r, 0.07,
                      COL_IRON, segments=10, axis='X')
-            make_cyl(f"DB_{tier}_{i}_R", (dx + 0.12, dy, tz + 0.09), r, 0.07,
+            make_cyl(f"Dumbbell_{tier}_{i}_R", (dx + 0.12, dy, tz + 0.09), r, 0.07,
                      COL_IRON, segments=10, axis='X')
-            make_cyl(f"DB_{tier}_{i}_Bar", (dx, dy, tz + 0.09), 0.018, 0.26,
+            make_cyl(f"Dumbbell_{tier}_{i}_Bar", (dx, dy, tz + 0.09), 0.018, 0.26,
                      COL_PLATE_RIM, segments=6, axis='X')
     # Mirror panel above the rack
     make_box("Mirror", (-ROOM_W / 2.0 + 0.11, 2.4, 1.7), (0.02, 2.6, 1.1), COL_MIRROR)
@@ -268,9 +279,9 @@ def build_vol6_hero_props_2026_08():
     # S end (too heavy for the shelf, per gym custom).
     dx = -ROOM_W / 2.0 + 0.45
     for di, dy in enumerate((0.95, 1.20)):
-        make_cyl(f"DB80_{di}_HeadA", (dx - 0.16, dy, 0.10), 0.095, 0.10, COL_IRON, segments=10, axis='X')
-        make_cyl(f"DB80_{di}_HeadB", (dx + 0.16, dy, 0.10), 0.095, 0.10, COL_IRON, segments=10, axis='X')
-        make_cyl(f"DB80_{di}_Bar", (dx, dy, 0.10), 0.02, 0.26, COL_PLATE_RIM, segments=6, axis='X')
+        make_cyl(f"Dumbbell_Eighty_{di}_HeadA", (dx - 0.16, dy, 0.10), 0.095, 0.10, COL_IRON, segments=10, axis='X')
+        make_cyl(f"Dumbbell_Eighty_{di}_HeadB", (dx + 0.16, dy, 0.10), 0.095, 0.10, COL_IRON, segments=10, axis='X')
+        make_cyl(f"Dumbbell_Eighty_{di}_Bar", (dx, dy, 0.10), 0.02, 0.26, COL_PLATE_RIM, segments=6, axis='X')
 
 
 def build_fluorescents():

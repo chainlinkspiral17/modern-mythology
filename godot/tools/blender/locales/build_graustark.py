@@ -5162,6 +5162,24 @@ def build_world_shore_2026_09():
         (0.88, 0.52, 0.62, 1.0), segments=8)
 
 
+def build_star_moon_2026_11():
+    """THE STAR'S MOON (pass 487). "The moon tonight was a shard of broken
+    mirror stuck in the bruised velvet throat of the Graustark sky" (ch17
+    n8), and "Joanna LeMoine felt its borrowed light scrape against her
+    skin" (n9): the Star's night had the moon's light (Moon_Key, from the
+    west-south-west, 30 degrees up) and no moon. A pale full disc along
+    that light, behind the wall's camera — 28 m out at 0.48 m, the same two
+    degrees of sky as anything farther (and inside the 30 m the gates give
+    a view's subject); graustark.tscn lights its face (Moon_Face_Light).
+    The Star's view only."""
+    from _props.geometry import make_lathe as _ml
+    import math as _m
+    # godot (36, 1.6, 371) + 28 m toward (-0.814, 0.5, 0.294) -> godot (13.21, 15.6, 379.23)
+    mx, my, mz = 13.21, -379.23, 15.6
+    prof = [(0.48 * _m.sin(a * _m.pi / 10.0), -0.48 * _m.cos(a * _m.pi / 10.0)) for a in range(11)]
+    _ml("Moon_Disc__graustark_chalk_wall_star", (mx, my, mz), prof, (0.96, 0.96, 0.90, 1.0), segments=20)
+
+
 def build_chalk_wall_2026_09():
     """HERO PROPS FOR THE BLIND CUES (shot_marker_audit, 2026-09-01).
 
@@ -5178,7 +5196,12 @@ def build_chalk_wall_2026_09():
     # (was Joanna_Notebook: the cue word "joanna" now names HER —
     # build_shotgun_house_2026_10 stages the figure — so the notebook
     # carries the cue word "notebook" only.) On the desk, z top 1.185.
-    _mb("Writing_Notebook", (53.97, -380.98, 1.191), (0.15, 0.20, 0.012), (0.30, 0.26, 0.24, 1.0))
+    # (pass 457) a notebook — cover, the cream page-block at its edges, an
+    # elastic band, a ribbon — not a brown slab ("She closed the notebook.
+    # She put it back", ch21)
+    from _props.objects import make_notebook
+    make_notebook("Writing_Notebook", 53.97, -380.98, 1.185, yaw=0.22, w=0.15, l=0.20,
+                  cover=(0.40, 0.24, 0.16, 1.0), band=(0.86, 0.74, 0.40, 1.0))
 
 
 def _h01(a, b):
@@ -5406,7 +5429,12 @@ def build_haberdashery_2026_10():
     for ci_, (ox, oy) in enumerate(((0.10, -0.12), (0.18, -0.05), (0.24, -0.16))):
         _mb(f"Joanna_Chalk_Nub_{ci_}", (41.40 + ox, -376.30 + oy, bt + 0.006), (0.012, 0.032, 0.012),
             (0.88, 0.87, 0.82, 1.0))
-    _mb("Joanna_Charcoal", (41.62, -376.42, bt + 0.007), (0.018, 0.05, 0.014), (0.07, 0.07, 0.07, 1.0))
+    # (pass 465) "She set the charcoal down": a stick, a broken stub and the
+    # smudge it leaves on the block — it was a 2 cm black nub lost among the
+    # chalk in the close-up
+    _mb("Joanna_Charcoal_Smudge", (41.63, -376.43, bt + 0.004), (0.10, 0.17, 0.008), (0.26, 0.26, 0.27, 1.0))
+    _mb("Joanna_Charcoal", (41.62, -376.42, bt + 0.017), (0.022, 0.115, 0.018), (0.07, 0.07, 0.07, 1.0))
+    _mb("Joanna_Charcoal_Stub", (41.665, -376.36, bt + 0.016), (0.020, 0.036, 0.016), (0.07, 0.07, 0.07, 1.0))
     _mc("Joanna_Lipstick", (41.30, -376.12, bt + 0.009), 0.009, 0.05, (0.62, 0.12, 0.18, 1.0), axis='X', segments=8)
     _mc("Chalk_Tin", (43.60, -374.30, FT + 0.04), 0.06, 0.08, (0.50, 0.48, 0.46, 1.0), segments=10)
     # Her animals (2026-10-05): "The cat, sensing the shift, stopped
@@ -6310,6 +6338,7 @@ def main():
     build_star_night_2026_09()
     build_world_shore_2026_09()
     build_chalk_wall_2026_09()
+    build_star_moon_2026_11()
     build_sinkhole_bowl_2026_10()
     build_hermit_sinkhole_animals_2026_11()
     build_haberdashery_2026_10()

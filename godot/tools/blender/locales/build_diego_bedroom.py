@@ -44,6 +44,7 @@ _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
 from _props.geometry import clear_scene, make_box, make_cyl, make_lathe, make_tube, make_rot_box, make_blob, export_glb
+from _props.objects import make_smartphone, make_boot
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_wall_with_openings
 from _props.views import make_view
 from _props.furniture import make_bed, make_chair, make_lamp
@@ -167,8 +168,8 @@ def build_bed():
     make_box("Nightstand_Drawer", (nx + 0.205, ny, 0.44), (0.012, 0.32, 0.12), COL_WOOD_DK)
     make_box("Nightstand_Phone_Charger", (nx + 0.05, ny + 0.08, 0.565), (0.06, 0.04, 0.01), (0.90, 0.90, 0.88, 1.0))
     # (pass 96) the phone itself, face up ("His phone, on the nightstand, has not vibrated")
-    make_box("Nightstand_Phone", (nx - 0.06, ny - 0.06, 0.566), (0.075, 0.150, 0.010), (0.10, 0.10, 0.11, 1.0))
-    make_box("Nightstand_Phone_Screen", (nx - 0.06, ny - 0.06, 0.5715), (0.066, 0.138, 0.001), (0.16, 0.20, 0.26, 1.0))
+    make_smartphone("Nightstand_Phone", nx - 0.06, ny - 0.06, (0.566) - 0.005, state="lock", along="Y", w=0.075, l=0.150)   # (pass 456) a phone, not a dark slab
+    make_smartphone("Nightstand_Phone_Screen", nx - 0.06, ny - 0.06, (0.5715) - 0.0005, state="lock", along="Y", w=0.066, l=0.138)   # (pass 456) a phone, not a dark slab
     make_wall_outlet("Outlet_Bed", (-ROOM_W / 2.0, ny + 0.32), axis='Y', face_sign=1)
 
 
@@ -184,9 +185,9 @@ def build_desk():
     make_box("Desk_Drawer", (dx, dy + 0.20, dz - 0.08), (0.48, 0.50, 0.10), COL_WOOD_DK)
     make_box("Desk_Drawer_Front", (dx - 0.245, dy + 0.20, dz - 0.08), (0.01, 0.46, 0.08), COL_WOOD)
     make_chair("Desk_Chair", dx - 0.58, dy, yaw=-math.pi / 2.0, wood=COL_WOOD, w=0.40)
-    make_box("Laptop_Base", (dx - 0.04, dy - 0.05, dz + 0.01), (0.30, 0.22, 0.02), (0.20, 0.20, 0.22, 1.0))
-    make_rot_box("Laptop_Lid", (dx + 0.10, dy - 0.05, dz + 0.12), (0.02, 0.30, 0.21), (0.20, 0.20, 0.22, 1.0), roll=0.0, pitch=0.0, yaw=0.0)
-    make_box("Laptop_Screen", (dx + 0.088, dy - 0.05, dz + 0.12), (0.004, 0.27, 0.18), (0.36, 0.44, 0.56, 1.0))
+    # (pass 459) a laptop — keys, trackpad, a lit page — not two dark slabs
+    from _props.objects import make_laptop
+    make_laptop("Laptop", dx - 0.04, dy - 0.05, dz, yaw=-1.5708, w=0.30, d=0.22, body=(0.20, 0.20, 0.22, 1.0), screen="doc")
     make_lathe("Water_Glass", (dx - 0.16, dy + 0.40, dz), [(0.0, 0.0), (0.032, 0.0), (0.036, 0.11), (0.033, 0.11), (0.029, 0.006), (0.0, 0.006)], (0.80, 0.86, 0.90, 0.6), segments=10)
     make_cyl("Water_Glass_Water", (dx - 0.16, dy + 0.40, dz + 0.02), 0.029, 0.025, (0.62, 0.74, 0.82, 0.7), segments=10)
     make_box("Textbook", (dx + 0.02, dy + 0.34, dz + 0.025), (0.22, 0.28, 0.05), (0.30, 0.46, 0.36, 1.0))
@@ -251,7 +252,8 @@ def build_closet_duffel():
     make_rot_box("Duffel_Shirt_2", (gx - 0.02, gy - 0.10, 0.38), (0.24, 0.20, 0.025), (0.62, 0.20, 0.18, 1.0), yaw=0.35, pitch=0.12)
     make_tube("Duffel_Charger_Cord", [(gx + 0.14, gy - 0.02, 0.37), (gx + 0.22, gy - 0.10, 0.35), (gx + 0.30, gy - 0.05, 0.02)], 0.004, COL_WHITE, segments=4)
     for k, ox in enumerate((-0.10, 0.10)):
-        make_box(f"Duffel_Boot_{k}", (gx + ox + 0.48, gy + 0.10, 0.12), (0.12, 0.30, 0.24), (0.36, 0.26, 0.18, 1.0))
+        # (pass 466) the shared boot: sole, toe, shaft, laces — the pair was two slabs
+        make_boot(f"Duffel_Boot_{k}", gx + ox + 0.48, gy + 0.10, 0.0, yaw=0.10 if k else -0.06)
     make_box("Rug", (-0.35, 2.40, 0.006), (1.30, 0.90, 0.008), (0.52, 0.44, 0.36, 1.0))
 
 

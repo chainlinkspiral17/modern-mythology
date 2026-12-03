@@ -370,8 +370,8 @@ shadow_enabled = false
 omni_range = 6.0
 
 [node name="shot_insert_crow" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.350, 1.350, -4.950)
-rotation = Vector3(-0.2206, 0.8442, 0.0)
+position = Vector3(-0.350, 1.050, -4.950)
+rotation = Vector3(0.0613, 0.9098, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_insert_charred_wood" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -398,9 +398,9 @@ rotation = Vector3(-0.6400, 0.7069, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_insert_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.400, 1.250, -1.200)
-rotation = Vector3(-0.5719, 2.8287, 0.0)
-metadata/fov = 38.0
+position = Vector3(-1.500, 1.020, -0.880)
+rotation = Vector3(-0.5833, 2.8198, 0.0)
+metadata/fov = 34.0
 
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.600, 1.300, -1.000)

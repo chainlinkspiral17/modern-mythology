@@ -158,6 +158,247 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-11-27 · a NAME is not a surface; a TERRAIN is not its bounding box (pass 475)
+
+**What happened.** The user: "The sign is hovering over the pole." The
+Old Yachats Road marker stood 5 cm above its post. support_audit passed
+it because its name, Road_Marker, matched the shell word ROAD: any part
+named with a shell word (road, deck, step, beam, wall, porch ...) was
+ground to the gate, wherever it hung. Closing that read ~190 floating
+parts in ~30 builders. Then the highway's new headland — one heightfield
+recorded as one box from the sea floor to its crest — made every pole
+arm, sea stack and road crack over it a "clip".
+
+**The rules.**
+- A name makes a part a shell only when the part is also SURFACE-sized
+  (support_audit: its middle extent >= 0.40 m). Any gate that grants by
+  name should also test the shape; a word in a name is a claim, not a fact.
+- A big heightfield (over 60 m) is recorded as ~16 m tiles, each spanning
+  only its corners' heights (locale_geometry_audit._rec_heightfield).
+  The sea and terrain are wet to prop_overlap (water meets cliff), and a
+  flat named decal (crack, dash, paint, pothole) on a terrain tile is on
+  its surface.
+- A rotated box's axes: geometry._rot3 rolls about local X, pitches about
+  local Y, yaws about Z. A Y-long rail must ROLL to rake; pitch only
+  twists it about its own length (the Miller handrail lay level over a
+  raked stair, every baluster under it a different height). No gate reads
+  rotation yet — draft-2 target.
+- The heightfield's skirt closes with a bottom CAP at origin z - skirt.
+  Put the origin below everything the terrain must not cover (the sea):
+  at z 0 the cap was a floor at -0.3 m over 200 x 500 m that hid the water.
+
+### 2026-11-27 · shared props and what no gate sees (passes 471-472)
+- A shared prop's mistake is everywhere at once: make_lamp's shade was
+  lathed upside down (11 cm at the bottom, 16 at the top) in 34 builders,
+  and make_gable centres on the prism's MID-height, so a roof "set on" a
+  wall top lets the wall's edges out through both slopes. No gate looks at
+  a shape's orientation or a roof's seat; a close-up found each. When a
+  frame shows a shared prop wrong, fix the prop, then grep its callers for
+  the same assumption.
+- A part with no view tag beside one that has one is a floater in every
+  view the tagged part leaves: the press carried __hb_press, its plunger
+  did not, and support_audit (which reads the full build) cannot see it.
+  Tag the parts of one object together.
+- marker_reaim.py --tight and marker_aim_audit disagree: the re-aim tool
+  re-aims markers the gate passes, and its re-aim of the bakery's table
+  frame FAILS the gate. Re-aim only the markers the gate names; diff the
+  .tscn and put the others back.
+
+### 2026-11-26 · a part named in shorthand is a part no cue finds (pass 467)
+- `DB80_*` was the eighty-pound dumbbells, built and correct, and the line
+  that names them cut to the floor mats because no cue word matches "DB80".
+  Name a part by the word the prose uses (`Dumbbell_Eighty`), never by an
+  abbreviation. Before ADDING a prop the text names, grep the builder for
+  its parts under any name (a first try here built a second pair through
+  the first: 2 clips).
+- A batch edit script that asserts its first anchor stops at the first
+  miss and leaves the rest unapplied — while the shell goes on to rebuild
+  and gate the unchanged sets, which then look clean. Check the script
+  printed its "applied" line before reading any gate after it.
+- An anchor line copied from a builder can occur in two functions (two
+  cars share their cab code): find the function first, then the line in it.
+- A big object placed "beside" another by coordinates alone can land in a
+  third object's footprint (the bale in the dairy case). Dump the region
+  (`near.py`) before placing a large prop.
+
+### 2026-11-26 · things under things; contents inside solids (pass 466)
+- A flat prop can lie UNDER another prop and pass every gate (Maya's
+  notebook under her books: same desk, both "supported", no clip reported).
+  When a cued object never shows, dump the boxes within its footprint
+  (`near.py` in the scratchpad pattern: every mesh whose bbox crosses a
+  region) before touching the camera.
+- Contents of a SOLID container must stand proud of its top: soup in a
+  taper-cylinder bowl, yolk in a bowl, water in a seat ring. The primitive
+  has no inside. (Third time: passes 460, 463, 466.)
+- A cue word can be half of a compound part name: `coffee` matched
+  `Coffee_Table`. When a cue has two candidates in a set, the marker must
+  be placed by hand and the frame read.
+- "Gaped", "splayed", "half-packed", "spilled": the verb is the state. An
+  open container needs an inside, flaps or a lid off, and its contents.
+- Builds running beside a render halve its speed; a 44-shot band took 75
+  minutes with five rebuilds alongside. Batch the rebuilds.
+
+### 2026-11-26 · metaphors, modifiers and shifted blocks (pass 465)
+- A cue can be on a METAPHOR: "the chain rattled in his sleep" is not the
+  neon sign's chain, "her own internal clock" not the alarm clock. Read the
+  three lines before a cued line when the object seems arbitrary.
+- Cue tags can carry a modifier (`[shot:insert mirror~]`): search for the
+  cue word, not the closed bracket, before concluding a cue is absent.
+- A part's coordinates in the builder source are not its coordinates in the
+  GLB when the code runs inside a `shifted()` block (the Roberts' island is
+  0.6 m north of its numbers). Read positions from the GLB (`bbox.py`)
+  before computing a camera.
+- A helper used inside a `shifted()` block must be one `plan.shifted` knows
+  (make_box, make_cyl, the `_OBJ_XY` list): `make_rot_box` there would be
+  built unshifted. Use axis-aligned boxes or add the helper to the list.
+- When grepping a builder's log for "wrote", match the whole phrase
+  (`grep "wrote /"`): "real" matches every "Montreal" mesh name.
+
+### 2026-11-26 · what stands between the lens and the thing (pass 464)
+- Before placing a close-up camera, list what stands within a metre of the
+  subject on the camera's side (bbox dump of the neighbours): the diner's
+  jukebox sits behind a 1.2 m booth divider, the hospice table behind the
+  IV stand, the Briar Falls phone behind an info panel. The answer is a
+  different SIDE or HEIGHT, not a wider lens.
+- A big plain thing shot close is a wall: the fridge filled the frame as a
+  blank panel. Give a large appliance its seams, handles and grille, and
+  frame it with something beside it for scale.
+- A table's contents need a camera above the tabletop; a marker authored at
+  the table's own height shows its legs.
+- A face or panel placed by an absolute coordinate can end up inside its
+  own cabinet (the vending machine, y 7.80 in a body 7.33..7.88) and no
+  gate objects: same-family parts may overlap. Derive a face from the
+  body's front (centre - depth/2), never from a typed number.
+- Read the line before dressing a prop: "the row of selection buttons taped
+  over except for B-4" is a row, taped, one lit.
+- Adding parts to a prop moves the cluster the aim gate centres on:
+  re-run `marker_aim_audit` after any builder change, not only tscn ones.
+
+### 2026-11-26 · linework moods read by outline; cloth holds nothing (pass 463)
+- In an edge mood (`lithograph`, the blue cliffside look) fill colour is
+  gone: a box is a rectangle whatever it is meant to be. A prop cued in
+  such a chapter needs a SILHOUETTE made of its parts (the phone's hood and
+  hanging handset, the key's bow and teeth, the feather's vane) and a lens
+  tight enough that the outline is the frame. Check the scene's `[mood:]`
+  before judging or building a close-up.
+- The support gate reads ribbon / cloth names as cloth: nothing hangs FROM
+  a ribbon. Lay the hung thing against something solid (the key against the
+  mid rail).
+- `make_lathe` caps its profile's ends: an open "ring" profile comes out a
+  disc. A ring that must show a hole needs the hole's content drawn on top
+  (the toilet's water), or four boxes.
+- A cabinet built open for one line shows its inside to every other line.
+  Which line carries the cue decides the state; the other line gets a view
+  twin or nothing.
+- A 57-shot render at ~60 s a frame overruns a 3500 s timeout: split bands
+  over 45 shots, and start long jobs detached (`setsid nohup`) — a worker
+  restart killed a suite and an import mid-run.
+
+### 2026-11-26 · which way a prop faces; a name is a cue (pass 462)
+- Jesse's guitar stood facing the wall behind it. A close-up of a
+  one-sided object (guitar, TV, clock, framed picture on an easel, book
+  spine) starts with "which way is its face, and can a camera stand in
+  front of it inside the room?" — turn the prop before moving the camera.
+- A part's NAME is matched by every marker's cue word: `Rick_Paperback_Book`
+  made the aim gate treat the book as the subject of `shot_closeup_rick`.
+  Never put a character's name (or another cue word in that set) in a
+  prop's name.
+- Removing a node from a .tscn with a regex: the header itself contains
+  `[` (`groups=["vn_shot"]`), so `[^\[]*` stops mid-header and leaves
+  half a node behind. Cut from the header to the next blank line instead,
+  then `git diff --stat` the file.
+- A lathe makes the round things boxes cannot (the football, a bowl, a
+  bell); two frame rails that overlap at a corner z-fight to black squares
+  — butt them.
+- `marker_reaim.py --tight <set>` re-aims EVERY tight-failing insert in the
+  set, not only the one you meant: re-render the others it names.
+
+### 2026-11-26 · a ruin is its silhouette; a slab door is a wall (pass 461)
+- "Fallen-in" has to read against the SKY from the insert's side: a broken
+  gable, bare rafters, a door frame standing alone, a leaning wall. A
+  collapsed roof modelled inside the walls is invisible from eye height
+  outside them — hang one end of it above the wall line.
+- A shut door drawn as one slab reads as wall or as a void (lit by nothing,
+  recessed in a 20 cm wall). `objects.make_panel_door` (panels, light, knob,
+  deadbolt, hinges, casing) and `objects.make_recliner` are shared; both
+  take `Name__tag` prefixes and name their parts `Name_Part__tag`.
+- Two coplanar proud strips (the muntins' crossing) z-fight to a black
+  square: give them different proud depths.
+- `support_audit` skips TERRAIN locales (small_wood_road among them): "0
+  locale(s) · 0 floating" there means not read, not clean. Check leaning
+  parts by eye in the viewer.
+
+### 2026-11-26 · a frame centred on its subject can still show something else (pass 460)
+- The diner's phone close-up passed every gate (aimed, unobstructed, not
+  clipped, supported) and read as a condiment caddy: a later dressing pass
+  had stood two props on top of it. Small props standing ON a small prop
+  are "supported" by it. When a close-up reads as the wrong object, list
+  what stands within 10 cm of the subject before touching the camera.
+- A shared `_props` dresser can feed more than one builder (`grep -ln` the
+  module name in `locales/`). Rebuild every GLB it feeds before reading a
+  frame, or the frame shows the old parts and the fix looks like it failed.
+- Things IN a container (eggs in a carton, yolk in a bowl) need a camera
+  that looks down, and the contents must stand proud of a solid container:
+  a disc 1 mm under the rim of a solid cylinder is inside it and not drawn.
+
+### 2026-11-26 · a stand-in may already have a picture (pass 459)
+
+- **Before replacing a screen, a sign or a page, grep the roster for its part
+  name.** Three laptop screens had hero-art entries placed on `<x>_Display` /
+  `<x>_Screen` by name and position; the new prop renamed and moved them
+  (NO-STANDIN, OFF-FACE, SUNK at the gate). Keep the part the picture sits on
+  and rebuild around it (`make_laptop(..., lid=False)`).
+- **A helper that replaces a mis-proportioned box inherits its neighbours.**
+  Kai's old base was 0.32 deep; the new 0.22 base left the kept lid 4 cm off
+  it (support gate). Match the old footprint where other parts depend on it.
+- **Removing a cue orphans its marker.** Two "insert column" cues came off and
+  the marker count went to the ceiling: delete the marker with the cue.
+
+### 2026-11-25 · a helper swapped in for a box must move the way the box moved (pass 456)
+
+- **`shifted()` only moves the names it knows.** Twenty slab phones became
+  `make_smartphone` calls; inside shifted blocks the box had been moved by
+  the block and the helper was not — Kowalski's phone stood 2.4 m off its
+  table, the Speak & Spell floated. The aim and support gates caught it the
+  same hour. New name-x-y-z props are listed in `_props.plan._OBJ_XY` and
+  moved at the module too, so a function-local import is covered.
+- **Replacing a part renames its children.** A phone named `Table_Phone`
+  became `Table_Phone_Screen…` and the TABLE close-up took the screen for its
+  subject (edge-on, 83 degrees). Name a prop for what it is, not what it
+  lies on.
+- **A helper that defines a local `make_box` cannot also read the global one
+  by that name** (UnboundLocalError — the register in pass 453, the milk
+  crate here). Take it from `globals()` before the def.
+- **Old stand-in children collide.** Several slabs had a `<name>_Screen` box
+  beside them; the helper makes a part of that name. Remove the old one in
+  the same edit.
+- **A box thinner than its chamfer draws black.** 3 mm became degenerate
+  under the auto-chamfer; 8 mm is the floor for a visible face.
+
+### 2026-11-25 · the stub only sees what the helpers were told (pass 454)
+
+- **A new shared `_props` module must be added to the stub's real-module
+  list** (`locale_geometry_audit.install_stubs`). `cedar_bowls` was not: the
+  bakery's four bowls recorded as nothing, with no error — every gate passed
+  a table that was, to it, empty. After adding a module, print the part
+  names the stub records for the room and look for yours.
+- **Never transform parts through bpy after they are built.** The first
+  turned crow rotated its meshes with `obj.data.transform`: the stub's bpy
+  answers anything, the loop ran over nothing, and the record came back a
+  third short (1,532 parts → 1,168) with `err None`. Do it on the helpers'
+  ARGUMENTS (centres, box sizes, cylinder axes) — `creatures.quarter_turn`
+  — the way `shifted()` does for a shift.
+- **A block that shifts a helper shifts it for you**: inside the bakery's
+  `_in(SH_TABLE)` `make_crow` is already wrapped; adding the shift by hand
+  doubled it, and the pivot of a turn must be given in the room's
+  coordinates while the bird is given in the block's.
+- **Count the record before and after a builder change** (`boxes_for(room)`
+  length): a drop that the change does not explain is a builder the stub
+  stopped following.
+- **Measure the table before dressing it.** The cabin's table is round
+  (r 0.85): a towel placed by the square of its bounding box hung off the
+  edge. Check corner distance from the centre, not x and y ranges.
+
 ### 2026-11-22 · a gate's word list steers the tools that obey it (pass 450)
 
 - **What happened:** the Kwik Stop's "table by the window" close-up showed

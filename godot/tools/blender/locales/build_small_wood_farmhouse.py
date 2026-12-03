@@ -47,6 +47,7 @@ from _props.geometry import (clear_scene, make_box, make_cyl, make_chamfer_box, 
                              join_stock, export_glb)
 from _props.structure import make_floor, make_wall, make_wall_with_openings
 from _props.furniture import make_table, make_chair, make_lamp
+from _props.objects import make_recliner, make_panel_door
 from _props.trees import make_broadleaf
 try:
     import bpy
@@ -99,9 +100,11 @@ def build_house():
     for nm, ax, al, at, cz, w, h in (("Picture_Window_S", 'Y', 3.8, -8.0, 1.35, 2.2, 1.5), ("Picture_Window_N", 'Y', 7.6, -8.0, 1.35, 2.2, 1.5),
                                      ("Porch_Window", 'X', -5.0, 0.0, 1.35, 1.2, 1.2), ("Kitchen_Window", 'Y', 7.0, 6.0, 1.45, 1.2, 1.0)):
         frame(nm, ax, al, at, cz, w, h)
-    make_box("Front_Door_Shut" + KITCH, (-1.2, 0.0, 1.0), (0.88, 0.04, 2.0), (0.50, 0.36, 0.24, 1.0))
+    make_panel_door("Front_Door_Shut" + KITCH, -1.2, 0.0, 0.0, axis="X", w=0.88, h=2.0, casing=T, color=(0.50, 0.36, 0.24, 1.0))
     make_box("Front_Door_Ajar" + LIVE + PORCH, (-1.2 + 0.44, 0.10 + 0.30, 1.0), (0.04, 0.60, 2.0), (0.50, 0.36, 0.24, 1.0))
-    make_box("Service_Door_Shut", (6.0, 2.0, 1.0), (0.04, 0.84, 2.0), (0.64, 0.56, 0.44, 1.0))
+    # (pass 461) "unlocked the door ... locked the secondary service door": a
+    # half-glazed door with its knob and deadbolt — it was one slab
+    make_panel_door("Service_Door_Shut", 6.0, 2.0, 0.0, axis="Y", w=0.84, h=2.0, glass=True, casing=T, color=(0.74, 0.70, 0.60, 1.0))
     # the stair along the kitchen wall, its banister, the afghan on it
     for k in range(12):
         make_box(f"Stair_Tread_{k}", (-0.6, 4.4 + k * 0.42, 0.10 + k * 0.20), (1.0, 0.44, 0.20 * (k + 1)), WOOD)
@@ -120,10 +123,9 @@ def build_house():
     make_box("TV_Screen_Glow", (-4.4, 9.9 - 0.30 - 0.202, 0.80), (0.34, 0.004, 0.26), (0.54, 0.60, 0.76, 1.0))
     make_rot_box("TV_Rabbit_Ears", (-4.36, 9.9 - 0.30, 1.14), (0.02, 0.02, 0.30), (0.70, 0.70, 0.70, 1.0), pitch=0.5)
     make_lamp("Recliner_Lamp", -5.7, 0.40, base_z=0.0, h=1.45)       # Dad's reading lamp (pass 170)
-    make_box("Recliner_Base", (-5.0, 1.0, 0.24), (0.86, 0.90, 0.48), (0.40, 0.30, 0.24, 1.0))
-    make_rot_box("Recliner_Back", (-5.0, 0.60, 0.78), (0.86, 0.16, 0.66), (0.40, 0.30, 0.24, 1.0), roll=0.30)
-    make_box("Recliner_Footrest", (-5.0, 1.70, 0.34), (0.70, 0.50, 0.10), (0.40, 0.30, 0.24, 1.0))
-    make_box("Recliner_Footrest_Arm", (-5.0, 1.50, 0.33), (0.10, 0.10, 0.12), (0.20, 0.20, 0.20, 1.0))
+    # (pass 461) Dad's recliner, footrest out ("passed out, inside on his
+    # recliner, slumped at a precarious angle") — it was two slabs and a plank
+    make_recliner("Recliner", -5.0, 1.10, 0.0, yaw=0.0, color=(0.44, 0.31, 0.22, 1.0), reclined=True)
     make_lamp("Living_Lamp", -7.5, 5.7, base_z=0.0, h=1.40)
     make_box("Living_Rug", (-4.4, 7.4, 0.004), (2.6, 1.8, 0.008), (0.46, 0.32, 0.26, 1.0))
     make_box("Tea_Mug_Honey" + LIVE, (-4.05, 9.72, 0.65), (0.08, 0.08, 0.10), (0.86, 0.84, 0.78, 1.0))
@@ -131,8 +133,23 @@ def build_house():
     # the kitchen: the sink under the E window, counters, the table
     make_box("Kitchen_Counter", (6.0 - 0.10 - 0.32, 7.0, 0.45), (0.64, 3.0, 0.90), (0.66, 0.60, 0.48, 1.0))
     make_box("Kitchen_Counter_Top", (6.0 - 0.10 - 0.33, 7.0, 0.92), (0.66, 3.04, 0.04), (0.84, 0.82, 0.76, 1.0))
-    make_box("Kitchen_Sink_Basin", (6.0 - 0.10 - 0.33, 7.0, 0.942), (0.40, 0.56, 0.004), (0.70, 0.72, 0.74, 1.0))
-    make_box("Kitchen_Sink_Mug" + KITCH, (6.0 - 0.10 - 0.33, 7.1, 0.99), (0.08, 0.08, 0.10), (0.86, 0.84, 0.78, 1.0))
+    # (pass 464) "She put her cup in the sink of the kitchen and ran it under
+    # water." The sink was a 4 mm grey plate on the counter (a placemat in
+    # the close-up) and the cup a box. A farmhouse sink: the enamel rim proud
+    # of the counter, the apron down its front, the basin's floor dark and
+    # wet inside it; the cup in it with its handle, the water running.
+    kx_ = 6.0 - 0.10 - 0.33
+    EN, WET = (0.93, 0.93, 0.89, 1.0), (0.46, 0.52, 0.58, 1.0)
+    make_box("Kitchen_Sink_Basin", (kx_, 7.0, 0.948), (0.40, 0.56, 0.016), WET)
+    for nm, oy in (("S", -0.2975), ("N", 0.2975)):
+        make_box(f"Kitchen_Sink_Rim_{nm}", (kx_, 7.0 + oy, 0.965), (0.47, 0.035, 0.05), EN)
+    for nm, ox in (("W", -0.2175), ("E", 0.2175)):
+        make_box(f"Kitchen_Sink_Rim_{nm}", (kx_ + ox, 7.0, 0.965), (0.035, 0.56, 0.05), EN)
+    make_box("Kitchen_Sink_Apron", (kx_ - 0.33 - 0.012, 7.0, 0.84), (0.024, 0.63, 0.22), EN)
+    make_box("Kitchen_Faucet_Spout_Drop", (6.0 - 0.10 - 0.29, 7.0, 1.012), (0.025, 0.025, 0.045), (0.80, 0.80, 0.82, 1.0))
+    make_cyl("Kitchen_Sink_Mug" + KITCH, (kx_ + 0.04, 7.0, 0.956 + 0.045), 0.040, 0.090, (0.90, 0.88, 0.80, 1.0), segments=10)
+    make_box("Kitchen_Sink_Mug_Handle" + KITCH, (kx_ + 0.04, 7.0 - 0.052, 1.003), (0.014, 0.030, 0.050), (0.90, 0.88, 0.80, 1.0))
+    make_box("Kitchen_Sink_Water" + KITCH, (kx_ + 0.04, 7.0, 1.02), (0.012, 0.012, 0.062), (0.74, 0.86, 0.92, 1.0))
     build_kitchen_2026_10()
     make_table("Kitchen_Table", 2.6, 7.2, w=1.2, d=0.9, h=0.75, wood=WOOD)
     for k, (dx, yaw) in enumerate(((-0.80, -math.pi / 2.0), (0.80, math.pi / 2.0))):
@@ -144,7 +161,7 @@ def build_house():
     make_box("Service_Porch_Wall_S_W", (6.685, 0.0, 1.2), (1.37, 0.12, 2.4), SIDING)
     make_box("Service_Porch_Wall_S_E", (8.615, 0.0, 1.2), (0.77, 0.12, 2.4), SIDING)
     make_box("Service_Porch_Wall_S_Over", (7.8, 0.0, 2.25), (0.86, 0.12, 0.3), SIDING)
-    make_box("Service_Porch_Outer_Door", (7.8, 0.0, 1.05), (0.86, 0.04, 2.1), (0.64, 0.56, 0.44, 1.0))
+    make_panel_door("Service_Porch_Outer_Door", 7.8, 0.0, 0.0, axis="X", w=0.86, h=2.1, glass=True, color=(0.74, 0.70, 0.60, 1.0))
     make_box("Service_Porch_Roof", (7.5, 2.0, 2.46), (3.4, 4.4, 0.12), ROOF)
     # the upper storey as a shell (its windows dark), the roof over all
     make_box("Upper_Storey_Wall_S", (-1.0, 0.0, H + 0.08 + 1.25), (14.4, 0.20, 2.5), SIDING)

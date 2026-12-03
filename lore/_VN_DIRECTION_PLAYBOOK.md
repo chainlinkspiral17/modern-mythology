@@ -339,6 +339,174 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-11-27 · what vol 7's close-ups taught (passes 471-474)
+- A cue's WORD is matched against part NAMES: name the parts by what the
+  prose calls them, and name the neighbours so they do not steal the word
+  (the annex window was "Kitchenette_Window" and the counter
+  "Kitch_Counter", so "kitchenette" framed the window; the shut drawers
+  were "Dresser_Drawer_*" beside the open one the line meant).
+- When a line says a thing is somewhere and the builder never put it
+  there, build it — and check the line's numbers first ("Two other
+  vehicles" meant his own truck was the third; the lot had only two).
+- In a map-like set (the Estuary 7 template) a build the line says
+  "rendered" must render: a glyph cube and a label are not a cove or an
+  office building.
+- The director lifts an insert's aim point toward the top of the frame;
+  a tall subject above its aim gets cut. Put the aim on the part the line
+  quotes (the sign's words, the stencil's top line) or pull the camera
+  back until the whole subject fits at the gate's aim.
+
+### 2026-11-27 · words a line quotes, and scenes nobody plays (pass 471)
+- When a line QUOTES the words on a thing ("The door said, in stenciled
+  letters: NO ENTRY ..."), the close-up must let the player read them. Bars
+  standing in for letters fail the stranger test every time; the words go
+  on the surface as a Label3D (shaded, discard for paint/chalk/stencil),
+  and the camera faces that surface — check which face the line's viewer
+  sees, not which face the builder happened to dress.
+- When a line says several things look at ONE point ("The four crows were
+  looking at Roy's chair"), build them looking at that point — each gets
+  its own direction to the target, not a shared "forward" — and give the
+  frame the target too.
+- Before rendering a band, check each row's scene is in
+  resources/scenes/index.json. Five vol 7 scene files are not; their lines
+  never play, and three of 44 frames came back "no scene".
+
+### 2026-11-26 · what vol 6's 231 one-line close-ups taught (pass 470)
+- Across passes 466-470, about one cue in six was on a line with nothing to
+  frame: a body part, a memory, a person, a speech line, a place named only
+  as a location. The text-focus pass that authored them matched NOUNS; the
+  test that catches them is "can a camera point at this, in this room, now?"
+- About one in eight framed a real object that did not read: a slab, a box,
+  a colour lost on its ground (navy on a dark floor, beige on a beige wall).
+  The fix is almost always the object's parts and its contrast, rarely the
+  camera.
+- About one in twenty showed the right object from the wrong side (a pack
+  facing the wall, a guitar facing away): turn the prop, not the camera.
+
+### 2026-11-26 · read the band's lines before its frames (pass 469)
+- Printing every cued line of a band (cue word + text) while it renders
+  finds most failures before a frame comes back: speech lines with insert
+  cues, body parts ("hand on her hand"), lists of things not in the room
+  (Jesse's notes on Diego's phone), places named only as a location ("above
+  the nook"). About half of a band's failures are of this kind.
+- A cue tag in JSON may sit before an escaped quote (`[shot:insert x]\"She`):
+  edit by loading the node's text and replacing its JSON-encoded form, never
+  by a hand-typed literal.
+- A pack, a book, a bag: give it a FACE and turn the face to the camera. The
+  backpack's first rebuild faced the door; from the room it was a red box
+  with a black stripe.
+
+### 2026-11-26 · a cue needs an object the camera can find (pass 468)
+- Before cueing an insert, ask whether the line's object exists in the set
+  as a THING at that moment. Hands, a held toy, a watcher, an inner state,
+  a passing car seat — none can be framed; a closeup of the person or no
+  cue serves the line better than the nearest part with the same word.
+- A "beat" cutaway (a pause line: "Another beat.", "She thinks for a beat.")
+  works only when the cut lands on something the scene has already placed
+  in the viewer's mind (the porch light she is sitting under). A random
+  street object reads as an error.
+- `marker_reaim.py --tight` re-aims to whatever its cue word matches: a part
+  named `Sort_Stack` captured the `sort` marker. When the reaim names a
+  subject you did not expect, the cue word is the problem, not the aim.
+- A big appliance's cluster centre is its BODY: "on the stove, the kettle"
+  aimed at the stove frames the oven door, and the director's lift (the aim
+  point placed 36 % from the top) pushes the stovetop off the top edge. Cue
+  the small thing on the big one (`kettle`), not the big one.
+
+### 2026-11-25 · read the sentence before building its subject (pass 458)
+
+- **"hand" is not always a hand.** "The cut was the hand Kai had seen in the
+  lid of the box" — the carver's hand, his style. A frame on a carved hand in
+  the lid was half built before the lines around it were read. Before adding
+  geometry for a cue, read three lines either side and grep the object's
+  first description (ch10 says the lid has a spiral).
+- **Order of events decides the state.** "His phone pings" precedes "He puts
+  the phone face-down on the carpet": the prop named Phone_Facedown was built
+  for the later line and played black under the earlier one.
+- **One marker cannot serve two doors.** `shot_insert_door` at the strip mall
+  faced the Foxhole; ch14's door is the unit's, behind it. A view-specific
+  marker (`shot_insert_door__<view>`) keeps both.
+- **A material and a container:** iced tea needs the glass to be glass (alpha)
+  and the tea to be tea (amber) or the pair reads as wood.
+
+### 2026-11-25 · the cue word can name the wrong thing in the right room (pass 457)
+
+- **"kerosene" is the lamp, not the can.** Three lines about kerosene LIGHT
+  framed the fuel can by the door because the can was the only part with the
+  word in its name. When a cue is a material or a quality (kerosene, cedar,
+  coffee), ask which object the sentence is lit by, drunk from or made of.
+- **A notebook in a vision is not the notebook in the room.** "the boy's
+  notebook" was in the basement Kai had just been seeing; the cabin has
+  another. Cues on remembered, dreamed or reported objects come off.
+- **A frame can stand in the right place and face the wrong way.** The
+  rotary phone's dial faced the wall; the desk phone's keys faced away. Build
+  the prop toward the marker that will read it, and render it once.
+- **The same object in the next room.** The cabin's bowls, the bakery's
+  bowls; every phone; the loaf at Lena's and the loaf at Board Lords. When a
+  prop is rebuilt, grep the other builders for its twins before closing.
+
+### 2026-11-25 · the second 48: boxes and word matches (pass 456)
+
+- **One fault, every room.** Six of 48 failures were the same dark slab
+  called a phone. Fix the class (a shared prop, swapped in by script, the
+  gates run after) rather than the six frames.
+- **Numbers and memories make false cues.** "insert twenty" sat on "six
+  twenty-two" and "twenty-two customers"; "insert phone" on a remembered
+  call; "insert door" on a door Jesse is thinking about in another building.
+  Read the line: the cue must be a thing in THIS room, NOW.
+- **A view is a time as well as a place.** `jesse_bedroom_late` is the room
+  after "He turns off the lamp"; nine lines before it (he plays, he writes)
+  were in it. Put the lamp-lit view on the bg and cut to the dark one on the
+  line that turns the lamp off.
+- **A panel and a close-up share the top of the frame.** The director puts an
+  insert's subject at 36 % from the top, where an open panel sits. The panel
+  now hides while the insert shows something it does not name.
+
+### 2026-11-25 · small things need macro frames; two doors need two cues (pass 455)
+
+- **Frame at the object's real size.** The bell-piece is "the size of his
+  thumb": a 0.6 m insert shows a dot however well it is carved. Build it true
+  and stand the lens 0.3 m off at fov 22. The rule of thumb: the subject
+  should fill a third of the frame's height.
+- **One cue word, two objects, is two cues.** "insert door" in the portal
+  chapter was the landing door AND "a door on the room's far side": the far
+  door is `insert far_door` with its own marker. Same for "coffee" that is
+  the pot on the counter (`insert pot`) and the cup on the table.
+- **A dark subject wants a light ground, and the camera can find one.** Finn's
+  crow was lost against the bed; dropping the lens to the chair back's height
+  and looking level put the wall behind it. Try the frame before adding a
+  light the text does not give.
+- **A moved part takes its markers with it.** The tower door's window moved to
+  above the handle (the text) and `shot_insert_window` was 32 degrees off: run
+  the aim gate after every builder change, not only for the cue being fixed.
+
+### 2026-11-25 · the stranger test, run on the frames that matter most (pass 454)
+
+- **Rank the close-ups by lines, read from the top.** 48 (set, cue) pairs
+  carry about 450 lines. Rendering one line of each and asking "would a
+  stranger name the object?" found ten failures the aim / obstruction gates
+  all pass: the gates prove the lens points at the part, not that the part is
+  the thing.
+- **When the frame fails, look for what the TEXT has that the set lacks.**
+  The dock close-up framed a floor stripe because the set had no dock door;
+  the text names it nine times (goes out, opens, closes, unlocked, keys,
+  pushed open). The coffee close-up framed a tube because there was no pot;
+  the text pours from one. Grep the verbs around the cue before touching the
+  camera.
+- **A cue is a word; check it means the object.** "insert dock" sat on four
+  lines about the dock as a place, "insert cedar" on "the cedar roof" and
+  "how cedar held what it had to hold". Dropped — the wide is the right frame.
+- **An insert holds until something releases it.** The line after "goes out
+  the dock door" is "The dock is empty": it needs `[shot:establish]` or the
+  door stays on screen over the empty apron.
+- **A thing that is only there for some lines is a twin view** (Kai's crow on
+  the bowl, n76–87): `view_twin.py FROM TO --scenes file:<line>`, the return
+  `[view:FROM]` by hand on the line the story returns on, the builder parts
+  tagged to the twin, parts both views share moved to a VIEW_GROUP.
+- **Lit screens are bright vertex colour**, not emission: a phone reads when
+  its screen is the brightest thing on the desk and carries the shapes of
+  what the line says (call buttons, message bubbles).
+
 ### 2026-11-25 · the cue names the thing; the frame must find its face (pass 453)
 
 - **What happened:** three inserts passed every gate and framed the wrong

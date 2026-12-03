@@ -203,8 +203,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, 1.39, -0.73)
 rotation = Vector3(-0.3168, -1.0172, 0.0)
 
 [node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.390, 1.024, -0.687)
-rotation = Vector3(-0.1992, -1.0525, 0.0)
+position = Vector3(1.350, 1.400, -0.550)
+rotation = Vector3(-0.6900, -0.4240, 0.0)
+metadata/fov = 38.0
 
 ; ── THE DAY (pass 60): maya_bedroom_day — the sun past the N window (no direct sun through
 ; a north window: a high cool sky through it, a warm sun from the NE skimming the sill)
@@ -443,11 +444,6 @@ position = Vector3(0.750, 1.250, 3.200)
 rotation = Vector3(-0.1974, 2.4981, 0.0)
 metadata/fov = 45.0
 
-[node name="shot_insert_hands" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.550, 1.150, 3.550)
-rotation = Vector3(-0.5866, 2.3306, 0.0)
-metadata/fov = 40.0
-
 [node name="shot_insert_radio" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.000, 1.050, 4.200)
 rotation = Vector3(-0.2787, -2.7595, 0.0)
@@ -460,16 +456,4 @@ position = Vector3(0.900, 1.600, -3.300)
 rotation = Vector3(-0.4884, 0.5730, 0.0)
 metadata/fov = 42.0
 
-
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_door__maya_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.946, 1.738, -1.966)
-rotation = Vector3(-0.3320, 2.5290, 0.0)
-metadata/fov = 35.0
-
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_clock__maya_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.030, 0.832, -4.362)
-rotation = Vector3(-0.2618, 0.1008, 0.0)
-metadata/fov = 35.0
 

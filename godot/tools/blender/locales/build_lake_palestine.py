@@ -135,6 +135,19 @@ def build_dock():
     make_box("Dock_Cleat_Rust", (cx, cy, 0.5605), (0.26, 0.20, 0.001), (0.44, 0.30, 0.20, 1.0))
     # worn patch where people sit at the end, feet over the water
     make_box("Dock_Sit_Wear", (-0.30, DOCK_END_Y + 0.35, 0.5605), (0.90, 0.50, 0.001), (0.58, 0.53, 0.44, 1.0))
+    # (pass 487) "He hands her the thermos. / She pours coffee for both of
+    # them. / He drinks. He sets the cup down on the wood between them."
+    # (ch8 n28-30): the green steel thermos, its stopper out beside it, and
+    # his cup on the plank between where they sit.
+    top = 0.56
+    tx, ty = -0.34, DOCK_END_Y + 0.52   # on the worn patch, not half off it
+    make_cyl("Dock_Thermos", (tx, ty, top + 0.15), 0.046, 0.30, (0.22, 0.38, 0.28, 1.0), segments=12)
+    make_cyl("Dock_Thermos_Band", (tx, ty, top + 0.25), 0.047, 0.03, (0.70, 0.72, 0.72, 1.0), segments=12)
+    make_cyl("Dock_Thermos_Neck", (tx, ty, top + 0.315), 0.030, 0.03, (0.70, 0.72, 0.72, 1.0), segments=10)
+    make_cyl("Dock_Thermos_Stopper", (tx + 0.10, ty + 0.04, top + 0.02), 0.022, 0.04, (0.16, 0.16, 0.17, 1.0), segments=8)
+    cx2, cy2 = -0.16, DOCK_END_Y + 0.40
+    make_lathe("Dock_Cup", (cx2, cy2, top), [(0.036, 0.0), (0.040, 0.010), (0.044, 0.075), (0.0, 0.075)], (0.70, 0.72, 0.72, 1.0), segments=12)
+    make_cyl("Dock_Cup_Coffee", (cx2, cy2, top + 0.068), 0.040, 0.004, (0.22, 0.14, 0.09, 1.0), segments=12)
 
 
 def build_lake():

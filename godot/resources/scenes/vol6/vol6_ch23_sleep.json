@@ -58,13 +58,13 @@
     {
      "t": "narrate",
      "when_flag": "ch20_kettle_on",
-     "text": "The kettle is on the clean burner where Jesse left it Thursday night. Nobody has moved it. Nobody has said anything about it. It is, Jesse notices, full.",
+     "text": "[shot:insert kettle]The kettle is on the clean burner where Jesse left it Thursday night. Nobody has moved it. Nobody has said anything about it. It is, Jesse notices, full.",
      "voice": "assets/audio/voice/vol6_ch23_sleep/010.mp3"
     },
 {
      "t": "narrate",
      "when_not_flag": "ch20_kettle_on",
-     "text": "The kettle is where it always is, cold, on the burner nobody uses.",
+     "text": "[shot:insert kettle]The kettle is where it always is, cold, on the burner nobody uses.",
      "voice": "assets/audio/voice/vol6_ch23_sleep/011.mp3"
     },
     {

@@ -89,6 +89,7 @@ _BT = os.path.normpath(os.path.join(_SCRIPT_DIR, ".."))
 if _BT not in sys.path:
     sys.path.insert(0, _BT)
 from _props.geometry import make_lathe, make_tube, make_chamfer_box
+from _props.objects import make_smartphone
 from _props.furniture import make_table, make_chair
 from _props.detail import make_floor_stain, make_wall_outlet
 
@@ -542,30 +543,32 @@ def build_living_room():
         (-0.2, +2.6, 0.50, 0.45, 0.40),   # stacked on first
         (+0.4, +2.6, 0.50, 0.40, 0.40),
     ]
-    # Re-emit with stack heights
+    # (pass 466) "Cardboard boxes gaped like hungry mouths ... half-filled
+    # with the detritus of a two-year stint": three boxes OPEN, flaps out,
+    # the detritus the next line lists lying in them (the tarot decks, the
+    # camera lenses "like detached insect eyes", the hard drives); one box
+    # taped shut with a smaller one on it. They were five closed slabs.
+    from _props.objects import make_open_box
     z = 0.25
-    make_box("LR_Box_1", (-0.2, +2.6, z),
-             (0.50, 0.50, 0.50), COL_CARDBOARD)
-    make_box("LR_Box_2", (+0.4, +2.6, z),
-             (0.50, 0.45, 0.50), COL_CARDBOARD)
-    make_box("LR_Box_3", (+1.0, +2.6, z),
-             (0.55, 0.50, 0.50), COL_CARDBOARD)
-    # Stack on top
-    make_box("LR_Box_4", (-0.2, +2.65, z + 0.45),
-             (0.46, 0.42, 0.40), COL_CARDBOARD)
-    make_box("LR_Box_5", (+0.7, +2.60, z + 0.45),
-             (0.60, 0.45, 0.40), COL_CARDBOARD)
-    # Tape strips on the lids
-    for i, bx in enumerate([-0.2, +0.4, +1.0, -0.2, +0.7]):
-        bz = (z + 0.50 + 0.001) if i < 3 else (z + 0.45 + 0.20 + 0.001)   # the upper boxes are 0.40 tall (2026-09-22: tape 20 cm over them)
-        make_box(f"LR_Box_Tape_{i}",
-                 (bx, +2.6, bz),
-                 (0.06, 0.40, 0.002), COL_PAPER)
-    # Marker labels — illegible at this scale, but visible
-    for i, (bx, by) in enumerate([(-0.2, +2.6), (+0.4, +2.6), (+1.0, +2.6)]):
-        make_box(f"LR_Box_Label_{i}",
-                 (bx - 0.20, by - (0.229 if i == 1 else 0.255), z + 0.25),   # on its own box's face (box 2 stands 2.5 cm further back)
-                 (0.16, 0.004, 0.06), COL_PAPER)
+    yb = 2.40                                    # off the partition, so the back flaps clear it
+    t1 = make_open_box("LR_Box_1", -0.2, yb, 0.0, w=0.50, d=0.50, h=0.46, color=COL_CARDBOARD, fill=0.55, angles=(1.25, 0.95, 0.35, 1.15))
+    for k, (ox, oy, col) in enumerate(((-0.10, -0.08, (0.50, 0.20, 0.40, 1.0)), (0.06, 0.02, (0.20, 0.34, 0.56, 1.0)), (-0.04, 0.12, (0.72, 0.56, 0.20, 1.0)))):
+        make_box(f"LR_Box_1_Deck_{k}", (-0.2 + ox, yb + oy, t1 + 0.016), (0.075, 0.125, 0.032), col)
+    make_box("LR_Box_1_Deck_Wine", (-0.14, yb + 0.02, t1 + 0.036), (0.05, 0.06, 0.008), (0.46, 0.12, 0.18, 1.0))
+    make_box("LR_Box_2", (+0.42, +2.62, z), (0.50, 0.45, 0.50), COL_CARDBOARD)
+    make_box("LR_Box_4", (+0.42, +2.64, z + 0.45), (0.46, 0.42, 0.40), COL_CARDBOARD)
+    make_box("LR_Box_Tape_0", (+0.42, +2.64, z + 0.45 + 0.20 + 0.004), (0.06, 0.40, 0.008), COL_PAPER)
+    make_box("LR_Box_Label_0", (+0.42 - 0.12, +2.62 - 0.229, z + 0.10), (0.16, 0.008, 0.06), COL_PAPER)
+    t3 = make_open_box("LR_Box_3", +1.00, yb, 0.0, w=0.50, d=0.50, h=0.46, color=COL_CARDBOARD, fill=0.5, angles=(1.30, 0.4, 1.52, 0.6))
+    for k, (ox, oy) in enumerate(((-0.12, -0.08), (0.02, 0.10))):
+        make_cyl(f"LR_Box_3_Lens_{k}", (1.00 + ox, yb + oy, t3 + 0.045), 0.045, 0.09, (0.12, 0.12, 0.13, 1.0), segments=12)
+        make_cyl(f"LR_Box_3_Lens_{k}_Glass", (1.00 + ox, yb + oy, t3 + 0.094), 0.034, 0.008, (0.40, 0.52, 0.66, 1.0), segments=12)
+    for k, (ox, oy) in enumerate(((0.14, -0.10), (0.15, 0.06))):
+        make_box(f"LR_Box_3_Drive_{k}", (1.00 + ox, yb + oy, t3 + 0.015 + k * 0.03), (0.11, 0.15, 0.030), (0.62, 0.63, 0.66, 1.0))
+    make_box("LR_Box_3_Drive_LED", (1.00 + 0.15, yb + 0.06 - 0.078, t3 + 0.050), (0.012, 0.008, 0.008), (0.30, 0.80, 0.50, 1.0))
+    t5 = make_open_box("LR_Box_5", -0.86, yb, 0.0, w=0.55, d=0.45, h=0.40, color=COL_CARDBOARD, fill=0.6, angles=(1.25, 1.2, 0.7, 0.9))
+    make_box("LR_Box_5_Scripts", (-0.90, yb, t5 + 0.02), (0.22, 0.29, 0.04), (0.93, 0.91, 0.84, 1.0))
+    make_box("LR_Box_5_Folder", (-0.74, yb + 0.02, t5 + 0.012), (0.24, 0.31, 0.024), (0.72, 0.56, 0.30, 1.0))
 
     # ── Side table next to the (south, facing the window) seating —
     # with the Whispers script page on it
@@ -576,14 +579,9 @@ def build_living_room():
     make_box("LR_ScriptPage",
              (table_x + 0.04, table_y + 0.05, 0.638),
              (0.21, 0.27, 0.003), COL_PAPER)
-    # 2026-08 tail pass: the FACE-DOWN PHONE beside the script page
-    # (screen against the wood, on purpose).
-    make_box("LR_Phone_FaceDown",
-             (table_x - 0.15, table_y - 0.10, 0.642),
-             (0.075, 0.15, 0.009), (0.16, 0.16, 0.18, 1.0))
-    make_box("LR_Phone_CameraBump",
-             (table_x - 0.17, table_y - 0.15, 0.649),
-             (0.03, 0.03, 0.005), (0.10, 0.10, 0.12, 1.0))
+    # (pass 456) the face-down phone that lay here was invented, and against
+    # the text: "Her phone, on the kitchen counter, buzzed. She did not look
+    # at it" (ch2_b n5) — it is on the kitchen counter now (build_kitchen).
     # THE PLASTER (2026-11-18): "The walls were crumbling. Not just the
     # bungalow's plaster — which was atrocious". Over the window's east
     # corner, where a house settles: a hole where a plate of plaster has
@@ -840,12 +838,18 @@ def build_bookshelf():
     # at +0.13, a book's half-height, they floated once the solid frame went)
     shelf_3_z = 0.18 + 3 * 0.45 + 0.0125
     # Mirror shard — angular, slightly off-axis
-    make_box("Bookshelf_MirrorShard",
-             (sh_x - 0.06, sh_y - 0.28, shelf_3_z + 0.005),
-             (0.10, 0.14, 0.01), (0.92, 0.94, 0.96, 1.0))
-    make_box("Bookshelf_MirrorShard_Frame",
-             (sh_x - 0.06, sh_y - 0.28, shelf_3_z + 0.016),
-             (0.04, 0.06, 0.012), COL_METAL_STEEL)
+    # (pass 465) "a cracked mirror shard she kept there as a paperweight": a
+    # long jagged triangle of mirror on a short stack of pages, a crack
+    # across it and a glint — it was a pale rectangle with a steel block on
+    # it (a light switch in the close-up)
+    mx_, my_ = sh_x - 0.06, sh_y - 0.28
+    make_box("Bookshelf_Shard_Pages", (mx_, my_, shelf_3_z + 0.010), (0.16, 0.26, 0.020), (0.93, 0.90, 0.80, 1.0))
+    glass = (0.62, 0.74, 0.84, 1.0)
+    for k, (oy, w_) in enumerate(((-0.090, 0.110), (-0.040, 0.086), (0.010, 0.060), (0.058, 0.036), (0.098, 0.016))):
+        make_box("Bookshelf_MirrorShard" if k == 0 else f"Bookshelf_MirrorShard_{k}",
+                 (mx_ - 0.004 * k, my_ + oy, shelf_3_z + 0.025), (w_, 0.052 if k < 4 else 0.034, 0.010), glass)
+    make_box("Bookshelf_MirrorShard_Crack", (mx_, my_ - 0.045, shelf_3_z + 0.034), (0.080, 0.008, 0.008), (0.18, 0.22, 0.28, 1.0))
+    make_box("Bookshelf_MirrorShard_Glint", (mx_ + 0.022, my_ - 0.070, shelf_3_z + 0.034), (0.012, 0.070, 0.008), (0.94, 0.97, 0.99, 1.0))
     # Half-eaten cookie box ("nice cookies somebody gave you")
     make_box("Bookshelf_CookieBox",
              (sh_x - 0.05, sh_y + 0.20, shelf_3_z + 0.04),
@@ -881,6 +885,9 @@ def build_kitchen():
     make_box("Kitchen_Counter",
              (+2.375, counter_y, 0.90),
              (3.25, 0.60, 0.06), COL_TRIM_WHITE)
+    # (pass 456) HER PHONE, buzzing: "Her phone, on the kitchen counter,
+    # buzzed ... It would be Philip, or Mackenzie, or both" (ch2_b n5, n11, n47)
+    make_smartphone("Kitchen_Phone", 2.45, counter_y - 0.12, 0.93, state="call", along="X")
     # Counter base cabinets
     make_box("Kitchen_BaseCabinet",
              (+2.375, counter_y, 0.42),
@@ -972,17 +979,24 @@ def build_kitchen():
     # ── Mother's teacup — sits on the counter near the sink ──
     # (picked up and put down three times this week)
     tc_x, tc_y = +2.1, counter_y + 0.10
-    make_cyl("Kitchen_Teacup_Body",
-             (tc_x, tc_y, 0.96),
-             0.038, 0.06, (0.95, 0.92, 0.88, 1.0), segments=10)
-    # Saucer
+    # (pass 487) her mother's cup, not a ten-sided can: a footed bowl that
+    # flares to a gold rim, a band of painted roses, a loop handle, on its
+    # saucer (vol5 ch2 n7 frames it now)
+    china = (0.95, 0.92, 0.88, 1.0)
     make_cyl("Kitchen_Teacup_Saucer",
              (tc_x, tc_y, 0.932),
-             0.064, 0.006, (0.90, 0.86, 0.82, 1.0), segments=12)
-    # Handle (cube approx)
-    make_box("Kitchen_Teacup_Handle",
-             (tc_x + 0.052, tc_y, 0.98),
-             (0.010, 0.020, 0.030), (0.95, 0.92, 0.88, 1.0))
+             0.064, 0.006, (0.90, 0.86, 0.82, 1.0), segments=16)
+    make_lathe("Kitchen_Teacup_Saucer_Rim", (tc_x, tc_y, 0.9345), [(0.060, 0.0), (0.0648, 0.0), (0.0648, 0.0025), (0.060, 0.0025)],
+               (0.84, 0.68, 0.30, 1.0), segments=16, loop=True)   # a ring (a disc gilded the whole saucer)
+    make_lathe("Kitchen_Teacup_Body", (tc_x, tc_y, 0.935),
+               [(0.022, 0.0), (0.024, 0.006), (0.030, 0.016), (0.040, 0.034), (0.046, 0.050), (0.048, 0.058), (0.042, 0.056), (0.0, 0.050)],
+               china, segments=16)
+    make_lathe("Kitchen_Teacup_Rim", (tc_x, tc_y, 0.935 + 0.0555), [(0.0455, 0.0), (0.0490, 0.0), (0.0490, 0.0035), (0.0455, 0.0035)],
+               (0.84, 0.68, 0.30, 1.0), segments=16, loop=True)
+    make_lathe("Kitchen_Teacup_Roses", (tc_x, tc_y, 0.935 + 0.036), [(0.0418, 0.0), (0.0448, 0.0), (0.0448, 0.008), (0.0418, 0.008)],
+               (0.86, 0.52, 0.58, 1.0), segments=16, loop=True)
+    make_tube("Kitchen_Teacup_Handle", [(tc_x + 0.040, tc_y, 0.982), (tc_x + 0.060, tc_y, 0.980), (tc_x + 0.063, tc_y, 0.966),
+                                        (tc_x + 0.054, tc_y, 0.956), (tc_x + 0.034, tc_y, 0.957)], 0.004, china)
     # Steam rising — a few tiny rising boxes
     for i in range(3):
         make_box(f"Kitchen_Teacup_Steam_{i}",   # named as steam, so the support gate reads it as vapour

@@ -66,6 +66,7 @@ from .structure import make_floor, make_ceiling, make_crown_molding, make_wall, 
 from .decor import make_wall_clock, make_calendar
 from .detail import make_wall_outlet, make_light_switch, make_traffic_wear, make_floor_stain, make_scuff_band, make_cord_run
 from . import kitchen_kit as KK
+from .objects import make_smartphone
 
 X0, X1, Y0, Y1 = -4.5, 4.5, 0.0, 7.0
 XW, XE, YS, YN = -4.4, 4.4, 0.1, 6.9
@@ -143,7 +144,7 @@ def build_shell():
     make_box("Back_Door_Rail_Top", (X1, DOOR_E_Y, 1.985), (0.05, 0.86, 0.17), door_col)            # z 1.90 .. 2.07
     for sgn in (-1, 1):
         make_box(f"Back_Door_Stile_{sgn:+d}", (X1, DOOR_E_Y + sgn * 0.34, 1.55), (0.05, 0.18, 0.70), door_col)
-    make_box("Back_Door_Window", (X1, DOOR_E_Y, 1.55), (0.006, 0.50, 0.70), (0.62, 0.70, 0.74, 0.28))
+    make_box("Back_Door_Glass", (X1, DOOR_E_Y, 1.55), (0.006, 0.50, 0.70), (0.62, 0.70, 0.74, 0.28))   # (pass 486) named glass: the gates see through it, as the render does
     make_cyl("Back_Door_Knob", (X1 - 0.045, DOOR_E_Y - 0.33, 1.00), 0.028, 0.04, (0.70, 0.66, 0.58, 1.0), axis='X', segments=8)
     # THE GREEN TERRYCLOTH ROBE on its hook by the back door
     make_cyl("Robe_Hook", (XE - 0.03, DOOR_E_Y + 0.80, 1.62), 0.015, 0.06, (0.30, 0.28, 0.26, 1.0), axis='X', segments=6)
@@ -272,14 +273,41 @@ def build_west_and_hall():
     make_cyl("Pantry_Knob", (XW + 0.07, 4.30, 1.00), 0.025, 0.04, KK.NICKEL, axis='X', segments=8)
     for sgn in (-1, 1):
         make_box(f"Pantry_Casing_{sgn:+d}", (XW + 0.01, 4.60 + sgn * 0.44, 1.06), (0.02, 0.08, 2.12), TRIM)
-    beige, beige_dk = (0.82, 0.78, 0.68, 1.0), (0.68, 0.63, 0.53, 1.0)
+    # (pass 470) "the phone in the kitchen rings. It is the landline": a beige
+    # box on a beige wall read as a light switch. An almond wall phone with
+    # the handset hung in its cradle, the keypad below it, the coiled cord
+    # looping down — its body two shades off the wall, the keys dark
+    alm, alm_dk, key = (0.95, 0.93, 0.86, 1.0), (0.84, 0.81, 0.72, 1.0), (0.32, 0.30, 0.28, 1.0)
     px, py, pz = XW, 3.40, 1.42
-    make_box("Phone_Wall_Base", (px + 0.0275, py, pz), (0.055, 0.095, 0.22), beige)
-    make_box("Phone_Wall_Handset", (px + 0.075, py, pz + 0.02), (0.045, 0.062, 0.19), beige_dk)
-    make_box("Phone_Wall_Cradle", (px + 0.065, py, pz + 0.115), (0.03, 0.075, 0.02), beige_dk)
-    make_box("Phone_Wall_Dial", (px + 0.058, py, pz - 0.055), (0.006, 0.05, 0.06), (0.30, 0.28, 0.26, 1.0))
-    for ci, (dy, dz) in enumerate(((0.05, -0.16), (0.11, -0.26), (0.16, -0.18))):
-        make_cyl(f"Phone_Wall_Cord_{ci}", (px + 0.06, py + dy, pz + dz), 0.011, 0.14, beige_dk, segments=6)
+    make_box("Phone_Wall_Base", (px + 0.030, py, pz - 0.02), (0.060, 0.110, 0.300), alm)
+    make_box("Phone_Wall_Handset", (px + 0.082, py, pz + 0.045), (0.045, 0.052, 0.170), alm_dk)
+    for nm, dz in (("Ear", 0.115), ("Mouth", -0.025)):
+        make_box(f"Phone_Wall_Handset_{nm}", (px + 0.088, py, pz + dz), (0.055, 0.070, 0.055), alm_dk)
+    make_box("Phone_Wall_Cradle", (px + 0.066, py, pz + 0.150), (0.030, 0.080, 0.020), alm_dk)
+    make_box("Phone_Wall_Dial", (px + 0.061, py, pz - 0.115), (0.004, 0.080, 0.090), alm_dk)
+    for r in range(4):
+        for c in range(3):
+            make_box(f"Phone_Wall_Key_{r}_{c}", (px + 0.064, py - 0.024 + c * 0.024, pz - 0.083 - r * 0.021), (0.006, 0.016, 0.014), key)
+    # (pass 475) the coiled cord as ONE coil, from the handset's mouthpiece
+    # down in a loop and back up into the base (six 3 cm blocks with 1.5 cm
+    # gaps between them hung in the air)
+    cpts = []
+    NC = 64
+    for ci in range(NC + 1):
+        t = ci / NC
+        if t < 0.45:                       # down from the mouthpiece
+            u = t / 0.45
+            cx, cz = px + 0.080, (pz - 0.052) + u * (-0.24)
+        elif t < 0.60:                     # round the bottom of the loop
+            u = (t - 0.45) / 0.15
+            a_ = math.pi * u
+            cx, cz = px + 0.0575 + 0.0225 * math.cos(a_), (pz - 0.292) - 0.03 * math.sin(a_)
+        else:                              # back up into the base's underside
+            u = (t - 0.60) / 0.40
+            cx, cz = px + 0.035, (pz - 0.292) + u * 0.125
+        ang = ci * 1.25
+        cpts.append((cx + 0.008 * math.cos(ang), py + 0.010 * math.sin(ang), cz))
+    make_tube("Phone_Wall_Cord", cpts, 0.0035, alm_dk, segments=5)
     make_box("Wear_Phone_HandPatch", (XW + 0.005, py, 1.28), (0.01, 0.16, 0.14), (0.86, 0.83, 0.75, 1.0))
     make_box("PhoneJack_Plate", (XW + 0.006, py, 0.42), (0.012, 0.07, 0.11), (0.82, 0.79, 0.72, 1.0))
     make_calendar("Calendar", (XW + 0.003, 2.55, 1.60))
@@ -322,11 +350,22 @@ def build_west_and_hall():
     # the rail from the newel (y 0.95, z 1.13) up to the ceiling line
     run_y = (CEIL - 0.04 - 1.13) / math.tan(rake)
     make_rot_box("Stair_Handrail", (HALL_X + 1.14, 0.95 - run_y / 2.0, (1.13 + CEIL - 0.04) / 2.0),
-                 (0.05, run_y / math.cos(rake), 0.06), OAK_DK, pitch=-rake)
+                 (0.05, run_y / math.cos(rake), 0.06), OAK_DK, roll=-rake)   # (pass 475) ROLL tilts a y-long rail up the flight; pitch (about y) left it a level bar across the stairwell
+    # (pass 475) the balusters stood 3.5 cm off the flight's open face on
+    # nothing and stopped 12 cm under the rail (support_audit had let them
+    # off: "Stair_" counted as a stair). A close string along the open face
+    # — on the spandrel, into the newel — that they stand in, and each one
+    # runs up into the rail.
+    s_y0, s_y1 = 0.80, 0.80 - (NST - 1) * GOING
+    s_z0, s_z1 = RISE, RISE * NST
+    s_len = math.hypot(s_y0 - s_y1, s_z1 - s_z0)
+    make_rot_box("Stair_String", (HALL_X + 1.135, (s_y0 + s_y1) / 2.0, (s_z0 + s_z1) / 2.0 - 0.04),
+                 (0.10, s_len, 0.10), OAK_DK, roll=-rake)
     for k in range(NST):
         y = 0.80 - k * GOING
-        z0 = RISE * (k + 1)
-        top = min(z0 + 0.90, CEIL - 0.06)
+        z0 = RISE * (k + 1) - 0.05
+        z_rail = 1.13 + (0.95 - y) * math.tan(rake)
+        top = min(z_rail - 0.01, CEIL - 0.06)
         if top - z0 > 0.25:
             make_box(f"Stair_Baluster_{k}", (HALL_X + 1.14, y, (z0 + top) / 2.0), (0.025, 0.025, top - z0), TRIM)
     # the well: the ceiling opens over the flight where the headroom runs out
@@ -498,8 +537,21 @@ def dress_french_toast(tag=""):
     make_box("FrenchToast_Skillet_Handle" + tag, (sx - 0.22, sy, TOP_Z + 0.028), (0.16, 0.032, 0.022), (0.16, 0.15, 0.14, 1.0))
     for si, (ox, oy) in enumerate(((-0.055, 0.03), (0.055, -0.035))):
         make_box(f"FrenchToast_Slice_{si}" + tag, (sx + ox, sy + oy, TOP_Z + 0.050), (0.105, 0.085, 0.028), (0.83, 0.68, 0.44, 1.0))
-    make_box("FrenchToast_Challah" + tag, (-1.70, YN - 0.36, TOP_Z + 0.055), (0.30, 0.13, 0.11), (0.62, 0.44, 0.24, 1.0))
-    make_cyl("FrenchToast_EggBowl" + tag, (-1.40, YN - 0.42, TOP_Z + 0.0275), 0.095, 0.055, (0.90, 0.88, 0.84, 1.0), segments=12)
+    # (pass 460) "She gets the eggs. She gets the bread — the loaf of challah"
+    # (ch11): a loaf with a cut end (make_loaf), the bowl with the beaten egg
+    # in it, and the EGGS — an open carton, four left in it, two shells by
+    # the bowl. It was a brown block and a white tub.
+    from .objects import make_loaf
+    make_loaf("FrenchToast_Challah" + tag, -1.72, YN - 0.36, TOP_Z, along="X", length=0.26, r=0.065, crust=(0.74, 0.50, 0.22, 1.0), slices=0)
+    make_cyl("FrenchToast_EggBowl" + tag, (-1.40, YN - 0.42, TOP_Z + 0.0275), 0.095, 0.055, (0.34, 0.48, 0.64, 1.0), segments=12)
+    make_cyl("FrenchToast_EggBowl_Egg" + tag, (-1.40, YN - 0.42, TOP_Z + 0.056), 0.080, 0.010, (0.96, 0.76, 0.20, 1.0), segments=12)
+    cx_, cy_ = -1.42, YN - 0.20
+    make_box("FrenchToast_EggCarton" + tag, (cx_, cy_, TOP_Z + 0.018), (0.20, 0.105, 0.036), (0.62, 0.60, 0.56, 1.0))
+    make_box("FrenchToast_EggCarton_Lid" + tag, (cx_, cy_ + 0.062, TOP_Z + 0.050), (0.20, 0.012, 0.10), (0.66, 0.64, 0.60, 1.0))
+    for ei, (ex_, ey_) in enumerate(((-0.066, -0.024), (0.0, -0.024), (0.066, 0.024), (-0.066, 0.024))):
+        make_blob("FrenchToast_Egg_%d" % ei + tag, (cx_ + ex_, cy_ + ey_, TOP_Z + 0.046), 0.022, (0.95, 0.90, 0.80, 1.0), noise=0.02, seed=3 + ei, squash=1.25)
+    for hi, (hx_, hy_) in enumerate(((-1.27, YN - 0.47), (-1.25, YN - 0.41))):
+        make_cyl("FrenchToast_EggShell_%d" % hi + tag, (hx_, hy_, TOP_Z + 0.010), 0.020, 0.020, (0.93, 0.88, 0.78, 1.0), segments=8)
     make_cyl("FrenchToast_Cinnamon" + tag, (-1.20, YN - 0.20, TOP_Z + 0.0375), 0.028, 0.075, (0.55, 0.34, 0.18, 1.0), segments=8)
 
 
@@ -545,13 +597,32 @@ def dress_family():
     make_box("Notebook_Spiral_Page__miller_kitchen_ch9", (TX - 0.50, TY - 0.35, 0.783), (0.19, 0.25, 0.002), (0.94, 0.94, 0.90, 1.0))
     make_cyl("Notebook_Spiral_Coil__miller_kitchen_ch9", (TX - 0.50 - 0.10, TY - 0.35, 0.779), 0.006, 0.26, (0.70, 0.70, 0.72, 1.0), axis='Y', segments=6)
     top = 0.77
-    dress_french_toast("__miller_kitchen_ch11")
+    dress_french_toast("__miller_kitchen_ch11__miller_kitchen_ch11_plate")
+    # (pass 488) the first plate at Sam's place, from n95 on (the twin view
+    # miller_kitchen_ch11_plate: "Bianca brings the first plate over. Two
+    # slices of French toast, with the powdered sugar and the small jug of
+    # warmed maple syrup ... She sets the plate in front of Sam"). At the
+    # table's head, on the runner, in front of Sammy's chair (east of the
+    # napkin holder at TX - 0.45).
+    T = "__miller_kitchen_ch11_plate"
+    px, py, pz = TX - 0.25, TY - 0.02, 0.7730
+    make_lathe("Ch11_Plate" + T, (px, py, pz), [(0.070, 0.0), (0.076, 0.004), (0.104, 0.010), (0.114, 0.016), (0.0, 0.012)],
+               (0.94, 0.93, 0.90, 1.0), segments=18)
+    for si, (ox, oy, yaw) in enumerate(((-0.030, 0.022, 0.25), (0.034, -0.026, -0.35))):
+        make_rot_box(f"Ch11_Plate_Toast_{si}" + T, (px + ox, py + oy, pz + 0.024), (0.100, 0.085, 0.022), (0.80, 0.60, 0.34, 1.0), yaw=yaw)
+        make_rot_box(f"Ch11_Plate_Toast_{si}_Sugar" + T, (px + ox, py + oy, pz + 0.0355), (0.080, 0.064, 0.002), (0.97, 0.96, 0.94, 1.0), yaw=yaw + 0.2)
+    make_lathe("Ch11_Syrup_Jug" + T, (TX - 0.45, TY + 0.24, 0.77), [(0.030, 0.0), (0.036, 0.020), (0.032, 0.060), (0.026, 0.075), (0.030, 0.085), (0.0, 0.085)],
+               (0.90, 0.88, 0.82, 1.0), segments=12)
+    make_cyl("Ch11_Syrup_Jug_Syrup" + T, (TX - 0.45, TY + 0.24, 0.77 + 0.084), 0.026, 0.003, (0.52, 0.26, 0.08, 1.0), segments=10)
+    make_rot_box("Ch11_Plate_Fork" + T, (px, TY - 0.165, 0.7715), (0.19, 0.020, 0.003), (0.78, 0.78, 0.80, 1.0), yaw=0.0)
     # her cereal bowl and her father's mug in the drying rack (ch3)
     make_cyl("Rack_Mug_Dad__miller_kitchen_ch3", (0.52, YN - 0.36, TOP_Z + 0.012 + 0.048), 0.04, 0.095, (0.24, 0.30, 0.44, 1.0), segments=10)
     make_taper_cyl("Rack_Bowl__miller_kitchen_ch3", (0.50, YN - 0.24, TOP_Z + 0.012 + 0.035), 0.045, 0.075, 0.07, (0.92, 0.90, 0.84, 1.0), segments=12)
     # Mike's coffee and his phone at the counter by the coffee maker
     make_cyl("Mike_Coffee_Mug__mk_mike", (-2.95, YN - 0.42, TOP_Z + 0.048), 0.04, 0.095, (0.30, 0.36, 0.52, 1.0), segments=10)
-    make_box("Phone_Cell", (-2.75, YN - 0.46, TOP_Z + 0.006), (0.075, 0.15, 0.012), (0.12, 0.12, 0.14, 1.0))
+    # (pass 454) a lit message screen, not a dark box: "The text is from a
+    # number he does not have saved" (ch0), "her phone buzzes. A text" (ch3)
+    make_smartphone("Phone_Cell", -3.34, YN - 0.51, TOP_Z, state="text")   # clear of the range: ch11's skillet handle lay across it
     dress_four_thirty_table(roll="__miller_kitchen_ch11e", kolache="__miller_kitchen_ch17",
                             jar=("__miller_kitchen_ch17", -1.40, YN - 0.40))
     # (pass 405) ch17: Anita's "small white bakery bag" ("her empty kolache bag")
@@ -643,8 +714,8 @@ def dress_dawn():
     make_box("Kettle_Handle", (RANGE_X + 0.19, YN - 0.33 + 0.16, TOP_Z + 0.215), (0.16, 0.02, 0.03), (0.14, 0.14, 0.15, 1.0))
     make_box("Coffee_Grinder", (-2.80, YN - 0.40, TOP_Z + 0.10), (0.12, 0.12, 0.20), (0.20, 0.20, 0.22, 1.0))
     make_cyl("Coffee_Cup_Bianca", (TX + 0.55, TY, top + 0.045), 0.04, 0.09, (0.94, 0.92, 0.88, 1.0), segments=10)
-    make_box("Cordless_Handset", (TX + 0.35, TY - 0.25, top + 0.015), (0.05, 0.18, 0.03), (0.18, 0.18, 0.20, 1.0))
-    make_box("Cordless_Handset_Screen", (TX + 0.35, TY - 0.20, top + 0.0305), (0.034, 0.05, 0.001), (0.62, 0.74, 0.66, 1.0))
+    from .objects import make_cordless
+    make_cordless("Cordless_Handset", TX + 0.35, TY - 0.25, top, yaw=0.25, body=(0.18, 0.18, 0.20, 1.0))   # (pass 456) a handset, not a bar
     make_box("Stationery_Sheet", (TX - 0.20, TY - 0.20, top + 0.001), (0.16, 0.21, 0.002), PAPER)
     for k in range(5):
         make_box(f"Stationery_Line_{k}", (TX - 0.20, TY - 0.13 - k * 0.025, top + 0.0025), (0.12, 0.004, 0.001), (0.24, 0.26, 0.40, 1.0))

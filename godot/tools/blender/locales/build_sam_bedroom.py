@@ -41,6 +41,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
+from _props.objects import make_smartphone
 from _props.geometry import (clear_scene, make_box, make_chamfer_box, make_cyl, make_lathe,
                              make_tube, make_rot_box, export_glb)
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_wall_with_openings
@@ -190,6 +191,30 @@ def build_desk():
                                              (0.22, -0.10, 0.20, 0.14, (0.82, 0.62, 0.70, 1.0)), (-0.05, -0.18, 0.14, 0.10, COL_KWIK))):
         make_box(f"Corkboard_Pinned_{k}", (XE - 0.033, dy + oy, cz + oz), (0.004, w, h), col)
     make_wall_outlet("Outlet_Desk", (ROOM_W / 2.0, dy + 0.45), axis='Y', face_sign=-1, z=0.30)
+    # (pass 489) THE SHELF ABOVE THE DESK. "Yours. The blue bedroom. The shelf
+    # above the desk. Where the bayou photograph is." / "She places it on the
+    # shelf above her desk, beside her grandmother's bayou photograph and the
+    # cracked mirror shard she had, in mid-July, found in the parking lot of
+    # the Kwik Stop" (ch9 n84, n86). A painted board on two brackets over the
+    # corkboard; the photograph in its frame leaning on the wall. The shard
+    # and the notebook only in October (sam_bedroom_ch9).
+    sz = 2.13
+    make_box("Desk_Shelf", (XE - 0.11, dy, sz), (0.22, 1.10, 0.025), COL_WHITE)
+    for bi, by_ in enumerate((-0.42, 0.42)):
+        make_box(f"Desk_Shelf_Bracket_{bi}", (XE - 0.06, dy + by_, sz - 0.07), (0.12, 0.02, 0.12), COL_WHITE)
+    make_rot_box("Bayou_Photo_Frame", (XE - 0.05, dy - 0.24, sz + 0.0125 + 0.11), (0.02, 0.26, 0.21), COL_OAK_DK, pitch=0.0, roll=-0.10)
+    make_rot_box("Bayou_Photo_Print", (XE - 0.063, dy - 0.24, sz + 0.0125 + 0.11), (0.004, 0.21, 0.16), (0.46, 0.50, 0.38, 1.0), roll=-0.10)
+    make_rot_box("Bayou_Photo_Water", (XE - 0.066, dy - 0.24, sz + 0.0125 + 0.07), (0.003, 0.20, 0.05), (0.32, 0.40, 0.38, 1.0), roll=-0.10)
+    T = "__sam_bedroom_ch9"
+    # the shard: a jagged silvered triangle leaning on the wall (two
+    # overlapping slivers), its back's dark paint showing at the broken edge
+    silver = (0.88, 0.92, 0.96, 1.0)
+    make_rot_box("Mirror_Shard" + T, (XE - 0.075, dy + 0.01, sz + 0.0125 + 0.040), (0.006, 0.075, 0.075), silver, yaw=0.0, roll=0.75)
+    make_rot_box("Mirror_Shard_Sliver" + T, (XE - 0.075, dy + 0.055, sz + 0.0125 + 0.026), (0.006, 0.050, 0.046), silver, roll=-0.40)
+    make_rot_box("Mirror_Shard_Back" + T, (XE - 0.070, dy + 0.01, sz + 0.0125 + 0.040), (0.003, 0.079, 0.079), (0.20, 0.20, 0.22, 1.0), roll=0.75)
+    make_box("Oct_Notebook" + T, (XE - 0.11, dy + 0.30, sz + 0.0125 + 0.006), (0.15, 0.21, 0.012), (0.30, 0.30, 0.34, 1.0))
+    make_box("Oct_Notebook_Page" + T, (XE - 0.11, dy + 0.30, sz + 0.0125 + 0.0125), (0.13, 0.19, 0.001), (0.94, 0.94, 0.90, 1.0))
+    make_cyl("Oct_Notebook_Coil" + T, (XE - 0.19, dy + 0.30, sz + 0.0125 + 0.008), 0.006, 0.20, (0.70, 0.70, 0.72, 1.0), axis='Y', segments=6)
 
 
 def build_dresser_closet():
@@ -201,8 +226,7 @@ def build_dresser_closet():
         for j, ox in enumerate((-0.27, 0.27)):
             make_box(f"Dresser_Drawer_{i}_{j}", (ddx + ox, ddy + 0.245, 0.18 + i * 0.27), (0.50, 0.012, 0.22), (0.88, 0.88, 0.86, 1.0))
             make_box(f"Dresser_Drawer_{i}_{j}_Pull", (ddx + ox, ddy + 0.255, 0.22 + i * 0.27), (0.10, 0.012, 0.015), (0.72, 0.64, 0.40, 1.0))
-    make_box("Nightstand_Phone", (ddx + 0.25, ddy + 0.05, 0.9255), (0.072, 0.145, 0.011), (0.14, 0.14, 0.16, 1.0))
-    make_box("Nightstand_Phone_Screen", (ddx + 0.25, ddy + 0.05, 0.9315), (0.062, 0.128, 0.001), (0.32, 0.44, 0.58, 1.0))
+    make_smartphone("Nightstand_Phone", ddx + 0.25, ddy + 0.05, (0.9255) - 0.0055, state="lock", along="Y", w=0.072, l=0.145)   # (pass 456) a phone, not a dark slab
     make_box("Kwik_Name_Tag", (ddx - 0.10, ddy + 0.08, 0.923), (0.08, 0.025, 0.006), COL_KWIK)
     make_lathe("Dresser_Dish", (ddx - 0.32, ddy + 0.02, 0.92), [(0.0, 0.0), (0.05, 0.0), (0.08, 0.025), (0.07, 0.03), (0.0, 0.008)], (0.80, 0.76, 0.86, 1.0), segments=12)
     make_box("Car_Keys", (ddx - 0.32, ddy + 0.02, 0.935), (0.06, 0.03, 0.01), (0.70, 0.70, 0.66, 1.0))

@@ -113,10 +113,8 @@ def build_desk():
             make_box(f"Desk_Leg_{lx}_{ly}", (dx + lx, dy + ly, top_z / 2.0),
                      (0.10, 0.10, top_z), COL_WALNUT_DK)
     # Service laptop (open, faint cold screen)
-    make_box("Laptop_Base", (dx - 0.35, dy - 0.05, top_z + 0.04), (0.42, 0.30, 0.03), COL_LAPTOP)
-    # the lid on the base's back edge (2026-09-23: 2.5 cm behind it)
-    make_box("Laptop_Lid", (dx - 0.35, dy + 0.115, top_z + 0.20), (0.42, 0.03, 0.28), COL_LAPTOP)
-    make_box("Laptop_Screen", (dx - 0.35, dy + 0.09, top_z + 0.20), (0.36, 0.02, 0.22), COL_SCREEN)
+    from _props.objects import make_laptop   # (pass 459) keys, trackpad, a lit page
+    make_laptop("Laptop", dx - 0.35, dy - 0.05, top_z + 0.03, w=0.42, d=0.30, body=COL_LAPTOP, screen="doc")
     # Two phones — personal (upright) + the other FACE-DOWN
     # (pass 440) ON the desk top (top_z + 0.03): both were centred at its
     # surface, half sunk, and under the lamp the work phone read as an outline
@@ -219,10 +217,10 @@ def build_wall_dressing():
     make_box("Map_Frame", (wx, 3.4, 1.70), (0.03, 1.30, 0.90), COL_WALNUT_DK)
     make_box("Map_Paper", (wx + 0.012, 3.4, 1.70), (0.01, 1.16, 0.78), COL_MAP)
     for gi in range(5):
-        make_box(f"Map_Road_{gi}", (wx + 0.016 + 0.0371, 3.0 + gi * 0.18, 1.70), (0.005, 0.02, 0.72), COL_MAP_INK)
+        make_box(f"Map_Road_{gi}", (wx + 0.0195, 3.0 + gi * 0.18, 1.70), (0.005, 0.02, 0.72), COL_MAP_INK)
     for gi in range(4):
-        make_box(f"Map_RoadH_{gi}", (wx + 0.016 + 0.0371, 3.4, 1.42 + gi * 0.18), (0.005, 1.10, 0.02), COL_MAP_INK)
-    make_box("Map_Zone_G", (wx + 0.02 + 0.0326, 3.7, 1.55), (0.004, 0.16, 0.16), COL_SCANNER_LED)  # the flagged zone
+        make_box(f"Map_RoadH_{gi}", (wx + 0.0195, 3.4, 1.42 + gi * 0.18), (0.005, 1.10, 0.02), COL_MAP_INK)
+    make_box("Map_Zone_G", (wx + 0.0215, 3.7, 1.55), (0.004, 0.16, 0.16), COL_SCANNER_LED)  # the flagged zone (pass 475: the plat lines and the zone ON the paper — they stood 3.4 cm off it)
     # Framed commendations (two)
     make_box("Commend_1_Frame", (wx, 1.7, 1.9), (0.03, 0.34, 0.44), COL_FRAME_GOLD)
     make_box("Commend_1_Cert", (wx + 0.012, 1.7, 1.9), (0.01, 0.26, 0.34), COL_PAPER)
@@ -340,7 +338,10 @@ def build_bianca_office_2026_10():
         make_box(f"Bianca_Desk_Leg_{i}", (dx + lx, dy + ly, 0.36), (0.04, 0.04, 0.72), (0.92, 0.91, 0.88, 1.0))
     make_box("Bianca_Desk_Drawer", (dx, dy - 0.29, 0.67), (0.60, 0.02, 0.11), (0.90, 0.89, 0.86, 1.0))
     top = 0.755
-    make_box("Bianca_Laptop_Base", (dx - 0.10, dy - 0.02, top + 0.009), (0.32, 0.22, 0.018), (0.70, 0.72, 0.74, 1.0))
+    from _props.objects import make_laptop   # (pass 459)
+    make_laptop("Bianca_Laptop", dx - 0.10, dy - 0.02, top, w=0.32, d=0.22, body=(0.70, 0.72, 0.74, 1.0), lid=False)
+    # the lid and its display stay as they were: the hero-art picture for the
+    # screen is placed on the display by name
     make_rot_box("Bianca_Laptop_Screen", (dx - 0.10, dy + 0.09, top + 0.12), (0.32, 0.012, 0.21), (0.70, 0.72, 0.74, 1.0), pitch=0.0, roll=0.0)
     make_box("Bianca_Laptop_Display", (dx - 0.10, dy + 0.082, top + 0.12), (0.29, 0.002, 0.18), (0.36, 0.58, 0.80, 1.0))
     # the bills: three statements and their torn envelopes

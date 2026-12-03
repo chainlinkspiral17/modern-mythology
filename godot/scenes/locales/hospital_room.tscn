@@ -426,6 +426,11 @@ position = Vector3(-0.652, 0.997, -2.351)
 rotation = Vector3(-0.2618, -0.6371, 0.0)
 metadata/fov = 35.0
 
+[node name="shot_insert_radio__hospital_room" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.420, 1.200, -3.600)
+rotation = Vector3(-0.4130, -0.3850, 0.0)
+metadata/fov = 34.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_door__hospital_waiting" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-4.843, 1.761, -1.536)

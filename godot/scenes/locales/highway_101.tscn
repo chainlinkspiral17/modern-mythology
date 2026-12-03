@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://highway_101_vol7"]
+[gd_scene load_steps=27 format=3 uid="uid://highway_101_vol7"]
 
 [ext_resource type="PackedScene" path="res://assets/3d/locales/highway_101.glb" id="1_glb"]
 [ext_resource type="Script" path="res://scripts/DebugHUD.gd" id="3_hud"]
@@ -15,6 +15,7 @@
 [ext_resource type="Script" path="res://scripts/DebugMenu.gd" id="14_dbgm"]
 [ext_resource type="Shader" path="res://assets/shaders/liminal_proximity.gdshader" id="15_lim"]
 [ext_resource type="Script" path="res://scripts/LiminalProximityController.gd" id="16_limc"]
+[ext_resource type="FontFile" path="res://resources/fonts/BebasNeue-Regular.ttf" id="473_print"]
 
 [sub_resource type="ShaderMaterial" id="Mat_Post"]
 shader = ExtResource("4_post")
@@ -129,12 +130,13 @@ shader_parameter/tint_amount = 0.18
 shader_parameter/tint_color = Color(0.96, 0.62, 0.28, 1)
 
 [sub_resource type="ProceduralSkyMaterial" id="SkyMat_Win"]
-; (2026-10-07: the window is cut — a dusk sky past it, not a flat backdrop)
-sky_top_color = Color(0.22, 0.24, 0.42, 1)
-sky_horizon_color = Color(0.86, 0.60, 0.46, 1)
-sky_curve = 0.25
-ground_bottom_color = Color(0.12, 0.11, 0.12, 1)
-ground_horizon_color = Color(0.34, 0.28, 0.28, 1)
+; (pass 477) the September afternoon the text gives — "They drove past Yachats at
+; three-forty" (ch22_drive n43) — not the dusk it was lit for: a hazy coastal sky
+sky_top_color = Color(0.40, 0.54, 0.72, 1)
+sky_horizon_color = Color(0.84, 0.82, 0.74, 1)
+sky_curve = 0.20
+ground_bottom_color = Color(0.18, 0.18, 0.16, 1)
+ground_horizon_color = Color(0.46, 0.46, 0.42, 1)
 sun_angle_max = 8.0
 
 [sub_resource type="Sky" id="Sky_Win"]
@@ -146,12 +148,12 @@ background_mode = 2
 sky = SubResource("Sky_Win")
 background_color = Color(0.62, 0.66, 0.72, 1.0)
 ambient_light_source = 2
-ambient_light_color = Color(0.72, 0.74, 0.70, 1)
-ambient_light_energy = 0.9
+ambient_light_color = Color(0.80, 0.80, 0.76, 1)
+ambient_light_energy = 1.0
 fog_enabled = true
 fog_sky_affect = 0.0
-fog_light_color = Color(0.70, 0.74, 0.72, 1)
-fog_light_energy = 0.15
+fog_light_color = Color(0.76, 0.78, 0.78, 1)
+fog_light_energy = 0.30
 fog_density = 0.001
 adjustment_enabled = true
 adjustment_brightness = 1.0
@@ -169,10 +171,12 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
+; (pass 477) mid-afternoon: the sun SW at ~37 degrees (44 N, late September,
+; ~3:40 PM daylight time), warm white; it was low in the west for dusk
 [node name="Sun" type="DirectionalLight3D" parent="."]
-transform = Transform3D(0, 0.37, -0.929, 0, 0.929, 0.37, 1, 0, 0, 0, 4, 0)
-light_color = Color(1, 0.80, 0.62, 1)
-light_energy = 0.8
+transform = Transform3D(0.766, 0.387, -0.513, -0.000, 0.799, 0.602, 0.643, -0.461, 0.612, 0, 30, 0)
+light_color = Color(1, 0.93, 0.82, 1)
+light_energy = 1.2
 shadow_enabled = false
 metadata/daylight = true
 
@@ -211,6 +215,14 @@ shadow_enabled = false
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 20, 0)
 light_color = Color(0.70, 0.80, 0.98, 1)
 light_energy = 0.30
+shadow_enabled = false
+
+; (pass 478) the drive home at four fifty-six: the sun low over the sea from the
+; west-south-west (~14 degrees), gold; only in highway_101_south_dusk
+[node name="Low_Sun__highway_101_south_dusk" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.342, 0.227, -0.912, -0.000, 0.970, 0.242, 0.940, -0.083, 0.332, 0, 30, 0)
+light_color = Color(1.0, 0.78, 0.52, 1)
+light_energy = 1.1
 shadow_enabled = false
 
 [node name="Interior" parent="." instance=ExtResource("1_glb")]
@@ -334,24 +346,28 @@ offset_bottom = 980.0
 script = ExtResource("14_dbgm")
 
 
+; (pass 473) "A green metal road-marker reading Old Yachats Road sat at the turn" (vol7
+; ch22_drive n48): the sign's words, white on its green, on the face the highway sees
+[node name="Road_Marker_Words" type="Label3D" parent="."]
+position = Vector3(-4.9755, 2.2, -156.5)
+rotation = Vector3(0, 1.5708, 0)
+pixel_size = 0.0007
+shaded = true
+alpha_cut = 1
+modulate = Color(0.94, 0.94, 0.90, 1)
+outline_size = 0
+text = "OLD YACHATS ROAD"
+font = ExtResource("473_print")
+font_size = 130
+
 ; ── vn_shot · highway_101 (2026-09-03) ──
-; insert: the chain across Old Yachats Road, the way roads get when they have been decommissioned
-[node name="shot_insert_chain" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0, 1.4, -157.0)
-rotation = Vector3(-0.1493, 0.8761, 0.0)
-metadata/fov = 42.0
-
-; insert: the green metal road-marker reading Old Yachats Road
-[node name="shot_insert_marker" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 1.5, -155.0)
-rotation = Vector3(0.2917, 0.8719, 0.0)
-metadata/fov = 42.0
-
-; insert: the guardrail, the swell line at the foot of the bluff below it
-[node name="shot_insert_guardrail" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 1.2, -30.0)
-rotation = Vector3(-0.2669, 0.8324, 0.0)
-metadata/fov = 42.0
+; insert (pass 473): "A green metal road-marker reading Old Yachats Road sat at the turn with a
+; chain across it" (ch22_drive n48) — the sign's words, the chain behind it
+; (pass 475) lowered to take in the chain too: "The chain hung loose on one side"
+[node name="shot_insert_road_marker" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, -152.600)
+rotation = Vector3(0.0350, 0.6650, 0.0)
+metadata/fov = 28.0
 
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):
@@ -371,7 +387,7 @@ metadata/fov = 45.0
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_cedar__coast_highway_day" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.000, 1.300, -14.000)
-rotation = Vector3(0.3840, -0.6110, 0.0)
+rotation = Vector3(0.4500, -1.7390, 0.0)
 metadata/fov = 52.0
 
 [node name="shot_insert_window__coast_highway_day" type="Marker3D" parent="." groups=["vn_shot"]]

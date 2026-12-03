@@ -84,6 +84,159 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-11-30 · read the WIDE frames for the world's edge, and check the resume before blaming the director (pass 486)
+
+**What happened.** Three sets showed an empty plain and the horizon from
+inside: Cafe Olimpico past the end of the facade across the street, the
+Montreal flat through its own front doorway (a 2 m opening onto nothing)
+and past the ends of a 7 m alley wall. Each was built for the one frame
+someone looked through when it was made; a closeup or a new establish from
+another corner looked past the edge. And a portrait from New Orleans stood
+in the Roberts bungalow: not a director problem, the resume walk.
+
+**The rules.**
+- Every opening in a set's shell leads somewhere: a doorway gets the room
+  or hall behind it (with its far wall closed by a door), a window gets a
+  view that runs past every lens that can see through it — size street
+  rows and alley walls from the widest angle in the room, not the main
+  camera (72 m of street, a 26 m alley wall).
+- A line about light needs the light: if the text says "a shaft of
+  late-morning sunlight", the set is lit for late morning (a shadowed spot
+  through the window, so the mullions draw the shaft on what it hits), not
+  the mood the set was first built in.
+- Things the text names that are tiny (dust motes) must be big enough to
+  reach a pixel at the insert's distance.
+- When a frame shows someone who should not be there, render it from a
+  resume AND play to it before changing the scene: VnLineShot frames go
+  through the save-resume walk, which can differ from play.
+
+### 2026-11-30 · a builder's literal is not the world position; a cord is a box to the gate (pass 485)
+
+**What happened.** Three lines framed the wrong thing (the preserves, the
+kettle, Linda's radio); building the props was quick. The cameras were
+not. Hans's table props are written at the old 5 x 5 plan's literals and
+moved by `shifted()` (SH_TABLE = (0, 1.2)), so a marker placed from the
+builder's (0.26, 2.47) looked at an empty stretch 1.2 m short of the jar;
+marker_aim_audit caught it ("36° off, 1.6 m"). In Room 318 the new radio
+lens sat inside the call-button cord's bounding box — the obstruction gate
+reads a tube as its box, so one long diagonal cord blocked every lens on
+that side of the bed though it crossed none of them. And a closeup cued on
+Linda where no portrait is up framed an empty pillow.
+
+**The rules.**
+- Before placing a camera from builder numbers, grep the builder for
+  `shifted(` / `SH_` and add the region's shift. Then let the aim audit
+  confirm; `marker_reaim.py --tight <locale>` re-aims OTHER markers in the
+  room too — restore the ones you did not mean to move (`git diff`).
+- Route cords and cables along edges (down a gap, up a wall) rather than
+  across a volume: shorter boxes, and the frame reads cleaner anyway.
+- A per-preset marker (`shot_insert_kettle__henderson_kitchen`) serves only
+  that preset; a twin view (`henderson_kitchen_supper`) needs its own.
+- `[shot:closeup <name>]` only where that character's portrait is up; with
+  nobody shown, hold the object that carries the moment (the radio).
+- Flag-alternate lines (`when_flag` / `when_not_flag`) both need the cue.
+
+### 2026-11-28 · a re-layout moves everything that points at the moved thing (pass 480)
+
+**What happened.** The school field gained its track, which pushed the
+lot, gate, field house, stands, poles, scoreboard and shed outward. The
+geometry moved in one builder edit; what broke was everything that
+pointed at the old places: the markers and lights in the .tscn, the
+hero-art placements in the roster, the far treeline ring (it now ran
+through the lot), a gate that had hung from a fence rail now split at
+its opening, and a ch22-only bus that stood in ch13's dawn lot. And a
+quick JSON fix-up script opened the chapter file for writing before the
+line that failed, leaving it empty (rebuilt from git with the two edits).
+
+**The rules.**
+- Before shifting a region, LIST what references it: markers and lights
+  (`grep 'name="' *.tscn` with positions), hero-prop instances (`HP_*`
+  nodes in the .tscn — pass 481 left the six shelf figures and both Speak
+  & Spells 8 m from their stand-ins; hero_prop_standin_audit caught it),
+  roster `apply` centers for the locale, far bands, wear paths, and parts
+  that lean on another part for support. Move them with the same delta in
+  the same pass.
+- Shift literals in the builder, not objects after the build: the
+  audits record the builder's calls, so a post-build move desyncs them.
+- A second view of the same set: `view_twin.py FROM TO --scenes …`
+  (copies the frames the moved lines cue, tags the lights, carries the
+  hero-art skips, view groups and the ambient entry). Then re-aim the
+  copied frames into the new view's area: closeups within 12 m of its
+  camera (wrong_room's FAR).
+- A prop a single chapter needs (Vinton's bus) is tagged to that
+  chapter's view, or every other chapter in the set shows it.
+- Write a file as the LAST step: compute the text, check it, then open
+  for writing. `open(p, 'w').write(f(...))` truncates before f runs.
+
+### 2026-11-28 · the close-up's preposition names a second object; build it (pass 479)
+
+**What happened.** "She looked at the bell over the door for a long count."
+The Salty Tome had a good bell — and no door: its shop front was a 2 m hole
+in the wall under the bell. Every gate passed (the bell was aimed at, lit,
+supported) and the stranger test had passed the bell close-up, because it
+asked only "is this a bell". The shop was also 8 x 6 m, an office of a
+shop, with ~850 lines of play in it.
+
+**The rules.**
+- Read a cue's whole phrase: "the bell OVER THE DOOR", "the cup BY THE
+  SINK", "the crow ON THE DASH". The second noun is part of the subject;
+  frame both, and check the set HAS both before re-aiming.
+- A doorway the text walks through gets a door: leaf, frame, hardware on
+  both faces, the casing on the wall. An empty opening reads as a set.
+- When a hero object hangs or sits near the camera's eye line, pull the
+  camera back across the room rather than under the object: from under
+  it the frame is the object against blank plaster; from across the room
+  it is the object in its place.
+- A much-played room gets the BUILD BIG check first: move the wall out and
+  furnish the new half from what such a shop keeps between its door and
+  its counter, before detailing what was already there.
+
+### 2026-11-27 · a forest is rows deep; a facade the text describes is built face by face (pass 476)
+
+**What happened.** The cedar tower's clearing: one ring of tall cedars let
+the low sun through between every trunk — bright slots round the frame
+that read as windows; the tower's seven alternating cedar/glass bands read
+as a parking garage although the text says cedar on stone below and
+smart-glass rendering the setting above; the top-floor close-up lost its
+top floor to the director's insert lift.
+
+**The rules.**
+- A forest edge needs DEPTH: two or three rows, young trees in the gaps
+  (their crowns start low), undergrowth blobs, and a treeline wall behind.
+  A single ring of mature conifers is a row of poles under a canopy.
+- Build a described building face by face from its sentence: what the
+  ground floor is made of, what each upper face shows, what the doors are
+  made of and how they hang. A "smart-glass face rendering its setting"
+  is drawn as the image on the glass with the seams over it.
+- See-through needs something to see: plants set back in a room under a
+  glass wall are invisible from the ground; set the leaf against the glass
+  where the text puts it.
+- Inserts are tilted ~7° (fov-dependent) by the director so the subject
+  sits above the text box: pitch a tall subject's marker up by that much,
+  and render it in game before calling it framed.
+
+### 2026-11-27 · a coast road must show its coast: check the eye line, not the plan (pass 475)
+
+**What happened.** "More detail on the backgrounds" on highway_101. The
+plan had a sea, a bluff and a headland; no frame showed any of it. The
+ground plane ran a kilometre out over the water, so the sea never drew;
+once cut back, the LEVEL bluff top still hid every metre of water from
+the truck's hood (1.15 m): a ray that clears a level edge 17 m off falls
+only 4 degrees, and the sea 23 m down is not reached for 300 m — by then
+the headland is in the way.
+
+**The rule.** For an exterior whose text names a view (the ocean on the
+seaward side), work out what the preset's eye actually sees: the near
+edge's depression angle against the far thing's. Fix it with the ground
+(the bluff top falls away past the rail; the headland stands farther off
+so a cove of water shows between), not by moving the camera off the
+text's position. Then D2-D6 in order: the road's history (patches,
+sealed cracks, reflectors, wheel paths), the verges to the rail, the
+infrastructure (poles, delineators, milepost), the big plain surfaces
+broken (the rock cut: ledges, drill lines, boulders, talus, trees on its
+top), and the canon objects told by the text (the chain hung loose on one
+side; the old road paved, aged, climbing, cedar both sides).
+
 ### 2026-11-16 · a driveway is finished where it meets the STREET, not the walk (pass 421)
 
 **What happened.** The user: "Curbs and driveways look broken or

@@ -85,6 +85,10 @@
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
       "gain": 1.0
     },
+    "school_field_lot": {
+      "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
+      "gain": 1.0
+    },
     "miller_back_porch": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.95
@@ -229,6 +233,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "miller_kitchen_ch11_plate": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "miller_kitchen_ch9": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -265,11 +273,19 @@
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.9
     },
+    "roberts_kitchen_ch20": {
+      "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
+      "gain": 0.9
+    },
     "hans_bakery_back_kitchen": {
       "bed": "assets/audio/bgm/vol7_bread_table.wav",
       "gain": 0.9
     },
     "hans_bakery_bowls": {
+      "bed": "assets/audio/bgm/vol7_bread_table.wav",
+      "gain": 0.9
+    },
+    "hans_bakery_bowls_crow": {
       "bed": "assets/audio/bgm/vol7_bread_table.wav",
       "gain": 0.9
     },
@@ -322,6 +338,10 @@
       "gain": 0.85
     },
     "sam_bedroom": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "sam_bedroom_ch9": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -409,6 +429,10 @@
       "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
       "gain": 0.88
     },
+    "lena_apartment_ch8_sweater": {
+      "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
+      "gain": 0.88
+    },
     "lena_apartment_letter": {
       "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
       "gain": 0.88
@@ -422,6 +446,10 @@
       "gain": 0.88
     },
     "lena_apartment_night_ch10": {
+      "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
+      "gain": 0.88
+    },
+    "lena_apartment_night_ch10_floor": {
       "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
       "gain": 0.88
     },
@@ -569,6 +597,10 @@
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.82
     },
+    "cosmic_comics_interior_morning": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.82
+    },
     "cosmic_comics_back_office": {
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.8
@@ -602,6 +634,10 @@
       "gain": 0.8
     },
     "new_auburn_courtroom": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.8
+    },
+    "new_auburn_courtroom_empty": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.8
     },
@@ -925,6 +961,10 @@
       "bed": "assets/audio/bgm/vol7_ambient.wav",
       "gain": 0.55
     },
+    "highway_101_south_dusk": {
+      "bed": "assets/audio/bgm/vol7_ambient.wav",
+      "gain": 0.55
+    },
     "highway_101_turn": {
       "bed": "assets/audio/bgm/vol7_ambient.wav",
       "gain": 0.5
@@ -969,6 +1009,10 @@
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.82
     },
+    "cabin_road_dusk": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.82
+    },
     "cabin_road_truck": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.82
@@ -978,6 +1022,10 @@
       "gain": 0.82
     },
     "cedar_tower_exterior": {
+      "bed": "assets/audio/bgm/vol7_ambient.wav",
+      "gain": 0.82
+    },
+    "cedar_tower_exterior_open": {
       "bed": "assets/audio/bgm/vol7_ambient.wav",
       "gain": 0.82
     },
@@ -1226,6 +1274,10 @@
       "gain": 0.82
     },
     "salty_tome_kitchenette": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.82
+    },
+    "salty_tome_kitchenette_monday": {
       "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
       "gain": 0.82
     },

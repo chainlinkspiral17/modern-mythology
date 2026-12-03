@@ -22,6 +22,14 @@ from .geometry import make_box as _make_box, make_cyl as _make_cyl
 # built while it is set 90 degrees counter-clockwise about that pivot, so
 # a run can go front-to-back (along Y) — supermarket aisles do (2026-10-07).
 _ROT = None
+# (2026-11-29) a FAR gondola: a section is one block with its band and the
+# items' seams, not one mesh per can — for the aisles a camera only sees
+# from across the store (Centro's twelve aisles doubled its primitives)
+_FAR = False
+_FAR_SHAPE = {"chips": (0.29, 0.16, 0.10), "candy": (0.15, 0.24, 0.16), "oil": (0.30, 0.10, 0.10), "jug": (0.30, 0.16, 0.16),
+              "tubes": (0.18, 0.08, 0.08), "jerky": (0.20, 0.12, 0.06), "cookies": (0.20, 0.14, 0.08), "nuts": (0.15, 0.10, 0.10),
+              "cereal": (0.30, 0.20, 0.07), "cans": (0.24, 0.08, 0.08), "bottles": (0.26, 0.08, 0.08), "jars": (0.15, 0.09, 0.09),
+              "pasta": (0.24, 0.12, 0.06)}
 # LEAN: front facings only — no second rows, no back stock (a 30 m store's
 # shelves are seen from the lane; the depth behind the front row costs
 # thousands of parts and is never in frame)
@@ -77,6 +85,14 @@ PLANS = {
               ("eggs", "butter", "eggs"), ("yogurt", "cheese", "yogurt")),
     "grocery": (("cans", "cans", "jars"), ("cans", "pasta", "cans"), ("cereal", "pasta", "cereal"),
                 ("cereal", "cereal", "pasta"), ("bottles", "jars", "bottles")),
+    # (2026-11-29) one aisle's own goods, for a store that names its aisles
+    # (Centro Foods: "Aisle Seven" canned vegetables, "cereal", "dry pasta",
+    # "canned soup") — bottom shelf first
+    "canned": (("cans", "cans"), ("cans", "cans", "cans"), ("cans", "jars", "cans"), ("cans", "cans"), ("cans", "cans", "jars")),
+    "pasta": (("pasta", "pasta"), ("pasta", "jars", "pasta"), ("pasta", "pasta"), ("jars", "pasta"), ("pasta", "pasta", "jars")),
+    "cereal": (("cereal", "cereal"), ("cereal", "cereal", "cereal"), ("cereal", "cereal"), ("cereal", "cereal"), ("cereal", "cereal")),
+    "sauces": (("jars", "bottles"), ("jars", "jars"), ("bottles", "jars", "bottles"), ("jars", "jars"), ("bottles", "bottles")),
+    "drinks": (("bottles", "bottles"), ("jug", "bottles"), ("bottles", "bottles", "jug"), ("bottles", "bottles"), ("bottles", "bottles")),
 }
 
 
@@ -89,6 +105,16 @@ def merch_section(tag, kind, x0, front_y, sgn, z0, k, width=0.48):
 
     def Y(d):                                   # d metres back from the front edge
         return front_y - sgn * d
+
+    if _FAR:
+        h, pitch, dep = _FAR_SHAPE.get(kind, (0.22, 0.12, 0.10))
+        d = max(dep, 0.12)
+        make_box(f"{tag}_Far", (x0 + width / 2.0, Y(d / 2.0 + 0.01), z0 + h / 2.0), (width, d, h), body)
+        make_box(f"{tag}_Far_Band", (x0 + width / 2.0, Y(0.008), z0 + h * 0.6), (width, 0.004, h * 0.22), band)
+        n = max(1, int(width / pitch))
+        for i in range(1, n):
+            make_box(f"{tag}_Far_Seam_{i}", (x0 + i * width / n, Y(0.007), z0 + h / 2.0), (0.008, 0.004, h), (0.10, 0.10, 0.12, 1.0))
+        return
 
     def fit(pitch):
         n = max(1, int((width + 0.001) / pitch))
@@ -266,12 +292,20 @@ def merch_section(tag, kind, x0, front_y, sgn, z0, k, width=0.48):
 
 def stock_gondola(prefix, anchor, *, length, levels, plan="convenience", sides=(-1, 1),
                   depth=0.70, seed=0, base_col=(0.22, 0.22, 0.24, 1.0), metal=STEEL,
-                  tag_col=(0.94, 0.94, 0.92, 1.0), end_panels=True, axis='X', lean=False):
+                  tag_col=(0.94, 0.94, 0.92, 1.0), end_panels=True, axis='X', lean=False, far=False):
     """A gondola run centred on anchor=(cx, cy, bz), `length` along `axis`
     (X: an E-W run faced north and south; Y: a N-S run faced east and
     west): a base, a spine, shelf plates at `levels` (z of each plate's
     centre) on each side in `sides`, stocked from PLANS[plan]."""
-    global _ROT, _LEAN
+    global _ROT, _LEAN, _FAR
+    if far and not _FAR:
+        _FAR = True
+        try:
+            return stock_gondola(prefix, anchor, length=length, levels=levels, plan=plan, sides=sides,
+                                 depth=depth, seed=seed, base_col=base_col, metal=metal, tag_col=tag_col,
+                                 end_panels=end_panels, axis=axis, lean=lean)
+        finally:
+            _FAR = False
     if lean and not _LEAN:
         _LEAN = True
         try:
@@ -293,12 +327,17 @@ def stock_gondola(prefix, anchor, *, length, levels, plan="convenience", sides=(
     top = max(levels) + 0.38
     make_box(f"{prefix}_Base", (cx, cy, bz + 0.10), (length, depth, 0.20), base_col)
     make_box(f"{prefix}_Shelving_Spine", (cx, cy, (bz + 0.20 + top) / 2.0), (length, 0.06, top - bz - 0.20), metal)
-    rows = PLANS.get(plan, PLANS["convenience"])
+    # `plan` is one plan for both faces, or a pair (the -1 face's, the +1 face's)
+    if isinstance(plan, (tuple, list)):
+        rows_by = {-1: PLANS.get(plan[0], PLANS["convenience"]), 1: PLANS.get(plan[1], PLANS["convenience"])}
+    else:
+        rows_by = {-1: PLANS.get(plan, PLANS["convenience"]), 1: PLANS.get(plan, PLANS["convenience"])}
     nsec = max(1, int(round(length / 0.50)))
     w = length / nsec
     for sh, z in enumerate(levels):
-        row = rows[min(sh, len(rows) - 1)]
         for sgn in sides:
+            rows = rows_by[1 if sgn > 0 else -1]
+            row = rows[min(sh, len(rows) - 1)]
             front = cy + sgn * half
             make_box(f"{prefix}_Shelf_{sh}_y{sgn:+d}", (cx, cy + sgn * (half + 0.03) / 2.0, z), (length, half - 0.03, 0.03), metal)
             make_box(f"{prefix}_PriceStrip_{sh}_y{sgn:+d}", (cx, front + sgn * 0.003, z), (length, 0.006, 0.04), tag_col)

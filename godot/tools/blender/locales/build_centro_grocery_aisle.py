@@ -37,7 +37,17 @@ the main duct, fluorescent strips hung on wires over the lanes).
 
 Lanes are 1.9 m between gondolas, 1.8 m in the action alley in front of
 the end caps, 2-4 m everywhere else; walkway_audit and case_access_audit
-are floors, not targets. Draft 7 targets: the reach-in coolers' contents
+are floors, not targets.
+
+DRAFT 7 (2026-11-29, pass 482): TWELVE AISLES — 48 m wide; Aisles 1-4 west
+and 10-12 east, each gondola stocked by the aisle it faces (Aisle Seven:
+canned vegetables one side, dry pasta the other; Aisle 4 cereal; Aisle 8
+canned soup); two-digit blades; the produce side 10.4 m west with two more
+islands and its own storefront run; the deli, bakery, frozen bank, service
+desk and office 7.8 m east; six checkout lanes; THE PRODUCE COOLER, a
+walk-in behind the produce side with Russell's thermometer inside its
+door (it had been on the dairy door).
+Draft 8 targets: the reach-in coolers' contents
 by the merchandise grammar (still blocks); price-check signs and shelf
 talkers; the manager's office window over the front; wear and D3 at the
 new scale; aisles 1-4 and 10-12 implied past the frame edges.
@@ -49,6 +59,7 @@ if _BT not in sys.path:
 from _props import palette as P
 from _props.geometry import (clear_scene, make_box, make_chamfer_box, make_cyl, make_lathe,
                              make_tube, make_rot_box, make_blob, export_glb)
+from _props.objects import make_smartphone
 from _props.structure import make_floor, make_wall, make_wall_with_openings, make_ceiling, make_frame_ring
 from _props.store_fixtures import make_counter, make_register, make_credit_card_terminal
 from _props.shelving import make_endcap
@@ -57,8 +68,17 @@ from _props.coolers_drinks import make_cooler_row
 from _props.decor import make_wall_clock, make_calendar
 from _props.merch import stock_gondola, merch_section
 
-X0, X1, Y0, Y1 = -15.0, 15.0, 0.0, 22.0       # wall centre lines
-XW, XE, YS, YN = -14.9, 14.9, 0.1, 21.9       # wall room faces
+# DRAFT 7 (2026-11-29, pass 482) — TWELVE AISLES. "she covers all twelve
+# aisles and the produce wet wall and the dairy case and the meat counter
+# ..." (ch10): the floor held Aisles 5-9 and called the rest "implied past
+# the frame edges". It is 48 m wide now: four gondolas west (Aisles 1-4),
+# three east (10-12); the produce side moved 10.4 m west, the deli, the
+# bakery, the frozen bank, the service desk and the office 7.8 m east.
+# Aisles 5-9 stand where they stood (Aisle Seven, its pallet, its frames).
+WEST_DX, EAST_DX = -10.4, 7.8
+X0, X1, Y0, Y1 = -15.0 + WEST_DX, 15.0 + EAST_DX, 0.0, 22.0       # wall centre lines
+XW, XE, YS, YN = X0 + 0.1, X1 - 0.1, 0.1, 21.9                    # wall room faces
+XC = (X0 + X1) / 2.0
 CEIL = 5.4
 STRIP_Z = 3.9                                 # the fluorescent strips hang here
 PAL_WALL = {"wall": (0.86, 0.86, 0.82, 1.0), "baseboard": (0.30, 0.30, 0.30, 1.0)}
@@ -68,52 +88,70 @@ STEEL = (0.62, 0.63, 0.64, 1.0)
 DARK = (0.20, 0.20, 0.22, 1.0)
 PAPER = (0.94, 0.93, 0.88, 1.0)
 
-GONDOLA_XS = (-3.40, -0.80, 1.80, 4.40, 7.00, 9.60)
+GONDOLA_XS = (-13.80, -11.20, -8.60, -6.00, -3.40, -0.80, 1.80, 4.40, 7.00, 9.60, 12.20, 14.80, 17.40)
 G_Y0, G_Y1 = 7.50, 16.50                      # front-to-back runs
 G_LEVELS = [0.34 + k * 0.40 for k in range(5)]
-LANE_XS = [(a + b) / 2.0 for a, b in zip(GONDOLA_XS, GONDOLA_XS[1:])]   # aisles 5..9
-AISLE_7_X = LANE_XS[2]
+LANE_XS = [(a + b) / 2.0 for a, b in zip(GONDOLA_XS, GONDOLA_XS[1:])]   # aisles 1..12
+AISLE_7_X = LANE_XS[6]
+FAR_GONDOLAS = (0, 1, 2, 10, 11, 12)          # pass 483: stocked as blocks (see build_aisles)
+# each gondola's two faces: (its EAST face — the aisle east of it, its WEST
+# face — the aisle west of it), by the text where it names them
+GONDOLA_PLANS = (("sauces", "chips"),        # g0: Aisle 1 (baking) | the produce lane
+                 ("chips", "sauces"),         # Aisle 2 snacks | Aisle 1
+                 ("candy", "chips"),          # Aisle 3 candy and cookies | 2
+                 ("cereal", "candy"),         # Aisle 4 CEREAL ("BT is in cereal") | 3
+                 ("grocery", "cereal"),       # Aisle 5 breakfast | 4
+                 ("pasta", "grocery"),        # Aisle 6 rice and pasta | 5
+                 ("canned", "pasta"),         # AISLE SEVEN canned vegetables ("stewed tomatoes") | 6
+                 ("canned", "pasta"),         # Aisle 8 canned soup | AISLE SEVEN dry pasta ("Russell is in dry pasta")
+                 ("sauces", "sauces"),        # Aisle 9 condiments | 8 sauces
+                 ("drinks", "grocery"),       # Aisle 10 drinks | 9
+                 ("auto", "drinks"),          # Aisle 11 household | 10
+                 ("auto", "auto"),            # Aisle 12 | 11
+                 ("chips", "auto"))           # the east lane | Aisle 12
 COOLER_WALL_Y = 21.40                         # the reach-in doors' face
-DAIRY_DOORS = [X0 + 2.0 + 0.66 + k * 1.32 for k in range(12)]
+DAIRY_DOORS = [-15.0 + 2.0 + 0.66 + k * 1.32 for k in range(12)]   # behind Aisles 2-7, where it stood
 PROPPED = 10                                  # the door with the milk crate
-CHECK_XS = (3.0, 5.4, 7.8, 10.2)
+CHECK_XS = (3.0, 5.4, 7.8, 10.2, 12.6, 15.0)        # draft 7: six lanes for twelve aisles
 CHECK_Y = 3.6
+PC_X = -21.4                                  # the produce walk-in's door in the north wall (draft 7)
 
 
 # ── the shell ──────────────────────────────────────────────────────
 def build_shell():
-    make_floor("Floor", (0.0, (Y0 + Y1) / 2.0, 0.0), size_x=X1 - X0 + 0.4, size_y=Y1 - Y0 + 0.4,
+    make_floor("Floor", (XC, (Y0 + Y1) / 2.0, 0.0), size_x=X1 - X0 + 0.4, size_y=Y1 - Y0 + 0.4,
                palette={"vinyl": COL_FLOOR, "seam": COL_SEAM})
     for j in range(1, int(Y1 - Y0)):
-        make_box(f"Floor_Tile_Seam_{j}", (0.0, Y0 + j, 0.0015), (X1 - X0, 0.015, 0.002), COL_SEAM)
+        make_box(f"Floor_Tile_Seam_{j}", (XC, Y0 + j, 0.0015), (X1 - X0, 0.015, 0.002), COL_SEAM)
     make_wall("Wall_W", (X0, (Y0 + Y1) / 2.0, 0), length=Y1 - Y0 + 0.4, height=CEIL, axis='Y',
               palette=PAL_WALL, baseboard_face_sign=+1)
     make_wall("Wall_E", (X1, (Y0 + Y1) / 2.0, 0), length=Y1 - Y0 + 0.4, height=CEIL, axis='Y',
               palette=PAL_WALL, baseboard_face_sign=-1)
-    make_wall_with_openings("Wall_N", (0.0, Y1, 0), length=X1 - X0 + 0.4, height=CEIL, axis='X', palette=PAL_WALL,
-                            baseboard_face_sign=-1, openings=[(5.0, 1.20, 1.80, 2.40)])
-    make_wall_with_openings("Wall_S", (0.0, Y0, 0), length=X1 - X0 + 0.4, height=CEIL, axis='X',
+    make_wall_with_openings("Wall_N", (XC, Y1, 0), length=X1 - X0 + 0.4, height=CEIL, axis='X', palette=PAL_WALL,
+                            baseboard_face_sign=-1, openings=[(PC_X, 1.10, 1.30, 2.20), (5.0, 1.20, 1.80, 2.40)])
+    make_wall_with_openings("Wall_S", (XC, Y0, 0), length=X1 - X0 + 0.4, height=CEIL, axis='X',
                             palette={"wall": (0.24, 0.50, 0.34, 1.0), "baseboard": DARK}, baseboard_face_sign=+1,
-                            openings=[(-8.5, 1.90, 9.0, 1.80), (0.0, 1.30, 2.60, 2.60), (8.0, 1.90, 6.0, 1.80)])
-    make_ceiling("Ceil", (0.0, (Y0 + Y1) / 2.0, CEIL), size_x=X1 - X0 + 0.4, size_y=Y1 - Y0 + 0.4, with_grid=False,
+                            openings=[(-20.0, 1.90, 8.0, 1.80), (-8.5, 1.90, 9.0, 1.80), (0.0, 1.30, 2.60, 2.60), (8.0, 1.90, 6.0, 1.80)])
+    make_ceiling("Ceil", (XC, (Y0 + Y1) / 2.0, CEIL), size_x=X1 - X0 + 0.4, size_y=Y1 - Y0 + 0.4, with_grid=False,
                  palette={"tile": (0.34, 0.35, 0.36, 1.0)})
     # the open structure: bar joists, the main duct, a sprinkler main
-    for k in range(13):
+    for k in range(int((X1 - X0 - 3.0) / 2.25) + 1):
         x = X0 + 1.5 + k * 2.25
         make_box(f"Ceiling_Joist_{k}", (x, (Y0 + Y1) / 2.0, CEIL - 0.20), (0.08, Y1 - Y0, 0.40), (0.28, 0.29, 0.30, 1.0))
-    make_cyl("Ceiling_Duct_Main", (0.0, 11.0, CEIL - 0.85), 0.38, X1 - X0 - 1.0, (0.62, 0.64, 0.66, 1.0), axis='X', segments=12)
-    for k, x in enumerate((-9.0, -1.0, 7.0)):
+    make_cyl("Ceiling_Duct_Main", (XC, 11.0, CEIL - 0.85), 0.38, X1 - X0 - 1.0, (0.62, 0.64, 0.66, 1.0), axis='X', segments=12)
+    for k, x in enumerate((-19.0, -9.0, -1.0, 7.0, 16.0)):
         make_cyl(f"Ceiling_Duct_Drop_{k}", (x, 11.0, CEIL - 0.335), 0.20, 0.67, (0.62, 0.64, 0.66, 1.0), segments=10)
-    make_cyl("Ceiling_Sprinkler_Main", (0.0, 6.0, CEIL - 0.45), 0.05, X1 - X0 - 1.0, (0.70, 0.18, 0.16, 1.0), axis='X', segments=6)
+    make_cyl("Ceiling_Sprinkler_Main", (XC, 6.0, CEIL - 0.45), 0.05, X1 - X0 - 1.0, (0.70, 0.18, 0.16, 1.0), axis='X', segments=6)
     # the storefront: glass in the two runs, mullions, the sliding doors
-    for nm, cx, w in (("W", -8.5, 9.0), ("E", 8.0, 6.0)):
+    for nm, cx, w in (("WW", -20.0, 8.0), ("W", -8.5, 9.0), ("E", 8.0, 6.0)):   # draft 7: a third run, the produce side's
         make_box(f"Storefront_{nm}_Glass", (cx, Y0, 1.90), (w, 0.012, 1.80), (0.70, 0.80, 0.84, 0.22))
         n = int(w / 1.5)
         for k in range(n + 1):
             make_box(f"Storefront_{nm}_Mullion_{k}", (cx - w / 2.0 + k * w / n, Y0, 1.90), (0.06, 0.12, 1.80), STEEL)
         for k, z in enumerate((1.0, 2.8)):
             make_box(f"Storefront_{nm}_Rail_{k}", (cx, Y0, z), (w, 0.12, 0.06), STEEL)
-        make_box(f"Storefront_{nm}_Decal", (cx - w / 4.0, Y0 + 0.012, 2.30), (1.40, 0.003, 0.50), (0.94, 0.86, 0.30, 1.0))
+        if nm != "WW":
+            make_box(f"Storefront_{nm}_Decal", (cx - w / 4.0, Y0 + 0.012, 2.30), (1.40, 0.003, 0.50), (0.94, 0.86, 0.30, 1.0))
     for sgn, nm in ((-1, "W"), (1, "E")):
         make_box(f"Entrance_Door_{nm}", (sgn * 0.95, Y0 - 0.06, 1.25), (1.0, 0.04, 2.40), (0.70, 0.80, 0.84, 0.30))
         make_box(f"Entrance_Door_{nm}_Frame", (sgn * 0.95, Y0 - 0.06, 2.47), (1.0, 0.06, 0.06), STEEL)
@@ -177,12 +215,13 @@ def build_front():
     make_chamfer_box("Register_Cubby", (cx + 0.63, CHECK_Y + 0.30, 0.45), (0.36, 1.20, 0.90), (0.46, 0.42, 0.36, 1.0))
     make_chamfer_box("Register_Cubby_Backpack", (cx + 0.63, CHECK_Y + 0.10, 1.11), (0.30, 0.32, 0.42), (0.30, 0.36, 0.30, 1.0))
     # the customer service desk, east wall front
-    make_counter("Service_Desk", (13.30, 2.70, 0.0), length=3.20, depth=0.80, height=1.05,
+    sdx = XE - 1.6          # draft 7: the east wall moved 7.8 m east
+    make_counter("Service_Desk", (sdx, 2.70, 0.0), length=3.20, depth=0.80, height=1.05,
                  palette={"formica": COL_ACCENT, "top": (0.24, 0.26, 0.28, 1.0), "kick": DARK})
-    make_box("Service_Desk_Sign", (13.30, 3.75, 3.30), (0.06, 2.40, 0.50), (0.94, 0.94, 0.90, 1.0))
+    make_box("Service_Desk_Sign", (sdx, 3.75, 3.30), (0.06, 2.40, 0.50), (0.94, 0.94, 0.90, 1.0))
     for e in (-1, 1):
-        make_cyl(f"Service_Desk_Sign_Wire_{e:+d}", (13.30, 3.75 + e * 1.0, (3.55 + CEIL) / 2.0), 0.006, CEIL - 3.55, STEEL, segments=4)
-    make_box("Service_Desk_Sign_Letters", (13.26, 3.75, 3.30), (0.01, 1.80, 0.22), COL_ACCENT)
+        make_cyl(f"Service_Desk_Sign_Wire_{e:+d}", (sdx, 3.75 + e * 1.0, (3.55 + CEIL) / 2.0), 0.006, CEIL - 3.55, STEEL, segments=4)
+    make_box("Service_Desk_Sign_Letters", (sdx - 0.04, 3.75, 3.30), (0.01, 1.80, 0.22), COL_ACCENT)
     # the cart corral just inside the entrance, west
     for k in range(5):
         _cart(f"Cart_Corral_{k}", -3.40 + k * 0.20, 1.40)
@@ -248,9 +287,11 @@ def build_produce():
     make_box("Wet_Wall_Canopy", (wx0 + 0.45, 6.75, 2.75), (0.90, 9.5, 0.10), COL_ACCENT)
     make_box("Wet_Wall_Canopy_Lamp", (wx0 + 0.70, 6.75, 2.695), (0.10, 9.2, 0.02), (0.98, 0.96, 0.86, 1.0))
     # three islands, the hanging scale over the first
-    for k, (cx, cy) in enumerate(((-11.0, 4.5), (-11.0, 8.6), (-7.6, 6.5))):
+    # draft 7: the produce side 10.4 m west; two more islands across the
+    # front of Aisles 1-3 (the produce floor runs to the entrance)
+    for k, (cx, cy) in enumerate(((-21.4, 4.5), (-21.4, 8.6), (-18.0, 6.5), (-14.0, 4.0), (-10.6, 4.0))):
         _produce_island(f"Produce_Island_{k}", cx, cy, k * 3)
-    sx, sy = -10.2, 4.5
+    sx, sy = -20.6, 4.5
     make_lathe("Produce_Scale_Body", (sx, sy, 1.47), [(0.12, 0.0), (0.13, 0.02), (0.13, 0.14), (0.10, 0.16), (0.0, 0.16)], STEEL, segments=12)
     make_cyl("Produce_Scale_Dial", (sx, sy - 0.132, 1.55), 0.09, 0.006, (0.92, 0.92, 0.88, 1.0), axis='Y', segments=14)
     make_tube("Produce_Scale_Rod", [(sx, sy, 1.63), (sx, sy, CEIL)], 0.008, STEEL, segments=5)
@@ -262,14 +303,14 @@ def build_produce():
                   0.003, STEEL, segments=4)
     # bins of onions and potatoes under the storefront glass
     for k in range(4):
-        bx = -13.2 + k * 1.02      # one row of bins, butted
+        bx = -23.6 + k * 1.02      # one row of bins, butted, under the produce side's glass
         make_box(f"Produce_Bin_{k}", (bx, 0.46, 0.35), (1.0, 0.70, 0.70), (0.52, 0.38, 0.24, 1.0))
         make_blob(f"Produce_Bin_{k}_Pile", (bx, 0.46, 0.72), 0.36, ((0.80, 0.62, 0.40, 1.0), (0.62, 0.46, 0.30, 1.0))[k % 2],
                   noise=0.15, seed=k, squash=0.45)
     # the wet-floor cone at the wet wall's misted edge
-    make_chamfer_box("Cone_Base", (-12.9, 10.4, 0.02), (0.30, 0.30, 0.04), (0.96, 0.72, 0.20, 1.0), chamfer=0.01)
-    make_lathe("Cone_Body", (-12.9, 10.4, 0.04), [(0.13, 0.0), (0.12, 0.05), (0.03, 0.62), (0.0, 0.64)], (0.96, 0.72, 0.20, 1.0), segments=12)
-    make_box("Cone_Sign", (-12.9, 10.322, 0.36), (0.12, 0.002, 0.10), (0.16, 0.16, 0.18, 1.0))
+    make_chamfer_box("Cone_Base", (-23.3, 10.4, 0.02), (0.30, 0.30, 0.04), (0.96, 0.72, 0.20, 1.0), chamfer=0.01)
+    make_lathe("Cone_Body", (-23.3, 10.4, 0.04), [(0.13, 0.0), (0.12, 0.05), (0.03, 0.62), (0.0, 0.64)], (0.96, 0.72, 0.20, 1.0), segments=12)
+    make_box("Cone_Sign", (-23.3, 10.322, 0.36), (0.12, 0.002, 0.10), (0.16, 0.16, 0.18, 1.0))
 
 
 # ── the aisles ─────────────────────────────────────────────────────
@@ -285,10 +326,13 @@ def _digit(prefix, x, y, z, n, h=0.30, col=(0.96, 0.96, 0.92, 1.0)):
 
 
 def build_aisles():
-    plans = ("grocery", "grocery", "grocery", "grocery", "grocery", "grocery")
     for k, gx in enumerate(GONDOLA_XS):
+        # the gondola's -1 face is its EAST face (the run is turned onto Y)
+        # (pass 483) the outer six — Aisles 1-3 and 11-12, seen only across
+        # the store — stocked as blocks: the widened floor had doubled the
+        # primitives (1.2 M in its worst view, a 31 s load)
         stock_gondola(f"Aisle_{k}", (gx, (G_Y0 + G_Y1) / 2.0, 0.0), length=G_Y1 - G_Y0, levels=G_LEVELS,
-                      plan=plans[k], seed=k * 5, axis='Y', base_col=DARK, metal=STEEL, tag_col=PAPER, lean=True)
+                      plan=GONDOLA_PLANS[k], far=k in FAR_GONDOLAS, seed=k * 5, axis='Y', base_col=DARK, metal=STEEL, tag_col=PAPER, lean=True)
         # the end cap on the south end, faced to the action alley
         make_endcap(f"EndCap_{k}", (gx, G_Y0 - 0.42, 0.0), palette={"header": COL_ACCENT})
         # SHELF TALKERS (2026-10-07): the flags that stick out of the price
@@ -306,24 +350,36 @@ def build_aisles():
                 make_box(f"Talker_{k}_{s_:+d}_{j}_Band", (fx + s_ * 0.06, ty, lvl - 0.0125), (0.12, 0.004, 0.025), band)
     # a blade over every lane's mouth: the aisle number, a category strip
     for k, lx in enumerate(LANE_XS):
-        n = 5 + k
+        n = 1 + k
         y = G_Y0 + 0.30
         make_box(f"Aisle_Blade_{n}", (lx, y, 3.30), (1.30, 0.05, 0.90), COL_ACCENT)
         for e in (-1, 1):
             make_cyl(f"Aisle_Blade_{n}_Wire_{e:+d}", (lx + e * 0.55, y, (3.75 + CEIL) / 2.0), 0.006, CEIL - 3.75, STEEL, segments=4)
-        _digit(f"Aisle_Blade_{n}_Digit_S", lx - (0.12 if n >= 10 else 0.0), y - 0.027, 3.48, n % 10)
-        _digit(f"Aisle_Blade_{n}_Digit_N", lx, y + 0.027, 3.48, n % 10)
+        # two digits for 10-12: the tens on the reading side's left
+        if n >= 10:
+            _digit(f"Aisle_Blade_{n}_Digit_S", lx + 0.11, y - 0.027, 3.48, n % 10)
+            _digit(f"Aisle_Blade_{n}_Digit_S_Tens", lx - 0.11, y - 0.027, 3.48, n // 10)
+            _digit(f"Aisle_Blade_{n}_Digit_N", lx - 0.11, y + 0.027, 3.48, n % 10)
+            _digit(f"Aisle_Blade_{n}_Digit_N_Tens", lx + 0.11, y + 0.027, 3.48, n // 10)
+        else:
+            _digit(f"Aisle_Blade_{n}_Digit_S", lx, y - 0.027, 3.48, n % 10)
+            _digit(f"Aisle_Blade_{n}_Digit_N", lx, y + 0.027, 3.48, n % 10)
         for r in range(3):
             make_box(f"Aisle_Blade_{n}_Category_{r}", (lx, y - 0.027, 3.15 - r * 0.14), (1.10, 0.004, 0.08), PAPER)
     # the fluorescent strips over the lanes, hung on wires
-    for k, lx in enumerate(LANE_XS + [GONDOLA_XS[0] - 1.3, GONDOLA_XS[-1] + 1.3]):
-        make_box(f"Fluor_Strip_{k}", (lx, (G_Y0 + G_Y1) / 2.0, STRIP_Z), (0.16, G_Y1 - G_Y0 - 0.4, 0.08), (0.94, 0.94, 0.90, 1.0))
-        make_box(f"Fluor_Strip_{k}_Lens", (lx, (G_Y0 + G_Y1) / 2.0, STRIP_Z - 0.045), (0.12, G_Y1 - G_Y0 - 0.5, 0.01), (0.99, 0.98, 0.92, 1.0))
+    # (draft 7) named by the aisle they hang over ("The fluorescent over
+    # Aisle Seven hums") — Fluorescent_Strip_A7 is Aisle Seven's
+    strips = [(f"A{1 + k}", lx) for k, lx in enumerate(LANE_XS)] + [("W", GONDOLA_XS[0] - 1.3), ("E", GONDOLA_XS[-1] + 1.3)]
+    for tag, lx in strips:
+        make_box(f"Fluorescent_Strip_{tag}", (lx, (G_Y0 + G_Y1) / 2.0, STRIP_Z), (0.16, G_Y1 - G_Y0 - 0.4, 0.08), (0.94, 0.94, 0.90, 1.0))
+        make_box(f"Fluorescent_Strip_{tag}_Lens", (lx, (G_Y0 + G_Y1) / 2.0, STRIP_Z - 0.045), (0.12, G_Y1 - G_Y0 - 0.5, 0.01), (0.99, 0.98, 0.92, 1.0))
         for e in (-1, 1):
-            make_cyl(f"Fluor_Strip_{k}_Wire_{e:+d}", (lx, (G_Y0 + G_Y1) / 2.0 + e * 3.8, (STRIP_Z + 0.04 + CEIL) / 2.0), 0.005,
+            make_cyl(f"Fluorescent_Strip_{tag}_Wire_{e:+d}", (lx, (G_Y0 + G_Y1) / 2.0 + e * 3.8, (STRIP_Z + 0.04 + CEIL) / 2.0), 0.005,
                      CEIL - STRIP_Z - 0.04, STEEL, segments=4)
-    for k, (x, y, ln) in enumerate(((-8.0, 3.2, 10.0), (6.6, 5.4, 9.0), (-6.0, 19.0, 14.0), (8.5, 18.6, 10.0), (-11.0, 13.5, 6.0),
-                                    (3.4, 3.0, 6.0))):   # over lanes 1–2 (2026-10-25: the five's insert sat in a dark pocket)
+    for k, (x, y, ln) in enumerate(((-8.0, 3.2, 10.0), (6.6, 5.4, 9.0), (-6.0, 19.0, 14.0), (8.5, 18.6, 10.0), (-21.4, 13.5, 6.0),
+                                    (3.4, 3.0, 6.0),     # over lanes 1–2 (2026-10-25: the five's insert sat in a dark pocket)
+                                    # draft 7: the widened store's west produce, the east front, the deli side, the back west
+                                    (-19.0, 3.2, 10.0), (15.0, 5.4, 6.0), (20.6, 12.0, 3.0), (-19.0, 19.0, 10.0))):
         make_box(f"Fluor_Run_{k}", (x, y, STRIP_Z), (ln, 0.16, 0.08), (0.94, 0.94, 0.90, 1.0))
         make_box(f"Fluor_Run_{k}_Lens", (x, y, STRIP_Z - 0.045), (ln - 0.1, 0.12, 0.01), (0.99, 0.98, 0.92, 1.0))
         for e in (-1, 1):
@@ -331,28 +387,45 @@ def build_aisles():
                      CEIL - STRIP_Z - 0.04, STEEL, segments=4)
     # THE PALLET in Aisle Seven, against the west gondola's face, the hand
     # truck parked behind it; the dented can leaking under 4F
-    gx_w = GONDOLA_XS[2] + 0.35                  # Aisle Seven's west shelf face
+    gx_w = GONDOLA_XS[6] + 0.35                  # Aisle Seven's west shelf face
     plx, ply = gx_w + 0.52, 11.60
-    make_box("Pallet", (plx, ply, 0.08), (1.00, 1.20, 0.16), (0.62, 0.48, 0.30, 1.0))
-    make_chamfer_box("Pallet_Load", (plx, ply, 0.46), (0.90, 1.05, 0.60), (0.68, 0.56, 0.38, 1.0))
-    for k in range(3):
-        make_box(f"Pallet_Load_Case_Label_{k}", (plx - 0.451, ply - 0.35 + k * 0.35, 0.50), (0.003, 0.20, 0.12), (0.80, 0.20, 0.16, 1.0))
+    # (pass 455) it was one slab under one crate: nine "insert pallet" lines
+    # framed a big box. A slatted pallet (_props.objects.make_pallet) and a
+    # LOAD of cases — two tiers of six, taped and labelled, the top tier
+    # "packed ... wrong" (ch10 n5): shifted off the lower one, "the centers
+    # o[ff]" (ch16), one case turned. The clipboard stays on top (z 0.76).
+    from _props.objects import make_pallet
+    deck = make_pallet("Pallet", plx, ply, 0.0)
+    kraft, kraft_dk, tape = (0.70, 0.57, 0.38, 1.0), (0.62, 0.49, 0.32, 1.0), (0.84, 0.78, 0.62, 1.0)
+    ch = 0.300
+    for tier, (ox, oy) in enumerate(((0.0, 0.0), (0.045, -0.06))):
+        for cx_i in range(2):
+            for cy_i in range(3):
+                nm = f"Pallet_Load_Case_{tier}_{cx_i}_{cy_i}"
+                bx = plx + ox - 0.225 + cx_i * 0.45
+                by = ply + oy - 0.35 + cy_i * 0.35
+                bz = deck + tier * (ch + 0.004) + ch / 2.0
+                col = kraft if (tier + cx_i + cy_i) % 2 == 0 else kraft_dk
+                make_box(nm, (bx, by, bz), (0.44, 0.34, ch), col)
+                make_box(nm + "_Tape", (bx, by, bz + ch / 2.0 + 0.0015), (0.44, 0.05, 0.003), tape)
+                if cx_i == 0:      # the aisle-side face: the red case label
+                    make_box(nm + "_Label", (bx - 0.2215, by, bz + 0.02), (0.003, 0.20, 0.12), (0.80, 0.20, 0.16, 1.0))
     hx, hy = gx_w + 0.40, ply - 1.10
     make_rot_box("HandTruck_Frame", (hx, hy, 0.60), (0.40, 0.08, 1.20), (0.62, 0.28, 0.24, 1.0), roll=0.0)
     make_box("HandTruck_Toe", (hx, hy + 0.04, 0.04), (0.44, 0.30, 0.03), STEEL)
     for wi3, wx3 in enumerate((hx - 0.22, hx + 0.22)):
         make_lathe(f"HandTruck_Wheel_{wi3}", (wx3, hy - 0.05, 0.0), [(0.0, 0.0), (0.12, 0.0), (0.12, 0.05), (0.0, 0.05)],
                    P.METAL_BLACK, segments=10)
-    top = 0.76
+    top = 0.755     # the top tier's tape (pass 455: the load is cases now)
     make_box("Manager_Clipboard", (plx, ply - 0.15, top + 0.006), (0.240, 0.320, 0.012), (0.55, 0.42, 0.28, 1.0))
     make_box("Clipboard_Sheet", (plx, ply - 0.14, top + 0.0135), (0.210, 0.280, 0.002), (0.94, 0.93, 0.88, 1.0))
     make_box("Clipboard_Clip", (plx, ply - 0.295, top + 0.022), (0.060, 0.030, 0.020), STEEL)
     make_cyl("Manager_Pen", (plx + 0.06, ply - 0.08, top + 0.0195), 0.005, 0.130, (0.24, 0.28, 0.52, 1.0), axis='Y', segments=6)
-    make_box("Aisle_Phone", (plx + 0.25, ply + 0.20, top + 0.0055), (0.070, 0.140, 0.011), (0.13, 0.13, 0.15, 1.0))
-    make_box("Chain_Scanner", (plx - 0.20, ply + 0.30, top + 0.0225), (0.060, 0.150, 0.045), (0.22, 0.22, 0.25, 1.0))
-    make_box("Scanner_Window", (plx - 0.20, ply + 0.2214, top + 0.0225), (0.036, 0.006, 0.020), (0.70, 0.24, 0.20, 1.0))
-    make_cyl("Dented_Can", (GONDOLA_XS[3] - 0.55, 9.40, 0.055), 0.05, 0.11, (0.84, 0.80, 0.70, 1.0), axis='X', segments=10)
-    make_cyl("Can_Puddle", (GONDOLA_XS[3] - 0.62, 9.38, 0.006), 0.09, 0.005, (0.72, 0.68, 0.56, 1.0), segments=10)
+    make_smartphone("Aisle_Phone", plx + 0.25, ply + 0.20, (top + 0.0055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    from _props.objects import make_scanner_gun
+    make_scanner_gun("Chain_Scanner", plx - 0.20, ply + 0.30, top, yaw=3.14159)   # (pass 456) a scanner gun: it was a black block
+    make_cyl("Dented_Can", (GONDOLA_XS[7] - 0.55, 9.40, 0.055), 0.05, 0.11, (0.84, 0.80, 0.70, 1.0), axis='X', segments=10)
+    make_cyl("Can_Puddle", (GONDOLA_XS[7] - 0.62, 9.38, 0.006), 0.09, 0.005, (0.72, 0.68, 0.56, 1.0), segments=10)
     make_box("Wear_Lane_Seven", (AISLE_7_X, (G_Y0 + G_Y1) / 2.0, 0.0018), (0.70, G_Y1 - G_Y0, 0.002), (0.72, 0.71, 0.66, 1.0))
 
 
@@ -413,8 +486,9 @@ def build_back():
     make_box("Cooler_Door_Handle", (hx + 1.05 * 0.7071 - 0.03, hy - 1.05 * 0.7071 - 0.03, 1.25), (0.03, 0.03, 0.30), STEEL)
     make_box("Cooler_Door_Milk_Crate_Prop", (hx + 1.20 * 0.7071 + 0.10, hy - 1.20 * 0.7071 - 0.08, 0.14), (0.32, 0.32, 0.28),
              (0.30, 0.44, 0.62, 1.0))
-    make_box("Cooler_Thermometer", (lx + 0.04, ly + 0.04, 1.70), (0.05, 0.05, 0.14), (0.90, 0.89, 0.86, 1.0))
-    make_box("Cooler_Thermometer_Needle", (lx + 0.07, ly + 0.07, 1.68), (0.01, 0.01, 0.03), (0.80, 0.22, 0.18, 1.0))
+    # (draft 7) Russell's thermometer is the PRODUCE cooler's ("The temperature
+    # in the produce cooler is thirty-six degrees ... the thermometer Russell
+    # mounted inside the cooler door", ch18): build_produce_cooler_2026_11
     make_lathe("Floor_Drain", (dx - 0.3, COOLER_WALL_Y - 1.20, 0.0), [(0.0, 0.0), (0.08, 0.0), (0.09, 0.006), (0.0, 0.008)],
                (0.36, 0.36, 0.38, 1.0), segments=12)
     # RECEIVING: the double flap doors, the sign, the bale beside them
@@ -427,6 +501,27 @@ def build_back():
     make_chamfer_box("Card_Bale", (3.30, YN - 0.34, 0.70), (0.90, 0.64, 1.40), (0.44, 0.48, 0.52, 1.0))
     make_box("Card_Bale_Lid", (3.30, YN - 0.34, 1.42), (0.86, 0.60, 0.05), STEEL)
     make_box("Card_Bale_Stack", (3.30, YN - 0.36, 0.90), (0.70, 0.50, 0.30), (0.66, 0.54, 0.36, 1.0))
+    # (pass 467) "the cardboard bale at receiving": the baler was a plain
+    # grey block (a wall in the close-up) with its cardboard hidden inside
+    # it. Its chute, its door and handle, the control box, a warning label —
+    # and THE BALE, strapped, on the floor beside it.
+    by_ = YN - 0.34 - 0.32
+    make_box("Card_Bale_Chute", (3.30, by_ - 0.006, 1.14), (0.70, 0.012, 0.26), (0.10, 0.10, 0.11, 1.0))
+    make_box("Card_Bale_Chute_Cardboard", (3.30, by_ - 0.014, 1.08), (0.56, 0.010, 0.12), (0.70, 0.56, 0.36, 1.0))
+    make_box("Card_Bale_Door", (3.30, by_ - 0.006, 0.50), (0.76, 0.012, 0.72), STEEL)
+    make_box("Card_Bale_Door_Handle", (3.30, by_ - 0.024, 0.78), (0.32, 0.024, 0.034), (0.12, 0.12, 0.13, 1.0))
+    make_box("Card_Bale_Control", (3.62, by_ - 0.020, 1.32), (0.13, 0.040, 0.10), (0.88, 0.74, 0.20, 1.0))
+    make_box("Card_Bale_Control_Go", (3.59, by_ - 0.044, 1.32), (0.030, 0.010, 0.030), (0.20, 0.70, 0.30, 1.0))
+    make_box("Card_Bale_Control_Stop", (3.65, by_ - 0.044, 1.32), (0.030, 0.010, 0.030), (0.84, 0.18, 0.16, 1.0))
+    make_box("Card_Bale_Label", (2.98, by_ - 0.006, 1.32), (0.16, 0.012, 0.10), (0.94, 0.80, 0.16, 1.0))
+    card = (0.66, 0.52, 0.32, 1.0)
+    bx_, bby = 3.30, YN - 1.40      # on the floor in front of the baler door, where it drops (the dairy case stands to the west)
+    make_box("Card_Bale_Bundle", (bx_, bby, 0.39), (0.80, 0.60, 0.76), card)
+    for k in range(7):
+        make_box(f"Card_Bale_Bundle_Layer_{k}", (bx_, bby - 0.305, 0.08 + k * 0.105), (0.80, 0.010, 0.012), (0.44, 0.34, 0.22, 1.0))
+    for k, ox in enumerate((-0.22, 0.22)):
+        make_box(f"Card_Bale_Bundle_Strap_{k}", (bx_ + ox, bby - 0.312, 0.39), (0.030, 0.010, 0.76), (0.14, 0.14, 0.15, 1.0))
+        make_box(f"Card_Bale_Bundle_Strap_Top_{k}", (bx_ + ox, bby, 0.775), (0.030, 0.60, 0.010), (0.14, 0.14, 0.15, 1.0))
     # THE MEAT COUNTER: the service case along the north wall's east run
     mx0, mx1, my = 6.6, 13.2, 20.00
     make_chamfer_box("Meat_Case_Body", ((mx0 + mx1) / 2.0, my, 0.55), (mx1 - mx0, 1.10, 1.10), (0.86, 0.86, 0.84, 1.0))
@@ -453,7 +548,7 @@ def build_back():
 # ── the east side: deli, bakery, frozen ───────────────────────────
 def build_east():
     # THE DELI: a service case faced west, the slicer counter behind it
-    dx, dy0, dy1 = 12.95, 7.6, 11.6
+    dx, dy0, dy1 = XE - 1.95, 7.6, 11.6       # draft 7: the east wall moved 7.8 m east
     make_chamfer_box("Deli_Case_Body", (dx, (dy0 + dy1) / 2.0, 0.55), (0.95, dy1 - dy0, 1.10), (0.86, 0.86, 0.84, 1.0))
     make_box("Deli_Case_Glass", (dx - 0.45, (dy0 + dy1) / 2.0, 1.30), (0.04, dy1 - dy0 - 0.1, 0.50), (0.55, 0.62, 0.66, 0.4))
     for k in range(8):
@@ -467,10 +562,10 @@ def build_east():
     make_box("Deli_Sign_Letters", (XE - 0.065, (dy0 + dy1) / 2.0, 3.20), (0.01, 2.0, 0.30), PAPER)
     # the bakery: a pastry case, the bread racks and the coffee pots
     by0, by1 = 12.6, 15.0
-    top_z = make_counter("Bakery_Counter", (13.0, (by0 + by1) / 2.0, 0.0), length=by1 - by0, depth=0.90, height=0.95,
+    top_z = make_counter("Bakery_Counter", (XE - 1.9, (by0 + by1) / 2.0, 0.0), length=by1 - by0, depth=0.90, height=0.95,
                          palette={"formica": (0.74, 0.62, 0.42, 1.0), "top": (0.32, 0.22, 0.14, 1.0), "kick": (0.32, 0.22, 0.14, 1.0)})
-    make_donut_display("Bakery_Donuts", (12.95, by0 + 0.80, top_z), tiers=3)
-    make_coffee_pots("Bakery_Coffee", (12.95, by1 - 0.70, top_z), pots=3)
+    make_donut_display("Bakery_Donuts", (XE - 1.95, by0 + 0.80, top_z), tiers=3)
+    make_coffee_pots("Bakery_Coffee", (XE - 1.95, by1 - 0.70, top_z), pots=3)
     make_box("Bakery_Sign", (XE - 0.03, (by0 + by1) / 2.0, 3.20), (0.06, 2.6, 0.60), (0.86, 0.62, 0.30, 1.0))
     # THE FROZEN BANK: glass doors along the east wall's north run, faced west
     fy0, fy1 = 16.0, 19.0
@@ -488,10 +583,10 @@ def build_east():
     stock_gondola("Bread_Rack", (XW + 0.36, 16.5, 0.0), length=7.0, levels=G_LEVELS[:4], plan="bread", sides=(-1,),
                   axis='Y', seed=2, base_col=DARK, metal=STEEL, tag_col=PAPER, end_panels=True, lean=True)
     make_box("Bread_Sign", (XW + 0.03, 16.5, 3.20), (0.06, 3.0, 0.60), (0.80, 0.56, 0.30, 1.0))
-    make_box("Produce_Sign", (-10.0, 6.5, 3.40), (4.0, 0.06, 0.70), COL_ACCENT)
+    make_box("Produce_Sign", (-20.4, 6.5, 3.40), (4.0, 0.06, 0.70), COL_ACCENT)
     for e in (-1, 1):
-        make_cyl(f"Produce_Sign_Wire_{e:+d}", (-10.0 + e * 1.8, 6.5, (3.75 + CEIL) / 2.0), 0.006, CEIL - 3.75, STEEL, segments=4)
-    make_box("Produce_Sign_Letters", (-10.0, 6.465, 3.40), (2.6, 0.01, 0.34), PAPER)
+        make_cyl(f"Produce_Sign_Wire_{e:+d}", (-20.4 + e * 1.8, 6.5, (3.75 + CEIL) / 2.0), 0.006, CEIL - 3.75, STEEL, segments=4)
+    make_box("Produce_Sign_Letters", (-20.4, 6.465, 3.40), (2.6, 0.01, 0.34), PAPER)
     # the staff calendar on the east wall's face, faced into the store (-X)
     make_box("Calendar_Body", (XE - 0.003, 5.4, 1.70), (0.005, 0.40, 0.50), (0.78, 0.62, 0.46, 1.0))
     make_box("Calendar_Grid", (XE - 0.006, 5.4, 1.55), (0.001, 0.34, 0.20), PAPER)
@@ -501,26 +596,26 @@ def build_east():
 def build_lot():
     from _props.detail import make_far_bands
     from _props.vehicles import make_car
-    make_box("Lot_Asphalt", (0.0, -9.0, -0.06), (60.0, 17.0, 0.10), (0.26, 0.26, 0.27, 1.0))
-    make_box("Lot_Walk", (0.0, -1.2, -0.03), (40.0, 2.2, 0.06), (0.62, 0.60, 0.56, 1.0))
-    make_box("Lot_Curb", (0.0, -2.35, -0.05), (40.0, 0.12, 0.14), (0.55, 0.53, 0.50, 1.0))
-    for si in range(14):
-        make_box(f"Lot_Stripe_{si}", (-17.0 + si * 2.7, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
+    make_box("Lot_Asphalt", (XC, -9.0, -0.06), (80.0, 17.0, 0.10), (0.26, 0.26, 0.27, 1.0))
+    make_box("Lot_Walk", (XC, -1.2, -0.03), (X1 - X0 + 4.0, 2.2, 0.06), (0.62, 0.60, 0.56, 1.0))
+    make_box("Lot_Curb", (XC, -2.35, -0.05), (X1 - X0 + 4.0, 0.12, 0.14), (0.55, 0.53, 0.50, 1.0))
+    for si in range(20):
+        make_box(f"Lot_Stripe_{si}", (-27.0 + si * 2.7, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
     make_car("Lot_Car", -6.4, -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01)
     make_car("Lot_Car_2", 9.8, -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01)
     for ci, cx2 in enumerate((4.2, 6.4)):
         make_tube(f"Corral_Rail_{ci}", [(cx2, -4.0, 0.02), (cx2, -4.0, 0.95), (cx2, -7.0, 0.95), (cx2, -7.0, 0.02)], 0.02, STEEL, segments=6)
     make_box("Corral_Sign", (5.3, -7.05, 1.12), (2.24, 0.04, 0.30), COL_ACCENT)
-    for k, lx in enumerate((-12.0, 12.0)):
+    for k, lx in enumerate((-18.0, 14.0)):
         make_lathe(f"Lot_Lamp_Post_{k}", (lx, -9.0, 0.0), [(0.16, 0.0), (0.10, 0.10), (0.07, 7.8), (0.08, 8.0), (0.0, 8.0)],
                    (0.30, 0.30, 0.32, 1.0), segments=8)
         make_box(f"Lot_Lamp_Head_{k}", (lx, -9.0, 8.05), (0.70, 0.30, 0.16), (0.30, 0.30, 0.32, 1.0))
-    make_far_bands("Far", (0.46, 0.44, 0.42, 1.0), [(22.0, 34.0, 5.0, 0.85), (32.0, 40.0, 7.0, 0.7)], sides="S", cy=0.0, profile="roofline")
+    make_far_bands("Far", (0.46, 0.44, 0.42, 1.0), [(22.0, 46.0, 5.0, 0.85), (32.0, 52.0, 7.0, 0.7)], sides="S", cy=0.0, profile="roofline")
 
 
 # ── the manager's office over the front (2026-10-07) ─────────────
-OF_X0, OF_Y1, OF_Z = 11.4, 2.30, 3.00        # office west edge, front face, floor top
-HATCH_X1, HATCH_Y1 = 13.9, 1.00              # the stair's hole in the slab
+OF_X0, OF_Y1, OF_Z = XE - 3.5, 2.30, 3.00    # office west edge, front face, floor top (draft 7: relative to the moved east wall)
+HATCH_X1, HATCH_Y1 = XE - 1.0, 1.00          # the stair's hole in the slab
 
 
 def build_office():
@@ -556,7 +651,7 @@ def build_office():
         make_box(f"Office_Blind_Cord_{e:+d}", ((wx0 + wx1) / 2.0 + e * 0.9, wy - 0.09, wz1 - 0.36), (0.006, 0.006, 0.50), (0.92, 0.92, 0.88, 1.0))
     # inside: the desk, its chair, the monitor, the lamp, a file cabinet,
     # the corkboard of schedules on the back wall
-    dx, dy = 13.2, 0.95
+    dx, dy = XE - 1.7, 0.95
     make_box("Office_Desk", (dx, dy, OF_Z + 0.375), (1.60, 0.70, 0.75), (0.46, 0.36, 0.26, 1.0))
     make_box("Office_Monitor", (dx - 0.30, dy - 0.15, OF_Z + 0.75 + 0.20), (0.50, 0.04, 0.32), (0.14, 0.14, 0.16, 1.0))
     make_box("Office_Monitor_Stand", (dx - 0.30, dy - 0.10, OF_Z + 0.75 + 0.03), (0.16, 0.12, 0.06), (0.14, 0.14, 0.16, 1.0))
@@ -573,14 +668,15 @@ def build_office():
         make_box(f"Office_Corkboard_Sheet_{k}", ((dx + XE) / 2.0 - 0.65 + k * 0.22, YS + 0.032, OF_Z + 1.45 + (0.12 if k % 2 else -0.10)),
                  (0.18, 0.004, 0.24), PAPER)
     # the hatch's guard rail on the office floor (open at the stair's head)
-    for k, x in enumerate((12.30, 13.10, HATCH_X1 - 0.03)):
+    for k, x in enumerate((XE - 2.6, XE - 1.8, HATCH_X1 - 0.03)):
         make_box(f"Office_Rail_Post_{k}", (x, HATCH_Y1 + 0.03, OF_Z + 0.50), (0.04, 0.04, 1.00), STEEL)
-    make_box("Office_Rail_Top", ((12.28 + HATCH_X1) / 2.0, HATCH_Y1 + 0.03, OF_Z + 1.00), (HATCH_X1 - 12.28, 0.05, 0.04), STEEL)
-    make_box("Office_Rail_Mid", ((12.28 + HATCH_X1) / 2.0, HATCH_Y1 + 0.03, OF_Z + 0.50), (HATCH_X1 - 12.28, 0.03, 0.03), STEEL)
+    rx0 = XE - 2.62
+    make_box("Office_Rail_Top", ((rx0 + HATCH_X1) / 2.0, HATCH_Y1 + 0.03, OF_Z + 1.00), (HATCH_X1 - rx0, 0.05, 0.04), STEEL)
+    make_box("Office_Rail_Mid", ((rx0 + HATCH_X1) / 2.0, HATCH_Y1 + 0.03, OF_Z + 0.50), (HATCH_X1 - rx0, 0.03, 0.03), STEEL)
     make_box("Office_Rail_E", (HATCH_X1 + 0.03, (YS + HATCH_Y1) / 2.0, OF_Z + 0.50), (0.04, HATCH_Y1 - YS, 1.00), STEEL)
     # the ship's stair: solid steps rising west along the south wall
     n = 17
-    sx0, sx1 = 14.70, 11.62                  # the first riser's face, the top step's far edge
+    sx0, sx1 = XE - 0.2, XE - 3.28           # the first riser's face, the top step's far edge
     run = (sx0 - sx1) / n
     for i in range(n):
         h = OF_Z * (i + 1) / n
@@ -597,6 +693,85 @@ def build_office():
     make_box("Office_Door_Sign", (XE - 0.70, wy + 0.065, OF_Z + 2.05), (0.60, 0.006, 0.18), PAPER)
 
 
+# ── the produce cooler (draft 7) ──────────────────────────────────
+def build_produce_cooler_2026_11():
+    """THE PRODUCE COOLER. "The temperature in the produce cooler is
+    thirty-six degrees. Diego knows this because the thermometer Russell
+    mounted inside the cooler door — sometime in the past nine years —
+    has been at thirty-six" (ch18); "He pulls the next case of romaine";
+    "Russell ... has gone to the back to get the second box from the
+    cooler". A walk-in behind the produce side: its insulated door standing
+    open into the store, the strip curtain in the opening, the cases of
+    greens on wire racks inside under its own light — and the dial on the
+    door's inside face, on thirty-six. (The thermometer had been built on the
+    dairy case's propped door.)"""
+    panel, steel_lt = (0.88, 0.89, 0.88, 1.0), (0.74, 0.76, 0.78, 1.0)
+    x0, x1, y0, y1, zt = PC_X - 2.0, PC_X + 2.0, Y1 + 0.10, Y1 + 3.60, 3.00
+    # the box behind the wall: floor, walls, ceiling
+    make_box("PC_Floor", ((x0 + x1) / 2.0, (y0 + y1) / 2.0, 0.01), (x1 - x0, y1 - y0, 0.02), (0.62, 0.63, 0.62, 1.0))
+    make_box("PC_Wall_N", ((x0 + x1) / 2.0, y1 + 0.05, zt / 2.0), (x1 - x0 + 0.2, 0.10, zt), panel)
+    for tag, xx in (("W", x0 - 0.05), ("E", x1 + 0.05)):
+        make_box(f"PC_Wall_{tag}", (xx, (y0 + y1) / 2.0, zt / 2.0), (0.10, y1 - y0 + 0.2, zt), panel)
+    make_box("PC_Ceiling", ((x0 + x1) / 2.0, (y0 + y1) / 2.0, zt + 0.05), (x1 - x0 + 0.2, y1 - y0 + 0.2, 0.10), panel)
+    make_box("PC_Lamp", (PC_X, (y0 + y1) / 2.0, zt - 0.05), (0.30, 1.20, 0.08), (0.96, 0.98, 1.0, 1.0))
+    # wire racks round three walls, cases of greens on them
+    green_lab = ((0.30, 0.52, 0.28, 1.0), (0.44, 0.62, 0.30, 1.0), (0.56, 0.36, 0.44, 1.0))
+    kraft = (0.70, 0.57, 0.38, 1.0)
+    for rk, (cx, cy, L, along) in enumerate(((PC_X, y1 - 0.30, x1 - x0 - 0.4, 'X'), (x0 + 0.30, (y0 + y1) / 2.0 + 0.3, 2.2, 'Y'),
+                                              (x1 - 0.30, (y0 + y1) / 2.0 + 0.3, 2.2, 'Y'))):
+        sx, sy = (L, 0.46) if along == 'X' else (0.46, L)
+        for lv, z in enumerate((0.30, 0.95, 1.60)):
+            make_box(f"PC_Rack_{rk}_Shelf_{lv}", (cx, cy, z), (sx, sy, 0.03), steel_lt)
+            n = int(L / 0.46)
+            for c in range(n):
+                off = -L / 2.0 + 0.23 + c * (L - 0.46) / max(1, n - 1)
+                bx, by = (cx + off, cy) if along == 'X' else (cx, cy + off)
+                make_box(f"PC_Case_{rk}_{lv}_{c}", (bx, by, z + 0.015 + 0.14), (0.40, 0.40, 0.28) if along == 'X' else (0.40, 0.40, 0.28), kraft)
+                make_box(f"PC_Case_{rk}_{lv}_{c}_Label", (bx, by - (0.201 if along == 'X' else 0.0), z + 0.20) if along == 'X'
+                         else (bx + (0.201 if rk == 1 else -0.201), by, z + 0.20),
+                         (0.22, 0.004, 0.10) if along == 'X' else (0.004, 0.22, 0.10), green_lab[(c + lv + rk) % 3])
+        for e in (-1, 1):
+            for e2 in (-1, 1):
+                px = cx + (e * (L / 2.0 - 0.02) if along == 'X' else e2 * 0.21)
+                py = cy + (e2 * 0.21 if along == 'X' else e * (L / 2.0 - 0.02))
+                make_box(f"PC_Rack_{rk}_Post_{e:+d}{e2:+d}", (px, py, 0.90), (0.03, 0.03, 1.80), steel_lt)
+    # the frame round the opening on the store side, the strip curtain
+    ow, oh = 1.30, 2.20
+    for tag, xx in (("W", PC_X - ow / 2.0 - 0.05), ("E", PC_X + ow / 2.0 + 0.05)):
+        make_box(f"PC_Door_Jamb_{tag}", (xx, YN - 0.03, oh / 2.0), (0.10, 0.06, oh), STEEL)
+    make_box("PC_Door_Header", (PC_X, YN - 0.03, oh + 0.05), (ow + 0.20, 0.06, 0.10), STEEL)
+    for k in range(8):
+        make_box(f"PC_Strip_{k}", (PC_X - ow / 2.0 + 0.09 + k * (ow - 0.18) / 7.0, Y1, oh / 2.0 + 0.01), (0.20, 0.004, oh - 0.04),
+                 (0.80, 0.86, 0.90, 0.30))
+    # the insulated door, standing open into the store, hinged on the east
+    # jamb; its inside face (the cooler side) faces west
+    hx = PC_X + ow / 2.0
+    lw, lt = ow - 0.06, 0.10
+    lx, ly = hx + lt / 2.0, YN - 0.06 - lw / 2.0
+    make_box("PC_Door_Leaf", (lx, ly, oh / 2.0), (lt, lw, oh - 0.04), panel)
+    make_box("PC_Door_Leaf_Kick", (lx + lt / 2.0 + 0.003, ly, 0.20), (0.006, lw - 0.04, 0.36), STEEL)
+    make_box("PC_Door_Leaf_Gasket", (lx - lt / 2.0 - 0.004, ly, oh / 2.0), (0.008, lw - 0.06, oh - 0.10), (0.20, 0.20, 0.22, 1.0))
+    for k, hz in enumerate((0.35, oh - 0.40)):
+        make_box(f"PC_Door_Hinge_{k}", (hx + 0.02, YN - 0.05, hz), (0.10, 0.06, 0.16), STEEL)
+    # the walk-in latch on the outside face at the free end
+    make_box("PC_Door_Latch", (lx + lt / 2.0 + 0.035, ly - lw / 2.0 + 0.14, 1.05), (0.06, 0.06, 0.26), STEEL)
+    make_box("PC_Door_Latch_Arm", (lx + lt / 2.0 + 0.08, ly - lw / 2.0 + 0.14, 1.05), (0.04, 0.22, 0.04), STEEL)
+    # RUSSELL'S THERMOMETER on the inside face: bezel, white face, ticks,
+    # the blue cold band, the red needle on 36
+    fx = lx - lt / 2.0 - 0.008            # the gasket's face
+    tz, ty = 1.55, ly + 0.25
+    make_cyl("Cooler_Thermometer_Bezel", (fx - 0.006, ty, tz), 0.066, 0.012, (0.16, 0.16, 0.18, 1.0), axis='X', segments=16)
+    make_cyl("Cooler_Thermometer", (fx - 0.0135, ty, tz), 0.056, 0.004, (0.95, 0.94, 0.90, 1.0), axis='X', segments=16)
+    for k in range(11):
+        a_ = math.radians(-135.0 + k * 27.0)
+        make_rot_box(f"Cooler_Thermometer_Tick_{k}", (fx - 0.0165, ty + 0.045 * math.sin(a_), tz + 0.045 * math.cos(a_)),
+                     (0.002, 0.004, 0.012), (0.12, 0.12, 0.14, 1.0), roll=-a_)
+    make_rot_box("Cooler_Thermometer_Cold_Band", (fx - 0.0165, ty - 0.024, tz + 0.024), (0.002, 0.026, 0.008), (0.22, 0.44, 0.80, 1.0), roll=0.7854)
+    make_rot_box("Cooler_Thermometer_Needle", (fx - 0.0185, ty - 0.012, tz + 0.012), (0.002, 0.004, 0.036), (0.84, 0.18, 0.14, 1.0), roll=0.7854)
+    make_cyl("Cooler_Thermometer_Hub", (fx - 0.0190, ty, tz), 0.006, 0.003, (0.16, 0.16, 0.18, 1.0), axis='X', segments=8)
+    make_box("Cooler_Thermometer_Clip", (fx - 0.004, ty, tz + 0.075), (0.008, 0.03, 0.03), STEEL)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -607,6 +782,7 @@ def main():
     build_east()
     build_lot()
     build_office()
+    build_produce_cooler_2026_11()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/centro_grocery_aisle.glb"))
     print(f"\n[build_centro_grocery_aisle] exporting to {out}")

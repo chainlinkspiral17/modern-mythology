@@ -171,7 +171,7 @@ environment = SubResource("Env_Locale")
 
 [node name="Key_SnowWindow" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, 0.354, -0.612, 0, 0.865, 0.5, 0.707, 0.354, -0.612, 0, 4, -6)
-light_color = Color(0.86, 0.92, 0.98, 1)
+light_color = Color(0.98, 0.94, 0.86, 1)
 light_energy = 0.9
 shadow_enabled = false
 
@@ -179,6 +179,50 @@ shadow_enabled = false
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 2, -5)
 light_color = Color(1.00, 0.78, 0.42, 1)
 light_energy = 0.4
+shadow_enabled = false
+
+; (pass 486) THE SHAFT: "the dust motes performing their intricate silent
+; ballet in the shaft of late-morning Montreal sunlight slicing through his
+; apartment window" (vol5 ch14 n9), "A shaft of late-morning sunlight"; the
+; room was lit as a snowy winter one (a cold key, "snow-light"), which the
+; text never says. The sun comes over the alley's far wall and in through
+; the upper half of the N window, steep, onto the floorboards a metre and a
+; half in; shadows on, so the frame and the mullions cut the patch. The key
+; is daylight now, not snow-light (its name is the old one).
+[node name="Sun_Shaft_Window" type="SpotLight3D" parent="."]
+position = Vector3(0.600, 5.200, -6.900)
+rotation = Vector3(-0.9890, 2.8750, 0.0)
+light_color = Color(1.0, 0.90, 0.72, 1)
+light_energy = 6.0
+shadow_enabled = true
+shadow_bias = 0.04
+spot_range = 9.0
+spot_angle = 22.0
+spot_attenuation = 0.6
+metadata/daylight = true
+
+; (pass 486) "the way the light hit that one specific graffiti-scarred
+; drainpipe" (n31), "which the light was, at this exact moment, hitting in
+; the particular way" (n79): a narrow warm patch of the same late-morning
+; sun on the alley wall round the pipe; the rest of the wall in shade
+[node name="Sun_Drainpipe" type="SpotLight3D" parent="."]
+position = Vector3(1.000, 4.000, -6.000)
+rotation = Vector3(-1.1030, -0.3100, 0.0)
+light_color = Color(1.0, 0.88, 0.66, 1)
+light_energy = 3.5
+shadow_enabled = false
+spot_range = 5.0
+spot_angle = 14.0
+spot_attenuation = 0.5
+metadata/daylight = true
+
+; (pass 486) the entry hall's flush light (Hall_Light_Dome), dim: the hall
+; is lit from the front room by day
+[node name="Hall_Light_Practical" type="OmniLight3D" parent="."]
+position = Vector3(0.000, 2.580, 1.700)
+light_color = Color(1.0, 0.86, 0.62, 1)
+light_energy = 0.5
+omni_range = 3.2
 shadow_enabled = false
 
 ; Warm interior lamp practical (cozy winter apartment)
@@ -350,10 +394,13 @@ rotation = Vector3(-0.5854, 0.7854, 0.0)
 metadata/fov = 42.0
 
 ; insert: the dust motes in the late-morning shaft
+; (pass 486) from the kitchen side, across the shaft: the motes in it, the
+; window it comes through at left, its patch on the boards below (from the
+; front, low, the frame was the grey window and a shelf)
 [node name="shot_insert_dust" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0.90, -3.2)
-rotation = Vector3(0.1346, -0.1206, 0.0)   ; low, tilted up into the window's light with the motes between (2026-09-25: level, it saw only the lit wall)
-metadata/fov = 42.0
+position = Vector3(1.600, 1.200, -3.400)
+rotation = Vector3(-0.0500, 1.0820, 0.0)
+metadata/fov = 44.0
 
 ; insert: the graffiti-scarred drainpipe, when the light hits it
 ; RE-AIMED 2026-10-03: from inside at the window, THROUGH the glass at the pipe

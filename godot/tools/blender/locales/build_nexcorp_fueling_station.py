@@ -48,6 +48,7 @@ import sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, export_glb
+from _props.objects import make_smartphone
 from _props.structure import make_floor, make_wall, make_wall_with_openings, make_ceiling, make_window
 from _props.safety import make_fluorescent_tube_fixture
 from _props.merch import stock_gondola
@@ -260,7 +261,7 @@ def build_store():
     make_box("Ice_Chest", (-2.4, -0.80, 0.08 + 0.60), (1.50, 0.70, 1.20), COL_WHITE)
     make_box("Ice_Chest_Band", (-2.4, -1.152, 0.08 + 0.80), (1.40, 0.004, 0.30), (0.20, 0.50, 0.80, 1.0))
     # Boyd's phone and his Gatorade, put down on the ice chest (named for where they lie: "closeup boyd" would find a Boyd_ part) ("He calls his handler")
-    make_box("Ice_Chest_Phone", (-2.15, -0.80, 0.08 + 1.20 + 0.0055), (0.070, 0.140, 0.011), (0.13, 0.13, 0.15, 1.0))
+    make_smartphone("Ice_Chest_Phone", -2.15, -0.80, (0.08 + 1.20 + 0.0055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
     make_cyl("Ice_Chest_Gatorade", (-2.65, -0.75, 0.08 + 1.20 + 0.12), 0.04, 0.24, (0.94, 0.56, 0.12, 1.0), segments=10)
     make_cyl("Ice_Chest_Gatorade_Cap", (-2.65, -0.75, 0.08 + 1.20 + 0.255), 0.025, 0.03, (0.16, 0.30, 0.62, 1.0), segments=8)
     make_box("Propane_Cage", (2.6, -0.80, 0.08 + 0.75), (1.40, 0.70, 1.50), (0.40, 0.42, 0.44, 1.0))
@@ -323,6 +324,17 @@ def build_restroom():
     make_box("Restroom_Tile_Band_W", (RX0 + 0.101, (SY1 + RY1) / 2.0, 1.20), (0.004, RY1 - SY1 - 0.2, 0.10), COL_TILE_BAND)
     make_box("Restroom_Tile_Band_E", (RX1 - 0.101, (SY1 + RY1) / 2.0, 1.20), (0.004, RY1 - SY1 - 0.2, 0.10), COL_TILE_BAND)
     make_box("Restroom_Tile_Band_N", ((RX0 + RX1) / 2.0, RY1 - 0.101, 1.20), (RX1 - RX0 - 0.2, 0.004, 0.10), COL_TILE_BAND)
+    # (pass 470) "the cool tile of the bathroom wall": the grout grid on the N
+    # wall Boyd leans on, 15 cm squares to the ceiling — the wall was a flat
+    # pale panel (blue-green under the tube)
+    GROUT = (0.62, 0.64, 0.62, 1.0)
+    gy_ = RY1 - 0.106
+    nz = int((RCEIL - 0.10) / 0.15)
+    for k in range(1, nz):
+        make_box(f"Restroom_Tile_Grout_H_{k}", ((RX0 + RX1) / 2.0, gy_, 0.10 + k * 0.15), (RX1 - RX0 - 0.22, 0.004, 0.006), GROUT)
+    nx = int((RX1 - RX0 - 0.22) / 0.15)
+    for k in range(1, nx):
+        make_box(f"Restroom_Tile_Grout_V_{k}", (RX0 + 0.11 + k * 0.15, gy_, (0.10 + RCEIL) / 2.0), (0.006, 0.004, RCEIL - 0.10), GROUT)
     # the door from the store, standing open against the E wall
     make_box("Restroom_Door", (RX1 - 0.12, SY1 + 0.55, 1.03), (0.04, 0.90, 2.06), (0.30, 0.32, 0.36, 1.0))
     # the sink and mirror on the W wall, the hand dryer, the bin

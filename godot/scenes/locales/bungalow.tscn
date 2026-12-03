@@ -470,7 +470,7 @@ rotation = Vector3(0, -1.5708, 0)
 
 [node name="shot_insert_boxes" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.4, 1.3, -1.5)
-rotation = Vector3(-0.5707, 0.3860, 0.0)
+rotation = Vector3(-0.7349, 0.4158, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_closeup_elicia" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -489,14 +489,22 @@ rotation = Vector3(-0.8579, -0.0000, 0.0)
 metadata/fov = 32.0
 
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.677, 0.904, -2.358)
-rotation = Vector3(-0.2618, 2.3562, 0.0)
-metadata/fov = 32.0
+position = Vector3(2.000, 1.450, -4.700)
+rotation = Vector3(-0.5155, -0.5233, 0.0)
+metadata/fov = 34.0
 
 [node name="shot_insert_basil" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.8, 1.45, -4.9)
 rotation = Vector3(-0.3380, -0.0012, 0.0)
 metadata/fov = 30.0
+
+; (pass 487) "A teacup that had belonged to her mother and that she had,
+; three times in the last week, picked up and put down without packing"
+; (vol5 ch2 n7): on the counter by the sink
+[node name="shot_insert_teacup" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.500, 1.450, -4.750)
+rotation = Vector3(-0.4110, -0.5630, 0.0)
+metadata/fov = 34.0
 
 [node name="shot_closeup_elicia_desk" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.35, 1.7, -1.2)
@@ -523,12 +531,6 @@ light_color = Color(0.96, 0.84, 0.52, 1)
 light_energy = 0.8
 omni_range = 3.0
 shadow_enabled = false
-
-; insert: the mirror shard — the fractal Elicias
-[node name="shot_insert_mirror" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.40, 1.9, -2.4)
-rotation = Vector3(-0.2448, -1.7802, 0.0)
-metadata/fov = 42.0
 
 ; practicals authored by practical_author.py (2026-09-11):
 ; every visible fixture is also a light (_LIGHTING_PLAYBOOK.md)

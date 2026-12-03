@@ -85,7 +85,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hand]The cut was deep enough that the grain showed in everything. The cut was old. The cut was the hand Kai had seen in the lid of the box and had not, in the truck, named.",
+      "text": "[shot:insert bowl]The cut was deep enough that the grain showed in everything. The cut was old. The cut was the hand Kai had seen in the lid of the box and had not, in the truck, named.",
       "t": "narrate"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "char": "per",
-      "text": "[shot:insert notebook]He had been writing about the bowls. He had been writing in a notebook he had kept in the bottom drawer of the desk, in the back, behind a folder of insurance papers.",
+      "text": "He had been writing about the bowls. He had been writing in a notebook he had kept in the bottom drawer of the desk, in the back, behind a folder of insurance papers.",
       "expr": "serious",
       "t": "say"
     },

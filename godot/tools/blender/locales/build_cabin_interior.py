@@ -324,9 +324,10 @@ def build_kitchen():
                 see_through=True)
     # …and the black rotary phone on a small table beside it
     make_box("Phone_Table", (-2.60, 5.35, 0.30), (0.45, 0.45, 0.60), COL_WOOD)
-    make_box("Phone_Body", (-2.60, 5.35, 0.66), (0.24, 0.20, 0.10), (0.10, 0.10, 0.11, 1.0))
-    make_cyl("Phone_Dial", (-2.60, 5.28, 0.72), 0.07, 0.02, (0.80, 0.78, 0.72, 1.0), axis='Y', segments=10)
-    make_box("Phone_Handset", (-2.60, 5.42, 0.735), (0.22, 0.07, 0.05), (0.10, 0.10, 0.11, 1.0))   # in the cradle (2026-09-23: 1.5 cm over it)
+    # (pass 457) the telephone itself (make_rotary_phone): "the cabin's
+    # landline rang ... Eddvard had run a copper line up from town" (ch21)
+    from _props.objects import make_rotary_phone
+    make_rotary_phone("Phone", -2.60, 5.35, 0.60)
 
 
 def build_loft():
@@ -608,46 +609,13 @@ def build_table():
     # size of his palm" (it stood here at Marit's size). The water in it was
     # invented (no line puts water in a bowl).
     def olaf_bowl(pfx, bx, by, tag, s=1.0, mark=True, slicker=False, phase=None):
-        T_ = lambda nm: "%s_%s__%s" % (pfx, nm, tag)
-        make_cyl(T_("Foot"), (bx, by, top_z + 0.012 * s), 0.052 * s, 0.024 * s, cedar_dk, segments=14)
-        if mark:
-            make_cyl(T_("FlameMark"), (bx, by, top_z + 0.003), 0.026 * s, 0.004, char, segments=8)
-        make_taper_cyl(T_("Body"), (bx, by, top_z + 0.072 * s), 0.058 * s, 0.115 * s, 0.096 * s, cedar_md, segments=16)
-        # (pass 408) THE SPIRAL is one carved line, not three rings: "A spiral
-        # was cut into the outside that ran from the rim down to the base in a
-        # single continuous curve" (ch11_per n13), two and a half turns here.
-        # The figures are "Risen" (n14): three totems a quarter-turn apart from
-        # the rim — "A crow on a fencepost at the level of the rim … An octopus
-        # a quarter of the way around … A ferret on a stair-rail another
-        # quarter around" (n15-16) — and "Between the totems other figures,
-        # smaller" (n17). At this size, reliefs the light catches.
-        def r_at(h):              # the body's outer radius, h (scaled) above its foot
-            return (0.058 + 0.057 * h / (0.096 * s)) * s
-        ph = (bx * 7.0 + by * 3.0) % 6.2832 if phase is None else phase
-        sl = max(s, 0.85)          # the carving does not shrink with a palm-size bowl
-        pts = []
-        for k in range(41):
-            u = k / 40.0
-            h = (0.088 - 0.076 * u) * s
-            a = ph + u * 2.5 * 6.2832
-            r = r_at(h) + 0.0010 * s
-            pts.append((bx + r * _m.cos(a), by + r * _m.sin(a), top_z + 0.024 * s + h))
-        make_tube(T_("Spiral"), pts, 0.0030 * sl, cedar_dk, segments=5)
-        for fi, (u, rr) in enumerate(((0.02, 0.0095), (0.12, 0.0095), (0.22, 0.0095),
-                                      (0.07, 0.0060), (0.17, 0.0060), (0.27, 0.0060))):
-            h = (0.088 - 0.076 * u) * s
-            a = ph + u * 2.5 * 6.2832
-            r = r_at(h) + 0.0015 * s
-            # the substrate-bowl's young woman: "the woman's slicker was the
-            # yellow of a slicker Kai had not … seen carved into any bowl"
-            # (ch11_bowl n55) — the small figure between the 2nd and 3rd totems
-            rcol = (0.88, 0.72, 0.18, 1.0) if (slicker and fi == 4) else cedar_lt
-            make_blob(T_("Relief_%d" % fi), (bx + r * _m.cos(a), by + r * _m.sin(a), top_z + 0.024 * s + h - 0.006 * s),
-                      rr * sl, rcol, noise=0.25, seed=31 + fi, rings=4, segments=7, squash=1.0)
-        make_lathe(T_("Rim"), (bx, by, top_z + 0.120 * s),
-                   [(0.104 * s, 0.0), (0.122 * s, 0.0), (0.122 * s, 0.020 * s), (0.104 * s, 0.020 * s), (0.104 * s, 0.0)],
-                   cedar_lt, segments=16)
-        make_cyl(T_("Hollow"), (bx, by, top_z + 0.121 * s), 0.104 * s, 0.002, cedar_dk, segments=16)
+        # (pass 454) the bowl itself lives in _props/cedar_bowls (Hans's bakery
+        # stands the same four on its table); this passes the cabin's own
+        # (shifted) geometry helpers and its cedar.
+        from _props.cedar_bowls import make_olaf_bowl, _KIT
+        g = globals()
+        make_olaf_bowl(pfx, bx, by, top_z, tag, s=s, mark=mark, slicker=slicker, phase=phase,
+                       colors=(cedar_dk, cedar_md, cedar_lt, char), kit={n: g[n] for n in _KIT})
 
     def eddvard_bowl(pfx, ex, ey, tag, z0=None):
         # Eddvard's: "the small cedar bowl" — smaller and plainer than Olaf's
@@ -691,10 +659,13 @@ def build_table():
     # palm was up", holding "a bell the size of a thimble" (ch18); "beside
     # the four bowls" (ch19), "beside the two bowls" (ch21). cab_bell
     bpx, bpy = tx + 0.30, ty + 0.22
-    make_box("Cedar_Bell_Palm__cab_bell", (bpx, bpy, top_z + 0.007), (0.030, 0.024, 0.014), cedar_lt)
-    for fi, fx in enumerate((-0.009, -0.003, 0.003, 0.009)):
-        make_box("Cedar_Bell_Finger_%d__cab_bell" % fi, (bpx + fx, bpy + 0.019, top_z + 0.006), (0.005, 0.016, 0.009), cedar_lt)
-    make_cyl("Cedar_Bell_Thimble__cab_bell", (bpx, bpy, top_z + 0.0185), 0.0065, 0.009, cedar_md, segments=8)
+    # (pass 455) it was five boxes 3 cm across — nobody could name it. The
+    # carved hand with the bell standing in its palm (_props/cedar_bowls).
+    from _props.cedar_bowls import make_cedar_hand, _KIT as _CK
+    _g = globals()
+    _kit = {n: _g[n] for n in _CK}; _kit["make_box"] = _g["make_box"]
+    make_cedar_hand("Cedar_Bell", bpx, bpy, top_z, "cab_bell", bell=True,
+                    colors=(cedar_dk, cedar_md, cedar_lt, char), kit=_kit)
     # BRANDON'S NOTEBOOK: "leather-bound, palm-sized", with its pencil,
     # "beside the cedar" (ch19-20; Cale keeps it in ch21). cab_ch19
     make_box("Brandon_Notebook__cab_ch19", (tx + 0.40, ty + 0.40, top_z + 0.009), (0.090, 0.130, 0.018), (0.30, 0.20, 0.13, 1.0))
@@ -785,6 +756,25 @@ def build_east_room():
         make_box("EBed_Win_Glass", (2.85, 1.45, 1.65), (0.02, 1.46, 1.40), (0.50, 0.58, 0.52, 1.0))
         make_box("EBed_Win_Muntin_V", (2.835, 1.45, 1.65), (0.01, 0.04, 1.40), COL_WOOD_DK)
         make_box("EBed_Win_Muntin_H", (2.835, 1.45, 1.65), (0.01, 1.46, 0.04), COL_WOOD_DK)
+        # (pass 473) "The cabin smelled like cedar smoke and kerosene and the
+        # rosemary Tem had been burning in a clay dish on the windowsill since
+        # Saturday" (vol7 ch1_morning n17): the window had no sill and there
+        # was no dish — the close-up found beams. A sill board under the
+        # window, the clay dish on it, the burnt rosemary sprig and its ash.
+        make_box("EBed_Win_Sill", (2.79, 1.45, 0.885), (0.18, 1.66, 0.03), COL_WOOD_DK)   # the glass stands at x 2.85: the sill runs 15 cm into the room
+        clay = (0.66, 0.36, 0.24, 1.0)
+        make_lathe("Clay_Dish_Bowl", (2.775, 1.12, 0.90), [(0.0, 0.0), (0.034, 0.0), (0.048, 0.018), (0.050, 0.024), (0.0, 0.024)], clay, segments=14)
+        make_cyl("Clay_Dish_Ash", (2.775, 1.12, 0.9245), 0.040, 0.001, (0.56, 0.54, 0.50, 1.0), segments=12)
+        make_tube("Rosemary_Sprig", [(2.765, 1.07, 0.926), (2.775, 1.11, 0.928), (2.787, 1.15, 0.929), (2.795, 1.18, 0.930)], 0.0025, (0.30, 0.36, 0.22, 1.0), segments=5)
+        for ni in range(7):
+            ny = 1.085 + ni * 0.013
+            for sd in (-1, 1):
+                make_box(f"Rosemary_Needle_{ni}_{'L' if sd < 0 else 'R'}", (2.775 + ni * 0.003 + sd * 0.006, ny, 0.9295), (0.012, 0.0025, 0.002), (0.26, 0.40, 0.26, 1.0))
+        make_tube("Rosemary_Burnt_Tip", [(2.763, 1.065, 0.926), (2.759, 1.052, 0.926)], 0.003, (0.12, 0.10, 0.09, 1.0), segments=5)
+        # one mesh each (perf_gate: 19 parts put the cabin 75 draw calls over its cap)
+        from _props.geometry import join_prefix
+        join_prefix("Rosemary")
+        join_prefix("Clay_Dish")
     with _shift(0.25, 0.0):   # the desk under its S window (+0.25)
         # Writing desk against the S wall + the south window over it —
         # the kit table: turned legs, an apron, a stretcher (draft 5)
@@ -795,7 +785,17 @@ def build_east_room():
         make_cyl("Desk_Pen", (1.90, 0.44, 0.754), 0.004, 0.14, (0.16, 0.16, 0.18, 1.0), axis='X', segments=5)
         # The cedar shelf above the desk — player, books, notebooks
         make_box("Cedar_Shelf", (1.75, 0.16, 1.55), (1.10, 0.24, 0.04), (0.56, 0.40, 0.24, 1.0))
-        make_box("Shelf_Player", (1.45, 0.16, 1.63), (0.24, 0.16, 0.10), (0.20, 0.20, 0.22, 1.0))
+        make_box("Shelf_Player_Body", (1.45, 0.16, 1.63), (0.24, 0.16, 0.10), (0.20, 0.20, 0.22, 1.0))
+        # (pass 474) "The player sat on the shelf in its case ... She took the
+        # player down" (epilogue_morning n15-17): a black box. Its face: the
+        # disc slot, the small display, the three buttons, the power light.
+        make_box("Shelf_Player_Slot", (1.45, 0.2405, 1.655), (0.16, 0.002, 0.006), (0.06, 0.06, 0.07, 1.0))
+        make_box("Shelf_Player_Display", (1.39, 0.2405, 1.615), (0.07, 0.002, 0.025), (0.22, 0.34, 0.30, 1.0))
+        for bi_, bx_ in enumerate((1.48, 1.51, 1.54)):
+            make_cyl(f"Shelf_Player_Button_{bi_}", (bx_, 0.2425, 1.612), 0.007, 0.005, (0.66, 0.66, 0.68, 1.0), axis='Y', segments=8)
+        make_box("Shelf_Player_Power_Light", (1.555, 0.2405, 1.648), (0.006, 0.002, 0.006), (0.30, 0.90, 0.40, 1.0))
+        from _props.geometry import join_prefix as _jp_player
+        _jp_player("Shelf_Player")     # one mesh named Shelf_Player, as before (perf_gate)
         for bi in range(4):
             make_box(f"Shelf_Book_{bi}", (1.80 + bi * 0.10, 0.16, 1.66),
                      (0.07, 0.16, 0.20), [(0.48, 0.20, 0.16, 1.0), (0.22, 0.30, 0.24, 1.0),
@@ -1539,9 +1539,54 @@ def build_hero_props_2026_09():
         make_box("Charred_Package__cabin_interior_day_package", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
         # ── THE ONE PIECE · ch1's night, on "the small folded cloth" ──
         make_box("Charred_Wood_Cloth__cabin_interior_piece", (-0.45, 2.35, T + 0.004), (0.22, 0.18, 0.008), (0.78, 0.74, 0.64, 1.0))
-        # ── THE CUP · table north-east ──
-        make_cyl("Ceramic_Cup", (0.58, 3.30, T + 0.050), 0.045, 0.100, (0.52, 0.44, 0.36, 1.0), segments=10)
-        make_cyl("Ceramic_Cup_Coffee", (0.58, 3.30, T + 0.1015), 0.036, 0.003, (0.24, 0.16, 0.10, 1.0), segments=10)
+        # ── THE COFFEE · table north-east (pass 454). The cup was a bare
+        # ten-sided cylinder: thirteen "insert coffee" lines framed a tube
+        # nobody would name. Now a stoneware mug with a handle and coffee
+        # in it, and in the chapters that serve coffee at this table the
+        # pot Tem pours from, on "the cabin's folded towel" (ch11), with
+        # a mug for each person the text seats: one (ch4, alone), two
+        # (ch1's breakfast), four (ch11, ch19, ch20). The text names the
+        # kettle (copper, on the stove) and the cone, not the pot: a plain
+        # enamel one.
+        stone = (0.80, 0.76, 0.68, 1.0)
+        def _mug(name, mx, my, hdx, hdy):
+            make_lathe(name, (mx, my, T),
+                       [(0.036, 0.0), (0.041, 0.006), (0.043, 0.085), (0.045, 0.095), (0.039, 0.095), (0.0, 0.090)],
+                       stone, segments=14)
+            cn = name.split("__")
+            make_cyl("__".join([cn[0] + "_Coffee"] + cn[1:]), (mx, my, T + 0.084), 0.037, 0.004, (0.20, 0.12, 0.07, 1.0), segments=14)
+            make_tube("__".join([cn[0] + "_Handle"] + cn[1:]),
+                      [(mx + hdx * 0.040, my + hdy * 0.040, T + 0.078), (mx + hdx * 0.092, my + hdy * 0.092, T + 0.078),
+                       (mx + hdx * 0.092, my + hdy * 0.092, T + 0.024), (mx + hdx * 0.040, my + hdy * 0.040, T + 0.024)],
+                      0.009, stone, segments=6)
+        _mug("Ceramic_Cup", 0.58, 3.30, 0.80, -0.60)
+        _mug("Coffee_Cup_B__cab_cup2", -0.10, 3.58, -0.70, 0.71)
+        _mug("Coffee_Cup_C__cab_cup4", -0.60, 2.60, -0.90, -0.44)
+        _mug("Coffee_Cup_D__cab_cup4", 0.58, 2.42, 0.94, -0.34)
+        px, py = 0.54, 2.92   # the table is ROUND (r 0.85): at the north edge the towel hung off it
+        towel = (0.86, 0.82, 0.72, 1.0)
+        make_box("Coffee_Towel__cab_coffee", (px, py, T + 0.006), (0.30, 0.22, 0.012), towel)
+        make_box("Coffee_Towel_Fold__cab_coffee", (px + 0.005, py - 0.004, T + 0.016), (0.28, 0.20, 0.008), (0.82, 0.78, 0.68, 1.0))
+        for ti, tdx in enumerate((-0.11, -0.085, 0.10)):
+            make_box(f"Coffee_Towel_Stripe_{ti}__cab_coffee", (px + 0.005 + tdx, py - 0.004, T + 0.0205), (0.012, 0.20, 0.001), (0.60, 0.20, 0.16, 1.0))
+        enamel = (0.90, 0.88, 0.82, 1.0)
+        rim_c = (0.14, 0.20, 0.36, 1.0)
+        pz = T + 0.020
+        make_lathe("Coffee_Pot_Body__cab_coffee", (px, py, pz),
+                   [(0.070, 0.0), (0.076, 0.008), (0.072, 0.060), (0.060, 0.150), (0.056, 0.185), (0.0, 0.185)],
+                   enamel, segments=16)
+        make_cyl("Coffee_Pot_Rim__cab_coffee", (px, py, pz + 0.187), 0.059, 0.008, rim_c, segments=16)
+        make_lathe("Coffee_Pot_Lid__cab_coffee", (px, py, pz + 0.191),
+                   [(0.054, 0.0), (0.050, 0.012), (0.030, 0.026), (0.0, 0.030)], enamel, segments=16)
+        make_cyl("Coffee_Pot_Knob__cab_coffee", (px, py, pz + 0.230), 0.012, 0.020, rim_c, segments=8)
+        make_cyl("Coffee_Pot_Foot__cab_coffee", (px, py, pz + 0.004), 0.077, 0.008, rim_c, segments=16)
+        # the spout, west; the handle, east (her right hand)
+        make_tube("Coffee_Pot_Spout__cab_coffee",
+                  [(px - 0.060, py, pz + 0.075), (px - 0.095, py, pz + 0.110), (px - 0.112, py, pz + 0.165), (px - 0.128, py, pz + 0.182)],
+                  0.013, enamel, segments=6)
+        make_tube("Coffee_Pot_Handle__cab_coffee",
+                  [(px + 0.058, py, pz + 0.165), (px + 0.108, py, pz + 0.160), (px + 0.116, py, pz + 0.085), (px + 0.070, py, pz + 0.050)],
+                  0.009, rim_c, segments=5)
         # ── THE DISC-CASE · table east ──
         make_box("Disc_Case__cab_disc", (0.72, 2.90, T + 0.0075), (0.14, 0.125, 0.015), (0.18, 0.18, 0.20, 1.0))
         make_box("Disc_Case_Label__cab_disc", (0.72, 2.90, T + 0.0158), (0.10, 0.06, 0.001), (0.82, 0.80, 0.74, 1.0))
@@ -1555,6 +1600,10 @@ def build_hero_props_2026_09():
             make_box(f"Headset_Strap_{nm}__cabin_interior_day_headset", (0.50 + sgn * 0.0975, 3.17, T + 0.045), (0.015, 0.14, 0.03), (0.20, 0.20, 0.22, 1.0))
         make_box("Headset_Strap_Back__cabin_interior_day_headset", (0.50, 3.2475, T + 0.045), (0.21, 0.015, 0.03), (0.20, 0.20, 0.22, 1.0))
         make_box("Headset_Cable__cabin_interior_day_headset", (0.50, 3.34, T + 0.003), (0.008, 0.17, 0.006), (0.12, 0.12, 0.13, 1.0))
+        # (pass 474) "The headset's small green LED at the temple lit up"
+        # (epilogue_morning n19): the light at the right temple, where the
+        # strap meets the visor
+        make_box("Headset_LED__cabin_interior_day_headset", (0.50 + 0.1055, 3.112, T + 0.052), (0.004, 0.014, 0.012), (0.36, 1.0, 0.46, 1.0))
         # ── THE EGGS · skillet on the folded towel, table north-west ──
         make_box("Trivet_Towel__cabin_interior_day_breakfast", (-0.45, 3.40, T + 0.004), (0.30, 0.30, 0.008), (0.70, 0.62, 0.50, 1.0))
         make_cyl("Egg_Skillet__cabin_interior_day_breakfast", (-0.45, 3.40, T + 0.0255), 0.140, 0.035, (0.16, 0.16, 0.17, 1.0), segments=12)
@@ -1589,9 +1638,11 @@ def build_hero_props_2026_09():
     # (pass 429) glass with alpha: the engine's GlassPass makes it see-through
     make_car("Toyota_Truck", -6.6, -6.2, 4.8, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y", z0=YARD_Z,
              glass_col=(0.72, 0.78, 0.82, 0.18), open_cab=True)   # (pass 431) an open cab: the crow stands on its dash
-    make_car("Station_Wagon", 3.7, -5.9, 5.0, (0.48, 0.36, 0.26, 1.0), along="Y", z0=YARD_Z)
-    # the wagon's roof rack, on the roofline (z0 + 1.46)
-    make_box("Station_Wagon_Rack", (3.7, -6.2, YARD_Z + 1.48), (1.20, 1.40, 0.04), (0.30, 0.30, 0.32, 1.0))
+    # (pass 476) a WAGON body ("a small Toyota wagon that had been her
+    # grandfather's"): it was a sedan with a trunk
+    make_car("Station_Wagon", 3.7, -5.9, 5.0, (0.48, 0.36, 0.26, 1.0), along="Y", z0=YARD_Z, wagon=True)
+    # the wagon's roof rack across its roof rails (the roof at z0 + 1.48, the rails to 1.51, 1.44 apart)
+    make_box("Station_Wagon_Rack", (3.7, -6.2, YARD_Z + 1.53), (1.50, 1.40, 0.04), (0.30, 0.30, 0.32, 1.0))
 
 
 def build_kerosene_infra_2026_09():
@@ -1998,10 +2049,14 @@ def build_porch_2026_10():
     # Eddvard's hand: "a piece of cedar, the size of his thumb, not
     # recently placed by the wet color of it" — palm-up, fingers curled
     hx, hy = -1.30, PY
-    make_chamfer_box("Porch_Cedar_Hand", (hx, hy, CAP + 0.0125), (0.075, 0.040, 0.025), cedar_wet, chamfer=0.006)
-    make_cyl("Porch_Cedar_Hand_Palm", (hx + 0.008, hy, CAP + 0.0255), 0.014, 0.002, cedar, segments=8)
-    for fi in range(4):
-        make_box(f"Porch_Cedar_Hand_Finger_{fi}", (hx - 0.024, hy - 0.012 + fi * 0.008, CAP + 0.027), (0.018, 0.005, 0.004), cedar)
+    # (pass 455) the carved hand itself (_props/cedar_bowls.make_cedar_hand):
+    # "The figure was a hand. The hand was small. The hand was open, palm up"
+    # (ch13_cale n21). It was a chamfered block with four slivers on it.
+    from _props.cedar_bowls import make_cedar_hand, _KIT as _CK
+    _g = globals()
+    _kit = {n: _g[n] for n in _CK}; _kit["make_box"] = _g["make_box"]
+    make_cedar_hand("Porch_Cedar_Hand", hx, hy, CAP, "", bell=False,
+                    colors=((0.36, 0.24, 0.15, 1.0), cedar_wet, cedar, (0.20, 0.13, 0.09, 1.0)), kit=_kit)
     # her coffee, set on the railing when she saw it was Finn's truck
     mx, my = 1.25, PY
     make_lathe("Porch_Coffee_Mug", (mx, my, CAP),
