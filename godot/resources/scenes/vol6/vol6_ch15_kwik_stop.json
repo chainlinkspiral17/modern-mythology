@@ -1959,7 +1959,7 @@
     },
     {
       "t": "narrate",
-      "text": "At three forty-six Sam's phone, on the counter, vibrates.",
+      "text": "[shot:insert phone]At three forty-six Sam's phone, on the counter, vibrates.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/340.mp3"
     },
     {

@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 517: Sam's phone on the counter; the Pit Stop's swing door; Mr. Marsden's book.**
+- Batch b64 (the second pass over sets 49-60): eight read; three fixed.
+  - vol6 ch15_kwik_stop n345 "At three forty-six Sam's phone, on the counter,
+    vibrates" held the aisle → `insert phone`.
+  - vol6 ch2_pit_stop_kitchen n57 "He pushed back out through the swinging
+    door": the kitchen's swing door (with its kick plate, ajar) had no lens —
+    new `shot_insert_swing_door__pit_stop_kitchen` from the kitchen side.
+  - vol7 ch8_aria n36 "Mrs. Marsden's husband came in … for a book he had
+    ordered. Lena gave it to him" held the door bell from below → `insert
+    counter` (the bookstore counter, its ledger and stacked books).
+
 **2026-12-04 · pass 516: Linda finds her bed turned back.**
 - Batch b63 (the second pass over sets 37-48): ten read. vol6 ch12_porch n99
   "She turns back the covers" (Maya, at her grandmother's bed) and n108 "She

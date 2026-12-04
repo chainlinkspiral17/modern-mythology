@@ -599,3 +599,9 @@ metadata/fov = 35.0
 position = Vector3(-4.200, 1.220, -0.230)
 rotation = Vector3(-0.4545, 0.7324, 0.0)
 metadata/fov = 34.0
+
+; (pass 517) the swing door from the kitchen side: "He pushed back out through the swinging door" (vol6 ch2)
+[node name="shot_insert_swing_door__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.200, 1.500, -8.800)
+rotation = Vector3(-0.1440, -2.6549, 0.0)
+metadata/fov = 42.0
