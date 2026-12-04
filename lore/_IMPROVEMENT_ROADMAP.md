@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 519: Faust's mirror cabinet, Natalie's cards on the low table, Jesse on his bed.**
+- Batches b66-b68 (the second pass over sets 73-108; the container restarted
+  mid-b68 and it was re-rendered): b66 eleven read (left: Marina's wooden
+  box on the night porch, ch13 n86 — not built there); b67 all twelve read
+  (two cutaways told from the room the scene is in); b68 nine read, three
+  fixed:
+  - vol1 ch2_act_one n11 "He opens the mirror to get his vitamins" held the
+    bedroom wide → `insert mirror`.
+  - vol5 ch18_moon n191 "The cards were on the low table, as she had left
+    them" held the room → `insert deck` (the deck and the two face-up cards).
+  - vol6 ch6_jesse_bedroom n6 "Jesse is on his bed" held the window →
+    `insert bed`.
+
 **2026-12-04 · pass 518: Bianca brings the plate to the table.**
 - Batch b65 (the second pass over sets 61-72): eleven read. vol6 ch11_kitchen
   n122 "She brings the plate to the table" held the French toast on the

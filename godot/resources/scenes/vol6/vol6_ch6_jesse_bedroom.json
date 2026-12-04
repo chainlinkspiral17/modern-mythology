@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright]Jesse is on his bed. He has been on his bed since eleven, when he came back from running an errand for his mother — picking up a prescription at the Walgreens in New Auburn. He is supposed to be at the Pit Stop at three.",
+      "text": "[mood:day_bright][shot:insert bed]Jesse is on his bed. He has been on his bed since eleven, when he came back from running an errand for his mother — picking up a prescription at the Walgreens in New Auburn. He is supposed to be at the Pit Stop at three.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/006.ogg"
     },
     {
