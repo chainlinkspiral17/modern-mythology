@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 515: Lena at her back door, looking at the face.**
+- Batch b62 (the second pass over sets 25-36: the cathedral, the Graustark
+  wreck, the D'Ambrosio's formal room, the riverboat, the chalk wall, the
+  Caldwell porch, the Altima, Sam's room, the nightmare cell, the alley, the
+  cabin, the gallery): ten read. vol7 ch14_figure n119 "She stood at the back
+  door of her bookstore with one hand on the doorframe and looked at the face
+  on the wall" held the dumpster insert → `insert face`.
+- Left: vol5 ch21_world n140 "Sofia sat up in her bed … looked out at her
+  city … the favela below" plays on the Graustark wreck (the World's montage
+  of distant people; no Rio set exists).
+- The face itself is the blocky placeholder mural (two slots and a bar): it
+  is now the subject of five alley lines and waits on the user's mural art.
+
 **2026-12-04 · pass 514: Marisol's thermos (not Doug's); the narwhal mug; the croissants; the cicadas' window.**
 - Batch b61 (the second pass over sets 13-24): seven read; four fixed.
   - vol6 ch22_inventory n143 "Marisol, at the table, lifts her thermos two
