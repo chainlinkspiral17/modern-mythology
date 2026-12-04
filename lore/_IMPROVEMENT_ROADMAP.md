@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 522: Kai goes up the stairs past the stenciled door.**
+- Batch b72 (the second pass over sets 145-156): ten read. vol7 ch11_kestrel
+  n199 "The handrail painted that schoolyard green was cool under his palm.
+  He went up the stairs" held the basement desk → `insert door` (the
+  stenciled NO ENTRY door at the stairs' foot, the green rail beside it).
+- Draft N+1: at that insert's distance the stencil's D reads as R
+  (AUTHORIZED → "AUTHORIZER"): a bolder stencil face or a larger pixel_size
+  on Door_Stencil_Text; the cabin's thermometer "on the wall above the door
+  since Tem's grandfather had nailed it there in 2011" (ch1_morning n15)
+  is not built.
+
 **2026-12-04 · pass 521: Petra's kettle and four mugs.**
 - Batch b71 (the second pass over sets 133-144): ten read. vol7 ch14_petra n8
   "Petra had put the kettle on. Petra had set out four mugs" held the cat →
