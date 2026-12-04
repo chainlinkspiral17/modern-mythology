@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 500: Tem's toast and butter on the cabin table; Lena's canvas.**
+- Batch b46 (12 lines from sets 37-48: the diner booth, the design studio,
+  the bungalow, the Centro dock, Jesse's room and garage, the Miller and
+  Henderson kitchens, Maya's floor, the bakery, the cabin, Lena's flat): ten
+  read.
+  - vol7 ch1_morning n143-144 "She had toasted four slices on the wood stove
+    in the small wire rack." / "The butter was in a small pottery dish" held
+    the eggs; the table had only the skillet. The breakfast view now sets the
+    toast on its plate (two stacks of two, crusts), Tem's three plates at
+    three places, the butter on its pottery dish; new
+    `shot_insert_toast__cabin_interior_day_breakfast`, and the line cues it.
+  - vol7 ch3_studio n62 "The unfinished canvas was still on the wall in the
+    studio" held the window → `insert canvas`.
+- Deck must REBUILD cabin_interior.
+- Draft N+1: the wire toasting rack on the stove's plate (n143); the canvas
+  insert cuts the canvas's top off — re-aim it to hold the whole canvas;
+  the hurricane lantern stands in front of the toast insert.
+
 **2026-12-04 · pass 499: the mural lets Finn drive on; the Weaver mug's handle in view.**
 - Batch b45 (12 lines from sets 25-36: vol7's cabin, the gallery, the alley,
   the riverboat, the cathedral, the Caldwell porch, the Altima, Sam's room):

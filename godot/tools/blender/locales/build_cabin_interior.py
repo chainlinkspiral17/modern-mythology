@@ -1611,6 +1611,32 @@ def build_hero_props_2026_09():
         for ei, (ex2, ey2) in enumerate(((-0.50, 3.35), (-0.40, 3.35), (-0.50, 3.45), (-0.40, 3.45))):
             make_cyl(f"Egg_White_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.049), 0.030, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
             make_cyl(f"Egg_Yolk_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.058), 0.013, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
+        # (pass 500) ch1 Morning n142-144: "Tem brought three plates." / "She had
+        # toasted four slices on the wood stove in the small wire rack." / "The
+        # butter was in a small pottery dish that had been the cabin's butter
+        # dish for twenty years." The skillet stood alone: the toast on its
+        # plate (two stacks of two), the three plates at three places, the
+        # butter on its pottery dish
+        BK = "__cabin_interior_day_breakfast"
+        cream = (0.92, 0.89, 0.82, 1.0)
+        toast = (0.78, 0.56, 0.28, 1.0)
+        make_cyl("Toast_Plate" + BK, (0.15, 3.25, T + 0.006), 0.11, 0.012, cream, segments=14)
+        for k, (dx, dy) in enumerate(((-0.045, 0.0), (0.045, 0.0))):
+            for lv in range(2):
+                make_box(f"Toast_Slice_{k}_{lv}" + BK, (0.15 + dx, 3.25 + dy + lv * 0.008, T + 0.018 + lv * 0.012), (0.085, 0.095, 0.012), toast)
+                make_box(f"Toast_Slice_{k}_{lv}_Crust" + BK, (0.15 + dx, 3.25 + dy + lv * 0.008 + 0.0475, T + 0.018 + lv * 0.012), (0.085, 0.004, 0.012), (0.52, 0.34, 0.16, 1.0))
+        for k, (px2, py2) in enumerate(((0.02, 2.30), (0.30, 2.60), (-0.25, 2.50))):
+            make_cyl(f"Breakfast_Plate_{k}" + BK, (px2, py2, T + 0.006), 0.12, 0.012, cream, segments=14)
+            make_cyl(f"Breakfast_Plate_{k}_Well" + BK, (px2, py2, T + 0.0125), 0.08, 0.001, (0.88, 0.85, 0.78, 1.0), segments=14)
+        make_lathe("Butter_Dish" + BK, (0.25, 3.50, T), [(0.05, 0.0), (0.06, 0.012), (0.062, 0.022), (0.0, 0.016)],
+                   (0.40, 0.50, 0.46, 1.0), segments=14)
+        make_box("Butter_Dish_Butter" + BK, (0.25, 3.50, T + 0.030), (0.06, 0.035, 0.028), (0.96, 0.88, 0.54, 1.0))
+        # one object per group (perf_gate: the cabin is lamp-crowded, so its
+        # small parts are not merged at load — the breakfast's 25 parts cost
+        # ~200 draw calls; the eggs' ten parts go with them)
+        from _props.geometry import join_prefix
+        for pfx in ("Toast", "Breakfast", "Butter", "Egg"):
+            join_prefix(pfx)
         # ── THE FACE · relief inside Marit's bowl, flush on the rim disc ──
         make_cyl("Bowl_Face_Inlay__cab_marit", (0.0, 3.06, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
     with _shift(-1.0, 0.6):   # the daybed

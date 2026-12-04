@@ -355,7 +355,7 @@
       "voice": "assets/audio/voice/vol7_ch3_studio/061.mp3"
     },
     {
-      "text": "The unfinished canvas was still on the wall in the studio.",
+      "text": "[shot:insert canvas]The unfinished canvas was still on the wall in the studio.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/062.mp3"
     },

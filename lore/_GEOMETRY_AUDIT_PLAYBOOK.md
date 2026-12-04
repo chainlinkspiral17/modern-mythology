@@ -158,6 +158,21 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-04 · in a lamp-crowded room, a new prop group is joined as it is built (pass 500)
+
+**What happened.** Twenty-five breakfast parts (toast, plates, butter) on
+the cabin table put cabin_interior 195 draw calls over its cap (10,298 vs
+10,103) — about eight draw calls a part. The cabin is lit by more lamps
+than the renderer lights per object, so StaticMerge cannot merge its small
+parts at load; each part is its own object in every shadow and depth pass.
+
+**The rule.** In such a room (the cabin, the Foxhole, the courtroom) end
+every new prop group with `join_prefix(<prefix>)` — one object per group,
+same view tag on every part — and fold in the older loose groups beside it
+(the eggs' ten parts went with the toast). The cabin came back at 10,022,
+under where it started. Check the room's headroom (`perf_baseline.json`
+× 1.15) before adding parts, not after the gate fails.
+
 ### 2026-11-27 · a NAME is not a surface; a TERRAIN is not its bounding box (pass 475)
 
 **What happened.** The user: "The sign is hovering over the pole." The

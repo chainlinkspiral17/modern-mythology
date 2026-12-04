@@ -1591,3 +1591,9 @@ metadata/fov = 40.0
 position = Vector3(-1.800, 1.216, -0.686)
 rotation = Vector3(-0.0321, 2.5674, 0.0)
 metadata/fov = 9.0
+
+; (pass 500) ch1 Morning: the toast on its plate beside the skillet, the butter in its pottery dish ("She had toasted four slices on the wood stove in the small wire rack")
+[node name="shot_insert_toast__cabin_interior_day_breakfast" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.750, 1.300, -3.150)
+rotation = Vector3(-0.3430, 0.6078, 0.0)
+metadata/fov = 40.0
