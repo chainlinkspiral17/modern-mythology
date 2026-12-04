@@ -323,9 +323,11 @@ def build_hero_props():
     MW_GLAZE = (0.86, 0.80, 0.66, 1.0)
     make_cyl("Mug_Weaver", (MWX, MWY, MWZ + 0.05), 0.045, 0.10, MW_GLAZE, segments=14)
     make_cyl("Mug_Weaver_Coffee", (MWX, MWY, MWZ + 0.092), 0.040, 0.006, (0.22, 0.12, 0.06, 1.0), segments=14)
-    make_tube("Mug_Weaver_Handle", [(MWX + 0.044, MWY, MWZ + 0.080), (MWX + 0.075, MWY, MWZ + 0.074),
-                                     (MWX + 0.078, MWY, MWZ + 0.036), (MWX + 0.044, MWY, MWZ + 0.028)], 0.008, MW_GLAZE, segments=6)
-    make_box("Mug_Weaver_Chip", (MWX - 0.02, MWY - 0.040, MWZ + 0.098), (0.016, 0.012, 0.006), (0.56, 0.46, 0.34, 1.0))
+    # the handle to the WEST: on the east it met Philip's mug's handle ("his,
+    # beside hers") and hid behind his mug from the insert
+    make_tube("Mug_Weaver_Handle", [(MWX - 0.044, MWY, MWZ + 0.080), (MWX - 0.075, MWY, MWZ + 0.074),
+                                     (MWX - 0.078, MWY, MWZ + 0.036), (MWX - 0.044, MWY, MWZ + 0.028)], 0.008, MW_GLAZE, segments=6)
+    make_box("Mug_Weaver_Chip", (MWX + 0.02, MWY - 0.040, MWZ + 0.098), (0.016, 0.012, 0.006), (0.56, 0.46, 0.34, 1.0))
     for li, (lw, lz) in enumerate(((0.044, 0.071), (0.050, 0.055), (0.040, 0.039))):
         make_box(f"Mug_Weaver_Slogan_{li}", (MWX, MWY - 0.0455, MWZ + lz), (lw, 0.002, 0.008), (0.24, 0.20, 0.30, 1.0))
     # Sill under the E window: radio + Philip's driftwood

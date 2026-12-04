@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 499: the mural lets Finn drive on; the Weaver mug's handle in view.**
+- Batch b45 (12 lines from sets 25-36: vol7's cabin, the gallery, the alley,
+  the riverboat, the cathedral, the Caldwell porch, the Altima, Sam's room):
+  eleven read.
+  - vol7 ch18_stick n47-48 "He kept driving. / He pulled into the small lot
+    behind his apartment …" held n44's `insert face` — the mural filled the
+    screen while he parked and climbed the stairs. "He kept driving." now
+    cuts to the alley's establish (no set shows his back lot; n49 opens his
+    apartment).
+  - The World's Okayest Weaver mug's handle turned west: on the east it met
+    Philip's mug's handle and hid behind his mug from the insert.
+- Deck must REBUILD roberts_kitchen.
+- Draft N+1: the alley mural reads as a blocky orange face (two slots and a
+  bar) at insert distance — it waits on the user's mural art (or a painted
+  face built from the text: "the face on the alley wall in the morning
+  light"); the lot behind Finn's apartment (truck, back stairs) as a view.
+
 **2026-12-04 · pass 498: Tucker's door stands open; Mackenzie's World's Okayest Weaver mug; the Millers' table.**
 - vol6 ch19_depthchart n117 "Tucker, at the truck, with the door open and one
   foot inside": the Tacoma's driver's door (west flank) swung out 60° on its
