@@ -498,7 +498,7 @@ metadata/fov = 38.0
 [node name="shot_insert_receipt" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(43.250, 1.420, 375.000)
 rotation = Vector3(-0.1753, -2.1137, 0.0)
-metadata/fov = 34.0
+metadata/fov = 16.0
 
 [node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(53.300, 1.620, 381.450)

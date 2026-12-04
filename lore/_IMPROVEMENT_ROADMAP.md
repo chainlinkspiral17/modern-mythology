@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 528: the receipt in Joanna's hand before its doodle is read.**
+- Batch b77 (the third pass over sets 25-36): eleven read. vol5 ch9_hermit
+  n112-113 "She took the receipt out of her breast pocket … The doodle of the
+  four-foot figure in the cork hat looked back" held the shelter's door frame;
+  the receipt insert came at n114, after. It now comes at n112. The insert's
+  lens closes from 34° to 16°: the 6 x 9 cm receipt filled a fifth of the
+  frame; it fills it now (the chalk wall's n103 star line shares the frame).
+- FOR THE USER TO GENERATE (already in the roster): `graustark_folded_receipt`
+  — the doodle on the 1987 receipt; the insert shows plain yellowed paper
+  until it exists.
+
 **2026-12-04 · pass 527: Lucy at the table; the Speak & Spell; Eileen's chair on the bleachers.**
 - Batch b76 (the third pass over sets 13-24): nine read; three fixed — vol6
   ch15_kwik_stop n178 "Lucy, at the table, does not, immediately, respond"

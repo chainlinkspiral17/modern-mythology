@@ -564,7 +564,7 @@
     },
     {
       "t": "narrate",
-      "text": "She took the receipt out of her breast pocket. Looked at it again, one more time, by the failing light of the flashlight.",
+      "text": "[shot:insert receipt]She took the receipt out of her breast pocket. Looked at it again, one more time, by the failing light of the flashlight.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/110.mp3"
     },
     {
