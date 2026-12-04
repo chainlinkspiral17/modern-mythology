@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 523: Kai's knife at the bread board.**
+- Batch b73 (the second pass over sets 157-168): eleven read. vol7
+  ch8_the_daughter n12 "Kai stopped cutting. He set the knife down on the
+  cutting board" and n18 "Kai picked the knife back up and resumed cutting"
+  played on the room. The sweater view shows the bread board (la_bread) but
+  had no lens on it — new `shot_insert_bread__lena_apartment_ch8_sweater`
+  (the night-ch8 frame), and both lines cue it.
+- Draft N+1: the knife reads small beside the loaf — it lies on the board's
+  far side; turn it to the camera.
+
 **2026-12-04 · pass 522: Kai goes up the stairs past the stenciled door.**
 - Batch b72 (the second pass over sets 145-156): ten read. vol7 ch11_kestrel
   n199 "The handrail painted that schoolyard green was cool under his palm.

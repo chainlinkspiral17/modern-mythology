@@ -831,3 +831,9 @@ metadata/fov = 40.0
 position = Vector3(3.200, 1.400, -2.400)
 rotation = Vector3(-0.6100, 1.1550, 0.0)
 metadata/fov = 45.0
+
+; (pass 523) the bread board and its knife in the sweater view (ch8_the_daughter n12, n18: Kai sets the knife down, picks it back up)
+[node name="shot_insert_bread__lena_apartment_ch8_sweater" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.700, 1.320, -1.660)
+rotation = Vector3(-0.5964, 0.7945, 0.0)
+metadata/fov = 36.0
