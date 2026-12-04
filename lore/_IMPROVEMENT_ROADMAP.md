@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 525: Bianca wakes in her bedroom, not the kitchen; Natalie's kettle; the cordless; the audit learns the drift mark.**
+- Batch b75 (the third pass begins over the most-played sets): nine read;
+  four fixed.
+  - vol6 ch11_kitchen n5-18 — Bianca awake at 4:11, the bed, "The ceiling
+    above her", the robe on the back of the bedroom door — all played on the
+    dark kitchen. The chapter is voiced (no node may be added): an inline
+    `[view:miller_master_bedroom_night]` on n5 opens it in the master bedroom
+    (the bed, the bedside lamp, her close-up), and `[view:bianca_kitchen_morning]`
+    on n19 "She goes downstairs" cuts to the kitchen. Checked in reading
+    order (VnLineShot --next 6).
+  - vol5 ch12_hanged n142 "The kettle began, quietly, to wake" held Natalie's
+    close-up: the kettle on the front burner had no lens — new
+    `shot_insert_kettle`.
+  - vol6 ch22_bianca n57 "The cordless on the back porch in the wicker chair"
+    held the porch light → `insert cordless`.
+- wrong_room_audit read "closeup bianca~" as a marker named bianca~ (the `~`
+  is the director's drift mark), missed, and judged the generic person frame
+  — the inline bedroom view exposed it. It strips the mark now; 12 more
+  close-up cues resolve. Two surfaced as far from their preset camera, both
+  the view's own frame read by render (Maya across the St. Jude lot; Aria at
+  the portal's far door) — recorded in DELIBERATE with their lines.
+
 **2026-12-04 · pass 524: Cosmic Comics' brass bell.**
 - Batch b74 (the second pass over sets 169-180): ten read. vol6 ch21_cosmic
   n10 "The brass bell above the door — the one from the 1994 estate sale —

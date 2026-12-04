@@ -70,7 +70,12 @@ FAR = 12.0
 CUE = re.compile(r"\[shot:closeup ([^\]]+)\]")
 
 # (preset, cue id): reason — read and kept.
-DELIBERATE = {}
+DELIBERATE = {
+    # (pass 525) surfaced when the `~` drift mark stopped hiding these cues;
+    # both are the view's own marker, authored for the line, read by render
+    ("graustark_st_jude", "maya"): "Mr. Paul's gaze on Maya across the parish lot (vol5 ch5 n26-28) — her frame is by the picnic table, far from the preset's camera",
+    ("cedar_tower_portal", "aria"): "\"Standing at the far door, with her hand on the handle — Aria.\" (vol7 ch22 n23-24): her frame is the room's far door",
+}
 
 OBJ = re.compile(r"\[shot:(insert|wide)\s+(\w+)~?\]")
 NEAR = 8.0      # an object this near the camera is in the camera's own room
@@ -258,7 +263,11 @@ def main():
             tscn, cam = pre[pid]
             mk = markers(tscn)
             for who in CUE.findall(str(n.get("text") or "")):
-                cue = who.strip().split()[0]
+                # (pass 525) "closeup bianca~": the `~` is the director's drift
+                # mark, not part of the name — VnDirector strips it; the audit
+                # looked for shot_closeup_bianca~, missed, and judged the
+                # generic person frame (an inline [view:] showed it)
+                cue = who.strip().split()[0].rstrip("~")
                 name = None
                 if cue in ("person", "person_b") and n.get("t") == "say":
                     name = cast_frame(mk, str(n.get("char") or ""), pid)

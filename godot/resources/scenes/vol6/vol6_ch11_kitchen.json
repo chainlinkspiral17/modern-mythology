@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:night]Bianca has been awake since four eleven.",
+      "text": "[view:miller_master_bedroom_night][trip:1.2][mood:night]Bianca has been awake since four eleven.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/005.mp3"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]She goes downstairs.",
+      "text": "[view:bianca_kitchen_morning][shot:establish_b]She goes downstairs.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/019.mp3"
     },
     {

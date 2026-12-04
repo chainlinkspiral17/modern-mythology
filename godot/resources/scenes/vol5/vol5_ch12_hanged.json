@@ -746,7 +746,7 @@
     },
     {
       "t": "narrate",
-      "text": "A long silence. The kettle began, quietly, to wake.",
+      "text": "[shot:insert kettle]A long silence. The kettle began, quietly, to wake.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/142.mp3"
     },
     {
