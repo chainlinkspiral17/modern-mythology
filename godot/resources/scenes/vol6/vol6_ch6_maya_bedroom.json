@@ -132,7 +132,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya closes the laptop. She lies down on her bed. She stares at the ceiling. The pale yellow ceiling. She does not nap.",
+      "text": "[shot:insert bed]Maya closes the laptop. She lies down on her bed. She stares at the ceiling. The pale yellow ceiling. She does not nap.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/021.mp3"
     },
     {

@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 520: Maya's bed and the pale yellow ceiling; the sports page; the crow on the chair-back.**
+- Batches b69-b70 (the second pass over sets 109-132): b69 eleven read (one
+  cutaway — Bianca asleep, told from Coach K's room); b70 eight read, four
+  fixed:
+  - vol6 ch6_maya_bedroom n21 "She lies down on her bed. She stares at the
+    ceiling" held the window: Maya's own bed had no lens — new
+    `shot_insert_bed` in maya_bedroom.
+  - vol6 ch3_circle_k n8 "the sports page of the New Auburn Sentinel her
+    father reads" → `insert paper` (ch3's paper on the table).
+  - vol7 ch5_cabin n30 "The crow on the chair-back did not move" → `insert
+    crow`.
+  - vol6 ch5_radio n41 "Maya crosses to the radio. She sits on the edge of the
+    bed" → `insert bed` (Linda's, pass 506 — the radio insert stood behind a
+    chair at the desk).
+- Draft N+1: the radio room's `insert radio` frames the desk through a
+  chair's back; the cereal bowl beside the sports page (ch3 n8).
+
 **2026-12-04 · pass 519: Faust's mirror cabinet, Natalie's cards on the low table, Jesse on his bed.**
 - Batches b66-b68 (the second pass over sets 73-108; the container restarted
   mid-b68 and it was re-rendered): b66 eleven read (left: Marina's wooden

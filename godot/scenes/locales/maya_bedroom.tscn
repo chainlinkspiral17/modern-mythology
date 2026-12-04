@@ -461,3 +461,9 @@ metadata/fov = 42.0
 position = Vector3(0.300, 1.450, 2.200)
 rotation = Vector3(-0.3550, 2.7610, 0.0)
 metadata/fov = 50.0
+
+; (pass 520) Maya's bed under the pale yellow ceiling ("She lies down on her bed. She stares at the ceiling", vol6 ch6; ch12 n102)
+[node name="shot_insert_bed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.300, 1.450, -2.700)
+rotation = Vector3(-0.3700, 0.6170, 0.0)
+metadata/fov = 50.0

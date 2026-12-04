@@ -219,7 +219,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya crosses to the radio. She sits on the edge of the bed.",
+      "text": "[shot:insert bed]Maya crosses to the radio. She sits on the edge of the bed.",
       "voice": "assets/audio/voice/vol6_ch5_radio/041.mp3"
     },
     {
