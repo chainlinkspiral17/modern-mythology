@@ -3835,6 +3835,27 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 498: Tucker's door stands open; Mackenzie's World's Okayest Weaver mug; the Millers' table.**
+- vol6 ch19_depthchart n117 "Tucker, at the truck, with the door open and one
+  foot inside": the Tacoma's driver's door (west flank) swung out 60° on its
+  front hinge — panel, glass, frame, hinge — the dark of the open cab and
+  the sill where it was. Day view only (`__school_field_day`, the depth chart
+  at twelve forty); the lot and the evening keep it shut.
+- Batch b44 (12 lines from the next twelve sets — pick_lines.py gained
+  `--skip`, and now skips lines this run already rendered): ten read.
+  - vol5 ch6_lovers n24 "She poured herself coffee into a chipped mug that
+    declared World's Okayest Weaver": the line played on the living room and
+    the mug was a handle-less tan can. Now a glazed mug with a looped handle,
+    coffee in it, the chip in its rim and the slogan in three dark lines on
+    the face the room sees; new `shot_insert_mug`.
+  - vol6 ch22_bianca n185 "The two of them sit at the kitchen table" →
+    `insert table` (the island had the frame).
+- Deck must REBUILD school_field_evening, roberts_kitchen.
+- Draft N+1: the Weaver mug's handle reads hidden behind the dark canister
+  from the insert (move the canister or turn the handle west); the Kwik Stop
+  hood view (ch15 n182 "Sam, at the counter") shows the aisle, not her
+  counter.
+
 **2026-12-04 · pass 497: the Vinton bus gets its door and its name; the presence's chair, the window unit, the wicker woven.**
 - Batch b42 (12 lines, vols 5-6) read against the text; seven read, five fixed:
   - vol6 ch22_vinton n11-12 "The bus says VINTON HIGH SCHOOL on the side in

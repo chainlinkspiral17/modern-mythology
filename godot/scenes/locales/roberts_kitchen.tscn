@@ -476,3 +476,9 @@ metadata/fov = 45.0
 position = Vector3(0.200, 1.450, -1.750)
 rotation = Vector3(-0.6500, -2.3060, 0.0)
 metadata/fov = 40.0
+
+; (pass 498) the chipped mug on the counter by the sink: "She poured herself coffee into a chipped mug that declared World's Okayest Weaver" (vol5 ch6)
+[node name="shot_insert_mug" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 1.350, -5.550)
+rotation = Vector3(-0.3000, 0.2450, 0.0)
+metadata/fov = 28.0

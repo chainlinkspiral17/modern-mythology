@@ -314,8 +314,20 @@ def build_hero_props():
     mug, the windowsill radio + driftwood, the front-hall table
     (keys / mail / pinecone bowl / the Polaroid), the dishtowel."""
     make_box("Wrench", (-2.0, 5.25, 0.945), (0.05, 0.26, 0.03), (0.42, 0.44, 0.46, 1.0))
-    make_cyl("Mug_Weaver", (-1.30, 5.35, 0.98), 0.045, 0.10, (0.72, 0.62, 0.44, 1.0), segments=10)
-    make_box("Mug_Weaver_Band", (-1.285, 5.35, 1.00), (0.02, 0.06, 0.03), (0.30, 0.30, 0.34, 1.0))
+    # (pass 498) "She poured herself coffee into a chipped mug that declared
+    # World's Okayest Weaver" (vol5 ch6 n24) — its insert framed a handle-less
+    # tan can. A mug: the glazed body, a looped handle, the coffee in it, the
+    # chip in its rim, the slogan in three dark lines on the face the room sees
+    from _props.geometry import make_tube
+    MWX, MWY, MWZ = -1.30, 5.35, 0.93
+    MW_GLAZE = (0.86, 0.80, 0.66, 1.0)
+    make_cyl("Mug_Weaver", (MWX, MWY, MWZ + 0.05), 0.045, 0.10, MW_GLAZE, segments=14)
+    make_cyl("Mug_Weaver_Coffee", (MWX, MWY, MWZ + 0.092), 0.040, 0.006, (0.22, 0.12, 0.06, 1.0), segments=14)
+    make_tube("Mug_Weaver_Handle", [(MWX + 0.044, MWY, MWZ + 0.080), (MWX + 0.075, MWY, MWZ + 0.074),
+                                     (MWX + 0.078, MWY, MWZ + 0.036), (MWX + 0.044, MWY, MWZ + 0.028)], 0.008, MW_GLAZE, segments=6)
+    make_box("Mug_Weaver_Chip", (MWX - 0.02, MWY - 0.040, MWZ + 0.098), (0.016, 0.012, 0.006), (0.56, 0.46, 0.34, 1.0))
+    for li, (lw, lz) in enumerate(((0.044, 0.071), (0.050, 0.055), (0.040, 0.039))):
+        make_box(f"Mug_Weaver_Slogan_{li}", (MWX, MWY - 0.0455, MWZ + lz), (lw, 0.002, 0.008), (0.24, 0.20, 0.30, 1.0))
     # Sill under the E window: radio + Philip's driftwood
     make_box("E_Sill", (ROOM_W/2.0-0.18, 3.5, 0.94), (0.16, 1.90, 0.05), (0.46, 0.34, 0.22, 1.0))   # on the E wall (2026-09-22: 6 cm off it)
     make_box("Sill_Radio", (ROOM_W/2.0-0.20, 3.10, 1.05), (0.14, 0.24, 0.16), (0.36, 0.32, 0.28, 1.0))

@@ -561,6 +561,27 @@ def build_hero_props():
     # stood 35 m off in the second row
     make_car("Civic", -4.0, -6.0 + S, 4.4, (0.55, 0.58, 0.62, 1.0), along="Y", z0=0.03)
     make_car("Tacoma", -8.4, -12.9 + S, 5.0, (0.24, 0.30, 0.26, 1.0), pickup=True, along="Y", z0=0.03)
+    # (pass 498) "Tucker, at the truck, with the door open and one foot inside,
+    # talks for about thirty seconds" (vol6 ch19 n117). The Tacoma (nose
+    # north, along Y): its driver's door — the west flank — swung out 60°
+    # on its front hinge, the dark of the open cab where it was, the sill
+    # he has a foot on. make_car's body is one solid; the opening is a dark
+    # panel on the flank. Day view only (__school_field_day): the depth chart
+    # at twelve forty; the lot and the evening keep it shut.
+    TC_X, TC_Y, TC_Z0 = -8.4, -12.9 + S, 0.03
+    T_SIDE = TC_X - 0.86                       # the west flank (hw - 0.02)
+    T_HINGE_Y = TC_Y + 0.40                    # just behind the A pillar
+    T_DOOR_L = 1.0
+    t_dir = (-math.sin(math.radians(60)), -math.cos(math.radians(60)))   # back and out
+    t_cx = T_SIDE + t_dir[0] * T_DOOR_L / 2.0
+    t_cy = T_HINGE_Y + t_dir[1] * T_DOOR_L / 2.0
+    TAC_GREEN = (0.24, 0.30, 0.26, 1.0)
+    make_box("Tacoma_Door_Opening__school_field_day", (T_SIDE - 0.004, T_HINGE_Y - 0.50, TC_Z0 + 0.86), (0.012, 0.96, 0.78), (0.06, 0.06, 0.07, 1.0))
+    make_box("Tacoma_Door_Sill__school_field_day", (T_SIDE - 0.02, T_HINGE_Y - 0.50, TC_Z0 + 0.47), (0.05, 0.96, 0.04), (0.30, 0.30, 0.32, 1.0))
+    make_rot_box("Tacoma_Door_Open_Panel__school_field_day", (t_cx, t_cy, TC_Z0 + 0.74), (0.06, T_DOOR_L, 0.56), TAC_GREEN, yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Glass__school_field_day", (t_cx, t_cy, TC_Z0 + 1.20), (0.03, T_DOOR_L - 0.10, 0.36), (0.20, 0.24, 0.28, 1.0), yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Frame__school_field_day", (t_cx, t_cy, TC_Z0 + 1.395), (0.04, T_DOOR_L - 0.06, 0.03), (0.12, 0.12, 0.13, 1.0), yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Hinge__school_field_day", (T_SIDE - 0.02, T_HINGE_Y, TC_Z0 + 0.86), (0.05, 0.06, 0.60), (0.12, 0.12, 0.13, 1.0), yaw=0.0)
     # Eileen's folding chair — THIRD ROW OF THE HOME STANDS, behind the home
     # bench (draft 5: the stands moved east), on row 2's footboard facing the field
     ex_ = HOME_SIDE * (SIDE_X + D0 + 2 * 0.8 + 0.225)

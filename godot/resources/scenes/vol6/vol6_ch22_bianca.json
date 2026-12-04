@@ -1090,7 +1090,7 @@
   },
   {
    "t": "narrate",
-   "text": "The two of them sit at the kitchen table.",
+   "text": "[shot:insert table]The two of them sit at the kitchen table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/183.mp3"
   },
   {
