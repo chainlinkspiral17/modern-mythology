@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 508: Marit at the milk crate.**
+- Batch b55 (12 lines from sets 145-156: Club Sharp, Briar Falls, the Foxhole
+  dressing room, the Miller porch, Lena's flat, the Salty Tome's kitchenette
+  and its alley views, the Missing Link at noon, Lena's supper): eleven read.
+  vol7 ch20_wall n50 "Marit walked the rest of the way to the milk crate …
+  She looked down at the bowls" held the mural's face over the crowd →
+  `insert crate` (the gather view's crate with the four bowls, from above).
+- Draft N+1: the alley mural's face (the user's pending decision on the
+  mural's art) dominates every alley frame of ch20-21 — it reads as a
+  two-tier orange block with slots for eyes.
+
 **2026-12-04 · pass 507: Maya's bike is a bicycle; Dean's last photograph on the east wall; Hugo's window, Mike's drying rack.**
 - Batch b54 (12 lines from sets 133-144): seven read; four fixed, one left.
   - vol6 ch5_garage n26-28 "Maya arrives third. She is on her bike": the
