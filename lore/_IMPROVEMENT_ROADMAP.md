@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 507: Maya's bike is a bicycle; Dean's last photograph on the east wall; Hugo's window, Mike's drying rack.**
+- Batch b54 (12 lines from sets 133-144): seven read; four fixed, one left.
+  - vol6 ch5_garage n26-28 "Maya arrives third. She is on her bike": the
+    bike insert framed two black twelve-sided discs and four red sticks.
+    Rebuilt as a bicycle — tyres and rims round spoked hubs, the diamond
+    frame with paired stays and fork, seatpost and saddle, stem, bars and
+    grips, chainring, cranks, pedals — joined to one object.
+  - vol7 ch22_floors n40 "The last photograph on the east wall: Dean in
+    '41": the plain photograph insert is the lobby desk's; new
+    `shot_insert_photograph__cedar_tower_studio` on the east wall's last
+    frame (EPhoto_4).
+  - vol6 ch22_vinton n205 "Hugo at the window … running orders through" held
+    an empty booth → `insert register` (the counter and its window); vol6
+    ch3_circle_k n28 "He rinses his mug. He puts it in the drying rack" held
+    the phone → `insert sink_light`.
+  - Left: vol7 ch1_finn n46 "The crow on the dashboard of the truck stayed
+    where it was" — the cabin's plain `insert truck` frames a cabinet door
+    from the night interior; the truck through the window needs its own
+    lens per view.
+- Deck must REBUILD meadowlark_circle.
+- FOR THE USER TO GENERATE (Hero Studio): `dean_1941_photo` — the last
+  framed photograph on the Cedar Tower studio's east wall: "Dean in '41, a
+  year before he died — thin, white-haired, sitting at one of the desks in
+  the room, at the cluster closest to the south wall, looking at something
+  on the monitor" (vol7 ch22_floors n40). The frame shows a blank tone now.
+
 **2026-12-04 · pass 506: Linda's bed gets a lens; the crow on the chair by Finn's bed.**
 - Batch b53 (12 lines from sets 121-132: vol2's roadside, the NO room, Coach
   K's bedroom, the Pit Stop lot, Linda's room, the interstate, the cabin, the
