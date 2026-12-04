@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 502: Tem's porch in the afternoon it is.**
+- Batch b48 (12 lines from sets 61-72: the Missing Link, the jetty, El
+  Rancho's drive-thru, Diego's room and its blackout, the Foxhole bar, Lena's
+  flat at night, Finn's flat, the cabin road, the vigil at the wall, Board
+  Lords, the cabin porch): eleven read.
+  - vol7 ch4_finn n124-127 "Tem stood on the porch with her arms folded and
+    watched the truck disappear into the cedars" played on the night porch;
+    the chapter is an afternoon ("Finn pulled into the clearing at
+    two-twenty", "I'm telling you this afternoon") and its interior is the
+    cabin's day view. The porch bg is now `cabin_porch_day`.
+- Draft N+1: the truck leaving down the road — the porch insert from the
+  porch looking down the drive into the cedars (the lens stands in the
+  turnaround looking back at the cabin).
+
 **2026-12-04 · pass 501: Bianca's cups at the sink, Henderson's ten, the Daily Grind's back door.**
 - Batch b47 (12 lines from sets 49-60: the Miller and Henderson kitchens, the
   Kwik Stop after, the grandmother's kitchen, the Foxhole, the Pit Stop, the
