@@ -339,6 +339,22 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-04 · check an eye line against the pupils, not against itself (pass 495)
+- A frame that PUTS a computed point on a guide line will always show the
+  point on the line. The pair sheets drew each hero's computed eye line and
+  it sat at 35 % for every face, while the faces' real eyes were 2 cm apart:
+  the guide checked the arithmetic, not the face. Check a reading against
+  something it did not produce — here the pupils, front-on, with 1 cm ticks
+  (`bash godot/tools/portrait_review.sh --eyes`).
+- A table read by eye from one take goes stale as models are regenerated; a
+  measure re-reads each model. Let the measure lead and keep the table for
+  what the measure cannot read (shades, a hood).
+- Anything that scales or zooms a portrait must do it ABOUT THE EYES: the
+  CharLayer step-in grew about 0.26 of the slot (eyes at 0.35), the mood
+  zoom about the frame's centre — each moved one face off the line the
+  others held. A move along the lens→eyes ray (a dolly for a zoom) keeps the
+  eyes exactly where they are.
+
 ### 2026-11-27 · what vol 7's close-ups taught (passes 471-474)
 - A cue's WORD is matched against part NAMES: name the parts by what the
   prose calls them, and name the neighbours so they do not steal the word

@@ -353,7 +353,8 @@ const SLIDE_RATE  := 4.6
 # Eased in with the cut, out when the camera leaves.
 const FEATURE_GROW  := 0.30      # scale +30 % at full feature
 const FEATURE_SHIFT := 0.55      # of the way from a flank slot to the frame's middle
-const FEATURE_EYE_Y := 0.26      # the pivot: the eye line, as a fraction of the slot's height
+const FEATURE_EYE_Y := 0.26      # the pivot: the eye line, as a fraction of the slot's height (2D portraits)
+const PORTRAIT_3D_EYE_LINE := 0.35   # Portrait3D.EYE_LINE: where every 3D hero's eyes sit in the slot
 const FEATURE_RATE  := 3.2
 # (2026-11-12, pass 349) one figure alone on screen is the scene's subject:
 # it stands half-featured — a held place, not a per-line move — and a
@@ -974,7 +975,13 @@ func _process(delta: float) -> void:
 				if node.has_meta("feature_crowd") and bool(node.get_meta("feature_crowd")):
 					grow_max = minf(grow_max, FEATURE_GROW * 0.25)   # a three-shot: a nudge, not a step over the middle
 				var grow: float = 1.0 + grow_max * feat
-				tint_holder.pivot_offset = Vector2(tint_holder.size.x * 0.5, tint_holder.size.y * (FEATURE_EYE_Y if feat > 0.0 else 0.5))
+				# (2026-12-04, "portrait heights are still all over the place")
+				# a 3D portrait's eyes are on Portrait3D.EYE_LINE (0.35 of the
+				# slot), not FEATURE_EYE_Y: growing about 0.26 dropped a lone
+				# figure's eyes 12 px and a featured one's 24 px under the
+				# others' line
+				var eye_y: float = PORTRAIT_3D_EYE_LINE if (node.has_meta("kind") and String(node.get_meta("kind")) == "portrait3d") else FEATURE_EYE_Y
+				tint_holder.pivot_offset = Vector2(tint_holder.size.x * 0.5, tint_holder.size.y * (eye_y if feat > 0.0 else 0.5))
 				tint_holder.scale = Vector2(flip_x * breath_s * grow, breath_s * grow)
 				# the featured figure in front of anyone it now overlaps
 				node.z_index = 2 if feat > 0.5 else node.z_index
@@ -2433,6 +2440,12 @@ func _make_placeholder(char_name: String, expr: String) -> Control:
 	ph.custom_minimum_size = Vector2(SPRITE_W, SPRITE_H)
 
 	var bust_tex: Texture2D = BUST_PORTRAIT.texture(key, expr, col)
+	# (2026-12-04, "portrait heights are still all over the place") the
+	# bust's eyes (rows 25-26 of its 60 x 64 grid) on the 3D heroes' line:
+	# centred in the slot they sat at 41 % of it, 57 px under a 3D hero's
+	# eyes beside it
+	var bust_s: float = minf(SPRITE_W / 60.0, SPRITE_H / 64.0)
+	var bust_lift: float = PORTRAIT_3D_EYE_LINE * SPRITE_H - ((SPRITE_H - 64.0 * bust_s) * 0.5 + 26.0 * bust_s)
 
 	# Soft drop shadow — the same bust silhouette, black, offset down-
 	# right by ~1 source pixel (5 screen px at the 5x upscale). Grounds
@@ -2445,8 +2458,8 @@ func _make_placeholder(char_name: String, expr: String) -> Control:
 	sh.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	sh.offset_left = 6.0
 	sh.offset_right = 6.0
-	sh.offset_top = 8.0
-	sh.offset_bottom = 8.0
+	sh.offset_top = 8.0 + bust_lift
+	sh.offset_bottom = 8.0 + bust_lift
 	sh.modulate = Color(0.0, 0.0, 0.0, 0.35)
 	sh.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	ph.add_child(sh)
@@ -2458,6 +2471,8 @@ func _make_placeholder(char_name: String, expr: String) -> Control:
 	tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	tr.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	tr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	tr.offset_top = bust_lift
+	tr.offset_bottom = bust_lift
 	tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	# Locale integration tint — sodium-warm in the Kwik Stop, safelight
 	# red in the darkroom. WHITE (no-op) for unlisted locales.

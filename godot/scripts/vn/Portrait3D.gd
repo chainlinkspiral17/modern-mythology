@@ -163,6 +163,15 @@ const FACE_FRAMES := {
 	"ecu": {"h": 0.36},      # brow to mouth
 }
 const EYES_OVER_NECK: float = 0.10     # the sheet-43 median, for a model not in the table
+# The texture's reading against the pupils, front-on (2026-12-04, seven
+# heroes): its sclera band sits a touch over the pupils' centre.
+const EYES_MEASURE_TRIM: float = -0.002
+# No neck found (a collar, a scarf, a hood): the cast's median neck, as a
+# fraction of the figure, so the face is still framed on the one eye line
+# (the fractions-of-height fallback put the eyes 18 % down the screen).
+const NECK_FALLBACK: float = 0.862
+const PROFILE_TIP_TO_EYES: float = 0.034    # the nose's tip to the pupils (_measure_profile)
+const PROFILE_MIN_PROMINENCE: float = 0.012 # how far a nose stands in front of the cheeks
 # Where the eye line sat in each hero's sheet-43 ecu frame (fraction
 # from the top). That frame was centred 9.5 cm over the measured neck
 # (or 10.5 cm under the crown when that was lower), at a known take
@@ -189,6 +198,9 @@ var _neck_y: float = -1.0                    # measured; < 0 = not found, fall b
 var _head_xz: Vector2 = Vector2.ZERO         # the head's centre off the figure's axis (x, z)
 var _eyes_measured: float = -1.0             # from the texture (_measure_eyes); < 0 = not read
 var _eyes_cache: float = -1.0                # _eyes_y()'s answer for the loaded hero
+var _eyes_shades: bool = false               # the measure read a pair of shades (the lens band), not sclera
+var _eyes_profile: float = -1.0              # from the face's shape (_measure_profile); < 0 = not read
+var _eyes_report: Dictionary = {}            # eye_report(): the line and its sources
 var _albedo_cache: Dictionary = {}           # texture instance id → decompressed Image
 var _eyes_debug: bool = OS.has_environment("PORTRAIT_EYES_DEBUG")
 var _shot_size: String = "medium"
@@ -610,12 +622,37 @@ func _process(delta: float) -> void:
 	# state stays clean (no drift accumulation across mood changes).
 	_mood_t += delta
 	var pos: Vector3 = _rest_cam_pos
+	var fov_off: float = float(_mood.get("fov_off", 0.0))
+	var zoom_in_dolly: bool = false
 	if _mood.has("pos_off"):
 		var po: Vector3 = _mood["pos_off"]
 		# (2026-11-01) no vertical: a mood's lift or drop moved the face up
 		# or down the screen at every change of mood ("move up and down as
 		# the lines progress"); the push in / out and the side step stay
-		pos += Vector3(po.x, 0.0, po.z) * _motion_scale
+		if _neck_y > 0.0:
+			pos.x += po.x * _motion_scale
+		else:
+			pos += Vector3(po.x, 0.0, po.z) * _motion_scale
+	if _neck_y > 0.0:
+		# (2026-12-04, "portrait heights are still all over the place") The
+		# mood's push in and its zoom ran along the world's z and through the
+		# lens, about the frame's centre, so a surprised or angry line lifted
+		# the eyes 10-14 px off the line the others hold. Both now ride the
+		# line from the lens to the eyes — a point on that line stays where
+		# it is in the frame — the zoom as the dolly that frames the face as
+		# large (distance / magnification).
+		var po_all: Vector3 = _mood.get("pos_off", Vector3.ZERO)
+		var push: float = -po_all.z * _motion_scale
+		var eye := Vector3(_head_xz.x, _eyes_y(), _head_xz.y)
+		var to_eye: Vector3 = eye - pos
+		var d: float = to_eye.length()
+		if d > 0.05:
+			var half: float = deg_to_rad(_rest_cam_fov * 0.5)
+			var half_z: float = deg_to_rad(maxf(5.0, _rest_cam_fov + fov_off * _motion_scale) * 0.5)
+			var mag: float = tan(half) / tan(half_z)
+			var dolly: float = d * (1.0 - 1.0 / mag)
+			pos += to_eye / d * clampf(push + dolly, -d, d * 0.6)
+			zoom_in_dolly = true
 	# (the mood's vertical bob is gone with it: the eyes hold their line)
 	_camera.position = pos
 	# Pitch + yaw — start from defaults, layer offsets + animation
@@ -645,9 +682,8 @@ func _process(delta: float) -> void:
 		pitch += sin(_mood_t * sf * TAU * 1.07) * sa.x * ang * env
 		yaw   += sin(_mood_t * sf * TAU * 0.93) * sa.y * ang * env
 	_camera.rotation = Vector3(_rest_cam_rot.x + pitch, _rest_cam_rot.y + yaw, _rest_cam_rot.z)
-	# FOV
-	var fov_off: float = float(_mood.get("fov_off", 0.0))
-	var fov: float = _rest_cam_fov + fov_off * _motion_scale
+	# FOV (a framed face takes its zoom as the dolly above)
+	var fov: float = _rest_cam_fov if zoom_in_dolly else _rest_cam_fov + fov_off * _motion_scale
 	if fov < 5.0:
 		fov = 5.0
 	_camera.fov = fov
@@ -690,9 +726,13 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 	_apply_rig()
 	_matte_materials(_current_character)
 	_neck_y = _measure_neck(_current_character)
-	_head_xz = _measure_head(_current_character, _neck_y) if _neck_y > 0.0 else Vector2.ZERO
+	if _neck_y <= 0.0:
+		_neck_y = NECK_FALLBACK * TARGET_HEIGHT_M
+		print("[Portrait3D] no neck found — framing from the cast's median (%.2f m)" % _neck_y)
+	_head_xz = _measure_head(_current_character, _neck_y)
 	_eyes_cache = -1.0
-	_eyes_measured = _measure_eyes(_current_character, _neck_y) if _neck_y > 0.0 else -1.0
+	_eyes_measured = _measure_eyes(_current_character, _neck_y)
+	_eyes_profile = _measure_profile(_current_character, _neck_y)
 	_albedo_cache.clear()
 	# Per-character lighting palette (e.g. Sam under sodium-buzz
 	# Kwik Stop fluorescents). Rewrites the resting key/fill/back
@@ -1190,26 +1230,62 @@ func _measure_neck(root: Node3D) -> float:
 	return neck
 
 
-## The eye line's height for the loaded hero. The sheet-43 table was read
-## by eye and wins while the model is the one it was read from; a hero
-## not in it (most of the Drive cast, 2026-10-13: "lots don't line up
-## right"), or one whose model was replaced since (the measured eyes sit
-## > 3 cm from the table's), takes the eyes measured from its texture.
+## The eye line's height for the loaded hero.
+##
+## (2026-12-04, the user: "I'm still seeing sightlines off on visual
+## novel, their portrait heights are still all over the place.") The
+## sheet-43 table won over the texture's reading while the two were
+## within 3 cm — and it was read by eye from one take, two months and
+## several regenerated models ago. Checked front-on against the pupils
+## (PortraitCastSheet --eyes, 1 cm ticks), the table was off by up to
+## 2 cm (John 2.0 low, Antonio 1.1 low, Elicia 0.9 high, Dante 0.7 high:
+## 32 px between two faces in a close-up), the measure by under 1 cm on
+## every face but a pair of shades. The measure leads now; the table is
+## for a face the texture cannot read (and shades the table knows); then
+## the face's own shape where it shows the neck reading was the jaw (the
+## nose's tip, _measure_profile), the neck's median offset last.
 func _eyes_y() -> float:
 	if _eyes_cache > 0.0:
 		return _eyes_cache
 	var key: String = _loaded_glb_path.get_file().get_basename()
-	var y: float = _neck_y + EYES_OVER_NECK
+	if key.ends_with("_gnm"):
+		key = key.substr(0, key.length() - 4)
+	var table: float = -1.0
 	if SHEET43_ECU_EYE.has(key):
 		var centre: float = minf(_neck_y + 0.095, TARGET_HEIGHT_M - 0.105) + 0.0029
-		y = centre + (0.5 - float(SHEET43_ECU_EYE[key])) * 0.21
-		if _eyes_measured > 0.0 and absf(_eyes_measured - y) > 0.03:
-			print("[Portrait3D] %s: measured eyes %.3f m, table %.3f m — the model changed; using the measure" % [key, _eyes_measured, y])
-			y = _eyes_measured
-	elif _eyes_measured > 0.0:
-		y = _eyes_measured
+		table = centre + (0.5 - float(SHEET43_ECU_EYE[key])) * 0.21
+	var y: float = _neck_y + EYES_OVER_NECK
+	var src: String = "neck"
+	if _eyes_measured > 0.0 and not (_eyes_shades and table > 0.0):
+		y = _eyes_measured + EYES_MEASURE_TRIM
+		src = "lens band" if _eyes_shades else "texture"
+	elif table > 0.0:
+		y = table
+		src = "table"
+	elif _eyes_profile - _neck_y > 0.12 and _eyes_profile - _neck_y < 0.19:
+		# only where it says the "neck" is really the jaw (eyes 14-18 cm
+		# over it: Aria, Tanya, Graciela on sheet 43) — elsewhere the
+		# neck's median is the steadier guess (the nose read Elicia's
+		# scarf, 7 cm low)
+		y = _eyes_profile
+		src = "profile"
+	print("[Portrait3D] %s: eye line %.3f m from the %s (texture %.3f, table %.3f, profile %.3f)" % [key, y, src, _eyes_measured, table, _eyes_profile])
 	_eyes_cache = y
+	_eyes_report = {"eye": snappedf(y, 0.0005), "src": src, "texture": snappedf(_eyes_measured, 0.0005),
+			"table": snappedf(table, 0.0005), "profile": snappedf(_eyes_profile, 0.0005), "neck": snappedf(_neck_y, 0.0005)}
 	return y
+
+
+## Where the eye line came from (tools/PortraitCastSheet --eyes): the height
+## used and each reading behind it, in metres; the head's centre off the axis.
+func eye_report() -> Dictionary:
+	if _neck_y <= 0.0:
+		return {}
+	_eyes_y()
+	var r: Dictionary = _eyes_report.duplicate()
+	r["head_x"] = _head_xz.x
+	r["head_z"] = _head_xz.y
+	return r
 
 
 ## The eye line read from the face's own texture (2026-10-13): the white
@@ -1311,6 +1387,12 @@ func _measure_eyes(root: Node3D, neck: float) -> float:
 	var best: float = 0.0
 	var shade_i: int = -1
 	var shade: float = 0.0
+	var scores := PackedFloat32Array()
+	scores.resize(bins)
+	scores.fill(0.0)
+	var lat_dark := PackedFloat32Array()
+	lat_dark.resize(bins)
+	lat_dark.fill(0.0)
 	for i in range(1, bins - 1):
 		var ln: float = lat_n[i - 1] + lat_n[i] + lat_n[i + 1]
 		var mn: float = mid_n[i - 1] + mid_n[i] + mid_n[i + 1]
@@ -1326,6 +1408,8 @@ func _measure_eyes(root: Node3D, neck: float) -> float:
 		var over: float = lo + (float(i) + 0.5) / bins * (hi - lo) - neck
 		if over < 0.06 or over > 0.19:
 			score = 0.0
+		scores[i] = score
+		lat_dark[i] = ld if over <= 0.15 else 0.0
 		if _eyes_debug:
 			print("   eyes bin %.3f  lat n%3d w%.2f d%.2f | mid n%3d w%.2f d%.2f | score %.2f" % [lo + (i + 0.5) / bins * (hi - lo) - neck, int(ln), lw, ld, int(mn), mw, md, score])
 		if score > best:
@@ -1335,16 +1419,97 @@ func _measure_eyes(root: Node3D, neck: float) -> float:
 		if sd > shade:
 			shade = sd
 			shade_i = i
-	var pick: int = -1
+	# (2026-12-04, the user: "portrait heights are still all over the
+	# place") Read finer than a bin: the eye line is the score-weighted
+	# middle of the peak (its bins within half the best score), not the
+	# 5 mm bin it peaks in. Shades: the middle of the dark lens band —
+	# the darkest single bin was the lens's lower rim (Alberto: 2.6 cm
+	# under his eyes on the front-on sheet).
+	var bin_h: float = (hi - lo) / bins
+	_eyes_shades = false
+	var y: float = -1.0
+	# a strong pair of shades wins over a faint "sclera" (Alberto's lens
+	# glints read 0.07 of one, the lenses 0.52 dark)
+	if shade_i >= 0 and shade >= 0.4:
+		best_i = -1
 	if best_i >= 0 and best >= 0.05:
-		pick = best_i
+		var wsum: float = 0.0
+		var ysum: float = 0.0
+		for j in range(maxi(1, best_i - 2), mini(bins - 1, best_i + 3)):
+			if scores[j] < best * 0.5:
+				continue
+			wsum += scores[j]
+			ysum += scores[j] * (lo + (float(j) + 0.5) * bin_h)
+		y = ysum / wsum if wsum > 0.0 else lo + (float(best_i) + 0.5) * bin_h
 	elif shade_i >= 0 and shade >= 0.4:
-		pick = shade_i                       # sunglasses
-	if pick < 0:
+		var floor_d: float = lat_dark[shade_i] * 0.6
+		var top: int = shade_i
+		var bot: int = shade_i
+		while top + 1 < bins - 1 and lat_dark[top + 1] >= floor_d:
+			top += 1
+		while bot - 1 >= 1 and lat_dark[bot - 1] >= floor_d:
+			bot -= 1
+		y = lo + (float(bot + top) * 0.5 + 0.5) * bin_h
+		_eyes_shades = true
+	if y < 0.0:
 		return -1.0
-	var y: float = lo + (float(pick) + 0.5) / bins * (hi - lo)
-	print("[Portrait3D] eyes at %.3f m (%.2f over the neck; sclera %.2f, shades %.2f)" % [y, y - neck, best, shade])
+	print("[Portrait3D] eyes at %.3f m (%.3f over the neck; sclera %.2f, shades %.2f%s)" % [y, y - neck, best, shade, ", lens band" if _eyes_shades else ""])
 	return y
+
+
+## The eye line from the face's shape (2026-12-04): the fallback for a face
+## whose texture cannot be read and that the table does not know. The
+## nose's tip is where the face's centre line stands furthest in front of
+## the cheeks either side (a pair of glasses or a hat brim stands out all
+## the way across, so it does not count); the pupils sit PROFILE_TIP_TO_EYES
+## over it (2.8-4.4 cm on the front-on sheet). -1 when no nose stands out.
+func _measure_profile(root: Node3D, neck: float) -> float:
+	var lo: float = neck - 0.02
+	var hi: float = neck + 0.16
+	var bins: int = 36                       # 5 mm
+	var hx: float = _head_xz.x
+	var mid := PackedFloat32Array()
+	var lat := PackedFloat32Array()
+	mid.resize(bins)
+	lat.resize(bins)
+	mid.fill(-INF)
+	lat.fill(-INF)
+	for n: Node in _collect_mesh_instances(root):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi == null or mi.mesh == null:
+			continue
+		var xf: Transform3D = _anchor.global_transform.affine_inverse() * mi.global_transform
+		for si in mi.mesh.get_surface_count():
+			var arrays: Array = mi.mesh.surface_get_arrays(si)
+			if arrays.size() <= Mesh.ARRAY_VERTEX:
+				continue
+			var verts: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+			var stride: int = maxi(1, verts.size() / 250000)
+			var vi: int = 0
+			while vi < verts.size():
+				var p: Vector3 = xf * verts[vi]
+				vi += stride
+				if p.y < lo or p.y >= hi:
+					continue
+				var bi: int = int((p.y - lo) / (hi - lo) * bins)
+				var dx: float = absf(p.x - hx)
+				if dx < 0.008:
+					mid[bi] = maxf(mid[bi], p.z)
+				elif dx > 0.02 and dx < 0.045:
+					lat[bi] = maxf(lat[bi], p.z)
+	var best_i: int = -1
+	var best: float = PROFILE_MIN_PROMINENCE
+	for i in bins:
+		if mid[i] == -INF or lat[i] == -INF:
+			continue
+		var stand: float = mid[i] - lat[i]
+		if stand > best:
+			best = stand
+			best_i = i
+	if best_i < 0:
+		return -1.0
+	var tip: float = lo + (float(best_i) + 0.5) / bins * (hi - lo)
+	return tip + PROFILE_TIP_TO_EYES
 
 
 ## A surface's albedo as a readable Image (decompressed; cached per texture).

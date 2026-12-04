@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 495: portrait eye lines — the measure leads, the step-in and the mood zoom hold the line.**
+- The user: "I'm still seeing sightlines off on visual novel, their portrait
+  heights are still all over the place." The framing puts every hero's
+  computed eye line at 35 % of the slot, so the pair sheets always showed
+  the eyes "on the line" — the line itself was what was wrong. Read
+  FRONT-ON against the pupils (new `portrait_review.sh --eyes`, 1 cm ticks),
+  the sheet-43 table, which beat the texture's reading whenever the two were
+  within 3 cm, was off by up to 2 cm on the models in the repo (John 2.0
+  low, Antonio 1.1 low, Elicia 0.9 high, Dante 0.7 high — 32 px between two
+  faces in a close-up); the texture's reading was within 0.4 cm on every
+  face once read finer than its 5 mm bin (score-weighted peak, −2 mm trim).
+  `Portrait3D._eyes_y` now: texture → table (or a pair of shades the table
+  knows; unknown shades take the middle of the lens band, not its rim) →
+  the nose's tip where it shows the "neck" was the jaw → neck + 10 cm. No
+  neck found now frames from the cast's median neck instead of fractions of
+  height (eyes 18 % down the screen).
+- CharLayer grew a featured / lone figure about 0.26 of the slot while 3D
+  eyes sit at 0.35: a lone figure's eyes dropped 12 px, a featured one's
+  24 px. It now grows about the eye line.
+- A mood's push-in and zoom ran along world z and through the lens about
+  the frame's centre (surprised / angry lifted the eyes 10-14 px). Both now
+  ride the lens→eyes line — the zoom as the equivalent dolly — so the eyes
+  stay put while the face grows.
+- The procedural bust (vols 1-4's fallback) sat its eyes at 41 % of the
+  slot; lifted 57 px onto the 3D line.
+- Verified here on the 8 heroes in git (front-on sheet; pair sheets wide +
+  cu × neutral / surprised / angry; four vol5 game frames: John + Frasier
+  in the diner, Elicia, Antonio, Nicola — every pair of eyes on the 315 px
+  line). The ~90 Drive heroes could not be checked in this container.
+- Draft 2 targets: the Deck runs `portrait_review.sh --eyes` over the whole
+  cast and every face where the green line misses the pupils gets a reading
+  fix (or a per-hero trim); regenerate or retire SHEET43_ECU_EYE from that
+  sheet; check heroes with hoods / hats / bangs over the eyes (the Stranger).
+
 **2026-12-02 · pass 494: Kai's sweater on the chair; the Gas & Go's night lights over the new islands.**
 - vol7 ch8_kitchen n6 "He took the wool sweater off and hung it over the
   back of the kitchen chair" played on the room. Kai's blue-grey wool
