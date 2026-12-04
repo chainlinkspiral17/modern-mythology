@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 524: Cosmic Comics' brass bell.**
+- Batch b74 (the second pass over sets 169-180): ten read. vol6 ch21_cosmic
+  n10 "The brass bell above the door — the one from the 1994 estate sale —
+  chimes its small dry chime" held the store wide; the door insert shows the
+  bell as a dot by the frame. New `shot_insert_bell` up at the bell on its
+  bracket over the door's head; the line cues it.
+- Draft N+1: vol6 ch6_tome n7 "He is driving a silver compact rental with a
+  yellow air freshener visible through the windshield" — the fueling store's
+  lot has no lens on the rental from the store.
+
 **2026-12-04 · pass 523: Kai's knife at the bread board.**
 - Batch b73 (the second pass over sets 157-168): eleven read. vol7
   ch8_the_daughter n12 "Kai stopped cutting. He set the knife down on the

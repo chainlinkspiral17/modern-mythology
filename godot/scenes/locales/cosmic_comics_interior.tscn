@@ -846,3 +846,9 @@ shadow_enabled = false
 position = Vector3(3.000, 1.550, -18.400)
 rotation = Vector3(-0.2733, -2.5889, 0.0)
 metadata/fov = 45.0
+
+; (pass 524) the brass bell on its bracket over the shop door ("The brass bell above the door — the one from the 1994 estate sale — chimes its small dry chime", vol6 ch21)
+[node name="shot_insert_bell" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.700, -1.550)
+rotation = Vector3(0.4291, 3.0958, 0.0)
+metadata/fov = 30.0
