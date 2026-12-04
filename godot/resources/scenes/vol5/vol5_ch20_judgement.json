@@ -403,7 +403,7 @@
     },
     {
       "t": "narrate",
-      "text": "The door, on the line's arrival, opened of its own accord.",
+      "text": "[shot:insert door]The door, on the line's arrival, opened of its own accord.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/074.ogg"
     },
     {

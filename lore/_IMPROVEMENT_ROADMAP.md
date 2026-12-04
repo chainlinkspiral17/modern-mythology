@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 511: the post office door on the line's arrival.**
+- Batch b58 (12 lines from sets 181-192: vol1's pharmacy office, shuttle
+  bench and Missing Link exterior, vol2's picnic and lighthouse gate, the
+  Graustark post office, the darkroom, the empty courtroom (Sam in the
+  Subaru), Hans's ovens, the Board Lords office, the Chillwave): eleven read.
+  vol5 ch20_judgement n78 "The door, on the line's arrival, opened of its
+  own accord" held n77's crack in the floor tiles → `insert door`.
+- Draft N+1: the post office door stands shut where the line opens it (a
+  view of the post office in the Judgement with the door swung in).
+
 **2026-12-04 · pass 510: the news above the breakfast nook.**
 - Batch b57 (12 lines from sets 169-180: the drugstore, Briar Falls, the
   Miller kitchen at six and at night, the Foxhole after, the truck's rear
