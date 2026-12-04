@@ -371,3 +371,9 @@ size_m = 0.420
 length_axis = "z"
 stand_in_root = NodePath("../Interior")
 hide_prefixes = PackedStringArray("Radio_Transceiver", "Radio_Dial")
+
+; (pass 506) Linda's bed, its foot toward the desk: "Maya goes in. She sits on the edge of the bed. Her grandmother takes her hand." (vol6 ch2)
+[node name="shot_insert_bed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.600, 1.350, -1.600)
+rotation = Vector3(-0.2793, -0.7731, 0.0)
+metadata/fov = 45.0

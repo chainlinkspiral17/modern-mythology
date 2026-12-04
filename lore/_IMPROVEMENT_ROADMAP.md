@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 506: Linda's bed gets a lens; the crow on the chair by Finn's bed.**
+- Batch b53 (12 lines from sets 121-132: vol2's roadside, the NO room, Coach
+  K's bedroom, the Pit Stop lot, Linda's room, the interstate, the cabin, the
+  bakery's back kitchen, Finn's flat): ten read.
+  - vol6 ch2_maya_bedroom n28 "Maya goes in. She sits on the edge of the bed.
+    Her grandmother takes her hand." played on the radio desk's corkboard:
+    the set (Linda's upstairs bedroom) had no lens on the bed. New
+    `shot_insert_bed` from the room's south-west.
+  - vol7 ch18_stick n77 "He set the crow on the back of the chair beside the
+    bed" held the kitchen table → `insert crow` (the stick view's crow on the
+    bedroom chair).
+- Draft N+1: Linda's room at "awake in the dark" reads lamp-warm (the
+  candlelight mood): the bedside lamp off, the room lit from the hall door
+  opened "just an inch".
+
 **2026-12-04 · pass 505: the third bowl before its description.**
 - Batch b51 (12 lines from sets 97-108: vol2's farm, St. Jude, Bianca's
   kitchen by day, the bindery, the Pit Stop office, the fueling station,
