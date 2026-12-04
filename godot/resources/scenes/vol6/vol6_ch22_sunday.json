@@ -7,7 +7,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "3d:bianca_kitchen_morning"
+   "src": "3d:meadowlark_circle_night"
   },
   {
    "t": "hide",
@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night][shot:closeup jesse]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
+   "text": "[view:henderson_kitchen][mood:night][shot:closeup jesse]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/006.mp3"
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "t": "narrate",
-   "text": "At the Kazantzakis house on Live Oak, Eileen is asleep beside her husband. Coach K had carried the folding chair from the truck to the garage when they got home at eleven forty. He had not, when they got into bed, said anything.",
+   "text": "[view:coach_k_bedroom]At the Kazantzakis house on Live Oak, Eileen is asleep beside her husband. Coach K had carried the folding chair from the truck to the garage when they got home at eleven forty. He had not, when they got into bed, said anything.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/009.mp3"
   },
   {
@@ -59,7 +59,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
+   "text": "[view:diego_bedroom_night][shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/011.mp3"
   },
   {

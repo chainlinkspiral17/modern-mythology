@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 526: the town at one fifteen goes house to house.**
+- A sweep for lines in a bed or bedroom on a set that is neither (after pass
+  525's Bianca fix) found one real cutaway: vol6 ch22_sunday n5-13, "At one
+  fifteen Sunday morning the town is in the dark" — Jesse at the Henderson
+  kitchen table, Eileen asleep beside Coach K, Diego awake in his dark room —
+  all on Bianca's kitchen in MORNING light. The chapter's first bg is now the
+  cul-de-sac at night (meadowlark_circle_night) and inline views carry the
+  montage: `[view:henderson_kitchen]` (n6), `[view:coach_k_bedroom]` (n9),
+  `[view:diego_bedroom_night]` (n11), until the chapter's own cut to the
+  Miller porch at n14. Checked in reading order (VnLineShot --next 9).
+  The other hits were recalls ("He has, at home in his bedroom, thought
+  about this") or montage lines over a street.
+- Draft N+1: the Henderson kitchen's `closeup jesse` frames a doorway (no
+  figure) — a lone-figure frame at the table for "Jesse is at the kitchen
+  table eating enchiladas".
+
 **2026-12-04 · pass 525: Bianca wakes in her bedroom, not the kitchen; Natalie's kettle; the cordless; the audit learns the drift mark.**
 - Batch b75 (the third pass begins over the most-played sets): nine read;
   four fixed.
