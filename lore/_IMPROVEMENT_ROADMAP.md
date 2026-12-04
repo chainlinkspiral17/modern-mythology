@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 512: Eileen's photographs; the crow across from Finn.**
+- Batch b59 (12 lines from sets 193-204: vol1's painting, pharmacy and club,
+  the Kwik Stop's Peugeot, the Gas & Go handoff, Cosmic Comics in the
+  morning, the Miller kitchen at ch5, the cabin's hexagon and Eddvard views,
+  Lena's flat at night, Finn's flat, the Cape Perpetua trail): ten read.
+  - vol6 ch5_miller_drive n23 "a small stack of photographs she has pulled
+    … from the album in the hall closet" framed the wide kitchen → `insert
+    photographs` (the ch5 view's stack on the counter).
+  - vol7 ch9_evening n9 "The crow was on the back of the chair across from
+    Finn" held the charred wood → `insert crow`.
+- Draft N+1: the cacciatore plate and the glass of red wine beside the
+  photographs (n23 names all three; only the photographs are built).
+
 **2026-12-04 · pass 511: the post office door on the line's arrival.**
 - Batch b58 (12 lines from sets 181-192: vol1's pharmacy office, shuttle
   bench and Missing Link exterior, vol2's picnic and lighthouse gate, the
