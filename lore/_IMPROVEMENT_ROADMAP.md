@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 503: Per's afternoon porch; Graciela's radio; Tem's door.**
+- The night porch in daylight scenes (from pass 502's ch4 fix, a sweep of
+  every `3d:cabin_porch` bg in vol 7 against its text): ch13_marina (9:52 in
+  the rain), ch13_porch (10:50 PM), ch16_eight (the lamp in the south
+  window) and ch20_door (kerosene) are night and keep it; ch19_per "He came
+  up to the clearing at three fifty-two" — the afternoon after he slept at
+  Hans's — now plays on `cabin_porch_day`.
+- Batch b49 (12 lines from sets 73-84): ten read (the pit stop booth's
+  hero-art bill reads). vol6 ch10_home n7 "the small radio on the
+  windowsill" held Graciela's closeup → `insert radio`; vol7 ch16_eight n126
+  "Tem opened the door before they knocked" → `insert door` (the night
+  porch's door).
+- Draft N+1: ch19_per's rain — the day porch has a clear sky; a rain porch
+  (overcast sky, wet light) for the rain chapters (ch13 marina, ch19 per).
+
 **2026-12-04 · pass 502: Tem's porch in the afternoon it is.**
 - Batch b48 (12 lines from sets 61-72: the Missing Link, the jetty, El
   Rancho's drive-thru, Diego's room and its blackout, the Foxhole bar, Lena's
