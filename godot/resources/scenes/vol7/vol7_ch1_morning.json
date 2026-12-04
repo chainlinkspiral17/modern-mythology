@@ -1684,7 +1684,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tem put another piece of cedar in the wood stove.",
+      "text": "[shot:insert stove]Tem put another piece of cedar in the wood stove.",
       "voice": "assets/audio/voice/vol7_ch1_morning/245.mp3"
     },
     {

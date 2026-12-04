@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 529: the cabin's wood stove gets a lens; Lena's cup.**
+- Batch b78 (the third pass over sets 37-48): nine read; two fixed.
+  - vol7 ch1_morning n245 "Tem put another piece of cedar in the wood stove"
+    held the room: the cabin's potbelly — the room's most-tended object
+    (ch1, ch4, ch13 bank and feed it) — had no lens in the main set (only
+    the bed view's set had one). New `shot_insert_stove` from the west, on
+    the door's ember glow and the wood stack.
+  - vol7 ch3_apartment n43 "Lena turned the cup in her hands" → `insert
+    coffee`.
+- Draft N+1: vol6 ch10_night_shift n253 "In the parking lot, his truck is the
+  second-to-last vehicle in the night-team row" — the Centro dock view has
+  no lens on the lot.
+
 **2026-12-04 · pass 528: the receipt in Joanna's hand before its doodle is read.**
 - Batch b77 (the third pass over sets 25-36): eleven read. vol5 ch9_hermit
   n112-113 "She took the receipt out of her breast pocket … The doodle of the

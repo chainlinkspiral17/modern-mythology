@@ -264,7 +264,7 @@
       "voice": "assets/audio/voice/vol7_ch3_apartment/042.mp3"
     },
     {
-      "text": "Lena turned the cup in her hands.",
+      "text": "[shot:insert coffee]Lena turned the cup in her hands.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/043.mp3"
     },
