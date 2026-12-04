@@ -35772,5 +35772,245 @@
     "kind": "art",
     "input": "godot/assets/concept/meshy/salty_tome_sign/front.png",
     "output": "godot/assets/art/hero/salty_tome_sign.png"
+  },
+  {
+    "at": "2026-12-03T16:26:21+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_octopus",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's octopus study, pinned by the bedroom door, like this: Tem had not, until Lena's face, understood that Lena had been making the octopus her whole life. The octopus in spring of 2050 on the wall had been the visible part. A crow on a fencepost at the level of the rim, head turned three-quarters to the viewer. An octopus a quarter of the way around, eight arms in the careful uncoiled arrangement of an octopus moving over a tide-pool floor. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: an octopus drawn in ink line and washes of violet and indigo gouache, moving over a tide-pool floor, its eight arms uncoiled in a careful arrangement, each sucker a small pale ring, the mantle spotted. Pencil construction lines still showing under the paint, colour notes written small in pencil down one margin, a coffee ring in a corner.\nSIZE: the real object is 34 cm wide by 46 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's octopus study, pinned by the bedroom door, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_octopus/lena_apartment_study_octopus_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:26:48+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_kite",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:2",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's study of the kite of starfish like this: The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: a triangular kite made of starfish \u2014 a dozen five-armed sea stars in ochre, rose and cream arranged point to point into a kite shape with a tail of smaller stars \u2014 floating over the dark blue wash of a tide pool. Gouache over pencil, the kite's geometry ruled lightly first, a measurement written beside it in feet.\nSIZE: the real object is 32 cm wide by 22 cm tall \u2014 a landscape picture, aspect 3:2. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's study of the kite of starfish, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_kite/lena_apartment_study_kite_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:27:24+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_tidepool",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's tide-pool study like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: a tide pool seen from straight above: anemones in sea-green and rust, a purple sea star, mussels, bull kelp, the dark rim of basalt, the water's surface indicated by a few white gouache glints. Loose, fast, painted on the rocks \u2014 a grain of sand stuck in the paint, a date in pencil from the spring of 2050.\nSIZE: the real object is 28 cm wide by 30 cm tall \u2014 a portrait picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's tide-pool study, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_tidepool/lena_apartment_study_tidepool_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:27:42+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_mural",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "21:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Starfish Nebula colour study in Lena's nook like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. Tem had not, until Lena's face, understood that Lena had been making the octopus her whole life. The octopus in spring of 2050 on the wall had been the visible part. Additional direction: A long horizontal colour study for a thirty-foot alley mural, gouache on a strip of heavy paper, seen flat and straight-on, filling the frame edge to edge, masking tape at its corners, evenly lit: a deep indigo night-sky ground swirling into nebula bands of violet, teal and dusty rose; at the centre a huge cream five-armed starfish glowing like a constellation; an octopus to one side, a triangular kite of starfish, tide-pool creatures drifting through the cosmic wash. A pencil grid drawn over the whole for scaling up to the wall, the squares numbered along the bottom edge, drips of paint on the margin.\nSIZE: the real object is 92 cm wide by 42 cm tall \u2014 a landscape picture, aspect 21:9. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Starfish Nebula colour study in Lena's nook, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_mural/lena_apartment_study_mural_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_swatches",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the swatch card on Lena's wall by the easel like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. Additional direction: A painter's swatch card, seen flat and straight-on, filling the frame edge to edge, masking tape at its corners: a sheet of heavy paper with four rows of hand-brushed rectangles of exterior masonry paint \u2014 indigos, violets, teals, a dusty rose, a cream \u2014 each with a handwritten note in pencil beside it (a paint code, a mixing ratio, a tick or a cross), one swatch circled twice. Thumbprints of paint at the edge.\nSIZE: the real object is 22 cm wide by 30 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the swatch card on Lena's wall by the easel, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_swatches/lena_apartment_study_swatches_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_octopus",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_octopus/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_octopus.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_kite",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_kite/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_kite.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_tidepool",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_tidepool/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_tidepool.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_mural",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_mural/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_mural.png"
+  },
+  {
+    "at": "2026-12-03T16:28:11+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_swatches",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_swatches/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_swatches.png"
+  },
+  {
+    "at": "2026-12-03T16:28:45+00:00",
+    "stage": "image",
+    "slug": "hans_bakery_wedding_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Hans's wedding photograph, on the bakery wall, like this: Greta was at the kettle. Sixty-six. The kind of woman who had been keeping a house and a bakery and a Swiss husband running for forty-five years by being competent at every job nobody had thought to thank her for. She had a wool sweater on under the apron. She had the same brown eyes as Hans's wedding-photo on the wall behind her. She turned when Marina came in. Additional direction: A framed wedding photograph seen flat and straight-on, filling the frame edge to edge: a young couple on their wedding day standing close outside a small wooden church, the bride in a plain white dress with brown eyes looking straight at the camera, the groom in a dark suit beside her, both in their early twenties, a little stiff, a little amused. Overcast daylight, the soft colour and slight fade of a print that has hung on a kitchen wall for decades.\nSIZE: the real object is 32 cm wide by 42 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Hans's wedding photograph, on the bakery wall, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/hans_bakery_wedding_photo/hans_bakery_wedding_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:50+00:00",
+    "stage": "art",
+    "slug": "hans_bakery_wedding_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/hans_bakery_wedding_photo/front.png",
+    "output": "godot/assets/art/hero/hans_bakery_wedding_photo.png"
+  },
+  {
+    "at": "2026-12-03T16:29:19+00:00",
+    "stage": "image",
+    "slug": "houston_office_mother_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Erica's photograph of her mother in Galveston, on the corner of her desk, like this: She looked at the small framed photograph on the corner of the desk, the only personal item in the office \u2014 her mother, age fifty-one, in a sun hat in Galveston in 1996, smiling at someone outside the frame whose identity Erica had never been told. Additional direction: A small framed snapshot seen flat and straight-on, filling the frame edge to edge: a Black woman of fifty-one in a wide sun hat on the beach at Galveston in 1996, smiling warmly at someone just outside the frame, the Gulf and a pale summer sky behind her, wind in the hat brim. The colour and soft grain of a 1990s drugstore print, a little faded.\nSIZE: the real object is 16 cm wide by 12 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Erica's photograph of her mother in Galveston, on the corner of her desk, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/houston_office_mother_photo/houston_office_mother_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:29:25+00:00",
+    "stage": "art",
+    "slug": "houston_office_mother_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/houston_office_mother_photo/front.png",
+    "output": "godot/assets/art/hero/houston_office_mother_photo.png"
+  },
+  {
+    "at": "2026-12-03T16:30:03+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_photo_sam_one",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the family-room photo: Sam at one like this: The photographs are of Sam, at various ages, from one through fourteen. Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed family snapshot, seen flat and straight-on, filling the frame edge to edge, the print itself and nothing around it: a one-year-old girl with fine brown hair sitting on a kitchen floor in a yellow sleeper, one hand in a mixing bowl of dry cereal, looking up at the camera with her mouth open. Late-2000s point-and-shoot, direct flash, a strip of linoleum and a cabinet door behind her, colours a little warm with age.\nSIZE: the real object is 28 cm wide by 20 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the family-room photo: Sam at one, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_photo_sam_one/miller_kitchen_photo_sam_one_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:35:39+00:00",
+    "stage": "image",
+    "slug": "sam_miller",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Sam Miller like this: Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. She is in the t-shirt and pajama pants she sleeps in. She is barefoot. Her hair is on one side of her head in the way it always is when she wakes \u2014 the small tilt that has been the same since she was three. She is in her Kwik Stop polo. She is carrying her backpack. She has, Bianca registers, the specific clean morning face of a seventeen-year-old who has, this Friday, slept better than she has been sleeping. At seven thirty-one Sam comes downstairs in her Kwik Stop polo. Sammy has been up since seven, has come downstairs in her Kwik Stop polo and the jeans she has been wearing too many days in a row she has decided she wants Jen to see her with her hair up and her eyes clear and her back straight Sammy is, this afternoon, in the soft cotton shorts and the old t-shirt she wears at home on Sundays. Her hair is, in fact, exactly as she has worn it for the past two years.\nFull-body concept render of Sam Miller, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/sam_miller/sam_miller_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/sam_miller/sam_miller_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/sam_miller/sam_miller_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:45:23+00:00",
+    "stage": "mesh",
+    "slug": "sam_miller",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23cca-4f86-71f8-b258-b43aae951fd4",
+    "inputs": [
+      "godot/assets/concept/meshy/sam_miller/front.png",
+      "godot/assets/concept/meshy/sam_miller/side.png",
+      "godot/assets/concept/meshy/sam_miller/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/sam_miller.glb",
+    "file_size_kb": 65671.3
   }
 ]
