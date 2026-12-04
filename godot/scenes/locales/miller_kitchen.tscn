@@ -613,3 +613,8 @@ position = Vector3(-2.560, 1.943, -0.958)
 rotation = Vector3(0.1063, 1.2336, 0.0)
 metadata/fov = 35.0
 
+; (pass 510) the TV above the breakfast nook's sideboard: "The local news, above the breakfast nook, cuts to a weather segment" (vol6 ch2)
+[node name="shot_insert_nook_tv" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.600, 1.500, -4.600)
+rotation = Vector3(0.1667, -0.2992, 0.0)
+metadata/fov = 40.0

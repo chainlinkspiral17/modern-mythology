@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 510: the news above the breakfast nook.**
+- Batch b57 (12 lines from sets 169-180: the drugstore, Briar Falls, the
+  Miller kitchen at six and at night, the Foxhole after, the truck's rear
+  seat, the Kwik Stop morning, the bypass lot, Hans's back door, the cabin
+  bed, the Cedar Tower lobby, Lena's flat): eleven read. vol6 ch2_gas_go_lot
+  n46 "The local news, above the breakfast nook, cuts to a weather segment"
+  framed the window; the Nook TV on the north wall had no lens — new
+  `shot_insert_nook_tv` (the TV beside the kitchen clock).
+- Draft N+1: the nook TV's screen is a flat blue — the weather segment's map
+  with the Wednesday storm cell would read the line (a hero-art picture for
+  the user to generate, or a few radar shapes).
+
 **2026-12-04 · pass 509: Douglas's desk by day — the one sealed envelope, to J.**
 - Batch b56 (12 lines from sets 157-168): eleven read. vol5 ch20_judgement
   n134 "On the desk, centered, was a sealed envelope. The envelope was
