@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 527: Lucy at the table; the Speak & Spell; Eileen's chair on the bleachers.**
+- Batch b76 (the third pass over sets 13-24): nine read; three fixed — vol6
+  ch15_kwik_stop n178 "Lucy, at the table, does not, immediately, respond"
+  → `insert table`; vol6 ch21_cosmic n144 "She picks up the Speak & Spell
+  from under the register" → `insert speak_spell`; vol6 ch22_vinton n153
+  "Linda lowers herself onto the bleacher bench next to Eileen's chair" →
+  `insert chair`.
+- Draft N+1: vol6 ch8_kowalski_kitchen n7 "The bed is a queen with a quilt
+  that Maya does not recognize" — the Kowalski house has the guest bedroom's
+  door and no bed behind it; build the guest room and give the line a view.
+
 **2026-12-04 · pass 526: the town at one fifteen goes house to house.**
 - A sweep for lines in a bed or bedroom on a set that is neither (after pass
   525's Bianca fix) found one real cutaway: vol6 ch22_sunday n5-13, "At one

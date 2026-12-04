@@ -1019,7 +1019,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lucy, at the table, does not, immediately, respond.",
+      "text": "[shot:insert table]Lucy, at the table, does not, immediately, respond.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/176.mp3"
     },
     {
