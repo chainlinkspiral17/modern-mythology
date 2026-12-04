@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 504: the Foxhole's back door gets its own lens.**
+- Batch b50 (12 lines from sets 85-96): nine read. vol6 ch22_foxhole n13 "He
+  walks to the back door of the venue" played on Jesse's parked Civic: the
+  strip mall's plain `insert door` faces south from the service lot into
+  the Civic — and marker_aim passed it because the car's parts are named
+  `Civic_Door_*`. The Foxhole's back door (its lamp, its kegs) is north of
+  that lens. New `shot_insert_back_door` from the lot; ch20_bridge n104
+  "He walks across the lot to the propped-open door" and ch22 n13 cue it;
+  ch22 n11 (the Telecaster out of the trunk) keeps the plain marker on the
+  Civic.
+- Draft N+1: "the propped-open door" (ch20 n104) — the Foxhole's back door
+  ajar with its light in the gap (as the tracked unit's is, ch14 n22);
+  a marker-aim check that a generic subject ("door") lands on the room's
+  own door, not a car's door seam (the gate matches by name token).
+
 **2026-12-04 · pass 503: Per's afternoon porch; Graciela's radio; Tem's door.**
 - The night porch in daylight scenes (from pass 502's ch4 fix, a sweep of
   every `3d:cabin_porch` bg in vol 7 against its text): ch13_marina (9:52 in

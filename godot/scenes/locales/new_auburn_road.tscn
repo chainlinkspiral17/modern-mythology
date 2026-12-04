@@ -734,3 +734,9 @@ font = ExtResource("433_chalk")
 font_size = 230
 horizontal_alignment = 0
 vertical_alignment = 0
+
+; (pass 504) the Foxhole's back door from the service lot, its lamp and kegs ("He walks across the lot to the propped-open door", vol6 ch20; "He walks to the back door of the venue", ch22). The plain insert door faces Jesse's Civic (ch22 n11, the trunk).
+[node name="shot_insert_back_door" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(8.600, 1.500, -47.200)
+rotation = Vector3(-0.1100, -1.2007, 0.0)
+metadata/fov = 40.0

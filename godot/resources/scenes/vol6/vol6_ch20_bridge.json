@@ -580,7 +580,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]He gets out of the Civic. He walks across the lot to the propped-open door.",
+      "text": "[shot:insert back_door]He gets out of the Civic. He walks across the lot to the propped-open door.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/103.mp3"
     },
     {

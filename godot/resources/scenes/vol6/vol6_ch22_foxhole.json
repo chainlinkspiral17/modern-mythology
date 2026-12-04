@@ -69,7 +69,7 @@
   },
   {
    "t": "narrate",
-   "text": "He walks to the back door of the venue.",
+   "text": "[shot:insert back_door]He walks to the back door of the venue.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/013.mp3"
   },
   {
