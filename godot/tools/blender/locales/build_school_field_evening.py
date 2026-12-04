@@ -609,17 +609,54 @@ def build_hero_props_2026_09():
     """
     bus_yellow = (0.85, 0.62, 0.16, 1.0)
     # ── THE VINTON BUS · lot east half ──
-    make_box("Vinton_Bus_Body__school_field_day", (10.0, -12.0 + SOUTH_DY, 1.45), (8.50, 2.40, 1.90), bus_yellow)
-    make_box("Vinton_Bus_Windows__school_field_day", (10.0, -10.785 + SOUTH_DY, 1.95), (7.00, 0.030, 0.50),
-             (0.26, 0.30, 0.36, 1.0))
-    make_box("Vinton_Bus_Stripe__school_field_day", (10.0, -10.785 + SOUTH_DY, 1.30), (7.80, 0.030, 0.12),
-             (0.12, 0.12, 0.13, 1.0))
-    make_box("Vinton_Bus_Bumper__school_field_day", (14.30, -12.0 + SOUTH_DY, 0.75), (0.10, 2.30, 0.25),
-             (0.30, 0.30, 0.32, 1.0))
-    for wi, (wx2, wy2) in enumerate(((7.0, -10.65 + SOUTH_DY), (13.0, -10.65 + SOUTH_DY),
-                                     (7.0, -13.35 + SOUTH_DY), (13.0, -13.35 + SOUTH_DY))):
+    # (pass 497) "The Vinton kids start coming off at four oh-three … by their
+    # bulk through the bus door" (ch22 n12): the bus had no door. It turns
+    # nose-west so its door side (a school bus's door is on the right, ahead
+    # of the front wheels) faces the field and the lot camera: the windshield
+    # on the west face, the two-leaf folding door and its step, the front
+    # axle behind the door, the window band aft of it, and "The bus says
+    # VINTON HIGH SCHOOL on the side in painted block letters" (n11) between
+    # the rub stripe and the windows.
+    BY = -12.0 + SOUTH_DY
+    face_y = -10.785 + SOUTH_DY
+    glass = (0.26, 0.30, 0.36, 1.0)
+    trim = (0.12, 0.12, 0.13, 1.0)
+    make_box("Vinton_Bus_Body__school_field_day", (10.0, BY, 1.45), (8.50, 2.40, 1.90), bus_yellow)
+    make_box("Vinton_Bus_Windshield__school_field_day", (5.735, BY, 1.92), (0.03, 2.10, 0.78), glass)
+    make_box("Vinton_Bus_Windshield_Post__school_field_day", (5.725, BY, 1.92), (0.03, 0.06, 0.78), trim)
+    make_box("Vinton_Bus_Windows__school_field_day", (10.35, face_y, 1.95), (6.50, 0.030, 0.50), glass)
+    make_box("Vinton_Bus_Stripe__school_field_day", (10.375, face_y, 1.30), (7.05, 0.030, 0.12), trim)   # aft of the door
+    make_box("Vinton_Bus_Bumper__school_field_day", (5.70, BY, 0.75), (0.10, 2.30, 0.25), (0.30, 0.30, 0.32, 1.0))
+    make_box("Vinton_Bus_Door_Frame__school_field_day", (6.35, face_y, 1.36), (0.80, 0.032, 1.72), trim)
+    for li, lx_ in enumerate((6.16, 6.54)):
+        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Upper__school_field_day", (lx_, face_y + 0.004, 1.78), (0.32, 0.030, 0.70), glass)
+        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Lower__school_field_day", (lx_, face_y + 0.004, 0.98), (0.32, 0.030, 0.62), glass)
+    make_box("Vinton_Bus_Door_Step__school_field_day", (6.35, BY + 1.2 + 0.14, 0.36), (0.76, 0.28, 0.06), (0.24, 0.24, 0.26, 1.0))
+    # the step's riser up to the body's sill (support_audit: the tread hung in the air)
+    make_box("Vinton_Bus_Door_Step_Riser__school_field_day", (6.35, BY + 1.2 + 0.01, 0.44), (0.76, 0.03, 0.18), (0.20, 0.20, 0.22, 1.0))
+    for wi, (wx2, wy2) in enumerate(((7.6, -10.65 + SOUTH_DY), (12.8, -10.65 + SOUTH_DY),
+                                     (7.6, -13.35 + SOUTH_DY), (12.8, -13.35 + SOUTH_DY))):
         make_cyl(f"Vinton_Bus_Wheel_{wi}__school_field_day", (wx2, wy2, 0.42), 0.42, 0.30,
                  (0.13, 0.13, 0.14, 1.0), axis='Y', segments=10)
+    _here = os.path.dirname(os.path.abspath(__file__))
+    if _here not in sys.path:            # Blender's -P does not add the script's folder
+        sys.path.insert(0, _here)
+    import cursive_type
+    cap = 0.26
+    kern = 0.24                          # sign-painter spacing: the lot reads it from 10 m, at an angle
+    words = ("VINTON", "HIGH", "SCHOOL")
+    gap = 0.70 * cap
+    widths = [cursive_type.block_text_width(w, cap_height=cap, kerning=kern) for w in words]
+    total = sum(widths) + gap * (len(words) - 1)
+    lx0 = 10.35                          # the window band's middle
+
+    def _bus_tube(nm, a, b):
+        make_tube(f"Vinton_Bus_Lettering_{nm}__school_field_day", [(lx0 - a[0], face_y, a[1]), (lx0 - b[0], face_y, b[1])],
+                  0.022, (0.08, 0.08, 0.09, 1.0), segments=4)
+    pen = -total / 2.0
+    for wi_, (w, ww) in enumerate(zip(words, widths)):
+        cursive_type.render_block_text(w, pen, 1.40, cap, _bus_tube, kerning=kern, name_prefix=f"w{wi_}")
+        pen += ww + gap
     # ── THE STOPWATCH · home bench (top 0.50) ──
     make_cyl("Coach_Stopwatch", (26.4, 44.0, 0.506), 0.030, 0.012,
              (0.82, 0.82, 0.84, 1.0), segments=10)

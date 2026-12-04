@@ -723,7 +723,7 @@
     },
     {
       "t": "narrate",
-      "text": "The office got slowly, then suddenly, much hotter; the window unit, in protest at having been asked to do its job, made a small grinding noise and gave up entirely.",
+      "text": "[shot:insert air_conditioner]The office got slowly, then suddenly, much hotter; the window unit, in protest at having been asked to do its job, made a small grinding noise and gave up entirely.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/135.ogg"
     },
     {

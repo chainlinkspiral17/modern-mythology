@@ -157,11 +157,24 @@ def build_chairs():
     for bi, bz in enumerate((0.56, 0.66, 0.76, 0.86, 0.96, 1.06)):
         make_box(f"Wicker_Back_Weave_{bi}", (wx, wy+0.195, bz), (0.44, 0.012, 0.04),
                  (0.74, 0.62, 0.42, 1.0) if bi % 2 == 0 else (0.86, 0.74, 0.52, 1.0))
+    # (pass 496) "The wicker chair is the wicker chair." (ch22) — its insert
+    # read the six bands as slats: the strands that cross them, the rolled
+    # rim along the back's top and the arms' fronts, the weave down the arm
+    # sides, so it is basketwork at insert distance
+    for si, sx_ in enumerate([wx - 0.20 + k * 0.05 for k in range(9)]):
+        make_box(f"Wicker_Back_Weave_Strand_{si}", (sx_, wy + 0.1875, 0.81), (0.012, 0.009, 0.56),
+                 (0.70, 0.58, 0.38, 1.0) if si % 2 == 0 else (0.80, 0.68, 0.46, 1.0))
+    make_tube("Wicker_Back_Rim", [(wx - 0.27, wy + 0.24, 1.15), (wx + 0.27, wy + 0.24, 1.15)], 0.028, (0.76, 0.64, 0.44, 1.0), segments=8)
     # Wide flat arms — "She puts the coffee cup down on the wicker
     # chair's arm"
     for ai, ax in enumerate((wx-0.34, wx+0.34)):
         make_box(f"Wicker_Arm_{ai}", (ax, wy, 0.60), (0.14, 0.52, 0.05), COL_WICKER)
         make_box(f"Wicker_ArmSide_{ai}", (ax, wy, 0.42), (0.10, 0.46, 0.32), COL_WICKER)
+        make_tube(f"Wicker_Arm_{ai}_Roll", [(ax - 0.07, wy - 0.26, 0.60), (ax + 0.07, wy - 0.26, 0.60)], 0.03, (0.76, 0.64, 0.44, 1.0), segments=8)
+        out = -1 if ai == 0 else 1
+        for bi, bz in enumerate((0.32, 0.40, 0.48)):
+            make_box(f"Wicker_ArmSide_{ai}_Weave_{bi}", (ax + out * 0.0515, wy, bz), (0.004, 0.42, 0.03),
+                     (0.72, 0.60, 0.40, 1.0) if bi % 2 == 0 else (0.86, 0.74, 0.52, 1.0))
     for li, (lx, ly) in enumerate(((-0.20, -0.18), (0.20, -0.18), (-0.20, 0.20), (0.20, 0.20))):
         make_lathe(f"Wicker_Leg_{li}", (wx+lx, wy+ly, 0.0), [(0.03, 0.0), (0.025, 0.04), (0.025, 0.30), (0.03, 0.37)], COL_WICKER, segments=8)
     # The coffee cup on the arm

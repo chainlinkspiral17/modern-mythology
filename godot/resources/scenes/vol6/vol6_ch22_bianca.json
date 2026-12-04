@@ -935,7 +935,7 @@
   },
   {
    "t": "narrate",
-   "text": "She puts the cordless down on the patio table.",
+   "text": "[shot:insert cordless]She puts the cordless down on the patio table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/154.mp3"
   },
   {

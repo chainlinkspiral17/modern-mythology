@@ -539,7 +539,7 @@
     },
     {
       "t": "narrate",
-      "text": "The Book of Common Prayer remained closed on the bedside table, where it had been doing, in its quiet way, exactly the work it was for.",
+      "text": "[shot:insert table]The Book of Common Prayer remained closed on the bedside table, where it had been doing, in its quiet way, exactly the work it was for.",
       "voice": "assets/audio/voice/vol5_ch13_death/107.ogg"
     },
     {
@@ -549,7 +549,7 @@
     },
     {
       "t": "narrate",
-      "text": "The presence in the chair did not move.",
+      "text": "[shot:insert chair]The presence in the chair did not move.",
       "voice": "assets/audio/voice/vol5_ch13_death/109.mp3"
     },
     {

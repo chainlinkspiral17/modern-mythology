@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 497: the Vinton bus gets its door and its name; the presence's chair, the window unit, the wicker woven.**
+- Batch b42 (12 lines, vols 5-6) read against the text; seven read, five fixed:
+  - vol6 ch22_vinton n11-12 "The bus says VINTON HIGH SCHOOL on the side in
+    painted block letters" / "coming off … through the bus door" played on the
+    empty field. `insert bus` now cues it — and the bus was a yellow box with
+    no door and no name. It turns nose-west so the door side (a school bus's
+    door is on the right, ahead of the front wheels) faces the field and the
+    lot camera: windshield, two-leaf folding door with its glass and step,
+    the front axle behind the door, the window band and rub stripe aft of
+    it, and VINTON HIGH SCHOOL in block letters between them (cursive_type
+    gained V and G; words spaced so the lot reads them at an angle).
+  - vol5 ch13_death n109 "The presence in the chair did not move" → `insert
+    chair`; vol5 ch7_chariot n135 "the window unit … made a small grinding
+    noise and gave up" → `insert air_conditioner`.
+  - Batch b43 (12 lines): vol6 ch11_kitchen n43-46 Don's truck pulling out
+    played on the wide kitchen → `insert window` (the cul-de-sac over the
+    sink); vol6 ch22_bianca n155 "She puts the cordless down on the patio
+    table" held Don's house → `insert cordless`; vol5 ch13_death n107 "The
+    Book of Common Prayer remained closed on the bedside table" → `insert
+    table` (the green book on it). Nine read.
+  - The wicker chair (ch22 n89, pass 496's insert) read as slats: the
+    strands crossing its back bands, a rolled rim on the back and arms, the
+    weave down the arm sides.
+- Deck must REBUILD school_field_evening, miller_back_porch.
+- Draft N+1: kids at the bus door (figures, different-coloured pads, the
+  alligator decal on their helmets — n13 `insert helmets`); the bus's
+  roof, flashers and stop arm; Bianca's table chair (ch11 n36 "Mike's
+  chair … on the short side near the window") as an insert.
+
 **2026-12-04 · pass 496: Jimmy's lace curtain, Bianca's second pot, Tucker's Tacoma, the wicker chair, Douglas's twenty.**
 - Batch b41 (12 lines, vols 5-6) read against the text; six missed, five fixed:
   - vol5 ch15_devil n57 "pushing aside a yellowed lace curtain" held the phone
