@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 501: Bianca's cups at the sink, Henderson's ten, the Daily Grind's back door.**
+- Batch b47 (12 lines from sets 49-60: the Miller and Henderson kitchens, the
+  Kwik Stop after, the grandmother's kitchen, the Foxhole, the Pit Stop, the
+  cabin's bowls, Kestrel Mountain, Board Lords, the bakery, the Daily Grind,
+  the Salty Tome): nine read.
+  - vol6 ch11_eileen n105 "She takes them to the sink. She rinses them"
+    played on the family room → `insert sink_light`.
+  - vol6 ch4_pit_stop n49 "He leaves a ten-dollar bill on the table" played
+    on a hazy wall → `insert bill`.
+  - vol7 ch2_morning n19 "She unlocked the back door at six oh-four" played
+    on the menu board; the hall's back door had no lens: new
+    `shot_insert_back_door` from the hall's south end (door, window, push
+    bar, the water tank beside it).
+- Draft N+1: the hall's light at dawn leaves the door near-black (the hall
+  fluorescent is off at six oh-four — a work light or the EXIT sign's glow);
+  the EXIT sign above the frame.
+
 **2026-12-04 · pass 500: Tem's toast and butter on the cabin table; Lena's canvas.**
 - Batch b46 (12 lines from sets 37-48: the diner booth, the design studio,
   the bungalow, the Centro dock, Jesse's room and garage, the Miller and

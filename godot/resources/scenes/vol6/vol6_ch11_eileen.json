@@ -611,7 +611,7 @@
     },
     {
       "t": "narrate",
-      "text": "Then she closes the door. She goes back to the kitchen. She picks up the coffee cups. She takes them to the sink. She rinses them. She puts them in the dishwasher.",
+      "text": "[shot:insert sink_light]Then she closes the door. She goes back to the kitchen. She picks up the coffee cups. She takes them to the sink. She rinses them. She puts them in the dishwasher.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/105.mp3"
     },
     {

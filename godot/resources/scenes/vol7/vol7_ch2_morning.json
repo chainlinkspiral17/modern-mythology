@@ -98,7 +98,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/018.mp3"
     },
     {
-      "text": "She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
+      "text": "[shot:insert back_door]She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/019.mp3"
     },

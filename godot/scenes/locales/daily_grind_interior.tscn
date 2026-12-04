@@ -477,3 +477,8 @@ position = Vector3(4.229, 1.337, -7.348)
 rotation = Vector3(-0.2618, -0.9005, 0.0)
 metadata/fov = 35.0
 
+; (pass 501) the back door at the end of the back hall: "She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first" (vol7 ch2)
+[node name="shot_insert_back_door" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.000, 1.600, -10.250)
+rotation = Vector3(-0.0640, 0.0848, 0.0)
+metadata/fov = 58.0
