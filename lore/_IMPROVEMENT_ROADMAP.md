@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 531: the whole stove.**
+- The cabin's `insert stove` (pass 529) stood 1.3 m off the door's glow and
+  cut the potbelly's top and pipe. It stands back now (2.2 m, 50°): the
+  stove whole — the copper kettle on its plate, the pipe going up, the glowing
+  door — between the two armchairs pulled to it ("Cale and Per in the chairs
+  by the stove"). The seven stove lines read it.
+
 **2026-12-04 · pass 530: six cabin lines go to the stove.**
 - With the stove's lens in (pass 529), a sweep of vol 7's cabin lines that
   name the stove with no cue of their own: six have it as the action's

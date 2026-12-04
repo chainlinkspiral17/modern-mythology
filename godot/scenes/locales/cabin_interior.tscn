@@ -1600,6 +1600,6 @@ metadata/fov = 40.0
 
 ; (pass 529) the potbelly stove in the NE corner, its door and ember glow ("Tem put another piece of cedar in the wood stove", vol7 ch1; the stove the cabin's lines keep returning to)
 [node name="shot_insert_stove" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.950, 1.250, -6.750)
-rotation = Vector3(-0.4026, -1.0913, 0.0)
-metadata/fov = 46.0
+position = Vector3(1.450, 1.550, -6.250)
+rotation = Vector3(-0.2738, -1.0023, 0.0)
+metadata/fov = 50.0
