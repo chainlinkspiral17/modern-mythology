@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 505: the third bowl before its description.**
+- Batch b51 (12 lines from sets 97-108: vol2's farm, St. Jude, Bianca's
+  kitchen by day, the bindery, the Pit Stop office, the fueling station,
+  Jesse's room, the alley patch, the cabin at dawn and at night, Main
+  Street, Board Lords): all twelve read (the black patches on the Main
+  Street wall are Lena's bone black — ch14 "She opened the jar of bone
+  black").
+- Batch b52 (12 lines from sets 109-120): eleven read. vol7 ch13_marina
+  n133-134 describe the third bowl's imagery ("There was a crow at the rim.
+  There was an octopus …") on Per's close-up against a dark corner; the
+  bowl insert came at n135. It now comes at n133.
+- Draft N+1: lena_apartment_ch8 has no bed insert ("She had stripped the bed
+  and put new sheets on it", ch8 n4 — read as recalled from the kitchen);
+  the cabin_interior_hexagon close-up of Per stands against a black corner.
+
 **2026-12-04 · pass 504: the Foxhole's back door gets its own lens.**
 - Batch b50 (12 lines from sets 85-96): nine read. vol6 ch22_foxhole n13 "He
   walks to the back door of the venue" played on Jesse's parked Civic: the
