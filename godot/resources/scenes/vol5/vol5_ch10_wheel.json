@@ -708,12 +708,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She hung up.",
+      "text": "[shot:insert phone]She hung up.",
       "voice": "assets/audio/voice/vol5_ch10_wheel/134.mp3"
     },
     {
       "t": "narrate",
-      "text": "She sat at the teak desk for a long time.",
+      "text": "[shot:insert desk]She sat at the teak desk for a long time.",
       "voice": "assets/audio/voice/vol5_ch10_wheel/135.mp3"
     },
     {
@@ -723,7 +723,7 @@
     },
     {
       "t": "narrate",
-      "text": "The motion, on her monitor, was still denied. She had not closed the email. The email continued to be denied, continuously, in the way emails do.",
+      "text": "[shot:insert monitor]The motion, on her monitor, was still denied. She had not closed the email. The email continued to be denied, continuously, in the way emails do.",
       "voice": "assets/audio/voice/vol5_ch10_wheel/137.mp3"
     },
     {

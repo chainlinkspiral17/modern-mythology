@@ -339,6 +339,18 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-04 · check who is on screen in reading order, not by jumping to the line (pass 513)
+- VnLineShot's plain mode fast-forwards to a line (the save resume): it
+  re-asserts the shows, the place and the last shot, but it does not run the
+  per-line rules — the cast's idle step-out among them. A figure the text
+  has left reads as still standing there. When the question is "who is on
+  screen here", render from a few lines before with `--next k`, which
+  advances as a reader does.
+- A phone call's far party has no exit in many scenes. Do not guess an exit
+  from "hung up" (the one who hangs up is often in the room); put the lines
+  after the call on the near party's things — the inserts step the portraits
+  back, and the idle rule takes the caller out before the wide returns.
+
 ### 2026-12-04 · check an eye line against the pupils, not against itself (pass 495)
 - A frame that PUTS a computed point on a guide line will always show the
   point on the line. The pair sheets drew each hero's computed eye line and

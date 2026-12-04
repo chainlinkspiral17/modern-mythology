@@ -212,7 +212,7 @@
     },
     {
       "t": "narrate",
-      "text": "She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert door]She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/042.mp3"
     },
     {

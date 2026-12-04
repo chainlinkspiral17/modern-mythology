@@ -145,7 +145,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stands at the counter while it brews.",
+      "text": "[shot:insert coffee_maker]She stands at the counter while it brews.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/028.mp3"
     },
     {

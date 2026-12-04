@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 513: Alberto leaves Erica's office when she hangs up; the second pot brews; the sign flips to OPEN.**
+- Batch b60 (12 lines: the most-played sets again, their next unread lines):
+  eight read.
+  - vol5 ch10_wheel n134-140: Alberto, on the phone from n93, stood in
+    Erica's Houston office after "She hung up" and through her thinking. The
+    chapter is voiced (no node may be added), and a hang-up rule would be
+    wrong (of seven hang-up lines with two figures up, the last to arrive is
+    the caller in two; Mark, Tucker and Chief Miller hang up standing in the
+    room). The three lines after the call now go to her things — "She hung
+    up" the phone, "She sat at the teak desk" the desk, "The motion, on her
+    monitor" the monitor — and the idle rule takes him out at n139, so the
+    wide that returns at n140 is her empty office. Checked in reading order
+    (VnLineShot --next 8 from n133), not by jumping to the line — a jump
+    skips the idle rule and showed him still there.
+  - vol6 ch11_kitchen n28 "She stands at the counter while it brews" → `insert
+    coffee_maker`; vol6 ch12_cosmic n42 "She unlocks the door. She flips the
+    sign to OPEN" → `insert door`.
+- Draft N+1: the Cosmic Comics door's sign (the OPEN / CLOSED card on the
+  glass); Erica herself has no 3D model (no portrait in her own chapter).
+
 **2026-12-04 · pass 512: Eileen's photographs; the crow across from Finn.**
 - Batch b59 (12 lines from sets 193-204: vol1's painting, pharmacy and club,
   the Kwik Stop's Peugeot, the Gas & Go handoff, Cosmic Comics in the
