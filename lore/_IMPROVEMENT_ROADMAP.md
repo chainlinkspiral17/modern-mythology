@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 509: Douglas's desk by day — the one sealed envelope, to J.**
+- Batch b56 (12 lines from sets 157-168): eleven read. vol5 ch20_judgement
+  n134 "On the desk, centered, was a sealed envelope. The envelope was
+  addressed, in Doug's careful third-grade handwriting, to J." played on the
+  room. The NO room's desk carried ch8's writing things in every view (the
+  paper, the pen, the envelope to one side). Now BY VIEW: the night (ch8,
+  "He took out a piece of paper … He took out a pen") keeps them; the day
+  (ch20) has the one sealed envelope centered with the J on it; new
+  `shot_insert_envelope__new_orleans_room_day`, and the line cues it.
+- Deck must REBUILD new_orleans_room.
+
 **2026-12-04 · pass 508: Marit at the milk crate.**
 - Batch b55 (12 lines from sets 145-156: Club Sharp, Briar Falls, the Foxhole
   dressing room, the Miller porch, Lena's flat, the Salty Tome's kitchenette
