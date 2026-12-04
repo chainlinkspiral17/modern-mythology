@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 514: Marisol's thermos (not Doug's); the narwhal mug; the croissants; the cicadas' window.**
+- Batch b61 (the second pass over sets 13-24): seven read; four fixed.
+  - vol6 ch22_inventory n143 "Marisol, at the table, lifts her thermos two
+    inches in his direction" framed the break room's wall. The room's
+    `insert thermos` is Doug's (green, at his chair's feet — the most-staged
+    object there); Marisol's red one stands on the crew table. New
+    `shot_insert_marisol_thermos`, and the line cues it.
+  - vol5 ch14_temperance n89 "The narwhal mug, on the coaster he had bought
+    for it" → `insert mug`; vol5 ch19_sun n140 "He set down the small paper
+    bag of croissants on the table between them" → `insert croissant`; vol6
+    ch22_bianca n186 "The cicadas, outside the kitchen window" → `insert
+    window`.
+- Draft N+1: the croissant insert shows a croissant on a plate — the "small
+  paper bag" it came in is not built (a paper bag from
+  _props.objects.make_paper_bag, as Hans's bread has).
+
 **2026-12-04 · pass 513: Alberto leaves Erica's office when she hangs up; the second pot brews; the sign flips to OPEN.**
 - Batch b60 (12 lines: the most-played sets again, their next unread lines):
   eight read.

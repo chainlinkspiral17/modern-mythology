@@ -420,3 +420,9 @@ metadata/fov = 42.0
 position = Vector3(1.750, 1.100, -4.150)
 rotation = Vector3(-0.7420, -0.1232, 0.0)
 metadata/fov = 48.0
+
+; (pass 514) Marisol's red thermos on the crew table ("Marisol, at the table, lifts her thermos two inches in his direction", vol6 ch22); insert thermos is Doug's, at his chair's feet
+[node name="shot_insert_marisol_thermos" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.450, 1.300, -1.600)
+rotation = Vector3(-0.3430, 0.7266, 0.0)
+metadata/fov = 36.0

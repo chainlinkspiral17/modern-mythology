@@ -1095,7 +1095,7 @@
   },
   {
    "t": "narrate",
-   "text": "The cicadas, outside the kitchen window, are at their late-morning volume.",
+   "text": "[shot:insert window]The cicadas, outside the kitchen window, are at their late-morning volume.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/184.mp3"
   },
   {

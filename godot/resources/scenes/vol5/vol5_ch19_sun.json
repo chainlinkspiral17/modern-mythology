@@ -809,7 +809,7 @@
     },
     {
       "t": "narrate",
-      "text": "He looked at Elicia. He set down the small paper bag of croissants on the table between them.",
+      "text": "[shot:insert croissant]He looked at Elicia. He set down the small paper bag of croissants on the table between them.",
       "voice": "assets/audio/voice/vol5_ch19_sun/140.ogg"
     },
     {

@@ -810,7 +810,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol, at the table, lifts her thermos two inches in his direction.",
+   "text": "[shot:insert marisol_thermos]Marisol, at the table, lifts her thermos two inches in his direction.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/143.mp3"
   },
   {
