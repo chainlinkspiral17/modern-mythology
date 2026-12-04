@@ -456,4 +456,8 @@ position = Vector3(0.900, 1.600, -3.300)
 rotation = Vector3(-0.4884, 0.5730, 0.0)
 metadata/fov = 42.0
 
-
+; (pass 516) Linda's bed across the hall, its covers turned back: "She walks inside. She finds the bed turned back." (vol6 ch12_porch n108; Maya turned them back at n98-99)
+[node name="shot_insert_linda_bed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.450, 2.200)
+rotation = Vector3(-0.3550, 2.7610, 0.0)
+metadata/fov = 50.0

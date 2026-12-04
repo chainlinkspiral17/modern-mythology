@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 516: Linda finds her bed turned back.**
+- Batch b63 (the second pass over sets 37-48): ten read. vol6 ch12_porch n99
+  "She turns back the covers" (Maya, at her grandmother's bed) and n108 "She
+  walks inside. She finds the bed turned back" (Linda, at ten oh-six) framed
+  Maya's own window. The set builds Linda's room across the hall — her bed
+  (folded back from the pillows), the nightstand with the shortwave lit —
+  with no lens on it. New `shot_insert_linda_bed`; both lines cue it.
+- Draft N+1: the diner's back-door bell (vol5 ch0_frasier n1 "The bell over
+  the kitchen door … jangled") has no insert.
+
 **2026-12-04 · pass 515: Lena at her back door, looking at the face.**
 - Batch b62 (the second pass over sets 25-36: the cathedral, the Graustark
   wreck, the D'Ambrosio's formal room, the riverboat, the chalk wall, the

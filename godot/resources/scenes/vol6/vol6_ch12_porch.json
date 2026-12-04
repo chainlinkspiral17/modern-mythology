@@ -569,7 +569,7 @@
   },
   {
    "t": "narrate",
-   "text": "She turns back the covers.",
+   "text": "[shot:insert linda_bed]She turns back the covers.",
    "voice": "assets/audio/voice/vol6_ch12_porch/098.mp3"
   },
   {
@@ -614,7 +614,7 @@
   },
   {
    "t": "narrate",
-   "text": "She walks inside. She finds the bed turned back. She smiles in the private way she has been smiling, this summer, when she finds the evidence of her granddaughter's presence in the house.",
+   "text": "[shot:insert linda_bed]She walks inside. She finds the bed turned back. She smiles in the private way she has been smiling, this summer, when she finds the evidence of her granddaughter's presence in the house.",
    "voice": "assets/audio/voice/vol6_ch12_porch/107.ogg"
   },
   {
