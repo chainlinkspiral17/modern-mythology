@@ -648,7 +648,7 @@
     },
     {
       "t": "narrate",
-      "text": "She brings the plate to the table.",
+      "text": "[shot:insert table]She brings the plate to the table.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/121.mp3"
     },
     {

@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 518: Bianca brings the plate to the table.**
+- Batch b65 (the second pass over sets 61-72): eleven read. vol6 ch11_kitchen
+  n122 "She brings the plate to the table" held the French toast on the
+  stove → `insert table` (the plate on the runner).
+- Read and left: vol7 ch5_roy n7-10 (Kai's six o'clock at his apartment,
+  told from the shop) hold the shop window onto the wall — the morning is
+  recalled, not played; the window is what he was checking.
+
 **2026-12-04 · pass 517: Sam's phone on the counter; the Pit Stop's swing door; Mr. Marsden's book.**
 - Batch b64 (the second pass over sets 49-60): eight read; three fixed.
   - vol6 ch15_kwik_stop n345 "At three forty-six Sam's phone, on the counter,
