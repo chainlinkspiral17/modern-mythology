@@ -36114,5 +36114,113 @@
     },
     "output": "godot/assets/3d/characters/heroes/olivia.glb",
     "file_size_kb": 54991.5
+  },
+  {
+    "at": "2026-12-04T03:15:51+00:00",
+    "stage": "mesh",
+    "slug": "the_fool",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0a-cc6a-762f-8fee-8c9b56455981",
+    "inputs": [
+      "godot/assets/concept/meshy/the_fool/front.png",
+      "godot/assets/concept/meshy/the_fool/side.png",
+      "godot/assets/concept/meshy/the_fool/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_fool.glb",
+    "file_size_kb": 85547.6
+  },
+  {
+    "at": "2026-12-04T03:17:55+00:00",
+    "stage": "mesh",
+    "slug": "corpse_painted_boy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0d-1a9b-70d6-bf1d-a02a5f9d70e7",
+    "inputs": [
+      "godot/assets/concept/meshy/corpse_painted_boy/front.png",
+      "godot/assets/concept/meshy/corpse_painted_boy/side.png",
+      "godot/assets/concept/meshy/corpse_painted_boy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/corpse_painted_boy.glb",
+    "file_size_kb": 69227.0
+  },
+  {
+    "at": "2026-12-04T03:19:46+00:00",
+    "stage": "mesh",
+    "slug": "old_woman_pharmacy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0e-fcbf-73cf-a247-735d1635f04a",
+    "inputs": [
+      "godot/assets/concept/meshy/old_woman_pharmacy/front.png",
+      "godot/assets/concept/meshy/old_woman_pharmacy/side.png",
+      "godot/assets/concept/meshy/old_woman_pharmacy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/old_woman_pharmacy.glb",
+    "file_size_kb": 63812.8
+  },
+  {
+    "at": "2026-12-04T03:21:11+00:00",
+    "stage": "mesh",
+    "slug": "margaret_vol1",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f10-aec4-764b-a415-76cfee76a76b",
+    "inputs": [
+      "godot/assets/concept/meshy/margaret_vol1/front.png",
+      "godot/assets/concept/meshy/margaret_vol1/side.png",
+      "godot/assets/concept/meshy/margaret_vol1/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/margaret_vol1.glb",
+    "file_size_kb": 45885.9
   }
 ]
