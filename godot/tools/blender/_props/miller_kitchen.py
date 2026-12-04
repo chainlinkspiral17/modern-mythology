@@ -192,10 +192,29 @@ def build_north_run():
         make_taper_cyl(f"Sink_Window_Sill_Pot_{k}", (WIN_N[0] + dx, YN - 0.08, sill + 0.05), 0.045, 0.06, 0.10, (0.70, 0.40, 0.26, 1.0), segments=8)
         make_blob(f"Sink_Window_Sill_Pot_{k}_Leaves", (WIN_N[0] + dx, YN - 0.08, sill + 0.15), 0.07, col, noise=0.25, seed=k)
     # the coffee corner and the counter's working things
-    make_box("Coffee_Maker_Base", (-3.15, YN - 0.24, TOP_Z + 0.02), (0.24, 0.26, 0.04), (0.14, 0.14, 0.15, 1.0))
-    make_box("Coffee_Maker_Body", (-3.15, YN - 0.12, TOP_Z + 0.20), (0.24, 0.12, 0.40), (0.14, 0.14, 0.15, 1.0))
-    make_lathe("Coffee_Maker_Carafe", (-3.15, YN - 0.26, TOP_Z + 0.04), [(0.07, 0.0), (0.08, 0.06), (0.07, 0.14), (0.04, 0.17), (0.0, 0.17)],
-               (0.30, 0.22, 0.16, 1.0), segments=10)
+    # THE COFFEE MAKER (pass 496): "At five forty-seven she gets up and starts
+    # the second pot" (ch11) framed a black block — the carafe was a solid
+    # brown lathe lost in its shadow. A drip machine: the base and its
+    # warming plate, the reservoir tower with a water window, the hood over
+    # the carafe, a glass carafe with coffee in it, its lid and handle, the
+    # switch and the red power light.
+    CMX, CMY = -3.15, YN - 0.30
+    CM_BLACK = (0.10, 0.10, 0.11, 1.0)
+    make_box("Coffee_Maker_Base", (CMX, YN - 0.25, TOP_Z + 0.0175), (0.24, 0.26, 0.035), CM_BLACK)
+    make_cyl("Coffee_Maker_Warming_Plate", (CMX, CMY, TOP_Z + 0.038), 0.075, 0.006, (0.52, 0.52, 0.54, 1.0), segments=12)
+    make_box("Coffee_Maker_Body", (CMX, YN - 0.12, TOP_Z + 0.18), (0.24, 0.12, 0.36), CM_BLACK)
+    make_box("Coffee_Maker_Water_Window", (CMX + 0.1215, YN - 0.12, TOP_Z + 0.17), (0.004, 0.06, 0.20), (0.62, 0.70, 0.76, 1.0))
+    make_box("Coffee_Maker_Hood", (CMX, YN - 0.235, TOP_Z + 0.33), (0.24, 0.23, 0.07), CM_BLACK)
+    make_box("Coffee_Maker_Hood_Trim", (CMX, YN - 0.3515, TOP_Z + 0.33), (0.24, 0.003, 0.012), (0.62, 0.62, 0.64, 1.0))
+    make_lathe("Coffee_Maker_Carafe", (CMX, CMY, TOP_Z + 0.041), [(0.07, 0.0), (0.08, 0.05), (0.072, 0.11), (0.055, 0.14), (0.06, 0.16), (0.0, 0.16)],
+               (0.74, 0.76, 0.78, 0.40), segments=14)
+    make_lathe("Coffee_Maker_Carafe_Coffee", (CMX, CMY, TOP_Z + 0.044), [(0.066, 0.0), (0.075, 0.03), (0.0, 0.03)],
+               (0.20, 0.11, 0.06, 1.0), segments=14)
+    make_cyl("Coffee_Maker_Carafe_Band", (CMX, CMY, TOP_Z + 0.172), 0.058, 0.02, CM_BLACK, segments=12)
+    make_cyl("Coffee_Maker_Carafe_Lid", (CMX, CMY, TOP_Z + 0.204), 0.052, 0.012, CM_BLACK, segments=12)
+    make_box("Coffee_Maker_Carafe_Handle", (CMX + 0.092, CMY, TOP_Z + 0.135), (0.02, 0.03, 0.10), CM_BLACK)
+    make_box("Coffee_Maker_Switch", (CMX + 0.035, YN - 0.3815, TOP_Z + 0.018), (0.03, 0.003, 0.02), (0.22, 0.22, 0.24, 1.0))
+    make_box("Coffee_Maker_Power_Light", (CMX + 0.08, YN - 0.3815, TOP_Z + 0.018), (0.012, 0.003, 0.012), (1.0, 0.20, 0.12, 1.0))
     make_box("Coffee_Canister", (-2.90, YN - 0.15, TOP_Z + 0.10), (0.12, 0.12, 0.20), (0.86, 0.84, 0.80, 1.0))
     # the morning paper, folded on the island's west end behind the coffee
     # corner ("He crosses to the coffee pot. He pours a mug. He looks at the

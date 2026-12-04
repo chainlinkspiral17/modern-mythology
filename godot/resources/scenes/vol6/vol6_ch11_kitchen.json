@@ -344,7 +344,7 @@
     },
     {
       "t": "narrate",
-      "text": "At five forty-seven she gets up and starts the second pot.",
+      "text": "[shot:insert coffee_maker]At five forty-seven she gets up and starts the second pot.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/068.mp3"
     },
     {

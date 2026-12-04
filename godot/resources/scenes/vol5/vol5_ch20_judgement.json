@@ -955,7 +955,7 @@
     },
     {
       "t": "narrate",
-      "text": "Douglas set a folded twenty on the table. He drained the bourbon. He stood.",
+      "text": "[shot:insert booth]Douglas set a folded twenty on the table. He drained the bourbon. He stood.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/172.ogg"
     },
     {

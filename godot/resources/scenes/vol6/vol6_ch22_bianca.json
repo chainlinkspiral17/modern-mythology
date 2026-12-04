@@ -526,7 +526,7 @@
   },
   {
    "t": "narrate",
-   "text": "The wicker chair is the wicker chair.",
+   "text": "[shot:insert wicker]The wicker chair is the wicker chair.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/088.mp3"
   },
   {

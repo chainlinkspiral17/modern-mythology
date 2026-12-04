@@ -290,7 +290,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jimmy let it buzz. Let him stew. He wandered over to the window, pushing aside a yellowed lace curtain that disintegrated slightly at his touch.",
+      "text": "[shot:insert curtain]Jimmy let it buzz. Let him stew. He wandered over to the window, pushing aside a yellowed lace curtain that disintegrated slightly at his touch.",
       "voice": "assets/audio/voice/vol5_ch15_devil/057.mp3"
     },
     {
@@ -761,7 +761,7 @@
     },
     {
       "t": "narrate",
-      "text": "He pulled on his boots. He took one last swallow of the bourbon.",
+      "text": "[shot:insert bourbon]He pulled on his boots. He took one last swallow of the bourbon.",
       "voice": "assets/audio/voice/vol5_ch15_devil/147.ogg"
     },
     {

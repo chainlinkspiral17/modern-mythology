@@ -369,3 +369,9 @@ metadata/fov = 35.0
 position = Vector3(1.225, 1.340, -0.458)
 rotation = Vector3(-0.2618, 1.9086, 0.0)
 metadata/fov = 35.0
+
+; (pass 496) the yellowed lace curtain over the W window: "He wandered over to the window, pushing aside a yellowed lace curtain" (vol5 ch15)
+[node name="shot_insert_curtain" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.150, 1.550, -2.500)
+rotation = Vector3(0.0200, 2.6066, 0.0)
+metadata/fov = 34.0

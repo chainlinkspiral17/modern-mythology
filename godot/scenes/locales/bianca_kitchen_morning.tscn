@@ -505,3 +505,8 @@ position = Vector3(3.692, 1.302, -5.548)
 rotation = Vector3(-0.2280, 2.6619, 0.0)
 metadata/fov = 35.0
 
+; (pass 496) the coffee maker in the coffee corner: "At five forty-seven she gets up and starts the second pot" (vol6 ch11)
+[node name="shot_insert_coffee_maker" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.500, -5.550)
+rotation = Vector3(-0.2190, 0.8210, 0.0)
+metadata/fov = 34.0

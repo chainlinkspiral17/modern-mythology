@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 496: Jimmy's lace curtain, Bianca's second pot, Tucker's Tacoma, the wicker chair, Douglas's twenty.**
+- Batch b41 (12 lines, vols 5-6) read against the text; six missed, five fixed:
+  - vol5 ch15_devil n57 "pushing aside a yellowed lace curtain" held the phone
+    insert. The NO apartment's lace was one flat yellow sheet across the
+    window (read as a wall): now a brass rod on brackets, a hanging panel
+    with ribs, folds, a darker hem and a rotted stain, and the half he pushed
+    aside bunched at the east jamb with the street through the gap; new
+    `shot_insert_curtain`; the line cues it.
+  - vol6 ch11_kitchen n68 "starts the second pot" framed the wide kitchen; the
+    coffee maker was a black block with a solid brown carafe. Now a drip
+    machine (base, warming plate, reservoir + water window, hood, a glass
+    carafe with coffee, lid, handle, switch, the red power light) in
+    `_props/miller_kitchen.py` (both Miller kitchens); new
+    `shot_insert_coffee_maker` in bianca_kitchen_morning.
+  - vol6 ch19_depthchart n116-119 "Tucker goes to his Tacoma" showed the empty
+    field; the Tacoma was already in the lot — new `shot_insert_tacoma` from
+    the corkboard where Ben watches him dial.
+  - vol6 ch22_bianca n89 "The wicker chair is the wicker chair." → the
+    existing `insert wicker`; vol5 ch20_judgement n185 "a folded twenty on
+    the table … drained the bourbon" → `insert booth` (his table: the twenty
+    under the saltshaker, the empties — the bar's `insert table` frames the
+    east table, pool balls and chalk); vol5 ch15_devil n147 "one last
+    swallow of the bourbon" → `insert bourbon`.
+  - The Tacoma marker stands in the lot's area: kept in wrong_room_audit
+    with the corkboard, the truck and the bus.
+  - Left: vol5 ch10_wheel n59 (the courthouse-steps photograph is in the
+    firm's recruitment materials; the desk photograph is her mother — the
+    office view stays rather than show the wrong photograph).
+- Deck must REBUILD new_orleans_apartment, bianca_kitchen_morning,
+  miller_kitchen.
+- Draft N+1: the Tacoma's driver's door open with Tucker's foot inside
+  (n117); the wicker chair as wicker (it reads as slatted wood); Douglas's
+  folded twenty and empty bottle on his booth table in that insert.
+
 **2026-12-04 · pass 495: portrait eye lines — the measure leads, the step-in and the mood zoom hold the line.**
 - The user: "I'm still seeing sightlines off on visual novel, their portrait
   heights are still all over the place." The framing puts every hero's

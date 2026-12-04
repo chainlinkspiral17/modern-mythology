@@ -660,7 +660,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tucker goes to his Tacoma. Tucker pulls out his phone.",
+      "text": "[shot:insert tacoma]Tucker goes to his Tacoma. Tucker pulls out his phone.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/116.mp3"
     },
     {

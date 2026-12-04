@@ -84,6 +84,22 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-04 · an insert's subject must read at insert size (pass 496)
+
+**What happened.** Two lines finally cut to their objects and the objects
+did not read. Jimmy's "yellowed lace curtain" was one translucent sheet
+the size of the window: at insert distance a flat yellow field between two
+shutters. Bianca's "second pot" framed a coffee maker that was a black box
+with a solid brown lathe for a carafe, lost in the box's own shadow.
+
+**The rule.** A prop built for the wide frame (a colour block in the right
+place) is not ready for its insert. When a line puts the camera on it, give
+it the parts that say what it is at that size: lace has a rod, ribs, folds,
+a hem and the half that was pushed aside, so the light through the gap
+shows it is cloth over glass; a coffee maker has a glass carafe with coffee
+IN it, a hood, a warming plate, a red light. Then frame it so it fills the
+frame. A 50° lens across a room makes any window a small yellow rectangle.
+
 ### 2026-11-30 · read the WIDE frames for the world's edge, and check the resume before blaming the director (pass 486)
 
 **What happened.** Three sets showed an empty plain and the horizon from

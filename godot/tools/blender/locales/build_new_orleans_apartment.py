@@ -24,6 +24,8 @@ the formica, the can ring by the TV. D3: the TV's, microwave's and
 amp's cords. D5: the gallery deck and rail, the street three floors
 down, the facade across. Scene: the fan-light practical below the
 hub, not inside it.
+Pass 496: the lace curtain as a rod, a hanging panel (ribs, folds, hem, a
+rotted stain) and the half Jimmy pushed aside, the street through the gap.
 Draft 4 targets: the sheer canopy as hanging panels; the brick wall's
 mortar as a lathe-free grid; the balcony's scroll ironwork; the
 transom over the door; the fridge (there is none); Deck: the preset
@@ -256,8 +258,30 @@ def build_hero_props():
             make_box(f"Microwave_Key_{_r}_{_c}", (1.358 + _c * 0.027, 5.397, 1.165 - _r * 0.030), (0.020, 0.003, 0.020), (0.78, 0.77, 0.72, 1.0))
     make_box("Microwave_Start", (1.385, 5.397, 1.035), (0.085, 0.003, 0.022), (0.86, 0.36, 0.20, 1.0))
     # The yellowed lace curtain over the W window (draft 3: inside the
-    # room, between the shutters — it hung inside the wall)
-    make_box("Lace_Curtain", (-2.50, 0.14, 1.80), (1.4, 0.03, 1.9), (0.86, 0.82, 0.66, 0.5))
+    # room, between the shutters — it hung inside the wall).
+    # (pass 496) "He wandered over to the window, pushing aside a yellowed
+    # lace curtain that disintegrated slightly at his touch" (vol5 ch15): it
+    # was one flat yellow sheet across the whole opening, so the insert read
+    # as a yellow wall. Now a brass rod on two brackets; the hanging panel
+    # with its ribs, folds, a darker hem and a water stain where it has
+    # rotted; the rest PUSHED ASIDE, bunched at the east jamb, so the street
+    # shows through the strip of glass he opened.
+    LX, LY = -2.50, 0.20
+    LACE = (0.88, 0.82, 0.62, 0.42)
+    LACE_DK = (0.78, 0.70, 0.48, 0.62)
+    make_cyl("Lace_Curtain_Rod", (LX, LY, 3.02), 0.012, 1.70, (0.62, 0.50, 0.30, 1.0), axis='X', segments=8)
+    for sg in (-1, 1):
+        make_box(f"Lace_Curtain_Rod_Bracket_{sg:+d}", (LX + sg * 0.82, 0.15, 3.02), (0.02, 0.10, 0.02), (0.62, 0.50, 0.30, 1.0))
+    make_box("Lace_Curtain", (LX - 0.27, LY, 1.855), (0.90, 0.006, 2.31), LACE)
+    for k in range(7):
+        make_box(f"Lace_Curtain_Rib_{k}", (LX - 0.27, LY - 0.005, 1.00 + k * 0.30), (0.90, 0.003, 0.025), LACE_DK)
+    for k in range(4):
+        make_box(f"Lace_Curtain_Fold_{k}", (LX - 0.66 + k * 0.26, LY - 0.006, 1.855), (0.022, 0.004, 2.31), LACE_DK)
+    make_box("Lace_Curtain_Hem", (LX - 0.27, LY - 0.005, 0.735), (0.90, 0.004, 0.07), LACE_DK)
+    make_box("Lace_Curtain_Stain", (LX - 0.45, LY - 0.007, 0.95), (0.16, 0.003, 0.20), (0.62, 0.48, 0.28, 0.55))
+    make_box("Lace_Curtain_Pushed", (LX + 0.60, LY, 1.855), (0.20, 0.05, 2.31), (0.86, 0.80, 0.60, 0.62))
+    for k in range(3):
+        make_cyl(f"Lace_Curtain_Pushed_Fold_{k}", (LX + 0.53 + k * 0.07, LY - 0.025, 1.855), 0.018, 2.30, (0.84, 0.78, 0.58, 0.70), axis='Z', segments=6)
     # vol1: TV + console + the bass in the corner
     make_box("TV", (2.80, 2.2, 0.95), (0.10, 0.85, 0.55), (0.12, 0.12, 0.14, 1.0))
     make_box("TV_Screen", (3.065, 2.2, 0.95), (0.02, 0.72, 0.44), (0.30, 0.36, 0.42, 1.0))   # on its stand, which moved to the wall (2026-09-25)
