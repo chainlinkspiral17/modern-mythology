@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 530: six cabin lines go to the stove.**
+- With the stove's lens in (pass 529), a sweep of vol 7's cabin lines that
+  name the stove with no cue of their own: six have it as the action's
+  object — ch21_cabin n36 "Kai made a fire in the stove", ch4_alone n25 "She
+  built the fire back up with the cedar in the basket beside the stove",
+  ch4_finn n131 "She banked the stove", ch4_finn n14 "He poured himself a cup
+  at the stove", the epilogue's n34 "He walked to the stove. He added a piece
+  of cedar to the fire", ch1_morning n125 "Tem at the wood stove cracked four
+  eggs" → `insert stove`. (The "chairs by the stove" lines stay on the room.)
+- Draft N+1: the stove insert cuts the potbelly's top and pipe — pull back so
+  the whole stove, its pipe and the kettle read.
+
 **2026-12-04 · pass 529: the cabin's wood stove gets a lens; Lena's cup.**
 - Batch b78 (the third pass over sets 37-48): nine read; two fixed.
   - vol7 ch1_morning n245 "Tem put another piece of cedar in the wood stove"

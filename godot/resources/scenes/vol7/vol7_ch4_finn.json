@@ -81,7 +81,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/013.mp3"
     },
     {
-      "text": "He poured himself a cup at the stove and brought it to the table. He sat across from her and pulled the wool cap off his head and ran a hand through his hair, which was wet from the walk up from the truck.",
+      "text": "[shot:insert stove]He poured himself a cup at the stove and brought it to the table. He sat across from her and pulled the wool cap off his head and ran a hand through his hair, which was wet from the walk up from the truck.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/014.mp3"
     },
@@ -795,7 +795,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:candlelight_low]She came back inside. She banked the stove. She washed the cups.",
+      "text": "[mood:candlelight_low][shot:insert stove]She came back inside. She banked the stove. She washed the cups.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/131.mp3"
     },
