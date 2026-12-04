@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-04 · pass 521: Petra's kettle and four mugs.**
+- Batch b71 (the second pass over sets 133-144): ten read. vol7 ch14_petra n8
+  "Petra had put the kettle on. Petra had set out four mugs" held the cat →
+  `insert kitchenette` (the counter: the kettle on its hob, the four mugs,
+  the sink).
+- For the mural decision: vol7 ch21_leaving n7 "The face on the wall had been
+  closed-eyed since seven thirty-eight" — the placeholder face has its eyes
+  open in every view; the mural's art will need an eyes-closed state for the
+  ch21 leaving views.
+
 **2026-12-04 · pass 520: Maya's bed and the pale yellow ceiling; the sports page; the crow on the chair-back.**
 - Batches b69-b70 (the second pass over sets 109-132): b69 eleven read (one
   cutaway — Bianca asleep, told from Coach K's room); b70 eight read, four
