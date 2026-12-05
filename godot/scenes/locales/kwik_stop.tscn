@@ -683,3 +683,9 @@ metadata/fov = 35.0
 position = Vector3(3.300, 1.950, -8.050)
 rotation = Vector3(0.0387, -1.6289, 0.0)
 metadata/fov = 30.0
+
+; (pass 546) the convex security mirror over the door, from the counter's end — "She watches them, peripherally, in the convex security mirror above the door" (vol6 ch15 n151)
+[node name="shot_insert_mirror" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.300, 1.750, -2.000)
+rotation = Vector3(0.3800, 2.5880, 0.0)
+metadata/fov = 30.0

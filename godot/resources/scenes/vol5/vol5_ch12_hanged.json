@@ -670,7 +670,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie crossed the room. Opened the door."
+      "text": "[view:natalie_apartment_night_open][shot:insert landing]Natalie crossed the room. Opened the door."
     },
     {
       "t": "narrate",
@@ -718,7 +718,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]Natalie closed the door.",
+      "text": "[view:natalie_apartment_night][shot:insert door]Natalie closed the door.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/137.mp3"
     },
     {

@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 546: the door open for Nicola; the notice on the table; the convex mirror; Rick's folder.**
+- vol5 ch12_hanged n128 "Natalie crossed the room. Opened the door." → n129
+  "Nicola Greer stood on the small landing" → n137 "Natalie closed the
+  door.": the open twin from pass 545 serves this arrival too —
+  `[view:natalie_apartment_night_open][shot:insert landing]` on n128, and
+  `[view:natalie_apartment_night]` with n137's `insert door` (shut again).
+- Batch b94 (the third pass over sets 229-240): twelve read, three fixed —
+  vol5 ch16_tower n30 "The notice was on the table now, still in its
+  envelope" framed the notice on the DOOR → `insert table` (pass 545's
+  still life); vol6 ch15_kwik_stop n151 "She watches them, peripherally, in
+  the convex security mirror above the door" held Mark and Lucy's table →
+  `insert mirror` (new, unsuffixed: the mirror is in every Kwik Stop view;
+  no other room's `insert mirror` line plays here); vol6 ch3_coda n9 "The
+  folder contains the contents of the envelope Maya delivered" →
+  `insert envelope`.
+- Read and kept: vol6 ch11_kitchen n44 "The truck takes a moment to start"
+  holds the kitchen window — the dark cul-de-sac of pass 543, Don's truck
+  out there in it.
+
 **2026-12-05 · pass 545: the door open for Miriam; the still life on Elicia's table.**
 - vol5 ch16_tower n111 "She returned to the table. The eviction notice. The
   award. The little still life she had refused to photograph." names three
