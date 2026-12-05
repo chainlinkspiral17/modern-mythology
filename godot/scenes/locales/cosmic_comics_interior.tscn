@@ -858,3 +858,9 @@ metadata/fov = 30.0
 position = Vector3(-3.000, 1.550, -3.600)
 rotation = Vector3(0.0200, 3.1416, 0.0)
 metadata/fov = 44.0
+
+; (pass 548) the Mr. Coffee on the filing cabinets — "She makes a coffee from the Mr. Coffee on the file cabinet that has, by Rick's report, been the Mr. Coffee since 2008" (vol6 ch12 n47)
+[node name="shot_insert_coffee_maker__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.400, 1.600, -18.000)
+rotation = Vector3(-0.1265, 2.3560, 0.0)
+metadata/fov = 34.0

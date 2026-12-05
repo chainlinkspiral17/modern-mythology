@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 548: Jimmy's bottle, Antonio's plans, the back office's Mr. Coffee, Rick at the sign.**
+- Batch b96 (the third pass over sets 253-264): twelve read, four fixed —
+  vol5 ch15_devil n20 "He found a half-empty bottle of something brown
+  warming on the counter" held the room → `insert bourbon`; vol5
+  ch7_chariot n137 "He looked at the architectural plans rolled up on the
+  desk" held the bourbon → `insert plans` (pass 542's frame); vol6
+  ch12_cosmic n47 "She makes a coffee from the Mr. Coffee on the file
+  cabinet" → `insert coffee_maker` (new, `__cosmic_comics_back_office`: the
+  machine on the filing cabinets with its cord to the outlet — the room's
+  `insert coffee` frames a mug on the desk); vol6 ch1_cosmic_comics n15
+  "He reverses the OPEN sign" held the landline → `insert door`.
+- Draft N+1: the back office's Mr. Coffee reads as a dark box from the
+  room's side — its carafe faces the doorway; turn it to the room or put
+  the lens on the carafe side.
+
 **2026-12-05 · pass 547: Bianca's ceiling stain and her robe on the bedroom door; the Christmas card at its first mention.**
 - Batch b95 (the third pass over sets 241-252): twelve read, two fixed.
   - vol6 ch11_kitchen n5-18 play in the master bedroom
