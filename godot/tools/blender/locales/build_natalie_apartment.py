@@ -725,6 +725,41 @@ def build_door_open_2026_12():
     make_cyl("Landing_Bulb", ((X0 + X1) / 2.0, -0.55, 2.525), 0.035, 0.09, (1.00, 0.92, 0.70, 1.0), segments=8)
 
 
+def build_borges_2026_12():
+    """THE BORGES (pass 549). "The book she had been reading — a slim volume
+    of Borges, dog-eared and annotated with cryptic symbols only she
+    understood — lay open on the floor. Time forks perpetually toward
+    innumerable futures." (vol5 ch12 n63). Open face-up on the floorboards
+    between the futon and the low table, at the futon's north end where she
+    curled up (n62): the dark cover, the two page blocks splayed up off the
+    spine, lines of type, her red marks in the margins, a dog-eared corner.
+    Draft 2 targets: the title on its spine as hero art (the user
+    generates); a pencil beside it."""
+    bx, by, th = 2.38, 3.22, math.radians(24.0)
+    c_, s_ = math.cos(th), math.sin(th)
+
+    def W(u, v):
+        return (bx + u * c_ - v * s_, by + u * s_ + v * c_)
+
+    cover = (0.18, 0.26, 0.36, 1.0)
+    page = (0.92, 0.88, 0.78, 1.0)
+    ink = (0.22, 0.20, 0.20, 1.0)
+    red = (0.70, 0.16, 0.14, 1.0)
+    x, y = W(0.0, 0.0)
+    make_rot_box("Borges_Book_Cover", (x, y, 0.003), (0.272, 0.205, 0.006), cover, yaw=th)
+    for side, sg in (("L", -1), ("R", 1)):
+        x, y = W(sg * 0.066, 0.0)
+        make_rot_box(f"Borges_Book_Page_{side}", (x, y, 0.0135), (0.126, 0.196, 0.015), page, yaw=th, pitch=-sg * 0.07)
+        for li in range(5):
+            x, y = W(sg * 0.068, 0.062 - li * 0.030)
+            make_rot_box(f"Borges_Book_Line_{side}_{li}", (x, y, 0.0215 + 0.004 * (0.5 if sg > 0 else 0.5)), (0.088 - 0.01 * (li % 2), 0.004, 0.001), ink, yaw=th)
+    for mi, (u, v) in enumerate(((0.118, 0.030), (-0.120, -0.040), (0.112, -0.070))):
+        x, y = W(u, v)
+        make_rot_box(f"Borges_Book_Mark_{mi}", (x, y, 0.0225), (0.010, 0.018, 0.001), red, yaw=th + 0.6)
+    x, y = W(0.110, 0.080)
+    make_rot_box("Borges_Book_Dog_Ear", (x, y, 0.0225), (0.026, 0.026, 0.002), (0.82, 0.78, 0.68, 1.0), yaw=th + math.radians(45))
+
+
 def main():
     clear_scene()
     build_shell()
@@ -744,6 +779,7 @@ def main():
     build_draft3_2026_09()
     build_draft4_2026_10()
     build_door_open_2026_12()
+    build_borges_2026_12()
     export_glb(out_path)
 
 

@@ -618,3 +618,9 @@ metadata/fov = 50.0
 position = Vector3(-0.650, 1.550, -2.200)
 rotation = Vector3(-0.1200, 3.1416, 0.0)
 metadata/fov = 50.0
+
+; (pass 549) the Borges open on the floor by the futon (vol5 ch12 n63)
+[node name="shot_insert_borges__natalie_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.950, 1.200, -3.850)
+rotation = Vector3(-0.9870, -2.5570, 0.0)
+metadata/fov = 34.0

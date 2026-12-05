@@ -484,7 +484,7 @@
     },
     {
       "t": "narrate",
-      "text": "She continues to the counter. She steps behind it. She sets the Speak & Spell on the shelf under the register where she has been keeping her wallet during the shift. She does not put the Speak & Spell back in the office.",
+      "text": "[shot:insert speak_spell]She continues to the counter. She steps behind it. She sets the Speak & Spell on the shelf under the register where she has been keeping her wallet during the shift. She does not put the Speak & Spell back in the office.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/087.mp3"
     },
     {

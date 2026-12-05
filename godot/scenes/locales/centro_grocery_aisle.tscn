@@ -546,3 +546,9 @@ metadata/fov = 46.0
 position = Vector3(0.250, 0.950, -19.450)
 rotation = Vector3(-0.5780, 0.2100, 0.0)
 metadata/fov = 40.0
+
+; (pass 549) Diego's red pickup in the lot, from the walk — "He goes to his truck. He gets the paper towels" (vol6 ch16 n98)
+[node name="shot_insert_truck" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 1.600, 2.000)
+rotation = Vector3(-0.1520, 2.5500, 0.0)
+metadata/fov = 40.0

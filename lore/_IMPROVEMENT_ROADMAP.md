@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 549: the Borges open on the floor; Diego's red pickup; the Speak & Spell under the register.**
+- Batch b97 (the third pass over sets 265-276): twelve read, three fixed.
+  - vol5 ch12_hanged n63 "The book she had been reading — a slim volume of
+    Borges, dog-eared and annotated with cryptic symbols only she
+    understood — lay open on the floor" held the room; there was no book.
+    THE BORGES (`build_borges_2026_12`): open face-up on the floorboards
+    between the futon and the low table at the futon's north end — the dark
+    cover, the two page blocks splayed off the spine, lines of type, her red
+    marks, a dog-eared corner → `insert borges` (new, night view).
+  - vol6 ch16_dawn n98 "He goes to his truck. He gets the paper towels —
+    the half-roll he keeps in the cab" held the aisle; Centro's lot had two
+    sedans. DIEGO'S TRUCK: "his truck, his red pickup" (vol6 ch9), in the
+    stall west of the walk's door → `insert truck` (new, from the walk).
+    Named `Red_Pickup_Truck`: as `Diegos_Truck` it took `closeup diego`'s
+    subject (the aim gate reads cue words in part names; pass 547's lesson).
+  - vol6 ch21_cosmic n87 "She sets the Speak & Spell on the shelf under the
+    register" held the shop → `insert speak_spell`.
+- Draft N+1: the Altima "three spots over from Diego's truck" (ch16) when
+  its chapter's view is built; the Borges's title as hero art (the user
+  generates).
+REBUILD natalie_apartment, centro_grocery_aisle.
+
 **2026-12-05 · pass 548: Jimmy's bottle, Antonio's plans, the back office's Mr. Coffee, Rick at the sign.**
 - Batch b96 (the third pass over sets 253-264): twelve read, four fixed —
   vol5 ch15_devil n20 "He found a half-empty bottle of something brown

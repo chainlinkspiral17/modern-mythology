@@ -603,6 +603,12 @@ def build_lot():
         make_box(f"Lot_Stripe_{si}", (-27.0 + si * 2.7, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
     make_car("Lot_Car", -6.4, -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01)
     make_car("Lot_Car_2", 9.8, -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01)
+    # (pass 549) DIEGO'S TRUCK — "his truck, his red pickup" (vol6 ch9); "He
+    # goes to his truck. He gets the paper towels — the half-roll he keeps in
+    # the cab" (ch16 n98); "The Altima is in the team's parking row, three
+    # spots over from Diego's truck". In the stall west of the walk's door.
+    # (named without "diego": the closeup diego frame reads the cue word in part names)
+    make_car("Red_Pickup_Truck", -1.35, -5.8, 5.3, (0.62, 0.14, 0.12, 1.0), pickup=True, along="Y", z0=-0.01)
     for ci, cx2 in enumerate((4.2, 6.4)):
         make_tube(f"Corral_Rail_{ci}", [(cx2, -4.0, 0.02), (cx2, -4.0, 0.95), (cx2, -7.0, 0.95), (cx2, -7.0, 0.02)], 0.02, STEEL, segments=6)
     make_box("Corral_Sign", (5.3, -7.05, 1.12), (2.24, 0.04, 0.30), COL_ACCENT)
