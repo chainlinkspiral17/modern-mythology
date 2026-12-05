@@ -451,7 +451,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya watches the corner for another two minutes. The car does not come back.",
+      "text": "[shot:establish_b]Maya watches the corner for another two minutes. The car does not come back.",
       "voice": "assets/audio/voice/vol6_ch21_porch/075.mp3"
     },
     {

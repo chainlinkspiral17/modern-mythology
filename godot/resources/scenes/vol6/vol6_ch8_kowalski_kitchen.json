@@ -76,7 +76,7 @@
     },
     {
       "t": "narrate",
-      "text": "Gracie is at the counter eating cereal in her pajamas. Daisy the dog is under the table.",
+      "text": "[shot:closeup gracie]Gracie is at the counter eating cereal in her pajamas. Daisy the dog is under the table.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/014.ogg"
     },
     {

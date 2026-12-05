@@ -1482,7 +1482,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets up. He puts his jacket on. He takes the Express-News under his arm. He walks out through the dock and gets in his truck.",
+   "text": "[shot:insert dock]He gets up. He puts his jacket on. He takes the Express-News under his arm. He walks out through the dock and gets in his truck.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/251.mp3"
   },
   {

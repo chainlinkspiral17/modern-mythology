@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 561: BT's beige Altima; the bottles between them; out through the dock; Dr. Patel; the car does not come back.**
+- BT'S ALTIMA (centro_grocery_aisle): "The Altima is a 2017, beige" (vol6
+  ch18), "in the team's parking row, three spots over from Diego's truck"
+  (ch16) — a beige sedan three stalls west of the red pickup; named
+  `Beige_Altima` (not "bt": the `closeup bt` frame reads cue words).
+- Batch b109 (the third pass over sets 409-420): twelve read, five fixed —
+  vol6 ch15_kwik_stop n152 "They are sitting across from each other with
+  the two bottles of water between them" stayed on n151's mirror →
+  `insert table`; vol6 ch22_inventory n251 "He walks out through the dock"
+  → `insert dock`; vol6 ch4_kwik_stop n48 "She saved the number under Dr.
+  Patel" → `insert phone`; vol6 ch8_kowalski_kitchen n14 "Gracie is at the
+  counter eating cereal" → `closeup gracie` (the counter; her portrait
+  comes with her hero); vol6 ch21_porch n75 "The car does not come back."
+  held n73's `insert car` on the car → `establish_b` (the street, empty of
+  it).
+- Draft N+1: vol6 ch18_stockroom n25 "Russell stops to drink water from his
+  thermos" — Russell's thermos on the produce side (he is in dry pasta).
+REBUILD centro_grocery_aisle.
+
 **2026-12-05 · pass 560: the table by the window; Diego's truck in its usual spot; the bell had chimed.**
 - Batch b108 (the third pass over sets 397-408): twelve read, three fixed —
   vol6 ch15_kwik_stop n200 "She crosses the floor to the table by the
