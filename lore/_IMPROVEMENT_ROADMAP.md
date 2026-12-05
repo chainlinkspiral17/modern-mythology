@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 556: the one-eyed hamburger; the Weaver mug at the sink; Sam behind the counter.**
+- Batch b103 (the third pass over sets 337-348): twelve read, three fixed —
+  vol6 ch1_stranger n7 "with ads for a lottery game nobody she knows plays,
+  a cigarette brand that stopped being sold in Texas in 2019, and a cheerful
+  cartoon hamburger holding a sign that reads TASTE HOME. The hamburger has
+  lost one of its eyes." held the shelves; the decals were built on the
+  front window panel and nothing framed them → `insert burger` (new,
+  unsuffixed: the three decals over the lot); vol5 ch6_lovers n111 "The mug
+  — the World's Okayest Weaver mug — was still half-full" → `insert mug`;
+  vol6 ch15_kwik_stop n263 "Sam, behind the counter, does not,
+  immediately, respond" held the shelves → `closeup sam`.
+
 **2026-12-05 · pass 555: the photograph on the table by the door; Rick's hand on the counter.**
 - Batch b102 (the third pass over sets 325-336): twelve read, two fixed —
   vol5 ch6_lovers n106 "Mackenzie set the photograph on the small table by

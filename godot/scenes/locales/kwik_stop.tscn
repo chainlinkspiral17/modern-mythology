@@ -689,3 +689,9 @@ metadata/fov = 30.0
 position = Vector3(3.300, 1.750, -2.000)
 rotation = Vector3(0.3800, 2.5880, 0.0)
 metadata/fov = 30.0
+
+; (pass 556) the window decals — the lottery game, the cigarette brand, the one-eyed TASTE HOME hamburger (vol6 ch1_stranger n7)
+[node name="shot_insert_burger" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.600, 1.550, -2.400)
+rotation = Vector3(-0.1076, 3.0116, 0.0)
+metadata/fov = 44.0
