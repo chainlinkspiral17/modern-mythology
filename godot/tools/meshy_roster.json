@@ -15930,7 +15930,8 @@
             "Window_E_Glass"
           ],
           "not_presets": [
-            "kowalski_kitchen"
+            "kowalski_kitchen",
+            "kowalski_basement"
           ]
         }
       ]
@@ -57616,7 +57617,8 @@
           ],
           "not_presets": [
             "kowalski_kitchen",
-            "kowalski_kitchen_night"
+            "kowalski_kitchen_night",
+            "kowalski_basement"
           ]
         }
       ],

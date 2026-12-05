@@ -29,27 +29,27 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:morning_bright]Maya wakes up in the basement.",
+      "text": "[view:kowalski_basement][mood:morning_bright]Maya wakes up in the basement.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/005.mp3"
     },
     {
       "t": "narrate",
-      "text": "The basement is, as Ben had promised, a real bedroom with a real door. It has a small high window through which the morning light comes in low and yellow.",
+      "text": "[shot:insert window]The basement is, as Ben had promised, a real bedroom with a real door. It has a small high window through which the morning light comes in low and yellow.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/006.ogg"
     },
     {
       "t": "narrate",
-      "text": "The bed is a queen with a quilt that Maya does not recognize, and the quilt smells faintly of lavender, in the way of quilts kept in linen closets that women like Anita Kowalski maintain with a small specific ritual every other Sunday.",
+      "text": "[shot:insert bed]The bed is a queen with a quilt that Maya does not recognize, and the quilt smells faintly of lavender, in the way of quilts kept in linen closets that women like Anita Kowalski maintain with a small specific ritual every other Sunday.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/007.ogg"
     },
     {
       "t": "narrate",
-      "text": "Maya gets up. She washes her face. She uses the bathroom. She puts on the t-shirt and jeans Anita has left on the chair, which, as advertised, swim on her.",
+      "text": "[shot:insert chair]Maya gets up. She washes her face. She uses the bathroom. She puts on the t-shirt and jeans Anita has left on the chair, which, as advertised, swim on her.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert basement]She goes upstairs.",
+      "text": "[view:kowalski_kitchen][shot:insert basement]She goes upstairs.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/009.mp3"
     },
     {

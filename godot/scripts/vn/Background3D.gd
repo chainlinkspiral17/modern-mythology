@@ -1238,6 +1238,20 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"kowalski_basement": {
+		# (pass 564) the basement bedroom a storey down: Maya wakes there, ch8 n5-8
+		# ("a real bedroom with a real door ... a small high window through which
+		# the morning light comes in low and yellow"). The room is godot x 2.0..6.0,
+		# z 0.6..5.4, floor y -2.60 (build_basement_bedroom_2026_12); camera in its
+		# SW corner looking NE over the bed to the window. Its own light rig
+		# (Basement_*__kowalski_basement), not the kitchen's.
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		"camera_origin": Vector3(2.50, -1.05, 5.00),
+		"camera_rotation": Vector3(-0.151, -0.688, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"kowalski_kitchen_night": {
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",

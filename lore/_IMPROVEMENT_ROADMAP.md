@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 564: the Kowalski basement bedroom.**
+- vol6 ch8_kowalski_kitchen n5-8 ("Maya wakes up in the basement. The
+  basement is, as Ben had promised, a real bedroom with a real door. It has
+  a small high window through which the morning light comes in low and
+  yellow. The bed is a queen with a quilt that Maya does not recognize ...
+  She puts on the t-shirt and jeans Anita has left on the chair") played on
+  the kitchen: the house had a basement flight and no room at its foot.
+  THE BASEMENT BEDROOM (`build_basement_bedroom_2026_12`, kowalski_kitchen):
+  east of the flight's foot a storey down (floor -2.60, ceiling -0.25), 4.0
+  x 4.8 m — carpet, painted walls; the real door on the flight's axis, its
+  faces in the room and at the flight's foot (the well's dark end wall
+  became the room's wall); the small high window in the E wall with a
+  corrugated window well and the lawn's edge outside; the queen bed under a
+  rose quilt with its edge rolled back; the nightstand with "a glass of
+  water on the nightstand" (ch7 n64) and a lamp; the chair with the folded
+  t-shirt and jeans; a low dresser with "a clean towel and a toothbrush
+  still in its package" (ch7 n59); a rag rug, a flush light (off).
+  View `kowalski_basement` (tools/view_twin.py from the morning kitchen; the
+  kitchen's rig taken back out of it — its own rig: a low east sun through
+  the window, shadowed, a dim fill, the window's bounce): `[view:]` at n5,
+  back to the kitchen at n9 "She goes upstairs". n6 → `insert window`, n7
+  → `insert bed`, n8 → `insert chair` (new, `__kowalski_basement`).
+- Draft N+1: the sun's patch through the window on the W wall reads faintly
+  (the fill glows round it); the quilt's patchwork as hero art (the user
+  generates); the bathroom "at the bottom of the stairs" (ch7 n64); ch7
+  n59/n69 (the bed made up; "Maya goes downstairs") could open the basement
+  at night.
+REBUILD kowalski_kitchen.
+
 **2026-12-05 · pass 563: the microwave clock nine minutes fast; the Speak & Spell on its shelf; across the lot.**
 - Batch b111 (the third pass over sets 433-444): twelve read, four fixed —
   vol6 ch1_stranger n10 "The clock on the microwave, which is set nine
