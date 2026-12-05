@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 555: the photograph on the table by the door; Rick's hand on the counter.**
+- Batch b102 (the third pass over sets 325-336): twelve read, two fixed —
+  vol5 ch6_lovers n106 "Mackenzie set the photograph on the small table by
+  the door — the table where they kept the keys and the unopened mail and
+  the bowl of pinecones" held the kitchen window → `insert polaroid` (the
+  hall table, its envelope beside it since pass 551); vol6 ch2_cosmic n65
+  "He puts his hand, briefly, on the counter between them" held the shop →
+  `insert counter`.
+- Draft N+1: vol6 ch17_table n15 "She goes to the front door and opens it
+  partway, because Eileen is going to arrive in seventeen minutes" — the
+  dawn kitchen's front hall door is shut in every view: an open-partway
+  twin like pass 545's, and an `insert door` in the hall.
+
 **2026-12-05 · pass 554: the peach jar on the counter by the coffee pot; no note in the envelope; Mark and Lucy's water.**
 - Batch b101 (the third pass over sets 313-324): twelve read, four fixed.
   - vol6 ch17_table n34-35 "Bianca takes the jar. She puts it on the
