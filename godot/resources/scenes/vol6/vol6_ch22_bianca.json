@@ -1034,7 +1034,7 @@
   },
   {
    "t": "narrate",
-   "text": "Bianca opens the door.",
+   "text": "[shot:insert doorway]Bianca opens the door.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/173.mp3"
   },
   {
@@ -1065,7 +1065,7 @@
   },
   {
    "t": "narrate",
-   "text": "Eileen comes in. Bianca closes the door behind her.",
+   "text": "[shot:insert doorway]Eileen comes in. Bianca closes the door behind her.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/178.mp3"
   },
   {

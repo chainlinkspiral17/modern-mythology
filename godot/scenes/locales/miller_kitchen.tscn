@@ -630,3 +630,9 @@ metadata/fov = 34.0
 position = Vector3(-2.000, 1.450, -4.900)
 rotation = Vector3(-0.5574, 0.2219, 0.0)
 metadata/fov = 42.0
+
+; (pass 568) the front-hall doorway (ch17's frame) in the base view: Eileen at the front door — "Bianca opens the door", "Eileen comes in. Bianca closes the door behind her." (vol6 ch22_bianca n175/n180)
+[node name="shot_insert_doorway__miller_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.560, 1.943, -0.958)
+rotation = Vector3(0.1063, 1.2336, 0.0)
+metadata/fov = 35.0

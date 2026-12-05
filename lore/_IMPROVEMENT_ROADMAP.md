@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 568: Eileen at the front door.**
+- Batch b115 (the third pass over sets 481-492): eleven of twelve read
+  right. vol6 ch22_bianca n175 "Bianca opens the door." and n180 "Eileen
+  comes in. Bianca closes the door behind her." held the kitchen's north
+  wall; the front-hall doorway frame existed only in the ch11e and ch17
+  twins → `shot_insert_doorway__miller_kitchen` (the same frame, the base
+  view) and `insert doorway` on both lines.
+- Draft N+1: the front door itself reads small and dark past the hall
+  doorway — a lens in the hall on the door (Eileen's knock, the kouglof).
+
 **2026-12-05 · pass 567: the photograph of his wife; the light through Sam's curtains.**
 - Batch b114 (the third pass over sets 469-480): twelve read, two fixed —
   vol5 ch4_emperor n89-90 "he looked at the photograph of his wife on the
