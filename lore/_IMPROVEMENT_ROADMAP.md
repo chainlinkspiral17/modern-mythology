@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 536: Lena's front door (all six of its views); Natalie's coat by day; Joanna's candle; the disc-case.**
+- Batch b83 (the third pass over sets 97-108): eight read; four fixed.
+  - vol7 ch8_six_oclock n13 "She opened the door before they knocked"
+    framed the Starfish Nebula painting. All five of Lena's per-view door
+    frames (authored by text_focus_pass, 2026-10-27) looked at the painting
+    on the east wall, not the front door in the south wall; the ch8 view had
+    none. All six now stand by the table looking at the door (knob,
+    deadbolt, the boots, "four hooks, four coats") — the lines that use them:
+    ch3_apartment n156 "The door closed", ch12_lena n10 "He knocked", ch8
+    n13, ch8_goodnight n17 and n25 (ch7_night / ch7_six_oclock are not in
+    the index — unplayed drafts).
+  - vol5 ch20_judgement n164 "Natalie took off her coat. Hung it on the hook"
+    — the coat frame existed for the night view only; the day view gets its
+    own.
+  - vol5 ch9_hermit n116 "Joanna found the candle … Lit it" → `insert
+    candle`; vol7 epilogue_morning n18 "She picked up the disc-case from the
+    kitchen table" → `insert disc_case`.
+
 **2026-12-05 · pass 535: the pickup behind the car wash; Bianca's letter to Alabama.**
 - Batch b82 (the third pass over sets 85-96): ten read; two fixed — vol6
   ch1_gas_and_go n21 "He can see the back corner of the pickup from his

@@ -564,3 +564,9 @@ metadata/fov = 46.0
 position = Vector3(-0.150, 1.450, -4.050)
 rotation = Vector3(-0.3405, 0.5322, 0.0)
 metadata/fov = 34.0
+
+; (pass 536) the coat on its hook by the door, by day: "Natalie took off her coat. Hung it on the hook." (vol5 ch20; the night view's frame)
+[node name="shot_insert_coat__natalie_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.445, 1.928, -1.087)
+rotation = Vector3(-0.2618, -2.4357, 0.0)
+metadata/fov = 35.0

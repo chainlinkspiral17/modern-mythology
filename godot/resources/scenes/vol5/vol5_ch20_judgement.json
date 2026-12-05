@@ -853,7 +853,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie took off her coat. Hung it on the hook. Walked to the closet.",
+      "text": "[shot:insert coat]Natalie took off her coat. Hung it on the hook. Walked to the closet.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/154.ogg"
     },
     {
