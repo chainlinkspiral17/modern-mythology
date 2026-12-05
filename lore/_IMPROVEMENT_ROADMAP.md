@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 562: wiping the counter; the Speak & Spell on Rick's desk; the Powerades at the counter.**
+- Batch b110 (the third pass over sets 421-432): twelve read, three fixed —
+  vol6 ch15_kwik_stop n191 "The math she does, in her head, while wiping the
+  counter: she can spare one twenty" held the shelves → `insert register`;
+  vol6 ch21_cosmic n145 "She sets it instead on Rick's desk, next to the
+  spiral notebook" stayed on n144's Speak & Spell on its shelf over the
+  file cabinet → `insert notebook` (the desk); vol6 ch2_kwik_stop n18 "He
+  brings them to the counter. He sets them down." stayed on the cooler →
+  `insert register`.
+- Draft N+1: the Speak & Spell's place moves through ch21 (under the
+  register n87, on Rick's desk n145) and stays on its shelf in the back
+  office — a per-line object state (the chariot phone's knot again).
+
 **2026-12-05 · pass 561: BT's beige Altima; the bottles between them; out through the dock; Dr. Patel; the car does not come back.**
 - BT'S ALTIMA (centro_grocery_aisle): "The Altima is a 2017, beige" (vol6
   ch18), "in the team's parking row, three spots over from Diego's truck"
