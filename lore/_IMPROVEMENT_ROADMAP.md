@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 534: the Ramos clock at four thirty-eight; Per's bowl; the crow beside the cedar.**
+- Batch b81 (the third pass over sets 73-84): nine read; three fixed.
+  - vol6 ch10_home n88 "The clock above the stove reads four thirty-eight
+    PM" held the table: the clock (frozen at 4:38, above the range's hood)
+    had no lens — new `shot_insert_clock` in ramos_kitchen_morning.
+  - vol7 ch11_per n118 "Per opened the bowl on the table in front of him.
+    He held it up" → `insert bowl`; vol7 ch19_cedar n71 "She saw the crow on
+    the table beside the cedar" → `insert crow`.
+
 **2026-12-05 · pass 533: Diego's canvas gloves; Kai's bread at the stove.**
 - Batch b80 (the third pass over sets 61-72): ten read; two fixed.
   - vol6 ch18_stockroom n128 "He puts the gloves on. The gloves are the

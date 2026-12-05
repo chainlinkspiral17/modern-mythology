@@ -394,3 +394,9 @@ metadata/fov = 45.0
 position = Vector3(-1.464, 1.237, -1.559)
 rotation = Vector3(-0.2618, 0.8307, 0.0)
 metadata/fov = 35.0
+
+; (pass 534) the clock above the stove's hood: "The clock above the stove reads four thirty-eight PM." (vol6 ch10)
+[node name="shot_insert_clock" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.750, -3.450)
+rotation = Vector3(0.3196, -0.2040, 0.0)
+metadata/fov = 30.0
