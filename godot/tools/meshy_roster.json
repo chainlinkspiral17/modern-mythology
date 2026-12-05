@@ -20689,7 +20689,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder splits the print into Beach_Print_Sky (0.66,0.74,0.78) over Beach_Print_Sand; this is the top band and must join the sand band below (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder splits the print into Beach_Print_Sky (0.66,0.74,0.78) over Beach_Print_Sand; this is the top band and must join the sand band below (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-05, pass 544) moved with the print to the north wall over the headboard: \"On the wall above the bed: a print of a beach Alice did not recognize\" (vol5 ch13 n21); the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 131,
       "score_mentions": 4,
@@ -20698,15 +20698,15 @@
           "locale": "hospice_room",
           "label": "Beach_Print",
           "center": [
-            -2.855,
-            2.2,
+            -0.2,
+            5.355,
             1.8
           ],
           "size": [
             0.6,
             0.24
           ],
-          "facing": "+x",
+          "facing": "-y",
           "hide": [
             "Beach_Print_Sky"
           ]
@@ -20734,7 +20734,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Beach_Print_Sand (0.78,0.70,0.54); the print stays unidentifiable by canon, so no landmark (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Beach_Print_Sand (0.78,0.70,0.54); the print stays unidentifiable by canon, so no landmark (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-05, pass 544) moved with the print to the north wall over the headboard: \"On the wall above the bed: a print of a beach Alice did not recognize\" (vol5 ch13 n21); the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 131,
       "score_mentions": 4,
@@ -20743,15 +20743,15 @@
           "locale": "hospice_room",
           "label": "Beach_Print",
           "center": [
-            -2.855,
-            2.2,
+            -0.2,
+            5.355,
             1.59
           ],
           "size": [
             0.6,
             0.18
           ],
-          "facing": "+x",
+          "facing": "-y",
           "hide": [
             "Beach_Print_Sand"
           ]

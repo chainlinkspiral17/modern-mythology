@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 544: the light left on in the empty apartment; the beach print over the bed; back to the table; the settlement on the monitor; Phil at the register.**
+- Batch b92 (the third pass over sets 205-216): twelve read, four fixed —
+  vol5 ch18_moon n125 "She had been leaving it on for a reason ... the
+  apartment sometimes needed to be lit from within in her absence" held
+  Natalie in the apartment she had just left (n123 "They left the apartment
+  at five thirty-one") → `insert light` (new marker,
+  `__natalie_apartment_night`: the under-cabinet strip glowing over the
+  empty counter and the kettle; an insert steps the portrait out); vol5
+  ch16_tower n111 "She returned to the table. The eviction notice. The
+  award." held Elicia → `insert award`; vol5 ch20_judgement n39 "The
+  PetroTex settlement papers, open in the second tab of her monitor" →
+  `insert monitor`; vol6 ch21_cosmic n26 "at the counter while Maya rings
+  him up" held the new-arrivals table → `insert register`.
+- Batch b93 (sets 217-228): vol5 ch13_death n21 "On the wall above the bed:
+  a print of a beach Alice did not recognize." The print hung on the west
+  wall by the clock (draft 3 moved it there because, over the bed, it had
+  hung inside the window's opening). Back over the headboard on the north
+  wall's west run, clear of the window's curtain; the user's two Hero
+  Studio pictures on it (sky, sand) keep their sizes and move with it (the
+  roster's apply centres, facing -y) → `insert print` (new marker, from
+  beside the bed's foot: the print and the head of the bed).
+- Read and kept: vol5 ch15_devil n151/n164 showed Antonio's portrait in
+  Jimmy's apartment — he is the far party of the n115-127 phone call, and
+  the batch renders jump to the line (pass 513's lesson: the plain mode
+  skips the idle step-out that takes a silent caller off in reading order).
+- Draft N+1: the award insert crops to the award: a slightly wider lens would take
+  the notice and the Christmas card into the same frame (n111 names all
+  three).
+REBUILD hospice_room.
+
 **2026-12-05 · pass 543: the deck on the reading table; evening out Antonio's window; Ben's second cup; the dark cul-de-sac.**
 - Batch b91 (the third pass over sets 193-204): twelve read, four fixed —
   vol5 ch12_hanged n110 "placed the deck on the small low table she used for

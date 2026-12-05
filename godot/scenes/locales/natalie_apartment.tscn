@@ -570,3 +570,9 @@ metadata/fov = 34.0
 position = Vector3(-2.445, 1.928, -1.087)
 rotation = Vector3(-0.2618, -2.4357, 0.0)
 metadata/fov = 35.0
+
+; (pass 544) the under-cabinet light left on in the empty apartment — "She had been leaving it on for a reason ... the apartment sometimes needed to be lit from within in her absence" (vol5 ch18 n125)
+[node name="shot_insert_light__natalie_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.000, 1.450, -3.200)
+rotation = Vector3(-0.0500, 0.2585, 0.0)
+metadata/fov = 50.0

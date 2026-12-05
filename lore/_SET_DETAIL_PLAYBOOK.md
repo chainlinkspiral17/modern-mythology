@@ -105,6 +105,13 @@ lock state, a dim wallpaper inside a bright rim.
 - An object's state is part of what it is. If the line says it rings, the
   insert shows the call screen; tag the state to the view the line plays
   in (`__natalie_apartment_night`) and leave the other views their own.
+- A stand-in may carry the user's Hero Studio picture (the roster entry's
+  `apply` block: centre, size, facing, the part it hides). Moving or
+  resizing that part breaks the picture's fit (hero_art_placement_audit's
+  MISFIT / OFF-FACE). Move the picture WITH it — the apply centre and
+  facing in the roster, its size unchanged — and keep the stand-in the
+  picture's size (pass 544: the hospice beach print's sky and sand went
+  back over the bed; pass 542: the shop poster went to the east window).
 
 ### 2026-12-04 · an insert's subject must read at insert size (pass 496)
 
