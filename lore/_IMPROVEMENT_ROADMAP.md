@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 537: the cabin's door from across the room; Hugo at the register.**
+- Batch b84 (the third pass over sets 109-120): ten read.
+  - vol6 ch22_vinton n204 "Hugo at the window has been told to expect them"
+    held an empty booth → `insert register`.
+  - Trying `insert door` on vol7 ch1_finn n44 "She stepped back from the
+    door" showed the cabin's plain door insert stood 1.1 m off the door
+    with no lens set — a knob behind a mug. Four lines use it (ch19_ring
+    n64 "He looked at the door", n82 "somebody knocked", ch20_door n6 "The
+    knock came again", ch1_morning n40). It stands 3 m back at 50° now: the
+    plank door, its latch and knob, the thermometer over it. ch1_finn n44
+    keeps the room (the wide reads her stepping back).
+
 **2026-12-05 · pass 536: Lena's front door (all six of its views); Natalie's coat by day; Joanna's candle; the disc-case.**
 - Batch b83 (the third pass over sets 97-108): eight read; four fixed.
   - vol7 ch8_six_oclock n13 "She opened the door before they knocked"

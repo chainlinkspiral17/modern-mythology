@@ -564,10 +564,11 @@ omni_range = 3.40
 omni_attenuation = 1.2
 shadow_enabled = false
 
-; [shot:insert door] (4x) — the south door + its iron latch
+; [shot:insert door] (4x) — the south door + its iron latch (pass 537: from 3 m, 50°: it stood 1.1 m off with no lens — a knob behind a mug; the thermometer over the door in frame)
 [node name="shot_insert_door" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.100, 1.200, -1.100)
-rotation = Vector3(-0.1599, -3.0633, 0.0)
+position = Vector3(-0.200, 1.550, -3.100)
+rotation = Vector3(-0.1305, -3.0759, 0.0)
+metadata/fov = 50.0
 
 ; [shot:insert window] — the kitchen window over the basin (north)
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
