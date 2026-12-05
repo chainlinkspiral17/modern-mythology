@@ -707,7 +707,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drinks the last of her coffee.",
+      "text": "[shot:insert coffee]She drinks the last of her coffee.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/124.mp3"
     },
     {

@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 541: Natalie lights the kettle; Eileen's last coffee.**
+- Batch b88 (the third pass over sets 157-168): ten read; two fixed —
+  vol5 ch12_hanged n138 "She lit the burner under the kettle" held a wall
+  → `insert kettle` (pass 525's lens); vol6 ch11_eileen n124 "She drinks
+  the last of her coffee" held the crepe myrtle → `insert coffee` (the
+  porch table: the carafe, her mug, the cordless).
+
 **2026-12-05 · pass 540: Q. Paul's caller-ID comes down when Jimmy picks up.**
 - A scan of every `[panel:]` for how long it stays up (after pass 539's depth
   chart): Rick's notebook (13 lines) and the Foxhole flyer (11) are being

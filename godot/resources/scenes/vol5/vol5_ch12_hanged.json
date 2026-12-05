@@ -723,7 +723,7 @@
     },
     {
       "t": "narrate",
-      "text": "She lit the burner under the kettle. She sat on the floor across the low table from Nicola. The cards were waiting.",
+      "text": "[shot:insert kettle]She lit the burner under the kettle. She sat on the floor across the low table from Nicola. The cards were waiting.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/138.mp3"
     },
     {
