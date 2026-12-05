@@ -449,7 +449,7 @@
     },
     {
       "t": "narrate",
-      "text": "He picked up.",
+      "text": "[panel:off]He picked up.",
       "voice": "assets/audio/voice/vol5_ch15_devil/089.mp3"
     },
     {
@@ -518,7 +518,7 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off][shot:establish]Jimmy stood at the window for a long moment with the phone in his hand.",
+      "text": "[shot:establish]Jimmy stood at the window for a long moment with the phone in his hand.",
       "voice": "assets/audio/voice/vol5_ch15_devil/101.mp3"
     },
     {

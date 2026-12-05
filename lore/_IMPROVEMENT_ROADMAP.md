@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 540: Q. Paul's caller-ID comes down when Jimmy picks up.**
+- A scan of every `[panel:]` for how long it stays up (after pass 539's depth
+  chart): Rick's notebook (13 lines) and the Foxhole flyer (11) are being
+  read for their whole run; vol5 ch15_devil's `vol5_q_paul` (the phone
+  ringing on the table, up at n83 "The screen said Q. PAUL") stayed through
+  the whole call to n101. It comes down at n89 "He picked up." — checked in
+  reading order. The other eleven panels close within two to eight lines of
+  the text that names them.
+
 **2026-12-05 · pass 539: the depth chart comes down when Ben turns; the award beside the notice; the spread cards; the coffee finishes.**
 - Batches b86-b87 (the third pass over sets 133-156): b86 all twelve read;
   b87 eight read, four fixed.
