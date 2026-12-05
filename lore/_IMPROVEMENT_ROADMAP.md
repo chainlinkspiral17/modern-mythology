@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 539: the depth chart comes down when Ben turns; the award beside the notice; the spread cards; the coffee finishes.**
+- Batches b86-b87 (the third pass over sets 133-156): b86 all twelve read;
+  b87 eight read, four fixed.
+  - vol6 ch19_depthchart: the corkboard sheet's panel (`vol6_corkboard_sheet`,
+    up at n86 "He reaches the corkboard. He reads the sheet") stayed over the
+    field through the talk with Marcus and Marcus's mother pulling out, to
+    n104. It comes down at n93 "He turns." — checked in reading order.
+  - vol5 ch16_tower n40 "She set the award down on the table beside the
+    eviction notice" held Elicia → `insert award`; vol5 ch18_moon n127 "The
+    cards, on the low table, she left spread" held Natalie → `insert deck`;
+    vol6 ch11_kitchen n32 "The coffee finishes brewing at four thirty-eight"
+    → `insert coffee_maker`.
+
 **2026-12-05 · pass 538: the eighth piece back into the hexagon.**
 - Batch b85 (the third pass over sets 121-132): eleven read. vol7
   ch12_morning n107 "Finn took the eighth piece out of his pocket … He set

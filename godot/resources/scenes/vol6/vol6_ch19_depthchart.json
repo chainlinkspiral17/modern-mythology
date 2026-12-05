@@ -510,7 +510,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He turns.",
+      "text": "[panel:off][shot:establish]He turns.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/093.mp3"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off][shot:closeup tucker]Tucker, before he leaves, comes over to the corkboard.",
+      "text": "[shot:closeup tucker]Tucker, before he leaves, comes over to the corkboard.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/104.mp3"
     },
     {

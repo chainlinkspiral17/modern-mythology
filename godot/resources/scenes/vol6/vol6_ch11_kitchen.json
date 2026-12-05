@@ -165,7 +165,7 @@
     },
     {
       "t": "narrate",
-      "text": "The coffee finishes brewing at four thirty-eight.",
+      "text": "[shot:insert coffee_maker]The coffee finishes brewing at four thirty-eight.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/032.mp3"
     },
     {
