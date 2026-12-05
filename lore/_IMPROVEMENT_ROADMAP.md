@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 557: the Cuisinart's own pot; the brass bell; Diego pours; Marisol's thermos.**
+- Batch b104 (the third pass over sets 349-360): twelve read, three fixed,
+  plus one carried from b103 —
+  vol6 ch17_table n43 "The Cuisinart is still on, running its own pot on
+  the counter" held the kitchen wide → `insert coffee_maker` (the peach
+  jar beside it since pass 554); vol6 ch12_cosmic n44 "... The brass bell
+  hangs still above the door" → `insert bell`; vol6 ch18_stockroom n90
+  "Diego gets a paper cup. He pours. He stands at the counter" →
+  `insert pot`; vol6 ch22_inventory n159 "Marisol, at the table with her
+  thermos, looks up" held the room → `insert marisol_thermos`.
+
 **2026-12-05 · pass 556: the one-eyed hamburger; the Weaver mug at the sink; Sam behind the counter.**
 - Batch b103 (the third pass over sets 337-348): twelve read, three fixed —
   vol6 ch1_stranger n7 "with ads for a lottery game nobody she knows plays,

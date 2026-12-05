@@ -904,7 +904,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol, at the table with her thermos, looks up.",
+   "text": "[shot:insert marisol_thermos]Marisol, at the table with her thermos, looks up.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/159.mp3"
   },
   {

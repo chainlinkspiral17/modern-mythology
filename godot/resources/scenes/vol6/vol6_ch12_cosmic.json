@@ -222,7 +222,7 @@
     },
     {
       "t": "narrate",
-      "text": "The shop, opened, makes a different sound than the shop, closed. The HVAC, set for daytime, comes on with its standard clunk. The Galactus light on the floor shifts as the morning sun moves. The brass bell hangs still above the door.",
+      "text": "[shot:insert bell]The shop, opened, makes a different sound than the shop, closed. The HVAC, set for daytime, comes on with its standard clunk. The Galactus light on the floor shifts as the morning sun moves. The brass bell hangs still above the door.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/044.mp3"
     },
     {
