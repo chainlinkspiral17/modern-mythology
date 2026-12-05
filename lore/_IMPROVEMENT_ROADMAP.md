@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 533: Diego's canvas gloves; Kai's bread at the stove.**
+- Batch b80 (the third pass over sets 61-72): ten read; two fixed.
+  - vol6 ch18_stockroom n128 "He puts the gloves on. The gloves are the
+    canvas gloves Jessa keeps in the stockroom drawer" held a box on the
+    rack: the workbench had no lens, and its "gloves" were two flat pads. A
+    pair of work gloves now — palm, knit cuff, four fingers and a thumb, a
+    leather palm patch, one crossed over the other — and new
+    `shot_insert_gloves` on the bench.
+  - vol7 ch10_morning n43 "He took the heel of a loaf that had to be Hans's
+    bread … He put the cast iron on the stove" → `insert bread`.
+- Deck must REBUILD centro_stockroom.
+
 **2026-12-05 · pass 532: the Daily Grind's front door; Kai at the Board Lords window.**
 - Batch b79 (the third pass over sets 49-60): ten read; two fixed.
   - vol7 ch2_afternoon n70 "He went to the door. The bell rang. He was gone"
