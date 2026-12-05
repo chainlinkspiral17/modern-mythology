@@ -543,11 +543,14 @@ def build_hero_props_2026_09():
     wood = (0.46, 0.34, 0.24, 1.0)
     wood_dk = (0.38, 0.28, 0.19, 1.0)
     # ── THE DOOR · hung on the existing hinges (x -1.10) ──
-    make_box("Front_Door", (-0.65, 0.06, 1.05), (0.90, 0.05, 2.10),
+    # (pass 545) SHUT in the room's two views; natalie_apartment_night_open
+    # (ch18 n78-123, Miriam at the door) swings it in: build_door_open_2026_12
+    SHUT = "__natalie_apartment__natalie_apartment_night"
+    make_box("Front_Door" + SHUT, (-0.65, 0.06, 1.05), (0.90, 0.05, 2.10),
              (0.52, 0.40, 0.28, 1.0))
-    make_cyl("Front_Door_Knob", (-0.30, 0.105, 1.02), 0.030, 0.040,
+    make_cyl("Front_Door_Knob" + SHUT, (-0.30, 0.105, 1.02), 0.030, 0.040,
              (0.66, 0.56, 0.34, 1.0), axis='Y', segments=8)
-    make_box("Front_Door_Chain_Plate", (-0.36, 0.09, 1.45), (0.060, 0.010, 0.030),
+    make_box("Front_Door_Chain_Plate" + SHUT, (-0.36, 0.09, 1.45), (0.060, 0.010, 0.030),
              (0.62, 0.62, 0.60, 1.0))
     # ── THE DESK · under the SE window ──
     make_box("Writing_Desk_Top", (1.75, 0.70, 0.74), (0.90, 0.50, 0.04), wood)
@@ -572,7 +575,7 @@ def build_hero_props_2026_09():
     # screen (name bar, red and green buttons); on the lock screen at fov 24
     # its rim and dim wallpaper read as a paperback. By day, the lock screen.
     make_smartphone("Her_Phone__natalie_apartment_night", -1.85, 5.05, (0.9855) - 0.0055, state="call", along="Y", w=0.070, l=0.140)
-    make_smartphone("Her_Phone__natalie_apartment", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    make_smartphone("Her_Phone__natalie_apartment__natalie_apartment_night_open", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_draft3_2026_09():
@@ -606,7 +609,11 @@ def build_draft3_2026_09():
     make_box("Out_W_LitWin", (-7.78, 3.4, 1.6), (0.02, 1.0, 1.2), (0.96, 0.82, 0.52, 1.0))
     make_lathe("Out_W_Oak_Trunk", (-6.2, 4.6, 0.0), [(0.30, 0.0), (0.24, 2.0), (0.18, 3.4), (0.0, 3.4)], (0.30, 0.24, 0.18, 1.0), segments=8)
     make_blob("Out_W_Oak_Canopy", (-6.2, 4.4, 4.6), 2.6, (0.24, 0.34, 0.22, 1.0), noise=0.22, seed=17, squash=0.7)
-    make_box("Out_S_Ground", (0.0, -4.0, -0.03), (16.0, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    # (pass 545) the ground in three, round the stairwell below the front
+    # door's landing (x -1.40..0.10, y to -3.9: build_door_open_2026_12)
+    make_box("Out_S_Ground", (-4.70, -4.0, -0.03), (6.60, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    make_box("Out_S_Ground_E", (4.05, -4.0, -0.03), (7.90, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    make_box("Out_S_Ground_S", (-0.65, -5.70, -0.03), (1.50, 3.60, 0.05), (0.30, 0.30, 0.32, 1.0))
     make_box("Out_S_Facade", (0.0, -8.0, 2.4), (16.0, 0.4, 4.8), (0.52, 0.46, 0.40, 1.0))
     make_lathe("Out_S_Lamp_Pole", (3.2, -3.2, 0.0), [(0.12, 0.0), (0.06, 0.1), (0.05, 3.6), (0.0, 3.6)], (0.28, 0.28, 0.30, 1.0), segments=8)
     make_lathe("Out_S_Lamp_Globe", (3.2, -3.2, 3.6), [(0.0, 0.0), (0.16, 0.06), (0.14, 0.28), (0.0, 0.32)], (0.98, 0.88, 0.66, 1.0), segments=10)
@@ -663,6 +670,61 @@ def build_draft4_2026_10():
         make_rot_box(f"Floor_Fan_Card_{ci}", (RUG_X + 0.35 + 0.10 * math.sin(a), RUG_Y + 0.35 + 0.10 * math.cos(a), 0.0235 + ci * 0.0006), (0.07, 0.11, 0.0008), (0.86, 0.82, 0.70, 1.0), yaw=-a)
 
 
+def build_door_open_2026_12():
+    """THE DOOR OPEN (pass 545). "She opened the apartment door. She stepped
+    back into the middle of the room ... Then feet, climbing the narrow
+    stair ... A figure arrived at the landing" (vol5 ch18 n78-82); "Miriam
+    set her canvas bag down at the door" (n96); "Natalie locked the door
+    behind them" (n123). The door stood shut in every view and the doorway
+    opened on nothing. The view natalie_apartment_night_open (a twin of the
+    night, cued [view:] at n78 and back at n124) swings the leaf out onto
+    the landing on its hinges, and the landing is built behind it for every
+    view: a 1.3 m stair hall, the landing a metre deep, the narrow stair
+    dropping away south, its rail and newel, a bare bulb (its light is the
+    twin view's, in the .tscn). Draft 2 targets: the stair's lower flight
+    and the street door at its foot; the chain hanging loose on the open
+    leaf; the bulb's glow on the landing's ceiling."""
+    OPEN = "__natalie_apartment_night_open"
+    door = (0.52, 0.40, 0.28, 1.0)
+    # out onto the landing, 95 degrees, back against the stair hall's west
+    # wall: swung in, it stood in the room's establish frame and Natalie's
+    # closeup, and flat against the room's wall it would hit her coat
+    th = math.radians(-95.0)
+    hx, hy, L = -1.10, -0.06, 0.90
+    cx, cy = hx + math.cos(th) * L / 2.0, hy + math.sin(th) * L / 2.0
+    make_rot_box("Front_Door_Open" + OPEN, (cx, cy, 1.05), (L, 0.05, 2.10), door, yaw=th)
+    kx, ky = hx + math.cos(th) * 0.78 + 0.045 * math.sin(th), hy + math.sin(th) * 0.78 - 0.045 * math.cos(th)
+    make_cyl("Front_Door_Open_Knob" + OPEN, (kx, ky, 1.02), 0.030, 0.040, (0.66, 0.56, 0.34, 1.0), axis='X', segments=8)
+    # ── the stair hall: x -1.40..0.10, from the wall's outer face south ──
+    hall_wall = (0.60, 0.56, 0.48, 1.0)
+    floor_c = (0.36, 0.28, 0.20, 1.0)
+    tread = (0.40, 0.31, 0.22, 1.0)
+    nose = (0.30, 0.23, 0.16, 1.0)
+    X0, X1, Y_IN, Y_END = -1.40, 0.10, -0.10, -3.90
+    make_box("Landing_Floor", ((X0 + X1) / 2.0, -0.50, -0.02), (X1 - X0, 1.00, 0.04), floor_c)   # under the threshold to the stair's head
+    make_box("Landing_Wall_W", (X0 - 0.05, (Y_IN + Y_END) / 2.0, 0.10), (0.10, Y_IN - Y_END, 5.00), hall_wall)
+    make_box("Landing_Wall_E", (X1 + 0.05, (Y_IN + Y_END) / 2.0, 0.10), (0.10, Y_IN - Y_END, 5.00), hall_wall)
+    make_box("Landing_Wall_S", ((X0 + X1) / 2.0, Y_END - 0.05, 0.10), (X1 - X0 + 0.20, 0.10, 5.00), hall_wall)
+    make_box("Landing_Ceiling", ((X0 + X1) / 2.0, (Y_IN + Y_END) / 2.0, 2.65), (X1 - X0 + 0.20, Y_IN - Y_END, 0.10), (0.70, 0.68, 0.62, 1.0))
+    # the narrow stair, dropping south from the landing's edge
+    for k in range(12):
+        top = -0.18 * (k + 1)
+        y0 = -1.0 - 0.24 * k
+        make_box(f"Landing_Stair_Step_{k}", ((X0 + X1) / 2.0, y0 - 0.12, top - 0.09), (X1 - X0, 0.24, 0.18), tread)
+        make_box(f"Landing_Stair_Nose_{k}", ((X0 + X1) / 2.0, y0 - 0.012, top - 0.012), (X1 - X0, 0.024, 0.024), nose)
+    make_box("Landing_Stair_Foot", ((X0 + X1) / 2.0, (-1.0 - 0.24 * 12 + Y_END) / 2.0, -2.18), (X1 - X0, -1.0 - 0.24 * 12 - Y_END, 0.04), floor_c)
+    # the rail on the east wall and the newel at the landing's edge
+    rail = (0.34, 0.26, 0.18, 1.0)
+    make_tube("Landing_Stair_Rail", [(X1 - 0.06, -1.0, 0.90), (X1 - 0.06, -1.0 - 0.24 * 12, 0.90 - 0.18 * 12)], 0.022, rail, segments=6)
+    for k in (0, 1):
+        make_box(f"Landing_Stair_Rail_Bracket_{k}", (X1 - 0.02, -1.4 - k * 1.6, 0.87 - (0.4 + k * 1.6) * 0.75), (0.06, 0.03, 0.03), (0.30, 0.30, 0.32, 1.0))
+    make_box("Landing_Newel", (X1 - 0.08, -1.0, 0.48), (0.09, 0.09, 0.96), rail)
+    make_box("Landing_Newel_Cap", (X1 - 0.08, -1.0, 0.98), (0.12, 0.12, 0.04), rail)
+    # the bare bulb over the landing
+    make_box("Landing_Bulb_Base", ((X0 + X1) / 2.0, -0.55, 2.585), (0.10, 0.10, 0.03), (0.86, 0.84, 0.80, 1.0))
+    make_cyl("Landing_Bulb", ((X0 + X1) / 2.0, -0.55, 2.525), 0.035, 0.09, (1.00, 0.92, 0.70, 1.0), segments=8)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -681,6 +743,7 @@ def main():
     build_use_states_d4()
     build_draft3_2026_09()
     build_draft4_2026_10()
+    build_door_open_2026_12()
     export_glb(out_path)
 
 

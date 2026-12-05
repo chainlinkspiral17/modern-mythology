@@ -408,7 +408,7 @@
     },
     {
       "t": "narrate",
-      "text": "She opened the apartment door. She stepped back into the middle of the room.",
+      "text": "[view:natalie_apartment_night_open]She opened the apartment door. She stepped back into the middle of the room.",
       "voice": "assets/audio/voice/vol5_ch18_moon/078.ogg"
     },
     {
@@ -428,7 +428,7 @@
     },
     {
       "t": "narrate",
-      "text": "A figure arrived at the landing.",
+      "text": "[shot:insert landing]A figure arrived at the landing.",
       "voice": "assets/audio/voice/vol5_ch18_moon/082.ogg"
     },
     {
@@ -682,7 +682,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie locked the door behind them. She did not, in the small ceremony she performed when leaving the apartment for unusual business, turn out the under-cabinet light. She let it stay on.",
+      "text": "[view:natalie_apartment_night]Natalie locked the door behind them. She did not, in the small ceremony she performed when leaving the apartment for unusual business, turn out the under-cabinet light. She let it stay on.",
       "voice": "assets/audio/voice/vol5_ch18_moon/124.ogg"
     },
     {

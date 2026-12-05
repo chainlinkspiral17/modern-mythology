@@ -733,6 +733,32 @@ const CAMERA_PRESETS := {
 			"ambient_color": Color(0.34, 0.34, 0.46, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.14, 0.20, 1)},
 		"suppress_input": true,
 	},
+	"natalie_apartment_night_open": {
+		# (pass 545) the night with the front door open: Miriam at the door, ch18 n78-123
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# (2026-10-10) THE SAME ROOM AT NIGHT: ch12 Hanged (after midnight to
+		# 3:42 AM, "moonlight slanting through the blinds") and ch18 Moon (5:00
+		# to 5:31 AM, before the Simons dawn) played on the afternoon light. The
+		# three daylight directionals are suffixed to natalie_apartment; this
+		# preset brings a moon through the W window and a dark env; the lamps
+		# and the candle serve both.
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1), "ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.34, 0.46, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.14, 0.20, 1)},
+		"suppress_input": true,
+	},
 	"simon_apartment": {
 		"scene": "res://scenes/locales/simon_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/simon_apartment.glb",

@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 545: the door open for Miriam; the still life on Elicia's table.**
+- vol5 ch16_tower n111 "She returned to the table. The eviction notice. The
+  award. The little still life she had refused to photograph." names three
+  things; `insert award` centres the award (the aim gate wants an insert's
+  subject on axis). A new `insert table` (`__elicia_apartment`, from over
+  the sofa, looking down the coffee table) takes the card, the notice and
+  the award in one frame.
+REBUILD natalie_apartment.
+- Batch b93 (the third pass over sets 217-228): eleven of twelve read right.
+  vol5 ch18_moon n82-84, Miriam's arrival ("A figure arrived at the landing
+  ... A canvas bag over one shoulder"), framed Natalie; `closeup miriam`
+  kept her portrait over the doorway, and `insert door` showed the door
+  SHUT — she opened it at n78 ("She opened the apartment door. She stepped
+  back into the middle of the room") and it stands open until n123
+  "Natalie locked the door behind them". And the doorway opened on nothing.
+  THE DOOR OPEN (`build_door_open_2026_12`): a view twin
+  `natalie_apartment_night_open` (tools/view_twin.py: the night's rig,
+  ambient, wide and face frames), `[view:]` at n78 and back to the night at
+  n124. The shut leaf is tagged to the room's two views; in the twin it
+  stands open OUT onto the landing (swung in, it stood in the establish and
+  Natalie's closeup; flat to the wall it would hit her coat on its hook).
+  Behind the doorway, for every view: a 1.5 m stair hall, the landing a
+  metre deep, the narrow stair dropping south twelve risers to a foot
+  landing, the rail on the east wall and the newel, a bare bulb (its light
+  and a stairwell spill in the twin's rig); the outside ground split round
+  the stairwell. n82 → `insert landing` (new, the twin's: from the middle of
+  the room through the open door, down the stair). The day phone serves the
+  twin (5 AM, not ringing).
+- Draft N+1: the stair's lower flight and the street door at its foot (the
+  bell, n76); the chain hanging loose on the open leaf; the apartment sits
+  at street level outside its windows though it is up a flight (the SE
+  window's street, the W window's ground) — the outside wants lowering a
+  storey.
+
 **2026-12-05 · pass 544: the light left on in the empty apartment; the beach print over the bed; back to the table; the settlement on the monitor; Phil at the register.**
 - Batch b92 (the third pass over sets 205-216): twelve read, four fixed —
   vol5 ch18_moon n125 "She had been leaving it on for a reason ... the

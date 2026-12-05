@@ -84,6 +84,27 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-05 · a door the text opens needs its open state and somewhere to open onto (pass 545)
+
+**What happened.** "She opened the apartment door ... A figure arrived at
+the landing" (vol5 ch18): forty-five lines with Natalie's door open, and
+the set had one state, shut, and nothing behind it. The first open leaf
+swung into the room and stood in the establish frame and beside Natalie's
+closeup camera; flat to the wall it would have hit her coat on its hook.
+
+**The rules.**
+- A state that holds for a SEGMENT of lines is a view: `tools/view_twin.py
+  FROM TO --scenes file.json:line` copies the rig, the ambient and the face
+  frames and puts `[view:TO]` on the line; put the room's own `[view:]` on
+  the line the state ends. Tag the old state's parts to the old views and
+  the new state's to the twin.
+- Swing a door where the room's cameras are not: check the establish and
+  every face frame against the leaf before choosing in or out.
+- The doorway now opens: build what it opens onto for every view (a landing,
+  a stair, a hall), light it from inside (a bulb on the far side reads as
+  the place being real), and check it head-on — an unlit hall renders as
+  the same black as the void.
+
 ### 2026-12-05 · look at the hero object from its insert before building more (pass 542)
 
 **What happened.** "Its front window features a painted mural of

@@ -410,6 +410,7 @@
   "motel_pool_dusk": "shot_insert_wreck: void 0%→0%, sky 50%→62%",
   "motel_room_dusk": "shot_insert_wreck: void 0%→0%, sky 50%→62%",
   "natalie_apartment_night": "shot_insert_seat__natalie_apartment_night: void 0%→3%, sky 0%→0%",
+  "natalie_apartment_night_open": "shot_insert_seat__natalie_apartment_night: void 0%→3%, sky 0%→0%",
   "nate_driveway": "shot_establish_b__nate_driveway: void 5%→20%, sky 89%→78%",
   "new_auburn_bypass": "shot_insert_van: void 0%→0%, sky 55%→100%",
   "new_auburn_cedar_route": "shot_insert_van: void 0%→0%, sky 55%→100%",
