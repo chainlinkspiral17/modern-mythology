@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 551: the Polaroid's envelope.**
+- vol5 ch6_lovers n82 "He turned the envelope over. His name, in handwriting
+  he did not recognize, on the front. No return address. The envelope was
+  crumpled in the way envelopes are crumpled when a person has held them
+  too tightly" held the room; the hall table had the Polaroid (n84) but not
+  its envelope. THE ENVELOPE (roberts_kitchen): opened, creased down the
+  middle with its halves lifted, the torn top, his name in two lines of a
+  strange hand, beside the Polaroid among the keys and the mail →
+  `insert envelope` (new).
+REBUILD roberts_kitchen.
+
 **2026-12-05 · pass 550: her mother's teacup; the Speak & Spell on Rick's shelf; the five in the register.**
 - Batch b98 (the third pass over sets 277-288): twelve read, three fixed —
   vol5 ch16_tower n10-11 "The teacup that had belonged to her mother ...
@@ -3844,10 +3855,7 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   Spell has been on the shelf behind his desk for eleven years" →
   `insert speak_spell`; vol6 ch6_kwik_stop_slushie n19 "Sam puts the five
   in the register" held the shelves → `insert register`.
-- Draft N+1: vol5 ch6_lovers n82 "He turned the envelope over. His name, in
-  handwriting he did not recognize" — the Roberts kitchen has the Polaroid
-  (n84) but not its envelope: a crumpled envelope in Philip's hand's place
-  on the table, and an `insert envelope`; vol6 ch22_bianca n10 "She does
+- Draft N+1: (the Polaroid's envelope: pass 551) vol6 ch22_bianca n10 "She does
   not, this morning, turn on the lamp ... making coffee in the dark" plays
   on a lit kitchen — the dawn kitchen's rig wants a darker Saturday twin.
 
