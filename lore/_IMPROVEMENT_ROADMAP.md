@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 538: the eighth piece back into the hexagon.**
+- Batch b85 (the third pass over sets 121-132): eleven read. vol7
+  ch12_morning n107 "Finn took the eighth piece out of his pocket … He set
+  the piece back into the hole at the center of the hexagon" held the crow
+  on the chair → `insert hexagon` (the hexagon on its cloth, the loose
+  piece beside it).
+
 **2026-12-05 · pass 537: the cabin's door from across the room; Hugo at the register.**
 - Batch b84 (the third pass over sets 109-120): ten read.
   - vol6 ch22_vinton n204 "Hugo at the window has been told to expect them"
