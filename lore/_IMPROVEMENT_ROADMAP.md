@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 566: the stove roasting the chicken; the pallet of stewed tomatoes; Sam's ninety-nine-cent notebook.**
+- Batch b113 (the third pass over sets 457-468): twelve read, three fixed —
+  vol6 ch6_miller_kitchen n6 "The stove is doing the thing it always does on
+  Friday nights, which is roast something — tonight, a chicken — in the
+  cast-iron" held the kitchen wide → `insert oven` (new, unsuffixed: the
+  range and its oven window; "oven", the parts' own word — `insert stove`
+  would find no part named for it); vol6 ch10_night_shift n18 "He starts
+  pulling cases of stewed tomatoes off the pallet" → `insert pallet`;
+  vol6 ch4_sam_list n5 "She has in front of her a notebook she bought at
+  the Kwik Stop" held the lamp → `insert notebook`.
+- Draft N+1: the oven window is dark — the roast in the cast-iron behind
+  it, lit (an oven light), for ch6's view.
+- (Process: `marker_reaim.py --help` is not a help flag — it ran the
+  re-aim over every locale and turned one airport-cabin marker before it
+  was stopped; the file was restored. Read a tool's docstring, never probe
+  it with --help.)
+
 **2026-12-05 · pass 565: Lucy to the window table; Sam watches the lot; the clock Eileen does not look at.**
 - Batch b112 (the third pass over sets 445-456): twelve read, three fixed —
   vol6 ch15_kwik_stop n127 "Lucy goes to the table by the window" held the

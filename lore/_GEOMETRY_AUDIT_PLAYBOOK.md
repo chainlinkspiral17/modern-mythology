@@ -158,6 +158,14 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-05 · the audit tools that FIX take no --help (pass 566)
+
+- `marker_reaim.py` reads every argument as a room filter and re-aims what
+  it finds: `--help` matched nothing as a filter and ran over every locale,
+  turning a marker in airport_cabin before it was stopped. Read the tool's
+  docstring (`sed -n 1,40p`) before running it; run a fixer on the one room
+  by name; check `git status` after.
+
 ### 2026-12-05 · a part's name decides what the gates think it is (pass 547)
 
 - support_audit drops anything whose name reads as FOLIAGE (`_leaf_`,
