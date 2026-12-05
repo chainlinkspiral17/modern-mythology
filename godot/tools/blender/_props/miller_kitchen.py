@@ -776,7 +776,10 @@ def dress_dawn():
     make_box("Cereal_Box", (TX - 0.62, TY + 0.30, top + 0.15), (0.20, 0.07, 0.30), (0.86, 0.62, 0.20, 1.0))
     make_box("Cereal_Spoon", (TX - 0.45, TY - 0.05, top + 0.003), (0.02, 0.15, 0.005), STEEL)
     dress_french_toast()
-    dress_four_thirty_table()
+    # (pass 554) the peach jar on the counter by the coffee maker: "Bianca
+    # takes the jar. She puts it on the counter next to the coffee pot"
+    # (ch17 n34-35); it stood on the table
+    dress_four_thirty_table(jar=("", -2.96, 6.36))
 
 
 def build_wear_and_infra():

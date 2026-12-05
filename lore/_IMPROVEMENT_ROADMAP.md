@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 554: the peach jar on the counter by the coffee pot; no note in the envelope; Mark and Lucy's water.**
+- Batch b101 (the third pass over sets 313-324): twelve read, four fixed.
+  - vol6 ch17_table n34-35 "Bianca takes the jar. She puts it on the
+    counter next to the coffee pot." The dawn kitchen's peach jar stood on
+    the table (the family kitchen already had it on the counter for ch17).
+    `dress_four_thirty_table(jar=...)` puts it on the north counter beside
+    the coffee maker, clear of the canister and the grinder; `insert jar`
+    re-aimed there — both lines now show it by the coffee pot.
+  - vol5 ch6_lovers n89 "There was no note inside the envelope" →
+    `insert envelope` (pass 551's); vol6 ch15_kwik_stop n246 "Mark and Lucy,
+    at the table, drink their water" held the shelves → `insert table`;
+    vol6 ch1_stranger n23 "The man gets into a white sedan parked at the
+    edge of the lot" held the shelves → `insert lot`.
+- Draft N+1: the stranger's white sedan at the lot's edge (ch1) — the
+  Kwik Stop interior's lot has no car there, and the lot insert looks
+  through the gumball display; a clearer window lens.
+REBUILD bianca_kitchen_morning.
+
 **2026-12-05 · pass 553: the alleyway tapestry; Maya starts the Mr. Coffee.**
 - Batch b100 (the third pass over sets 301-312): twelve read, two fixed.
   - vol5 ch14_temperance n28 "staring out the window at the alleyway

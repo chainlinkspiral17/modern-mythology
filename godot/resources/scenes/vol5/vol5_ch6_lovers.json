@@ -464,7 +464,7 @@
     },
     {
       "t": "narrate",
-      "text": "There was no note inside the envelope. Just the photograph.",
+      "text": "[shot:insert envelope]There was no note inside the envelope. Just the photograph.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/089.mp3"
     },
     {

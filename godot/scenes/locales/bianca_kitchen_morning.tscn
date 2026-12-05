@@ -466,9 +466,9 @@ rotation = Vector3(-0.5861, -0.9319, 0.0)
 metadata/fov = 42.0
 
 [node name="shot_insert_jar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.600, 1.200, -2.600)
-rotation = Vector3(-0.4565, -0.8330, 0.0)
-metadata/fov = 40.0
+position = Vector3(-2.700, 1.550, -5.300)
+rotation = Vector3(-0.4335, 0.2408, 0.0)
+metadata/fov = 38.0
 
 [node name="shot_insert_dishwasher__bianca_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.706, 1.099, -6.159)
