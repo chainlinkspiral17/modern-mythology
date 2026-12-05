@@ -482,3 +482,9 @@ metadata/fov = 35.0
 position = Vector3(-3.000, 1.600, -10.250)
 rotation = Vector3(-0.0640, 0.0848, 0.0)
 metadata/fov = 58.0
+
+; (pass 532) the front door from inside — the green-framed glass, the bell over it, the OPEN / CLOSED sign ("He went to the door. The bell rang. He was gone.", vol7 ch2; "The bell over the door rang at six-eleven")
+[node name="shot_insert_door" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.450, 1.600, -2.900)
+rotation = Vector3(-0.0499, -2.8198, 0.0)
+metadata/fov = 46.0

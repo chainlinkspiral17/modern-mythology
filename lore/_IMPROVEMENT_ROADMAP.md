@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 532: the Daily Grind's front door; Kai at the Board Lords window.**
+- Batch b79 (the third pass over sets 49-60): ten read; two fixed.
+  - vol7 ch2_afternoon n70 "He went to the door. The bell rang. He was gone"
+    held the room: the cafe's front door (green-framed glass, the bell over
+    it, the OPEN / CLOSED sign) had no lens — only the back door did. New
+    plain `shot_insert_door` from inside; no earlier cue reaches it, so
+    nothing else moves.
+  - vol7 ch16_shop n11 "He stood at the front window with a cup of coffee" →
+    `insert window` (Main Street and the mural through the glass).
+- Draft N+1: the bell over the Daily Grind door sits above that frame — tilt
+  for the "bell over the door rang" lines.
+
 **2026-12-04 · pass 531: the whole stove.**
 - The cabin's `insert stove` (pass 529) stood 1.3 m off the door's glow and
   cut the potbelly's top and pipe. It stands back now (2.2 m, 50°): the
