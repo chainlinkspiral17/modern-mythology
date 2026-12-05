@@ -21,7 +21,7 @@
  },
  "bianca_kitchen_morning": {
   "draw": 230,
-  "prims": 103392,
+  "prims": 120760,
   "objects": 400
  },
  "bindery": {
@@ -85,9 +85,9 @@
   "objects": 234
  },
  "centro_grocery_aisle": {
-  "draw": 288,
-  "prims": 960580,
-  "objects": 458
+  "draw": 292,
+  "prims": 967860,
+  "objects": 462
  },
  "centro_stockroom": {
   "draw": 88,
@@ -158,6 +158,11 @@
   "draw": 36,
   "prims": 24252,
   "objects": 54
+ },
+ "elicia_apartment": {
+  "draw": 130,
+  "prims": 27244,
+  "objects": 300
  },
  "ember_ash_office": {
   "draw": 72,
@@ -234,6 +239,11 @@
   "prims": 62856,
   "objects": 262
  },
+ "hospice_room": {
+  "draw": 68,
+  "prims": 16016,
+  "objects": 238
+ },
  "hospital_room": {
   "draw": 178,
   "prims": 27516,
@@ -270,9 +280,9 @@
   "objects": 198
  },
  "kowalski_kitchen": {
-  "draw": 72,
-  "prims": 51540,
-  "objects": 90
+  "draw": 186,
+  "prims": 174136,
+  "objects": 356
  },
  "kwik_stop": {
   "draw": 884,
@@ -320,9 +330,9 @@
   "objects": 286
  },
  "miller_office": {
-  "draw": 76,
-  "prims": 25992,
-  "objects": 94
+  "draw": 104,
+  "prims": 31916,
+  "objects": 274
  },
  "missing_link_interior": {
   "draw": 96,
@@ -330,14 +340,14 @@
   "objects": 114
  },
  "montreal_apartment": {
-  "draw": 411,
-  "prims": 29648,
-  "objects": 934
+  "draw": 424,
+  "prims": 30152,
+  "objects": 960
  },
  "natalie_apartment": {
-  "draw": 186,
-  "prims": 138528,
-  "objects": 204
+  "draw": 304,
+  "prims": 135828,
+  "objects": 474
  },
  "nate_garage": {
   "draw": 146,
@@ -360,9 +370,9 @@
   "objects": 64
  },
  "new_orleans_office": {
-  "draw": 80,
-  "prims": 16940,
-  "objects": 98
+  "draw": 108,
+  "prims": 18336,
+  "objects": 278
  },
  "new_orleans_room": {
   "draw": 132,
@@ -426,7 +436,7 @@
  },
  "roberts_kitchen": {
   "draw": 90,
-  "prims": 60908,
+  "prims": 61324,
   "objects": 260
  },
  "safehouse_bedroom": {
