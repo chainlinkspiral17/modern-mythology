@@ -1131,7 +1131,7 @@
     },
     {
       "t": "narrate",
-      "text": "She crosses the floor to the table by the window.",
+      "text": "[shot:insert table]She crosses the floor to the table by the window.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/198.mp3"
     },
     {

@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 560: the table by the window; Diego's truck in its usual spot; the bell had chimed.**
+- Batch b108 (the third pass over sets 397-408): twelve read, three fixed —
+  vol6 ch15_kwik_stop n200 "She crosses the floor to the table by the
+  window" → `insert table`; vol6 ch16_dawn n87 "Diego clocks out. He goes
+  out the back door. His truck is in its usual spot. BT's Altima is ...
+  still in the lot" held the aisle → `insert truck` (pass 549's pickup);
+  vol6 ch4_kwik_stop n44 "He had left. The bell had chimed." →
+  `insert door`.
+- Draft N+1: BT's Altima "three spots over from Diego's truck", BT in the
+  driver's seat with the door open (ch16 n87) — a sedan in that stall of
+  the Centro lot.
+
 **2026-12-05 · pass 559: the faucet kept dripping; the tow truck pulls in; Jessa at the desk; the second pot is hers.**
 - Batch b107 (the third pass over sets 385-396): twelve read, four fixed —
   vol5 ch6_lovers n94 "The faucet kept dripping" held the room →
