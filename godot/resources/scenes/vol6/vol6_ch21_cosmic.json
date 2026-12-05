@@ -97,7 +97,7 @@
     },
     {
       "t": "narrate",
-      "text": "She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert coffee_maker]She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/019.mp3"
     },
     {

@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 553: the alleyway tapestry; Maya starts the Mr. Coffee.**
+- Batch b100 (the third pass over sets 301-312): twelve read, two fixed.
+  - vol5 ch14_temperance n28 "staring out the window at the alleyway
+    tapestry: overflowing recycling bins, a surprisingly persistent patch of
+    moss on the opposite brick wall" held the room wide; the drainpipe's
+    22° lens shows a pipe on grey. THE ALLEY (montreal_apartment): the bins
+    OVERFLOW — lids propped open, a white bag and a black bag heaped in one,
+    flattened cardboard standing in the other, a bag on the ground, the
+    recycling mark on each; the moss a fuller patch in two greens, thick at
+    the wall's wet foot, tonguing up the brick; the window's glass tint
+    0.22 → 0.12 (it still greyed the alley). → `insert bin` (new: from
+    inside the room through the west pane, clear of the mullion — bins,
+    bags, moss, the graffitied pipe in one frame).
+  - vol6 ch21_cosmic n19 "She turns on the back-office computer. She starts
+    the Mr. Coffee" → `insert coffee_maker` (pass 548's frame).
+- Draft N+1: the alley still reads hazy through the glass (the morning
+  fog); a stray cat on the bin lid (n28 "the occasional stray cat") as a
+  lid-top silhouette.
+REBUILD montreal_apartment.
+
 **2026-12-05 · pass 552: the Polaroid's back; the Speak & Spell over the file cabinet; the back cooler.**
 - Batch b99 (the third pass over sets 289-300): twelve read, three fixed —
   vol5 ch6_lovers n90 "Philip turned it over. On the back, in the same

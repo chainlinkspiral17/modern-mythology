@@ -435,3 +435,8 @@ position = Vector3(-2.375, 1.049, -2.764)
 rotation = Vector3(-0.2618, 0.1798, 0.0)
 metadata/fov = 35.0
 
+; (pass 553) the alley out the north window — bins, the moss on the opposite brick, the drainpipe: "staring out the window at the alleyway tapestry" (vol5 ch14 n28)
+[node name="shot_insert_bin" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.450, 1.550, -3.600)
+rotation = Vector3(-0.1810, -0.0500, 0.0)
+metadata/fov = 44.0
