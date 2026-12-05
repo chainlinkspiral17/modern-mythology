@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 563: the microwave clock nine minutes fast; the Speak & Spell on its shelf; across the lot.**
+- Batch b111 (the third pass over sets 433-444): twelve read, four fixed —
+  vol6 ch1_stranger n10 "The clock on the microwave, which is set nine
+  minutes fast on purpose ... reads 14:56" held the phone; the microwave and
+  its green LED were built and unframed → `insert microwave` (new,
+  unsuffixed); vol6 ch4_speak_spell n102 "The Speak & Spell sits on its
+  shelf, red grille dim, small crack in the corner" → `insert speak_spell`;
+  vol6 ch15_kwik_stop n95 "Sam, behind the counter, does the small careful
+  thing" held the shelves → `closeup sam`; vol6 ch22_vinton n45 "She walks
+  slowly across the lot" stayed on n44's phone → `insert bus` (the lot's
+  frame: asphalt, the fence, a truck at its edge; wrong_room_audit's
+  KEPT_INSERT records it — the marker stands in the lot's area, as the
+  line does).
+- Draft N+1: the microwave LED reads as a green bar — its digits (14:56)
+  as hero art (the user generates) or a seven-segment build.
+
 **2026-12-05 · pass 562: wiping the counter; the Speak & Spell on Rick's desk; the Powerades at the counter.**
 - Batch b110 (the third pass over sets 421-432): twelve read, three fixed —
   vol6 ch15_kwik_stop n191 "The math she does, in her head, while wiping the

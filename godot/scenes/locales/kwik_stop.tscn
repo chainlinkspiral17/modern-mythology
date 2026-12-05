@@ -695,3 +695,9 @@ metadata/fov = 30.0
 position = Vector3(-2.600, 1.550, -2.400)
 rotation = Vector3(-0.1076, 3.0116, 0.0)
 metadata/fov = 44.0
+
+; (pass 563) the microwave's green LED clock, nine minutes fast — "The clock on the microwave, which is set nine minutes fast on purpose" (vol6 ch1_stranger n10)
+[node name="shot_insert_microwave" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.600, 1.350, -2.200)
+rotation = Vector3(-0.3226, 0.3857, 0.0)
+metadata/fov = 40.0

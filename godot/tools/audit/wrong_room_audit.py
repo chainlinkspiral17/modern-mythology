@@ -91,6 +91,8 @@ KEPT_INSERT = {
     ("school_field_day", "shot_insert_truck"): "\"The Civic is parked four spaces down from Coach K's truck\" — the lot, from the field (ch13's end)",
     ("school_field_day", "shot_insert_corkboard"): "\"The corkboard is outside the field-house door\" — the field house by the lot (ch19)",
     ("school_field_day", "shot_insert_bus"): "\"The Vinton bus pulls into the lot at four oh-three\" — the lot, from the field (ch22)",
+    # (pass 563) the evening field: Eileen crosses the lot to the gate
+    ("school_field_evening", "shot_insert_bus"): "\"She walks slowly across the lot. There is no one to be in a hurry for\" — the lot, at 4:11 (ch22_vinton n45)",
     ("school_field_day", "shot_insert_tacoma"): "\"Tucker goes to his Tacoma … Ben, at the corkboard, watches Tucker dial\" — the lot, from the field house (ch19)",
     ("graustark_wreck", "shot_insert_notebook"): "Sofia's notebook in Rio — no set of its own; the shotgun house's notebook stands in",
     ("graustark_wreck", "shot_insert_smoke_ring"): "the Frog on the bank over the wreck",
