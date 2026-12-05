@@ -772,6 +772,79 @@ def build_produce_cooler_2026_11():
     make_box("Cooler_Thermometer_Clip", (fx - 0.004, ty, tz + 0.075), (0.008, 0.03, 0.03), STEEL)
 
 
+# ── Doug's stocking cart (pass 542) ───────────────────────────────
+def build_dougs_cart_2026_12():
+    """DOUG'S STOCKING CART. "In dairy, where the cooler door has been
+    propped open with a milk crate ... Doug is restocking the half-gallons
+    ... Half-gallon milk into the cooler ... He has, propped against the
+    lower shelf where his break thermos sits, a paperback. The paperback is
+    from 1976, a Penguin Classic edition of The Brothers Karamazov, with a
+    spine that has been creased and re-creased so many times the title is
+    mostly suggestion" (vol6 ch10 n58-64). Three lines on the paperback
+    framed the cooler door. A two-shelf stocking cart parked along the dairy
+    case west of the propped door, 0.95 m off the case doors (outside
+    case_access_audit's zone): half-gallon crates up top, one already half
+    worked; on the lower deck a full crate at the handle end and, at the
+    east end, the green thermos (the break room's, same colour) with the
+    Karamazov stood up in front of it, leaning on it, cover to the aisle. Draft 2 targets: the title "mostly suggestion" — a worn
+    white crease field across the spine band; a carton in the crate's gap
+    turned label-out (he front-faces them)."""
+    CX, CY = -0.35, 20.20
+    L, W = 1.20, 0.50
+    DECK = (0.52, 0.54, 0.56, 1.0)
+    for k, z in enumerate((0.20, 0.82)):
+        make_box(f"Dougs_Cart_Deck_{k}", (CX, CY, z), (L, W, 0.03), DECK)
+        for sgn in (-1, 1):
+            make_box(f"Dougs_Cart_Deck_{k}_Lip_{sgn:+d}", (CX, CY + sgn * (W / 2.0 - 0.01), z + 0.03), (L, 0.02, 0.03), STEEL)
+    for i, sx in enumerate((-1, 1)):
+        for j, sy in enumerate((-1, 1)):
+            px, py = CX + sx * (L / 2.0 - 0.02), CY + sy * (W / 2.0 - 0.02)
+            make_box(f"Dougs_Cart_Post_{i}{j}", (px, py, 0.51), (0.03, 0.03, 0.62), STEEL)
+            make_box(f"Dougs_Cart_Fork_{i}{j}", (px, py, 0.1425), (0.03, 0.05, 0.085), STEEL)
+            make_cyl(f"Dougs_Cart_Caster_{i}{j}", (px, py, 0.05), 0.05, 0.04, (0.12, 0.12, 0.13, 1.0), axis='Y', segments=8)
+    hx = CX - L / 2.0 - 0.02
+    make_tube("Dougs_Cart_Handle", [(hx + 0.02, CY - 0.22, 0.82), (hx - 0.06, CY - 0.22, 1.05),
+                                    (hx - 0.06, CY + 0.22, 1.05), (hx + 0.02, CY + 0.22, 0.82)], 0.014, STEEL, segments=6)
+    CRATE = (0.30, 0.44, 0.62, 1.0)          # the propped door's crate colour
+
+    def crate(nm, x, y, z0, missing=()):
+        cs, ch = 0.33, 0.26
+        make_box(f"{nm}_Floor", (x, y, z0 + 0.01), (cs, cs, 0.02), CRATE)
+        for sgn in (-1, 1):
+            make_box(f"{nm}_Wall_X{sgn:+d}", (x + sgn * (cs / 2.0 - 0.01), y, z0 + ch / 2.0), (0.02, cs, ch), CRATE)
+            make_box(f"{nm}_Wall_Y{sgn:+d}", (x, y + sgn * (cs / 2.0 - 0.01), z0 + ch / 2.0), (cs - 0.04, 0.02, ch), CRATE)
+        for a in range(3):
+            for b in range(3):
+                if (a, b) in missing:
+                    continue
+                ox, oy = x + (a - 1) * 0.098, y + (b - 1) * 0.098
+                make_box(f"{nm}_Carton_{a}{b}", (ox, oy, z0 + 0.02 + 0.095), (0.092, 0.092, 0.19), (0.96, 0.95, 0.92, 1.0))
+                make_box(f"{nm}_Carton_{a}{b}_Band", (ox, oy, z0 + 0.02 + 0.15), (0.094, 0.094, 0.045), (0.80, 0.18, 0.16, 1.0) if (a + b) % 2 else (0.22, 0.36, 0.70, 1.0))
+                make_box(f"{nm}_Carton_{a}{b}_Gable", (ox, oy, z0 + 0.02 + 0.205), (0.092, 0.012, 0.03), (0.96, 0.95, 0.92, 1.0))
+    top = 0.82 + 0.015
+    low = 0.20 + 0.015
+    crate("Dougs_Crate_Top_W", CX - 0.36, CY, top)
+    crate("Dougs_Crate_Top_E", CX + 0.02, CY, top, missing=((2, 0), (2, 1), (2, 2), (1, 0)))
+    crate("Dougs_Crate_Low_W", CX - 0.36, CY, low)
+    # the thermos, on the lower deck's east end
+    tx, ty = CX + 0.46, CY + 0.10
+    make_cyl("Dougs_Cart_Thermos", (tx, ty, low + 0.13), 0.05, 0.26, (0.30, 0.42, 0.30, 1.0), segments=10)
+    make_cyl("Dougs_Cart_Thermos_Cup", (tx, ty, low + 0.285), 0.052, 0.05, (0.22, 0.30, 0.22, 1.0), segments=10)
+    # the Karamazov, stood up on the deck, cover to the aisle (south), its
+    # head leaning back on the thermos (2 mm off it)
+    bx, by = tx - 0.02, CY - 0.004
+    bz = low + 0.10
+    lean = -0.15
+    cov = (0.30, 0.20, 0.18, 1.0)            # the break room's copy
+    make_rot_box("Dougs_Paperback_Cover_Back", (bx, by + 0.035, bz), (0.130, 0.006, 0.198), cov, roll=lean)
+    make_rot_box("Dougs_Paperback_Pages", (bx + 0.002, by + 0.017, bz), (0.124, 0.030, 0.190), (0.93, 0.90, 0.80, 1.0), roll=lean)
+    make_rot_box("Dougs_Paperback", (bx, by - 0.001, bz), (0.130, 0.006, 0.198), cov, roll=lean)
+    make_rot_box("Dougs_Paperback_Spine", (bx - 0.064, by + 0.017, bz), (0.008, 0.040, 0.198), cov, roll=lean)
+    make_rot_box("Dougs_Paperback_Title", (bx, by - 0.006, bz + 0.040), (0.096, 0.004, 0.044), (0.86, 0.74, 0.36, 1.0), roll=lean)
+    make_rot_box("Dougs_Paperback_Title_Line", (bx, by - 0.006, bz - 0.012), (0.080, 0.004, 0.010), (0.92, 0.88, 0.80, 1.0), roll=lean)
+    make_rot_box("Dougs_Paperback_Penguin", (bx, by - 0.006, bz - 0.070), (0.024, 0.004, 0.024), (0.94, 0.56, 0.18, 1.0), roll=lean)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -783,6 +856,7 @@ def main():
     build_lot()
     build_office()
     build_produce_cooler_2026_11()
+    build_dougs_cart_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/centro_grocery_aisle.glb"))
     print(f"\n[build_centro_grocery_aisle] exporting to {out}")

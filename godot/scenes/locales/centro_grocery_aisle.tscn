@@ -540,3 +540,9 @@ metadata/fov = 50.0
 position = Vector3(2.600, 1.600, -18.600)
 rotation = Vector3(-0.2562, 0.4368, 0.0)
 metadata/fov = 46.0
+
+; (pass 542) Doug's stocking cart in dairy: the Karamazov leaning on the thermos — "propped against the lower shelf where his break thermos sits, a paperback" (vol6 ch10 n62)
+[node name="shot_insert_paperback" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.250, 0.950, -19.450)
+rotation = Vector3(-0.5780, 0.2100, 0.0)
+metadata/fov = 40.0

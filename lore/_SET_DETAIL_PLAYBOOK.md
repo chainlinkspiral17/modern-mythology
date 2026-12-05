@@ -84,6 +84,28 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-05 · look at the hero object from its insert before building more (pass 542)
+
+**What happened.** "Its front window features a painted mural of
+Galactus" — four lines in three chapters lean on that window, and from
+inside the shop it read as a blue board: a later pass had taped a 1.6 x
+0.9 poster across the middle of the paint, and the paint itself was a
+translucent slab with two smaller slabs on it. Natalie's ringing phone
+("The phone rang four times") read as a paperback: it was built in its
+lock state, a dim wallpaper inside a bright rim.
+
+**The rules.**
+- Before adding anything to a wall, a window or a table, check whether a
+  line names something already there. A prop that covers a named object
+  is a bug however well it is made (the poster now sits in the glass's
+  low corner).
+- A named object is a SHAPE first: a mural of a figure is the figure's
+  silhouette (helm and fins, face, raised arms) with clear glass between
+  the parts, not a tinted pane.
+- An object's state is part of what it is. If the line says it rings, the
+  insert shows the call screen; tag the state to the view the line plays
+  in (`__natalie_apartment_night`) and leave the other views their own.
+
 ### 2026-12-04 · an insert's subject must read at insert size (pass 496)
 
 **What happened.** Two lines finally cut to their objects and the objects

@@ -852,3 +852,9 @@ metadata/fov = 45.0
 position = Vector3(0.550, 1.700, -1.550)
 rotation = Vector3(0.4291, 3.0958, 0.0)
 metadata/fov = 30.0
+
+; (pass 542) the painted Galactus on the front window, from inside — "Its front window features a painted mural of Galactus" (vol6 ch1 n3)
+[node name="shot_insert_window__cosmic_comics_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.000, 1.550, -3.600)
+rotation = Vector3(0.0200, 3.1416, 0.0)
+metadata/fov = 44.0

@@ -393,3 +393,9 @@ metadata/fov = 42.0
 position = Vector3(-0.200, 1.450, -1.500)
 rotation = Vector3(-0.2880, 2.6640, 0.0)
 metadata/fov = 45.0
+
+; (pass 542) the rolled plans across the desk, from his chair — "He stared at the construction plans on the desk in front of him" (vol5 ch5 n84)
+[node name="shot_insert_plans" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.400, 1.280, -2.550)
+rotation = Vector3(-0.4860, 2.5146, 0.0)
+metadata/fov = 50.0

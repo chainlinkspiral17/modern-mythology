@@ -24228,7 +24228,7 @@
       "prompt": "Flat, straight-on promotional comic-shop poster, landscape format: a deep blue (about RGB 66,92,158) cosmic illustration of an invented caped hero hovering before a huge cratered moon, comet streaks and a scatter of stars, dramatic upward-lit comic-book rendering, a bold logo block and the line NEW ISSUES EVERY WEEK at the bottom. Glossy poster paper sun-faded toward pale blue along the top where the window light hits, curled corners held with yellowed clear tape. Invented character, no real publisher marks. Evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: blue poster 'taped over the window paint' (the painted Galactus mural); content and words invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Invented hero poster's logo, tagline and the shop stamp/promo fine print (Linden from vol6 ch1).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: blue poster 'taped over the window paint' (the painted Galactus mural); content and words invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Invented hero poster's logo, tagline and the shop stamp/promo fine print (Linden from vol6 ch1). (2026-12-05, pass 542) moved whole to the EAST display window (centre 2.75, 0.125, 1.75): taped over the west window it covered the painted Galactus that vol6 ch1/ch12/ch21 name — the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 660,
       "score_mentions": 0,
@@ -24237,9 +24237,9 @@
           "locale": "cosmic_comics_interior",
           "label": "WinPoster",
           "center": [
-            -3.0,
+            2.75,
             0.125,
-            1.7
+            1.75
           ],
           "size": [
             1.6,

@@ -567,7 +567,12 @@ def build_hero_props_2026_09():
     # ── NATALIE'S PHONE · kitchen counter north (top 0.98) ──
     # (2026-10-02: "Natalies_Phone" carried the closeup-natalie cue word)
     # its screen lit: it rings (ch12) — the phone was a black slab on a dark counter
-    make_smartphone("Her_Phone", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    # (pass 542) at night it RINGS: "Her phone, on the kitchen counter, rang
+    # ... The screen said NICOLA G." (ch12 n66-73) — the incoming-call
+    # screen (name bar, red and green buttons); on the lock screen at fov 24
+    # its rim and dim wallpaper read as a paperback. By day, the lock screen.
+    make_smartphone("Her_Phone__natalie_apartment_night", -1.85, 5.05, (0.9855) - 0.0055, state="call", along="Y", w=0.070, l=0.140)
+    make_smartphone("Her_Phone__natalie_apartment", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_draft3_2026_09():

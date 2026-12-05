@@ -3835,6 +3835,65 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 542: Doug's Karamazov on the cart; Elicia's Christmas card; the Galactus out from under the poster; Natalie's phone rings.**
+- Batch b89 (the third pass over sets 169-180): twelve read, eight fixed.
+  - vol6 ch10_night_shift n62 "He has, propped against the lower shelf where
+    his break thermos sits, a paperback" (three lines on the paperback) held
+    the dairy doors. DOUG'S STOCKING CART (`build_dougs_cart_2026_12`): a
+    two-shelf cart along the dairy case west of the propped door, 0.95 m off
+    the doors (outside case_access_audit's zone) — half-gallon crates up top
+    (one half worked), a full crate on the lower deck, and at its east end
+    the green thermos (the break room's colour) with the Karamazov stood up
+    against it, cover to the aisle → `insert paperback`.
+  - vol5 ch16_tower n61 "The card had a photograph of two small girls" held
+    Elicia. THE CHRISTMAS CARD (`build_christmas_card_2026_12`): the photo
+    card standing open on the coffee table east of the eviction envelope,
+    facing the sofa — two girls on a lawn, the older a head taller — its
+    inside leaf swung back, the red envelope beside it with the flap torn
+    by a thumbnail → `insert card` (from over the sofa seat).
+  - vol5 ch5_hierophant n84 "He stared at the construction plans on the desk
+    in front of him" held Antonio → `insert plans` (new marker: from his
+    chair, the rolled plans across the desk past the bourbon).
+  - vol6 ch1_cosmic_comics n3 "Its front window features a painted mural of
+    Galactus" held the shop wide. The Galactus was a 2.5 x 1.4 translucent
+    slab with two slabs on it and a 1.6 x 0.9 poster "taped over the window
+    paint" across its middle: from inside, a blue board. THE PAINTED GALACTUS
+    (`build_galactus_mural_2026_12`): a figure on the glass — the purple helm
+    and its flaring fins, the mauve face, eyes and hard mouth, the collar,
+    blue shoulders and chest with the purple emblem, both arms raised to the
+    corners — clear glass between the shapes → `insert window` (new marker,
+    `__cosmic_comics_interior`). The poster is the user's Hero Studio
+    picture, so it keeps its 1.6 x 0.9: it moved whole to the EAST display
+    window, above the graphic novels (the roster's apply centre with it);
+    the three tape ghosts that sat on the old paint slab went.
+  - case_access_audit gains DELIBERATE_PREFIX (whole staged fixtures by name
+    prefix): Doug's cart stands 0.95 m off the dairy doors, but the row's
+    face is measured from the propped door leaf, 0.8 m into the aisle.
+  - vol5 ch12_hanged n66-73: the ringing phone's three inserts framed what
+    read as a paperback (the lock screen's dim wallpaper inside a bright rim
+    at fov 24). At night `Her_Phone` is the incoming-call screen ("The screen
+    said NICOLA G."); by day the lock screen (view-tagged pair).
+  - vol6 ch13_two_a_days n164 "Africa is on the cab speakers from the truck
+    across the lot" held the stopwatch → `insert truck` (Coach K's F-250);
+    vol6 ch11_kitchen n37 "Mike's chair, which is on the short side near the
+    window" held the wide → `insert table`.
+- Batch b90 (sets 181-192): twelve read, three fixed — vol5 ch11_justice n63
+  "She looked at the eleven-page draft on her monitor" → `insert monitor`;
+  vol5 ch7_chariot n27 "He picked up the phone" held the bourbon → `insert
+  phone`; vol5 ch8_strength n41 "The neon ghosts on the screen threw up their
+  hands" held the bar wide → `insert tv`. (vol6 ch17_porch n33-37, Bianca
+  inside washing the plate, stays on the empty wicker chair: the porch's
+  `insert door` does not read as a door — a draft N+1 frame. vol6 ch12_cosmic
+  n55 framed Curtis's empty spot: his hero is on the Drive, not here.)
+- Draft N+1: the Karamazov's spine "mostly suggestion" (a crease field); the
+  card's inside leaf with Mackenzie's two ink lines; the Galactus's age (a
+  scraped corner, sun-bleached blue, the shop's name arched over him); Coach
+  K's truck with its doors open for the closing ritual (ch13 n164); the
+  bourbon bottle on Antonio's desk vs. n86 "took out the bottle of bourbon he
+  kept there" from the file cabinet — a knot to check against ch7's desk.
+REBUILD centro_grocery_aisle, elicia_apartment, cosmic_comics_interior,
+natalie_apartment.
+
 **2026-12-05 · pass 541: Natalie lights the kettle; Eileen's last coffee.**
 - Batch b88 (the third pass over sets 157-168): ten read; two fixed —
   vol5 ch12_hanged n138 "She lit the burner under the kettle" held a wall

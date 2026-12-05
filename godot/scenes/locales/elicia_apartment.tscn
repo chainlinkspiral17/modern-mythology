@@ -363,3 +363,9 @@ metadata/fov = 42.0
 position = Vector3(-0.272, 0.706, -1.081)
 rotation = Vector3(-0.5236, -2.3053, 0.0)
 metadata/fov = 35.0
+
+; (pass 542) the Christmas card on the coffee table, from over the sofa seat — "The card had a photograph of two small girls" (vol5 ch16 n61)
+[node name="shot_insert_card" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.930, 0.720, -1.300)
+rotation = Vector3(-0.5270, 3.1416, 0.0)
+metadata/fov = 32.0

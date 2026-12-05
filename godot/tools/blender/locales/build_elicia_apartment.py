@@ -11,7 +11,7 @@ Footprint:
 
 Output: godot/assets/3d/locales/elicia_apartment.glb
 """
-import os, sys
+import os, sys, math
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
@@ -377,6 +377,53 @@ def build_wrecked_command_center_2026_10():
     make_box("Harbour_Water", (-24.0, 2.0, -3.0), (16.0, 30.0, 0.1), (0.10, 0.12, 0.18, 1.0))
 
 
+def build_christmas_card_2026_12():
+    """THE CHRISTMAS CARD (pass 542). "the brief Christmas card she had
+    received and that had also, like the eviction notice, sat unopened on
+    the table for several weeks before she had finally pried it open with
+    her thumbnail ... The card had a photograph of two small girls.
+    Mackenzie had named the older one for the brother she had lost in the
+    Sinkhole. The younger one was named, Mackenzie had written in her
+    careful round handwriting, for whoever she turns out to be" (vol5 ch16
+    n60-62). The line framed Elicia's portrait in the room. On the coffee
+    table east of the eviction envelope: the photo card stood open toward
+    the sofa (the photo on its front: two girls on a lawn, the older a
+    head taller), its inside leaf swung back, and the red envelope lying
+    beside it with the flap torn ragged by a thumbnail. Draft 2 targets:
+    Mackenzie's round handwriting as two ink lines on the inside leaf
+    (seen past the front leaf's edge); the girls' faces as hero art."""
+    top = 0.32
+    fx0, fy = 0.875, 0.745                   # the fold (west edge), the front leaf's plane
+    lw, lh = 0.105, 0.150
+    CARD = (0.96, 0.95, 0.91, 1.0)
+    # the front leaf, facing the sofa (+y)
+    make_box("XmasCard_Front", (fx0 + lw / 2.0, fy, top + lh / 2.0), (lw, 0.003, lh), CARD)
+    # the inside leaf, swung back 55 degrees from the fold
+    a = math.radians(55.0)
+    make_rot_box("XmasCard_Inside", (fx0 + math.cos(a) * lw / 2.0, fy - 0.002 - math.sin(a) * lw / 2.0, top + lh / 2.0),
+                 (lw, 0.003, lh), CARD, yaw=-a)
+    # the photograph on the front: sky, lawn, the two girls
+    pz = top + 0.088
+    make_box("XmasCard_Photo_Sky", (fx0 + lw / 2.0, fy + 0.002, pz + 0.025), (0.090, 0.001, 0.050), (0.66, 0.78, 0.88, 1.0))
+    make_box("XmasCard_Photo_Lawn", (fx0 + lw / 2.0, fy + 0.002, pz - 0.025), (0.090, 0.001, 0.050), (0.42, 0.58, 0.32, 1.0))
+    for gi, (gx, gh, dress) in enumerate(((-0.018, 0.058, (0.78, 0.18, 0.20, 1.0)), (0.020, 0.044, (0.30, 0.46, 0.70, 1.0)))):
+        cx_ = fx0 + lw / 2.0 + gx
+        body_h = gh * 0.62
+        make_box(f"XmasCard_Girl_{gi}_Dress", (cx_, fy + 0.0028, pz - 0.040 + body_h / 2.0), (0.016, 0.001, body_h), dress)
+        make_box(f"XmasCard_Girl_{gi}_Head", (cx_, fy + 0.0028, pz - 0.040 + body_h + 0.008), (0.012, 0.001, 0.014), (0.90, 0.74, 0.62, 1.0))
+        make_box(f"XmasCard_Girl_{gi}_Hair", (cx_, fy + 0.0031, pz - 0.040 + body_h + 0.0135), (0.013, 0.001, 0.006), (0.40, 0.26, 0.14, 1.0))
+    # the caption band under the photograph
+    make_box("XmasCard_Band", (fx0 + lw / 2.0, fy + 0.002, top + 0.022), (0.090, 0.001, 0.016), (0.70, 0.12, 0.14, 1.0))
+    make_box("XmasCard_Band_Line", (fx0 + lw / 2.0, fy + 0.0025, top + 0.022), (0.060, 0.001, 0.004), (0.92, 0.80, 0.42, 1.0))
+    # the envelope, flat on the table in front of it, its flap torn ragged
+    ex, ey = 0.955, 0.565
+    make_rot_box("XmasCard_Envelope", (ex, ey, top + 0.002), (0.160, 0.115, 0.004), (0.68, 0.14, 0.14, 1.0), yaw=0.30)
+    for ti, (tx_, ty_) in enumerate(((-0.05, 0.050), (-0.01, 0.053), (0.03, 0.049), (0.06, 0.054))):
+        c_, s_ = math.cos(0.30), math.sin(0.30)
+        make_rot_box(f"XmasCard_Envelope_Tear_{ti}", (ex + tx_ * c_ - ty_ * s_, ey + tx_ * s_ + ty_ * c_, top + 0.0045),
+                     (0.034, 0.008, 0.001), (0.92, 0.88, 0.84, 1.0), yaw=0.30 + (0.25 if ti % 2 else -0.2))
+
+
 def main():
     clear_scene(); build_shell(); build_living(); build_studio_nook(); build_decor(); build_ceiling_infra()
     build_hero_props()
@@ -384,6 +431,7 @@ def main():
     build_use_states_d4()
     build_eviction_notice_2026_08()
     build_wrecked_command_center_2026_10()
+    build_christmas_card_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../assets/3d/locales/elicia_apartment.glb"))
     build_door_infill_frontdoor_leaf_2026_09()
     print(f"\n[build_elicia_apartment] exporting to {out}")
