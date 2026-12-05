@@ -23,7 +23,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:arcana]Rick is in his office when the Speak & Spell starts. The Speak & Spell has been on the shelf behind his desk for eleven years.",
+   "text": "[mood:arcana][shot:insert speak_spell]Rick is in his office when the Speak & Spell starts. The Speak & Spell has been on the shelf behind his desk for eleven years.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/004.ogg"
   },
   {
