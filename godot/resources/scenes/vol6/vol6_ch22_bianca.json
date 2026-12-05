@@ -69,7 +69,7 @@
   },
   {
    "t": "narrate",
-   "text": "The cul-de-sac through the kitchen window is dark.",
+   "text": "[shot:insert window]The cul-de-sac through the kitchen window is dark.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/013.mp3"
   },
   {

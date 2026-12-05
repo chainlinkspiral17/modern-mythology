@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 543: the deck on the reading table; evening out Antonio's window; Ben's second cup; the dark cul-de-sac.**
+- Batch b91 (the third pass over sets 193-204): twelve read, four fixed —
+  vol5 ch12_hanged n110 "placed the deck on the small low table she used for
+  readings" held Natalie in the wide → `insert deck`; vol5 ch5_hierophant n87
+  "Outside, the New Orleans afternoon slid sideways into evening" held
+  Antonio → `insert window`; vol6 ch13_two_a_days n161 "He fills a second
+  cup" held the field → `insert cooler` (n154's cooler); vol6 ch22_bianca n13
+  "The cul-de-sac through the kitchen window is dark" held the robe on its
+  hook → `insert window` — which showed a bright green lawn: the 4 AM
+  room's light rig lit the yard. THE DARK CUL-DE-SAC (`build_outside(tag,
+  night)` in _props/miller_kitchen.py): the dawn kitchen builds its yard
+  twice, day colours tagged `__bianca_kitchen_day` and a night yard tagged
+  `__bianca_kitchen_morning` (×0.24-0.34, blue-shifted; the garage's one
+  lit window and Don's porch lamp keep theirs) — ch11 "At four thirty-two,
+  the cul-de-sac is dark", ch22 n13. The family kitchen is unchanged.
+- Read and kept: vol5 ch13_death n60 holds n58's white rose (the letter she
+  will not write is not on the set); vol5 ch15_devil n164 keeps the portrait
+  the idle rule leaves up.
+- Draft N+1: vol5 ch11_justice n12 "the marble of her bedside table ... the
+  small brass dish she kept her earrings in" is a memory told at the office —
+  the insert is her phone on the desk; a 2D panel of the bedside (the user
+  generates) would carry it. Don's porch lamp reads lit all morning, though
+  "At five oh-two Don's light comes on" (ch22 n142): an off lamp for the
+  lines before 5:02 needs a per-line state, not a view.
+REBUILD bianca_kitchen_morning.
+
 **2026-12-05 · pass 542: Doug's Karamazov on the cart; Elicia's Christmas card; the Galactus out from under the poster; Natalie's phone rings.**
 - Batch b89 (the third pass over sets 169-180): twelve read, eight fixed.
   - vol6 ch10_night_shift n62 "He has, propped against the lower shelf where
