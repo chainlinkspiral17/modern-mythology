@@ -712,7 +712,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lucy goes to the table by the window.",
+      "text": "[shot:insert table]Lucy goes to the table by the window.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/125.mp3"
     },
     {

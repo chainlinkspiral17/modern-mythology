@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 565: Lucy to the window table; Sam watches the lot; the clock Eileen does not look at.**
+- Batch b112 (the third pass over sets 445-456): twelve read, three fixed —
+  vol6 ch15_kwik_stop n127 "Lucy goes to the table by the window" held the
+  shelves → `insert table`; vol6 ch2_kwik_stop n48 "She wipes down the
+  counter. She watches the parking lot." → `insert lot`; vol6 ch22_vinton
+  n180 "Eileen, in the third row ... has not, in the second half, looked at
+  the clock" held the field → `insert scoreboard` (the clock she does not
+  look at).
+- Perf baselines recorded (perf_gate --update) for the ten rooms passes
+  542-564 changed: kowalski_kitchen 72 → 186 with the basement,
+  natalie_apartment 186 → 304 with the landing and stair; all far under the
+  2,000 cap.
+
 **2026-12-05 · pass 564: the Kowalski basement bedroom.**
 - vol6 ch8_kowalski_kitchen n5-8 ("Maya wakes up in the basement. The
   basement is, as Ben had promised, a real bedroom with a real door. It has

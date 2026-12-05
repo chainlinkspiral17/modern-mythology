@@ -286,7 +286,7 @@
     },
     {
       "t": "narrate",
-      "text": "She wipes down the counter. She watches the parking lot.",
+      "text": "[shot:insert lot]She wipes down the counter. She watches the parking lot.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/048.ogg"
     },
     {
