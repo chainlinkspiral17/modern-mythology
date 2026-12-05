@@ -986,7 +986,7 @@
     },
     {
       "t": "narrate",
-      "text": "Mark, at the table, does not respond.",
+      "text": "[shot:insert table]Mark, at the table, does not respond.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/171.mp3"
     },
     {

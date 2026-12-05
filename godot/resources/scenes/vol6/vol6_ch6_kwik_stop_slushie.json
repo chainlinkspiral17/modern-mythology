@@ -61,7 +61,7 @@
     },
     {
       "t": "narrate",
-      "text": "Ben walks to the counter. He picks up a blue raspberry slushie cup. He fills it. He brings it to the counter. He sets it down.",
+      "text": "[shot:insert slushie]Ben walks to the counter. He picks up a blue raspberry slushie cup. He fills it. He brings it to the counter. He sets it down.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/011.mp3"
     },
     {

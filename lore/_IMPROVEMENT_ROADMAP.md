@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 558: Mark at the table; Marisol's thermos stopped; the blue raspberry slushie.**
+- Batch b105 (the third pass over sets 361-372): all twelve read right.
+- Batch b106 (sets 373-384): twelve read, three fixed — vol6
+  ch15_kwik_stop n173 "Mark, at the table, does not respond" held the
+  window → `insert table`; vol6 ch22_inventory n168 "Marisol, at the table,
+  has stopped lifting her thermos" → `insert marisol_thermos`; vol6
+  ch6_kwik_stop_slushie n11 "He picks up a blue raspberry slushie cup. He
+  fills it." → `insert slushie`.
+- Draft N+1: vol6 ch22_vinton n139 "She climbs to the third row. She stops
+  at Eileen's chair." — the evening field's `insert bleachers` frames a
+  sideline bench and the stands far off; a lens up the stands to the third
+  row (Eileen's folding chair there) would carry it. vol5 ch21_world n49
+  "The book is one of Mackenzie's — a paperback of short stories by a woman
+  from Louisiana who died young" — the Roberts kitchen has no such
+  paperback.
+
 **2026-12-05 · pass 557: the Cuisinart's own pot; the brass bell; Diego pours; Marisol's thermos.**
 - Batch b104 (the third pass over sets 349-360): twelve read, three fixed,
   plus one carried from b103 —
