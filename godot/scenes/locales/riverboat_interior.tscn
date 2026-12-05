@@ -616,3 +616,9 @@ metadata/fov = 35.0
 position = Vector3(0.600, 6.700, 0.600)
 rotation = Vector3(0.0080, 2.1811, 0.0)
 metadata/fov = 50.0
+
+; (pass 567) the photograph of his wife on the wall opposite the desk — "the photograph he had not replaced in twenty-three years" (vol5 ch4 n89-90)
+[node name="shot_insert_photo__riverboat_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.950, 6.750, -1.900)
+rotation = Vector3(0.0490, 0.0000, 0.0)
+metadata/fov = 36.0

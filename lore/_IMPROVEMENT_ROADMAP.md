@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 567: the photograph of his wife; the light through Sam's curtains.**
+- Batch b114 (the third pass over sets 469-480): twelve read, two fixed —
+  vol5 ch4_emperor n89-90 "he looked at the photograph of his wife on the
+  wall opposite the desk — the photograph he had not replaced in
+  twenty-three years, because he had decided ... that the photograph he
+  chose to keep up was the one he had been looking at when she was alive"
+  stayed on n86's card (Dean's "Consulting"). The photograph on the helm
+  office's north partition had no frame → `insert photo` (new,
+  `__riverboat_interior`, straight on at eye height; the roster's
+  `riverboat_interior_helm_wifephoto` picture covers it in game — this
+  container renders the stand-in); vol6 ch0_prelude n19 "The light through
+  her curtains shifts from black to grey" held the ceiling fan →
+  `insert window`.
+
 **2026-12-05 · pass 566: the stove roasting the chicken; the pallet of stewed tomatoes; Sam's ninety-nine-cent notebook.**
 - Batch b113 (the third pass over sets 457-468): twelve read, three fixed —
   vol6 ch6_miller_kitchen n6 "The stove is doing the thing it always does on
