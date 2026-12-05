@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 552: the Polaroid's back; the Speak & Spell over the file cabinet; the back cooler.**
+- Batch b99 (the third pass over sets 289-300): twelve read, three fixed —
+  vol5 ch6_lovers n90 "Philip turned it over. On the back, in the same
+  careful handwriting that had addressed the envelope, two words" had
+  drifted off the Polaroid (n84's `insert polaroid~`) to the room →
+  `insert polaroid`; vol6 ch12_cosmic n134 "The Speak & Spell is on the
+  shelf above the file cabinet, dim" → `insert speak_spell`; vol6
+  ch15_kwik_stop n74 "He goes to the back cooler. He gets two bottles" →
+  `insert cooler`.
+- Draft N+1: vol5 ch7_chariot's phone changes state through the chapter
+  (face-down n30, Q. PAUL calling n50, picked up n58/n83, face-down again
+  by n138) and stays on the call screen — a per-line object state, not a
+  view; vol6 ch17_table n42 "Eileen has brought, in her French press, the
+  coffee" — the Friday table (Eileen, Anita) wants its own dressing: the
+  French press, three cups (a view twin of the dawn kitchen for the
+  table chapters).
+
 **2026-12-05 · pass 551: the Polaroid's envelope.**
 - vol5 ch6_lovers n82 "He turned the envelope over. His name, in handwriting
   he did not recognize, on the front. No return address. The envelope was

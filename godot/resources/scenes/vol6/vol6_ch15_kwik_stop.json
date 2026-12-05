@@ -401,7 +401,7 @@
     },
     {
       "t": "narrate",
-      "text": "He goes to the back cooler. He gets two bottles. He brings them up. He sets them on the counter.",
+      "text": "[shot:insert cooler]He goes to the back cooler. He gets two bottles. He brings them up. He sets them on the counter.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/072.ogg"
     },
     {
