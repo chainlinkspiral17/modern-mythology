@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 535: the pickup behind the car wash; Bianca's letter to Alabama.**
+- Batch b82 (the third pass over sets 85-96): ten read; two fixed — vol6
+  ch1_gas_and_go n21 "He can see the back corner of the pickup from his
+  position — just the tailgate, the Louisiana plate — parked behind the car
+  wash" → `insert pickup`; vol6 ch23_sunday n211 "She folds the letter. She
+  puts it in an envelope. She addresses the envelope to the facility in
+  Alabama" → `insert table`.
+- Draft N+1: the day kitchen's table has no envelope on it — Bianca's letter
+  and its addressed envelope (ch23 n211) as day-view parts.
+
 **2026-12-05 · pass 534: the Ramos clock at four thirty-eight; Per's bowl; the crow beside the cedar.**
 - Batch b81 (the third pass over sets 73-84): nine read; three fixed.
   - vol6 ch10_home n88 "The clock above the stove reads four thirty-eight
