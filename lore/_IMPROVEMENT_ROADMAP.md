@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 559: the faucet kept dripping; the tow truck pulls in; Jessa at the desk; the second pot is hers.**
+- Batch b107 (the third pass over sets 385-396): twelve read, four fixed —
+  vol5 ch6_lovers n94 "The faucet kept dripping" held the room →
+  `insert faucet`; vol6 ch15_kwik_stop n267 "At eleven oh-eight the tow
+  truck pulls into the lot" held the shelves → `insert lot` (n268's bg
+  brings the truck); vol6 ch16_el_rancho n64 "Jessa is at the manager's
+  desk" held the pallet → `insert office`; vol6 ch17_porch n51 "She starts
+  the second pot of coffee of the day" held the family kitchen wide →
+  `insert coffee_maker` (new in miller_kitchen, unsuffixed: the dawn
+  kitchen's frame on the same counter).
+- Draft N+1: vol6 ch4_speak_spell n32 "Rick looks through the one-way
+  mirror his long-dead predecessor had installed in 1983 between the office
+  and the sales floor" — the back office has no such mirror; vol6
+  ch8_kowalski_kitchen n6 "The basement is ... a real bedroom with a real
+  door. It has a small high window" plays on the kitchen — the basement
+  room is not built.
+
 **2026-12-05 · pass 558: Mark at the table; Marisol's thermos stopped; the blue raspberry slushie.**
 - Batch b105 (the third pass over sets 361-372): all twelve read right.
 - Batch b106 (sets 373-384): twelve read, three fixed — vol6

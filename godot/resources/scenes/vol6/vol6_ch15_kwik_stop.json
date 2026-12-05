@@ -1536,7 +1536,7 @@
     },
     {
       "t": "narrate",
-      "text": "At eleven oh-eight the tow truck pulls into the lot.",
+      "text": "[shot:insert lot]At eleven oh-eight the tow truck pulls into the lot.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/265.mp3"
     },
     {

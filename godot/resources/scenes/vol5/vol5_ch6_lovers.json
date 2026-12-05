@@ -488,7 +488,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
+      "text": "[shot:insert faucet]The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/094.ogg"
     },
     {

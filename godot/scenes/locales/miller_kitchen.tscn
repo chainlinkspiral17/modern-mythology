@@ -618,3 +618,9 @@ metadata/fov = 35.0
 position = Vector3(2.600, 1.500, -4.600)
 rotation = Vector3(0.1667, -0.2992, 0.0)
 metadata/fov = 40.0
+
+; (pass 559) the coffee maker on the north counter (the dawn kitchen's frame; the same counter) — "She starts the second pot of coffee of the day" (vol6 ch17_porch n51)
+[node name="shot_insert_coffee_maker" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.500, -5.550)
+rotation = Vector3(-0.2190, 0.8210, 0.0)
+metadata/fov = 34.0
