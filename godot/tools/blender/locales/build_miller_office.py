@@ -378,6 +378,71 @@ def build_bianca_office_2026_10():
     make_view("Bianca_View_N", "N", B_D, BX + 0.4, kind="back", ground_z=0.0, seed=4)
 
 
+def build_master_bedroom_2026_12():
+    """THE MASTER BEDROOM'S SOUTH WALL (pass 547). vol6 ch11 n5-18 play here
+    (`miller_master_bedroom_night`): "The ceiling above her is the ceiling
+    she has been looking at for sixteen years — the same texture, the same
+    small water-stain in the corner above the closet that has been the same
+    small water-stain since the spring of 2014" (n11); "She puts on the robe
+    that is on the hook on the back of the bedroom door. The robe is the
+    green one — not the green plaid Mr. Henderson wears next door, but a
+    plain dark green, terrycloth, that Mike had given her for Christmas in
+    2019" (n17-18). The room was a corner seen past the office doorway: no
+    closet, no bedroom door, no robe, no stain. On its south wall now: the
+    closet's bifold doors east of the dresser, the stain on the ceiling over
+    the closet's corner, and the bedroom door by the office corner, shut,
+    the robe on its hook. Draft 2 targets: the stain as hero art (the user
+    generates: a faded tide-ring); the bed's open side ("The bed stays
+    open", n16) as a turned-back comforter on his side."""
+    from _props.geometry import make_chamfer_box
+    x0 = BX - B_W / 2.0                    # the office's W wall; the bedroom is west of it
+    face = 0.10                            # Bianca_Wall_S's room face
+    white = (0.92, 0.91, 0.88, 1.0)
+    trim = (0.96, 0.96, 0.94, 1.0)
+    brass = (0.74, 0.62, 0.36, 1.0)
+    # the closet: two bifold leaves, a header, the pulls
+    cx = x0 - 1.80
+    for k, ox in enumerate((-0.25, 0.25)):
+        make_box(f"Bianca_Bedroom_Closet_Door_Leaf_{k}", (cx + ox, face + 0.016, 1.02), (0.48, 0.03, 2.03), white)
+        make_box(f"Bianca_Bedroom_Closet_Door_Leaf_{k}_Panel", (cx + ox, face + 0.033, 1.30), (0.36, 0.004, 1.10), (0.88, 0.87, 0.84, 1.0))
+        make_cyl(f"Bianca_Bedroom_Closet_Pull_{k}", (cx + ox * 0.18, face + 0.040, 1.00), 0.012, 0.03, brass, axis='Y', segments=8)
+    make_box("Bianca_Bedroom_Closet_Header", (cx, face + 0.02, 2.10), (1.10, 0.04, 0.10), trim)
+    for sgn in (-1, 1):
+        make_box(f"Bianca_Bedroom_Closet_Casing_{sgn:+d}", (cx + sgn * 0.52, face + 0.02, 1.05), (0.06, 0.04, 2.10), trim)
+    # the stain: the ceiling's corner over the closet, a tide-ring and its core
+    sx, sy, cz = cx - 0.30, 0.42, B_CEIL - 0.001
+    make_cyl("Bianca_Bedroom_Ceiling_Stain_Ring", (sx, sy, cz), 0.17, 0.002, (0.70, 0.60, 0.46, 1.0), segments=14)
+    make_cyl("Bianca_Bedroom_Ceiling_Stain", (sx + 0.02, sy + 0.01, cz - 0.0015), 0.13, 0.002, (0.84, 0.78, 0.66, 1.0), segments=12)
+    make_cyl("Bianca_Bedroom_Ceiling_Stain_Bloom", (sx - 0.09, sy + 0.08, cz - 0.0005), 0.07, 0.002, (0.74, 0.65, 0.52, 1.0), segments=10)
+    # the bedroom door, shut, by the office corner; the robe on its hook
+    dx = x0 - 0.62
+    make_box("Bianca_Bedroom_Door", (dx, face + 0.02, 1.015), (0.80, 0.04, 2.03), white)
+    for k, (pz, ph) in enumerate(((1.50, 0.80), (0.48, 0.70))):
+        make_box(f"Bianca_Bedroom_Door_Panel_{k}", (dx, face + 0.042, pz), (0.62, 0.004, ph), (0.88, 0.87, 0.84, 1.0))
+    make_box("Bianca_Bedroom_Door_Casing_Head", (dx, face + 0.02, 2.08), (0.92, 0.04, 0.08), trim)
+    for sgn in (-1, 1):
+        make_box(f"Bianca_Bedroom_Door_Casing_{sgn:+d}", (dx + sgn * 0.44, face + 0.02, 1.02), (0.06, 0.04, 2.04), trim)
+    make_cyl("Bianca_Bedroom_Door_Knob", (dx + 0.31, face + 0.065, 0.98), 0.028, 0.05, brass, axis='Y', segments=8)
+    make_box("Bianca_Bedroom_Door_Hook_Plate", (dx, face + 0.044, 1.74), (0.05, 0.008, 0.10), brass)
+    make_cyl("Bianca_Bedroom_Door_Hook", (dx, face + 0.070, 1.76), 0.008, 0.05, brass, axis='Y', segments=6)
+    # "a plain dark green" — but this room is only ever seen at 4 AM, and the
+    # dark greens (0.15 and 0.24 value) fell under the post stack's dark
+    # floor and read as a black slab beside the lit white door
+    green = (0.36, 0.60, 0.42, 1.0)
+    green_dk = (0.26, 0.46, 0.31, 1.0)
+    make_chamfer_box("Bianca_Robe", (dx, face + 0.092, 1.18), (0.44, 0.10, 1.08), green, chamfer=0.035)
+    make_chamfer_box("Bianca_Robe_Shoulders", (dx, face + 0.085, 1.715), (0.30, 0.08, 0.10), green, chamfer=0.03)
+    make_chamfer_box("Bianca_Robe_Collar", (dx, face + 0.135, 1.62), (0.20, 0.05, 0.16), green_dk, chamfer=0.02)
+    make_box("Bianca_Robe_Belt", (dx, face + 0.145, 1.10), (0.46, 0.012, 0.05), green_dk)
+    # the shawl lapels, a V from the collar to the belt
+    from _props.geometry import make_rot_box
+    for sgn in (-1, 1):
+        make_rot_box(f"Bianca_Robe_Lapel_{sgn:+d}", (dx + sgn * 0.055, face + 0.144, 1.38), (0.06, 0.012, 0.50), green_dk, pitch=sgn * 0.20)
+    for sgn in (-1, 1):
+        make_box(f"Bianca_Robe_Belt_End_{sgn:+d}", (dx + sgn * 0.06, face + 0.148, 0.92), (0.045, 0.010, 0.34), green_dk)
+        make_chamfer_box(f"Bianca_Robe_Sleeve_{sgn:+d}", (dx + sgn * 0.20, face + 0.10, 1.34), (0.10, 0.09, 0.62), green, chamfer=0.03)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -390,6 +455,7 @@ def main():
     # what is outside the window (2026-10-07, _props/views.py)
     make_view("View_N", "N", ROOM_D, 0.0, kind="back", ground_z=0.0, seed=1)   # the subdivision back yard in the rain
     build_bianca_office_2026_10()
+    build_master_bedroom_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/miller_office.glb"))
     print(f"\n[build_miller_office] exporting to {out}")

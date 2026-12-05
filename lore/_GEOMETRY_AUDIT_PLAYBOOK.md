@@ -158,6 +158,17 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-05 · a part's name decides what the gates think it is (pass 547)
+
+- support_audit drops anything whose name reads as FOLIAGE (`_leaf_`,
+  `_curtain_`, `_drape_`, `_steam_` ...) unless it also reads as a
+  DOOR_LEAF (`door_leaf`, `window_leaf`, `lid_leaf` ...). A closet's bifold
+  `Closet_Leaf_0` was dropped as a leaf, so its pull hung on nothing:
+  `Closet_Door_Leaf_0` is a door. And marker_aim_audit wants the cue word
+  in the subject's name (`insert paperback` misaimed at a book named
+  `Dougs_Karamazov`, pass 542). Name a part for what it is AND for the cue
+  that frames it.
+
 ### 2026-12-04 · in a lamp-crowded room, a new prop group is joined as it is built (pass 500)
 
 **What happened.** Twenty-five breakfast parts (toast, plates, butter) on

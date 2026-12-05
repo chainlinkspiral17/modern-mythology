@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 547: Bianca's ceiling stain and her robe on the bedroom door; the Christmas card at its first mention.**
+- Batch b95 (the third pass over sets 241-252): twelve read, two fixed.
+  - vol6 ch11_kitchen n5-18 play in the master bedroom
+    (`miller_master_bedroom_night`, a corner built behind Bianca's office):
+    n11 "the same small water-stain in the corner above the closet that has
+    been the same small water-stain since the spring of 2014" and n17 "She
+    puts on the robe that is on the hook on the back of the bedroom door.
+    The robe is the green one ... a plain dark green, terrycloth". The room
+    had no closet, no door, no robe, no stain. THE SOUTH WALL
+    (`build_master_bedroom_2026_12`): the closet's bifold doors east of the
+    dresser, a tide-ring stain on the ceiling over its corner, the bedroom
+    door by the office corner, shut, the robe on its hook (shawl lapels, the
+    belt and its ends, the sleeves). Its first greens read as a black slab
+    at 4 AM — the room is only seen at night — so the robe is a mid green.
+    n11 → `insert stain` (new: from her pillow, up at the corner), n14 "At
+    four thirty she gets up." → `establish`, n17 → `insert robe` (new).
+  - vol5 ch16_tower n60, the Christmas card's first mention ("from the
+    brief Christmas card she had received ... before she had finally pried
+    it open with her thumbnail") → `insert card` (n61 had it).
+- Draft N+1: "The bed stays open" (n16) — his side of the comforter turned
+  back; the stain as hero art (the user generates: a faded tide-ring); the
+  text puts "the upstairs bathroom" over a bedroom she goes "downstairs"
+  from (n12, n19) — a knot for the timeline file, not the set.
+REBUILD miller_office.
+
 **2026-12-05 · pass 546: the door open for Nicola; the notice on the table; the convex mirror; Rick's folder.**
 - vol5 ch12_hanged n128 "Natalie crossed the room. Opened the door." → n129
   "Nicola Greer stood on the small landing" → n137 "Natalie closed the

@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
+      "text": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/011.ogg"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "t": "narrate",
-      "text": "At four thirty she gets up.",
+      "text": "[shot:establish]At four thirty she gets up.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/014.mp3"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts on the robe that is on the hook on the back of the bedroom door. The robe is the green one — not the green plaid Mr.",
+      "text": "[shot:insert robe]She puts on the robe that is on the hook on the back of the bedroom door. The robe is the green one — not the green plaid Mr.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/017.ogg"
     },
     {
