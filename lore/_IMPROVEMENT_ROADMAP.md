@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 570: Elicia at the screen; the second glass's ring.**
+- Batch b117 (the third pass over sets 505-516): twelve read, two fixed —
+  vol5 ch2_priestess_b n55 "Elicia stared at the screen for a long time"
+  held her portrait → `insert screen`; vol6 ch12_porch n74 "The iced tea in
+  the second glass has, by the warmth of the night, condensed about half
+  its outer surface into a small ring on the small table" held the porch
+  wide → `insert teas` (the two glasses).
+- Draft N+1: the condensation ring under the second glass (a pale disc on
+  the table top).
+
 **2026-12-05 · pass 569: the phone hissed; the mirror shard; the side entrance; the chicken keeps roasting.**
 - Batch b116 (the third pass over sets 493-504): twelve read, four fixed —
   vol5 ch1_magician n78 "The phone, on the workbench, hissed faintly" →

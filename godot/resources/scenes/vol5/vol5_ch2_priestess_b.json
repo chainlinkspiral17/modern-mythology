@@ -306,7 +306,7 @@
     },
     {
       "t": "narrate",
-      "text": "Elicia stared at the screen for a long time.",
+      "text": "[shot:insert screen]Elicia stared at the screen for a long time.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/046.mp3"
     },
     {
