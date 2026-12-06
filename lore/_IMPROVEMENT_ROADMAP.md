@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-05 · pass 569: the phone hissed; the mirror shard; the side entrance; the chicken keeps roasting.**
+- Batch b116 (the third pass over sets 493-504): twelve read, four fixed —
+  vol5 ch1_magician n78 "The phone, on the workbench, hissed faintly" →
+  `insert phone` (the chapter's own phone frame, cued three times already;
+  the cathedral's GLB is built on the Deck and is not in this container, so
+  the set renders black here — unverified by render); vol5 ch2_priestess_b
+  n60 "The mirror shard, on the table, caught the failing light" held
+  Elicia → `insert mirror_shard`; vol5 ch4_emperor n49 "He did not go
+  through the front door. He exited through the side entrance" →
+  `insert door`; vol6 ch6_miller_kitchen n11 "she does not turn from the
+  cast-iron, and the chicken keeps roasting" → `insert oven` (pass 566).
+
 **2026-12-05 · pass 568: Eileen at the front door.**
 - Batch b115 (the third pass over sets 481-492): eleven of twelve read
   right. vol6 ch22_bianca n175 "Bianca opens the door." and n180 "Eileen

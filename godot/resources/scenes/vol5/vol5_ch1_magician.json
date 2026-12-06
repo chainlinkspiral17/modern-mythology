@@ -430,7 +430,7 @@
     },
     {
       "t": "narrate",
-      "text": "The phone, on the workbench, hissed faintly. He had not asked it a question. It hissed anyway.",
+      "text": "[shot:insert phone]The phone, on the workbench, hissed faintly. He had not asked it a question. It hissed anyway.",
       "voice": "assets/audio/voice/vol5_ch1_magician/059.mp3"
     },
     {
