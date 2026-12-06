@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 588: Finn's cedar bell arrives when the text gives it to him.**
+- finn_apartment: the carved cedar hand with its bell stood on his desk in
+  every view of the apartment — ch5, ch9, ch12, and ch18_stick before he
+  goes in. The substrate gives it to him in ch18_home ("the cedar was
+  going to be in his shirt pocket", n15; "The cedar with the carved hand
+  holding the bell was on his palm", n17). `Carved_Cedar_*` and its frame
+  are `__finn_apartment_night_stick` now. His duffel, reader, notebooks
+  and phone are his own things in his own rooms; left.
+- Read and found already staged: hans_bakery_back_kitchen (eight scenes,
+  six views; the brown paper bag Tem hands Finn is its own tagged part,
+  the canvas bag beside Per's box is dressing and says so) and Finn's
+  paper bag (`fa_stick`).
+- Cue from batch b127 (the third pass over sets 625-636): vol7 ch8_aria
+  n57 → `insert counter` ("She picked up the small brass bell on the
+  counter and turned it over in her hand" held a face frame).
+- Read and left (b127): ch11_eileen n14, ch15_kwik_stop n284, ch16_el_
+  rancho n206, ch22_inventory n295, ch23_sleep n53, ch11_kestrel n30,
+  ch13_cale n41, ch16_shop n80, ch17_aria n161, ch17_bakery n95, ch20_wall
+  n121.
+- Draft N+1: the 2-3 scene sets on `single_scene_station_scan --min 2`
+  (natalie_apartment's uniform and Borges by chapter; diego_bedroom's
+  duffel is ch0's description and stays); ch8_aria's brass bell "upended
+  on the wood" (n66) stands upright.
+REBUILD finn_apartment.
+
 **2026-12-06 · pass 587: the Lovers' things stay in the Lovers; Rick's folder is Tuesday night's.**
 - roberts_kitchen: the plain view served vol5 ch6 (the Lovers) and ch21's
   two epilogue segments ("Philip's got the porch rebuilt"; Douglas

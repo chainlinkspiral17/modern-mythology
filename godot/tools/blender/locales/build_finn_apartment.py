@@ -283,7 +283,10 @@ def build_living():
     # n17): a 3 x 2 x 5 cm block — a speck on the desk. Olaf's carved hand
     # with its bell (_props/cedar_bowls.make_cedar_hand), at 1.2x.
     from _props.cedar_bowls import make_cedar_hand
-    make_cedar_hand("Carved_Cedar", DESK_X + 0.38, DESK_Y + 0.10, 0.76, "", bell=True, s=1.2)
+    # (pass 588) ch18_home's only: the substrate gives it to him that night
+    # ("the cedar was going to be in his shirt pocket", n15). Untagged, it sat
+    # on his desk in ch5, ch9 and ch12 — and in ch18_stick, before he goes in.
+    make_cedar_hand("Carved_Cedar", DESK_X + 0.38, DESK_Y + 0.10, 0.76, "finn_apartment_night_stick", bell=True, s=1.2)
     for bi in range(3):
         make_box(f"Desk_Book_{bi}", (DESK_X - 0.12 + bi * 0.08, DESK_Y - 0.20, 0.86), (0.06, 0.18, 0.20), P.SNACK_TINTS[bi % len(P.SNACK_TINTS)])
     make_wall_outlet("Outlet_Desk", (DESK_X - 0.60, 0.0), axis='X', face_sign=1, z=0.30, aged=True)
