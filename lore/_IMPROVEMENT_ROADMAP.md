@@ -3835,6 +3835,50 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 581: four more single-scene props leave the scenes that do not have them.**
+- The pass 580 scan (plain insert frames cued by one scene, in sets many
+  scenes share), read against each scene:
+  · sam_bedroom — the WEDNESDAY LIST on the legal pad (ch4_sam_list writes
+    it) lay written in all eight scenes of her room, ch0's prelude
+    included. `Wednesday_List_*__sam_bedroom_list` (new twin, ch4's
+    scene); the pad stays, blank.
+  · diego_bedroom — the letter to his father, its fourteen lines and its
+    envelope lay on the desk in all seven scenes. The page and lines are
+    `db_letter` (ch18 from "At three forty-five he writes the letter",
+    twin `diego_bedroom_letter`, and ch23 Sunday's "He writes the second
+    letter", twin `diego_bedroom_night_letter`); the envelope is ch18's;
+    the pen stays ("He pulls out the same pen").
+  · henderson_kitchen — Jim's contact prints (ch20_prints) and the lyric
+    sheet (ch22_foxhole, "Jim has, on the table in front of him, a sheet
+    of paper") shared the table in all seven scenes. Each is its own
+    night's (`henderson_kitchen_prints`, `henderson_kitchen_lyrics`); the
+    contact-prints picture (the user's) is restricted to its view.
+  · missing_link_interior — Finn's plate (vol7 ch9, "The food came") sat
+    at the fourth stool through all of vol1's scenes in the diner.
+    `Food_*__missing_link_interior_food` (inline from that line).
+- Each state's frame takes its view's tag (`insert list`, `letter`,
+  `envelope`, `prints`, `lyric_sheet`, `food`).
+- ch7_henderson_kitchen n75, n85: `insert prints` cut to August's contact
+  sheet on the supper table while Jim confesses, in June, to what the
+  darkroom prints showed him. No prints are on that table in the text; the
+  two cues are dropped and his face holds.
+- `view_twin.py` step 10 (new): a twin of a view another volume visits
+  inherits its declared cross-volume bed (`assign_chapter_beds.PLACES`).
+  The Missing Link's food twin failed locale_ambient_audit ("hum is
+  vol1_diner_ambient.wav") on this pass's first suite: the base view's bed
+  was declared for vol 7, the twin's was not.
+- Read and found already staged: the Salty Tome's alley crate (the brush,
+  the jar, the canvas bag, the cedar, the notebook, the bowls) is handled
+  per view by the presets' `strip` lists — the scan reads tags, not
+  strips; the cabin's box is `cab_box`. Diego's duffel, water glass and
+  textbook are ch0's description of the room as it stands; left.
+- Draft N+1: the Kwik Stop's `Roofing_Card` lies on the counter in every
+  scene ("She had tucked it into her Kwik Stop apron pocket", ch4 — it is
+  a memory by the time the cue fires); ch18's letter is one state for the
+  page and the sealed envelope (he folds it at n36); teach the station
+  scan to read `strip`.
+REBUILD sam_bedroom, diego_bedroom, henderson_kitchen, missing_link_interior.
+
 **2026-12-06 · pass 580: Maya's floor is a state — the rug lies over the boards except on the one night.**
 - maya_bedroom: the hero station built for vol6 ch4_maya_floor (the rug
   pulled back, the third board lifted beside its hole, the cavity, the

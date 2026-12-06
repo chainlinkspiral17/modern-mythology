@@ -366,15 +366,16 @@ def build_hero_props_2026_09():
     """
     T = 0.76
     # ── THE CONTACT PRINTS · table NW corner ──
-    make_box("Contact_Prints_Sheet", (-0.42, 3.05, T + 0.001), (0.20, 0.13, 0.002),
+    # (pass 581) ch20_prints' table / ch22_foxhole's table: each sheet is its own night's
+    make_box("Contact_Prints_Sheet__henderson_kitchen_prints", (-0.42, 3.05, T + 0.001), (0.20, 0.13, 0.002),
              (0.90, 0.88, 0.84, 1.0))
     for fi2 in range(6):
-        make_box(f"Contact_Print_{fi2}", (-0.49 + (fi2 % 3) * 0.062, 3.02 + (fi2 // 3) * 0.06, T + 0.0025),
+        make_box(f"Contact_Print_{fi2}__henderson_kitchen_prints", (-0.49 + (fi2 % 3) * 0.062, 3.02 + (fi2 // 3) * 0.06, T + 0.0025),
                  (0.050, 0.045, 0.001), (0.22, 0.22, 0.24, 1.0))
     # ── THE LYRIC SHEET · table NE corner ──
-    make_box("Lyric_Sheet", (0.47, 3.05, T + 0.001), (0.15, 0.20, 0.002),
+    make_box("Lyric_Sheet__henderson_kitchen_lyrics", (0.47, 3.05, T + 0.001), (0.15, 0.20, 0.002),
              (0.94, 0.93, 0.88, 1.0))
-    make_box("Lyric_Sheet_Lines", (0.47, 3.08, T + 0.0025), (0.10, 0.10, 0.001),
+    make_box("Lyric_Sheet_Lines__henderson_kitchen_lyrics", (0.47, 3.08, T + 0.0025), (0.10, 0.10, 0.001),
              (0.40, 0.40, 0.44, 1.0))
     # ── THE NOTEBOOK · table SW corner ──
     make_box("Bridge_Notebook", (-0.45, 2.45, T + 0.006), (0.110, 0.150, 0.012),

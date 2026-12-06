@@ -420,7 +420,7 @@
     {
       "t": "say",
       "char": "Mr. Henderson",
-      "text": "[shot:insert prints]The prints had — they had things in them I had not photographed. I had — I had photographed the same things I had always photographed. But the prints were — they were different.",
+      "text": "The prints had — they had things in them I had not photographed. I had — I had photographed the same things I had always photographed. But the prints were — they were different.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/075.ogg"
     },
@@ -484,7 +484,7 @@
     {
       "t": "say",
       "char": "Mr. Henderson",
-      "text": "[shot:insert prints]And then on Tuesday morning I saw, in the prints, a man in a charcoal suit looking at me. He was not — he was not real. Or he was. I do not — I do not know. But he was — he was seeing me back.",
+      "text": "And then on Tuesday morning I saw, in the prints, a man in a charcoal suit looking at me. He was not — he was not real. Or he was. I do not — I do not know. But he was — he was seeing me back.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/085.ogg"
     },

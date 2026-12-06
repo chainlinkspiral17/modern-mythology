@@ -15663,6 +15663,11 @@
           "facing": "up",
           "hide": [
             "Contact_Prints_Sheet"
+          ],
+          "not_presets": [
+            "henderson_kitchen",
+            "henderson_kitchen_supper",
+            "henderson_kitchen_lyrics"
           ]
         }
       ],
@@ -18888,7 +18893,8 @@
             "Window_0_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -18931,7 +18937,8 @@
             "Window_1_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -18974,7 +18981,8 @@
             "Window_2_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -19022,7 +19030,8 @@
             "Window_3_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -58041,7 +58050,8 @@
           ],
           "not_presets": [
             "sam_bedroom",
-            "sam_bedroom_ch9"
+            "sam_bedroom_ch9",
+            "sam_bedroom_list"
           ]
         }
       ],

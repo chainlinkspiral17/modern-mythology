@@ -370,13 +370,13 @@ rotation = Vector3(-0.5495, -0.7458, 0.0)
 metadata/fov = 42.0
 
 ; insert: the contact prints from this week's class
-[node name="shot_insert_prints" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_prints__henderson_kitchen_prints" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 1.1, -2.65)
 rotation = Vector3(-0.5531, -0.7507, 0.0)
 metadata/fov = 42.0
 
 ; insert: the sheet of paper Jesse recognizes
-[node name="shot_insert_lyric_sheet" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_lyric_sheet__henderson_kitchen_lyrics" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 1.1, -2.65)
 rotation = Vector3(-0.5679, 0.6718, 0.0)
 metadata/fov = 42.0
@@ -442,6 +442,12 @@ position = Vector3(1.550, 1.550, -4.200)
 rotation = Vector3(-0.4655, 0.1111, 0.0)
 metadata/fov = 36.0
 
+; (view_twin) henderson_kitchen's frame in henderson_kitchen_prints
+[node name="shot_insert_kettle__henderson_kitchen_prints" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.550, 1.550, -4.200)
+rotation = Vector3(-0.4655, 0.1111, 0.0)
+metadata/fov = 36.0
+
 [node name="shot_insert_kettle__henderson_kitchen_supper" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.550, 1.550, -4.200)
 rotation = Vector3(-0.4655, 0.1111, 0.0)
@@ -449,6 +455,12 @@ metadata/fov = 36.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_burner__henderson_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.774, 1.240, -3.973)
+rotation = Vector3(-0.2618, 0.1335, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) henderson_kitchen's frame in henderson_kitchen_prints
+[node name="shot_insert_burner__henderson_kitchen_prints" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.774, 1.240, -3.973)
 rotation = Vector3(-0.2618, 0.1335, 0.0)
 metadata/fov = 35.0

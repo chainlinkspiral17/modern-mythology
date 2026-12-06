@@ -107,6 +107,8 @@ const VIEW_GROUPS := {
 	# four coats"), the bread ch8 cuts and ch10 finishes
 	# (pass 580) MAYA'S FLOOR by state: the rug over the boards (every scene but ch4's),
 	# and ch4_maya_floor's two halves with it pulled back
+	# (pass 581) DIEGO'S LETTERS: the page on his desk in ch18 (the first) and ch23 Sunday (the second)
+	"db_letter": ["diego_bedroom_letter", "diego_bedroom_night_letter"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -1308,6 +1310,44 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"henderson_kitchen_lyrics": {
+		# (pass 581) ch22, after the show: the lyric sheet on the table in front of Jim
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_prints": {
+		# (pass 581) ch20: Jim's contact prints on the kitchen table
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"henderson_kitchen_supper": {
 		# (pass 396) the same kitchen with the SUPPER on the table — the pot
 		# roast, the place settings, the table mug (parts tagged
@@ -1980,7 +2020,42 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"diego_bedroom_letter": {
+		# (pass 581) ch18 from three forty-five: the letter to his father on the desk, then its envelope
+		"scene": "res://scenes/locales/diego_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
+		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
+		# (godot x in [-2.2,2.2], z in [0,-4.8]) — plain, as the prose says:
+		# the twin bed W, the small desk E under the periodic table, the
+		# dresser + mirror (Sam's photo) by the door, the window's two
+		# curtains N, the fan. Camera inside the door looking NW at the bed.
+		"camera_origin": Vector3(1.20, 1.58, -0.70),
+		"camera_rotation": Vector3(-0.156, deg_to_rad(36.9), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"diego_bedroom_night": {
+		"scene": "res://scenes/locales/diego_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
+		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
+		# (godot x in [-2.2,2.2], z in [0,-4.8]) — plain, as the prose says:
+		# the twin bed W, the small desk E under the periodic table, the
+		# dresser + mirror (Sam's photo) by the door, the window's two
+		# curtains N, the fan. Camera inside the door looking NW at the bed.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch23 Sleep (ten PM at the desk), ch23 Sunday (mood:night, the blackout
+		# curtains), ch16 Dawn and ch22 Inventory (he sleeps the day behind the
+		# blackout curtains) on the day rig and its day sky.
+		# The authored rig is suffixed to diego_bedroom; this twin has its own lights and env.
+		"camera_origin": Vector3(1.20, 1.58, -0.70),
+		"camera_rotation": Vector3(-0.156, deg_to_rad(36.9), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
+	"diego_bedroom_night_letter": {
+		# (pass 581) ch23 Sunday night: the second letter on the desk
 		"scene": "res://scenes/locales/diego_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
 		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
@@ -2298,6 +2373,21 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"sam_bedroom": {
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"sam_bedroom_list": {
+		# (pass 581) ch4, the morning she writes it: the WEDNESDAY LIST on the legal pad
 		"scene": "res://scenes/locales/sam_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
 		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
@@ -4652,6 +4742,23 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"missing_link_interior": {
+		"scene": "res://scenes/locales/missing_link_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/missing_link_interior.glb",
+		# DRAFT 4 (2026-10-09): the Bigfoot diner, 10 x 7 (godot x in [-5,5],
+		# z in [0,-7], ceil 2.8), one building with the exterior (interior =
+		# exterior + (1.5, -8)). Door at the front's EAST end (godot 3.9,0);
+		# four booths under four front windows; the counter (godot z -4.95)
+		# with five stools facing the kitchen door; the corner booth + the
+		# photo wall NW; the Sasquatch on the W wall; the jukebox on the E
+		# wall by the door. Camera just inside the door looking NW across
+		# the room: "You step in out of the rain."
+		"camera_origin": Vector3(3.60, 1.65, -0.90),
+		"camera_rotation": Vector3(-0.089, deg_to_rad(50.0), 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"missing_link_interior_food": {
+		# (pass 581) vol7 ch9 from 'The food came': Finn's plate at the fourth stool
 		"scene": "res://scenes/locales/missing_link_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/missing_link_interior.glb",
 		# DRAFT 4 (2026-10-09): the Bigfoot diner, 10 x 7 (godot x in [-5,5],

@@ -176,9 +176,10 @@ def build_desk():
     make_lamp("Desk_Lamp", dx + 0.12, dy + 0.42, base_z=0.76, h=0.48, shade_col=(0.30, 0.42, 0.66, 1.0), body_col=(0.80, 0.78, 0.70, 1.0))
     make_box("Legal_Pad", (dx - 0.06, dy - 0.05, 0.764), (0.22, 0.30, 0.008), (0.96, 0.90, 0.44, 1.0))
     # the top sheet: WEDNESDAY LIST in block capitals, the items under it
-    make_box("Wednesday_List_Header", (dx - 0.06, dy - 0.17, 0.7685), (0.16, 0.03, 0.001), (0.12, 0.12, 0.16, 1.0))
+    # (pass 581) written on the Wednesday of ch4_sam_list, and only there on the pad
+    make_box("Wednesday_List_Header__sam_bedroom_list", (dx - 0.06, dy - 0.17, 0.7685), (0.16, 0.03, 0.001), (0.12, 0.12, 0.16, 1.0))
     for k in range(5):
-        make_box(f"Wednesday_List_Line_{k}", (dx - 0.06, dy - 0.11 + k * 0.045, 0.7685), (0.17, 0.008, 0.001), (0.20, 0.22, 0.40, 1.0))
+        make_box(f"Wednesday_List_Line_{k}__sam_bedroom_list", (dx - 0.06, dy - 0.11 + k * 0.045, 0.7685), (0.17, 0.008, 0.001), (0.20, 0.22, 0.40, 1.0))
     make_box("Desk_Pen", (dx + 0.10, dy - 0.02, 0.765), (0.01, 0.14, 0.01), (0.12, 0.14, 0.30, 1.0))
     make_lathe("Desk_Mug_Pens", (dx + 0.16, dy - 0.45, 0.76), [(0.0, 0.0), (0.04, 0.0), (0.04, 0.10), (0.0, 0.10)], (0.92, 0.88, 0.80, 1.0), segments=10)
     # the corkboard: the Kwik Stop shift schedule, a photo strip, a ticket stub

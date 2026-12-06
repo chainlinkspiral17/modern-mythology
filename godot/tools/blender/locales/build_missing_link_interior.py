@@ -451,13 +451,14 @@ def build_hero_props_2026_09():
     THE FOOD ("The food came. ... Finn ate. He ate slowly and then
     he ate faster"): the plate at the fourth stool — hash, two
     eggs, toast."""
+    # (pass 581) the plate is vol7 ch9's, from "The food came" (missing_link_interior_food)
     fx, fy, top = STOOL_XS[3], COUNTER_Y - 0.15, 1.096
-    make_cyl("Food_Plate", (fx, fy, top), 0.13, 0.012, (0.92, 0.90, 0.86, 1.0), segments=14)
-    make_cyl("Food_Hash", (fx - 0.05, fy - 0.03, top + 0.018), 0.060, 0.024, (0.66, 0.50, 0.30, 1.0), segments=10)
+    make_cyl("Food_Plate__missing_link_interior_food", (fx, fy, top), 0.13, 0.012, (0.92, 0.90, 0.86, 1.0), segments=14)
+    make_cyl("Food_Hash__missing_link_interior_food", (fx - 0.05, fy - 0.03, top + 0.018), 0.060, 0.024, (0.66, 0.50, 0.30, 1.0), segments=10)
     for ei, (ex, ey) in enumerate(((fx + 0.06, fy - 0.05), (fx + 0.07, fy + 0.04))):
-        make_cyl(f"Food_Egg_{ei}", (ex, ey, top + 0.012), 0.028, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
-        make_cyl(f"Food_Yolk_{ei}", (ex, ey, top + 0.021), 0.012, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
-    make_box("Food_Toast", (fx - 0.07, fy + 0.07, top + 0.010), (0.07, 0.045, 0.008), (0.80, 0.62, 0.36, 1.0))
+        make_cyl(f"Food_Egg_{ei}__missing_link_interior_food", (ex, ey, top + 0.012), 0.028, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
+        make_cyl(f"Food_Yolk_{ei}__missing_link_interior_food", (ex, ey, top + 0.021), 0.012, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
+    make_box("Food_Toast__missing_link_interior_food", (fx - 0.07, fy + 0.07, top + 0.010), (0.07, 0.045, 0.008), (0.80, 0.62, 0.36, 1.0))
 
 
 def main():

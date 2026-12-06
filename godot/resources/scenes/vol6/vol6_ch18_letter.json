@@ -104,7 +104,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert letter]At three forty-five he writes the letter to his father.",
+      "text": "[view:diego_bedroom_letter][shot:insert letter]At three forty-five he writes the letter to his father.",
       "voice": "assets/audio/voice/vol6_ch18_letter/020.mp3"
     },
     {

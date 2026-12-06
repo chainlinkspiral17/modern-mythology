@@ -213,6 +213,14 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "henderson_kitchen_lyrics": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
+    "henderson_kitchen_prints": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "henderson_kitchen_supper": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -321,7 +329,15 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
+    "diego_bedroom_letter": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
     "diego_bedroom_night": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "diego_bedroom_night_letter": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -358,6 +374,10 @@
       "gain": 0.85
     },
     "sam_bedroom": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "sam_bedroom_list": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -686,6 +706,10 @@
       "gain": 0.8
     },
     "missing_link_interior": {
+      "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
+      "gain": 0.9
+    },
+    "missing_link_interior_food": {
       "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
       "gain": 0.9
     },

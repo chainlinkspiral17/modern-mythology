@@ -180,7 +180,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert letter]He writes the second letter.",
+   "text": "[view:diego_bedroom_night_letter][shot:insert letter]He writes the second letter.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/032.mp3"
   },
   {

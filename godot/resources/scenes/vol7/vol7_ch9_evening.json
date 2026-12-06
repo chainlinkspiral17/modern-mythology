@@ -320,7 +320,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert food]The food came. Aud watched from the counter, by the way she always watched, which was without seeming to. Finn ate.",
+      "text": "[view:missing_link_interior_food][shot:insert food]The food came. Aud watched from the counter, by the way she always watched, which was without seeming to. Finn ate.",
       "t": "narrate"
     },
     {
