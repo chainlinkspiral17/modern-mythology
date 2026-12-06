@@ -314,6 +314,8 @@
   "cypress_motel": "shot_insert_van: void 0%→0%, sky 55%→100%",
   "dabney_side_yard": "the frame: void 0%→12%, sky 35%→50%",
   "daily_grind_interior": "shot_closeup_person: void 9%→25%, sky 27%→25%",
+  "daily_grind_interior_table": "shot_closeup_person: void 9%→25%, sky 27%→25%",
+  "daily_grind_interior_wren": "shot_closeup_person: void 9%→25%, sky 27%→25%",
   "dambrosios_formal": "the frame: void 0%→0%, sky 12%→38%",
   "dead_store_roof": "the frame: void 0%→0%, sky 6%→22%",
   "dean_monitor_room": "shot_insert_glass__dean_monitor_room: void 2%→8%, sky 95%→28%",

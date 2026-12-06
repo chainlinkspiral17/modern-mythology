@@ -6,7 +6,7 @@
   "title": "Smolvud, Friday Afternoon",
   "nodes": [
     {
-      "src": "3d:daily_grind_interior",
+      "src": "3d:daily_grind_interior_table",
       "t": "bg"
     },
     {
@@ -643,7 +643,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/104.mp3"
     },
     {
-      "text": "[view:daily_grind_interior dissolve]Tem sat at the corner table. Lena came back from the back with her bag and her coat. The two of them walked the four blocks to Lena's apartment in the rain.",
+      "text": "[view:daily_grind_interior_table dissolve]Tem sat at the corner table. Lena came back from the back with her bag and her coat. The two of them walked the four blocks to Lena's apartment in the rain.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/105.mp3"
     },

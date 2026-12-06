@@ -83,7 +83,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/015.mp3"
     },
     {
-      "src": "3d:daily_grind_interior",
+      "src": "3d:daily_grind_interior_wren",
       "t": "bg"
     },
     {
@@ -206,7 +206,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/038.mp3"
     },
     {
-      "text": "Wren smiled the small Wren-smile Lena had been getting from her for two years. Wren went to the corner table.",
+      "text": "[shot:insert corner_table]Wren smiled the small Wren-smile Lena had been getting from her for two years. Wren went to the corner table.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/039.mp3"
     },

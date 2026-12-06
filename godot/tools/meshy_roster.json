@@ -18135,7 +18135,11 @@
           "hide": [
             "Kai_Laptop_Display"
           ],
-          "glow": 0.9
+          "glow": 0.9,
+          "not_presets": [
+            "daily_grind_interior",
+            "daily_grind_interior_wren"
+          ]
         }
       ],
       "text_body": "Photos · Library\nRecents   Patch   Skate   Shop   Shared\nFri 23 Aug 2052 · Main St · 3 items\nIMG_4471   IMG_4472   IMG_4473\nsanderling mural — across from the shop\nThu 22 Aug 2052 · Board Lords · 14 items\ndeck wall — new stock\nSun 18 Aug 2052 · cannery stairs · 22 items\nJameson — ollie, the stair set\nInfo: IMG_4472 · 4032 × 3024 · 7:52 AM\nShare   Edit   Favorite   Delete"
@@ -18175,6 +18179,10 @@
           "facing": "+x",
           "hide": [
             "Kai_Laptop_Screen"
+          ],
+          "not_presets": [
+            "daily_grind_interior",
+            "daily_grind_interior_wren"
           ]
         }
       ],
@@ -57745,7 +57753,9 @@
             "Win_S_0_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57765,7 +57775,9 @@
             "Win_S_1_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57785,7 +57797,9 @@
             "Win_S_2_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         }
       ]
@@ -57834,7 +57848,9 @@
             "Win_W_0_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57854,7 +57870,9 @@
             "Win_W_1_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         }
       ]

@@ -3835,6 +3835,42 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 582: the Daily Grind's corner table by chapter; the station scan is a tool.**
+- daily_grind_interior: one view served three scenes, and its corner table
+  carried all of them at once — Wren's paperback and spiral notebook from
+  six-eleven on Friday morning (ch2_morning) beside Kai's open laptop, his
+  phone, two coffees and Finn's duffel from that afternoon (ch2_afternoon)
+  — with Wren's hot chocolate on the hand-off, in ch7's Sunday bridge too.
+  · `daily_grind_interior_wren` (new twin, ch2_morning): the hot chocolate,
+    `Frequency_Book`, `Wrens_Notebook`.
+  · `daily_grind_interior_table` (new twin, ch2_afternoon, both segments):
+    `Kai_Laptop*`, `Kais_Phone`, the two cups, `Duffel`. The laptop's two
+    screen pictures (the user's) are restricted to this view.
+  · the plain view (ch7_bridge): the table bare.
+  `make_laptop` carries a view tag at the end of every part's name now, as
+  the phone helpers do. Frames follow their states (`insert book` /
+  `notebook` → wren; `insert duffel` / `phone` → table); the base view's
+  `insert chocolate` had no subject left and is removed.
+- `insert corner_table` (new): "Wren went to the corner table" (ch2_morning
+  n39) held Lena's face frame, a window.
+- `tools/audit/single_scene_station_scan.py` (new, a report): an insert
+  frame ONE chapter cues, in a set several chapters use, whose subject
+  parts are also there in the views the other chapters play in (tags and
+  `strip` lists read). 260 candidates at --min 4, most of them furniture
+  cued once; the states among them are the queue.
+- Read and left (batch b125, the third pass over sets 601-612):
+  ch11_eileen n99, ch15_kwik_stop n316, ch20_prints n128, ch22_inventory
+  n297, ch4_pit_stop n47, ch11_bowl n45, ch11_kestrel n53, ch16_aud n159,
+  ch17_aria n31, ch17_bakery n54, ch8_aria n67.
+- Draft N+1, from the scan: school_field_evening (the depth-chart sheet,
+  Eileen's folding chair, Ben's phone, the ball — ch19 / ch22 props on the
+  field in all five scenes); miller_office (the August bills, the phone
+  face-down); caldwell_porch_night (the blanket, the slow car in the
+  street in every porch scene); pit_stop_interior's coffee cups. "Lena
+  brought the hot chocolate to the corner table" (n42): it stays at the
+  hand-off.
+REBUILD daily_grind_interior.
+
 **2026-12-06 · pass 581: four more single-scene props leave the scenes that do not have them.**
 - The pass 580 scan (plain insert frames cued by one scene, in sets many
   scenes share), read against each scene:

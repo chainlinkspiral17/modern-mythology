@@ -641,6 +641,14 @@
       "bed": "assets/audio/bgm/vol5_cafe_ambient.wav",
       "gain": 0.85
     },
+    "daily_grind_interior_table": {
+      "bed": "assets/audio/bgm/vol5_cafe_ambient.wav",
+      "gain": 0.85
+    },
+    "daily_grind_interior_wren": {
+      "bed": "assets/audio/bgm/vol5_cafe_ambient.wav",
+      "gain": 0.85
+    },
     "el_rancho_taqueria": {
       "bed": "assets/audio/bgm/vol6_el_rancho_interior.wav",
       "gain": 0.82

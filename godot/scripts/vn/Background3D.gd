@@ -4331,6 +4331,38 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"daily_grind_interior_table": {
+		# (pass 582) Friday afternoon: Kai's laptop and phone on the corner table, the two coffees, Finn's duffel on the floor
+		"scene": "res://scenes/locales/daily_grind_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/daily_grind_interior.glb",
+		# DRAFT 3 (2026-10-10): the corner storefront on Main, 12 x 10 m
+		# (godot x in [-6,6], z in [0,-10], pressed tin at 3.6), glass on
+		# the S (Main) and W (cross street) walls. The bar runs along the
+		# back facing the front window: pastry case, register, the two-group
+		# machine with the milk pitchers, the hand-off; the back bar, shelves
+		# and chalkboard behind. Camera from by the window bar, past the
+		# round tables to the bar; the corner table is behind-left of it.
+		"camera_origin": Vector3(-3.40, 1.65, -1.30),
+		"camera_rotation": Vector3(-0.032, -0.688, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"daily_grind_interior_wren": {
+		# (pass 582) Friday at six-eleven: Wren's hot chocolate, her paperback and her notebook; the corner table otherwise bare
+		"scene": "res://scenes/locales/daily_grind_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/daily_grind_interior.glb",
+		# DRAFT 3 (2026-10-10): the corner storefront on Main, 12 x 10 m
+		# (godot x in [-6,6], z in [0,-10], pressed tin at 3.6), glass on
+		# the S (Main) and W (cross street) walls. The bar runs along the
+		# back facing the front window: pastry case, register, the two-group
+		# machine with the milk pitchers, the hand-off; the back bar, shelves
+		# and chalkboard behind. Camera from by the window bar, past the
+		# round tables to the bar; the corner table is behind-left of it.
+		"camera_origin": Vector3(-3.40, 1.65, -1.30),
+		"camera_rotation": Vector3(-0.032, -0.688, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	"chillwave_interior": {
 		"scene": "res://scenes/locales/chillwave_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/chillwave_interior.glb",
