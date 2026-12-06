@@ -912,3 +912,9 @@ metadata/fov = 36.0
 position = Vector3(-0.800, 1.550, 1.900)
 rotation = Vector3(-0.3863, 2.4330, 0.0)
 metadata/fov = 36.0
+
+; (pass 573) the brass bell on its spring just inside the front door — "The bell over the front door rang once." (vol5 ch0_booth6 n19)
+[node name="shot_insert_bell" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(8.100, 1.650, -0.200)
+rotation = Vector3(0.2075, -2.4953, 0.0)
+metadata/fov = 32.0

@@ -3835,19 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
-**2026-12-06 · pass 573 (read only): batch b119.**
-- Batch b119 (the third pass over sets 529-540): twelve read, none changed.
+**2026-12-06 · pass 573: the diner's door bell, out of the wall.**
+- Batch b119 (the third pass over sets 529-540): twelve read, one fixed.
+  vol5 ch0_booth6 n19 "The bell over the front door rang once." held the
+  counter stools. The diner's door bell (8 cm: bracket, spring, body,
+  clapper) stood at y -1.0 — INSIDE the 5 cm vestibule partition that was
+  later built along the door-side mullion: buried in a wall, no lens could
+  see it (the first `insert bell` frames rendered only the partition). It
+  hangs 14 cm north of the partition's face now, from a bracket off it,
+  every part touching (support_audit clean) → `insert bell` (new,
+  unsuffixed, from inside the vestibule). (A model chapter: the move is
+  the bell alone.)
 - Draft N+1, two knots found:
-  - vol5 ch0_booth6 n19 "The bell over the front door rang once." holds the
-    counter stools. The diner's door bell (DoorBell_*, 8 cm, on the
-    vestibule partition by the east door) has no frame; an `insert bell`
-    marker placed in the vestibule (two lens positions, both clear by the
-    aim and obstruction gates) was NOT taken by the director — the render
-    stayed on an unrelated booth view, both times. Find why (an area guard
-    on the vestibule? the `[beat:still]` before it?) before cueing it.
+  - (fixed below) vol5 ch0_booth6 n19 "The bell over the front door rang
+    once." held the counter stools.
   - vol5 ch3_empress n99 "He set a single bill on the table — a hundred —
     and a folded piece of paper next to it" — D'Ambrosio's (the diner set)
     has no hundred and no folded note on Nicola's table.
+REBUILD diner.
 
 **2026-12-06 · pass 572: the cabin's south window.**
 - Pass 571's knot: the cabin's `insert window` is the north kitchen window
