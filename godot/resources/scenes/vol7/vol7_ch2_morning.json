@@ -133,7 +133,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/025.mp3"
     },
     {
-      "text": "The bell over the door rang at six-eleven.",
+      "text": "[shot:insert door]The bell over the door rang at six-eleven.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/026.mp3"
     },

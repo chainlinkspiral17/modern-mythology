@@ -95,7 +95,7 @@
     },
     {
       "t": "narrate",
-      "text": "His father is at the kitchen table.",
+      "text": "[shot:insert table]His father is at the kitchen table.",
       "voice": "assets/audio/voice/vol6_ch20_prints/014.mp3"
     },
     {

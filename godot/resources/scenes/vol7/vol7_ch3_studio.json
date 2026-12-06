@@ -379,7 +379,7 @@
       "t": "hide"
     },
     {
-      "text": "[mood:night][shot:establish~]She woke once at two-something to the rain, hard now on the roof, and lay there for a minute thinking about Tem at the door — tomorrow — and slept again until five.",
+      "text": "[view:lena_apartment_bedroom_night][mood:night][shot:establish~]She woke once at two-something to the rain, hard now on the roof, and lay there for a minute thinking about Tem at the door — tomorrow — and slept again until five.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/067.mp3"
     },

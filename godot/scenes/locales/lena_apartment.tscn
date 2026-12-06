@@ -525,6 +525,21 @@ light_energy = 1.10
 shadow_enabled = false
 omni_range = 3.60
 
+; (pass 579) the bedroom at night (ch3_studio n67): the window's own dim light and a breath of fill —
+; no lamp is on ("She was in bed by eight. She slept.")
+[node name="Night_Window__lena_apartment_bedroom_night" type="OmniLight3D" parent="."]
+position = Vector3(-1.320, 1.550, -6.050)
+light_color = Color(0.460, 0.540, 0.760, 1)
+light_energy = 0.55
+shadow_enabled = false
+omni_range = 3.60
+
+[node name="Night_Fill__lena_apartment_bedroom_night" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, -6)
+light_color = Color(0.40, 0.46, 0.64, 1)
+light_energy = 0.12
+shadow_enabled = false
+
 ; (pass 578) the bedroom window's rain-light ("The bedroom at six was gray with the rain-light")
 [node name="Bedroom_Window_Practical__la_day" type="OmniLight3D" parent="."]
 position = Vector3(-1.320, 1.550, -6.150)
@@ -919,8 +934,20 @@ position = Vector3(-3.100, 1.500, -4.050)
 rotation = Vector3(-0.2563, -0.6303, 0.0)
 metadata/fov = 62.0
 
+; (view_twin) lena_apartment_bedroom's frame in lena_apartment_bedroom_night
+[node name="shot_establish_b__lena_apartment_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
 ; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
 [node name="shot_establish_c__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom's frame in lena_apartment_bedroom_night
+[node name="shot_establish_c__lena_apartment_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.100, 1.550, -6.200)
 rotation = Vector3(-0.3098, 2.4469, 0.0)
 metadata/fov = 62.0

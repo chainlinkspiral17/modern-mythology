@@ -3835,6 +3835,44 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 579: the bedroom at two in the morning; three cues; the rain scan read.**
+- THE NIGHT BEDROOM (`lena_apartment_bedroom_night`, a twin of the bedroom
+  view): vol7 ch3_studio's last line — "[mood:night] She woke once at
+  two-something to the rain, hard now on the roof, and lay there for a
+  minute" — played on the front room's day rig under a night mood. The
+  room dark: a night `env`, the window's own dim light
+  (`Night_Window`), a breath of fill, no lamp ("She was in bed by eight").
+  She is IN the bed: the duvet over both sides and her length under it on
+  the east (`Bed_Duvet_East*__lena_apartment_bedroom_night`; the west half
+  is `lb_bed`, all three bedroom views). The roster's NIGHT window
+  pictures apply to it and the day ones skip it (view_twin copies a day
+  view's skips — a night twin of a day view needs them swapped by hand).
+- Cues from batch b124 (the third pass over sets 589-600): vol6
+  ch20_prints n14 → `insert table` ("His father is at the kitchen table"
+  held the kettle on its burner); vol7 ch2_morning n26 → `insert door`
+  ("The bell over the door rang at six-eleven" — pass 532 built the frame
+  for this line and the cue was never on it); ch11_kestrel n57 → `insert
+  bowl` ("He picked the bowl up off the plank").
+- THE RAIN SCAN, READ (`weather_light_scan.py --min 2`, by render):
+  sam_bedroom in ch4's storm (blue walls, the lamp on, the street grey in
+  the window), meadowlark_circle_storm (a flat violet overcast), the Salty
+  Tome on Monday (amber lamps over dark shelves) — each already reads as
+  its weather; left. The Missing Link's exterior is a wet night under its
+  own sodium key; left. Nothing else on the list names rain more than
+  twice.
+- Read and left (b124): ch11_eileen n57, ch14_live_oak n118, ch15_kwik_stop
+  n321, ch16_dawn n125, ch2_pit_stop_kitchen n30, ch17_aria n32,
+  ch17_bakery n39, ch8_aria n10.
+- Draft N+1: MAYA'S FLOOR IS ONE STATE FOR TEN SCENES — the rug pulled
+  back and the third board lifted in every chapter that plays in her room
+  (ch2 before she looks, ch4 the night she does, the day view after).
+  ch4_maya_floor n14-16 want the kitchen knife "on the floor beside her"
+  and the board seated until she lifts it; a view twin for the night of
+  the floor, and the board back under the rug in the others. The night
+  bedroom's rain: "hard now on the roof" is a sound, and the window could
+  carry streaks (a picture; the user generates).
+REBUILD lena_apartment.
+
 **2026-12-06 · pass 578: Lena's bedroom — its window, its own views, the bed as a state.**
 - Three chapters open in Lena's bed and played on the front room, over a
   bed made up with its duvet folded to the foot: vol7 ch8_monday n6-11

@@ -400,13 +400,20 @@ def build_bedroom():
         make_cyl("Bed_Blanket_Roll" + M, (bx, by + 0.23, top_ + 0.06), 0.035, 1.42, rose, axis='X', segments=8)
         for sgn in (-1, 1):
             make_soft_box(f"Bed_Blanket_Drop_{sgn:+d}" + M, (bx + sgn * 0.725, by - 0.34, top_ - 0.084), (0.03, 1.08, 0.19), rose, round=0.4)
+        #   lena_apartment_bedroom_night  ch3_studio n67, two-something: she
+        #             is IN it — the duvet over both sides, her length under
+        #             it on the east (lb_bed: the west half, all three views)
         Z = "__lb_slept"
-        make_soft_box("Bed_Duvet_West" + Z, (bx - 0.26, by - 0.20, top_ + 0.025), (0.92, 1.38, 0.05), rose, round=0.35, puff=0.4)
+        make_soft_box("Bed_Duvet_West__lb_bed", (bx - 0.26, by - 0.20, top_ + 0.025), (0.92, 1.38, 0.05), rose, round=0.35, puff=0.4)
+        N_ = "__lena_apartment_bedroom_night"
+        make_soft_box("Bed_Duvet_East" + N_, (bx + 0.46, by - 0.20, top_ + 0.025), (0.52, 1.38, 0.05), rose, round=0.35, puff=0.3)
+        make_soft_box("Bed_Duvet_East_Length" + N_, (bx + 0.44, by - 0.22, top_ + 0.105), (0.40, 1.26, 0.14), rose, round=0.55, puff=0.2)
+        make_soft_box("Bed_Duvet_Drop_E" + N_, (bx + 0.725, by - 0.20, top_ - 0.084), (0.03, 1.38, 0.19), rose, round=0.4)
         # her side thrown back toward the foot: the doubled band, lining up, and its rolled lip
         make_soft_box("Bed_Duvet_East_Foot" + Z, (bx + 0.46, by - 0.495, top_ + 0.025), (0.52, 0.79, 0.05), rose, round=0.35, puff=0.3)
         make_soft_box("Bed_Duvet_East_Fold" + Z, (bx + 0.46, by - 0.24, top_ + 0.085), (0.52, 0.30, 0.07), rose_lt, round=0.5, puff=0.2)
         make_cyl("Bed_Duvet_East_Fold_Lip" + Z, (bx + 0.46, by - 0.09, top_ + 0.085), 0.040, 0.50, rose, axis='X', segments=8)
-        make_soft_box("Bed_Duvet_Drop_W" + Z, (bx - 0.725, by - 0.20, top_ - 0.084), (0.03, 1.38, 0.19), rose, round=0.4)
+        make_soft_box("Bed_Duvet_Drop_W__lb_bed", (bx - 0.725, by - 0.20, top_ - 0.084), (0.03, 1.38, 0.19), rose, round=0.4)
         make_soft_box("Bed_Duvet_Drop_E" + Z, (bx + 0.725, by - 0.495, top_ - 0.084), (0.03, 0.79, 0.19), rose, round=0.4)
         W = "__lena_apartment_bedroom_tem"
         wool, wool_dk = (0.56, 0.40, 0.30, 1.0), (0.48, 0.33, 0.25, 1.0)
