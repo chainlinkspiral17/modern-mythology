@@ -108,7 +108,7 @@
       "voice": "assets/audio/voice/vol7_ch3_apartment/018.mp3"
     },
     {
-      "text": "They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050.",
+      "text": "[shot:insert mural]They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/019.mp3"
     },
@@ -119,7 +119,7 @@
     },
     {
       "char": "tem",
-      "text": "I'm sorry I crashed here.",
+      "text": "[shot:closeup tem]I'm sorry I crashed here.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch3_apartment/021.mp3"

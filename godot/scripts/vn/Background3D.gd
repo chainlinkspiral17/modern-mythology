@@ -3882,7 +3882,7 @@ const CAMERA_PRESETS := {
 		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
 		# hanging shop sign, front window. (pass 479) The shop runs 12 m
 		# deep now (godot z 6..-6): the camera just inside the door, the
-		# length of the shop ahead — the arrivals table, the gondola, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
 		# counter on the right, the doorway to the back at the far end.
 		"camera_origin": Vector3(-1.4, 1.65, 5.0),
 		"camera_rotation": Vector3(-0.05, -0.359, 0.0),

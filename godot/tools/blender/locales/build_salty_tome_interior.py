@@ -13,7 +13,7 @@ import os, sys, math
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, make_tube, make_lathe, make_rot_box, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_tube, make_lathe, make_rot_box, make_chamfer_box, export_glb
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings
 from _props.store_fixtures import make_counter, make_register
 from _props.decor import make_wall_clock, make_floor_plant, make_faded_poster, make_calendar
@@ -1112,8 +1112,10 @@ def build_front_half_2026_11():
     keeps between its door and its counter: the walls shelved to the
     ceiling line both sides, a DISPLAY in each front window ("Petra was at
     the bookstore window, putting a book on the display" — books stood on
-    little stands, a stack, the light on them), the new-arrivals table in
-    the entry where everyone stops, a spinner of paperbacks and a bargain
+    little stands, a stack, the light on them), the new-arrivals shelf in
+    the entry where everyone stops (pass 576: it was a table; the text has
+    a shelf, and a small table by the window display, and a children's
+    section with a carpet), a spinner of paperbacks and a bargain
     cart, an umbrella stand and a mat at the door for the coast's weather,
     three more pendants down the length. Lanes kept ~1 m+ between fixtures.
     NEXT: section boards with their names (the store's own categories, if
@@ -1150,22 +1152,68 @@ def build_front_half_2026_11():
     make_box("WindowCat_Pillow", (-1.84, fy + 0.58, 0.535), (0.42, 0.40, 0.05), (0.66, 0.58, 0.46, 1.0))
     make_box("WindowCat_Pillow_Welt", (-1.84, fy + 0.58, 0.535), (0.44, 0.42, 0.012), (0.54, 0.46, 0.36, 1.0))
     make_cat("WindowCat_Loaf", -1.84, fy + 0.58, 0.56, heading='+Y', pose='loaf', scale=1.05)
-    # the new-arrivals table in the entry
-    tx, ty = 0.0, fy + 2.9
-    make_box("Arrivals_Table_Top", (tx, ty, 0.76), (1.40, 0.90, 0.05), COL_WOOD)
-    make_box("Arrivals_Table_Apron", (tx, ty, 0.69), (1.30, 0.80, 0.09), COL_WOOD_DK)
-    for li, (lx, ly) in enumerate(((-0.64, -0.39), (0.64, -0.39), (-0.64, 0.39), (0.64, 0.39))):
-        make_box(f"Arrivals_Table_Leg_{li}", (tx + lx, ty + ly, 0.3225), (0.06, 0.06, 0.645), COL_WOOD_DK)
-    k = 0
-    for gx in (-0.45, -0.15, 0.15, 0.45):
-        for gy in (-0.22, 0.22):
-            z = 0.785
-            for j in range(rnd.choice((1, 2, 3))):
-                hgt = rnd.choice((0.025, 0.03, 0.04))
-                make_box(f"Arrivals_Book_{k}_{j}", (tx + gx + rnd.uniform(-0.02, 0.02), ty + gy + rnd.uniform(-0.02, 0.02), z + hgt / 2.0),
-                         (0.17, 0.24, hgt), BOOK_SPINES[(k * 5 + j) % len(BOOK_SPINES)])
-                z += hgt
-            k += 1
+    # (pass 576) THE NEW-ARRIVALS SHELF, by the text. Pass 479 put a
+    # "new-arrivals table" in the entry; ch8_monday has "Edgar bought a book
+    # from the new-arrivals shelf" (n61) and Roy "walked the new-arrivals
+    # shelf, picking up two books and putting them down" (n99). A low
+    # freestanding case in the entry, its face to the door, low enough that
+    # the shop reads over it from the door (1.15 m).
+    make_bookshelf("New_Arrivals_Shelf", (0.0, fy + 2.9, 0.0), run_len=1.80, height=1.15, depth=0.34, shelves=3, axis='X', front_sign=-1)
+    # a few stood face-out on its top, the week's best
+    for fi, fx in enumerate((-0.66, -0.26, 0.14)):
+        make_rot_box(f"New_Arrivals_Shelf_Faceout_{fi}", (fx, fy + 2.93, 1.18 + 0.118), (0.16, 0.022, 0.235),
+                     BOOK_SPINES[(fi * 4 + 2) % len(BOOK_SPINES)], pitch=-0.16)
+        make_box(f"New_Arrivals_Shelf_Faceout_{fi}_Stand", (fx, fy + 2.99, 1.18 + 0.045), (0.09, 0.07, 0.09), COL_BLACK)
+    # "He picked up the picture book the girl had not been allowed to take
+    # and looked at the cover and put it down" (n100): the third of the
+    # three, left on the shelf's end on the way out (Monday's shop only).
+    make_rot_box("Picture_Book_Third__salty_tome_interior", (0.62, fy + 2.88, 1.18 + 0.009), (0.26, 0.21, 0.014), (0.86, 0.66, 0.22, 1.0), yaw=0.22)
+    make_rot_box("Picture_Book_Third_Art__salty_tome_interior", (0.62, fy + 2.88, 1.18 + 0.017), (0.20, 0.15, 0.002), (0.24, 0.46, 0.62, 1.0), yaw=0.22)
+    # THE SMALL TABLE BY THE WINDOW DISPLAY: "He set the wax canvas coat on
+    # the small table by the window display" (ch8_monday n99); "She set the
+    # tote bag on the table by the window display" (ch8_aria n66). Just
+    # inside the east display, on the way from the door to the counter;
+    # its top kept mostly clear, because people set things down on it.
+    wtx, wty = 1.75, fy + 1.32
+    make_box("Window_Table_Top", (wtx, wty, 0.71), (0.72, 0.48, 0.035), COL_WOOD)
+    make_box("Window_Table_Apron", (wtx, wty, 0.655), (0.62, 0.38, 0.075), COL_WOOD_DK)
+    for li, (lx, ly) in enumerate(((-0.31, -0.19), (0.31, -0.19), (-0.31, 0.19), (0.31, 0.19))):
+        make_box(f"Window_Table_Leg_{li}", (wtx + lx, wty + ly, 0.309), (0.045, 0.045, 0.618), COL_WOOD_DK)
+    for j, hgt in enumerate((0.03, 0.025)):
+        make_rot_box(f"Window_Table_Book_{j}", (wtx + 0.22, wty + 0.08, 0.7275 + sum((0.03, 0.025)[:j]) + hgt / 2.0), (0.16, 0.23, hgt),
+                     BOOK_SPINES[(j * 3 + 1) % len(BOOK_SPINES)], yaw=0.10 * (j + 1))
+    # THE CHILDREN'S SECTION: "She walked the woman to the children's
+    # section and they looked together. The girl pulled three books off the
+    # shelf and sat down on the carpet with all three open in front of her"
+    # (ch8_monday n65-66); "take your time, the carpet's clean". A low case
+    # of picture books a four-year-old can reach, across a carpet from the
+    # east wall's shelves, a floor cushion on it.
+    ccx, ccy = 2.72, fy + 2.95
+    make_box("Childrens_Carpet", (ccx, ccy, 0.008), (1.50, 1.70, 0.016), (0.24, 0.42, 0.44, 1.0))
+    make_box("Childrens_Carpet_Border", (ccx, ccy, 0.0165), (1.30, 1.50, 0.003), (0.72, 0.60, 0.34, 1.0))
+    make_box("Childrens_Carpet_Field", (ccx, ccy, 0.0185), (1.18, 1.38, 0.003), (0.26, 0.46, 0.48, 1.0))
+    lcx, lcy = 2.93, fy + 1.98          # the low case, its face north to the carpet
+    make_box("Childrens_Case_Back", (lcx, lcy - 0.14, 0.40), (1.30, 0.02, 0.80), COL_WOOD)
+    for sgn in (-1, +1):
+        make_box(f"Childrens_Case_Side_{sgn:+d}", (lcx + sgn * 0.64, lcy, 0.40), (0.03, 0.30, 0.80), COL_WOOD)
+    make_box("Childrens_Case_Top", (lcx, lcy, 0.815), (1.34, 0.32, 0.03), COL_WOOD)
+    picture = [(0.86, 0.30, 0.22, 1.0), (0.94, 0.76, 0.24, 1.0), (0.26, 0.56, 0.70, 1.0), (0.36, 0.62, 0.36, 1.0),
+               (0.90, 0.52, 0.20, 1.0), (0.56, 0.34, 0.62, 1.0), (0.92, 0.88, 0.80, 1.0), (0.20, 0.36, 0.56, 1.0)]
+    for sh, sz in enumerate((0.06, 0.43)):
+        make_box(f"Childrens_Case_Shelf_{sh}", (lcx, lcy, sz), (1.25, 0.29, 0.025), COL_WOOD)
+        x = lcx - 0.60
+        bi = 0
+        while x < lcx + 0.585:
+            w = (0.012, 0.016, 0.010, 0.020, 0.014)[(sh * 2 + bi) % 5]     # picture books: thin, tall, bright
+            bh = (0.30, 0.26, 0.33, 0.28, 0.31)[(sh + bi * 3) % 5]
+            make_box(f"Childrens_Case_Book_{sh}_{bi}", (x + w / 2.0, lcy + 0.02, sz + 0.0125 + bh / 2.0), (w, 0.23, bh), picture[(sh * 3 + bi * 5) % len(picture)])
+            x += w + 0.004
+            bi += 1
+    for fi, fx in enumerate((-0.40, 0.02, 0.42)):                           # three stood face-out on the top
+        make_rot_box(f"Childrens_Case_Faceout_{fi}", (lcx + fx, lcy - 0.04, 0.83 + 0.135), (0.24, 0.016, 0.27), picture[(fi * 3 + 1) % len(picture)], pitch=-0.20)
+        make_box(f"Childrens_Case_Faceout_{fi}_Art", (lcx + fx, lcy - 0.028, 0.83 + 0.150), (0.17, 0.003, 0.15), picture[(fi * 3 + 4) % len(picture)])
+    make_chamfer_box("Childrens_Cushion", (ccx - 0.28, ccy + 0.34, 0.02 + 0.055), (0.46, 0.46, 0.11), (0.84, 0.58, 0.26, 1.0), chamfer=0.04)
+    make_chamfer_box("Childrens_Stool", (ccx + 0.42, ccy - 0.30, 0.02 + 0.13), (0.30, 0.30, 0.26), COL_WOOD, chamfer=0.02)
     # a spinner of paperbacks and a bargain cart either side of the lane
     sx, sy = 2.35, fy + 4.6
     make_cyl("Spinner_Base", (sx, sy, 0.03), 0.28, 0.06, COL_BLACK, segments=12)
@@ -1250,6 +1298,18 @@ def build_shop_door_2026_11():
     for s, nm in ((-1, "W"), (1, "E")):
         make_box(f"ShopDoor_Casing_{nm}", (s * 1.04, cy, 1.145), (0.08, 0.014, 2.29), wood)
     make_box("ShopDoor_Casing_Head", (0.0, cy, 2.245), (2.16, 0.014, 0.09), wood)
+    # (pass 576) THE DOOR SIGN: "She opened the front at nine. She turned the
+    # CLOSED sign" (ch8_monday n59). A card on a cord inside the door's
+    # light, hung from a hook on the top rail; the lettering is two Label3Ds
+    # in the .tscn — OPEN to the street, CLOSED on the face the shop sees.
+    # Monday's shop only: no other chapter says which way it hangs.
+    tg = "__salty_tome_interior"
+    sy_, sz_ = fy + 0.034, 1.50
+    make_box("ShopDoor_Sign_Hook" + tg, (0.0, fy + 0.0315, 2.03), (0.022, 0.018, 0.022), brass)
+    make_tube("ShopDoor_Sign_Cord" + tg, [(-0.12, sy_, sz_ + 0.075), (0.0, sy_, 2.03), (0.12, sy_, sz_ + 0.075)], 0.0025, (0.82, 0.78, 0.68, 1.0), segments=4)
+    make_box("ShopDoor_Sign_Card" + tg, (0.0, sy_, sz_), (0.30, 0.006, 0.16), (0.93, 0.90, 0.82, 1.0))
+    for k, (bx_, bz_, bw_, bh_) in enumerate(((0.0, 0.074, 0.29, 0.006), (0.0, -0.074, 0.29, 0.006), (-0.143, 0.0, 0.006, 0.15), (0.143, 0.0, 0.006, 0.15))):
+        make_box(f"ShopDoor_Sign_Card_Rule_{k}" + tg, (bx_, sy_, sz_ + bz_), (bw_, 0.008, bh_), (0.46, 0.16, 0.14, 1.0))
 
 
 def main():

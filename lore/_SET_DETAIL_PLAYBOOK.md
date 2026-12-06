@@ -84,6 +84,33 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-06 · before inventing a fixture to fill a floor, grep the text for the room's own (pass 576)
+
+**What happened.** Pass 479 doubled the Salty Tome's depth and filled the
+new entry with "the new-arrivals table in the entry where everyone stops" —
+a sensible bookshop fixture, and invented. The chapter that plays in that
+room (vol7 ch8_monday) names the entry's furniture itself: "the
+new-arrivals SHELF" (twice), "the small table by the window display"
+(twice, in two chapters), "the children's section" with a carpet, and "the
+CLOSED sign". None of the four was built; the invented table stood where
+the shelf belonged. The cabin, the same day: "a small shelf by the door"
+for the socks and "a small camp stove with a metal cone filter" were one
+line each and neither existed.
+
+**The rules.**
+- When a pass enlarges a room or fills an empty floor, the first things
+  built are the fixtures the text places there. Grep the room's chapters
+  for the furniture nouns (shelf, table, counter, section, rack, sign,
+  door, window, rug / carpet, hook, stove) BEFORE the first `make_`, and
+  build those under the text's own names. Only then fill what is left with
+  the trade's usual fixtures.
+- The text's noun is the fixture. A "shelf" people walk is not a table; a
+  "small table" people set a coat on is not a display. The wrong noun puts
+  every later cue on the wrong object.
+- Say in the roadmap which part of a placement is the text's and which is
+  the reading (the third picture book: that Roy picks it up is the text;
+  that it lay on the shelf's end is the reading).
+
 ### 2026-12-06 · read every line that names an object before dressing it (pass 575)
 
 **What happened.** Eileen's "loaf of something wrapped in foil" (ch17 n20)

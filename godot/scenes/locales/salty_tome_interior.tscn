@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://salty_tome_interior_locale"]
+[gd_scene load_steps=28 format=3 uid="uid://salty_tome_interior_locale"]
 
 [ext_resource type="PackedScene" path="res://assets/3d/locales/salty_tome_interior.glb" id="1_glb"]
 [ext_resource type="Script" path="res://scripts/DebugHUD.gd" id="3_hud"]
@@ -16,6 +16,7 @@
 [ext_resource type="Shader" path="res://assets/shaders/liminal_proximity.gdshader" id="15_lim"]
 [ext_resource type="Script" path="res://scripts/LiminalProximityController.gd" id="16_limc"]
 [ext_resource type="Script" path="res://scripts/HeroProp.gd" id="hp_hero_prop"]
+[ext_resource type="FontFile" path="res://resources/fonts/BebasNeue-Regular.ttf" id="576_print"]
 
 [sub_resource type="ShaderMaterial" id="Mat_Post"]
 shader = ExtResource("4_post")
@@ -990,3 +991,52 @@ metadata/fov = 45.0
 position = Vector3(-1.450, 1.150, 4.400)
 rotation = Vector3(-0.4290, 2.7760, 0.0)
 metadata/fov = 36.0
+
+; (pass 576) the new-arrivals shelf in the entry, its face to the door; the small table by the east window display beyond it (ch8_monday n61, n99)
+[node name="shot_insert_arrivals__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.300, 1.550, 4.300)
+rotation = Vector3(-0.3024, -1.1240, 0.0)
+metadata/fov = 50.0
+
+; (pass 576) the third picture book, left on the new-arrivals shelf's end (ch8_monday n100)
+[node name="shot_insert_picture_book__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.250, 1.620, 4.150)
+rotation = Vector3(-0.3210, 0.5880, 0.0)
+metadata/fov = 38.0
+
+; (pass 576) the children's section: the low case of picture books and the carpet (ch8_monday n65-68)
+[node name="shot_insert_carpet__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.500, 1.400)
+rotation = Vector3(-0.4558, -2.3695, 0.0)
+metadata/fov = 46.0
+
+; (pass 576) the door sign's lettering (ch8_monday n59 "She turned the CLOSED sign"):
+; the shop is open, so the street reads OPEN and the shop's side reads CLOSED
+[node name="ShopDoor_Sign_Closed__salty_tome_interior" type="Label3D" parent="."]
+position = Vector3(0.0, 1.50, 5.9624)
+rotation = Vector3(0, 3.14159, 0)
+pixel_size = 0.0005
+shaded = false
+alpha_cut = 1
+modulate = Color(0.46, 0.16, 0.14, 1)
+outline_size = 0
+text = "CLOSED"
+font = ExtResource("576_print")
+font_size = 150
+
+[node name="ShopDoor_Sign_Open__salty_tome_interior" type="Label3D" parent="."]
+position = Vector3(0.0, 1.50, 5.9696)
+pixel_size = 0.0005
+shaded = false
+alpha_cut = 1
+modulate = Color(0.46, 0.16, 0.14, 1)
+outline_size = 0
+text = "OPEN"
+font = ExtResource("576_print")
+font_size = 150
+
+; (pass 576) the door sign from inside, the street through the glass (ch8_monday n59)
+[node name="shot_insert_sign__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.520, 4.350)
+rotation = Vector3(-0.0120, 2.8100, 0.0)
+metadata/fov = 34.0

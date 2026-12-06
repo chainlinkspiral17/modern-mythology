@@ -309,12 +309,12 @@
     },
     {
       "t": "narrate",
-      "text": "Tem made coffee on a small camp stove with a metal cone filter that had been the cabin's coffee setup since 2031, when the previous coffee setup had broken and Tem's grandfather had bought the cone at an estate sale in the cheese-factory-town.",
+      "text": "[shot:insert camp_stove]Tem made coffee on a small camp stove with a metal cone filter that had been the cabin's coffee setup since 2031, when the previous coffee setup had broken and Tem's grandfather had bought the cone at an estate sale in the cheese-factory-town.",
       "voice": "assets/audio/voice/vol7_ch1_morning/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "The coffee was good. The coffee was always good at the cabin in a way it was never quite as good in town. Lena had thought, at various points, about the reasons.",
+      "text": "[shot:insert coffee]The coffee was good. The coffee was always good at the cabin in a way it was never quite as good in town. Lena had thought, at various points, about the reasons.",
       "voice": "assets/audio/voice/vol7_ch1_morning/055.mp3"
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "t": "narrate",
-      "text": "Tem was in the wool sweater she had been in last night, jeans, and the wool socks the cabin kept on a small shelf by the door for anyone who arrived without their own.",
+      "text": "[shot:insert socks]Tem was in the wool sweater she had been in last night, jeans, and the wool socks the cabin kept on a small shelf by the door for anyone who arrived without their own.",
       "voice": "assets/audio/voice/vol7_ch1_morning/099.mp3"
     },
     {
       "t": "narrate",
-      "text": "The blue of her dreadlocks had faded since Saturday in the way the blue did, toward the soft blue that was almost gray.",
+      "text": "[shot:closeup tem]The blue of her dreadlocks had faded since Saturday in the way the blue did, toward the soft blue that was almost gray.",
       "voice": "assets/audio/voice/vol7_ch1_morning/100.mp3"
     },
     {
@@ -630,7 +630,7 @@
     },
     {
       "t": "narrate",
-      "text": "She moved through the cabin the way a person moves through a room that is hers in a way that has been hers since her childhood.",
+      "text": "[shot:establish]She moved through the cabin the way a person moves through a room that is hers in a way that has been hers since her childhood.",
       "voice": "assets/audio/voice/vol7_ch1_morning/102.mp3"
     },
     {

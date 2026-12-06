@@ -1611,3 +1611,15 @@ metadata/fov = 50.0
 position = Vector3(-0.600, 1.450, -2.200)
 rotation = Vector3(0.0000, 2.5536, 0.0)
 metadata/fov = 50.0
+
+; (pass 576) the sock shelf by the door, over the pegs (ch1_morning n99)
+[node name="shot_insert_socks" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.300, 1.720, -2.000)
+rotation = Vector3(0.0420, 2.9030, 0.0)
+metadata/fov = 40.0
+
+; (pass 576) the cabin's coffee setup on the counter: the camp stove, the steel cone on its carafe (ch1_morning n54)
+[node name="shot_insert_camp_stove" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.550, 1.420, -5.850)
+rotation = Vector3(-0.2450, 1.2161, 0.0)
+metadata/fov = 34.0

@@ -3835,6 +3835,75 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 576: the bookshop's shelf, table, children's section and door sign; the cabin's sock shelf and camp stove.**
+- THE SALTY TOME'S FRONT HALF, by the text (salty_tome_interior). Pass 479
+  filled the entry with an invented "new-arrivals table". ch8_monday has
+  the room's own furniture, and none of it was built:
+  · "Edgar bought a book from the new-arrivals shelf" (n61), Roy "walked
+    the new-arrivals shelf, picking up two books and putting them down"
+    (n99) → `New_Arrivals_Shelf`: a low freestanding case in the entry
+    (1.80 x 0.34 x 1.15 m, its face to the door, three stood face-out on
+    top), where the table was; the shop reads over it from the door.
+  · "He set the wax canvas coat on the small table by the window display"
+    (n99); "She set the tote bag on the table by the window display"
+    (ch8_aria n66) → `Window_Table`, a small table just inside the east
+    display, its top kept mostly clear.
+  · "She walked the woman to the children's section ... The girl pulled
+    three books off the shelf and sat down on the carpet"; "take your time,
+    the carpet's clean" (n65-67) → `Childrens_Case` (a low case of thin
+    bright picture books, three face-out on top), `Childrens_Carpet`, a
+    floor cushion and a stool, on the east side.
+  · "He picked up the picture book the girl had not been allowed to take"
+    (n100) → `Picture_Book_Third__salty_tome_interior`, on the shelf's end
+    (Monday's shop only; WHERE it lay is not in the text — the shelf he was
+    walking is the reading).
+  · "She opened the front at nine. She turned the CLOSED sign" (n59) →
+    `ShopDoor_Sign_*__salty_tome_interior`: a card on a cord in the door's
+    light, lettered by two Label3Ds — OPEN to the street, CLOSED on the
+    face the shop sees. Monday's view only: no other chapter says which
+    way it hangs.
+  Markers (all `__salty_tome_interior`): `insert arrivals`, `insert
+  picture_book`, `insert carpet`, `insert sign`. Cues, ch8_monday: n59
+  sign · n61 arrivals · n63 bell · n65 carpet · n69 counter · n71 establish
+  · n99 arrivals (was establish, which looks away from both the table and
+  the shelf's face) · n100 picture_book · n101 closeup roy.
+- THE CABIN'S SOCK SHELF (cabin_interior): "the wool socks the cabin kept
+  on a small shelf by the door for anyone who arrived without their own"
+  (vol7 ch1_morning n99) — a cedar board over the door-side pegs, three
+  folded pairs; one joined mesh. `insert socks` (new) on n99; n100 (the
+  faded blue of her dreadlocks) → `closeup tem`; n102 → `establish`.
+- THE CABIN'S COFFEE SETUP: "Tem made coffee on a small camp stove with a
+  metal cone filter that had been the cabin's coffee setup since 2031 ...
+  Tem's grandfather had bought the cone at an estate sale" (n54). The cone
+  was a beige cylinder and there was no camp stove. `Counter_Cone` is a
+  steel cone (a lathe) on the carafe; `Counter_Camp_Stove` a single-burner
+  stove beside it on the counter (one joined mesh). `insert camp_stove`
+  (new) on n54; n55 → `insert coffee`.
+- Cues from batch b122 (the third pass over sets 565-576): vol6
+  ch22_inventory n264 → `insert radio` (the frame held the window; its
+  twin line in ch18_stockroom n223 was already cued); vol7 ch3_apartment
+  n19 → `insert mural`, n21 → `closeup tem`. Tried and reverted:
+  ch22_inventory n265 `insert doorway` ("She meets him at the porch") — the
+  marker is the hall doorway seen steeply from above, not the porch.
+- Read and left: ch0_booth6 n7 (the river line holds the clock; no window
+  frame toward the lot exists), ch3_jesse_bedroom n29, ch4_maya_floor n5,
+  ch7_henderson_kitchen n49, ch17_aria n66, ch17_table n96,
+  ch15_kwik_stop n360. ch1_magician n31 is the cathedral (its GLB is not in
+  this container; unread).
+- Draft N+1: Roy's wax canvas coat ON the window table for n99-n1xx ("He
+  picked the wax canvas off the table") and Petra's tote on it in ch8_aria
+  — a per-line state; the children's section while the girl is there
+  (three books open on the carpet, n66-70) and "two of the three" gone
+  after n71; a section board over the children's case and a card on the
+  new-arrivals shelf (hero art: the user generates); the door sign's state
+  in the vigil views; the grandmother's porch door as a frame for
+  ch22_inventory n265 / ch18_stockroom n224 ("She comes out to the
+  porch"); a frame toward the lot and the river from the diner's counter
+  (ch0_booth6 n7).
+- Perf: cabin_interior 10,048 draw calls (cap 10,103; the sock shelf and
+  the camp stove are one mesh each) — 55 under; salty_tome_interior 266.
+REBUILD salty_tome_interior, cabin_interior.
+
 **2026-12-06 · pass 575: the loaf stays in its foil; the cabin lamp is not lit by day.**
 - CORRECTION to pass 574, by the text: Eileen's "loaf of something wrapped
   in foil" (ch17 n20) is not opened at the table. n336, after Eileen leaves

@@ -282,7 +282,7 @@
       "t": "narrate"
     },
     {
-      "text": "She opened the front at nine. She turned the CLOSED sign.",
+      "text": "[shot:insert sign]She opened the front at nine. She turned the CLOSED sign.",
       "t": "narrate"
     },
     {
@@ -290,7 +290,7 @@
       "t": "narrate"
     },
     {
-      "text": "Edgar bought a book from the new-arrivals shelf without asking what it was. He paid in tokens. He left.",
+      "text": "[shot:insert arrivals]Edgar bought a book from the new-arrivals shelf without asking what it was. He paid in tokens. He left.",
       "t": "narrate"
     },
     {
@@ -298,7 +298,7 @@
       "t": "narrate"
     },
     {
-      "text": "The bell rang at nine-thirty-two.",
+      "text": "[shot:insert bell]The bell rang at nine-thirty-two.",
       "t": "narrate"
     },
     {
@@ -306,7 +306,7 @@
       "t": "narrate"
     },
     {
-      "text": "Lena did not know the name. She walked the woman to the children's section and they looked together.",
+      "text": "[shot:insert carpet]Lena did not know the name. She walked the woman to the children's section and they looked together.",
       "t": "narrate"
     },
     {
@@ -322,7 +322,7 @@
       "t": "narrate"
     },
     {
-      "text": "The Marsden woman came in for her hold at eleven-forty. The hold was a 1984 hardcover of a novel Lena had never heard of with a torn dust jacket Petra had taped along the spine. Mrs. Marsden paid in cash.",
+      "text": "[shot:insert counter]The Marsden woman came in for her hold at eleven-forty. The hold was a 1984 hardcover of a novel Lena had never heard of with a torn dust jacket Petra had taped along the spine. Mrs. Marsden paid in cash.",
       "t": "narrate"
     },
     {
@@ -330,7 +330,7 @@
       "t": "narrate"
     },
     {
-      "text": "The mother and the children left at eleven-fifty with two of the three picture books. The girl had not wanted to leave the third behind. The mother told the girl they would come back on Saturday for the third.",
+      "text": "[shot:establish]The mother and the children left at eleven-fifty with two of the three picture books. The girl had not wanted to leave the third behind. The mother told the girl they would come back on Saturday for the third.",
       "t": "narrate"
     },
     {
@@ -474,16 +474,16 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Roy did not, for a count, leave. He set the wax canvas coat on the small table by the window display and walked the new-arrivals shelf, picking up two books and putting them down.",
+      "text": "[shot:insert arrivals]Roy did not, for a count, leave. He set the wax canvas coat on the small table by the window display and walked the new-arrivals shelf, picking up two books and putting them down.",
       "t": "narrate"
     },
     {
-      "text": "He picked up the picture book the girl had not been allowed to take and looked at the cover and put it down. He came back to the counter.",
+      "text": "[shot:insert picture_book]He picked up the picture book the girl had not been allowed to take and looked at the cover and put it down. He came back to the counter.",
       "t": "narrate"
     },
     {
       "char": "roy",
-      "text": "How's Soren?",
+      "text": "[shot:closeup roy]How's Soren?",
       "expr": "happy",
       "t": "say"
     },
