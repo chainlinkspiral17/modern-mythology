@@ -357,7 +357,7 @@
     },
     {
       "t": "narrate",
-      "text": "Then she opened the laptop again. The cursor blinked.",
+      "text": "[shot:insert screen]Then she opened the laptop again. The cursor blinked.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/054.mp3"
     },
     {

@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 571: the laptop opened again; Dante looking at the card.**
+- Batch b118 (the third pass over sets 517-528): twelve read, two fixed —
+  vol5 ch2_priestess_b n65 "Then she opened the laptop again. The cursor
+  blinked." held her portrait → `insert screen`; vol5 ch4_emperor n83 "Dante
+  stood at the desk for a long moment, looking at the card." →
+  `insert card`.
+- Draft N+1: vol7 ch1_morning n243 "Lena, at the table, watched him through
+  the south-facing window" (Kai on the porch) — the cabin's `insert window`
+  is the NORTH kitchen window over the basin; a south-window frame from the
+  table, the porch and Kai past it, for the breakfast views.
+
 **2026-12-06 · pass 570: Elicia at the screen; the second glass's ring.**
 - Batch b117 (the third pass over sets 505-516): twelve read, two fixed —
   vol5 ch2_priestess_b n55 "Elicia stared at the screen for a long time"

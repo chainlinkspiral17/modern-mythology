@@ -437,7 +437,7 @@
   },
   {
    "t": "narrate",
-   "text": "Dante stood at the desk for a long moment, looking at the card.",
+   "text": "[shot:insert card]Dante stood at the desk for a long moment, looking at the card.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/083.mp3"
   },
   {
