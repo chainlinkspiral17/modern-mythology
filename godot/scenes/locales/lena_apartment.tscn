@@ -525,6 +525,14 @@ light_energy = 1.10
 shadow_enabled = false
 omni_range = 3.60
 
+; (pass 578) the bedroom window's rain-light ("The bedroom at six was gray with the rain-light")
+[node name="Bedroom_Window_Practical__la_day" type="OmniLight3D" parent="."]
+position = Vector3(-1.320, 1.550, -6.150)
+light_color = Color(0.740, 0.820, 0.920, 1)
+light_energy = 0.70
+shadow_enabled = false
+omni_range = 3.20
+
 [node name="Kitchen_Window_Practical__la_day" type="OmniLight3D" parent="."]
 position = Vector3(-3.300, 1.500, -1.300)
 light_color = Color(0.740, 0.820, 0.920, 1)
@@ -683,8 +691,8 @@ position = Vector3(-2.330, 1.760, -5.720)
 rotation = Vector3(0.1203, 0.2303, 0.0)
 metadata/fov = 30.0
 
-; (view_twin) lena_apartment's frame in lena_apartment_couch
-[node name="shot_insert_thermostat__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
+; (view_twin) lena_apartment's frame in lena_apartment_bedroom
+[node name="shot_insert_thermostat__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.330, 1.760, -5.720)
 rotation = Vector3(0.1203, 0.2303, 0.0)
 metadata/fov = 30.0
@@ -892,3 +900,39 @@ metadata/fov = 36.0
 position = Vector3(1.200, 1.600, -2.800)
 rotation = Vector3(-0.1717, 2.8242, 0.0)
 metadata/fov = 48.0
+
+; (pass 578) from her pillow, the crack in the ceiling above the closet (ch8_monday n8)
+[node name="shot_insert_crack" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.170, 0.850, -5.950)
+rotation = Vector3(0.6574, -2.5890, 0.0)
+metadata/fov = 46.0
+
+; (pass 578) the bedroom door from the kitchen, as ch10's: 'She pulled the door of the bedroom closed behind her' (ch8_monday n11)
+[node name="shot_insert_bedroom_door__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -1.600)
+rotation = Vector3(-0.2577, 0.2003, 0.0)
+metadata/fov = 40.0
+
+; (pass 578) the bedroom's reverse: from the W wall at the bed's foot — her side, the nightstand, the window, the dresser
+[node name="shot_establish_b__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
+[node name="shot_establish_c__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom's reverse: from the W wall at the bed's foot — her side, the nightstand, the window, the dresser
+[node name="shot_establish_b__lena_apartment_bedroom_tem" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
+[node name="shot_establish_c__lena_apartment_bedroom_tem" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0

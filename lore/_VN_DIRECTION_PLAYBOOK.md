@@ -339,6 +339,21 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-06 · an empty box in a render is a finding (pass 578)
+- A verification frame for a line I had just prefixed with `[view:]` came
+  back with an EMPTY text box. The easy reading was "my prefix broke the
+  line" or "the capture was early". Rendering an UNTOUCHED sibling (another
+  bracketed slug line in the same interlude) showed the same empty box: the
+  typewriter counted every `[...]` as markup, so a line written in brackets
+  had zero characters to reveal and the game showed nothing until a click.
+- When a frame shows something wrong that the change should not have
+  caused, render a line the change did not touch before explaining it away.
+  If the sibling is wrong too, it is the game's bug, and older than the
+  pass.
+- Text the engine measures in two places (the label's own parser, and a
+  hand counter beside it) must agree on what is markup. The label prints an
+  unknown tag as text; the counter now skips only the tags the label knows.
+
 ### 2026-12-06 · a table that serves several chapters is laid for ONE of them at a time (pass 574)
 - Bianca's four-thirty kitchen carried Monday's French toast, Friday's
   kolaches, Sunday's cereal and stationery all at once, in every chapter

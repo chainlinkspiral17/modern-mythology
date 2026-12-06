@@ -84,6 +84,31 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-06 · a room the story sleeps in needs its own camera, and a bed is a state (pass 578)
+
+**What happened.** Lena's one-bedroom had a bedroom — bed, nightstand,
+thermostat, a ceiling crack built for one line — and no way to look at it
+but two close inserts. Three chapters open with her in that bed; all three
+played on the front room, where the bed is behind a closed door. And the
+room had no window, in a chapter that begins "The bedroom at six was gray
+with the rain-light".
+
+**The rules.**
+- Count the lines that play in each ROOM of a set, not in the set. A room
+  with a dozen lines and no preset of its own is a missing view: twin the
+  set's view, move the camera into the room, and give the twin its own
+  `establish_b` / `establish_c` — the rotating establish angle otherwise
+  falls back to the plain markers, which stand in the other room.
+- A lived-in room is lit by something the text can name. If a line gives
+  the room daylight, it has a window; build it before the light.
+- A bed is furniture plus a state: made (the views where nobody is in it),
+  slept in (the views that open in it), and who is beside her. Lay the
+  covers by view (`make_bed(blanket=False)`), and keep the made state
+  identical to what it replaced.
+- The cast is not built into sets. A sleeper is her bedding; anything
+  more (a head, hair, an arm) is the user's call, in the portrait's
+  colours.
+
 ### 2026-12-06 · before inventing a fixture to fill a floor, grep the text for the room's own (pass 576)
 
 **What happened.** Pass 479 doubled the Salty Tome's depth and filled the

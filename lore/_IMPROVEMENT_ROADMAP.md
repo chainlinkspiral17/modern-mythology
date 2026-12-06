@@ -3835,6 +3835,64 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 578: Lena's bedroom — its window, its own views, the bed as a state.**
+- Three chapters open in Lena's bed and played on the front room, over a
+  bed made up with its duvet folded to the foot: vol7 ch8_monday n6-11
+  ("The bedroom at six was gray with the rain-light"; "the small crack in
+  the ceiling above the closet"; "Tem on her back beside her ... The wool
+  blanket pulled up to Tem's collarbone"), interlude ii n27-32 ("Her
+  sketchbook is on the bedside table where she left it"), ch3_apartment n5
+  ("The thermostat above the bed read sixty-one").
+- THE BEDROOM HAD NO WINDOW — two solid walls and a partition — and the
+  text lights it by one. `Bedroom_Window` in the N wall east of the bed,
+  over the nightstand, onto the back of the block like the nook's pair,
+  its curtains half open; `Bedroom_Window_Practical__la_day` is its
+  rain-light.
+- TWO VIEWS (twins of lena_apartment, their own camera in the corner by
+  the bedroom door, across the bed to the headboard, the thermostat, the
+  window): `lena_apartment_bedroom` (interlude ii, ch3's waking) and
+  `lena_apartment_bedroom_tem` (Monday). Each has its own `establish_b` /
+  `establish_c` in the room — a chapter's rotating establish angle fell
+  back to the FRONT ROOM's plain markers on the first render.
+- THE BED'S COVERS ARE A STATE (`make_bed(blanket=False)`, new: the caller
+  lays the covers). `la_made` (the eleven front-room views): the rose
+  duvet made up — the same four parts, to the millimetre. `lb_slept` (the
+  two bedroom views): the duvet slept under, thrown back on Lena's side
+  (east — the nightstand with the sketchbook stands east). Monday adds the
+  WOOL BLANKET off the couch over a sleeper's length on the west side, its
+  hem at the pillow's foot. The bedding, not a body: the cast is the
+  portraits', and Tem's hair and skin are theirs (see the decision below).
+- Frames: `insert crack` (new, plain — from her pillow, up to the ceiling
+  over the closet) on ch8_monday n8; `insert bedroom_door__lena_apartment`
+  (ch10's frame, for the day view) on n11 with the return to the front
+  room; interlude ii n29 → `insert nightstand`, n33 returns; ch3_apartment
+  n5 in the bedroom, n6 ("crossed the small hall to the main room")
+  returns to the couch view.
+- A GAME BUG, found by an empty box in a render: A LINE WRITTEN IN BRACKETS
+  NEVER TYPED. `DialogueBox._count_visible` skipped every `[...]` as a
+  BBCode tag, so interlude ii's six slug lines ("[ FINN — Cape Perpetua
+  trail, 6:42 AM, fog bank approaching ]", "[ LENA — apartment above The
+  Salty Tome ... ]") counted zero visible characters: the reveal never
+  ran and never ended, and the box stood EMPTY until a click finished the
+  "typing" (the same for every "[ Not yet written. ]" stub and the arcana
+  prelude's notes). Only the tags the label knows are markup now
+  (`_BBCODE_TAGS`, `_tag_end`); anything else in brackets is the line.
+  Read by render on n6, n12 and n27.
+- A DECISION THE USER OWNS: Tem asleep is a ridge under the wool blanket.
+  The line gives more — "The hair on the pillow fanned out", "one arm
+  above the blanket" — and that is a figure of a main character in a set,
+  which no set has, in colours only her portrait knows. Say the word and
+  the sleeper gets a head, the faded-blue hair on the pillow and the arm.
+- Draft N+1: a night bedroom (ch3_studio n65-67: "She was in bed by eight
+  ... She woke once at two-something to the rain, hard now on the roof");
+  the "small hall" between the bedroom and the main room (ch3 n6) is a
+  door in a partition; the window's outside picture (hero art, the user
+  generates: `lena_apartment_bedroom_window`, the back of the block in
+  rain); on Monday the folded blanket is still on the couch's back in the
+  kitchen lines (it is on Tem).
+- Perf: lena_apartment 236 draw calls (cap 2,000).
+REBUILD lena_apartment.
+
 **2026-12-06 · pass 577: Lena's apartment in the rain; Tem's night on the couch.**
 - THE DAY RIG IS RAIN-LIGHT (lena_apartment.tscn, `la_day`). The apartment's
   day views were a sunny morning: a golden key (0.96, 0.78, 0.46), a violet

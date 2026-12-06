@@ -105,11 +105,14 @@ const VIEW_GROUPS := {
 	# (pass 403) LENA'S APARTMENT by chapter (twins of lena_apartment /
 	# _night by tools/view_twin.py): the rigs, ch8's four coats ("Four hooks,
 	# four coats"), the bread ch8 cuts and ch10 finishes
-	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch"],
+	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
 	# (pass 577) the wool blanket FOLDED over the couch's back: every view but
 	# ch3's morning (lena_apartment_couch), when Tem has slept under it
-	"la_folded": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
+	"la_folded": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_bedroom"],
+	# (pass 578) the bed MADE (every front-room view) / SLEPT IN (the two bedroom views)
+	"la_made": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_couch"],
+	"lb_slept": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_ch8_sweater"],
 	# (pass 494) Kai's wool sweater on the kitchen chair, from vol7 ch8_kitchen n6 through the night
 	"la_sweater": ["lena_apartment_ch8_sweater", "lena_apartment_supper", "lena_apartment_night_ch8"],
@@ -4257,6 +4260,59 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom": {
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom_tem": {
+		# (pass 578) Monday at six: Tem asleep beside her under the wool blanket
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
 		# (pass 577) rain-light: the week is rain in every day scene that names the weather
 		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
 			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),

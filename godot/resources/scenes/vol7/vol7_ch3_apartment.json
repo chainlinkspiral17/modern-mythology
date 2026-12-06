@@ -28,12 +28,12 @@
       "t": "interlude"
     },
     {
-      "text": "[shot:insert thermostat][mood:morning_bright]Lena woke at six-forty in an apartment that held the cold she had set for it the night before. The thermostat above the bed read sixty-one.",
+      "text": "[view:lena_apartment_bedroom][shot:insert thermostat][mood:morning_bright]Lena woke at six-forty in an apartment that held the cold she had set for it the night before. The thermostat above the bed read sixty-one.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/005.mp3"
     },
     {
-      "text": "She put on the wool socks, the jeans, a long flannel that had been her uncle's before her aunt's before hers, and crossed the small hall to the main room.",
+      "text": "[view:lena_apartment_couch]She put on the wool socks, the jeans, a long flannel that had been her uncle's before her aunt's before hers, and crossed the small hall to the main room.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/006.mp3"
     },

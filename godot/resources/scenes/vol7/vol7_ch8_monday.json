@@ -34,7 +34,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:morning_bright]She woke before Tem.",
+      "text": "[view:lena_apartment_bedroom_tem][mood:morning_bright]She woke before Tem.",
       "t": "narrate"
     },
     {
@@ -42,7 +42,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]She lay there a minute looking at the small crack in the ceiling above the closet that the upstairs neighbor's bathtub had made in 2050. Tem on her back beside her with one arm above the blanket and the other under it.",
+      "text": "[shot:insert crack]She lay there a minute looking at the small crack in the ceiling above the closet that the upstairs neighbor's bathtub had made in 2050. Tem on her back beside her with one arm above the blanket and the other under it.",
       "t": "narrate"
     },
     {
@@ -54,7 +54,7 @@
       "t": "narrate"
     },
     {
-      "text": "Then she got up the way she got up most mornings, which was without thinking about it. She pulled the door of the bedroom closed behind her so the light from the kitchen would not wake Tem. She put on the wool socks.",
+      "text": "[view:lena_apartment][shot:insert bedroom_door]Then she got up the way she got up most mornings, which was without thinking about it. She pulled the door of the bedroom closed behind her so the light from the kitchen would not wake Tem. She put on the wool socks.",
       "t": "narrate"
     },
     {
