@@ -604,13 +604,22 @@ def dress_french_toast(tag=""):
     make_cyl("FrenchToast_Cinnamon" + tag, (-1.20, YN - 0.20, TOP_Z + 0.0375), 0.028, 0.075, (0.55, 0.34, 0.18, 1.0), segments=8)
 
 
-def dress_four_thirty_table(roll="", kolache="", jar=None):
+def dress_four_thirty_table(roll="", kolache="", jar=None, pastries=True):
     """The four-thirty table: the hands' worn patches, Eileen's cinnamon roll,
-    the kolaches, the jar — shared by both kitchens."""
+    the kolaches, the jar — shared by both kitchens. (pass 574) `pastries`
+    False leaves the roll, the bag and the kolaches out (the dawn kitchen:
+    they are ch11e's and ch17's, which play in the family kitchen's views);
+    `jar` may be a list of (tag, x, y) — one jar per view."""
     top = 0.77
     # the table: hands' worn patches, the cinnamon roll, the kolaches, the jar, the Sentinel
     make_box("Hands_Worn_Patch_A", (TX, TY - 0.28, top + 0.001), (0.16, 0.12, 0.002), (0.52, 0.40, 0.27, 1.0))
     make_box("Hands_Worn_Patch_B", (TX + 0.60, TY, top + 0.001), (0.12, 0.16, 0.002), (0.52, 0.40, 0.27, 1.0))
+    if isinstance(jar, list):
+        for jt, jx, jy in jar:
+            make_cyl("Mason_Jar" + jt, (jx, jy, TOP_Z + 0.065), 0.045, 0.130, (0.72, 0.76, 0.70, 0.75), segments=10)
+            make_cyl("Mason_Jar_Lid" + jt, (jx, jy, TOP_Z + 0.1375), 0.047, 0.015, (0.62, 0.52, 0.30, 1.0), segments=10)
+    if not pastries:
+        return
     make_cyl("Small_Plate" + roll, (TX + 0.35, TY + 0.25, top + 0.006), 0.090, 0.012, PAPER, segments=12)
     make_cyl("Cinnamon_Roll" + roll, (TX + 0.35, TY + 0.25, top + 0.0345), 0.055, 0.045, (0.72, 0.50, 0.28, 1.0), segments=10)
     make_cyl("Cinnamon_Roll_Swirl" + roll, (TX + 0.35, TY + 0.25, top + 0.059), 0.030, 0.004, (0.90, 0.84, 0.72, 1.0), segments=8)
@@ -621,7 +630,9 @@ def dress_four_thirty_table(roll="", kolache="", jar=None):
         make_cyl(f"Kolache_{ki}" + kolache, (TX - 0.05 + kx, TY + 0.24 + ky, top + 0.027), 0.045, 0.030, kc, segments=8)
     # the peach jar — "a peach jar on the counter" (ch17): `jar` = (tag, x, y)
     # puts it there in the family kitchen
-    if jar is None:
+    if isinstance(jar, list):
+        pass
+    elif jar is None:
         make_cyl("Mason_Jar", (TX - 0.55, TY - 0.30, top + 0.065), 0.045, 0.130, (0.72, 0.76, 0.70, 0.75), segments=10)
         make_cyl("Mason_Jar_Lid", (TX - 0.55, TY - 0.30, top + 0.1375), 0.047, 0.015, (0.62, 0.52, 0.30, 1.0), segments=10)
     else:
@@ -674,6 +685,10 @@ def dress_family():
     make_smartphone("Phone_Cell", -3.34, YN - 0.51, TOP_Z, state="text")   # clear of the range: ch11's skillet handle lay across it
     dress_four_thirty_table(roll="__miller_kitchen_ch11e", kolache="__miller_kitchen_ch17",
                             jar=("__miller_kitchen_ch17", -1.40, YN - 0.40))
+    # (pass 574) "Anita goes to the coffee pot — Eileen's French press — and
+    # pours herself a cup ... She drinks the first half of the cup standing at
+    # the counter" (ch17 n95-96): on the north counter by the peach jar
+    make_french_press("__miller_kitchen_ch17", -1.70, YN - 0.40, TOP_Z)
     # (pass 405) ch17: Anita's "small white bakery bag" ("her empty kolache bag")
     make_box("Bakery_Bag_White__miller_kitchen_ch17", (TX + 0.40, TY + 0.22, 0.77 + 0.08), (0.16, 0.10, 0.16), (0.94, 0.93, 0.90, 1.0))
     make_box("Sentinel_Folded__miller_kitchen_ch3", (TX + 0.55, TY - 0.15, top + 0.0075), (0.30, 0.20, 0.015), (0.86, 0.84, 0.78, 1.0))
@@ -752,6 +767,25 @@ def dress_ch4_dinner():
     make_cyl("Late_Coffee_Cup_His_Coffee" + L, (TX + 0.50, TY + 0.02, top + 0.088), 0.034, 0.004, (0.20, 0.12, 0.08, 1.0), segments=10)
 
 
+def make_french_press(tag, x, y, base_z):
+    """EILEEN'S FRENCH PRESS (pass 574). "She is carrying the small
+    French-press insulated coffee pot she had been threatening to bring on
+    Monday" (vol6 ch17 n19); "Anita goes to the coffee pot — Eileen's French
+    press — and pours herself a cup" (n95). Insulated: a brushed-steel
+    cylinder, not glass — the lid with its plunger knob, the spout, a black
+    D handle."""
+    steel = (0.74, 0.75, 0.76, 1.0)
+    black = (0.12, 0.12, 0.13, 1.0)
+    make_cyl("French_Press" + tag, (x, y, base_z + 0.095), 0.052, 0.19, steel, segments=14)
+    make_cyl("French_Press_Band" + tag, (x, y, base_z + 0.012), 0.054, 0.024, (0.56, 0.57, 0.58, 1.0), segments=14)
+    make_cyl("French_Press_Lid" + tag, (x, y, base_z + 0.198), 0.054, 0.016, black, segments=14)
+    make_cyl("French_Press_Plunger_Rod" + tag, (x, y, base_z + 0.228), 0.005, 0.044, steel, segments=6)
+    make_cyl("French_Press_Plunger_Knob" + tag, (x, y, base_z + 0.258), 0.017, 0.018, black, segments=10)
+    make_box("French_Press_Spout" + tag, (x - 0.058, y, base_z + 0.178), (0.022, 0.030, 0.018), steel)
+    make_tube("French_Press_Handle" + tag, [(x + 0.050, y, base_z + 0.165), (x + 0.098, y, base_z + 0.150),
+                                              (x + 0.098, y, base_z + 0.055), (x + 0.050, y, base_z + 0.040)], 0.008, black, segments=6)
+
+
 def dress_dawn():
     """bianca_kitchen_morning: the 4:11 coffee in the dark — the kettle on
     the burner, the grinder, her cup at Mike's end; the cordless on the
@@ -765,21 +799,60 @@ def dress_dawn():
     make_cyl("Coffee_Cup_Bianca", (TX + 0.55, TY, top + 0.045), 0.04, 0.09, (0.94, 0.92, 0.88, 1.0), segments=10)
     from .objects import make_cordless
     make_cordless("Cordless_Handset", TX + 0.35, TY - 0.25, top, yaw=0.25, body=(0.18, 0.18, 0.20, 1.0))   # (pass 456) a handset, not a bar
-    make_box("Stationery_Sheet", (TX - 0.20, TY - 0.20, top + 0.001), (0.16, 0.21, 0.002), PAPER)
+    # (pass 574) THE TABLE BY CHAPTER. Every chapter's things stood on it at
+    # once: Sammy's cereal and the stationery (ch23, Sunday afternoon), the
+    # French toast makings (ch11, Monday), Eileen's roll and Anita's kolaches
+    # (ch11e and ch17, which play in the FAMILY kitchen's views), the peach jar
+    # (ch17). Each belongs to its chapter's view now:
+    #   bianca_kitchen_morning       ch11 Monday: her cup, the French toast
+    #   bianca_kitchen_morning_ch17  Friday with Eileen: the French press, the
+    #                                second cup, the coffee cake in its foil,
+    #                                the tote, the peach jar by the coffee pot
+    #   bianca_kitchen_morning_sat   ch22 Saturday in the dark: her cup; the jar
+    #                                still by the coffee pot from Friday
+    #   bianca_kitchen_day           ch23 Sunday: Sammy's cereal, the stationery
+    DAY = "__bianca_kitchen_day"
+    MON = "__bianca_kitchen_morning"
+    FRI = "__bianca_kitchen_morning_ch17"
+    SAT = "__bianca_kitchen_morning_sat"
+    make_box("Stationery_Sheet" + DAY, (TX - 0.20, TY - 0.20, top + 0.001), (0.16, 0.21, 0.002), PAPER)
     for k in range(5):
-        make_box(f"Stationery_Line_{k}", (TX - 0.20, TY - 0.13 - k * 0.025, top + 0.0025), (0.12, 0.004, 0.001), (0.24, 0.26, 0.40, 1.0))
-    make_cyl("Stationery_Pen", (TX - 0.05, TY - 0.20, top + 0.005), 0.005, 0.130, (0.18, 0.18, 0.22, 1.0), axis='Y', segments=6)
-    make_box("Stationery_Drawer", (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.135), (0.40, 0.12, 0.10), KK.WHITE_SHAKER)
-    make_box("Stationery_Drawer_Box", (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.10), (0.30, 0.10, 0.02), PAPER)
-    make_taper_cyl("Cereal_Bowl_Sammy", (TX - 0.55, TY, top + 0.03), 0.04, 0.075, 0.06, (0.86, 0.36, 0.30, 1.0), segments=12)
-    make_cyl("Cereal_Bowl_Sammy_Milk", (TX - 0.55, TY, top + 0.055), 0.065, 0.004, (0.96, 0.94, 0.88, 1.0), segments=10)
-    make_box("Cereal_Box", (TX - 0.62, TY + 0.30, top + 0.15), (0.20, 0.07, 0.30), (0.86, 0.62, 0.20, 1.0))
-    make_box("Cereal_Spoon", (TX - 0.45, TY - 0.05, top + 0.003), (0.02, 0.15, 0.005), STEEL)
-    dress_french_toast()
+        make_box(f"Stationery_Line_{k}" + DAY, (TX - 0.20, TY - 0.13 - k * 0.025, top + 0.0025), (0.12, 0.004, 0.001), (0.24, 0.26, 0.40, 1.0))
+    make_cyl("Stationery_Pen" + DAY, (TX - 0.05, TY - 0.20, top + 0.005), 0.005, 0.130, (0.18, 0.18, 0.22, 1.0), axis='Y', segments=6)
+    make_box("Stationery_Drawer" + DAY, (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.135), (0.40, 0.12, 0.10), KK.WHITE_SHAKER)
+    make_box("Stationery_Drawer_Box" + DAY, (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.10), (0.30, 0.10, 0.02), PAPER)
+    make_taper_cyl("Cereal_Bowl_Sammy" + DAY, (TX - 0.55, TY, top + 0.03), 0.04, 0.075, 0.06, (0.86, 0.36, 0.30, 1.0), segments=12)
+    make_cyl("Cereal_Bowl_Sammy_Milk" + DAY, (TX - 0.55, TY, top + 0.055), 0.065, 0.004, (0.96, 0.94, 0.88, 1.0), segments=10)
+    make_box("Cereal_Box" + DAY, (TX - 0.62, TY + 0.30, top + 0.15), (0.20, 0.07, 0.30), (0.86, 0.62, 0.20, 1.0))
+    make_box("Cereal_Spoon" + DAY, (TX - 0.45, TY - 0.05, top + 0.003), (0.02, 0.15, 0.005), STEEL)
+    dress_french_toast(MON)
     # (pass 554) the peach jar on the counter by the coffee maker: "Bianca
     # takes the jar. She puts it on the counter next to the coffee pot"
-    # (ch17 n34-35); it stood on the table
-    dress_four_thirty_table(jar=("", -2.96, 6.36))
+    # (ch17 n34-35) — Friday, and still there on Saturday
+    dress_four_thirty_table(pastries=False, jar=[(FRI, -2.96, 6.36), (SAT, -2.96, 6.36)])
+    # FRIDAY WITH EILEEN (ch17 n19-85): her French press on the north counter
+    # (where the family kitchen's ch17 view has it: "Anita goes to the coffee
+    # pot — Eileen's French press", n95), her cup at the guest side, the "loaf
+    # of something wrapped in foil" opened on the table (the coffee cake,
+    # ch17_porch), and her tote by the guest chair with the second jar ("The
+    # other one is for Anita") at its top
+    make_french_press(FRI, -1.70, YN - 0.40, TOP_Z)
+    make_cyl("Coffee_Cup_Eileen" + FRI, (TX - 0.10, TY + 0.27, top + 0.045), 0.04, 0.09, (0.80, 0.86, 0.90, 1.0), segments=10)
+    foil = (0.78, 0.80, 0.82, 1.0)
+    cake = (0.80, 0.62, 0.36, 1.0)
+    lx, ly = TX + 0.12, TY + 0.02
+    make_chamfer_box("Coffee_Cake_Foil" + FRI, (lx, ly, top + 0.006), (0.34, 0.20, 0.012), foil, chamfer=0.004)
+    make_chamfer_box("Coffee_Cake_Loaf" + FRI, (lx + 0.04, ly, top + 0.045), (0.20, 0.10, 0.066), cake, chamfer=0.015)
+    make_box("Coffee_Cake_Crumb_Top" + FRI, (lx + 0.04, ly, top + 0.080), (0.17, 0.08, 0.006), (0.62, 0.44, 0.24, 1.0))
+    for si in range(2):
+        make_rot_box(f"Coffee_Cake_Slice_{si}" + FRI, (lx - 0.105 - si * 0.022, ly + 0.01 * si, top + 0.036), (0.016, 0.10, 0.060), cake, yaw=0.12 * (si + 1), pitch=-0.5 - 0.35 * si)
+    tx_, ty_ = TX + 0.62, TY + 0.98
+    canvas = (0.80, 0.74, 0.60, 1.0)
+    make_chamfer_box("Eileen_Tote" + FRI, (tx_, ty_, 0.17), (0.34, 0.13, 0.34), canvas, chamfer=0.03)
+    for sgn in (-1, 1):
+        make_tube(f"Eileen_Tote_Strap_{sgn:+d}" + FRI, [(tx_ - 0.10, ty_ + sgn * 0.05, 0.33), (tx_ - 0.08, ty_ + sgn * 0.07, 0.44),
+                                                        (tx_ + 0.08, ty_ + sgn * 0.07, 0.44), (tx_ + 0.10, ty_ + sgn * 0.05, 0.33)], 0.008, (0.62, 0.54, 0.40, 1.0), segments=5)
+    make_cyl("Eileen_Tote_Jar_Lid" + FRI, (tx_ - 0.06, ty_, 0.348), 0.047, 0.016, (0.62, 0.52, 0.30, 1.0), segments=10)
 
 
 def build_wear_and_infra():
@@ -932,7 +1005,7 @@ def build_kitchen(variant):
     else:
         # (pass 543) the dawn kitchen's yard: lit by day, dark before five
         build_outside(sedan=False, tag="bianca_kitchen_day")
-        build_outside(sedan=False, tag="bianca_kitchen_morning", night=True)
+        build_outside(sedan=False, tag="bk_dawn", night=True)   # (pass 574) every dawn view (Background3D.VIEW_GROUPS)
     if variant == "family":
         make_wall_clock("Clock", (2.55, YN, 1.95), frozen_hour=6, frozen_min=24, facing='-Y')   # (pass 432) over the toaster
         dress_family()

@@ -636,3 +636,9 @@ metadata/fov = 42.0
 position = Vector3(-2.560, 1.943, -0.958)
 rotation = Vector3(0.1063, 1.2336, 0.0)
 metadata/fov = 35.0
+
+; (pass 574) Eileen's French press on the counter by the peach jar — "Anita goes to the coffee pot — Eileen's French press — and pours herself a cup" (vol6 ch17 n95)
+[node name="shot_insert_french_press__miller_kitchen_ch17" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.250, 1.450, -5.550)
+rotation = Vector3(-0.3215, 0.4424, 0.0)
+metadata/fov = 36.0

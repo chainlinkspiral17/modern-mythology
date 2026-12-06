@@ -339,6 +339,21 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-06 · a table that serves several chapters is laid for ONE of them at a time (pass 574)
+- Bianca's four-thirty kitchen carried Monday's French toast, Friday's
+  kolaches, Sunday's cereal and stationery all at once, in every chapter
+  that used the room: each line's insert was right and the table behind it
+  was a week deep. When a set's props come from more than one chapter, list
+  the chapters that play in it (bg and `[view:]` segments), read each
+  segment for what is on the table THAT morning, and give each a view:
+  `tools/view_twin.py` for the view, a view tag on each prop, a
+  VIEW_GROUPS group for what several views share (the night yard, the
+  lights that are on). Light is state too: "She does not, this morning,
+  turn on the lamp" is a view with the lamp's light out of it.
+- Before writing "the set has no X", grep the builder for X. Pass 573's
+  note said D'Ambrosio's had no hundred and no folded note; it had both
+  and a frame for them — the two lines were simply uncued.
+
 ### 2026-12-04 · check who is on screen in reading order, not by jumping to the line (pass 513)
 - VnLineShot's plain mode fast-forwards to a line (the save resume): it
   re-asserts the shows, the place and the last shot, but it does not run the

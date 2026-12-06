@@ -43,6 +43,13 @@ const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## their groups against this table (a tag that names nothing would put the
 ## part in EVERY view); tools/audit/view_tags.py reads it for the gates.
 const VIEW_GROUPS := {
+	# (pass 574) Bianca's 4 AM kitchen by chapter: the dark cul-de-sac (the night
+	# yard) belongs to every dawn view — Monday's (ch11), Friday's with Eileen
+	# (ch17), Saturday's in the dark (ch22); the twins join it (view_twin)
+	# (pass 574) the views where the sink's under-cabinet light and the hood
+	# lamp are ON: every view of Bianca's kitchen but Saturday's in the dark
+	"bk_sink": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_day"],
+	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat"],
 	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
 	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after"],
 	# (pass 450) vol 6 ch15: Mark and Lucy's table by the window — the two water bottles and her brochure,
@@ -2680,6 +2687,30 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"bianca_kitchen_morning": {
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_sat": {
+		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_ch17": {
+		# (pass 574) Friday's four-thirty table with Eileen (ch17 n0-85): her French press, the coffee cake, the tote, the peach jar
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a

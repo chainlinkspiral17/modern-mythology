@@ -3835,6 +3835,48 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 574: Bianca's four-thirty kitchen by chapter; Eileen's French press; the note Dean left.**
+- THE DAWN KITCHEN'S TABLE BY CHAPTER (bianca_kitchen_morning). Every
+  chapter's things stood on it at once, in every chapter: Sammy's cereal and
+  the stationery (ch23, Sunday afternoon), the French toast makings (ch11,
+  Monday), Eileen's cinnamon roll and Anita's kolaches (ch11e and ch17 —
+  which play in the FAMILY kitchen's views), the peach jar (ch17). Bianca
+  alone at 4:38 with black coffee sat at a table laid for a week. Now:
+  - `bianca_kitchen_morning` (ch11, Monday): her cup, the French toast.
+  - `bianca_kitchen_morning_ch17` (Friday with Eileen, ch17 n0-85; twin):
+    EILEEN'S FRENCH PRESS ("the small French-press insulated coffee pot",
+    n19 — brushed steel, lid and plunger knob, spout, D handle) on the
+    north counter, her cup at the guest side, the "loaf of something wrapped
+    in foil" opened on the table (the coffee cake, two slices cut), her
+    tote by the guest chair with the second jar's lid at its top ("The
+    other one is for Anita"), the peach jar by the coffee pot →
+    `insert french_press` on n42.
+  - `bianca_kitchen_morning_sat` (ch22 n0-31 Saturday, and ch22_sunday n31,
+    1:20 AM; twin): "She does not, this morning, turn on the lamp. She has
+    been making coffee in the dark on Saturdays" — the sink's under-cabinet
+    light and the hood lamp are OFF (group `bk_sink`: the views where they
+    are on), the warm fill gives way to a low cool one; her cup; Friday's
+    jar still by the coffee pot.
+  - `bianca_kitchen_day` (ch23): Sammy's cereal, the stationery, the open
+    drawer; `insert stationery` is that view's marker now.
+  The roll, the bag and the kolaches leave the dawn kitchen (`pastries=
+  False`). The night yard belongs to every dawn view (group `bk_dawn`).
+- The family kitchen's ch17 view: the French press on the counter by the
+  peach jar → `insert french_press` on n95 "Anita goes to the coffee pot —
+  Eileen's French press — and pours herself a cup".
+- Batch b120 (the third pass over sets 541-552): twelve read. vol5
+  ch3_empress n99 "He set a single bill on the table — a hundred — and a
+  folded piece of paper next to it" and n105 "Nicola picked up the paper.
+  She unfolded it." → `insert note` (pass 573 said D'Ambrosio's had no
+  hundred and no note: it has both, `Table14_Hundred` and `Folded_Note`,
+  and a frame; the lines were uncued).
+- Draft N+1: Don's porch lamp by the line (dark until 5:02 — ch22 n26 "The
+  cul-de-sac stays dark" / n27 "At five oh-two Don's light comes on"); the
+  front door "open partway" for Eileen (ch17 n15); Friday's third cup when
+  Anita sits; the dawn clock reads 4:34 in every dawn view (Friday's lines
+  run 4:43-6:20).
+REBUILD bianca_kitchen_morning, miller_kitchen.
+
 **2026-12-06 · pass 573: the diner's door bell, out of the wall.**
 - Batch b119 (the third pass over sets 529-540): twelve read, one fixed.
   vol5 ch0_booth6 n19 "The bell over the front door rang once." held the
@@ -3850,8 +3892,8 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   - (fixed below) vol5 ch0_booth6 n19 "The bell over the front door rang
     once." held the counter stools.
   - vol5 ch3_empress n99 "He set a single bill on the table — a hundred —
-    and a folded piece of paper next to it" — D'Ambrosio's (the diner set)
-    has no hundred and no folded note on Nicola's table.
+    and a folded piece of paper next to it" — (corrected in pass 574: the
+    set HAS the hundred and the folded note; the lines were uncued).
 REBUILD diner.
 
 **2026-12-06 · pass 572: the cabin's south window.**

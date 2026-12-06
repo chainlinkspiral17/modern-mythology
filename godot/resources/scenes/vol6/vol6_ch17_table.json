@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:bianca_kitchen_morning"
+      "src": "3d:bianca_kitchen_morning_ch17"
     },
     {
       "t": "hide",
@@ -248,7 +248,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen has brought, in her French press, the coffee from the place on Magnolia that is, by Eileen's taste, better than what Bianca's Cuisinart produces.",
+      "text": "[shot:insert french_press]Eileen has brought, in her French press, the coffee from the place on Magnolia that is, by Eileen's taste, better than what Bianca's Cuisinart produces.",
       "voice": "assets/audio/voice/vol6_ch17_table/042.mp3"
     },
     {
@@ -569,7 +569,7 @@
     },
     {
       "t": "narrate",
-      "text": "Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
+      "text": "[shot:insert french_press]Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
       "voice": "assets/audio/voice/vol6_ch17_table/094.mp3"
     },
     {
