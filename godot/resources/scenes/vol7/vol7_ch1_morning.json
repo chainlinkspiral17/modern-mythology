@@ -389,7 +389,7 @@
     },
     {
       "t": "narrate",
-      "text": "Outside the cabin's south-facing window the rain came down through the cedars at the steady rate it had been coming down since Tuesday afternoon. The forest beyond the small porch was the wet dark green of cedar at this hour.",
+      "text": "[shot:insert south_window]Outside the cabin's south-facing window the rain came down through the cedars at the steady rate it had been coming down since Tuesday afternoon. The forest beyond the small porch was the wet dark green of cedar at this hour.",
       "voice": "assets/audio/voice/vol7_ch1_morning/067.mp3"
     },
     {
@@ -794,7 +794,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lena and Kai stayed at the table. Through the south-facing window the rain came down at the steady rate.",
+      "text": "[shot:insert south_window]Lena and Kai stayed at the table. Through the south-facing window the rain came down at the steady rate.",
       "voice": "assets/audio/voice/vol7_ch1_morning/124.mp3"
     },
     {
@@ -1406,7 +1406,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drank her coffee. She looked at the rain through the south-facing window.",
+      "text": "[shot:insert south_window]She drank her coffee. She looked at the rain through the south-facing window.",
       "voice": "assets/audio/voice/vol7_ch1_morning/205.mp3"
     },
     {
@@ -1674,7 +1674,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lena, at the table, watched him through the south-facing window and did not, for the fifteen minutes, say anything to Tem.",
+      "text": "[shot:insert south_window]Lena, at the table, watched him through the south-facing window and did not, for the fifteen minutes, say anything to Tem.",
       "voice": "assets/audio/voice/vol7_ch1_morning/243.mp3"
     },
     {

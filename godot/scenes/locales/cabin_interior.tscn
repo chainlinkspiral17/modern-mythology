@@ -1604,3 +1604,9 @@ metadata/fov = 40.0
 position = Vector3(1.450, 1.550, -6.250)
 rotation = Vector3(-0.2738, -1.0023, 0.0)
 metadata/fov = 50.0
+
+; (pass 572) the south window pair from beside the table — the rain through the cedars, the porch past it: "Through the south-facing window the rain came down" (vol7 ch1_morning), "Finn was at the south window" (ch20)
+[node name="shot_insert_south_window" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.600, 1.450, -2.200)
+rotation = Vector3(0.0000, 2.5536, 0.0)
+metadata/fov = 50.0

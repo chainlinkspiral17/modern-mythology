@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 572: the cabin's south window.**
+- Pass 571's knot: the cabin's `insert window` is the north kitchen window
+  over the basin, and eighteen lines name the SOUTH window ("Through the
+  south-facing window the rain came down", "Finn was at the south window
+  with his back to the room"). A new unsuffixed `insert south_window` (from
+  beside the table, the window pair at eye height, the porch rail past it)
+  for the six that had no shot of their own: vol7 ch1_morning n67, n124,
+  n205, n243 (Lena watching Kai on the porch); ch4_alone n26; ch20_calls n62.
+- Draft N+1: the other south-window lines carry cues of their own (ch14
+  n13's view-tagged `insert window`, ch17 n34's crow); read them against
+  this frame. The night views' panes glow warm from inside light — the
+  rain and the cedars past them read only by day.
+
 **2026-12-06 · pass 571: the laptop opened again; Dante looking at the card.**
 - Batch b118 (the third pass over sets 517-528): twelve read, two fixed —
   vol5 ch2_priestess_b n65 "Then she opened the laptop again. The cursor
