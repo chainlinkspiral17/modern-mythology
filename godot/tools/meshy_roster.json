@@ -48463,6 +48463,11 @@
           "facing": "up",
           "hide": [
             "BO_Envelope_Flap_Line"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ]
@@ -48880,6 +48885,11 @@
             "BO_Map",
             "BO_Map_Street_",
             "BO_Map_Red_Circle"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ],
@@ -48925,6 +48935,11 @@
           "hide": [
             "BO_Polaroid_Image",
             "BO_Polaroid_Figure"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ],
@@ -49852,6 +49867,10 @@
           "facing": "up",
           "hide": [
             "The_Polaroid"
+          ],
+          "not_presets": [
+            "roberts_kitchen_ch20",
+            "roberts_kitchen_world"
           ]
         }
       ],
@@ -57702,7 +57721,8 @@
           ],
           "not_presets": [
             "roberts_kitchen",
-            "roberts_kitchen_ch20"
+            "roberts_kitchen_ch20",
+            "roberts_kitchen_world"
           ]
         }
       ]

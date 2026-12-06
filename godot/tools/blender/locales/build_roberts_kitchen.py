@@ -310,10 +310,15 @@ def build_ceiling_infra():
 
 
 def build_hero_props():
-    """2026-08-03 tail pass: THE WRENCH, the World's Okayest Weaver
+    """(pass 587) THE LOVERS' THINGS ARE THE LOVERS'. The wrench on the
+    counter, the Polaroid and its opened envelope on the hall table are
+    ch6's (tagged __roberts_kitchen); they lay there through ch20's
+    earthquake and ch21's epilogue too. ch21 plays on roberts_kitchen_world.
+
+    2026-08-03 tail pass: THE WRENCH, the World's Okayest Weaver
     mug, the windowsill radio + driftwood, the front-hall table
     (keys / mail / pinecone bowl / the Polaroid), the dishtowel."""
-    make_box("Wrench", (-2.0, 5.25, 0.945), (0.05, 0.26, 0.03), (0.42, 0.44, 0.46, 1.0))
+    make_box("Wrench__roberts_kitchen", (-2.0, 5.25, 0.945), (0.05, 0.26, 0.03), (0.42, 0.44, 0.46, 1.0))
     # (pass 498) "She poured herself coffee into a chipped mug that declared
     # World's Okayest Weaver" (vol5 ch6 n24) — its insert framed a handle-less
     # tan can. A mug: the glazed body, a looped handle, the coffee in it, the
@@ -377,7 +382,7 @@ def build_hero_props():
     make_cyl("Pinecone_Bowl", (-1.04, 1.28, 0.80), 0.09, 0.06, (0.52, 0.42, 0.30, 1.0), segments=10)
     for i, (px, py) in enumerate(((-1.06, 1.26), (-1.00, 1.31), (-1.08, 1.32))):
         make_cyl(f"Pinecone_{i}", (px, py, 0.85), 0.022, 0.04, (0.40, 0.30, 0.20, 1.0), segments=6)
-    make_box("The_Polaroid", (-0.92, 0.86, 0.785), (0.11, 0.09, 0.003), (0.92, 0.90, 0.86, 1.0))
+    make_box("The_Polaroid__roberts_kitchen", (-0.92, 0.86, 0.785), (0.11, 0.09, 0.003), (0.92, 0.90, 0.86, 1.0))
     # (pass 551) ITS ENVELOPE, beside it, opened: "He turned the envelope
     # over. His name, in handwriting he did not recognize, on the front. No
     # return address. The envelope was crumpled in the way envelopes are
@@ -389,10 +394,10 @@ def build_hero_props():
     env_c = (0.90, 0.88, 0.80, 1.0)
     for side, sg in (("A", -1), ("B", 1)):
         ox, oy = sg * 0.04 * math.cos(yw_), sg * 0.04 * math.sin(yw_)
-        make_rot_box(f"Envelope_Half_{side}", (ex_ + ox, ey_ + oy, 0.787), (0.082, 0.105, 0.003), env_c, yaw=yw_, pitch=-sg * 0.10)
-    make_rot_box("Envelope_Torn_Top", (ex_ - 0.048 * math.sin(yw_), ey_ + 0.048 * math.cos(yw_), 0.789), (0.15, 0.010, 0.002), (0.96, 0.95, 0.90, 1.0), yaw=yw_)
-    make_rot_box("Envelope_Name", (ex_ + 0.010, ey_ - 0.006, 0.7905), (0.070, 0.008, 0.001), (0.16, 0.18, 0.30, 1.0), yaw=yw_ + 0.05)
-    make_rot_box("Envelope_Name_2", (ex_ + 0.016, ey_ - 0.020, 0.7905), (0.045, 0.006, 0.001), (0.16, 0.18, 0.30, 1.0), yaw=yw_ - 0.04)
+        make_rot_box(f"Envelope_Half_{side}__roberts_kitchen", (ex_ + ox, ey_ + oy, 0.787), (0.082, 0.105, 0.003), env_c, yaw=yw_, pitch=-sg * 0.10)
+    make_rot_box("Envelope_Torn_Top__roberts_kitchen", (ex_ - 0.048 * math.sin(yw_), ey_ + 0.048 * math.cos(yw_), 0.789), (0.15, 0.010, 0.002), (0.96, 0.95, 0.90, 1.0), yaw=yw_)
+    make_rot_box("Envelope_Name__roberts_kitchen", (ex_ + 0.010, ey_ - 0.006, 0.7905), (0.070, 0.008, 0.001), (0.16, 0.18, 0.30, 1.0), yaw=yw_ + 0.05)
+    make_rot_box("Envelope_Name_2__roberts_kitchen", (ex_ + 0.016, ey_ - 0.020, 0.7905), (0.045, 0.006, 0.001), (0.16, 0.18, 0.30, 1.0), yaw=yw_ - 0.04)
     # The dishtowel, clean an hour ago
     make_box("Dishtowel", (0.0, 5.235, 0.68), (0.30, 0.04, 0.28), (0.78, 0.74, 0.66, 1.0))   # over the oven door (2026-09-22: 3 cm off it)
 

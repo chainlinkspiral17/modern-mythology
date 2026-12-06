@@ -100,6 +100,7 @@ PLACES = {
         "new_orleans_apartment": "vol5_domestic_roomtone",
         "elicia_apartment": "vol5_domestic_roomtone",
         "roberts_kitchen": "vol5_domestic_roomtone",
+        "roberts_kitchen_world": "vol5_domestic_roomtone",   # (view_twin) roberts_kitchen's bed
         "graustark_cottage": "vol5_domestic_roomtone",
         "bungalow_interior": "vol5_domestic_roomtone",
         "hospice_room": "vol5_domestic_roomtone",
@@ -125,6 +126,7 @@ PLACES = {
         "pit_stop_back_booth": "vol6_kwik_stop_interior",
         "cosmic_comics_interior": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office": "vol6_cosmic_comics_interior",
+        "cosmic_comics_back_office_coda": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office's bed
         "bindery": "vol6_cosmic_comics_interior",
         "nexcorp_gas_go": "vol6_gas_and_go_interior",
         "nexcorp_fueling_station": "vol6_gas_and_go_interior",
@@ -160,6 +162,7 @@ PLACES = {
         "ramos_kitchen_eggs": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
         "grandmother_kitchen_morning": "vol6_new_auburn_kitchen",
         "roberts_kitchen": "vol6_new_auburn_kitchen",
+        "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
         "sam_bedroom": "vol6_new_auburn_kitchen",
         "maya_bedroom": "vol6_new_auburn_kitchen",
         "jesse_bedroom": "vol6_new_auburn_kitchen",

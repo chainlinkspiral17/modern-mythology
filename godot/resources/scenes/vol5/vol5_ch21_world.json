@@ -226,7 +226,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:roberts_kitchen"
+      "src": "3d:roberts_kitchen_world"
     },
     {
       "t": "narrate",
@@ -361,7 +361,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:roberts_kitchen"
+      "src": "3d:roberts_kitchen_world"
     },
     {
       "t": "narrate",

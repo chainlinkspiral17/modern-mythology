@@ -158,6 +158,19 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-06 · a part that gains a view tag changes its NAME for every tool that matches names exactly (passes 580-587)
+- Giving a prop a view tag (`Manila_Envelope__maya_bedroom_floor_open`) is
+  the right fix for a one-scene state, and it renames the part. Three
+  things then went wrong, each caught by a gate: plain shot markers
+  resolved to other geometry of the same word (a fence board, a hall
+  photograph — vantage_obstruction OCCLUDED), so the frame takes the tag
+  too; a hero picture's labelled stand-in stopped matching its label
+  (hero_art MISFIT — the audit matches base names now); and a kept-insert
+  entry keyed on the old view went STALE (wrong_room_audit).
+- After tagging, run for that locale: marker_aim, vantage_obstruction
+  --markers, hero_art_placement --gate, wrong_room, locale_ambient. And
+  restrict any picture on the stand-in with `not_presets` (never move it).
+
 ### 2026-12-06 · name a frame for its subject; `marker_reaim --tight` re-aims more than the marker you meant (pass 585)
 - A frame of Petra standing at the back door was authored `insert
   back_door`. marker_aim_audit then asked for the DOOR's cluster on axis,

@@ -325,6 +325,10 @@
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.9
     },
+    "roberts_kitchen_world": {
+      "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
+      "gain": 0.9
+    },
     "roberts_kitchen_ch20": {
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.9
@@ -702,6 +706,10 @@
       "gain": 0.82
     },
     "cosmic_comics_back_office": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.8
+    },
+    "cosmic_comics_back_office_coda": {
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.8
     },

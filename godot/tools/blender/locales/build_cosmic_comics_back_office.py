@@ -290,18 +290,22 @@ def build_hero_props_2026_09():
     # note, which goes back in its envelope, which goes in "the small
     # fireproof box under the desk — the one the store was sold with
     # in 1984". Open on the desk edge in front of the chair.
-    make_box("Folder", (0.0 + DESK_DX, 3.21 + DESK_DY, 0.763), (0.30, 0.18, 0.006), (0.62, 0.56, 0.42, 1.0))
-    make_box("Folder_Tab", (0.13 + DESK_DX, 3.305 + DESK_DY, 0.7635), (0.06, 0.012, 0.005), (0.58, 0.52, 0.38, 1.0))
-    make_box("Map", (-0.02 + DESK_DX, 3.21 + DESK_DY, 0.767), (0.20, 0.14, 0.002), (0.94, 0.92, 0.84, 1.0))
+    # (pass 587) THE FOLDER IS TUESDAY NIGHT'S. "The folder contains the contents of the envelope
+    # Maya delivered on Monday" (ch3_coda n9): the map, the Polaroid, the envelope lay open on
+    # this desk in all six chapters of the back office, a 2052 interlude among them. He puts
+    # them in the fireproof box at n21. The coda's view only.
+    make_box("Folder__cosmic_comics_back_office_coda", (0.0 + DESK_DX, 3.21 + DESK_DY, 0.763), (0.30, 0.18, 0.006), (0.62, 0.56, 0.42, 1.0))
+    make_box("Folder_Tab__cosmic_comics_back_office_coda", (0.13 + DESK_DX, 3.305 + DESK_DY, 0.7635), (0.06, 0.012, 0.005), (0.58, 0.52, 0.38, 1.0))
+    make_box("Map__cosmic_comics_back_office_coda", (-0.02 + DESK_DX, 3.21 + DESK_DY, 0.767), (0.20, 0.14, 0.002), (0.94, 0.92, 0.84, 1.0))
     for mi, (mx, my, mw, md) in enumerate(((-0.09, 3.21, 0.004, 0.11), (-0.04, 3.24, 0.09, 0.003),
                                            (0.01, 3.19, 0.004, 0.09), (0.03, 3.16, 0.10, 0.003))):
-        make_box(f"Map_Street_{mi}", (mx + DESK_DX, my + DESK_DY, 0.7685), (mw, md, 0.001), (0.30, 0.30, 0.34, 1.0))
-    make_cyl("Map_Red_Circle", (0.045 + DESK_DX, 3.235 + DESK_DY, 0.7685), 0.016, 0.001, (0.82, 0.14, 0.10, 1.0), segments=12)
-    make_box("Polaroid", (0.06 + DESK_DX, 3.17 + DESK_DY, 0.769), (0.088, 0.107, 0.002), (0.96, 0.95, 0.92, 1.0))
-    make_box("Polaroid_Image", (0.06 + DESK_DX, 3.178 + DESK_DY, 0.7705), (0.076, 0.076, 0.001), (0.52, 0.48, 0.40, 1.0))
-    make_box("Polaroid_Figure", (0.058 + DESK_DX, 3.170 + DESK_DY, 0.7715), (0.016, 0.040, 0.0005), (0.30, 0.34, 0.46, 1.0))
-    make_box("Envelope", (-0.06 + DESK_DX, 3.265 + DESK_DY, 0.769), (0.16, 0.09, 0.003), (0.90, 0.86, 0.76, 1.0))
-    make_box("Envelope_Flap_Line", (-0.06 + DESK_DX, 3.28 + DESK_DY, 0.7708), (0.14, 0.001, 0.0005), (0.60, 0.54, 0.44, 1.0))
+        make_box(f"Map_Street_{mi}__cosmic_comics_back_office_coda", (mx + DESK_DX, my + DESK_DY, 0.7685), (mw, md, 0.001), (0.30, 0.30, 0.34, 1.0))
+    make_cyl("Map_Red_Circle__cosmic_comics_back_office_coda", (0.045 + DESK_DX, 3.235 + DESK_DY, 0.7685), 0.016, 0.001, (0.82, 0.14, 0.10, 1.0), segments=12)
+    make_box("Polaroid__cosmic_comics_back_office_coda", (0.06 + DESK_DX, 3.17 + DESK_DY, 0.769), (0.088, 0.107, 0.002), (0.96, 0.95, 0.92, 1.0))
+    make_box("Polaroid_Image__cosmic_comics_back_office_coda", (0.06 + DESK_DX, 3.178 + DESK_DY, 0.7705), (0.076, 0.076, 0.001), (0.52, 0.48, 0.40, 1.0))
+    make_box("Polaroid_Figure__cosmic_comics_back_office_coda", (0.058 + DESK_DX, 3.170 + DESK_DY, 0.7715), (0.016, 0.040, 0.0005), (0.30, 0.34, 0.46, 1.0))
+    make_box("Envelope__cosmic_comics_back_office_coda", (-0.06 + DESK_DX, 3.265 + DESK_DY, 0.769), (0.16, 0.09, 0.003), (0.90, 0.86, 0.76, 1.0))
+    make_box("Envelope_Flap_Line__cosmic_comics_back_office_coda", (-0.06 + DESK_DX, 3.28 + DESK_DY, 0.7708), (0.14, 0.001, 0.0005), (0.60, 0.54, 0.44, 1.0))
     make_box("Fireproof_Box", (-0.45 + DESK_DX, 3.55 + DESK_DY, 0.12), (0.36, 0.28, 0.24), (0.28, 0.28, 0.30, 1.0))
     make_box("Fireproof_Box_Lid_Seam", (-0.45 + DESK_DX, 3.409 + DESK_DY, 0.19), (0.34, 0.002, 0.004), (0.14, 0.14, 0.15, 1.0))
     make_box("Fireproof_Box_Latch", (-0.45 + DESK_DX, 3.405 + DESK_DY, 0.14), (0.05, 0.008, 0.06), (0.64, 0.62, 0.56, 1.0))

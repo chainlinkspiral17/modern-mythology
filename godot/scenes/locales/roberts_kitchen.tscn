@@ -412,7 +412,7 @@ rotation = Vector3(0.0000, 3.1416, 0.0)
 metadata/fov = 36.0
 
 ; insert: the Polaroid, June 2009 in pencil on the border
-[node name="shot_insert_polaroid" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_polaroid__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.400, 1.120, -0.520)
 rotation = Vector3(-0.4945, 0.9917, 0.0)
 metadata/fov = 40.0
@@ -465,6 +465,12 @@ position = Vector3(0.000, 1.600, 1.000)
 rotation = Vector3(-0.0907, -3.1416, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) roberts_kitchen's frame in roberts_kitchen_world
+[node name="shot_closeup_doug__roberts_kitchen_world" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.000, 1.600, 1.000)
+rotation = Vector3(-0.0907, -3.1416, 0.0)
+metadata/fov = 45.0
+
 ; (view_twin) roberts_kitchen's frame in roberts_kitchen_ch20
 [node name="shot_closeup_doug__roberts_kitchen_ch20" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.000, 1.600, 1.000)
@@ -484,7 +490,7 @@ rotation = Vector3(-0.3000, 0.2450, 0.0)
 metadata/fov = 28.0
 
 ; (pass 551) the crumpled envelope beside the Polaroid on the hall table — "He turned the envelope over. His name, in handwriting he did not recognize" (vol5 ch6 n82)
-[node name="shot_insert_envelope" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_envelope__roberts_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.450, 1.150, -0.450)
 rotation = Vector3(-0.4270, 0.9650, 0.0)
 metadata/fov = 38.0

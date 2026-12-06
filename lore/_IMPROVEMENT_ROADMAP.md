@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 587: the Lovers' things stay in the Lovers; Rick's folder is Tuesday night's.**
+- roberts_kitchen: the plain view served vol5 ch6 (the Lovers) and ch21's
+  two epilogue segments ("Philip's got the porch rebuilt"; Douglas
+  arriving on foot), and ch20's earthquake view inherits the same parts.
+  The wrench on the counter, the Polaroid on the hall table and (pass 551)
+  its opened envelope are ch6's and lay there through all three.
+  `Wrench`, `The_Polaroid`, `Envelope_*` → `__roberts_kitchen`; ch21 plays
+  on the new twin `roberts_kitchen_world`. The Polaroid's picture (the
+  user's) is restricted to ch6's view; its frames carry the tag.
+- cosmic_comics_interior, the BACK OFFICE: "The folder contains the
+  contents of the envelope Maya delivered on Monday ... a hand-drawn map
+  ... a single Polaroid photograph, dated 1974 ... a note" (ch3_coda
+  n9-15), and at n21 he puts them in the fireproof box. The folder, the
+  map with its red circle, the Polaroid and the envelope lay open on
+  Rick's desk in all six chapters of the back office — ch3's afternoon
+  before he has opened it, ch4, ch12, ch21 and a 2052 interlude. They are
+  the coda's (new twin `cosmic_comics_back_office_coda`), with their three
+  pictures (the user's) restricted to it and their frames moved. Rick's
+  spiral notebook stays (ch12, ch21).
+- hero_art_placement_audit: a picture's labelled stand-in is matched by its
+  base name now. `BO_Envelope`, tagged to the coda, stopped matching its
+  label, and the picture was measured against its flap line alone
+  (MISFIT, a false one).
+- Draft N+1: finn_apartment's cedar bell, duffel and reader by chapter
+  (six scenes; several views already split it); hans_bakery_back_kitchen
+  (eight scenes: the canvas bag, the bench coffee, the cooling loaves);
+  the 2-3 scene sets on `single_scene_station_scan --min 2` (416 lines).
+REBUILD roberts_kitchen, cosmic_comics_interior.
+
 **2026-12-06 · pass 586: Graciela's kitchen by scene; no letter on the grandmother's table.**
 - ramos_kitchen_morning (one room, two dressings — `_props/ramos_kitchen.py`):
   · The RAMOS dressing serves ch1 (Sam at Graciela's table: the rosary,

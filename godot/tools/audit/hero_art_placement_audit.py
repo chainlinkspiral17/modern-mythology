@@ -198,7 +198,11 @@ def labelled(row, boxes, hidden):
     list names only its detail (the notebook's ruled lines, the chalk words)"""
     toks = set(t.strip() for t in re.split(r"\s*\+\s*|\(", str(row.get("label", ""))) if t.strip())
     have = {b[0] for b in hidden}
-    return [b for b in boxes if b[0] in toks and b[0] not in have]
+    # (pass 587) a view-tagged stand-in is still the part the label names:
+    # `BO_Envelope__cosmic_comics_back_office_coda` is "BO_Envelope". Matching
+    # the full name, a picture whose stand-in gained a view tag was measured
+    # against its hidden detail alone (the envelope's flap line: MISFIT).
+    return [b for b in boxes if b[0].split("__")[0] in toks and b[0] not in have]
 
 
 def check_row(slug, row, boxes, others_hidden=frozenset()):
