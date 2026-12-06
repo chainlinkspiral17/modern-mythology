@@ -158,6 +158,18 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-06 · name a frame for its subject; `marker_reaim --tight` re-aims more than the marker you meant (pass 585)
+- A frame of Petra standing at the back door was authored `insert
+  back_door`. marker_aim_audit then asked for the DOOR's cluster on axis,
+  and the re-aim tool tipped the lens 22 degrees down onto the door's
+  lower half: her head left the frame. Renamed `closeup petra`, the gate
+  treats it as a face frame and the aim is the author's. Name the marker
+  for what the line is about; a person at a thing is a `closeup <name>`.
+- `marker_reaim.py --tight <locale>` re-aims EVERY insert in that locale
+  that is more than its tight angle off, not only the one the audit just
+  reported: it moved an older, passing marker too. Read `git diff` on the
+  .tscn after running it and restore what you did not mean to change.
+
 ### 2026-12-05 · the audit tools that FIX take no --help (pass 566)
 
 - `marker_reaim.py` reads every argument as a room filter and re-aims what

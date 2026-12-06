@@ -3093,7 +3093,9 @@ def build_hero_props_2026_09():
     from _props.objects import make_smartphone
     make_smartphone("Counter_Phone", 5.38, 3.75, (1.0755) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
     # ── THE CARD · by the register ──
-    make_box("Roofing_Card", (5.00, 3.75, 1.0705), (0.089, 0.051, 0.001),
+    # (pass 585) ch4's only: "She had tucked it into her Kwik Stop apron pocket" — it is not
+    # on the counter in any other scene
+    make_box("Roofing_Card__kwik_stop_interior_card", (5.00, 3.75, 1.0705), (0.089, 0.051, 0.001),
              (0.93, 0.91, 0.84, 1.0))
     # ── THE SLUSHIE · WinTable_1 (top 0.76) ──
     make_cyl("Slushie_Cup", (-3.55, 0.98, 0.832), 0.045, 0.140,
@@ -3104,18 +3106,22 @@ def build_hero_props_2026_09():
              (0.86, 0.24, 0.20, 1.0), segments=6)
     make_box("Folded_Paper", (-3.78, 1.12, 0.766), (0.200, 0.140, 0.008),
              (0.86, 0.84, 0.78, 1.0))
+    # (pass 585) the van is ONE LINE's: "She notices, at the intersection with
+    # Fifth, a NexCorp van parked at the corner lot of a dental office" (ch3
+    # n30, on her drive home). Untagged, a NexCorp van stood at the curb
+    # outside the Kwik Stop in all ten scenes of the store. Its view only.
     # ── THE NEXCORP VAN · at the north curb of Linden, past the lot
     #    (2026-10-27: Linden is the real street now, build_forecourt_world;
     #    the van keeps its place relative to its insert marker)
     vy = -21.43
-    make_box("NexCorp_Van_Body", (2.9, vy, 1.02), (4.60, 1.90, 1.50), white)
-    make_box("NexCorp_Van_Windows", (2.9, vy + 0.965, 1.35), (1.40, 0.030, 0.50),
+    make_box("NexCorp_Van_Body__kwik_stop_interior_van", (2.9, vy, 1.02), (4.60, 1.90, 1.50), white)
+    make_box("NexCorp_Van_Windows__kwik_stop_interior_van", (2.9, vy + 0.965, 1.35), (1.40, 0.030, 0.50),
              (0.28, 0.32, 0.38, 1.0))
-    make_box("NexCorp_Van_Stripe", (2.9, vy + 0.965, 0.85), (3.80, 0.030, 0.25),
+    make_box("NexCorp_Van_Stripe__kwik_stop_interior_van", (2.9, vy + 0.965, 0.85), (3.80, 0.030, 0.25),
              (0.20, 0.45, 0.48, 1.0))
     for wi, (wx2, wy2) in enumerate(((1.6, vy + 0.825), (4.2, vy + 0.825),
                                      (1.6, vy - 0.825), (4.2, vy - 0.825))):
-        make_cyl(f"NexCorp_Van_Wheel_{wi}", (wx2, wy2, 0.35), 0.35, 0.25,
+        make_cyl(f"NexCorp_Van_Wheel_{wi}__kwik_stop_interior_van", (wx2, wy2, 0.35), 0.35, 0.25,
                  (0.14, 0.14, 0.15, 1.0), axis='Y', segments=10)
 
 

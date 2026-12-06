@@ -114,6 +114,8 @@ PLACES = {
     },
     6: {
         "kwik_stop_interior": "vol6_kwik_stop_interior",
+        "kwik_stop_interior_van": "vol6_kwik_stop_interior",   # (view_twin) kwik_stop_interior's bed
+        "kwik_stop_interior_card": "vol6_kwik_stop_interior",   # (view_twin) kwik_stop_interior's bed
         "centro_grocery_aisle": "vol6_kwik_stop_interior",
         "centro_break_room": "vol6_kwik_stop_interior",
         "centro_stockroom": "vol6_kwik_stop_interior",

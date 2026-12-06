@@ -24624,7 +24624,9 @@
             "kwik_stop_godseye",
             "kwik_stop_interior",
             "kwik_stop_peugeot",
-            "kwik_stop_morning"
+            "kwik_stop_morning",
+            "kwik_stop_interior_card",
+            "kwik_stop_interior_van"
           ]
         }
       ]

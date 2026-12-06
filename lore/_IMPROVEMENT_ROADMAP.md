@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 585: the Kwik Stop loses its van and its card; Petra at the back door.**
+- kwik_stop: `kwik_stop_interior` serves eight chapters.
+  · A NEXCORP VAN stood at the curb of Linden outside the store in every
+    one. The text has it once, somewhere else: "She notices, at the
+    intersection with Fifth, a NexCorp van parked at the corner lot of a
+    dental office" (ch3_parking_lot n30, on Sam's drive home). A watching
+    corporation's van parked outside the Kwik Stop all summer is a claim
+    the story does not make. `NexCorp_Van_*__kwik_stop_interior_van` (new
+    twin, inline on that line).
+  · THE ROOFER'S CARD lay on the counter in every scene: "He had handed
+    her a card ... She had tucked it into her Kwik Stop apron pocket"
+    (ch4 n37) → `Roofing_Card__kwik_stop_interior_card` (new twin, ch4).
+- Cues from batch b126 (the third pass over sets 613-624): vol7 ch8_monday
+  n135 → `insert sign` ("He walked to the door. He opened it. The bell
+  rang. He turned in the doorway" held the counter); ch20_wall n122 →
+  `closeup petra` (new, `__salty_tome_vigil`: "She watched Petra at the
+  back door of the bookstore with her arms crossed" — her stand-in has
+  stood there since the vigil was built and no frame looked at her; the
+  line held the milk crate). First authored as `insert back_door`: the
+  gate centred the DOOR and cut off her head — a frame of a person at a
+  thing is the person's.
+- Read and left (b126): ch11_eileen n54, ch15_kwik_stop n279, ch18_letter
+  n58, ch3_jesse_bedroom n7, ch4_pit_stop n52, ch11_kestrel n21, ch13_cale
+  n44, ch16_aud n161, ch17_aria n21, ch17_bakery n83. The Pit Stop's
+  corner-booth coffee and the Miller office's bills are each in a view of
+  their own room already (the scan lists them because their parts are
+  untagged; no other chapter's camera is in that room).
+- Draft N+1: the caldo, the bread and the glass of water on the
+  grandmother's table (ch18_letter n58 — the table is bare); ch3's van
+  line plays inside the store's set (she is driving on Linden); teach the
+  station scan which views share a ROOM, so one-room-per-view sets drop
+  off its list.
+REBUILD kwik_stop.
+
 **2026-12-06 · pass 584: the school field by chapter — the Vinton bus comes on game day.**
 - school_field_evening.tscn: `school_field_day` served five scenes (ch13's
   two-a-days, ch17, ch19's chains and depth chart, ch22's afternoon) and

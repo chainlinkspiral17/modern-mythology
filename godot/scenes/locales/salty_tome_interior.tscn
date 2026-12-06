@@ -1040,3 +1040,9 @@ font_size = 150
 position = Vector3(0.550, 1.520, 4.350)
 rotation = Vector3(-0.0120, 2.8100, 0.0)
 metadata/fov = 34.0
+
+; (pass 585) Petra at the bookstore's back door, from along the alley wall — a face frame, as Marit's: 'She watched Petra at the back door of the bookstore with her arms crossed' (ch20_wall n122)
+[node name="shot_closeup_petra__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.600, 1.550, -10.400)
+rotation = Vector3(-0.1458, -2.2730, 0.0)
+metadata/fov = 44.0
