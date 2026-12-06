@@ -2936,6 +2936,34 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"ramos_kitchen_soup": {
+		# (pass 586) ch10 at four thirty-eight: 'She brings the soup'
+		"scene": "res://scenes/locales/ramos_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/ramos_kitchen_morning.glb",
+		# Graciela's kitchen, the rosary afternoon (2026-10-06: one room
+		# with grandmother_kitchen_morning, built by _props/ramos_kitchen.py).
+		# From the hall doorway looking NW at "the small round table under
+		# the window" — the rosary, the coffee, the cordless phone — the
+		# canisters and the sink beyond.
+		"camera_origin": Vector3(-0.25, 1.58, -0.45),
+		"camera_rotation": Vector3(-0.179, 0.517, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"ramos_kitchen_eggs": {
+		# (pass 586) ch10's morning: the eggs with chorizo in the skillet
+		"scene": "res://scenes/locales/ramos_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/ramos_kitchen_morning.glb",
+		# Graciela's kitchen, the rosary afternoon (2026-10-06: one room
+		# with grandmother_kitchen_morning, built by _props/ramos_kitchen.py).
+		# From the hall doorway looking NW at "the small round table under
+		# the window" — the rosary, the coffee, the cordless phone — the
+		# canisters and the sink beyond.
+		"camera_origin": Vector3(-0.25, 1.58, -0.45),
+		"camera_rotation": Vector3(-0.179, 0.517, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"bianca_kitchen_morning": {
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",

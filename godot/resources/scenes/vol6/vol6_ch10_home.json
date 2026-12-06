@@ -7,7 +7,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "3d:ramos_kitchen_morning"
+   "src": "3d:ramos_kitchen_eggs"
   },
   {
    "t": "hide",
@@ -439,7 +439,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:ramos_kitchen_morning"
+   "src": "3d:ramos_kitchen_soup"
   },
   {
    "t": "show",

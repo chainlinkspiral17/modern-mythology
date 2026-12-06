@@ -313,6 +313,14 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "ramos_kitchen_soup": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
+    "ramos_kitchen_eggs": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "roberts_kitchen": {
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.9

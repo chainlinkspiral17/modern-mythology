@@ -372,12 +372,6 @@ position = Vector3(-1.700, 1.220, -1.850)
 rotation = Vector3(-0.3885, 0.9872, 0.0)
 metadata/fov = 40.0
 
-; insert: the second letter and its pen at the table's south place
-[node name="shot_insert_letter" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.300, 1.200, -2.000)
-rotation = Vector3(-0.7834, 0.4834, 0.0)
-metadata/fov = 42.0
-
 ; his face across the small table, the counter and the fridge behind him (2026-10-06)
 [node name="shot_closeup_person" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.620, 1.300, -2.280)

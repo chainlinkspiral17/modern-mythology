@@ -871,13 +871,11 @@ def dress_morning_eggs():
     for k, (fx, fy, col) in enumerate(((-0.03, 0.0, (0.96, 0.62, 0.18, 1.0)), (0.04, 0.02, (0.80, 0.20, 0.18, 1.0)),
                                        (0.0, -0.05, (0.56, 0.68, 0.24, 1.0)), (0.0, 0.05, (0.98, 0.84, 0.30, 1.0)))):
         make_blob(f"Fruit_{k}", (TX - 0.12 + fx, TY - 0.10 + fy, top + 0.08), 0.036, col, noise=0.1, seed=k + 60)
-    # THE SECOND LETTER and its pen, at the south place
-    make_box("Second_Letter", (TX + 0.04, TY - 0.30, top + 0.0015), (0.21, 0.28, 0.002), (0.96, 0.95, 0.90, 1.0))
-    for k in range(6):
-        make_box(f"Second_Letter_Line_{k}", (TX + 0.03, TY - 0.24 - k * 0.025, top + 0.003), (0.15, 0.004, 0.001),
-                 (0.24, 0.26, 0.40, 1.0))
-    make_box("Second_Letter_Envelope", (TX - 0.17, TY - 0.33, top + 0.003), (0.22, 0.11, 0.004), (0.92, 0.88, 0.78, 1.0))
-    make_rot_box("Letter_Pen", (TX + 0.15, TY - 0.30, top + 0.006), (0.010, 0.14, 0.010), (0.16, 0.18, 0.30, 1.0), yaw=0.4)
+    # (pass 586) no letter here. A "second letter", its envelope and a pen lay
+    # at the south place in all five scenes of this kitchen, for one cue on
+    # abuela's "*The letter.*" (ch18_letter n47) — spoken with her back to him,
+    # about the letter he has just left "on the corner of the desk" upstairs.
+    # He writes the second one upstairs too (ch23). Neither is ever on this table.
     # the microwave on the counter (there is a plate in it)
     mx = 0.21
     make_chamfer_box("Microwave", (mx, 4.66, TOP_Z + 0.15), (0.50, 0.36, 0.30), (0.90, 0.89, 0.86, 1.0))
@@ -929,30 +927,35 @@ def dress_afternoon_rosary():
     make_cyl("Cordless_Cord", (TX - 0.22, TY - 0.38, top + 0.003), 0.003, 0.30, (0.12, 0.12, 0.12, 1.0), axis='Y', segments=4)
     for nm, hx, hy in (("A", TX - 0.02, TY - 0.20), ("B", TX + 0.30, TY + 0.06)):
         make_cyl(f"Hands_Worn_Patch_{nm}", (hx, hy, top + 0.0012), 0.06, 0.0012, (0.90, 0.88, 0.80, 1.0), segments=10)
+    # (pass 586) THE TABLE BY SCENE. This dressing serves ch1 (Sam at Graciela's
+    # table: the rosary, the coffee, the phone) and ch10 twice (the morning's
+    # eggs; four thirty-eight, "She brings the soup"). The soup and the eggs
+    # were both out in all three. ramos_kitchen_soup / ramos_kitchen_eggs are
+    # ch10's two halves; ch1's plain view has neither.
     # the soup at his place
     dx, dy = TX + 0.26, TY
     # (pass 466) a cream bowl on a cream cloth with its broth 3 mm INSIDE the
     # solid bowl: "She brings the soup" showed a pale ring. A blue-glazed
     # bowl with a cream rim, the golden broth standing proud of it, chicken,
     # avocado, lime, cilantro, the spoon on a folded napkin.
-    make_taper_cyl("Soup_Bowl", (dx, dy, top + 0.03), 0.05, 0.085, 0.06, (0.22, 0.40, 0.68, 1.0), segments=14)
-    make_cyl("Soup_Bowl_Rim", (dx, dy, top + 0.062), 0.088, 0.008, (0.95, 0.93, 0.86, 1.0), segments=14)
-    make_cyl("Soup_Surface", (dx, dy, top + 0.070), 0.076, 0.010, (0.90, 0.68, 0.26, 1.0), segments=12)
+    make_taper_cyl("Soup_Bowl__ramos_kitchen_soup", (dx, dy, top + 0.03), 0.05, 0.085, 0.06, (0.22, 0.40, 0.68, 1.0), segments=14)
+    make_cyl("Soup_Bowl_Rim__ramos_kitchen_soup", (dx, dy, top + 0.062), 0.088, 0.008, (0.95, 0.93, 0.86, 1.0), segments=14)
+    make_cyl("Soup_Surface__ramos_kitchen_soup", (dx, dy, top + 0.070), 0.076, 0.010, (0.90, 0.68, 0.26, 1.0), segments=12)
     for k, (ox, oy) in enumerate(((-0.03, 0.03), (0.035, -0.025), (-0.01, -0.04))):
-        make_box(f"Soup_Chicken_{k}", (dx + ox, dy + oy, top + 0.078), (0.030, 0.016, 0.010), (0.94, 0.90, 0.78, 1.0))
-    make_blob("Soup_Avocado", (dx + 0.02, dy + 0.02, top + 0.082), 0.022, (0.52, 0.70, 0.28, 1.0), noise=0.1, seed=9)
-    make_box("Soup_Lime_Wedge", (dx - 0.04, dy - 0.01, top + 0.080), (0.030, 0.016, 0.012), (0.44, 0.72, 0.24, 1.0))
+        make_box(f"Soup_Chicken_{k}__ramos_kitchen_soup", (dx + ox, dy + oy, top + 0.078), (0.030, 0.016, 0.010), (0.94, 0.90, 0.78, 1.0))
+    make_blob("Soup_Avocado__ramos_kitchen_soup", (dx + 0.02, dy + 0.02, top + 0.082), 0.022, (0.52, 0.70, 0.28, 1.0), noise=0.1, seed=9)
+    make_box("Soup_Lime_Wedge__ramos_kitchen_soup", (dx - 0.04, dy - 0.01, top + 0.080), (0.030, 0.016, 0.012), (0.44, 0.72, 0.24, 1.0))
     for k, (ox, oy) in enumerate(((0.045, 0.03), (-0.05, 0.02), (0.01, -0.055))):
-        make_box(f"Soup_Cilantro_{k}", (dx + ox, dy + oy, top + 0.078), (0.012, 0.010, 0.008), (0.18, 0.50, 0.20, 1.0))
-    make_box("Soup_Napkin", (dx + 0.15, dy - 0.02, top + 0.005), (0.09, 0.19, 0.010), (0.84, 0.30, 0.24, 1.0))
-    make_box("Soup_Spoon", (dx + 0.15, dy - 0.03, top + 0.014), (0.016, 0.15, 0.008), CHROME)
-    make_cyl("Soup_Spoon_Bowl", (dx + 0.15, dy + 0.055, top + 0.014), 0.020, 0.008, CHROME, segments=10)
+        make_box(f"Soup_Cilantro_{k}__ramos_kitchen_soup", (dx + ox, dy + oy, top + 0.078), (0.012, 0.010, 0.008), (0.18, 0.50, 0.20, 1.0))
+    make_box("Soup_Napkin__ramos_kitchen_soup", (dx + 0.15, dy - 0.02, top + 0.005), (0.09, 0.19, 0.010), (0.84, 0.30, 0.24, 1.0))
+    make_box("Soup_Spoon__ramos_kitchen_soup", (dx + 0.15, dy - 0.03, top + 0.014), (0.016, 0.15, 0.008), CHROME)
+    make_cyl("Soup_Spoon_Bowl__ramos_kitchen_soup", (dx + 0.15, dy + 0.055, top + 0.014), 0.020, 0.008, CHROME, segments=10)
     # the stove
     make_cyl("Iron_Skillet", (SX - 0.19, 4.45, 0.9475), 0.13, 0.035, (0.16, 0.16, 0.17, 1.0), segments=12)
     make_box("Iron_Skillet_Handle", (SX - 0.40, 4.45, 0.955), (0.16, 0.03, 0.014), (0.14, 0.14, 0.15, 1.0))
-    make_blob("Iron_Skillet_Scrambled_Eggs", (SX - 0.19, 4.45, 0.97), 0.08, (0.98, 0.84, 0.44, 1.0), noise=0.25, seed=13)
+    make_blob("Iron_Skillet_Scrambled_Eggs__ramos_kitchen_eggs", (SX - 0.19, 4.45, 0.97), 0.08, (0.98, 0.84, 0.44, 1.0), noise=0.25, seed=13)
     for k, (cx, cy) in enumerate(((-0.04, 0.03), (0.05, -0.02), (0.01, 0.05))):
-        make_blob(f"Iron_Skillet_Chorizo_Crumble_{k}", (SX - 0.19 + cx, 4.45 + cy, 0.99), 0.016, (0.62, 0.22, 0.16, 1.0), noise=0.2, seed=k)
+        make_blob(f"Iron_Skillet_Chorizo_Crumble_{k}__ramos_kitchen_eggs", (SX - 0.19 + cx, 4.45 + cy, 0.99), 0.016, (0.62, 0.22, 0.16, 1.0), noise=0.2, seed=k)
     make_lathe("Soup_Pot", (SX - 0.19, 4.66, 0.93), [(0.11, 0.0), (0.12, 0.02), (0.12, 0.20), (0.125, 0.21), (0.0, 0.21)],
                (0.70, 0.72, 0.74, 1.0), segments=14)
     make_cyl("Soup_Pot_Lid", (SX - 0.19, 4.66, 1.145), 0.12, 0.012, (0.70, 0.72, 0.74, 1.0), segments=14)

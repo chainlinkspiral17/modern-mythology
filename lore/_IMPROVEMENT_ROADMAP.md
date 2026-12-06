@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 586: Graciela's kitchen by scene; no letter on the grandmother's table.**
+- ramos_kitchen_morning (one room, two dressings — `_props/ramos_kitchen.py`):
+  · The RAMOS dressing serves ch1 (Sam at Graciela's table: the rosary,
+    the coffee, the phone) and ch10 twice (the morning's eggs; four
+    thirty-eight, "She brings the soup"). The soup at his place and the
+    scrambled eggs in the skillet were both out in all three scenes —
+    Sam's Sunday visit had Diego's bowl of soup on the table.
+    `Soup_*__ramos_kitchen_soup`, `Iron_Skillet_Scrambled_Eggs` and its
+    chorizo `__ramos_kitchen_eggs` (two new twins, ch10's two halves);
+    ch1's plain view has neither. The pot and the skillet stay on the
+    stove.
+  · The GRANDMOTHER dressing had "the second letter", its envelope and a
+    pen at the table's south place in all five of its scenes, for one cue
+    on abuela's "*The letter.*" (ch18_letter n47). She says it with her
+    back to him, about the letter he has just left "on the corner of the
+    desk" upstairs; the second is written upstairs too (ch23). Removed,
+    with its frame and the cue — her face holds.
+- Draft N+1: ch10's eggs are on a plate in front of him by n39 ("Eat your
+  eggs, mijo") and the set has them only in the skillet; the clock over
+  the stove reads 4:38 in all three scenes of the Ramos dressing (ch10's
+  evening); ch18_letter n58, the caldo, the bread and the glass of water
+  on the grandmother's table.
+REBUILD ramos_kitchen_morning, grandmother_kitchen_morning.
+
 **2026-12-06 · pass 585: the Kwik Stop loses its van and its card; Petra at the back door.**
 - kwik_stop: `kwik_stop_interior` serves eight chapters.
   · A NEXCORP VAN stood at the curb of Linden outside the store in every
