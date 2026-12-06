@@ -689,6 +689,8 @@ def dress_family():
     # pours herself a cup ... She drinks the first half of the cup standing at
     # the counter" (ch17 n95-96): on the north counter by the peach jar
     make_french_press("__miller_kitchen_ch17", -1.70, YN - 0.40, TOP_Z)
+    # (pass 575) and the loaf in its foil, unopened till Eileen has gone (n336)
+    make_foil_loaf("__miller_kitchen_ch17", -1.16, YN - 0.42, TOP_Z)
     # (pass 405) ch17: Anita's "small white bakery bag" ("her empty kolache bag")
     make_box("Bakery_Bag_White__miller_kitchen_ch17", (TX + 0.40, TY + 0.22, 0.77 + 0.08), (0.16, 0.10, 0.16), (0.94, 0.93, 0.90, 1.0))
     make_box("Sentinel_Folded__miller_kitchen_ch3", (TX + 0.55, TY - 0.15, top + 0.0075), (0.30, 0.20, 0.015), (0.86, 0.84, 0.78, 1.0))
@@ -786,6 +788,20 @@ def make_french_press(tag, x, y, base_z):
                                               (x + 0.098, y, base_z + 0.055), (x + 0.050, y, base_z + 0.040)], 0.008, black, segments=6)
 
 
+def make_foil_loaf(tag, x, y, base_z):
+    """THE LOAF IN ITS FOIL (pass 575): "a loaf of something wrapped in foil"
+    (vol6 ch17 n20) — unopened until n336. A foil-wrapped loaf lying along Y:
+    the wrapped body, the long crimped seam folded over on top, the two
+    twisted ends."""
+    foil = (0.78, 0.80, 0.82, 1.0)
+    foil_dk = (0.62, 0.64, 0.67, 1.0)
+    make_chamfer_box("Foil_Loaf" + tag, (x, y, base_z + 0.043), (0.115, 0.24, 0.086), foil, chamfer=0.022)
+    make_box("Foil_Loaf_Seam" + tag, (x + 0.008, y, base_z + 0.089), (0.030, 0.21, 0.006), foil_dk)
+    make_box("Foil_Loaf_Seam_Fold" + tag, (x - 0.012, y, base_z + 0.0875), (0.012, 0.20, 0.004), (0.86, 0.87, 0.88, 1.0))
+    for sgn in (-1, 1):
+        make_chamfer_box(f"Foil_Loaf_End_{sgn:+d}" + tag, (x, y + sgn * 0.128, base_z + 0.040), (0.070, 0.022, 0.050), foil_dk, chamfer=0.008)
+
+
 def dress_dawn():
     """bianca_kitchen_morning: the 4:11 coffee in the dark — the kettle on
     the burner, the grinder, her cup at Mike's end; the cordless on the
@@ -833,19 +849,17 @@ def dress_dawn():
     # FRIDAY WITH EILEEN (ch17 n19-85): her French press on the north counter
     # (where the family kitchen's ch17 view has it: "Anita goes to the coffee
     # pot — Eileen's French press", n95), her cup at the guest side, the "loaf
-    # of something wrapped in foil" opened on the table (the coffee cake,
-    # ch17_porch), and her tote by the guest chair with the second jar ("The
-    # other one is for Anita") at its top
+    # of something wrapped in foil" on the counter, and her tote by the guest
+    # chair with the second jar ("The other one is for Anita") at its top
     make_french_press(FRI, -1.70, YN - 0.40, TOP_Z)
     make_cyl("Coffee_Cup_Eileen" + FRI, (TX - 0.10, TY + 0.27, top + 0.045), 0.04, 0.09, (0.80, 0.86, 0.90, 1.0), segments=10)
-    foil = (0.78, 0.80, 0.82, 1.0)
-    cake = (0.80, 0.62, 0.36, 1.0)
-    lx, ly = TX + 0.12, TY + 0.02
-    make_chamfer_box("Coffee_Cake_Foil" + FRI, (lx, ly, top + 0.006), (0.34, 0.20, 0.012), foil, chamfer=0.004)
-    make_chamfer_box("Coffee_Cake_Loaf" + FRI, (lx + 0.04, ly, top + 0.045), (0.20, 0.10, 0.066), cake, chamfer=0.015)
-    make_box("Coffee_Cake_Crumb_Top" + FRI, (lx + 0.04, ly, top + 0.080), (0.17, 0.08, 0.006), (0.62, 0.44, 0.24, 1.0))
-    for si in range(2):
-        make_rot_box(f"Coffee_Cake_Slice_{si}" + FRI, (lx - 0.105 - si * 0.022, ly + 0.01 * si, top + 0.036), (0.016, 0.10, 0.060), cake, yaw=0.12 * (si + 1), pitch=-0.5 - 0.35 * si)
+    # (pass 575) the loaf stays WRAPPED, on the counter, all morning: "She
+    # puts the peach jar on the counter beside the loaf of whatever Eileen had
+    # brought wrapped in foil, which Bianca had, during the morning, forgotten
+    # to ask about and which she now, opening the foil, discovers is a small
+    # cinnamon coffee cake" (ch17 n336, after Eileen leaves at 8:11). Pass 574
+    # laid it opened on the table with two slices cut.
+    make_foil_loaf(FRI, -1.30, YN - 0.42, TOP_Z)
     tx_, ty_ = TX + 0.62, TY + 0.98
     canvas = (0.80, 0.74, 0.60, 1.0)
     make_chamfer_box("Eileen_Tote" + FRI, (tx_, ty_, 0.17), (0.34, 0.13, 0.34), canvas, chamfer=0.03)

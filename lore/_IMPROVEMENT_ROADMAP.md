@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 575: the loaf stays in its foil; the cabin lamp is not lit by day.**
+- CORRECTION to pass 574, by the text: Eileen's "loaf of something wrapped
+  in foil" (ch17 n20) is not opened at the table. n336, after Eileen leaves
+  at 8:11: "She puts the peach jar on the counter beside the loaf of
+  whatever Eileen had brought wrapped in foil, which Bianca had, during the
+  morning, forgotten to ask about and which she now, opening the foil,
+  discovers is a small cinnamon coffee cake". Pass 574 had laid it opened
+  on the table with two slices cut. THE LOAF IN ITS FOIL
+  (`make_foil_loaf`): wrapped, the crimped seam folded over on top, the
+  twisted ends — on the north counter in Friday's dawn view and, beside the
+  peach jar and the French press, in the family kitchen's ch17 view →
+  `insert loaf` (new, `__miller_kitchen_ch17`) on n336. (Read the whole
+  chapter for an object before dressing it — n20 alone said "loaf"; n336
+  said where it stood and when it was opened.)
+- THE CABIN'S TABLE LAMP (cabin_interior): "She crossed the room and sat at
+  the small wooden table beside the kerosene lamp. The lamp was not lit;
+  the gray light through the south-facing window was enough" (vol7
+  ch1_morning n30) — the lantern burned amber, with its light, in every
+  view. The globe is clear glass and a dark wick now; the amber glow, the
+  flame and the lamp's light (`Lantern_Glass_Practical__cab_night`, in the
+  cabin's and the bed alcove's scenes) belong to the night views (group
+  `cab_night`: "The lamp was lit against the rain-darkened light",
+  ch11_per; "stayed lit at the low setting", ch19). n30 → `insert table`.
+- Batch b121 (the third pass over sets 553-564): twelve read; the two
+  above came from it.
+- Draft N+1: n337 "She cuts a slice of the coffee cake" holds the wrapped
+  loaf — an opened state (the foil back, the cut end, a slice on a plate)
+  as a third Friday view for n336-338; ch21_porch n83 "turns back the
+  covers on her grandmother's bed" plays in Maya's room — the
+  grandmother's bedroom is not built.
+- Perf: cabin_interior 10,046 draw calls (cap 10,103) — 57 under. The next
+  thing added to the cabin joins a group as it is built, or the cap fails.
+REBUILD bianca_kitchen_morning, miller_kitchen, cabin_interior.
+
 **2026-12-06 · pass 574: Bianca's four-thirty kitchen by chapter; Eileen's French press; the note Dean left.**
 - THE DAWN KITCHEN'S TABLE BY CHAPTER (bianca_kitchen_morning). Every
   chapter's things stood on it at once, in every chapter: Sammy's cereal and
@@ -3847,8 +3881,8 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
     EILEEN'S FRENCH PRESS ("the small French-press insulated coffee pot",
     n19 — brushed steel, lid and plunger knob, spout, D handle) on the
     north counter, her cup at the guest side, the "loaf of something wrapped
-    in foil" opened on the table (the coffee cake, two slices cut), her
-    tote by the guest chair with the second jar's lid at its top ("The
+    in foil" (pass 575: wrapped, on the counter — not opened on the table,
+    as first laid), her tote by the guest chair with the second jar's lid at its top ("The
     other one is for Anita"), the peach jar by the coffee pot →
     `insert french_press` on n42.
   - `bianca_kitchen_morning_sat` (ch22 n0-31 Saturday, and ch22_sunday n31,

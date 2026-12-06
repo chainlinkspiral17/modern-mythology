@@ -740,7 +740,8 @@ metadata/fov = 45.0
 
 ; practicals authored by practical_author.py (2026-09-11):
 ; every visible fixture is also a light (_LIGHTING_PLAYBOOK.md)
-[node name="Lantern_Glass_Practical" type="OmniLight3D" parent="."]
+; (pass 575) the table lamp is lit in the night views only (ch1_morning n30: "The lamp was not lit")
+[node name="Lantern_Glass_Practical__cab_night" type="OmniLight3D" parent="."]
 position = Vector3(0.350, 0.960, -3.600)
 light_color = Color(0.950, 0.780, 0.500, 1)
 light_energy = 1.30

@@ -698,10 +698,21 @@ def build_table():
     make_lathe("Lantern_Base", (0.35, 2.6, 0.785),
                [(0.055, 0.0), (0.06, 0.01), (0.05, 0.03), (0.055, 0.07), (0.035, 0.085), (0.03, 0.09)],
                COL_IRON, segments=10)
+    # (pass 575) LIT BY NIGHT, NOT BY DAY: "She crossed the room and sat at
+    # the small wooden table beside the kerosene lamp. The lamp was not lit;
+    # the gray light through the south-facing window was enough" (ch1_morning
+    # n30) — it burned amber in every view. The globe is clear glass; its
+    # amber glow and the flame belong to the night views (`cab_night`: "The
+    # lamp was lit against the rain-darkened light", ch11_per; "stayed lit at
+    # the low setting", ch19), and so does its light in the .tscn.
     make_lathe("Lantern_Glass", (0.35, 2.6, 0.875),
                [(0.03, 0.0), (0.045, 0.02), (0.052, 0.07), (0.045, 0.12), (0.03, 0.145)],
-               (0.96, 0.86, 0.55, 0.8), segments=10)
-    make_cyl("Lantern_Flame", (0.35, 2.6, 0.94), 0.010, 0.05, (1.0, 0.7, 0.2, 1.0), segments=5)
+               (0.80, 0.85, 0.84, 0.40), segments=10)
+    make_lathe("Lantern_Glow__cab_night", (0.35, 2.6, 0.877),
+               [(0.026, 0.0), (0.041, 0.02), (0.048, 0.07), (0.041, 0.118), (0.026, 0.141)],
+               (0.98, 0.84, 0.48, 0.85), segments=10)
+    make_cyl("Lantern_Flame__cab_night", (0.35, 2.6, 0.94), 0.010, 0.05, (1.0, 0.7, 0.2, 1.0), segments=5)
+    make_cyl("Lantern_Wick", (0.35, 2.6, 0.890), 0.006, 0.03, (0.20, 0.18, 0.16, 1.0), segments=5)
     make_lathe("Lantern_Cap", (0.35, 2.6, 1.02),
                [(0.03, 0.0), (0.05, 0.015), (0.045, 0.035), (0.025, 0.05), (0.02, 0.06), (0.0, 0.06)],
                COL_IRON, segments=10)

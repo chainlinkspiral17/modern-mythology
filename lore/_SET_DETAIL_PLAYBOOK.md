@@ -84,6 +84,24 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-06 · read every line that names an object before dressing it (pass 575)
+
+**What happened.** Eileen's "loaf of something wrapped in foil" (ch17 n20)
+was laid on the table opened, two slices cut — from the one line that
+introduced it and a later mention of "the coffee cake". Line 336 of the
+same chapter says it sat on the COUNTER, wrapped, unasked-about all
+morning, and was opened only after everyone had gone. And the cabin's table
+lamp burned in every view; a breakfast line says "The lamp was not lit".
+
+**The rules.**
+- Before building a prop, grep the WHOLE chapter (and the chapters that
+  share the room) for every word it goes by — loaf, foil, cake. The line
+  that introduces a thing rarely says where it ends up; a later line does.
+- A lamp is two things: the fixture (always there) and its burning (a
+  state). Tag the glow, the flame and the fixture's light to the views
+  where the text has it lit (`cab_night`), and leave the dark fixture in
+  the rest. The same for a sink light, a porch lamp, an oven.
+
 ### 2026-12-05 · a door the text opens needs its open state and somewhere to open onto (pass 545)
 
 **What happened.** "She opened the apartment door ... A figure arrived at

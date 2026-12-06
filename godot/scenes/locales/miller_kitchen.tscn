@@ -642,3 +642,9 @@ metadata/fov = 35.0
 position = Vector3(-1.250, 1.450, -5.550)
 rotation = Vector3(-0.3215, 0.4424, 0.0)
 metadata/fov = 36.0
+
+; (pass 575) Eileen's loaf in its foil on the counter, the peach jar and the French press beside it — "She puts the peach jar on the counter beside the loaf of whatever Eileen had brought wrapped in foil" (vol6 ch17 n336)
+[node name="shot_insert_loaf__miller_kitchen_ch17" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.950, 1.500, -5.600)
+rotation = Vector3(-0.4878, 0.2343, 0.0)
+metadata/fov = 38.0
