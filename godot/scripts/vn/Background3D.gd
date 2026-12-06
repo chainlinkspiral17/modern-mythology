@@ -111,6 +111,8 @@ const VIEW_GROUPS := {
 	"db_letter": ["diego_bedroom_letter", "diego_bedroom_night_letter"],
 	# (pass 583) the Caldwell porch after "She drapes the blanket over her grandmother"
 	"cp_blanket": ["caldwell_porch_night_blanket", "caldwell_porch_night_car"],
+	# (pass 584) the Vinton bus: ch22's afternoon lot and the game
+	"sf_vinton": ["school_field_day_vinton", "school_field_evening"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -2478,6 +2480,78 @@ const CAMERA_PRESETS := {
 		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"school_field_day": {
+		"scene": "res://scenes/locales/school_field_evening.tscn",
+		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
+		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;
+		# y downfield, south end line 0 -> north 109.7; godot (x, z, -y)).
+		# Draft 5 (2026-10-09): the HOME stands and press box are EAST,
+		# behind the home bench ("third row, behind the home bench"); a
+		# visitors' stand west; the lot and the field gate south. Camera
+		# just past the south end line by the gate, looking downfield NW:
+		# striped turf and both goalposts, the home stands frame-right.
+		# (2026-10-11, pass 61) THE SAME PLACE at the other hour: two-a-days at dawn and seven-thirty (ch13), the depth chart at twelve
+		# forty (ch19), the six PM walk-through "is light" (ch19), Vinton's bus (ch22)
+		# played under the floods.
+		# The authored rig is suffixed to school_field_evening; this twin has its own lights and env.
+		# (2026-10-27, the Deck: "football field and stadium is still nonsense
+		# … illogical") the lens stood behind the south goalpost looking down
+		# the long axis: 110 m of field going grey into the haze, the people a
+		# speck. It stands now where a person at the game stands — the walk
+		# in front of the HOME stands at the home 40, eye height — looking
+		# across the bench and the practice at midfield to the visitors'
+		# stands, the lights both sides.
+		# (pass 480, draft 6) a 400 m track rings the field now ("the back
+		# stretch of the synthetic track"): this lens stands on the infield
+		# between the home bench and the track; ch13's first thirty lines
+		# play in the lot (school_field_lot).
+		"camera_origin": Vector3(29.4, 2.0, -46.0),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(71.2), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1),
+			"fog_density": 0.0012},   # (2026-10-27) the scene's 0.0045 greyed the turf across 110 m
+		"suppress_input": true,
+		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"school_field_day_chart": {
+		# (pass 584) ch19, the depth chart: Tucker's Tacoma with its door open
+		"scene": "res://scenes/locales/school_field_evening.tscn",
+		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
+		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;
+		# y downfield, south end line 0 -> north 109.7; godot (x, z, -y)).
+		# Draft 5 (2026-10-09): the HOME stands and press box are EAST,
+		# behind the home bench ("third row, behind the home bench"); a
+		# visitors' stand west; the lot and the field gate south. Camera
+		# just past the south end line by the gate, looking downfield NW:
+		# striped turf and both goalposts, the home stands frame-right.
+		# (2026-10-11, pass 61) THE SAME PLACE at the other hour: two-a-days at dawn and seven-thirty (ch13), the depth chart at twelve
+		# forty (ch19), the six PM walk-through "is light" (ch19), Vinton's bus (ch22)
+		# played under the floods.
+		# The authored rig is suffixed to school_field_evening; this twin has its own lights and env.
+		# (2026-10-27, the Deck: "football field and stadium is still nonsense
+		# … illogical") the lens stood behind the south goalpost looking down
+		# the long axis: 110 m of field going grey into the haze, the people a
+		# speck. It stands now where a person at the game stands — the walk
+		# in front of the HOME stands at the home 40, eye height — looking
+		# across the bench and the practice at midfield to the visitors'
+		# stands, the lights both sides.
+		# (pass 480, draft 6) a 400 m track rings the field now ("the back
+		# stretch of the synthetic track"): this lens stands on the infield
+		# between the home bench and the track; ch13's first thirty lines
+		# play in the lot (school_field_lot).
+		"camera_origin": Vector3(29.4, 2.0, -46.0),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(71.2), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1),
+			"fog_density": 0.0012},   # (2026-10-27) the scene's 0.0045 greyed the turf across 110 m
+		"suppress_input": true,
+		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"school_field_day_vinton": {
+		# (pass 584) ch22, four oh-three: the Vinton bus in the lot
 		"scene": "res://scenes/locales/school_field_evening.tscn",
 		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
 		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;

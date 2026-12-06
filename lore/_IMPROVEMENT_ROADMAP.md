@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 584: the school field by chapter — the Vinton bus comes on game day.**
+- school_field_evening.tscn: `school_field_day` served five scenes (ch13's
+  two-a-days, ch17, ch19's chains and depth chart, ch22's afternoon) and
+  carried ch22's and ch19's props through all of them.
+  · THE VINTON BUS ("The Vinton bus pulls into the lot at four oh-three",
+    ch22 n5) was tagged to the day view, so it stood in the lot through
+    every practice morning — and was missing from the game it came for.
+    `Vinton_Bus_*__sf_vinton`: ch22's afternoon (new twin
+    `school_field_day_vinton`) and the evening.
+  · TUCKER'S TACOMA with its door open ("with the door open and one foot
+    inside", ch19 n117) stood open on every day → `school_field_day_chart`
+    (new twin, ch19_depthchart's two segments).
+  · EILEEN'S FOLDING CHAIR in the third row, THE BALL at midfield and
+    BEN'S PHONE were untagged: at the field on practice mornings. They are
+    the game's (`__school_field_evening`), with their frames.
+- wrong_room_audit's three kept inserts for the lot follow their cues to
+  the new views.
+- Left: the cones, the cooler and the stopwatch (practice gear, and three
+  of the day scenes are practices); the depth-chart sheet on the corkboard
+  (posted in ch19; whether ch19's chains come before or after it is not
+  settled by the text).
+- Draft N+1: miller_office (the August bills, the phone face-down);
+  pit_stop_interior's coffee cups; the rest of single_scene_station_scan's
+  list, set by set.
+REBUILD school_field_evening.
+
 **2026-12-06 · pass 583: the Caldwell porch — the blanket from the line that brings it, the slow car on its line, no cake.**
 - caldwell_porch_night served five scenes (ch12, ch14, ch19_chains, ch21,
   ch23's evening) with everything any of them has, at once:

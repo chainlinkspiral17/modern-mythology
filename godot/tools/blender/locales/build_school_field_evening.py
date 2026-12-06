@@ -199,13 +199,13 @@ def build_hashmarks():
     # its two white stripes and its laces toward the insert — it was a brown
     # cylinder lying across the tee and read as a red box ("The ball snaps.")
     LEATHER, WHITE = (0.46, 0.25, 0.13, 1.0), (0.94, 0.93, 0.88, 1.0)
-    make_lathe("Ball", (0.0, MID_Y, 0.06), [(0.0, 0.0), (0.035, 0.02), (0.062, 0.06), (0.080, 0.10), (0.085, 0.14),
+    make_lathe("Ball__school_field_evening", (0.0, MID_Y, 0.06), [(0.0, 0.0), (0.035, 0.02), (0.062, 0.06), (0.080, 0.10), (0.085, 0.14),
                                             (0.080, 0.18), (0.062, 0.22), (0.035, 0.26), (0.0, 0.28)], LEATHER, segments=12)
     for k, (z0, r0, r1) in enumerate(((0.040, 0.052, 0.064), (0.224, 0.064, 0.052))):
-        make_lathe(f"Ball_Stripe_{k}", (0.0, MID_Y, 0.06 + z0), [(r0 - 0.012, 0.0), (r0 + 0.003, 0.0), (r1 + 0.003, 0.016), (r1 - 0.012, 0.016)], WHITE, segments=12)
-    make_box("Ball_Lace", (0.0, MID_Y - 0.084, 0.06 + 0.14), (0.012, 0.010, 0.10), WHITE)
+        make_lathe(f"Ball_Stripe_{k}__school_field_evening", (0.0, MID_Y, 0.06 + z0), [(r0 - 0.012, 0.0), (r0 + 0.003, 0.0), (r1 + 0.003, 0.016), (r1 - 0.012, 0.016)], WHITE, segments=12)
+    make_box("Ball_Lace__school_field_evening", (0.0, MID_Y - 0.084, 0.06 + 0.14), (0.012, 0.010, 0.10), WHITE)
     for k in range(4):
-        make_box(f"Ball_Lace_Stitch_{k}", (0.0, MID_Y - 0.086, 0.06 + 0.104 + k * 0.024), (0.036, 0.010, 0.008), WHITE)
+        make_box(f"Ball_Lace_Stitch_{k}__school_field_evening", (0.0, MID_Y - 0.086, 0.06 + 0.104 + k * 0.024), (0.036, 0.010, 0.008), WHITE)
 
 
 def build_goalposts():
@@ -566,8 +566,9 @@ def build_hero_props():
     # north, along Y): its driver's door — the west flank — swung out 60°
     # on its front hinge, the dark of the open cab where it was, the sill
     # he has a foot on. make_car's body is one solid; the opening is a dark
-    # panel on the flank. Day view only (__school_field_day): the depth chart
-    # at twelve forty; the lot and the evening keep it shut.
+    # panel on the flank. ch19_depthchart's view only (pass 584:
+    # __school_field_day_chart — as __school_field_day it stood open in every
+    # practice morning too); the lot, the other days and the evening keep it shut.
     TC_X, TC_Y, TC_Z0 = -8.4, -12.9 + S, 0.03
     T_SIDE = TC_X - 0.86                       # the west flank (hw - 0.02)
     T_HINGE_Y = TC_Y + 0.40                    # just behind the A pillar
@@ -576,22 +577,22 @@ def build_hero_props():
     t_cx = T_SIDE + t_dir[0] * T_DOOR_L / 2.0
     t_cy = T_HINGE_Y + t_dir[1] * T_DOOR_L / 2.0
     TAC_GREEN = (0.24, 0.30, 0.26, 1.0)
-    make_box("Tacoma_Door_Opening__school_field_day", (T_SIDE - 0.004, T_HINGE_Y - 0.50, TC_Z0 + 0.86), (0.012, 0.96, 0.78), (0.06, 0.06, 0.07, 1.0))
-    make_box("Tacoma_Door_Sill__school_field_day", (T_SIDE - 0.02, T_HINGE_Y - 0.50, TC_Z0 + 0.47), (0.05, 0.96, 0.04), (0.30, 0.30, 0.32, 1.0))
-    make_rot_box("Tacoma_Door_Open_Panel__school_field_day", (t_cx, t_cy, TC_Z0 + 0.74), (0.06, T_DOOR_L, 0.56), TAC_GREEN, yaw=-math.radians(60))
-    make_rot_box("Tacoma_Door_Open_Glass__school_field_day", (t_cx, t_cy, TC_Z0 + 1.20), (0.03, T_DOOR_L - 0.10, 0.36), (0.20, 0.24, 0.28, 1.0), yaw=-math.radians(60))
-    make_rot_box("Tacoma_Door_Open_Frame__school_field_day", (t_cx, t_cy, TC_Z0 + 1.395), (0.04, T_DOOR_L - 0.06, 0.03), (0.12, 0.12, 0.13, 1.0), yaw=-math.radians(60))
-    make_rot_box("Tacoma_Door_Open_Hinge__school_field_day", (T_SIDE - 0.02, T_HINGE_Y, TC_Z0 + 0.86), (0.05, 0.06, 0.60), (0.12, 0.12, 0.13, 1.0), yaw=0.0)
+    make_box("Tacoma_Door_Opening__school_field_day_chart", (T_SIDE - 0.004, T_HINGE_Y - 0.50, TC_Z0 + 0.86), (0.012, 0.96, 0.78), (0.06, 0.06, 0.07, 1.0))
+    make_box("Tacoma_Door_Sill__school_field_day_chart", (T_SIDE - 0.02, T_HINGE_Y - 0.50, TC_Z0 + 0.47), (0.05, 0.96, 0.04), (0.30, 0.30, 0.32, 1.0))
+    make_rot_box("Tacoma_Door_Open_Panel__school_field_day_chart", (t_cx, t_cy, TC_Z0 + 0.74), (0.06, T_DOOR_L, 0.56), TAC_GREEN, yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Glass__school_field_day_chart", (t_cx, t_cy, TC_Z0 + 1.20), (0.03, T_DOOR_L - 0.10, 0.36), (0.20, 0.24, 0.28, 1.0), yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Frame__school_field_day_chart", (t_cx, t_cy, TC_Z0 + 1.395), (0.04, T_DOOR_L - 0.06, 0.03), (0.12, 0.12, 0.13, 1.0), yaw=-math.radians(60))
+    make_rot_box("Tacoma_Door_Open_Hinge__school_field_day_chart", (T_SIDE - 0.02, T_HINGE_Y, TC_Z0 + 0.86), (0.05, 0.06, 0.60), (0.12, 0.12, 0.13, 1.0), yaw=0.0)
     # Eileen's folding chair — THIRD ROW OF THE HOME STANDS, behind the home
     # bench (draft 5: the stands moved east), on row 2's footboard facing the field
     ex_ = HOME_SIDE * (SIDE_X + D0 + 2 * 0.8 + 0.225)
     ey_ = MID_Y - 9.5
     bench_top = 0.45 + 2 * 0.42 - 0.42          # row 2's footboard top
     for sgn in (-1, 1):
-        make_rot_box(f"Eileen_Chair_Leg_{sgn:+d}", (ex_, ey_ + sgn * 0.17, bench_top + 0.20), (0.025, 0.025, 0.46), (0.30, 0.30, 0.32, 1.0), yaw=0.0, roll=sgn * 0.55)
-        make_rot_box(f"Eileen_Chair_LegB_{sgn:+d}", (ex_, ey_ - sgn * 0.17, bench_top + 0.20), (0.025, 0.025, 0.46), (0.30, 0.30, 0.32, 1.0), yaw=0.0, roll=-sgn * 0.55)
-    make_chamfer_box("Eileen_Chair_Seat", (ex_, ey_, bench_top + 0.40), (0.42, 0.42, 0.03), (0.36, 0.42, 0.55, 1.0), chamfer=0.008)
-    make_rot_box("Eileen_Chair_Back", (ex_ + HOME_SIDE * 0.20, ey_, bench_top + 0.60), (0.03, 0.42, 0.36), (0.32, 0.38, 0.50, 1.0), pitch=HOME_SIDE * 0.15)
+        make_rot_box(f"Eileen_Chair_Leg_{sgn:+d}__school_field_evening", (ex_, ey_ + sgn * 0.17, bench_top + 0.20), (0.025, 0.025, 0.46), (0.30, 0.30, 0.32, 1.0), yaw=0.0, roll=sgn * 0.55)
+        make_rot_box(f"Eileen_Chair_LegB_{sgn:+d}__school_field_evening", (ex_, ey_ - sgn * 0.17, bench_top + 0.20), (0.025, 0.025, 0.46), (0.30, 0.30, 0.32, 1.0), yaw=0.0, roll=-sgn * 0.55)
+    make_chamfer_box("Eileen_Chair_Seat__school_field_evening", (ex_, ey_, bench_top + 0.40), (0.42, 0.42, 0.03), (0.36, 0.42, 0.55, 1.0), chamfer=0.008)
+    make_rot_box("Eileen_Chair_Back__school_field_evening", (ex_ + HOME_SIDE * 0.20, ey_, bench_top + 0.60), (0.03, 0.42, 0.36), (0.32, 0.38, 0.50, 1.0), pitch=HOME_SIDE * 0.15)
     # Equipment shed + Coach Dale's truck, beyond the NW corner
     make_box("Equip_Shed", (-30.0, FIELD_LEN + 6.0 + SHED_DY, 1.3), (4.0, 3.0, 2.6), (0.48, 0.42, 0.34, 1.0))
     make_box("Equip_Shed_Roof", (-30.0, FIELD_LEN + 6.0 + SHED_DY, 2.75), (4.4, 3.4, 0.3), (0.34, 0.30, 0.26, 1.0))
@@ -642,22 +643,25 @@ def build_hero_props_2026_09():
     face_y = -10.785 + SOUTH_DY
     glass = (0.26, 0.30, 0.36, 1.0)
     trim = (0.12, 0.12, 0.13, 1.0)
-    make_box("Vinton_Bus_Body__school_field_day", (10.0, BY, 1.45), (8.50, 2.40, 1.90), bus_yellow)
-    make_box("Vinton_Bus_Windshield__school_field_day", (5.735, BY, 1.92), (0.03, 2.10, 0.78), glass)
-    make_box("Vinton_Bus_Windshield_Post__school_field_day", (5.725, BY, 1.92), (0.03, 0.06, 0.78), trim)
-    make_box("Vinton_Bus_Windows__school_field_day", (10.35, face_y, 1.95), (6.50, 0.030, 0.50), glass)
-    make_box("Vinton_Bus_Stripe__school_field_day", (10.375, face_y, 1.30), (7.05, 0.030, 0.12), trim)   # aft of the door
-    make_box("Vinton_Bus_Bumper__school_field_day", (5.70, BY, 0.75), (0.10, 2.30, 0.25), (0.30, 0.30, 0.32, 1.0))
-    make_box("Vinton_Bus_Door_Frame__school_field_day", (6.35, face_y, 1.36), (0.80, 0.032, 1.72), trim)
+    # (pass 584) the bus is ch22's: in the lot from four oh-three (school_field_day_vinton)
+    # and through the game (school_field_evening) — group sf_vinton. Tagged __school_field_day
+    # it stood in the lot through every practice morning of ch13, ch17 and ch19.
+    make_box("Vinton_Bus_Body__sf_vinton", (10.0, BY, 1.45), (8.50, 2.40, 1.90), bus_yellow)
+    make_box("Vinton_Bus_Windshield__sf_vinton", (5.735, BY, 1.92), (0.03, 2.10, 0.78), glass)
+    make_box("Vinton_Bus_Windshield_Post__sf_vinton", (5.725, BY, 1.92), (0.03, 0.06, 0.78), trim)
+    make_box("Vinton_Bus_Windows__sf_vinton", (10.35, face_y, 1.95), (6.50, 0.030, 0.50), glass)
+    make_box("Vinton_Bus_Stripe__sf_vinton", (10.375, face_y, 1.30), (7.05, 0.030, 0.12), trim)   # aft of the door
+    make_box("Vinton_Bus_Bumper__sf_vinton", (5.70, BY, 0.75), (0.10, 2.30, 0.25), (0.30, 0.30, 0.32, 1.0))
+    make_box("Vinton_Bus_Door_Frame__sf_vinton", (6.35, face_y, 1.36), (0.80, 0.032, 1.72), trim)
     for li, lx_ in enumerate((6.16, 6.54)):
-        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Upper__school_field_day", (lx_, face_y + 0.004, 1.78), (0.32, 0.030, 0.70), glass)
-        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Lower__school_field_day", (lx_, face_y + 0.004, 0.98), (0.32, 0.030, 0.62), glass)
-    make_box("Vinton_Bus_Door_Step__school_field_day", (6.35, BY + 1.2 + 0.14, 0.36), (0.76, 0.28, 0.06), (0.24, 0.24, 0.26, 1.0))
+        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Upper__sf_vinton", (lx_, face_y + 0.004, 1.78), (0.32, 0.030, 0.70), glass)
+        make_box(f"Vinton_Bus_Door_Leaf_{li}_Glass_Lower__sf_vinton", (lx_, face_y + 0.004, 0.98), (0.32, 0.030, 0.62), glass)
+    make_box("Vinton_Bus_Door_Step__sf_vinton", (6.35, BY + 1.2 + 0.14, 0.36), (0.76, 0.28, 0.06), (0.24, 0.24, 0.26, 1.0))
     # the step's riser up to the body's sill (support_audit: the tread hung in the air)
-    make_box("Vinton_Bus_Door_Step_Riser__school_field_day", (6.35, BY + 1.2 + 0.01, 0.44), (0.76, 0.03, 0.18), (0.20, 0.20, 0.22, 1.0))
+    make_box("Vinton_Bus_Door_Step_Riser__sf_vinton", (6.35, BY + 1.2 + 0.01, 0.44), (0.76, 0.03, 0.18), (0.20, 0.20, 0.22, 1.0))
     for wi, (wx2, wy2) in enumerate(((7.6, -10.65 + SOUTH_DY), (12.8, -10.65 + SOUTH_DY),
                                      (7.6, -13.35 + SOUTH_DY), (12.8, -13.35 + SOUTH_DY))):
-        make_cyl(f"Vinton_Bus_Wheel_{wi}__school_field_day", (wx2, wy2, 0.42), 0.42, 0.30,
+        make_cyl(f"Vinton_Bus_Wheel_{wi}__sf_vinton", (wx2, wy2, 0.42), 0.42, 0.30,
                  (0.13, 0.13, 0.14, 1.0), axis='Y', segments=10)
     _here = os.path.dirname(os.path.abspath(__file__))
     if _here not in sys.path:            # Blender's -P does not add the script's folder
@@ -672,7 +676,7 @@ def build_hero_props_2026_09():
     lx0 = 10.35                          # the window band's middle
 
     def _bus_tube(nm, a, b):
-        make_tube(f"Vinton_Bus_Lettering_{nm}__school_field_day", [(lx0 - a[0], face_y, a[1]), (lx0 - b[0], face_y, b[1])],
+        make_tube(f"Vinton_Bus_Lettering_{nm}__sf_vinton", [(lx0 - a[0], face_y, a[1]), (lx0 - b[0], face_y, b[1])],
                   0.022, (0.08, 0.08, 0.09, 1.0), segments=4)
     pen = -total / 2.0
     for wi_, (w, ww) in enumerate(zip(words, widths)):
@@ -686,7 +690,7 @@ def build_hero_props_2026_09():
     make_box("Stopwatch_Strap", (26.4, 44.075, 0.5015), (0.012, 0.090, 0.003),
              (0.16, 0.16, 0.18, 1.0))
     # ── BEN'S PHONE · same bench, further north ──
-    make_smartphone("Bens_Phone", 26.4, 48.5, (0.5055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    make_smartphone("Bens_Phone__school_field_evening", 26.4, 48.5, (0.5055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_grounds_2026_11():

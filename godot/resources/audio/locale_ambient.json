@@ -85,6 +85,14 @@
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
       "gain": 1.0
     },
+    "school_field_day_chart": {
+      "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
+      "gain": 1.0
+    },
+    "school_field_day_vinton": {
+      "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
+      "gain": 1.0
+    },
     "school_field_lot": {
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
       "gain": 1.0

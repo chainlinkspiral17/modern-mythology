@@ -251,20 +251,20 @@ rotation = Vector3(0.0338, -3.1416, 0.0)
 metadata/fov = 40.0
 
 
-[node name="shot_insert_ball" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_ball__school_field_evening" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00, 0.69, -53.76)
 rotation = Vector3(-0.4802, -0.0000, 0.0)
 
 ; ── THE DAY (pass 61): school_field_day — the floods and the lot lamps are the evening's;
 ; the August sun, high, and the sky
-[node name="Day_Sun__school_field_day__school_field_lot" type="DirectionalLight3D" parent="."]
+[node name="Day_Sun__school_field_day__school_field_lot__school_field_day_vinton__school_field_day_chart" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.7660, -0.5451, 0.3406, 0.0000, 0.5299, 0.8480, -0.6428, -0.6496, 0.4059, 0, 20, 0)
 light_color = Color(1.00, 0.95, 0.86, 1)
 light_energy = 1.3
 shadow_enabled = true
 metadata/daylight = true
 
-[node name="Day_SkyFill__school_field_day__school_field_lot" type="DirectionalLight3D" parent="."]
+[node name="Day_SkyFill__school_field_day__school_field_lot__school_field_day_vinton__school_field_day_chart" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-1.0000, -0.0000, 0.0000, 0.0000, 0.2588, 0.9659, -0.0000, 0.9659, -0.2588, 0, 20, 10)
 light_color = Color(0.72, 0.80, 0.92, 1)
 light_energy = 0.5
@@ -433,13 +433,13 @@ rotation = Vector3(-0.5951, -0.6597, 0.0)
 metadata/fov = 42.0
 
 ; insert: Ben's phone — Maya texts at three forty-six
-[node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_phone__school_field_evening" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.0, 0.95, -48.0)
 rotation = Vector3(-0.6068, -0.6747, 0.0)
 metadata/fov = 42.0
 
 ; insert: Eileen's folding chair, third row behind the home bench
-[node name="shot_insert_folding_chair" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_folding_chair__school_field_evening" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(44.084, 1.900, -42.664)
 rotation = Vector3(-0.1023, -1.0424, 0.0)
 metadata/fov = 42.0
@@ -521,6 +521,18 @@ position = Vector3(21.500, 1.620, -45.000)
 rotation = Vector3(-0.0400, 1.2427, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) school_field_day's frame in school_field_day_chart
+[node name="shot_closeup_person__school_field_day_chart" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(21.500, 1.620, -45.000)
+rotation = Vector3(-0.0400, 1.2427, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) school_field_day's frame in school_field_day_vinton
+[node name="shot_closeup_person__school_field_day_vinton" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(21.500, 1.620, -45.000)
+rotation = Vector3(-0.0400, 1.2427, 0.0)
+metadata/fov = 45.0
+
 ; (view_twin) school_field_day's frame in school_field_lot
 [node name="shot_closeup_person__school_field_lot" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(8.600, 1.620, 41.000)
@@ -528,6 +540,18 @@ rotation = Vector3(-0.0400, -1.6300, 0.0)
 metadata/fov = 45.0
 
 [node name="shot_closeup_person_b__school_field_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(19.500, 1.620, -47.000)
+rotation = Vector3(-0.0300, -1.8989, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) school_field_day's frame in school_field_day_chart
+[node name="shot_closeup_person_b__school_field_day_chart" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(19.500, 1.620, -47.000)
+rotation = Vector3(-0.0300, -1.8989, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) school_field_day's frame in school_field_day_vinton
+[node name="shot_closeup_person_b__school_field_day_vinton" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(19.500, 1.620, -47.000)
 rotation = Vector3(-0.0300, -1.8989, 0.0)
 metadata/fov = 45.0
@@ -595,8 +619,20 @@ position = Vector3(-12.702, 1.812, 37.129)
 rotation = Vector3(-0.2618, 2.4622, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) school_field_day's frame in school_field_day_chart
+[node name="shot_insert_sheet__school_field_day_chart" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-12.702, 1.812, 37.129)
+rotation = Vector3(-0.2618, 2.4622, 0.0)
+metadata/fov = 35.0
+
 ; insert: the equipment shed whole from its small lot (it stood 2 m from the door: a brown wall)
 [node name="shot_insert_shed__school_field_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-26.500, 1.600, -142.500)
+rotation = Vector3(-0.0478, 0.5924, 0.0)
+metadata/fov = 46.0
+
+; (view_twin) school_field_day's frame in school_field_day_chart
+[node name="shot_insert_shed__school_field_day_chart" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-26.500, 1.600, -142.500)
 rotation = Vector3(-0.0478, 0.5924, 0.0)
 metadata/fov = 46.0
@@ -604,6 +640,12 @@ metadata/fov = 46.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_helmets__school_field_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(29.083, 1.480, -46.730)
+rotation = Vector3(-0.2618, 0.4094, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) school_field_day's frame in school_field_day_vinton
+[node name="shot_insert_helmets__school_field_day_vinton" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(29.083, 1.480, -46.730)
 rotation = Vector3(-0.2618, 0.4094, 0.0)
 metadata/fov = 35.0
