@@ -116,6 +116,7 @@ const VIEW_GROUPS := {
 	# (pass 589) THE SALTY TOME ON MONDAY (vol7 ch8): the shop's Monday view and its states
 	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
+	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -8516,6 +8517,76 @@ const CAMERA_PRESETS := {
 	},
 	# ── Vols 5-7 · hero-prop pass (2026-08-03) ───────────────────
 	"cabin_road_truck": {
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_kai_night": {
+		# (pass 590) Kai's truck up the road at ten at night, the headlights pushing through the stand (vol7 ch16_eight n108-110)
+		"strip": ["FinnTruck_", "HP_FinnTruck_Crow", "Overcast_Key", "Fill", "Back_Clearing"],
+		"env": {"sky_top": Color(0.03, 0.04, 0.07, 1), "sky_horizon": Color(0.07, 0.08, 0.11, 1),
+			"ground_horizon": Color(0.05, 0.05, 0.06, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.30, 0.34, 0.44, 1), "ambient_energy": 0.30, "fog_color": Color(0.05, 0.06, 0.08, 1)},
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_kai": {
+		# (pass 590) KAI'S truck, Per's wooden box on the bench seat between them (vol7 ch10_cabin n37-75)
+		"strip": ["FinnTruck_", "HP_FinnTruck_Crow"],   # Kai's truck stands where Finn's does (KaiTruck_*__ct_kai)
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_two": {
+		# (pass 590) Finn's truck with Kai in the passenger seat, the crow on Finn's shoulder (vol7 ch5_cabin n91-116): no crow on the dash, no duffel on the seat
+		"strip": ["FinnTruck_Crow", "HP_FinnTruck_Crow", "FinnTruck_Duffel", "FinnTruck_Shortwave"],
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_wood": {
+		# (pass 590) the cloth open on the duffel, the charred wood on it (vol7 ch2_morning n157-159)
 		"scene": "res://scenes/locales/cabin_road.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
 		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel

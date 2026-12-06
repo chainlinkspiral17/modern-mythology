@@ -40,6 +40,9 @@ does the copy the same way every time:
 
     python3 godot/tools/view_twin.py FROM TO --scenes vol7/vol7_ch13_marina.json:0 \
         [--note "why this view exists"] [--dry]
+ 11. tools/audit/vantage_obstruction_audit.DELIBERATE: a vantage that is
+     close by design (a cab's dash a metre off) — FROM's listing is the
+     twin's too (pass 590: four cab twins failed the suite for it).
 """
 import argparse
 import glob
@@ -57,6 +60,7 @@ B3D = os.path.join(GODOT, "scripts", "vn", "Background3D.gd")
 AMBIENT = os.path.join(GODOT, "resources", "audio", "locale_ambient.json")
 WIDE = os.path.join(GODOT, "resources", "vn", "wide_views.json")
 BEDS = os.path.join(GODOT, "tools", "audio", "assign_chapter_beds.py")
+VANT = os.path.join(GODOT, "tools", "audit", "vantage_obstruction_audit.py")
 SCENES = os.path.join(GODOT, "resources", "scenes")
 LOCALES = os.path.join(GODOT, "tools", "blender", "locales")
 CUE = re.compile(r"\[shot:(\w+)(?: (\w+))?~?\]")
@@ -214,6 +218,15 @@ def main():
     if nbeds:
         log.append("assign_chapter_beds.PLACES: %d line(s) for %s" % (nbeds, TO))
 
+    # 11. a vantage that is close by design: FROM's listing covers the twin
+    vant = open(VANT, encoding="utf-8").read()
+    dm = re.search(r'^DELIBERATE = \{[^\n]*$', vant, re.M)
+    ndel = 0
+    if dm and '"%s"' % FROM in dm.group(0) and '"%s"' % TO not in dm.group(0):
+        vant = vant.replace(dm.group(0), dm.group(0).replace('"%s"' % FROM, '"%s", "%s"' % (FROM, TO), 1), 1)
+        ndel = 1
+        log.append("vantage_obstruction_audit.DELIBERATE: %s listed beside %s" % (TO, FROM))
+
     # builder parts tagged FROM: listed
     loc = os.path.splitext(os.path.basename(scene))[0]
     bpath = os.path.join(LOCALES, "build_%s.py" % loc)
@@ -292,6 +305,8 @@ def main():
         open(WIDE, "w", encoding="utf-8").write(wide)
         if nbeds:
             open(BEDS, "w", encoding="utf-8").write(beds)
+        if ndel:
+            open(VANT, "w", encoding="utf-8").write(vant)
         if nskip:
             open(rpath, "w", encoding="utf-8").write(rout)
         if nj:

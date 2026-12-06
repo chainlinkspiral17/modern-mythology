@@ -55,7 +55,7 @@ COLS, ROWS = 9, 3
 # — the melds' 4 a.m. copier, close on its lid and its pink scan light.)
 # korean_bbq_table (2026-10-18) is seated at the booth over the grill: the
 # table, the dishes and the hood are the picture.
-DELIBERATE = {"amanda_fort_close", "copy_shop_copier", "korean_bbq_table", "vehicle_cab", "vehicle_cab_rear", "vehicle_cab_altima", "vehicle_cab_night", "vehicle_cab_rear_night", "vehicle_cab_altima_night", "miriam_subaru_night", "vehicle_cab_corolla", "vehicle_cab_corolla_night", "vehicle_cab_judgement_day", "cabin_road_truck", "lake_palestine_dock", "miriam_subaru", "nexcorp_van_cargo"}
+DELIBERATE = {"amanda_fort_close", "copy_shop_copier", "korean_bbq_table", "vehicle_cab", "vehicle_cab_rear", "vehicle_cab_altima", "vehicle_cab_night", "vehicle_cab_rear_night", "vehicle_cab_altima_night", "miriam_subaru_night", "vehicle_cab_corolla", "vehicle_cab_corolla_night", "vehicle_cab_judgement_day", "cabin_road_truck", "cabin_road_truck_wood", "cabin_road_truck_two", "cabin_road_truck_kai", "cabin_road_truck_kai_night", "lake_palestine_dock", "miriam_subaru", "nexcorp_van_cargo"}
 NEAR_M, NEAR_FRAC = 1.0, 0.30
 WALL_M, WALL_FRAC = 2.6, 0.45
 # EMPTY (2026-09-07 · the diner's first shot was a yellow field with a
@@ -132,6 +132,12 @@ DELIBERATE_MARKERS = {
     # (2026-10-10) the truck's bench seat: driver and passenger a cab-width apart
     ("cabin_road", "shot_closeup_person__cabin_road_truck"),
     ("cabin_road", "shot_closeup_person_b__cabin_road_truck"),
+    # (pass 590) Kai's truck in the same cab view: a BENCH, so the seat back runs
+    # unbroken behind both of them — read by render (vol7 ch10_cabin n48/n58/n70)
+    ("cabin_road", "shot_closeup_person__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_person_b__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_per__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_kai__cabin_road_truck_kai"),
     # (2026-10-10) the crow on the traffic light at the county line: a bird against the sky
     ("county_line_station", "shot_insert_crow"),
     # (2026-10-10) vol7 ch2 over the jetty: "the sky over Smolvud was empty" — the insert IS the sky

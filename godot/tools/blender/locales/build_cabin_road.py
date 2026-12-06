@@ -47,7 +47,7 @@ trunks (a lathe with ridges); a second mile marker down the asphalt;
 the drone worker's shadow on the gravel; Deck: shot_establish_b from
 the bend and the preset from the asphalt, for the grade's read.
 """
-import os, sys
+import os, sys, contextlib
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 _LOC = os.path.dirname(os.path.abspath(__file__))
@@ -393,7 +393,17 @@ def build_finn_truck_2026_10():
         VC.build_cab_shell()
         VC.build_dash()
         VC.build_seats()
-        VC.build_finn_duffel()
+        # (pass 590) the duffel on the passenger seat. VC.build_finn_duffel()
+        # also laid the cloth open with the wood on it, in every scene the cab
+        # is in; the text unwraps it once: "He pulled the duffel onto his lap.
+        # He unwrapped the cloth ... He wrapped it back in the cloth" (ch2_morning
+        # n157-159). The cloth and the wood are that view's (cabin_road_truck_wood).
+        VC.make_box("Duffel", (0.50, 0.15, 1.035), (0.34, 0.26, 0.21), (0.32, 0.36, 0.30, 1.0))
+        VC.make_box("Duffel_Strap", (0.50, 0.15, 1.1425), (0.36, 0.05, 0.005), (0.24, 0.26, 0.22, 1.0))
+        WD = "__cabin_road_truck_wood"
+        VC.make_box("Duffel_Cloth" + WD, (0.50, 0.15, 1.147), (0.22, 0.18, 0.004), (0.78, 0.74, 0.66, 1.0))
+        VC.make_box("Charred_Wood" + WD, (0.50, 0.15, 1.162), (0.076, 0.028, 0.026), (0.10, 0.08, 0.07, 1.0))
+        VC.make_box("Charred_Wood_Ember_Line" + WD, (0.50, 0.15, 1.1755), (0.05, 0.004, 0.001), (0.36, 0.20, 0.10, 1.0))
         # the shortwave in the duffel: its antenna out of the zip, a knob at the opening
         VC.make_tube("Shortwave_Radio_Antenna", [(0.58, 0.20, 1.14), (0.62, 0.24, 1.32), (0.66, 0.27, 1.46)], 0.004, (0.70, 0.70, 0.72, 1.0), segments=4)
         VC.make_box("Shortwave_Radio_Corner", (0.60, 0.20, 1.138), (0.10, 0.06, 0.012), (0.20, 0.18, 0.16, 1.0))
@@ -414,6 +424,89 @@ def build_finn_truck_2026_10():
         make_fern(f"Fern_Pullout_{i}", px, py, h=fh, col=COL_FERN)
 
 
+KAI_COL = (0.34, 0.40, 0.44, 1.0)        # (pass 590) the text gives Kai's truck no make or colour: a weathered slate, so it is not Finn's red
+KAI_COL_DK = (0.25, 0.30, 0.33, 1.0)
+
+
+@contextlib.contextmanager
+def _suffixed(g, suffix, skip=()):
+    """Inside a `shifted` block: every make_* in `g` gets `suffix` on its
+    part name (a view tag), and a part whose name starts with one of
+    `skip` is not built."""
+    saved = {n: f for n, f in g.items() if n.startswith("make_") and callable(f)}
+
+    def wrap(f):
+        def w(name, *a, **k):
+            if name.startswith(tuple(skip)):
+                return None
+            return f(name + suffix, *a, **k)
+        return w
+    for n, f in saved.items():
+        g[n] = wrap(f)
+    try:
+        yield
+    finally:
+        g.update(saved)
+
+
+def build_kai_truck_2026_12():
+    """KAI'S TRUCK (pass 590). The cab view was built for vol7 ch2 — Finn's
+    grandfather's Toyota, the crow on the dashboard, the duffel and the
+    shortwave on the seat — and three other drives were staged in it:
+    - ch5_cabin n94-116 IS Finn's truck ("Finn's truck was at the curb. They
+      got in. The crow stayed on Finn's shoulder") with Kai in the passenger
+      seat: preset cabin_road_truck_two strips the dash crow and the duffel.
+    - ch10_cabin n37-75: "Per's wooden box was on the bench seat between them
+      in the truck. Kai drove." Forty lines of Per's confession with Finn's
+      crow on the dash.
+    - ch16_eight n108-110: "They went down to Kai's truck ... Kai turned the
+      engine ... as the headlights pushed through."
+    So Kai's truck stands on the same pull-out, its parts tagged ct_kai
+    (cabin_road_truck_kai, _kai_night; those presets strip FinnTruck_): the
+    same cab run again in another paint, a BENCH for the two buckets and the
+    console, no phone cradle, nothing in the bed, and — by day, ch10 — Per's
+    box on the bench between them ("about a foot long and six inches deep,
+    with a hinged lid. The box was old", ch10_cabin n24).
+    Draft N+1: the truck is parked for every line of a drive; the make (the
+    text names none) is the cab's."""
+    import build_vehicle_cab as VC
+    from _props.plan import shifted
+    tx, ty, dz = FT_X, FT_Y, FT_DZ
+    g = vars(VC)
+    seat, seat_dk = (0.30, 0.31, 0.33, 1.0), (0.23, 0.24, 0.26, 1.0)
+    with shifted(g, tx, ty, prefix="KaiTruck_", dz=dz, extra=("make_blob", "make_wedge"),
+                 TRUCK_GREEN=KAI_COL, TRUCK_GREEN_DK=KAI_COL_DK, SEAT=seat, SEAT_DK=seat_dk):
+        with _suffixed(g, "__ct_kai", skip=("Phone", "Cooler", "Bed_Rope", "Truck_Toolbox")):
+            VC.build_truck_exterior()
+            VC.build_cab_shell()
+            VC.build_dash()
+            VC.make_chamfer_box("Bench_Base", (0.0, 0.15, 0.67), (1.54, 0.55, 0.42), seat, chamfer=0.05)
+            VC.make_chamfer_box("Bench_Back", (0.0, -0.18, 1.23), (1.54, 0.12, 0.70), seat, chamfer=0.04)
+            VC.make_box("Bench_Bolster", (0.0, 0.15, 0.905), (1.54, 0.55, 0.05), seat_dk)
+            for sgn, nm in ((-1, "Driver"), (1, "Passenger")):
+                VC.make_box(f"Bench_Headrest_{nm}", (sgn * 0.46, -0.18, 1.645), (0.28, 0.10, 0.13), seat_dk)
+                VC.make_cyl(f"Bench_Headrest_Post_{nm}", (sgn * 0.46, -0.18, 1.585), 0.008, 0.01, VC.CHROME, segments=6)
+                VC.make_box(f"Seatbelt_Buckle_{nm}", (sgn * 0.20, 0.05, 0.955), (0.04, 0.10, 0.05), (0.14, 0.14, 0.15, 1.0))
+            VC.make_chamfer_box("Rear_Bench_Base", (0.0, -0.90, 0.66), (1.70, 0.50, 0.40), seat, chamfer=0.05)
+            VC.make_chamfer_box("Rear_Bench_Back", (0.0, -1.21, 1.21), (1.70, 0.12, 0.70), seat, chamfer=0.04)
+            VC.make_box("Rear_Bench_Bolster", (0.0, -0.90, 0.885), (1.70, 0.50, 0.05), seat_dk)
+            # a bench has no console: the shift is on the column
+            VC.make_cyl("Column_Shift_Arm", (-0.36, 0.86, 1.005), 0.007, 0.17, VC.CHROME, axis="X", segments=6)
+            VC.make_cyl("Column_Shift_Knob", (-0.265, 0.86, 1.005), 0.016, 0.03, (0.16, 0.15, 0.14, 1.0), axis="X", segments=8)
+            import random as _r
+            rnd = _r.Random(11)
+            for i in range(34):
+                VC.make_box(f"Rain_Streak_{i}", (rnd.uniform(-0.82, 0.82), 1.5785, rnd.uniform(1.24, 1.66)), (0.005, 0.002, rnd.uniform(0.04, 0.14)), (0.80, 0.86, 0.92, 0.45))
+        # Per's box, by day (ch10): on the bench between them
+        PB = "__cabin_road_truck_kai"
+        old_wood, old_wood_dk, dull_brass = (0.42, 0.31, 0.20, 1.0), (0.34, 0.25, 0.16, 1.0), (0.52, 0.44, 0.26, 1.0)
+        VC.make_box("Per_Box" + PB, (0.0, 0.17, 0.995), (0.19, 0.305, 0.13), old_wood)
+        VC.make_box("Per_Box_Lid" + PB, (0.0, 0.17, 1.071), (0.20, 0.315, 0.022), old_wood_dk)
+        for hi, hy in enumerate((-0.09, 0.09)):
+            VC.make_box(f"Per_Box_Hinge_{hi}" + PB, (-0.1015, 0.17 + hy, 1.058), (0.005, 0.034, 0.032), dull_brass)
+        VC.make_box("Per_Box_Clasp" + PB, (0.1015, 0.17, 1.05), (0.005, 0.030, 0.044), dull_brass)
+
+
 def main():
     clear_scene()
     build_road()
@@ -424,6 +517,7 @@ def main():
     build_road_history_2026_08()
     build_draft3_2026_09()
     build_finn_truck_2026_10()
+    build_kai_truck_2026_12()
     build_stand_2026_11()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/cabin_road.glb"))

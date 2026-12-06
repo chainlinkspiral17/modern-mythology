@@ -158,6 +158,22 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-06 · a twin of a close-by-design view is close by design (pass 590)
+
+**What happened.** Four twins of the truck's cab failed
+`vantage_obstruction_audit` in the full suite ("FinnTruck_Dash_Top fills 67%
+at 1.0m"): the cab is on the gate's `DELIBERATE` list, its twins were not.
+The scoped gates run per locale had passed; only the preset pass in the
+suite reads that list.
+
+**The rules.**
+- `view_twin.py` step 11 now lists the twin beside its source in
+  `DELIBERATE`. `DELIBERATE_MARKERS` (per frame) is still by hand, and only
+  after the frame has been read by render.
+- After twinning a vehicle or any arm's-length view, run the PRESET pass
+  too (`vantage_obstruction_audit.py` with no arguments), not only
+  `--markers <locale>`.
+
 ### 2026-12-06 · a part that gains a view tag changes its NAME for every tool that matches names exactly (passes 580-587)
 - Giving a prop a view tag (`Manila_Envelope__maya_bedroom_floor_open`) is
   the right fix for a one-scene state, and it renames the part. Three

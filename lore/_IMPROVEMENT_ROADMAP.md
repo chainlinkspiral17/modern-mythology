@@ -3835,6 +3835,46 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 590: the truck's cab is whose truck it is.**
+- `cabin_road_truck` was built for vol7 ch2 — Finn's grandfather's Toyota,
+  the crow on the dashboard, the duffel and the shortwave on the seat, the
+  cloth open with the charred wood on it — and three other drives were
+  staged in it:
+  · ch10_cabin n37-75: "Per's wooden box was on the bench seat between
+    them in the truck. Kai drove." Forty lines of Per's confession in
+    KAI'S truck, with Finn's crow on the dash and Finn's duffel beside him.
+  · ch16_eight n108-110: "They went down to Kai's truck ... Kai turned the
+    engine ... as the headlights pushed through" — ten at night, in the
+    same daylit cab.
+  · ch5_cabin n94-116 is Finn's truck ("Finn's truck was at the curb ...
+    The crow stayed on Finn's shoulder"), Kai in the passenger seat: the
+    crow was on the dash and the duffel in Kai's seat.
+- Kai's truck now stands on the same pull-out (`build_kai_truck_2026_12`,
+  parts `KaiTruck_*__ct_kai`; the two Kai presets strip `FinnTruck_`): the
+  cab run again in another paint, a BENCH for the buckets and console, the
+  shift on the column, no phone cradle, an empty bed, and by day Per's box
+  on the bench ("about a foot long and six inches deep, with a hinged lid.
+  The box was old", n24) with its own frame (`insert wooden_box`, n38).
+  The text gives Kai's truck no make and no colour — the slate is mine,
+  chosen only so it is not Finn's red. Say if it has one.
+- `cabin_road_truck_kai_night`: night env, the suns stripped, two beams up
+  the road, their spill on the nose, the gauges' glow; `insert headlights`
+  faces the truck (n110). ch16_eight ran on `mood:dusk` from seven-fifty
+  to the cabin at half past ten: `[mood:night]` from n105.
+- `cabin_road_truck_two` (ch5): the dash crow and the duffel stripped.
+- `cabin_road_truck_wood` (ch2_morning n157-159): the cloth and the wood
+  were open on the duffel in every scene; the text unwraps them once ("He
+  unwrapped the cloth ... He wrapped it back in the cloth"). n160 returns.
+- Named frames for `closeup per` / `closeup kai` in the new views.
+- Draft N+1: every drive is a parked truck (nothing moves past the glass);
+  the cab closeups are half seat back; the road and the cab share the
+  cabin's woodstove bed (`assign_chapter_beds` vol 7) — a hum of rain on a
+  roof and an engine is the user's to make; ch15_loft n62 has the crow on
+  KAI'S dashboard and is staged on the road, not in a cab; the dash phone
+  in its cradle is not in the text (n154: "put the phone back in his
+  pocket").
+REBUILD cabin_road.
+
 **2026-12-06 · pass 589: the Salty Tome's Monday, thing by thing.**
 - Pass 576 built the bookshop's furniture by the text; this one lays what
   the text sets down on it (vol7 ch8_monday, ch8_aria), each in the lines

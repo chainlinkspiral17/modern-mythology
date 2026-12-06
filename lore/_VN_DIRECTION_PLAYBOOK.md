@@ -339,6 +339,25 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-06 · a vehicle view is ONE vehicle; check whose it is in every scene that uses it (pass 590)
+
+**What happened.** `cabin_road_truck` was Finn's truck, dressed for the one
+chapter it was built for (his crow on the dash, his duffel on the seat). The
+view's name says "truck", so three later drives were pointed at it — two of
+them in Kai's truck, one at night. Per's whole confession played beside
+Finn's crow.
+
+**The rules.**
+- For each `bg` that is a vehicle interior, read the line that puts the
+  characters in it ("They went down to Kai's truck"). Whose vehicle, who is
+  in which seat, what is on the seat between them, what hour.
+- Dress belongs to the owner and the scene, not the view: a second owner is
+  a second set of parts on the same spot (`KaiTruck_*__ct_kai`, the presets
+  strip the first owner's prefix), not the first one with a few things hidden.
+- A passenger means the passenger seat is empty of luggage.
+- A night drive needs its own preset: env, headlights, a gauge glow. The
+  mood stack will not make a daylit cab into ten at night.
+
 ### 2026-12-06 · an empty box in a render is a finding (pass 578)
 - A verification frame for a line I had just prefixed with `[view:]` came
   back with an EMPTY text box. The easy reading was "my prefix broke the

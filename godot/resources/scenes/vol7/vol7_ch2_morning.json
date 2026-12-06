@@ -876,7 +876,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/156.mp3"
     },
     {
-      "text": "[shot:insert charred_wood]He pulled the duffel onto his lap. He unwrapped the cloth. The piece of wood was the piece of wood. Three inches long, irregular, charred on the ends, the grain visible in the unburnt parts.",
+      "text": "[view:cabin_road_truck_wood][shot:insert charred_wood]He pulled the duffel onto his lap. He unwrapped the cloth. The piece of wood was the piece of wood. Three inches long, irregular, charred on the ends, the grain visible in the unburnt parts.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/157.mp3"
     },
@@ -891,7 +891,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/159.mp3"
     },
     {
-      "text": "[shot:insert radio]The radio, for the rest of the drive, stayed off.",
+      "text": "[view:cabin_road_truck][shot:insert radio]The radio, for the rest of the drive, stayed off.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/160.mp3"
     },
