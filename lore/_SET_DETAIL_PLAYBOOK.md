@@ -84,6 +84,29 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-06 · a hero station built for one scene is in every scene that shares the room (pass 580)
+
+**What happened.** Maya's loose floorboard — the rug pulled back, the board
+out, the envelope and the photograph lying on the planks — was built for
+the one chapter where she lifts it, with no view tag. Ten scenes play in
+that room. In nine of them a sealed envelope nobody has found yet lay in
+plain sight on her floor.
+
+**The rules.**
+- The day a hero station is built, count the scenes that share its view
+  (`grep -c "3d:<view>" resources/scenes/vol*/*.json`). More than one, and
+  the station is a STATE: twin the view for its scene (`view_twin.py`) and
+  tag the station's parts to the twin. The untagged room is the room as
+  it is the rest of the time.
+- A scene that changes the object as it goes (seated, lifted, put back) is
+  several states; an inline `[view:]` on the line that changes it moves
+  between them without a node.
+- When a marker's subject gains a view tag, the marker takes the same tag.
+  A plain marker whose subject has left the plain view resolves to the
+  nearest thing of that name — a fence board in the yard.
+- A hero picture on a state's stand-in is restricted with `not_presets`,
+  never moved or resized.
+
 ### 2026-12-06 · a room the story sleeps in needs its own camera, and a bed is a state (pass 578)
 
 **What happened.** Lena's one-bedroom had a bedroom — bed, nightstand,

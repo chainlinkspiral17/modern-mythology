@@ -3835,6 +3835,48 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 580: Maya's floor is a state — the rug lies over the boards except on the one night.**
+- maya_bedroom: the hero station built for vol6 ch4_maya_floor (the rug
+  pulled back, the third board lifted beside its hole, the cavity, the
+  manila envelope, the dock photograph) was untagged, so it lay open in
+  all TEN scenes that play in her room — ch0's prelude, ch1, ch2 before
+  she has looked, ch5, ch6, ch12, ch14, ch21, ch23. Only ch4 has it so,
+  and ch4 has it in order: "The rug has been pulled back ... The third
+  board looks no different from the others" (n4-5); "Maya takes a kitchen
+  knife from the floor beside her" (n14); "The board lifts" (n16); the
+  envelope, the photograph; then "She replaces the board" (n55) and "You
+  put the rug back" (n47).
+  · `mb_base` (maya_bedroom, maya_bedroom_day): the rug lying over the
+    boards, nothing to see.
+  · `maya_bedroom_floor` (new twin, ch4 n0-15): the rug pulled back, the
+    third board SEATED (`Floorboard_Third`), the kitchen knife on the
+    boards (`Kitchen_Knife_*__mb_floor` — there was no knife).
+  · `maya_bedroom_floor_open` (new twin, inline from n16): the board out,
+    the cavity, the envelope, the photograph.
+  · n55 returns to `maya_bedroom` on `insert rug` (new): the rug back.
+- The two hero pictures there (the envelope's face, the dock photograph —
+  the user's) are restricted to the open view (`not_presets`); their
+  places and sizes are untouched.
+- The floor's frames are their views' now (`insert floorboards__maya_
+  bedroom_floor`, `insert board / envelope / photograph__maya_bedroom_
+  floor_open`): as plain markers their subjects, once tagged, resolved to
+  the yard's fence boards and a hall photograph through the door
+  (vantage_obstruction OCCLUDED).
+- Draft N+1: the envelope and the photograph share one state (the
+  photograph lies out from n16; it comes out at n25) — a third half for
+  n25 on; "Maya lifts the envelope out. She sits back on her heels" (n18)
+  leaves it in the cavity; the knife is still on the boards after she has
+  it in her hand. THE SAME FAULT ELSEWHERE (a scan of plain insert frames
+  cued by one scene in sets many scenes share): Diego's written letter,
+  its envelope and the blue pen on his desk in all seven scenes of his
+  room (ch18_letter writes it); Sam's Wednesday list (ch4_sam_list) in all
+  eight of hers; the Hendersons' lyric sheet (ch22) and contact prints
+  (ch20) on the kitchen table in all seven; the plate of eggs at the
+  Missing Link (vol7 ch9) in all ten; Kai's notebook and the paint brush
+  at the Salty Tome. Each needs its scene read for where the state begins
+  and ends.
+REBUILD maya_bedroom.
+
 **2026-12-06 · pass 579: the bedroom at two in the morning; three cues; the rain scan read.**
 - THE NIGHT BEDROOM (`lena_apartment_bedroom_night`, a twin of the bedroom
   view): vol7 ch3_studio's last line — "[mood:night] She woke once at

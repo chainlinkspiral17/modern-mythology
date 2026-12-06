@@ -49487,7 +49487,12 @@
             0.11
           ],
           "facing": "up",
-          "hide": []
+          "hide": [],
+          "not_presets": [
+            "maya_bedroom",
+            "maya_bedroom_day",
+            "maya_bedroom_floor"
+          ]
         }
       ],
       "lettering": "for whoever is ready",
@@ -49545,6 +49550,11 @@
           "hide": [
             "Dock_Photograph",
             "Photograph_Border"
+          ],
+          "not_presets": [
+            "maya_bedroom",
+            "maya_bedroom_day",
+            "maya_bedroom_floor"
           ]
         }
       ]

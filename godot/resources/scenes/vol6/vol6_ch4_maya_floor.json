@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:maya_bedroom"
+      "src": "3d:maya_bedroom_floor"
     },
     {
       "t": "hide",
@@ -90,7 +90,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert board]Maya slides the knife under the edge of the third board. The board lifts. Easier than she expects. Somebody has lifted it before.",
+      "text": "[view:maya_bedroom_floor_open][shot:insert board]Maya slides the knife under the edge of the third board. The board lifts. Easier than she expects. Somebody has lifted it before.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/016.mp3"
     },
     {
@@ -311,7 +311,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert floorboards]Maya slides the photograph back into the envelope. She slides the envelope back into the cavity. She replaces the board. She smooths the rug back over it. She stands.",
+      "text": "[view:maya_bedroom][shot:insert rug]Maya slides the photograph back into the envelope. She slides the envelope back into the cavity. She replaces the board. She smooths the rug back over it. She stands.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/055.mp3"
     },
     {

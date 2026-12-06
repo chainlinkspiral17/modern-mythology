@@ -136,7 +136,19 @@ def build_posters():
 def build_rug():
     # pulled back off the loose board (2026-11-04): centred it covered the cavity
     # and the envelope, which no frame ever showed
-    make_cyl("Rug", (0.0, 1.95, 0.012), 1.20, 0.005, COL_ACCENT)
+    # (pass 580) THE FLOOR IS A STATE. The rug lay pulled back, the third
+    # board lifted and the envelope showing in all ten scenes that play in
+    # this room; only ch4_maya_floor has them so, and that scene has them in
+    # order: "The rug has been pulled back ... The third board looks no
+    # different from the others" (n4-5), the kitchen knife "on the floor
+    # beside her" (n14), "The board lifts" (n16).
+    #   mb_base   the room on every other night and day: the rug lying over
+    #             the boards, nothing to see
+    #   mb_floor  ch4, both halves: the rug pulled back, the knife
+    #   maya_bedroom_floor_open  ch4 from n16: the board out, the cavity,
+    #             the envelope, the photograph
+    make_cyl("Rug__mb_base", (0.0, 2.75, 0.012), 1.20, 0.005, COL_ACCENT)
+    make_cyl("Rug__mb_floor", (0.0, 1.95, 0.012), 1.20, 0.005, COL_ACCENT)
 
 def build_win():
     # anchored on the wall's room face, built toward the room (2026-09-23: the glass was inside the wall)
@@ -244,16 +256,23 @@ def build_hero_props():
         make_box(f"Plank_Seam_{i}", (0.0, py, 0.004), (4.0, 0.012, 0.004), pine_dk)
     make_box("Plank_Field", (0.0, 2.5, 0.002), (4.0, 5.0, 0.003), pine)
     # The loose board, lifted a crack at one end
-    make_box("Loose_Board", (0.0, 3.50, 0.020), (0.90, 0.13, 0.018), pine_dk)   # set aside beside its hole (2026-11-04: it lay over the envelope)
+    # (pass 580) …and SEATED, before she lifts it: "The third board looks no
+    # different from the others" — a plank like its neighbours, a hair proud
+    make_box("Floorboard_Third__maya_bedroom_floor", (0.0, 3.30, 0.0052), (0.90, 0.128, 0.0015), pine)
+    make_box("Loose_Board__maya_bedroom_floor_open", (0.0, 3.50, 0.020), (0.90, 0.13, 0.018), pine_dk)   # set aside beside its hole (2026-11-04: it lay over the envelope)
     # The cavity + the envelope
     # (2026-09-24: the cavity and the envelope were INSIDE the floor slab,
     # under the plank field — never visible. The dark of the gap and the
     # envelope now lie on the planks, under the lifted board.)
-    make_box("Cavity_Void", (0.0, 3.30, 0.004), (0.42, 0.125, 0.001), (0.10, 0.08, 0.06, 1.0))
-    make_box("Manila_Envelope", (0.0, 3.30, 0.0075), (0.26, 0.11, 0.006), (0.92, 0.86, 0.66, 1.0))   # paler than the pine (2026-11-04: it vanished into the planks)
+    make_box("Cavity_Void__maya_bedroom_floor_open", (0.0, 3.30, 0.004), (0.42, 0.125, 0.001), (0.10, 0.08, 0.06, 1.0))
+    make_box("Manila_Envelope__maya_bedroom_floor_open", (0.0, 3.30, 0.0075), (0.26, 0.11, 0.006), (0.92, 0.86, 0.66, 1.0))   # paler than the pine (2026-11-04: it vanished into the planks)
     # Rug re-centred so it covers the board when smoothed back
     # (the build's Rug cyl stays; this ring marks the pulled-back lip)
-    make_cyl("Rug_Fold", (0.0, 2.75, 0.018), 0.40, 0.012, (0.72, 0.42, 0.44, 1.0), segments=14)
+    make_cyl("Rug_Fold__mb_floor", (0.0, 2.75, 0.018), 0.40, 0.012, (0.72, 0.42, 0.44, 1.0), segments=14)
+    # the kitchen knife her grandmother produced without comment, on the
+    # boards beside where she kneels (n14) — a plain paring knife
+    make_rot_box("Kitchen_Knife_Blade__mb_floor", (0.52, 3.12, 0.0075), (0.115, 0.020, 0.002), (0.78, 0.80, 0.82, 1.0), yaw=0.5)
+    make_rot_box("Kitchen_Knife_Handle__mb_floor", (0.436, 3.074, 0.011), (0.085, 0.022, 0.014), (0.20, 0.16, 0.13, 1.0), yaw=0.5)
     # The box fan by the window ("The fan is on.")
     make_chamfer_box("Box_Fan", (-1.30, 4.40, 0.24), (0.44, 0.16, 0.44), (0.80, 0.78, 0.74, 1.0))
     make_cyl("Box_Fan_Grille", (-1.30, 4.31, 0.24), 0.17, 0.02, (0.30, 0.30, 0.32, 1.0), axis='Y', segments=12)
@@ -292,9 +311,9 @@ def build_hero_props_2026_09():
       dark): the duvet-crease residue grammar, two creases where
       they sat.
     """
-    make_box("Dock_Photograph", (0.30, 3.15, 0.0165), (0.110, 0.160, 0.001),
+    make_box("Dock_Photograph__maya_bedroom_floor_open", (0.30, 3.15, 0.0165), (0.110, 0.160, 0.001),
              (0.82, 0.80, 0.74, 1.0))
-    make_box("Photograph_Border", (0.30, 3.15, 0.0175), (0.094, 0.144, 0.0005),
+    make_box("Photograph_Border__maya_bedroom_floor_open", (0.30, 3.15, 0.0175), (0.094, 0.144, 0.0005),
              (0.35, 0.33, 0.30, 1.0))
     # (2026-10-09: the creases where they sat moved to her GRANDMOTHER's
     # bed — "Maya goes in. She sits on the edge of the bed. Her
