@@ -204,6 +204,9 @@ PLACES = {
         "salty_tome_thinning": "vol7_painting_room",
         "salty_tome_twelve": "vol7_painting_room",
         "salty_tome_interior": "vol7_shop_signal_bell",
+        "salty_tome_interior_aria": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior's bed
+        "salty_tome_interior_aria_tote": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior_aria's bed
+        "salty_tome_interior_coat": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior's bed
         "salty_tome_kitchenette": "vol7_shop_signal_bell",
         "board_lords_interior": "vol7_shop_signal_bell",
         "hans_bakery_back_kitchen": "vol7_bread_table",

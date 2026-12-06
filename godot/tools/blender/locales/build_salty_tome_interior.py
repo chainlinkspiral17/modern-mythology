@@ -167,7 +167,15 @@ def build_sales_counter():
     for si in range(4):
         make_box(f"CounterStack_{si}", (cx - 0.05, cy - 0.60, top_z + 0.03 + si*0.055),
                  (0.34, 0.24, 0.05), BOOK_SPINES[si % len(BOOK_SPINES)])
-    make_cyl("CounterBell", (cx - 0.10, cy - 1.00, top_z + 0.025), 0.05, 0.05, COL_BRASS, segments=12)   # on the top
+    # (pass 589) ONE bell, and bell-shaped. This was a 10 cm brass drum
+    # (CounterBell); a later pass added a second, 6 cm drum (Brass_Bell) up the
+    # counter for the line that names it ("the small brass bell on the counter",
+    # vol7 ch8_aria n57) — two bells, and the second sat behind whatever stood
+    # in front of it. Now the one turned hand bell, here; the aria views strip
+    # it and lay Bell_Brass_Upended in its place.
+    make_lathe("Brass_Bell", (cx - 0.10, cy - 1.00, top_z),
+               [(0.0, 0.0), (0.036, 0.0), (0.035, 0.008), (0.029, 0.034), (0.017, 0.050), (0.007, 0.056),
+                (0.007, 0.074), (0.011, 0.084), (0.011, 0.094), (0.0, 0.098)], COL_BRASS, segments=14)
     # Green banker's lamp
     make_cyl("DeskLamp_Base", (cx + 0.05, cy + 1.05, top_z + 0.03), 0.06, 0.04, COL_BRASS, segments=10)
     make_cyl("DeskLamp_Stem", (cx + 0.05, cy + 1.05, top_z + 0.14), 0.012, 0.20, COL_BRASS)
@@ -618,9 +626,40 @@ def build_hero_props_2026_09():
                                                            (0.026, 0.085), (0.010, 0.095), (0.0, 0.097)], brass, segments=16)
     make_cyl("Door_Bell_Clapper", (0.30, FRONT_Y + 0.26, 2.285), 0.012, 0.024,
              (0.30, 0.26, 0.20, 1.0), segments=8)
-    make_cyl("Brass_Bell", (2.82, 2.35, 1.028), 0.030, 0.045, brass, segments=8)
-    make_cyl("Brass_Bell_Handle", (2.82, 2.35, 1.065), 0.008, 0.030,
-             (0.55, 0.44, 0.22, 1.0), segments=6)
+    # (pass 589) THE COUNTER ON MONDAY AFTERNOON (ch8_aria). "Tem ... pulled the
+    # small stool Lena used when she was alone in the shop around to her side
+    # and sat on it" (n49) — there was no stool. It stands behind the counter
+    # (Counter_Stool_Home); in the aria views (st_aria) it is on the customer's
+    # side, the brass bell lies "upended on the wood" (n57, n66) and "the cup
+    # of cold coffee" stands in front of Tem (n66). Those two presets strip
+    # the upright bell and the stool's home place.
+    def _stool(nm, sx_, sy_):
+        make_cyl(nm + "_Seat", (sx_, sy_, 0.60), 0.155, 0.04, COL_WOOD, segments=12)
+        for li, (lx, ly) in enumerate(((-0.10, -0.10), (0.10, -0.10), (-0.10, 0.10), (0.10, 0.10))):
+            make_box(nm + "_Leg_%d" % li, (sx_ + lx, sy_ + ly, 0.29), (0.03, 0.03, 0.58), COL_WOOD_DK)
+        make_box(nm + "_Rung_X", (sx_, sy_ - 0.10, 0.20), (0.20, 0.02, 0.02), COL_WOOD_DK)
+        make_box(nm + "_Rung_Y", (sx_ + 0.10, sy_, 0.24), (0.02, 0.20, 0.02), COL_WOOD_DK)
+    _stool("Counter_Stool_Home", 3.42, 2.20)
+    AR = "__st_aria"
+    def _stool_tag(nm, sx_, sy_):
+        make_cyl(nm + "_Seat" + AR, (sx_, sy_, 0.60), 0.155, 0.04, COL_WOOD, segments=12)
+        for li, (lx, ly) in enumerate(((-0.10, -0.10), (0.10, -0.10), (-0.10, 0.10), (0.10, 0.10))):
+            make_box(nm + "_Leg_%d" % li + AR, (sx_ + lx, sy_ + ly, 0.29), (0.03, 0.03, 0.58), COL_WOOD_DK)
+        make_box(nm + "_Rung_X" + AR, (sx_, sy_ - 0.10, 0.20), (0.20, 0.02, 0.02), COL_WOOD_DK)
+        make_box(nm + "_Rung_Y" + AR, (sx_ + 0.10, sy_, 0.24), (0.02, 0.20, 0.02), COL_WOOD_DK)
+    _stool_tag("Tem_Stool", 1.95, 2.30)
+    ctop = 1.0055
+    # the bell on its side, mouth to the south, where the upright one stands
+    # (2.50, 1.60): lip, body, shoulder, handle, knob about one level axis
+    bz = ctop + 0.036
+    for nm, by_, br, bl, bc in (("", 1.561, 0.036, 0.012, brass), ("_Body", 1.579, 0.031, 0.024, brass),
+                                ("_Shoulder", 1.599, 0.020, 0.016, brass), ("_Handle", 1.630, 0.008, 0.046, (0.55, 0.44, 0.22, 1.0)),
+                                ("_Knob", 1.657, 0.011, 0.010, (0.55, 0.44, 0.22, 1.0)),
+                                ("_Mouth", 1.5545, 0.031, 0.002, (0.20, 0.15, 0.08, 1.0))):
+        make_cyl("Bell_Brass_Upended" + nm + AR, (2.50, by_, bz), br, bl, bc, axis='Y', segments=12)
+    make_lathe("Counter_Cup_Tem" + AR, (2.34, 2.22, ctop), [(0.034, 0.0), (0.039, 0.006), (0.041, 0.082), (0.043, 0.092), (0.037, 0.092), (0.0, 0.086)],
+               (0.84, 0.82, 0.76, 1.0), segments=14)
+    make_cyl("Counter_Cup_Tem_Coffee" + AR, (2.34, 2.22, ctop + 0.080), 0.035, 0.004, (0.20, 0.12, 0.07, 1.0), segments=14)
 
 
 def build_alley_2026_09():
@@ -1167,8 +1206,8 @@ def build_front_half_2026_11():
     # "He picked up the picture book the girl had not been allowed to take
     # and looked at the cover and put it down" (n100): the third of the
     # three, left on the shelf's end on the way out (Monday's shop only).
-    make_rot_box("Picture_Book_Third__salty_tome_interior", (0.62, fy + 2.88, 1.18 + 0.009), (0.26, 0.21, 0.014), (0.86, 0.66, 0.22, 1.0), yaw=0.22)
-    make_rot_box("Picture_Book_Third_Art__salty_tome_interior", (0.62, fy + 2.88, 1.18 + 0.017), (0.20, 0.15, 0.002), (0.24, 0.46, 0.62, 1.0), yaw=0.22)
+    make_rot_box("Picture_Book_Third__st_monday", (0.62, fy + 2.88, 1.18 + 0.009), (0.26, 0.21, 0.014), (0.86, 0.66, 0.22, 1.0), yaw=0.22)
+    make_rot_box("Picture_Book_Third_Art__st_monday", (0.62, fy + 2.88, 1.18 + 0.017), (0.20, 0.15, 0.002), (0.24, 0.46, 0.62, 1.0), yaw=0.22)
     # THE SMALL TABLE BY THE WINDOW DISPLAY: "He set the wax canvas coat on
     # the small table by the window display" (ch8_monday n99); "She set the
     # tote bag on the table by the window display" (ch8_aria n66). Just
@@ -1182,6 +1221,23 @@ def build_front_half_2026_11():
     for j, hgt in enumerate((0.03, 0.025)):
         make_rot_box(f"Window_Table_Book_{j}", (wtx + 0.22, wty + 0.08, 0.7275 + sum((0.03, 0.025)[:j]) + hgt / 2.0), (0.16, 0.23, hgt),
                      BOOK_SPINES[(j * 3 + 1) % len(BOOK_SPINES)], yaw=0.10 * (j + 1))
+    # (pass 589) WHAT IS SET DOWN ON IT. Roy's coat from n99 to "He picked the
+    # wax canvas off the table" (ch8_monday n135); Petra's tote from ch8_aria n66.
+    wax, wax_dk = (0.56, 0.47, 0.30, 1.0), (0.46, 0.38, 0.24, 1.0)
+    CT = "__salty_tome_interior_coat"
+    tz = 0.7275
+    make_chamfer_box("Window_Table_Coat" + CT, (wtx - 0.13, wty - 0.02, tz + 0.035), (0.44, 0.34, 0.07), wax, chamfer=0.02)
+    make_chamfer_box("Window_Table_Coat_Fold" + CT, (wtx - 0.10, wty - 0.03, tz + 0.092), (0.36, 0.27, 0.045), wax_dk, chamfer=0.015)
+    make_rot_box("Window_Table_Coat_Collar" + CT, (wtx - 0.06, wty + 0.09, tz + 0.122), (0.24, 0.06, 0.02), wax, yaw=0.12)
+    make_box("Window_Table_Coat_Sleeve" + CT, (wtx - 0.365, wty - 0.04, tz - 0.115), (0.03, 0.11, 0.30), wax_dk)
+    TT = "__salty_tome_interior_aria_tote"
+    canvas = (0.78, 0.74, 0.62, 1.0)
+    make_chamfer_box("Window_Table_Tote" + TT, (wtx - 0.14, wty - 0.02, tz + 0.13), (0.30, 0.12, 0.26), canvas, chamfer=0.02)
+    make_box("Window_Table_Tote_Papers" + TT, (wtx - 0.14, wty - 0.02, tz + 0.268), (0.24, 0.07, 0.016), (0.90, 0.88, 0.80, 1.0))
+    for hi, hy in enumerate((-0.062, 0.062)):
+        make_tube("Window_Table_Tote_Strap_%d" % hi + TT, [(wtx - 0.22, wty - 0.02 + hy, tz + 0.255), (wtx - 0.19, wty - 0.02 + hy, tz + 0.33),
+                                                             (wtx - 0.09, wty - 0.02 + hy, tz + 0.33), (wtx - 0.06, wty - 0.02 + hy, tz + 0.255)],
+                  0.008, (0.62, 0.56, 0.42, 1.0), segments=5)
     # THE CHILDREN'S SECTION: "She walked the woman to the children's
     # section and they looked together. The girl pulled three books off the
     # shelf and sat down on the carpet with all three open in front of her"
@@ -1303,7 +1359,7 @@ def build_shop_door_2026_11():
     # light, hung from a hook on the top rail; the lettering is two Label3Ds
     # in the .tscn — OPEN to the street, CLOSED on the face the shop sees.
     # Monday's shop only: no other chapter says which way it hangs.
-    tg = "__salty_tome_interior"
+    tg = "__st_monday"     # (pass 589) Monday's shop in all its states (the view has twins now)
     sy_, sz_ = fy + 0.034, 1.50
     make_box("ShopDoor_Sign_Hook" + tg, (0.0, fy + 0.0315, 2.03), (0.022, 0.018, 0.022), brass)
     make_tube("ShopDoor_Sign_Cord" + tg, [(-0.12, sy_, sz_ + 0.075), (0.0, sy_, 2.03), (0.12, sy_, sz_ + 0.075)], 0.0025, (0.82, 0.78, 0.68, 1.0), segments=4)

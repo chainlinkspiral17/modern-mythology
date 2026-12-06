@@ -3835,6 +3835,46 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 589: the Salty Tome's Monday, thing by thing.**
+- Pass 576 built the bookshop's furniture by the text; this one lays what
+  the text sets down on it (vol7 ch8_monday, ch8_aria), each in the lines
+  that have it:
+  · ROY'S COAT — "He set the wax canvas coat on the small table by the
+    window display" (ch8_monday n99) ... "He picked the wax canvas off the
+    table" (n135). `Window_Table_Coat*__salty_tome_interior_coat` (new
+    twin, inline n99; n135 returns to the shop's own view). n99's frame
+    was the arrivals shelf from across the shop, the coat a smudge 3.5 m
+    off: new `shot_insert_coat` from the window bay, the coat on the table
+    in front and the shelf he walks behind it.
+  · THE STOOL — "Tem ... pulled the small stool Lena used when she was
+    alone in the shop around to her side and sat on it" (ch8_aria n49).
+    There was no stool. `Counter_Stool_Home` behind the counter;
+    `Tem_Stool` on the customer's side in the aria views.
+  · THE BRASS BELL — "She picked up the small brass bell on the counter
+    and turned it over in her hand and set it back down" (n57); "the brass
+    bell upended on the wood" (n66). It lies on its side from n57. The
+    counter had TWO bells, both brass drums (`CounterBell`, 10 cm, and a
+    later `Brass_Bell`, 6 cm, which the first render showed hidden behind
+    the cup): now one turned hand bell with its handle, where the counter
+    frame sees it.
+  · THE COLD COFFEE — "the cup of cold coffee in front of Tem" (n66).
+  · PETRA'S TOTE — "She set the tote bag on the table by the window
+    display" (n66): `Window_Table_Tote*__salty_tome_interior_aria_tote`.
+  Twins `salty_tome_interior_aria` (inline n57) and `_aria_tote` (inline
+  n66); group `st_aria`; those two presets `strip` the upright bell and
+  the stool's home place.
+- `st_monday` (new group: the shop's Monday view and its three twins)
+  carries what pass 576 tagged to the one view — the third picture book
+  and the door sign. view_twin listed them ("BUILDER ... tags
+  salty_tome_interior — add by hand"); a twin does not inherit a part
+  tagged to its source by name. Checked for every twin made since pass
+  577: no other part was lost that way.
+- Draft N+1: the stool is still behind the counter for n49-56 (she pulls
+  it round at n49; the view changes at n57); Tem's coat "on the hook by
+  the office door where Petra had had hers hanging this morning"; the cup
+  Petra "set down half-empty" in the kitchenette (ch8_monday n56).
+REBUILD salty_tome_interior.
+
 **2026-12-06 · pass 588: Finn's cedar bell arrives when the text gives it to him.**
 - finn_apartment: the carved cedar hand with its bell stood on his desk in
   every view of the apartment — ch5, ch9, ch12, and ch18_stick before he

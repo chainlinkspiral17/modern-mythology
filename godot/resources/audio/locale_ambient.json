@@ -753,6 +753,18 @@
       "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
       "gain": 0.8
     },
+    "salty_tome_interior_aria": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.8
+    },
+    "salty_tome_interior_aria_tote": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.8
+    },
+    "salty_tome_interior_coat": {
+      "bed": "assets/audio/bgm/vol7_shop_signal_bell.wav",
+      "gain": 0.8
+    },
     "missing_link_interior": {
       "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
       "gain": 0.9

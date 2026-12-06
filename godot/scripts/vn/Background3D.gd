@@ -113,6 +113,9 @@ const VIEW_GROUPS := {
 	"cp_blanket": ["caldwell_porch_night_blanket", "caldwell_porch_night_car"],
 	# (pass 584) the Vinton bus: ch22's afternoon lot and the game
 	"sf_vinton": ["school_field_day_vinton", "school_field_evening"],
+	# (pass 589) THE SALTY TOME ON MONDAY (vol7 ch8): the shop's Monday view and its states
+	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
+	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -4199,6 +4202,60 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"salty_tome_interior": {
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"salty_tome_interior_aria": {
+		# (pass 589) Monday afternoon from n57: the stool pulled round to Tem's side, the brass bell upended, her cup of cold coffee
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"strip": ["Brass_Bell", "Counter_Stool_Home"],   # (pass 589) the bell lies upended, the stool is round on Tem's side
+		"suppress_input": true,
+	},
+	"salty_tome_interior_aria_tote": {
+		# (pass 589) from n66: Petra's tote on the table by the window display
+		# (pass 589) Monday afternoon from n57: the stool pulled round to Tem's side, the brass bell upended, her cup of cold coffee
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"strip": ["Brass_Bell", "Counter_Stool_Home"],   # (pass 589) the bell lies upended, the stool is round on Tem's side
+		"suppress_input": true,
+	},
+	"salty_tome_interior_coat": {
+		# (pass 589) Monday noon, n99-134: Roy's wax canvas coat on the small table by the window display
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).

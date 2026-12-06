@@ -84,6 +84,36 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-06 · a twin does not inherit a part tagged to its source by name (pass 589)
+
+**What happened.** The Salty Tome's Monday view had parts tagged to it by
+name (`Picture_Book_Third__salty_tome_interior`, the door sign). Twinning
+that view for Roy's coat would have dropped them from the twin: a view tag
+names exactly one view, and `view_twin.py` extends tscn nodes and groups
+but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
+
+**The rules.**
+- Read view_twin's whole output, not its last lines. Every `BUILDER` line
+  is a part the twin will not have.
+- When a view gains its first twin, move its name-tagged parts to a group
+  (`st_monday`: the view and its twins) in the same pass. Later twins of
+  the same view join the group automatically (step 9).
+- To check after the fact: list the builder's parts that are in FROM's
+  view and not in TO's; the only ones left should be the difference the
+  twin was made for.
+
+### 2026-12-06 · before adding the prop a line names, list what is already on the surface (pass 589)
+
+**What happened.** The bookshop counter had a `CounterBell` from its first
+draft. A later pass, working from the line "the small brass bell on the
+counter", added a `Brass_Bell` a metre up the same counter. Neither was
+bell-shaped, and the new one sat behind whatever stood in front of it.
+
+**The rule.** Before building a named prop, dump the parts already on that
+surface from the GLB (name, x/y/z extents) and grep the builder for the
+noun. If the thing exists under another name, improve and rename that one;
+do not add a second.
+
 ### 2026-12-06 · a hero station built for one scene is in every scene that shares the room (pass 580)
 
 **What happened.** Maya's loose floorboard — the rug pulled back, the board

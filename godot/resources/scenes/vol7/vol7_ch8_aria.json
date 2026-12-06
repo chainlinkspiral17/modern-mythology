@@ -290,7 +290,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert counter]She picked up the small brass bell on the counter and turned it over in her hand and set it back down.",
+      "text": "[view:salty_tome_interior_aria][shot:insert counter]She picked up the small brass bell on the counter and turned it over in her hand and set it back down.",
       "t": "narrate"
     },
     {
@@ -338,7 +338,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert counter]She saw the two of them at the counter, the cup of cold coffee in front of Tem, the brass bell upended on the wood, and did not say anything for a count. She set the tote bag on the table by the window display.",
+      "text": "[view:salty_tome_interior_aria_tote][shot:insert counter]She saw the two of them at the counter, the cup of cold coffee in front of Tem, the brass bell upended on the wood, and did not say anything for a count. She set the tote bag on the table by the window display.",
       "t": "narrate"
     },
     {
