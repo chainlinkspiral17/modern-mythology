@@ -6,7 +6,7 @@
   "title": "Saturday",
   "nodes": [
     {
-      "src": "3d:lena_apartment",
+      "src": "3d:lena_apartment_couch",
       "t": "bg"
     },
     {
@@ -67,7 +67,7 @@
       "voice": "assets/audio/voice/vol7_ch3_apartment/011.mp3"
     },
     {
-      "text": "She went to the kitchen, set the kettle, filled the cone with the dark French Soren had given her on her birthday last year. She poured two cups.",
+      "text": "[shot:insert kettle]She went to the kitchen, set the kettle, filled the cone with the dark French Soren had given her on her birthday last year. She poured two cups.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/012.mp3"
     },

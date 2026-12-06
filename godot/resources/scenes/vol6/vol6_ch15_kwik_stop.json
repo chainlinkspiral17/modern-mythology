@@ -1879,7 +1879,7 @@
     },
     {
       "t": "narrate",
-      "text": "She refolds the brochure. She puts it back on the table where Lucy had left it.",
+      "text": "[shot:insert brochure]She refolds the brochure. She puts it back on the table where Lucy had left it.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/324.mp3"
     },
     {

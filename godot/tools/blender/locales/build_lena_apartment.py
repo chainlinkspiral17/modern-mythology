@@ -331,7 +331,8 @@ def build_front_room():
                   color=(0.40, 0.36, 0.30, 1.0), cushion_col=(0.48, 0.44, 0.38, 1.0), leg_col=COL_WOOD,
                   arm="roll", seat_h=0.46, back_h=0.86)
         # The wool blanket, folded over the back
-        make_chamfer_box("Wool_Blanket", (sx-0.30, sy+0.36, 0.89), (0.70, 0.24, 0.06), (0.56, 0.40, 0.30, 1.0), chamfer=0.015)
+        # (pass 577: folded there in every view but ch3's morning, when Tem has slept under it)
+        make_chamfer_box("Wool_Blanket__la_folded", (sx-0.30, sy+0.36, 0.89), (0.70, 0.24, 0.06), (0.56, 0.40, 0.30, 1.0), chamfer=0.015)
     with shifted(globals(), 0.25, 0.3, ROOM_W=OLD_W, ROOM_D=OLD_D):   # by the front window
         # The chair by the window + the small wooden side table (the
         # Estuary 7 beat happens on this table)
@@ -1030,6 +1031,58 @@ def build_draft8_2026_11():
     study("Study_Swatches", (ex, 1.98, 1.52), 0.22, 0.30, "-x", (0.62, 0.32, 0.42, 1.0))
 
 
+def build_couch_morning_2026_12():
+    """THE COUCH ON CH3'S MORNING (pass 577, vol7 ch3_apartment). "Tem was on
+    the couch under the wool blanket Lena kept folded over the back. She was
+    awake but not sitting up" (n8); "A nod against the pillow" (n11); "She
+    set Tem's on the end table beside the couch and took her own to the
+    chair across from her" (n14). The couch was a bare couch with the
+    blanket folded on its back, `insert pillow` framed the BED's pillows in
+    the next room, and `insert table` the window chair's side table: there
+    was no end table.
+      · the END TABLE beside the couch — furniture, in every view — between
+        the couch's east arm and the bookshelf;
+      · in ch3's view (`lena_apartment_couch`): a bed pillow at the west
+        arm, the blanket slept under and pushed back along the seat, one
+        corner fallen to the floor, and Tem's cup on the end table. The
+        folded blanket on the back is `__la_folded` (every other view).
+    NEXT: "Tem stood. She folded the wool blanket and put it back over the
+    couch" (n~200) — the folded state for the chapter's last lines; Lena's
+    cup "on the floor beside her chair"."""
+    T = "__lena_apartment_couch"
+    wood = COL_WOOD
+    # the end table (world coordinates: the couch runs x 0.45..2.40, y 4.12..5.00)
+    ex, ey = 2.74, 4.52
+    make_box("Couch_End_Table_Top", (ex, ey, 0.535), (0.44, 0.44, 0.03), wood)
+    make_box("Couch_End_Table_Apron", (ex, ey, 0.495), (0.38, 0.38, 0.05), wood)
+    make_box("Couch_End_Table_Shelf", (ex, ey, 0.17), (0.38, 0.38, 0.02), wood)
+    for li, (lx, ly) in enumerate(((-0.19, -0.19), (0.19, -0.19), (-0.19, 0.19), (0.19, 0.19))):
+        make_box(f"Couch_End_Table_Leg_{li}", (ex + lx, ey + ly, 0.26), (0.035, 0.035, 0.52), wood)
+    for bi, (bw, bh, bc) in enumerate(((0.21, 0.035, (0.30, 0.34, 0.44, 1.0)), (0.19, 0.028, (0.62, 0.50, 0.32, 1.0)))):
+        make_box(f"Couch_End_Table_Book_{bi}", (ex + 0.02, ey + 0.03, 0.18 + sum((0.035, 0.028)[:bi]) + bh / 2.0), (bw, 0.27, bh), bc)
+    # Tem's cup on it (ch3's morning)
+    stone = (0.82, 0.80, 0.74, 1.0)
+    make_lathe("Couch_End_Table_Cup" + T, (ex - 0.07, ey - 0.06, 0.55),
+               [(0.034, 0.0), (0.039, 0.006), (0.041, 0.082), (0.043, 0.092), (0.037, 0.092), (0.0, 0.086)], stone, segments=14)
+    make_cyl("Couch_End_Table_Cup_Coffee" + T, (ex - 0.07, ey - 0.06, 0.55 + 0.082), 0.035, 0.004, (0.20, 0.12, 0.07, 1.0), segments=14)
+    make_tube("Couch_End_Table_Cup_Handle" + T,
+              [(ex - 0.07 - 0.040, ey - 0.06, 0.55 + 0.070), (ex - 0.07 - 0.064, ey - 0.06, 0.55 + 0.060),
+               (ex - 0.07 - 0.064, ey - 0.06, 0.55 + 0.034), (ex - 0.07 - 0.040, ey - 0.06, 0.55 + 0.024)], 0.006, stone, segments=6)
+    # the pillow at the west arm (her head), dented
+    seat = 0.47
+    make_chamfer_box("Couch_Pillow" + T, (0.905, 4.46, seat + 0.065), (0.42, 0.60, 0.13), (0.90, 0.88, 0.82, 1.0), chamfer=0.05)
+    make_chamfer_box("Couch_Pillow_Dent" + T, (0.93, 4.44, seat + 0.128), (0.22, 0.26, 0.012), (0.84, 0.82, 0.76, 1.0), chamfer=0.005)
+    # the wool blanket: slept under, pushed back along the seat when she sat up
+    wool, wool_dk = (0.56, 0.40, 0.30, 1.0), (0.48, 0.33, 0.25, 1.0)
+    make_chamfer_box("Couch_Blanket_Spread" + T, (1.66, 4.4475, seat + 0.020), (1.00, 0.705, 0.040), wool, chamfer=0.015)
+    make_chamfer_box("Couch_Blanket_Ruck_0" + T, (1.28, 4.46, seat + 0.070), (0.20, 0.62, 0.070), wool, chamfer=0.03)
+    make_chamfer_box("Couch_Blanket_Ruck_1" + T, (1.50, 4.50, seat + 0.060), (0.16, 0.50, 0.045), wool_dk, chamfer=0.02)
+    make_rot_box("Couch_Blanket_Fold" + T, (1.92, 4.42, seat + 0.050), (0.34, 0.52, 0.022), wool_dk, yaw=0.30)
+    make_box("Couch_Blanket_Fall" + T, (1.74, 4.1025, 0.254), (0.78, 0.015, 0.468), wool)
+    make_box("Couch_Blanket_Fall_Stripe" + T, (1.74, 4.0935, 0.16), (0.78, 0.004, 0.035), (0.80, 0.72, 0.56, 1.0))
+    make_rot_box("Couch_Blanket_Trail" + T, (1.80, 3.985, 0.011), (0.46, 0.24, 0.022), wool, yaw=0.12)
+
+
 def build_finn_truck_hemlock_2026_11():
     """FINN'S TRUCK ON HEMLOCK (pass 425). vol7 ch8_six_oclock: "At
     five-forty-eight she heard Finn's truck on Hemlock" (n10); "She went to
@@ -1072,6 +1125,7 @@ def main():
     build_hero_props_2026_09()
     build_draft4_2026_09()
     build_draft8_2026_11()
+    build_couch_morning_2026_12()
     build_finn_truck_hemlock_2026_11()
     # what is outside the window (2026-10-07, _props/views.py)
     make_view("View_S", "S", 0.0, 2.00, kind="street", ground_z=-3.2, seed=11,   # Hemlock, one floor down

@@ -1551,7 +1551,7 @@
   },
   {
    "t": "narrate",
-   "text": "She meets him at the porch. She kisses his temple.",
+   "text": "[shot:insert front_door]She meets him at the porch. She kisses his temple.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/265.mp3"
   },
   {

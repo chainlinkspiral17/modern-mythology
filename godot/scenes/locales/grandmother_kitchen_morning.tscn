@@ -428,3 +428,8 @@ position = Vector3(-0.900, 1.550, -3.300)
 rotation = Vector3(-0.3537, 0.4347, 0.0)
 metadata/fov = 40.0
 
+; (pass 577) through the hall doorway to the front door: 'She meets him at the porch' (ch22_inventory n265), 'She comes out to the porch' (ch18_stockroom n224)
+[node name="shot_insert_front_door__grandmother_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.250, 1.450, -1.600)
+rotation = Vector3(-0.0949, 2.5830, 0.0)
+metadata/fov = 40.0

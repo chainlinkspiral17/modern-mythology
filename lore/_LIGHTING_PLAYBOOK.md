@@ -151,6 +151,33 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-06 · a rig's weather is a claim; and a mood cannot recolour a room (pass 577)
+
+**What happened.** Lena's apartment had one day rig for seven views: a
+golden key, a violet back, an orange glow at the kitchen window — a sunny
+morning. Every day scene in that apartment that names the weather names
+rain ("gray with the rain-light, the same gray it had been every morning of
+the last week"), and none names the sun. The first fix tried was a style
+pack (`[mood:]` with the storm-front lighting): four packs rendered almost
+alike, because the room's colour came from its own tagged rig and the
+kitchen-window practical, which a mood's lighting preset barely moves.
+
+**The rules.**
+- Before keeping (or authoring) a daylight key, collect every line in the
+  view's scenes that names the weather or the light — rain, sun, gray,
+  fog, "the light through the window" — and light THAT. A golden key is a
+  claim that the sun is out. `godot/tools/audit/weather_light_scan.py`
+  (a report: rain-named segments against their view's key colour) lists
+  the candidates.
+- Rain-light is not a dim golden hour: a cool, soft key (about 0.78, 0.84,
+  0.92) at lower energy, neutral fill and back, a gray-blue glow at the
+  windows, an overcast `env` on the preset (gray sky, cool ambient) — and
+  the room's lamps left warm. The warm pools in cool light are what make
+  the room read as lived-in on a wet morning.
+- To change what colour a room IS, change the rig and the preset's `env`.
+  A `[mood:]` changes the post (and, through a style pack, the generic
+  sun), not a set's own tagged lights.
+
 ### 2026-11-30 · light the faces the camera sees, and light the line's light (passes 486-487)
 
 **What happened.** Three sets were lit for something other than the

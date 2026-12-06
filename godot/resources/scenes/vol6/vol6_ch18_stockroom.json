@@ -1214,7 +1214,7 @@
     },
     {
       "t": "narrate",
-      "text": "She comes out to the porch.",
+      "text": "[shot:insert front_door]She comes out to the porch.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/224.mp3"
     },
     {

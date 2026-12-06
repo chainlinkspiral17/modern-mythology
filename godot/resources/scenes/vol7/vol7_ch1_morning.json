@@ -123,7 +123,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tem had built the fire back up. The kettle was on. The kettle was a copper kettle the cabin had had since before Lena had known the cabin, with a small dent in the side from some accident in some year nobody talked about.",
+      "text": "[shot:insert kettle]Tem had built the fire back up. The kettle was on. The kettle was a copper kettle the cabin had had since before Lena had known the cabin, with a small dent in the side from some accident in some year nobody talked about.",
       "voice": "assets/audio/voice/vol7_ch1_morning/024.mp3"
     },
     {
@@ -135,7 +135,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "I was about to wake you. The kettle was going to do it.",
+      "text": "[shot:closeup tem]I was about to wake you. The kettle was going to do it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_morning/026.mp3"
     },

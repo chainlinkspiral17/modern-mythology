@@ -3835,6 +3835,67 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 577: Lena's apartment in the rain; Tem's night on the couch.**
+- THE DAY RIG IS RAIN-LIGHT (lena_apartment.tscn, `la_day`). The apartment's
+  day views were a sunny morning: a golden key (0.96, 0.78, 0.46), a violet
+  back, an orange glow at the kitchen window. Every day scene there that
+  names the weather names RAIN and none names the sun: "The bedroom at six
+  was gray with the rain-light, the same gray it had been every morning of
+  the last week" (ch8_monday n7); "The rain on the roof dropped a notch",
+  "Through the kitchen window the rain had picked up" (ch3_apartment);
+  "the rain on the roof had thinned" (ch6). The key is cool and soft now
+  (0.78, 0.84, 0.92 x 0.80), the fill and back neutral, the kitchen window
+  a gray-blue glow, and the seven day presets carry an overcast `env` (gray
+  sky, cool ambient). The floor lamp and the fairy lights (untagged, warm)
+  carry the warmth. Read on five views by render (couch, base, hexagon,
+  ch8, the mural window). Tried first: a style pack with the storm-front
+  lighting through `[mood:]` — four packs rendered alike, because the
+  room's colour is its own rig, not the mood; no pack was added.
+- TEM'S NIGHT ON THE COUCH (view twin `lena_apartment_couch`, vol7
+  ch3_apartment). "Tem was on the couch under the wool blanket Lena kept
+  folded over the back" (n8); "A nod against the pillow" (n11); "She set
+  Tem's on the end table beside the couch" (n14). The couch was bare with
+  the blanket folded on its back; `insert pillow` framed the BED's pillows
+  in the next room and `insert table` the window chair's side table —
+  there was no end table. Built: `Couch_End_Table` (furniture, every view,
+  between the couch's east arm and the bookshelf); in the twin a bed
+  pillow at the west arm, the blanket slept under and pushed back along
+  the seat with a corner fallen to the floor, and Tem's cup on the end
+  table. The folded blanket is `Wool_Blanket__la_folded` (new group: every
+  other view). The twin's `insert pillow` and `insert table` re-aimed at
+  the couch's; n12 → `insert kettle`.
+- Cues from batch b123 (the third pass over sets 577-588): vol6
+  ch15_kwik_stop n329 → `insert brochure` ("She puts it back on the table
+  where Lucy had left it" held Sam's place behind the counter); ch2_maya_
+  bedroom n7 → `insert laptop` ("Maya's ThinkPad is open on the desk");
+  ch11_eileen n82 → `insert table` (the hand across the table), n84 →
+  `insert cinnamon_roll`; vol7 ch1_morning n24 → `insert kettle` (the
+  copper kettle and its dent), n26 → `closeup tem`.
+- THE GRANDMOTHER'S FRONT DOOR: `insert front_door` (new,
+  grandmother_kitchen_morning) — from the kitchen, through the hall
+  doorway, the front door: "She meets him at the porch" (ch22_inventory
+  n265, where pass 576 tried the doorway frame and reverted it) and "She
+  comes out to the porch" (ch18_stockroom n224).
+- Read and left (b123): ch0_model_city n2, ch17_table n123, ch18_stockroom
+  n222, ch3_jesse_bedroom n28 (an insert holds three lines, then releases),
+  ch17_aria n15, ch1_morning n25, ch8_monday n66.
+- Draft N+1: THE BEDROOM. Three chapters open in Lena's bedroom and play on
+  the front room: ch8_monday n6-11 (Tem asleep beside her, "the small crack
+  in the ceiling above the closet"), interlude_ii n27-32 (the sketchbook on
+  the bedside table), ch3_apartment n5-7. The room has no camera of its
+  own and no WINDOW — and the text lights it by one ("gray with the
+  rain-light"). A window in the N wall, a bedroom view, Monday's twin with
+  Tem under the wool blanket, `insert crack` from the pillow. Then THE
+  RAIN PASS over the other sets: `tools/audit/weather_light_scan.py` (new,
+  a report: every scene that names rain against its view's daylight key)
+  lists the Salty Tome on Monday (key
+  0.98, 0.88, 0.58), sam_bedroom in ch4's storm, meadowlark_circle_storm
+  under the base Sun, the Missing Link's exterior. "Tem stood. She folded
+  the wool blanket and put it back over the couch" (ch3 n~200) — the
+  folded state for the chapter's last lines.
+- Perf: lena_apartment 236 draw calls (cap 2,000).
+REBUILD lena_apartment.
+
 **2026-12-06 · pass 576: the bookshop's shelf, table, children's section and door sign; the cabin's sock shelf and camp stove.**
 - THE SALTY TOME'S FRONT HALF, by the text (salty_tome_interior). Pass 479
   filled the entry with an invented "new-arrivals table". ch8_monday has
