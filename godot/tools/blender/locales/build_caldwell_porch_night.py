@@ -249,14 +249,17 @@ def build_porch_props_2026_08():
     # The blanket over a chair back, one corner hanging lower.
     # over Rocker_0's back (cx -1.5, back at cy + 0.22; 2026-09-22 it hung 30 cm in front of it)
     # the small light blanket, folded over the wicker's west arm
-    make_box("Blanket_Fold", (-1.70, ROOM_D/2.0 - 0.02, 0.69), (0.16, 0.40, 0.04), (0.52, 0.36, 0.30, 1.0))
-    make_box("Blanket_Drop", (-1.79, ROOM_D/2.0 - 0.02, 0.46), (0.02, 0.38, 0.44), (0.49, 0.34, 0.28, 1.0))
-    # The cake on its plate at the side table, two slices gone —
-    # a porch cake is a cake being eaten.
-    make_cyl("Cake_Plate", (tx + 0.10, ty + 0.10, 0.545), 0.13, 0.012, (0.90, 0.88, 0.84, 1.0), segments=12)
-    make_cyl("Cake_Body", (tx + 0.10, ty + 0.10, 0.585), 0.095, 0.07, (0.82, 0.72, 0.52, 1.0), segments=12)
-    make_box("Cake_CutGap", (tx + 0.175, ty + 0.155, 0.585), (0.075, 0.075, 0.072), (0.70, 0.58, 0.40, 1.0))
-    make_cyl("Cake_Frosting", (tx + 0.10, ty + 0.10, 0.625), 0.098, 0.012, (0.92, 0.90, 0.86, 1.0), segments=12)
+    # (pass 583) …from the line that brings it out: "She gets the small light
+    # blanket from the back of the couch. She comes back to the porch. She
+    # drapes the blanket over her grandmother" (ch12 n85, ch21 n70). It lay
+    # on the wicker in every porch scene. cp_blanket = the two views after
+    # that line (the blanket twin, and ch21's with the car).
+    make_box("Blanket_Fold__cp_blanket", (-1.70, ROOM_D/2.0 - 0.02, 0.69), (0.16, 0.40, 0.04), (0.52, 0.36, 0.30, 1.0))
+    make_box("Blanket_Drop__cp_blanket", (-1.79, ROOM_D/2.0 - 0.02, 0.46), (0.02, 0.38, 0.44), (0.49, 0.34, 0.28, 1.0))
+    # (pass 583) no cake here. Draft 2 set "a porch cake ... being eaten" on
+    # the side table; no porch scene has one (ch23's cake is the sheet cake
+    # under the pecan tree, in the yard), and it sat cut on this table from
+    # ch12 to ch23.
     # The photo: a small framed print leaning against the tea
     # pitcher's side of the table — brought out to be shown.
     make_box("Photo_Frame", (tx - 0.14, ty + 0.12, 0.60), (0.10, 0.014, 0.13), (0.40, 0.30, 0.22, 1.0))

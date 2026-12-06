@@ -3835,6 +3835,33 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-06 · pass 583: the Caldwell porch — the blanket from the line that brings it, the slow car on its line, no cake.**
+- caldwell_porch_night served five scenes (ch12, ch14, ch19_chains, ch21,
+  ch23's evening) with everything any of them has, at once:
+  · THE BLANKET lay on the wicker in all five. The text brings it out:
+    "She gets the small light blanket from the back of the couch. She
+    comes back to the porch. She drapes the blanket over her grandmother"
+    (ch12 n85, ch21 n70). `Blanket_*__cp_blanket`; the view changes inline
+    on those two lines (`caldwell_porch_night_blanket`).
+  · THE SLOW CAR stood in the street in every porch scene. It is ch21
+    n73's: "A car comes down the street at nine fifty-three ... going
+    slow" → `caldwell_porch_night_car` (inline on that line); the other
+    porch views `strip` it (make_car's parts take no tag).
+  · THE PORCH CAKE — draft 2's "a porch cake is a cake being eaten", cut,
+    two slices gone, on the side table from ch12 to ch23 — is in no porch
+    scene (ch23's cake is the sheet cake under the pecan tree). Removed,
+    with the frame nothing cued. The framed print beside it stays: it has
+    a roster picture (the user's to make or not).
+- The iced tea, the radio and the phone on the table are the porch's own
+  (four of the five scenes pour the tea); left.
+- view_twin's new step carried the porch's declared bed to both twins.
+- Draft N+1: the blanket is folded on the wicker's arm, and the line
+  drapes it over her; after n78 ("She gets up. She goes inside") the car
+  is still in the street; school_field_day (five scenes: the depth-chart
+  sheet and corkboard are ch19's, Eileen's chair, the ball and Ben's phone
+  ch22's); miller_office's August bills and the phone face-down.
+REBUILD caldwell_porch_night.
+
 **2026-12-06 · pass 582: the Daily Grind's corner table by chapter; the station scan is a tool.**
 - daily_grind_interior: one view served three scenes, and its corner table
   carried all of them at once — Wren's paperback and spiral notebook from

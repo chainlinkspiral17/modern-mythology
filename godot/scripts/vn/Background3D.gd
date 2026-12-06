@@ -109,6 +109,8 @@ const VIEW_GROUPS := {
 	# and ch4_maya_floor's two halves with it pulled back
 	# (pass 581) DIEGO'S LETTERS: the page on his desk in ch18 (the first) and ch23 Sunday (the second)
 	"db_letter": ["diego_bedroom_letter", "diego_bedroom_night_letter"],
+	# (pass 583) the Caldwell porch after "She drapes the blanket over her grandmother"
+	"cp_blanket": ["caldwell_porch_night_blanket", "caldwell_porch_night_car"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -2117,6 +2119,41 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"caldwell_porch_night": {
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_blanket": {
+		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_car": {
+		# (pass 583) ch21 n73: 'A car comes down the street at nine fifty-three ... going slow'
+		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
 		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
 		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
 		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).

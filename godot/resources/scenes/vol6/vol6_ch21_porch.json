@@ -426,7 +426,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert blanket]Maya goes back inside. She gets the small light blanket from the back of the couch. She comes back to the porch. She drapes the blanket over her grandmother.",
+      "text": "[view:caldwell_porch_night_blanket][shot:insert blanket]Maya goes back inside. She gets the small light blanket from the back of the couch. She comes back to the porch. She drapes the blanket over her grandmother.",
       "voice": "assets/audio/voice/vol6_ch21_porch/070.mp3"
     },
     {
@@ -441,7 +441,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert car]A car comes down the street at nine fifty-three. The car is not a car Maya recognizes. The car is going slow — the way cars go slow on a residential street when the driver is looking for an address.",
+      "text": "[view:caldwell_porch_night_car][shot:insert car]A car comes down the street at nine fifty-three. The car is not a car Maya recognizes. The car is going slow — the way cars go slow on a residential street when the driver is looking for an address.",
       "voice": "assets/audio/voice/vol6_ch21_porch/073.mp3"
     },
     {

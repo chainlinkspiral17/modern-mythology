@@ -280,6 +280,8 @@
   "cabin_road_truck": "shot_establish_c: void 0%→0%, sky 43%→59%",
   "cafe_olimpico": "shot_closeup_john: void 6%→9%, sky 18%→0%",
   "caldwell_porch_night": "shot_insert_radio: void 0%→7%, sky 0%→0%",
+  "caldwell_porch_night_blanket": "shot_insert_radio: void 0%→7%, sky 0%→0%",
+  "caldwell_porch_night_car": "shot_insert_radio: void 0%→7%, sky 0%→0%",
   "caldwell_yard_afternoon": "the frame: void 9%→57%, sky 73%→81%",
   "cape_perpetua_overlook": "shot_insert_crow: void 8%→14%, sky 100%→100%",
   "cape_perpetua_trail": "shot_insert_crow: void 8%→14%, sky 100%→100%",
