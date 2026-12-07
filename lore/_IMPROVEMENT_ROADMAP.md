@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 609: an insert is a glance of three lines (batch 142).**
+- Vol 7 ch11_per describes Marit's bowl for eight lines — the spiral, the
+  crow, the octopus, the ferret, the figures between — on one `insert
+  bowl`; the frame went back to the room at the crow. The director holds
+  an insert for its line and two more unless the lines keep NAMING the
+  cue's word (VnDirector INSERT_HOLD), and "~" is a drift, not a hold.
+  Re-cued at n14 and n17; vol 7 ch2_morning n147 the same (the radio's
+  voice).
+- A scan for the pattern (the same insert cued twice with uncued
+  narration between that outlasts the hold) found 37; READ, most are the
+  text leaving the object and coming back (the cake at a party, the
+  stopwatch across a three-mile run) and the room is right. Not filled
+  mechanically — the two above were the ones still on the object.
+- Batch 142's uncued lines: vol 7 ch9_tuesday n8 the door as he opens
+  the shop, n9 the front window; ch10_per n64 the sanderling mural.
+- `caldwell_yard_afternoon` strips the slow car (ch21's night), found by
+  a report of props most views of a set strip and one or two still show.
+- LESSON (direction): when a description runs past three lines and the
+  lines switch from the noun to its parts ("the spiral", "a crow"), the
+  cue has to be repeated every third line, or the cue word chosen so the
+  lines keep saying it.
+
 **2026-12-07 · pass 608: the alley before the bowls came, and the alley at eight.**
 - A scan for lines that name darkness outside (streetlight, "dark and
   full of rain", "after dark") in a view with a day sky: vol 7 ch16_eight,

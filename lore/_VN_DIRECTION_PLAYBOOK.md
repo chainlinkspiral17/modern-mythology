@@ -339,6 +339,22 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · an insert lasts three lines unless the lines name it (pass 609)
+
+**What happened.** An eight-line description of one bowl cut back to the
+room at line four: `VnDirector.INSERT_HOLD` is 3 (the cue's line and two
+more), extended only while a line contains the cue's word; a `say` ends it
+at once; and a trailing `~` is a camera drift, not a hold.
+
+**The rules.**
+- For a description longer than three lines, repeat the cue every third
+  line — or cue a word the lines keep using.
+- Do NOT fill every gap between two cues of the same object: read it. Of
+  37 such gaps, 35 were the text looking away (a party's arrivals between
+  two looks at the cake) and the room was the right frame.
+- A dialogue line after an insert returns to the room by design; put the
+  object's cue on the narration line, not before a `say`.
+
 ### 2026-12-07 · a sweep of the town is a cut per house, and each house needs its night (pass 605)
 
 **What happened.** A chapter's closing paragraph — "In Maya's grandmother's

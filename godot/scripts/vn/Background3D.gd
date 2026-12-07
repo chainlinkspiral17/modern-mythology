@@ -2556,6 +2556,7 @@ const CAMERA_PRESETS := {
 	# ── VOL 6/7/8 — batch 2 additions ────────────────────
 	"caldwell_yard_afternoon": {
 		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"strip": ["Slow_Car"],   # (pass 609) the car that comes down the street is ch21 n73's night (caldwell_porch_night_car)
 		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
 		# (2026-10-10) vol6 ch23 "Sunday": the Caldwell front yard at 3:45 PM
 		# — the side lawn E of the porch (godot x 6..16), the folding table
