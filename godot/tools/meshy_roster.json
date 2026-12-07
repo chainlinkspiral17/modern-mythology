@@ -49526,7 +49526,8 @@
           "not_presets": [
             "maya_bedroom",
             "maya_bedroom_day",
-            "maya_bedroom_floor"
+            "maya_bedroom_floor",
+            "maya_bedroom_supplies"
           ]
         }
       ],
@@ -49589,7 +49590,8 @@
           "not_presets": [
             "maya_bedroom",
             "maya_bedroom_day",
-            "maya_bedroom_floor"
+            "maya_bedroom_floor",
+            "maya_bedroom_supplies"
           ]
         }
       ]

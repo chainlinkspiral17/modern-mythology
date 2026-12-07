@@ -122,7 +122,7 @@ const VIEW_GROUPS := {
 	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
 	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
 	"gk_pm": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo", "grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],
-	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
+	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
@@ -1915,6 +1915,25 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"maya_bedroom": {
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
+		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"maya_bedroom_supplies": {
+		# (pass 596) the night before senior year (vol6 ch23_sleep n98-106): her school supplies laid out on the desk in packing order, the emptied box on the floor
+		"strip": ["Desk_Book", "Spiral_Notebook", "Spiral_Coil"],   # the row of supplies lies where the books and the open notebook do
 		"scene": "res://scenes/locales/maya_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
 		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed

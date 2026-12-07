@@ -290,9 +290,32 @@ def build_hero_props():
     make_notebook("Spiral_Notebook", 1.70, 1.325, 0.760, w=0.15, l=0.21, state="open", cover=(0.30, 0.44, 0.62, 1.0))
     for k in range(9):
         make_box(f"Spiral_Coil_{k}", (1.70, 1.325 - 0.092 + k * 0.023, 0.774), (0.016, 0.008, 0.012), (0.62, 0.64, 0.66, 1.0))
-    for si, col in enumerate(((0.62, 0.24, 0.24, 1.0), (0.24, 0.42, 0.52, 1.0),
-                              (0.72, 0.62, 0.30, 1.0), (0.86, 0.82, 0.72, 1.0))):
-        make_box(f"Pack_Supply_{si}", (1.80, 1.32, 0.775 + si * 0.03), (0.14, 0.10, 0.03), col)
+    # (pass 596) THE SCHOOL SUPPLIES are one night's (vol6 ch23_sleep n98-106, the
+    # night before senior year): "the small box of school supplies her grandmother
+    # bought her ... the small specific binder she uses, the small pack of pens she
+    # likes, the index cards she has been using since freshman year, and a single
+    # small new notebook she has been saving for the first day. She lays the
+    # supplies out on the desk in the order she will pack them in the morning."
+    # They were four coloured blocks stacked on the open spiral notebook, in every
+    # scene this room is in. Now: binder, pens, cards, notebook in a row along the
+    # desk's front, the emptied box on the floor beside it — view
+    # maya_bedroom_supplies, which strips the books and the open notebook they
+    # would lie on.
+    SUP = "__maya_bedroom_supplies"
+    dz0 = 0.76
+    make_chamfer_box("Supplies_Binder" + SUP, (1.46, 1.39, dz0 + 0.020), (0.27, 0.31, 0.040), (0.28, 0.34, 0.46, 1.0), chamfer=0.006)
+    make_box("Supplies_Binder_Spine" + SUP, (1.329, 1.39, dz0 + 0.020), (0.008, 0.31, 0.042), (0.20, 0.25, 0.35, 1.0))
+    make_box("Supplies_Binder_Label" + SUP, (1.47, 1.46, dz0 + 0.0405), (0.14, 0.05, 0.001), (0.94, 0.92, 0.86, 1.0))
+    make_box("Supplies_Pens_Card" + SUP, (1.665, 1.31, dz0 + 0.003), (0.070, 0.165, 0.006), (0.94, 0.93, 0.90, 1.0))
+    for pi_, pc in enumerate(((0.16, 0.22, 0.52, 1.0), (0.16, 0.22, 0.52, 1.0), (0.10, 0.10, 0.12, 1.0), (0.10, 0.10, 0.12, 1.0))):
+        make_box(f"Supplies_Pen_{pi_}" + SUP, (1.644 + pi_ * 0.014, 1.31, dz0 + 0.0105), (0.009, 0.140, 0.009), pc)
+    make_chamfer_box("Supplies_Index_Cards" + SUP, (1.785, 1.30, dz0 + 0.015), (0.080, 0.127, 0.030), (0.95, 0.94, 0.90, 1.0), chamfer=0.003)
+    make_box("Supplies_Index_Cards_Band" + SUP, (1.785, 1.30, dz0 + 0.0155), (0.082, 0.006, 0.031), (0.70, 0.56, 0.36, 1.0))
+    make_box("Supplies_New_Notebook" + SUP, (1.935, 1.325, dz0 + 0.007), (0.135, 0.185, 0.014), (0.22, 0.44, 0.38, 1.0))
+    for k in range(8):
+        make_box(f"Supplies_New_Notebook_Coil_{k}" + SUP, (1.866, 1.325 - 0.077 + k * 0.022, dz0 + 0.008), (0.008, 0.006, 0.018), (0.62, 0.64, 0.66, 1.0))
+    from _props.objects import make_open_box
+    make_open_box("Supplies_Box" + SUP, 1.08, 1.50, 0.0, w=0.26, d=0.20, h=0.14, fill=0.12)
     # Phone on the nightstand
     make_box("Phone", (0.95, ROOM_D - 0.45, 0.585), (0.08, 0.15, 0.012), (0.12, 0.12, 0.14, 1.0))
 

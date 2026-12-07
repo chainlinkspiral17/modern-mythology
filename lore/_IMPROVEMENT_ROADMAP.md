@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 596: Maya's school supplies are one night's.**
+- vol6 ch23_sleep n98-106, the night before senior year: "the small box of
+  school supplies her grandmother bought her ... the small specific binder
+  she uses, the small pack of pens she likes, the index cards she has been
+  using since freshman year, and a single small new notebook she has been
+  saving for the first day. She lays the supplies out on the desk in the
+  order she will pack them in the morning."
+- They were four coloured blocks (`Pack_Supply_*`) STACKED on the open
+  spiral notebook, in all eleven scenes this room is in, and the line had
+  no frame (batch b131: the window). Now a binder, a card of pens, the
+  banded index cards and the new notebook in a row along the desk's front,
+  the emptied box on the floor beside it — `Supplies_*__maya_bedroom_
+  supplies` (new twin at n98; it strips the stack of books and the open
+  notebook the row lies in place of) — and `insert supplies` on n101.
+- Draft N+1: "She gets in bed at ten oh-five" — the bed is made; "The fan
+  is on" (the box fan is built, still); her ThinkPad is open on the desk
+  on its chat screen in every scene of the room.
+REBUILD maya_bedroom.
+
 **2026-12-07 · pass 595: the Henderson kitchen after dark.**
 - Four scenes sit in this kitchen at night under its day rig — a sun at
   the sink window, a day sky behind the yard: vol6 ch14_live_oak n65-104

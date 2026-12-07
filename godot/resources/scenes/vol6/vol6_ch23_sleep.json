@@ -580,7 +580,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:maya_bedroom"
+      "src": "3d:maya_bedroom_supplies"
     },
     {
       "t": "show",
@@ -595,7 +595,7 @@
     },
     {
       "t": "narrate",
-      "text": "The box has, in it: the small specific binder she uses, the small pack of pens she likes, the index cards she has been using since freshman year, and a single small new notebook she has been saving for the first day.",
+      "text": "[shot:insert supplies]The box has, in it: the small specific binder she uses, the small pack of pens she likes, the index cards she has been using since freshman year, and a single small new notebook she has been saving for the first day.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/101.mp3"
     },
     {
