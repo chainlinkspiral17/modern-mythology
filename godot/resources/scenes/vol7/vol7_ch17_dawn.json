@@ -45,7 +45,7 @@
       "t": "narrate"
     },
     {
-      "text": "Tem had stayed at the table with the three bowls until twelve-twenty.",
+      "text": "[shot:insert bowls]Tem had stayed at the table with the three bowls until twelve-twenty.",
       "t": "narrate"
     },
     {
@@ -61,7 +61,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]She had gone to bed. She had slept three hours and forty-two minutes.",
+      "text": "[view:cabin_interior_bed_night][shot:establish]She had gone to bed. She had slept three hours and forty-two minutes.",
       "t": "narrate"
     },
     {
@@ -93,7 +93,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]She went to the table.",
+      "text": "[view:cabin_interior_three_dawn][shot:insert table]She went to the table.",
       "t": "narrate"
     },
     {

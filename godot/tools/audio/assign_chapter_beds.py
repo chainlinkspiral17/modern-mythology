@@ -220,6 +220,7 @@ PLACES = {
     7: {
         "cabin_interior": "vol7_cabin_woodstove",
         "cabin_interior_bed": "vol7_cabin_woodstove",
+        "cabin_interior_bed_night": "vol7_cabin_woodstove",   # (view_twin) cabin_interior_bed's bed
         "cabin_road": "vol7_cabin_woodstove",
         "cabin_road_truck": "vol7_cabin_woodstove",
         "cabin_road_truck_kai_night": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed

@@ -6526,6 +6526,44 @@ const CAMERA_PRESETS := {
 		"style_pack": "raw_observation",
 		"suppress_input": true,
 	},
+	"cabin_interior_bed_night": {
+		# (pass 610) the east bedroom before dawn: 'She lay in the bedroom with Lena's breath beside her and listened to the cabin' (ch17_dawn n13-20, 3:48 AM) — no daylight in the window, the candle she lights at the basin
+		"scene": "res://scenes/locales/cabin_interior_bed.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# vol7 ch1 (The Cabin, Morning): Lena waking in the east bed
+		# alcove — "the window above the bed gave her the gray-green of
+		# cedars." Camera at the pillow end, low (eye 1.0), looking
+		# ESE along the bed at the window in the east wall; its own
+		# scene so [shot:insert window] frames THAT window, not the
+		# kitchen's.
+		# RE-VANTAGED 2026-09-03 by vantage_obstruction_audit --propose
+		# (user: "another establishing shot that is 90 percent wall").
+		# 2026-09-30 (draft 2 of this frame): the 09-03 --propose pass
+		# stood it at blender (-1.5, 2.15) — in the MAIN room, west of
+		# the east room's partition (x 1.0), pitched 20° up; the 09-26
+		# sheet saw the partition and the ceiling. It is at the pillow
+		# end INSIDE the east room now (blender 1.2, 2.5, eye 1.05),
+		# between the partition and the bed, looking ESE: the made bed
+		# in the lower frame, the window over it (E wall, 2.85, 1.45).
+		# 2026-10-09: the room is 8 x 8 and the east room 2.4 m wide (the
+		# partition at x 1.4, the bed +1 m) — the camera moved with the bed.
+		"camera_origin": Vector3(1.95, 1.05, -2.50),
+		# down the bed's length toward its foot and the desk, the window
+		# over the bed 24° left of centre (sheet 42: pitched 0.20 at the E
+		# wall it was all wall; square on, the wall filled 67 % at 1.8 m)
+		"camera_rotation": Vector3(0.05, -2.55, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 347) "Lena woke at the cabin in the gray hour before
+		# the rain became visible": the view had no env, so it took the night
+		# rig's lamp-orange ambient with neither rig's directionals. The grey
+		# of first light through the window over the bed.
+		"strip": ["Key", "Fill", "Back"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.09, 1), "sky_horizon": Color(0.10, 0.11, 0.15, 1),
+			"ground_horizon": Color(0.06, 0.07, 0.08, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.34, 0.40, 1), "ambient_energy": 0.36, "fog_color": Color(0.08, 0.09, 0.12, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
 	"finn_apartment": {
 		"scene": "res://scenes/locales/finn_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",

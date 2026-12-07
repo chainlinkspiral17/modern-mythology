@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 610: Tem awake in the dark (batch 143).**
+- Vol 7 ch17_dawn n13-20 — "She lay in the bedroom with Lena's breath
+  beside her and listened to the cabin ... She got up. She put on the
+  wool sweater ... she lit the kerosene candle" — played in the main room
+  at the table. `cabin_interior_bed_night`: the east bedroom at 3:48 AM,
+  the three directionals stripped, a night sky in its window, a candle's
+  pool at the head of the bed; back to the main room at n21 ("She went
+  to the table"). n9 "at the table with the three bowls" cued (it held
+  the thermometer).
+- Draft N+1: ch14_painting n24-46 uses the bedroom's day view at 5:15 AM
+  (read as dim pre-dawn, kept); Tem and Lena as shapes under the blanket.
+
 **2026-12-07 · pass 609: an insert is a glance of three lines (batch 142).**
 - Vol 7 ch11_per describes Marit's bowl for eight lines — the spiral, the
   crow, the octopus, the ferret, the figures between — on one `insert

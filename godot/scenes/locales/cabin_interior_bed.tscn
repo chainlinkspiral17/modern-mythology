@@ -399,3 +399,12 @@ metadata/fov = 48.0
 position = Vector3(2.000, 0.980, -1.300)
 rotation = Vector3(-0.1900, -0.8040, 0.0)
 metadata/fov = 48.0
+
+; (pass 610) cabin_interior_bed_night — vol7 ch17_dawn n19 "she lit the kerosene candle": a small
+; warm pool by the head of the bed (the room is otherwise the night's ambient)
+[node name="Night_Bedside_Candle__cabin_interior_bed_night" type="OmniLight3D" parent="."]
+position = Vector3(2.450, 1.000, -2.800)
+light_color = Color(1.0, 0.74, 0.42, 1)
+light_energy = 0.75
+shadow_enabled = false
+omni_range = 3.6

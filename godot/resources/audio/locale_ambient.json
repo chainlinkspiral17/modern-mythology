@@ -1229,6 +1229,10 @@
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
       "gain": 0.9
     },
+    "cabin_interior_bed_night": {
+      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
+      "gain": 0.9
+    },
     "afterparty_stools": {
       "bed": "assets/audio/bgm/vol4_ambient.wav",
       "gain": 0.82
