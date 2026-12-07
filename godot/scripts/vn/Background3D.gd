@@ -119,6 +119,9 @@ const VIEW_GROUPS := {
 	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
 	"vc_civic": ["vehicle_cab_civic", "vehicle_cab_civic_night"],   # (pass 598) the Civic in the vehicle set
 	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics", "henderson_kitchen_night_late"],   # (pass 595) the Henderson kitchen after dark
+	"kk_morning": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],   # (pass 600) the Kowalski table by scene
+	"kk_phone": ["kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_coffee"],
+	"kk_coffee": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_coffee", "kowalski_kitchen_night_coffee"],
 	"gk_eggs": ["grandmother_kitchen_morning"],   # (pass 591) Graciela's table by meal: the eggs mornings
 	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
 	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
@@ -1305,6 +1308,98 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"kowalski_kitchen_sunday": {
+		# (pass 600) ch23_sleep n57: the Sunday dinner, chicken and rice, her glass of red
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_stickers": {
+		# (pass 600) ch19_chains n105: 'the second-to-last page of the sticker activity book'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_dinner": {
+		# (pass 600) ch19_chains n130: Anita's enchiladas, the cinnamon coffee cake for dessert
+		# (pass 600) ch19_chains n105: 'the second-to-last page of the sticker activity book'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_coffee": {
+		# (pass 600) ch19_chains n25: 'Anita is at the kitchen table with a cup of coffee'; Ben's phone when Maya texts
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_friday": {
+		# (pass 600) the Fridays (vol6 ch13_home, ch19_depthchart): 'Bill is, by Bill tradition, doing the Friday crossword in pen'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning": {
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning_phone": {
+		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning_eggs": {
+		# (pass 600) ch8 n30: 'Bill brings over a plate. Two eggs over-easy, two pieces of toast, a strip of bacon'
+		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"kowalski_basement": {
 		# (pass 564) the basement bedroom a storey down: Maya wakes there, ch8 n5-8
 		# ("a real bedroom with a real door ... a small high window through which
@@ -1320,6 +1415,26 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"kowalski_kitchen_night": {
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# (2026-11-09) THE SAME KITCHEN AT NIGHT: vol 6 ch7, home from the
+		# hospital late on a Saturday — "The Kowalski house, when they arrive,
+		# is dark except for the kitchen light"; "Outside, the Texas night does
+		# its small late-Saturday work." The daylight key and fill and the
+		# family room's lamps are suffixed to the day key; here the pendant
+		# and the under-cabinet light carry the room, a low moon through the
+		# back windows, and the window shows the yard at night
+		# (kowalski_kitchen_window_night — to generate).
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.42, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_night_coffee": {
+		# (pass 600) ch19_chains n189, 10:15 PM: 'the small under-cabinet light on, drinking her morning coffee'
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
 		# (2026-11-09) THE SAME KITCHEN AT NIGHT: vol 6 ch7, home from the

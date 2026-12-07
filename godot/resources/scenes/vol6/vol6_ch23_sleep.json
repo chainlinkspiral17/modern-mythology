@@ -340,7 +340,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:kowalski_kitchen"
+      "src": "3d:kowalski_kitchen_sunday"
     },
     {
       "t": "show",
@@ -372,7 +372,7 @@
     },
     {
       "t": "narrate",
-      "text": "She is at the table with them, in her sweatpants, drinking the small specific Sunday glass of red wine she has on the Sundays she does not have the night shift the next morning.",
+      "text": "[shot:insert wine]She is at the table with them, in her sweatpants, drinking the small specific Sunday glass of red wine she has on the Sundays she does not have the night shift the next morning.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/063.mp3"
     },
     {
@@ -514,7 +514,7 @@
     },
     {
       "t": "narrate",
-      "text": "Gracie eats her rice.",
+      "text": "[shot:insert plate]Gracie eats her rice.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/084.mp3"
     },
     {

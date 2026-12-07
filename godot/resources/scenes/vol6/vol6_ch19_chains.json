@@ -142,7 +142,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:kowalski_kitchen"
+   "src": "3d:kowalski_kitchen_coffee"
   },
   {
    "t": "hide",
@@ -219,7 +219,7 @@
   },
   {
    "t": "narrate",
-   "text": "He hears Anita drink her coffee. He hears her, after a beat, get up. He hears her come to the counter.",
+   "text": "[shot:insert coffee]He hears Anita drink her coffee. He hears her, after a beat, get up. He hears her come to the counter.",
    "voice": "assets/audio/voice/vol6_ch19_chains/039.mp3"
   },
   {
@@ -593,7 +593,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:kowalski_kitchen"
+   "src": "3d:kowalski_kitchen_stickers"
   },
   {
    "t": "narrate",
@@ -694,7 +694,7 @@
   },
   {
    "t": "narrate",
-   "text": "Gracie returns to the stickers.",
+   "text": "[shot:insert sticker_book]Gracie returns to the stickers.",
    "voice": "assets/audio/voice/vol6_ch19_chains/121.mp3"
   },
   {
@@ -740,12 +740,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish_b]He eats. The dinner Anita has made is — Bianca had, by the four-thirty-table arrangement, sent over a cinnamon coffee cake that Eileen had brought yesterday and that the Kowalskis are, this evening, having for dessert.",
+   "text": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. The dinner Anita has made is — Bianca had, by the four-thirty-table arrangement, sent over a cinnamon coffee cake that Eileen had brought yesterday and that the Kowalskis are, this evening, having for dessert.",
    "voice": "assets/audio/voice/vol6_ch19_chains/129.mp3"
   },
   {
    "t": "narrate",
-   "text": "Anita has made enchiladas for the main. The enchiladas are — Anita's enchiladas, the recipe she does it with. Ben eats two. Gracie eats one. Bill, who has come in from the weeds, eats three.",
+   "text": "[shot:insert dinner]Anita has made enchiladas for the main. The enchiladas are — Anita's enchiladas, the recipe she does it with. Ben eats two. Gracie eats one. Bill, who has come in from the weeds, eats three.",
    "voice": "assets/audio/voice/vol6_ch19_chains/130.mp3"
   },
   {
@@ -1089,7 +1089,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:kowalski_kitchen"
+   "src": "3d:kowalski_kitchen_night_coffee"
   },
   {
    "t": "narrate",

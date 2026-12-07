@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 600: the Kowalski table, scene by scene.**
+- Anita's phone "mid-slide", Bill's crossword and Maya's plate of eggs lay
+  together on this table in every Kowalski kitchen scene — eleven segments
+  in six chapters — because each had been built for one cue. By the text:
+  · ch8 (the morning after): "Anita is at the table in scrubs ... drinking
+    coffee. Gracie is at the counter eating cereal" → `_morning`; "Anita
+    slides her phone across the table" (n24) → `_morning_phone`; "Bill
+    brings over a plate. Two eggs over-easy ..." (n30) → `_morning_eggs`.
+  · the Fridays (ch13_home, ch19_depthchart): "doing the Friday crossword
+    in pen" → `_friday` (the crossword had a yellow PENCIL; now a pen).
+  · ch19_chains: "Anita is at the kitchen table with a cup of coffee" →
+    `_coffee` (Ben's phone there when Maya texts); "the sticker activity
+    book" → `_stickers`; "Anita has made enchiladas ... Ben eats two.
+    Gracie eats one. Bill ... eats three", the cinnamon coffee cake →
+    `_dinner`; and at "ten-fifteen PM" with "the small under-cabinet light
+    on" the scene was on the DAY kitchen → `_night_coffee` (the night
+    view, her cup).
+  · ch23_sleep: "chicken and rice ... the small specific Sunday glass of
+    red wine" → `_sunday`.
+  · ch7's night and ch17_porch keep the bare table.
+- Groups `kk_morning`, `kk_phone`, `kk_coffee`. Frames: the three old
+  plain ones are their views' now; new `insert coffee`, `sticker_book`,
+  `dinner`, `wine`, `plate` on the lines that name them.
+- Two gate lessons while doing it (geometry playbook): a part named for a
+  PERSON (`Dinner_Plate_Ben`) became that person's closeup subject; and
+  `insert plate` with four plates is judged on the cluster's centre — the
+  frame holds the table, not one plate.
+- Draft N+1: Ben's sandwiches at the counter (ch13, ch19) and the two
+  glasses of water; Daisy under the table; the Sentinel Bill reads (ch13
+  n10 — the crossword's page stands in); the skillet Bill cooks the eggs
+  in; chairs do not move for five at dinner.
+REBUILD kowalski_kitchen.
+
 **2026-12-07 · pass 599: Finn's package is wrapped until it is opened.**
 - vol7 ch4_finn, the cabin: "a wax-paper package in his right hand" (n6),
   "He set the package on the table beside the lamp" (n12), two looks at it

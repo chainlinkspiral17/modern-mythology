@@ -152,7 +152,16 @@ PLACES = {
         "henderson_kitchen_night_late": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen_night's bed
         "henderson_porch_front": "vol6_new_auburn_kitchen",
         "kowalski_kitchen": "vol6_new_auburn_kitchen",
+        "kowalski_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_stickers": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_dinner": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_stickers's bed
+        "kowalski_kitchen_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_friday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_morning": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_morning_phone": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning's bed
+        "kowalski_kitchen_morning_eggs": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning_phone's bed
         "kowalski_kitchen_night": "vol6_new_auburn_kitchen",   # ch7 (2026-11-09)
+        "kowalski_kitchen_night_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_night's bed
         "kowalski_backyard": "vol6_new_auburn_kitchen",
         "caldwell_kitchen_night": "vol6_new_auburn_kitchen",
         "caldwell_porch_night": "vol6_new_auburn_kitchen",

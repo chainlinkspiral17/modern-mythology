@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:kowalski_kitchen"
+      "src": "3d:kowalski_kitchen_morning"
     },
     {
       "t": "hide",
@@ -49,7 +49,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:kowalski_kitchen][shot:insert basement]She goes upstairs.",
+      "text": "[view:kowalski_kitchen_morning][shot:insert basement]She goes upstairs.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/009.mp3"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Anita slides her phone across the table.",
+      "text": "[view:kowalski_kitchen_morning_phone][shot:insert phone]Anita slides her phone across the table.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/024.mp3"
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:kitchen_practical][shot:insert eggs]Bill brings over a plate. Two eggs over-easy, two pieces of toast, a strip of bacon. He sets it in front of Maya without comment.",
+      "text": "[view:kowalski_kitchen_morning_eggs][mood:kitchen_practical][shot:insert eggs]Bill brings over a plate. Two eggs over-easy, two pieces of toast, a strip of bacon. He sets it in front of Maya without comment.",
       "voice": "assets/audio/voice/vol6_ch8_kowalski_kitchen/030.mp3"
     },
     {

@@ -15890,7 +15890,8 @@
             "Window_E_Glass"
           ],
           "not_presets": [
-            "kowalski_kitchen_night"
+            "kowalski_kitchen_night",
+            "kowalski_kitchen_night_coffee"
           ]
         }
       ]
@@ -15942,7 +15943,15 @@
           ],
           "not_presets": [
             "kowalski_kitchen",
-            "kowalski_basement"
+            "kowalski_basement",
+            "kowalski_kitchen_morning",
+            "kowalski_kitchen_morning_phone",
+            "kowalski_kitchen_morning_eggs",
+            "kowalski_kitchen_friday",
+            "kowalski_kitchen_coffee",
+            "kowalski_kitchen_stickers",
+            "kowalski_kitchen_dinner",
+            "kowalski_kitchen_sunday"
           ]
         }
       ]
@@ -57680,7 +57689,16 @@
           "not_presets": [
             "kowalski_kitchen",
             "kowalski_kitchen_night",
-            "kowalski_basement"
+            "kowalski_basement",
+            "kowalski_kitchen_morning",
+            "kowalski_kitchen_morning_phone",
+            "kowalski_kitchen_morning_eggs",
+            "kowalski_kitchen_friday",
+            "kowalski_kitchen_coffee",
+            "kowalski_kitchen_stickers",
+            "kowalski_kitchen_dinner",
+            "kowalski_kitchen_sunday",
+            "kowalski_kitchen_night_coffee"
           ]
         }
       ],

@@ -158,6 +158,27 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-07 · what a part is NAMED decides whose subject it is (pass 600)
+
+**What happened.** Dinner plates named `Dinner_Plate_Ben_*` made
+`shot_closeup_ben` misaim: the aim gate found "ben" on the table, 44° off
+the face frame. And `shot_insert_plate` aimed dead at one plate was "17° off
+axis": with four plates on the table the gate's subject is the CLUSTER, and
+its centre is the middle of the table.
+
+**The rules.**
+- Never put a character's name in a prop's part name. Name the PLACE
+  (`Dinner_Plate_NE`) and say whose it is in a comment. (A person's own
+  effects that a cue names — `Lena_Phone` — are a different, deliberate case.)
+- An insert cue whose word matches several parts frames their cluster. If
+  the line is about one of them, give that one its own word; otherwise
+  frame the group.
+- A cue word must be IN the part names as written: `supplies` does not find
+  `Supply_*`, `stickers` does not find `Sticker_*`. Pick the cue word and
+  the part name together.
+- Compute an aim from the built GLB's part centre (a ten-line script), not
+  from the builder's local coordinates through a shift you have to remember.
+
 ### 2026-12-06 · a twin of a close-by-design view is close by design (pass 590)
 
 **What happened.** Four twins of the truck's cab failed
