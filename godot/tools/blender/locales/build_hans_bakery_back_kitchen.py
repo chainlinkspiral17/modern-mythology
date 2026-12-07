@@ -511,13 +511,19 @@ def build_pers_box_2026_08():
     make_box("DoorBench_Seat", (bx, by, 0.44), (1.10, 0.34, 0.05), wood)
     for li, lx in enumerate((bx - 0.46, bx + 0.46)):
         make_box("DoorBench_Leg_%d" % li, (lx, by, 0.21), (0.05, 0.30, 0.42), wood_dk)
-    # The box: ~0.30 x 0.15, hinged lid sitting a hair proud.
-    make_box("PersBox_Body", (bx - 0.22, by, 0.525), (0.305, 0.155, 0.115), wood)
-    make_box("PersBox_Lid", (bx - 0.22, by, 0.590), (0.315, 0.165, 0.022), wood_dk)
-    for hi, hy in enumerate((by - 0.05, by + 0.05)):
-        make_box("PersBox_Hinge_%d" % hi, (bx - 0.065, hy, 0.578),
+    # The box: hinged lid sitting a hair proud.
+    # (pass 604) A BOX THE BOWL FITS IN. "About a foot long and six inches deep": it was
+    # 30.5 x 15.5 x 11.5 cm, and the bowl Per lifts out of it on Tem's table is 24 cm
+    # across and 14 tall (_props/cedar_bowls). A foot long, six inches DEEP (its height),
+    # and wide enough for the bowl: 0.305 x 0.27 x 0.155 — here, in the truck
+    # (build_cabin_road) and on the cabin's table (build_cabin_interior: Per's, Marina's
+    # and Roy's, each "the size of Per's box").
+    make_box("PersBox_Body", (bx - 0.22, by, 0.465 + 0.0775), (0.305, 0.27, 0.155), wood)
+    make_box("PersBox_Lid", (bx - 0.22, by, 0.465 + 0.155 + 0.011), (0.315, 0.28, 0.022), wood_dk)
+    for hi, hy in enumerate((by - 0.08, by + 0.08)):
+        make_box("PersBox_Hinge_%d" % hi, (bx - 0.065, hy, 0.465 + 0.150),
                  (0.014, 0.030, 0.020), brass)
-    make_box("PersBox_Clasp", (bx - 0.375, by, 0.560), (0.010, 0.035, 0.030), brass)
+    make_box("PersBox_Clasp", (bx - 0.375, by, 0.465 + 0.132), (0.010, 0.035, 0.030), brass)
     # The coat peg row above the bench (the canvas coat's home).
     for pi2, py2 in enumerate((by - 0.10, by + 0.14)):
         # out of the S wall beside the door (2026-09-23: two pegs in the air
@@ -633,7 +639,7 @@ def build_hero_props_2026_09():
     # on its board — and the other two loaves beside it, which were not here.
     SUN = "__hb_sunday"                  # the Sunday table: hans_bakery_sunday and _sunday_cut
     WHOLE = "__hans_bakery_sunday"       # the brioche before Cale cuts it
-    CUT = "__hans_bakery_sunday_cut"     # (pass 597) and after: "He cut ten pieces ... Cale passed the pieces around.
+    CUT = "__hb_cut"                     # (pass 604: the group — _sunday_cut and its twin _sunday_roy) (pass 597) and after: "He cut ten pieces ... Cale passed the pieces around.
     #                                      The ten of them held the brioche" (n116-117); ch17_roy n22 "The brioche is cut."
     wood_bd = (0.70, 0.54, 0.34, 1.0)
     bx0, by0, tt = 0.26, 1.95, 0.78
@@ -983,9 +989,31 @@ def build_main_room_2026_11():
     # set the box on the long table at the end nearest the back door"; Roy's
     # is "the size of Per's box" and sits "on the table in front of him".
     # [shot:insert box] aimed at Per's box on the door bench until draft 6. ──
-    make_box("Table_Box_Body__hb_box", (0.22, 4.90, 0.8375), (0.305, 0.155, 0.115), (0.52, 0.40, 0.28, 1.0))
-    make_box("Table_Box_Lid__hb_box", (0.22, 4.90, 0.906), (0.315, 0.165, 0.022), (0.40, 0.30, 0.20, 1.0))
-    make_box("Table_Box_Clasp__hb_box", (0.22, 4.819, 0.875), (0.035, 0.008, 0.030), (0.62, 0.52, 0.30, 1.0))
+    # (pass 603) TEM'S box is not Per's. It was built at Per's size (a foot by six inches:
+    # one bowl), and the text has it carry three up and four back: "Tem put the four bowls
+    # in the box she had brought the three up in. The box held the four" (ch17_aria n162);
+    # Roy's and Marina's are the ones "the size of Per's box". Half a metre by a third now,
+    # deep enough for bowls "the size of two cupped hands" two by two.
+    make_box("Table_Box_Body__hb_box", (0.22, 4.90, 0.78 + 0.10), (0.50, 0.32, 0.20), (0.52, 0.40, 0.28, 1.0))
+    make_box("Table_Box_Lid__hb_box", (0.22, 4.90, 0.78 + 0.20 + 0.012), (0.515, 0.335, 0.024), (0.40, 0.30, 0.20, 1.0))
+    make_box("Table_Box_Clasp__hb_box", (0.22, 4.736, 0.78 + 0.165), (0.045, 0.008, 0.040), (0.62, 0.52, 0.30, 1.0))
+    for hs in (-0.16, 0.16):
+        make_box(f"Table_Box_Handle_{'W' if hs < 0 else 'E'}__hb_box", (0.22 + (0.254 if hs > 0 else -0.254), 4.90, 0.78 + 0.13), (0.008, 0.12, 0.022), (0.40, 0.30, 0.20, 1.0))
+    # (pass 604) ROY'S BOX. "He set the wooden box on the table at the head opposite Hans.
+    # He sat down" (ch17_roy n29); "Roy stopped. He looked at the box on the table in
+    # front of him" (n111); "Then he opened the box" (n121) — those `insert box` lines
+    # framed TEM'S box, the only one on the table. "The box was the size of Per's box.
+    # The box was old. The box had a spiral carved into the lid": the cabin's Box_Olaus
+    # (build_cabin_interior), at his place at the far head, from the line he sets it
+    # down (the twin view hans_bakery_sunday_roy) until the bowls are out (ch17_aria,
+    # where his bowl stands on this spot).
+    from _props.cedar_bowls import CEDAR_MD, CEDAR_LT, CEDAR_DK
+    RB = "__hans_bakery_sunday_roy"
+    rbx, rby = -0.27, 4.98
+    make_box("Roys_Box_Body" + RB, (rbx, rby, 0.78 + 0.0775), (0.305, 0.27, 0.155), CEDAR_MD)
+    make_box("Roys_Box_Lid" + RB, (rbx, rby, 0.78 + 0.155 + 0.009), (0.315, 0.28, 0.018), CEDAR_LT)
+    make_cyl("Roys_Box_Lid_Spiral" + RB, (rbx, rby, 0.78 + 0.155 + 0.0185), 0.060, 0.001, CEDAR_DK, segments=14)
+    make_box("Roys_Box_Clasp" + RB, (rbx, rby - 0.139, 0.78 + 0.125), (0.035, 0.008, 0.030), (0.52, 0.44, 0.26, 1.0))
     # ── the aprons, on the W wall by the front ──
     wx = -ROOM_W/2.0 + 0.10
     make_box("Apron_Hook_Board", (wx + 0.022, 0.95, 1.66), (0.02, 0.80, 0.08), wood_dk)

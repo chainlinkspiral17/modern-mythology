@@ -74,7 +74,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]She drinks her coffee at the table.",
+   "text": "[view:bianca_kitchen_morning_sat_worn][shot:insert table]She drinks her coffee at the table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/014.mp3"
   },
   {

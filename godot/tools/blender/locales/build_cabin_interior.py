@@ -705,11 +705,13 @@ def build_table():
     for bxn, btag, stripe in (("Box_Per", "cab_box", True), ("Box_Third", "cabin_interior_hexagon", False),
                               ("Box_Olaus", "cab_ch19", False)):
         cx_, cy_ = tx - 0.52, ty + 0.30
-        make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.065), (0.30, 0.16, 0.130), cedar_md)
-        make_box("%s_Lid__%s" % (bxn, btag), (cx_, cy_, top_z + 0.139), (0.31, 0.17, 0.018), cedar_lt)
-        make_cyl("%s_Lid_Spiral__%s" % (bxn, btag), (cx_, cy_, top_z + 0.1485), 0.045, 0.001, cedar_dk, segments=14)
+        # (pass 604) A BOX THE BOWL FITS IN: 30 x 16 x 13 cm beside a bowl 24 cm across
+        # that came out of it. A foot long, six inches deep, as wide as the bowl needs.
+        make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.0775), (0.305, 0.27, 0.155), cedar_md)
+        make_box("%s_Lid__%s" % (bxn, btag), (cx_, cy_, top_z + 0.164), (0.315, 0.28, 0.018), cedar_lt)
+        make_cyl("%s_Lid_Spiral__%s" % (bxn, btag), (cx_, cy_, top_z + 0.1735), 0.060, 0.001, cedar_dk, segments=14)
         if stripe:
-            make_box("%s_Stripe__%s" % (bxn, btag), (cx_, cy_ - 0.0805, top_z + 0.065), (0.30, 0.001, 0.022), (0.84, 0.70, 0.52, 1.0))
+            make_box("%s_Stripe__%s" % (bxn, btag), (cx_, cy_ - 0.1355, top_z + 0.0775), (0.305, 0.001, 0.022), (0.84, 0.70, 0.52, 1.0))
 
     # Braided oval rug under the table
     for i, (rr, col) in enumerate([(1.6, (0.46, 0.30, 0.24, 1.0)),

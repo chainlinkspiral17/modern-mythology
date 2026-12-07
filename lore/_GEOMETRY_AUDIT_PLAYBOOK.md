@@ -158,6 +158,21 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-07 · marker_reaim.py writes on every invocation (pass 604)
+
+**What happened.** `marker_reaim.py --help` (to read its options) ran the
+tool over every locale and re-aimed a marker in airport_cabin before the
+pipe closed; `marker_reaim.py <locale> --tight --dry` re-aimed five more in
+the bakery — there is no help flag and no dry run.
+
+**The rules.**
+- Never run it without a locale argument. After any run, `git diff --stat
+  scenes/` and revert the frames you did not mean to move — a re-aim to
+  "the nearest named part" undoes a frame that was composed by render.
+- A twin view's group lists grow (view_twin appends the twin): a builder
+  that asserts a group's exact text must match the list's START, not its
+  closing bracket (build_salty_tome_interior, pass 604).
+
 ### 2026-12-07 · what a part is NAMED decides whose subject it is (pass 600)
 
 **What happened.** Dinner plates named `Dinner_Plate_Ben_*` made

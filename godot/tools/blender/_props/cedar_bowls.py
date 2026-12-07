@@ -36,7 +36,9 @@ def make_olaf_bowl(pfx, bx, by, top_z, tag, s=1.0, mark=True, slicker=False, pha
         k.update(kit)
     make_cyl, make_taper_cyl, make_tube, make_blob, make_lathe = (k[n] for n in _KIT)
     cedar_dk, cedar_md, cedar_lt, char = colors or (CEDAR_DK, CEDAR_MD, CEDAR_LT, CHAR)
-    T_ = lambda nm: "%s_%s__%s" % (pfx, nm, tag)
+    # (pass 603) tag "" builds an untagged bowl (the alley's four are in every alley view
+    # and leave by a preset's `strip`)
+    T_ = lambda nm: "%s_%s__%s" % (pfx, nm, tag) if tag else "%s_%s" % (pfx, nm)
     make_cyl(T_("Foot"), (bx, by, top_z + 0.012 * s), 0.052 * s, 0.024 * s, cedar_dk, segments=14)
     if mark:
         make_cyl(T_("FlameMark"), (bx, by, top_z + 0.003), 0.026 * s, 0.004, char, segments=8)

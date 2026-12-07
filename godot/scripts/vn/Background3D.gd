@@ -49,7 +49,7 @@ const VIEW_GROUPS := {
 	# (pass 574) the views where the sink's under-cabinet light and the hood
 	# lamp are ON: every view of Bianca's kitchen but Saturday's in the dark
 	"bk_sink": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_day"],
-	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat"],
+	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat", "bianca_kitchen_morning_sat_worn"],
 	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
 	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after", "kwik_stop_interior_card", "kwik_stop_interior_van"],
 	# (pass 450) vol 6 ch15: Mark and Lucy's table by the window — the two water bottles and her brochure,
@@ -154,11 +154,12 @@ const VIEW_GROUPS := {
 	# (pass 406) HANS'S BAKERY by chapter (twins of hans_bakery_back_kitchen):
 	# the coffee press at Saturday's breakfast and on Sunday, the box from
 	# Sunday at six on; the back door shut except in ch18's view
-	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
+	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
 	"hb_bowls": ["hans_bakery_bowls", "hans_bakery_bowls_crow"],
-	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
-	"hb_sunday": ["hans_bakery_sunday", "hans_bakery_sunday_cut"],   # (pass 597) the Sunday table's loaves and boards, before and after the cutting
-	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
+	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
+	"hb_cut": ["hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],   # (pass 604) the cut brioche, in both of the cut table's states
+	"hb_sunday": ["hans_bakery_sunday", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],   # (pass 597) the Sunday table's loaves and boards, before and after the cutting
+	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
 	# (pass 407) THE SANDERLING AND ITS PATCH by chapter (Board Lords' window
 	# and Main Street): "about three feet on a side, in the center of the
 	# sanderling's body" (ch2, ch6); "taken the head this week" (ch9-ch12, the
@@ -179,20 +180,23 @@ const VIEW_GROUPS := {
 		"chau_steven_room", "chau_steven_desk", "chau_mom_room"],
 	# vol 7 ch20-21, the alley behind the Salty Tome by the clock:
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
-	"st_gv": ["salty_tome_gather", "salty_tome_vigil"],
-	"st_gva": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving"],
-	"st_gvab": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
-	"st_gvabc": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
+	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
+	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
+	"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"],
+	"st_gv": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_gather_held"],
+	"st_gva": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_gather_held"],
+	"st_gvab": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_gather_held"],
+	"st_gvabc": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve", "salty_tome_gather_held"],
 	"st_va": ["salty_tome_vigil", "salty_tome_leaving"],
 	"st_vab": ["salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
 	"st_ab": ["salty_tome_leaving", "salty_tome_thinning"],
 	"st_abc": ["salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
 	"st_bc": ["salty_tome_thinning", "salty_tome_twelve"],
 	# r 6:43 arrive (pass 378): the seven's things, before anyone else comes
-	"st_rgv": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil"],
-	"st_rgva": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving"],
-	"st_rgvab": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
-	"st_rgvabc": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
+	"st_rgv": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgva": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgvab": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgvabc": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
 	# vol 6 ch22, The Foxhole by the clock: k 5:45 sound check · s 9:00 the set · t 10:00 Chess's set
 	"fx_ks": ["foxhole_check", "foxhole_show"],
 	"fx_st": ["foxhole_show", "foxhole_after"],
@@ -3341,6 +3345,8 @@ const CAMERA_PRESETS := {
 	"bianca_kitchen_morning": {
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# (pass 604) ch11 n17-19: "She puts on the robe ... She goes downstairs" — she is wearing it; the hook by the back door is bare
+		"strip": ["Green_Robe"],
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
 		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
@@ -3353,6 +3359,20 @@ const CAMERA_PRESETS := {
 		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_sat_worn": {
+		# (pass 604) the robe is ON her: Saturday from the table on ('the green terrycloth robe she is wearing', ch22 n21) and Sunday 1:20 AM in from the porch (ch22_sunday n15 'She is wearing the green terrycloth robe') — the hook by the back door is bare
+		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		"strip": ["Green_Robe"],
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
 		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
@@ -4716,7 +4736,62 @@ const CAMERA_PRESETS := {
 		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_"],
 		"suppress_input": true,
 	},
+	"salty_tome_arrive_bowls": {
+		# (pass 604) ch20 n13-21: 'She took the four bowls out one at a time and arranged them on the crate' — the four and Tem's open box; the cedar and the notebook come at n22
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 378) vol 7 ch20, 6:43: "The seven of them got out." The plain
+		# alley's vantage with ch20's things in it — the four bowls on the
+		# crate (the plain alley has ch21's, on the asphalt), the cedar, the
+		# notebook, Petra's thermos by the dumpster, the wagon and the trucks
+		# past the mouth. No figures: all seven are walking in these lines.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_", "Ch20_Cedar_Bell", "Kai_Notebook"],
+		"suppress_input": true,
+	},
+	"salty_tome_arrive_empty": {
+		# (pass 604) ch20 n0-12, before the bowls: 'Lena went to the milk crate at the foot of the wall' (n9) — the crate is BARE until Tem kneels at it (n12-13); no box, no bowls, no cedar, no notebook
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 378) vol 7 ch20, 6:43: "The seven of them got out." The plain
+		# alley's vantage with ch20's things in it — the four bowls on the
+		# crate (the plain alley has ch21's, on the asphalt), the cedar, the
+		# notebook, Petra's thermos by the dumpster, the wagon and the trucks
+		# past the mouth. No figures: all seven are walking in these lines.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_", "Ch20_Bowl_", "Ch20_Cedar_Bell", "Kai_Notebook", "Wall_Box_"],
+		"suppress_input": true,
+	},
 	"salty_tome_gather": {
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 373) vol 7 ch20, 6:59 to 7:15: the alley's own vantage with
+		# the seventeen who are at the wall by then (parts tagged
+		# `__salty_tome_gather__salty_tome_vigil`), Petra's thermos and mugs
+		# by the dumpster, the bowls on the crate. Its frames are its own
+		# (`…__salty_tome_gather`): the plain alley's are authored for an
+		# empty alley.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_"],
+		"suppress_input": true,
+	},
+	"salty_tome_gather_held": {
+		# (pass 604) ch20 n53-62: 'She bent down. She picked up the bowl in both hands' (n51) — Marit's bowl has left the crate; the three stay
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# (pass 373) vol 7 ch20, 6:59 to 7:15: the alley's own vantage with
@@ -4875,6 +4950,27 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"hans_bakery_sunday_cut": {
+		# (pass 597) the same table after Cale cuts the brioche (vol7 ch17_bakery n116-117 'He cut ten pieces ... Cale passed the pieces around'; ch17_roy n22 'The brioche is cut'): the heel, the crumbs and the knife on the board
+		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
+		# "on the long table at the end nearest the back door" (the bowls still in it).
+		"scene": "res://scenes/locales/hans_bakery_back_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/hans_bakery_back_kitchen.glb",
+		# DRAFT 6 (2026-11-10): THE MAIN ROOM (the id is historical: 664 of
+		# its 695 lines are at the dining table, not in a back kitchen).
+		# godot x in [-4.5,4.5], z from +4.4 (the street wall: the belled
+		# door, the front window, the front counter) to -7.6 (the
+		# kitchenette wall, the wedding photograph, the doorway to the back
+		# kitchen at x 3.05). The dining table mid-room (godot 0,-1.8..-5.2),
+		# the worktable in the E aisle, the cooling rack table on the E
+		# wall, the Hemlock window and the back door W. Camera SE, just W of
+		# the cooling rack table, looking NW across the dining table.
+		"camera_origin": Vector3(3.20, 1.62, -0.90),
+		"camera_rotation": Vector3(-0.093, deg_to_rad(46.6), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"hans_bakery_sunday_roy": {
+		# (pass 604) ch17_roy n29 on: 'He set the wooden box on the table at the head opposite Hans' — Roy's box at his place (Roys_Box_*); the box lines before it are Roy at the door with it against his hip
 		# (pass 597) the same table after Cale cuts the brioche (vol7 ch17_bakery n116-117 'He cut ten pieces ... Cale passed the pieces around'; ch17_roy n22 'The brioche is cut'): the heel, the crumbs and the knife on the board
 		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
 		# "on the long table at the end nearest the back door" (the bowls still in it).

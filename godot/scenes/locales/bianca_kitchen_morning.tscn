@@ -173,7 +173,7 @@ environment = SubResource("Env_Locale")
 
 ; (2026-10-07) 4:11 AM: no sun — a cool sky-glow key, the kitchen lit by the light over the sink
 ; (pass 61, 2026-10-11) the authored rig is suffixed to bianca_kitchen_morning: its time-of-day twin below brings its own
-[node name="Key__bianca_kitchen_morning__bianca_kitchen_morning_ch17__bianca_kitchen_morning_sat" type="DirectionalLight3D" parent="."]
+[node name="Key__bianca_kitchen_morning__bianca_kitchen_morning_ch17__bianca_kitchen_morning_sat__bianca_kitchen_morning_sat_worn" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 4, 8, 4)
 light_color = Color(0.62, 0.70, 0.86, 1)
 light_energy = 0.22
@@ -190,13 +190,13 @@ shadow_enabled = false
 ; Saturdays since the third Saturday. The kitchen knows where things are."
 ; (vol6 ch22 n10) — the warm fill gives way to a low cool one; the sink light
 ; and the hood lamp are off in this view (their `bk_sink` group)
-[node name="Fill_Dark__bianca_kitchen_morning_sat" type="DirectionalLight3D" parent="."]
+[node name="Fill_Dark__bianca_kitchen_morning_sat__bianca_kitchen_morning_sat_worn" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 0)
 light_color = Color(0.62, 0.70, 0.88, 1)
 light_energy = 0.20
 shadow_enabled = false
 
-[node name="Back__bianca_kitchen_morning__bianca_kitchen_morning_ch17__bianca_kitchen_morning_sat" type="DirectionalLight3D" parent="."]
+[node name="Back__bianca_kitchen_morning__bianca_kitchen_morning_ch17__bianca_kitchen_morning_sat__bianca_kitchen_morning_sat_worn" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -6)
 light_color = Color(0.62, 0.74, 0.86, 1)
 light_energy = 0.3
@@ -509,6 +509,12 @@ position = Vector3(3.692, 1.302, -5.548)
 rotation = Vector3(-0.2280, 2.6619, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) bianca_kitchen_morning_sat's frame in bianca_kitchen_morning_sat_worn
+[node name="shot_insert_table__bianca_kitchen_morning_sat_worn" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.692, 1.302, -5.548)
+rotation = Vector3(-0.2280, 2.6619, 0.0)
+metadata/fov = 35.0
+
 ; (pass 432) "The kitchen clock, on the wall above the toaster, ticks" (ch22_bianca n26): the clock moved
 ; over the toaster on the nook sideboard and reads 4:34; from the counter's end, below the upper cabinets
 [node name="shot_insert_clock__bianca_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -518,6 +524,12 @@ metadata/fov = 35.0
 
 ; (view_twin) bianca_kitchen_morning's frame in bianca_kitchen_morning_sat
 [node name="shot_insert_clock__bianca_kitchen_morning_sat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.900, 1.750, -5.900)
+rotation = Vector3(0.1685, -0.5856, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) bianca_kitchen_morning_sat's frame in bianca_kitchen_morning_sat_worn
+[node name="shot_insert_clock__bianca_kitchen_morning_sat_worn" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.900, 1.750, -5.900)
 rotation = Vector3(0.1685, -0.5856, 0.0)
 metadata/fov = 35.0

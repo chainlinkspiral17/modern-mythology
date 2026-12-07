@@ -79,6 +79,12 @@ DELIBERATE_MARKERS = {
     ("foxhole_bar", "shot_insert_stage__foxhole_bar"),
     ("salty_tome_interior", "shot_insert_laundromat__salty_tome_alley"),
     ("salty_tome_interior", "shot_insert_crate__salty_tome_leaving"),
+    # (pass 604) ch20: the four bowls STAND ON the crate (the long dairy crate, the bowls
+    # at their own size) — "Marit walked the rest of the way to the milk crate ... She
+    # looked down at the bowls"; the cue reads the crate with what is on it
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_gather"),
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_gather_held"),
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_vigil"),
     ("kwik_stop", "shot_insert_lot"),
     # (2026-11-04) "standing by the meat counter": the lens looks at the meat
     # case's cuts under the glass; the back counter behind it is the audit's

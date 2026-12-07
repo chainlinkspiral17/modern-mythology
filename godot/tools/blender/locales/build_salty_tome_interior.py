@@ -716,16 +716,52 @@ def build_alley_2026_09():
     make_box("Face_Hair_Brick", (-0.8, AL_Y1 - 0.135, 1.715), (1.60, 0.002, 1.93), (0.50, 0.33, 0.26, 1.0))
     # the milk crate at the foot of the wall + what is on it
     from _props.objects import make_milk_crate
-    make_milk_crate("Wall_Crate", -1.6, 11.55, 0.0, s=0.35, h=0.32, upside_down=True)   # (pass 456) "the milk crate at the foot of the wall": a crate, not a cube
+    # (pass 456) "the milk crate at the foot of the wall": a crate, not a cube.
+    # (pass 604) THE LONG DAIRY CRATE, 0.50 x 0.36: ch20 stands FOUR of Olaf's bowls on
+    # it ("arranged them on the crate in the order they had been at the bakery"), then
+    # the cedar "at the center" and the notebook "beside the cedar". On the 0.35 m square
+    # crate that row was four 9 cm cylinders — a third the size of the same bowls on
+    # Hans's table three chapters back. The bowl keeps its size in every room
+    # (_props/cedar_bowls; a picture is fitted to its hollow), so the crate is the long
+    # one, built here (not in _props/objects: the square crate is in a dozen sets).
+    def _long_crate(prefix, x, y, sx, sy, h, color=(0.20, 0.34, 0.60, 1.0)):
+        hx, hy, t = sx / 2.0, sy / 2.0, 0.022
+        for i, (ex, ey) in enumerate(((-1, -1), (1, -1), (1, 1), (-1, 1))):
+            make_box(f"{prefix}_Post_{i}", (x + ex * (hx - t / 2), y + ey * (hy - t / 2), h / 2.0), (t, t, h), color)
+        for nm, z, hh in (("Rim", h - 0.018, 0.036), ("Band", h * 0.48, 0.030), ("Foot", 0.012, 0.024)):
+            for e in (-1, 1):
+                make_box(f"{prefix}_{nm}_X{e:+d}", (x, y + e * (hy - 0.007), z), (sx - 2 * t, 0.014, hh), color)
+                make_box(f"{prefix}_{nm}_Y{e:+d}", (x + e * (hx - 0.007), y, z), (0.014, sy - 2 * t, hh), color)
+        for k in range(4):
+            off = -hx + t + (k + 0.5) * (sx - 2 * t) / 4
+            for e in (-1, 1):
+                make_box(f"{prefix}_Slat_X{e:+d}_{k}", (x + off, y + e * (hy - 0.007), h / 2.0), (0.020, 0.010, h - 0.05), color)
+        for k in range(3):
+            off = -hy + t + (k + 0.5) * (sy - 2 * t) / 3
+            for e in (-1, 1):
+                make_box(f"{prefix}_Slat_Y{e:+d}_{k}", (x + e * (hx - 0.007), y + off, h / 2.0), (0.010, 0.020, h - 0.05), color)
+        for k in range(4):                       # upside down: the bottom's grid is the top
+            off = -hy + t + (k + 0.5) * (sy - 2 * t) / 4
+            make_box(f"{prefix}_Grid_X_{k}", (x, y + off, h - 0.008), (sx - 2 * t, 0.018, 0.012), color)
+        for k in range(6):
+            off = -hx + t + (k + 0.5) * (sx - 2 * t) / 6
+            make_box(f"{prefix}_Grid_Y_{k}", (x + off, y, h - 0.008), (0.018, sy - 2 * t, 0.012), color)
+    _long_crate("Wall_Crate", -1.6, 11.55, 0.50, 0.36, 0.32)
     make_cyl("Brush_Jar", (-1.70, 11.66, 0.375), 0.040, 0.11, (0.72, 0.76, 0.74, 0.6), segments=10)
     make_cyl("Paint_Brush", (-1.70, 11.66, 0.52), 0.007, 0.18, (0.62, 0.50, 0.32, 1.0), segments=6)
     make_box("Carved_Cedar", (-1.48, 11.66, 0.345), (0.07, 0.05, 0.05), cedar_dk)
-    make_box("Kai_Notebook", (-1.60, 11.47, 0.326), (0.11, 0.15, 0.012), (0.30, 0.44, 0.58, 1.0))
+    # (pass 604) at the crate's front-left corner: clear of the four bowls in ch20's views
+    make_box("Kai_Notebook", (-1.785, 11.455, 0.326), (0.11, 0.15, 0.012), (0.30, 0.44, 0.58, 1.0))
     make_box("Canvas_Bag", (-2.15, 11.55, 0.09), (0.28, 0.20, 0.18), (0.62, 0.58, 0.48, 1.0))
     # the four bowls on the asphalt at the wall
-    for bi, (bx, by) in enumerate(((-2.9, 11.5), (-3.25, 11.45), (-2.75, 11.72), (-3.5, 11.7))):
-        make_cyl(f"Cedar_Bowl_{bi}", (bx, by, 0.0275), 0.085, 0.055, cedar, segments=12)
-        make_cyl(f"Cedar_Bowl_Rim_{bi}", (bx, by, 0.0575), 0.068, 0.005, cedar_dk, segments=12)
+    # (pass 603) THE SAME FOUR BOWLS as on the cabin's table and Hans's (_props/cedar_bowls,
+    # pass 454): the spiral, the three totems, the flame-mark; the third is the palm-size
+    # substrate-bowl. Here they were four brown drums — ch20's and ch21's `insert bowls`
+    # looked at them. Untagged, as before: the views without them strip "Cedar_Bowl_".
+    from _props.cedar_bowls import make_olaf_bowl
+    for bi, (bx, by, sc, slk) in enumerate(((-2.9, 11.5, 1.0, False), (-3.25, 11.45, 1.0, False),
+                                            (-2.75, 11.72, 0.62, True), (-3.5, 11.7, 1.0, False))):
+        make_olaf_bowl(f"Cedar_Bowl_{bi}", bx, by, 0.0, "", s=sc, slicker=slk)
     # the crow on the dumpster lid
     make_crow("Alley_Crow", 2.0, 10.45, 1.28, facing=-1.0)
     # the laundromat's brick closes the far end
@@ -893,6 +929,10 @@ def build_vigil_2026_11():
     def T(m):
         m = "".join(ch for ch in "rgvabc" if ch in m)
         used.add(m)
+        # (pass 604) 6:59's view has a second state (salty_tome_gather_held, once Marit has
+        # lifted her bowl): what is in "g" alone is in both — the group st_g
+        if m == "g":
+            return "__st_g"
         return "__" + (VIEW[m] if len(m) == 1 else "st_" + m)
 
     class _tagged:
@@ -966,8 +1006,13 @@ def build_vigil_2026_11():
     #    Per behind her: "Per put his hand on her shoulder" ──
     cedar = (0.55, 0.38, 0.26, 1.0); cedar_dk = (0.44, 0.30, 0.20, 1.0); walnut = (0.34, 0.23, 0.16, 1.0)
     bx, by, bz = stand("Vv_Marit", -1.60, 11.03, 1.58, wool, white, "v", arms="front", stoop=0.10)
-    make_cyl("Vv_Marit_Bowl" + T("v"), (bx, by, bz + 0.03), 0.046, 0.045, cedar, segments=12)
-    make_cyl("Vv_Marit_Bowl_Rim" + T("v"), (bx, by, bz + 0.054), 0.036, 0.004, cedar_dk, segments=12)
+    # (pass 604) HER BOWL is Olaf's bowl (_props/cedar_bowls), the one that stood on the
+    # cabin's table: it was a 9 cm cylinder in her hands and in her lap. Held out from
+    # the chest by the bowl's own radius, the hands at its sides.
+    from _props.cedar_bowls import make_olaf_bowl as _olaf
+    _mh = face(-1.60, 11.03)
+    _md = max(0.0, 0.25 - math.hypot(bx + 1.60, by - 11.03))
+    _olaf("Vv_Marit_Bowl", bx + _md * math.sin(_mh), by + _md * math.cos(_mh), bz - 0.07, T("v")[2:], mark=False)
     from _props.objects import make_milk_crate
     make_milk_crate("Seat_Crate" + T("abc"), -0.95, 11.15, 0.0, s=0.35, h=0.32, color=(0.20, 0.42, 0.30, 1.0), upside_down=True)
     with _tagged("a"):
@@ -975,8 +1020,7 @@ def build_vigil_2026_11():
                                             coat=wool, hair=white, arms="lap")
     # on her thighs (the hands' height is 5 cm over them): "her bowl in her lap"
     lap = lz - 0.05 * (1.58 / 1.72)
-    make_cyl("Va_Marit_Bowl" + T("a"), (lx, ly, lap + 0.0225), 0.046, 0.045, cedar, segments=12)
-    make_cyl("Va_Marit_Bowl_Rim" + T("a"), (lx, ly, lap + 0.0465), 0.036, 0.004, cedar_dk, segments=12)
+    _olaf("Va_Marit_Bowl", lx, ly, lap, T("a")[2:], mark=False)
     stand("Va_Per", -0.95, 10.60, 1.84, (0.16, 0.20, 0.34, 1.0), blond, "a", heading=0.0, arms="front")
     # ── MARINA. 7:26 "She put her hand on her grandfather's bowl"; at 10:45 she is at the wall ──
     stand("Vv_Marina", -2.08, 11.55, 1.70, (0.46, 0.16, 0.18, 1.0), black, "v", heading=1.45, arms="front", stoop=0.45)
@@ -1016,17 +1060,45 @@ def build_vigil_2026_11():
     # ── ON THE CRATE. The bakery's order: "Roy's at the right end, then Marit's, then the
     #    substrate-bowl, then Marina's grandfather's at the left". Marit takes hers at 7:10; Roy has
     #    his in the canvas bag by 10:45; Marina's is "wrapped in the cloth Marina had left it in". ──
-    def bowl(nm, cx, col, views):
-        make_cyl(f"Ch20_Bowl_{nm}" + T(views), (cx, 11.675, 0.3425), 0.046, 0.045, col, segments=12)
-        make_cyl(f"Ch20_Bowl_{nm}_Rim" + T(views), (cx, 11.675, 0.3665), 0.036, 0.004,
-                 (col[0] * 0.78, col[1] * 0.78, col[2] * 0.78, 1.0), segments=12)
-    bowl("Grandfather", -1.745, cedar, "rgva")
-    bowl("Substrate", -1.650, cedar_dk, "rgvabc")
-    bowl("Marit", -1.555, cedar, "r")          # in the row until she lifts it at 7:10
-    bowl("Roy", -1.460, walnut, "rgv")
-    make_blob("Ch21_Bowl_Wrapped" + T("bc"), (-1.745, 11.675, 0.362), 0.062, (0.84, 0.80, 0.70, 1.0), noise=0.10, seed=4, squash=0.70)
-    make_lathe("Ch20_Cedar_Bell" + T("rgv"), (-1.60, 11.585, 0.32),
+    # (pass 604) THE BOWLS THEMSELVES (make_olaf_bowl: the spiral, the totems, the rim;
+    # the substrate-bowl palm-size with its yellow slicker) in a STAGGERED row on the long
+    # crate, right to left as the line gives them — every foot on the crate, no rim
+    # through another. They were four 9 cm cylinders. All four are cedar: ch17_aria n9
+    # says of Roy's "The bowl was cedar"; ch20 n15 calls it "the walnut one" (KNOT,
+    # flagged in the roadmap, neither side changed).
+    CR_X, CR_Y, CR_Z = -1.60, 11.55, 0.32
+    spots = {"Roy": (0.198, -0.128), "Marit": (0.066, 0.128), "Substrate": (-0.066, -0.128), "Grandfather": (-0.198, 0.128)}
+
+    def bowl(nm, views, s=1.0, slicker=False, tag=None):
+        ox, oy = spots[nm]
+        _olaf(f"Ch20_Bowl_{nm}", CR_X + ox, CR_Y + oy, CR_Z, tag or T(views)[2:], s=s, slicker=slicker)
+    bowl("Grandfather", "rgva")
+    bowl("Substrate", "rgvabc", s=0.62, slicker=True)
+    # in the row until she lifts it: "She bent down. She picked up the bowl in both hands"
+    # (ch20 n51, 7:10) — st_marit is the arrival and 6:59 up to that line; the views after
+    # (salty_tome_gather_held on) do not have it
+    bowl("Marit", "", tag="st_marit")
+    bowl("Roy", "rgv")
+    gx_, gy_ = CR_X + spots["Grandfather"][0], CR_Y + spots["Grandfather"][1]
+    make_blob("Ch21_Bowl_Wrapped" + T("bc"), (gx_, gy_, CR_Z + 0.085), 0.135, (0.84, 0.80, 0.70, 1.0), noise=0.10, seed=4, squash=0.62)
+    # "He set the cedar on the crate beside the bowls, at the center"
+    make_lathe("Ch20_Cedar_Bell" + T("rgv"), (CR_X + 0.005, CR_Y - 0.012, CR_Z),
                [(0.0, 0.0), (0.032, 0.0), (0.030, 0.018), (0.020, 0.048), (0.012, 0.064), (0.0, 0.070)], cedar, segments=12)
+    # (pass 604) TEM'S BOX, open on the asphalt beside the crate: "She lifted out the wooden
+    # box with the four bowls. She brought the box to the milk crate. She knelt" (ch20 n12).
+    # The bakery's box (build_hans_bakery_back_kitchen Table_Box: 0.50 x 0.32 x 0.20, its
+    # wood and brass), the lid stood open on its hinge side. Nobody is said to move it
+    # before the crowd goes: r, g, v.
+    WB = T("rgv")
+    wbx, wby = -1.13, 11.58
+    box_wood, box_dk, box_brass = (0.52, 0.40, 0.28, 1.0), (0.40, 0.30, 0.20, 1.0), (0.62, 0.52, 0.30, 1.0)
+    make_box("Wall_Box_Floor" + WB, (wbx, wby, 0.012), (0.32, 0.50, 0.024), box_dk)
+    for e in (-1, 1):
+        make_box(f"Wall_Box_Side_X{e:+d}" + WB, (wbx + e * 0.152, wby, 0.10), (0.016, 0.50, 0.20), box_wood)
+        make_box(f"Wall_Box_Side_Y{e:+d}" + WB, (wbx, wby + e * 0.242, 0.10), (0.288, 0.016, 0.20), box_wood)
+        make_box(f"Wall_Box_Handle_Y{e:+d}" + WB, (wbx, wby + e * 0.254, 0.13), (0.12, 0.008, 0.022), box_dk)
+    make_box("Wall_Box_Lid" + WB, (wbx + 0.172, wby, 0.20 + 0.1675), (0.024, 0.515, 0.335), box_dk)
+    make_box("Wall_Box_Clasp" + WB, (wbx - 0.164, wby, 0.165), (0.008, 0.045, 0.040), box_brass)
     # "He had Olaus's bowl in the canvas bag at his feet at the wall"
     make_box("Wall_Canvas_Bag" + T("ab"), (0.35, 11.64, 0.14), (0.34, 0.18, 0.28), (0.62, 0.58, 0.48, 1.0))
     make_box("Wall_Canvas_Bag_Strap" + T("ab"), (0.35, 11.64, 0.30), (0.04, 0.20, 0.04), (0.50, 0.46, 0.38, 1.0))
@@ -1096,10 +1168,13 @@ def build_vigil_2026_11():
     # in EVERY view of the set (a crowd in the alley of ch14)
     gd = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "scripts", "vn", "Background3D.gd"))
     src = open(gd, encoding="utf-8").read()
+    # (pass 604: the list may run on past these — a view's twins join its groups)
     for m in sorted(used):
         if len(m) > 1:
-            want = '"st_%s": [%s]' % (m, ", ".join('"%s"' % VIEW[ch] for ch in m))
+            want = '"st_%s": [%s' % (m, ", ".join('"%s"' % VIEW[ch] for ch in m))
             assert want in src, "Background3D.VIEW_GROUPS lacks %s" % want
+    for want in ('"st_g": ["salty_tome_gather", "salty_tome_gather_held"]', '"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"]'):
+        assert want in src, "Background3D.VIEW_GROUPS lacks %s" % want
 
 
 def build_browsing_floor_2026_10():

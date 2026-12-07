@@ -5,7 +5,7 @@
   "type": "scene",
   "nodes": [
     {
-      "src": "3d:salty_tome_arrive",
+      "src": "3d:salty_tome_arrive_empty",
       "t": "bg"
     },
     {
@@ -61,11 +61,11 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert bowls]Tem opened the back of the wagon. She lifted out the wooden box with the four bowls. She brought the box to the milk crate. She knelt.",
+      "text": "Tem opened the back of the wagon. She lifted out the wooden box with the four bowls. She brought the box to the milk crate. She knelt.",
       "t": "narrate"
     },
     {
-      "text": "She took the four bowls out one at a time and arranged them on the crate in the order they had been at the bakery — Roy's at the right end, then Marit's, then the substrate-bowl, then Marina's grandfather's at the left.",
+      "text": "[view:salty_tome_arrive_bowls][shot:insert bowls]She took the four bowls out one at a time and arranged them on the crate in the order they had been at the bakery — Roy's at the right end, then Marit's, then the substrate-bowl, then Marina's grandfather's at the left.",
       "t": "narrate"
     },
     {
@@ -123,7 +123,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert crate]Finn came over. He took the cedar bell-piece out of his coat. He set the cedar on the crate beside the bowls, at the center. Cale came over. He took the notebook out of his coat. He set the notebook on the crate beside the cedar.",
+      "text": "[view:salty_tome_arrive][shot:insert crate]Finn came over. He took the cedar bell-piece out of his coat. He set the cedar on the crate beside the bowls, at the center. Cale came over. He took the notebook out of his coat. He set the notebook on the crate beside the cedar.",
       "t": "narrate"
     },
     {
@@ -257,7 +257,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]She held the bowl. She looked up at the face on the wall. She held the bowl that way for some count.",
+      "text": "[view:salty_tome_gather_held][shot:insert bowl]She held the bowl. She looked up at the face on the wall. She held the bowl that way for some count.",
       "t": "narrate"
     },
     {

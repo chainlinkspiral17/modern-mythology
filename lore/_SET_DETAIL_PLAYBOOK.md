@@ -102,6 +102,32 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-07 · stand a thing beside what it holds, and what it stands on (pass 604)
+
+**What happened.** Pass 603 made Per's box the same box in three sets — at
+30.5 x 15.5 cm, beside a bowl 24 cm across that the text lifts out of it.
+On the alley crate the same four bowls were 9 cm drums, because four bowls
+of the real size do not fit a 35 cm crate. Each prop had been sized from its
+own line ("about a foot long and six inches deep"; "the milk crate") and
+never against the thing it carries.
+
+**The rules.**
+- When the text puts A in B or A on B, the pair is one measurement. Write
+  both sizes down before building either; the stated dimension is kept and
+  the unstated one gives ("a foot long, six inches deep" says nothing about
+  width — the bowl sets it).
+- Decide WHICH of the pair is fixed before resizing anything. Here the bowl
+  was: a user picture is fitted to its hollow (never resized), and another
+  prop ("the small cedar bowl") is sized against it. Check the roster
+  (`grep -n <Part> tools/meshy_roster.json`) before changing a hero prop's
+  size.
+- If the real container is too small for the text's arrangement, look for
+  the real larger one of the same name (the long dairy crate is a milk
+  crate) before shrinking the contents.
+- A shared `_props` module is imported by dozens of builders: a set-specific
+  variant goes in the set's builder, or every importing set turns stale for
+  the user's rebuild (`stale_sets.py`).
+
 ### 2026-12-07 · a thing that appears in several sets is ONE thing (pass 602)
 
 **What happened.** Finn's Toyota was built five times in five sets by five

@@ -3835,6 +3835,85 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 604: the box the bowl fits in, the crate the four stand on, the robe she is wearing.**
+- Pass 603's draft N+1, and what its sizes turned up when set beside
+  each other. THE BOWL KEEPS ITS SIZE (24 cm; the picture of the face in
+  Marit's bowl is fitted to its hollow, and Eddvard's "small" bowl is
+  sized against it), so what holds it changed:
+  · PER'S BOX — "about a foot long and six inches deep" — was 30.5 x 15.5
+    x 11.5 cm beside a bowl 24 cm across that comes out of it. A foot
+    long, six inches DEEP, as wide as the bowl needs: 0.305 x 0.27 x
+    0.155, on Hans's bench, in Kai's truck, and the cabin's three (Per's,
+    Marina's, Roy's "the size of Per's box"). (603 had matched the truck's
+    to the bench's old size.)
+  · THE FOUR ON THE MILK CRATE (ch20, the wall) were 9 cm drums on a
+    35 cm crate — a third the size of the same bowls on Hans's table
+    three chapters back. The crate is the LONG dairy crate now (0.50 x
+    0.36, built in the set's builder, not `_props/objects`), the four are
+    `make_olaf_bowl` in a staggered row, right to left as the line gives
+    them, every foot on the crate; the cedar "at the center", the notebook
+    at the front corner. Marit's bowl in her hands (7:15) and in her lap
+    (10:45) is the bowl too.
+  · THE ARRIVAL PLAYS ITS LINES: `salty_tome_arrive_empty` n0-12 (a bare
+    crate: "Lena went to the milk crate"), `_arrive_bowls` n13-21 (the
+    four, and TEM'S BOX open on the asphalt beside it — the bakery's box),
+    `salty_tome_arrive` n22 on (+ the cedar, the notebook);
+    `salty_tome_gather_held` from n53 (Marit's bowl has left the crate:
+    "She picked up the bowl in both hands"; it was gone from 6:59).
+  · ROY'S BOX at the bakery did not exist: "He looked at the box on the
+    table in front of him" / "Then he opened the box" framed Tem's. His
+    box at his place from the line he sets it down (twin
+    `hans_bakery_sunday_roy`, n29); n14, the box against his hip at the
+    door, is his closeup.
+- BIANCA'S GREEN ROBE hung on the hook by the back door while she wore
+  it: ch11 ("She puts on the robe ... She goes downstairs"), Saturday
+  from the table on ("the green terrycloth robe she is wearing", ch22
+  n21) and Sunday 1:20 AM in from the porch. `bianca_kitchen_morning`
+  strips it; `bianca_kitchen_morning_sat_worn` for the other two. It is
+  on the hook for the one line that says so (ch22 n11).
+- Uncued lines from batch 138: vol6 ch14 n27 "Jesse takes out his phone"
+  (new `shot_insert_phone`: the lit screen through the Civic's
+  windshield); vol7 ch10_per n65 the door as he flips the sign, n67 the
+  note taped above it; ch13_cale n14 the cedar on the porch rail.
+- Builder: the alley's group check accepts a list that runs on (a view's
+  twins join its groups); `st_g`, `st_marit`, `hb_cut` groups.
+- LESSON (tool): `marker_reaim.py` has no --help and no dry run — any
+  invocation WRITES re-aims to every locale it is given (none = all).
+  Name the locale, and diff the .tscn after.
+- KNOT (flagged, neither side changed): Roy's bowl is "cedar" when he
+  lifts it out (ch17_aria n9) and "the walnut one" on the crate (ch20
+  n15). All four are built cedar.
+- Draft N+1: Roy's open box and Tem's open box in the bowls views of the
+  bakery (Roy's bowl stands where his box was); the seven as figures in
+  the arrival's first 32 lines; Marina kneeling with her hand ON the
+  bowl; the leave-takings as states (ch21).
+REBUILD salty_tome_interior, hans_bakery_back_kitchen, cabin_road,
+cabin_interior, kestrel_mountain.
+
+**2026-12-07 · pass 603: the same box, the same bowls.**
+- Pass 602's rule (a thing in several sets is one thing) applied to what
+  the vol7 cast carries from place to place:
+  · PER'S BOX in Kai's truck (pass 590) was wider and darker than the one
+    he picks up "from the bench by the door" at Hans's twenty lines
+    earlier. Now that box: 0.305 x 0.155 x 0.115, its wood and brass.
+  · TEM'S BOX on Hans's table was built at Per's size — one bowl — and the
+    text has it carry three up and four back ("The box held the four",
+    ch17_aria n162). Half a metre by a third, with end handles.
+  · THE FOUR BOWLS "on the asphalt at the wall" (ch20, ch21) were brown
+    drums in the alley while the cabin's and the bakery's are turned bowls
+    with the spiral and the totems (`_props/cedar_bowls`, pass 454). The
+    alley has the same four now (the third palm-size).
+  · THE BOWL ON THE PLANK at Kestrel's second station — "the size of his
+    palm ... The spiral on the outside ran from the rim down to the base",
+    seven `insert bowl` lines — was a drum too. The same palm-size bowl.
+- `make_olaf_bowl` takes tag "" (an untagged bowl, removed by `strip`).
+- Draft N+1: the bowls in the vigil crowd's hands and on the ch20 crate
+  are 9 cm drums (sized to the hands and the crate top); Roy's box "with a
+  spiral carved into the lid" has no lid carving anywhere; Marina's and
+  Roy's boxes at the cabin vs. the bakery.
+REBUILD cabin_road, hans_bakery_back_kitchen, salty_tome_interior,
+kestrel_mountain, cabin_interior (shared bowl module).
+
 **2026-12-07 · pass 602: one truck, one paint.**
 - Finn's Toyota was GREY-GREEN in the cabin's clearing (thirty scenes)
   and at Board Lords' curb, and SUN-FADED RED on the cabin road (its cab,

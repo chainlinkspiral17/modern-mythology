@@ -154,8 +154,12 @@ def build_stations(levels):
     make_box("Stream_Source_Rock", (-1.0, gy, z + 0.5), (1.0, 1.4, 1.0), BASALT_DK)
     make_box("Stream_Source_Fall", (-0.4, gy, z + 0.35), (0.30, 0.50, 1.30), WATER)
     make_box("Plank", (0.3, gy, z + 0.03), (0.40, 1.60, 0.06), WOOD)
-    make_cyl("Bowl", (0.3, gy, z + 0.06 + 0.03), 0.065, 0.06, CEDAR, segments=12)
-    make_cyl("Bowl_Hollow", (0.3, gy, z + 0.06 + 0.0605), 0.05, 0.001, (0.46, 0.32, 0.20, 1.0), segments=12)
+    # (pass 603) THE bowl, not a drum: "The bowl on the plank was the size of his palm ...
+    # The spiral on the outside ran from the rim down to the base in a single continuous
+    # curve ... an octopus at the rim" (vol7 ch11_kestrel n47-49; seven `insert bowl` lines).
+    # The same palm-size bowl the cabin and the bakery stand on their tables (s=0.62).
+    from _props.cedar_bowls import make_olaf_bowl
+    make_olaf_bowl("Bowl", 0.3, gy, z + 0.06, "", s=0.62, slicker=True)
     # ── third station: the stone bench at the turn, the bend, the hedge with red berries
     z = levels[6][1]
     by = Y0 + 6 * SEG + 2.5

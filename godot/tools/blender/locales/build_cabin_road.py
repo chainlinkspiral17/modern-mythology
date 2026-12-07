@@ -504,12 +504,17 @@ def build_kai_truck_2026_12():
                 VC.make_box(f"Rain_Streak_{i}", (rnd.uniform(-0.82, 0.82), 1.5785, rnd.uniform(1.24, 1.66)), (0.005, 0.002, rnd.uniform(0.04, 0.14)), (0.80, 0.86, 0.92, 0.45))
         # Per's box, by day (ch10): on the bench between them
         PB = "__cabin_road_truck_kai"
-        old_wood, old_wood_dk, dull_brass = (0.42, 0.31, 0.20, 1.0), (0.34, 0.25, 0.16, 1.0), (0.52, 0.44, 0.26, 1.0)
-        VC.make_box("Per_Box" + PB, (0.0, 0.17, 0.995), (0.19, 0.305, 0.13), old_wood)
-        VC.make_box("Per_Box_Lid" + PB, (0.0, 0.17, 1.071), (0.20, 0.315, 0.022), old_wood_dk)
-        for hi, hy in enumerate((-0.09, 0.09)):
-            VC.make_box(f"Per_Box_Hinge_{hi}" + PB, (-0.1015, 0.17 + hy, 1.058), (0.005, 0.034, 0.032), dull_brass)
-        VC.make_box("Per_Box_Clasp" + PB, (0.1015, 0.17, 1.05), (0.005, 0.030, 0.044), dull_brass)
+        # (pass 603) THE SAME BOX as on the bench by Hans's back door, where he picks it up
+        # twenty lines earlier (build_hans_bakery_back_kitchen.build_pers_box_2026_08: body
+        # the lid a hair proud, its wood and brass). Pass 590 built a
+        # wider, darker one of its own.
+        wood, wood_dk, brass = (0.52, 0.40, 0.28, 1.0), (0.40, 0.30, 0.20, 1.0), (0.62, 0.52, 0.30, 1.0)
+        # (pass 604) at the size the bowl fits in: 0.305 long, 0.27 wide, 0.155 deep.
+        VC.make_box("Per_Box" + PB, (0.0, 0.17, 0.93 + 0.0775), (0.27, 0.305, 0.155), wood)
+        VC.make_box("Per_Box_Lid" + PB, (0.0, 0.17, 0.93 + 0.155 + 0.011), (0.28, 0.315, 0.022), wood_dk)
+        for hi, hy in enumerate((-0.08, 0.08)):
+            VC.make_box(f"Per_Box_Hinge_{hi}" + PB, (-0.142, 0.17 + hy, 0.93 + 0.150), (0.014, 0.030, 0.020), brass)
+        VC.make_box("Per_Box_Clasp" + PB, (0.140, 0.17, 0.93 + 0.132), (0.010, 0.035, 0.030), brass)
 
 
 def main():

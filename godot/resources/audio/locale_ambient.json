@@ -217,6 +217,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "bianca_kitchen_morning_sat_worn": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "bianca_kitchen_morning_ch17": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -410,6 +414,10 @@
       "gain": 0.9
     },
     "hans_bakery_sunday_cut": {
+      "bed": "assets/audio/bgm/vol7_bread_table.wav",
+      "gain": 0.9
+    },
+    "hans_bakery_sunday_roy": {
       "bed": "assets/audio/bgm/vol7_bread_table.wav",
       "gain": 0.9
     },
@@ -1497,7 +1505,19 @@
       "bed": "assets/audio/bgm/vol7_painting_room.wav",
       "gain": 0.82
     },
+    "salty_tome_arrive_bowls": {
+      "bed": "assets/audio/bgm/vol7_painting_room.wav",
+      "gain": 0.82
+    },
+    "salty_tome_arrive_empty": {
+      "bed": "assets/audio/bgm/vol7_painting_room.wav",
+      "gain": 0.82
+    },
     "salty_tome_gather": {
+      "bed": "assets/audio/bgm/vol7_painting_room.wav",
+      "gain": 0.82
+    },
+    "salty_tome_gather_held": {
       "bed": "assets/audio/bgm/vol7_painting_room.wav",
       "gain": 0.82
     },
