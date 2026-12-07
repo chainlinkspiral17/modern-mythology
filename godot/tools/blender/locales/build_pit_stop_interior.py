@@ -734,22 +734,37 @@ def build_hero_props_2026_09():
     make_cyl("Door_Bell", (0.30, 0.18, 2.41), 0.035, 0.050, brass, segments=8)
     make_cyl("Door_Bell_Clapper", (0.30, 0.18, 2.375), 0.008, 0.020,
              (0.30, 0.26, 0.20, 1.0), segments=6)
-    # ── THE TEN · flat on the lunch counter (top 1.005) ──
-    make_box("Ten_Dollar_Bill", (1.7, 4.45, 1.0113), (0.156, 0.066, 0.0015),
-             (0.66, 0.66, 0.58, 1.0))
-    make_box("Bill_Pencil_Line", (1.7, 4.438, 1.0131), (0.100, 0.006, 0.0005),
-             (0.38, 0.37, 0.36, 1.0))
-    # (pass 458) a BANKNOTE: a pale border, the oval, the seal, four corner
-    # numerals — it was a plain green slip in a wide frame
-    for _nm, _c, _sz, _col in (("Border", (1.7, 4.45, 1.01215), (0.150, 0.060, 0.0004), (0.70, 0.78, 0.66, 1.0)),
-                               ("Field", (1.7, 4.45, 1.01245), (0.140, 0.050, 0.0004), (0.36, 0.52, 0.38, 1.0))):
-        make_box("Ten_Dollar_Bill_" + _nm, _c, _sz, _col)
-    make_cyl("Ten_Dollar_Bill_Oval", (1.7, 4.45, 1.01285), 0.019, 0.0006, (0.74, 0.80, 0.70, 1.0), segments=12)
-    make_cyl("Ten_Dollar_Bill_Seal", (1.745, 4.45, 1.01285), 0.008, 0.0006, (0.22, 0.40, 0.26, 1.0), segments=8)
-    for _k, (_ux, _uy) in enumerate(((-0.062, 0.018), (0.062, 0.018), (-0.062, -0.018), (0.062, -0.018))):
-        make_box(f"Ten_Dollar_Bill_Num_{_k}", (1.7 + _ux, 4.45 + _uy, 1.01285), (0.010, 0.010, 0.0006), (0.86, 0.90, 0.80, 1.0))
-    # ── BEN'S PHONE · on the prep line (top 0.95) ──
-    make_smartphone("Island_Phone", 1.15, 8.12, (0.9555) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    # ── THE TEN (pass 601) · on the BACK BOOTH's table, in the lines that have it there ──
+    # It lay "flat on the lunch counter where the stranger left it", in all six
+    # chapters this diner is in. The text: Mr. Henderson "walks directly to the back
+    # booth by the window ... He leaves a ten-dollar bill on the table" (ch4 n46-49;
+    # Ben picks it up, n51) — view pit_stop_kitchen_ten; and three days later Ben
+    # "takes the bill out of his front pocket. It has been folded in thirds ... He
+    # sets it on the table between them, fold up" (ch7 n39; into her purse, n45) —
+    # view pit_stop_back_booth_bill. The booth's table top is at 0.765 (centre 0.74, 0.05
+    # thick — a two-decimal listing read 0.76, and the first build put the bill inside it).
+    def _bill(tag, cx, cy, top):
+        make_box("Ten_Dollar_Bill" + tag, (cx, cy, top + 0.0013), (0.156, 0.066, 0.0015), (0.66, 0.66, 0.58, 1.0))
+        make_box("Bill_Pencil_Line" + tag, (cx, cy - 0.012, top + 0.0031), (0.100, 0.006, 0.0005), (0.38, 0.37, 0.36, 1.0))
+        # (pass 458) a BANKNOTE: a pale border, the oval, the seal, four corner numerals
+        make_box("Ten_Dollar_Bill_Border" + tag, (cx, cy, top + 0.00215), (0.150, 0.060, 0.0004), (0.70, 0.78, 0.66, 1.0))
+        make_box("Ten_Dollar_Bill_Field" + tag, (cx, cy, top + 0.00245), (0.140, 0.050, 0.0004), (0.36, 0.52, 0.38, 1.0))
+        make_cyl("Ten_Dollar_Bill_Oval" + tag, (cx, cy, top + 0.00285), 0.019, 0.0006, (0.74, 0.80, 0.70, 1.0), segments=12)
+        make_cyl("Ten_Dollar_Bill_Seal" + tag, (cx + 0.045, cy, top + 0.00285), 0.008, 0.0006, (0.22, 0.40, 0.26, 1.0), segments=8)
+        for _k, (_ux, _uy) in enumerate(((-0.062, 0.018), (0.062, 0.018), (-0.062, -0.018), (0.062, -0.018))):
+            make_box(f"Ten_Dollar_Bill_Num_{_k}" + tag, (cx + _ux, cy + _uy, top + 0.00285), (0.010, 0.010, 0.0006), (0.86, 0.90, 0.80, 1.0))
+    BT = 0.765
+    _bill("__pit_stop_kitchen_ten", -4.75, 0.85, BT)
+    # folded in thirds, fold up, the pencil showing on the outer third
+    FB = "__pit_stop_back_booth_bill"
+    make_box("Ten_Dollar_Bill_Folded" + FB, (-4.72, 0.85, BT + 0.0025), (0.054, 0.066, 0.005), (0.66, 0.66, 0.58, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Face" + FB, (-4.72, 0.85, BT + 0.0052), (0.048, 0.060, 0.0005), (0.80, 0.82, 0.74, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Pencil" + FB, (-4.72, 0.86, BT + 0.0057), (0.036, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Pencil_2" + FB, (-4.724, 0.848, BT + 0.0057), (0.028, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
+    # ── BEN'S PHONE · on the prep line (top 0.95) — ch6 only (pass 601): "His phone, in the
+    # pocket of his apron ... The phone, at 09:18, buzzes. Ben takes it out" (n6-8). It lay
+    # here in every chapter; the stand-in stays for that chapter's two `insert phone` lines ──
+    make_smartphone("Island_Phone__pit_stop_kitchen_phone", 1.15, 8.12, (0.9555) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_prints_2026_09():

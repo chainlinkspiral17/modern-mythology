@@ -178,6 +178,10 @@ its centre is the middle of the table.
   the part name together.
 - Compute an aim from the built GLB's part centre (a ten-line script), not
   from the builder's local coordinates through a shift you have to remember.
+- Read a surface's HEIGHT to four decimals (`%.4f`) or from the builder
+  line (centre + half the thickness). A two-decimal listing turned a table
+  top at 0.765 into 0.76 and a banknote was built 4 mm inside it; nothing
+  gated it until a render showed an empty table (pass 601-602).
 
 ### 2026-12-06 · a twin of a close-by-design view is close by design (pass 590)
 

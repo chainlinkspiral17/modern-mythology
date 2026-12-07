@@ -1137,7 +1137,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paperback]Doug closes the Karamazov. He sets it on the floor beside his chair.",
+   "text": "[view:centro_break_room_book][shot:insert paperback]Doug closes the Karamazov. He sets it on the floor beside his chair.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/194.mp3"
   },
   {
@@ -1256,7 +1256,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol puts her hand briefly on the back of his head — the only time all summer she has touched him — and goes.",
+   "text": "[view:centro_break_room]Marisol puts her hand briefly on the back of his head — the only time all summer she has touched him — and goes.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/214.mp3"
   },
   {

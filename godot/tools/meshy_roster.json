@@ -15567,7 +15567,10 @@
           "not_presets": [
             "pit_stop_interior",
             "pit_stop_kitchen",
-            "pit_stop_back_booth"
+            "pit_stop_back_booth",
+            "pit_stop_kitchen_ten",
+            "pit_stop_back_booth_bill",
+            "pit_stop_kitchen_phone"
           ]
         }
       ],
@@ -15617,7 +15620,10 @@
           "not_presets": [
             "pit_stop_interior",
             "pit_stop_kitchen",
-            "pit_stop_back_booth"
+            "pit_stop_back_booth",
+            "pit_stop_kitchen_ten",
+            "pit_stop_back_booth_bill",
+            "pit_stop_kitchen_phone"
           ]
         }
       ],

@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:pit_stop_kitchen"
+      "src": "3d:pit_stop_kitchen_phone"
     },
     {
       "t": "hide",

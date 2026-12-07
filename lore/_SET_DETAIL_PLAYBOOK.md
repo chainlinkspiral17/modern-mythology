@@ -102,6 +102,45 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-07 · a thing that appears in several sets is ONE thing (pass 602)
+
+**What happened.** Finn's Toyota was built five times in five sets by five
+passes: grey-green twice, red twice, beige once. Tem's brown wagon was a
+green sedan at the bakery. Sam's Corolla, both Civics and BT's Altima each
+had two paints. Every copy was right for its own frame; a cut from the porch
+to the cab changed the truck's colour.
+
+**The rules.**
+- Before `make_car(...)` for a NAMED vehicle (anyone's), grep the builders
+  for it (`grep -n "make_car(" tools/blender/locales/*.py | grep -i <owner>`)
+  and take the existing paint and body type. If the text gives a colour
+  ("a 2017, beige"), that is the paint everywhere.
+- The same holds for any object the story carries between places: a bowl,
+  a box, a coat, a bag. One palette constant, one silhouette.
+- When unifying, the copy the most scenes see wins; say so, and say that the
+  colour is the user's to change.
+
+### 2026-12-07 · when a set stops doubling for another place, strip the other place out of it (pass 601)
+
+**What happened.** Bianca's Texas back porch doubled for the vol7 cabin's
+porch for a month. The cabin got its own. The Miller porch kept Finn's
+truck in the yard, four cedar bowls on a milk crate, Tem's smokers' tin and
+a crow on the rail through five vol6 chapters. The builder's header still
+said "also reused as Tem's cabin porch in vol7".
+
+**The rules.**
+- A builder whose docstring says "doubles for", "also reused as", or "the
+  vol N chapters this set stands in for": check whether it still does
+  (`grep -l <preset> resources/scenes/vol*/`). If not, everything marked
+  for the other place goes, and the header changes.
+- Read every `build_hero_props_2026_09` (and any "HERO PROPS FOR THE BLIND
+  CUES") block against today's chapters: each prop there was built for ONE
+  cue. Either it is tagged to that cue's view, or the text has it there in
+  every scene, or it goes.
+- Where the text says where a thing is put ("on the table", in "the back
+  booth by the window"), that is where it is built — not the nearest
+  surface to the camera the cue was first tried from.
+
 ### 2026-12-07 · a hero prop outlives the staging it was built for (pass 597)
 
 **What happened.** A Telecaster on a stand and a spiral notebook were built

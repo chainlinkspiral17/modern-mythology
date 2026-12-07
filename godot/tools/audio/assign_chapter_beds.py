@@ -119,11 +119,16 @@ PLACES = {
         "kwik_stop_interior_card": "vol6_kwik_stop_interior",   # (view_twin) kwik_stop_interior's bed
         "centro_grocery_aisle": "vol6_kwik_stop_interior",
         "centro_break_room": "vol6_kwik_stop_interior",
+        "centro_break_room_book": "vol6_kwik_stop_interior",   # (view_twin) centro_break_room's bed
+        "centro_break_room_horchata": "vol6_kwik_stop_interior",   # (view_twin) centro_break_room's bed
         "centro_stockroom": "vol6_kwik_stop_interior",
         "pit_stop_interior": "vol6_kwik_stop_interior",
         "pit_stop_kitchen": "vol6_kwik_stop_interior",
+        "pit_stop_kitchen_phone": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_kitchen's bed
+        "pit_stop_kitchen_ten": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_kitchen's bed
         "pit_stop_office": "vol6_kwik_stop_interior",
         "pit_stop_back_booth": "vol6_kwik_stop_interior",
+        "pit_stop_back_booth_bill": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_back_booth's bed
         "cosmic_comics_interior": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office_coda": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office's bed

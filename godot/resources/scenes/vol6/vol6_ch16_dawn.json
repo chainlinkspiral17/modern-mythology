@@ -108,7 +108,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert horchata]Diego sets the medium horchata on the table in front of Doug.",
+   "text": "[view:centro_break_room_horchata][shot:insert horchata]Diego sets the medium horchata on the table in front of Doug.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/020.mp3"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "t": "narrate",
-   "text": "Doug returns to Karamazov.",
+   "text": "[view:centro_break_room]Doug returns to Karamazov.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/028.mp3"
   },
   {

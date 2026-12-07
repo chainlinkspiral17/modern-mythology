@@ -773,6 +773,14 @@
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.8
     },
+    "centro_break_room_book": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.8
+    },
+    "centro_break_room_horchata": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.8
+    },
     "cosmic_comics_interior": {
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.82
@@ -1461,7 +1469,19 @@
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.82
     },
+    "pit_stop_back_booth_bill": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.82
+    },
     "pit_stop_kitchen": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.82
+    },
+    "pit_stop_kitchen_phone": {
+      "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
+      "gain": 0.82
+    },
+    "pit_stop_kitchen_ten": {
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.82
     },

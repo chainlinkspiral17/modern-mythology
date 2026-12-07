@@ -394,14 +394,9 @@ position = Vector3(0.400, 1.500, -2.600)
 rotation = Vector3(0.3590, 3.1000, 0.0)
 metadata/fov = 40.0
 
-; insert: the ten-dollar bill — "The red light lies." (ch4)
-[node name="shot_insert_bill" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.700, 1.300, -4.200)
-rotation = Vector3(-0.8560, 0.0000, 0.0)
-metadata/fov = 24.0
 
 ; insert: Ben's phone buzzes at 09:18 (ch6)
-[node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_phone__pit_stop_kitchen_phone" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.750, 1.400, -7.550)
 rotation = Vector3(-0.5635, -0.6119, 0.0)
 metadata/fov = 42.0
@@ -500,7 +495,31 @@ position = Vector3(-0.900, 1.550, -8.200)
 rotation = Vector3(-0.1067, -0.1722, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_phone
+[node name="shot_closeup_person__pit_stop_kitchen_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -8.200)
+rotation = Vector3(-0.1067, -0.1722, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_ten
+[node name="shot_closeup_person__pit_stop_kitchen_ten" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -8.200)
+rotation = Vector3(-0.1067, -0.1722, 0.0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_person_b__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.300, 1.620, -9.550)
+rotation = Vector3(-0.0534, -2.2440, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_phone
+[node name="shot_closeup_person_b__pit_stop_kitchen_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.300, 1.620, -9.550)
+rotation = Vector3(-0.0534, -2.2440, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_ten
+[node name="shot_closeup_person_b__pit_stop_kitchen_ten" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.300, 1.620, -9.550)
 rotation = Vector3(-0.0534, -2.2440, 0.0)
 metadata/fov = 45.0
@@ -560,14 +579,44 @@ position = Vector3(-3.000, 1.350, -1.200)
 rotation = Vector3(-0.1512, 1.9617, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) pit_stop_back_booth's frame in pit_stop_back_booth_bill
+[node name="shot_closeup_eileen__pit_stop_back_booth_bill" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.000, 1.350, -1.200)
+rotation = Vector3(-0.1512, 1.9617, 0.0)
+metadata/fov = 42.0
+
 ; closeup: Ben on the grill ("on the grill since eleven"), from the line's east end
 [node name="shot_closeup_ben__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.600, 1.600, -9.000)
 rotation = Vector3(-0.0672, 1.2278, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_phone
+[node name="shot_closeup_ben__pit_stop_kitchen_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.600, 1.600, -9.000)
+rotation = Vector3(-0.0672, 1.2278, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_ten
+[node name="shot_closeup_ben__pit_stop_kitchen_ten" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.600, 1.600, -9.000)
+rotation = Vector3(-0.0672, 1.2278, 0.0)
+metadata/fov = 42.0
+
 ; closeup: Jesse through the kitchen's swinging door, from inside the kitchen
 [node name="shot_closeup_jesse__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.200, 1.600, -7.600)
+rotation = Vector3(-0.0906, 0.9576, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_phone
+[node name="shot_closeup_jesse__pit_stop_kitchen_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.200, 1.600, -7.600)
+rotation = Vector3(-0.0906, 0.9576, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) pit_stop_kitchen's frame in pit_stop_kitchen_ten
+[node name="shot_closeup_jesse__pit_stop_kitchen_ten" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.200, 1.600, -7.600)
 rotation = Vector3(-0.0906, 0.9576, 0.0)
 metadata/fov = 42.0
@@ -600,8 +649,26 @@ position = Vector3(-4.200, 1.220, -0.230)
 rotation = Vector3(-0.4545, 0.7324, 0.0)
 metadata/fov = 34.0
 
+; (view_twin) pit_stop_back_booth's frame in pit_stop_back_booth_bill
+[node name="shot_insert_coffee__pit_stop_back_booth_bill" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.200, 1.220, -0.230)
+rotation = Vector3(-0.4545, 0.7324, 0.0)
+metadata/fov = 34.0
+
 ; (pass 517) the swing door from the kitchen side: "He pushed back out through the swinging door" (vol6 ch2)
 [node name="shot_insert_swing_door__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.200, 1.500, -8.800)
 rotation = Vector3(-0.1440, -2.6549, 0.0)
 metadata/fov = 42.0
+
+; (pass 601) insert: the ten on the back booth's table where he left it (ch4_pit_stop n49, n51)
+[node name="shot_insert_bill__pit_stop_kitchen_ten" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.350, 1.250, -0.550)
+rotation = Vector3(-0.7700, 0.9270, 0.0)
+metadata/fov = 30.0
+
+; (pass 601) insert: the bill folded in thirds, fold up, on the table between them (ch7_pit_stop n39, n43)
+[node name="shot_insert_bill__pit_stop_back_booth_bill" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.350, 1.250, -0.550)
+rotation = Vector3(-0.7700, 0.9270, 0.0)
+metadata/fov = 30.0

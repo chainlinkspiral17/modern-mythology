@@ -1298,6 +1298,28 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"centro_break_room_book": {
+		# (pass 601) ch22_inventory n194-213: the Karamazov on the floor beside Doug's chair
+		"scene": "res://scenes/locales/centro_break_room.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_break_room.glb",
+		# DRAFT 3 (2026-10-09): 7.2 x 5.6; camera in the corridor doorway
+		# looking N over the crew table to Doug's chair and the kitchenette.
+		"camera_origin": Vector3(0.60, 1.62, -0.65),
+		"camera_rotation": Vector3(-0.162, deg_to_rad(20.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"centro_break_room_horchata": {
+		# (pass 601) ch16_dawn n21-28: the medium horchata on the table in front of Doug
+		"scene": "res://scenes/locales/centro_break_room.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_break_room.glb",
+		# DRAFT 3 (2026-10-09): 7.2 x 5.6; camera in the corridor doorway
+		# looking N over the crew table to Doug's chair and the kitchenette.
+		"camera_origin": Vector3(0.60, 1.62, -0.65),
+		"camera_rotation": Vector3(-0.162, deg_to_rad(20.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"kowalski_kitchen": {
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
@@ -2623,7 +2645,54 @@ const CAMERA_PRESETS := {
 		# fluorescent kitchen, not the dining room's white key
 		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
 	},
+	"pit_stop_kitchen_phone": {
+		# (pass 601) ch6: Ben's phone, the stand-in for the two lines that look at it
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# KITCHEN DRAFT 2 (2026-10-09): the kitchen is y 6.1..10.9 in build
+		# coords (godot z -6.1..-10.9). The cook line on the N wall under
+		# one hood (flat-top godot -0.5,-10.45), Ben's window + hand sink
+		# left of it, the plating island mid-kitchen, walk-in + milk crate
+		# W, dish pit E. Camera inside the swing door looking NW down the
+		# line past the island.
+		"camera_origin": Vector3(3.70, 1.65, -6.75),
+		"camera_rotation": Vector3(-0.099, deg_to_rad(54.1), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+		# fluorescent kitchen, not the dining room's white key
+		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
+	},
+	"pit_stop_kitchen_ten": {
+		# (pass 601) ch4 n49-54: the ten-dollar bill Mr. Henderson leaves on the back booth's table
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# KITCHEN DRAFT 2 (2026-10-09): the kitchen is y 6.1..10.9 in build
+		# coords (godot z -6.1..-10.9). The cook line on the N wall under
+		# one hood (flat-top godot -0.5,-10.45), Ben's window + hand sink
+		# left of it, the plating island mid-kitchen, walk-in + milk crate
+		# W, dish pit E. Camera inside the swing door looking NW down the
+		# line past the island.
+		"camera_origin": Vector3(3.70, 1.65, -6.75),
+		"camera_rotation": Vector3(-0.099, deg_to_rad(54.1), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+		# fluorescent kitchen, not the dining room's white key
+		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
+	},
 	"pit_stop_back_booth": {
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# vol6_ch7 — the back corner booth, "three from the kitchen,
+		# with a window": SW corner at godot (-4.9,-0.85), W window
+		# beside it, water glass + check folder on the table. Camera
+		# mid-floor looking SW into the booth.
+		"camera_origin": Vector3(-1.4, 1.60, -3.4),
+		"camera_rotation": Vector3(-0.04, 2.23, 0.0),
+		"fov": 55.0,
+		"suppress_input": true,
+	},
+	"pit_stop_back_booth_bill": {
+		# (pass 601) ch7 n39-45: the bill, folded in thirds, on the table between them
 		"scene": "res://scenes/locales/pit_stop_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
 		# vol6_ch7 — the back corner booth, "three from the kitchen,

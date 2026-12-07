@@ -283,7 +283,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bill]At 15:15 he gets up. He leaves a ten-dollar bill on the table for the coffee he did not order. He walks out. The bell chimes.",
+   "text": "[view:pit_stop_kitchen_ten][shot:insert bill]At 15:15 he gets up. He leaves a ten-dollar bill on the table for the coffee he did not order. He walks out. The bell chimes.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/049.mp3"
   },
   {
@@ -313,7 +313,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben shows the bill to Jesse through the pass-through. Jesse reads it.",
+   "text": "[view:pit_stop_kitchen]Ben shows the bill to Jesse through the pass-through. Jesse reads it.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/055.mp3"
   },
   {

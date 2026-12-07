@@ -411,19 +411,7 @@ position = Vector3(1.050, 0.950, -3.050)
 rotation = Vector3(-0.6948, 0.9238, 0.0)
 metadata/fov = 28.0
 
-; HERO PROPS (2026-10-27) — Hero Studio models over the box stand-ins, fitted at runtime by HeroProp;
-; a missing GLB (no drive-pull) leaves the stand-in exactly as built.
-[node name="HP_Crow" type="Node3D" parent="."]
-transform = Transform3D(-1.0000, 0, -0.0000, 0, 1, 0, 0.0000, 0, -1.0000, -1.150, 1.030, -0.029)
-script = ExtResource("hp_hero_prop")
-glb_path = "res://assets/3d/props/crow.glb"
-size_m = 0.34
-upright = true
-seat_center = true
-perch_axis = "z"
-head_dir = -1
-stand_in_root = NodePath("../Interior")
-hide_prefixes = PackedStringArray("Crow_")
+; (pass 601) the crow model that stood on this rail went with vol 7's crow (build_crow_2026_08)
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_porch__miller_back_porch_morning" type="Marker3D" parent="." groups=["vn_shot"]]

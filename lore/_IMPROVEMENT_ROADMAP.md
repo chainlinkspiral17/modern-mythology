@@ -3835,6 +3835,90 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 602: one truck, one paint.**
+- Finn's Toyota was GREY-GREEN in the cabin's clearing (thirty scenes)
+  and at Board Lords' curb, and SUN-FADED RED on the cabin road (its cab,
+  the exterior behind `closeup finn`), outside Lena's window on Hemlock
+  and in the lot at Cape Perpetua — the same truck, two colours, a cut
+  apart (ch1_finn n23 on the porch / ch2_morning n138 in the cab). The
+  text gives it none: "an older Toyota that had belonged to Finn's
+  grandfather". The clearing's grey-green is now the one paint in all five
+  sets. FOR THE USER: if the Toyota is red, say so and it flips in one
+  constant per set.
+- Kai's truck (pass 590's slate sat too near that grey-green) is a dark
+  blue; the red Ford in the clearing stays Roy's.
+- Then every `make_car` in the builders was listed by owner. Also unified:
+  · the Toyota at Hans's bakery (ch18's lot) was a THIRD colour (beige);
+  · TEM'S WAGON ("the small Toyota wagon that had been her grandfather's")
+    is brown and a wagon at the cabin and the tower, and was a green SEDAN
+    at the bakery's curb — now the same brown wagon;
+  · SAM'S COROLLA was beige on Meadowlark Circle (two copies) and
+    silver-blue in its own cab and the Gas & Go lot — silver-blue;
+  · JESSE'S CIVIC (a hatch): pale at Nate's, dark grey in the strip-mall
+    lot — the lot's; BEN'S CIVIC: pale in the school lot, grey-blue in his
+    driveway — the driveway's;
+  · BT'S ALTIMA ("a 2017, beige" — the one colour the text gives): two
+    beiges, now the cab's.
+- Two cues from batch b137: vol6 ch20_prints n48 "sitting at the kitchen
+  table with contact prints" (`insert prints`), vol7 ch10_morning n19 "He
+  set the sweater on the arm of the couch" (`insert couch`).
+- From pass 601's render: the ten on the booth table was built INSIDE the
+  table (its top is 0.765; a two-decimal listing read 0.76) — raised.
+- NEW GATE `vehicle_paint_audit.py` (in the suite): eight named vehicles
+  declared once with paint and body, their 25 copies and five builder
+  constants checked, and any `make_car` whose name carries a watched word
+  (Toyota, Corolla, Civic, Altima, a wagon of Tem's ...) must be declared.
+  Writing it found three more copies the hand listing had missed (all
+  already consistent).
+- Draft N+1: the Miller truck and Jim Henderson's truck are near-identical
+  blues in different sets; Kai's truck has no exterior anywhere but the
+  cab view; Ben's and Jesse's Civics share one cab.
+REBUILD cabin_road, lena_apartment, cape_perpetua_overlook,
+hans_bakery_back_kitchen, meadowlark_circle, nate_garage,
+school_field_evening, centro_grocery_aisle (and pass 601's four).
+
+**2026-12-07 · pass 601: props that outlived the scenes they were built for.**
+- Found by reading every set's `build_hero_props_2026_09` block (the
+  September pass that built a prop for each "blind cue") against the
+  chapters that use the set today.
+- BIANCA'S BACK PORCH (vol6: ch11_eileen, ch11_kitchen, ch17_porch, ch22_
+  bianca, ch22_sunday) was once the vol7 cabin's porch too, and still had
+  vol7 on it: Tem's smokers' tin with a butt across it, Eddvard's carved
+  cedar on the rail, a milk crate with the four cedar bowls, FINN'S TOYOTA
+  on a gravel pad in her yard, the crow on her rail (builder stand-in and
+  the model node), and a cabin's firewood stack. No line on that porch
+  names any of them ("The back porch is small. It is screened in. It has,
+  against the back wall, a wicker chair"). All removed; the cabin's own
+  porch has had these since it was built.
+- THE PIT STOP's ten-dollar bill lay "flat on the lunch counter" in all
+  six of the diner's chapters. The text: Mr. Henderson "walks directly to
+  the back booth by the window ... leaves a ten-dollar bill on the table"
+  (ch4 n46-49) — now on the booth's table, in `pit_stop_kitchen_ten`
+  (n49-54) — and three days later "folded in thirds ... He sets it on the
+  table between them, fold up" (ch7 n39) — `pit_stop_back_booth_bill`.
+  Ben's phone on the prep line is ch6's only (`pit_stop_kitchen_phone`):
+  "in the pocket of his apron" everywhere else.
+- THE CENTRO BREAK ROOM: the horchata is one morning's (ch16_dawn n21-28,
+  `centro_break_room_horchata`); the Karamazov is ON THE FLOOR only from
+  "He sets it on the floor beside his chair" to "picks the Karamazov up
+  off the floor" (ch22_inventory n194-213, `centro_break_room_book`) — it
+  is "open on his lap" in the other chapters.
+- CHIEF MILLER'S DESK had "the August bills" on it through ch4, a rainy
+  night in May: they are Bianca's, in ch17, at her own desk (which has had
+  its own since October). Stack, envelope, checkbook and their unused
+  frame removed from Mike's office.
+- vol6 ch2_pit_stop_kitchen n29 cued `insert phone` on a line about
+  DIEGO's phone "face-up on the counter" of the Gas & Go in March — a
+  memory — and showed Ben's on the Pit Stop's prep line: cue dropped (the
+  suite's shot-marker gate caught it when the phone left the base view).
+- Read and left: `centro_stockroom` (the baler and its bale are fixtures),
+  `nexcorp_gas_go` (the hand-off has its own view; the pickup is behind
+  the car wash), `natalie_apartment` (her door, desk and phone are hers).
+- Draft N+1, from the same reading: `courthouse_chamber` (no chapter uses
+  the set at all); the rocker on Bianca's porch (the text has
+  only the wicker); the Henderson garage map (the user's, pass 598).
+REBUILD miller_back_porch, pit_stop_interior, centro_break_room, miller_office.
+
 **2026-12-07 · pass 600: the Kowalski table, scene by scene.**
 - Anita's phone "mid-slide", Bill's crossword and Maya's plate of eggs lay
   together on this table in every Kowalski kitchen scene — eleven segments
