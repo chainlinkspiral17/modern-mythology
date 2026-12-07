@@ -117,6 +117,7 @@ const VIEW_GROUPS := {
 	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
+	"vc_civic": ["vehicle_cab_civic", "vehicle_cab_civic_night"],   # (pass 598) the Civic in the vehicle set
 	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics", "henderson_kitchen_night_late"],   # (pass 595) the Henderson kitchen after dark
 	"gk_eggs": ["grandmother_kitchen_morning"],   # (pass 591) Graciela's table by meal: the eggs mornings
 	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
@@ -3676,7 +3677,42 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"vehicle_cab_civic": {
+		# (pass 598) THE CIVIC by day: Jesse to practice (vol6 ch14_substation_nine n38-54), Ben home with the depth chart (ch19_chains n0-8). Stands where the Corolla does; strips it
+		"strip": ["Corolla_"],   # the Civic stands where Sam's Corolla does (Civic_*__vc_civic)
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin
+		# (-14, 0.5), the cab 16 cm lower than the truck's): ch7 Family Only —
+		# "Sam, in her Corolla in the parking lot of the Kwik Stop", on her break,
+		# the call with Graciela. Camera at the centre console looking forward.
+		"camera_origin": Vector3(-14.0, 1.12, -0.60),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"vehicle_cab_corolla_night": {
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin
+		# (-14, 0.5), the cab 16 cm lower than the truck's): ch7 Family Only —
+		# "Sam, in her Corolla in the parking lot of the Kwik Stop", on her break,
+		# the call with Graciela. Camera at the centre console looking forward.
+		# THE NIGHT: ch2 Gas & Go lot — parked in the Kwik Stop lot for eleven
+		# minutes, watching the Gas & Go through her windshield; Maya's reply.
+		"camera_origin": Vector3(-14.0, 1.12, -0.60),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"env": {"sky_top": Color(0.04, 0.05, 0.11, 1), "sky_horizon": Color(0.16, 0.15, 0.20, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.36, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_civic_night": {
+		# (pass 598) THE CIVIC at night: Jesse in the Foxhole's lot at ten-fifteen (vol6 ch20_bridge n214-225)
+		"strip": ["Corolla_"],   # the Civic stands where Sam's Corolla does (Civic_*__vc_civic)
 		"scene": "res://scenes/locales/vehicle_cab.tscn",
 		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
 		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin

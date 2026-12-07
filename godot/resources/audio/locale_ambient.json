@@ -989,7 +989,15 @@
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.4
     },
+    "vehicle_cab_civic": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.4
+    },
     "vehicle_cab_corolla_night": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.4
+    },
+    "vehicle_cab_civic_night": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.4
     },

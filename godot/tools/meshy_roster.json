@@ -14633,6 +14633,10 @@
           "facing": "up",
           "hide": [
             "Corolla_Map_Folded"
+          ],
+          "not_presets": [
+            "vehicle_cab_civic",
+            "vehicle_cab_civic_night"
           ]
         }
       ],

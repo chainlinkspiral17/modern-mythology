@@ -3835,6 +3835,42 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 598: the Civic.**
+- The vehicle set was "every truck in vol 6", and three of its drives are
+  in a Civic: ch14_substation_nine n38-54 (Jesse to practice — "The map is
+  in his glove compartment"; n163 "He gets in the Civic"), ch19_chains
+  n0-8 (Ben: "The two things, in the Civic, sit beside each other ... The
+  Civic drives"), ch20_bridge n214-225 (Jesse outside the Foxhole at
+  ten-fifteen: "In the parking lot, in the Civic, with the door closed, he
+  sits for a minute"). All three played in the green pickup's cab.
+- `build_civic_2026_12`: the Corolla's sedan in another paint, standing
+  where the Corolla does (`Civic_*__vc_civic`; the two Civic presets strip
+  `Corolla_`), nothing on its seats (his guitar and amp ride "in the
+  trunk", ch22_foxhole n11) and no map on the dash. The Corolla's body
+  code became a shared helper (`_sedan_body`); its part names are
+  unchanged (checked against the previous GLB: 0 parts gone, 148 new).
+  Presets `vehicle_cab_civic` / `_civic_night`, a glovebox frame for n43.
+- The text gives the Civic no colour — the dark blue is mine. And BOTH
+  boys drive "the Civic" (Ben from ch13_two_a_days on, after the green
+  pickup of ch5-ch7): a knot for the author, flagged here, not resolved.
+- Read and left: ch8_miller_truck (her father's truck), ch18_stockroom and
+  ch22_inventory (Diego's truck), ch5/ch7 (Ben's truck) — trucks.
+- The Corolla's dash-map picture (`vehicle_cab_corolla_map`) is kept out
+  of the two Civic views (`not_presets`) — the hero-art gate caught it in
+  the suite: a twin that STRIPS its source's parts must also drop the
+  pictures laid on them.
+- FOR THE USER: `Corridor_Map` on the Henderson garage workbench is the
+  stand-in of a roster picture (the annotated Rand McNally sheet), built
+  when ch14's map lines played in the garage. They play in the Civic now
+  ("The map is in his glove compartment") and no garage line names a map
+  (179 lines, 0 mentions — the roster note already says so). Left where it
+  is: drop it, or keep it as garage dressing — your call.
+- Draft N+1: the Civic's dash is the pickup's (so is the Corolla's — its
+  own draft-2 target); the Foxhole's lot is not through the windshield at
+  night (the cab stands on the roadside turnout); "The Civic has been
+  making a noise since June" is the user's to make.
+REBUILD vehicle_cab.
+
 **2026-12-07 · pass 597: the brioche after the knife; a plate at 1:15; a guitar that was never in the kitchen.**
 - THE BRIOCHE, CUT. vol7 ch17_bakery n116-117: "He cut ten pieces —
   careful slices ... Cale passed the pieces around. The ten of them held

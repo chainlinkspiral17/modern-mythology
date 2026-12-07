@@ -1020,7 +1020,7 @@
     },
     {
       "t": "narrate",
-      "text": "She makes the third cup of coffee.",
+      "text": "[shot:insert coffee_maker]She makes the third cup of coffee.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/182.mp3"
     },
     {

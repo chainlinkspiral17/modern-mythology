@@ -269,6 +269,8 @@ def build_dash():
     # compartment", and this cab is every truck in vol 6 (ch8, ch14, ch18,
     # ch19, ch22) — the sheet lay on all their dashboards. The line looks at
     # the closed glove box now (shot_insert_glovebox).
+    # (pass 598) ch14 and ch19 are not trucks: they are in the Civic
+    # (build_civic_2026_12), which has its own glovebox frame.
 
 
 def build_seats():
@@ -488,6 +490,38 @@ def _sedan_map():
     make_box("Map_Folded_Crease", (0.46, 1.10, 1.193), (0.004, 0.16, 0.002), (0.60, 0.58, 0.52, 1.0))
 
 
+def _sedan_body(pfx, ax, ay, col, col_dk):
+    """The body round a sedan's cab — pan, floor, hood, cowl, fenders, fascia,
+    trunk, quarters, wheels — named with prefix `pfx` (pass 598: split out of
+    build_corolla_2026_10 so the Civic is the same car in another paint)."""
+    make_box(pfx + "Pan", (ax, ay - 0.10, 0.21), (1.80, 5.00, 0.10), RUBBER)
+    # (pass 386) 0.43 + COR_DZ: at 0.29 (the Altima's, which rides 2 cm higher)
+    # the floor mats lay inside the floor and the seats 2 cm into it
+    make_box(pfx + "Cab_Floor", (ax, ay, 0.27), (1.80, 3.10, 0.06), DASH)
+    make_box(pfx + "Hood_Block", (ax, ay + 2.27, 0.575), (1.80, 1.34, 0.50), col)
+    make_wedge(pfx + "Hood_Slope", (ax, ay + 2.27, 0.89), (1.80, 1.34, 0.13), col, high_end="-Y")
+    make_box(pfx + "Cowl", (ax, ay + 1.575, 0.69), (1.86, 0.05, 0.74), col)
+    for sgn, nm in ((1, "R"), (-1, "L")):
+        make_box(f"{pfx}Fender_F_{nm}", (ax + sgn * 0.9125, ay + 2.27, 0.575), (0.025, 1.34, 0.50), col)
+        make_box(f"{pfx}Quarter_{nm}", (ax + sgn * 0.9125, ay - 2.05, 0.60), (0.025, 0.90, 0.56), col)
+        make_box(f"{pfx}Mirror_Arm_{nm}", (ax + sgn * 1.00, ay + 1.30, 1.12), (0.16, 0.04, 0.04), col_dk)
+        make_box(f"{pfx}Mirror_{nm}", (ax + sgn * 1.12, ay + 1.30, 1.12), (0.08, 0.14, 0.12), col)
+    make_box(pfx + "Fascia", (ax, ay + 2.965, 0.52), (1.84, 0.05, 0.40), col)
+    make_box(pfx + "Grille", (ax, ay + 2.995, 0.56), (1.00, 0.01, 0.20), (0.14, 0.14, 0.15, 1.0))
+    make_box(pfx + "Grille_Chrome", (ax, ay + 2.999, 0.67), (1.10, 0.004, 0.025), CHROME)
+    for sgn, nm in ((1, "R"), (-1, "L")):
+        make_box(f"{pfx}Headlight_{nm}", (ax + sgn * 0.66, ay + 2.995, 0.72), (0.38, 0.01, 0.10), (0.88, 0.88, 0.84, 1.0))
+        make_box(f"{pfx}Taillight_{nm}", (ax + sgn * 0.70, ay - 2.505, 0.80), (0.30, 0.01, 0.10), (0.70, 0.12, 0.10, 1.0))
+    make_box(pfx + "Plate", (ax, ay + 2.995, 0.40), (0.30, 0.01, 0.15), (0.88, 0.86, 0.80, 1.0))
+    make_box(pfx + "Trunk_Block", (ax, ay - 2.05, 0.60), (1.80, 0.90, 0.56), col)
+    make_box(pfx + "Trunk_Deck", (ax, ay - 2.05, 0.90), (1.80, 0.90, 0.04), col_dk)
+    make_box(pfx + "Rear_Fascia", (ax, ay - 2.52, 0.50), (1.84, 0.04, 0.36), col)
+    make_box(pfx + "Badge", (ax, ay - 2.542, 0.70), (0.16, 0.004, 0.05), CHROME)
+    for wi, (wx, wy) in enumerate(((-1.06, 2.20), (1.06, 2.20), (-1.06, -1.95), (1.06, -1.95))):
+        make_cyl(f"{pfx}Wheel_{wi}", (ax + wx, ay + wy, 0.32), 0.32, 0.22, RUBBER, axis="X", segments=14)
+        make_cyl(f"{pfx}Hubcap_{wi}", (ax + wx + (0.115 if wx > 0 else -0.115), ay + wy, 0.32), 0.19, 0.01, (0.66, 0.68, 0.70, 1.0), axis="X", segments=10)
+
+
 def build_corolla_2026_10():
     """SAM'S COROLLA (pass 78, 2026-10-11): "Sam, in her Corolla in the parking
     lot of the Kwik Stop" (ch7), "watching the Gas & Go through her
@@ -500,32 +534,7 @@ def build_corolla_2026_10():
     from _props.plan import shifted
     ax, ay, dz = COR_X, COR_Y, COR_DZ
     # the body round the cab: pan, floor, hood, cowl, fenders, fascia, trunk, quarters, wheels
-    make_box("Corolla_Pan", (ax, ay - 0.10, 0.21), (1.80, 5.00, 0.10), RUBBER)
-    # (pass 386) 0.43 + COR_DZ: at 0.29 (the Altima's, which rides 2 cm higher)
-    # the floor mats lay inside the floor and the seats 2 cm into it
-    make_box("Corolla_Cab_Floor", (ax, ay, 0.27), (1.80, 3.10, 0.06), DASH)
-    make_box("Corolla_Hood_Block", (ax, ay + 2.27, 0.575), (1.80, 1.34, 0.50), COROLLA)
-    make_wedge("Corolla_Hood_Slope", (ax, ay + 2.27, 0.89), (1.80, 1.34, 0.13), COROLLA, high_end="-Y")
-    make_box("Corolla_Cowl", (ax, ay + 1.575, 0.69), (1.86, 0.05, 0.74), COROLLA)
-    for sgn, nm in ((1, "R"), (-1, "L")):
-        make_box(f"Corolla_Fender_F_{nm}", (ax + sgn * 0.9125, ay + 2.27, 0.575), (0.025, 1.34, 0.50), COROLLA)
-        make_box(f"Corolla_Quarter_{nm}", (ax + sgn * 0.9125, ay - 2.05, 0.60), (0.025, 0.90, 0.56), COROLLA)
-        make_box(f"Corolla_Mirror_Arm_{nm}", (ax + sgn * 1.00, ay + 1.30, 1.12), (0.16, 0.04, 0.04), COROLLA_DK)
-        make_box(f"Corolla_Mirror_{nm}", (ax + sgn * 1.12, ay + 1.30, 1.12), (0.08, 0.14, 0.12), COROLLA)
-    make_box("Corolla_Fascia", (ax, ay + 2.965, 0.52), (1.84, 0.05, 0.40), COROLLA)
-    make_box("Corolla_Grille", (ax, ay + 2.995, 0.56), (1.00, 0.01, 0.20), (0.14, 0.14, 0.15, 1.0))
-    make_box("Corolla_Grille_Chrome", (ax, ay + 2.999, 0.67), (1.10, 0.004, 0.025), CHROME)
-    for sgn, nm in ((1, "R"), (-1, "L")):
-        make_box(f"Corolla_Headlight_{nm}", (ax + sgn * 0.66, ay + 2.995, 0.72), (0.38, 0.01, 0.10), (0.88, 0.88, 0.84, 1.0))
-        make_box(f"Corolla_Taillight_{nm}", (ax + sgn * 0.70, ay - 2.505, 0.80), (0.30, 0.01, 0.10), (0.70, 0.12, 0.10, 1.0))
-    make_box("Corolla_Plate", (ax, ay + 2.995, 0.40), (0.30, 0.01, 0.15), (0.88, 0.86, 0.80, 1.0))
-    make_box("Corolla_Trunk_Block", (ax, ay - 2.05, 0.60), (1.80, 0.90, 0.56), COROLLA)
-    make_box("Corolla_Trunk_Deck", (ax, ay - 2.05, 0.90), (1.80, 0.90, 0.04), COROLLA_DK)
-    make_box("Corolla_Rear_Fascia", (ax, ay - 2.52, 0.50), (1.84, 0.04, 0.36), COROLLA)
-    make_box("Corolla_Badge", (ax, ay - 2.542, 0.70), (0.16, 0.004, 0.05), CHROME)
-    for wi, (wx, wy) in enumerate(((-1.06, 2.20), (1.06, 2.20), (-1.06, -1.95), (1.06, -1.95))):
-        make_cyl(f"Corolla_Wheel_{wi}", (ax + wx, ay + wy, 0.32), 0.32, 0.22, RUBBER, axis="X", segments=14)
-        make_cyl(f"Corolla_Hubcap_{wi}", (ax + wx + (0.115 if wx > 0 else -0.115), ay + wy, 0.32), 0.19, 0.01, (0.66, 0.68, 0.70, 1.0), axis="X", segments=10)
+    _sedan_body("Corolla_", ax, ay, COROLLA, COROLLA_DK)
     # the cab, run lower and in the Altima's colours; the spread on its console
     with shifted(globals(), ax, ay, prefix="Corolla_", dz=dz, extra=("make_blob", "make_wedge"),
                  TRUCK_GREEN=COROLLA, TRUCK_GREEN_DK=COROLLA_DK, SEAT=(0.30, 0.30, 0.32, 1.0),
@@ -538,6 +547,55 @@ def build_corolla_2026_10():
         make_box("Break_Bag", (0.50, 0.10, 0.72), (0.16, 0.12, 0.18), (0.72, 0.60, 0.42, 1.0))
         make_tube("Cord_1", [(0.22, 1.07, 1.19), (0.22, 1.02, 1.05), (0.10, 0.96, 0.85), (0.02, 0.94, 0.80)], 0.004, (0.90, 0.90, 0.88, 1.0), segments=4)
         make_cyl("Socket_12V", (0.0, 0.925, 0.80), 0.014, 0.01, (0.12, 0.12, 0.13, 1.0), axis="Y", segments=8)
+
+
+CIVIC = (0.20, 0.24, 0.34, 1.0)          # (pass 598) the text gives the Civic no colour: a dark blue, so it is neither sedan already here
+CIVIC_DK = (0.14, 0.17, 0.25, 1.0)
+
+
+@contextlib.contextmanager
+def _tagged(g, suffix):
+    """Inside the block every make_* in `g` gets `suffix` (a view tag) on its
+    part name. Entered BEFORE shifted(), so a part is prefix + name + tag."""
+    saved = {n: f for n, f in g.items() if n.startswith("make_") and callable(f)}
+
+    def wrap(f):
+        def w(name, *a, **k):
+            return f(str(name) + suffix, *a, **k)
+        return w
+    for n, f in saved.items():
+        g[n] = wrap(f)
+    try:
+        yield
+    finally:
+        g.update(saved)
+
+
+def build_civic_2026_12():
+    """THE CIVIC (pass 598). Three vol 6 drives are in a Civic and played in
+    the pickup's cab (this set was "every truck in vol 6"):
+    - ch14_substation_nine n38-54, Jesse to practice: "The map is in his glove
+      compartment" ... n138 "into Jesse's car", n163 "He gets in the Civic."
+    - ch19_chains n0-8, Ben home with the depth chart: "The two things, in the
+      Civic, sit beside each other in his interior ... The Civic drives."
+    - ch20_bridge n214-225, Jesse outside the Foxhole at ten-fifteen: "In the
+      parking lot, in the Civic, with the door closed, he sits for a minute."
+    (Both boys drive one in the text — Ben from ch13 on. Not resolved here.)
+    It stands where Sam's Corolla does, its parts tagged vc_civic
+    (vehicle_cab_civic, _civic_night; those presets strip Corolla_): the same
+    sedan in another paint, nothing on the seats — his Telecaster and amp ride
+    "in the trunk" (ch22_foxhole n11) — and no map on the dash."""
+    from _props.plan import shifted
+    ax, ay, dz = COR_X, COR_Y, COR_DZ
+    g = globals()
+    with _tagged(g, "__vc_civic"):
+        _sedan_body("Civic_", ax, ay, CIVIC, CIVIC_DK)
+        with shifted(g, ax, ay, prefix="Civic_", dz=dz, extra=("make_blob", "make_wedge"),
+                     TRUCK_GREEN=CIVIC, TRUCK_GREEN_DK=CIVIC_DK, SEAT=(0.26, 0.26, 0.28, 1.0),
+                     SEAT_DK=(0.20, 0.20, 0.22, 1.0), HEADLINER=(0.62, 0.60, 0.56, 1.0)):
+            build_cab_shell()
+            build_dash()
+            build_seats()
 
 
 JD_X, JD_Y, JD_DZ = -700.0, -700.0, -0.16     # (2026-10-29) Judgement Day, on its own Houston street, far from the turnout
@@ -737,6 +795,7 @@ def main():
     build_draft4_2026_09()
     build_altima_2026_10()
     build_corolla_2026_10()
+    build_civic_2026_12()
     build_judgement_day_2026_10()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/vehicle_cab.glb"))
