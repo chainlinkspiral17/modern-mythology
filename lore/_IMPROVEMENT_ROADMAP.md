@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 612: Room 318 at night (batch 145).**
+- `hospital_room_night` for vol 6 ch7 n94 ("Linda Caldwell sleeps the
+  patient sleep", past midnight): the day directionals and the room's two
+  overheads stripped, a night sky in the window; the monitor and the
+  corridor's fluorescents through the door stay on.
+- Batch 145: vol 7 ch2_morning n81 "She sat down across from Wren" held
+  the previous line's portrait closeup (a window, with no portrait in a
+  render) — re-established.
+- Reader-advance check (`VnLineShot --next 6`) of the ch19 sweep: all six
+  houses play dark as a reader reaches them (no `[mood:]` is cued in that
+  chapter, so the night views carry it on their own).
+- Draft N+1: vol 6 ch4 n82-85 (the sedan in the Kwik Stop lot, the van at
+  "the building that is not on the map") hold the Miller kitchen — the
+  unmapped building has no exterior set.
+
 **2026-12-07 · pass 611: the mood follows the cut; Bianca's bed with the lamp off.**
 - ENGINE FIX. A `[view:]` cut (or a `bg`) that loads ANOTHER set brought
   up that set's MoodCycler at its own default: the scene's `[mood:night]`

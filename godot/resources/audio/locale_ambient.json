@@ -761,6 +761,10 @@
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.7
     },
+    "hospital_room_night": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.7
+    },
     "caldwell_radio_room_night": {
       "bed": "assets/audio/bgm/vol6_substation_nine.wav",
       "gain": 0.75

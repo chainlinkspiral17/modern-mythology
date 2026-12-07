@@ -387,6 +387,7 @@
   "hospice_room": "shot_closeup_alice: void 2%→8%, sky 9%→50%",
   "hospice_room_night": "shot_closeup_alice: void 2%→8%, sky 9%→50%",
   "hospital_room": "shot_insert_door__hospital_room: void 44%→50%, sky 45%→50%",
+  "hospital_room_night": "shot_insert_door__hospital_room: void 44%→50%, sky 45%→50%",
   "hospital_waiting": "shot_insert_tv: void 9%→38%, sky 3%→14%",
   "houston_design_studio": "the frame: void 2%→10%, sky 10%→28%",
   "houston_office": "shot_establish_b: void 0%→8%, sky 0%→22%",

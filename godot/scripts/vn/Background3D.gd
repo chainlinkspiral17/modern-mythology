@@ -3597,6 +3597,25 @@ const CAMERA_PRESETS := {
 		"fov": 58.0,
 		"suppress_input": true,
 	},
+	"hospital_room_night": {
+		# (pass 612) vol6 ch7 n94, past midnight: 'Linda Caldwell sleeps the patient sleep' — the room lights off, the monitor and the corridor through the door, a night sky in the window
+		"scene": "res://scenes/locales/hospital_room.tscn",
+		"strip": ["Key", "Fill", "Back", "Practical_Overhead_S", "Practical_Overhead_N"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.32, 0.38, 0.44, 1), "ambient_energy": 0.38, "fog_color": Color(0.10, 0.11, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/hospital_room.glb",
+		# Hospital room 5×5 (godot x∈[-2.5,2.5], z∈[0,-5], ceil 2.8).
+		# Adjustable bed centre-N (godot -0.2,-2.6, incline toward the N
+		# window), vitals monitor at the bed's right (godot 1.1,-3.5), IV
+		# stand at its left (godot -1.4,-3.4), visitor armchair south of the
+		# bed (godot -1.7,-1.6), N window glow. Camera on the visitor side
+		# (SW) looking NE at the bed + vitals monitor — clinical framing.
+		"camera_origin": Vector3(-1.8, 1.55, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-44.0), 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+	},
 	"hospital_waiting": {
 		"scene": "res://scenes/locales/hospital_room.tscn",
 		"requires_glb": "res://assets/3d/locales/hospital_room.glb",
