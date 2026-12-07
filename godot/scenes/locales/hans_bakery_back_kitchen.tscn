@@ -436,9 +436,9 @@ metadata/fov = 34.0
 ; insert: the brioche on the table held the room (vol7)
 ; (pass 406) on its chapter's view
 [node name="shot_insert_brioche__hans_bakery_sunday" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 1.15, -2.8)
-rotation = Vector3(-0.6163, 0.7560, 0.0)
-metadata/fov = 42.0
+position = Vector3(0.950, 1.350, -2.450)
+rotation = Vector3(-0.4240, 0.8750, 0.0)
+metadata/fov = 44.0
 
 ; insert: the coffee cup Greta set in front of Roy (vol7)
 ; (pass 406) on its chapter's view

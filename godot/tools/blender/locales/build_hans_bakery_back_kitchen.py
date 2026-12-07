@@ -623,13 +623,38 @@ def build_hero_props_2026_09():
     # ── 2026-09-01 second pass: the three cues the first wave's
     # truncated listing hid (brioche / coffee / bag; coffee aims
     # at the existing press) ──
-    # THE BRIOCHE ("The brioche on the table held the room."):
-    # plate + three braided lobes, table south-east
-    make_cyl("Brioche_Plate__hans_bakery_sunday", (0.32, 1.95, 0.786), 0.110, 0.012,
-             (0.92, 0.90, 0.86, 1.0), segments=12)
-    for li2, lx2 in enumerate((0.26, 0.32, 0.38)):
-        make_cyl(f"Brioche_Lobe_{li2}__hans_bakery_sunday", (lx2, 1.95, 0.817), 0.038, 0.050,
-                 (0.78, 0.56, 0.28, 1.0), segments=8)
+    # THE BRIOCHE ("The brioche on the table held the room."). (pass 592) It was
+    # three orange drums on a saucer. The text: "three loaves of the morning's
+    # bread: the seeded rye, the dark country, and a brioche he had made
+    # specifically for today ... a brioche the way Hans's grandmother had made
+    # on Sundays in Bern in 1962" (ch17_bakery n8-10); "The seeded rye and the
+    # dark country were beside it" (n99); "He cut ten pieces — careful slices"
+    # (n116). So: a LOAF that slices ten times — a plaited Sunday loaf, glazed,
+    # on its board — and the other two loaves beside it, which were not here.
+    SUN = "__hans_bakery_sunday"
+    wood_bd = (0.70, 0.54, 0.34, 1.0)
+    bx0, by0, tt = 0.26, 1.95, 0.78
+    make_box("Brioche_Board" + SUN, (bx0, by0, tt + 0.009), (0.40, 0.20, 0.018), wood_bd)
+    for k in range(7):
+        r = (0.036, 0.042, 0.046, 0.047, 0.046, 0.042, 0.036)[k]
+        make_blob(f"Brioche_Plait_{k}" + SUN, (bx0 - 0.135 + k * 0.045, by0 + (0.016 if k % 2 else -0.016), tt + 0.018 + 0.75 * r - 0.004), r,
+                  (0.80, 0.55, 0.24, 1.0) if k % 2 else (0.74, 0.47, 0.19, 1.0), noise=0.05, seed=40 + k, rings=6, segments=10, squash=0.75)
+    # the seeded rye: a long dark loaf on its own board, south of the brioche
+    rye, seed_c = (0.36, 0.24, 0.16, 1.0), (0.84, 0.76, 0.56, 1.0)
+    rx0, ry0 = 0.02, 1.66
+    make_box("Sunday_Rye_Board" + SUN, (rx0, ry0, tt + 0.008), (0.32, 0.15, 0.016), wood_bd)
+    make_cyl("Sunday_Rye" + SUN, (rx0, ry0, tt + 0.016 + 0.046), 0.050, 0.17, rye, axis='X', segments=10)
+    for sgn in (-1, 1):
+        make_blob(f"Sunday_Rye_End_{sgn:+d}" + SUN, (rx0 + sgn * 0.085, ry0, tt + 0.016 + 0.046), 0.050, rye, noise=0.04, seed=50 + sgn, rings=5, segments=10, squash=1.0)
+    for sd, (sx2, sy2) in enumerate(((-0.07, 0.012), (-0.04, -0.016), (-0.01, 0.02), (0.02, -0.01), (0.05, 0.016), (0.08, -0.014), (0.0, 0.0), (-0.055, 0.0))):
+        make_box(f"Sunday_Rye_Seed_{sd}" + SUN, (rx0 + sx2, ry0 + sy2, tt + 0.016 + 0.046 + (0.0495 ** 2 - sy2 ** 2) ** 0.5), (0.008, 0.004, 0.002), seed_c)
+    # the dark country: a round boule, scored, north of it
+    cx0, cy0 = 0.0, 2.26
+    make_cyl("Sunday_Country_Board" + SUN, (cx0, cy0, tt + 0.008), 0.135, 0.016, wood_bd, segments=14)
+    make_lathe("Sunday_Country" + SUN, (cx0, cy0, tt + 0.016), [(0.0, 0.0), (0.100, 0.0), (0.112, 0.022), (0.104, 0.060), (0.070, 0.088), (0.030, 0.098), (0.0, 0.100)],
+               (0.30, 0.20, 0.13, 1.0), segments=12)
+    for sc, yaw_ in enumerate((0.5, 2.07)):
+        make_rot_box(f"Sunday_Country_Score_{sc}" + SUN, (cx0, cy0, tt + 0.016 + 0.0985), (0.085, 0.007, 0.003), (0.62, 0.50, 0.36, 1.0), yaw=yaw_)
     # (pass 406) no floured hand-prints: no line names them, and the touch
     # (ch17: "Aud put her hand briefly on Marit's hand") was at another seat.
 
