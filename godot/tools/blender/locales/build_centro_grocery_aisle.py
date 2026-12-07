@@ -612,7 +612,7 @@ def build_lot():
     # "The Altima is in the team's parking row, three spots over from Diego's
     # truck" — three stalls west of the pickup. Named without "bt" (the
     # closeup bt frame reads cue words in part names).
-    make_car("Beige_Altima", -9.45, -5.8, 4.85, (0.78, 0.72, 0.60, 1.0), along="Y", z0=-0.01)
+    make_car("Beige_Altima", -9.45, -5.8, 4.85, (0.72, 0.64, 0.52, 1.0), along="Y", z0=-0.01)   # (pass 602) vehicle_cab.BEIGE: BT's Altima in one beige
     make_car("Red_Pickup_Truck", -1.35, -5.8, 5.3, (0.62, 0.14, 0.12, 1.0), pickup=True, along="Y", z0=-0.01)
     for ci, cx2 in enumerate((4.2, 6.4)):
         make_tube(f"Corral_Rail_{ci}", [(cx2, -4.0, 0.02), (cx2, -4.0, 0.95), (cx2, -7.0, 0.95), (cx2, -7.0, 0.02)], 0.02, STEEL, segments=6)

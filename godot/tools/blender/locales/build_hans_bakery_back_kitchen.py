@@ -791,7 +791,7 @@ def build_back_door_2026_10():
     # the gravel side lot, Finn's truck (the crow on its dashboard), the paper bag on the hood
     make_box("Hemlock_Lot_Gravel", (-7.2, 5.0, -0.02), (5.2, 11.6, 0.03), (0.52, 0.50, 0.44, 1.0))
     with _VT.tagged("d", _VEH):        # (pass 406) ch18's lot only
-        make_car("Pickup_Toyota", -8.6, 7.0, 4.9, (0.56, 0.54, 0.48, 1.0), pickup=True, along="Y")
+        make_car("Pickup_Toyota", -8.6, 7.0, 4.9, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y")   # (pass 602) the clearing's grey-green: it was a third colour for Finn's truck
     # (pass 473) "a brown paper bag in her hand" (ch18_stick n8, n17): it was a
     # plain box on the crates — a stranger read a box. The shared paper bag:
     # rolled cuff, centre fold, gusset creases.
@@ -804,7 +804,7 @@ def build_back_door_2026_10():
     make_box("Hemlock_Street_Centerline", (-16.15, 4.0, -0.038), (0.10, 40.0, 0.004), (0.84, 0.78, 0.30, 1.0))
     make_box("Hemlock_Curb_Parking_Asphalt", (-12.45, 4.0, -0.055), (2.3, 40.0, 0.03), (0.28, 0.28, 0.30, 1.0))   # the parking strip along the curb
     with _VT.tagged("d", _VEH):
-        make_car("Station_Wagon", -12.45, 8.5, 4.9, (0.34, 0.40, 0.36, 1.0), along="Y")
+        make_car("Station_Wagon", -12.45, 8.5, 4.9, (0.48, 0.36, 0.26, 1.0), along="Y", wagon=True)   # (pass 602) Tem's wagon as it stands at the cabin and the tower: brown, a WAGON (it was a green sedan)
     make_box("Hemlock_Far_Ground", (-22.0, 4.0, -0.03), (8.0, 40.0, 0.03), (0.22, 0.30, 0.16, 1.0))
     for hi, hy in enumerate((-4.0, 6.0, 16.0)):
         make_box(f"Hemlock_House_{hi}", (-21.5, hy, 1.6), (7.0, 7.0, 3.2), ((0.56, 0.52, 0.48, 1.0), (0.64, 0.60, 0.52, 1.0), (0.50, 0.54, 0.50, 1.0))[hi])

@@ -559,7 +559,7 @@ def build_hero_props():
     make_box("CoachK_Truck_Mirror_Tape", (fx - 1.112, fy + 0.60, fz + 1.10), (0.008, 0.10, 0.04), (0.70, 0.70, 0.66, 1.0))
     # "The Civic is parked four spaces down from Coach K's truck" (ch13): it
     # stood 35 m off in the second row
-    make_car("Civic", -4.0, -6.0 + S, 4.4, (0.55, 0.58, 0.62, 1.0), along="Y", z0=0.03)
+    make_car("Civic", -4.0, -6.0 + S, 4.4, (0.42, 0.46, 0.52, 1.0), along="Y", z0=0.03)   # (pass 602) Ben's Civic as it is in his driveway (kowalski_backyard)
     make_car("Tacoma", -8.4, -12.9 + S, 5.0, (0.24, 0.30, 0.26, 1.0), pickup=True, along="Y", z0=0.03)
     # (pass 498) "Tucker, at the truck, with the door open and one foot inside,
     # talks for about thirty seconds" (vol6 ch19 n117). The Tacoma (nose

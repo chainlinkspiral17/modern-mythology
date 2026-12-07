@@ -247,7 +247,7 @@ def build_outside():
     make_box("Street_Centerline", (0.0, -13.0, -0.038), (28.0, 0.10, 0.004), (0.84, 0.78, 0.30, 1.0))
     make_box("Lawn_Far", (0.0, -19.5, -0.03), (28.0, 6.0, 0.03), COL_LAWN)
     # Jesse's Civic in the driveway, nose to the bay; Carl's mother's car at the curb
-    make_car("Civic", -1.6, -3.4, 4.3, (0.52, 0.56, 0.60, 1.0), along="Y", hatch=True)
+    make_car("Civic", -1.6, -3.4, 4.3, (0.34, 0.36, 0.40, 1.0), along="Y", hatch=True)   # (pass 602) Jesse's Civic as it is in the strip-mall lot (new_auburn_road)
     make_car("Carls_Mothers_Car", 5.2, -10.2, 4.6, (0.26, 0.28, 0.34, 1.0), along="X")
     # the house, attached on the east: a brick-tan box with its roof, the side door, the kitchen window
     make_box("House", (8.2, 3.8, 1.45), (8.0, 8.0, 2.9), COL_HOUSE)

@@ -371,7 +371,7 @@ def build_henderson_2026_09():
     bt = curb_park(0.0, 3.5, "X", +1, -4.2)
     make_car("Ben_Truck", bt[0], bt[1], 5.6, (0.22, 0.34, 0.24, 1.0), pickup=True)
     co = curb_park(0.0, 3.5, "X", +1, -13.0)
-    make_car("Corolla", co[0], co[1], 4.3, (0.72, 0.70, 0.64, 1.0))
+    make_car("Corolla", co[0], co[1], 4.3, (0.60, 0.64, 0.68, 1.0))   # (pass 602) vehicle_cab.COROLLA: one paint for Sam's car
     pv = curb_park(0.0, 3.5, "X", -1, 5.0)
     make_car("Patrol_Vehicle", pv[0], pv[1], 4.9, (0.92, 0.92, 0.90, 1.0), light_bar=True)
     make_box("Patrol_Door_Stripe", (5.05, -1.635, 0.62), (2.4, 0.01, 0.30), (0.16, 0.22, 0.40, 1.0))   # on the car's street-side flank (2026-09-22: 4 m west of the car)
@@ -461,7 +461,7 @@ def build_home_cars_2026_11():
     south = dict(SOUTH)
     gx_n = lambda tag: north[tag] + 3.1          # build_house: the garage side of a north lot
     gx_s = lambda tag: south[tag] - 3.1
-    make_car("Home_Corolla", gx_n("Miller"), 10.60, 4.3, (0.72, 0.70, 0.64, 1.0), along="Y", z0=DRIVE_TOP)
+    make_car("Home_Corolla", gx_n("Miller"), 10.60, 4.3, (0.60, 0.64, 0.68, 1.0), along="Y", z0=DRIVE_TOP)
     make_car("Home_Jim_Truck", gx_n("Lot1414"), 10.30, 5.6, (0.20, 0.24, 0.32, 1.0), pickup=True, along="Y", z0=DRIVE_TOP)
     make_car("Home_1408_Car", gx_n("Lot1408"), 10.50, 4.5, (0.46, 0.16, 0.14, 1.0), along="Y", z0=DRIVE_TOP)
     make_car("Home_1420_Car", gx_n("Lot1420"), 10.70, 4.1, (0.30, 0.42, 0.52, 1.0), hatch=True, along="Y", z0=DRIVE_TOP)

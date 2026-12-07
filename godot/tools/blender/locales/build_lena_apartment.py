@@ -1150,7 +1150,7 @@ def build_finn_truck_hemlock_2026_11():
     from _props import creatures as _cr
     from _props.view_tags import Views
     from _props.geometry import join_prefix
-    finn_red = (0.50, 0.24, 0.20, 1.0)        # build_cabin_road.FINN_RED
+    finn_red = (0.44, 0.48, 0.42, 1.0)        # build_cabin_road.FINN_RED — (pass 602) the grey-green of the clearing's Toyota, not red
     tx, ty, gz = 1.50, -3.62, -3.20           # under the front window; Hemlock's asphalt top
     V = Views("la", {"c": "la_coats4"})
     with V.tagged("c", _veh, _cr):

@@ -134,11 +134,12 @@ def build_lot():
     # and an older Subaru" (vol7 ch12_morning n123): two OTHER vehicles; the
     # lot held only those two, so "Finn got in the truck" (n160) cut to the
     # maintenance truck's white tailgate. His truck — the older Toyota pickup
-    # in cabin_road's sun-faded red — parked between them, nose to the
+    # in the grey-green it is in the cabin's clearing (pass 602: it was cabin_road's
+    # red here, a second colour for one truck) — parked between them, nose to the
     # trailhead. Named Pickup_Truck: a part named for Finn is judged as his
     # portrait's subject (marker_aim).
     from _props.vehicles import make_car
-    make_car("Pickup_Truck", 0.0, -6.2, 4.40, (0.50, 0.24, 0.20, 1.0), pickup=True, along="Y", z0=0.01)
+    make_car("Pickup_Truck", 0.0, -6.2, 4.40, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y", z0=0.01)
     # the trailhead post with its three-branch board
     make_box("Trailhead_Post", (0.0, -1.6, 0.6), (0.12, 0.12, 1.2), WOOD_WET)
     make_box("Trailhead_Board", (0.0, -1.53, 1.0), (0.50, 0.03, 0.30), (0.42, 0.34, 0.24, 1.0))

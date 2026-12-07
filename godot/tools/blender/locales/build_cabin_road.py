@@ -356,8 +356,13 @@ def build_draft3_2026_09():
 
 
 FT_X, FT_Y, FT_DZ = -3.7, -8.2, 0.05     # Finn's truck: cab origin on the pull-out, how high the pad lifts it
-FINN_RED = (0.50, 0.24, 0.20, 1.0)       # an older Toyota, sun-faded
-FINN_RED_DK = (0.38, 0.18, 0.16, 1.0)
+# (pass 602) ONE TRUCK, ONE PAINT. Finn's Toyota is grey-green in the cabin's clearing
+# (build_cabin_interior Toyota_Truck) and at Board Lords' curb, and was a sun-faded RED here
+# and outside Lena's window — the same truck in two colours, a cut apart. The text gives it
+# none ("an older Toyota that had belonged to Finn's grandfather"). The clearing's, which
+# thirty scenes see, wins. (The names keep "RED": other files import them.)
+FINN_RED = (0.44, 0.48, 0.42, 1.0)
+FINN_RED_DK = (0.34, 0.37, 0.32, 1.0)
 
 
 def build_finn_truck_2026_10():
@@ -424,8 +429,8 @@ def build_finn_truck_2026_10():
         make_fern(f"Fern_Pullout_{i}", px, py, h=fh, col=COL_FERN)
 
 
-KAI_COL = (0.34, 0.40, 0.44, 1.0)        # (pass 590) the text gives Kai's truck no make or colour: a weathered slate, so it is not Finn's red
-KAI_COL_DK = (0.25, 0.30, 0.33, 1.0)
+KAI_COL = (0.20, 0.27, 0.40, 1.0)        # (pass 590/602) the text gives Kai's truck no make or colour: a dark blue, so it is
+KAI_COL_DK = (0.14, 0.19, 0.29, 1.0)     # neither Finn's grey-green nor the red Ford in the clearing
 
 
 @contextlib.contextmanager

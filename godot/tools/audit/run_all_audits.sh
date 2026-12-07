@@ -738,6 +738,11 @@ echo ""
 
 echo "── prop_budget_audit.py ── t+${SECONDS}s"
 python3 prop_budget_audit.py || { echo "REGRESSION  prop_budget_audit (ceiling 0)"; DEFERRED="$DEFERRED prop_budget_audit"; }
+
+# (pass 602) a named vehicle is one vehicle in every set: Finn's Toyota was
+# grey-green, red and beige across five sets; Tem's wagon a green sedan in one
+echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
+python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""
 
 # FLOAT reached 2 on 2026-09-09 (two palmetto trunks on terrain samples)
