@@ -553,31 +553,31 @@
   },
   {
    "t": "narrate",
-   "text": "Outside, the Texas night does its small late-Saturday work.",
+   "text": "[view:kowalski_front_yard_night][mood:night]Outside, the Texas night does its small late-Saturday work.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/091.mp3"
   },
   {
    "t": "narrate",
-   "text": "In Maya's grandmother's house, three blocks away, the shortwave radio sits dark, untouched, for the first night in five days.",
+   "text": "[view:grandmother_kitchen_night][shot:insert radio]In Maya's grandmother's house, three blocks away, the shortwave radio sits dark, untouched, for the first night in five days.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/092.mp3"
   },
   {
    "t": "narrate",
-   "text": "In a hospital recovery room, Linda Caldwell sleeps the patient sleep of a woman who has just, for the first time in thirty-seven years, allowed her own body to fail — and who is, in the failure, also being permitted, for the first time in thirty-seven years, to rest.",
+   "text": "[view:hospital_room]In a hospital recovery room, Linda Caldwell sleeps the patient sleep of a woman who has just, for the first time in thirty-seven years, allowed her own body to fail — and who is, in the failure, also being permitted, for the first time in thirty-seven years, to rest.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/093.mp3"
   },
   {
    "t": "narrate",
-   "text": "In the Henderson house, Mr."
+   "text": "[view:meadowlark_circle_henderson]In the Henderson house, Mr."
   },
   {
    "t": "narrate",
-   "text": "[shot:insert couch]Henderson is on the couch in the living room with his wife, who has not, this evening, been able to bring herself to leave him alone in their bed and who, instead, has decided they are sleeping out here, together, with the lamp on, until the new arrangement settles.",
+   "text": "Henderson is on the couch in the living room with his wife, who has not, this evening, been able to bring herself to leave him alone in their bed and who, instead, has decided they are sleeping out here, together, with the lamp on, until the new arrangement settles.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/095.mp3"
   },
   {
    "t": "narrate",
-   "text": "In a warehouse in Graustark, Frasier Temple — alerted by his Demons at twelve fourteen AM Central — stands at the door of his cathedral for the first time in some months,",
+   "text": "[view:cathedral_exterior_night]In a warehouse in Graustark, Frasier Temple — alerted by his Demons at twelve fourteen AM Central — stands at the door of his cathedral for the first time in some months,",
    "voice": "assets/audio/voice/vol6_ch7_hospital/096.ogg"
   },
   {
@@ -607,32 +607,32 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert couch]Eileen and Jim, on the couch.",
+   "text": "[view:meadowlark_circle_henderson]Eileen and Jim, on the couch.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/102.mp3"
   },
   {
    "t": "narrate",
-   "text": "Maya and her grandmother, across the city, tethered by a phone line that is not, at this hour, ringing.",
+   "text": "[view:grandmother_kitchen_night]Maya and her grandmother, across the city, tethered by a phone line that is not, at this hour, ringing.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/103.mp3"
   },
   {
    "t": "narrate",
-   "text": "Sam, in her cornflower blue bedroom, asleep, with her father's text from ten minutes ago — love you, Sammy. tomorrow we drive to the lake. early. bring a jacket. — face-up on her dresser.",
+   "text": "[view:sam_bedroom][shot:insert phone]Sam, in her cornflower blue bedroom, asleep, with her father's text from ten minutes ago — love you, Sammy. tomorrow we drive to the lake. early. bring a jacket. — face-up on her dresser.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/104.mp3"
   },
   {
    "t": "narrate",
-   "text": "Ben and Maya, in two rooms of the same house, both, finally, asleep.",
+   "text": "[view:ben_bedroom]Ben and Maya, in two rooms of the same house, both, finally, asleep.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/105.mp3"
   },
   {
    "t": "narrate",
-   "text": "Diego and his mother, at the safehouse, both asleep in the same bed.",
+   "text": "[view:safehouse_bedroom_night][shot:insert bed]Diego and his mother, at the safehouse, both asleep in the same bed.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/106.mp3"
   },
   {
    "t": "narrate",
-   "text": "The town hums.",
+   "text": "[view:kowalski_front_yard_night]The town hums.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/107.mp3"
   },
   {

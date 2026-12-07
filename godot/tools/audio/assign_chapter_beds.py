@@ -105,6 +105,7 @@ PLACES = {
         "bungalow_interior": "vol5_domestic_roomtone",
         "hospice_room": "vol5_domestic_roomtone",
         "safehouse_bedroom": "vol5_domestic_roomtone",
+        "safehouse_bedroom_night": "vol5_domestic_roomtone",   # (view_twin) safehouse_bedroom's bed
         "graustark_chalk_wall": "vol5_cicadas_dusk",
         "graustark_wreck": "vol5_cicadas_dusk",
         "graustark_ruins": "vol5_cicadas_dusk",
@@ -180,6 +181,7 @@ PLACES = {
         "grandmother_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
         "grandmother_kitchen_sunday_plate": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_sunday's bed
         "grandmother_kitchen_evening": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
+        "grandmother_kitchen_night": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_evening's bed
         "grandmother_kitchen_evening_caldo": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_evening's bed
         "roberts_kitchen": "vol6_new_auburn_kitchen",
         "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
@@ -192,6 +194,7 @@ PLACES = {
         "ben_bedroom": "vol6_new_auburn_kitchen",
         "coach_k_bedroom": "vol6_new_auburn_kitchen",
         "safehouse_bedroom": "vol6_new_auburn_kitchen",
+        "safehouse_bedroom_night": "vol6_new_auburn_kitchen",   # (view_twin) safehouse_bedroom's bed
         "cypress_motel": "vol6_new_auburn_kitchen",
         "vehicle_cab": "vol6_two_lane",
         "vehicle_cab_side": "vol6_two_lane",

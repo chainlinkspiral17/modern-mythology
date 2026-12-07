@@ -339,6 +339,27 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · a sweep of the town is a cut per house, and each house needs its night (pass 605)
+
+**What happened.** A chapter's closing paragraph — "In Maya's grandmother's
+house ... In a hospital recovery room ... In the Henderson house ..." — is
+written as a montage and played as nineteen lines in the room the scene
+before it ended in. The two lines that did carry a cue (`insert couch`)
+resolved to that room's couch: the wrong family's, unlit.
+
+**The rules.**
+- A line that opens "In <another place>," or names a household the scene
+  is not in, is a CUT: give it `[view:<that place>]` (an inline view is
+  allowed in a voiced chapter). Read the last twenty lines of every chapter
+  for this — the sweep is a habit of the text's (vol6 ch7, ch22_sunday).
+- Before cutting to a set, render it at the hour the line gives. Most sets
+  have one daytime rig; a night twin is `env` (a night sky) + `strip` of
+  every directional + one motivated practical left on. Four of seven here
+  needed one.
+- An object cue in a montage line resolves in the CURRENT view. If the
+  place has no set, cut to its exterior and drop the cue rather than let a
+  like-named prop in the wrong house stand in.
+
 ### 2026-12-07 · a wrapped thing is wrapped until the line that opens it (pass 599)
 
 **What happened.** Finn's wax-paper package was built OPEN, its three

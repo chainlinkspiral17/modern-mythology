@@ -605,7 +605,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]In Houston, his older son Alberto received a phone call at the same moment. He answered. The voice on the other end was his assistant's. The assistant said only sir. Alberto understood. He set the phone down without speaking.",
+      "text": "[mood:morning_bright][shot:insert phone]In Houston, his older son Alberto received a phone call at the same moment. He answered. The voice on the other end was his assistant's. The assistant said only sir. Alberto understood. He set the phone down without speaking.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/110.ogg"
     },
     {

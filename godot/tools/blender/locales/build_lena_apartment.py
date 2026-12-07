@@ -143,11 +143,26 @@ def build_shell():
     # Four hooks — and ONE coat, hers: the row "had, in three years, never had
     # more than one coat on it at a time. Four hooks, four coats" (ch8, when
     # the three come in). (pass 403) the other three are ch8's (la_coats4).
-    for i, hx in enumerate((-2.35, -2.15, -1.95, -1.75)):   # (2026-09-22: three of four hung in the door gap; Wall_S_W is x -2.5..-1.0)
+    # (pass 605) COATS, not planks: each was one 16 cm box on hooks 20 cm apart, and
+    # "she pulled on the boots and the coat" (ch8_monday n17) cut to a dark slat seen
+    # edge-on. Hooks 36 cm apart; a coat is its gathered shoulders on the hook, the
+    # body flaring to the hem, two hanging sleeves, the collar and the front opening.
+    for i, hx in enumerate((-2.42, -2.06, -1.70, -1.34)):   # (2026-09-22: three of four hung in the door gap; Wall_S_W is x -2.5..-1.0)
         make_cyl(f"Coat_Hook_{i}", (hx, 0.10, 1.70), 0.015, 0.06, COL_FRAME, axis='Y', segments=6)
         coat_cols = [(0.30, 0.34, 0.40, 1.0), (0.44, 0.30, 0.22, 1.0),
                      (0.26, 0.36, 0.30, 1.0), (0.52, 0.44, 0.30, 1.0)]
-        make_box(f"Coat_{i}" + ("__la_coats4" if i else ""), (hx, 0.16, 1.32), (0.16, 0.10, 0.72), coat_cols[i])
+        cc = coat_cols[i]
+        dk = (cc[0] * 0.72, cc[1] * 0.72, cc[2] * 0.72, 1.0)
+        CT = "__la_coats4" if i else ""
+        make_chamfer_box(f"Coat_{i}_Shoulders" + CT, (hx, 0.165, 1.62), (0.26, 0.09, 0.12), cc, chamfer=0.03)
+        make_chamfer_box(f"Coat_{i}_Body" + CT, (hx, 0.165, 1.27), (0.30, 0.10, 0.62), cc, chamfer=0.025)
+        make_chamfer_box(f"Coat_{i}_Hem" + CT, (hx, 0.165, 0.985), (0.32, 0.105, 0.09), cc, chamfer=0.02)
+        make_chamfer_box(f"Coat_{i}_Collar" + CT, (hx, 0.175, 1.70), (0.16, 0.075, 0.07), dk, chamfer=0.02)
+        for se in (-1, 1):
+            make_chamfer_box(f"Coat_{i}_Sleeve_{'W' if se < 0 else 'E'}" + CT, (hx + se * 0.150, 0.172, 1.30), (0.05, 0.075, 0.56), dk, chamfer=0.015)
+        make_box(f"Coat_{i}_Front_Opening" + CT, (hx, 0.2165, 1.27), (0.008, 0.003, 0.60), dk)
+        for bk in range(3):
+            make_cyl(f"Coat_{i}_Button_{bk}" + CT, (hx + 0.022, 0.2175, 1.48 - bk * 0.17), 0.009, 0.004, (0.14, 0.13, 0.12, 1.0), axis='Y', segments=6)
     # Bedroom partition at y=3.6 (2026-10-09: 3.05 — the bedroom is 2.8 m
     # deep now) with its own door at x -1.30; west of the door the wall to
     # the W wall, east of it a mullion, then the CASED OPENING to the couch

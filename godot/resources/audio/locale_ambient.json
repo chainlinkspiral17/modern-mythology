@@ -249,6 +249,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "grandmother_kitchen_night": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "grandmother_kitchen_evening_caldo": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -498,6 +502,10 @@
       "gain": 0.85
     },
     "safehouse_bedroom": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "safehouse_bedroom_night": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -957,6 +965,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.72
     },
+    "kowalski_front_yard_night": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.72
+    },
     "henderson_porch_front": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.76
@@ -1260,6 +1272,10 @@
     "cathedral_exterior": {
       "bed": "assets/audio/bgm/vol5_ambient.ogg",
       "gain": 0.82
+    },
+    "cathedral_exterior_night": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.72
     },
     "cedar_tower_exterior": {
       "bed": "assets/audio/bgm/vol7_ambient.wav",

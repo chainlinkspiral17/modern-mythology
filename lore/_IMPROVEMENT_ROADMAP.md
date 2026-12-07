@@ -3835,6 +3835,38 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 605: the town asleep is seven houses, not one couch.**
+- Batch 139. Vol 6 ch7 closes on a sweep of the town past midnight —
+  the grandmother's dark radio, Linda in recovery, the Hendersons on
+  their couch, Frasier at his warehouse door, Sam, Ben and Maya, Diego
+  and his mother — and all nineteen lines played in the Kowalski kitchen,
+  two of them on `insert couch`: the Kowalskis' couch, unlit, a black
+  shape filling the frame, for the Hendersons'. Each line cuts to its
+  own house now (inline `[view:]`, the chapter is voiced): n92/108 the
+  Kowalski house from the street, n93/104 the grandmother's kitchen,
+  n94 the hospital room, n95/103 the Henderson house from the foot of
+  its drive, n97 the warehouse, n105 Sam's phone, n106 Ben's room, n107
+  the safehouse bed.
+- Four of those sets had no night: `kowalski_front_yard_night` (night
+  sky, the suns stripped, the stoop light, a street lamp, a low moon),
+  `grandmother_kitchen_night` (the hall lamp only; out of the dinner and
+  afternoon-sun groups), `safehouse_bedroom_night`,
+  `cathedral_exterior_night` (its bed is vol 6's).
+- LENA'S COAT was a 16 cm plank on a hook, framed edge-on ("she pulled on
+  the boots and the coat", ch8_monday n17, now cued): the four coats are
+  coats (shoulders on the hook, body, hem, sleeves, collar, buttons),
+  the hooks 36 cm apart, the frame head-on with the kettle at its edge.
+- Vol 5 ch20 n118: Alberto's phone call "this particular morning" played
+  under the riverboat's `night` mood — `morning_bright` on the line.
+- Not used: `cathedral_interior` (scenes/cathedral.tscn) renders a blank
+  frame when cut to by an inline `[view:]` in this harness — n99 "He
+  sits at his workbench" holds the warehouse. To read on the Deck.
+- Draft N+1: a lit window on the Kowalski front (the kitchen is at the
+  back); the Hendersons' living room does not exist (the couch lines hold
+  the house front); the warehouse lot's ground reads pale under the
+  night sky; `hospital_room`'s window at night.
+REBUILD lena_apartment.
+
 **2026-12-07 · pass 604: the box the bowl fits in, the crate the four stand on, the robe she is wearing.**
 - Pass 603's draft N+1, and what its sizes turned up when set beside
   each other. THE BOWL KEEPS ITS SIZE (24 cm; the picture of the face in

@@ -489,6 +489,21 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"cathedral_exterior_night": {
+		# (pass 605) vol6 ch7 n97-102, 12:14 AM: Frasier 'looks out at the dark of the parking lot' — the warehouse at night
+		"scene": "res://scenes/locales/graustark.tscn",
+		"strip": ["Back_PrairieSky"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		# (2026-10-05) in the lot by the kudzu fence, the warehouse looming —
+		# it stood 57 m off on an empty plain.
+		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"camera_origin": Vector3(265.50, 3.00, -343.50),
+		"camera_rotation": Vector3(0.056, -0.378, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"graustark_st_jude": {
 		"scene": "res://scenes/locales/graustark.tscn",
 		"requires_glb": "res://assets/3d/locales/graustark.glb",
@@ -1727,6 +1742,24 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"kowalski_front_yard_night": {
+		# (pass 605) vol6 ch7 n92 / n108: 'Outside, the Texas night does its small late-Saturday work' — the Kowalski house from the street past midnight, the kitchen window lit (Anita waiting up)
+		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
+		# (2026-10-10) vol6 ch19 "The Chains": the FRONT of the Kowalski house
+		# (godot z 5.2 to the street at z 18): the stoop and the bed beside it
+		# where Bill pulls weeds on Friday afternoons, the garage, the
+		# driveway with Ben's Civic, the lawn, the street. From the sidewalk,
+		# NE up the lawn to the house front, the bed at left.
+		"camera_origin": Vector3(-4.00, 1.65, 13.80),
+		"camera_rotation": Vector3(-0.024, -0.626, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"kowalski_backyard": {
 		"scene": "res://scenes/locales/kowalski_backyard.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
@@ -2222,6 +2255,25 @@ const CAMERA_PRESETS := {
 		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
 		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
 		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_night": {
+		# (pass 605) vol6 ch7 n93 / n104, past midnight Saturday: 'the shortwave radio sits dark, untouched' — the house asleep: no sun, a night sky in the window, the hall lamp only
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"strip": ["Key_MorningSun", "Fill_Bounce", "Back_Cool", "Window_Sky_Fill", "Practical_Overhead", "Practical_FanLight", "Practical_HoodLamp"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
 		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
 		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
 		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
@@ -3453,6 +3505,26 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
 			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
 			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.80, "fog_color": Color(0.80, 0.82, 0.80, 1)},
+		"suppress_input": true,
+	},
+	"safehouse_bedroom_night": {
+		# (pass 605) vol6 ch7 n107: 'Diego and his mother, at the safehouse, both asleep in the same bed' — night: no sun, the lamps off, the hall bulb through the door
+		"scene": "res://scenes/locales/safehouse_bedroom.tscn",
+		"strip": ["Sun_Key", "Sky_Fill", "Fan_Globe_Practical", "Bedside_Lamp_Bulb_Practical", "Kitchen_Fill"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/safehouse_bedroom.glb",
+		# The safehouse's back bedroom (draft 3, 2026-10-10: a sickroom in
+		# Linda Caldwell's old frame house, not a spy's hideout). 5.2 x 4.8
+		# (godot x in [-2.6,2.6], z in [0,-4.8], ceil 2.7). Camera by the
+		# dresser inside the door, looking NW at the bed, the IV pole, the
+		# bedside table and chair, the porch window.
+		"camera_origin": Vector3(2.0, 1.62, -0.55),
+		"camera_rotation": Vector3(-0.139, 0.957, 0.0),
+		"fov": 60.0,
+		# (pass 61) the set's sky is authored at night but ch6 Yes (afternoon), ch7 Family Only
+		# (day_bright) and ch9 Hi, Sam (afternoon) are its only cuts: a day sky by env.
 		"suppress_input": true,
 	},
 	"safehouse_porch": {
