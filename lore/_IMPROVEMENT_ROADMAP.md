@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 595: the Henderson kitchen after dark.**
+- Four scenes sit in this kitchen at night under its day rig — a sun at
+  the sink window, a day sky behind the yard: vol6 ch14_live_oak n65-104
+  (after practice; Maya's "lights on at one in the morning" text), ch22_
+  foxhole n211-226 ("at twelve thirty-one. The kitchen light is on"),
+  ch22_sunday n6-8 ("1:15 AM"), ch23_sleep n130-136 ("the Henderson living
+  room light goes off at eleven-eighteen"). Found by `clock_light_scan
+  --mood`; the other entries on that list were read and are tone, dawn or
+  evening daylight (the alley in ch14_figure, Natalie asleep by day in
+  ch18_moon, the safehouse's Friday evening, the Kowalski Sunday dinner).
+- New twin `henderson_kitchen_night` (the three scenes), and
+  `henderson_kitchen_lyrics` (only ever 12:31 AM) made night: a night sky,
+  ALL THREE directionals stripped — the "overhead fill" was a directional
+  too and lit the yard, the fence and the neighbour's wall past the window
+  as brightly as the room — and the room carried by its ceiling fixture
+  (`Night_Room_Fill__hk_night`) and the pendant.
+- Draft N+1: Jesse's plate of enchiladas at 1:15 (ch22_sunday n6); the
+  neighbour's windows are unlit boxes; the dining room lamp through the
+  doorway is the only other practical; `kowalski_kitchen` in ch23_sleep
+  n57 is Sunday dinner at 5:41 under `mood:night` (left: August daylight).
+(No rebuild: scene and presets only.)
+
 **2026-12-07 · pass 594: frames for lines that named a thing and had none.**
 - KESTREL MOUNTAIN (vol7 ch11_kestrel). The set has its three stations and
   the chapter walked past all of them on the establishing frame from the

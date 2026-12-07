@@ -164,6 +164,11 @@ had no `metadata/daylight`, and its sky is the scene's own.
   `metadata/nightlight`.
 - The SKY and the ambient are the preset's: a night use needs `"env"` on
   the preset (or a night twin). Check the cut windows of an interior too.
+- A DIRECTIONAL has no walls. An "overhead fill" authored as a
+  DirectionalLight3D lights the yard past the window exactly as it lights
+  the room: at night the window went pale with it (the Henderson kitchen,
+  pass 595). A night preset strips every directional and carries the room
+  on omnis at its fixtures.
 - For each locale, list the clock times its chapters state ("at
   four-oh-six AM") and compare with the frame. A render batch is how this
   one was found; three batches in a row showed it before it was read as a

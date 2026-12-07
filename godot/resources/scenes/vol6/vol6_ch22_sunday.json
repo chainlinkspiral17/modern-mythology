@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:henderson_kitchen][mood:night][shot:closeup jesse]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
+   "text": "[view:henderson_kitchen_night][mood:night][shot:closeup jesse]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/006.mp3"
   },
   {
