@@ -151,6 +151,24 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-07 · a mood cannot dim a sun that is not tagged, and it never changes the sky (pass 593)
+
+**What happened.** El Rancho's two chapters are at 4 AM and 10 PM and both
+were cued `mood:night`. The set rendered at noon: its three directionals
+had no `metadata/daylight`, and its sky is the scene's own.
+
+**The rules.**
+- A set that is ever used at night: every directional sun carries
+  `metadata/daylight = true` (MoodCycler scales it by `DAYLIGHT_BY_MOOD`;
+  0 under night moods), and a lot or moon light may carry
+  `metadata/nightlight`.
+- The SKY and the ambient are the preset's: a night use needs `"env"` on
+  the preset (or a night twin). Check the cut windows of an interior too.
+- For each locale, list the clock times its chapters state ("at
+  four-oh-six AM") and compare with the frame. A render batch is how this
+  one was found; three batches in a row showed it before it was read as a
+  finding rather than as the set's look.
+
 ### 2026-12-06 · a rig's weather is a claim; and a mood cannot recolour a room (pass 577)
 
 **What happened.** Lena's apartment had one day rig for seven views: a

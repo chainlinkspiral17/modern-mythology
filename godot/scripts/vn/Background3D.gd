@@ -3202,6 +3202,10 @@ const CAMERA_PRESETS := {
 		# steer's head on the W side, BT's Altima "in the spot under the
 		# steer's head" (the segment played on the dining room). Camera in
 		# the side lot by the pole light, looking at the car and the wall.
+		# (pass 593) it is "four-oh-six AM": a night sky, the lot under its sodium pole
+		"env": {"sky_top": Color(0.03, 0.04, 0.08, 1), "sky_horizon": Color(0.10, 0.09, 0.11, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.07, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.36, 0.38, 0.50, 1), "ambient_energy": 0.34, "fog_color": Color(0.08, 0.07, 0.07, 1)},
 		"camera_origin": Vector3(-13.50, 1.65, -0.20),   # (2026-10-21: the W wall moved 1.5 m west with the 10 x 9 dining room)
 		"camera_rotation": Vector3(-0.023, -1.212, 0.0),
 		"fov": 58.0,
@@ -3217,6 +3221,10 @@ const CAMERA_PRESETS := {
 		# the menu board, the drive-thru window behind it, the salsa station
 		# by the door. Camera SW just inside the door looking NE across the
 		# room: the six-tops near left, the booth at the back, the register.
+		# (pass 593) ch22_vinton sits here "at ten forty-two PM": night in the cut windows, the room on its own lamps
+		"env": {"sky_top": Color(0.03, 0.04, 0.08, 1), "sky_horizon": Color(0.10, 0.09, 0.11, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.07, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.96, 0.84, 0.62, 1), "ambient_energy": 0.72},
 		"camera_origin": Vector3(-4.4, 1.9, -0.6),
 		"camera_rotation": Vector3(-0.07, deg_to_rad(-44.0), 0.0),
 		"fov": 66.0,
