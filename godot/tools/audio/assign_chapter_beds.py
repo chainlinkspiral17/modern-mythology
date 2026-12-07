@@ -161,6 +161,10 @@ PLACES = {
         "ramos_kitchen_soup": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
         "ramos_kitchen_eggs": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
         "grandmother_kitchen_morning": "vol6_new_auburn_kitchen",
+        "grandmother_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
+        "grandmother_kitchen_sunday_plate": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_sunday's bed
+        "grandmother_kitchen_evening": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
+        "grandmother_kitchen_evening_caldo": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_evening's bed
         "roberts_kitchen": "vol6_new_auburn_kitchen",
         "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
         "sam_bedroom": "vol6_new_auburn_kitchen",

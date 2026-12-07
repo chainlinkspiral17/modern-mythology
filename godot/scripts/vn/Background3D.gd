@@ -117,6 +117,10 @@ const VIEW_GROUPS := {
 	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
+	"gk_eggs": ["grandmother_kitchen_morning"],   # (pass 591) Graciela's table by meal: the eggs mornings
+	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
+	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
+	"gk_pm": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo", "grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
@@ -1957,6 +1961,68 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"grandmother_kitchen_morning": {
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_sunday": {
+		# (pass 591) Sunday at four (vol6 ch23_sunday n10-16): her Sentinel and the bowl of fruit, the plate still in the microwave
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_sunday_plate": {
+		# (pass 591) the enchiladas and the black beans at his place (vol6 ch23_sunday n17-27)
+		# (pass 591) Sunday at four (vol6 ch23_sunday n10-16): her Sentinel and the bowl of fruit, the plate still in the microwave
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_evening": {
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_evening_caldo": {
+		# (pass 591) the small bowl of caldo, the bread, the glass of water at his place (vol6 ch18_letter n58-67)
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
 		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
 		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with

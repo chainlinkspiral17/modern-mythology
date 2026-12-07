@@ -54,7 +54,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:grandmother_kitchen_morning"
+   "src": "3d:grandmother_kitchen_sunday"
   },
   {
    "t": "show",
@@ -75,7 +75,7 @@
   {
    "t": "say",
    "char": "Abuela",
-   "text": "There is a plate in the microwave.",
+   "text": "[shot:insert microwave]There is a plate in the microwave.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/014.mp3"
   },
@@ -94,7 +94,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert lime]He microwaves the plate. He sits across from her. The plate is enchiladas — the same enchiladas she has been making since he was four — and the small side of black beans she does with the cumin and the lime.",
+   "text": "[view:grandmother_kitchen_sunday_plate][shot:insert plate]He microwaves the plate. He sits across from her. The plate is enchiladas — the same enchiladas she has been making since he was four — and the small side of black beans she does with the cumin and the lime.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/017.mp3"
   },
   {

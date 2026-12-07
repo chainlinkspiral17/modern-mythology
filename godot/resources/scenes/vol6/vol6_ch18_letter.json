@@ -224,7 +224,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:grandmother_kitchen_morning"
+      "src": "3d:grandmother_kitchen_evening"
     },
     {
       "t": "show",
@@ -297,7 +297,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stirs the *caldo*.",
+      "text": "[shot:insert pot]She stirs the *caldo*.",
       "voice": "assets/audio/voice/vol6_ch18_letter/056.mp3"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "t": "narrate",
-      "text": "She brings him a small bowl of the *caldo* with a piece of bread on the side. She brings him a glass of water.",
+      "text": "[view:grandmother_kitchen_evening_caldo][shot:insert caldo]She brings him a small bowl of the *caldo* with a piece of bread on the side. She brings him a glass of water.",
       "voice": "assets/audio/voice/vol6_ch18_letter/058.mp3"
     },
     {

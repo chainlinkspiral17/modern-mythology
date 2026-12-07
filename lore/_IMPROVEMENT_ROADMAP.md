@@ -3835,6 +3835,54 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 592: Hans's brioche is a loaf, and it has the two loaves beside it.**
+- The hero object of vol7 ch17_bakery (four `insert brioche` cues, "The
+  brioche on the table held the room") was three orange drums on a saucer.
+  The text: "three loaves of the morning's bread: the seeded rye, the dark
+  country, and a brioche ... the way Hans's grandmother had made on Sundays
+  in Bern in 1962" (n8-10); "The seeded rye and the dark country were
+  beside it" (n99); "He cut ten pieces — careful slices" (n116).
+- Now a plaited Sunday loaf on its board (seven turned lobes, glazed), the
+  seeded rye on its board and the scored country boule on a round one, all
+  `__hans_bakery_sunday`; the frame pulled back to hold the three.
+- Draft N+1: the loaf is whole after n116 (ten slices, then eaten: "The
+  brioche had been eaten" is right in the bowls view, which has none); the
+  table "set for thirteen" has no settings; whether the Bern loaf is a
+  plait is my reading of "the way Hans's grandmother had made on Sundays
+  in Bern" — say if it is a tête or a tin loaf.
+REBUILD hans_bakery_back_kitchen.
+
+**2026-12-07 · pass 591: Graciela's table is laid for the meal the scene eats.**
+- One table dressing — the yellow plate of eggs, his coffee, her Sentinel,
+  the bowl of fruit — served five scenes and three different meals:
+  · THE EGGS MORNINGS (ch16_dawn, ch18_stockroom, ch22_inventory): right,
+    except the Sentinel and the fruit, which the text puts on Sunday only
+    ("the small bowl of fruit she eats in the late afternoon"). Group
+    `gk_eggs`. ch22 n269, the one line that describes the plate ("yellow
+    with a small chip at the rim"), had no frame: `insert eggs`.
+  · FRIDAY'S EARLY DINNER (ch18_letter n44-67): "The kitchen smells of
+    onions and the small bay leaf she uses in caldo ... She brings him a
+    small bowl of the caldo with a piece of bread on the side. She brings
+    him a glass of water." It played over the plate of eggs. Twins
+    `grandmother_kitchen_evening` (his place empty; the onion and the bay
+    leaf on the board are this view's; `insert pot` on "She stirs the
+    caldo") and `_evening_caldo` from n58 (`insert caldo`).
+  · SUNDAY AT FOUR (ch23_sunday n10-27): "at the kitchen table with the
+    Sentinel ... There is a plate in the microwave ... The plate is
+    enchiladas ... and the small side of black beans she does with the
+    cumin and the lime." Twins `grandmother_kitchen_sunday` (`insert
+    microwave` on her line) and `_sunday_plate` from n17 (`insert plate`:
+    three enchiladas, the beans, a wedge of lime, on a white plate).
+- The four afternoon views strip the morning sun for one in the table's
+  own west window (`Key_AfternoonSun__gk_pm`).
+- The `insert lime` frame (the limes on the counter, for the Sunday line)
+  is gone: the line looks at the plate.
+- Draft N+1: in the mornings the plate of eggs is on the table before she
+  makes them (n268 "He sits" / n269 "She makes the eggs"); the caldo pot
+  has no steam and is on the stove in the eggs mornings too; "the salt she
+  keeps in the small wooden box on the windowsill" (ch22 n270) is not built.
+REBUILD grandmother_kitchen_morning, ramos_kitchen_morning (shared module).
+
 **2026-12-06 · pass 590: the truck's cab is whose truck it is.**
 - `cabin_road_truck` was built for vol7 ch2 — Finn's grandfather's Toyota,
   the crow on the dashboard, the duffel and the shortwave on the seat, the

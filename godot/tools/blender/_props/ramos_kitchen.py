@@ -843,34 +843,72 @@ def build_outside(truck):
 
 # ── each locale's dressing ─────────────────────────────────────────
 def dress_morning_eggs():
-    """grandmother_kitchen_morning: ch 16 / 18 / 22 / 23 — the yellow
-    plate with the chip at his place, his coffee, her Sentinel, the
-    small bowl of fruit, the second letter and its pen, the microwave
-    (the plate in it), the caldo on the back of the stove, the comal,
-    the skillet she makes the eggs in, the moka pot, the onion and the
-    bay leaf on the board."""
+    """grandmother_kitchen_morning, by scene (pass 591). This table was laid
+    once for five scenes — the yellow plate of eggs, his coffee, her Sentinel
+    and the bowl of fruit — and three different meals are eaten at it:
+    - THE EGGS MORNINGS (ch16_dawn, ch18_stockroom, ch22_inventory), `gk_eggs`:
+      "the plate she has been bringing him eggs on since he was four. The
+      plate is yellow with a small chip at the rim"; "She has her coffee."
+    - FRIDAY'S EARLY DINNER (ch18_letter), `gk_evening`: "The kitchen smells
+      of onions and the small bay leaf she uses in caldo" ... "She brings him
+      a small bowl of the caldo with a piece of bread on the side. She brings
+      him a glass of water" (n58, grandmother_kitchen_evening_caldo).
+    - SUNDAY AT FOUR (ch23_sunday), `gk_sunday`: "at the kitchen table with
+      the Sentinel. She has, in front of her, the small bowl of fruit she
+      eats in the late afternoon" ... "There is a plate in the microwave" ...
+      "The plate is enchiladas ... and the small side of black beans she does
+      with the cumin and the lime" (n17, grandmother_kitchen_sunday_plate).
+    Always: the microwave, the caldo pot, the comal, the skillet, the moka,
+    the board."""
     top = 0.745
+    EG, SU, EV = "__gk_eggs", "__gk_sunday", "__gk_evening"
     dx, dy = TX + 0.26, TY                      # his place, east, facing the window
-    make_taper_cyl("Yellow_Plate", (dx, dy, top + 0.010), 0.08, 0.12, 0.02, (0.94, 0.80, 0.30, 1.0), segments=16)
-    make_box("Yellow_Plate_Chip", (dx + 0.06, dy - 0.095, top + 0.019), (0.022, 0.012, 0.004), (0.96, 0.93, 0.80, 1.0))
-    make_blob("Yellow_Plate_Eggs", (dx, dy + 0.01, top + 0.03), 0.06, (0.98, 0.86, 0.42, 1.0), noise=0.2, seed=7)
-    make_box("Yellow_Plate_Tortilla", (dx - 0.05, dy - 0.05, top + 0.022), (0.08, 0.06, 0.004), (0.92, 0.84, 0.64, 1.0))
-    make_box("Fork_Diego", (dx + 0.15, dy, top + 0.003), (0.02, 0.18, 0.004), CHROME)
-    make_cyl("Coffee_Mug_Diego", (dx + 0.06, dy + 0.18, top + 0.048), 0.04, 0.095, (0.26, 0.40, 0.62, 1.0), segments=10)
-    make_box("Coffee_Mug_Diego_Handle", (dx + 0.105, dy + 0.18, top + 0.05), (0.016, 0.03, 0.05), (0.26, 0.40, 0.62, 1.0))
-    # her place, north: the Sentinel folded to the local page, her coffee
-    make_box("Sentinel_Paper", (TX - 0.02, TY + 0.27, top + 0.006), (0.30, 0.20, 0.012), (0.90, 0.88, 0.82, 1.0))
-    make_box("Sentinel_Paper_Masthead", (TX - 0.02, TY + 0.34, top + 0.0125), (0.26, 0.04, 0.001), (0.18, 0.18, 0.20, 1.0))
+    make_taper_cyl("Yellow_Plate" + EG, (dx, dy, top + 0.010), 0.08, 0.12, 0.02, (0.94, 0.80, 0.30, 1.0), segments=16)
+    make_box("Yellow_Plate_Chip" + EG, (dx + 0.06, dy - 0.095, top + 0.019), (0.022, 0.012, 0.004), (0.96, 0.93, 0.80, 1.0))
+    make_blob("Yellow_Plate_Eggs" + EG, (dx, dy + 0.01, top + 0.03), 0.06, (0.98, 0.86, 0.42, 1.0), noise=0.2, seed=7)
+    make_box("Yellow_Plate_Tortilla" + EG, (dx - 0.05, dy - 0.05, top + 0.022), (0.08, 0.06, 0.004), (0.92, 0.84, 0.64, 1.0))
+    make_box("Fork_Diego" + EG, (dx + 0.15, dy, top + 0.003), (0.02, 0.18, 0.004), CHROME)
+    make_cyl("Coffee_Mug_Diego" + EG, (dx + 0.06, dy + 0.18, top + 0.048), 0.04, 0.095, (0.26, 0.40, 0.62, 1.0), segments=10)
+    make_box("Coffee_Mug_Diego_Handle" + EG, (dx + 0.105, dy + 0.18, top + 0.05), (0.016, 0.03, 0.05), (0.26, 0.40, 0.62, 1.0))
+    # her place, north. Sunday: the Sentinel folded to the local page
+    make_box("Sentinel_Paper" + SU, (TX - 0.02, TY + 0.27, top + 0.006), (0.30, 0.20, 0.012), (0.90, 0.88, 0.82, 1.0))
+    make_box("Sentinel_Paper_Masthead" + SU, (TX - 0.02, TY + 0.34, top + 0.0125), (0.26, 0.04, 0.001), (0.18, 0.18, 0.20, 1.0))
     for k in range(4):
-        make_box(f"Sentinel_Paper_Column_{k}", (TX - 0.12 + k * 0.065, TY + 0.24, top + 0.0125), (0.05, 0.12, 0.001),
+        make_box(f"Sentinel_Paper_Column_{k}" + SU, (TX - 0.12 + k * 0.065, TY + 0.24, top + 0.0125), (0.05, 0.12, 0.001),
                  (0.56, 0.56, 0.56, 1.0))
-    make_cyl("Coffee_Cup_Graciela", (TX + 0.17, TY + 0.30, top + 0.035), 0.034, 0.07, (0.96, 0.94, 0.90, 1.0), segments=10)
-    make_cyl("Coffee_Cup_Graciela_Saucer", (TX + 0.17, TY + 0.30, top + 0.004), 0.065, 0.008, (0.96, 0.94, 0.90, 1.0), segments=12)
-    # the small bowl of fruit
-    make_taper_cyl("Fruit_Bowl", (TX - 0.12, TY - 0.10, top + 0.03), 0.06, 0.11, 0.06, TALAVERA_BLUE, segments=12)
+    # the mornings: her coffee
+    make_cyl("Coffee_Cup_Graciela" + EG, (TX + 0.17, TY + 0.30, top + 0.035), 0.034, 0.07, (0.96, 0.94, 0.90, 1.0), segments=10)
+    make_cyl("Coffee_Cup_Graciela_Saucer" + EG, (TX + 0.17, TY + 0.30, top + 0.004), 0.065, 0.008, (0.96, 0.94, 0.90, 1.0), segments=12)
+    # Sunday: the small bowl of fruit
+    make_taper_cyl("Fruit_Bowl" + SU, (TX - 0.12, TY - 0.10, top + 0.03), 0.06, 0.11, 0.06, TALAVERA_BLUE, segments=12)
     for k, (fx, fy, col) in enumerate(((-0.03, 0.0, (0.96, 0.62, 0.18, 1.0)), (0.04, 0.02, (0.80, 0.20, 0.18, 1.0)),
                                        (0.0, -0.05, (0.56, 0.68, 0.24, 1.0)), (0.0, 0.05, (0.98, 0.84, 0.30, 1.0)))):
-        make_blob(f"Fruit_{k}", (TX - 0.12 + fx, TY - 0.10 + fy, top + 0.08), 0.036, col, noise=0.1, seed=k + 60)
+        make_blob(f"Fruit_{k}" + SU, (TX - 0.12 + fx, TY - 0.10 + fy, top + 0.08), 0.036, col, noise=0.1, seed=k + 60)
+    # Sunday, out of the microwave (n17): three enchiladas under their sauce,
+    # the black beans, a wedge of lime — on a white plate; the yellow one is the eggs'
+    SP = "__grandmother_kitchen_sunday_plate"
+    make_taper_cyl("Sunday_Plate" + SP, (dx, dy, top + 0.010), 0.08, 0.12, 0.02, (0.94, 0.92, 0.88, 1.0), segments=16)
+    for k in range(3):
+        ey = dy + 0.045 - k * 0.036
+        make_cyl(f"Sunday_Enchilada_{k}" + SP, (dx - 0.012, ey, top + 0.036), 0.017, 0.12, (0.66, 0.22, 0.14, 1.0), axis='X', segments=8)
+        make_box(f"Sunday_Enchilada_{k}_Cheese" + SP, (dx - 0.012, ey, top + 0.054), (0.085, 0.016, 0.004), (0.97, 0.88, 0.56, 1.0))
+    make_blob("Sunday_Black_Beans" + SP, (dx + 0.045, dy - 0.062, top + 0.030), 0.034, (0.15, 0.11, 0.11, 1.0), noise=0.18, seed=23, squash=0.45)
+    make_box("Sunday_Lime_Wedge" + SP, (dx + 0.078, dy - 0.02, top + 0.028), (0.016, 0.034, 0.014), (0.44, 0.72, 0.24, 1.0))
+    make_box("Sunday_Fork" + SP, (dx + 0.15, dy, top + 0.003), (0.02, 0.18, 0.004), CHROME)
+    # Friday (n58): the small bowl of caldo, the piece of bread on the side, the glass of water
+    CB = "__grandmother_kitchen_evening_caldo"
+    make_taper_cyl("Caldo_Bowl" + CB, (dx, dy, top + 0.026), 0.042, 0.072, 0.052, TALAVERA_BLUE, segments=14)
+    make_cyl("Caldo_Bowl_Rim" + CB, (dx, dy, top + 0.054), 0.075, 0.007, (0.95, 0.93, 0.86, 1.0), segments=14)
+    make_cyl("Caldo_Bowl_Broth" + CB, (dx, dy, top + 0.061), 0.064, 0.009, (0.86, 0.64, 0.28, 1.0), segments=12)
+    for k, (ox, oy, col) in enumerate(((-0.022, 0.02, (0.94, 0.56, 0.20, 1.0)), (0.026, -0.012, (0.94, 0.90, 0.76, 1.0)),
+                                       (-0.004, -0.032, (0.60, 0.72, 0.36, 1.0)))):
+        make_box(f"Caldo_Bowl_Piece_{k}" + CB, (dx + ox, dy + oy, top + 0.068), (0.024, 0.016, 0.008), col)
+    make_box("Caldo_Spoon" + CB, (dx + 0.13, dy - 0.03, top + 0.004), (0.016, 0.15, 0.008), CHROME)
+    make_cyl("Caldo_Spoon_Bowl" + CB, (dx + 0.13, dy + 0.055, top + 0.004), 0.020, 0.008, CHROME, segments=10)
+    make_chamfer_box("Caldo_Bread" + CB, (dx - 0.01, dy - 0.135, top + 0.018), (0.095, 0.060, 0.036), (0.80, 0.62, 0.36, 1.0), chamfer=0.012)
+    make_box("Caldo_Bread_Crumb" + CB, (dx - 0.01, dy - 0.135, top + 0.0365), (0.075, 0.042, 0.001), (0.94, 0.88, 0.72, 1.0))
+    make_cyl("Caldo_Water_Glass" + CB, (dx + 0.03, dy + 0.17, top + 0.055), 0.032, 0.11, (0.80, 0.88, 0.92, 0.35), segments=12)
+    make_cyl("Caldo_Water" + CB, (dx + 0.03, dy + 0.17, top + 0.043), 0.028, 0.08, (0.66, 0.80, 0.88, 0.45), segments=12)
     # (pass 586) no letter here. A "second letter", its envelope and a pen lay
     # at the south place in all five scenes of this kitchen, for one cue on
     # abuela's "*The letter.*" (ch18_letter n47) — spoken with her back to him,
@@ -899,9 +937,9 @@ def dress_morning_eggs():
                (0.70, 0.72, 0.74, 1.0), segments=8)
     make_box("Moka_Pot_Handle", (SX + 0.255, 4.73, 1.06), (0.03, 0.015, 0.07), IRON)
     make_box("Cutting_Board", (0.23, 4.36, TOP_Z + 0.01), (0.30, 0.18, 0.02), (0.78, 0.62, 0.40, 1.0))
-    make_blob("Cutting_Board_Onion_Half", (0.17, 4.35, TOP_Z + 0.045), 0.04, (0.94, 0.88, 0.78, 1.0), noise=0.05, seed=2)
-    make_box("Cutting_Board_Bay_Leaf", (0.31, 4.32, TOP_Z + 0.021), (0.06, 0.02, 0.002), (0.46, 0.52, 0.30, 1.0))
-    make_box("Cutting_Board_Knife", (0.26, 4.41, TOP_Z + 0.023), (0.20, 0.022, 0.006), CHROME)
+    make_blob("Cutting_Board_Onion_Half" + EV, (0.17, 4.35, TOP_Z + 0.045), 0.04, (0.94, 0.88, 0.78, 1.0), noise=0.05, seed=2)
+    make_box("Cutting_Board_Bay_Leaf" + EV, (0.31, 4.32, TOP_Z + 0.021), (0.06, 0.02, 0.002), (0.46, 0.52, 0.30, 1.0))
+    make_box("Cutting_Board_Knife" + EV, (0.26, 4.41, TOP_Z + 0.023), (0.20, 0.022, 0.006), CHROME)
 
 
 def dress_afternoon_rosary():

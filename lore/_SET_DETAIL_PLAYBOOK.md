@@ -102,6 +102,25 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-07 · a hero food is its own shape, and a meal is a state (passes 591-592)
+
+**What happened.** The brioche four cues look at was three orange drums; the
+kitchen table one family eats eggs, caldo and enchiladas at was laid with the
+eggs for all three.
+
+**The rules.**
+- For every `insert <food>` cue, read the line for how the food is USED
+  (sliced ten times → a loaf; poured over → a sauce; "a small bowl ... a
+  piece of bread on the side") and build that, with `make_blob` / `make_lathe`
+  rather than a drum: bread is rounded, a boule is a dome, a plait is lobes.
+- A table that serves several meals gets one group per meal and one twin per
+  serving ("She brings him ...": the view changes on that line). Before the
+  serving the place is empty.
+- Things the text ties to an hour ("the small bowl of fruit she eats in the
+  late afternoon") belong to that hour's group, not to the room.
+- When a line lists several things ("the seeded rye, the dark country, and a
+  brioche"), the frame holds all of them.
+
 ### 2026-12-06 · before adding the prop a line names, list what is already on the surface (pass 589)
 
 **What happened.** The bookshop counter had a `CounterBell` from its first

@@ -180,6 +180,15 @@ light_color = Color(1.00, 0.92, 0.68, 1)
 light_energy = 1.1
 shadow_enabled = false
 
+; (pass 591) Friday's early dinner and Sunday at four: the sun is in the table's own (west) window,
+; lower and warmer; those four presets strip Key_MorningSun
+[node name="Key_AfternoonSun__gk_pm" type="DirectionalLight3D" parent="."]
+position = Vector3(-6.000, 6.000, -1.000)
+rotation = Vector3(-0.4670, -1.1170, 0)
+light_color = Color(1.00, 0.84, 0.58, 1)
+light_energy = 1.0
+shadow_enabled = false
+
 [node name="Fill_Bounce" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, -3, 4, 0)
 light_color = Color(0.96, 0.78, 0.52, 1)
@@ -410,11 +419,14 @@ position = Vector3(1.777, 2.235, -1.180)
 rotation = Vector3(-0.3924, 2.0809, 0.0)
 metadata/fov = 35.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_lime__grandmother_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.048, 1.198, -4.179)
-rotation = Vector3(-0.2618, 0.6823, 0.0)
+; (view_twin) grandmother_kitchen_morning's frame in grandmother_kitchen_evening
+[node name="shot_insert_doorway__grandmother_kitchen_evening" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.777, 2.235, -1.180)
+rotation = Vector3(-0.3924, 2.0809, 0.0)
 metadata/fov = 35.0
+
+
+
 
 ; (2026-11-02) "Two plates, two bowls, two pans": the bowls on the counter by the dish rack (it framed the ceiling fan's light bowl)
 [node name="shot_insert_bowls__grandmother_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -427,3 +439,27 @@ metadata/fov = 40.0
 position = Vector3(0.250, 1.450, -1.600)
 rotation = Vector3(-0.0949, 2.5830, 0.0)
 metadata/fov = 40.0
+
+; (pass 591) insert: the enchiladas and the black beans at his place (ch23_sunday n17)
+[node name="shot_insert_plate__grandmother_kitchen_sunday_plate" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.630, 0.987, -2.264)
+rotation = Vector3(-0.2618, 0.9752, 0.0)
+metadata/fov = 35.0
+
+; (pass 591) insert: the small bowl of caldo, the bread, the glass of water (ch18_letter n58)
+[node name="shot_insert_caldo__grandmother_kitchen_evening_caldo" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.630, 0.987, -2.264)
+rotation = Vector3(-0.2618, 0.9752, 0.0)
+metadata/fov = 35.0
+
+; (pass 591) insert: the microwave on the counter, the plate in it (ch23_sunday n14)
+[node name="shot_insert_microwave__grandmother_kitchen_sunday" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.000, 1.350, -3.300)
+rotation = Vector3(-0.2310, -0.1265, 0.0)
+metadata/fov = 35.0
+
+; (pass 591) insert: the caldo on the back of the stove (ch18_letter n56)
+[node name="shot_insert_pot__grandmother_kitchen_evening" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.200, 1.450, -3.500)
+rotation = Vector3(-0.3060, -0.4140, 0.0)
+metadata/fov = 35.0
