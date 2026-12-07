@@ -1567,7 +1567,9 @@ def build_hero_props_2026_09():
     # shifted (+1.0 in y). The hexagon ch13 (cab_hex); ch4's three on the wax
     # paper; ch1's one piece on its cloth.
     make_hexagon(0.0, 4.40, T + 0.004, tag="cab_hex", aria=(0.155, -0.145))
-    make_charred_pieces("Charred_Wood3", "cabin_interior_day_package", -0.45, 3.30, T + 0.003,
+    # (pass 599) ch4's three pieces lie out only between "Open the package" (n96-97) and
+    # "He wrapped the three pieces back in the wax paper" (n108): view _package_open.
+    make_charred_pieces("Charred_Wood3", "cabin_interior_day_package_open", -0.45, 3.30, T + 0.003,
                         ((0, 0.004, 0.04), (1, 0.0, 0.0), (2, 0.003, -0.05)))
     make_charred_pieces("Charred_Wood1", "cabin_interior_piece", -0.45, 3.245, T + 0.008, ((1, 0.0, 0.25),))
     with _shift(0.0, 1.0):   # the table and everything on it
@@ -1588,7 +1590,21 @@ def build_hero_props_2026_09():
             make_box(f"Stick_Label_{si2}__cab_sticks", (-0.50, sy2, T + 0.021), (0.10, 0.05, 0.002), (0.96, 0.95, 0.92, 1.0))
         # ── THE PACKAGE · table south-west: ch4, opened on the three pieces
         # ("He wrapped the three pieces back in the wax paper") ──
-        make_box("Charred_Package__cabin_interior_day_package", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
+        # (pass 599) THREE STATES. The open paper with the three pieces on it lay here from
+        # the chapter's first line — through "a wax-paper package in his right hand" (n6),
+        # "He set the package on the table beside the lamp" (n12) and two looks at it
+        # (n19, n77) — eighty lines before "Open the package" (n96). Now:
+        #   cabin_interior_day_package        the package, WRAPPED (n0-96)
+        #   cabin_interior_day_package_open   the paper open, the three pieces (n97-107)
+        #   cabin_interior_day_package_away   nothing: "He put the package in his coat
+        #                                     pocket on the peg by the door rather than
+        #                                     back on the table" (n108 on)
+        make_box("Charred_Package__cabin_interior_day_package_open", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
+        WR = "__cabin_interior_day_package"
+        make_chamfer_box("Charred_Package_Wrapped" + WR, (-0.45, 2.35, T + 0.020), (0.150, 0.105, 0.040), waxpaper, chamfer=0.010)
+        make_box("Charred_Package_Wrapped_Fold" + WR, (-0.45, 2.35, T + 0.0405), (0.150, 0.016, 0.001), (0.78, 0.74, 0.62, 1.0))
+        for sgn in (-1, 1):
+            make_box(f"Charred_Package_Wrapped_Tuck_{sgn:+d}" + WR, (-0.45 + sgn * 0.0755, 2.35, T + 0.018), (0.001, 0.070, 0.024), (0.80, 0.76, 0.64, 1.0))
         # ── THE ONE PIECE · ch1's night, on "the small folded cloth" ──
         make_box("Charred_Wood_Cloth__cabin_interior_piece", (-0.45, 2.35, T + 0.004), (0.22, 0.18, 0.008), (0.78, 0.74, 0.64, 1.0))
         # ── THE COFFEE · table north-east (pass 454). The cup was a bare

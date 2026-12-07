@@ -3835,6 +3835,34 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 599: Finn's package is wrapped until it is opened.**
+- vol7 ch4_finn, the cabin: "a wax-paper package in his right hand" (n6),
+  "He set the package on the table beside the lamp" (n12), two looks at it
+  (n19, n77), then "Open the package" / "He did. The piece was, like the
+  others, charred wood ... He set the third piece on the table and took
+  the first two from a small inside pocket of his coat" (n96-97), and "He
+  wrapped the three pieces back in the wax paper. He put the package in
+  his coat pocket on the peg by the door rather than back on the table"
+  (n108). The open paper with all three pieces on it lay on the table from
+  the chapter's first line — the reveal shown eighty lines early, and the
+  first two pieces out of his pocket before he takes them out.
+- Three states now: `cabin_interior_day_package` the package WRAPPED;
+  `_package_open` (inline n97) the paper and the three pieces;
+  `_package_away` (inline n108) nothing on the table, the line on his coat
+  on the peg (`insert coat`). n77, which had no frame (batch b135: the
+  window), looks at the package.
+- Also: the Civic's cab takes the grey-blue Ben's Civic already has in his
+  driveway and the school lot (pass 598 had invented a dark blue; Jesse's
+  in the strip-mall lot is a darker grey hatch — one cab serves both);
+  vol7 ch15_bread n10, the coffee press, and vol3 ch12 n64, the recliner,
+  get their frames. A `insert crow` tried on vol5 ch18_moon n157 was
+  reverted on render: that frame is the crow on the county-line signal,
+  not the one riding the Subaru's roof.
+- Draft N+1: the wrapped package is a cream brick (no twine: "wax-paper");
+  Finn's wet coat on the peg is the room's standing coat; the roof crow on
+  Miriam's Subaru has no frame.
+REBUILD cabin_interior, vehicle_cab.
+
 **2026-12-07 · pass 598: the Civic.**
 - The vehicle set was "every truck in vol 6", and three of its drives are
   in a Civic: ch14_substation_nine n38-54 (Jesse to practice — "The map is

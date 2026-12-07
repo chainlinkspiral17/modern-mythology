@@ -549,8 +549,8 @@ def build_corolla_2026_10():
         make_cyl("Socket_12V", (0.0, 0.925, 0.80), 0.014, 0.01, (0.12, 0.12, 0.13, 1.0), axis="Y", segments=8)
 
 
-CIVIC = (0.20, 0.24, 0.34, 1.0)          # (pass 598) the text gives the Civic no colour: a dark blue, so it is neither sedan already here
-CIVIC_DK = (0.14, 0.17, 0.25, 1.0)
+CIVIC = (0.42, 0.46, 0.52, 1.0)          # (pass 599) the grey-blue Ben's Civic already is in his driveway (build_kowalski_backyard
+CIVIC_DK = (0.32, 0.35, 0.40, 1.0)       # Driveway_Civic) and near it in the school lot; the text gives it no colour. Pass 598 had a dark blue.
 
 
 @contextlib.contextmanager

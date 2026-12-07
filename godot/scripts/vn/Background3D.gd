@@ -72,7 +72,7 @@ const VIEW_GROUPS := {
 	# (pass 401) TEM'S CABIN TABLE by chapter: each state its own view (twins of
 	# cabin_interior_day / cabin_interior, made by tools/view_twin.py); the
 	# rigs belong to every twin of their hour
-	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow"],
+	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away"],
 	"cab_night": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_early", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_four_perch", "cabin_interior_four_crow"],
 	# (pass 404) the bowls by count (pass 402: none before ch11). Marit's and
 	# the substrate-bowl ch11-ch20; Marina's grandfather's from ch13's night;
@@ -91,7 +91,7 @@ const VIEW_GROUPS := {
 	"cab_shelf": ["cabin_interior", "cabin_interior_marit", "cabin_interior_four", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_early",
 		"cabin_interior_piece", "cabin_interior_hexagon", "cabin_interior_day_four", "cabin_interior_day_early",
 		"cabin_interior_day_hexagon", "cabin_interior_day_package", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_breakfast",
-		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away"],
 	"cab_third": ["cabin_interior_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_ch19": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_bell": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_day", "cabin_interior_day_disc", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
@@ -5700,6 +5700,74 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"cabin_interior_day_package": {
+		# (pass 401) ch4: Finn's wax-paper package on the table, opened on the three pieces
+		# ("He set the package on the table beside the lamp" … "Finn looked at the three pieces").
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_interior_day_package_away": {
+		# (pass 599) the package gone into his coat pocket on the peg (vol7 ch4_finn n108-123)
+		# (pass 401) ch4: Finn's wax-paper package on the table, opened on the three pieces
+		# ("He set the package on the table beside the lamp" … "Finn looked at the three pieces").
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_interior_day_package_open": {
+		# (pass 599) the wax paper open on the table, the three charred pieces on it (vol7 ch4_finn n97-107)
 		# (pass 401) ch4: Finn's wax-paper package on the table, opened on the three pieces
 		# ("He set the package on the table beside the lamp" … "Finn looked at the three pieces").
 		"scene": "res://scenes/locales/cabin_interior.tscn",

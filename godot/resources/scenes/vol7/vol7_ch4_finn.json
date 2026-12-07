@@ -484,7 +484,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/076.mp3"
     },
     {
-      "text": "He looked at the package on the table.",
+      "text": "[shot:insert package]He looked at the package on the table.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/077.mp3"
     },
@@ -600,7 +600,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/096.mp3"
     },
     {
-      "text": "[shot:insert charred_wood]He did. The piece was, like the others, charred wood. The grain was the same yellow grain as the first two. He set the third piece on the table and took the first two from a small inside pocket of his coat and laid them out beside it.",
+      "text": "[view:cabin_interior_day_package_open][shot:insert charred_wood]He did. The piece was, like the others, charred wood. The grain was the same yellow grain as the first two. He set the third piece on the table and took the first two from a small inside pocket of his coat and laid them out beside it.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/097.mp3"
     },
@@ -669,7 +669,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/107.mp3"
     },
     {
-      "text": "[shot:insert package]He nodded once. He wrapped the three pieces back in the wax paper. He put the package in his coat pocket on the peg by the door rather than back on the table.",
+      "text": "[view:cabin_interior_day_package_away][shot:insert coat]He nodded once. He wrapped the three pieces back in the wax paper. He put the package in his coat pocket on the peg by the door rather than back on the table.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/108.mp3"
     },

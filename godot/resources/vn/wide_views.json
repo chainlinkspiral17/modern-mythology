@@ -271,6 +271,8 @@
   "cabin_interior_day_disc": "shot_insert_truck: void 0%→4%, sky 0%→0%",
   "cabin_interior_day_hexagon": "shot_insert_truck: void 0%→4%, sky 0%→0%",
   "cabin_interior_day_package": "shot_insert_truck: void 0%→4%, sky 0%→0%",
+  "cabin_interior_day_package_away": "shot_insert_truck: void 0%→4%, sky 0%→0%",
+  "cabin_interior_day_package_open": "shot_insert_truck: void 0%→4%, sky 0%→0%",
   "cabin_interior_day_sticks": "shot_insert_truck: void 0%→4%, sky 0%→0%",
   "cabin_interior_day_arrival": "shot_insert_truck: void 0%→4%, sky 0%→0%",
   "cabin_interior_day_breakfast": "shot_insert_truck: void 0%→4%, sky 0%→0%",

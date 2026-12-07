@@ -339,6 +339,25 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · a wrapped thing is wrapped until the line that opens it (pass 599)
+
+**What happened.** Finn's wax-paper package was built OPEN, its three
+charred pieces laid out, for the chapter it arrives in. He opens it at line
+97 of 139; two of the three pieces are in his coat pocket until then; and at
+108 he pockets all of it. Three earlier `insert package` cues showed the
+reveal.
+
+**The rules.**
+- For anything that arrives closed — a package, a box, an envelope, a bag,
+  a case — find the line that opens it and the line that puts it away. The
+  set needs the CLOSED state first; the open state is a twin from the
+  opening line; "away" is a third if the story clears the table.
+- Check an `insert X` cue EARLIER than the reveal against what the frame
+  shows at that moment, not at the chapter's end.
+- A cue tried on a marker with the right NAME can still be the wrong
+  thing (a crow on a traffic signal for a crow on a car roof). Render one
+  frame before keeping any cue added from an orphan-marker list.
+
 ### 2026-12-07 · a set's stations are frames; walk the chapter's nouns against the marker list (pass 594)
 
 **What happened.** Kestrel Mountain was built with a hut, a stream with a
