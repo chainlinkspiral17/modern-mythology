@@ -102,6 +102,21 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-07 · an untagged prop is in every chapter before it (pass 608)
+
+**What happened.** The four bowls "on the asphalt at the wall" were built
+untagged for a late chapter, with each later view stripping them. The one
+view that existed BEFORE that chapter — the plain alley of three earlier
+chapters — never did: bowls in the alley a week before the story carries
+them there.
+
+**The rules.**
+- A thing that ARRIVES in the story is tagged for the views from its
+  arrival on. "Untagged, and the views without it strip it" is only safe
+  for things that are in the place from the first chapter.
+- When adding an arriving prop, list the set's presets in chapter order
+  and check the earliest one by render.
+
 ### 2026-12-07 · stand a thing beside what it holds, and what it stands on (pass 604)
 
 **What happened.** Pass 603 made Per's box the same box in three sets — at

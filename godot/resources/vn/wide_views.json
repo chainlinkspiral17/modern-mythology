@@ -514,6 +514,8 @@
   "roberts_kitchen_world": "shot_establish_dining: void 3%→8%, sky 3%→17%",
   "roberts_kitchen_ch20": "shot_establish_dining: void 3%→8%, sky 3%→17%",
   "salty_tome_alley": "the frame: void 4%→12%, sky 9%→30%",
+  "salty_tome_alley_after": "the frame: void 4%→12%, sky 9%→30%",
+  "salty_tome_alley_eight": "the frame: void 4%→12%, sky 9%→30%",
   "salty_tome_alley_patch": "the frame: void 4%→12%, sky 9%→30%",
   "salty_tome_interior": "the frame: void 0%→8%, sky 0%→3%",
   "salty_tome_interior_aria": "the frame: void 0%→8%, sky 0%→3%",

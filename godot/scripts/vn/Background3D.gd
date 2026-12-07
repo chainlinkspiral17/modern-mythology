@@ -4878,6 +4878,9 @@ const CAMERA_PRESETS := {
 	"salty_tome_alley": {
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook"],
 		# The alley behind the store (godot z∈[-9,-12]): the MURAL
 		# WALL with the painted three-foot face (godot -0.8,-12,
 		# hair to waist height), the dumpster (2.4,-10.2), Lena's
@@ -4893,6 +4896,55 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
 			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
 			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"suppress_input": true,
+	},
+	"salty_tome_alley_after": {
+		# (pass 608) the alley once the painting is done: 'She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag' (ch14_figure n32) — ch14 from n33, ch16_aud, ch18_stick
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook", "Carved_Cedar", "Canvas_Bag", "Paint_Brush"],
+		# The alley behind the store (godot z∈[-9,-12]): the MURAL
+		# WALL with the painted three-foot face (godot -0.8,-12,
+		# hair to waist height), the dumpster (2.4,-10.2), Lena's
+		# crate, the back door behind camera. Camera near the back
+		# door looking NW so the face fills frame-left.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 350) the Oregon coast under cloud: every alley scene
+		# is first light, dusk or rain ("the gray-blue of late August on the
+		# Oregon coast at the hour before the sun", "dim — rain on the asphalt",
+		# "the gray-blue going to dark"); it took the bookstore's clear blue.
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"suppress_input": true,
+	},
+	"salty_tome_alley_eight": {
+		# (pass 608) ch16_eight, Saturday 8 to 9 PM: 'The alley at the hour was in the dim. The streetlight at the entrance threw a square of yellow into the asphalt at their feet. The wall at the far end was visible by the back-door light Petra had turned on' — it played under the day's overcast
+		# (pass 608) the alley once the painting is done: 'She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag' (ch14_figure n32) — ch14 from n33, ch16_aud, ch18_stick
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook", "Carved_Cedar", "Canvas_Bag", "Paint_Brush", "Key", "Fill"],
+		# The alley behind the store (godot z∈[-9,-12]): the MURAL
+		# WALL with the painted three-foot face (godot -0.8,-12,
+		# hair to waist height), the dumpster (2.4,-10.2), Lena's
+		# crate, the back door behind camera. Camera near the back
+		# door looking NW so the face fills frame-left.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 350) the Oregon coast under cloud: every alley scene
+		# is first light, dusk or rain ("the gray-blue of late August on the
+		# Oregon coast at the hour before the sun", "dim — rain on the asphalt",
+		# "the gray-blue going to dark"); it took the bookstore's clear blue.
+		"env": {"sky_top": Color(0.05, 0.07, 0.13, 1), "sky_horizon": Color(0.14, 0.16, 0.22, 1),
+			"ground_horizon": Color(0.08, 0.09, 0.11, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.38, 0.50, 1), "ambient_energy": 0.38, "fog_color": Color(0.10, 0.12, 0.16, 1)},
 		"suppress_input": true,
 	},
 	"salty_tome_arrive": {

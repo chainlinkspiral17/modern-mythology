@@ -229,6 +229,8 @@ PLACES = {
         "cabin_porch": "vol7_cabin_woodstove",   # Tem's porch (2026-10-08: was the Millers' Texas porch)
         "lena_apartment": "vol7_apartment_rain",
         "salty_tome_alley": "vol7_painting_room",
+        "salty_tome_alley_after": "vol7_painting_room",   # (view_twin) salty_tome_alley's bed
+        "salty_tome_alley_eight": "vol7_painting_room",   # (view_twin) salty_tome_alley_after's bed
         "salty_tome_arrive": "vol7_painting_room",      # (pass 378)
         "salty_tome_arrive_bowls": "vol7_painting_room",   # (view_twin) salty_tome_arrive's bed
         "salty_tome_arrive_empty": "vol7_painting_room",   # (view_twin) salty_tome_arrive's bed

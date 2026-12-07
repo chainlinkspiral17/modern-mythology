@@ -502,9 +502,33 @@ position = Vector3(0.509, 1.975, -9.667)
 rotation = Vector3(-0.0700, 0.6736, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_closeup_person__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_closeup_person__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_closeup_person_b__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_closeup_person_b__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.196, 1.975, -9.667)
 rotation = Vector3(-0.0700, -0.6736, 0.0)
 metadata/fov = 45.0
@@ -525,12 +549,48 @@ position = Vector3(-1.050, 0.950, -11.000)
 rotation = Vector3(-0.7470, 0.7509, 0)
 metadata/fov = 40.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_coffee__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 0.950, -11.000)
+rotation = Vector3(-0.7470, 0.7509, 0)
+metadata/fov = 40.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_insert_coffee__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 0.950, -11.000)
+rotation = Vector3(-0.7470, 0.7509, 0)
+metadata/fov = 40.0
+
 [node name="shot_establish_b__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-5.300, 1.620, -10.400)
 rotation = Vector3(0.0244, -1.4347, 0)
 metadata/fov = 58.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_establish_b__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_establish_b__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0)
+metadata/fov = 58.0
+
 [node name="shot_establish_c__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.000, 1.620, -10.200)
+rotation = Vector3(-0.0220, 1.5408, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_establish_c__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.000, 1.620, -10.200)
+rotation = Vector3(-0.0220, 1.5408, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_establish_c__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.000, 1.620, -10.200)
 rotation = Vector3(-0.0220, 1.5408, 0)
 metadata/fov = 58.0
@@ -648,11 +708,12 @@ position = Vector3(0.300, 1.500, -9.200)
 rotation = Vector3(-0.2300, -1.1070, 0.0)
 metadata/fov = 55.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_bowl__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.738, 0.457, -10.862)
-rotation = Vector3(-0.2618, 1.0783, 0.0)
-metadata/fov = 35.0
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_dumpster__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.500, -9.200)
+rotation = Vector3(-0.2300, -1.1070, 0.0)
+metadata/fov = 55.0
+
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; every closeup of a person cued here cuts to it (the scene had no closeup marker)
@@ -733,6 +794,12 @@ metadata/fov = 45.0
 
 ; (pass 373) ch14 "The far end of the alley was the brick wall of the laundromat. There was no door in the laundromat's brick": east down the alley (the line cued `wall`, the mural wall)
 [node name="shot_insert_laundromat__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.000, 1.600, -10.200)
+rotation = Vector3(0.0931, -1.4773, 0.0)
+metadata/fov = 50.0
+
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_laundromat__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.000, 1.600, -10.200)
 rotation = Vector3(0.0931, -1.4773, 0.0)
 metadata/fov = 50.0
@@ -1208,3 +1275,20 @@ metadata/fov = 34.0
 position = Vector3(-4.600, 1.550, -10.400)
 rotation = Vector3(-0.1458, -2.2730, 0.0)
 metadata/fov = 44.0
+
+; (pass 608) salty_tome_alley_eight — vol7 ch16_eight: "The streetlight at the entrance threw a
+; square of yellow into the asphalt at their feet" (the alley's mouth on Hemlock, its west end)
+[node name="Night_Entrance_Streetlight__salty_tome_alley_eight" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -6.2, 5.2, -10.5)
+light_color = Color(1.0, 0.78, 0.40, 1)
+light_energy = 5.0
+shadow_enabled = false
+spot_range = 8.0
+spot_angle = 34.0
+
+[node name="Night_Entrance_Glow__salty_tome_alley_eight" type="OmniLight3D" parent="."]
+position = Vector3(-5.200, 2.600, -10.500)
+light_color = Color(1.0, 0.78, 0.44, 1)
+light_energy = 0.7
+shadow_enabled = false
+omni_range = 6.5

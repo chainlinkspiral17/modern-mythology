@@ -9074,7 +9074,9 @@
             "salty_tome_arrive",
             "salty_tome_arrive_empty",
             "salty_tome_arrive_bowls",
-            "salty_tome_gather_held"
+            "salty_tome_gather_held",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ],
@@ -61923,7 +61925,9 @@
           "facing": "+y",
           "hide": [],
           "not_presets": [
-            "salty_tome_alley"
+            "salty_tome_alley",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ]
@@ -64428,7 +64432,9 @@
             "salty_tome_interior_aria_tote",
             "salty_tome_arrive_empty",
             "salty_tome_arrive_bowls",
-            "salty_tome_gather_held"
+            "salty_tome_gather_held",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ],

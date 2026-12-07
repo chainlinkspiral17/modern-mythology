@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 608: the alley before the bowls came, and the alley at eight.**
+- A scan for lines that name darkness outside (streetlight, "dark and
+  full of rain", "after dark") in a view with a day sky: vol 7 ch16_eight,
+  the vigil from eight to nine — "The alley at the hour was in the dim.
+  The streetlight at the entrance threw a square of yellow ... the
+  back-door light Petra had turned on" — played under the day's overcast
+  (the alley had one sky). `salty_tome_alley_eight`: a night sky, the
+  key and fill stripped, Petra's back-door lamp, a streetlight at the
+  mouth on Hemlock.
+- Reading the plain alley for that twin: FOUR BOWLS stood on its asphalt
+  and A NOTEBOOK on its crate through ch14, ch16 and ch18 — they reach
+  the alley on the first of September (ch20). Every crowd view stripped
+  them; the plain view, the only one before ch20, did not (and pass 603
+  had just rebuilt them as Olaf's bowls). `salty_tome_alley` strips both.
+- `salty_tome_alley_after` (ch14_figure from n33, ch16_aud, ch18_stick):
+  "She put the cedar back in the canvas bag with the brush. She picked
+  up the bag" — the cedar, the bag and the brush gone; the jar stays.
+  The canvas picture is kept out of the two bag-less views.
+- LESSON: a prop built for a late chapter in an untagged part is in
+  every EARLIER chapter of that set. When a builder says "untagged: the
+  views without it strip it", check the views that existed before it.
+- Draft N+1: the streetlight's "square of yellow" from the entrance
+  vantage (the vigil's frames look down the alley from the back door);
+  the seven at the entrance as figures; the same dark-outside scan found
+  nothing else above two mentions.
+
 **2026-12-07 · pass 607: the rainy evening, and the back office (batch 141).**
 - Vol 6 ch4's dinner (6:45 PM, "the window, which faces the cul-de-sac,
   which is dark and full of rain and empty") played the whole chapter in
