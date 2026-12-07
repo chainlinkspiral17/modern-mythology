@@ -653,6 +653,7 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	# … then at the level its TRIP DIRECTION gives it (2026-11-08)
 	_trip_scene_start(scene_id, start_at)
 	_scene_id   = scene_id
+	_live_mood = ""
 	_signatures_cued.clear()
 	_cast_seen.clear()
 	_cast_line = 0
@@ -893,6 +894,7 @@ func _fast_forward_to(target: int) -> void:
 			_director.call("set_line_speaker", "")
 			_director.call("resume_shot", last_shot, since_shot)
 		if last_mood != "":
+			_live_mood = last_mood
 			_director.call("apply_mood", last_mood)
 		if last_panel != "":
 			_director.call("apply_panel", last_panel)
@@ -1178,7 +1180,9 @@ func _directed(n: Dictionary) -> Dictionary:
 			match m.get_string(1):
 				"shot":  _director.call("apply_shot", arg)
 				"stage": _director.call("apply_stage", arg)
-				"mood":  _director.call("apply_mood", arg)
+				"mood":
+					_live_mood = arg
+					_director.call("apply_mood", arg)
 				"beat":  _director.call("apply_beat", arg)
 				"trip":  _apply_trip_cue(arg)
 				"register": _apply_register_cue(arg)
@@ -1832,6 +1836,14 @@ const XF_REGISTER_STYLE := {
 }
 var _xf_cover: ColorRect = null
 var _xf_src: String = ""            # the bg on screen (set by _do_bg, the resume path included)
+## (2026-12-07, pass 611) the scene's mood as last cued. A `[view:]` cut or a
+## `bg` that loads another set brings up that set's MoodCycler at its own
+## default, so a night montage cut to the next house played its daylight
+## rig and day grade until a line re-cued `[mood:]`. The save resume
+## re-asserts the last mood (and the review renders go through it), so play
+## and the renders disagreed. Re-applied on every 3D load in the scene;
+## cleared when a scene starts.
+var _live_mood: String = ""
 var _xf_still: TextureRect = null
 var _xf_time_rx: RegEx = null
 var _xf_flash_rx: RegEx = null
@@ -2163,6 +2175,11 @@ func _apply_bg_3d(preset_id: String) -> bool:
 		_bg_3d_node.call("queue_load", preset_id)
 	else:
 		_bg_3d_node.call_deferred("load_location", preset_id)
+	# the scene's mood carries into the set it cuts to — AFTER the load is
+	# queued, so the director holds it for the new set (has_locale_loaded is
+	# false while a load is pending) instead of handing it to the old one
+	if _director != null and _live_mood != "":
+		_director.call("apply_mood", _live_mood)
 	return true
 
 # The flank a lone figure takes in this view (the text sits opposite it):

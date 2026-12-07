@@ -339,6 +339,23 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · a scene's mood carries across its cuts — and renders are resumes (pass 611)
+
+**What happened.** Every set has its own MoodCycler. A cut to another set
+started that set at its default look; the `[mood:]` cued earlier in the
+scene did not follow. The review renders never showed it: VnLineShot
+starts the engine at a line through the save resume, which re-asserts the
+last mood. Fifty cuts made in passes 605-606 were checked that way.
+
+**The rules.**
+- `GameEngine._live_mood` re-applies the scene's last mood to every set it
+  loads. A new chapter starts clear; cue `[mood:]` on its first line.
+- To change the grade on a cut, cue `[mood:]` on the cut's line (after the
+  `[view:]`): it is applied after the carried one.
+- When a fix concerns state that lives across lines (mood, shot holds,
+  panels, trip level), verify it with `VnLineShot --next k` from a line
+  before the change. The default render only proves the resume.
+
 ### 2026-12-07 · an insert lasts three lines unless the lines name it (pass 609)
 
 **What happened.** An eight-line description of one bowl cut back to the

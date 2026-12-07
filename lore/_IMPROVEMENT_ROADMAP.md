@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 611: the mood follows the cut; Bianca's bed with the lamp off.**
+- ENGINE FIX. A `[view:]` cut (or a `bg`) that loads ANOTHER set brought
+  up that set's MoodCycler at its own default: the scene's `[mood:night]`
+  stayed behind in the set it left, so every montage cut in passes
+  605-606 played its next house under the default grade with its
+  `daylight` lights at full, until a line re-cued the mood. The save
+  resume re-asserts the last mood, and the review renders (VnLineShot)
+  go through the resume — so the renders showed the night and play did
+  not. `GameEngine._live_mood` now holds the scene's last `[mood:]`
+  (cleared at scene start, set by the resume) and is re-applied after
+  every 3D load is queued (the director holds it until the new set has
+  landed). Verified in reader-advance mode (VnLineShot `--next`): vol 6
+  ch7 n92 to n95, "MOOD -> night" on each of the three sets it loads.
+- `miller_master_bedroom_dark`: Bianca's bed with the lamp OFF — awake at
+  four eleven (ch11 n5-18, ch22 n5-9) and asleep (ch19 n238, ch20 n140);
+  the lamp is on only where she reads by it (ch23). Ch22's "Bianca wakes
+  at four eleven" played in the kitchen: the bedroom until "She does not,
+  this morning, turn on the lamp" (n10).
+- LESSON (tools): VnLineShot's default is the RESUME path; pass `--next
+  k` to see the lines after a cut as a reader reaches them. A fix to
+  direction state that lives across lines must be checked that way.
+- Draft N+1: `hospital_room` has no night (its window is day in the ch7
+  montage at 12:30 AM); the Bianca kitchen at 4 AM is lit as dusk.
+
 **2026-12-07 · pass 610: Tem awake in the dark (batch 143).**
 - Vol 7 ch17_dawn n13-20 — "She lay in the bedroom with Lena's breath
   beside her and listened to the cabin ... She got up. She put on the

@@ -447,13 +447,13 @@ rotation = Vector3(-0.2586, 0.3292, 0.0)
 metadata/fov = 42.0
 
 ; ── BIANCA'S BED AT NIGHT (2026-10-12): the master bedroom, its moon and the bedside lamp
-[node name="Moon__miller_master_bedroom_night" type="DirectionalLight3D" parent="."]
+[node name="Moon__miller_master_bedroom_night__miller_master_bedroom_dark" type="DirectionalLight3D" parent="."]
 rotation = Vector3(-0.7000, 2.6000, 0)
 light_color = Color(0.58, 0.66, 0.88, 1)
 light_energy = 0.22
 shadow_enabled = false
 
-[node name="Bedside_Lamp_Practical__miller_master_bedroom_night" type="OmniLight3D" parent="."]
+[node name="Bedside_Lamp_Practical__miller_master_bedroom_night__miller_master_bedroom_dark" type="OmniLight3D" parent="."]
 position = Vector3(27.950, 0.920, -2.800)
 light_color = Color(1.0, 0.82, 0.56, 1)
 light_energy = 0.85
@@ -463,6 +463,12 @@ shadow_enabled = false
 
 ; closeup: Bianca in her bed, from the foot on the lamp side
 [node name="shot_closeup_bianca__miller_master_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(27.550, 1.300, -0.950)
+rotation = Vector3(-0.0700, 0.4830, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) miller_master_bedroom_night's frame in miller_master_bedroom_dark
+[node name="shot_closeup_bianca__miller_master_bedroom_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(27.550, 1.300, -0.950)
 rotation = Vector3(-0.0700, 0.4830, 0.0)
 metadata/fov = 40.0
@@ -479,8 +485,20 @@ position = Vector3(27.600, 1.450, -1.500)
 rotation = Vector3(-0.1100, 3.1260, 0.0)
 metadata/fov = 48.0
 
+; (view_twin) miller_master_bedroom_night's frame in miller_master_bedroom_dark
+[node name="shot_insert_robe__miller_master_bedroom_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(27.600, 1.450, -1.500)
+rotation = Vector3(-0.1100, 3.1260, 0.0)
+metadata/fov = 48.0
+
 ; (pass 547) from her pillow: the water-stain in the ceiling's corner above the closet (vol6 ch11 n11)
 [node name="shot_insert_stain__miller_master_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(26.500, 0.800, -2.750)
+rotation = Vector3(0.6234, 2.9714, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) miller_master_bedroom_night's frame in miller_master_bedroom_dark
+[node name="shot_insert_stain__miller_master_bedroom_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(26.500, 0.800, -2.750)
 rotation = Vector3(0.6234, 2.9714, 0.0)
 metadata/fov = 45.0
