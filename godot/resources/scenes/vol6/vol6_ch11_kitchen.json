@@ -1010,7 +1010,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts the French toast pan in the sink to soak.",
+      "text": "[shot:insert sink_light]She puts the French toast pan in the sink to soak.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/180.mp3"
     },
     {

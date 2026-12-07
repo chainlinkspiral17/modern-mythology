@@ -631,14 +631,25 @@ def build_hero_props_2026_09():
     # dark country were beside it" (n99); "He cut ten pieces — careful slices"
     # (n116). So: a LOAF that slices ten times — a plaited Sunday loaf, glazed,
     # on its board — and the other two loaves beside it, which were not here.
-    SUN = "__hans_bakery_sunday"
+    SUN = "__hb_sunday"                  # the Sunday table: hans_bakery_sunday and _sunday_cut
+    WHOLE = "__hans_bakery_sunday"       # the brioche before Cale cuts it
+    CUT = "__hans_bakery_sunday_cut"     # (pass 597) and after: "He cut ten pieces ... Cale passed the pieces around.
+    #                                      The ten of them held the brioche" (n116-117); ch17_roy n22 "The brioche is cut."
     wood_bd = (0.70, 0.54, 0.34, 1.0)
     bx0, by0, tt = 0.26, 1.95, 0.78
     make_box("Brioche_Board" + SUN, (bx0, by0, tt + 0.009), (0.40, 0.20, 0.018), wood_bd)
     for k in range(7):
         r = (0.036, 0.042, 0.046, 0.047, 0.046, 0.042, 0.036)[k]
-        make_blob(f"Brioche_Plait_{k}" + SUN, (bx0 - 0.135 + k * 0.045, by0 + (0.016 if k % 2 else -0.016), tt + 0.018 + 0.75 * r - 0.004), r,
-                  (0.80, 0.55, 0.24, 1.0) if k % 2 else (0.74, 0.47, 0.19, 1.0), noise=0.05, seed=40 + k, rings=6, segments=10, squash=0.75)
+        for tg in ((WHOLE, CUT) if k >= 5 else (WHOLE,)):     # the heel — the last two turns — is what the cutting leaves
+            make_blob(f"Brioche_Plait_{k}" + tg, (bx0 - 0.135 + k * 0.045, by0 + (0.016 if k % 2 else -0.016), tt + 0.018 + 0.75 * r - 0.004), r,
+                      (0.80, 0.55, 0.24, 1.0) if k % 2 else (0.74, 0.47, 0.19, 1.0), noise=0.05, seed=40 + k, rings=6, segments=10, squash=0.75)
+    # the cut: the heel's pale crumb face, crumbs where the ten slices lay, the bread knife left on the board
+    crumb = (0.96, 0.86, 0.56, 1.0)
+    make_box("Brioche_Cut_Face" + CUT, (bx0 - 0.135 + 5 * 0.045 - 0.030, by0 + 0.008, tt + 0.018 + 0.030), (0.004, 0.074, 0.056), crumb)
+    for ci, (cxo, cyo) in enumerate(((-0.150, 0.030), (-0.105, -0.045), (-0.060, 0.052), (-0.020, -0.020), (0.020, 0.040), (-0.125, -0.010), (0.045, -0.050))):
+        make_box(f"Brioche_Crumb_{ci}" + CUT, (bx0 + cxo, by0 + cyo, tt + 0.0195), (0.009, 0.007, 0.003), crumb)
+    make_rot_box("Brioche_Knife_Blade" + CUT, (bx0 - 0.075, by0 - 0.010, tt + 0.020), (0.200, 0.024, 0.004), (0.78, 0.80, 0.82, 1.0), yaw=0.32)
+    make_rot_box("Brioche_Knife_Handle" + CUT, (bx0 - 0.075 + 0.148 * 0.949, by0 - 0.010 + 0.148 * 0.315, tt + 0.024), (0.100, 0.026, 0.012), (0.30, 0.20, 0.13, 1.0), yaw=0.32)
     # the seeded rye: a long dark loaf on its own board, south of the brioche
     rye, seed_c = (0.36, 0.24, 0.16, 1.0), (0.84, 0.76, 0.56, 1.0)
     rx0, ry0 = 0.02, 1.66

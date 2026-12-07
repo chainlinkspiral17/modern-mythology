@@ -117,7 +117,7 @@ const VIEW_GROUPS := {
 	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
-	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics"],   # (pass 595) the Henderson kitchen after dark
+	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics", "henderson_kitchen_night_late"],   # (pass 595) the Henderson kitchen after dark
 	"gk_eggs": ["grandmother_kitchen_morning"],   # (pass 591) Graciela's table by meal: the eggs mornings
 	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
 	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
@@ -150,10 +150,11 @@ const VIEW_GROUPS := {
 	# (pass 406) HANS'S BAKERY by chapter (twins of hans_bakery_back_kitchen):
 	# the coffee press at Saturday's breakfast and on Sunday, the box from
 	# Sunday at six on; the back door shut except in ch18's view
-	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
+	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
 	"hb_bowls": ["hans_bakery_bowls", "hans_bakery_bowls_crow"],
-	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
-	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
+	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
+	"hb_sunday": ["hans_bakery_sunday", "hans_bakery_sunday_cut"],   # (pass 597) the Sunday table's loaves and boards, before and after the cutting
+	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut"],
 	# (pass 407) THE SANDERLING AND ITS PATCH by chapter (Board Lords' window
 	# and Main Street): "about three feet on a side, in the center of the
 	# sanderling's body" (ch2, ch6); "taken the head this week" (ch9-ch12, the
@@ -1355,6 +1356,30 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"henderson_kitchen_night": {
+		# (pass 595) THE SAME KITCHEN AT NIGHT: ch14_live_oak n65 (after practice), ch22_sunday n6 (1:15 AM), ch23_sleep n130 (11:18 PM). The window sun stripped, a night sky in the cut windows, the room on its ceiling light
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # (pass 595) night: every directional lit the yard past the window too
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_night_late": {
+		# (pass 597) 1:15 AM (vol6 ch22_sunday n6-8): Jesse's plate of enchiladas at the table
 		# (pass 595) THE SAME KITCHEN AT NIGHT: ch14_live_oak n65 (after practice), ch22_sunday n6 (1:15 AM), ch23_sleep n130 (11:18 PM). The window sun stripped, a night sky in the cut windows, the room on its ceiling light
 		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # (pass 595) night: every directional lit the yard past the window too
 		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
@@ -4611,6 +4636,26 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"hans_bakery_sunday": {
+		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
+		# "on the long table at the end nearest the back door" (the bowls still in it).
+		"scene": "res://scenes/locales/hans_bakery_back_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/hans_bakery_back_kitchen.glb",
+		# DRAFT 6 (2026-11-10): THE MAIN ROOM (the id is historical: 664 of
+		# its 695 lines are at the dining table, not in a back kitchen).
+		# godot x in [-4.5,4.5], z from +4.4 (the street wall: the belled
+		# door, the front window, the front counter) to -7.6 (the
+		# kitchenette wall, the wedding photograph, the doorway to the back
+		# kitchen at x 3.05). The dining table mid-room (godot 0,-1.8..-5.2),
+		# the worktable in the E aisle, the cooling rack table on the E
+		# wall, the Hemlock window and the back door W. Camera SE, just W of
+		# the cooling rack table, looking NW across the dining table.
+		"camera_origin": Vector3(3.20, 1.62, -0.90),
+		"camera_rotation": Vector3(-0.093, deg_to_rad(46.6), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"hans_bakery_sunday_cut": {
+		# (pass 597) the same table after Cale cuts the brioche (vol7 ch17_bakery n116-117 'He cut ten pieces ... Cale passed the pieces around'; ch17_roy n22 'The brioche is cut'): the heel, the crumbs and the knife on the board
 		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
 		# "on the long table at the end nearest the back door" (the bowls still in it).
 		"scene": "res://scenes/locales/hans_bakery_back_kitchen.tscn",

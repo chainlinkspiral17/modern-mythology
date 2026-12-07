@@ -367,17 +367,7 @@ position = Vector3(0.000, 1.250, -0.450)
 rotation = Vector3(-0.3353, -0.0141, 0.0)
 metadata/fov = 48.0
 
-; insert: the Telecaster on its stand by the stairs
-[node name="shot_insert_guitar" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-2.200, 0.950, -1.700)
-rotation = Vector3(-0.4400, 2.7690, 0.0)
-metadata/fov = 42.0
 
-; insert: the small spiral notebook, the bridge lyrics
-[node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 1.1, -2.05)
-rotation = Vector3(-0.5495, -0.7458, 0.0)
-metadata/fov = 42.0
 
 ; insert: the contact prints from this week's class
 [node name="shot_insert_prints__henderson_kitchen_prints" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -519,3 +509,9 @@ light_color = Color(1.0, 0.88, 0.68, 1)
 light_energy = 0.7
 omni_range = 4.2
 shadow_enabled = false
+
+; (pass 597) insert: Jesse's plate of enchiladas at the table, 1:15 AM (ch22_sunday n6)
+[node name="shot_insert_plate__henderson_kitchen_night_late" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.300, -1.750)
+rotation = Vector3(-0.4860, 0.6200, 0.0)
+metadata/fov = 40.0

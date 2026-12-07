@@ -206,6 +206,12 @@ position = Vector3(0.750, 1.250, -4.350)
 rotation = Vector3(-0.472, 0.767, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) hans_bakery_sunday's frame in hans_bakery_sunday_cut
+[node name="shot_insert_box__hans_bakery_sunday_cut" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.750, 1.250, -4.350)
+rotation = Vector3(-0.472, 0.767, 0.0)
+metadata/fov = 35.0
+
 ; (pass 457) the chapbook on the table by the bowls (ch17 n132, n145)
 [node name="shot_insert_chapbook__hans_bakery_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.850, 1.250, -4.050)
@@ -440,6 +446,12 @@ position = Vector3(0.950, 1.350, -2.450)
 rotation = Vector3(-0.4240, 0.8750, 0.0)
 metadata/fov = 44.0
 
+; (view_twin) hans_bakery_sunday's frame in hans_bakery_sunday_cut
+[node name="shot_insert_brioche__hans_bakery_sunday_cut" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.950, 1.350, -2.450)
+rotation = Vector3(-0.4240, 0.8750, 0.0)
+metadata/fov = 44.0
+
 ; insert: the coffee cup Greta set in front of Roy (vol7)
 ; (pass 406) on its chapter's view
 [node name="shot_insert_coffee__hans_bakery_breakfast" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -452,10 +464,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 1.25, -3.55)
 rotation = Vector3(-0.4081, 1.2569, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) hans_bakery_sunday's frame in hans_bakery_sunday_cut
+[node name="shot_insert_coffee__hans_bakery_sunday_cut" type="Marker3D" parent="." groups=["vn_shot"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 1.25, -3.55)
+rotation = Vector3(-0.4081, 1.2569, 0.0)
+metadata/fov = 42.0
+
 ; insert: Per's wooden box from the bench by the door, the spiral carved in the lid (vol7 ch10)
 ; (draft 6) in the main room the wooden box is the one on the table
 ; (pass 406) ch17's wooden box is on the Sunday table (Tem's box, the bowls inside)
 [node name="shot_insert_wooden_box__hans_bakery_sunday" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.450, 1.200, -4.400)
+rotation = Vector3(-0.386, -0.930, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) hans_bakery_sunday's frame in hans_bakery_sunday_cut
+[node name="shot_insert_wooden_box__hans_bakery_sunday_cut" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.450, 1.200, -4.400)
 rotation = Vector3(-0.386, -0.930, 0.0)
 metadata/fov = 40.0
@@ -710,6 +734,12 @@ metadata/fov = 35.0
 
 ; (view_twin) hans_bakery_back_kitchen's frame in hans_bakery_sunday
 [node name="shot_insert_table__hans_bakery_sunday" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.619, 2.578, -1.740)
+rotation = Vector3(-0.5042, 0.4805, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) hans_bakery_sunday's frame in hans_bakery_sunday_cut
+[node name="shot_insert_table__hans_bakery_sunday_cut" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.619, 2.578, -1.740)
 rotation = Vector3(-0.5042, 0.4805, 0.0)
 metadata/fov = 35.0

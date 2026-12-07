@@ -269,7 +269,9 @@ def main():
         lst = nodes if isinstance(nodes, list) else nodes["nodes"]
         if lst[n].get("t") in IV.TEXT:
             old = lst[n]["text"]
-            vm = re.match(r"\[view:\S+( [^\]\r\n]+)?\]", old)
+            # (pass 597) [^\s\]]+, not \S+: greedy \S+ ran through the tags after it and took a
+            # word of a later one as the transition ("[view:X jesse]" from "[shot:closeup jesse]")
+            vm = re.match(r"\[view:[^\s\]]+( [^\]\r\n]+)?\]", old)
             new = "[view:%s%s]" % (TO, (vm.group(1) or "") if vm else "") + IV.strip(old)
             for asc in (False, True):
                 eo = '"text": ' + json.dumps(old, ensure_ascii=asc)

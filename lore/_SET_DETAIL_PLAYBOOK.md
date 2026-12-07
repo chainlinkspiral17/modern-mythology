@@ -102,6 +102,22 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-07 · a hero prop outlives the staging it was built for (pass 597)
+
+**What happened.** A Telecaster on a stand and a spiral notebook were built
+into the Henderson kitchen for two insert cues, when the bridge scenes
+played there. The scenes moved to Jesse's bedroom (which has its own guitar
+and notebook); the kitchen kept both for three months, in nine scenes, and
+two frames no cue reached.
+
+**The rules.**
+- When a scene is re-homed to another set, grep the OLD set's builder for
+  the hero props that scene had there (its "HERO PROPS FOR ..." block) and
+  take them out in the same pass.
+- An orphan insert marker is a lead: `orphan_marker_audit` lists frames no
+  cue reaches. For each, ask whether its SUBJECT still belongs in the room.
+  The ceiling is not a budget to sit under.
+
 ### 2026-12-07 · a hero food is its own shape, and a meal is a state (passes 591-592)
 
 **What happened.** The brioche four cues look at was three orange drums; the

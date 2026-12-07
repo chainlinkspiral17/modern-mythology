@@ -3835,6 +3835,33 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 597: the brioche after the knife; a plate at 1:15; a guitar that was never in the kitchen.**
+- THE BRIOCHE, CUT. vol7 ch17_bakery n116-117: "He cut ten pieces —
+  careful slices ... Cale passed the pieces around. The ten of them held
+  the brioche"; ch17_roy n22: "The brioche is cut." The loaf stayed whole
+  to the end of both chapters. New twin `hans_bakery_sunday_cut` (inline
+  from n117; all of ch17_roy): the heel with its pale cut face, crumbs
+  where the slices lay, the bread knife on the board. The rye, the country
+  loaf and the boards moved to group `hb_sunday` so both views have them
+  (view_twin named the line to change).
+- JESSE'S PLATE. vol6 ch22_sunday n6 (1:15 AM): "Jesse is at the kitchen
+  table eating enchiladas his mother heated for him before going up to
+  bed" — twin `henderson_kitchen_night_late`, the plate, the fork, the
+  glass at the south place, `insert plate` on the line.
+- THE HENDERSON KITCHEN LOSES A TELECASTER AND A NOTEBOOK. Both were built
+  in September for `insert guitar` / `insert notebook`; those cues have
+  only ever played in Jesse's bedroom ("his Telecaster — the one in his
+  bedroom", ch14_live_oak n108) and no kitchen line names either. They
+  stood in all nine kitchen scenes. Removed with their two orphan frames
+  (orphan markers 94 -> 92).
+- view_twin: an inline `[view:FROM]` followed by other tags was rewritten
+  with a word of a later tag inside it (`[view:TO jesse]`): greedy `\S+`.
+  Fixed; no other chapter line carried one.
+- Draft N+1: the ten slices are in no one's hands (no figures); the rye
+  and the country are uncut through ch17_roy; the supper view still has
+  "the table mug".
+REBUILD hans_bakery_back_kitchen, henderson_kitchen.
+
 **2026-12-07 · pass 596: Maya's school supplies are one night's.**
 - vol6 ch23_sleep n98-106, the night before senior year: "the small box of
   school supplies her grandmother bought her ... the small specific binder

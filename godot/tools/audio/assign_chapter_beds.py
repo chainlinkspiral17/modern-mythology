@@ -149,6 +149,7 @@ PLACES = {
         "miller_garage": "vol6_new_auburn_kitchen",
         "henderson_kitchen": "vol6_new_auburn_kitchen",
         "henderson_kitchen_night": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen's bed
+        "henderson_kitchen_night_late": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen_night's bed
         "henderson_porch_front": "vol6_new_auburn_kitchen",
         "kowalski_kitchen": "vol6_new_auburn_kitchen",
         "kowalski_kitchen_night": "vol6_new_auburn_kitchen",   # ch7 (2026-11-09)

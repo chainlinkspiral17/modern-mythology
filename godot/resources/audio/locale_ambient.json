@@ -257,6 +257,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },
+    "henderson_kitchen_night_late": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
     "henderson_kitchen_lyrics": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
@@ -366,6 +370,10 @@
       "gain": 0.9
     },
     "hans_bakery_sunday": {
+      "bed": "assets/audio/bgm/vol7_bread_table.wav",
+      "gain": 0.9
+    },
+    "hans_bakery_sunday_cut": {
       "bed": "assets/audio/bgm/vol7_bread_table.wav",
       "gain": 0.9
     },
