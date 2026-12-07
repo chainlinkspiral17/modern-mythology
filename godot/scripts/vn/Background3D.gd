@@ -126,7 +126,7 @@ const VIEW_GROUPS := {
 	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
 	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
 	"gk_pm": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo", "grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],
-	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies"],
+	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies", "maya_bedroom_asleep"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
@@ -1760,6 +1760,25 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"kowalski_front_yard_dark": {
+		# (pass 606) vol6 ch23_sleep n141, Sunday 11:30 PM: 'the Kowalski house is dark. Ben is asleep' — the stoop light off; the street lamp and the moon only
+		# (pass 605) vol6 ch7 n92 / n108: 'Outside, the Texas night does its small late-Saturday work' — the Kowalski house from the street past midnight, the kitchen window lit (Anita waiting up)
+		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce", "Night_Porch_Light"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
+		# (2026-10-10) vol6 ch19 "The Chains": the FRONT of the Kowalski house
+		# (godot z 5.2 to the street at z 18): the stoop and the bed beside it
+		# where Bill pulls weeds on Friday afternoons, the garage, the
+		# driveway with Ben's Civic, the lawn, the street. From the sidewalk,
+		# NE up the lawn to the house front, the bed at left.
+		"camera_origin": Vector3(-4.00, 1.65, 13.80),
+		"camera_rotation": Vector3(-0.024, -0.626, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"kowalski_backyard": {
 		"scene": "res://scenes/locales/kowalski_backyard.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
@@ -1910,6 +1929,27 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
 		"fov": 58.0,
 		"env": {"ambient_color": Color(0.84, 0.80, 0.72, 1), "ambient_energy": 1.05, "fog_color": Color(0.70, 0.64, 0.54, 1)},
+		"suppress_input": true,
+	},
+	"bindery_night": {
+		# (pass 606) 'In the bookshop in New Auburn ... Hal locks up at nine' (ch6_sam_bedroom n30): no sun in the window, the pendants on
+		"scene": "res://scenes/locales/bindery.tscn",
+		"strip": ["Sun_Window"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.52, 0.44, 0.34, 1), "ambient_energy": 0.95, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"requires_glb": "res://assets/3d/locales/bindery.glb",
+		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
+		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
+		# 3.2). Storefront window + belled door at z=0; tall walnut
+		# cases down both walls; Hal's counter east mid-shop; display
+		# tables make one aisle under three green-shaded pendants; the
+		# Borges bay is back-left. Camera just inside the door looking
+		# N down the aisle: counter frame-right, ladder far-left, the
+		# window display catching daylight behind. Eye 1.6.
+		"camera_origin": Vector3(0.85, 1.6, -1.1),
+		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
+		"fov": 58.0,
 		"suppress_input": true,
 	},
 	"centro_stockroom": {
@@ -2129,6 +2169,27 @@ const CAMERA_PRESETS := {
 		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
 		# it as bright as the day twin: a night env so the night is night.
 		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"maya_bedroom_asleep": {
+		# (pass 606) 'Maya, in her bed at her grandmother's, is asleep' (ch19 n234): the lamp off, the fairy string and the hall's light only
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"strip": ["Key_DeskLamp", "Fill_Window", "Practical_DeskLamp", "Shortwave_Dial_Practical", "Linda_Lamp_Bulb_Practical"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
 		"suppress_input": true,
 	},
 	"maya_bedroom_supplies": {
@@ -2519,6 +2580,23 @@ const CAMERA_PRESETS := {
 		"strip": ["Slow_Car"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
 		"suppress_input": true,
 	},
+	"caldwell_porch_night_off": {
+		# (pass 606) vol6 ch23_sleep n140, Sunday 11:30 PM: 'the Caldwell porch light is off. Linda is asleep. Maya is asleep' — the carriage lamp, the key and the phone's glow off; the street's lamps only
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car", "Practical_PorchLamp", "Phone_Glow", "Key__caldwell", "Fill__caldwell"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
 	"caldwell_porch_night_blanket": {
 		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
 		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
@@ -2843,6 +2921,25 @@ const CAMERA_PRESETS := {
 	},
 	"sam_bedroom": {
 		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"sam_bedroom_asleep": {
+		# (pass 606) 'Sam ... is asleep' (ch19 n236; ch7 n105, her father's text face-up on the dresser): every lamp off, a night sky in the window
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"strip": ["Key", "Fill", "Bedside_Lamp_Bulb_Practical", "Desk_Lamp_Bulb_Practical", "Fan_Light_Kit_Practical"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
 		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
 		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
 		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in

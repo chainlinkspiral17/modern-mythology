@@ -170,19 +170,19 @@ glow_hdr_scale = 2.4
 environment = SubResource("Env_Locale")
 
 ; (pass 60, 2026-10-11) the authored rig is suffixed to maya_bedroom: its time-of-day twin below brings its own
-[node name="Key_DeskLamp__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies" type="DirectionalLight3D" parent="."]
+[node name="Key_DeskLamp__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies__maya_bedroom_asleep" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 3, 3, 1)
 light_color = Color(0.96, 0.78, 0.46, 1)
 light_energy = 1.0
 shadow_enabled = false
 
-[node name="Fill_Window__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies" type="DirectionalLight3D" parent="."]
+[node name="Fill_Window__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies__maya_bedroom_asleep" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, -6)
 light_color = Color(0.86, 0.92, 0.98, 1)
 light_energy = 0.45
 shadow_enabled = false
 
-[node name="Back_Mood__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies" type="DirectionalLight3D" parent="."]
+[node name="Back_Mood__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies__maya_bedroom_asleep" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, -3, 4, 2)
 light_color = Color(0.86, 0.62, 0.96, 1)
 light_energy = 0.28
@@ -432,7 +432,7 @@ light_energy = 0.5
 shadow_enabled = false
 omni_range = 2.4
 
-[node name="Moon_Linda_Window__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies" type="OmniLight3D" parent="."]
+[node name="Moon_Linda_Window__maya_bedroom__maya_bedroom_floor__maya_bedroom_floor_open__maya_bedroom_supplies__maya_bedroom_asleep" type="OmniLight3D" parent="."]
 position = Vector3(-3.6, 1.8, 3.4)
 light_color = Color(0.62, 0.7, 0.92, 1)
 light_energy = 0.6

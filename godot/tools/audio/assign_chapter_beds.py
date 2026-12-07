@@ -134,6 +134,7 @@ PLACES = {
         "cosmic_comics_back_office": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office_coda": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office's bed
         "bindery": "vol6_cosmic_comics_interior",
+        "bindery_night": "vol6_cosmic_comics_interior",   # (view_twin) bindery's bed
         "nexcorp_gas_go": "vol6_gas_and_go_interior",
         "nexcorp_fueling_station": "vol6_gas_and_go_interior",
         "el_rancho_taqueria": "vol6_el_rancho_interior",
@@ -171,6 +172,7 @@ PLACES = {
         "kowalski_backyard": "vol6_new_auburn_kitchen",
         "caldwell_kitchen_night": "vol6_new_auburn_kitchen",
         "caldwell_porch_night": "vol6_new_auburn_kitchen",
+        "caldwell_porch_night_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
         "caldwell_porch_night_blanket": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
         "caldwell_porch_night_car": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "bianca_kitchen_morning": "vol6_new_auburn_kitchen",
@@ -186,7 +188,9 @@ PLACES = {
         "roberts_kitchen": "vol6_new_auburn_kitchen",
         "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
         "sam_bedroom": "vol6_new_auburn_kitchen",
+        "sam_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
         "maya_bedroom": "vol6_new_auburn_kitchen",
+        "maya_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
         "maya_bedroom_supplies": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
         "jesse_bedroom": "vol6_new_auburn_kitchen",
         "diego_bedroom": "vol6_new_auburn_kitchen",

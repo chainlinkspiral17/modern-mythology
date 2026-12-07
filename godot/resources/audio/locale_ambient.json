@@ -133,6 +133,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.95
     },
+    "caldwell_porch_night_off": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.95
+    },
     "caldwell_porch_night_blanket": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.95
@@ -473,6 +477,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
+    "maya_bedroom_asleep": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
     "maya_bedroom_supplies": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
@@ -490,6 +498,10 @@
       "gain": 0.85
     },
     "sam_bedroom": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "sam_bedroom_asleep": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },
@@ -937,6 +949,10 @@
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.7
     },
+    "bindery_night": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.7
+    },
     "centro_stockroom": {
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.74
@@ -966,6 +982,10 @@
       "gain": 0.72
     },
     "kowalski_front_yard_night": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.72
+    },
+    "kowalski_front_yard_dark": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.72
     },

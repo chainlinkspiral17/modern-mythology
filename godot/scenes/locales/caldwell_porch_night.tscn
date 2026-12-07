@@ -171,26 +171,26 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
-[node name="Key__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="DirectionalLight3D" parent="."]
+[node name="Key__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 6, 0)
 light_color = Color(0.96, 0.66, 0.34, 1)
 light_energy = 1.0
 shadow_enabled = false
 
-[node name="Fill__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="DirectionalLight3D" parent="."]
+[node name="Fill__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, -3, 4, 0)
 light_color = Color(0.96, 0.66, 0.34, 1)
 light_energy = 0.55
 shadow_enabled = false
 
-[node name="Back__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="DirectionalLight3D" parent="."]
+[node name="Back__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 4, 5)
 light_color = Color(0.32, 0.42, 0.62, 1)
 light_energy = 0.25
 shadow_enabled = false
 
 ; Warm carriage porch-lamp at the visible wall fixture (blender -1.5,0.30,2.14)
-[node name="Practical_PorchLamp__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Practical_PorchLamp__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.725, 2.14, -0.3)
 light_color = Color(0.98, 0.82, 0.56, 1)
 light_energy = 2.2
@@ -378,7 +378,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.78, 1.27, -0.62)
 rotation = Vector3(-0.4069, -2.9148, 0.0)
 metadata/fov = 34.0
 
-[node name="Phone_Glow__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Phone_Glow__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 1.16, -0.1)
 light_color = Color(0.72, 0.82, 1, 1)
 light_energy = 0.9
@@ -482,14 +482,14 @@ rotation = Vector3(-0.5236, 2.1313, 0.0)
 metadata/fov = 35.0
 
 ; ── draft 6 (pass 338, 2026-11-11): the cul-de-sac at night ──
-[node name="Street_Lamp_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Street_Lamp_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(7.500, 5.600, 4.400)
 light_color = Color(1.0, 0.72, 0.40, 1)
 light_energy = 2.4
 omni_range = 13.0
 shadow_enabled = false
 
-[node name="Street_Lamp_B_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Street_Lamp_B_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(-15.000, 5.600, 11.900)
 light_color = Color(1.0, 0.72, 0.40, 1)
 light_energy = 2.4
@@ -497,14 +497,14 @@ omni_range = 13.0
 shadow_enabled = false
 
 ; the two porch lights that are on across the street; the far one is Don Geller's (ch21)
-[node name="Across_House_0_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Across_House_0_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(-19.650, 1.950, 20.200)
 light_color = Color(1.0, 0.84, 0.56, 1)
 light_energy = 1.4
 omni_range = 6.0
 shadow_enabled = false
 
-[node name="Across_House_3_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Across_House_3_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(22.350, 1.950, 20.200)
 light_color = Color(1.0, 0.84, 0.56, 1)
 light_energy = 1.6
@@ -512,28 +512,28 @@ omni_range = 6.5
 shadow_enabled = false
 
 ; the lit windows spill on their lawns
-[node name="Across_House_1_Window_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Across_House_1_Window_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(-4.100, 1.550, 19.900)
 light_color = Color(1.0, 0.84, 0.56, 1)
 light_energy = 1.0
 omni_range = 5.0
 shadow_enabled = false
 
-[node name="Across_House_3_Window_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Across_House_3_Window_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(23.900, 1.550, 19.900)
 light_color = Color(1.0, 0.84, 0.56, 1)
 light_energy = 1.0
 omni_range = 5.0
 shadow_enabled = false
 
-[node name="Street_Lamp_C_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Street_Lamp_C_Head_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(-11.000, 5.600, 4.400)
 light_color = Color(1.0, 0.72, 0.40, 1)
 light_energy = 2.4
 omni_range = 13.0
 shadow_enabled = false
 
-[node name="Neighbour_W_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car" type="OmniLight3D" parent="."]
+[node name="Neighbour_W_Porch_Light_Practical__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off" type="OmniLight3D" parent="."]
 position = Vector3(-14.600, 1.950, 0.900)
 light_color = Color(1.0, 0.84, 0.56, 1)
 light_energy = 1.4

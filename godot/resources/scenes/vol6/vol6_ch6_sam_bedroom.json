@@ -162,12 +162,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]In the bookshop in New Auburn, with the rain entirely gone, Hal locks up at nine.",
+      "text": "[view:bindery_night][shot:insert window]In the bookshop in New Auburn, with the rain entirely gone, Hal locks up at nine.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "In the warehouse in Graustark, Frasier Temple, asleep on his cot, smiles in his sleep at something a Demon has murmured into the air above his head, which is, the Demon will later report to the cluster, the first smile Frasier has produced in four months.",
+      "text": "[view:cathedral_exterior_night]In the warehouse in Graustark, Frasier Temple, asleep on his cot, smiles in his sleep at something a Demon has murmured into the air above his head, which is, the Demon will later report to the cluster, the first smile Frasier has produced in four months.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/030.mp3"
     },
     {
@@ -187,12 +187,12 @@
     },
     {
       "t": "narrate",
-      "text": "Diego, at the safehouse, sleeps. Sam, in her cornflower blue bedroom, sleeps too — for the first time in five nights, fully and without effort.",
+      "text": "[view:safehouse_bedroom_night][shot:insert bed]Diego, at the safehouse, sleeps. Sam, in her cornflower blue bedroom, sleeps too — for the first time in five nights, fully and without effort.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Tomorrow is Saturday. Tomorrow morning, Eileen Henderson is going to find out about the bill. Tomorrow night, Mr.",
+      "text": "[view:miller_kitchen][shot:establish]Tomorrow is Saturday. Tomorrow morning, Eileen Henderson is going to find out about the bill. Tomorrow night, Mr.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/035.ogg"
     },
     {

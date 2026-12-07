@@ -130,12 +130,12 @@
       "goto": 17
     },
     {
-      "text": "She had carried the cup back to the bedroom and had sat on the edge of the bed.",
+      "text": "[view:cabin_interior_bed]She had carried the cup back to the bedroom and had sat on the edge of the bed.",
       "t": "narrate"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]What time.",
+      "text": "[shot:closeup tem]What time.",
       "expr": "neutral",
       "t": "say"
     },
@@ -219,7 +219,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]You are doing the strokes the count tells you to do. The eyes stay closed.",
+      "text": "[shot:closeup tem]You are doing the strokes the count tells you to do. The eyes stay closed.",
       "expr": "serious",
       "t": "say"
     },
@@ -236,7 +236,7 @@
       "t": "say"
     },
     {
-      "text": "She had gone over. Tem had reached up from under the blanket and had put her hand on the back of Lena's neck. They had not, for a count, said anything.",
+      "text": "[shot:insert blanket]She had gone over. Tem had reached up from under the blanket and had put her hand on the back of Lena's neck. They had not, for a count, said anything.",
       "t": "narrate"
     },
     {
@@ -262,7 +262,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:insert coat]She had put her hand on Cale's shoulder. He had opened his eyes. He had not pretended otherwise. He had said, \"All right.\" He had stood. He had put on his coat. He had gone outside to start his truck.",
+      "text": "[view:cabin_interior_three][shot:insert coat]She had put her hand on Cale's shoulder. He had opened his eyes. He had not pretended otherwise. He had said, \"All right.\" He had stood. He had put on his coat. He had gone outside to start his truck.",
       "t": "narrate"
     },
     {

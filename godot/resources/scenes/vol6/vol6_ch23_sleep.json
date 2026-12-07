@@ -788,17 +788,17 @@
     },
     {
       "t": "narrate",
-      "text": "In a different cul-de-sac, the Caldwell porch light is off. Linda is asleep. Maya is asleep.",
+      "text": "[view:caldwell_porch_night_off]In a different cul-de-sac, the Caldwell porch light is off. Linda is asleep. Maya is asleep.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/140.mp3"
     },
     {
       "t": "narrate",
-      "text": "In a different cul-de-sac, the Kowalski house is dark. Ben is asleep. Gracie is asleep. Bill and Anita are in their bed. Anita, who had been awake at her four-AM-equivalent which is her Sunday-night ten-PM, is asleep by ten-thirty. Bill, beside her, is asleep.",
+      "text": "[view:kowalski_front_yard_dark]In a different cul-de-sac, the Kowalski house is dark. Ben is asleep. Gracie is asleep. Bill and Anita are in their bed. Anita, who had been awake at her four-AM-equivalent which is her Sunday-night ten-PM, is asleep by ten-thirty. Bill, beside her, is asleep.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/141.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed at eleven-oh-two, has gotten up at eleven-thirty for a glass of water, is downstairs, has not yet gone back up.",
+      "text": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed at eleven-oh-two, has gotten up at eleven-thirty for a glass of water, is downstairs, has not yet gone back up.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/142.mp3"
     },
     {

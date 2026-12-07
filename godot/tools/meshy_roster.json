@@ -49552,7 +49552,8 @@
             "maya_bedroom",
             "maya_bedroom_day",
             "maya_bedroom_floor",
-            "maya_bedroom_supplies"
+            "maya_bedroom_supplies",
+            "maya_bedroom_asleep"
           ]
         }
       ],
@@ -49616,7 +49617,8 @@
             "maya_bedroom",
             "maya_bedroom_day",
             "maya_bedroom_floor",
-            "maya_bedroom_supplies"
+            "maya_bedroom_supplies",
+            "maya_bedroom_asleep"
           ]
         }
       ]
@@ -58128,7 +58130,8 @@
           "not_presets": [
             "sam_bedroom",
             "sam_bedroom_ch9",
-            "sam_bedroom_list"
+            "sam_bedroom_list",
+            "sam_bedroom_asleep"
           ]
         }
       ],

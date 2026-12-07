@@ -370,6 +370,12 @@ position = Vector3(-0.600, 1.620, 9.200)
 rotation = Vector3(0.0209, 0.7854, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) kowalski_front_yard_night's frame in kowalski_front_yard_dark
+[node name="shot_closeup_bill__kowalski_front_yard_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.600, 1.620, 9.200)
+rotation = Vector3(0.0209, 0.7854, 0.0)
+metadata/fov = 42.0
+
 ; closeup: Ben by the Civic in the driveway ("Yeah, Dad.")
 [node name="shot_closeup_person__kowalski_front_yard" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(3.800, 1.700, 8.400)
@@ -378,6 +384,12 @@ metadata/fov = 42.0
 
 ; (view_twin) kowalski_front_yard's frame in kowalski_front_yard_night
 [node name="shot_closeup_person__kowalski_front_yard_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.800, 1.700, 8.400)
+rotation = Vector3(0.0211, -2.2565, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) kowalski_front_yard_night's frame in kowalski_front_yard_dark
+[node name="shot_closeup_person__kowalski_front_yard_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(3.800, 1.700, 8.400)
 rotation = Vector3(0.0211, -2.2565, 0.0)
 metadata/fov = 42.0
@@ -394,6 +406,12 @@ position = Vector3(-1.400, 1.700, 6.600)
 rotation = Vector3(-0.0382, -2.3562, 0.0)
 metadata/fov = 60.0
 
+; (view_twin) kowalski_front_yard_night's frame in kowalski_front_yard_dark
+[node name="shot_establish_b__kowalski_front_yard_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.400, 1.700, 6.600)
+rotation = Vector3(-0.0382, -2.3562, 0.0)
+metadata/fov = 60.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_patio__kowalski_backyard" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.366, 0.686, -3.459)
@@ -402,21 +420,21 @@ metadata/fov = 35.0
 
 ; (pass 605) kowalski_front_yard_night — vol6 ch7 n92/n108, past midnight: the stoop's light under
 ; its roof, the street lamp off-frame left on the lawn and the drive, a low moon for the roofline
-[node name="Night_Porch_Light__kowalski_front_yard_night" type="OmniLight3D" parent="."]
+[node name="Night_Porch_Light__kowalski_front_yard_night__kowalski_front_yard_dark" type="OmniLight3D" parent="."]
 position = Vector3(-1.200, 2.400, 6.000)
 light_color = Color(1.0, 0.82, 0.58, 1)
 light_energy = 1.6
 shadow_enabled = false
 omni_range = 7.5
 
-[node name="Night_Street_Lamp__kowalski_front_yard_night" type="OmniLight3D" parent="."]
+[node name="Night_Street_Lamp__kowalski_front_yard_night__kowalski_front_yard_dark" type="OmniLight3D" parent="."]
 position = Vector3(-8.000, 5.500, 15.500)
 light_color = Color(1.0, 0.74, 0.42, 1)
 light_energy = 1.3
 shadow_enabled = false
 omni_range = 17.0
 
-[node name="Night_Moon__kowalski_front_yard_night" type="DirectionalLight3D" parent="."]
+[node name="Night_Moon__kowalski_front_yard_night__kowalski_front_yard_dark" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 8, 0)
 light_color = Color(0.55, 0.62, 0.85, 1)
 light_energy = 0.14

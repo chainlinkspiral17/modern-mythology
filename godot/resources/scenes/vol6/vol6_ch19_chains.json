@@ -1323,32 +1323,32 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bed]Maya, in her bed at her grandmother's, is asleep.",
+   "text": "[view:maya_bedroom_asleep][shot:insert bed]Maya, in her bed at her grandmother's, is asleep.",
    "voice": "assets/audio/voice/vol6_ch19_chains/233.mp3"
   },
   {
    "t": "narrate",
-   "text": "Diego, at Centro, is on the inventory floor with the team — fifteen minutes past the start of the count.",
+   "text": "[view:centro_stockroom]Diego, at Centro, is on the inventory floor with the team — fifteen minutes past the start of the count.",
    "voice": "assets/audio/voice/vol6_ch19_chains/234.mp3"
   },
   {
    "t": "narrate",
-   "text": "Sam, at her bedroom in her mother's house, is asleep.",
+   "text": "[view:sam_bedroom_asleep][shot:insert bed]Sam, at her bedroom in her mother's house, is asleep.",
    "voice": "assets/audio/voice/vol6_ch19_chains/235.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jesse, in his bed at his parents', is asleep.",
+   "text": "[view:jesse_bedroom_late][shot:insert bed]Jesse, in his bed at his parents', is asleep.",
    "voice": "assets/audio/voice/vol6_ch19_chains/236.mp3"
   },
   {
    "t": "narrate",
-   "text": "Bianca, in her bed in the house that Mike is not in, is asleep.",
+   "text": "[view:miller_master_bedroom_night]Bianca, in her bed in the house that Mike is not in, is asleep.",
    "voice": "assets/audio/voice/vol6_ch19_chains/237.mp3"
   },
   {
    "t": "narrate",
-   "text": "The town, in the small ways towns in mid-August do this work the night before a Saturday, holds.",
+   "text": "[view:meadowlark_circle_night]The town, in the small ways towns in mid-August do this work the night before a Saturday, holds.",
    "voice": "assets/audio/voice/vol6_ch19_chains/238.mp3"
   },
   {

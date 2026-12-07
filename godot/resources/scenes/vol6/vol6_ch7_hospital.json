@@ -617,7 +617,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:sam_bedroom][shot:insert phone]Sam, in her cornflower blue bedroom, asleep, with her father's text from ten minutes ago — love you, Sammy. tomorrow we drive to the lake. early. bring a jacket. — face-up on her dresser.",
+   "text": "[view:sam_bedroom_asleep][shot:insert phone]Sam, in her cornflower blue bedroom, asleep, with her father's text from ten minutes ago — love you, Sammy. tomorrow we drive to the lake. early. bring a jacket. — face-up on her dresser.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/104.mp3"
   },
   {

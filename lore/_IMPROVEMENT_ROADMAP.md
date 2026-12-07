@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 606: the other sweeps (vol 6 ch23, ch19, ch2 coda, ch6, ch15, ch4) and batch 140.**
+- Pass 605's rule run as a scan (a chapter's last forty lines, three or
+  more opening "In/At <another house>" or "<Name>, in/at <place>," with
+  no `[view:]`). Six more, each cut per line to its own set:
+  · ch23_sleep n140-141: `caldwell_porch_night_off` ("the Caldwell porch
+    light is off": it played under the lit lamp), `kowalski_front_yard_dark`
+    ("the Kowalski house is dark").
+  · ch19_chains n234-239 (in Coach K's bedroom — `insert bed` was HIS
+    bed for "Maya, in her bed"): `maya_bedroom_asleep`, the Centro
+    stockroom, `sam_bedroom_asleep`, Jesse's room, Bianca's, the cul-de-sac.
+  · ch2_coda n8-16: the darkroom's trays, Jesse's phone, the Kwik Stop
+    (`convenience_night`), the Pit Stop's line, Sam's room, the street.
+  · ch6_sam_bedroom n30-36: `bindery_night` (Hal locks up at nine), the
+    warehouse, the safehouse bed, back to the Miller kitchen.
+  · ch15_home n45-51: Bianca on the back porch; the Cypress from the
+    road for Room 7 (two `insert window` cues were Sam's window).
+  · ch4_kitchen n86: Chief Miller in his truck in his drive at 11:51 PM
+    — the cul-de-sac at night (`meadowlark_circle_storm` is a day view).
+  New night twins: `maya_bedroom_asleep`, `sam_bedroom_asleep` (also ch7
+  n105), `bindery_night`.
+- Batch 140: vol7 ch14_painting n24-46 is IN THE BEDROOM ("She had
+  carried the cup back to the bedroom") and played in the main room —
+  `cabin_interior_bed`, with `shot_closeup_tem` (the pillows from Lena's
+  side) and `shot_closeup_person_b`; n42 the blanket; n47 back out for
+  Cale's coat. ch11_per n10 Per's box; ch15_bread n93 Marit reading;
+  ch8_monday n9 the bed.
+- LESSON: a closeup marker's pitch barely moves the frame (the closeup
+  keeps the lens near level) — put the camera at the subject's height.
+- Draft N+1: ch23 n152 the Garcia house, ch6 n32 Tem's 2026 apartment
+  over the Salty Tome and ch15 n47 Bobby's lot have no set (each holds
+  the view before it); the Kwik Stop at closing still shows a day sky in
+  its windows; ch4 n82-85 (the sedan, the van, the unmapped building)
+  holds the Miller kitchen; Tem as a shape under the cabin's blanket.
+
 **2026-12-07 · pass 605: the town asleep is seven houses, not one couch.**
 - Batch 139. Vol 6 ch7 closes on a sweep of the town past midnight —
   the grandmother's dark radio, Linda in recovery, the Hendersons on

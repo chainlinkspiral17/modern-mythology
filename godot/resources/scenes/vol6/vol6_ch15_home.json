@@ -234,7 +234,7 @@
   },
   {
    "t": "narrate",
-   "text": "Bianca, on the porch, is reading.",
+   "text": "[view:miller_back_porch]Bianca, on the porch, is reading.",
    "voice": "assets/audio/voice/vol6_ch15_home/045.mp3"
   },
   {
@@ -248,7 +248,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert window]Mark and Lucy, in Room 7 of the Cypress, are asleep by seven PM, having eaten the small early dinner the gas-station-adjacent McDonald's had provided them for fourteen dollars, and having decided, between them,",
+   "text": "[view:cypress_motel][shot:insert motel]Mark and Lucy, in Room 7 of the Cypress, are asleep by seven PM, having eaten the small early dinner the gas-station-adjacent McDonald's had provided them for fourteen dollars, and having decided, between them,",
    "voice": "assets/audio/voice/vol6_ch15_home/048.ogg"
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert window]He does not tell Lucy.",
+   "text": "He does not tell Lucy.",
    "voice": "assets/audio/voice/vol6_ch15_home/051.mp3"
   },
   {
