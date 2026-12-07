@@ -122,7 +122,7 @@
     },
     {
       "t": "narrate",
-      "text": "She goes to the back office. Rick is at the desk, reading the Love and Rockets volume again. He has been reading that specific volume for three days now. Maya has noticed.",
+      "text": "[view:cosmic_comics_back_office]She goes to the back office. Rick is at the desk, reading the Love and Rockets volume again. He has been reading that specific volume for three days now. Maya has noticed.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/021.mp3"
     },
     {
@@ -184,7 +184,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya returns to the front. She gestures the woman through. The woman follows, nods at Maya once in thanks, and disappears into the back.",
+      "text": "[view:cosmic_comics_interior]Maya returns to the front. She gestures the woman through. The woman follows, nods at Maya once in thanks, and disappears into the back.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/031.mp3"
     },
     {

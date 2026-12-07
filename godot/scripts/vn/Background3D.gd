@@ -1217,6 +1217,13 @@ const CAMERA_PRESETS := {
 		# (pass 405) ch4: "He goes to the mudroom. Sam hears him put on his uniform" (the
 		# uniform on its hanger, group mk_mike).
 		"scene": "res://scenes/locales/miller_kitchen.tscn",
+		# (pass 607) ch4 is a RAINY EVENING — "the window, which faces the cul-de-sac, which is dark
+		# and full of rain and empty" (n15) — and it played in the day rig's sun: the window key
+		# and the yard's sky light stripped, a storm-dusk sky in the panes, the room on its own light
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # every directional lights the street past the window too; the pendants carry the room
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
 		"requires_glb": "res://assets/3d/locales/miller_kitchen.glb",
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).

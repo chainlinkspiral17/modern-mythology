@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 607: the rainy evening, and the back office (batch 141).**
+- Vol 6 ch4's dinner (6:45 PM, "the window, which faces the cul-de-sac,
+  which is dark and full of rain and empty") played the whole chapter in
+  the Miller kitchen's DAY rig: sun through the panes. `miller_kitchen_ch4`
+  strips the three directionals (each lights the street past the window
+  as well as the room), takes a storm-dusk sky and a low cool ambient;
+  the pendants, the hood and the under-cabinet light carry the room, and
+  Don's porch light shows through the window.
+- Vol 6 ch2_cosmic n21-30 — "She goes to the back office. Rick is at the
+  desk" — played at the shop's counter: `cosmic_comics_back_office` for
+  those lines, back to the front at n31. Found by a second scan (a line
+  that walks to another ROOM, the view holding eight lines or more:
+  34 leads, most of them someone else leaving).
+- Vol 7 ch19_ring n50: Per "in the chair by the stove" (it held the
+  cedar hand).
+- Draft N+1: the same day-rig check for every dinner / evening chapter
+  in a `*_day` group (clock_light_scan reads stated hours and night
+  moods; "dusk" + rain is neither); vol 7 ch18_home n65 Finn's bedroom.
+
 **2026-12-07 · pass 606: the other sweeps (vol 6 ch23, ch19, ch2 coda, ch6, ch15, ch4) and batch 140.**
 - Pass 605's rule run as a scan (a chapter's last forty lines, three or
   more opening "In/At <another house>" or "<Name>, in/at <place>," with

@@ -151,6 +151,22 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-07 · weather is a time of day too (pass 607)
+
+**What happened.** A 6:45 PM June dinner is daylight by the clock, so the
+chapter sat in the kitchen's day group — but the text has "the window ...
+dark and full of rain". The sun came through the panes for ninety lines.
+
+**The rules.**
+- Read the chapter for what the WINDOW shows ("dark", "rain", "the lamp
+  was lit against the rain-darkened light"), not only the hour. A storm
+  evening takes the night recipe with a storm-dusk sky (top ~0.10, horizon
+  ~0.22) instead of a black one.
+- In a room with windows, every directional also lights the ground
+  outside them. A night or storm state strips ALL of them and lets the
+  practicals (pendants, hood, under-cabinet) carry the room; ambient
+  0.30-0.35, cool.
+
 ### 2026-12-07 · a mood cannot dim a sun that is not tagged, and it never changes the sky (pass 593)
 
 **What happened.** El Rancho's two chapters are at 4 AM and 10 PM and both
