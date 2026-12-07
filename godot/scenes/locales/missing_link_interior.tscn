@@ -457,3 +457,9 @@ metadata/fov = 35.0
 position = Vector3(-3.550, 1.620, -1.250)
 rotation = Vector3(-0.0360, 2.8670, 0.0)
 metadata/fov = 46.0
+
+; (pass 594) insert: the mug set down in front of you and the second one a foot to your left, from the third stool (vol1 link_counter n2, n4)
+[node name="shot_insert_mug" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.500, 1.500, -4.050)
+rotation = Vector3(-0.4200, 0.0640, 0.0)
+metadata/fov = 40.0

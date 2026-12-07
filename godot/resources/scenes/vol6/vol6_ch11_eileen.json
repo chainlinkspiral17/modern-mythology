@@ -129,7 +129,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen has put the bakery bag on the table between them. Bianca has poured two coffees. Eileen takes hers black.",
+      "text": "[shot:insert table]Eileen has put the bakery bag on the table between them. Bianca has poured two coffees. Eileen takes hers black.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/024.ogg"
     },
     {

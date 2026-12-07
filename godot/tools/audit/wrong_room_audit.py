@@ -108,6 +108,7 @@ KEPT_INSERT = {
     ("kestrel_mountain", "shot_wide_town"): _KESTREL, ("kestrel_mountain_golden", "shot_wide_town"): _KESTREL,
     ("kestrel_mountain", "shot_insert_hedge"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_hedge"): _KESTREL,
     ("kestrel_mountain", "shot_insert_bowl"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_bowl"): _KESTREL,
+    ("kestrel_mountain", "shot_insert_stream"): _KESTREL, ("kestrel_mountain", "shot_insert_bench"): _KESTREL,   # (pass 594) the second and third stations, up the same path
     ("meadowlark_circle", "shot_insert_sprinklers"): "the lawns down the circle",
     ("small_wood_roadside", "shot_insert_coop"): "the coop beside the house up the road",
     ("small_wood_roadside", "shot_insert_house"): "the lit house up the road",

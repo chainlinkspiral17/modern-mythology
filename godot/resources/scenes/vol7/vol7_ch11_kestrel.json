@@ -99,7 +99,7 @@
    "t": "narrate"
   },
   {
-   "text": "The first station was at maybe ten minutes of walking. The station was a stone hut at the side of the path. The hut had a low door. The door was open. There was a wooden bench inside the hut and on the bench was a man.",
+   "text": "[shot:insert hut]The first station was at maybe ten minutes of walking. The station was a stone hut at the side of the path. The hut had a low door. The door was open. There was a wooden bench inside the hut and on the bench was a man.",
    "t": "narrate"
   },
   {
@@ -142,7 +142,7 @@
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup man]Yeah.",
    "expr": "neutral",
    "t": "say"
   },
@@ -195,7 +195,7 @@
    "t": "narrate"
   },
   {
-   "text": "The stream came out of the rocks above and crossed the path and went on down to where the path could not see, joining itself somewhere below the cloud-line to the run of water that would eventually be the river running through the Alpine town in the valley.",
+   "text": "[shot:insert stream]The stream came out of the rocks above and crossed the path and went on down to where the path could not see, joining itself somewhere below the cloud-line to the run of water that would eventually be the river running through the Alpine town in the valley.",
    "t": "narrate"
   },
   {
@@ -275,11 +275,11 @@
    "t": "narrate"
   },
   {
-   "text": "The third station was a stone bench at a turn where the path bent left around a shoulder of the mountain. The bench was empty. He sat on the bench. He took the bread out of the pocket. He ate half of it. He put the rest back.",
+   "text": "[shot:insert bench]The third station was a stone bench at a turn where the path bent left around a shoulder of the mountain. The bench was empty. He sat on the bench. He took the bread out of the pocket. He ate half of it. He put the rest back.",
    "t": "narrate"
   },
   {
-   "text": "He looked out from the bench. The town in the valley was further below now. The cloud was much closer. The path above the bench climbed in switchbacks up the last visible section of the mountain before disappearing into the cloud.",
+   "text": "[shot:wide town]He looked out from the bench. The town in the valley was further below now. The cloud was much closer. The path above the bench climbed in switchbacks up the last visible section of the mountain before disappearing into the cloud.",
    "t": "narrate"
   },
   {
@@ -1051,7 +1051,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:establish]He went down the path. The first station was as he had passed it. He did not, this time, go into the hut. The bench inside was empty, the wise old man no longer sitting on it.",
+   "text": "[shot:insert hut]He went down the path. The first station was as he had passed it. He did not, this time, go into the hut. The bench inside was empty, the wise old man no longer sitting on it.",
    "t": "narrate"
   },
   {

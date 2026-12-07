@@ -3835,6 +3835,55 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 594: frames for lines that named a thing and had none.**
+- KESTREL MOUNTAIN (vol7 ch11_kestrel). The set has its three stations and
+  the chapter walked past all of them on the establishing frame from the
+  foot of the path: new `insert hut` (n23 "a stone hut at the side of the
+  path ... a low door. The door was open"; n209 on the way down), `closeup
+  man` from the hut's door onto the wooden bench (n24, n32 — the set's one
+  closeup frame stands at the foot of the path), `insert stream` (n43),
+  `insert bench` (n63 "a stone bench at a turn"), and `wide town` on "He
+  looked out from the bench. The town in the valley was further below" (n64).
+- THE MISSING LINK (vol1 link_counter): "an arm comes through and sets a mug
+  down in front of you ... A second mug appears ... a foot to your left" —
+  the two mugs were built for these lines and never framed: `insert mug`
+  from the third stool (n2, n4).
+- vol6 ch12_porch n98, the line that turns back the covers on her
+  grandmother's bed: `insert linda_bed` (it was on the next, shorter line).
+- vol7 ch12_morning n41-43, three lines looking at the hexagon and the face
+  in its centre, were on a `closeup finn` of a wall: `insert hexagon~`.
+- vol7 ch11_bowl n71 "The two bowls were on the table side by side" sat on
+  the table frame with the lantern in front of them: `insert bowls`.
+- vol6 ch11_eileen n24, the bakery bag and the two coffees: `insert table`.
+- `clock_light_scan.py` (new report, from pass 593): `--mood` lists night
+  moods over views that cannot go dark. Read 2026-12-07: the moods are
+  also used as TONE (`candlelight_low` at 5:56 AM, `night` over a told
+  story), so it is a reading list, not a gate.
+- Draft N+1, from that list, read and real: the Henderson kitchen at night
+  (ch14_live_oak n65-104, ch22_foxhole's lyrics at 1 AM, ch22_sunday n6,
+  ch23_sleep n133) and the Kowalski kitchen in ch23_sleep n61 (a night twin
+  exists) under a day sky and window sun; the Salty Tome alley from
+  ch14_figure n42; natalie_apartment in ch18_moon n197. The hut frame is
+  half cliff; the stations are dim under `dream_blur`.
+(No rebuild: scenes and cues only.)
+
+**2026-12-07 · pass 593: El Rancho is only ever night.**
+- The taqueria is in two chapters: vol6 ch16 outside in BT's car "at
+  four-oh-six AM" and ch22_vinton in the booth "at ten forty-two PM". Both
+  rendered under the set's day sky and day key (batches b128-b130: a blue
+  noon over the drive-thru at 4 AM); both chapters were already on
+  `mood:night`, which had nothing to dim.
+- The set's three suns carry `metadata/daylight` (off under the night
+  moods); both presets carry a night sky (`env`); outside, the lot's pole
+  light throws to the wall, the steer's head and the car
+  (`Lot_Pole_Lamp_Throw__el_rancho_drive_thru`), and the painted sign has
+  a wash. Inside, the room is on its own lamps.
+- Draft N+1: the drive-thru window is not lit from inside as a window;
+  the Altima's interior light; the far lot is black to the horizon (no
+  road, no frontage); `weather_light_scan` should read clock times in the
+  text against a preset's sky, not only rain.
+(No rebuild: scene and preset only.)
+
 **2026-12-07 · pass 592: Hans's brioche is a loaf, and it has the two loaves beside it.**
 - The hero object of vol7 ch17_bakery (four `insert brioche` cues, "The
   brioche on the table held the room") was three orange drums on a saucer.

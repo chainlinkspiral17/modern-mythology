@@ -339,6 +339,26 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · a set's stations are frames; walk the chapter's nouns against the marker list (pass 594)
+
+**What happened.** Kestrel Mountain was built with a hut, a stream with a
+plank, a stone bench and a hedge — the chapter's four stations — and had
+frames for the bowl and the hedge only. The diner's two counter mugs were
+modelled for two lines and had no frame. Each was found by a random render
+that showed the establishing frame under a line about something else.
+
+**The rules.**
+- After building a set from a chapter, list the chapter's PLACES and THINGS
+  in order ("the first station was a stone hut") and check each has a
+  marker and a cue. `grep shot_insert <scene>.tscn` against the builder's
+  docstring is ten minutes.
+- A closeup in a set with one generic closeup frame goes to that frame,
+  wherever the speaker is. A speaker who is somewhere particular (on the
+  bench in the hut) needs a named closeup there.
+- When a line names the object and the NEXT line has the cue, move or
+  repeat the cue: the long line is the one being read.
+- `insert X~` holds across the lines that keep looking at X.
+
 ### 2026-12-06 · a vehicle view is ONE vehicle; check whose it is in every scene that uses it (pass 590)
 
 **What happened.** `cabin_road_truck` was Finn's truck, dressed for the one
