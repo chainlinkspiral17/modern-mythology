@@ -56,15 +56,15 @@
    "caption": "Olaf's bell. Cedar. Carved with the spiral his son will later set in the bowl."
   },
   {
-   "text": "[shot:closeup finn]Finn came up the porch first, with Cale behind him. Finn was carrying a canvas bag the way a person carries a canvas bag he has been carrying for an hour and a half without being able to set down.",
+   "text": "[view:cabin_porch_day][shot:closeup finn]Finn came up the porch first, with Cale behind him. Finn was carrying a canvas bag the way a person carries a canvas bag he has been carrying for an hour and a half without being able to set down.",
    "t": "narrate"
   },
   {
-   "text": "The crow walked from the dashboard of the Toyota onto Finn's shoulder when Finn opened the door.",
+   "text": "[shot:insert truck]The crow walked from the dashboard of the Toyota onto Finn's shoulder when Finn opened the door.",
    "t": "narrate"
   },
   {
-   "text": "Tem opened the cabin door.",
+   "text": "[view:cabin_interior_day_four][shot:insert door]Tem opened the cabin door.",
    "t": "narrate"
   },
   {

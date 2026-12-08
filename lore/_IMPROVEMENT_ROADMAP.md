@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 614: Finn at the porch (batch 148).**
+- Vol 7 ch19_cedar n11-12 — "Finn came up the porch first, with Cale
+  behind him ... The crow walked from the dashboard of the Toyota onto
+  Finn's shoulder when Finn opened the door" — played inside the cabin.
+  Now `cabin_porch_day` (Finn's closeup, then the Toyota), back inside for
+  "Tem opened the cabin door" (n13, the door from within).
+- Vol 7 ch2_afternoon n34 "The bell over the door rang" cued to the door.
+- Draft N+1: vol 6 ch2_bindery n36-41 happen OUTSIDE the shop (the
+  parking lot, Maya looking in through the glass, the bike) and play
+  inside it — The Bindery has no exterior.
+
 **2026-12-07 · pass 613: the thermos and the jacket (batches 146-147).**
 - Vol 6 ch8, Miller's truck at dawn: "She is in the passenger seat with a
   thermos of coffee her mother had made at five and a denim jacket on her
