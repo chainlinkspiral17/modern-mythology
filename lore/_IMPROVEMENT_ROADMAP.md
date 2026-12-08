@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 617: the Chief in his car (batch 150).**
+- Vol 6 ch5_miller_drive n11-13 — "He stops. He puts the patrol vehicle
+  in park. He does not get out ... His phone, in the cupholder, is
+  face-down" — held the garage vent (the previous line's insert). New
+  `shot_insert_patrol__meadowlark_circle_henderson`: the patrol car at
+  the curb from behind its rear quarter, the Henderson houses past it.
+- Draft N+1: the phone face-down in the cupholder (the cul-de-sac's
+  patrol vehicle has no interior).
+
 **2026-12-08 · pass 616: The Bindery gets a street.**
 - The shop had nothing past its front wall, and vol 6 ch2 n36-50 happen
   OUTSIDE it ("As she crosses the parking lot to her bike ... she glances

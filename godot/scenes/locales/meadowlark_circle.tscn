@@ -530,3 +530,9 @@ metadata/fov = 45.0
 position = Vector3(-24.500, 1.600, 4.000)
 rotation = Vector3(-0.0100, 2.9997, 0.0)
 metadata/fov = 48.0
+
+; (pass 617) vol6 ch5_miller_drive n11 'He stops. He puts the patrol vehicle in park. He does not get out': the Chief's car at the curb, the Henderson house past it
+[node name="shot_insert_patrol__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(8.500, 1.600, 5.000)
+rotation = Vector3(-0.0880, 0.9860, 0.0)
+metadata/fov = 45.0
