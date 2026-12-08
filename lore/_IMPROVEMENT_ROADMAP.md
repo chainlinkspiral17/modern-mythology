@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 625: two crows in Graustark (round 2, c002-c006).**
+- Five batches (60 lines, cued and uncued, in 60 views); c002-c005 read
+  clean. The fixes:
+  · vol 5 ch17_star n21/n89 "The crow was on the I-beam" at night: the
+    plain crow frame at 34° read as a dark shape — `shot_insert_crow__
+    graustark_chalk_wall_star` at 18° (the plain one also serves ch9's
+    Hermit by day, unchanged).
+  · vol 5 ch9_hermit n114 "The crow settled on the patched roof above
+    the door" held the receipt insert: new `shot_insert_roof__graustark_
+    chalk_wall`, the shotgun house's ridge and its crow against the dusk.
+  · vol 6 ch15 n38-41's red Peugeot re-cued (pass 624's frame).
+- Not changed: vol 5 ch21 n16-19 describe the Frog on the paddlewheel
+  cover before his portrait's `show` (n20); moving the show is a node
+  move in a voiced chapter.
+
 **2026-12-08 · pass 624: round 2 begins; the red car (batches 157, c001).**
 - THE FIRST PICKER RAN DRY at batch 157 (3 picks): almost every uncued
   narrate line naming a concrete thing in a 3D set had been rendered.

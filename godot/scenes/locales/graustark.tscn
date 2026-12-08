@@ -936,3 +936,15 @@ metadata/fov = 54.0
 position = Vector3(-201.600, 1.350, -176.600)
 rotation = Vector3(-0.1120, 2.1016, 0.0)
 metadata/fov = 44.0
+
+; (pass 625) vol5 ch17 n21/n89 'The crow was on the I-beam' at night: the plain crow frame at 18 deg (34 read as a dark shape)
+[node name="shot_insert_crow__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(41.600, 3.050, 372.600)
+rotation = Vector3(-0.0248, 0.3970, 0.0)
+metadata/fov = 18.0
+
+; (pass 625) vol5 ch9 n114 'The crow settled on the patched roof above the door': the shotgun house's ridge and its crow from the yard
+[node name="shot_insert_roof__graustark_chalk_wall" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(44.500, 3.000, 376.000)
+rotation = Vector3(0.2168, -2.3064, 0.0)
+metadata/fov = 12.0
