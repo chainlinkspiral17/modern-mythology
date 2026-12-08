@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 623: the door and the van (batch 156).**
+- Vol 6 ch21_cosmic n13 "She locks the door behind her. She flips the
+  CLOSED sign" held the purple light bars on the floor — the door.
+- Vol 6 ch1_gas_and_go n18 "The pickup window goes up. The van pulls
+  out" held the envelope insert — the van and the pickup.
+- Draft N+1: the van still parked with the two men beside it as it
+  "pulls out" (the hand-off as states: arrived / leaving).
+
 **2026-12-08 · pass 622: Friday evening in New Auburn (batch 155).**
 - Vol 6 ch20_bridge n86-90 (Jesse's sandwich at 8:30 PM, both parents
   out) played in the Hendersons' DAY kitchen: `henderson_kitchen_night`.

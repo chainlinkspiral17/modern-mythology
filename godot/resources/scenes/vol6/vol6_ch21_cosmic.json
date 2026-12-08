@@ -68,7 +68,7 @@
     },
     {
       "t": "narrate",
-      "text": "She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
+      "text": "[shot:insert door]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/013.mp3"
     },
     {

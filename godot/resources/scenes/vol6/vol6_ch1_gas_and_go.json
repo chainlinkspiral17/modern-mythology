@@ -96,7 +96,7 @@
     },
     {
       "t": "narrate",
-      "text": "The pickup window goes up. The van pulls out of the lot and turns south on Gallatin.",
+      "text": "[shot:insert van]The pickup window goes up. The van pulls out of the lot and turns south on Gallatin.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/017.ogg"
     },
     {
