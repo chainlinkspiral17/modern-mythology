@@ -3835,6 +3835,12 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 632: Ben at the dinner table (round 2 c018-c020).**
+- Three batches (36 lines); one fix. Vol 6 ch19_chains n145 "Ben, at the
+  table, registers" cued `establish_c`, which in the Kowalski kitchen
+  looks into the family room (TV, couch, stairs): his close-up, as at
+  n137. No other kitchen line pairs establish_c with the table.
+
 **2026-12-08 · pass 631: the cat on the futon (round 2 c013-c017).**
 - Five batches (60 lines); four read clean. Vol 5 ch18_moon n192 "The cat
   from down the hall ... was asleep on the futon in the exact spot Nicola
