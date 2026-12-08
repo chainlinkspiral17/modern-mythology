@@ -52,7 +52,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paint_table]Faust paints.",
+   "text": "[shot:insert canvas]Faust paints.",
    "voice": "assets/audio/voice/vol1_ch2_painting/009.mp3"
   },
   {

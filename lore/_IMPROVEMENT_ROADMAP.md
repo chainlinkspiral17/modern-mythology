@@ -3835,6 +3835,12 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 630: Faust paints (round 2 c012).**
+- Vol 1 ch2_painting n9 "Faust paints." was cued to `insert paint_table`
+  — the palette and the tubes; the canvas he paints is the subject
+  (`insert canvas`).
+- The rest of c012 read right.
+
 **2026-12-08 · pass 629: the blanket and the thermos (round 2 c011).**
 - Vol 5 ch18_moon n132 "The back seat had a folded blanket and a thermos
   of coffee": the Subaru's blanket frame was a near-vertical close-up of
