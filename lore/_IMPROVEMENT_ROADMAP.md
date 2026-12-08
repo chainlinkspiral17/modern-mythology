@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 631: the cat on the futon (round 2 c013-c017).**
+- Five batches (60 lines); four read clean. Vol 5 ch18_moon n192 "The cat
+  from down the hall ... was asleep on the futon in the exact spot Nicola
+  had slept" had no cat. `natalie_apartment_cat` (n192 on, through n196
+  "went to sleep on the rug beside the cat"): a grey loaf on the futon's
+  seat (`build_cat_2026_12`).
+- Noted, not cued around: vol 7 ch21_leaving n10-11, Margaret's close-up
+  ("Her face was the face of a woman ...") falls through to the alley's
+  plain person frame and shows the mural's face — her figure
+  (`margaret_coop` in the roster) is not generated yet.
+- TO GENERATE (the user makes them): `margaret_coop` (vol 7, the co-op;
+  roster entry and prompt ready).
+REBUILD natalie_apartment.
+
 **2026-12-08 · pass 630: Faust paints (round 2 c012).**
 - Vol 1 ch2_painting n9 "Faust paints." was cued to `insert paint_table`
   — the palette and the tubes; the canvas he paints is the subject

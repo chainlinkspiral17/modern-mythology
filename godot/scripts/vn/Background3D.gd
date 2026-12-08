@@ -804,6 +804,24 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"natalie_apartment_cat": {
+		# (pass 631) vol5 ch18 n192 on: 'The cat from down the hall had ... let itself in through the window and was asleep on the futon in the exact spot Nicola had slept' — and n196 she sleeps on the rug beside it
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"natalie_apartment_night": {
 		"scene": "res://scenes/locales/natalie_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",

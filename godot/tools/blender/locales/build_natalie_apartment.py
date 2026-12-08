@@ -760,6 +760,16 @@ def build_borges_2026_12():
     make_rot_box("Borges_Book_Dog_Ear", (x, y, 0.0225), (0.026, 0.026, 0.002), (0.82, 0.78, 0.68, 1.0), yaw=th + math.radians(45))
 
 
+def build_cat_2026_12():
+    """(pass 631) "The cat from down the hall had, at some point in the past four
+    hours, let itself in through the window and was asleep on the futon in the exact
+    spot Nicola had slept. Natalie did not, this morning, evict it" (Moon n192) —
+    and "went to sleep on the rug beside the cat" (n196). A grey loaf on the
+    futon's seat (top z 0.45), only in natalie_apartment_cat (n192 on)."""
+    from _props.creatures import make_cat
+    make_cat("Hall_Cat__natalie_apartment_cat", 2.94, 2.72, 0.45, heading='-X', pose='loaf', scale=1.15)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -780,6 +790,7 @@ def main():
     build_draft4_2026_10()
     build_door_open_2026_12()
     build_borges_2026_12()
+    build_cat_2026_12()
     export_glb(out_path)
 
 

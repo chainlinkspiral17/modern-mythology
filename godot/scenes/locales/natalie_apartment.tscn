@@ -169,13 +169,13 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
-[node name="Key_AfternoonWindow__natalie_apartment" type="DirectionalLight3D" parent="."]
+[node name="Key_AfternoonWindow__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, -4, 8, 2)
 light_color = Color(1.00, 0.84, 0.62, 1)
 light_energy = 0.95
 shadow_enabled = false
 
-[node name="Fill_LampWarm__natalie_apartment" type="DirectionalLight3D" parent="."]
+[node name="Fill_LampWarm__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 2, 4, 1)
 light_color = Color(1.00, 0.78, 0.62, 1)
 light_energy = 0.5
@@ -192,7 +192,7 @@ light_energy = 1.1
 omni_range = 3.0
 shadow_enabled = false
 
-[node name="Back_Bookshelf__natalie_apartment" type="DirectionalLight3D" parent="."]
+[node name="Back_Bookshelf__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -6)
 light_color = Color(0.74, 0.78, 0.86, 1)
 light_energy = 0.25
@@ -537,6 +537,12 @@ position = Vector3(0.576, 1.057, -0.680)
 rotation = Vector3(-0.2618, -1.5771, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) natalie_apartment's frame in natalie_apartment_cat
+[node name="shot_insert_notebook__natalie_apartment_cat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.576, 1.057, -0.680)
+rotation = Vector3(-0.2618, -1.5771, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_coat__natalie_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.445, 1.928, -1.087)
@@ -551,6 +557,12 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_futon__natalie_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.138, 1.140, -1.586)
+rotation = Vector3(-0.2618, -1.2579, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) natalie_apartment's frame in natalie_apartment_cat
+[node name="shot_insert_futon__natalie_apartment_cat" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.138, 1.140, -1.586)
 rotation = Vector3(-0.2618, -1.2579, 0.0)
 metadata/fov = 35.0

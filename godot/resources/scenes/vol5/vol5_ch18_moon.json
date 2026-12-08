@@ -1035,7 +1035,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert futon]The cat from down the hall had, at some point in the past four hours, let itself in through the window and was asleep on the futon in the exact spot Nicola had slept. Natalie did not, this morning, evict it.",
+      "text": "[view:natalie_apartment_cat][shot:insert futon]The cat from down the hall had, at some point in the past four hours, let itself in through the window and was asleep on the futon in the exact spot Nicola had slept. Natalie did not, this morning, evict it.",
       "voice": "assets/audio/voice/vol5_ch18_moon/191.ogg"
     },
     {
