@@ -310,6 +310,7 @@
   "caldwell_porch_night": "shot_insert_radio: void 0%→7%, sky 0%→0%",
   "caldwell_porch_night_off": "shot_insert_radio: void 0%→7%, sky 0%→0%",
   "caldwell_porch_night_blanket": "shot_insert_radio: void 0%→7%, sky 0%→0%",
+  "caldwell_porch_night_blanket_off": "shot_insert_radio: void 0%→7%, sky 0%→0%",
   "caldwell_porch_night_car": "shot_insert_radio: void 0%→7%, sky 0%→0%",
   "caldwell_yard_afternoon": "the frame: void 9%→57%, sky 73%→81%",
   "cape_perpetua_overlook": "shot_insert_crow: void 8%→14%, sky 100%→100%",

@@ -178,6 +178,7 @@ PLACES = {
         "caldwell_porch_night": "vol6_new_auburn_kitchen",
         "caldwell_porch_night_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
         "caldwell_porch_night_blanket": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
+        "caldwell_porch_night_blanket_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "caldwell_porch_night_car": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "bianca_kitchen_morning": "vol6_new_auburn_kitchen",
         "ramos_kitchen_morning": "vol6_new_auburn_kitchen",

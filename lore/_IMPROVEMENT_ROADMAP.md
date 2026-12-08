@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 637: the porch light off (round 2 c025).**
+- Vol 6 ch12_porch n86 "She turns off the porch light" / n87 "She sits in
+  the second chair in the dark" (and ch21 n71, the same beat) played on the
+  blanket view with the carriage lamp lit. `caldwell_porch_night_blanket_off`
+  (the blanket on the wicker, the lamp, key, fill and phone glow off, as
+  `caldwell_porch_night_off`) from n86 and ch21 n71; ch12 n106, Linda
+  waking at ten oh-six on the dark porch, too.
+- Eleven of twelve read clean. Render note: a line that cuts views through a
+  fade needs a longer wait (260 frames), or the shot catches the old view
+  mid-fade.
+
 **2026-12-08 · pass 636: Daisy under the table, two stools, the lip (round 2 c024).**
 - Vol 6 ch8_kowalski_kitchen n14 "Daisy the dog is under the table", n23
   "Daisy comes out from under the table and puts her head on Maya's foot":
