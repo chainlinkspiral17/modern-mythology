@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 624: round 2 begins; the red car (batches 157, c001).**
+- THE FIRST PICKER RAN DRY at batch 157 (3 picks): almost every uncued
+  narrate line naming a concrete thing in a 3D set had been rendered.
+  Round 2 (`scratchpad/pick_lines2.py`, sheets `c###`): any narrate/say
+  line in a 3D VIEW — inline `[view:]` cuts followed (the first picker
+  only followed `bg`), cued lines included so their aims are read too,
+  long descriptions and cued inserts first, one per view per batch. Pool:
+  12,733 lines over 389 views.
+- Vol 6 ch15_kwik_stop n38-41, the red Peugeot pulling in, framed
+  through the window behind the counter's gumball machines, the car a
+  speck. New `shot_insert_car__kwik_stop_peugeot` (seated eye height —
+  standing, the window's neon BEER sign was in the lens); re-cued at n40
+  where the description outlasts the insert.
+- Vol 7 ch1_morning n21 — "The main room held the wood stove, the small
+  wooden table ... two armchairs, a daybed" — held a close insert of the
+  table: the room's wide.
+
 **2026-12-08 · pass 623: the door and the van (batch 156).**
 - Vol 6 ch21_cosmic n13 "She locks the door behind her. She flips the
   CLOSED sign" held the purple light bars on the floor — the door.

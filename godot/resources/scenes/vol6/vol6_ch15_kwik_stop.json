@@ -203,7 +203,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lot]The red car pulls into the lot at nine forty-seven.",
+      "text": "[shot:insert car]The red car pulls into the lot at nine forty-seven.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/037.mp3"
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "t": "narrate",
-      "text": "The car is European. The car is — she registers, in the way she has been registering things this summer — red, in the way of a car that has been red for forty years and that has,",
+      "text": "[shot:insert car]The car is European. The car is — she registers, in the way she has been registering things this summer — red, in the way of a car that has been red for forty years and that has,",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/039.ogg"
     },
     {

@@ -707,3 +707,9 @@ metadata/fov = 44.0
 position = Vector3(-4.600, 1.350, -2.200)
 rotation = Vector3(-0.3226, 0.3857, 0.0)
 metadata/fov = 40.0
+
+; (pass 624) vol6 ch15 n38-41 the red Peugeot in the lot's far corner, through the front glass past the counter's gumball machines
+[node name="shot_insert_car__kwik_stop_peugeot" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.450, 1.250, -0.360)
+rotation = Vector3(-0.0200, 2.4113, 0.0)
+metadata/fov = 22.0
