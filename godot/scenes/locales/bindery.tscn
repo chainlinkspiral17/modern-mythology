@@ -368,6 +368,12 @@ position = Vector3(1.056, 1.210, -1.156)
 rotation = Vector3(-0.2618, 1.8367, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) bindery's frame in bindery_lot
+[node name="shot_insert_window__bindery_lot" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.056, 1.210, -1.156)
+rotation = Vector3(-0.2618, 1.8367, 0.0)
+metadata/fov = 35.0
+
 ; (view_twin) bindery's frame in bindery_night
 [node name="shot_insert_window__bindery_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.056, 1.210, -1.156)
@@ -380,3 +386,9 @@ metadata/fov = 35.0
 position = Vector3(0.550, 1.700, -1.300)
 rotation = Vector3(0.3910, 3.1416, 0.0)
 metadata/fov = 38.0
+
+; (pass 616) vol6 ch2 n41 'She mounts her bike': Maya's bike at the staple rack by the door
+[node name="shot_insert_bike__bindery_lot" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.200, 1.050, 3.200)
+rotation = Vector3(-0.1930, -0.6550, 0.0)
+metadata/fov = 42.0

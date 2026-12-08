@@ -1939,6 +1939,27 @@ const CAMERA_PRESETS := {
 		"env": {"ambient_color": Color(0.84, 0.80, 0.72, 1), "ambient_energy": 1.05, "fog_color": Color(0.70, 0.64, 0.54, 1)},
 		"suppress_input": true,
 	},
+	"bindery_lot": {
+		# (pass 616) vol6 ch2 n36-50 OUTSIDE: 'As she crosses the parking lot to her bike ... she glances back at the shop's front window' — from the lot, the storefront, Maya's bike at the rack
+		"scene": "res://scenes/locales/bindery.tscn",
+		"requires_glb": "res://assets/3d/locales/bindery.glb",
+		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
+		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
+		# 3.2). Storefront window + belled door at z=0; tall walnut
+		# cases down both walls; Hal's counter east mid-shop; display
+		# tables make one aisle under three green-shaded pendants; the
+		# Borges bay is back-left. Camera just inside the door looking
+		# N down the aisle: counter frame-right, ladder far-left, the
+		# window display catching daylight behind. Eye 1.6.
+		"camera_origin": Vector3(1.20, 1.45, 8.20),
+		"camera_rotation": Vector3(-0.03, 0.150, 0.0),
+		"fov": 56.0,
+		"env": {"sky_top": Color(0.36, 0.52, 0.76, 1), "sky_horizon": Color(0.80, 0.80, 0.74, 1),
+			"ground_horizon": Color(0.44, 0.42, 0.34, 1), "ground_bottom": Color(0.20, 0.20, 0.18, 1),
+			"ambient_color": Color(0.80, 0.78, 0.72, 1), "ambient_energy": 0.90, "fog_color": Color(0.74, 0.72, 0.64, 1)},
+		"far": 220.0,
+		"suppress_input": true,
+	},
 	"bindery_night": {
 		# (pass 606) 'In the bookshop in New Auburn ... Hal locks up at nine' (ch6_sam_bedroom n30): no sun in the window, the pendants on
 		"scene": "res://scenes/locales/bindery.tscn",

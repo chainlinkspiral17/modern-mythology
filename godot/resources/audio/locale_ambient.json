@@ -957,6 +957,10 @@
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.7
     },
+    "bindery_lot": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.7
+    },
     "bindery_night": {
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.7

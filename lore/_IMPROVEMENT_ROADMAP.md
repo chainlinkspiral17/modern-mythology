@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 616: The Bindery gets a street.**
+- The shop had nothing past its front wall, and vol 6 ch2 n36-50 happen
+  OUTSIDE it ("As she crosses the parking lot to her bike ... she glances
+  back at the shop's front window"; "Maya can see through the glass, at
+  the counter"; "She mounts her bike"). Built big (`build_street_2026_12`,
+  untagged — the front window sees it from inside): the facade over the
+  storefront with a sign band, four neighbouring storefronts as solid
+  blocks (windows, doors, awnings, sign bands), the sidewalk at the
+  shop's floor level, a head-in lot one curb down (stalls, wheel stops,
+  two parked cars, two lot poles), Maya's bike at a staple rack by the
+  door, Live Oak Street past the lot, a roofline skyline.
+- `bindery_lot` (the lot, looking back at the storefront; day sky) from
+  n36; `shot_insert_bike__bindery_lot` for "She mounts her bike" (n41).
+  n39's inside frame ("The man is looking at the window — at Maya") now
+  has the lot in the glass.
+- TO GENERATE (the user makes pictures): the sign band's lettering, "THE
+  BINDERY" over the storefront (a roster entry is the next pass's job).
+- Draft N+1: Maya's bike's colour is not given in the text (a muted green
+  stands in); the neighbours' signs are blank; the lot at the hour the
+  chapter gives (late morning).
+REBUILD bindery.
+
 **2026-12-08 · pass 615: Linda wakes on the porch (batch 149).**
 - A scan for outdoor action in interior views (39 hits; most are a
   character leaving, which the room serves). Vol 6 ch12_porch n106 —

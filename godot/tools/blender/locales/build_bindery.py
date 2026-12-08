@@ -25,7 +25,9 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_tube, export_glb
+from _props.vehicles import make_car
+from _props.detail import make_far_bands
 from _props.structure import make_floor, make_wall, make_ceiling
 
 # ── Narrow-storefront footprint ──
@@ -279,6 +281,95 @@ def build_hero_props_2026_09():
     make_crow("Bindery_Crow", 0.0, -0.14, 2.64, facing=-1.0)
 
 
+def build_street_2026_12():
+    """(pass 616) THE STREET OUTSIDE — the shop had nothing past its front wall.
+    Vol 6 ch2: "The Bindery occupies a narrow storefront on Live Oak Street,
+    four blocks off the interstate exit"; "As she crosses the parking lot to
+    her bike ... she glances back at the shop's front window"; "Maya can see
+    through the glass, at the counter"; "She mounts her bike. She rides back
+    toward Harmony Creek" (n36-41) played inside the shop, and the front
+    window looked out on nothing. Built big and untagged (the window sees
+    it from inside): the facade over the storefront with its sign band, a
+    row of four neighbouring storefronts as solid blocks, the sidewalk, a
+    head-in lot of stalls one curb down, two parked cars, lot poles, Maya's
+    bike at a staple rack by the door, Live Oak Street past the lot and a
+    low skyline. Coordinates as the shop: y < 0 is outside, the floor at
+    z 0 is the sidewalk's level; the lot is 15 cm down."""
+    brick, brick_dk = (0.52, 0.36, 0.28, 1.0), (0.40, 0.28, 0.22, 1.0)
+    concrete, asphalt, stripe = (0.62, 0.60, 0.56, 1.0), (0.20, 0.20, 0.21, 1.0), (0.86, 0.86, 0.80, 1.0)
+    glass_dk = (0.18, 0.22, 0.26, 1.0)
+    # the facade over the storefront, and its sign band (lettering is the picture's job)
+    make_box("Facade_Parapet", (0.0, -0.05, CEIL + 0.60), (ROOM_W + 0.40, 0.20, 1.20), brick)
+    make_box("Facade_Sign_Board", (0.0, -0.17, CEIL + 0.42), (2.60, 0.04, 0.50), (0.18, 0.26, 0.22, 1.0))
+    make_box("Facade_Sign_Border", (0.0, -0.195, CEIL + 0.42), (2.66, 0.01, 0.56), COL_SIGN)
+    make_box("Facade_Sign_Field", (0.0, -0.20, CEIL + 0.42), (2.50, 0.01, 0.40), (0.18, 0.26, 0.22, 1.0))
+    make_box("Facade_Coping", (0.0, -0.05, CEIL + 1.23), (ROOM_W + 0.50, 0.28, 0.06), brick_dk)
+    # the row: two storefronts each side, solid blocks as deep as the shop
+    nbrs = (("W0", -5.25, (0.66, 0.58, 0.46, 1.0), (0.42, 0.20, 0.18, 1.0)),
+            ("W1", -11.25, (0.50, 0.46, 0.44, 1.0), (0.20, 0.32, 0.40, 1.0)),
+            ("E0", 5.25, (0.58, 0.42, 0.32, 1.0), (0.26, 0.36, 0.24, 1.0)),
+            ("E1", 11.25, (0.70, 0.66, 0.56, 1.0), (0.46, 0.36, 0.18, 1.0)))
+    for nm, cx, wall, awn in nbrs:
+        make_box(f"Row_{nm}_Block", (cx, 4.5, 2.2), (5.90, 9.0, 4.40), wall)
+        make_box(f"Row_{nm}_Window", (cx - 0.55, -0.015, 1.45), (3.60, 0.03, 1.90), glass_dk)
+        make_box(f"Row_{nm}_Sill", (cx - 0.55, -0.05, 0.46), (3.70, 0.10, 0.08), brick_dk)
+        make_box(f"Row_{nm}_Door", (cx + 2.05, -0.015, 1.10), (0.95, 0.03, 2.20), glass_dk)
+        make_box(f"Row_{nm}_Door_Frame", (cx + 2.05, -0.035, 2.24), (1.05, 0.04, 0.08), COL_FRAME)
+        make_box(f"Row_{nm}_Sign", (cx, -0.02, 3.55), (4.60, 0.04, 0.55), (wall[0] * 0.6, wall[1] * 0.6, wall[2] * 0.6, 1.0))
+        make_box(f"Row_{nm}_Awning", (cx - 0.20, -0.60, 2.78), (5.00, 1.20, 0.08), awn)
+        make_box(f"Row_{nm}_Awning_Valance", (cx - 0.20, -1.19, 2.66), (5.00, 0.02, 0.22), awn)
+    # the sidewalk (the shop floor's level), its curb, and the lot one curb down
+    make_box("Sidewalk", (0.0, -1.32, -0.075), (28.6, 2.64, 0.15), concrete)
+    for k in range(1, 11):
+        make_box(f"Sidewalk_Joint_{k}", (-14.3 + k * 2.6, -1.32, 0.001), (0.02, 2.60, 0.002), (0.48, 0.47, 0.44, 1.0))
+    make_box("Curb_Face", (0.0, -2.66, -0.075), (28.6, 0.04, 0.15), (0.54, 0.52, 0.48, 1.0))
+    make_box("Lot_Asphalt", (0.0, -10.4, -0.20), (40.0, 15.4, 0.10), asphalt)
+    for k in range(10):
+        sx = -12.6 + k * 2.8
+        make_box(f"Lot_Stall_Line_{k}", (sx, -5.20, -0.148), (0.10, 4.80, 0.004), stripe)
+        if k < 9:
+            make_box(f"Lot_Wheel_Stop_{k}", (sx + 1.4, -3.15, -0.10), (1.60, 0.16, 0.10), concrete)
+    make_box("Lot_Drive_Line", (0.0, -12.5, -0.148), (26.0, 0.10, 0.004), stripe)
+    make_car("Lot_Car_W", -8.4, -5.30, 4.4, (0.52, 0.18, 0.16, 1.0), along="Y", z0=-0.15)
+    make_car("Lot_Car_E", 7.0, -5.40, 5.2, (0.70, 0.70, 0.68, 1.0), pickup=True, along="Y", z0=-0.15)
+    for k, px in enumerate((-9.0, 9.0)):
+        make_cyl(f"Lot_Pole_{k}", (px, -13.6, 3.35), 0.09, 7.0, (0.40, 0.40, 0.42, 1.0), segments=8)
+        make_box(f"Lot_Pole_{k}_Head", (px, -13.25, 6.80), (0.30, 0.80, 0.16), (0.30, 0.30, 0.32, 1.0))
+        make_box(f"Lot_Pole_{k}_Lens", (px, -13.0, 6.71), (0.24, 0.40, 0.02), (0.92, 0.86, 0.70, 1.0))
+    # Live Oak Street, past the lot
+    make_box("Street_Curb", (0.0, -18.15, -0.12), (60.0, 0.30, 0.16), concrete)
+    make_box("Street_Asphalt", (0.0, -22.5, -0.24), (60.0, 8.4, 0.10), (0.17, 0.17, 0.18, 1.0))
+    for k in range(12):
+        make_box(f"Street_Center_Dash_{k}", (-27.0 + k * 5.0, -22.5, -0.188), (2.4, 0.12, 0.004), (0.86, 0.74, 0.22, 1.0))
+    make_box("Street_Far_Walk", (0.0, -28.0, -0.12), (60.0, 2.6, 0.16), concrete)
+    make_box("Ground_Beyond", (0.0, -40.0, -0.26), (120.0, 22.0, 0.10), (0.36, 0.38, 0.26, 1.0))
+    make_far_bands("Bindery_Far", (0.48, 0.44, 0.38, 1.0), [(34.0, 46.0, 6.0, 1.0), (52.0, 70.0, 10.0, 0.80)],
+                   sides="SEW", cx=0.0, cy=-12.0, profile="roofline")
+    # the staple rack by the door and Maya's bike in it ("her bike has been, since her
+    # arrival, her full transportation stack")
+    rx, ry = 1.75, -1.05
+    steel = (0.56, 0.56, 0.56, 1.0)
+    make_tube("Bike_Rack", [(rx - 0.40, ry, 0.0), (rx - 0.40, ry, 0.80), (rx + 0.40, ry, 0.80), (rx + 0.40, ry, 0.0)], 0.025, steel, segments=6)
+    bike, tire = (0.26, 0.42, 0.36, 1.0), (0.10, 0.10, 0.10, 1.0)
+    by = ry - 0.12
+    rw = 0.33
+    for nm, x in (("Rear", rx - 0.50), ("Front", rx + 0.52)):
+        make_cyl(f"Maya_Bike_Wheel_{nm}", (x, by, rw), rw, 0.035, tire, segments=18, axis='Y')
+        make_cyl(f"Maya_Bike_Wheel_{nm}_Rim", (x, by, rw), rw - 0.04, 0.04, (0.66, 0.66, 0.64, 1.0), segments=18, axis='Y')
+        make_cyl(f"Maya_Bike_Wheel_{nm}_Hub", (x, by, rw), 0.04, 0.10, steel, segments=8, axis='Y')
+    bb, seat, head = (rx - 0.04, by, 0.30), (rx - 0.18, by, 0.80), (rx + 0.44, by, 0.84)
+    make_tube("Maya_Bike_Frame_Seat", [bb, seat], 0.016, bike)
+    make_tube("Maya_Bike_Frame_Down", [bb, (rx + 0.41, by, 0.72)], 0.018, bike)
+    make_tube("Maya_Bike_Frame_Top", [seat, head], 0.016, bike)
+    make_tube("Maya_Bike_Frame_Stay", [bb, (rx - 0.50, by, rw)], 0.012, bike)
+    make_tube("Maya_Bike_Frame_SeatStay", [seat, (rx - 0.50, by, rw)], 0.011, bike)
+    make_tube("Maya_Bike_Frame_Fork", [head, (rx + 0.52, by, rw)], 0.014, bike)
+    make_tube("Maya_Bike_Seatpost", [seat, (rx - 0.21, by, 0.90)], 0.012, steel)
+    make_box("Maya_Bike_Saddle", (rx - 0.22, by, 0.925), (0.26, 0.10, 0.05), (0.14, 0.12, 0.10, 1.0))
+    make_tube("Maya_Bike_Stem", [head, (rx + 0.45, by, 0.98)], 0.013, steel)
+    make_cyl("Maya_Bike_Handlebar", (rx + 0.45, by, 0.99), 0.012, 0.46, steel, segments=6, axis='Y')
+
+
 def main():
     clear_scene()
     build_shell()
@@ -288,6 +379,7 @@ def main():
     build_center_tables()
     build_pendants()
     build_hero_props_2026_09()
+    build_street_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/bindery.glb"))
     print(f"\n[build_bindery] exporting to {out}")
