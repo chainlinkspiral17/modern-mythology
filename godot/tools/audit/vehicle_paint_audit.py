@@ -42,7 +42,8 @@ OWNED = {
     "Ben's truck (vol6 ch5-ch7: \"The Green Pickup\")": (
         (0.22, 0.34, 0.24), "pickup",
         {("henderson_porch_front", "BenTruck"), ("henderson_garage", "Ben_Truck"), ("meadowlark_circle", "Ben_Truck"),
-         ("meadowlark_circle", "Home_Ben_Truck")}),
+         ("meadowlark_circle", "Home_Ben_Truck"),
+         ("kowalski_backyard", "Driveway_Ben_Truck__kb_ch7")}),
     "Ben's Civic (vol6 ch13 on)": (
         (0.42, 0.46, 0.52), "sedan",
         {("kowalski_backyard", "Driveway_Civic"), ("school_field_evening", "Civic")}),

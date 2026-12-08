@@ -183,6 +183,7 @@ const VIEW_GROUPS := {
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
 	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_night", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
+	"kb_ch7": ["kowalski_backyard", "kowalski_front_yard_night"],   # (pass 626) ch7: Ben's green pickup in the driveway (the Civic is ch13 on)
 	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
 	"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"],
 	"st_gv": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_gather_held"],
@@ -1758,7 +1759,7 @@ const CAMERA_PRESETS := {
 	"kowalski_front_yard_night": {
 		# (pass 605) vol6 ch7 n92 / n108: 'Outside, the Texas night does its small late-Saturday work' — the Kowalski house from the street past midnight, the kitchen window lit (Anita waiting up)
 		"scene": "res://scenes/locales/kowalski_backyard.tscn",
-		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce"],
+		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce", "Driveway_Civic"],
 		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
 			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
 			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
@@ -1794,6 +1795,7 @@ const CAMERA_PRESETS := {
 	},
 	"kowalski_backyard": {
 		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Driveway_Civic"],   # (pass 626) ch7: Ben's truck, not the Civic
 		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
 		# The Kowalski back yard (vol6 ch7 "Daisy and the Butterfly").
 		# 11×9 bright Saturday: mow-striped lawn, patio + sliding door,

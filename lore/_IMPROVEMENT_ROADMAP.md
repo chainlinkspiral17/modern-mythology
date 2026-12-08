@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 626: Ben's truck in ch7 (round 2 c007-c009, the car scan).**
+- c007-c009 (36 lines) read clean.
+- A scan for every named person's car (vehicle_paint_audit.OWNED): which
+  views SHOW it, and do their chapters mention it. Most hits are cars in
+  a set's data but outside the camera's field (checked by the preset's
+  camera direction and fov: the New Auburn Civic, the Board Lords
+  Toyota, the cedar tower wagon, the pharmacy's Judgement Day, whose
+  Purgatory parts hang under a tagged empty the flat box cache cannot see).
+  One real error: BEN'S CIVIC stood in the Kowalski driveway in ch7 (the
+  montage's front yard, and the backyard of ch7_ben_room). He drives "The
+  Green Pickup" through ch5-ch7 and the Civic from ch13 ("Ben, on his way
+  to the Civic"). `Driveway_Ben_Truck__kb_ch7` (group `kb_ch7`, his
+  truck's paint, registered with the paint gate) and the Civic stripped
+  in those two views; ch19 and ch23 keep the Civic.
+- Draft N+1: a visibility-aware version of the car scan as a report tool
+  (camera frustum + the tagged-empty groups), and the same per-chapter
+  check for Ben's truck at the cul-de-sac (`Home_Ben_Truck` in ch17,
+  ch19-ch23, when he drives the Civic).
+REBUILD kowalski_backyard.
+
 **2026-12-08 · pass 625: two crows in Graustark (round 2, c002-c006).**
 - Five batches (60 lines, cued and uncued, in 60 views); c002-c005 read
   clean. The fixes:
