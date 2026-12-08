@@ -493,7 +493,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:henderson_kitchen"
+      "src": "3d:henderson_kitchen_night"
     },
     {
       "t": "narrate",
@@ -525,7 +525,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright]The drive-by is the small drive-by he has, since June, been doing.",
+      "text": "[mood:night]The drive-by is the small drive-by he has, since June, been doing.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/092.mp3"
     },
     {

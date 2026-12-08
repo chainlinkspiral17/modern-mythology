@@ -207,6 +207,11 @@ DELIBERATE = {
     # morning's brötchen": a 6 AM breakfast that mentions the night before.
     # Past tense, not the present light (2026-09-12).
     ("vol7_ch15_bread", "dawn_warm"),
+    # (pass 622) Friday 8:39 PM at the strip mall and the Foxhole after ("this Friday at
+    # eight-thirty-nine PM, is dark"); its three "morning"s are the marquee "in someone's
+    # handwriting from this morning" and "an early thing tomorrow morning" — references.
+    # The cue it replaced was day_bright.
+    ("vol6_ch20_bridge", "night"),
 }
 
 

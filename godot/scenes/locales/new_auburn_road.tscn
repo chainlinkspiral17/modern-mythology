@@ -433,7 +433,8 @@ offset_bottom = 980.0
 script = ExtResource("14_dbgm")
 
 ; ── Live Oak + the Cypress (2026-09-03) ───────────────────────────
-[node name="Unit_Door_Gap" type="OmniLight3D" parent="."]
+; (pass 622) ch14's night only: the door is open two inches there; ch20 and ch22 the unit is dark
+[node name="Unit_Door_Gap__new_auburn_strip_mall_early" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.6, 1.2, -43.9)
 light_color = Color(1, 0.88, 0.62, 1)
 light_energy = 0.6

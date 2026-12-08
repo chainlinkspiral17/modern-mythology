@@ -380,8 +380,10 @@ def build_live_oak_2026_09():
     mx, my = 17.0, 47.0
     ux = mx - 5.02
     # the two-inch gap: a blade of light on the latch side of the unit's back door, and its spill on the lot
-    make_box("Unit_Door_Gap_Light", (ux - 0.035, my - 3.5 + 0.45, 1.05), (0.01, 0.05, 2.02), (0.98, 0.90, 0.66, 1.0))
-    make_box("Unit_Door_Light_Spill", (ux - 0.40, my - 3.05, 0.033), (0.70, 0.60, 0.002), (0.46, 0.40, 0.28, 1.0))
+    # (pass 622) the door open two inches is ch14's night only ("Tonight the door is open. Two
+    # inches"); ch20 "The unit ... is dark", ch22 the gig night: new_auburn_strip_mall_early
+    make_box("Unit_Door_Gap_Light__new_auburn_strip_mall_early", (ux - 0.035, my - 3.5 + 0.45, 1.05), (0.01, 0.05, 2.02), (0.98, 0.90, 0.66, 1.0))
+    make_box("Unit_Door_Light_Spill__new_auburn_strip_mall_early", (ux - 0.40, my - 3.05, 0.033), (0.70, 0.60, 0.002), (0.46, 0.40, 0.28, 1.0))
     # Jesse's Civic at the south-west corner of the lot, nose north, lights off
     make_car("Civic", 7.2, 38.0, 4.3, (0.34, 0.36, 0.40, 1.0), hatch=True, along="Y", z0=0.03)
     # the phone, lit, in the gap between the dash and the windshield,

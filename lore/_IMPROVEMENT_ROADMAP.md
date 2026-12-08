@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 622: Friday evening in New Auburn (batch 155).**
+- Vol 6 ch20_bridge n86-90 (Jesse's sandwich at 8:30 PM, both parents
+  out) played in the Hendersons' DAY kitchen: `henderson_kitchen_night`.
+- n93 cut to the strip mall at 8:39 PM under `[mood:day_bright]` — the
+  view is a night set; the cue is `night` now (`sodium_streetlamp` was
+  tried and rejected: an outline-only stylised grade, far from the text).
+- THE UNIT'S DOOR, OPEN TWO INCHES, lit through the gap, was the set's
+  every night: ch14's only ("Tonight the door is open. Two inches"). In
+  ch20 "The unit ... is dark" and ch22 is the gig night. The gap, its
+  spill and its omni light are `__new_auburn_strip_mall_early` (ch14's
+  view) now.
+- Draft N+1: the 8:39 PM strip mall still reads as a warm dusk under the
+  night grade (its sky is the view's own); the Foxhole lot on gig night.
+REBUILD new_auburn_road.
+
 **2026-12-08 · pass 621 (draft 1): the clearing, chapter by chapter; Finn on the road south (batch 154).**
 - Built (`build_cabin_interior.build_clearing_cars_2026_12`): Kai's truck
   (the cab views' dark blue) beside the steps, Per's old Buick (cream; the
