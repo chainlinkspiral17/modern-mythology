@@ -1077,6 +1077,14 @@
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.4
     },
+    "vehicle_cab_miller": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.4
+    },
+    "vehicle_cab_miller_worn": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.4
+    },
     "vehicle_cab_night": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.4

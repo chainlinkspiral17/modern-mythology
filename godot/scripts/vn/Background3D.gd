@@ -117,6 +117,7 @@ const VIEW_GROUPS := {
 	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
 	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
+	"vc_miller": ["vehicle_cab_miller", "vehicle_cab_miller_worn"],   # (pass 613) vol6 ch8 Miller's truck at dawn: the thermos
 	"vc_civic": ["vehicle_cab_civic", "vehicle_cab_civic_night"],   # (pass 598) the Civic in the vehicle set
 	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics", "henderson_kitchen_night_late"],   # (pass 595) the Henderson kitchen after dark
 	"kk_morning": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],   # (pass 600) the Kowalski table by scene
@@ -3968,6 +3969,37 @@ const CAMERA_PRESETS := {
 		"far": 850.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"vehicle_cab": {
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# Truck at the origin facing blender +Y; camera at the center
+		# console between the front buckets, eye 1.28 under a 1.72
+		# roof, looking forward over the dash through the windshield
+		# at the two-lane road and the scrub beyond. Wide lens: a cab
+		# is a small room.
+		"camera_origin": Vector3(0.0, 1.28, -0.10),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_miller": {
+		# (pass 613) vol6 ch8, Miller's truck at dawn: 'She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap' (n10)
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# Truck at the origin facing blender +Y; camera at the center
+		# console between the front buckets, eye 1.28 under a 1.72
+		# roof, looking forward over the dash through the windshield
+		# at the two-lane road and the scrub beyond. Wide lens: a cab
+		# is a small room.
+		"camera_origin": Vector3(0.0, 1.28, -0.10),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_miller_worn": {
+		# (pass 613) ch8 n26 on: 'She unfolds the jacket. She puts it on.' — the jacket is off the seat
+		# (pass 613) vol6 ch8, Miller's truck at dawn: 'She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap' (n10)
 		"scene": "res://scenes/locales/vehicle_cab.tscn",
 		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
 		# Truck at the origin facing blender +Y; camera at the center

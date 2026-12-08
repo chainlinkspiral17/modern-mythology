@@ -176,7 +176,7 @@ environment = SubResource("Env_Locale")
 ; (2026-10-11) the daylight pair is written four times, one copy per day preset —
 ; a light suffixed for a preset is kept only while THAT preset is loaded, and the
 ; night presets below must not get the sun.
-[node name="Sun__vehicle_cab" type="DirectionalLight3D" parent="."]
+[node name="Sun__vehicle_cab__vehicle_cab_miller__vehicle_cab_miller_worn" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 0, 4, 0)
 light_color = Color(1, 0.90, 0.74, 1)
 light_energy = 0.9
@@ -200,7 +200,7 @@ light_color = Color(1, 0.90, 0.74, 1)
 light_energy = 0.9
 shadow_enabled = false
 
-[node name="Sky_Fill__vehicle_cab" type="DirectionalLight3D" parent="."]
+[node name="Sky_Fill__vehicle_cab__vehicle_cab_miller__vehicle_cab_miller_worn" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 4, 5)
 light_color = Color(0.74, 0.80, 0.92, 1)
 light_energy = 0.5
@@ -871,6 +871,12 @@ position = Vector3(0.000, 1.192, -0.891)
 rotation = Vector3(-0.5236, 3.1416, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) vehicle_cab's frame in vehicle_cab_miller
+[node name="shot_insert_console__vehicle_cab_miller" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.000, 1.192, -0.891)
+rotation = Vector3(-0.5236, 3.1416, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_windshield__vehicle_cab" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.863, 1.672, -1.067)
@@ -891,6 +897,18 @@ metadata/fov = 50.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_passenger__vehicle_cab" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.861, 1.439, -1.512)
+rotation = Vector3(-0.1359, -2.4503, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) vehicle_cab's frame in vehicle_cab_miller
+[node name="shot_insert_passenger__vehicle_cab_miller" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.861, 1.439, -1.512)
+rotation = Vector3(-0.1359, -2.4503, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) vehicle_cab_miller's frame in vehicle_cab_miller_worn
+[node name="shot_insert_passenger__vehicle_cab_miller_worn" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.861, 1.439, -1.512)
 rotation = Vector3(-0.1359, -2.4503, 0.0)
 metadata/fov = 35.0
@@ -927,3 +945,9 @@ metadata/fov = 45.0
 position = Vector3(-14.380, 1.060, -0.550)
 rotation = Vector3(-0.2853, -0.7537, 0.0)
 metadata/fov = 44.0
+
+; (pass 613) vol6 ch8 n10: the denim jacket folded on the passenger seat, the thermos in the console
+[node name="shot_insert_jacket__vehicle_cab_miller" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.300, 1.450, 0.050)
+rotation = Vector3(-0.5900, -1.0800, 0.0)
+metadata/fov = 52.0

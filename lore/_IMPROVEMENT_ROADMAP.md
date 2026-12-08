@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-07 · pass 613: the thermos and the jacket (batches 146-147).**
+- Vol 6 ch8, Miller's truck at dawn: "She is in the passenger seat with a
+  thermos of coffee her mother had made at five and a denim jacket on her
+  lap" (n10) held the driver's closeup — trees through his window. The
+  cab had neither: `vehicle_cab_miller` (the whole ride) builds the
+  thermos in the console's cupholder (vc_miller) and the denim jacket
+  folded on the seat's front edge; `vehicle_cab_miller_worn` from n26
+  ("She unfolds the jacket. She puts it on"). New frame
+  `shot_insert_jacket__vehicle_cab_miller` from the driver's side, down
+  onto the seat.
+- Fixed my own pass 610: ch17_dawn n13 cut to the night bedroom AND cued
+  `[shot:establish]` — the bedroom scene's alternate wide (ch1's
+  establish_b) looks into the MAIN room, so "she lit the kerosene candle"
+  showed the table. The cut alone lands on the bedroom's vantage.
+- LESSON: on an inline `[view:]` cut, don't add `[shot:establish]` — the
+  cut already frames the view's preset vantage, and the establish
+  rotation can pick an alternate from another area of the scene.
+- Draft N+1: Sam herself is the portrait — the jacket "on her lap" is on
+  the seat; the vol 6 ch8 ride's other lines (the console, the radio) on
+  the day cab.
+REBUILD vehicle_cab.
+
 **2026-12-07 · pass 612: Room 318 at night (batch 145).**
 - `hospital_room_night` for vol 6 ch7 n94 ("Linda Caldwell sleeps the
   patient sleep", past midnight): the day directionals and the room's two

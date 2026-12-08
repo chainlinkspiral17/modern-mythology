@@ -782,6 +782,28 @@ def build_judgement_day_2026_10():
     make_box("JD_Ground", (ax, ay + 40.0, -0.06), (400.0, 400.0, 0.04), (0.42, 0.48, 0.32, 1.0))   # (round 4) on its own now, past Ground_Far
 
 
+def build_miller_truck_2026_12():
+    """(pass 613) VOL 6 CH8, MILLER'S TRUCK AT DAWN: "She is in the passenger
+    seat with a thermos of coffee her mother had made at five and a denim
+    jacket on her lap that the AC is, despite it being May, running cold
+    enough for her to need" (n10) — the seat was bare. The thermos stands in
+    the console's cupholder the whole ride (vc_miller); the jacket lies folded
+    on the seat's front edge until "She unfolds the jacket. She puts it on"
+    (n26: vehicle_cab_miller_worn)."""
+    VM, VJ = "__vc_miller", "__vehicle_cab_miller"
+    steel, steel_dk = (0.30, 0.42, 0.40, 1.0), (0.18, 0.24, 0.24, 1.0)
+    make_cyl("Miller_Thermos" + VM, (0.0, 0.42, 0.76 + 0.13), 0.040, 0.26, steel, segments=14)
+    make_cyl("Miller_Thermos_Cap" + VM, (0.0, 0.42, 0.76 + 0.275), 0.036, 0.03, steel_dk, segments=14)
+    make_cyl("Miller_Thermos_Band" + VM, (0.0, 0.42, 0.76 + 0.20), 0.041, 0.012, steel_dk, segments=14)
+    denim, denim_dk, brass = (0.26, 0.36, 0.52, 1.0), (0.18, 0.26, 0.40, 1.0), (0.62, 0.52, 0.30, 1.0)
+    jx, jy, jz = 0.46, 0.30, 0.93
+    make_chamfer_box("Denim_Jacket" + VJ, (jx, jy, jz + 0.03), (0.38, 0.24, 0.06), denim, chamfer=0.02)
+    make_box("Denim_Jacket_Collar" + VJ, (jx, jy - 0.10, jz + 0.064), (0.30, 0.05, 0.012), denim_dk)
+    make_box("Denim_Jacket_Seam" + VJ, (jx, jy + 0.02, jz + 0.0605), (0.36, 0.006, 0.002), (0.72, 0.56, 0.30, 1.0))
+    for k, bx in enumerate((-0.08, 0.0, 0.08)):
+        make_cyl(f"Denim_Jacket_Button_{k}" + VJ, (jx + bx, jy + 0.07, jz + 0.0615), 0.008, 0.003, brass, segments=6)
+
+
 def main():
     clear_scene()
     build_ground()
@@ -796,6 +818,7 @@ def main():
     build_altima_2026_10()
     build_corolla_2026_10()
     build_civic_2026_12()
+    build_miller_truck_2026_12()
     build_judgement_day_2026_10()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/vehicle_cab.glb"))

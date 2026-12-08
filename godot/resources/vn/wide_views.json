@@ -557,6 +557,8 @@
   "utah_highway_day": "the frame: void 0%→0%, sky 77%→88%",
   "vacant_gallery_lobby": "shot_insert_pigeons: void 3%→6%, sky 0%→0%",
   "vehicle_cab": "the frame: void 0%→0%, sky 42%→75%",
+  "vehicle_cab_miller": "the frame: void 0%→0%, sky 42%→75%",
+  "vehicle_cab_miller_worn": "the frame: void 0%→0%, sky 42%→75%",
   "vehicle_cab_altima": "the frame: void 0%→0%, sky 48%→75%",
   "vehicle_cab_altima_night": "the frame: void 0%→0%, sky 48%→75%",
   "vehicle_cab_corolla": "the frame: void 0%→0%, sky 42%→75%",

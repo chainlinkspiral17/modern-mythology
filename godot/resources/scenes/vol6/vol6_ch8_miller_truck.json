@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:vehicle_cab"
+      "src": "3d:vehicle_cab_miller"
     },
     {
       "t": "hide",
@@ -56,7 +56,7 @@
     },
     {
       "t": "narrate",
-      "text": "She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap that the AC is, despite it being May, running cold enough for her to need.",
+      "text": "[shot:insert jacket]She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap that the AC is, despite it being May, running cold enough for her to need.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/010.mp3"
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "t": "narrate",
-      "text": "She unfolds the jacket. She puts it on.",
+      "text": "[view:vehicle_cab_miller_worn][shot:insert passenger]She unfolds the jacket. She puts it on.",
       "voice": "assets/audio/voice/vol6_ch8_miller_truck/026.mp3"
     },
     {
