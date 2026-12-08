@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 638: the Shillelagh pulls in (round 2 c026).**
+- Vol 1 link_shuttle n6 "headlights crawl over the wet asphalt and a shape
+  too large for the apron pulls in ... a long bus the color of old copper":
+  the apron frame looked west along the bench and kept the bus (built for
+  this view alone) just outside the right edge. It now turns toward the
+  bus, so the copper flank and lit cabin cross the frame over the wet
+  apron, with the bench at right.
+- Eleven of twelve read clean.
+
 **2026-12-08 · pass 637: the porch light off (round 2 c025).**
 - Vol 6 ch12_porch n86 "She turns off the porch light" / n87 "She sits in
   the second chair in the dark" (and ch21 n71, the same beat) played on the
