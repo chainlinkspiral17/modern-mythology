@@ -536,3 +536,9 @@ metadata/fov = 48.0
 position = Vector3(8.500, 1.600, 5.000)
 rotation = Vector3(-0.0880, 0.9860, 0.0)
 metadata/fov = 45.0
+
+; (pass 619) vol6 ch5_garage n23 'Ben arrives first. He is in his truck. He parks at the curb'
+[node name="shot_insert_truck__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.500, 1.500, 2.500)
+rotation = Vector3(-0.0790, 0.8460, 0.0)
+metadata/fov = 45.0

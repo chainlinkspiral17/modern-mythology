@@ -119,7 +119,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]Ben arrives first. He is in his truck. He parks at the curb.",
+      "text": "[trip:1.2][shot:insert truck]Ben arrives first. He is in his truck. He parks at the curb.",
       "voice": "assets/audio/voice/vol6_ch5_garage/023.ogg"
     },
     {

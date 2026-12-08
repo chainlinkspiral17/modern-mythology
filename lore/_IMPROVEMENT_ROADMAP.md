@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 619: Ben's truck at the curb (batch 152).**
+- Vol 6 ch5_garage n23 "Ben arrives first. He is in his truck. He parks
+  at the curb" — the Henderson house front with no truck in frame (it is
+  at the curb off frame-left). New `shot_insert_truck__meadowlark_circle_
+  henderson`.
+- Draft N+1: the Corolla is already at the curb when Ben arrives (Sam
+  "parks behind Ben's truck" three lines later) — arrivals as states.
+
 **2026-12-08 · pass 618: Lena at the front window (batch 151).**
 - Vol 7 ch8_monday n35 — "She poured her own into the second cup and
   stood at the front of the store looking out at Hemlock through the
