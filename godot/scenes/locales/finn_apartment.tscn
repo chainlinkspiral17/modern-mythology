@@ -392,6 +392,18 @@ position = Vector3(0.703, 1.300, -1.412)
 rotation = Vector3(-0.6890, 0.5133, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_crow
+[node name="shot_insert_hexagon__finn_apartment_hexagon_crow" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_hexagon__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
 [node name="shot_insert_stick__finn_apartment_stick" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.150, 1.250, -1.650)
 rotation = Vector3(-0.6400, 0.7069, 0.0)
@@ -522,6 +534,18 @@ position = Vector3(1.379, 1.092, -1.968)
 rotation = Vector3(-0.2618, 1.5854, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_crow
+[node name="shot_insert_cloth__finn_apartment_hexagon_crow" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.379, 1.092, -1.968)
+rotation = Vector3(-0.2618, 1.5854, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_cloth__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.379, 1.092, -1.968)
+rotation = Vector3(-0.2618, 1.5854, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_table__finn_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.672, 1.087, -1.906)
@@ -569,6 +593,12 @@ metadata/fov = 40.0
 [node name="shot_insert_crow__finn_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.250, 1.300, -1.550)
 rotation = Vector3(-0.1360, 0.6350, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_crow__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.250, 1.300, -1.550)
+rotation = Vector3(-0.3962, 0.9911, 0.0)
 metadata/fov = 40.0
 
 [node name="shot_insert_crow__finn_apartment_stick" type="Marker3D" parent="." groups=["vn_shot"]]

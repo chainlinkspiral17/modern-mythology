@@ -78,6 +78,10 @@ DELIBERATE_MARKERS = {
     # through the window under its neon signs (a clearer pane is a next-draft aim)
     ("foxhole_bar", "shot_insert_stage__foxhole_bar"),
     ("salty_tome_interior", "shot_insert_laundromat__salty_tome_alley"),
+    # (pass 633) vol7 ch12 n105-n107: the crow stands ON the cloth and taps it
+    # ("The crow tapped the cloth once with its beak"); the wing in frame is the line.
+    ("finn_apartment", "shot_insert_cloth__finn_apartment_hexagon_crow"),
+    ("finn_apartment", "shot_insert_cloth__finn_apartment_hexagon_hole"),
     ("salty_tome_interior", "shot_insert_crate__salty_tome_leaving"),
     # (pass 604) ch20: the four bowls STAND ON the crate (the long dairy crate, the bowls
     # at their own size) — "Marit walked the rest of the way to the milk crate ... She

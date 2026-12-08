@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 633: the crow on the cloth (round 2 c021).**
+- Vol 7 ch12_morning n105-n109: the crow on Finn's table, the eighth piece
+  gone, "The crow tapped the cloth once with its beak". The room showed the
+  hexagon whole and no crow on the table. Two twins:
+  `finn_apartment_hexagon_hole` (n105 on: crow on the cloth, the eighth
+  piece absent) and `finn_apartment_hexagon_crow` (n107 insert); the table
+  crow is tagged by group `fa_hc` through `view_tags.Views` (make_crow
+  appends parts after the prefix). First placed on the ring's east side, it
+  rendered as a dark plate over the pieces; it now stands on the cloth's
+  north edge facing the room, head and beak over the empty centre. The crow
+  frame aims at the bird; the two cloth frames keep it in shot on purpose
+  (DELIBERATE_MARKERS).
+- Draft N+1: make_crow faces only along Y and has no legs; a `yaw` and
+  visible legs would let a crow stand where the text puts it and read as
+  standing, not lying.
+- Vol 6 ch2_bindery n39-40: the window-display insert stood inside the shop
+  looking at the glass from behind; moved out to the lot, aimed at the
+  display.
+REBUILD finn_apartment.
+
 **2026-12-08 · pass 632: Ben at the dinner table (round 2 c018-c020).**
 - Three batches (36 lines); one fix. Vol 6 ch19_chains n145 "Ben, at the
   table, registers" cued `establish_c`, which in the Kowalski kitchen

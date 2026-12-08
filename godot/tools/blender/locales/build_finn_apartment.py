@@ -238,6 +238,19 @@ def build_kitchen_table():
                         ((0, 0.003, 0.03), (1, 0.0, 0.0), (2, 0.002, -0.04), (4, 0.004, 0.05), (5, 0.016, -0.08)))
     # ch12: the hexagon (_props/charred_wood.py)
     make_hexagon(cx, cy, C, tag="fa_hex")
+    # (pass 633) "The crow was on the kitchen table when he came back in — on the cloth,
+    # between the AR I A piece and the eighth piece's empty hole in the hexagon's center.
+    # The crow was looking at the empty hole" (ch12_morning n106) ... "The crow tapped the
+    # cloth once with its beak" (n109). On the cloth's north edge facing the room, head
+    # and beak reaching over the empty centre (make_crow faces only along Y; standing on
+    # the ring's east side it read as a dark plate over the pieces in render, pass 633);
+    # the chair-back bird is stripped in those two views.
+    import _props.creatures as _CR
+    from _props.view_tags import Views as _Views
+    _VC = _Views("fa", {"h": "finn_apartment_hexagon_hole", "c": "finn_apartment_hexagon_crow"})
+    with _VC.tagged("hc", _CR):
+        _CR.make_crow("Table_Crow", cx + 0.01, cy + 0.17, C, facing=1.0, scale=0.75)
+    _VC.check()
     # THE STICK in its waxed-paper sleeve, east end
     # (pass 397) the stick, its sleeve and Hans's brown paper bag reach this
     # table in vol 7 ch18 ("He set the bag on the kitchen table … The stick

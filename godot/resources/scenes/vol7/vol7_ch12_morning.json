@@ -505,7 +505,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:finn_apartment_hexagon",
+      "src": "3d:finn_apartment_hexagon_hole",
       "t": "bg"
     },
     {
@@ -513,7 +513,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hexagon]Finn took the eighth piece out of his pocket. He came to the table. He set the piece back into the hole at the center of the hexagon.",
+      "text": "[view:finn_apartment_hexagon_crow][shot:insert hexagon]Finn took the eighth piece out of his pocket. He came to the table. He set the piece back into the hole at the center of the hexagon.",
       "t": "narrate"
     },
     {

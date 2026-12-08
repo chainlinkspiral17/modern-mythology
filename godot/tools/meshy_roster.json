@@ -63952,7 +63952,9 @@
             "finn_apartment",
             "finn_apartment_day",
             "finn_apartment_hexagon",
-            "finn_apartment_stick"
+            "finn_apartment_stick",
+            "finn_apartment_hexagon_hole",
+            "finn_apartment_hexagon_crow"
           ]
         }
       ]
@@ -64002,7 +64004,9 @@
             "finn_apartment",
             "finn_apartment_day",
             "finn_apartment_hexagon",
-            "finn_apartment_stick"
+            "finn_apartment_stick",
+            "finn_apartment_hexagon_hole",
+            "finn_apartment_hexagon_crow"
           ]
         }
       ]
