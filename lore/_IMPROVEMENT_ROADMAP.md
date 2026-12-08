@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 629: the blanket and the thermos (round 2 c011).**
+- Vol 5 ch18_moon n132 "The back seat had a folded blanket and a thermos
+  of coffee": the Subaru's blanket frame was a near-vertical close-up of
+  the blanket alone. Raised and widened (55°) so the thermos beside it
+  and the seat read with it.
+- Read and right: vol 7 ch21_cabin n20 "The four bowls at the milk crate
+  were now two" — the substrate-bowl and Marina's wrapped one.
+- Draft N+1: the line's first clause is the CAR ("a 2009 Subaru wagon,
+  dark green, immaculate") and its last the crow on the roof — an
+  exterior of the Subaru at the curb.
+
 **2026-12-08 · pass 628: the loading area and the driveway (round 2 c010).**
 - Vol 6 ch14 n16 "The loading area is a long single strip of asphalt
   behind all the units" played `insert units` — a frame 0.5 m off the
