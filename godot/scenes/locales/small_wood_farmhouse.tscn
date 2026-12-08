@@ -571,3 +571,9 @@ metadata/fov = 34.0
 position = Vector3(-5.950, 3.720, -9.000)
 rotation = Vector3(-0.5674, 0.7086, 0.0)
 metadata/fov = 34.0
+
+; (pass 642) insert: the porch window, lit from inside — vol2 ch12x_loose_pages n13 'Held up to the window there's writing pressed through'
+[node name="shot_insert_window__farm_porch_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.550, 1.450, 1.450)
+rotation = Vector3(-0.0658, 0.3009, 0.0)
+metadata/fov = 46.0

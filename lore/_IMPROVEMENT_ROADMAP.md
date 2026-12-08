@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 642: Peggy's fence, the page at the window (round 2 c030-c032).**
+- c030 and c031 (24 lines) read clean, including pass 635's night bedroom
+  and pass 633's crow.
+- Vol 6 ch17_porch n77 "Peggy, across the fence from Eileen's house, is
+  canning" played on the Kowalski kitchen, another family's house across
+  town. This Eileen is Eileen Henderson ("not Jim's side, the other side,
+  Peggy", ch17_table; n79 is her kitchen with Jim). Peggy has no house of
+  her own, so the line takes the montage's morning street
+  (`meadowlark_circle_day`), as n76 and n78 do.
+- Vol 2 ch12x_loose_pages n13 "Held up to the window there's writing
+  pressed through" cued `establish` (the farmhouse from the yard): a new
+  `shot_insert_window__farm_porch_night`, the porch window lit from inside.
+- TO GENERATE someday (the user makes them): Peggy's house, next to the
+  Hendersons', if the montage should show her kitchen.
+
 **2026-12-08 · pass 641: the blanket over her (round 2 c029).**
 - Vol 7 ch14_petra n94 "She lay down. Petra came in behind her with a wool
   blanket and put it over her", n95 "Lena lay on the couch" (insert
