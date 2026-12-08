@@ -182,7 +182,7 @@ const VIEW_GROUPS := {
 	# vol 7 ch20-21, the alley behind the Salty Tome by the clock:
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
-	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_night", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
+	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
 	"kb_ch7": ["kowalski_backyard", "kowalski_front_yard_night"],   # (pass 626) ch7: Ben's green pickup in the driveway (the Civic is ch13 on)
 	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
 	"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"],

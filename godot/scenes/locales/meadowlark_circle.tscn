@@ -549,11 +549,6 @@ position = Vector3(0.976, 2.512, -14.649)
 rotation = Vector3(-0.2618, -0.1574, 0.0)
 metadata/fov = 35.0
 
-; (2026-11-03) "Two police cars are off to the side, empty inside": the car at the curb (it stood 0.8 m off a wheel)
-[node name="shot_insert_cars__meadowlark_circle_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-6.000, 1.600, 1.500)
-rotation = Vector3(-0.1328, 2.4297, 0.0)
-metadata/fov = 45.0
 
 ; (pass 451) "Linda, at her own porch, is watching the morning do its morning thing" (vol 6 ch17): the
 ; Caldwell house's porch from the street, by day

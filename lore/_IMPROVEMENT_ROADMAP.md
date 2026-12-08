@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 627: the night street's curb.**
+- Following pass 626: BEN'S TRUCK AND SAM'S COROLLA stood at the
+  Hendersons' curb in the plain night street — ch2 and ch3's codas, ch4
+  n86, and the late sweeps of ch19, ch20, ch22 and ch23, none of which
+  parks them there (in ch2 Ben is on the grill at the Pit Stop; in ch23
+  everyone is home asleep). `meadowlark_circle_night` left the `mc_curb`
+  group.
+- The night view's `insert cars` frame (on those two cars) was cued by
+  one line: vol 3 ch8_passengers_c n46, "An ambulance pulled up out
+  front" — a vol 3 street the night street stands in for, framing Ben's
+  truck as the ambulance. The frame is gone and the line plays the
+  street's wide.
+- Draft N+1: the vol 3 ambulance (and the "two police cars ... off to
+  the side") — vol 3's street as its own state of the set.
+REBUILD meadowlark_circle.
+
 **2026-12-08 · pass 626: Ben's truck in ch7 (round 2 c007-c009, the car scan).**
 - c007-c009 (36 lines) read clean.
 - A scan for every named person's car (vehicle_paint_audit.OWNED): which

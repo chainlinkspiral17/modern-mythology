@@ -472,8 +472,8 @@ def build_home_cars_2026_11():
 # `<Group>__<preset>[__<preset>…]`; Background3D drops a tagged node (and so
 # its group) for every preset it does not name (the Kwik Stop's Peugeot does
 # the same). Names stay under Blender's 63 characters.
-#   the curb at the Hendersons' — ch5's rainy night, and the night view
-#     whose `insert cars` frames one of them
+#   the curb at the Hendersons' — ch5's rainy night and its states (pass 627: not
+#     the night street, whose chapters never park Ben or Sam there)
 #   the vigil's white sedan — the night views, and ch4's storm (its
 #     `insert sedan`); not the Sunday-dawn prelude
 #   the cars at home — the dawn street and the storm
