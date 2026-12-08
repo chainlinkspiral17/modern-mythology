@@ -388,6 +388,17 @@ def build_office_2026_10():
     # Petra's wool blanket folded on the couch's west arm
     make_box("Office_Blanket", (2.15, 6.85, 0.40), (0.40, 0.56, 0.12), (0.36, 0.30, 0.34, 1.0))
     make_box("Office_Blanket_Fold", (2.15, 6.85, 0.475), (0.36, 0.50, 0.03), (0.40, 0.33, 0.37, 1.0))
+    # (pass 641) vol7 ch14_petra n94-95: "She lay down. Petra came in behind her with
+    # a wool blanket and put it over her ... Lena lay on the couch. She closed her eyes."
+    # The office view (that chapter's only) has the blanket spread the couch's length
+    # over a body lying on the seat; it strips the folded one (Office_Blanket).
+    from _props.geometry import make_soft_box as _msb, make_blob
+    _W = "__salty_tome_office"
+    _wool, _wool_dk = (0.36, 0.30, 0.34, 1.0), (0.31, 0.26, 0.30, 1.0)
+    _msb("Couch_Wool_Blanket" + _W, (2.95, 6.72, 0.56), (1.46, 0.50, 0.16), _wool, round=0.55, puff=0.3)
+    _msb("Couch_Wool_Blanket_Drop" + _W, (2.95, 6.46, 0.42), (1.40, 0.03, 0.24), _wool_dk, round=0.4)
+    make_blob("Couch_Wool_Blanket_Shoulder" + _W, (3.38, 6.74, 0.62), 0.17, _wool, noise=0.05, seed=31, squash=0.62)
+    make_blob("Couch_Wool_Blanket_Hip" + _W, (2.80, 6.72, 0.61), 0.18, _wool, noise=0.05, seed=37, squash=0.58)
     # the filing cabinet in the NE corner, the wastebasket, the rug, the desk chair
     make_box("Office_File_Cabinet", (3.72, 8.70, 0.36), (0.42, 0.56, 0.72), (0.44, 0.46, 0.44, 1.0))
     for di in range(2):

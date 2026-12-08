@@ -5054,6 +5054,8 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"salty_tome_office": {
+		# (pass 641) the blanket is over Lena on the couch (ch14 n94), not folded on the arm
+		"strip": ["Office_Blanket"],
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# (pass 67, 2026-10-11) Petra's BACK OFFICE behind the annex partition:

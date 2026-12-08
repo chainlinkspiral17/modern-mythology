@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 641: the blanket over her (round 2 c029).**
+- Vol 7 ch14_petra n94 "She lay down. Petra came in behind her with a wool
+  blanket and put it over her", n95 "Lena lay on the couch" (insert
+  blanket): the office's only blanket was folded on the couch arm, and the
+  frame sat low behind that arm. The office view (this chapter's only)
+  spreads the wool blanket the couch's length over a body on the seat
+  (shoulder, hip, the drop at the front) and strips the folded one; the
+  frame stands in front of the couch, looking down along it.
+- Ten of twelve read clean.
+REBUILD salty_tome_interior.
+
 **2026-12-08 · pass 640: her palm on the bowl (round 2 c028).**
 - Vol 7 ch4_finn n134 "She put her palm flat on the table beside the bowl
   ... She put her palm on the bowl. The bowl was warm" cued `insert table`,
