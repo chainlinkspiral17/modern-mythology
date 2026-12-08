@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 640: her palm on the bowl (round 2 c028).**
+- Vol 7 ch4_finn n134 "She put her palm flat on the table beside the bowl
+  ... She put her palm on the bowl. The bowl was warm" cued `insert table`,
+  whose frame holds the kerosene lamp and a mug and misses Eddvard's bowl:
+  `insert bowl` (n132's frame, the bowl on the table).
+- Eleven of twelve read clean.
+
 **2026-12-08 · pass 639: she gets in bed (round 2 c027).**
 - Vol 6 ch23_sleep n103 "She gets in bed at ten oh-five." still held n101's
   supplies insert on the desk (three-line hold): `insert bed`.
