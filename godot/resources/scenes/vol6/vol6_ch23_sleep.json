@@ -605,7 +605,7 @@
     },
     {
       "t": "narrate",
-      "text": "She gets in bed at ten oh-five.",
+      "text": "[shot:insert bed]She gets in bed at ten oh-five.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/103.mp3"
     },
     {

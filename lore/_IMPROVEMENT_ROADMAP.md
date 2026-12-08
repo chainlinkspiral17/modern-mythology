@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 639: she gets in bed (round 2 c027).**
+- Vol 6 ch23_sleep n103 "She gets in bed at ten oh-five." still held n101's
+  supplies insert on the desk (three-line hold): `insert bed`.
+- Ten of twelve read clean (ch12 n89, the dark porch from pass 637,
+  among them). Noted, not changed: ch1_garage n11 `closeup sam~` falls on
+  the garage wall here because Sam's figure is absent in this container
+  (as with the Corolla, pass 634). Check it on the Deck.
+
 **2026-12-08 · pass 638: the Shillelagh pulls in (round 2 c026).**
 - Vol 1 link_shuttle n6 "headlights crawl over the wet asphalt and a shape
   too large for the apron pulls in ... a long bus the color of old copper":
