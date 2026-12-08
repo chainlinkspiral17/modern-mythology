@@ -150,6 +150,8 @@ PLACES = {
         "meadowlark_circle_night": "vol6_ambient",
         "meadowlark_circle_storm": "vol6_ambient",
         "meadowlark_circle_henderson": "vol6_ambient",
+        "meadowlark_circle_henderson_chief": "vol6_ambient",   # (view_twin) meadowlark_circle_henderson's bed
+        "meadowlark_circle_henderson_ben": "vol6_ambient",   # (view_twin) meadowlark_circle_henderson's bed
         "miller_kitchen": "vol6_new_auburn_kitchen",
         "miller_back_porch": "vol6_new_auburn_kitchen",
         "miller_office": "vol6_new_auburn_kitchen",

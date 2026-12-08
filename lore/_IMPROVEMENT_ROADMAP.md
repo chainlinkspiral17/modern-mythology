@@ -3835,13 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
-**2026-12-08 · pass 619: Ben's truck at the curb (batch 152).**
+**2026-12-08 · passes 619-620: who is parked at the Hendersons' curb (batches 152-153).**
 - Vol 6 ch5_garage n23 "Ben arrives first. He is in his truck. He parks
-  at the curb" — the Henderson house front with no truck in frame (it is
-  at the curb off frame-left). New `shot_insert_truck__meadowlark_circle_
-  henderson`.
-- Draft N+1: the Corolla is already at the curb when Ben arrives (Sam
-  "parks behind Ben's truck" three lines later) — arrivals as states.
+  at the curb" — the house front, the truck off frame. New `shot_insert_
+  truck__meadowlark_circle_henderson`; and the arrival as states:
+  `meadowlark_circle_henderson_ben` (n22-25) has neither Sam's Corolla nor
+  Maya's bike ("Sam arrives second ... Maya arrives third", n26 cuts back).
+- THE CHIEF'S PATROL CAR stood at the Hendersons' curb in every view that
+  carries the curb (ch5's garage night, the night street of ch2, ch19,
+  ch20, ch22, ch23, ch4's storm). The text parks it there once — ch5_
+  miller_drive, "He stops. He puts the patrol vehicle in park" — and ch4
+  n86 has him "in his truck in his own driveway". Now only in
+  `meadowlark_circle_henderson_chief`; the other three strip `Patrol_`.
+- The curb's cars hang under one Blender empty whose name carried its
+  views (`Curb5__<view>__<view>`); a third view overran Blender's 63
+  characters. It is `Curb5__mc_curb` now, with `mc_curb` in VIEW_GROUPS.
+- Vol 7 ch20 n52 "She straightened slowly ... with a bowl in her hands"
+  still had Marit's bowl on the crate: the held state from n52 (was n53).
+- Draft N+1: the Chief's car in his own driveway two houses down (ch4
+  n86, the night street); Sam's Corolla parks "behind Ben's truck".
+REBUILD meadowlark_circle.
 
 **2026-12-08 · pass 618: Lena at the front window (batch 151).**
 - Vol 7 ch8_monday n35 — "She poured her own into the second cup and

@@ -478,7 +478,9 @@ def build_home_cars_2026_11():
 #     `insert sedan`); not the Sunday-dawn prelude
 #   the cars at home — the dawn street and the storm
 VIEW_GROUPS = (
-    ("Curb5__meadowlark_circle_henderson__meadowlark_circle_night", ("Ben_Truck", "Corolla", "Patrol_")),
+    # (pass 619) a group name: the curb is in three views now (+ meadowlark_circle_henderson_ben,
+    # ch5's "Ben arrives first", which strips the Corolla) and three names overran 63 characters
+    ("Curb5__mc_curb", ("Ben_Truck", "Corolla", "Patrol_")),
     ("Vigil__meadowlark_circle_night__meadowlark_circle_storm", ("White_Sedan", "Vigil_Thermos")),
     ("AtHome__meadowlark_circle__meadowlark_circle_storm", ("Home_",)),
 )

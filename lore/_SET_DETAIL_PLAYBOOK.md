@@ -102,6 +102,21 @@ but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
   view and not in TO's; the only ones left should be the difference the
   twin was made for.
 
+### 2026-12-08 · a parked car is a fact of one scene (pass 619)
+
+**What happened.** The cars at a curb were built once for the night they
+are in the text and then tagged into every view of the street. The Chief's
+patrol car — parked at the Hendersons' for forty seconds in one chapter —
+stood there through six others; Sam's Corolla was there before Sam arrived.
+
+**The rules.**
+- A vehicle at a place is a STATE: list the lines that put it there (and
+  the line it leaves on) before tagging it to a view. Default is absent.
+- Arrivals in sequence ("X arrives first ... Y arrives second") are a
+  twin per arrival, cut back on the line the next one arrives.
+- A Blender empty whose name lists its views runs out of room at three
+  (63 characters): give the group a short VIEW_GROUPS name instead.
+
 ### 2026-12-07 · an untagged prop is in every chapter before it (pass 608)
 
 **What happened.** The four bowls "on the asphalt at the wall" were built

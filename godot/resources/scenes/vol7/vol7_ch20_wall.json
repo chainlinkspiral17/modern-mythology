@@ -253,11 +253,11 @@
       "t": "narrate"
     },
     {
-      "text": "She straightened slowly, the way she straightened anything she had to straighten with a bowl in her hands.",
+      "text": "[view:salty_tome_gather_held]She straightened slowly, the way she straightened anything she had to straighten with a bowl in her hands.",
       "t": "narrate"
     },
     {
-      "text": "[view:salty_tome_gather_held][shot:insert bowl]She held the bowl. She looked up at the face on the wall. She held the bowl that way for some count.",
+      "text": "[shot:insert bowl]She held the bowl. She looked up at the face on the wall. She held the bowl that way for some count.",
       "t": "narrate"
     },
     {

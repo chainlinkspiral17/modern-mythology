@@ -115,7 +115,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:meadowlark_circle_henderson"
+      "src": "3d:meadowlark_circle_henderson_ben"
     },
     {
       "t": "narrate",
@@ -134,7 +134,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
+      "text": "[view:meadowlark_circle_henderson][shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
       "voice": "assets/audio/voice/vol6_ch5_garage/026.ogg"
     },
     {

@@ -485,9 +485,33 @@ position = Vector3(0.329, 1.612, -3.129)
 rotation = Vector3(-0.2618, 0.0000, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_chief
+[node name="shot_closeup_person__meadowlark_circle_henderson_chief" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.329, 1.612, -3.129)
+rotation = Vector3(-0.2618, 0.0000, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_ben
+[node name="shot_closeup_person__meadowlark_circle_henderson_ben" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.329, 1.612, -3.129)
+rotation = Vector3(-0.2618, 0.0000, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.329, 1.612, -5.834)
+rotation = Vector3(-0.2618, -3.1416, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_chief
+[node name="shot_closeup_person_b__meadowlark_circle_henderson_chief" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.329, 1.612, -5.834)
+rotation = Vector3(-0.2618, -3.1416, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_ben
+[node name="shot_closeup_person_b__meadowlark_circle_henderson_ben" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.329, 1.612, -5.834)
 rotation = Vector3(-0.2618, -3.1416, 0.0)
 metadata/fov = 45.0
@@ -512,8 +536,15 @@ position = Vector3(5.200, 1.300, -4.200)
 rotation = Vector3(-0.2755, 0.8181, 0.0)
 metadata/fov = 40.0
 
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_vent__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.976, 2.512, -14.649)
+rotation = Vector3(-0.2618, -0.1574, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_chief
+[node name="shot_insert_vent__meadowlark_circle_henderson_chief" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.976, 2.512, -14.649)
 rotation = Vector3(-0.2618, -0.1574, 0.0)
 metadata/fov = 35.0
@@ -531,14 +562,21 @@ position = Vector3(-24.500, 1.600, 4.000)
 rotation = Vector3(-0.0100, 2.9997, 0.0)
 metadata/fov = 48.0
 
-; (pass 617) vol6 ch5_miller_drive n11 'He stops. He puts the patrol vehicle in park. He does not get out': the Chief's car at the curb, the Henderson house past it
-[node name="shot_insert_patrol__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_chief
+[node name="shot_insert_patrol__meadowlark_circle_henderson_chief" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(8.500, 1.600, 5.000)
 rotation = Vector3(-0.0880, 0.9860, 0.0)
 metadata/fov = 45.0
 
 ; (pass 619) vol6 ch5_garage n23 'Ben arrives first. He is in his truck. He parks at the curb'
 [node name="shot_insert_truck__meadowlark_circle_henderson" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.500, 1.500, 2.500)
+rotation = Vector3(-0.0790, 0.8460, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) meadowlark_circle_henderson's frame in meadowlark_circle_henderson_ben
+[node name="shot_insert_truck__meadowlark_circle_henderson_ben" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.500, 1.500, 2.500)
 rotation = Vector3(-0.0790, 0.8460, 0.0)
 metadata/fov = 45.0

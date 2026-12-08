@@ -182,6 +182,7 @@ const VIEW_GROUPS := {
 	# vol 7 ch20-21, the alley behind the Salty Tome by the clock:
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
+	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_night", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
 	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
 	"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"],
 	"st_gv": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_gather_held"],
@@ -3928,6 +3929,7 @@ const CAMERA_PRESETS := {
 	},
 	"meadowlark_circle_night": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# Midnight in mid-August, from the bulb (blender 48, 4) looking
 		# WEST back down the block: porch lights, the lit Marin kitchen
@@ -4268,6 +4270,48 @@ const CAMERA_PRESETS := {
 	},
 	"meadowlark_circle_henderson": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
+		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
+		# at the foot of the driveway in the street, looking north up
+		# the drive at the closed garage door with its lit vent, Ben's
+		# truck at the curb frame-right, the Corolla behind it, Maya's
+		# bike chained to the light post frame-left.
+		"camera_origin": Vector3(0.0, 1.5, -1.5),
+		"camera_rotation": Vector3(0.02, -0.11, 0.0),
+		"fov": 58.0,
+		# (pass 62) the Hendersons' drive at night, on the day sky added to the set
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"meadowlark_circle_henderson_chief": {
+		# (pass 619) vol6 ch5_miller_drive: the Chief's patrol vehicle at the Hendersons' curb — 'He stops. He puts the patrol vehicle in park' (n11); no other view has it (ch4 n86 puts him in his OWN driveway)
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
+		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
+		# at the foot of the driveway in the street, looking north up
+		# the drive at the closed garage door with its lit vent, Ben's
+		# truck at the curb frame-right, the Corolla behind it, Maya's
+		# bike chained to the light post frame-left.
+		"camera_origin": Vector3(0.0, 1.5, -1.5),
+		"camera_rotation": Vector3(0.02, -0.11, 0.0),
+		"fov": 58.0,
+		# (pass 62) the Hendersons' drive at night, on the day sky added to the set
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"meadowlark_circle_henderson_ben": {
+		# (pass 619) vol6 ch5_garage n22-25: 'Ben arrives first' — Sam's Corolla and Maya's bike are not here yet ('Sam arrives second ... Maya arrives third', n26)
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Corolla_", "Maya_Bike", "Bike_Chain", "Patrol_"],
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
 		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
@@ -5108,7 +5152,7 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"salty_tome_gather_held": {
-		# (pass 604) ch20 n53-62: 'She bent down. She picked up the bowl in both hands' (n51) — Marit's bowl has left the crate; the three stay
+		# (pass 604; from n52 since pass 619) ch20 n52-62: 'She bent down. She picked up the bowl in both hands' (n51) — Marit's bowl has left the crate; the three stay
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# (pass 373) vol 7 ch20, 6:59 to 7:15: the alley's own vantage with

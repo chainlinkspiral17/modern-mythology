@@ -1161,6 +1161,14 @@
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.66
     },
+    "meadowlark_circle_henderson_chief": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.66
+    },
+    "meadowlark_circle_henderson_ben": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.66
+    },
     "tideline_survey": {
       "bed": "assets/audio/bgm/vol7_ambient.wav",
       "gain": 0.55
