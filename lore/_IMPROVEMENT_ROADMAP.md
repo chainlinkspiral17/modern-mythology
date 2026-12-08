@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 615: Linda wakes on the porch (batch 149).**
+- A scan for outdoor action in interior views (39 hits; most are a
+  character leaving, which the room serves). Vol 6 ch12_porch n106 —
+  "Outside, on the porch, Linda Caldwell wakes at ten oh-six" — played
+  in Maya's bedroom: the porch at night with the blanket on the rocker
+  (`caldwell_porch_night_blanket`), back into the house for "She walks
+  inside. She finds the bed turned back" (n108, her bed).
+- Batch 149: vol 7 ch18_stick n69 "Sat at the table with the stick and
+  the sleeve and the crow" cued to the table.
+- Draft N+1: Hans's bread on Finn's table (ch18_stick n69); the crow on
+  the sleeve.
+
 **2026-12-08 · pass 614: Finn at the porch (batch 148).**
 - Vol 7 ch19_cedar n11-12 — "Finn came up the porch first, with Cale
   behind him ... The crow walked from the dashboard of the Toyota onto
