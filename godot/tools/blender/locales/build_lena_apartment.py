@@ -430,7 +430,7 @@ def build_bedroom():
         make_cyl("Bed_Duvet_East_Fold_Lip" + Z, (bx + 0.46, by - 0.09, top_ + 0.085), 0.040, 0.50, rose, axis='X', segments=8)
         make_soft_box("Bed_Duvet_Drop_W__lb_bed", (bx - 0.725, by - 0.20, top_ - 0.084), (0.03, 1.38, 0.19), rose, round=0.4)
         make_soft_box("Bed_Duvet_Drop_E" + Z, (bx + 0.725, by - 0.495, top_ - 0.084), (0.03, 0.79, 0.19), rose, round=0.4)
-        W = "__lena_apartment_bedroom_tem"
+        W = "__lb_tem"   # (pass 635) group: bedroom_tem + its night twin (Background3D.VIEW_GROUPS)
         wool, wool_dk = (0.56, 0.40, 0.30, 1.0), (0.48, 0.33, 0.25, 1.0)
         # (its top edge stops at the pillow's foot: "pulled up to Tem's collarbone")
         make_soft_box("Bed_Wool_Blanket" + W, (bx - 0.34, by - 0.24, top_ + 0.068), (0.80, 1.30, 0.036), wool, round=0.3, puff=0.3)

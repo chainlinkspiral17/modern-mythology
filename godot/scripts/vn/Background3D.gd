@@ -130,6 +130,10 @@ const VIEW_GROUPS := {
 	"gk_pm": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo", "grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],
 	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies", "maya_bedroom_asleep"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
+	# (pass 635) Tem asleep under the wool blanket: Monday at six, and ch8_dark's rainy night
+	"lb_tem": ["lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
+	# (pass 635) the bedroom at night: its window's night light, with Tem or without
+	"lb_night": ["lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
 	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
 	# (pass 577) the wool blanket FOLDED over the couch's back: every view but
@@ -137,9 +141,9 @@ const VIEW_GROUPS := {
 	"la_folded": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_bedroom", "lena_apartment_bedroom_night"],
 	# (pass 578) the bed MADE (every front-room view) / SLEPT IN (the two bedroom views)
 	"la_made": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_couch"],
-	"lb_slept": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
+	"lb_slept": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
 	# (pass 579) the duvet's west half: every bedroom view (the night one too, with her in it)
-	"lb_bed": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem", "lena_apartment_bedroom_night"],
+	"lb_bed": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem", "lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
 	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_ch8_sweater"],
 	# (pass 494) Kai's wool sweater on the kitchen chair, from vol7 ch8_kitchen n6 through the night
 	"la_sweater": ["lena_apartment_ch8_sweater", "lena_apartment_supper", "lena_apartment_night_ch8"],
@@ -4402,6 +4406,8 @@ const CAMERA_PRESETS := {
 	# descending light". The scene's morning key is suffixed to kestrel_mountain;
 	# this view and the square take the low western sun (Key_Golden__…).
 	"kestrel_mountain_golden": {
+		# (pass 635) the plank is empty: "He picked the bowl up off the plank" (ch11_kestrel n57); "The bowl was in the inside pocket" (n207)
+		"strip": ["Bowl_"],
 		"scene": "res://scenes/locales/kestrel_mountain.tscn",
 		"requires_glb": "res://assets/3d/locales/kestrel_mountain.glb",
 		"camera_origin": Vector3(0.2, 1.6, 9.0),
@@ -4414,6 +4420,8 @@ const CAMERA_PRESETS := {
 		"far": 450.0,
 	},
 	"kestrel_mountain_square": {
+		# (pass 635) the plank is empty: "He picked the bowl up off the plank" (ch11_kestrel n57); "The bowl was in the inside pocket" (n207)
+		"strip": ["Bowl_"],
 		"scene": "res://scenes/locales/kestrel_mountain.tscn",
 		"requires_glb": "res://assets/3d/locales/kestrel_mountain.glb",
 		# Walked out: the square at the foot, the fountain at its center
@@ -5621,6 +5629,34 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
 			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
 			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom_tem_night": {
+		# (pass 635) vol7 ch8_dark n12: 'She lay in the dark with Tem beside her and listened to the rain on the roof' — the bedroom with Tem in it, at night, the rain
+		# (pass 578) Monday at six: Tem asleep beside her under the wool blanket
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.05, 0.06, 0.12, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1),
+			"ground_horizon": Color(0.10, 0.09, 0.11, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.30, 0.32, 0.44, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_couch": {

@@ -67,7 +67,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish~]She lay in the dark with Tem beside her and listened to the rain on the roof and to Tem's breathing slowing as Tem fell asleep. She did not sleep yet."
+      "text": "[view:lena_apartment_bedroom_tem_night][mood:night][shot:establish~]She lay in the dark with Tem beside her and listened to the rain on the roof and to Tem's breathing slowing as Tem fell asleep. She did not sleep yet."
     },
     {
       "t": "think",

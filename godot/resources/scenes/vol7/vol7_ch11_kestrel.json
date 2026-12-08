@@ -1007,7 +1007,7 @@
    "t": "bg"
   },
   {
-   "text": "[shot:insert desk]He came out of the basement into the stairwell. The fluorescents at the head of the stairs were the same as they had been on the way down, but they read different now that he had been at the desk.",
+   "text": "[shot:insert stairs]He came out of the basement into the stairwell. The fluorescents at the head of the stairs were the same as they had been on the way down, but they read different now that he had been at the desk.",
    "t": "narrate"
   },
   {
@@ -1043,7 +1043,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert bowl]The bread was in the outside pocket of the wool coat. The bowl was in the inside pocket. He took the bread out and ate the rest of it standing at the bend.",
+   "text": "[shot:insert bench]The bread was in the outside pocket of the wool coat. The bowl was in the inside pocket. He took the bread out and ate the rest of it standing at the bend.",
    "t": "narrate"
   },
   {

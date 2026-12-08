@@ -151,6 +151,21 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-08 · a night twin made from a day view inherits the day's light groups (pass 635)
+
+`view_twin.py` copies a view into every VIEW_GROUPS group the source belongs
+to, light groups included. Twinning `lena_apartment_bedroom_tem` (Monday at
+six) into a night view put the twin in `la_day`, whose only members are
+lights: the sun and the bedroom window's daylight practical. With the
+chapter's `candlelight_low` mood carried over (pass 611), "She lay in the
+dark" rendered warm and bright. When the twin changes the time of day:
+(1) take it out of the source's light groups; (2) give it the night rig
+of the view that already is that room at night, by turning that light's tag
+into a group both share (`lb_night`); (3) put the time's `[mood:]` on the
+cut line, because a mood set earlier in the chapter carries into the new view.
+`rig_twin_audit` then asks for a directional when the day twin has one. A
+dim moon through the window is the honest answer.
+
 ### 2026-12-07 · weather is a time of day too (pass 607)
 
 **What happened.** A 6:45 PM June dinner is daylight by the clock, so the

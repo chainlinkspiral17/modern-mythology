@@ -527,7 +527,14 @@ omni_range = 3.60
 
 ; (pass 579) the bedroom at night (ch3_studio n67): the window's own dim light and a breath of fill —
 ; no lamp is on ("She was in bed by eight. She slept.")
-[node name="Night_Window__lena_apartment_bedroom_night" type="OmniLight3D" parent="."]
+; (pass 635) the rain night through the bedroom window, low and blue: both night views of the bedroom (lb_night)
+[node name="Moon__lb_night" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, -2, 3, -6)
+light_color = Color(0.52, 0.58, 0.78, 1)
+light_energy = 0.18
+shadow_enabled = false
+
+[node name="Night_Window__lb_night" type="OmniLight3D" parent="."]
 position = Vector3(-1.320, 1.550, -6.050)
 light_color = Color(0.460, 0.540, 0.760, 1)
 light_energy = 0.55
@@ -958,8 +965,26 @@ position = Vector3(-3.100, 1.500, -4.050)
 rotation = Vector3(-0.2563, -0.6303, 0.0)
 metadata/fov = 62.0
 
+; (view_twin) lena_apartment_bedroom_tem's frame in lena_apartment_bedroom_tem_night
+[node name="shot_establish_b__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
 ; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
 [node name="shot_establish_c__lena_apartment_bedroom_tem" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.100, 1.550, -6.200)
 rotation = Vector3(-0.3098, 2.4469, 0.0)
 metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom_tem's frame in lena_apartment_bedroom_tem_night
+[node name="shot_establish_c__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (pass 635) the night coat frame in the bedroom-with-Tem night view: ch8_dark n16 'the coat hanging on the hook by the door', thought from the bed
+[node name="shot_insert_coat__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.950, 1.450, -2.100)
+rotation = Vector3(-0.0460, 3.0135, 0.0)
+metadata/fov = 42.0

@@ -641,6 +641,10 @@
       "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
       "gain": 0.88
     },
+    "lena_apartment_bedroom_tem_night": {
+      "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
+      "gain": 0.88
+    },
     "lena_apartment_couch": {
       "bed": "assets/audio/bgm/vol7_apartment_rain.wav",
       "gain": 0.88

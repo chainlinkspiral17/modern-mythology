@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 635: the stairwell, the empty plank, Lena in bed (round 2 c023).**
+- Vol 7 ch11_kestrel n198 "He came out of the basement into the stairwell"
+  cued `insert desk` (it names the desk he had been at): a new
+  `shot_insert_stairs` from the landing up the flight, the green handrail
+  and the fluorescents at the head of the stairs.
+- n207 "The bowl was in the inside pocket ... ate the rest of it standing at
+  the bend" cued `insert bowl`, and the bowl still sat on the plank, which
+  he had taken it from at n57. The golden and square views strip `Bowl_`;
+  n207 is now `insert bench` (the bend, the stone bench, the crumbs).
+- Vol 7 ch8_dark n12 "She lay in the dark with Tem beside her and listened
+  to the rain" played on the front room at night: a night twin of the
+  bedroom with Tem (`lena_apartment_bedroom_tem_night`; the wool blanket
+  over Tem moves to group `lb_tem`), and the coat frame copied in for
+  n16's thought of "the coat hanging on the hook by the door". The twin
+  first inherited `la_day` (the sun and the window's daylight practical)
+  and the chapter's `candlelight_low` mood: it is out of `la_day`, n12
+  carries `[mood:night]`, and both night bedroom views share the window's
+  night light and a dim moon (group `lb_night`).
+REBUILD lena_apartment.
+
 **2026-12-08 · pass 634: Eileen asleep, Bill's weeds (round 2 c022).**
 - Vol 6 ch19_chains n223 "Eileen is asleep." (insert sleeper) showed a made,
   empty bed: she was one flat 12 cm box. Now a body under the quilt

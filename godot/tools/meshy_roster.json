@@ -49526,7 +49526,8 @@
             "lena_apartment_couch",
             "lena_apartment_bedroom",
             "lena_apartment_bedroom_tem",
-            "lena_apartment_bedroom_night"
+            "lena_apartment_bedroom_night",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ],
@@ -63548,7 +63549,8 @@
             "lena_apartment_ch8_sweater",
             "lena_apartment_couch",
             "lena_apartment_bedroom",
-            "lena_apartment_bedroom_tem"
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]
@@ -63605,7 +63607,8 @@
             "lena_apartment_ch8_sweater",
             "lena_apartment_couch",
             "lena_apartment_bedroom",
-            "lena_apartment_bedroom_tem"
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]
@@ -63662,7 +63665,8 @@
             "lena_apartment_ch8_sweater",
             "lena_apartment_couch",
             "lena_apartment_bedroom",
-            "lena_apartment_bedroom_tem"
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]

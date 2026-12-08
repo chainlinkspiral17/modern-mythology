@@ -107,7 +107,11 @@ KEPT_INSERT = {
     ("daily_grind_interior", "shot_insert_tower"): "the tower on the hill, seen from town",
     ("kestrel_mountain", "shot_wide_town"): _KESTREL, ("kestrel_mountain_golden", "shot_wide_town"): _KESTREL,
     ("kestrel_mountain", "shot_insert_hedge"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_hedge"): _KESTREL,
-    ("kestrel_mountain", "shot_insert_bowl"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_bowl"): _KESTREL,
+    ("kestrel_mountain", "shot_insert_bowl"): _KESTREL,
+    # (pass 635) ch11_kestrel n207, back at the bend in the golden light: "ate the rest of it standing at the bend"
+    ("kestrel_mountain_golden", "shot_insert_bench"): _KESTREL,
+    # (pass 635) ch11_kestrel n198 "He came out of the basement into the stairwell": the flight up from the basement's landing
+    ("accretion_corridor", "shot_insert_stairs"): "the stairwell he comes up out of the basement by",
     ("kestrel_mountain", "shot_insert_stream"): _KESTREL, ("kestrel_mountain", "shot_insert_bench"): _KESTREL,   # (pass 594) the second and third stations, up the same path
     ("meadowlark_circle", "shot_insert_sprinklers"): "the lawns down the circle",
     ("small_wood_roadside", "shot_insert_coop"): "the coop beside the house up the road",
