@@ -152,11 +152,11 @@
       "t": "narrate"
     },
     {
-      "text": "She poured her own into the second cup and stood at the front of the store looking out at Hemlock through the rain.",
+      "text": "[view:salty_tome_interior][shot:insert window]She poured her own into the second cup and stood at the front of the store looking out at Hemlock through the rain.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup petra]Petra came out at seven-twenty. She picked up the cup. She drank from it standing. She did not, immediately, complain about the coffee.",
+      "text": "[view:salty_tome_kitchenette_monday][shot:closeup petra]Petra came out at seven-twenty. She picked up the cup. She drank from it standing. She did not, immediately, complain about the coffee.",
       "t": "narrate"
     },
     {

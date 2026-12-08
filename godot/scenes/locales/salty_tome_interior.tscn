@@ -1292,3 +1292,9 @@ light_color = Color(1.0, 0.78, 0.44, 1)
 light_energy = 0.7
 shadow_enabled = false
 omni_range = 6.5
+
+; (pass 618) vol7 ch8_monday n35 'stood at the front of the store looking out at Hemlock through the rain': the west front window from inside
+[node name="shot_insert_window__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.550, 3.600)
+rotation = Vector3(-0.0430, 2.9240, 0.0)
+metadata/fov = 50.0

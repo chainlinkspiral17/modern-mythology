@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 618: Lena at the front window (batch 151).**
+- Vol 7 ch8_monday n35 — "She poured her own into the second cup and
+  stood at the front of the store looking out at Hemlock through the
+  rain" — played in the kitchenette. New `shot_insert_window__salty_tome_
+  interior` (the west front window from inside, the street in the rain);
+  back to the kitchenette for "Petra came out at seven-twenty" (n36).
+- Vol 7 ch2_afternoon n33 "She went back to the counter" held a portrait
+  closeup — re-established.
+
 **2026-12-08 · pass 617: the Chief in his car (batch 150).**
 - Vol 6 ch5_miller_drive n11-13 — "He stops. He puts the patrol vehicle
   in park. He does not get out ... His phone, in the cupholder, is
