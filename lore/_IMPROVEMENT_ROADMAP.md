@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 634: Eileen asleep, Bill's weeds (round 2 c022).**
+- Vol 6 ch19_chains n223 "Eileen is asleep." (insert sleeper) showed a made,
+  empty bed: she was one flat 12 cm box. Now a body under the quilt
+  (shoulder, hip, legs) and her head on the pillow; Coach K's head face-up
+  on his ("lying on his back looking at the ceiling").
+- n13 "pulling weeds from the bed beside the porch" cued `closeup bill`;
+  Bill has no figure yet and close-ups are held at eye level, so it showed
+  the house wall. Now `insert weeds` (new frame on the bed, the pulled
+  weeds, the bucket); n14 "Bill stands when Ben gets out" goes back to the
+  yard's establish.
+- Vol 6 ch0_prelude n114, the Miller lawn's cracked sprinkler head: the
+  frame had been looking west down the sidewalk since the lawns were
+  rebuilt (2026-11-08); re-aimed at the head and its arc.
+- Noted: vol 6 ch7 the Corolla close-ups on Sam look in from outside the
+  driver's window. They need Sam's figure, which is absent in this
+  container (`sam_miller.glb` comes from the Drive). Verify on the Deck.
+REBUILD coach_k_bedroom.
+
 **2026-12-08 · pass 633: the crow on the cloth (round 2 c021).**
 - Vol 7 ch12_morning n105-n109: the crow on Finn's table, the eighth piece
   gone, "The crow tapped the cloth once with its beak". The room showed the

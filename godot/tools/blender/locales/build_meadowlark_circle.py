@@ -271,7 +271,7 @@ def build_sprinklers():
     # in the grass, half a metre behind the walk it etches
     mx = NORTH[4][1] - LOT_W / 2.0 + 0.9
     make_cyl("Miller_Cracked_Head", (mx, WALK_BACK + 0.5, 0.03), 0.03, 0.06, (0.24, 0.26, 0.24, 1.0), segments=6)
-    make_box("Miller_Head_Crack", (mx + 0.02, WALK_BACK + 0.5, 0.06), (0.012, 0.012, 0.02), (0.10, 0.10, 0.10, 1.0))
+    make_box("Miller_Sprinkler_Crack", (mx + 0.02, WALK_BACK + 0.5, 0.06), (0.012, 0.012, 0.02), (0.10, 0.10, 0.10, 1.0))
     # the surgical stream is a particle emitter too (Miller_Cracked_Head)
     make_box("Miller_Arc_Splash", (mx - 0.9, 4.25, 0.075), (0.60, 0.30, 0.004), (0.50, 0.52, 0.56, 1.0))
     make_box("Sidewalk_Etch_Stripe", (mx - 0.9, 4.25, 0.0715), (0.55, 0.10, 0.003), (0.46, 0.46, 0.44, 1.0))

@@ -70,12 +70,12 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup bill]Bill is, again, at the front yard. Bill is, this Friday afternoon, pulling weeds from the bed beside the porch — the small Bill-task that has been, for three weeks, his Friday-afternoon ritual.",
+   "text": "[shot:insert weeds]Bill is, again, at the front yard. Bill is, this Friday afternoon, pulling weeds from the bed beside the porch — the small Bill-task that has been, for three weeks, his Friday-afternoon ritual.",
    "voice": "assets/audio/voice/vol6_ch19_chains/012.mp3"
   },
   {
    "t": "narrate",
-   "text": "Bill stands when Ben gets out.",
+   "text": "[shot:establish]Bill stands when Ben gets out.",
    "voice": "assets/audio/voice/vol6_ch19_chains/013.mp3"
   },
   {

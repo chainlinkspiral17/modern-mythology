@@ -439,3 +439,9 @@ transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.6
 light_color = Color(0.55, 0.62, 0.85, 1)
 light_energy = 0.14
 shadow_enabled = false
+
+; (pass 634) insert: the bed beside the stoop, the pulled weeds and the bucket — vol6 ch19 n13 'pulling weeds from the bed beside the porch' (Bill's figure is not generated)
+[node name="shot_insert_weeds__kowalski_front_yard" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.350, 8.600)
+rotation = Vector3(-0.4684, 0.6273, 0.0)
+metadata/fov = 40.0

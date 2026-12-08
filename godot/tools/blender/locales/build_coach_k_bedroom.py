@@ -39,6 +39,8 @@ COL_SHEET = (0.68, 0.66, 0.62, 1.0)
 COL_QUILT = (0.34, 0.30, 0.24, 1.0)     # tan quilt
 COL_PILLOW = (0.78, 0.76, 0.72, 1.0)
 COL_SLEEPER = (0.42, 0.38, 0.34, 1.0)   # Eileen under the quilt
+COL_HAIR_EILEEN = (0.30, 0.22, 0.16, 1.0)   # her hair on the pillow (pass 634)
+COL_SKIN_COACHK = (0.62, 0.48, 0.38, 1.0)   # his face, turned up (pass 634)
 COL_CURTAIN = (0.36, 0.32, 0.26, 1.0)
 COL_MOON = (0.62, 0.68, 0.80, 1.0)      # the seam of night at the gap
 COL_CLOCK = (0.90, 0.24, 0.16, 1.0)
@@ -92,13 +94,26 @@ def build_bed():
     make_bed("Bed", 0.0, by, head="+Y", w=1.7, d=2.1, style="frame",
              frame_col=COL_FRAME, mattress_col=COL_SHEET, sheet_col=COL_SHEET,
              blanket_col=COL_QUILT, pillows=0, made=True, headboard=False)
-    # Eileen — asleep, her side (west), a long low mound under the quilt
-    make_box("Sleeper_Eileen", (-0.45, by - 0.1, 0.64), (0.5, 1.5, 0.12), COL_SLEEPER)
+    # Eileen — asleep, her side (west), on her side under the quilt.
+    # (pass 634) "Eileen is asleep." (ch19 n223, insert sleeper) rendered as
+    # an empty made bed: she was one flat 12 cm box with no head. Now a
+    # body under the quilt — shoulder, hip, the legs drawn up — and her
+    # head on the pillow, turned away from his side.
+    from _props.geometry import make_blob
+    make_blob("Sleeper_Eileen_Shoulder", (-0.47, by + 0.38, 0.70), 0.19, COL_SLEEPER,
+              noise=0.06, seed=4, squash=0.62)
+    make_blob("Sleeper_Eileen_Hip", (-0.43, by - 0.12, 0.70), 0.21, COL_SLEEPER,
+              noise=0.06, seed=9, squash=0.60)
+    make_box("Sleeper_Eileen", (-0.42, by - 0.62, 0.64), (0.42, 0.70, 0.10), COL_SLEEPER)
     make_box("Pillow_Eileen", (-0.45, ROOM_D - 0.35, 0.60), (0.55, 0.4, 0.10), COL_PILLOW)
-    # Coach K's side: pillow dented, quilt folded back (he is on his
-    # back on TOP of the covers, abstracted as a flatter mound)
-    make_box("Sleeper_CoachK", (0.45, by - 0.15, 0.62), (0.5, 1.7, 0.08), COL_QUILT)
+    make_blob("Sleeper_Eileen_Head", (-0.50, ROOM_D - 0.40, 0.71), 0.095, COL_HAIR_EILEEN,
+              noise=0.05, seed=2, squash=0.85)
+    # Coach K's side: on his back on TOP of the covers, "looking at the
+    # ceiling" — a flatter mound, his head face-up on the pillow.
+    make_box("Lying_CoachK", (0.45, by - 0.15, 0.62), (0.5, 1.7, 0.08), COL_QUILT)
     make_box("Pillow_CoachK", (0.45, ROOM_D - 0.35, 0.59), (0.55, 0.4, 0.08), COL_PILLOW)   # on the sheet (2026-09-22: 1 cm up)
+    make_blob("Lying_CoachK_Head", (0.45, ROOM_D - 0.42, 0.70), 0.10, COL_SKIN_COACHK,
+              noise=0.04, seed=6, squash=0.88)
 
 
 def build_nightstands():
