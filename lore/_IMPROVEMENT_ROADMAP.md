@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 628: the loading area and the driveway (round 2 c010).**
+- Vol 6 ch14 n16 "The loading area is a long single strip of asphalt
+  behind all the units" played `insert units` — a frame 0.5 m off the
+  back wall: a grey plane. The line describes the whole lot: the wide.
+  (Re-aiming the frame down the strip failed the aim gate, which reads
+  "units" as the unit doors; it stays as it was for its other line.)
+- Vol 6 ch20 n68 "In the driveway, Em comes up to Jesse": the day
+  garage's driveway frame stood at shin height inside the garage looking
+  at the floor slab. In the open door at eye height now, looking down the
+  drive to Ben's truck at the curb.
+- Checked, right: the bakery's back lot (ch18_stick) has Finn's truck and
+  Tem's wagon tagged to that one view, and the text puts both there.
+- Not fixable by a cue: vol 6 ch22 n107's Foxhole crowd reads as rows of
+  identical blocky heads (figure quality; a draft for the crowd figures).
+
 **2026-12-08 · pass 627: the night street's curb.**
 - Following pass 626: BEN'S TRUCK AND SAM'S COROLLA stood at the
   Hendersons' curb in the plain night street — ch2 and ch3's codas, ch4

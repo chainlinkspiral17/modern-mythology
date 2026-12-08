@@ -403,9 +403,9 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_driveway__henderson_garage_day" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.414, 0.641, 2.209)
-rotation = Vector3(-0.2618, 1.5533, 0.0)
-metadata/fov = 35.0
+position = Vector3(0.300, 1.600, -0.600)
+rotation = Vector3(-0.2833, 3.0792, 0.0)
+metadata/fov = 50.0
 
 ; (pass 387) "the kid with the flyer comes up the driveway": out the open door, from where Jesse sits
 [node name="shot_insert_driveway__henderson_garage" type="Marker3D" parent="." groups=["vn_shot"]]
