@@ -2272,6 +2272,36 @@ def build_roy_f100_2026_11():
     V.check()
 
 
+def build_clearing_cars_2026_12():
+    """(pass 621) THE CLEARING BY CHAPTER. Finn's Toyota and Tem's wagon were the
+    only cars, and stood in every cabin view. The text's clearing (the porch views):
+    ch10_cabin Kai's truck (Per with him) and the wagon; ch13 "Finn's Toyota ...
+    Kai's truck. Tem's wagon" (ch13_cale n11), "Per's old Buick at an angle on the
+    porch side" (n12), "Cale parked behind Tem's wagon" (n12); ch16_eight Kai's truck
+    and the wagon; ch19_per "Tem's wagon in the clearing ... Per parked beside the
+    wagon"; ch19_cedar Cale's F-150 and Finn's Toyota come up together. The Toyota
+    leaves by `strip` where Finn is not there. Kai's paint is the cab views'
+    (build_cabin_road KAI_COL); the text gives the Buick and the F-150 none — a
+    cream Buick and a charcoal Ford, so neither reads as anyone else's car.
+    No person's name in the part names: a part named for a person becomes that
+    person's close-up subject (pass 600)."""
+    from _props import vehicles as _veh
+    from _props.view_tags import Views
+    V = Views("cab", {"k": "cabin_porch_day_kai", "e": "cabin_porch_eight", "t": "cabin_porch_ch13",
+                      "p": "cabin_porch_day_per", "c": "cabin_porch_day_cedar"})
+    # Kai's truck: nose-in between Finn's spot and the steps
+    with V.tagged("ket", _veh):
+        _veh.make_car("Blue_Pickup_Truck", -3.30, -6.30, 5.0, (0.20, 0.27, 0.40, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    # Per's old Buick, on the porch side past the wagon, at an angle
+    with V.tagged("tpc", _veh):
+        _veh.make_car("Old_Buick", 6.45, -6.10, 5.0, (0.82, 0.78, 0.68, 1.0), along="Y", z0=YARD_Z)
+    # Cale's F-150, last in: "Cale parked behind Tem's wagon" — straight behind it is the
+    # forest's edge, so at the end of the line, in the mouth of the road out
+    with V.tagged("tc", _veh):
+        _veh.make_car("F150_Truck", -0.85, -12.60, 5.6, (0.28, 0.28, 0.30, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    V.check()
+
+
 def main():
     clear_scene()
     build_shell()
@@ -2306,6 +2336,7 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/cabin_interior.glb"))
     build_door_infill_front_door_2026_09()
+    build_clearing_cars_2026_12()
     print(f"\n[build_cabin_interior] exporting to {out}")
     export_glb(out)
 

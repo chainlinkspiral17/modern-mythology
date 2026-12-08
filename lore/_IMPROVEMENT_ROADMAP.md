@@ -3835,6 +3835,50 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 621 (draft 1): the clearing, chapter by chapter; Finn on the road south (batch 154).**
+- Built (`build_cabin_interior.build_clearing_cars_2026_12`): Kai's truck
+  (the cab views' dark blue) beside the steps, Per's old Buick (cream; the
+  text gives no paint) past the wagon on the porch side, Cale's F-150
+  (charcoal; none given) at the road's mouth — straight "behind Tem's
+  wagon" is the forest edge. Groups `cab_ket` / `cab_tpc` / `cab_tc` over
+  five per-chapter porch views: `cabin_porch_day_kai` (ch10), `_day_per`
+  (ch19_per), `_day_cedar` (ch19_cedar), `cabin_porch_eight` (ch16_eight),
+  `cabin_porch_ch13`. Finn's Toyota and the dash crow are stripped where
+  Finn is not there (ch10, ch19_per, ch16_eight).
+- Part names carry no person's name (`Blue_Pickup_Truck`, `Old_Buick`,
+  `F150_Truck`): `Per_Buick` became Per's close-up subject (pass 600).
+- Batch 154: vol 7 ch12_morning n114-120, Finn driving south to Cape
+  Perpetua ("The rain on the windshield was steady"), held Main Street:
+  `cabin_road_truck_hexagon`, his cab without ch2's duffel and charred wood.
+- Draft N+1: the interior views still glimpse the Toyota and the wagon
+  through the south window in every chapter; ch20_door's clearing; the
+  canvas grocery bag on Finn's seat (ch12); Marina's wagon (ch16_eight
+  "Marina's wagon" — KNOT with Tem's).
+REBUILD cabin_interior.
+
+**2026-12-08 · pass 621: the cabin clearing by chapter (was queued; done as draft 1 below).**
+- Pass 620's rule applied to the cabin: Finn's Toyota and Tem's wagon
+  are untagged and stand in the clearing in EVERY cabin view. The text,
+  for the porch views (read 2026-12-08):
+  · ch1_finn — Finn's Toyota pulls up (the crow on the dash);
+  · ch4_finn — the Toyota arrives at 2:20 and leaves ("watched the truck
+    disappear");
+  · ch5_cabin — Finn's truck, Kai in the passenger seat;
+  · ch10_cabin — KAI'S truck (Per with him) and Tem's wagon (Lena
+    driving it); no Toyota;
+  · ch16_eight — Kai's truck; "the wagon was in the clearing. Marina's
+    wagon" (KNOT? Marina's own wagon vs Tem's); Cale's truck "in about an
+    hour";
+  · ch19_per — Tem's wagon, Per's old Buick parks beside it; "Cale's
+    truck not there"; no Toyota;
+  · ch19_cedar — Cale's F-150 and Finn's Toyota come up together; Kai's
+    truck "up the road" later;
+  · ch19_roy — Roy's F-100 beside Tem's wagon (built, pass 4xx).
+- Needs: Kai's truck, Per's Buick and Cale's F-150 as cabin-yard cars
+  (Kai's exists as a cab in build_cabin_road), and a VIEW_GROUPS set per
+  vehicle (cab_toyota, cab_wagon, cab_kai …). The interior views glimpse
+  the clearing through the south window only — the porch views first.
+
 **2026-12-08 · passes 619-620: who is parked at the Hendersons' curb (batches 152-153).**
 - Vol 6 ch5_garage n23 "Ben arrives first. He is in his truck. He parks
   at the curb" — the house front, the truck off frame. New `shot_insert_

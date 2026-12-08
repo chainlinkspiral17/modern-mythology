@@ -228,11 +228,14 @@ PLACES = {
         "cabin_interior_bed_night": "vol7_cabin_woodstove",   # (view_twin) cabin_interior_bed's bed
         "cabin_road": "vol7_cabin_woodstove",
         "cabin_road_truck": "vol7_cabin_woodstove",
+        "cabin_road_truck_hexagon": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_road_truck_kai_night": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_road_truck_kai": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_road_truck_two": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_road_truck_wood": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_porch": "vol7_cabin_woodstove",   # Tem's porch (2026-10-08: was the Millers' Texas porch)
+        "cabin_porch_ch13": "vol7_cabin_woodstove",   # (view_twin) cabin_porch's bed
+        "cabin_porch_eight": "vol7_cabin_woodstove",   # (view_twin) cabin_porch's bed
         "lena_apartment": "vol7_apartment_rain",
         "salty_tome_alley": "vol7_painting_room",
         "salty_tome_alley_after": "vol7_painting_room",   # (view_twin) salty_tome_alley's bed

@@ -91,7 +91,7 @@ const VIEW_GROUPS := {
 	"cab_shelf": ["cabin_interior", "cabin_interior_marit", "cabin_interior_four", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_early",
 		"cabin_interior_piece", "cabin_interior_hexagon", "cabin_interior_day_four", "cabin_interior_day_early",
 		"cabin_interior_day_hexagon", "cabin_interior_day_package", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_breakfast",
-		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away"],
+		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away", "cabin_porch_day_kai", "cabin_porch_day_per", "cabin_porch_day_cedar", "cabin_porch_eight", "cabin_porch_ch13"],
 	"cab_third": ["cabin_interior_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_ch19": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_bell": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_day", "cabin_interior_day_disc", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
@@ -216,7 +216,11 @@ const VIEW_GROUPS := {
 	# I left her there last night") have her there. The kitchen-sill crow that
 	# stood in 21 views (cab_wcrow, "which is where it always is") had no line
 	# behind it — the text never sets the crow on the cabin's sill — and is gone.
-	"cab_dash": ["cabin_interior_three_dawn", "cabin_porch_day", "cabin_porch"],
+	# (pass 621) the cabin clearing by chapter (build_cabin_interior.build_clearing_cars_2026_12)
+	"cab_ket": ["cabin_porch_day_kai", "cabin_porch_eight", "cabin_porch_ch13"],   # Kai's truck
+	"cab_tpc": ["cabin_porch_ch13", "cabin_porch_day_per", "cabin_porch_day_cedar"],   # Per's Buick
+	"cab_tc": ["cabin_porch_ch13", "cabin_porch_day_cedar"],   # Cale's F-150
+	"cab_dash": ["cabin_interior_three_dawn", "cabin_porch_day", "cabin_porch", "cabin_porch_day_kai", "cabin_porch_day_per", "cabin_porch_day_cedar", "cabin_porch_eight", "cabin_porch_ch13"],
 }
 
 const CAMERA_PRESETS := {
@@ -6560,6 +6564,45 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"cabin_porch_ch13": {
+		# (pass 621) ch13_porch, 10:50 PM: 'Finn's Toyota ... Kai's truck. Tem's wagon. Per's old Buick ... Cale parked behind Tem's wagon' (ch13_cale n11-13)
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (2026-10-08) Tem's porch — twelve vol 7 scenes ("Tem was on the
+		# porch with a coffee in her hand", the cedar with Eddvard's hand on
+		# the rail, the smokers' tin, the crow on the railing) were shot on
+		# the Millers' Texas back porch. The cabin set grew an outside for
+		# it: roof, foundation, the porch on the south wall, the turnaround,
+		# the clearing. Camera in the turnaround between the truck and the
+		# wagon (blender -0.6, -8.0, eye 1.65 over the yard), looking NNW at
+		# the whole front: the porch, the door, the two south windows and
+		# Olaf's shop to the west under its lower gable.
+		# Its own markers are suffixed __cabin_porch in the cabin's .tscn.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"cabin_porch_eight": {
+		# (pass 621) ch16_eight from n111, the night: Kai's truck and the wagon; Finn is at his apartment (no Toyota)
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (2026-10-08) Tem's porch — twelve vol 7 scenes ("Tem was on the
+		# porch with a coffee in her hand", the cedar with Eddvard's hand on
+		# the rail, the smokers' tin, the crow on the railing) were shot on
+		# the Millers' Texas back porch. The cabin set grew an outside for
+		# it: roof, foundation, the porch on the south wall, the turnaround,
+		# the clearing. Camera in the turnaround between the truck and the
+		# wagon (blender -0.6, -8.0, eye 1.65 over the yard), looking NNW at
+		# the whole front: the porch, the door, the two south windows and
+		# Olaf's shop to the west under its lower gable.
+		# Its own markers are suffixed __cabin_porch in the cabin's .tscn.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"cabin_porch_dawn": {
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
@@ -6577,6 +6620,56 @@ const CAMERA_PRESETS := {
 	},
 	"cabin_porch_day": {
 		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_cedar": {
+		# (pass 621) ch19_cedar n11-12: Cale's F-150 and Finn's Toyota come up together; Tem's wagon and Per's Buick are there
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_per": {
+		# (pass 621) ch19_per from n33: 'Tem's wagon in the clearing. Cale's truck not there ... Per parked beside the wagon' - the Buick, no Toyota
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_kai": {
+		# (pass 621) ch10_cabin from n81: Kai's truck (Per with him) and Tem's wagon (Lena driving it) - no Toyota
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
 		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
 		# the wagon — the same camera in the turnaround, the interior-day sky and
@@ -9467,6 +9560,23 @@ const CAMERA_PRESETS := {
 	# ── Vols 5-7 · hero-prop pass (2026-08-03) ───────────────────
 	"cabin_road_truck": {
 		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_hexagon": {
+		# (pass 621) vol7 ch12_morning n114-120: Finn driving south to Cape Perpetua, 'The rain on the windshield was steady' — the crow with him, the hexagon in the canvas grocery bag (ch2's duffel and charred wood are not in the cab)
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"strip": ["Duffel", "Charred_Wood"],
 		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
 		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
 		# pull-out off the approach (blender cab origin (-3.7, -8.2)),

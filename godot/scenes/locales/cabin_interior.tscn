@@ -793,7 +793,31 @@ position = Vector3(-2.350, 1.550, 1.350)
 rotation = Vector3(-0.1295, -1.4402, 0)
 metadata/fov = 58.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_establish_b__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.550, 1.350)
+rotation = Vector3(-0.1295, -1.4402, 0)
+metadata/fov = 58.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_establish_b__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.550, 1.350)
+rotation = Vector3(-0.1295, -1.4402, 0)
+metadata/fov = 58.0
+
 [node name="shot_establish_c__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.400, 1.250, 2.300)
+rotation = Vector3(-0.0639, 1.2548, 0)
+metadata/fov = 56.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_establish_c__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.400, 1.250, 2.300)
+rotation = Vector3(-0.0639, 1.2548, 0)
+metadata/fov = 56.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_establish_c__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.400, 1.250, 2.300)
 rotation = Vector3(-0.0639, 1.2548, 0)
 metadata/fov = 56.0
@@ -803,7 +827,19 @@ position = Vector3(-1.180, 1.080, 1.560)
 rotation = Vector3(-0.4646, 2.6606, 0.0)
 metadata/fov = 22.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_insert_cedar__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.180, 1.080, 1.560)
+rotation = Vector3(-0.4646, 2.6606, 0.0)
+metadata/fov = 22.0
+
 [node name="shot_insert_cigarette__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.850, 1.400, 1.000)
+rotation = Vector3(-0.4229, -2.4981, 0)
+metadata/fov = 40.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_insert_cigarette__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.850, 1.400, 1.000)
 rotation = Vector3(-0.4229, -2.4981, 0)
 metadata/fov = 40.0
@@ -818,7 +854,19 @@ position = Vector3(0.300, 1.550, 1.600)
 rotation = Vector3(-0.1872, 1.9983, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_insert_truck__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.550, 1.600)
+rotation = Vector3(-0.1590, 2.4880, 0.0)
+metadata/fov = 42.0
+
 [node name="shot_insert_door__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.500, 1.500, 2.300)
+rotation = Vector3(-0.1936, 0.2196, 0)
+metadata/fov = 55.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_insert_door__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.500, 1.500, 2.300)
 rotation = Vector3(-0.1936, 0.2196, 0)
 metadata/fov = 55.0
@@ -851,7 +899,31 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_person__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_person__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_person_b__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, 1.500)
+rotation = Vector3(-0.0644, -1.2083, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_person_b__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, 1.500)
+rotation = Vector3(-0.0644, -1.2083, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_person_b__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.600, 1.600, 1.500)
 rotation = Vector3(-0.0644, -1.2083, 0)
 metadata/fov = 45.0
@@ -865,7 +937,7 @@ metadata/fov = 45.0
 ; front. Both carry metadata/daylight: MoodCycler scales them by the
 ; mood's time of day (off under night / candlelight_low). The `__cabin_porch` suffix: Background3D drops these lights for
 ; every other preset of this set, so the room inside never sees them.
-[node name="Porch_Sun__cabin_porch" type="DirectionalLight3D" parent="."]
+[node name="Porch_Sun__cabin_porch__cabin_porch_eight__cabin_porch_ch13" type="DirectionalLight3D" parent="."]
 rotation = Vector3(-0.5410, 1.0300, 0)
 light_color = Color(1.0, 0.92, 0.80, 1)
 light_energy = 0.95
@@ -876,7 +948,7 @@ directional_shadow_mode = 0
 directional_shadow_max_distance = 40.0
 metadata/daylight = true
 
-[node name="Porch_SkyFill__cabin_porch" type="DirectionalLight3D" parent="."]
+[node name="Porch_SkyFill__cabin_porch__cabin_porch_eight__cabin_porch_ch13" type="DirectionalLight3D" parent="."]
 rotation = Vector3(-0.9500, 0.4000, 0)
 light_color = Color(0.62, 0.70, 0.82, 1)
 light_energy = 0.35
@@ -890,7 +962,7 @@ metadata/daylight = true
 ; inside burn all day; at night they are what lights the porch.
 ; (2026-11-04) the cedar hand on the rail's corner, at night: the window's
 ; spill reaches the corner as a dim warm fill, so the insert is not black
-[node name="Rail_Corner_Fill__cabin_porch" type="OmniLight3D" parent="."]
+[node name="Rail_Corner_Fill__cabin_porch__cabin_porch_eight__cabin_porch_ch13" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.10, 1.45, 1.55)
 light_color = Color(1.0, 0.86, 0.62, 1)
 light_energy = 0.7
@@ -898,7 +970,7 @@ shadow_enabled = false
 omni_range = 1.8
 omni_attenuation = 1.2
 
-[node name="South_Window_W_Spill__cabin_porch" type="SpotLight3D" parent="."]
+[node name="South_Window_W_Spill__cabin_porch__cabin_porch_eight__cabin_porch_ch13" type="SpotLight3D" parent="."]
 position = Vector3(-2.000, 1.750, -0.300)
 rotation = Vector3(-0.8961, -3.1416, 0)
 light_color = Color(1.0, 0.76, 0.42, 1)
@@ -907,7 +979,7 @@ shadow_enabled = false
 spot_range = 4.0
 spot_angle = 30.0
 
-[node name="South_Window_E_Spill__cabin_porch" type="SpotLight3D" parent="."]
+[node name="South_Window_E_Spill__cabin_porch__cabin_porch_eight__cabin_porch_ch13" type="SpotLight3D" parent="."]
 position = Vector3(2.250, 1.750, -0.300)
 rotation = Vector3(-0.8961, -3.1416, 0)
 light_color = Color(1.0, 0.76, 0.42, 1)
@@ -972,7 +1044,31 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_cale__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_cale__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_marina__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_marina__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_marina__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -982,7 +1078,31 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_per__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_per__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_tem__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_tem__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_tem__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -992,7 +1112,31 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_finn__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_finn__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_lena__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_lena__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_lena__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -1002,13 +1146,55 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_kai__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_kai__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_roy__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_ch13
+[node name="shot_closeup_roy__cabin_porch_ch13" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch's frame in cabin_porch_eight
+[node name="shot_closeup_roy__cabin_porch_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
 ; ── THE PORCH BY DAY (pass 91): every __cabin_porch node again for the cabin_porch_day preset
 [node name="shot_establish_b__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.550, 1.350)
+rotation = Vector3(-0.1295, -1.4402, 0)
+metadata/fov = 58.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_establish_b__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.550, 1.350)
+rotation = Vector3(-0.1295, -1.4402, 0)
+metadata/fov = 58.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_establish_b__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.550, 1.350)
+rotation = Vector3(-0.1295, -1.4402, 0)
+metadata/fov = 58.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_establish_b__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.350, 1.550, 1.350)
 rotation = Vector3(-0.1295, -1.4402, 0)
 metadata/fov = 58.0
@@ -1026,6 +1212,24 @@ rotation = Vector3(-0.1295, -1.4402, 0)
 metadata/fov = 58.0
 
 [node name="shot_establish_c__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.400, 1.250, 2.300)
+rotation = Vector3(-0.0639, 1.2548, 0)
+metadata/fov = 56.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_establish_c__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.400, 1.250, 2.300)
+rotation = Vector3(-0.0639, 1.2548, 0)
+metadata/fov = 56.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_establish_c__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.400, 1.250, 2.300)
+rotation = Vector3(-0.0639, 1.2548, 0)
+metadata/fov = 56.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_establish_c__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.400, 1.250, 2.300)
 rotation = Vector3(-0.0639, 1.2548, 0)
 metadata/fov = 56.0
@@ -1077,6 +1281,12 @@ position = Vector3(0.300, 1.550, 1.600)
 rotation = Vector3(-0.1872, 1.9983, 0.0)
 metadata/fov = 42.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_insert_truck__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.550, 1.600)
+rotation = Vector3(-0.1872, 1.9983, 0.0)
+metadata/fov = 42.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 ; (pass 435) ch19_roy n46 "Roy came up the road at four-twelve. His F-100": Roy's truck beside the wagon,
 ; from the porch between its two east posts (the porch's frame spot had post 2 in the line)
@@ -1091,6 +1301,24 @@ rotation = Vector3(-0.1936, 0.2196, 0)
 metadata/fov = 55.0
 
 [node name="shot_closeup_person__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_person__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_person__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_person__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -1112,6 +1340,24 @@ position = Vector3(-1.600, 1.600, 1.500)
 rotation = Vector3(-0.0644, -1.2083, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_person_b__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, 1.500)
+rotation = Vector3(-0.0644, -1.2083, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_person_b__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, 1.500)
+rotation = Vector3(-0.0644, -1.2083, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_person_b__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.600, 1.500)
+rotation = Vector3(-0.0644, -1.2083, 0)
+metadata/fov = 45.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 [node name="shot_closeup_person_b__cabin_porch_day_roy" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.600, 1.600, 1.500)
@@ -1124,7 +1370,7 @@ position = Vector3(-1.600, 1.600, 1.500)
 rotation = Vector3(-0.0644, -1.2083, 0)
 metadata/fov = 45.0
 
-[node name="Porch_Sun__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy" type="DirectionalLight3D" parent="."]
+[node name="Porch_Sun__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy__cabin_porch_day_kai__cabin_porch_day_per__cabin_porch_day_cedar" type="DirectionalLight3D" parent="."]
 rotation = Vector3(-0.5410, 1.0300, 0)
 light_color = Color(1.0, 0.92, 0.80, 1)
 light_energy = 1.60
@@ -1135,14 +1381,14 @@ directional_shadow_mode = 0
 directional_shadow_max_distance = 40.0
 metadata/daylight = true
 
-[node name="Porch_SkyFill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy" type="DirectionalLight3D" parent="."]
+[node name="Porch_SkyFill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy__cabin_porch_day_kai__cabin_porch_day_per__cabin_porch_day_cedar" type="DirectionalLight3D" parent="."]
 rotation = Vector3(-0.9500, 0.4000, 0)
 light_color = Color(0.62, 0.70, 0.82, 1)
 light_energy = 0.75
 shadow_enabled = false
 metadata/daylight = true
 
-[node name="South_Window_W_Spill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy" type="SpotLight3D" parent="."]
+[node name="South_Window_W_Spill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy__cabin_porch_day_kai__cabin_porch_day_per__cabin_porch_day_cedar" type="SpotLight3D" parent="."]
 position = Vector3(-2.000, 1.750, -0.300)
 rotation = Vector3(-0.8961, -3.1416, 0)
 light_color = Color(1.0, 0.76, 0.42, 1)
@@ -1151,7 +1397,7 @@ shadow_enabled = false
 spot_range = 4.0
 spot_angle = 30.0
 
-[node name="South_Window_E_Spill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy" type="SpotLight3D" parent="."]
+[node name="South_Window_E_Spill__cabin_porch_day__cabin_porch_day_rail__cabin_porch_day_roy__cabin_porch_day_kai__cabin_porch_day_per__cabin_porch_day_cedar" type="SpotLight3D" parent="."]
 position = Vector3(2.250, 1.750, -0.300)
 rotation = Vector3(-0.8961, -3.1416, 0)
 light_color = Color(1.0, 0.76, 0.42, 1)
@@ -1161,6 +1407,24 @@ spot_range = 4.0
 spot_angle = 30.0
 
 [node name="shot_closeup_cale__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_cale__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_cale__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_cale__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -1182,6 +1446,24 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_marina__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_marina__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_marina__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 [node name="shot_closeup_marina__cabin_porch_day_roy" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
@@ -1195,6 +1477,24 @@ rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
 [node name="shot_closeup_per__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_per__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_per__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_per__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -1216,6 +1516,24 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_tem__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_tem__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_tem__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 [node name="shot_closeup_tem__cabin_porch_day_roy" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
@@ -1229,6 +1547,24 @@ rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
 [node name="shot_closeup_finn__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_finn__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_finn__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_finn__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
@@ -1250,6 +1586,24 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_lena__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_lena__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_lena__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 [node name="shot_closeup_lena__cabin_porch_day_roy" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
@@ -1267,6 +1621,24 @@ position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_kai__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_kai__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_kai__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
 ; (view_twin) cabin_porch_day's frame in cabin_porch_day_roy
 [node name="shot_closeup_kai__cabin_porch_day_roy" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
@@ -1280,6 +1652,24 @@ rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
 
 [node name="shot_closeup_roy__cabin_porch_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_cedar
+[node name="shot_closeup_roy__cabin_porch_day_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_per
+[node name="shot_closeup_roy__cabin_porch_day_per" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.600, 0.500)
+rotation = Vector3(-0.0644, 1.9333, 0)
+metadata/fov = 45.0
+
+; (view_twin) cabin_porch_day's frame in cabin_porch_day_kai
+[node name="shot_closeup_roy__cabin_porch_day_kai" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.900, 1.600, 0.500)
 rotation = Vector3(-0.0644, 1.9333, 0)
 metadata/fov = 45.0
