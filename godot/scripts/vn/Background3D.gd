@@ -131,6 +131,8 @@ const VIEW_GROUPS := {
 	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies", "maya_bedroom_asleep"],
 	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
 	# (pass 635) Tem asleep under the wool blanket: Monday at six, and ch8_dark's rainy night
+	# (pass 636) vol6 ch8 Saturday morning: Daisy under the table
+	"kk_mpe": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],
 	"lb_tem": ["lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
 	# (pass 635) the bedroom at night: its window's night light, with Tem or without
 	"lb_night": ["lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
@@ -1444,6 +1446,8 @@ const CAMERA_PRESETS := {
 	},
 	"kowalski_kitchen_morning": {
 		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
 		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
@@ -1456,6 +1460,8 @@ const CAMERA_PRESETS := {
 	"kowalski_kitchen_morning_phone": {
 		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
 		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
 		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
@@ -1469,6 +1475,8 @@ const CAMERA_PRESETS := {
 		# (pass 600) ch8 n30: 'Bill brings over a plate. Two eggs over-easy, two pieces of toast, a strip of bacon'
 		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
 		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
 		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in

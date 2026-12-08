@@ -145,6 +145,25 @@ def build_table():
     for ci, (cx, cy, yaw) in enumerate([(tx-0.80, ty, -1.5708), (tx+0.80, ty, 1.5708), (tx, ty-0.62, 0.0), (tx, ty+0.62, 3.1416)]):
         make_chair(f"Chair_{ci}", cx, cy, yaw=yaw, wood=COL_WOOD)
 
+def build_daisy_under_table_2026_12():
+    """(pass 636) vol6 ch8 Saturday morning: "Daisy the dog is under the table"
+    (n14) ... "Daisy comes out from under the table and puts her head on
+    Maya's foot" (n23). Daisy lay on the couch in every view; in the three
+    ch8 morning views she is under the table, her head out past its south
+    edge toward the chair, and the couch is left with her spot (the morning
+    views strip the couch dog, `Daisy_`)."""
+    import _props.creatures as _CR
+    from _props.view_tags import Views as _Views
+    # outside the _in(SH_TF) block: the shift moves the builder's own make_*
+    # calls, not the creature module's, so the table's final place is used
+    tx, ty = 0.0 + SH_TF[0], _OLD["ROOM_D"] / 2.0 + SH_TF[1]
+    _VK = _Views("kk", {"m": "kowalski_kitchen_morning", "p": "kowalski_kitchen_morning_phone",
+                        "e": "kowalski_kitchen_morning_eggs"})
+    with _VK.tagged("mpe", _CR):
+        _CR.make_dog("Morning_Daisy", tx + 0.18, ty - 0.22, 0.0, heading='-Y', pose='lying', scale=0.85)
+    _VK.check()
+
+
 def build_clock():
     make_wall_clock("Clock", (2.0, ROOM_D - 0.10, CEIL-0.22), frozen_hour=8, frozen_min=15, facing='-Y')
 
@@ -426,7 +445,7 @@ def build_family_room():
     make_chamfer_box("Wear_Daisy_Spot", (cx_ - 0.50, cy_ - 0.07, 0.535), (0.55, 0.50, 0.02), (0.42, 0.36, 0.30, 1.0), chamfer=0.008)
     for hi in range(6):
         make_rot_box(f"Wear_Hair_{hi}", (cx_ - 0.58 + 0.08 * (hi % 3), cy_ - 0.20 + 0.10 * (hi // 3), 0.548), (0.03, 0.004, 0.002), (0.80, 0.72, 0.56, 1.0), yaw=0.6 * hi)
-    make_dog("Daisy", cx_ - 0.50, cy_ - 0.24, 0.545, heading='-Y', pose='lying', scale=0.85)
+    make_dog("Couch_Daisy", cx_ - 0.50, cy_ - 0.24, 0.545, heading='-Y', pose='lying', scale=0.85)   # (pass 636) the morning views strip it
     # the TV on its stand against the S wall, the noon news on
     tvx, tvy = -3.0, 0.31
     make_box("TV_Stand", (tvx, tvy, 0.25), (1.30, 0.42, 0.50), MAPLE_DK)
@@ -789,6 +808,7 @@ def main():
     with _in(SH_W):
         build_plant(); build_calendar()
     build_hero_props()
+    build_daisy_under_table_2026_12()
     build_family_room()
     build_family_fill()
     build_draft4_2026_09()

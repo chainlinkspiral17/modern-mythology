@@ -3835,6 +3835,29 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-08 · pass 636: Daisy under the table, two stools, the lip (round 2 c024).**
+- Vol 6 ch8_kowalski_kitchen n14 "Daisy the dog is under the table", n23
+  "Daisy comes out from under the table and puts her head on Maya's foot":
+  Daisy lay on the couch in every view. In the three ch8 morning views
+  (group `kk_mpe`) she is under the table, her head out past its south
+  edge; those views strip the couch dog.
+- Vol 4 cc_5 n10 "They sit together on two stools so close together": the
+  stools frame showed one stool. The builder pulls two together (x 49.1 and
+  49.55); the frame is on that pair now.
+- Vol 5 ch9_hermit n95 "At the lip of the sinkhole proper she paused. The
+  void breathed up at her": the plain sinkhole frame stands 16 m back on the
+  grass; a hermit-view frame at the lip, on the line through the slab that
+  slides over the edge, looks down toward the floor.
+- Draft N+1: the sinkhole does not read as a hole from its lip. The funnel
+  falls 22 m over a 36 m radius and shades flat, so it renders as sloped
+  ground. It needs the darkening to deepen faster with depth, a steeper
+  upper wall, or haze that thickens inside it.
+- The couch dog is `Couch_Daisy` now (a `Daisy_` strip also took her food
+  bowls); the table dog is `Morning_Daisy`, placed outside the builder's
+  `_in(SH_TF)` block at the table's shifted position (the shift moves the
+  builder's own make_* calls, not a _props module's).
+REBUILD kowalski_kitchen.
+
 **2026-12-08 · pass 635: the stairwell, the empty plank, Lena in bed (round 2 c023).**
 - Vol 7 ch11_kestrel n198 "He came out of the basement into the stairwell"
   cued `insert desk` (it names the desk he had been at): a new

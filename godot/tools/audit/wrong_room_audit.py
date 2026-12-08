@@ -97,7 +97,6 @@ KEPT_INSERT = {
     ("graustark_wreck", "shot_insert_notebook"): "Sofia's notebook in Rio — no set of its own; the shotgun house's notebook stands in",
     ("graustark_wreck", "shot_insert_smoke_ring"): "the Frog on the bank over the wreck",
     ("graustark_ruins", "shot_insert_sinkhole"): "the sinkhole, across the ruins",
-    ("graustark_ruins_hermit", "shot_insert_sinkhole"): "the sinkhole, across the ruins (the hermit's twin, pass 441)",
     ("graustark_chalk_wall", "shot_wide_threshold"): "the shotgun house's threshold, from the wall",
     # (pass 446) the alcove IS the building's east end ("A brochure rack just inside the alcove")
     ("briar_falls_building", "shot_insert_flyer"): "the flyer taped inside the same alcove",
