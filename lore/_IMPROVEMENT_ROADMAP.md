@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 669: the patch three feet square (round 2 c093-c094).**
+- c093 read clean.
+- Vol 7 ch6_tem_call n14 "She stood on Main with her phone in her hand and
+  the rain not quite raining and the patch on the sanderling about three
+  feet square now" cued `insert phone`, which on Main frames Kai's phone
+  lying on the shop floor (not hers, not in a hand). Now `insert patch`: the
+  sanderling with the void in its body, the early state.
+
 **2026-12-09 · pass 668: the Peugeot goes up Gallatin (round 2 c089-c092).**
 - c089, c090 and c091 read clean (c091's cathedral frame is the vol 5 set
   this container has not built, noted in pass 656).
