@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 664: he drives to Centro (round 2 c080).**
+- Vol 6 ch16_dawn n170 "He drives to Centro at nine forty." still held the
+  sopa pot (pass 643's insert held through n169). The night truck cab that
+  pass 649 cut to at n174 moves to n170, where the drive begins; n171-175
+  ride in the cab.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 663: the beach cleanup by day (round 2 c078-c079).**
 - c078 read clean.
 - Vol 2 ch2_interlude_two n6-17 "It all started earlier in the day. There
