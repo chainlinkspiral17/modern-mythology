@@ -919,11 +919,11 @@
   },
   {
    "t": "bg",
-   "src": "3d:grandmother_kitchen_morning"
+   "src": "3d:grandmother_kitchen_evening"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert recipe]His grandmother is making sopa de pollo downstairs — the recipe she does it with, not Linda's, the small Graciela-recipe with the lime and the avocado on top.",
+   "text": "[shot:insert pot]His grandmother is making sopa de pollo downstairs — the recipe she does it with, not Linda's, the small Graciela-recipe with the lime and the avocado on top.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/167.mp3"
   },
   {

@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 643: the sopa on the stove (round 2 c033-c037).**
+- c033 through c036 (48 lines) read clean. The round-2 sample has thinned
+  to about one wrong frame per batch.
+- Vol 6 ch16_dawn n168 "His grandmother is making sopa de pollo downstairs"
+  cued `insert recipe` on the morning kitchen (a box and the utensil crock
+  in a corner). n167's bg is the kitchen's afternoon view now
+  (`grandmother_kitchen_evening`: the west sun, the pot on), and n168 is
+  `insert pot`; n169 "He eats the sopa de pollo at five" holds it.
+- Tooling: the round-2 picker printed pick text containing newlines, which
+  split the shot list (c035 rendered nothing); it flattens the text now.
+
 **2026-12-08 · pass 642: Peggy's fence, the page at the window (round 2 c030-c032).**
 - c030 and c031 (24 lines) read clean, including pass 635's night bedroom
   and pass 633's crow.
