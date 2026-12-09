@@ -713,3 +713,9 @@ metadata/fov = 40.0
 position = Vector3(3.450, 1.250, -0.360)
 rotation = Vector3(-0.0200, 2.4113, 0.0)
 metadata/fov = 22.0
+
+; (pass 668) the towed view's lot frame in the after view: vol6 ch15 n275 'Mark and Lucy stand in the lot ... watch the Peugeot disappear up Gallatin' — the Peugeot's empty corner through the front glass
+[node name="shot_insert_lot__kwik_stop_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(5.750, 1.620, -1.200)
+rotation = Vector3(-0.0403, 2.3096, 0.0)
+metadata/fov = 28.0

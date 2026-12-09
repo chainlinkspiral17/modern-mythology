@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 668: the Peugeot goes up Gallatin (round 2 c089-c092).**
+- c089, c090 and c091 read clean (c091's cathedral frame is the vol 5 set
+  this container has not built, noted in pass 656).
+- Vol 6 ch15_kwik_stop n275 "Mark and Lucy stand in the lot for a minute and
+  watch the Peugeot disappear up Gallatin" cued `insert lot` on
+  `kwik_stop_after`, which had no lot frame (it fell back to the candy jars
+  by the window). The towed view's lot frame is copied in
+  (`shot_insert_lot__kwik_stop_after`: the empty corner, the street through
+  the front glass), kept in marker_aim_audit's KNOWN_UNRESOLVED as the
+  absence it reads.
+
 **2026-12-09 · pass 667: Sam drives home (round 2 c088).**
 - Vol 6 ch3_parking_lot n31-33 "She does not slow down ... She drives the
   posted limit. / She drives home." played on the Kwik Stop's aisle (the van
