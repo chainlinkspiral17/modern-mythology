@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 663: the beach cleanup by day (round 2 c078-c079).**
+- c078 read clean.
+- Vol 2 ch2_interlude_two n6-17 "It all started earlier in the day. There
+  was a beach cleanup my family was a part of ... in preparation for the
+  Grunion Festival": the flashback played on the night beach (the chapter
+  opens at night, n2-5). A day twin, `grunion_beach_day`, strips the
+  untagged night rig (Moon_Key, Hidden_Moon, Fill), adds
+  `Sun__grunion_beach_day`, and takes a day sky; n6 cuts to it with
+  `[mood:day_bright]`, and n18 leaves for the rec center as before.
+- Draft N+1: the day beach is empty. The cleanup crowd, the four pageant
+  queens, the carnival equipment going up would stage n6-13.
+
 **2026-12-09 · pass 662: the sunset, then after dark (round 2 c077).**
 - Vol 2 ch2_ghost n8 "he wandered out onto the beach to watch the sunset"
   carried `[mood:night]`, while n10 says "It was after dark, and the moon

@@ -177,6 +177,13 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
+; (pass 663) the day sun for the beach cleanup (grunion_beach_day), high and a little south
+[node name="Sun__grunion_beach_day" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.354, 0.354, 0, 0.707, 0.707, -0.5, -0.612, 0.612, 0, 12, 0)
+light_color = Color(1.0, 0.95, 0.86, 1)
+light_energy = 1.1
+shadow_enabled = false
+
 [node name="Moon_Key" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.707, 0.707, 0, -0.707, 0.707, 0, 8, 0)
 light_color = Color(0.55, 0.62, 0.85, 1)

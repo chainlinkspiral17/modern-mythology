@@ -1485,6 +1485,10 @@
       "bed": "assets/audio/bgm/vol2_seagash_drone.wav",
       "gain": 0.82
     },
+    "grunion_beach_day": {
+      "bed": "assets/audio/bgm/vol2_seagash_drone.wav",
+      "gain": 0.82
+    },
     "hospital_waiting": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.82

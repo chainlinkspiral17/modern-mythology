@@ -9433,6 +9433,28 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 500.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"grunion_beach_day": {
+		# (pass 663) vol2 ch2_interlude_two n6-17: 'It all started earlier in the day. There was a beach cleanup my family was a part of' — the beach by day, before the night of n2-5
+		"scene": "res://scenes/locales/grunion_beach.tscn",
+		"requires_glb": "res://assets/3d/locales/grunion_beach.glb",
+		# Same set, low at the tide's edge looking W along the wet
+		# band — the silver run receding up the beach to the vanishing
+		# point, surf frame right (draft 2: the beach runs 200 m each
+		# way now; eye 0.9 on the wet band, the run at your feet).
+		"camera_origin": Vector3(2.0, 0.9, -8.6),
+		"camera_rotation": Vector3(-0.14, deg_to_rad(78.0), 0.0),
+		"fov": 60.0,
+		# (2026-10-29) the ghost scene has no fire: the bonfire is beach_bonfire's
+		"strip": ["Bonfire_", "Moon_Key", "Hidden_Moon", "Fill"],   # (pass 663) the night rig out; Sun__grunion_beach_day lights the cleanup
+		# (2026-10-30, draft 3) "the moon could not be seen behind the clouds":
+		# an overcast sky, so the deck reads as its darker underside and not
+		# as cut-outs on a clear night
+		"env": {"sky_top": Color(0.36, 0.54, 0.80, 1), "sky_horizon": Color(0.80, 0.84, 0.86, 1),
+			"ground_horizon": Color(0.52, 0.50, 0.44, 1), "ground_bottom": Color(0.24, 0.23, 0.20, 1),
+			"ambient_color": Color(0.74, 0.76, 0.80, 1), "ambient_energy": 0.70, "fog_color": Color(0.72, 0.76, 0.80, 1)},
+		"suppress_input": true,
+		"far": 500.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"bar_exterior_night": {
 		"scene": "res://scenes/locales/bar_exterior.tscn",
 		"requires_glb": "res://assets/3d/locales/bar_exterior.glb",

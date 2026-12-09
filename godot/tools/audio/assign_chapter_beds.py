@@ -76,6 +76,7 @@ PLACES = {
         "cliffside_circus": "vol2_seagash_drone",
         "sapo_falls": "vol2_seagash_drone",
         "grunion_beach": "vol2_seagash_drone",
+        "grunion_beach_day": "vol2_seagash_drone",   # (view_twin) grunion_beach's bed
         "beach_night": "vol2_seagash_drone",
         "centro_dock": "vol2_seagash_drone",
         "parish_cemetery": "vol2_graveyard_solo",
