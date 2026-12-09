@@ -383,9 +383,9 @@ metadata/fov = 36.0
 
 ; insert: the dock at dusk, 1978 — the photograph
 [node name="shot_insert_photograph__maya_bedroom_floor_open" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.976, 0.379, -1.979)
-rotation = Vector3(-0.2618, 0.5236, 0.0)
-metadata/fov = 42.0
+position = Vector3(0.620, 0.620, -2.550)
+rotation = Vector3(-0.7230, 0.4900, 0.0)
+metadata/fov = 34.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):
 ; every closeup of a person cued here cuts to it (the scene had no closeup marker)

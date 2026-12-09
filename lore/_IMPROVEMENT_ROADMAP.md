@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 659: the photograph from the envelope (round 2 c072-c073).**
+- c072 read clean (ch23_sunday n66's insert cake is the party sheet cake
+  Bill stands by; the coffee-cake box is a separate prop).
+- Vol 6 ch4_maya_floor n25-26 "Maya opens the envelope. Inside is one
+  photograph. Black and white. Eight-by-ten. / The paper has the particular
+  weight of mid-seventies gelatin silver printing": no cut, so the
+  grandmother's close-up held. n25 is `insert photograph`; the frame stood
+  2 m off over the rug with the print a speck by the board, and now stands
+  over it (the print and its white border, the envelope, the knife).
+- Draft N+1: the print is a dark plate. The photograph's own image (a dock
+  at dusk, two men, the crate) is a picture for the user to generate.
+
 **2026-12-09 · pass 658: the bell-piece beside the two bowls (round 2 c070-c071).**
 - c070 read clean (the van's open back with the loaves, ch21 n10, is the
   van, not a counter).

@@ -140,7 +140,7 @@
     },
     {
       "t": "narrate",
-      "text": "Maya opens the envelope. Inside is one photograph. Black and white. Eight-by-ten.",
+      "text": "[shot:insert photograph]Maya opens the envelope. Inside is one photograph. Black and white. Eight-by-ten.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/025.ogg"
     },
     {
