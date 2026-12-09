@@ -2033,3 +2033,9 @@ metadata/fov = 34.0
 position = Vector3(0.165, 1.921, -0.812)
 rotation = Vector3(-0.2618, 2.1466, 0.0)
 metadata/fov = 35.0
+
+; (pass 658) insert: the cedar bell-piece on the table beside the two bowls — vol7 ch21_cabin n34 'set it on the table beside the two bowls' (the plain cedar frame reads a box by the stove)
+[node name="shot_insert_bell__cabin_interior_day" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.850, 1.120, -3.450)
+rotation = Vector3(-0.3536, 0.6874, 0.0)
+metadata/fov = 40.0

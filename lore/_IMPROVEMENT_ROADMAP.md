@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 658: the bell-piece beside the two bowls (round 2 c070-c071).**
+- c070 read clean (the van's open back with the loaves, ch21 n10, is the
+  van, not a counter).
+- Vol 7 ch21_cabin n34 "The cedar bell-piece was in Finn's coat. Finn took
+  it out ... set it on the table beside the two bowls" cued `insert coat`
+  (the coat hooks by the door). The plain cedar frame reads a box by the
+  stove, so a day-view frame `shot_insert_bell__cabin_interior_day` holds
+  the thumb-sized carved hand and bell at the centre with the bowl and the
+  mug on either side.
+
 **2026-12-09 · pass 657: Gracie's sketchbook (round 2 c069).**
 - Vol 6 ch7_ben_room n63 "Gracie, on the patio, watches them ... and writes
   something in her sketchbook": `insert patio` sat 0.7 m up and aimed off
