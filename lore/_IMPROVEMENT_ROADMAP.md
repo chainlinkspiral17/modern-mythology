@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 661: Finn at the south window (round 2 c075-c076).**
+- c075 read clean.
+- Vol 7 ch17_dawn n34 "Finn rolled off the floor at five twenty-two and went
+  to the south window to look at his crow on Kai's truck": `insert crow`
+  (the 9-degree telephoto through the window and the truck's glass at the
+  crow on the dash, pass 434) renders at dawn as an unreadable olive blur
+  with no crow in it. It is `insert window` now (the panes, the jars on the
+  sill: Finn going to look).
+- Draft N+1: make the crow-on-the-truck shot read at dawn (a wider lens from
+  the porch side, `cabin_porch_dawn`'s truck frame, or the truck glass
+  stripped in the dawn view) and give n34 back to the crow.
+
 **2026-12-09 · pass 660: she watched the cedars (round 2 c074).**
 - Vol 7 ch1_morning n14 "She lay on her side and watched the cedars ... The
   wood stove in the main room had banked for the night" cued `insert stove`,
