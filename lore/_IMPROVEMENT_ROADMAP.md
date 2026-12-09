@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 662: the sunset, then after dark (round 2 c077).**
+- Vol 2 ch2_ghost n8 "he wandered out onto the beach to watch the sunset"
+  carried `[mood:night]`, while n10 says "It was after dark, and the moon
+  could not be seen behind the clouds". n8 is `[mood:dusk]` now, and the
+  night grade arrives at n10.
+- Draft N+1: `beach_night` is the only beach view, so n8's dusk is a grade
+  over a night sky. A `beach_dusk` twin (a sunset sky over the water) would
+  give the line its sunset.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 661: Finn at the south window (round 2 c075-c076).**
 - c075 read clean.
 - Vol 7 ch17_dawn n34 "Finn rolled off the floor at five twenty-two and went

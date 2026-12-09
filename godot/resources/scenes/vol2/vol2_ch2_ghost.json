@@ -47,7 +47,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night][shot:establish~]A week after the disaster at Cliffside, while David holed up in rented lodgings on the physical mend, he wandered out onto the beach to watch the sunset and break the silence of his self-imposed exile.",
+   "text": "[mood:dusk][shot:establish~]A week after the disaster at Cliffside, while David holed up in rented lodgings on the physical mend, he wandered out onto the beach to watch the sunset and break the silence of his self-imposed exile.",
    "voice": "assets/audio/voice/vol2_ch2_ghost/008.mp3"
   },
   {
@@ -59,7 +59,7 @@
    "t": "say",
    "char": "David Jarvis",
    "expr": "neutral",
-   "text": "I walked down to the water's edge. It was after dark, and the moon could not be seen behind the clouds.",
+   "text": "[mood:night]I walked down to the water's edge. It was after dark, and the moon could not be seen behind the clouds.",
    "voice": "assets/audio/voice/vol2_ch2_ghost/010.mp3"
   },
   {
