@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 655: the salmonberry pie (round 2 c059-c061).**
+- c059 and c060 read clean.
+- Vol 7 ch9_evening n60 "The salmonberry pie came. They ate it." held n58's
+  food insert (the burger and eggs plate). Now `insert pie`, the diner's
+  pie case with the red salmonberry pies on its shelves.
+- Draft N+1: a slice on a plate at Finn's place would stage "They ate it"
+  better than the case.
+
 **2026-12-09 · pass 654: just before sleep (round 2 c058).**
 - Vol 6 ch23_sleep n105-106 "She thinks, just before sleep: Rick will say
   yes. / She sleeps." held the supplies view's lit room after "She gets in
