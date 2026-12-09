@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 647: Nate's driveway (round 2 c042-c045).**
+- c042, c043 and c044 (36 lines) read clean.
+- Vol 6 ch14_substation_nine n145 "In the driveway, while Carl is at the
+  curb, Em comes up to Jesse" cued `insert driveway`, a frame 41 cm off the
+  ground pitched 30 degrees down at the concrete seams. Now `establish` (the
+  driveway, the street, the car at the curb, the strip of houses across);
+  the orphaned driveway frame is removed.
+
 **2026-12-09 · pass 646: the disc-case on the table (round 2 c040-c041).**
 - c040 read clean.
 - Vol 7 ch21_tower n21 "It sat on the kitchen table at the cabin ... between
