@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 666: the crow on the porch railing (round 2 c086-c087).**
+- c086 read clean.
+- Vol 7 ch15_wagon n46 "The crow was on the porch railing — the crow had
+  ridden back up with them in the wagon" held n45's `insert bowls` (the
+  three bowls on the table indoors). n46 cuts to `insert crow` (the crow on
+  the rail, the porch boards), as n48 does.
+
 **2026-12-09 · pass 665: back into bed (round 2 c081-c085).**
 - c081 through c084 (48 lines) read clean.
 - Vol 7 ch6_cale_opening n5-7 "... and got back into bed. / She slept until
