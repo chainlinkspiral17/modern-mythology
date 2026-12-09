@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 648: the door on two stacks of bricks (round 2 c046-c048).**
+- c046 and c047 read clean. Noted, not changed: vol 7 ch17_roy n19 "He
+  looked across the room at the ten at the table": the bakery table has no
+  figures (ten people want the user's generated figures).
+- Vol 5 ch9_hermit n117 "She sat at her small desk — a door laid across two
+  stacks of bricks": the plain notebook frame sat 0.9 m over the door's red
+  top and read as floor with papers on it. A shotgun-interior frame
+  (`shot_insert_notebook__graustark_shotgun_interior`) stands back and lower:
+  the door on its two dark brick stacks, the notebook and pages, the candle
+  beyond.
+
 **2026-12-09 · pass 647: Nate's driveway (round 2 c042-c045).**
 - c042, c043 and c044 (36 lines) read clean.
 - Vol 6 ch14_substation_nine n145 "In the driveway, while Carl is at the

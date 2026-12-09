@@ -954,3 +954,9 @@ metadata/fov = 12.0
 position = Vector3(8.100, 1.800, 338.450)
 rotation = Vector3(-0.5347, -0.0494, 0.0)
 metadata/fov = 62.0
+
+; (pass 648) insert: Joanna's desk, the door on its two brick stacks, the notebook on it — vol5 ch9_hermit n117 'She sat at her small desk — a door laid across two stacks of bricks' (the plain frame sits on the door's top and reads as floor)
+[node name="shot_insert_notebook__graustark_shotgun_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(52.550, 1.550, 381.850)
+rotation = Vector3(-0.2616, -0.9983, 0.0)
+metadata/fov = 42.0
