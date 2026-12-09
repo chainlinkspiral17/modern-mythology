@@ -1174,12 +1174,12 @@
     },
     {
       "t": "narrate",
-      "text": "The drive home is twenty-two minutes.",
+      "text": "[mood:day_bright]The drive home is twenty-two minutes.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/216.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert radio]The August sun, at eight twenty, is already at the brightness it will be at noon. He pulls the visor down. He drives without the radio. He thinks, on the drive, about the bale. He thinks about Russell saying good.",
+      "text": "[shot:establish]The August sun, at eight twenty, is already at the brightness it will be at noon. He pulls the visor down. He drives without the radio. He thinks, on the drive, about the bale. He thinks about Russell saying good.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/217.mp3"
     },
     {

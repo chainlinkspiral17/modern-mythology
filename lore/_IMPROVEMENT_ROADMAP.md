@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 651: the drive home in the August sun (round 2 c053-c054).**
+- c053 read clean.
+- Vol 6 ch18_stockroom n216-217 "The drive home is twenty-two minutes. The
+  August sun, at eight twenty, is already at the brightness it will be at
+  noon": the chapter's `fluorescent_corridor` (the produce cooler) carried
+  into the truck cab, and n217's radio insert sat under the dash in the
+  dark. n216 carries `[mood:day_bright]`; n217 holds on the cab and the
+  windshield (`establish`).
+
 **2026-12-09 · pass 650: he turns off the lamp (round 2 c052).**
 - Vol 6 ch14_live_oak n116 "He turns off the lamp" / n118 "The room is dark"
   played with the desk lamp and bedside lamp lit. Every line on
