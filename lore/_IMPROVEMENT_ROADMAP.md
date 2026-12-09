@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 665: back into bed (round 2 c081-c085).**
+- c081 through c084 (48 lines) read clean.
+- Vol 7 ch6_cale_opening n5-7 "... and got back into bed. / She slept until
+  eight-twelve. / When she woke the rain on the roof had thinned ... sat up
+  and reached for her phone" played on the front room's side table (the
+  phone insert). n6 cuts to `lena_apartment_bedroom` (the bed, the rainy
+  window); n8 "There was a message from Tem" goes to the phone
+  (`[view:lena_apartment_letter][shot:insert phone]`).
+- Draft N+1: her phone is on the front room's side table (group la_phone);
+  a phone on the bedroom nightstand for this morning would keep n8 in bed.
+
 **2026-12-09 · pass 664: he drives to Centro (round 2 c080).**
 - Vol 6 ch16_dawn n170 "He drives to Centro at nine forty." still held the
   sopa pot (pass 643's insert held through n169). The night truck cab that
