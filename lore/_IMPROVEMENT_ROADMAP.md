@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 649: Diego in the truck (round 2 c049-c051).**
+- c049 and c050 read clean.
+- Vol 6 ch16_dawn n174-175 "Tonight, in the truck, on the way to inventory,
+  the song on the radio ... as Diego drives the small parallel side road
+  past El Rancho": the chapter's last two lines played on his grandmother's
+  afternoon kitchen. n174 cuts to the truck cab at night
+  (`[view:vehicle_cab_night][mood:night]`, he leaves at 9:40), the phone on
+  the dash.
+
 **2026-12-09 · pass 648: the door on two stacks of bricks (round 2 c046-c048).**
 - c046 and c047 read clean. Noted, not changed: vol 7 ch17_roy n19 "He
   looked across the room at the ten at the table": the bakery table has no
