@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 660: she watched the cedars (round 2 c074).**
+- Vol 7 ch1_morning n14 "She lay on her side and watched the cedars ... The
+  wood stove in the main room had banked for the night" cued `insert stove`,
+  a blazing red firebox filling the frame. The line leads with the cedars
+  and the stove is banked, so it holds on the window (`insert window`, n10's
+  gray-green cedars).
+- Draft N+1: the stove's firebox reads as a flat red plate; a banked-fire
+  state (dim embers) for the night and dawn views would serve the "banked"
+  lines.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 659: the photograph from the envelope (round 2 c072-c073).**
 - c072 read clean (ch23_sunday n66's insert cake is the party sheet cake
   Bill stands by; the coffee-cake box is a separate prop).
