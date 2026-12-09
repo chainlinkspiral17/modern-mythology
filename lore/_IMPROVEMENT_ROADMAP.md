@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 653: the storm over Meadowlark Circle (round 2 c057).**
+- Vol 6 ch4_storm n5-13 "The thunderstorm arrives early ... At six-oh-four
+  the first thunder rolls ... the rain comes down": `meadowlark_circle_storm`
+  had no weather and rendered the street's clear pink dusk. It strips the
+  sun and takes `miller_kitchen_ch4`'s storm-dusk sky (pass 607); the
+  porch lights and lit windows carry the street.
+- Draft N+1: no rain falls in it. A rain particle layer for the street views
+  (the kitchen window's rain is in the glass only) would finish the storm.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 652: Tem wakes in Smolvud (round 2 c055-c056).**
 - c055 read clean.
 - Vol 6 ch6_sam_bedroom n32-33 "In Smolvud, Oregon ... in a small apartment

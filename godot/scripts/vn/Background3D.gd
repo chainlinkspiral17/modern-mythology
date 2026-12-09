@@ -3982,6 +3982,14 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
 		"fov": 60.0,
 		"wide": "expand",          # the street runs past a 21:9 frame on both sides
+		# (pass 653) ch4 "Static on the Line": "The thunderstorm arrives early ... At six-oh-four the
+		# first thunder rolls across the subdivision ... the rain comes down" (n5-9). The view had no
+		# weather and rendered the street's clear pink dusk: the sun stripped, a storm-dusk sky
+		# (miller_kitchen_ch4's, pass 607), the porch lights and the lit windows carrying the street.
+		"strip": ["Sun"],
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
 		"suppress_input": true,
 		"far": 650.0,
 	},
