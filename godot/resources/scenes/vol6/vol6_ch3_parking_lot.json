@@ -181,7 +181,7 @@
     },
     {
       "t": "narrate",
-      "text": "She does not slow down. She does not speed up. She drives the posted limit.",
+      "text": "[view:vehicle_cab_corolla][mood:day_bright]She does not slow down. She does not speed up. She drives the posted limit.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/031.mp3"
     },
     {
@@ -192,7 +192,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She drives home.",
+      "text": "She drives home.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/033.mp3"
     },
     {

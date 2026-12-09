@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 667: Sam drives home (round 2 c088).**
+- Vol 6 ch3_parking_lot n31-33 "She does not slow down ... She drives the
+  posted limit. / She drives home." played on the Kwik Stop's aisle (the van
+  view's establish). n31 cuts to the Corolla cab (`vehicle_cab_corolla`,
+  `[mood:day_bright]`) and n33 rides in it.
+- Noted, not changed: ch22_sunday n8 "Jim is ... asleep with the shirt on"
+  holds Jesse's plate at the kitchen table. The Hendersons have no bedroom
+  view; the line is part of the kitchen beat.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 666: the crow on the porch railing (round 2 c086-c087).**
 - c086 read clean.
 - Vol 7 ch15_wagon n46 "The crow was on the porch railing — the crow had
