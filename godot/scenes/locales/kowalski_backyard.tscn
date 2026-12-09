@@ -412,11 +412,11 @@ position = Vector3(-1.400, 1.700, 6.600)
 rotation = Vector3(-0.0382, -2.3562, 0.0)
 metadata/fov = 60.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_patio__kowalski_backyard" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.366, 0.686, -3.459)
-rotation = Vector3(-0.2736, 2.8937, 0.0)
-metadata/fov = 35.0
+; (pass 657) insert: Gracie's patio table, the sketchbook, the pencil cup, her chair — vol6 ch7_ben_room n63 "Gracie, on the patio ... writes something in her sketchbook" (was insert patio, aimed off the table at the slab)
+[node name="shot_insert_sketchbook__kowalski_backyard" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.500, 1.250, -3.000)
+rotation = Vector3(-0.3513, 2.4647, 0.0)
+metadata/fov = 42.0
 
 ; (pass 605) kowalski_front_yard_night — vol6 ch7 n92/n108, past midnight: the stoop's light under
 ; its roof, the street lamp off-frame left on the lawn and the drive, a low moon for the roofline

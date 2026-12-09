@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 657: Gracie's sketchbook (round 2 c069).**
+- Vol 6 ch7_ben_room n63 "Gracie, on the patio, watches them ... and writes
+  something in her sketchbook": `insert patio` sat 0.7 m up and aimed off
+  her table at a bare wall and the slab. The frame is now
+  `shot_insert_sketchbook__kowalski_backyard` (the aim gate read the patio
+  seams as the subject of a "patio" frame), standing back over her table:
+  the sketchbook, the pencil cup, her chair. Gracie herself is not figured
+  here.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 656: Claire on the back porch (round 2 c062-c068).**
 - c062 through c067 (72 lines) read clean. Noted, not changed: vol 5
   ch1_magician n30's phone insert can't be checked here (the cathedral set
