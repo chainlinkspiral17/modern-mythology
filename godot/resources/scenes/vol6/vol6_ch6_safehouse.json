@@ -72,7 +72,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Claire is on the back porch, on the phone with her editor at the Houston Chronicle, beginning the careful slow work of telling the editor that the piece they have been waiting on for nine months is, as of tonight, ready to be filed in a window of three days.",
+      "text": "[view:safehouse_porch][mood:dusk][shot:establish]Claire is on the back porch, on the phone with her editor at the Houston Chronicle, beginning the careful slow work of telling the editor that the piece they have been waiting on for nine months is, as of tonight, ready to be filed in a window of three days.",
       "voice": "assets/audio/voice/vol6_ch6_safehouse/013.ogg"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup diego]In the back bedroom, Diego — who has been mostly asleep since the van — opens his eyes.",
+      "text": "[view:safehouse_bedroom][mood:candlelight_low][shot:closeup diego]In the back bedroom, Diego — who has been mostly asleep since the van — opens his eyes.",
       "voice": "assets/audio/voice/vol6_ch6_safehouse/015.mp3"
     },
     {

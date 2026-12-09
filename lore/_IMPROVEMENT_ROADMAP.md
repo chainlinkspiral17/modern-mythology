@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 656: Claire on the back porch (round 2 c062-c068).**
+- c062 through c067 (72 lines) read clean. Noted, not changed: vol 5
+  ch1_magician n30's phone insert can't be checked here (the cathedral set
+  is not built in this container; only Frasier's portrait renders).
+- Vol 6 ch6_safehouse n13 "Claire is on the back porch, on the phone with
+  her editor at the Houston Chronicle" (Friday 19:46) played on the bedroom
+  nightstand's phone insert. It cuts to `safehouse_porch` (the back porch
+  and its glider, pass 66) with `[mood:dusk]`, and n15 "In the back
+  bedroom, Diego ... opens his eyes" returns to `safehouse_bedroom` with
+  the chapter's `candlelight_low`.
+
 **2026-12-09 · pass 655: the salmonberry pie (round 2 c059-c061).**
 - c059 and c060 read clean.
 - Vol 7 ch9_evening n60 "The salmonberry pie came. They ate it." held n58's
