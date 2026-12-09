@@ -3835,6 +3835,13 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 654: just before sleep (round 2 c058).**
+- Vol 6 ch23_sleep n105-106 "She thinks, just before sleep: Rick will say
+  yes. / She sleeps." held the supplies view's lit room after "She gets in
+  bed at ten oh-five" (pass 639's bed insert). n105 cuts to
+  `maya_bedroom_asleep` (pass 606: the lamp off, the window's night).
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 653: the storm over Meadowlark Circle (round 2 c057).**
 - Vol 6 ch4_storm n5-13 "The thunderstorm arrives early ... At six-oh-four
   the first thunder rolls ... the rain comes down": `meadowlark_circle_storm`
