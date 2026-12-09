@@ -153,11 +153,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hexagon]The six smaller pieces wanted to fit together. He laid the six smaller pieces in a ring — a rough hexagon, with each piece making one side. The hexagon had a hole in its center. The hole was the size and shape of the eighth piece.",
+      "text": "[view:finn_apartment_night_hole][shot:insert hexagon]The six smaller pieces wanted to fit together. He laid the six smaller pieces in a ring — a rough hexagon, with each piece making one side. The hexagon had a hole in its center. The hole was the size and shape of the eighth piece.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hexagon]He laid the eighth piece into the hole. It fit.",
+      "text": "[view:finn_apartment_night][shot:insert hexagon]He laid the eighth piece into the hole. It fit.",
       "t": "narrate"
     },
     {

@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 645: the hole, then the eighth piece (round 2 c039).**
+- Vol 7 ch12_morning n34 "He laid the six smaller pieces in a ring ... The
+  hexagon had a hole in its center", then n35 "He laid the eighth piece into
+  the hole. It fit." The night view showed the hexagon whole at n34. A twin,
+  `finn_apartment_night_hole`, strips the eighth piece and its face for n34
+  (as pass 633's `finn_apartment_hexagon_hole` does by day), and n35 returns
+  to `finn_apartment_night` with the piece in.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 644: he pulls into the driveway (round 2 c038).**
 - Vol 6 ch13_home n6-7 "He pulls into the driveway at eleven fifty-two.
   His mother's car is in the driveway. The garage is open. His father's

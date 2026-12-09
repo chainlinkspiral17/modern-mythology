@@ -387,6 +387,12 @@ position = Vector3(0.703, 1.300, -1.412)
 rotation = Vector3(-0.6890, 0.5133, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_hexagon__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
 [node name="shot_insert_hexagon__finn_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.703, 1.300, -1.412)
 rotation = Vector3(-0.6890, 0.5133, 0.0)
@@ -523,8 +529,20 @@ position = Vector3(-2.749, 1.366, -1.351)
 rotation = Vector3(-0.2618, 1.6727, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_kettle__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.749, 1.366, -1.351)
+rotation = Vector3(-0.2618, 1.6727, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_coffee__finn_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.286, 1.138, -1.799)
+rotation = Vector3(-0.5236, 1.6574, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_coffee__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.286, 1.138, -1.799)
 rotation = Vector3(-0.5236, 1.6574, 0.0)
 metadata/fov = 35.0

@@ -362,6 +362,7 @@
   "estuary_7_template": "shot_closeup_person: void 0%→0%, sky 39%→100%",
   "faust_apartment_day": "shot_insert_brush__faust_apartment_day: void 2%→12%, sky 9%→50%",
   "finn_apartment_night": "shot_insert_heater__finn_apartment_night: void 0%→12%, sky 0%→12%",
+  "finn_apartment_night_hole": "shot_insert_heater__finn_apartment_night: void 0%→12%, sky 0%→12%",
   "finn_apartment_night_stick": "shot_insert_heater__finn_apartment_night: void 0%→12%, sky 0%→12%",
   "gallatin_water_tower": "the frame: void 0%→0%, sky 88%→100%",
   "gas_station_2003_night": "shot_insert_counter__gas_station_2003_night: void 0%→0%, sky 0%→25%",

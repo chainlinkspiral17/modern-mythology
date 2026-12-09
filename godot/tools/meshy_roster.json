@@ -62203,7 +62203,8 @@
           ],
           "not_presets": [
             "finn_apartment_night",
-            "finn_apartment_night_stick"
+            "finn_apartment_night_stick",
+            "finn_apartment_night_hole"
           ]
         }
       ]
@@ -62251,7 +62252,8 @@
           ],
           "not_presets": [
             "finn_apartment_night",
-            "finn_apartment_night_stick"
+            "finn_apartment_night_stick",
+            "finn_apartment_night_hole"
           ]
         }
       ]

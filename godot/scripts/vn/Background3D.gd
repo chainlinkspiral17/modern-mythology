@@ -62,14 +62,14 @@ const VIEW_GROUPS := {
 	"fa_stick": ["finn_apartment_stick", "finn_apartment_night_stick"],
 	# (pass 399) the wood on Tem's cloth: the cloth in ch5, ch9, ch12; the
 	# assembled hexagon in ch12's two views
-	"fa_wood": ["finn_apartment", "finn_apartment_day", "finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],
+	"fa_wood": ["finn_apartment", "finn_apartment_day", "finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow", "finn_apartment_night_hole"],
 	"fa_hc": ["finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],   # (pass 633) ch12_morning: the crow on the cloth
-	"fa_hex": ["finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],
+	"fa_hex": ["finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow", "finn_apartment_night_hole"],
 	# (pass 399) each light rig with the twin views that share its hour
 	# (a rig tagged to one view went dark in the views copied from it)
 	"fa_base": ["finn_apartment", "finn_apartment_stick"],
 	"fa_day": ["finn_apartment_day", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],
-	"fa_night": ["finn_apartment_night", "finn_apartment_night_stick"],
+	"fa_night": ["finn_apartment_night", "finn_apartment_night_stick", "finn_apartment_night_hole"],
 	# (pass 401) TEM'S CABIN TABLE by chapter: each state its own view (twins of
 	# cabin_interior_day / cabin_interior, made by tools/view_twin.py); the
 	# rigs belong to every twin of their hour
@@ -6918,6 +6918,29 @@ const CAMERA_PRESETS := {
 		# (2026-11-10, pass 331) the crow is on the chair beside the bed in
 		# these chapters: the kitchen bird leaves this view.
 		"strip": ["Kitchen_Crow_", "HP_Kitchen_Crow"],
+		"camera_origin": Vector3(3.60, 1.62, -2.00),
+		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
+	"finn_apartment_night_hole": {
+		# (pass 645) vol7 ch12_morning n34, five AM: 'He laid the six smaller pieces in a ring ... The hexagon had a hole in its center' — the eighth piece not yet in (n35 lays it)
+		"scene": "res://scenes/locales/finn_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",
+		# DRAFT 4 (2026-10-09): one-bedroom over the kayak shop, 8.4 x 7.6
+		# (godot x in [-4.2,4.2], z in [0,-7.6], ceil 2.7). Kitchen S: the run
+		# on the W wall under the alley window, the table with the charred
+		# wood (godot 0.3,-1.95), Finn's desk SW, the space heater + duffel
+		# E; bedroom N through the doorway (godot 1.6,-3.9). Camera inside
+		# the entry door (E wall) looking W across the kitchen.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch18 Aria (mood:night) and ch12 Morning's 4:42 on the dusk rig.
+		# The authored rig is suffixed to finn_apartment; this twin has its own lights and env.
+		# (2026-11-10, pass 331) the crow is on the chair beside the bed in
+		# these chapters: the kitchen bird leaves this view.
+		"strip": ["Hexagon_Eighth_Piece", "Hexagon_Face_", "Kitchen_Crow_", "HP_Kitchen_Crow"],
 		"camera_origin": Vector3(3.60, 1.62, -2.00),
 		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
 		"fov": 62.0,
