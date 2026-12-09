@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 650: he turns off the lamp (round 2 c052).**
+- Vol 6 ch14_live_oak n116 "He turns off the lamp" / n118 "The room is dark"
+  played with the desk lamp and bedside lamp lit. Every line on
+  `jesse_bedroom_late` is lamp-off (also the phone in bed, ch2_coda n9, and
+  asleep, ch19_chains), so the view strips `Key_DeskLamp` and the two lamp
+  practicals: the window's night light and the phone only.
+- Draft N+1: the ceiling still catches a bright wash in that view (the
+  window fill's bounce); a dimmer fill for the late view would close it.
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 649: Diego in the truck (round 2 c049-c051).**
 - c049 and c050 read clean.
 - Vol 6 ch16_dawn n174-175 "Tonight, in the truck, on the way to inventory,

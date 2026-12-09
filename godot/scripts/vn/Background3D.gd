@@ -2510,6 +2510,9 @@ const CAMERA_PRESETS := {
 	# (`__jesse_bedroom__jesse_bedroom_late`); the evening's hall light under the
 	# door (`Hall_Spill_Under_Door__jesse_bedroom`) does not.
 	"jesse_bedroom_late": {
+		# (pass 650) every line on it is lamp-off: "He turns off the lamp. ... The room is dark" (ch14 n116-118),
+		# the phone in bed (ch2_coda), asleep (ch19): the desk and bedside lamps off, the window and the phone only
+		"strip": ["Key_DeskLamp", "Bedside_Lamp_Shade_Practical", "Lamp_Head_Practical"],
 		"scene": "res://scenes/locales/jesse_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/jesse_bedroom.glb",
 		"camera_origin": Vector3(1.4, 1.55, -0.7),
