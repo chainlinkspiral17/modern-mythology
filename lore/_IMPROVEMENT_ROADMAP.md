@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 646: the disc-case on the table (round 2 c040-c041).**
+- c040 read clean.
+- Vol 7 ch21_tower n21 "It sat on the kitchen table at the cabin ... between
+  the two bowls and the cedar bell-piece": the line is about the disc-case,
+  and its `insert table` frame shows the kerosene lamp and a bowl with no
+  case in it. Now `insert disc` (n18's frame, the case on the table).
+- Draft N+1: the disc frame has no bowls in it. A wider disc frame with the
+  two bowls and the bell-piece on either side would stage the line as
+  written.
+
 **2026-12-09 · pass 645: the hole, then the eighth piece (round 2 c039).**
 - Vol 7 ch12_morning n34 "He laid the six smaller pieces in a ring ... The
   hexagon had a hole in its center", then n35 "He laid the eighth piece into
