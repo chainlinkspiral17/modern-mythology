@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 644: he pulls into the driveway (round 2 c038).**
+- Vol 6 ch13_home n6-7 "He pulls into the driveway at eleven fifty-two.
+  His mother's car is in the driveway. The garage is open. His father's
+  truck is on the street" played on the Friday kitchen, its `insert garage`
+  on the inside door. They are on the front yard now (`[view:kowalski_
+  front_yard]` at n6, `establish_b` at n7), and n8 "He goes in through the
+  garage" cuts back to `kowalski_kitchen_friday`.
+- Draft N+1: the front yard's garage cannot stand open. Stripping
+  `Garage_Door` left a see-through hole because the garage has no interior,
+  so the twin was dropped. A garage interior (and Anita's car in the
+  driveway, Bill's truck at the street on Fridays) would let n7 read as
+  written.
+- The kitchen's three `insert garage` frames had n7 as their only cue; removed
+  (orphan_marker_audit back to 94 under its 96 ceiling).
+- Eleven of twelve read clean.
+
 **2026-12-09 · pass 643: the sopa on the stove (round 2 c033-c037).**
 - c033 through c036 (48 lines) read clean. The round-2 sample has thinned
   to about one wrong frame per batch.

@@ -34,17 +34,17 @@
   },
   {
    "t": "narrate",
-   "text": "He pulls into the driveway at eleven fifty-two.",
+   "text": "[view:kowalski_front_yard]He pulls into the driveway at eleven fifty-two.",
    "voice": "assets/audio/voice/vol6_ch13_home/006.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert garage]His mother's car is in the driveway. The garage is open. His father's truck is on the street, where Bill parks on Fridays because the trash trucks come Friday afternoons and Bill has been parking on the street for the trash trucks since 2014.",
+   "text": "[shot:establish_b]His mother's car is in the driveway. The garage is open. His father's truck is on the street, where Bill parks on Fridays because the trash trucks come Friday afternoons and Bill has been parking on the street for the trash trucks since 2014.",
    "voice": "assets/audio/voice/vol6_ch13_home/007.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]He goes in through the garage.",
+   "text": "[view:kowalski_kitchen_friday][shot:establish]He goes in through the garage.",
    "voice": "assets/audio/voice/vol6_ch13_home/008.mp3"
   },
   {
