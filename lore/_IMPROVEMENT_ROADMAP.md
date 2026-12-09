@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-09 · pass 652: Tem wakes in Smolvud (round 2 c055-c056).**
+- c055 read clean.
+- Vol 6 ch6_sam_bedroom n32-33 "In Smolvud, Oregon ... in a small apartment
+  above a bookshop called The Salty Tome — a woman with blue dreadlocks
+  named Tem wakes at three AM ... she puts on the kettle, and she sketches,
+  by the light of a single small lamp" held n31's Graustark warehouse
+  exterior. n32 cuts to the apartment over the Salty Tome
+  (`lena_apartment_night`).
+- KNOT (for the user; neither side changed): vol 6 puts Tem in "a small
+  apartment above a bookshop called The Salty Tome". In vol 7 that apartment
+  is Lena's (Tem lives at the cabin up the road). The cutaway uses the one
+  apartment over the Salty Tome that exists.
+
 **2026-12-09 · pass 651: the drive home in the August sun (round 2 c053-c054).**
 - c053 read clean.
 - Vol 6 ch18_stockroom n216-217 "The drive home is twenty-two minutes. The
