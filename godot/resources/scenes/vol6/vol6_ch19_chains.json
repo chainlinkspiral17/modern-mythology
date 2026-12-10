@@ -1098,7 +1098,7 @@
   },
   {
    "t": "narrate",
-   "text": "He pulls into the Kowalski driveway at ten-fourteen.",
+   "text": "[view:kowalski_front_yard_dark]He pulls into the Kowalski driveway at ten-fourteen.",
    "voice": "assets/audio/voice/vol6_ch19_chains/190.mp3"
   },
   {
@@ -1120,7 +1120,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup anita]Anita is in the kitchen with the small under-cabinet light on, drinking her morning coffee at her four-AM-equivalent, which is, tonight, ten-fifteen PM.",
+   "text": "[view:kowalski_kitchen_night_coffee][shot:closeup anita]Anita is in the kitchen with the small under-cabinet light on, drinking her morning coffee at her four-AM-equivalent, which is, tonight, ten-fifteen PM.",
    "voice": "assets/audio/voice/vol6_ch19_chains/194.mp3"
   },
   {

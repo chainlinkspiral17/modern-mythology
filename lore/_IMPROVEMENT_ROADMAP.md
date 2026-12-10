@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 679: Ben pulls into the driveway (round 2 c132-c133).**
+- c132 read clean.
+- vol 6 ch19_chains n191-192 "He pulls into the Kowalski driveway at ten-fourteen.
+  The house is mostly dark." played inside the lit kitchen (the bg had cut there
+  at n189). `[view:kowalski_front_yard_dark]` on n191 (the twin that keeps his
+  Civic in the drive and the stoop light off — `_night` strips the Civic: ch7's
+  Ben is at the hospital), back to `[view:kowalski_kitchen_night_coffee]` on n195
+  "Anita is in the kitchen with the small under-cabinet light on".
+- Read, kept: vol 6 ch22_sunday n19's porch insert (the back steps under the
+  night porch light — garish orange; draft N+1: a warmer, lower porch practical),
+  the pit stop's Brenda (in the room), Margaret at the wall.
+
 **2026-12-10 · pass 678: the list, the screen (round 2 c130-c131).**
 - vol 6 ch4_sam_list n17 "She looks at the list. She crosses out item 3. She
   rewrites it": the line held `closeup sam` (a door and the lamp); now `insert
