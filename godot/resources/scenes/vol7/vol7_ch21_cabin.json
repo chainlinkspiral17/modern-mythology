@@ -197,6 +197,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Tem.",
       "t": "say"
@@ -207,6 +208,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Tem. The disc.",
       "t": "say"
@@ -217,6 +219,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Estuary 7. Your copy. The one you gave back to me in August. The one I put on the inventory shelf behind the register two weeks ago.",
       "t": "say"
@@ -226,31 +229,37 @@
       "t": "narrate"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "It's not on the inventory shelf this afternoon.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "It's on the counter in the back room. The counter where I process new arrivals. The counter where a stick sits when the store is registering it as having come in.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
-      "text": "[shot:closeup person_b]The stick was on the inventory shelf when I closed last night at ten.",
+      "text": "[shot:closeup tem]The stick was on the inventory shelf when I closed last night at ten.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "It's on the counter now.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Nobody's been in the store since I closed. The store was locked when I opened at one.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "[beat:chill]The disc moved itself.",
       "t": "say"
@@ -265,6 +274,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "The way it moved the bell-piece out of Tideline Survey into Finn's pocket on Sunday.",
       "t": "say"
@@ -275,6 +285,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "I think — Tem, I think the stick is asking to be played.",
       "t": "say"
@@ -285,8 +296,9 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
-      "text": "[shot:closeup person_b]Do you want me to bring it up. I can be at the cabin by two.",
+      "text": "[shot:closeup tem]Do you want me to bring it up. I can be at the cabin by two.",
       "t": "say"
     },
     {
@@ -295,6 +307,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "I'll come.",
       "t": "say"
@@ -305,6 +318,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Yes.",
       "t": "say"
@@ -315,6 +329,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "cale",
       "text": "Yes.",
       "t": "say"

@@ -384,6 +384,7 @@
       "src": "3d:henderson_kitchen_night"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "inside.",
@@ -391,6 +392,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/066.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "good.",
@@ -398,6 +400,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/067.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "jesse.",
@@ -405,6 +408,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/068.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "yeah.",
@@ -412,13 +416,15 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/069.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]i want to tell you something. i'm not telling you to lecture you. i'm telling you because you should know.",
+      "text": "[shot:closeup jesse]i want to tell you something. i'm not telling you to lecture you. i'm telling you because you should know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/070.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "ok.",
@@ -426,6 +432,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/071.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "f.t. sent me one message in june and one in july and that's it for the summer. the imps are quiet. frasier's quiet. the substation has been an empty building since june. the apparatus has been doing \u2014",
@@ -433,6 +440,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/072.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "almost nothing \u2014 since the summer started. the almost nothing is the worrying thing, not the loud thing. if you have, by your own observation,",
@@ -440,6 +448,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/073.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "found a unit at the back of a strip mall that has lights on at one in the morning and a white panel van that visits and a man in a polo shirt who locks the door behind him at ten thirty PM on a wednesday \u2014",
@@ -447,6 +456,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/074.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "that is, by my read, exactly the kind of thing the apparatus would be doing if the apparatus were, this summer, doing a small careful thing it did not want anyone to be watching.",
@@ -454,6 +464,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/075.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "i am not saying you found something. i am saying you might have found something. i want you to be careful with it.",
@@ -461,6 +472,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/076.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "ok.",
@@ -468,6 +480,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/077.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "do you want me to tell f.t.",
@@ -480,6 +493,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/079.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "not yet. i want to watch it for one more week. just watching. no getting closer. the foxhole is across the parking lot and we have a gig there saturday. i'm going to be in the parking lot anyway.",
@@ -487,6 +501,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/080.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "okay. one week. but jesse \u2014 if anything escalates \u2014 if the door is open during your gig, if the man in the polo shows up at the gig, if the sedan parks in the foxhole's lot \u2014",
@@ -494,6 +509,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/081.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "you tell me immediately. and you do not, under any circumstance, walk over to the unit. you stay in the foxhole. you finish your set. you come find me afterward. okay?",
@@ -501,6 +517,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/082.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "okay.",
@@ -508,6 +525,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/083.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "okay.",
@@ -515,13 +533,15 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/084.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]jesse.",
+      "text": "[shot:closeup jesse]jesse.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/085.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "yeah.",
@@ -529,6 +549,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/086.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "how was practice.",
@@ -541,6 +562,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/088.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "practice was good. em is running the band. i didn't realize until tonight. she's been running it for months. i've been the lead singer,",
@@ -548,6 +570,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/089.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "she's been the band. the song is the song. she made me put it in the set saturday. second song. she said write the bridge about the people, not the substation. i'm \u2014 i'm going to.",
@@ -555,6 +578,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/090.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "jesse.",
@@ -562,13 +586,15 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/091.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person_b]yeah.",
+      "text": "[shot:closeup jesse]yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/092.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "i love this for you. for em. for the band.",
@@ -576,6 +602,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/093.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "yeah. me too.",
@@ -583,6 +610,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/094.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "write the bridge.",
@@ -590,6 +618,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/095.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "i will.",
@@ -597,13 +626,15 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/096.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]goodnight.",
+      "text": "[shot:closeup jesse]goodnight.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/097.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Jesse",
       "text": "night, maya.",
@@ -774,6 +805,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/130.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "F.T. \u2014 quick.",
@@ -781,6 +813,7 @@
       "voice": "assets/audio/voice/vol6_ch14_live_oak/131.ogg"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "Jesse Henderson has been mapping nexcorp activity in town since june. tonight he found an active site at the back of the strip mall on live oak street in new auburn. small commercial unit. lights at night, white panel van,",

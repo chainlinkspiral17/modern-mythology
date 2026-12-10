@@ -611,11 +611,11 @@
       "t": "narrate"
     },
     {
-      "text": "The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show. The sea-stacks came out of the fog one by one. The fog continued to lift.",
+      "text": "[shot:wide stacks]The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show. The sea-stacks came out of the fog one by one. The fog continued to lift.",
       "t": "narrate"
     },
     {
-      "text": "When the fog had lifted enough to see the water between the stacks Finn saw the figure.",
+      "text": "[view:cape_perpetua_overlook_figure][shot:wide stacks]When the fog had lifted enough to see the water between the stacks Finn saw the figure.",
       "t": "narrate"
     },
     {
@@ -671,7 +671,7 @@
       "t": "say"
     },
     {
-      "text": "The fog moved back in between the headland and the sea-stack. The figure on the stack was, for a moment, visible through the moving fog as a sliver of yellow. Then the fog closed. The figure was gone. The sea-stack was the sea-stack.",
+      "text": "[view:cape_perpetua_overlook][shot:wide stacks]The fog moved back in between the headland and the sea-stack. The figure on the stack was, for a moment, visible through the moving fog as a sliver of yellow. Then the fog closed. The figure was gone. The sea-stack was the sea-stack.",
       "t": "narrate"
     },
     {

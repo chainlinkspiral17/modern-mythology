@@ -3835,6 +3835,42 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 676: the figure on the second stack (round 2 c123-c125).**
+- vol 7 ch12_morning n131-144, the volume's hinge: "the row of sea-stacks two
+  hundred yards out from the headland began to show ... Finn saw the figure ...
+  standing on the seaward edge of the second stack ... in a yellow slicker. The
+  hood was up ... looking out to sea." The overlook had NO sea-stacks: n129's
+  hexagon insert held over all of it. build_cape_perpetua_overlook
+  `build_sea_stacks_2026_12()`: four basalt stacks (grassed tops) in a row
+  140-195 m out, across the eye from SW to NW so the water shows between them;
+  the figure (`Slicker_Figure`, yellow slicker to the knee, hood up, facing west)
+  on the second stack's seaward lip, ONLY in the new twin
+  `cape_perpetua_overlook_figure` (view_twin; [view:] on n132, back to
+  cape_perpetua_overlook on n144 "Then the fog closed. The figure was gone").
+  The morning props (bag, hexagon, boot prints) moved to group `cpo_mf` (both
+  views). The two Below_Sitkas straight out from the rail stood 3-4 m over the
+  eye and walled the overlook's view: lowered to the lip. Sea plane out to -330.
+  Frames: `shot_wide_stacks` (n131, n132, n144) and `shot_closeup_figure` (n133,
+  fov 1.8 — on the rail's bearing at her height: closeups look level and she is
+  3.5° over the eye; from the rail the level frame held the rock face).
+- vol 6 ch14_live_oak n66-98 (the kitchen, 10:48 PM): the whole exchange with
+  Maya is the text thread begun at n56 ("text me when you're inside" → "inside.";
+  "He laughs, in the kitchen, alone"; "He puts the phone down") — untagged, it
+  summoned Maya into the Hendersons' kitchen. 31 lines `"via": "text"`; her
+  `closeup person` cues → `closeup jesse`. Maya's ThinkPad message to F.T.
+  (n132-133) tagged like its third part (n134).
+- vol 7 ch21_cabin n43-67: Cale on the cabin's landline ("Tem could hear him
+  picking at the cuticle") — 15 lines `"via": "call"`, his person_b frames →
+  `closeup tem`.
+- Read, kept: board_lords "patch" frame (the black starfield squares ARE "a hole
+  in the wall that opened onto nothing"), ch18_moon Subaru rear seat.
+- Draft N+1: vol 7 ch19_per n5-26 is Per's morning in HANS'S HOUSE kitchen (a
+  flashback: Marit, Greta, the stew) played over cabin_interior_day_four with
+  `closeup marit` — no Hans's-house set exists (only the bakery). Build it, and
+  put the room on n0's bg (n27 cabin_road follows). Overlook: surf at the stacks'
+  feet; n144's fog moving back in as a view of its own; the figure's hood a
+  separate hood shape (the hair blob reads as the hood today).
+
 **2026-12-10 · pass 675: the dark sedan (round 2 c120-c122).**
 - c120, c121 read clean.
 - vol 6 ch14_live_oak n50 "The vehicle is a sedan. Dark color. Jesse cannot,

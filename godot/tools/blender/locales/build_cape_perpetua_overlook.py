@@ -55,8 +55,11 @@ def build_ground():
     # "Sitkas" read from the platform as lollipops; more of them now, their
     # spires coming up through the fog below the rail)
     from _props.trees import make_conifer
-    for ti, (tx, ty, th) in enumerate(((-8.5, 9.0, 9.0), (-10.2, 12.5, 11.0), (-8.8, 15.5, 8.5), (-11.5, 7.5, 10.0),
-                                        (-12.8, 16.8, 12.0), (-9.6, 19.5, 9.5), (-13.5, 10.6, 11.5), (-9.2, 4.5, 8.0),
+    # (pass 676) the two straight out from the rail (y ~12) stood 3-4 m over
+    # the eye and filled the overlook's one view: the row of sea-stacks to the
+    # west. Their spires now come up to the lip, under the rail.
+    for ti, (tx, ty, th) in enumerate(((-8.5, 9.0, 9.0), (-10.2, 12.5, 6.0), (-8.8, 15.5, 8.5), (-11.5, 7.5, 10.0),
+                                        (-12.8, 16.8, 12.0), (-9.6, 19.5, 9.5), (-13.5, 10.6, 6.5), (-9.2, 4.5, 8.0),
                                         (-14.8, 4.0, 12.5), (-11.0, 23.0, 10.5))):
         make_conifer(f"Below_Sitka_{ti}", tx, ty, th, (0.13, 0.21, 0.15, 1.0), (0.30, 0.24, 0.20, 1.0), skirt=0.20, z0=-6.0)
     # BELOW the bluff (2026-09-30, the 09-26 sheet): the bank's top was
@@ -84,7 +87,8 @@ def build_ground():
                       (shade + 0.06, shade + 0.08, shade + 0.10, 0.30), noise=0.30, seed=200 + k, squash=0.32)
             k += 1
     # the sea and its horizon
-    make_box("Sea_Plane", (-108.3, 12.0, -6.0), (203.4, 300.0, 0.06), (0.30, 0.38, 0.42, 1.0))
+    # (pass 676) out to x -330: the row of sea-stacks stands 150-215 m off
+    make_box("Sea_Plane", (-168.3, 12.0, -6.0), (323.4, 300.0, 0.06), (0.30, 0.38, 0.42, 1.0))
     # landward of the bluff only (2026-09-30: 600 m square at -0.05, it
     # lay over the sea plane at -6 and the sea never showed)
     make_box("Ground_Far", (147.2, 12.0, -0.05), (305.6, 600.0, 0.02), (0.20, 0.24, 0.17, 1.0))
@@ -191,7 +195,10 @@ def build_platform():
     # (pass 400) ch12's morning only (tagged to the base view): the canvas bag,
     # the hexagon at his feet, his boot prints. Interlude II's walk on the
     # trail at 6:42 (cape_perpetua_trail) has his pack and none of them.
-    O = "cape_perpetua_overlook"
+    # (pass 676) the morning's things are in the figure's view too (n132-143:
+    # the fog lifts on the second stack while the hexagon is at his feet) —
+    # the group cpo_mf (Background3D.VIEW_GROUPS) is both views
+    O = "cpo_mf"
     # the canvas bag on the bench
     make_box("Canvas_Bag__" + O, (-2.85, py - 0.45, 0.58), (0.28, 0.20, 0.18), (0.62, 0.58, 0.48, 1.0))
     make_box("Canvas_Bag_Strap__" + O, (-2.85, py - 0.45, 0.682), (0.24, 0.05, 0.024), (0.48, 0.44, 0.36, 1.0))
@@ -207,6 +214,54 @@ def build_platform():
         make_box(f"Boot_Print_{bi}__" + O, (bx, by, 0.1015), (0.11, 0.30, 0.003), (0.20, 0.16, 0.12, 1.0))
 
 
+def build_sea_stacks_2026_12():
+    """THE SEA-STACKS AND THE FIGURE (pass 676). "The fog lifted enough that
+    the row of sea-stacks two hundred yards out from the headland began to
+    show. The sea-stacks came out of the fog one by one." "The figure was at
+    the second stack from the headland. The figure was standing on the
+    seaward edge of the second stack ... The figure was standing on the
+    water. Or on nothing." "The figure was in a yellow slicker. The hood was
+    up." "The figure was looking out to sea." (vol7 ch12_morning n131-138).
+    The set had no stacks: n131-133 held the hexagon at his feet. Four basalt
+    stacks in a row running out to sea west-north-west of the platform, the
+    nearest ~150 m off; the figure on the seaward lip of the second, facing
+    west, only in cape_perpetua_overlook_figure (n132-143; at n144 "the fog
+    closed. The figure was gone. The sea-stack was the sea-stack").
+    Draft N+1: surf at the stacks' feet, the fog moving back in between the
+    headland and the stack (n144) as a view of its own."""
+    from _props.view_tags import Views
+    from _props import figures as FIG
+    V = Views("cpo", {"m": "cape_perpetua_overlook", "f": "cape_perpetua_overlook_figure"})
+    SEA_Z = -6.0
+    BASALT = (0.22, 0.21, 0.20, 1.0)
+    BASALT_LT = (0.30, 0.28, 0.26, 1.0)
+    GRASS_TOP = (0.24, 0.32, 0.20, 1.0)
+    # the row runs from the south-west out to the north-west, across the eye:
+    # end-on (draft 1 of this pass) the four read from the rail as one block
+    # and there was no "water between the stacks" (n132) to see
+    stacks = ((-140.0, -14.0, 4.6, 15.0), (-158.0, 6.0, 5.0, 17.0), (-178.0, 30.0, 4.0, 13.0), (-195.0, 52.0, 3.4, 10.0))
+    for k, (cx, cy, r, h) in enumerate(stacks):
+        make_cyl(f"Sea_Stack_{k}", (cx, cy, SEA_Z + h / 2.0), r, h, BASALT, segments=9)
+        # craggy shoulders: the column is not a can
+        for j in range(3):
+            a = 0.9 + j * 2.1 + k * 0.7
+            make_blob(f"Sea_Stack_{k}_Crag_{j}", (cx + math.cos(a) * r * 0.55, cy + math.sin(a) * r * 0.55,
+                      SEA_Z + h * (0.30 + 0.18 * j)), r * 0.62, BASALT_LT if j % 2 else BASALT,
+                      noise=0.32, seed=300 + k * 7 + j, squash=1.5)
+        # the foot in the water
+        make_blob(f"Sea_Stack_{k}_Foot", (cx, cy, SEA_Z + 0.6), r * 1.25, BASALT, noise=0.30, seed=330 + k, squash=0.35)
+        # the flat top, grassed
+        make_cyl(f"Sea_Stack_{k}_Top", (cx, cy, SEA_Z + h + 0.15), r * 0.96, 0.30, GRASS_TOP, segments=9)
+    # the figure, on the seaward (west) lip of the second stack, facing west
+    cx, cy, r, h = stacks[1]
+    YELLOW = (0.95, 0.78, 0.10, 1.0)
+    with V.tagged("f", FIG):
+        FIG.make_standing_figure("Slicker_Figure", cx - r * 0.90, cy, heading=-math.pi / 2.0, h=1.66,
+                                 coat=YELLOW, dress=YELLOW, pants=(0.18, 0.18, 0.20, 1.0),
+                                 hair=YELLOW, z0=SEA_Z + h + 0.30)
+    V.check()
+
+
 def main():
     clear_scene()
     build_ground()
@@ -214,6 +269,7 @@ def main():
     build_trail()
     build_platform()
     build_headland_trees_2026_10()
+    build_sea_stacks_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/cape_perpetua_overlook.glb"))
     print(f"\n[build_cape_perpetua_overlook] exporting to {out}")

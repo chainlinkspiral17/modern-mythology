@@ -377,3 +377,17 @@ metadata/fov = 40.0
 position = Vector3(-2.239, 0.531, -11.457)
 rotation = Vector3(-0.0873, 0.8442, 0.0)
 metadata/fov = 35.0
+
+; (pass 676) wide: the row of sea-stacks two hundred yards out, from the rail (vol7 ch12_morning n131-132, n144)
+[node name="shot_wide_stacks" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.000, 1.650, -12.300)
+rotation = Vector3(-0.0009, 1.5708, 0.0)
+metadata/fov = 18.0
+
+; (pass 676) the figure in the yellow slicker on the seaward lip of the second stack, at Finn's read of the distance (n133; only
+; cape_perpetua_overlook_figure builds her). On the rail's bearing at her height: a closeup looks level (CLOSEUP_PITCH_MAX
+; 0.035) and she stands 3.5° over the eye at 157 m — from the rail itself the level frame held the stack's face
+[node name="shot_closeup_figure" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.000, 11.000, -12.300)
+rotation = Vector3(0.0013, 1.6108, 0.0)
+metadata/fov = 1.8
