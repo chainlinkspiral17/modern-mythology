@@ -3070,6 +3070,12 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.60, 1.58, -0.75),
 		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
 		"fov": 62.0,
+		# (pass 670) ch4 Wednesday, just before six in the storm: "The rain is hitting the window hard ...
+		# catching the overhead streetlight" (n21-23). The view had no weather and showed a bright day
+		# street; the ch4 storm-dusk sky (miller_kitchen_ch4, meadowlark_circle_storm).
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
 		"suppress_input": true,
 	},
 	"sam_bedroom_ch9": {

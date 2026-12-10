@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 670: the grey of the storm (round 2 c095-c104).**
+- c095 through c103 (108 lines) read clean. 100 batches of round 2 checked
+  (about 1,200 lines); the last ten turned up one wrong frame.
+- Vol 6 ch4_sam_list, Wednesday before six in the storm ("with the lamp on
+  against the grey of the storm", n4; "The rain is hitting the window hard
+  ... catching the overhead streetlight", n21-23): `sam_bedroom_list` had no
+  weather and its window showed a bright day street. It takes ch4's
+  storm-dusk sky (as miller_kitchen_ch4 and meadowlark_circle_storm do).
+- Draft N+1: the room's untagged Key directional still lights the houses
+  across the street; a storm twin of the room rig (Key dimmed, a cool
+  window fill) would let the street go fully grey.
+
 **2026-12-09 · pass 669: the patch three feet square (round 2 c093-c094).**
 - c093 read clean.
 - Vol 7 ch6_tem_call n14 "She stood on Main with her phone in her hand and
