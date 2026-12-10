@@ -649,8 +649,3 @@ position = Vector3(-0.950, 1.500, -5.600)
 rotation = Vector3(-0.4878, 0.2343, 0.0)
 metadata/fov = 38.0
 
-; (pass 678) insert: "The small flat screen mounted above the breakfast nook is tuned to local news, volume low." (vol6 ch2_gas_go_lot n31) — Nook_TV over the sideboard
-[node name="shot_insert_tv" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.600, 1.550, -4.600)
-rotation = Vector3(0.1479, -0.3025, 0.0)
-metadata/fov = 34.0

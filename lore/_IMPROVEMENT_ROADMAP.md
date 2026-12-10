@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 689: one TV frame, not two (round 2 c154-c155).**
+- c154, c155 read clean.
+- Correction to pass 678: miller_kitchen already HAD `shot_insert_nook_tv` (ch2 n46
+  cues it, "The local news, above the breakfast nook, cuts to a weather segment");
+  678 added a near-identical `shot_insert_tv` for n31. Removed it; n31 now cues
+  `insert nook_tv`. Lesson: grep the room's frames for the object under any name
+  (`nook_tv`, `tv`, `screen`) before authoring one.
+
 **2026-12-10 · pass 688: the sea-stacks stay in the fog until the fog lifts (round 2 c153).**
 - c153 found it: the stacks built in pass 676 stood on the horizon from n123 on,
   while the text keeps them in the fog until n131 ("The fog lifted enough that the
