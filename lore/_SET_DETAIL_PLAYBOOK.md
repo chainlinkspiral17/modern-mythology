@@ -84,6 +84,25 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-10 · the thing the prose LOOKS AT must exist, and the eye must reach it (pass 676)
+
+- **What happened:** vol 7's hinge (ch12_morning n131-144, the figure in the
+  yellow slicker on the second sea-stack) played over the hexagon at Finn's
+  feet: the overlook had been built from the platform's description and nobody
+  built what he looks out at. When the stacks went in, two Sitkas below the rail
+  stood 3-4 m over the eye and walled the view; a row run straight away from the
+  eye read as one block (no "water between the stacks"); and a closeup on a
+  figure 3.5° over the eye framed the rock face (closeups are levelled to
+  CLOSEUP_PITCH_MAX 0.035).
+- **Rule:** for any line where a character LOOKS (out at, across, up to), build
+  the object of the look and check the sightline from the vantage before
+  framing: nothing between the eye and the subject, the subject spread ACROSS
+  the frame when the text counts its parts, and a far, high subject framed from
+  its bearing at its height (perspective from 150 m+ does not change). An event
+  that comes and goes (the figure; "the fog closed") is a twin view
+  (`view_twin.py`) entered and left with `[view:]` on the lines, the shared
+  dressing in a VIEW_GROUP (`_props.view_tags.Views`).
+
 ### 2026-12-06 · a twin does not inherit a part tagged to its source by name (pass 589)
 
 **What happened.** The Salty Tome's Monday view had parts tagged to it by
