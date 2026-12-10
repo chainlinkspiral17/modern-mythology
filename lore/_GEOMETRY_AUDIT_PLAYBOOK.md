@@ -158,6 +158,18 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-10 · the preset pass must see only the preset's parts (pass 681)
+
+- **What happened:** pass 681 built the Hendersons' roll-up door DOWN for one
+  new view (`Door_Closed_*__henderson_garage_closed`). vantage_obstruction_audit's
+  PRESET pass flagged the two OPEN garage views as walled by that door: it cast
+  every box of the set into every preset, while its MARKER pass (since
+  2026-10-18) already filtered by `__<view>` tags and (2026-10-30) strips.
+- **Rule:** any gate that casts a view filters the set's boxes the way
+  Background3D does — `view_tags.owners` (tags + VIEW_GROUPS) and the view's
+  `strip` prefixes — before judging. A state built into one twin (a door down, a
+  car in the drive, a figure on a stack) is otherwise "in" every view of the set.
+
 ### 2026-12-07 · marker_reaim.py writes on every invocation (pass 604)
 
 **What happened.** `marker_reaim.py --help` (to read its options) ran the

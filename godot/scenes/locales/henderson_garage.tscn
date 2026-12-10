@@ -202,13 +202,13 @@ shadow_enabled = false
 ; truck at the curb rendered black and MoodCycler's sun rotation fell on
 ; the fill. Low warm sun from the west, 25 deg down.
 ; (pass 70, 2026-10-11) the authored rig is suffixed to henderson_garage: its time-of-day twin below brings its own
-[node name="Dusk_Key__henderson_garage" type="DirectionalLight3D" parent="."]
+[node name="Dusk_Key__henderson_garage__henderson_garage_closed" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0, 0.423, -0.906, 0, 0.906, 0.423, 1, 0, 0, -6, 5, -3)
 light_color = Color(1, 0.72, 0.5, 1)
 light_energy = 0.8
 shadow_enabled = false
 
-[node name="Fill_Cool__henderson_garage" type="DirectionalLight3D" parent="."]
+[node name="Fill_Cool__henderson_garage__henderson_garage_closed" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, 0)
 light_color = Color(0.44, 0.4, 0.46, 1)
 light_energy = 0.14
@@ -395,6 +395,12 @@ position = Vector3(0.800, 1.100, 5.000)
 rotation = Vector3(0.2362, 0.1287, 0.0)
 metadata/fov = 50.0
 
+; (pass 681) the roll-up DOWN, from inside by the drum kit: "The garage door is closed against the rain" (ch5 n17)
+[node name="shot_insert_door__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.300, -2.600)
+rotation = Vector3(-0.0386, 2.9078, 0.0)
+metadata/fov = 55.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_snare__henderson_garage_day" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-0.331, 0.842, -2.979)
@@ -419,8 +425,20 @@ position = Vector3(1.400, 1.450, -2.000)
 rotation = Vector3(-0.1560, 0.0000, 0.0)
 metadata/fov = 50.0
 
+; (view_twin) henderson_garage's frame in henderson_garage_closed
+[node name="shot_insert_workbench__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.400, 1.450, -2.000)
+rotation = Vector3(-0.1560, 0.0000, 0.0)
+metadata/fov = 50.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_bass__henderson_garage" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.750, 1.100, -2.200)
+rotation = Vector3(-0.2910, 0.2596, 0.0)
+metadata/fov = 36.0
+
+; (view_twin) henderson_garage's frame in henderson_garage_closed
+[node name="shot_insert_bass__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.750, 1.100, -2.200)
 rotation = Vector3(-0.2910, 0.2596, 0.0)
 metadata/fov = 36.0
@@ -432,3 +450,20 @@ position = Vector3(-2.600, 1.200, -1.250)
 rotation = Vector3(-0.3449, -0.8335, 0.0)
 metadata/fov = 42.0
 
+; (pass 681) "Jesse sits on the workbench" (ch5 n12): from mid-floor to the bench under the pegboard — the room's closeups stood on the DRIVEWAY (z +0.7), which the closed door shuts out
+[node name="shot_closeup_jesse__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.000, 1.400, -2.400)
+rotation = Vector3(-0.0852, -0.1371, 0.0)
+metadata/fov = 55.0
+
+; (pass 681) the closed bay's face frame: from inside the door across the floor to the camping chairs and the kit (ch5's practice; the base frame stands outside the door)
+[node name="shot_closeup_person__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.400, 1.550, -0.900)
+rotation = Vector3(-0.0769, 0.5880, 0.0)
+metadata/fov = 45.0
+
+; (pass 681) the closed bay's reverse: from the kit back toward the front, the door shut behind the speakers (the base reverse, 1.9 m off the door, was a wall of panels)
+[node name="shot_closeup_person_b__henderson_garage_closed" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.300, 1.500, -4.600)
+rotation = Vector3(-0.0690, -2.7900, 0.0)
+metadata/fov = 50.0

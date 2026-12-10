@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:henderson_garage"
+      "src": "3d:henderson_garage_closed"
     },
     {
       "t": "hide",
@@ -289,7 +289,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:henderson_garage"
+      "src": "3d:henderson_garage_closed"
     },
     {
       "t": "show",

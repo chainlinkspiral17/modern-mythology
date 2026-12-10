@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 681: the garage door is closed against the rain (round 2 c137-c139).**
+- c137, c138 read clean.
+- vol 6 ch5_garage (Thursday 19:14 → practice → pizza): "The garage door is closed
+  against the rain" (n17), it "rumbles" and "opens two feet" for Eileen (n91-92),
+  "The door closes behind her" (n105). The set has only the August door UP and
+  the camera on the DRIVEWAY looking in: every line of ch5's practice played from
+  outside through an open bay, n17's "closed" door was the open mouth. New twin
+  `henderson_garage_closed` (view_twin; ch5 n0 + n54): the roll-up DOWN
+  (`Door_Closed_*__henderson_garage_closed`, four sections with rails, handle,
+  seal; the stowed overhead panels now `__hg_up`, VIEW_GROUPS hg_up = the two open
+  views), the camera INSIDE in the SE corner looking across to the kit; the
+  copied rig minus the two lights that spill OUT of the open bay; inside frames
+  for the closed view — the door from the kit (n17, n91), Jesse on the workbench
+  (`shot_closeup_jesse__…closed`: the room's face frames stood on the driveway,
+  which the closed door now shuts out — it framed the door's outer face), a face
+  frame across the floor and a reverse from the kit with the door shut behind.
+- henderson_garage must be REBUILT on the Deck (--stale does it).
+- vantage_obstruction_audit's PRESET pass now casts only each preset's own parts
+  (view tags + groups + strips, as its marker pass already did): it called the
+  two open garage views walled by the closed view's door.
+- Draft N+1: n91-92 "The door opens two feet, then pauses" (a door-raised-two-feet
+  state, Eileen's legs under it), n137 "Jesse pulls the garage door down halfway
+  so the four of them can stand in the opening" (a half-door view for the end);
+  the camping chairs for Sam / Maya / Ben (n57+) as named face frames.
+
 **2026-12-10 · pass 680: the kitchen at 21:46, the plate (round 2 c134-c136).**
 - c134, c135 read clean (Cape Perpetua's figure came up in c135 at n139, the
   closeup drift holding on her).

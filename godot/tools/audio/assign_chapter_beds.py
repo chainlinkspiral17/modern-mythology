@@ -147,6 +147,7 @@ PLACES = {
         "equipment_shed": "vol6_live_oak_field",
         "caldwell_radio_room_night": "vol6_substation_nine",
         "henderson_garage": "vol6_substation_nine",
+        "henderson_garage_closed": "vol6_substation_nine",   # (view_twin) henderson_garage's bed
         "nightmare_cell": "vol6_corporate_hum",
         "meadowlark_circle": "vol6_ambient",
         "meadowlark_circle_night": "vol6_ambient",

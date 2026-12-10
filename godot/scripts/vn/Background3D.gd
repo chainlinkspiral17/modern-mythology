@@ -189,6 +189,7 @@ const VIEW_GROUPS := {
 	# vol 7 ch20-21, the alley behind the Salty Tome by the clock:
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
+	"hg_up": ["henderson_garage", "henderson_garage_day"],   # (pass 681) the roll-up door UP (stowed overhead): every Henderson garage view but ch5's closed one (build_henderson_garage)
 	"cpo_mf": ["cape_perpetua_overlook", "cape_perpetua_overlook_figure"],   # (pass 676) ch12's morning on the overlook (the bag, the hexagon, the boot prints), before and while the figure stands on the second stack (build_cape_perpetua_overlook)
 	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
 	"kb_ch7": ["kowalski_backyard", "kowalski_front_yard_night"],   # (pass 626) ch7: Ben's green pickup in the driveway (the Civic is ch13 on)
@@ -1938,6 +1939,20 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.9, 1.5, 2.2),
 		"camera_rotation": Vector3(-0.078, 0.351, 0.0),
 		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"henderson_garage_closed": {
+		# (pass 681) vol6 ch5 'The garage door is closed against the rain' (Thursday 19:14-20:30, it opens two feet for Eileen at n92 and closes): the roll-up DOWN, the camera inside with the band
+		"scene": "res://scenes/locales/henderson_garage.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_garage.glb",
+		# The same bay with the roll-up DOWN (Door_Closed_* in the builder;
+		# the stowed overhead panels are the open views' — group hg_up).
+		# Camera INSIDE, in the SE corner by the closed door, looking NW
+		# across the swept floor to the kit at the back, the amps W, the
+		# workbench E: the band's room, sealed against the rain.
+		"camera_origin": Vector3(2.2, 1.6, -0.5),
+		"camera_rotation": Vector3(-0.123, 0.473, 0.0),
+		"fov": 66.0,
 		"suppress_input": true,
 	},
 	"henderson_garage_day": {

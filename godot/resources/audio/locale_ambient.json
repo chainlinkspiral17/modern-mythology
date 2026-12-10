@@ -985,6 +985,10 @@
       "bed": "assets/audio/bgm/vol6_substation_nine.wav",
       "gain": 0.72
     },
+    "henderson_garage_closed": {
+      "bed": "assets/audio/bgm/vol6_substation_nine.wav",
+      "gain": 0.72
+    },
     "henderson_garage_day": {
       "bed": "assets/audio/bgm/vol6_substation_nine.wav",
       "gain": 0.72

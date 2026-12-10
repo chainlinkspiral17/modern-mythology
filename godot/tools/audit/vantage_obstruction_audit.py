@@ -904,10 +904,15 @@ def main():
         return markers_pass(only, show_all)
     flagged = []
     n = 0
+    STRIPS.update(_strips())
     for pid, locale, o_g, rot, fov in presets():
         if only and pid not in only and locale not in only:
             continue
-        boxes = boxes_for(locale)
+        # (pass 681) a preset sees only ITS parts, as the marker pass does: the
+        # roll-up door built DOWN for henderson_garage_closed "walled" the two
+        # open garage views, which never draw it (Background3D frees a part
+        # tagged for other views, and a view's strip prefixes)
+        boxes = [b for b in boxes_for(locale) if _in_view(b[0], pid) and _not_stripped(b[0], pid)]
         if not boxes or sum(1 for b in boxes if not IGNORE.search(b[0])) < 20:
             continue      # unmeasured builder (records only fill) — not a verdict
         if locale in UNMEASURED:
