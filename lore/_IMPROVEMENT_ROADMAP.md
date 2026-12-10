@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 685: they sat in the wagon and looked at the tower (round 2 c147-c148).**
+- c148 read clean.
+- vol 7 ch22_drive n53 "Tem stopped the wagon at the edge of the clearing. The
+  three of them sat in the wagon and looked at the tower." held n52's wagon
+  insert; now `[shot:establish]` — the view authored for exactly this line (pass
+  476: the wagon lower left at the road's mouth, the tower whole). Read and kept:
+  the cedars "in front of" the tower's glass are the smart-glass RENDERING the
+  forest behind it (build_cedar_tower's render_cedars — the seams give it away),
+  as the text has it.
+
 **2026-12-10 · pass 684: the old man leans to the water (round 2 c143-c146).**
 - c143-c146 read clean. Seen in passing, working: Frasier's call card in the
   interstate cab (672), Maya's texts in the Hendersons' night kitchen (676), the
