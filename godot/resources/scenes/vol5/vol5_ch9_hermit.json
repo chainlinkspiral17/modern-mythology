@@ -359,7 +359,7 @@
     },
     {
       "t": "narrate",
-      "text": "She turned the receipt over again. The doodle. The greeting.",
+      "text": "[shot:insert receipt]She turned the receipt over again. The doodle. The greeting.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/071.mp3"
     },
     {
@@ -399,7 +399,7 @@
     },
     {
       "t": "narrate",
-      "text": "She set down the chalk.",
+      "text": "[shot:insert chalk]She set down the chalk.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/079.mp3"
     },
     {

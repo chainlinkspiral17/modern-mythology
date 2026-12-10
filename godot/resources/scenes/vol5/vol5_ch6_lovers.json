@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "The faucet dripped.",
+      "text": "[shot:insert faucet]The faucet dripped.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/019.mp3"
     },
     {

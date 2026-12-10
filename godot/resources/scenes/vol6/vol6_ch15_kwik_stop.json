@@ -1864,7 +1864,7 @@
     },
     {
       "t": "narrate",
-      "text": "Inside, the brochure has the small information a national-park brochure has — hours, fees, recommended hikes. On the inside back panel, in pencil, in handwriting she does not recognize but which she presumes is Lucy's, there is a small list.",
+      "text": "[shot:insert brochure]Inside, the brochure has the small information a national-park brochure has — hours, fees, recommended hikes. On the inside back panel, in pencil, in handwriting she does not recognize but which she presumes is Lucy's, there is a small list.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/321.mp3"
     },
     {
@@ -1934,7 +1934,7 @@
     },
     {
       "t": "narrate",
-      "text": "She leaves the brochure where it was.",
+      "text": "[shot:insert brochure]She leaves the brochure where it was.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/335.mp3"
     },
     {

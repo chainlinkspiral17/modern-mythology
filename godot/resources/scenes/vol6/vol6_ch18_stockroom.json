@@ -773,7 +773,7 @@
     },
     {
       "t": "narrate",
-      "text": "The fifth pallet.",
+      "text": "[shot:insert pallet]The fifth pallet.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/141.mp3"
     },
     {

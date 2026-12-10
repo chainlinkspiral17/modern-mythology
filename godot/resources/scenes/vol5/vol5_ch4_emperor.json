@@ -270,7 +270,7 @@
   },
   {
    "t": "narrate",
-   "text": "He set the bourbon down. He moved to the small intercom that connected the helm to the bar. He depressed the button.",
+   "text": "[shot:insert bourbon]He set the bourbon down. He moved to the small intercom that connected the helm to the bar. He depressed the button.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/053.mp3"
   },
   {
@@ -532,7 +532,7 @@
   },
   {
    "t": "narrate",
-   "text": "He drained the bourbon."
+   "text": "[shot:insert bourbon]He drained the bourbon."
   },
   {
    "t": "narrate",

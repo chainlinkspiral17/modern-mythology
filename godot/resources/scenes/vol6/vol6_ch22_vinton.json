@@ -250,7 +250,7 @@
   },
   {
    "t": "narrate",
-   "text": "She reaches the gate at four-eleven.",
+   "text": "[shot:insert gate]She reaches the gate at four-eleven.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/046.mp3"
   },
   {

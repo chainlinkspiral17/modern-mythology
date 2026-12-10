@@ -1144,7 +1144,7 @@
     },
     {
       "t": "narrate",
-      "text": "She did not turn the camera off.\n\nHer phone rang. It was Mackenzie Roberts. She picked up. She listened.",
+      "text": "[shot:insert camera]She did not turn the camera off.\n\nHer phone rang. It was Mackenzie Roberts. She picked up. She listened.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/206.mp3"
     },
     {

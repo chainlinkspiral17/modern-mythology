@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 694: the named thing, framed — round 2.**
+- The scanner's second cut (object in the line's first eight words): 17 more lines
+  cue the insert their room already had, each rendered and kept — vol 5: "She did
+  not turn the camera off" (ch20 n221), the basil plant (ch2_priestess_b n43), the
+  bourbon set down / drained (ch4 n53, n102), "The faucet dripped" (ch6 n19), the
+  receipt turned over / the chalk set down (ch9 n71, n79); vol 6: Sam's fan clicking
+  (ch15_home n43), the national-park brochure (ch15_kwik_stop n326, n340), the
+  envelope (ch18_letter n37), "The fifth pallet" (ch18_stockroom n141), the back
+  cooler (ch1_stranger n17), Marisol's thermos (ch22_inventory n213), "The room,
+  behind the curtains, is dark" (n306), the gate (ch22_vinton n46), Bill by the
+  cake (ch23_sunday n61).
+- Draft N+1: the scanner's remaining candidates are mostly passing mentions; the
+  next cut is vol 1-4 (the scanner reads vols 5-7 only).
+
 **2026-12-10 · pass 693: the named thing, framed (a sweep, round 2 c159).**
 - The last passes kept finding the same miss: a line names an object whose insert
   frame its room ALREADY has (the chandelier, the deck, the nook TV) and the camera
