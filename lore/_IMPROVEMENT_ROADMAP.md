@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 684: the old man leans to the water (round 2 c143-c146).**
+- c143-c146 read clean. Seen in passing, working: Frasier's call card in the
+  interstate cab (672), Maya's texts in the Hendersons' night kitchen (676), the
+  closed garage at the pizza (681), the open day garage untouched by the door
+  split (681), Kestrel's bowl on its plank over the stream.
+- vol 7 ch18_pool: the old man (683) leans toward the pool — each part of his
+  upper body a little further over the water than the one under it, the head
+  lowest and furthest out ("Looking at the water."). Rebuild tideline_survey.
+- Draft N+1, from c144: vol 6 ch4_kitchen n82-85 follows the reporter's white
+  sedan from the Kwik Stop lot at 9:17 PM to the unmapped east-side building and
+  the van carrying Diego "into the storm" — all over the Millers' kitchen window.
+  The Kwik Stop has no night LOT view (its lot presets are day: the peugeot, the
+  tow): a rainy night lot with the white sedan, then `[view:]` back to the kitchen
+  for n86's driveway (already meadowlark_circle_night).
+
 **2026-12-10 · pass 683: the old man at the second pool (round 2 c142).**
 - vol 7 ch18_pool, Tideline Survey's second pool: "At the edge: an old man. In
   waders to the waist. Kneeling at the edge. White hair under a wool cap. Looking

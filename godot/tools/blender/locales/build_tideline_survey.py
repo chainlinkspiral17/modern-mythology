@@ -240,8 +240,11 @@ def build_old_man_2026_12():
     vol 7 has no figures: the knee hollows were worn into the west rim with no
     one kneeling in them. He kneels in them now, facing the water (east), a
     little forward, hands on his knees — only in tideline_survey_second (the
-    first pool's view is Finn alone). Draft N+1: the turn (n47 "The old man
-    turned") as a view of its own; Finn's place across from him (n50)."""
+    first pool's view is Finn alone). (pass 684) Leaned toward the water — each
+    part of the upper body a little further over the pool than the one under it,
+    the head lowest and furthest out: "Looking at the water." Draft N+1: the turn
+    (n47 "The old man turned") as a view of its own; Finn's place across from
+    him (n50)."""
     T = "__tideline_survey_second"
     Z = Z_TOP
     cy = P2[1]
@@ -257,18 +260,18 @@ def build_old_man_2026_12():
         make_box(f"Old_Man_Boot_{side}" + T, (kx - 0.46, cy + dy, Z + 0.085), (0.12, 0.12, 0.17), WADER_DK)
         make_box(f"Old_Man_Thigh_{side}" + T, (kx + 0.02, cy + dy, Z + 0.35), (0.15, 0.15, 0.44), WADER)
     make_box("Old_Man_Hips" + T, (kx + 0.02, cy, Z + 0.60), (0.22, 0.34, 0.18), WADER)
-    make_box("Old_Man_Bib" + T, (kx + 0.05, cy, Z + 0.82), (0.24, 0.40, 0.30), WADER)
-    make_box("Old_Man_Shirt" + T, (kx + 0.08, cy, Z + 1.04), (0.24, 0.44, 0.17), SHIRT)
+    make_box("Old_Man_Bib" + T, (kx + 0.08, cy, Z + 0.82), (0.24, 0.40, 0.30), WADER)
+    make_box("Old_Man_Shirt" + T, (kx + 0.13, cy, Z + 1.03), (0.24, 0.44, 0.17), SHIRT)
     for side, dy in (("L", -0.15), ("R", 0.15)):
-        make_box(f"Old_Man_Strap_{side}" + T, (kx + 0.20, cy + dy, Z + 1.02), (0.012, 0.04, 0.20), WADER_DK)
-    make_cyl("Old_Man_Neck" + T, (kx + 0.11, cy, Z + 1.15), 0.05, 0.10, SKIN, segments=8)
-    make_blob("Old_Man_Head" + T, (kx + 0.13, cy, Z + 1.27), 0.11, SKIN, noise=0.05, seed=17, squash=1.12)
-    make_blob("Old_Man_Hair" + T, (kx + 0.09, cy, Z + 1.27), 0.115, WHITE, noise=0.12, seed=19, squash=0.95)
-    make_blob("Old_Man_Cap" + T, (kx + 0.12, cy, Z + 1.35), 0.112, CAP, noise=0.06, seed=23, squash=0.55)
+        make_box(f"Old_Man_Strap_{side}" + T, (kx + 0.255, cy + dy, Z + 1.01), (0.012, 0.04, 0.20), WADER_DK)
+    make_cyl("Old_Man_Neck" + T, (kx + 0.19, cy, Z + 1.12), 0.05, 0.10, SKIN, segments=8)
+    make_blob("Old_Man_Head" + T, (kx + 0.25, cy, Z + 1.22), 0.11, SKIN, noise=0.05, seed=17, squash=1.12)
+    make_blob("Old_Man_Hair" + T, (kx + 0.21, cy, Z + 1.23), 0.115, WHITE, noise=0.12, seed=19, squash=0.95)
+    make_blob("Old_Man_Cap" + T, (kx + 0.235, cy, Z + 1.30), 0.112, CAP, noise=0.06, seed=23, squash=0.55)
     for side, dy in (("L", -0.25), ("R", 0.25)):
-        make_box(f"Old_Man_UpperArm_{side}" + T, (kx + 0.10, cy + dy, Z + 0.88), (0.10, 0.09, 0.30), SHIRT)
-        make_box(f"Old_Man_Forearm_{side}" + T, (kx + 0.22, cy + dy * 0.78, Z + 0.70), (0.26, 0.08, 0.08), SHIRT)
-        make_blob(f"Old_Man_Hand_{side}" + T, (kx + 0.36, cy + dy * 0.72, Z + 0.68), 0.045, SKIN, noise=0.05, seed=3, squash=0.9)
+        make_box(f"Old_Man_UpperArm_{side}" + T, (kx + 0.15, cy + dy, Z + 0.87), (0.10, 0.09, 0.30), SHIRT)
+        make_box(f"Old_Man_Forearm_{side}" + T, (kx + 0.28, cy + dy * 0.78, Z + 0.69), (0.26, 0.08, 0.08), SHIRT)
+        make_blob(f"Old_Man_Hand_{side}" + T, (kx + 0.42, cy + dy * 0.72, Z + 0.67), 0.045, SKIN, noise=0.05, seed=3, squash=0.9)
 
 
 def main():
