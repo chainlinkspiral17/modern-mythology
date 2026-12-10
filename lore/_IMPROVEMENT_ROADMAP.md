@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 671: Doug asleep in the basement (round 2 c105-c107).**
+- c105 and c106 read clean.
+- Vol 5 ch21_world n73 "It had been alright. Doug was, this afternoon,
+  asleep in the finished basement" held n70's Doug close-up, which (Doug
+  has no figure) looks out the window at the road he walked up. n73 cuts
+  back into the house (`establish`: the Roberts's front room, afternoon).
+- Draft N+1: the Roberts house has no basement; the cot Philip made up for
+  Doug would give n73 its room.
+
 **2026-12-10 · pass 670: the grey of the storm (round 2 c095-c104).**
 - c095 through c103 (108 lines) read clean. 100 batches of round 2 checked
   (about 1,200 lines); the last ten turned up one wrong frame.
