@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 690: Lake Palestine's corners, done right (round 2 c156).**
+- c156 caught a regression from pass 682: widening every FarPines ring ran the
+  E/W rings south past the far shore, and from the dock looking south (vol 6 ch8
+  n6, n13) they stood as two dark walls with their ridge lumps for ledges. The
+  spans are restored and pass 687's `corners=True` closes only the two north
+  corners behind the lot (n123's sky hole stays shut). Rebuild lake_palestine.
+- Lesson: close a band gap at the gap — never by enlarging the whole ring, which
+  moves its ends into other views.
+- c156 otherwise clean.
+
 **2026-12-10 · pass 689: one TV frame, not two (round 2 c154-c155).**
 - c154, c155 read clean.
 - Correction to pass 678: miller_kitchen already HAD `shot_insert_nook_tv` (ch2 n46
