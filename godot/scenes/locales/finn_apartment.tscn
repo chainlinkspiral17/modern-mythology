@@ -635,3 +635,9 @@ metadata/fov = 46.0
 position = Vector3(2.750, 1.400, -6.000)
 rotation = Vector3(-0.0760, -3.0240, 0.0)
 metadata/fov = 42.0
+
+; (pass 677) Finn at the kitchen table, in the S chair ("The crow was on the back of the chair across from Finn" — the N chair, ch5/ch9): from across the table over the N chair's seat. Every closeup finn here (vol7 ch5, ch9, ch12, ch18; 7 cues) fell back to a generic frame — a doorway in the yellow wall
+[node name="shot_closeup_finn" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.000, -2.600)
+rotation = Vector3(-0.0700, 3.1416, 0.0)
+metadata/fov = 52.0

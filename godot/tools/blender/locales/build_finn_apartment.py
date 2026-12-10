@@ -214,6 +214,16 @@ def build_kitchen_table():
     make_chair("KT_Chair_S", tx, ty - 0.72, yaw=0.0, wood=wood, w=0.40)
     make_chair("KT_Chair_N", tx, ty + 0.72, yaw=math.pi, wood=wood, w=0.40)
     make_chair("KT_Chair_E", tx + 0.92, ty, yaw=math.pi / 2.0, wood=wood, w=0.40)
+    # (pass 677) HIS PLACE: the S chair, across from the crow's ("The crow was on
+    # the back of the chair across from Finn"). His coat over its back — the coat
+    # the cedar bell-piece rides in (ch20/ch21) — so the frame that holds his place
+    # (shot_closeup_finn: vol 7 has no figures) reads as his chair, not a chair.
+    COAT = (0.30, 0.30, 0.22, 1.0)
+    cy_ = ty - 0.72 - 0.17
+    make_chamfer_box("Finns_Coat_Shoulders", (tx, cy_, 0.885), (0.46, 0.09, 0.05), COAT, chamfer=0.015)
+    make_box("Finns_Coat_Back", (tx, cy_ - 0.04, 0.70), (0.44, 0.03, 0.34), COAT)
+    make_box("Finns_Coat_Front", (tx, cy_ + 0.035, 0.76), (0.40, 0.025, 0.22), (0.27, 0.27, 0.20, 1.0))
+    make_box("Finns_Coat_Sleeve", (tx - 0.20, cy_ - 0.05, 0.58), (0.09, 0.05, 0.40), (0.27, 0.27, 0.20, 1.0))
     # (pass 399) THE WOOD ON TEM'S CLOTH, by chapter. It stood here as five
     # pieces on one cloth AND the finished hexagon on another, in every
     # chapter. One cloth ("the small folded cloth Tem had set down for it",

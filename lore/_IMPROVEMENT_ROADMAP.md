@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 677: Finn's place at his table (round 2 c126-c129).**
+- c126, c127, c128 read clean (the Subaru insert holding over the courthouse's
+  closing lines, the taqueria booth's reverse frame, St. Jude's sweating cup).
+- vol 7 finn_apartment had NO `shot_closeup_finn`: all 7 `closeup finn` cues
+  (ch5 n21/n28, ch9 n18, ch12 n66, ch18_home n40/n70/n78 — every preset of the
+  apartment) fell back to a frame of a doorway in the yellow wall ("Finn looked
+  at the table." over no table). New frame from across the table over the N
+  chair (the crow's: "the chair across from Finn"), at a seated eye: the cloth
+  and the wood in front of him, his mug at his place, the alley window behind,
+  and HIS COAT over the S chair's back (`Finns_Coat_*`, build_finn_apartment —
+  the coat the cedar bell-piece rides in, ch20/ch21): the frame holds his place
+  and the aim gate has his subject on axis (it had judged his phone's clock,
+  44° off).
+- Draft N+1: the coat's olive reads against the low red shelf behind it only as
+  a dark panel — a lighter canvas, a collar, the chair pulled out a little.
+  finn_apartment must be REBUILT on the Deck (the user's --stale run does it).
+
 **2026-12-10 · pass 676: the figure on the second stack (round 2 c123-c125).**
 - vol 7 ch12_morning n131-144, the volume's hinge: "the row of sea-stacks two
   hundred yards out from the headland began to show ... Finn saw the figure ...
