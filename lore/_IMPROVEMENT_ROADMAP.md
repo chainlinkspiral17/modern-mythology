@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 678: the list, the screen (round 2 c130-c131).**
+- vol 6 ch4_sam_list n17 "She looks at the list. She crosses out item 3. She
+  rewrites it": the line held `closeup sam` (a door and the lamp); now `insert
+  list` — her hands' work is on the yellow pad (n18 "She adds item 9" holds it).
+- vol 6 ch2_gas_go_lot n31 "The small flat screen mounted above the breakfast nook
+  is tuned to local news, volume low.": a new `shot_insert_tv` on the Nook_TV
+  (miller_kitchen, over the sideboard beside the clock).
+- Read, kept: ch5_garage's porch, ch20_judgement's room (a montage line), the
+  taqueria. Draft N+1: vol 5 ch8_strength n96-98 ("He walked the eight blocks
+  back ... sax from a window two stories up ... the distant brass of a second
+  line") plays over the room above the laundromat — there is NO New Orleans
+  street set (bar, office, apartment, room only); a Marigny street at night
+  would carry this walk and ch20's "on his way to the Iron Crow". The Nook TV's
+  screen is a flat blue-grey: local news on it (an anchor desk, a lower third);
+  Sam's list: item 3 struck through after n17.
+
 **2026-12-10 · pass 677: Finn's place at his table (round 2 c126-c129).**
 - c126, c127, c128 read clean (the Subaru insert holding over the courthouse's
   closing lines, the taqueria booth's reverse frame, St. Jude's sweating cup).

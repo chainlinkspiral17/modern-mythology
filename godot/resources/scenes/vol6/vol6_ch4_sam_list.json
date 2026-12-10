@@ -89,7 +89,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam]She looks at the list. She crosses out item 3. She rewrites it: If Maya contacts me, answer in under five minutes. If Maya does not contact me, do not worry — she is working.",
+      "text": "[shot:insert list]She looks at the list. She crosses out item 3. She rewrites it: If Maya contacts me, answer in under five minutes. If Maya does not contact me, do not worry — she is working.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/017.mp3"
     },
     {
