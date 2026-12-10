@@ -6144,7 +6144,7 @@ def build_far_town_2026_09():
     from _props.detail import make_far_bands
     make_far_bands("FarTown", (0.30, 0.28, 0.26),
                    [(140.0, 200.0, 9.0, 0.92), (280.0, 320.0, 12.0, 0.74), (520.0, 480.0, 16.0, 0.56)],
-                   sides="NSEW", cx=-28.0, cy=-2.0, profile="roofline")
+                   sides="NSEW", cx=-28.0, cy=-2.0, profile="roofline", corners=True)
 
 
 def main():

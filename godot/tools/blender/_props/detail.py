@@ -182,7 +182,7 @@ def make_corner_guard(name, corner_point, height=1.2,
 # character (Sitka ridgelines are not Louisiana hedgerows).
 
 def make_far_bands(prefix, base_color, bands, sides="NSEW",
-                   cx=0.0, cy=0.0, profile="treeline"):
+                   cx=0.0, cy=0.0, profile="treeline", corners=False):
     """Receding horizon bands for an exterior.
 
     bands   list of (dist, half_span, height, shade) — shade scales
@@ -191,7 +191,33 @@ def make_far_bands(prefix, base_color, bands, sides="NSEW",
             or already handled (a sea plane, a real skyline).
     profile 'treeline' lumpy crowns · 'ridge' long overlapping
             wedges · 'roofline' blocky steps with a chimney or two.
+    corners (pass 687) close the corner between two NAMED adjacent sides:
+            each band is `half_span` FULL wide (see below), so a ring whose
+            span is under twice its distance leaves an L of sky where N
+            meets E (Lake Palestine showed one, pass 682). A corner is only
+            ever filled between two walls the call names — a side left
+            open (the sea) is never touched.
     """
+    if corners:
+        for i, (dist, half_span, height, shade) in enumerate(bands):
+            reach = half_span / 2.0
+            if reach >= dist:
+                continue                    # this ring already meets its neighbours
+            c = (base_color[0] * shade, base_color[1] * shade,
+                 base_color[2] * shade, 1.0)
+            run = dist - reach + 2.5        # from the band's end to past the other band's face
+            for a, b in (("N", "E"), ("N", "W"), ("S", "E"), ("S", "W")):
+                if a not in sides or b not in sides:
+                    continue
+                sy = 1.0 if a == "N" else -1.0
+                sx = 1.0 if b == "E" else -1.0
+                # the N/S band runs on toward the corner, the E/W band runs on to meet it
+                make_box("%s_%s%s%d_ca" % (prefix, a, b, i),
+                         (cx + sx * (reach + run / 2.0), cy + sy * dist, (height - 0.06) * 0.5),
+                         (run, 5.0, height + 0.06), c)
+                make_box("%s_%s%s%d_cb" % (prefix, a, b, i),
+                         (cx + sx * dist, cy + sy * (reach + run / 2.0), (height - 0.06) * 0.5),
+                         (5.0, run, height + 0.06), c)
     for i, (dist, half_span, height, shade) in enumerate(bands):
         c = (base_color[0] * shade, base_color[1] * shade,
              base_color[2] * shade, 1.0)

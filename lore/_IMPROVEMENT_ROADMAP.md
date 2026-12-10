@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 687: the far bands' corners closed (round 2 c151-c152).**
+- c151, c152 read clean.
+- SYSTEMIC (pass 682's survey): `_props.detail.make_far_bands` builds each band
+  `half_span` FULL wide, so any ring whose span is under twice its distance
+  leaves an L of sky where two sides meet (Lake Palestine showed one). New
+  `corners=True` option: each band runs on to meet its neighbour, ONLY between two
+  sides the call names (a side left open — the sea — is never touched), and only
+  for rings that need it. Applied to the eight calls with open corners: bindery,
+  cape_perpetua_overlook, diner, kestrel_mountain, little_league, miriam_subaru,
+  riverfront, wagner_home. All eight must be REBUILT on the Deck (--stale).
+- Draft N+1: make `corners=True` the default for multi-side calls once a sweep
+  of the other exteriors' framing confirms nothing relies on a corner gap.
+
 **2026-12-10 · pass 686: the path to the second pool (round 2 c149-c150).**
 - c149, c150 read clean otherwise.
 - vol 7 ch18_pool n39 "He walked. The path to the second pool visible in the

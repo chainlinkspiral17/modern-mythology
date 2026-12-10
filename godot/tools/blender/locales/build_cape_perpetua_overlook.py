@@ -95,7 +95,7 @@ def build_ground():
     make_far_bands("FarTrees", (0.13, 0.20, 0.11),
                    [(60.0, 90.0, 8.0, 0.90), (120.0, 150.0, 11.0, 0.70),
                     (220.0, 240.0, 14.0, 0.52), (400.0, 380.0, 17.0, 0.40)],
-                   sides="NSE", cy=12.0, profile="treeline")
+                   sides="NSE", cy=12.0, profile="treeline", corners=True)
 
 
 def build_headland_trees_2026_10():

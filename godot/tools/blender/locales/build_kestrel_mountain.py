@@ -249,7 +249,7 @@ def build_square():
 def build_horizon():
     make_far_bands("FarRidge", (0.28, 0.32, 0.30),
                    [(150.0, 200.0, 24.0, 0.85), (260.0, 300.0, 30.0, 0.65), (420.0, 420.0, 36.0, 0.48)],
-                   sides="ES", cx=40.0, cy=0.0, profile="ridge")
+                   sides="ES", cx=40.0, cy=0.0, profile="ridge", corners=True)
 
 
 def main():

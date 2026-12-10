@@ -231,7 +231,7 @@ def build_crowd_side():
     # pass 157: the ground ended at the grass disc's edge against a bare sky;
     # a far treeline round the field (the lot's road side open)
     make_far_bands("Treeline", (0.30, 0.40, 0.24, 1.0), [(110.0, 150.0, 9.0, 0.92), (160.0, 220.0, 12.0, 0.78)], sides="NEW",
-                   cx=-10.0, cy=10.0)
+                   cx=-10.0, cy=10.0, corners=True)
 
 
 def build_visitors():
