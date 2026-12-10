@@ -3835,6 +3835,12 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 692: the chandelier he left hanging (round 2 c158).**
+- vol 6 ch4_miller_office n5 "The chandelier that had been there when they moved in
+  he left hanging, because his wife had wanted it" held n4's desk insert; the room
+  has `shot_insert_chandelier` (the kept brass fixture, bulbs unlit) — now cued.
+- c158 otherwise clean.
+
 **2026-12-10 · pass 691: the cards on her floor (round 2 c157).**
 - vol 5 ch20_judgement n153 "The tarot cards scattered across her floor flew upward
   as if caught in a gale" held n152's wide of the apartment; now `insert deck` —
