@@ -66,6 +66,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Claire.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/012.mp3"
@@ -80,6 +81,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Frasier Temple. Hi. It's good to hear your voice.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/014.mp3"
@@ -99,6 +101,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Two-mile-marker north, you'll see a green pickup. It's mine. The driver is a man named Hal — bookshop guy in New Auburn, you'll like him. He's going to be your radio relay if your line goes down. He's been there since five this morning. He'll wait.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/017.mp3"
@@ -113,6 +116,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "At the FM-3411 exit, the NexCorp station. The transport van is currently parked at pump six on the back side. There are two operatives in the van. Driver and passenger.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/019.ogg"
@@ -120,6 +124,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Driver is a contractor named Vince Kane — record's clean on paper, dirty everywhere it isn't, you don't need the long version. Passenger is Diego Ramos and a second contractor, name's Boyd.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/020.ogg"
@@ -127,6 +132,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "[shot:closeup person_b]Boyd is the one you have to be careful about. Boyd has, in the past, been the one who hurts the kids.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/021.ogg"
@@ -146,6 +152,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Yes. Less than he could have. The Demons have been — interfering with Boyd's command authority all week. We have not been able to make him a complete coward, but we have made him hesitate.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/024.ogg"
@@ -153,6 +160,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Diego is, by Wednesday's last assessment, beat up but not broken. Bruises, dehydration, a moderate concussion. No broken bones. He has not been — there's no sexual assault, Claire. I want you to know that going in.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/025.ogg"
@@ -172,6 +180,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "[shot:establish]Your window is the driver swap. They're scheduled to swap drivers at zero seven thirty. Vince hands off to a third contractor, Tomé, who arrives in a separate vehicle from the south.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/028.ogg"
@@ -179,6 +188,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "During the seven minutes of the swap, Boyd will go inside the station to use the restroom. He always does. It is the only consistent break in the chain we've found.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/029.ogg"
@@ -193,6 +203,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Boyd is the obstacle. Vince and Tomé will drive whoever pays them. They are not loyal. They are paid. Boyd is — Boyd has a personal investment. Boyd is the one who would pursue.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/031.mp3"
@@ -207,6 +218,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "[shot:closeup person_b]Your partner approaches Vince during the swap, badge out, NAPD courtesy badge — Ramirez has authorized you to flash it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/033.ogg"
@@ -214,6 +226,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "You tell Vince there's a federal-level investigation closing on him in forty-five minutes and that he can either walk away from the van right now and never come back, or he can be standing next to it when the federals pull up.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/034.ogg"
@@ -221,6 +234,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Vince walks. Vince has done this before. He'll be a free man inside an hour and a hundred miles from here by noon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/035.ogg"
@@ -235,6 +249,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "[shot:closeup person_b]Tomé arrives at zero seven thirty-three. By the time he arrives, the van is yours. He sees the van still there but he sees Vince gone and a different man — your partner — at the wheel. He'll hesitate.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/037.ogg"
@@ -242,6 +257,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Claire, this is the thing I need you to do. You go to Tomé. You get in his car. You ask him to drive you to the truck stop on the next exit. You pay him, in cash, two hundred dollars, for the ride.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/038.ogg"
@@ -249,6 +265,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "You tell him there's been a change of plans and his services aren't needed today. You ride with him to the next exit. You get out. You walk away. You tip him another hundred. He is not, in any meaningful sense, your enemy.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/039.ogg"
@@ -256,6 +273,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "He just doesn't want to be standing next to a van full of trouble. Pay him to leave. He will leave.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/040.ogg"
@@ -270,6 +288,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Three hundred. I am not asking you to be poor today, Claire.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/042.mp3"
@@ -284,6 +303,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Boyd is in the station's bathroom for nine minutes. By the time he comes out, the van is gone. Your partner and Diego will be on FM-3411, heading north, with Hal in the green pickup leading them to the safehouse.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/044.ogg"
@@ -291,6 +311,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Boyd will walk out, see no van, and have a problem. Boyd will call his handlers. By the time the handlers respond, it will be eight oh-five and the van will be inside the safehouse perimeter.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/045.ogg"
@@ -305,6 +326,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "You don't need to know yet. Hal does. Just trust the green pickup.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/047.mp3"
@@ -324,6 +346,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/050.mp3"
@@ -343,6 +366,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Because the Demon attached to the station's plumbing system is going to give him gastrointestinal distress consistent with a moderate stomach bug. The distress will be uncomfortable but not dangerous.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/053.ogg"
@@ -350,6 +374,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "He will not be able to leave the bathroom for the duration of the operation. We have, ah, been working on this technique for a little while. This is the first field test.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/054.ogg"
@@ -369,6 +394,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "[shot:closeup person_b]Through the water supply. Yes. We were going to do something more — invasive — but we decided this would be sufficient and ethically cleaner.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/057.mp3"
@@ -383,6 +409,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/059.mp3"
@@ -397,6 +424,7 @@
     {
       "t": "say",
       "char": "Frasier Temple",
+      "via": "call",
       "text": "Yeah, Claire. I know. I'm sorry. You picked the right one. Go.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_interstate/061.mp3"

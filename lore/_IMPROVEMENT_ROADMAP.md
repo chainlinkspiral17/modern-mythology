@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 672: Frasier on the phone (round 2 c108-c119).**
+- c108 through c118 (132 lines) read clean.
+- Vol 6 ch6_interstate: "Claire is on her phone. The earpiece is in. The
+  conversation is with a man whose voice she has never heard": Frasier's 28
+  say lines staged his figure standing at the Texas turnout. They carry
+  `"via": "call"` now (GameEngine._do_say's phone path, written 2026-10-27
+  for texts and never used for a call), so the call card "Frasier Temple"
+  stands in his place and Claire stays alone at the turnout. One field
+  added to existing nodes; node count and voice files unchanged.
+- Draft N+1: sweep the other chapters for spoken phone calls (a say line
+  whose speaker is elsewhere: "on the phone", "the call", "the line")
+  and tag them `"via": "call"` the same way.
+
 **2026-12-10 · pass 671: Doug asleep in the basement (round 2 c105-c107).**
 - c105 and c106 read clean.
 - Vol 5 ch21_world n73 "It had been alright. Doug was, this afternoon,
