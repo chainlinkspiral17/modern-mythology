@@ -190,7 +190,8 @@ const VIEW_GROUPS := {
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
 	"hg_up": ["henderson_garage", "henderson_garage_day"],   # (pass 681) the roll-up door UP (stowed overhead): every Henderson garage view but ch5's closed one (build_henderson_garage)
-	"cpo_mf": ["cape_perpetua_overlook", "cape_perpetua_overlook_figure"],   # (pass 676) ch12's morning on the overlook (the bag, the hexagon, the boot prints), before and while the figure stands on the second stack (build_cape_perpetua_overlook)
+	"cpo_stk": ["cape_perpetua_overlook_lifted", "cape_perpetua_overlook_figure"],   # (pass 688) the sea-stacks: in the fog until n131 "The fog lifted enough that the row of sea-stacks ... began to show" (build_cape_perpetua_overlook)
+	"cpo_mf": ["cape_perpetua_overlook", "cape_perpetua_overlook_figure", "cape_perpetua_overlook_lifted"],   # (pass 676) ch12's morning on the overlook (the bag, the hexagon, the boot prints), before and while the figure stands on the second stack (build_cape_perpetua_overlook)
 	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
 	"kb_ch7": ["kowalski_backyard", "kowalski_front_yard_night"],   # (pass 626) ch7: Ben's green pickup in the driveway (the Civic is ch13 on)
 	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
@@ -3861,6 +3862,22 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"cape_perpetua_overlook": {
+		"scene": "res://scenes/locales/cape_perpetua_overlook.tscn",
+		"requires_glb": "res://assets/3d/locales/cape_perpetua_overlook.glb",
+		# The platform (blender -4,12; earthen disc r1.55), the rail on
+		# its seaward edge (x -5.35), the bench at the inner edge (x
+		# -2.85), the hexagon on the earth at (-4.75,12.15), the fog bank
+		# west below the bluff. Camera at the spur trail's last bend
+		# (blender -1.5, 9.5) looking north-west: bench near-right, rail
+		# + crow mid, the fog in the trees beyond.
+		"camera_origin": Vector3(-1.5, 1.65, -9.5),
+		"camera_rotation": Vector3(-0.06, 0.785, 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+		"far": 550.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cape_perpetua_overlook_lifted": {
+		# (pass 688) the fog lifted: 'The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show' (vol7 ch12_morning n131, and n144-160 after the figure is gone — 'The sea-stack was the sea-stack'). Before n131 the stacks are in the fog (the base view has none)
 		"scene": "res://scenes/locales/cape_perpetua_overlook.tscn",
 		"requires_glb": "res://assets/3d/locales/cape_perpetua_overlook.glb",
 		# The platform (blender -4,12; earthen disc r1.55), the rail on

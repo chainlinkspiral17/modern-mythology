@@ -313,6 +313,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0.9, -11.55)
 rotation = Vector3(-0.7819, 0.7399, 0.0)
 metadata/fov = 42.0
 
+; (pass 688) the frame in cape_perpetua_overlook_lifted too (n144-160 play there once the fog has lifted)
+[node name="shot_insert_hexagon__cape_perpetua_overlook_lifted" type="Marker3D" parent="." groups=["vn_shot"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0.9, -11.55)
+rotation = Vector3(-0.7819, 0.7399, 0.0)
+metadata/fov = 42.0
+
 ; insert: the crow lands on the rail beside him
 [node name="shot_insert_crow" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 1.45, -10.9)
@@ -372,6 +378,12 @@ position = Vector3(-3.200, 1.450, -10.200)
 rotation = Vector3(-0.1015, 0.9463, 0.0)
 metadata/fov = 40.0
 
+; (pass 688) the frame in cape_perpetua_overlook_lifted too (n144-160 play there once the fog has lifted)
+[node name="shot_insert_rail__cape_perpetua_overlook_lifted" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.200, 1.450, -10.200)
+rotation = Vector3(-0.1015, 0.9463, 0.0)
+metadata/fov = 40.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_seat__cape_perpetua_overlook" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.239, 0.531, -11.457)
@@ -387,7 +399,7 @@ metadata/fov = 18.0
 ; (pass 676) the figure in the yellow slicker on the seaward lip of the second stack, at Finn's read of the distance (n133; only
 ; cape_perpetua_overlook_figure builds her). On the rail's bearing at her height: a closeup looks level (CLOSEUP_PITCH_MAX
 ; 0.035) and she stands 3.5° over the eye at 157 m — from the rail itself the level frame held the stack's face
-[node name="shot_closeup_figure" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_closeup_figure__cape_perpetua_overlook_figure" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-5.000, 11.000, -12.300)
 rotation = Vector3(0.0013, 1.6108, 0.0)
 metadata/fov = 1.8

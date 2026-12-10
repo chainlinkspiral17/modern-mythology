@@ -239,19 +239,23 @@ def build_sea_stacks_2026_12():
     # the row runs from the south-west out to the north-west, across the eye:
     # end-on (draft 1 of this pass) the four read from the rail as one block
     # and there was no "water between the stacks" (n132) to see
+    # (pass 688) IN THE FOG until n131: the base view (n121-130, "The fog was in
+    # the trees below the platform") and the trail have no stacks; the lifted
+    # view (n131, n144-160) and the figure's (n132-143) have them (group cpo_stk)
+    STK = "__cpo_stk"
     stacks = ((-140.0, -14.0, 4.6, 15.0), (-158.0, 6.0, 5.0, 17.0), (-178.0, 30.0, 4.0, 13.0), (-195.0, 52.0, 3.4, 10.0))
     for k, (cx, cy, r, h) in enumerate(stacks):
-        make_cyl(f"Sea_Stack_{k}", (cx, cy, SEA_Z + h / 2.0), r, h, BASALT, segments=9)
+        make_cyl(f"Sea_Stack_{k}" + STK, (cx, cy, SEA_Z + h / 2.0), r, h, BASALT, segments=9)
         # craggy shoulders: the column is not a can
         for j in range(3):
             a = 0.9 + j * 2.1 + k * 0.7
-            make_blob(f"Sea_Stack_{k}_Crag_{j}", (cx + math.cos(a) * r * 0.55, cy + math.sin(a) * r * 0.55,
+            make_blob(f"Sea_Stack_{k}_Crag_{j}" + STK, (cx + math.cos(a) * r * 0.55, cy + math.sin(a) * r * 0.55,
                       SEA_Z + h * (0.30 + 0.18 * j)), r * 0.62, BASALT_LT if j % 2 else BASALT,
                       noise=0.32, seed=300 + k * 7 + j, squash=1.5)
         # the foot in the water
-        make_blob(f"Sea_Stack_{k}_Foot", (cx, cy, SEA_Z + 0.6), r * 1.25, BASALT, noise=0.30, seed=330 + k, squash=0.35)
+        make_blob(f"Sea_Stack_{k}_Foot" + STK, (cx, cy, SEA_Z + 0.6), r * 1.25, BASALT, noise=0.30, seed=330 + k, squash=0.35)
         # the flat top, grassed
-        make_cyl(f"Sea_Stack_{k}_Top", (cx, cy, SEA_Z + h + 0.15), r * 0.96, 0.30, GRASS_TOP, segments=9)
+        make_cyl(f"Sea_Stack_{k}_Top" + STK, (cx, cy, SEA_Z + h + 0.15), r * 0.96, 0.30, GRASS_TOP, segments=9)
     # the figure, on the seaward (west) lip of the second stack, facing west
     cx, cy, r, h = stacks[1]
     YELLOW = (0.95, 0.78, 0.10, 1.0)

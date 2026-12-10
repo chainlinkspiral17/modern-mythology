@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 688: the sea-stacks stay in the fog until the fog lifts (round 2 c153).**
+- c153 found it: the stacks built in pass 676 stood on the horizon from n123 on,
+  while the text keeps them in the fog until n131 ("The fog lifted enough that the
+  row of sea-stacks ... began to show. The sea-stacks came out of the fog one by
+  one."). A third overlook view `cape_perpetua_overlook_lifted` (view_twin; joins
+  cpo_mf) on n131 and n144 ("The figure was gone. The sea-stack was the
+  sea-stack" — the stack stays); the stacks tagged group `cpo_stk` = lifted +
+  figure (the base view and Interlude II's trail have none); the rail and hexagon
+  inserts copied into the lifted view for n145 / n157; the figure's closeup frame
+  renamed `shot_closeup_figure__cape_perpetua_overlook_figure` (untagged, the
+  gate judged it in the fogged base view: all sky). Rebuild
+  cape_perpetua_overlook on the Deck.
+- c153 otherwise clean.
+
 **2026-12-10 · pass 687: the far bands' corners closed (round 2 c151-c152).**
 - c151, c152 read clean.
 - SYSTEMIC (pass 682's survey): `_props.detail.make_far_bands` builds each band
