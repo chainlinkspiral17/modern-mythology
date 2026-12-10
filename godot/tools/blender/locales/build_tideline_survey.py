@@ -232,12 +232,52 @@ def build_fog_and_horizon():
         make_box(f"Horizon_Haze_{side}", (x, y, 1.0), (w, d, 2.0), HORIZON)
 
 
+def build_old_man_2026_12():
+    """THE OLD MAN AT THE SECOND POOL (pass 682). "At the edge: an old man. In
+    waders to the waist. Kneeling at the edge. White hair under a wool cap.
+    Looking at the water." (vol7 ch18_pool n43); "The pool had a man in it. Old,
+    white-haired, in waders" (Brandon's notebook). He was left to the cast, and
+    vol 7 has no figures: the knee hollows were worn into the west rim with no
+    one kneeling in them. He kneels in them now, facing the water (east), a
+    little forward, hands on his knees — only in tideline_survey_second (the
+    first pool's view is Finn alone). Draft N+1: the turn (n47 "The old man
+    turned") as a view of its own; Finn's place across from him (n50)."""
+    T = "__tideline_survey_second"
+    Z = Z_TOP
+    cy = P2[1]
+    kx = XS[3] - 0.35                       # the knee hollows (Waders_Knee_Wear)
+    WADER = (0.30, 0.31, 0.24, 1.0)
+    WADER_DK = (0.22, 0.23, 0.18, 1.0)
+    SHIRT = (0.40, 0.30, 0.24, 1.0)
+    SKIN = (0.70, 0.56, 0.48, 1.0)
+    WHITE = (0.88, 0.87, 0.84, 1.0)
+    CAP = (0.18, 0.20, 0.26, 1.0)
+    for side, dy in (("L", -0.10), ("R", 0.10)):
+        make_box(f"Old_Man_Shin_{side}" + T, (kx - 0.21, cy + dy, Z + 0.066), (0.46, 0.13, 0.13), WADER)
+        make_box(f"Old_Man_Boot_{side}" + T, (kx - 0.46, cy + dy, Z + 0.085), (0.12, 0.12, 0.17), WADER_DK)
+        make_box(f"Old_Man_Thigh_{side}" + T, (kx + 0.02, cy + dy, Z + 0.35), (0.15, 0.15, 0.44), WADER)
+    make_box("Old_Man_Hips" + T, (kx + 0.02, cy, Z + 0.60), (0.22, 0.34, 0.18), WADER)
+    make_box("Old_Man_Bib" + T, (kx + 0.05, cy, Z + 0.82), (0.24, 0.40, 0.30), WADER)
+    make_box("Old_Man_Shirt" + T, (kx + 0.08, cy, Z + 1.04), (0.24, 0.44, 0.17), SHIRT)
+    for side, dy in (("L", -0.15), ("R", 0.15)):
+        make_box(f"Old_Man_Strap_{side}" + T, (kx + 0.20, cy + dy, Z + 1.02), (0.012, 0.04, 0.20), WADER_DK)
+    make_cyl("Old_Man_Neck" + T, (kx + 0.11, cy, Z + 1.15), 0.05, 0.10, SKIN, segments=8)
+    make_blob("Old_Man_Head" + T, (kx + 0.13, cy, Z + 1.27), 0.11, SKIN, noise=0.05, seed=17, squash=1.12)
+    make_blob("Old_Man_Hair" + T, (kx + 0.09, cy, Z + 1.27), 0.115, WHITE, noise=0.12, seed=19, squash=0.95)
+    make_blob("Old_Man_Cap" + T, (kx + 0.12, cy, Z + 1.35), 0.112, CAP, noise=0.06, seed=23, squash=0.55)
+    for side, dy in (("L", -0.25), ("R", 0.25)):
+        make_box(f"Old_Man_UpperArm_{side}" + T, (kx + 0.10, cy + dy, Z + 0.88), (0.10, 0.09, 0.30), SHIRT)
+        make_box(f"Old_Man_Forearm_{side}" + T, (kx + 0.22, cy + dy * 0.78, Z + 0.70), (0.26, 0.08, 0.08), SHIRT)
+        make_blob(f"Old_Man_Hand_{side}" + T, (kx + 0.36, cy + dy * 0.72, Z + 0.68), 0.045, SKIN, noise=0.05, seed=3, squash=0.9)
+
+
 def main():
     clear_scene()
     build_sea_and_shelf()
     build_shelf_breakup()
     build_first_pool()
     build_second_pool()
+    build_old_man_2026_12()
     build_path_and_survey()
     build_fog_and_horizon()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),

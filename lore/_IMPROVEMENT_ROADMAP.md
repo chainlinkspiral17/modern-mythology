@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 683: the old man at the second pool (round 2 c142).**
+- vol 7 ch18_pool, Tideline Survey's second pool: "At the edge: an old man. In
+  waders to the waist. Kneeling at the edge. White hair under a wool cap. Looking
+  at the water." (n43; Brandon's notebook: "The pool had a man in it. Old,
+  white-haired, in waders"). He was left to "cast" and vol 7 has no figures: the
+  knee hollows were worn into the west rim with no one in them, and the whole
+  conversation (n43-n130) played over an empty basalt shelf. build_tideline_survey
+  `build_old_man_2026_12()`: shins on the rock over the hollows, thighs up, wader
+  bib with straps, a wool shirt, white hair under a navy wool cap, hands on his
+  knees, facing the water — tagged `__tideline_survey_second` (the first pool's
+  view is Finn alone). New `shot_closeup_old_man` (n43 cues it) from where Finn
+  stands across the pool. Rebuild tideline_survey on the Deck.
+- c142 otherwise clean (Marina's bowl's carved bearded man is the bowl insert,
+  rightly).
+- Draft N+1: the rim hides his shins, so he reads half-standing — sit him back
+  on his heels and lean him toward the water (`make_rot_box` pitch on the torso
+  and head); n47 "The old man turned" as a turned twin; Finn's place across from
+  him for n50 "Finn sat at the pool, facing the old man". Also from pass 682's
+  survey, open far-band corners in 8 builders: bindery, cape_perpetua_overlook,
+  diner, kestrel_mountain, little_league, miriam_subaru, riverfront, wagner_home
+  (render each before fixing — near geometry may hide the corner).
+
 **2026-12-10 · pass 682: a hole in the sky over Lake Palestine (round 2 c140-c141).**
 - c140 read clean; c141 found it: vol 6 ch8_lake_palestine n121-123 (Sam's
   closeup, "He bursts out laughing"): a rectangle of SKY in the treeline behind
