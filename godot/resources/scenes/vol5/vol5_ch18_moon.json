@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "The tonearm had lifted itself.",
+      "text": "[shot:insert tonearm]The tonearm had lifted itself.",
       "voice": "assets/audio/voice/vol5_ch18_moon/025.ogg"
     },
     {

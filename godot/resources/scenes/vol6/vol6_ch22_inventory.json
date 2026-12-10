@@ -256,7 +256,7 @@
   },
   {
    "t": "narrate",
-   "text": "The scanner beeps.",
+   "text": "[shot:insert scanner]The scanner beeps.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/047.mp3"
   },
   {
@@ -1050,7 +1050,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol puts her thermos down.",
+   "text": "[shot:insert thermos]Marisol puts her thermos down.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/181.mp3"
   },
   {
@@ -1759,7 +1759,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats the eggs.",
+   "text": "[shot:insert eggs]He eats the eggs.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/299.mp3"
   },
   {

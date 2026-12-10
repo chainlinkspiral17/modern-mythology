@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 693: the named thing, framed (a sweep, round 2 c159).**
+- The last passes kept finding the same miss: a line names an object whose insert
+  frame its room ALREADY has (the chandelier, the deck, the nook TV) and the camera
+  holds something else. A scratch scanner (`named_unframed.py`, vols 5-7: narrate
+  lines with no cue naming a `shot_insert_<obj>` of their room/preset while another
+  frame is held) listed 754 candidates; most are passing mentions. The ones where
+  the object IS the line's subject got the cue — 26 lines, each rendered:
+  vol 5 — the diner's kitchen clock (ch0_closing n2), the bell over the kitchen
+  door (ch0_frasier n1), the hospice rose (ch13 n33, n110), "The Hanged Man card lay
+  still on the rug" (ch12 n48), "Natalie picked up the deck" (n150), "She closed the
+  laptop" / "She let the camera record her" (ch16 n126, n140), the charcoal snapping
+  / another piece (ch17 n62, n68), the envelope (n129), "The tonearm had lifted
+  itself" (ch18 n25); vol 6 — "She makes the eggs" (ch10 n14), "She closes the
+  notebook" (ch12 n36), the laptop (ch14 n135), "He picks the Telecaster back up"
+  (ch14_substation n36), "The letter is fourteen lines" (ch18 n22), the bale (ch18
+  n161), the depth-chart sheet and Bill's crossword (ch19 n122, n57), the scanner,
+  the thermos, the eggs on the plate (ch22_inventory n47, n181, n299); vol 7 — the
+  pie at the counter (ch16_aud n54), "She turned and saw ... the face" (ch14_figure
+  n118), the cat crossing the table (ch14_petra n57).
+- Rendered and REJECTED (the frame contradicts the line): ch10 n40 "He eats his
+  eggs" (the eggs insert is the pan on the stove), ch13_home n13 "Daisy ... is at
+  Bill's feet" (the Daisy frame is her on the couch), ch22_bianca n21 the robe "she
+  is wearing" (the robe frame is on its hook).
+- Draft N+1: walk the rest of the 754 by chapter; give the rejected three their own
+  frames (Diego's plate, Daisy under the table, Bianca in the robe at the window).
+
 **2026-12-10 · pass 692: the chandelier he left hanging (round 2 c158).**
 - vol 6 ch4_miller_office n5 "The chandelier that had been there when they moved in
   he left hanging, because his wife had wanted it" held n4's desk insert; the room

@@ -169,7 +169,7 @@
     },
     {
       "t": "narrate",
-      "text": "The courtesy had taken its time. The courtesy was, evidently, a rose.",
+      "text": "[shot:insert rose]The courtesy had taken its time. The courtesy was, evidently, a rose.",
       "voice": "assets/audio/voice/vol5_ch13_death/033.mp3"
     },
     {
@@ -554,7 +554,7 @@
     },
     {
       "t": "narrate",
-      "text": "The rose on the windowsill — Alice did not need to look at it now to know — bloomed open by the smallest possible degree, the way roses sometimes did at four in the morning when nobody was watching. Or, sometimes, when somebody was.",
+      "text": "[shot:insert rose]The rose on the windowsill — Alice did not need to look at it now to know — bloomed open by the smallest possible degree, the way roses sometimes did at four in the morning when nobody was watching. Or, sometimes, when somebody was.",
       "voice": "assets/audio/voice/vol5_ch13_death/110.mp3"
     },
     {

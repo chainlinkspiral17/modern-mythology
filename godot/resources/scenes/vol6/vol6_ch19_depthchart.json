@@ -318,7 +318,7 @@
     },
     {
       "t": "narrate",
-      "text": "Bill returns to the crossword.",
+      "text": "[shot:insert crossword]Bill returns to the crossword.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/057.mp3"
     },
     {
@@ -689,7 +689,7 @@
     },
     {
       "t": "narrate",
-      "text": "He looks at the sheet again.",
+      "text": "[shot:insert sheet]He looks at the sheet again.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/122.mp3"
     },
     {

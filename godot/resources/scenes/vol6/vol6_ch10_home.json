@@ -80,7 +80,7 @@
   },
   {
    "t": "narrate",
-   "text": "She makes the eggs.",
+   "text": "[shot:insert eggs]She makes the eggs.",
    "voice": "assets/audio/voice/vol6_ch10_home/014.mp3"
   },
   {

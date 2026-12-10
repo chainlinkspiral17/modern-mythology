@@ -114,7 +114,7 @@
     },
     {
       "t": "narrate",
-      "text": "The letter is fourteen lines.",
+      "text": "[shot:insert letter]The letter is fourteen lines.",
       "voice": "assets/audio/voice/vol6_ch18_letter/022.mp3"
     },
     {

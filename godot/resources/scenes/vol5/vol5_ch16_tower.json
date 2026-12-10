@@ -634,7 +634,7 @@
     },
     {
       "t": "narrate",
-      "text": "She closed the laptop.",
+      "text": "[shot:insert laptop]She closed the laptop.",
       "voice": "assets/audio/voice/vol5_ch16_tower/126.mp3"
     },
     {
@@ -706,7 +706,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drank her tea. She let the camera record her drinking it.",
+      "text": "[shot:insert camera]She drank her tea. She let the camera record her drinking it.",
       "voice": "assets/audio/voice/vol5_ch16_tower/140.mp3"
     },
     {

@@ -193,7 +193,7 @@
   },
   {
    "t": "narrate",
-   "text": "He picks the Telecaster back up.",
+   "text": "[shot:insert telecaster]He picks the Telecaster back up.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/036.mp3"
   },
   {

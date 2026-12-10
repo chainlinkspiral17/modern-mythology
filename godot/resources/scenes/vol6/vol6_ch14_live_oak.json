@@ -830,7 +830,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sends it. She closes the laptop. She gets in bed.",
+      "text": "[shot:insert laptop]She sends it. She closes the laptop. She gets in bed.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/134.mp3"
     },
     {

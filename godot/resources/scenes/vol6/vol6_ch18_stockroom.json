@@ -873,7 +873,7 @@
     },
     {
       "t": "narrate",
-      "text": "He takes his hand off the bale.",
+      "text": "[shot:insert bale]He takes his hand off the bale.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/161.mp3"
     },
     {

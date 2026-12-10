@@ -183,7 +183,7 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off]She closes the notebook.",
+      "text": "[shot:insert notebook][panel:off]She closes the notebook.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/036.mp3"
     },
     {

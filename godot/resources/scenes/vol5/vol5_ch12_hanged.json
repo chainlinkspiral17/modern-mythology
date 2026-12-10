@@ -245,7 +245,7 @@
     },
     {
       "t": "narrate",
-      "text": "The room corrected itself. Nina Simone resumed her place. The Hanged Man card lay still on the rug.",
+      "text": "[shot:insert card]The room corrected itself. Nina Simone resumed her place. The Hanged Man card lay still on the rug.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/048.mp3"
     },
     {
@@ -787,7 +787,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie picked up the deck.",
+      "text": "[shot:insert deck]Natalie picked up the deck.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/150.mp3"
     },
     {
