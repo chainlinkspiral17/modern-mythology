@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 686: the path to the second pool (round 2 c149-c150).**
+- c149, c150 read clean otherwise.
+- vol 7 ch18_pool n39 "He walked. The path to the second pool visible in the
+  basalt — a slight wear in the rock from the boots of people who had walked it":
+  the line held the first pool's water. The Path_Wear segments were built and
+  never framed: a new `shot_insert_path` (tideline_survey) from the first pool
+  along the worn zigzag to the second pool's water. The segments renamed
+  `Players_Path_*` (marker_aim skips any `_Wear_` part as a floor-wear decal —
+  here the wear IS the subject). Rebuild tideline_survey.
+- Draft N+1: SCALE — "He came to the second pool at maybe ten minutes of walking"
+  and the pools are 13 m apart on one shelf. The second pool belongs far down the
+  headland (several hundred metres): move it (and the old man, the knee wear, the
+  cedar) out along the coast in build_tideline_survey, lengthen the path, and
+  keep tideline_survey_second's camera with it. Also vol 6 ch23_sunday n103 "The
+  cake gets eaten." over the uncut sheet cake (a cut/eaten cake twin).
+
 **2026-12-10 · pass 685: they sat in the wagon and looked at the tower (round 2 c147-c148).**
 - c148 read clean.
 - vol 7 ch22_drive n53 "Tem stopped the wagon at the edge of the clearing. The

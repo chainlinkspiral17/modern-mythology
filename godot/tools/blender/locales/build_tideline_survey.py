@@ -200,7 +200,10 @@ def build_path_and_survey():
     the basalt; the survey stakes with their string."""
     segs = ((0.6, -3.0, 2.8, 0.45), (2.0, -1.0, 0.45, 4.4), (4.2, 1.2, 4.4, 0.45), (6.4, 3.4, 0.45, 4.4))
     for i, (x, y, w, d) in enumerate(segs):
-        make_box(f"Path_Wear_{i}", (x, y, Z_TOP + 0.0055), (w, d, 0.001), WEAR)
+        # (pass 686) named for the path, not "_Wear_": the path IS the wear ("a
+        # slight wear in the rock from the boots of people who had walked it",
+        # n39) and marker_aim skips wear decals as not-the-subject
+        make_box(f"Players_Path_{i}", (x, y, Z_TOP + 0.0055), (w, d, 0.001), WEAR)
     for i in range(5):
         x = -8.0 + i * 3.0
         make_box(f"Survey_Stake_{i}", (x, 9.0, Z_TOP + 0.35), (0.03, 0.03, 0.70), (0.90, 0.52, 0.18, 1.0))
