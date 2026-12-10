@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 691: the cards on her floor (round 2 c157).**
+- vol 5 ch20_judgement n153 "The tarot cards scattered across her floor flew upward
+  as if caught in a gale" held n152's wide of the apartment; now `insert deck` —
+  the deck and the two face-up cards on the rug beside the low table (the frame
+  existed; n155's card insert follows it). Draft N+1: the gale itself — the
+  cards in the air (a `natalie_apartment_gale` twin with the rug's cards lifted
+  and spun, n153-155).
+- c157 otherwise clean (the lifted overlook view came up at n151, working).
+
 **2026-12-10 · pass 690: Lake Palestine's corners, done right (round 2 c156).**
 - c156 caught a regression from pass 682: widening every FarPines ring ran the
   E/W rings south past the far shore, and from the dock looking south (vol 6 ch8
