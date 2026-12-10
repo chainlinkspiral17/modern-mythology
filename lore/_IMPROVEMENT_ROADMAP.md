@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 680: the kitchen at 21:46, the plate (round 2 c134-c136).**
+- c134, c135 read clean (Cape Perpetua's figure came up in c135 at n139, the
+  closeup drift holding on her).
+- vol 6 ch3_jesse_bedroom n44-56 ("Tuesday · 21:46", Jesse goes down and hugs his
+  mother at the sink, "Night." / "Goodnight, sweetheart."): the bg was the DAY
+  kitchen, daylight in the window. → `3d:henderson_kitchen_night` (the night view
+  ch14/ch20/ch23 already use).
+- vol 6 ch23_sunday n27 "He eats the rest of the plate." — the
+  grandmother_kitchen_sunday_plate view has the plate frame and no line cued it:
+  now `insert plate`.
+- Read and kept: vol 7 `candlelight_low` by day at the cabin (ch1_finn n49-50 "The
+  kerosene lamp was lit, this afternoon, against the rain-darkened light" — the
+  text makes the lamp the cabin's afternoon light; ch4_alone/ch4_finn follow it).
+  mood_clock_audit does not read "at one" as a clock (a gap, not a bug here).
+
 **2026-12-10 · pass 679: Ben pulls into the driveway (round 2 c132-c133).**
 - c132 read clean.
 - vol 6 ch19_chains n191-192 "He pulls into the Kowalski driveway at ten-fourteen.

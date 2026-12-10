@@ -158,7 +158,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats the rest of the plate.",
+   "text": "[shot:insert plate]He eats the rest of the plate.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/027.mp3"
   },
   {
