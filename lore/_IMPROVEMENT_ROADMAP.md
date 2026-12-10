@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 674: the call sweep, finished.**
+- vol 1 ch7_ink n38-57 "A phone ringing interrupts him. Faust answers it":
+  Dickens Dean's 9 lines `"via": "call"` (the card reads "Dickens Dean").
+- vol 6 ch7_safehouse cuts both ends of the call on purpose (Graciela on the
+  porch, then Sam in her Corolla at n20): Graciela's lines after the cut
+  (n23, n27, n29) are the call card in Sam's car; n27's close-up is Sam's.
+  Not rendered with figures here (neither has a model in this container);
+  check on the Deck that Graciela's figure leaves with the porch.
+- Read and left: vol 6 ch4_storm (only Claire speaks on her call), vol 6
+  ch1_garage (the Chief's call is with someone else; he talks to Sam in
+  person), vol 5 ch1_magician (the Demon is a presence in Frasier's room,
+  not only a voice on the line).
+
 **2026-12-10 · pass 673: three more phone calls.**
 - The sweep pass 672 named. Spoken calls whose far party stood in the room:
   - vol 7 ch8_aria n10-35, Lena calls Tem from the bookstore (Tem walks in
