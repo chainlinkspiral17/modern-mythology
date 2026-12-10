@@ -221,9 +221,15 @@ def build_pines():
 
 
 def build_horizon():
+    # (pass 682) make_far_bands builds each band `half_span` FULL wide (its
+    # 2026-09-24 note keeps the footprints): the N ring at 70 m stopped at x ±50
+    # while the E ring stands at x 70 — a hole of sky in the NE treeline behind
+    # the lot (vol6 ch8 n121-123, Sam's closeup). Each ring's span is now at
+    # least twice its distance, so N meets E and W at the corners (all land:
+    # the E/W rings run south over the cove's two shores, which reach y -158).
     make_far_bands("FarPines", (0.16, 0.24, 0.16),
-                   [(70.0, 100.0, 12.0, 0.90), (140.0, 160.0, 14.0, 0.72),
-                    (280.0, 280.0, 16.0, 0.55), (520.0, 440.0, 18.0, 0.42)],
+                   [(70.0, 150.0, 12.0, 0.90), (140.0, 290.0, 14.0, 0.72),
+                    (280.0, 570.0, 16.0, 0.55), (520.0, 1050.0, 18.0, 0.42)],
                    sides="NEW", cx=0.0, cy=10.0, profile="ridge")
 
 

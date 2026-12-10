@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 682: a hole in the sky over Lake Palestine (round 2 c140-c141).**
+- c140 read clean; c141 found it: vol 6 ch8_lake_palestine n121-123 (Sam's
+  closeup, "He bursts out laughing"): a rectangle of SKY in the treeline behind
+  the lot. make_far_bands builds each band `half_span` FULL wide (its 2026-09-24
+  note keeps the old footprints on purpose), so FarPines' N ring at 70 m ended at
+  x ±50 and the E ring stands at x 70 — the NE corner open. build_lake_palestine
+  now gives each ring a span ≥ twice its distance (N meets E and W; the E/W rings
+  run south over the cove's land shores). Rebuild lake_palestine on the Deck.
+- SYSTEMIC, for draft N+1: every exterior that calls make_far_bands with more
+  than one side has the same corner gaps unless its spans happen to exceed 2×dist
+  (the helper does not close corners). Not fixed globally: a wider N/S band would
+  stand over a side left open on purpose (Cape Perpetua's sea to the W, the
+  beaches). The fix is a `corners=True` option that adds the four corner pieces
+  only between two sides the call names, then a sweep of the callers.
+
 **2026-12-10 · pass 681: the garage door is closed against the rain (round 2 c137-c139).**
 - c137, c138 read clean.
 - vol 6 ch5_garage (Thursday 19:14 → practice → pizza): "The garage door is closed
