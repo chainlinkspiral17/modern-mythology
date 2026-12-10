@@ -304,12 +304,17 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/059.mp3"
     },
     {
-      "t": "show",
-      "char": "jimmy",
-      "expr": "neutral",
-      "pos": "left"
+      "t": "retired",
+      "was": {
+        "t": "show",
+        "char": "jimmy",
+        "expr": "neutral",
+        "pos": "left"
+      },
+      "why": "(pass 673) Jimmy answers on the phone (n59-69, n83-91) from the warehouse; he walks in at n94 and his first line there puts him on stage"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
       "text": "Hey, kid.",
@@ -328,6 +333,7 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/063.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
       "text": "Round the corner. Five minutes.",
@@ -340,6 +346,7 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/065.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
       "text": "Two.",
@@ -352,9 +359,10 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/067.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
-      "text": "[shot:closeup jimmy]On it.",
+      "text": "[shot:closeup antonio]On it.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/068.mp3"
     },
     {
@@ -433,9 +441,10 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/083.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
-      "text": "[shot:closeup jimmy]Yeah?",
+      "text": "[shot:closeup antonio]Yeah?",
       "voice": "assets/audio/voice/vol5_ch7_chariot/084.mp3"
     },
     {
@@ -445,6 +454,7 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/085.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
       "text": "What kind of guy.",
@@ -462,6 +472,7 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/088.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
       "text": "Yeah. I see him.",
@@ -474,9 +485,10 @@
       "voice": "assets/audio/voice/vol5_ch7_chariot/090.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "jimmy",
-      "text": "[shot:closeup jimmy]I know the type. Stay upstairs. I'm coming up the back way.",
+      "text": "[shot:closeup antonio]I know the type. Stay upstairs. I'm coming up the back way.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/091.mp3"
     },
     {

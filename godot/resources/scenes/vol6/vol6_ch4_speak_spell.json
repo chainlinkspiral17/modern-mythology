@@ -99,9 +99,10 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/018.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
-   "text": "[shot:closeup person]Rick.",
+   "text": "[shot:closeup rick]Rick.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/019.mp3"
   },
   {
@@ -116,9 +117,10 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/021.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
-   "text": "[shot:closeup person]Yeah, that'll happen.",
+   "text": "[shot:closeup rick]Yeah, that'll happen.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/022.mp3"
   },
   {
@@ -128,6 +130,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/023.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "I am. The imps are — they developed opinions. We've discussed this.",
@@ -145,9 +148,10 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/026.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
-   "text": "[shot:closeup person]Rick, honestly? I didn't. The imps did. I think they like her.",
+   "text": "[shot:closeup rick]Rick, honestly? I didn't. The imps did. I think they like her.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/027.mp3"
   },
   {
@@ -157,6 +161,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/028.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Yeah. I hear you. I'll have a word with them. It was supposed to be text only until next week. But I'd rather them be affectionate with her than ignore her. She's on her grandmother's frequency already. She can take it.",
@@ -169,6 +174,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/030.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Ask her how freaked out she is.",
@@ -191,6 +197,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/034.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "There you go.",
@@ -203,6 +210,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/036.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Yeah.",
@@ -220,6 +228,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/039.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "I'm okay, Rick. I'm getting older. The cathedral's a lot of building for one guy to run. But I'm okay.",
@@ -232,6 +241,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/041.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "I can't.",
@@ -244,9 +254,10 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/043.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
-   "text": "[shot:closeup person]Rick. You know why.",
+   "text": "[shot:closeup rick]Rick. You know why.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/044.mp3"
   },
   {
@@ -261,6 +272,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/046.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Take care of her for me. And take care of yourself. The storm's going to get worse.",
@@ -273,6 +285,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/048.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Yeah.",
@@ -285,12 +298,14 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/050.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "He's alive, Rick. We're going to get him. Tell Maya to hold the map for one more day. They're moving him tonight. We can't intervene tonight — we'd get all of them in the crossfire.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/051.ogg"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "We intercept Friday morning, from Zone-G, on the transport out. Sedan people are handling the mechanics. Your job is to keep Maya's head clear and Rick's hands on the door.",
@@ -303,6 +318,7 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/053.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
    "text": "Yeah. If any of the wrong kind of men walk into your shop in the next forty-eight hours, you lock the back before they get there. You don't engage. You call the sedan. You hear me.",
@@ -315,9 +331,10 @@
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/055.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Frasier",
-   "text": "[shot:closeup person]Good. I have to go. One of my Demons has decided today is its birthday and is attempting to order a cake. I've got to dissuade it.",
+   "text": "[shot:closeup rick]Good. I have to go. One of my Demons has decided today is its birthday and is attempting to order a cake. I've got to dissuade it.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/056.mp3"
   },
   {

@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 673: three more phone calls.**
+- The sweep pass 672 named. Spoken calls whose far party stood in the room:
+  - vol 7 ch8_aria n10-35, Lena calls Tem from the bookstore (Tem walks in
+    at n39): Tem's 9 lines `"via": "call"`; n18's `closeup person` (Tem,
+    off screen) is `closeup lena`.
+  - vol 6 ch4_speak_spell n15-57, Rick dials Frasier ("Click." n57):
+    Frasier's 17 lines tagged; his `closeup person` cues are `closeup rick`.
+  - vol 5 ch7_chariot, Antonio phones Jimmy twice (n58-69, n83-91; Jimmy
+    comes up the back stair at n94): the `show jimmy` at n60 that put him
+    in the office for both calls is retired (`{"t":"retired"}`, node count
+    unchanged); his 8 call lines tagged; his phone close-ups are Antonio's.
+- PhoneThread: the call card title-cases a lower-case cast key (vol 7's
+  "tem" showed as "tem").
+- Tool: `nodeedit.py` (scratchpad) edits chapter nodes by span, so a file's
+  layout outside the edited nodes stays byte-for-byte.
+- Draft N+1: the sweep's other candidates (vol 1 ch7_ink Faust answering,
+  vol 5 ch1 the Demon on Frasier's phone, vol 6 ch4_storm Claire's call, vol 6
+  ch7_safehouse Graciela and Sam, vol 6 ch1_garage the Chief) each need a
+  read: some cut between both ends of the call on purpose.
+
 **2026-12-10 · pass 672: Frasier on the phone (round 2 c108-c119).**
 - c108 through c118 (132 lines) read clean.
 - Vol 6 ch6_interstate: "Claire is on her phone. The earpiece is in. The

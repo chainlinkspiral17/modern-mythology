@@ -55,6 +55,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "Lena.",
       "expr": "neutral",
       "t": "say"
@@ -71,6 +72,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "What did he ask.",
       "expr": "neutral",
       "t": "say"
@@ -89,7 +91,8 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]He knows about the Jorgen correspondence.",
+      "via": "call",
+      "text": "[shot:closeup lena]He knows about the Jorgen correspondence.",
       "expr": "neutral",
       "t": "say"
     },
@@ -101,6 +104,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "How does he know.",
       "expr": "neutral",
       "t": "say"
@@ -113,6 +117,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "He saw me react. I gave it to him.",
       "expr": "neutral",
       "t": "say"
@@ -129,6 +134,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "How are you, Lena.",
       "expr": "serious",
       "t": "say"
@@ -153,12 +159,14 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "I'm coming down. The boys are still up here. Cale's been talking. Kai's at the table. Finn's on the porch. I have what I need from Cale for now. I'll be at the bookstore by two. Stay until Petra's back.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "Then come up to my apartment and we'll wait for the boys to come down.",
       "expr": "neutral",
       "t": "say"
@@ -171,6 +179,7 @@
     },
     {
       "char": "tem",
+      "via": "call",
       "text": "One more thing. Don't open the door for Roy if he comes back. If he comes back, lock it from the inside and call me.",
       "expr": "neutral",
       "t": "say"
