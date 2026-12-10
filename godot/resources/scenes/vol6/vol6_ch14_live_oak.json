@@ -293,7 +293,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert plate]The vehicle is a sedan. Dark color. Jesse cannot, in the sodium light, read the plate.",
+      "text": "[shot:establish]The vehicle is a sedan. Dark color. Jesse cannot, in the sodium light, read the plate.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/050.mp3"
     },
     {

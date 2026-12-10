@@ -665,17 +665,7 @@ position = Vector3(10.617, 2.051, -42.025)
 rotation = Vector3(-0.2618, -1.4408, 0.0)
 metadata/fov = 35.0
 
-; insert: the dark sedan's plate in the sodium light (it framed the Civic's own plate)
-[node name="shot_insert_plate__new_auburn_strip_mall" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(28.000, 0.900, -48.300)
-rotation = Vector3(-0.1752, -3.1416, 0.0)
-metadata/fov = 34.0
 
-; (view_twin) new_auburn_strip_mall's frame in new_auburn_strip_mall_early
-[node name="shot_insert_plate__new_auburn_strip_mall_early" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(28.000, 0.900, -48.300)
-rotation = Vector3(-0.1752, -3.1416, 0.0)
-metadata/fov = 34.0
 
 
 

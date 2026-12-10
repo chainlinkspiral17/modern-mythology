@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 675: the dark sedan (round 2 c120-c122).**
+- c120, c121 read clean.
+- vol 6 ch14_live_oak n50 "The vehicle is a sedan. Dark color. Jesse cannot,
+  in the sodium light, read the plate.": the line cued `insert plate`, which
+  framed the reporter's WHITE Lot_Sedan in the front lot, not the man's car in
+  the back lot "in the shadow of the dumpster" (n49). Now `[shot:establish]`
+  (the back lot, from the Civic). Both plate frames
+  (`shot_insert_plate__new_auburn_strip_mall` + `_early`) left orphaned and
+  removed (orphan_marker_audit 95 / ceiling 96).
+- Draft N+1: build the dark sedan at the back lot's far end by the dumpster
+  (new_auburn_road builder), visible from the Civic in a night twin view for
+  n46-51, and a real plate insert on it (the plate unreadable: sodium glare).
+
 **2026-12-10 · pass 674: the call sweep, finished.**
 - vol 1 ch7_ink n38-57 "A phone ringing interrupts him. Faust answers it":
   Dickens Dean's 9 lines `"via": "call"` (the card reads "Dickens Dean").
