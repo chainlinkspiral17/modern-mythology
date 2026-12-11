@@ -231,6 +231,41 @@ def build_fluorescents():
                      (0.04, 0.04, 0.07), COL_STEEL_DK)
 
 
+def build_empty_pallets():
+    """THE EMPTIES (vol 6 ch18; pass 702). "The pile of empty cardboard
+    pallets from the produce work is on his right." · "He folds the first
+    pallet. / The pallet's wood is rough at the edges. The cardboard, when
+    he stomps it flat, makes the sound flattening cardboard makes" · "He
+    lifts the bale's lid. He sets the cardboard inside." · "He folds the
+    ninth pallet." The set had no such pile: `insert pallet` framed the
+    shrink-wrapped stock mid-floor. Now: produce trays — kraft cardboard,
+    open-topped, each on two rough wood runners — stacked four and five
+    high on Diego's right as he comes through the swing door, between the
+    door's swing and the baler.
+
+    Draft N+1: the stacks thinning as the chapter goes (one view per
+    count is too many; a twin at n141 "The fifth pallet" with four left);
+    a flattened sheet on the floor by the baler's mouth; produce stencils
+    on the trays' sides."""
+    kraft = (0.62, 0.50, 0.34, 1.0)
+    kraft_dk = (0.50, 0.40, 0.27, 1.0)
+    wood = (0.52, 0.42, 0.28, 1.0)
+    L, W, H, RUN = 0.80, 0.60, 0.24, 0.04
+    for si, (sx, sy, n) in enumerate(((1.40, 1.55, 4), (1.40, 2.30, 5))):
+        for k in range(n):
+            x = sx + (0.03, -0.02, 0.04, -0.01, 0.02)[k]
+            z0 = k * (RUN + H)
+            p = f"Empty_Pallet_{si}_{k}"
+            for r in (-1, 1):
+                make_box(f"{p}_Runner_{'N' if r > 0 else 'S'}", (x, sy + r * 0.25, z0 + RUN / 2.0), (L, 0.06, RUN), wood)
+            make_box(f"{p}_Floor", (x, sy, z0 + RUN + 0.006), (L, W, 0.012), kraft_dk)
+            for r in (-1, 1):
+                make_box(f"{p}_Side_{'N' if r > 0 else 'S'}", (x, sy + r * (W / 2.0 - 0.006), z0 + RUN + H / 2.0),
+                         (L, 0.012, H), kraft)
+                make_box(f"{p}_End_{'E' if r > 0 else 'W'}", (x + r * (L / 2.0 - 0.006), sy, z0 + RUN + H / 2.0),
+                         (0.012, W - 0.024, H), kraft)
+
+
 def build_hero_props_2026_09():
     """HERO PROPS FOR THE BLIND CUES (shot_marker_audit, 2026-09-01).
 
@@ -538,6 +573,7 @@ def main():
     build_store_door()
     build_fluorescents()
     build_hero_props_2026_09()
+    build_empty_pallets()
     build_dawn_east_2026_10()
     build_dream_haze_2026_11()
     build_dock_door_2026_11()

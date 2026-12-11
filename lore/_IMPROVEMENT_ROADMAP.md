@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 702: Jameson's broken deck; the empties; four recues (round 2 c169-c171).**
+- vol 7 ch2_morning n98-113 (from c168): "Jameson laid the broken deck on the
+  counter — a clean snap across the middle, the wood bright at the break. Kai
+  picked up the front half and turned it over" played on the wall rack. Two
+  twins of board_lords_interior_early (view_twin): `_deck` from n98 — the tail
+  half grip up and the front half turned over to Lena's Octopus Garden, bright
+  plies at both breaks (`build_jameson_deck`, group `bl_brk`) — and `_decks`
+  from n106, the new deck from the March run beside them ("long curving black
+  lines on a deep gray ground"). Each has its counter frame (`insert deck`, from
+  the customer side); n105 "Kai went to the wall ... where the new decks were" →
+  `insert deckwall`; n113 (Jameson takes both away) returns `[view:
+  board_lords_interior_early]`. Rebuild board_lords_interior.
+- vol 6 ch18_stockroom n125-162 (from c171): "The pile of empty cardboard
+  pallets from the produce work is on his right" · "He folds the first pallet"
+  … "the ninth pallet" — no such pile existed; `insert pallet` framed the
+  shrink-wrapped stock. `build_empty_pallets`: kraft produce trays on rough wood
+  runners, stacked four and five high inside the swing door on his right; the
+  stockroom's `insert pallet` re-aimed at them (it serves only these lines);
+  `insert bale` moved to the door side (the new stack stood in its foreground).
+  Rebuild centro_stockroom.
+- Recues: vol 6 ch11_kitchen n55 "while she was running the dishwasher" — the
+  frame raked along the base cabinets; now face-on to the dishwasher panel. vol 1
+  link_jukebox n7 "You put a finger to the glass. The selection wheel is warm" —
+  `insert glass` there is a front window → `insert juke`. vol 6 ch19_depthchart
+  n68 "He sits with Daisy on the couch" — `insert couch` cropped the couch's arm
+  → `insert daisy` (Daisy on the cushion); the three Kowalski `insert couch`
+  frames no line reaches now are deleted (orphan_marker_audit ceiling 96 → 95).
+- c169-c173 otherwise clean (c172 read the new empties).
+- Draft N+1: the empties thinning through the chapter (a twin at n141 "The
+  fifth pallet"); the octopus as a figure and the stamp's "41"; vol 7
+  ch21_leaving n55 "Marina walked to her wagon" still holds the face on the
+  alley wall (the view's own establish c, as n19 does).
+
 **2026-12-11 · pass 701: the Kwik Stop lot at night; Finn's call (round 2 c168).**
 - vol 6 ch4_kitchen n82-85 (c144's draft N+1): "At nine-seventeen, in the Kwik
   Stop parking lot half a mile away, the white sedan pulls up. The reporter and

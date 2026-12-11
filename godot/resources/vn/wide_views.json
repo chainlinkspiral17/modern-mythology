@@ -256,6 +256,8 @@
   "board_lords_interior_late": "shot_insert_door: void 2%→6%, sky 0%→0%",
   "board_lords_interior_late_note": "shot_insert_door: void 2%→6%, sky 0%→0%",
   "board_lords_interior_early": "shot_insert_door: void 2%→6%, sky 0%→0%",
+  "board_lords_interior_early_decks": "shot_insert_door: void 2%→6%, sky 0%→0%",
+  "board_lords_interior_early_deck": "shot_insert_door: void 2%→6%, sky 0%→0%",
   "board_lords_office": "shot_insert_door: void 2%→6%, sky 0%→0%",
   "briar_falls_building": "shot_insert_phone: void 0%→0%, sky 6%→17%",
   "briar_falls_overlook": "shot_insert_phone: void 0%→0%, sky 6%→17%",

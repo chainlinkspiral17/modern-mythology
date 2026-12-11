@@ -642,3 +642,14 @@ position = Vector3(-0.409, 0.870, -0.683)
 rotation = Vector3(-0.2840, 1.6341, 0.0)
 metadata/fov = 35.0
 
+; (pass 702) Jameson's broken deck on the counter from the customer side: the tail half grip up, the front half turned over to Lena's octopus, the plies bright at the break (vol7 ch2_morning n98)
+[node name="shot_insert_deck__board_lords_interior_early_deck" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.400, 1.750, -4.000)
+rotation = Vector3(-0.5740, -0.2230, 0.0)
+metadata/fov = 42.0
+
+; (pass 702) the new deck beside the broken one (n106-108)
+[node name="shot_insert_deck__board_lords_interior_early_decks" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.400, 1.750, -4.000)
+rotation = Vector3(-0.5280, -0.2840, 0.0)
+metadata/fov = 45.0

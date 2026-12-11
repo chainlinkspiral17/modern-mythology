@@ -11892,7 +11892,9 @@
             "board_lords_interior_bread",
             "board_lords_interior_closed",
             "board_lords_interior_note",
-            "board_lords_interior_late_note"
+            "board_lords_interior_late_note",
+            "board_lords_interior_early_deck",
+            "board_lords_interior_early_decks"
           ]
         }
       ],

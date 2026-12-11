@@ -481,10 +481,12 @@ position = Vector3(-2.700, 1.550, -5.300)
 rotation = Vector3(-0.4335, 0.2408, 0.0)
 metadata/fov = 38.0
 
+; (pass 702) the dishwasher face-on from the room, its panel and bar handle in the north run (blender 0.50, 6.28):
+; the old frame stood at the counter's front and raked west along the base cabinets (vol6 ch11_kitchen n55)
 [node name="shot_insert_dishwasher__bianca_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.706, 1.099, -6.159)
-rotation = Vector3(-0.2618, 1.4983, 0.0)
-metadata/fov = 35.0
+position = Vector3(0.900, 1.250, -4.600)
+rotation = Vector3(-0.3870, 0.2340, 0.0)
+metadata/fov = 40.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_eggs__bianca_kitchen_morning" type="Marker3D" parent="." groups=["vn_shot"]]

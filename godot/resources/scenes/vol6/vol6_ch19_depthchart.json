@@ -383,7 +383,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert couch]He eats the sandwich. He drinks two glasses of water. He sits with Daisy on the couch for twenty minutes.",
+      "text": "[shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits with Daisy on the couch for twenty minutes.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/068.mp3"
     },
     {

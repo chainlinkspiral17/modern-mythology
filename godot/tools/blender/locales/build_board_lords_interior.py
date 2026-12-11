@@ -661,11 +661,81 @@ def build_draft4_2026_10():
         make_drone("Drone_Laundromat", 5.6, -8.15, 3.30, arm_down=True)
 
 
+
+
+def build_jameson_deck():
+    """JAMESON'S BROKEN DECK (vol 7 ch2_morning; pass 702). "Jameson laid the
+    broken deck on the counter — a clean snap across the middle, the wood
+    bright at the break. Kai picked up the front half and turned it over. /
+    The graphics on the bottom were a piece by Lena — ... the Octopus Garden
+    series, a hundred decks total, of which Jameson's was, by the small
+    numbered stamp at the tail, deck number forty-one." Then (n106) "He set it
+    on the counter beside the broken deck. The new deck's graphics were a work
+    in the same hand ... long curving black lines on a deep gray ground" and
+    (n113) Jameson takes both away.
+
+    On the counter's customer edge: the tail half grip up, the front half
+    turned over (Lena's octopus up), the bright plies at both broken ends
+    (views board_lords_interior_early_deck + _decks, group bl_brk); the new
+    deck from the March run beside them (board_lords_interior_early_decks).
+
+    Draft N+1: the stamp's "41" as lettering; the octopus as a figure (a
+    mantle and curling arms, not three blobs); the forty tokens Kai puts in
+    the box under the counter (n114)."""
+    top = 1.01                      # make_counter: base + height + 0.06
+    grip = (0.10, 0.10, 0.11, 1.0)
+    ply = (0.88, 0.76, 0.54, 1.0)   # "the wood bright at the break"
+    ply_dk = (0.46, 0.34, 0.22, 1.0)
+    T = "__bl_brk"
+    # the tail half, grip up, its broken end to the east
+    ax, ay, hl, w, th = 1.40, 4.94, 0.40, 0.21, 0.013   # south of Devon's Tidewater mug (1.55, 5.10)
+    make_box("Jameson_Deck_Tail_Ply" + T, (ax, ay, top + th / 2.0), (hl, w, th), ply_dk)
+    make_box("Jameson_Deck_Tail_Grip" + T, (ax - 0.005, ay, top + th + 0.0008), (hl - 0.03, w - 0.012, 0.0016), grip)
+    make_box("Jameson_Deck_Tail_Break" + T, (ax + hl / 2.0 + 0.002, ay, top + th / 2.0), (0.004, w - 0.004, th - 0.002), ply)
+    make_rot_box("Jameson_Deck_Tail_Kick" + T, (ax - hl / 2.0 - 0.055, ay, top + 0.035), (0.12, w, th), ply_dk, pitch=0.45)   # pitch + lifts the -x (outer) end
+    # the front half, turned over: Lena's Octopus Garden up, the stamp at the
+    # break end (the tail's numbering rides the other half; the stamp is a
+    # small dark square), angled a little where Kai set it back down
+    bx, by, yaw = 1.92, 5.06, 0.18
+    make_rot_box("Jameson_Deck_Front_Ply" + T, (bx, by, top + th / 2.0), (hl, w, th), ply_dk, yaw=yaw)
+    make_rot_box("Jameson_Deck_Front_Art" + T, (bx, by, top + th + 0.0008), (hl - 0.02, w - 0.01, 0.0016), (0.10, 0.34, 0.40, 1.0), yaw=yaw)
+    import math as _m
+    cyaw, syaw = _m.cos(yaw), _m.sin(yaw)
+
+    def at(u, v, z):
+        return (bx + u * cyaw - v * syaw, by + u * syaw + v * cyaw, z)
+    for k, (u, v, r, col) in enumerate(((0.04, 0.01, 0.060, (0.92, 0.46, 0.22, 1.0)),
+                                        (-0.08, -0.04, 0.030, (0.92, 0.46, 0.22, 1.0)),
+                                        (-0.12, 0.05, 0.026, (0.56, 0.30, 0.60, 1.0)),
+                                        (0.13, -0.05, 0.022, (0.56, 0.30, 0.60, 1.0)))):
+        make_cyl(f"Jameson_Deck_Front_Octo_{k}" + T, at(u, v, top + th + 0.0022), r, 0.0012, col, segments=12)
+    for k, (u, v, ln, a) in enumerate(((-0.02, -0.06, 0.12, 0.5), (-0.05, 0.05, 0.10, -0.6), (0.10, 0.06, 0.08, 0.9))):
+        make_rot_box(f"Jameson_Deck_Front_Arm_{k}" + T, at(u, v, top + th + 0.0024), (ln, 0.010, 0.0012),
+                     (0.92, 0.46, 0.22, 1.0), yaw=yaw + a)
+    make_rot_box("Jameson_Deck_Front_Break" + T, at(-hl / 2.0 - 0.002, 0.0, top + th / 2.0), (0.004, w - 0.004, th - 0.002), ply, yaw=yaw)
+    make_rot_box("Jameson_Deck_Front_Stamp" + T, at(-hl / 2.0 + 0.04, 0.06, top + th + 0.0024), (0.022, 0.016, 0.0012),
+                 (0.08, 0.08, 0.09, 1.0), yaw=yaw)
+    # the new deck (n106), the Tide Pool Geometry run: graphic up, along the
+    # counter north of the halves
+    N = "__board_lords_interior_early_decks"
+    nx, ny, L = 1.75, 5.36, 0.80
+    make_box("New_Deck_Ply" + N, (nx, ny, top + th / 2.0), (L - 0.16, w, th), ply_dk)
+    make_box("New_Deck_Art" + N, (nx, ny, top + th + 0.0008), (L - 0.18, w - 0.01, 0.0016), (0.28, 0.29, 0.30, 1.0))
+    for sgn in (-1, 1):
+        make_rot_box(f"New_Deck_Kick_{'E' if sgn > 0 else 'W'}" + N, (nx + sgn * ((L - 0.16) / 2.0 + 0.054), ny, top + 0.035),
+                     (0.12, w, th), ply_dk, pitch=-sgn * 0.45)
+    for k, (u, v, ln, a) in enumerate(((-0.18, 0.03, 0.22, 0.25), (-0.02, -0.04, 0.26, -0.20),
+                                       (0.14, 0.02, 0.20, 0.35), (0.06, 0.06, 0.14, -0.55))):
+        make_rot_box(f"New_Deck_Line_{k}" + N, (nx + u, ny + v, top + th + 0.0024), (ln, 0.006, 0.0012),
+                     (0.04, 0.04, 0.05, 1.0), yaw=a)
+
+
 def main():
     clear_scene()
     build_shell()
     build_deck_wall()
     build_counter()
+    build_jameson_deck()
     build_repair_back()
     build_office()
     build_retail()

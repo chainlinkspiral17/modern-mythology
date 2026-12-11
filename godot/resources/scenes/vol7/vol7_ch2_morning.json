@@ -566,7 +566,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/097.mp3"
     },
     {
-      "text": "[shot:insert deck]Jameson said, Kai. Jameson laid the broken deck on the counter — a clean snap across the middle, the wood bright at the break. Kai picked up the front half and turned it over.",
+      "text": "[view:board_lords_interior_early_deck][shot:insert deck]Jameson said, Kai. Jameson laid the broken deck on the counter — a clean snap across the middle, the wood bright at the break. Kai picked up the front half and turned it over.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/098.mp3"
     },
@@ -607,12 +607,12 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/104.mp3"
     },
     {
-      "text": "[shot:insert deck]Jameson asked if Kai could order him a different one. Kai went to the wall behind the counter where the new decks were. He pulled down a deck from the new Lena run she had finished in March — the Tide Pool Geometries series.",
+      "text": "[shot:insert deckwall]Jameson asked if Kai could order him a different one. Kai went to the wall behind the counter where the new decks were. He pulled down a deck from the new Lena run she had finished in March — the Tide Pool Geometries series.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/105.mp3"
     },
     {
-      "text": "[shot:insert deck]He set it on the counter beside the broken deck. The new deck's graphics were a work in the same hand as Jameson's broken one but in a different mode: long curving black lines on a deep gray ground, the lines suggesting the patterns kelp made in moving water.",
+      "text": "[view:board_lords_interior_early_decks][shot:insert deck]He set it on the counter beside the broken deck. The new deck's graphics were a work in the same hand as Jameson's broken one but in a different mode: long curving black lines on a deep gray ground, the lines suggesting the patterns kelp made in moving water.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/106.mp3"
     },
@@ -653,7 +653,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/112.mp3"
     },
     {
-      "text": "Jameson said thank you. He took the deck. He picked up the broken halves of the old deck and tucked them under his arm — Kai noted this with a small approval — and he left.",
+      "text": "[view:board_lords_interior_early]Jameson said thank you. He took the deck. He picked up the broken halves of the old deck and tucked them under his arm — Kai noted this with a small approval — and he left.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/113.mp3"
     },

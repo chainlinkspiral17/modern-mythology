@@ -176,9 +176,10 @@ const VIEW_GROUPS := {
 	# patch was bare" (ch16)
 	# (pass 411) Small Wood's night road: the night car, its spill, the town far up
 	"swr_night": ["small_wood_road_night", "small_wood_road_christmas"],
-	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early"],
+	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
 	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street"],
-	"bl_early": ["board_lords_interior_early", "main_street_early"],
+	"bl_early": ["board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
+	"bl_brk": ["board_lords_interior_early_deck", "board_lords_interior_early_decks"],   # (pass 702) Jameson's broken deck on the counter (vol7 ch2_morning n98-112)
 	"bl_late": ["board_lords_interior_late", "board_lords_interior_late_note", "main_street_late"],
 	# (pass 412) Kai's counter and door by the clock: Hans's bread (ch9 n53+, ch10
 	# n12+) and the Tuesday note taped to the door (ch10 n65 to ch16 n8)
@@ -4954,6 +4955,44 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"board_lords_interior_early": {
+		# (pass 407) the shop in ch2 and ch5: the patch "about three feet on a side, in the center
+		# of the sanderling's body. The bird's head and tail and feet were intact".
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_early_decks": {
+		# (pass 702) the new deck from the March run set on the counter beside the broken one (vol7 ch2_morning n106-112)
+		# (pass 407) the shop in ch2 and ch5: the patch "about three feet on a side, in the center
+		# of the sanderling's body. The bird's head and tail and feet were intact".
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_early_deck": {
+		# (pass 702) Jameson's broken deck on the counter (vol7 ch2_morning n98-105): the two halves, the front half turned over to Lena's octopus
 		# (pass 407) the shop in ch2 and ch5: the patch "about three feet on a side, in the center
 		# of the sanderling's body. The bird's head and tail and feet were intact".
 		"scene": "res://scenes/locales/board_lords_interior.tscn",
