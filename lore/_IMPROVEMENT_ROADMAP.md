@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 706: the lyric sheet; three water stains (round 2 c183-c186).**
+- vol 6 ch22_foxhole n221 "Jim looks down at the lyric sheet." held the kitchen
+  doorway (n219's frame); the view has `insert lyric_sheet` (henderson_kitchen_
+  lyrics) — now cued.
+- vol 7 ch10_morning n8 "He lay on his back a minute and looked at the ceiling.
+  The ceiling had three water stains in a configuration Lena had once explained
+  was proof her upstairs neighbor's bathtub leaked" — cued `establish`, the room
+  from the corner; the three Ceil_Stain_* were built (over the couch nook) and
+  never seen. New `shot_insert_stains__lena_apartment_night_ch10_floor`: from
+  Kai's eye on the floor bed, straight up at them.
+- c183-c186 otherwise clean.
+- Draft N+1: n9 "The stains had been there since 2050 ... paint" could hold the
+  stains; the upstairs bathtub's drain ring is the text's, not the set's.
+
 **2026-12-11 · pass 705: Eileen's iced tea (round 2 c179-c182).**
 - vol 6 ch6_jesse_bedroom n28-30 (from c179): "She turns. She goes to the
   kitchen. / She makes a pitcher of iced tea, because making iced tea is the

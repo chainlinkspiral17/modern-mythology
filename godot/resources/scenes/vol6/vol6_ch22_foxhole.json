@@ -1195,7 +1195,7 @@
   },
   {
    "t": "narrate",
-   "text": "Jim looks down at the lyric sheet.",
+   "text": "[shot:insert lyric_sheet]Jim looks down at the lyric sheet.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/219.mp3"
   },
   {

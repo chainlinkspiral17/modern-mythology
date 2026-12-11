@@ -988,3 +988,9 @@ metadata/fov = 62.0
 position = Vector3(-1.950, 1.450, -2.100)
 rotation = Vector3(-0.0460, 3.0135, 0.0)
 metadata/fov = 42.0
+
+; (pass 706) Kai on his back on the floor bed, looking up: 'The ceiling had three water stains' (vol7 ch10_morning n8) — the Ceil_Stain_* over the couch nook
+[node name="shot_insert_stains__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.600, 0.350, -3.400)
+rotation = Vector3(0.9371, 0.2329, 0.0)
+metadata/fov = 50.0
