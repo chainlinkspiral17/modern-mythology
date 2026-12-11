@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 710: out to the wagon (round 2 c196).**
+- vol 7 ch21_tower n48-49 (pass 709's draft N+1): "The three of them went out
+  to the wagon. Tem locked the cabin door behind her ... / They got in the
+  wagon ... turned the wagon around in the cabin's clearing" held the cabin
+  interior; n48 → `[view:cabin_porch_day]` (the cabin from the clearing, its
+  door and porch) until the road at n50.
+- c196 clean (Terry holds on the dock through n39).
+
 **2026-12-11 · pass 709: the cabin held (round 2 c192-c195).**
 - vol 7 ch13_porch n65-67: "He went back inside. / The cabin held the six of
   them. The three bowls were on the table. The hexagon was on the cloth. The

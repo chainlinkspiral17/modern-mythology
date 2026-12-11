@@ -233,7 +233,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she did not, on most days, lock it, but she locked it now.",
+      "text": "[view:cabin_porch_day][shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she did not, on most days, lock it, but she locked it now.",
       "t": "narrate"
     },
     {
