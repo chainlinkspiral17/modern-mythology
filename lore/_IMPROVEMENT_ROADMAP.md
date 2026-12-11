@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 707: Board Lords' faces, inside (round 2 c187-c188).**
+- From c187 (vol 7 ch2_morning n112, Kai: "Bring me twenty more next week. Take
+  the deck." on the front window and the mural across Main): the Board Lords
+  set's BASE `closeup person` and `person_b` stood out on Main Street (godot z
+  +2.8 and +5.4 — the set's street era), and the shop had no `closeup kai`, so
+  every face cue in the shop's nine views — 31 of them across ch2, ch9, ch12,
+  ch16 and the bread/closed/note/late states — framed the window and the street.
+  Now the base frames are inside: Kai behind the counter from the customer side
+  (`closeup person`, and a new `closeup kai`: the register, the new decks on
+  the wall behind him, the office door) and the customer at the counter from
+  Kai's side (`person_b`, the front window behind). The three street views
+  (main_street, _early, _late) keep the old frames as their own overrides, and
+  `closeup kai__main_street_early` keeps ch2's Kai on Main on the street.
+- A scan of every view's `closeup person` against its camera (more than 7 m
+  apart) found the rest are open places where that is the distance (fields,
+  porches, the courtroom, the grocery aisle); renders of the interiors among
+  them (centro aisle, courtroom, taqueria, co-op, rec center) frame their rooms.
+- c187-c188 otherwise clean (the gale held through n154; the white sedan in the New
+  Auburn lot).
+- Draft N+1: graduate the scan into an audit (a view's face frame outside the
+  view's walls); Kai's frame wants the counter's front edge in the foreground.
+
 **2026-12-11 · pass 706: the lyric sheet; three water stains (round 2 c183-c186).**
 - vol 6 ch22_foxhole n221 "Jim looks down at the lyric sheet." held the kitchen
   doorway (n219's frame); the view has `insert lyric_sheet` (henderson_kitchen_
