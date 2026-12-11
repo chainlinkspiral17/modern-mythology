@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 708: Sam's room at 01:17; the sign turned (round 2 c189-c191).**
+- vol 6 ch3_sam_bedroom (from c189): the whole chapter is night — "Sam is in
+  bed. Lamp off." · "At 01:17 she is briefly awake" · "She wakes at 03:04" — and
+  it played in the day room (lamps lit, the window bright). Its bg is now
+  `sam_bedroom_asleep` (pass 606's night: every lamp off, a night sky).
+- vol 7 ch8_monday n60 "The first customer came in at nine-eleven" held n59's
+  sign insert after "She turned the CLOSED sign" — still reading CLOSED. n60 →
+  the store's establish. (The sign's OPEN face would be a picture to generate.)
+- c189-c191 otherwise clean (the cat in the front window, the old man at the
+  pool, Aud's salmonberry pie in the case).
+- Draft N+1: n25 "She wakes at 03:04. She writes the dream down" by the bedside
+  lamp, lit (a lamp-on twin for that line); the sign's OPEN face.
+
 **2026-12-11 · pass 707: Board Lords' faces, inside (round 2 c187-c188).**
 - From c187 (vol 7 ch2_morning n112, Kai: "Bring me twenty more next week. Take
   the deck." on the front window and the mural across Main): the Board Lords
