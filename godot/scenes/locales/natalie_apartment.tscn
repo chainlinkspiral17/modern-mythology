@@ -169,13 +169,13 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
-[node name="Key_AfternoonWindow__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
+[node name="Key_AfternoonWindow__natalie_apartment__natalie_apartment_cat__natalie_apartment_gale" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, -4, 8, 2)
 light_color = Color(1.00, 0.84, 0.62, 1)
 light_energy = 0.95
 shadow_enabled = false
 
-[node name="Fill_LampWarm__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
+[node name="Fill_LampWarm__natalie_apartment__natalie_apartment_cat__natalie_apartment_gale" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 2, 4, 1)
 light_color = Color(1.00, 0.78, 0.62, 1)
 light_energy = 0.5
@@ -192,7 +192,7 @@ light_energy = 1.1
 omni_range = 3.0
 shadow_enabled = false
 
-[node name="Back_Bookshelf__natalie_apartment__natalie_apartment_cat" type="DirectionalLight3D" parent="."]
+[node name="Back_Bookshelf__natalie_apartment__natalie_apartment_cat__natalie_apartment_gale" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -6)
 light_color = Color(0.74, 0.78, 0.86, 1)
 light_energy = 0.25
@@ -636,3 +636,15 @@ metadata/fov = 50.0
 position = Vector3(1.950, 1.200, -3.850)
 rotation = Vector3(-0.9870, -2.5570, 0.0)
 metadata/fov = 34.0
+
+; (pass 703) THE GALE from low by the entry: the floor's cards in the air over the rug, tumbling (vol5 ch20 n153)
+[node name="shot_insert_gale__natalie_apartment_gale" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.000, -1.200)
+rotation = Vector3(0.0633, -1.1284, 0.0)
+metadata/fov = 42.0
+
+; (pass 703) the Hanged Man at shoulder height by the low table, face to the lens: 'spun once in the air at shoulder height' (n155-156)
+[node name="shot_insert_card__natalie_apartment_gale" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.450, -1.600)
+rotation = Vector3(-0.0350, -0.8850, 0.0)
+metadata/fov = 24.0

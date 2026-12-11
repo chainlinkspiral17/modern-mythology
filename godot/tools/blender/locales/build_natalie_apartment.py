@@ -545,7 +545,9 @@ def build_hero_props_2026_09():
     # ── THE DOOR · hung on the existing hinges (x -1.10) ──
     # (pass 545) SHUT in the room's two views; natalie_apartment_night_open
     # (ch18 n78-123, Miriam at the door) swings it in: build_door_open_2026_12
-    SHUT = "__natalie_apartment__natalie_apartment_night"
+    # (pass 703) a group: the cat (pass 631) and gale twins lost the door —
+    # the tag that listed every view overran Blender's 63-character names
+    SHUT = "__na_shut"
     make_box("Front_Door" + SHUT, (-0.65, 0.06, 1.05), (0.90, 0.05, 2.10),
              (0.52, 0.40, 0.28, 1.0))
     make_cyl("Front_Door_Knob" + SHUT, (-0.30, 0.105, 1.02), 0.030, 0.040,
@@ -575,7 +577,7 @@ def build_hero_props_2026_09():
     # screen (name bar, red and green buttons); on the lock screen at fov 24
     # its rim and dim wallpaper read as a paperback. By day, the lock screen.
     make_smartphone("Her_Phone__natalie_apartment_night", -1.85, 5.05, (0.9855) - 0.0055, state="call", along="Y", w=0.070, l=0.140)
-    make_smartphone("Her_Phone__natalie_apartment__natalie_apartment_night_open", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    make_smartphone("Her_Phone__na_lock", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_draft3_2026_09():
@@ -770,6 +772,75 @@ def build_cat_2026_12():
     make_cat("Hall_Cat__natalie_apartment_cat", 2.94, 2.72, 0.45, heading='-X', pose='loaf', scale=1.15)
 
 
+
+def build_gale_2026_12():
+    """THE GALE (vol 5 ch20 n153-156; pass 703). "The tarot cards scattered
+    across her floor flew upward as if caught in a gale. Spinning. Revealing
+    every face at once — Hanged Man, ..." · "The Hanged Man card — the one she
+    had taken with her to the county line ... spun once in the air at shoulder
+    height, and settled, face-up, on the low reading table". Only in
+    natalie_apartment_gale (`Gale_Aloft_*`: in the air by design, support_audit's
+    "aloft"), which strips the floor's cards (Tarot_Card_*,
+    Floor_Fan_Card_*): forty cards in the air over the rug, tumbling at
+    every angle — faces and lavender backs, a colour plate on the faces — and
+    the Hanged Man at shoulder height by the low table, face to the room.
+
+    Draft N+1: motion (the cards are still; a slow spin is a per-part
+    animation this pipeline does not have); the faces' figures; the record
+    player's corner and the window's light caught on them."""
+    import random as _r
+    rnd = _r.Random(1153)
+    G = "__natalie_apartment_gale"
+    face = (0.88, 0.84, 0.72, 1.0)
+    back = (0.56, 0.50, 0.66, 1.0)
+    arts = ((0.62, 0.22, 0.20, 1.0), (0.22, 0.34, 0.58, 1.0), (0.74, 0.60, 0.22, 1.0),
+            (0.30, 0.48, 0.32, 1.0), (0.46, 0.26, 0.50, 1.0))
+    for ci in range(40):
+        a = rnd.uniform(0.0, 2.0 * math.pi)
+        r = rnd.uniform(0.15, 1.15)
+        x = RUG_X + 0.25 + r * math.cos(a)
+        y = RUG_Y + 0.75 * r * math.sin(a)
+        z = rnd.uniform(0.40, 1.85)
+        yaw, pitch, roll = rnd.uniform(-3.1, 3.1), rnd.uniform(-1.3, 1.3), rnd.uniform(-1.3, 1.3)
+        up = ci % 3 != 2          # two in three show a face
+        make_rot_box(f"Gale_Aloft_Tarot_{ci}" + G, (x, y, z), (0.07, 0.12, 0.002), face if up else back,
+                     yaw=yaw, pitch=pitch, roll=roll)
+        if up:
+            # the art plate rides the card's face: offset along the card's normal
+            n = _card_normal(yaw, pitch, roll)
+            make_rot_box(f"Gale_Aloft_Tarot_{ci}_Art" + G, (x + n[0] * 0.0016, y + n[1] * 0.0016, z + n[2] * 0.0016),
+                         (0.052, 0.080, 0.0008), arts[ci % len(arts)], yaw=yaw, pitch=pitch, roll=roll)
+    # the Hanged Man at shoulder height by the low table, face to the room's
+    # southwest (the insert's lens): an inverted figure, a halo
+    hx, hy, hz = LOW_X - 0.25, LOW_Y - 0.05, 1.40
+    yaw, pitch, roll = math.atan2(1.1, -0.9) + 0.35, 0.0, 0.30   # turned off the wall's plane, tipped: in the air
+    def on_face(u, w):
+        d = _turn((u, 0.0016, w), yaw, pitch, roll)   # local +y faces the lens
+        return (hx + d[0], hy + d[1], hz + d[2])
+    make_rot_box("Gale_Aloft_HangedMan_Card" + G, (hx, hy, hz), (0.075, 0.002, 0.125), face, yaw=yaw, pitch=pitch, roll=roll)
+    for nm, (u, w), size, col in (("Figure", (0.0, -0.008), (0.012, 0.0008, 0.060), (0.24, 0.30, 0.52, 1.0)),
+                                  ("Halo", (0.0, -0.045), (0.024, 0.0008, 0.024), (0.92, 0.76, 0.26, 1.0)),
+                                  ("Bar", (0.0, 0.040), (0.050, 0.0008, 0.008), (0.40, 0.30, 0.20, 1.0))):   # the gallows bar ("Beam" reads as a building member to support_audit)
+        make_rot_box(f"Gale_Aloft_HangedMan_Card_{nm}" + G, on_face(u, w), size, col, yaw=yaw, pitch=pitch, roll=roll)
+
+
+def _turn(v, yaw, pitch, roll):
+    """A local offset turned as make_rot_box turns its box (_props.geometry
+    _rot3: roll about X, pitch about Y, yaw about Z). Local, not imported:
+    the audits record this builder under stubs, and an import of a private
+    helper stopped the recording at the first card (pass 703)."""
+    x, y, z = v
+    y, z = y * math.cos(roll) - z * math.sin(roll), y * math.sin(roll) + z * math.cos(roll)
+    x, z = x * math.cos(pitch) + z * math.sin(pitch), -x * math.sin(pitch) + z * math.cos(pitch)
+    x, y = x * math.cos(yaw) - y * math.sin(yaw), x * math.sin(yaw) + y * math.cos(yaw)
+    return (x, y, z)
+
+
+def _card_normal(yaw, pitch, roll):
+    """The local +Z of a make_rot_box under (yaw, pitch, roll)."""
+    return _turn((0.0, 0.0, 1.0), yaw, pitch, roll)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -791,6 +862,7 @@ def main():
     build_door_open_2026_12()
     build_borges_2026_12()
     build_cat_2026_12()
+    build_gale_2026_12()
     export_glb(out_path)
 
 

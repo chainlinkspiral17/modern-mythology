@@ -158,6 +158,25 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-11 · a builder that imports a private helper records half a set (pass 703)
+
+The audits record a builder under stubs (`record_builder` + `install_stubs`),
+not in Blender. Natalie's gale (`build_gale_2026_12`) imported `_rot3` from
+`_props.geometry` inside its card loop. Blender built every card; the recorder
+stopped at the first card that called it, and silently: marker_aim judged
+`insert card` against a part that was not the Hanged Man, because the Hanged
+Man was never recorded. `marker_reaim --tight` then "fixed" both gale frames to
+aim at the wrong cluster — one at the rug, one with the card under the text
+box. Rules: (1) a builder does its own small math (a local `_turn`), and
+imports only the public `make_*` helpers; (2) when the audit's subject is a
+part you did not mean, check that the part you meant was recorded before
+re-aiming; (3) never take `marker_reaim --tight` for a set without diffing it —
+it re-aimed a passing frame on the landing as well; (4) name a cloud's parts so
+the cue's word finds the hero, not the crowd (`Gale_Aloft_Tarot_*` for the
+cards in the air, `Gale_Aloft_HangedMan_Card` for the one the line names,
+`insert gale` for the whole); and a thing in the air by design carries the
+name part `Aloft`, or support_audit counts each one floating.
+
 ### 2026-12-10 · the preset pass must see only the preset's parts (pass 681)
 
 - **What happened:** pass 681 built the Hendersons' roll-up door DOWN for one

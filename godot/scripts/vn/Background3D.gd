@@ -179,6 +179,8 @@ const VIEW_GROUPS := {
 	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
 	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street"],
 	"bl_early": ["board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
+	"na_shut": ["natalie_apartment", "natalie_apartment_night", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) Natalie's front door, shut (the cat twin had lost it)
+	"na_lock": ["natalie_apartment", "natalie_apartment_night_open", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) her phone on the counter, its lock screen
 	"bl_brk": ["board_lords_interior_early_deck", "board_lords_interior_early_decks"],   # (pass 702) Jameson's broken deck on the counter (vol7 ch2_morning n98-112)
 	"bl_late": ["board_lords_interior_late", "board_lords_interior_late_note", "main_street_late"],
 	# (pass 412) Kai's counter and door by the clock: Hans's bread (ch9 n53+, ch10
@@ -801,6 +803,25 @@ const CAMERA_PRESETS := {
 	},
 	# ── VOL 5 — Empress — Natalie's San Francisco apartment ──────
 	"natalie_apartment": {
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"natalie_apartment_gale": {
+		# (pass 703) THE GALE (vol5 ch20 n153-156): 'The tarot cards scattered across her floor flew upward as if caught in a gale. Spinning. Revealing every face at once' — the floor's cards in the air over the rug, the Hanged Man at shoulder height; n157 returns to the room
+		"strip": ["Tarot_Card_", "Floor_Fan_Card_"],   # the floor's cards are in the air (build_gale_2026_12)
 		"scene": "res://scenes/locales/natalie_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
 		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],

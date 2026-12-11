@@ -98,6 +98,7 @@ PLACES = {
         "pharmacy_floor": "vol5_store_ambient",
         "christian_ice_co": "vol5_store_ambient",
         "natalie_apartment": "vol5_domestic_roomtone",
+        "natalie_apartment_gale": "vol5_domestic_roomtone",   # (view_twin) natalie_apartment's bed
         "natalie_apartment_cat": "vol5_domestic_roomtone",   # (view_twin) natalie_apartment's bed
         "new_orleans_apartment": "vol5_domestic_roomtone",
         "elicia_apartment": "vol5_domestic_roomtone",

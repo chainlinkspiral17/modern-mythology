@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 703: the gale in Natalie's apartment (round 2 c174-c175).**
+- vol 5 ch20_judgement n153-156 (pass 691's draft N+1): "The tarot cards
+  scattered across her floor flew upward as if caught in a gale. Spinning.
+  Revealing every face at once" · the Hanged Man "rose from the rug ... spun once
+  in the air at shoulder height, and settled, face-up, on the low reading table".
+  New twin `natalie_apartment_gale` from n153 (view_twin): it strips the floor's
+  cards (Tarot_Card_*, Floor_Fan_Card_*) and has forty cards in the air over the
+  rug, tumbling at every angle — faces with a colour plate, lavender backs — and
+  the Hanged Man at shoulder height by the low table, turned and tipped off the
+  wall's plane, its inverted figure, halo and bar on its face
+  (`build_gale_2026_12`; the cloud is `Gale_Aloft_Tarot_*`, the hero
+  `Gale_Aloft_HangedMan_Card` — "aloft" is support_audit's in-the-air-by-design word). Frames: n153 `insert gale` (low from the entry, up
+  into the cloud) and `insert card` (the Hanged Man among them; n155 already
+  cued it). n157 "The card's
+  figure ... was now ... smiling" returns `[view:natalie_apartment]`.
+- Found on the way: the cat twin (pass 631) had lost Natalie's front door and
+  her phone — both were tagged to an explicit view list. Now groups `na_shut`
+  (the room, night, cat, gale) and `na_lock` (the room, night_open, cat, gale).
+  Rebuild natalie_apartment.
+- vol 7 ch21_leaving n55 "Marina walked to her wagon. She drove north on 101"
+  held the face on the alley wall → the view's `establish c` (the alley and the
+  street, as n19's leavers have).
+- c174-c177 otherwise clean. Seen, not fixed (figure gaps, not frames): vol 3
+  ch11 lake_dock_sunrise — Terry fishing has no figure and no rod, so his
+  `closeup person_b` is the house; vol 1 ch16 four_am — Dickens and Faust over
+  "the object" (a knife to him, her headphones to Dickens) show neither.
+- Draft N+1: the gale's cards still (no per-part spin in this pipeline); the
+  faces' figures; Terry and his rod on the dock at sunrise.
+
 **2026-12-11 · pass 702: Jameson's broken deck; the empties; four recues (round 2 c169-c171).**
 - vol 7 ch2_morning n98-113 (from c168): "Jameson laid the broken deck on the
   counter — a clean snap across the middle, the wood bright at the break. Kai
