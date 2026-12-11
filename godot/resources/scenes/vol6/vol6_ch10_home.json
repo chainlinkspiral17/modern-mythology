@@ -90,7 +90,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats.",
+   "text": "[shot:insert plate]He eats.",
    "voice": "assets/audio/voice/vol6_ch10_home/016.mp3"
   },
   {
@@ -238,7 +238,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats his eggs.",
+   "text": "[shot:insert plate]He eats his eggs.",
    "voice": "assets/audio/voice/vol6_ch10_home/040.mp3"
   },
   {

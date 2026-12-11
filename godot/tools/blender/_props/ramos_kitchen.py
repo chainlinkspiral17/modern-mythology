@@ -988,6 +988,17 @@ def dress_afternoon_rosary():
     make_box("Soup_Napkin__ramos_kitchen_soup", (dx + 0.15, dy - 0.02, top + 0.005), (0.09, 0.19, 0.010), (0.84, 0.30, 0.24, 1.0))
     make_box("Soup_Spoon__ramos_kitchen_soup", (dx + 0.15, dy - 0.03, top + 0.014), (0.016, 0.15, 0.008), CHROME)
     make_cyl("Soup_Spoon_Bowl__ramos_kitchen_soup", (dx + 0.15, dy + 0.055, top + 0.014), 0.020, 0.008, CHROME, segments=10)
+    # (pass 699) ch10's morning, at his place: "He eats." (n16) / "He eats his eggs."
+    # (n40) — the eggs were only in the skillet. The plate is the one ch22 names:
+    # "the plate she has been bringing him eggs on since he was four. The plate is
+    # yellow with a small chip at the rim"; the eggs with the chorizo crumbled in.
+    RE = "__ramos_kitchen_eggs"
+    make_taper_cyl("Yellow_Plate" + RE, (dx, dy, top + 0.010), 0.08, 0.12, 0.02, (0.94, 0.80, 0.30, 1.0), segments=16)
+    make_box("Yellow_Plate_Chip" + RE, (dx + 0.06, dy - 0.095, top + 0.019), (0.022, 0.012, 0.004), (0.96, 0.93, 0.80, 1.0))
+    make_blob("Yellow_Plate_Eggs" + RE, (dx, dy + 0.01, top + 0.03), 0.06, (0.98, 0.86, 0.42, 1.0), noise=0.2, seed=7)
+    for k, (cx, cy) in enumerate(((-0.025, 0.02), (0.03, -0.01), (0.005, 0.04))):
+        make_blob(f"Yellow_Plate_Chorizo_{k}" + RE, (dx + cx, dy + 0.01 + cy, top + 0.052), 0.012, (0.62, 0.22, 0.16, 1.0), noise=0.2, seed=20 + k)
+    make_box("Fork_Diego" + RE, (dx + 0.15, dy, top + 0.003), (0.02, 0.18, 0.004), CHROME)
     # the stove
     make_cyl("Iron_Skillet", (SX - 0.19, 4.45, 0.9475), 0.13, 0.035, (0.16, 0.16, 0.17, 1.0), segments=12)
     make_box("Iron_Skillet_Handle", (SX - 0.40, 4.45, 0.955), (0.16, 0.03, 0.014), (0.14, 0.14, 0.15, 1.0))

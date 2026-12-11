@@ -406,3 +406,9 @@ metadata/fov = 35.0
 position = Vector3(0.600, 1.750, -3.450)
 rotation = Vector3(0.3196, -0.2040, 0.0)
 metadata/fov = 30.0
+
+; (pass 699) "He eats." / "He eats his eggs." (vol6 ch10_home n16, n40): the yellow plate with the chipped rim at his place, the eggs and chorizo
+[node name="shot_insert_plate__ramos_kitchen_eggs" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.740, 1.250, -2.150)
+rotation = Vector3(-0.5482, 0.7854, 0.0)
+metadata/fov = 40.0

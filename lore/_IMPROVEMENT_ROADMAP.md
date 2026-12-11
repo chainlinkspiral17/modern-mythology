@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 699: Diego's plate of eggs.**
+- vol 6 ch10_home n16 "He eats." / n40 "He eats his eggs." (pass 693's rejected
+  frame: the only eggs were in the skillet). ramos_kitchen_eggs now has the plate
+  at his place — the one ch22 names, "yellow with a small chip at the rim" — with
+  the eggs and chorizo and his fork (`_props/ramos_kitchen.dress_afternoon_rosary`,
+  tagged `__ramos_kitchen_eggs`); new `shot_insert_plate__ramos_kitchen_eggs`; n16
+  and n40 cue it. Rebuild ramos_kitchen_morning.
+- Draft N+1: the eggs read into the yellow plate (a paler scramble, the chorizo
+  standing proud); the plate is on the table already at n13 "He sits at the
+  table", before n14 "She makes the eggs" (a served/unserved pair of views).
+
 **2026-12-11 · pass 698: Daisy at Bill's feet (round 2 c162-c164).**
 - c162-c164 read clean.
 - vol 6 ch13_home n13 "Daisy, the family's twelve-year-old golden, is at Bill's
