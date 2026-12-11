@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 709: the cabin held (round 2 c192-c195).**
+- vol 7 ch13_porch n65-67: "He went back inside. / The cabin held the six of
+  them. The three bowls were on the table. The hexagon was on the cloth. The
+  kerosene lamp burned. The rain on the cedar roof was steady. / The cabin held."
+  — the chapter's close stayed on the porch. n66 → `[view:cabin_interior_
+  hexagon]` (pass 401's ch13 night: the hexagon on the cloth, the lamp lit).
+- c192-c195 otherwise clean (Chief Miller's place at the table, the frames of
+  the three children in the Missing Link, the bale's lid, the half-Kowalski
+  cat at the Kowalskis').
+- Draft N+1: vol 7 ch21_tower n49 "They got in the wagon ... turned the wagon
+  around in the cabin's clearing" holds the cabin interior (cabin_road for the
+  drive out).
+
 **2026-12-11 · pass 708: Sam's room at 01:17; the sign turned (round 2 c189-c191).**
 - vol 6 ch3_sam_bedroom (from c189): the whole chapter is night — "Sam is in
   bed. Lamp off." · "At 01:17 she is briefly awake" · "She wakes at 03:04" — and
