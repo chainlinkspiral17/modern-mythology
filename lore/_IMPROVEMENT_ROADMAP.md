@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 696: the fog in the trees (round 2 c161).**
+- vol 7 ch12_morning n127 "The fog was in the trees below the platform." held n126's
+  bench insert; now `[shot:establish]` — the overlook view authored for it (the
+  rail, the spruce, the fog banks in the trees below the bluff).
+- c161 otherwise clean (vol 6 ch4 n93's reporter's sedan tailing the van on the
+  two-lane, working).
+- Draft N+1 (from pass 695): a guard so `c` and `char` can never disagree again —
+  scene_validate (or a light check in run_changed_audits) failing any say node
+  whose two speaker fields differ, with an allow-list for deliberate ones
+  (ch21_world's unrevealed stranger).
+
 **2026-12-10 · pass 695: who is speaking (vol 5 ch19-20 speaker labels) (round 2 c160).**
 - c160 surfaced it: vol 5 ch20 n208 (Philip's "I'll get them. You call Elicia")
   labelled NATALIE. Those vol 5 say nodes carry two speaker fields, `c` (who speaks)
