@@ -329,7 +329,7 @@ def build_grounds():
     make_box("Ski_Boots_Pair", (dx1 - 0.8, dy - 0.3, 0.19), (0.30, 0.26, 0.10), (0.20, 0.30, 0.60, 1.0))
     make_box("Shirt_Bundle", (dx1 - 1.6, dy + 0.70, 0.17), (0.34, 0.24, 0.06), (0.86, 0.86, 0.84, 1.0))
     make_box("Fishing_Rod_Holder_Mounted__lake_dock_dawn", (dx1 - 0.2, dy - 1.05, 0.30), (0.06, 0.06, 0.30), (0.30, 0.30, 0.32, 1.0))
-    make_rot_box("Fishing_Rod_Hang__lake_dock_dawn", (dx1 + 0.6, dy - 1.05, 1.0), (2.2, 0.02, 0.02), (0.20, 0.18, 0.16, 1.0), pitch=-0.6)
+    # (pass 704) the hanging rod is gone: Terry holds his rod at dawn (build_terry_2026_12)
     make_box("Tackle_Box__lake_dock_dawn", (dx1 - 1.0, dy - 0.6, 0.24), (0.40, 0.22, 0.20), (0.30, 0.50, 0.30, 1.0))
     # the boathouse out back, astride the shore N of the dock
     hx, hy = SHORE + 2.0, 8.0
@@ -378,6 +378,77 @@ def build_lake():
     make_blob("Sky_Sun_Disc_Glow" + DAWN, (SHORE + 164.0, -26.0, 6.5), 5.0, (1.0, 0.86, 0.60, 1.0), noise=0.0, seed=9, squash=1.0)
 
 
+
+def _rod(prefix, base, heading_xy, elevs, seg, col=(0.20, 0.18, 0.16, 1.0)):
+    """A rod from `base` along heading_xy (a horizontal direction), one
+    segment per elevation in `elevs` (radians, each `seg` long): one
+    elevation is a rod held straight out, falling ones a rod bent in a bow."""
+    dx, dy = heading_xy
+    n = math.hypot(dx, dy)
+    dx, dy = dx / n, dy / n
+    yaw = math.atan2(dy, dx)
+    # the butt 12 cm behind the grip, so the rod passes through the hands
+    # (from the hands' middle it touched neither: support_audit, pass 704)
+    e0 = elevs[0]
+    x, y, z = (base[0] - dx * math.cos(e0) * 0.12, base[1] - dy * math.cos(e0) * 0.12, base[2] - math.sin(e0) * 0.12)
+    for k, e in enumerate(elevs):
+        cx = x + dx * math.cos(e) * seg / 2.0
+        cy = y + dy * math.cos(e) * seg / 2.0
+        cz = z + math.sin(e) * seg / 2.0
+        r = 0.011 - 0.003 * k
+        make_rot_box(f"{prefix}_{k}", (cx, cy, cz), (seg, r, r), col, yaw=yaw, pitch=-e)
+        x, y, z = x + dx * math.cos(e) * seg, y + dy * math.cos(e) * seg, z + math.sin(e) * seg
+    return (x, y, z)
+
+
+def build_terry_2026_12():
+    """TERRY ON THE DOCK (vol 3 ch11 "acceptable losses"; pass 704). "Terry is
+    outside the window fishing off the dock in his shorts" (n24, the kitchen
+    table at sunrise: lake_dock_dawn) · "Terry hears me and turns around
+    raising his free hand in the air in a half-salute" (n26, lake_dock_sunrise)
+    · "Terry finishes reeling the line in and pulls the hook onto a ring,
+    bending the rod in a bow. He looks at me" (n35). He was not built: the
+    dock's `closeup person` looked down an empty dock and n35 played on the
+    house. Two of him, one per view: at the dock's end facing the lake with
+    his line out (dawn), and a few steps from the narrator, turned to him, the
+    rod bent in a bow over the water (sunrise). Shorts, a faded tee, bare legs.
+    Each under a tagged empty (the figure kit names parts by prefix).
+
+    Draft N+1: the half-salute (n26) as the sunrise view's first frame; the
+    line and the hook on its ring; his face."""
+    from _props.figures import make_standing_figure
+    dy, dx1 = -4.0, SHORE + 15.0
+    skin = (0.74, 0.58, 0.46, 1.0)
+    tee = (0.58, 0.64, 0.70, 1.0)
+    shorts = (0.36, 0.40, 0.30, 1.0)
+    hair = (0.30, 0.22, 0.14, 1.0)
+    for tag, (x, y, h_), rod in (("TerryDawn", (dx1 - 0.6, dy + 0.35, math.pi / 2.0), "straight"),   # clear of the ski boots and the cleat
+                                 ("TerrySun", (SHORE + 5.5, dy - 0.3, math.atan2(-3.46, 0.3)), "bow")):
+        hand = make_standing_figure(tag, x, y, heading=h_, h=1.80, coat=tee, pants=skin, skin=skin,
+                                    hair=hair, arms="front", z0=0.14)
+        ch, sh = math.cos(h_), math.sin(h_)
+        # the shorts over the bare legs (the kit's legs are 0.80 of 1.72)
+        leg_h = 0.80 * 1.80 / 1.72
+        make_rot_box(f"{tag}_Shorts", (x, y, 0.14 + leg_h - 0.13), (0.36, 0.24, 0.30), shorts, yaw=-h_)
+        if rod == "straight":
+            # cast out over the lake, ahead of him, from his right hand (the
+            # kit's hands sit 12 cm either side of the point it returns)
+            _rod(f"{tag}_Rod", (hand[0] + ch * 0.12, hand[1] - sh * 0.12, hand[2]), (sh, ch), (0.62,), 2.2)
+        else:
+            # to his right, out over the water south of the dock, bent in a bow
+            right = (ch, -sh)
+            _rod(f"{tag}_Rod", hand, (right[0] - 0.3 * sh, right[1] - 0.3 * ch), (0.75, 0.30, -0.25), 0.72)
+    try:
+        import bpy
+    except ImportError:
+        return   # the audits' recorder has no scene: it records the parts as they are
+    for tag, view in (("TerryDawn", "lake_dock_dawn"), ("TerrySun", "lake_dock_sunrise")):
+        empty = bpy.data.objects.new(f"{tag}__{view}", None)
+        bpy.context.scene.collection.objects.link(empty)
+        for obj in list(bpy.data.objects):
+            if obj is not empty and obj.parent is None and obj.name.startswith(tag + "_"):
+                obj.parent = empty
+
 def main():
     clear_scene()
     build_shell()
@@ -386,6 +457,7 @@ def main():
     build_kitchen()
     build_grounds()
     build_lake()
+    build_terry_2026_12()
     try:
         join_stock()
     except Exception as _e:

@@ -891,7 +891,7 @@
     },
     {
       "t": "narrate",
-      "text": "She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye.",
+      "text": "[view:miriam_subaru][shot:closeup nicola]She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye.",
       "voice": "assets/audio/voice/vol5_ch18_moon/164.mp3"
     },
     {
@@ -951,7 +951,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
+      "text": "[view:county_line_station][shot:establish]She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
       "voice": "assets/audio/voice/vol5_ch18_moon/174.ogg"
     },
     {

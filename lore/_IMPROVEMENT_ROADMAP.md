@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 704: Terry on the dock; the goodbye in the car (round 2 c176-c178).**
+- vol 3 ch11 "acceptable losses" (from c174): "Terry is outside the window
+  fishing off the dock in his shorts" (n24, lake_dock_dawn) · "Terry hears me and
+  turns around raising his free hand in the air in a half-salute" (n26,
+  lake_dock_sunrise) · "Terry finishes reeling the line in and pulls the hook
+  onto a ring, bending the rod in a bow. He looks at me" (n35). He was not built:
+  the dock's `closeup person` looked down an empty dock, and n35 played on the
+  house (`person_b`, the narrator's side). `build_terry_2026_12`: two of him on
+  the figure kit, one per view under a tagged empty — at the dock's end facing
+  the lake with his line out (dawn; the holder's hanging rod removed: he holds
+  it), and three and a half metres from the narrator, turned to him, the rod
+  bent in a bow out over the water (sunrise). Shorts over bare legs, a faded tee.
+  n35 → `closeup person` (Terry's frame, as n31 and n39 are). Rebuild lake_house.
+- vol 5 ch18_moon n165-174 (from c178): the goodbye at the county line —
+  "Nicola, suddenly, reached forward through the gap between the front seats
+  and caught Natalie's hand" — played on the gas-station forecourt (bg n158),
+  though the Subaru set's `closeup person` is "the gap between the front seats
+  Nicola reaches through", authored for exactly this. n165 `[view:miriam_subaru]
+  [shot:closeup nicola]` (she has woken, she is looking at her), n175 "She stood
+  at the edge of the gas station parking lot and watched the Subaru pull out"
+  `[view:county_line_station][shot:establish]`. Honest gap: through the
+  windshield the Subaru set shows its road, not the forecourt.
+- Not a frame fault: Natalie David and Miriam have no hero model yet (roster
+  `natalie_david`, `miriam`), so Nicola's is the only face in their scenes.
+- c176-c178 otherwise clean.
+- Draft N+1: at dawn he is too small to read through the kitchen window (a
+  window frame onto the dock for n24's "Terry is outside the window"); the
+  half-salute (n26); the line and the hook on its ring.
+
 **2026-12-11 · pass 703: the gale in Natalie's apartment (round 2 c174-c175).**
 - vol 5 ch20_judgement n153-156 (pass 691's draft N+1): "The tarot cards
   scattered across her floor flew upward as if caught in a gale. Spinning.
@@ -3857,12 +3886,11 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 - vol 7 ch21_leaving n55 "Marina walked to her wagon. She drove north on 101"
   held the face on the alley wall → the view's `establish c` (the alley and the
   street, as n19's leavers have).
-- c174-c177 otherwise clean. Seen, not fixed (figure gaps, not frames): vol 3
-  ch11 lake_dock_sunrise — Terry fishing has no figure and no rod, so his
-  `closeup person_b` is the house; vol 1 ch16 four_am — Dickens and Faust over
+- c174-c175 otherwise clean. Seen, not fixed (figure gaps, not frames): vol 3
+  ch11 lake_dock_sunrise — Terry (pass 704); vol 1 ch16 four_am — Dickens and Faust over
   "the object" (a knife to him, her headphones to Dickens) show neither.
 - Draft N+1: the gale's cards still (no per-part spin in this pipeline); the
-  faces' figures; Terry and his rod on the dock at sunrise.
+  faces' figures.
 
 **2026-12-11 · pass 702: Jameson's broken deck; the empties; four recues (round 2 c169-c171).**
 - vol 7 ch2_morning n98-113 (from c168): "Jameson laid the broken deck on the
