@@ -3835,6 +3835,27 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-10 · pass 695: who is speaking (vol 5 ch19-20 speaker labels) (round 2 c160).**
+- c160 surfaced it: vol 5 ch20 n208 (Philip's "I'll get them. You call Elicia")
+  labelled NATALIE. Those vol 5 say nodes carry two speaker fields, `c` (who speaks)
+  and `char` (what the engine SHOWS and what the Voice Studio VOICES), and in two
+  chapters they disagree — `c` is right by the text every time (n68 "You will be."
+  is John answering Elicia; n140-147 is Maya and her father on the phone, all
+  `char: antonio`). 38 lines' `char` set to their `c`:
+  - vol5_ch19_sun n68 n95 n97 n109 n112 n114 n116 n119 n121 n142 n161 n163 → john;
+    n98 n105 n115 n118 n120 n122 n131 n133 → elicia (John and Elicia's café scene
+    had the two swapped line by line)
+  - vol5_ch20_judgement n80 → clerk, n111 → dante, n140 n143 n145 n147 → maya,
+    n141 n142 n144 n146 → jimmy, n192 → douglas, n208 → philip, n220 n222 n224 →
+    elicia, n236 → child, n238 → aria, n239 → miriam.
+  Maya's four lines there (n140 n143 n145 n147) also `"via": "call"` — Jimmy phones
+  his daughter from his room; she was standing in it.
+  (ch21_world's `frog`/`the_frog` and `dean`/`stranger` are naming / a deliberate
+  unrevealed stranger — left.)
+- FOR THE USER: these 38 lines were RECORDED in the wrong speaker's voice (the
+  Voice Studio voices `char`): re-record them in the Voice Studio (vol5_ch19_sun
+  and vol5_ch20_judgement now show the right speaker on each).
+
 **2026-12-10 · pass 694: the named thing, framed — round 2.**
 - The scanner's second cut (object in the line's first eight words): 17 more lines
   cue the insert their room already had, each rendered and kept — vol 5: "She did

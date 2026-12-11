@@ -384,7 +384,7 @@
       "t": "say",
       "c": "john",
       "text": "You will be.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/068.mp3"
     },
     {
@@ -523,7 +523,7 @@
       "t": "say",
       "c": "john",
       "text": "Twelve. I was generous.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/095.mp3"
     },
     {
@@ -537,14 +537,14 @@
       "t": "say",
       "c": "john",
       "text": "Not always.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/097.mp3"
     },
     {
       "t": "say",
       "c": "elicia",
       "text": "[shot:closeup john]Increasingly.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/098.mp3"
     },
     {
@@ -589,7 +589,7 @@
       "t": "say",
       "c": "elicia",
       "text": "Yes.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/105.mp3"
     },
     {
@@ -615,7 +615,7 @@
       "t": "say",
       "c": "john",
       "text": "I don't think it's about Graustark anymore. I think it's about something that's starting somewhere else. I think Graustark was the pattern we all learned on. I think the pattern is — transferring.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/109.mp3"
     },
     {
@@ -634,7 +634,7 @@
       "t": "say",
       "c": "john",
       "text": "I don't know yet.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/112.mp3"
     },
     {
@@ -648,21 +648,21 @@
       "t": "say",
       "c": "john",
       "text": "Yes.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/114.mp3"
     },
     {
       "t": "say",
       "c": "elicia",
       "text": "[shot:closeup john]When you find out, you tell me. That's the deal.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/115.mp3"
     },
     {
       "t": "say",
       "c": "john",
       "text": "That's the deal.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/116.mp3"
     },
     {
@@ -674,35 +674,35 @@
       "t": "say",
       "c": "elicia",
       "text": "I want a croissant. I've earned a croissant.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/118.mp3"
     },
     {
       "t": "say",
       "c": "john",
       "text": "You have earned a croissant.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/119.mp3"
     },
     {
       "t": "say",
       "c": "elicia",
       "text": "Get two.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/120.mp3"
     },
     {
       "t": "say",
       "c": "john",
       "text": "[shot:closeup elicia]One, Elicia.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/121.mp3"
     },
     {
       "t": "say",
       "c": "elicia",
       "text": "One. Fine.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/122.mp3"
     },
     {
@@ -749,7 +749,7 @@
       "t": "say",
       "c": "elicia",
       "text": "What was that.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/131.mp3"
     },
     {
@@ -763,7 +763,7 @@
       "t": "say",
       "c": "elicia",
       "text": "[shot:closeup john]Yes.",
-      "char": "john",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch19_sun/133.mp3"
     },
     {
@@ -821,7 +821,7 @@
       "t": "say",
       "c": "john",
       "text": "Yes. I think she is.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/142.mp3"
     },
     {
@@ -920,7 +920,7 @@
       "t": "say",
       "c": "john",
       "text": "Tomorrow.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/161.mp3"
     },
     {
@@ -934,7 +934,7 @@
       "t": "say",
       "c": "john",
       "text": "Tomorrow.",
-      "char": "elicia",
+      "char": "john",
       "voice": "assets/audio/voice/vol5_ch19_sun/163.mp3"
     },
     {

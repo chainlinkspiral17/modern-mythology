@@ -416,7 +416,7 @@
       "t": "say",
       "c": "clerk",
       "text": "[shot:closeup person_b]Go, Joanna. Go now.",
-      "char": "aria",
+      "char": "clerk",
       "voice": "assets/audio/voice/vol5_ch20_judgement/076.mp3"
     },
     {
@@ -571,7 +571,7 @@
       "t": "say",
       "c": "dante",
       "text": "I know you, you sonofabitch. I knew you in 1987. You haven't aged.",
-      "char": "john",
+      "char": "dante",
       "voice": "assets/audio/voice/vol5_ch20_judgement/104.mp3"
     },
     {
@@ -714,59 +714,63 @@
       "pos": "left"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "maya",
       "text": "Dad?",
-      "char": "antonio",
+      "char": "maya",
       "voice": "assets/audio/voice/vol5_ch20_judgement/131.mp3"
     },
     {
       "t": "say",
       "c": "jimmy",
       "text": "Maya. Listen to me. Listen carefully. Something is happening in Graustark and I need you to stay inside your grandmother's house for the rest of the day. Don't go out. Don't answer the door. I'm going to send someone to get you.",
-      "char": "antonio",
+      "char": "jimmy",
       "voice": "assets/audio/voice/vol5_ch20_judgement/132.ogg"
     },
     {
       "t": "say",
       "c": "jimmy",
       "text": "It will probably be tomorrow. His name is Philip Roberts.",
-      "char": "antonio",
+      "char": "jimmy",
       "voice": "assets/audio/voice/vol5_ch20_judgement/133.ogg"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "maya",
       "text": "Dad. I'm sixteen. I'm not in kindergarten.",
-      "char": "antonio",
+      "char": "maya",
       "voice": "assets/audio/voice/vol5_ch20_judgement/134.mp3"
     },
     {
       "t": "say",
       "c": "jimmy",
       "text": "I know. I know. Do it anyway. Please.",
-      "char": "antonio",
+      "char": "jimmy",
       "voice": "assets/audio/voice/vol5_ch20_judgement/135.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "maya",
       "text": "Okay, Dad. I will.",
-      "char": "antonio",
+      "char": "maya",
       "voice": "assets/audio/voice/vol5_ch20_judgement/136.mp3"
     },
     {
       "t": "say",
       "c": "jimmy",
       "text": "I love you.",
-      "char": "antonio",
+      "char": "jimmy",
       "voice": "assets/audio/voice/vol5_ch20_judgement/137.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "maya",
       "text": "I know.",
-      "char": "antonio",
+      "char": "maya",
       "voice": "assets/audio/voice/vol5_ch20_judgement/138.mp3"
     },
     {
@@ -993,7 +997,7 @@
       "t": "say",
       "c": "douglas",
       "text": "[shot:closeup douglas]I know. It's okay. I knew, eventually. I forgive you.",
-      "char": "jimmy",
+      "char": "douglas",
       "voice": "assets/audio/voice/vol5_ch20_judgement/179.mp3"
     },
     {
@@ -1074,7 +1078,7 @@
       "t": "say",
       "c": "philip",
       "text": "[shot:closeup philip]I'll get them. You call Elicia. Tell her whatever we hear, she hears.",
-      "char": "natalie",
+      "char": "philip",
       "voice": "assets/audio/voice/vol5_ch20_judgement/194.mp3"
     },
     {
@@ -1139,7 +1143,7 @@
       "t": "say",
       "c": "elicia",
       "text": "[shot:closeup elicia]Something is happening. I don't know what. I am going to keep the camera rolling. I am going to show you what this is, in real time, as I find out.",
-      "char": "natalie",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch20_judgement/205.mp3"
     },
     {
@@ -1151,7 +1155,7 @@
       "t": "say",
       "c": "elicia",
       "text": "Yes. Whatever you need. I'm in Montreal. I'm coming home.",
-      "char": "jimmy",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch20_judgement/207.mp3"
     },
     {
@@ -1163,7 +1167,7 @@
       "t": "say",
       "c": "elicia",
       "text": "Apparently I'm going home. To a home I have not, until now, considered home. We'll see if it is. We'll see if I get there.",
-      "char": "natalie",
+      "char": "elicia",
       "voice": "assets/audio/voice/vol5_ch20_judgement/209.mp3"
     },
     {
@@ -1225,7 +1229,7 @@
       "t": "say",
       "c": "child",
       "text": "[beat:chill]Mama. Mom. It's okay. [wave amp=6 freq=2]I know where we're going.[/wave] Stay in the car.",
-      "char": "nicola"
+      "char": "child"
     },
     {
       "t": "narrate",
@@ -1236,14 +1240,14 @@
       "t": "say",
       "c": "aria",
       "text": "Miriam. She spoke.",
-      "char": "nicola",
+      "char": "aria",
       "voice": "assets/audio/voice/vol5_ch20_judgement/222.mp3"
     },
     {
       "t": "say",
       "c": "miriam",
       "text": "Yes, dear. She's been waiting. It's a big day for all of you.",
-      "char": "nicola",
+      "char": "miriam",
       "voice": "assets/audio/voice/vol5_ch20_judgement/223.mp3"
     },
     {
