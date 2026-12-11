@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 700: the drum kit, whole (round 2 c165-c167).**
+- c165-c167 read clean but one: vol 6 ch5_garage n73 "the usual bickering about
+  the snare head" sat INSIDE the kit — `shot_insert_drum_kit` was a blur of drum
+  heads at arm's length. The marker now stands off the front right, three-quarter,
+  at standing height (fov 45): kick, toms, snare and cymbals whole, the amp and the
+  shelf behind. The same marker serves ch14_substation_nine and ch20_bridge (the
+  garage), so all three get the whole kit. Scene-file only; no rebuild.
+- Draft N+1: a snare-head close for n73 itself (the bickering is about one drum);
+  the Christmas lights Carl jokes about want a frame of their own on the rafters.
+
 **2026-12-11 · pass 699: Diego's plate of eggs.**
 - vol 6 ch10_home n16 "He eats." / n40 "He eats his eggs." (pass 693's rejected
   frame: the only eggs were in the skillet). ramos_kitchen_eggs now has the plate
