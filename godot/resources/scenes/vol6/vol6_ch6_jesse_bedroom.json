@@ -159,12 +159,12 @@
     },
     {
       "t": "narrate",
-      "text": "She makes a pitcher of iced tea, because making iced tea is the small steady thing she does when she does not, otherwise, know what to do, and because by the time the pitcher is full, the song will be over, and Jesse will come down for lunch, and the day will continue.",
+      "text": "[view:henderson_kitchen_tea][shot:insert pitcher]She makes a pitcher of iced tea, because making iced tea is the small steady thing she does when she does not, otherwise, know what to do, and because by the time the pitcher is full, the song will be over, and Jesse will come down for lunch, and the day will continue.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "The day continues.",
+      "text": "[shot:establish]The day continues.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/030.mp3"
     },
     {

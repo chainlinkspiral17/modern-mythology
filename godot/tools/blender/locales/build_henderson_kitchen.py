@@ -613,6 +613,34 @@ def build_front_wall_2026_11():
     make_wall_outlet("Outlet_S", (0.55, 0.0), axis='X', face_sign=1, z=0.30)
 
 
+
+def build_iced_tea_2026_12():
+    """EILEEN'S ICED TEA (vol 6 ch6_jesse_bedroom n29-30; pass 705). "She
+    makes a pitcher of iced tea, because making iced tea is the small steady
+    thing she does when she does not, otherwise, know what to do, and because
+    by the time the pitcher is full, the song will be over, and Jesse will come
+    down for lunch". Only in henderson_kitchen_tea: the glass pitcher on the
+    counter between the sink and the stove, full, a glass poured beside it,
+    the long spoon in the pitcher.
+
+    Draft N+1: the tea box and the sugar out; the ice tray from the freezer;
+    Jesse's song from upstairs (the ceiling, the stair)."""
+    T = "__henderson_kitchen_tea"
+    px, py = -0.40, Y_BACK - 0.32
+    glass = (0.86, 0.90, 0.92, 0.22)
+    tea = (0.50, 0.24, 0.06, 1.0)     # strong, sun-tea dark: it read pale through the glass
+    make_lathe("Tea_Pitcher_Glass" + T, (px, py, TOP_Z),
+               [(0.0, 0.0), (0.075, 0.0), (0.080, 0.02), (0.078, 0.20), (0.070, 0.24), (0.0, 0.24)], glass, segments=16)
+    make_lathe("Tea_Pitcher_Tea" + T, (px, py, TOP_Z + 0.006),
+               [(0.0, 0.0), (0.070, 0.0), (0.073, 0.02), (0.071, 0.19), (0.0, 0.19)], tea, segments=16)
+    make_box("Tea_Pitcher_Handle" + T, (px - 0.095, py, TOP_Z + 0.13), (0.022, 0.03, 0.16), glass)
+    make_cyl("Tea_Pitcher_Spoon" + T, (px + 0.03, py + 0.02, TOP_Z + 0.21), 0.004, 0.30, (0.70, 0.70, 0.72, 1.0), segments=6)
+    gx, gy = px + 0.20, py + 0.05
+    make_lathe("Tea_Glass" + T, (gx, gy, TOP_Z),
+               [(0.0, 0.0), (0.032, 0.0), (0.036, 0.12), (0.0, 0.12)], glass, segments=14)
+    make_lathe("Tea_Glass_Tea" + T, (gx, gy, TOP_Z + 0.004),
+               [(0.0, 0.0), (0.029, 0.0), (0.032, 0.09), (0.0, 0.09)], tea, segments=14)
+
 def main():
     clear_scene()
     build_shell()
@@ -628,6 +656,7 @@ def main():
     build_fridge()
     build_ceiling_infra()
     build_hero_props_2026_09()
+    build_iced_tea_2026_12()
     # what is outside the window (2026-10-07, _props/views.py)
     make_view("View_S", "S", 0.0, -2.5, kind="front", ground_z=0.0, span=40.0, seed=2)
     # the ground past the far lawns (draft 5): between the houses across the

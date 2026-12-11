@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 705: Eileen's iced tea (round 2 c179-c182).**
+- vol 6 ch6_jesse_bedroom n28-30 (from c179): "She turns. She goes to the
+  kitchen. / She makes a pitcher of iced tea, because making iced tea is the
+  small steady thing she does when she does not, otherwise, know what to do ...
+  / The day continues." held Jesse's bedroom. New twin `henderson_kitchen_tea`
+  (view_twin) from n29: the glass pitcher full of strong tea with its long
+  spoon on the counter between the sink and the stove, a glass poured beside it
+  (`build_iced_tea_2026_12`); `insert pitcher` at n29, the day kitchen's
+  establish at n30.
+- c179-c182 otherwise clean.
+- Draft N+1: the tea box, the sugar, the ice tray; Jesse's song from upstairs.
+  From c182: vol 7 ch3_studio n23-24 "She locked the studio door behind her and
+  stepped out into the alley. / The rain was steady. She walked east up Hemlock
+  toward Main without looking at the Starfish Nebula on the wall above her head"
+  holds the studio — the alley's mouth on Hemlock is not built at street level
+  (lena_apartment sees the mural from upstairs; the Salty Tome alley's mural
+  wall carries ch14's patch and face), so ch3's alley wants its own early state.
+
 **2026-12-11 · pass 704: Terry on the dock; the goodbye in the car (round 2 c176-c178).**
 - vol 3 ch11 "acceptable losses" (from c174): "Terry is outside the window
   fishing off the dock in his shorts" (n24, lake_dock_dawn) · "Terry hears me and

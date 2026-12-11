@@ -515,3 +515,9 @@ shadow_enabled = false
 position = Vector3(0.550, 1.300, -1.750)
 rotation = Vector3(-0.4860, 0.6200, 0.0)
 metadata/fov = 40.0
+
+; (pass 705) Eileen's pitcher of iced tea on the counter between the sink and the stove, a glass poured beside it (vol6 ch6_jesse_bedroom n29)
+[node name="shot_insert_pitcher__henderson_kitchen_tea" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.450, -3.900)
+rotation = Vector3(-0.2770, 0.5350, 0.0)
+metadata/fov = 35.0
