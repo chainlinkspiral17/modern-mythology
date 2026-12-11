@@ -209,6 +209,10 @@
       "bed": "assets/audio/bgm/vol6_kwik_stop_interior.wav",
       "gain": 0.82
     },
+    "kwik_stop_lot_night": {
+      "bed": "assets/audio/bgm/vol6_ambient.wav",
+      "gain": 0.72
+    },
     "nexcorp_fueling_station": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.82

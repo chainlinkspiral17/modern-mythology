@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 701: the Kwik Stop lot at night; Finn's call (round 2 c168).**
+- vol 6 ch4_kitchen n82-85 (c144's draft N+1): "At nine-seventeen, in the Kwik
+  Stop parking lot half a mile away, the white sedan pulls up. The reporter and
+  her partner sit in the car" played over the Millers' kitchen. New view
+  `kwik_stop_lot_night` — the first Kwik Stop view OUTSIDE the store: from under
+  the canopy, northwest across the lot; the day sun and the room's directionals
+  stripped; the canopy downlights (new `Canopy_Downlight_*` panels in the deck),
+  the sodium lot lamp and the store's glow through the glass carry it (tscn,
+  tagged). THE WHITE SEDAN ("two people in a white sedan parked at the Kwik Stop
+  for the past two days", ch3) backed into the west stall under the lamp, nose
+  out (`build_reporter_sedan`, a tagged group). Frames: establish (the preset),
+  establish_b (the front walk), establish_c (Linden and Gallatin), closeup
+  person / person_b (the windshield — the view's own, so nothing falls back
+  into the store), insert sedan. n82 `[view:kwik_stop_lot_night][shot:insert
+  sedan]`, n84 `[shot:establish]`; n86's driveway view was already there.
+  Rebuild kwik_stop.
+- vol 7 ch18_home: Finn's 3:22 call to the cabin — `closeup person` here is a
+  doorway, and the crow's line (n12), Finn's "Tem — the crow." (n35) and Tem's
+  lines down the phone (n30, n46, n59) all played on it. n12/n35 → insert crow
+  (the crow on the chair back), n30/n46/n59 → insert phone (the phone on the
+  table, the other end of the line).
+- c168 otherwise clean.
+- Draft N+1: the sedan still stands in the stall at n84, after n83 drove it off
+  (an empty-stall twin, or the unmapped east-side building and the van as a
+  place of its own); rain on the lot (puddle plates in the canopy light); the
+  two of them behind the windshield. vol 7 ch2_morning n98-126 (from c168):
+  "Jameson laid the broken deck on the counter — a clean snap across the
+  middle" — `insert deck` in board_lords_interior_early is the wall rack and
+  nothing on the counter is broken: a twin from n98 with the two halves on the
+  counter (and the new deck beside it from n115) and its own counter frame.
+
 **2026-12-11 · pass 700: the drum kit, whole (round 2 c165-c167).**
 - c165-c167 read clean but one: vol 6 ch5_garage n73 "the usual bickering about
   the snare head" sat INSIDE the kit — `shot_insert_drum_kit` was a blur of drum

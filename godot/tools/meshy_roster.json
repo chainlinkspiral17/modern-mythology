@@ -24668,7 +24668,8 @@
             "kwik_stop_peugeot",
             "kwik_stop_morning",
             "kwik_stop_interior_card",
-            "kwik_stop_interior_van"
+            "kwik_stop_interior_van",
+            "kwik_stop_lot_night"
           ]
         }
       ]

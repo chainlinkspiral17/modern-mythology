@@ -9193,6 +9193,28 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	# (pass 701) THE LOT AT NIGHT, IN THE RAIN (vol 6 ch4_kitchen n82-85): "At
+	# nine-seventeen, in the Kwik Stop parking lot half a mile away, the white
+	# sedan pulls up. The reporter and her partner sit in the car." It played
+	# over the Millers' kitchen. Every other Kwik Stop view is Sam's by day from
+	# behind the counter; this one stands OUTSIDE, under the canopy by the east
+	# island (blender 3, -12.5), looking northwest across the wet lot at the
+	# sedan backed into the west stall under the lot light, the lit storefront
+	# to its right. The day lights leave; the canopy downlights, the sodium lot
+	# lamp and the store's glow through the glass carry it (tagged in the tscn).
+	"kwik_stop_lot_night": {
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		"strip": ["Sun_SouthWindows", "Key_FluorescentOverhead", "Back_CoolerGlow"],
+		"camera_origin": Vector3(3.00, 1.55, 12.50),
+		"camera_rotation": Vector3(-0.045, 0.85, 0.0),
+		"fov": 52.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.10, 1), "sky_horizon": Color(0.15, 0.15, 0.19, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.32, 0.34, 0.44, 1), "ambient_energy": 0.30, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,
+	},
 	# ── Vols 1-2 · 3D migration (2026-08-03) ─────────────────────
 	# "Visual novel backgrounds are 3d scenes." The legacy 2D JPEG
 	# refs migrated onto locales; these presets are the new sets.

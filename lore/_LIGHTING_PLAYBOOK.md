@@ -151,6 +151,22 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-11 · a view's own lights are live in every other view's perf count (pass 701)
+
+The Kwik Stop's first exterior view (`kwik_stop_lot_night`) brought its own
+rig, tagged to the view: two canopy downlights, a sodium lot lamp, and an
+omni outside the glass for "the store's glow". In the game the tags strip
+them from every other view, but `perf_gate` (tools/PerfProbe.gd) loads the
+set with EVERY tagged node live, from the player camera inside the store.
+The lot lamp's omni shadow drew every caster six times, and the glow omni
+reached 9 m into the aisles' hundreds of parts: 884 → 6,005 draw calls (cap
+2,000). Without the shadow and the glow omni, and with the canopy omnis'
+range at 7.5 m, it fell to 920. For a view-tagged light: no omni shadow
+unless the frame needs that shadow; keep the range to the area the view
+shows; and let a lit interior seen through glass glow with its own tubes
+rather than adding a "spill" light. Run `perf_gate.py <room>` after adding
+lights, before the full suite.
+
 ### 2026-12-08 · a night twin made from a day view inherits the day's light groups (pass 635)
 
 `view_twin.py` copies a view into every VIEW_GROUPS group the source belongs

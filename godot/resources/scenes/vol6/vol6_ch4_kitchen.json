@@ -460,7 +460,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
+      "text": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/082.mp3"
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "t": "narrate",
-      "text": "At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
+      "text": "[shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/084.ogg"
     },
     {
