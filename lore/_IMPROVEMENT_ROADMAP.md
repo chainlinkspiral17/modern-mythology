@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 698: Daisy at Bill's feet (round 2 c162-c164).**
+- c162-c164 read clean.
+- vol 6 ch13_home n13 "Daisy, the family's twelve-year-old golden, is at Bill's
+  feet." (one of pass 693's rejected three): in the Friday view she lay on the
+  couch; she moves to the couch only at n35 ("He sits with Daisy on the couch").
+  New twin `kowalski_kitchen_friday_feet` (n8 → n34; n35 returns to
+  kowalski_kitchen_friday): strips Couch_Daisy_, and the under-table dog the ch8
+  mornings already had joins it (group `kk_mpef` = the three mornings + this; the
+  builder's Views check wants each group to list exactly its views, so kk_mpe
+  stays). The Friday table things (Bill's crossword, the pen) moved from
+  `__kowalski_kitchen_friday` to group `kk_fri` (both Friday views). New
+  `shot_insert_daisy__kowalski_kitchen_friday_feet`, low under the table edge;
+  n13 cues it. Rebuild kowalski_kitchen.
+
 **2026-12-11 · pass 697: the speaker-field guard.**
 - New gate `tools/audit/speaker_field_audit.py` (in run_all_audits, ceiling 0):
   fails any say/think node whose `c` and `char` name different people (`char` is

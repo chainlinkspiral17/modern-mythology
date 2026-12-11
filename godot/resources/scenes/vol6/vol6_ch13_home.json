@@ -44,7 +44,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:kowalski_kitchen_friday][shot:establish]He goes in through the garage.",
+   "text": "[view:kowalski_kitchen_friday_feet][shot:establish]He goes in through the garage.",
    "voice": "assets/audio/voice/vol6_ch13_home/008.mp3"
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "t": "narrate",
-   "text": "Daisy, the family's twelve-year-old golden, is at Bill's feet.",
+   "text": "[shot:insert daisy]Daisy, the family's twelve-year-old golden, is at Bill's feet.",
    "voice": "assets/audio/voice/vol6_ch13_home/013.ogg"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits with Daisy on the couch for twenty minutes.",
+   "text": "[view:kowalski_kitchen_friday][shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits with Daisy on the couch for twenty minutes.",
    "voice": "assets/audio/voice/vol6_ch13_home/035.ogg"
   },
   {

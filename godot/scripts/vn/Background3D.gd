@@ -133,6 +133,7 @@ const VIEW_GROUPS := {
 	# (pass 635) Tem asleep under the wool blanket: Monday at six, and ch8_dark's rainy night
 	# (pass 636) vol6 ch8 Saturday morning: Daisy under the table
 	"kk_mpe": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],
+	"kk_mpef": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_friday_feet"],   # (pass 698) Daisy under the table: the ch8 mornings + ch13 Friday at Bill's feet
 	"lb_tem": ["lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
 	# (pass 635) the bedroom at night: its window's night light, with Tem or without
 	"lb_night": ["lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
@@ -190,6 +191,7 @@ const VIEW_GROUPS := {
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
 	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
 	"hg_up": ["henderson_garage", "henderson_garage_day"],   # (pass 681) the roll-up door UP (stowed overhead): every Henderson garage view but ch5's closed one (build_henderson_garage)
+	"kk_fri": ["kowalski_kitchen_friday", "kowalski_kitchen_friday_feet"],   # (pass 698) Bill's Friday crossword / Sentinel, both Friday views (build_kowalski_kitchen)
 	"cpo_stk": ["cape_perpetua_overlook_lifted", "cape_perpetua_overlook_figure"],   # (pass 688) the sea-stacks: in the fog until n131 "The fog lifted enough that the row of sea-stacks ... began to show" (build_cape_perpetua_overlook)
 	"cpo_mf": ["cape_perpetua_overlook", "cape_perpetua_overlook_figure", "cape_perpetua_overlook_lifted"],   # (pass 676) ch12's morning on the overlook (the bag, the hexagon, the boot prints), before and while the figure stands on the second stack (build_cape_perpetua_overlook)
 	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
@@ -1437,6 +1439,19 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"kowalski_kitchen_friday": {
+		# (pass 600) the Fridays (vol6 ch13_home, ch19_depthchart): 'Bill is, by Bill tradition, doing the Friday crossword in pen'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_friday_feet": {
+		"strip": ["Couch_Daisy_"],   # (pass 698) she is at Bill's feet, under the table (kk_mpe's Morning_Daisy)
+		# (pass 698) vol6 ch13_home n8-34: 'Daisy, the family's twelve-year-old golden, is at Bill's feet' (n13) — under the table at Bill's chair, not on the couch; back to kowalski_kitchen_friday at n35 'He sits with Daisy on the couch'
 		# (pass 600) the Fridays (vol6 ch13_home, ch19_depthchart): 'Bill is, by Bill tradition, doing the Friday crossword in pen'
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",

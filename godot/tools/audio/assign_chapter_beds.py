@@ -170,6 +170,7 @@ PLACES = {
         "kowalski_kitchen_dinner": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_stickers's bed
         "kowalski_kitchen_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
         "kowalski_kitchen_friday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_friday_feet": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_friday's bed
         "kowalski_kitchen_morning": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
         "kowalski_kitchen_morning_phone": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning's bed
         "kowalski_kitchen_morning_eggs": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning_phone's bed

@@ -146,7 +146,10 @@ def build_table():
         make_chair(f"Chair_{ci}", cx, cy, yaw=yaw, wood=COL_WOOD)
 
 def build_daisy_under_table_2026_12():
-    """(pass 636) vol6 ch8 Saturday morning: "Daisy the dog is under the table"
+    """(pass 698) ... and vol6 ch13_home's Friday: "Daisy, the family's
+    twelve-year-old golden, is at Bill's feet" (n13) — kowalski_kitchen_friday_feet
+    joins kk_mpe (n8-34; she is on the couch again at n35).
+    (pass 636) vol6 ch8 Saturday morning: "Daisy the dog is under the table"
     (n14) ... "Daisy comes out from under the table and puts her head on
     Maya's foot" (n23). Daisy lay on the couch in every view; in the three
     ch8 morning views she is under the table, her head out past its south
@@ -158,8 +161,8 @@ def build_daisy_under_table_2026_12():
     # calls, not the creature module's, so the table's final place is used
     tx, ty = 0.0 + SH_TF[0], _OLD["ROOM_D"] / 2.0 + SH_TF[1]
     _VK = _Views("kk", {"m": "kowalski_kitchen_morning", "p": "kowalski_kitchen_morning_phone",
-                        "e": "kowalski_kitchen_morning_eggs"})
-    with _VK.tagged("mpe", _CR):
+                        "e": "kowalski_kitchen_morning_eggs", "f": "kowalski_kitchen_friday_feet"})
+    with _VK.tagged("mpef", _CR):
         _CR.make_dog("Morning_Daisy", tx + 0.18, ty - 0.22, 0.0, heading='-Y', pose='lying', scale=0.85)
     _VK.check()
 
@@ -252,7 +255,8 @@ def build_hero_props_2026_09():
     # eggs lay here together in every Kowalski kitchen scene (eleven segments in six
     # chapters). Each is now in the views whose lines put it here — see
     # build_table_states_2026_12.
-    PH, FR, EG = "__kk_phone", "__kowalski_kitchen_friday", "__kowalski_kitchen_morning_eggs"
+    # (pass 698) the Friday things are in both Friday views (kk_fri: friday + friday_feet)
+    PH, FR, EG = "__kk_phone", "__kk_fri", "__kowalski_kitchen_morning_eggs"
     make_smartphone("Kitchen_Phone" + PH, 0.30, 2.30, (0.7715) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
     make_box("Crossword_Page" + FR, (-0.30, 2.60, 0.761), (0.200, 0.280, 0.002),
              (0.90, 0.88, 0.83, 1.0))
