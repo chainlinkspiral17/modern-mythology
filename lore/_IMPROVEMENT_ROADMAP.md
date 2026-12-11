@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-11 · pass 697: the speaker-field guard.**
+- New gate `tools/audit/speaker_field_audit.py` (in run_all_audits, ceiling 0):
+  fails any say/think node whose `c` and `char` name different people (`char` is
+  what the engine shows and the Voice Studio voices; pass 695 found 38 shown and
+  recorded as the wrong speaker). Case, spaces and a leading "the_" are ignored;
+  deliberate ones in ALLOW (vol5_ch21_world's unrevealed stranger = Dean; "third"
+  shown as "The Third Consciousness"). 133 lines carry both fields; 0 disagree.
+
 **2026-12-11 · pass 696: the fog in the trees (round 2 c161).**
 - vol 7 ch12_morning n127 "The fog was in the trees below the platform." held n126's
   bench insert; now `[shot:establish]` — the overlook view authored for it (the
