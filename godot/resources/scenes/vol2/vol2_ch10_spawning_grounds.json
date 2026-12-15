@@ -33,11 +33,13 @@
     },
     {
       "t": "narrate",
-      "text": "I'm in a small town high school gymnasium with a bunch of old men who get off on spouting out the rules of parliamentary procedure to the uninitiated. Rebecca, my wife of 22 years is sitting next to me, quiet and angry. I hold her hand under the table more for my sake than hers."
+      "text": "I'm in a small town high school gymnasium with a bunch of old men who get off on spouting out the rules of parliamentary procedure to the uninitiated. Rebecca, my wife of 22 years is sitting next to me, quiet and angry. I hold her hand under the table more for my sake than hers.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "Our table is pushed corner to corner with two others forming a U. The air smells of wood polish and talcum powder. Wrestling season. Every chair squeak is echoed ten times over."
+      "text": "Our table is pushed corner to corner with two others forming a U. The air smells of wood polish and talcum powder. Wrestling season. Every chair squeak is echoed ten times over.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/007.mp3"
     },
     {
       "t": "choice",
@@ -54,19 +56,23 @@
     },
     {
       "t": "narrate",
-      "text": "Rebecca, my wife of 22 years is sitting next to me, quiet and angry."
+      "text": "Rebecca, my wife of 22 years is sitting next to me, quiet and angry.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "Mayor Ethel Marshall sits in the middle of the U with a smile on her face flanked by senior members of city council. She has a radio microphone plugged into an amp she lifted from the band room. Over there on the right is Pastor Tim with wife and children. His oldest son, James, is in my Psychology class."
+      "text": "Mayor Ethel Marshall sits in the middle of the U with a smile on her face flanked by senior members of city council. She has a radio microphone plugged into an amp she lifted from the band room. Over there on the right is Pastor Tim with wife and children. His oldest son, James, is in my Psychology class.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "The little sister Rachel is a Freshman in Ethics. Good kids. Naïve as hell, but sweet in their own way. There's the K-U's way back over there. Originally from San Francisco, they own an all-natural Italian Bakery ten miles out of town right on the water. Four kids, each one cracks me up."
+      "text": "The little sister Rachel is a Freshman in Ethics. Good kids. Naïve as hell, but sweet in their own way. There's the K-U's way back over there. Originally from San Francisco, they own an all-natural Italian Bakery ten miles out of town right on the water. Four kids, each one cracks me up.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "Liberal as hell but every small town needs that sort of element to make something happen on an off day. They're why we're here right now. Their new cause is a book by Frank Boehme. The Spawning Grounds, it's called."
+      "text": "Liberal as hell but every small town needs that sort of element to make something happen on an off day. They're why we're here right now. Their new cause is a book by Frank Boehme. The Spawning Grounds, it's called.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/012.mp3"
     },
     {
       "t": "bg",
@@ -80,83 +86,103 @@
     },
     {
       "t": "narrate",
-      "text": "Two hours ago, I was painting scale model miniatures of Mexican War battalions. I dipped a single-hair brush carefully into metallic resin number four because I needed to add a worn quality to the Ranger's cannons."
+      "text": "Two hours ago, I was painting scale model miniatures of Mexican War battalions. I dipped a single-hair brush carefully into metallic resin number four because I needed to add a worn quality to the Ranger's cannons.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "Becca was listening to Credence on vinyl and dancing in front of the plants she laid out under the front windows for sunlight. That's when I got the phone call from Eric. My boy."
+      "text": "Becca was listening to Credence on vinyl and dancing in front of the plants she laid out under the front windows for sunlight. That's when I got the phone call from Eric. My boy.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "I'm in trouble. Dad. He said. I'm in a lot of trouble."
+      "text": "I'm in trouble. Dad. He said. I'm in a lot of trouble.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "How bad, Eric. My eyes filled with tears. I'm your goddamn. Tell me. Son. Last time he called he was trying out stolen credit cards at a gas station in San Diego. He's not a kid who gets into harmless trouble with friends."
+      "text": "How bad, Eric. My eyes filled with tears. I'm your goddamn. Tell me. Son. Last time he called he was trying out stolen credit cards at a gas station in San Diego. He's not a kid who gets into harmless trouble with friends.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "Dad. He said. This is my one phone call, Dad."
+      "text": "Dad. He said. This is my one phone call, Dad.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "This is your one phone call? Jesus. I said."
+      "text": "This is your one phone call? Jesus. I said.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "I could see him. Through my tears, I could see my boy holding himself up."
+      "text": "I could see him. Through my tears, I could see my boy holding himself up.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/021.mp3"
     },
     {
       "t": "narrate",
-      "text": "Dad?"
+      "text": "Dad?",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "What'd you do Eric? What'd you have to go and do?"
+      "text": "What'd you do Eric? What'd you have to go and do?",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "Don't want to talk about it. Dad. Just need to hear you."
+      "text": "Don't want to talk about it. Dad. Just need to hear you.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "Okay kid. We can just talk."
+      "text": "Okay kid. We can just talk.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "Dad. He said heavy breathing. I'm sorry."
+      "text": "Dad. He said heavy breathing. I'm sorry.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/026.mp3"
     },
     {
       "t": "narrate",
-      "text": "I know Kiddo."
+      "text": "I know Kiddo.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "Dad. He said. It was in a library bathroom this time. I had to show them."
+      "text": "Dad. He said. It was in a library bathroom this time. I had to show them.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/028.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jesus Kiddo."
+      "text": "Jesus Kiddo.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "I didn't touch them, Dad. I never do that."
+      "text": "I didn't touch them, Dad. I never do that.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "I know."
+      "text": "I know.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "Don't tell Mom. You can't."
+      "text": "Don't tell Mom. You can't.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "I won't."
+      "text": "I won't.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/033.mp3"
     },
     {
       "t": "narrate",
-      "text": "Thanks, Dad. Thanks."
+      "text": "Thanks, Dad. Thanks.",
+      "voice": "assets/audio/voice/vol2_ch10_spawning_grounds/034.mp3"
     },
     {
       "t": "flag",

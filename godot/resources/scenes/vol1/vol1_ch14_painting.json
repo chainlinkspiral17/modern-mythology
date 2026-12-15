@@ -51,275 +51,324 @@
     },
     {
       "t": "narrate",
-      "text": "The ART aisle opens onto the inside of a canvas. The light is turpentine-gold. The ground is gesso with the weave of linen showing through, and everything is wet, still being made."
+      "text": "The ART aisle opens onto the inside of a canvas. The light is turpentine-gold. The ground is gesso with the weave of linen showing through, and everything is wet, still being made.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert canvas]Off to the left, painted water. Off to the right, painted fire. In the middle, painted air, which is mostly the space between brushstrokes."
+      "text": "[shot:insert canvas]Off to the left, painted water. Off to the right, painted fire. In the middle, painted air, which is mostly the space between brushstrokes.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "Around all of it, at the very edges, is a frame of carved wood, knots, grain, old rings. It's too big to see all at once."
+      "text": "Around all of it, at the very edges, is a frame of carved wood, knots, grain, old rings. It's too big to see all at once.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]Faust's shirt-Water steps off his chest onto the gesso. Fire comes off Wagner. Air comes off Jacob. The three elementals stand in the places Faust painted them, left, right, and center, in the same poses as the afternoon he painted them."
+      "text": "[shot:establish_b]Faust's shirt-Water steps off his chest onto the gesso. Fire comes off Wagner. Air comes off Jacob. The three elementals stand in the places Faust painted them, left, right, and center, in the same poses as the afternoon he painted them.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/012.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "Look who finally came to visit."
+      "text": "Look who finally came to visit.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/013.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "we're home. this is home."
+      "text": "we're home. this is home.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/014.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "He's late. They're always late."
+      "text": "He's late. They're always late.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/015.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I've been a little busy, dying-adjacent."
+      "text": "[shot:closeup person]I've been a little busy, dying-adjacent.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/016.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "[shot:establish]We know. We've been watching. We said we should warn you."
+      "text": "[shot:establish]We know. We've been watching. We said we should warn you.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/017.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "Remember? Not to play with fire?"
+      "text": "Remember? Not to play with fire?",
+      "voice": "assets/audio/voice/vol1_ch14_painting/018.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I remember you made a joke."
+      "text": "I remember you made a joke.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/019.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "It was half a joke."
+      "text": "It was half a joke.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/020.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "we were going to tell you after the sitting, but you had to pee."
+      "text": "we were going to tell you after the sitting, but you had to pee.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/021.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:establish_b](to Wagner) I'm sorry, the fate of everything, was postponed for a bathroom break?"
+      "text": "[shot:establish_b](to Wagner) I'm sorry, the fate of everything, was postponed for a bathroom break?",
+      "voice": "assets/audio/voice/vol1_ch14_painting/022.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Wonderful tea party."
+      "text": "Wonderful tea party.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/023.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "So. Here's the warning. Sit."
+      "text": "So. Here's the warning. Sit.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert canvas]Faust sits on the wet gesso. It doesn't get on him, or it does and it's supposed to."
+      "text": "[shot:insert canvas]Faust sits on the wet gesso. It doesn't get on him, or it does and it's supposed to.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/025.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "[shot:establish]The old men before you. The ones who summoned us. They had manuals. They had circles on the floor. And every one of them wanted to keep something. A woman. A spirit. A youth. A summer that would never end."
+      "text": "[shot:establish]The old men before you. The ones who summoned us. They had manuals. They had circles on the floor. And every one of them wanted to keep something. A woman. A spirit. A youth. A summer that would never end.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/026.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "And they put us in frames, so we couldn't leave."
+      "text": "And they put us in frames, so we couldn't leave.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/027.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "and called it a deal."
+      "text": "and called it a deal.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/028.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "That's the whole old story. A man trades what's personal for something he can keep. Then he keeps it in a frame, until it dies in there."
+      "text": "That's the whole old story. A man trades what's personal for something he can keep. Then he keeps it in a frame, until it dies in there.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/029.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I didn't frame you to keep you. I framed you because that's how you hang a painting."
+      "text": "[shot:closeup person]I didn't frame you to keep you. I framed you because that's how you hang a painting.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/030.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "[shot:establish_b]We know, dork. That's why we're telling you. You're the first one who wasn't trying to keep us."
+      "text": "[shot:establish_b]We know, dork. That's why we're telling you. You're the first one who wasn't trying to keep us.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/031.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "so don't start now."
+      "text": "so don't start now.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/032.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Start what."
+      "text": "Start what.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/033.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "[shot:establish]She's in here. Your girl. And when you find her you're going to want to carry her out, whole."
+      "text": "[shot:establish]She's in here. Your girl. And when you find her you're going to want to carry her out, whole.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/034.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "You can't. You'll burn. You already generate a lot of heat."
+      "text": "You can't. You'll burn. You already generate a lot of heat.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/035.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "and she's too big. the man said so. he wasn't lying about that part."
+      "text": "and she's too big. the man said so. he wasn't lying about that part.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/036.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "If you carry her out whole, you'll have made the same deal as all of them. You'll be a frame with her in it. And she'll die in there, a second time, slower."
+      "text": "If you carry her out whole, you'll have made the same deal as all of them. You'll be a frame with her in it. And she'll die in there, a second time, slower.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]Faust doesn't say anything for a while."
+      "text": "[shot:closeup person]Faust doesn't say anything for a while.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/038.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "sad",
-      "text": "[shot:establish_b](quiet) So what do we do."
+      "text": "[shot:establish_b](quiet) So what do we do.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/039.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "That's not ours to say. We're elementals. We're not a manual."
+      "text": "That's not ours to say. We're elementals. We're not a manual.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/040.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert canvas]The frame creaks, the whole huge frame at the edge of everything, wood settling in a house at night. Then a voice comes from it, from everywhere around the edges. It's old and slow, deep as a root."
+      "text": "[shot:insert canvas]The frame creaks, the whole huge frame at the edge of everything, wood settling in a house at night. Then a voice comes from it, from everywhere around the edges. It's old and slow, deep as a root.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/041.mp3"
     },
     {
       "t": "say",
       "char": "Wood",
       "expr": "neutral",
-      "text": "I hold. That's all I do. I hold, and the picture gets to be the picture. Hold her like that. (a long creak) I know the man in the empty shirt. He's from a small wood I haven't grown yet."
+      "text": "I hold. That's all I do. I hold, and the picture gets to be the picture. Hold her like that. (a long creak) I know the man in the empty shirt. He's from a small wood I haven't grown yet.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then nothing more. The frame is a frame again."
+      "text": "Then nothing more. The frame is a frame again.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/043.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:insert canvas](after a moment) Did the frame just talk."
+      "text": "[shot:insert canvas](after a moment) Did the frame just talk.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/044.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Once. She'll only do it once."
+      "text": "Once. She'll only do it once.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/045.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "How do you know that."
+      "text": "How do you know that.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/046.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I painted her. She doesn't waste words. She's wood."
+      "text": "I painted her. She doesn't waste words. She's wood.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust gets up. Deeper in the canvas, past the three elementals, there's a painting inside the painting: the one he made the afternoon Joan left, Joan Charging Off Into Battle, her clashes, her triumphs, her victory over many strange foe. It's still going. The battle in it is still being fought."
+      "text": "Faust gets up. Deeper in the canvas, past the three elementals, there's a painting inside the painting: the one he made the afternoon Joan left, Joan Charging Off Into Battle, her clashes, her triumphs, her victory over many strange foe. It's still going. The battle in it is still being fought.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/048.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:establish_b]That's mine. I painted that after she left. I painted her winning."
+      "text": "[shot:establish_b]That's mine. I painted that after she left. I painted her winning.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/049.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "You painted her fighting. You didn't paint her done."
+      "text": "You painted her fighting. You didn't paint her done.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/050.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust's earbud clicks. A new sample comes up from the queue, an older woman's voice, smoky, warm, from the seventies."
+      "text": "Faust's earbud clicks. A new sample comes up from the queue, an older woman's voice, smoky, warm, from the seventies.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/051.mp3"
     },
     {
       "t": "say",
       "char": "Aunt Grace",
       "expr": "neutral",
-      "text": "Everyone must have a hobby, Johnny. Mine was being a little bit famous. Yours is going to be knowing when to put the brush down."
+      "text": "Everyone must have a hobby, Johnny. Mine was being a little bit famous. Yours is going to be knowing when to put the brush down.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/052.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Aunt Grace."
+      "text": "Aunt Grace.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/053.mp3"
     },
     {
       "t": "say",
       "char": "Aunt Grace",
       "expr": "neutral",
-      "text": "Don't overwork it, honey. That's how you get mud."
+      "text": "Don't overwork it, honey. That's how you get mud.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/054.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Who's that."
+      "text": "Who's that.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/055.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:insert easel]She set me up. With the easel. With all of it."
+      "text": "[shot:insert easel]She set me up. With the easel. With all of it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/056.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust steps into the battle painting."
+      "text": "Faust steps into the battle painting.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/057.mp3"
     },
     {
       "t": "bg",
@@ -341,43 +390,51 @@
     },
     {
       "t": "narrate",
-      "text": "It's chaos in oil paint, thick impasto, strange foes with too many limbs, banners, smoke done in drybrush. In the middle of it Joan is fighting with the dagger. She's beaten and raw the way she was in the cage, but she's moving, and she's winning, the way he painted her."
+      "text": "It's chaos in oil paint, thick impasto, strange foes with too many limbs, banners, smoke done in drybrush. In the middle of it Joan is fighting with the dagger. She's beaten and raw the way she was in the cage, but she's moving, and she's winning, the way he painted her.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/062.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert back]Her back is to him, and on it are his brushstrokes, coarse-bristle lines down the spine, warm, strong, fierce."
+      "text": "[shot:insert back]Her back is to him, and on it are his brushstrokes, coarse-bristle lines down the spine, warm, strong, fierce.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/063.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Joan."
+      "text": "Joan.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/064.mp3"
     },
     {
       "t": "narrate",
-      "text": "She doesn't stop fighting."
+      "text": "She doesn't stop fighting.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/065.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You're late, John Faust."
+      "text": "You're late, John Faust.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/066.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Everyone keeps saying that."
+      "text": "Everyone keeps saying that.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/067.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Everyone keeps being right."
+      "text": "Everyone keeps being right.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/068.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert foe]She finishes a foe, and it falls apart into loose pigment. She turns."
+      "text": "[shot:insert foe]She finishes a foe, and it falls apart into loose pigment. She turns.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/069.mp3"
     },
     {
       "t": "show",
@@ -387,11 +444,13 @@
     },
     {
       "t": "narrate",
-      "text": "It's Joan. Faust is sure of it."
+      "text": "It's Joan. Faust is sure of it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/071.mp3"
     },
     {
       "t": "narrate",
-      "text": "Behind Faust, at the edge of the painting, the fourth shirt hangs in the air, the empty frame from the rearview of Judgement Day, and inside it, faint as a watermark, is DICKENS DEAN. He's barely there, a pencil sketch going gray at the edges."
+      "text": "Behind Faust, at the edge of the painting, the fourth shirt hangs in the air, the empty frame from the rearview of Judgement Day, and inside it, faint as a watermark, is DICKENS DEAN. He's barely there, a pencil sketch going gray at the edges.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/072.mp3"
     },
     {
       "t": "show",
@@ -403,273 +462,323 @@
       "t": "say",
       "char": "Dickens Dean",
       "expr": "worried",
-      "text": "(thin, staticky) Aria."
+      "text": "(thin, staticky) Aria.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/074.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust looks at Dickens. Then at Joan."
+      "text": "Faust looks at Dickens. Then at Joan.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/075.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "That's not — (he looks again) That's Joan."
+      "text": "That's not — (he looks again) That's Joan.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/076.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "That's my daughter."
+      "text": "That's my daughter.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/077.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert joan]The figure in the battle looks from one of them to the other. For half a second, depending on who's watching, she's somebody else. Dickens sees something Faust doesn't, a color at the edge of her hair that might be a trick of the paint, a glint where glasses might be."
+      "text": "[shot:insert joan]The figure in the battle looks from one of them to the other. For half a second, depending on who's watching, she's somebody else. Dickens sees something Faust doesn't, a color at the edge of her hair that might be a trick of the paint, a glint where glasses might be.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/078.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then it's gone, or it was never there."
+      "text": "Then it's gone, or it was never there.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/079.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "tired",
-      "text": "(to both of them, tired) It depends who's looking. It always depends who's looking. That's my whole trouble."
+      "text": "(to both of them, tired) It depends who's looking. It always depends who's looking. That's my whole trouble.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/080.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "(behind Faust, in a whisper) That's what Air said."
+      "text": "(behind Faust, in a whisper) That's what Air said.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/081.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "(to her) I came all this way. I came through all of them. Please."
+      "text": "(to her) I came all this way. I came through all of them. Please.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/082.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You showed me the truth, before I wanted it."
+      "text": "You showed me the truth, before I wanted it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/083.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "I know."
+      "text": "I know.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/084.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You were a bad dad."
+      "text": "You were a bad dad.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/085.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "I'm a bad dad. That's why I'm here."
+      "text": "I'm a bad dad. That's why I'm here.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/086.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "warm",
-      "text": "(not unkindly) Then be here. Don't take. Just be here."
+      "text": "(not unkindly) Then be here. Don't take. Just be here.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/087.mp3"
     },
     {
       "t": "narrate",
-      "text": "The sketch of Dickens flickers and goes thinner. His lines are disappearing from the outside in."
+      "text": "The sketch of Dickens flickers and goes thinner. His lines are disappearing from the outside in.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/088.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "He's going. Faust, he's going."
+      "text": "He's going. Faust, he's going.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/089.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "(to Faust, steady, almost relieved) Told you. Marginal. None of you like me much. It's fine. Get her home. Get one of her home."
+      "text": "(to Faust, steady, almost relieved) Told you. Marginal. None of you like me much. It's fine. Get her home. Get one of her home.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/090.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust's hand is in his pocket on his needle, his last line of defense, the one that resets him to his own reality."
+      "text": "Faust's hand is in his pocket on his needle, his last line of defense, the one that resets him to his own reality.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/091.mp3"
     },
     {
       "t": "say",
       "char": "Air",
       "expr": "neutral",
-      "text": "(from outside the painting) That's yours. For you."
+      "text": "(from outside the painting) That's yours. For you.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/092.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "You'll need it."
+      "text": "You'll need it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/093.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Faust. That's your way back."
+      "text": "Faust. That's your way back.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/094.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I've got two ways back. I've got you two idiots."
+      "text": "I've got two ways back. I've got you two idiots.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/095.mp3"
     },
     {
       "t": "narrate",
-      "text": "He pulls the needle, steps to the fourth shirt, to the faint gray sketch of the man who maybe killed her, and puts the needle in his arm."
+      "text": "He pulls the needle, steps to the fourth shirt, to the faint gray sketch of the man who maybe killed her, and puts the needle in his arm.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/096.mp3"
     },
     {
       "t": "narrate",
-      "text": "The sketch goes dark, ink black, solid, and gasps."
+      "text": "The sketch goes dark, ink black, solid, and gasps.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/097.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "worried",
-      "text": "(real again, shaking) Why would you —"
+      "text": "(real again, shaking) Why would you —",
+      "voice": "assets/audio/voice/vol1_ch14_painting/098.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Charon carries people. That's the job. I don't get to pick who I like."
+      "text": "Charon carries people. That's the job. I don't get to pick who I like.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/099.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "You don't even know if I did it."
+      "text": "You don't even know if I did it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/100.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "No. I don't. Add it to the list of things I don't know. It's a long list. It's getting personal."
+      "text": "No. I don't. Add it to the list of things I don't know. It's a long list. It's getting personal.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/101.mp3"
     },
     {
       "t": "narrate",
-      "text": "Dickens is solid but staying in the frame. He doesn't step out of it."
+      "text": "Dickens is solid but staying in the frame. He doesn't step out of it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/102.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert joan]Joan comes to Faust. Up close she's the woman from the foot of his bed, from the club, from his couch. Every eyelash and blemish of skin, far too real to be a dream."
+      "text": "[shot:insert joan]Joan comes to Faust. Up close she's the woman from the foot of his bed, from the club, from his couch. Every eyelash and blemish of skin, far too real to be a dream.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/103.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You asked me, what if this is all we get."
+      "text": "You asked me, what if this is all we get.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/104.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "You asked me. I said I'm selfish and don't accept that."
+      "text": "You asked me. I said I'm selfish and don't accept that.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/105.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "And now?"
+      "text": "And now?",
+      "voice": "assets/audio/voice/vol1_ch14_painting/106.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust takes a long time."
+      "text": "Faust takes a long time.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/107.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Now I think, this is all we get. And it's a lot. It's a whole painting."
+      "text": "Now I think, this is all we get. And it's a lot. It's a whole painting.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/108.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert back]Joan smiles. She takes his hand and puts it on her back, on his own brushwork."
+      "text": "[shot:insert back]Joan smiles. She takes his hand and puts it on her back, on his own brushwork.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/109.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You painted me, warm, strong, and fierce. That was yours. I wore your ink as long as I could. Take it back."
+      "text": "You painted me, warm, strong, and fierce. That was yours. I wore your ink as long as I could. Take it back.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/110.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I don't want it back. I want you."
+      "text": "I don't want it back. I want you.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/111.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "I know. That's why you can't have me. I've got my own hero's journey to complete. I told you that the first night."
+      "text": "I know. That's why you can't have me. I've got my own hero's journey to complete. I told you that the first night.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/112.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I was drunk."
+      "text": "I was drunk.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/113.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You were listening anyway."
+      "text": "You were listening anyway.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/114.mp3"
     },
     {
       "t": "narrate",
-      "text": "Under his palm the paint on her back lifts, comes away, lines of it sticking to his hand. It's warm, like skin, like the blade."
+      "text": "Under his palm the paint on her back lifts, comes away, lines of it sticking to his hand. It's warm, like skin, like the blade.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/115.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "It's too much for you. It's too much for one. Share it."
+      "text": "It's too much for you. It's too much for one. Share it.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/116.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "That's what he said."
+      "text": "That's what he said.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/117.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "He was right about one thing. Let him have one thing."
+      "text": "He was right about one thing. Let him have one thing.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/118.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert smoke]She turns and walks back into the battle, deeper into the painting, past the foes and the smoke, toward an edge none of them can see. She doesn't look back. In the painting, for the first time, the battle is over. The strange foes lie down in the pigment and the smoke clears off into raw canvas."
+      "text": "[shot:insert smoke]She turns and walks back into the battle, deeper into the painting, past the foes and the smoke, toward an edge none of them can see. She doesn't look back. In the painting, for the first time, the battle is over. The strange foes lie down in the pigment and the smoke clears off into raw canvas.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/119.mp3"
     },
     {
       "t": "narrate",
-      "text": "The painting is finished. Or it's stopped, which is not the same thing."
+      "text": "The painting is finished. Or it's stopped, which is not the same thing.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/120.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "(in the frame, watching her go) That's how she always leaves."
+      "text": "(in the frame, watching her go) That's how she always leaves.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/121.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Who."
+      "text": "Who.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/122.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "sad",
-      "text": "(after a while) Whoever you saw."
+      "text": "(after a while) Whoever you saw.",
+      "voice": "assets/audio/voice/vol1_ch14_painting/123.mp3"
     },
     {
       "t": "flag",

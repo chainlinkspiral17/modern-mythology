@@ -21,11 +21,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]INT. FAUST'S BEDROOM — NIGHT"
+   "text": "[mood:night]INT. FAUST'S BEDROOM — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/003.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust wakes from a bad dream. Sitting at the foot of his bed is a woman."
+   "text": "Faust wakes from a bad dream. Sitting at the foot of his bed is a woman.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/004.mp3"
   },
   {
    "t": "show",
@@ -37,59 +39,69 @@
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "I did not want to alarm you."
+   "text": "I did not want to alarm you.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/006.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Not alarmed. Just not awake fully."
+   "text": "Not alarmed. Just not awake fully.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/007.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "[shot:closeup person]You lose control of dreams, you lose control of reality."
+   "text": "[shot:closeup person]You lose control of dreams, you lose control of reality.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/008.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Reality is a new day — which I live as if it were my last."
+   "text": "Reality is a new day — which I live as if it were my last.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/009.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "And what of yesterday? Did it amount to much?"
+   "text": "And what of yesterday? Did it amount to much?",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/010.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Just trying to build something tangible with my friendships."
+   "text": "Just trying to build something tangible with my friendships.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/011.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "And yet you resist making new friends. Why is that?"
+   "text": "And yet you resist making new friends. Why is that?",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/012.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]I have difficulty satisfying good connections I have already."
+   "text": "[shot:closeup person_b]I have difficulty satisfying good connections I have already.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/013.mp3"
   },
   {
    "t": "narrate",
-   "text": "She moves into bed with Faust."
+   "text": "She moves into bed with Faust.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/014.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "Want me to leave you be — or hold you close?"
+   "text": "Want me to leave you be — or hold you close?",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/015.mp3"
   },
   {
    "t": "choice",
@@ -108,11 +120,13 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "If you're already in my head — hold me close, please."
+   "text": "If you're already in my head — hold me close, please.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/017.mp3"
   },
   {
    "t": "narrate",
-   "text": "She hugs Faust tight."
+   "text": "She hugs Faust tight.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/018.mp3"
   },
   {
    "t": "flag",
@@ -127,13 +141,15 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Leave me. Let me sleep this off — whatever you are."
+   "text": "Leave me. Let me sleep this off — whatever you are.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/021.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "[shot:closeup person]You don't mean that. But all right. I'll be where I've been."
+   "text": "[shot:closeup person]You don't mean that. But all right. I'll be where I've been.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_states/022.mp3"
   },
   {
    "t": "flag",

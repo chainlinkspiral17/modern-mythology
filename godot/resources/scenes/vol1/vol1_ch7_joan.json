@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "Faust comes home and flops down on the couch, grabbing a book to read. Joan is in the corner, looking over a painting."
+      "text": "Faust comes home and flops down on the couch, grabbing a book to read. Joan is in the corner, looking over a painting.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/006.mp3"
     },
     {
       "t": "choice",
@@ -50,7 +51,8 @@
     },
     {
       "t": "narrate",
-      "text": "It is one of his, leaned against the wall where the window light falls."
+      "text": "It is one of his, leaned against the wall where the window light falls.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/008.mp3"
     },
     {
       "t": "show",
@@ -68,89 +70,104 @@
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:insert easel]I like this one."
+      "text": "[shot:insert easel]I like this one.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/011.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I thought you were supposed to be busy."
+      "text": "I thought you were supposed to be busy.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/012.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "With proper motivation, I can do even the most horrible things quite efficiently."
+      "text": "With proper motivation, I can do even the most horrible things quite efficiently.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "So tell me about your day then."
+      "text": "So tell me about your day then.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/014.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Your world is strange, I don't know what to think of it."
+      "text": "Your world is strange, I don't know what to think of it.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/015.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:establish_b]How is it any different from your own?"
+      "text": "[shot:establish_b]How is it any different from your own?",
+      "voice": "assets/audio/voice/vol1_ch7_joan/016.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Everything. It's overwhelming, really. You'd think my world primitive in most aspects. This world is more advanced than the ones we've come from yet backwards in so many ways."
+      "text": "Everything. It's overwhelming, really. You'd think my world primitive in most aspects. This world is more advanced than the ones we've come from yet backwards in so many ways.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/017.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I don't doubt it. We've got to find some measure of balance, I'm sure our history is no different when it comes to difficult compromise. Have to make sacrifices somewhere."
+      "text": "I don't doubt it. We've got to find some measure of balance, I'm sure our history is no different when it comes to difficult compromise. Have to make sacrifices somewhere.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/018.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "So are you a champion of your people?"
+      "text": "So are you a champion of your people?",
+      "voice": "assets/audio/voice/vol1_ch7_joan/019.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "amused",
-      "text": "Hah. Hardly. I try to be a good friend and family member, and only made good grades in school, pretty low requirements for championhood."
+      "text": "Hah. Hardly. I try to be a good friend and family member, and only made good grades in school, pretty low requirements for championhood.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/020.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:insert paint_table]You say you are average, but you do not seem it."
+      "text": "[shot:insert paint_table]You say you are average, but you do not seem it.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/021.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I don't know what I am. Just when I think I'm something, life throws another labor at me to complete, and I'm something brand new."
+      "text": "I don't know what I am. Just when I think I'm something, life throws another labor at me to complete, and I'm something brand new.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/022.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "So you are a champion."
+      "text": "So you are a champion.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/023.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "The only trophies I have are my books, my friends, and my stories."
+      "text": "The only trophies I have are my books, my friends, and my stories.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "Joan sits next to him on the couch. She pulls out a dagger."
+      "text": "Joan sits next to him on the couch. She pulls out a dagger.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/025.mp3"
     },
     {
       "t": "cg",
@@ -161,77 +178,91 @@
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Your eyes may not be able to see the energies that reside within this blade, but you should be able to feel them."
+      "text": "Your eyes may not be able to see the energies that reside within this blade, but you should be able to feel them.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust touches her blade."
+      "text": "Faust touches her blade.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/028.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "surprised",
-      "text": "[shot:insert canvas]It feels like warm skin."
+      "text": "[shot:insert canvas]It feels like warm skin.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/029.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "That is because it is tied to my body and soul. When you touch my blade, you touch me."
+      "text": "That is because it is tied to my body and soul. When you touch my blade, you touch me.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust keeps his hand on the blade, looking Joan in the eyes. She leans in to kiss him."
+      "text": "Faust keeps his hand on the blade, looking Joan in the eyes. She leans in to kiss him.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/031.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "We probably shouldn't."
+      "text": "We probably shouldn't.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/032.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "warm",
-      "text": "How often are you given the gift of a woman from another dimension, blind champion?"
+      "text": "How often are you given the gift of a woman from another dimension, blind champion?",
+      "voice": "assets/audio/voice/vol1_ch7_joan/033.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:insert easel]Well, if I'm blind, perhaps you should guide the way."
+      "text": "[shot:insert easel]Well, if I'm blind, perhaps you should guide the way.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/034.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "amused",
-      "text": "What do you think I was trying to do, John Faust?"
+      "text": "What do you think I was trying to do, John Faust?",
+      "voice": "assets/audio/voice/vol1_ch7_joan/035.mp3"
     },
     {
       "t": "narrate",
-      "text": "They kiss."
+      "text": "They kiss.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/036.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "This can only mean trouble."
+      "text": "This can only mean trouble.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/037.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "For you or for me?"
+      "text": "For you or for me?",
+      "voice": "assets/audio/voice/vol1_ch7_joan/038.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "For everything."
+      "text": "For everything.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/039.mp3"
     },
     {
       "t": "narrate",
-      "text": "They kiss again."
+      "text": "They kiss again.",
+      "voice": "assets/audio/voice/vol1_ch7_joan/040.mp3"
     },
     {
       "t": "flag",

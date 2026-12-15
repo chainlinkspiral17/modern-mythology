@@ -21,43 +21,53 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish~][mood:dusk]Her real name was Delores Wiebe."
+   "text": "[shot:establish~][mood:dusk]Her real name was Delores Wiebe.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/003.mp3"
   },
   {
    "t": "narrate",
-   "text": "Born in the late 1800s. Her legs fused together during development in her mother's womb, and her toes splayed out like long thin fingers — upon which thin webbing crept part way down the lengths, joining each digit."
+   "text": "Born in the late 1800s. Her legs fused together during development in her mother's womb, and her toes splayed out like long thin fingers — upon which thin webbing crept part way down the lengths, joining each digit.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/004.mp3"
   },
   {
    "t": "narrate",
-   "text": "A man collecting freaks squinted in just the right light and saw himself a genuine mermaid."
+   "text": "A man collecting freaks squinted in just the right light and saw himself a genuine mermaid.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/005.mp3"
   },
   {
    "t": "narrate",
-   "text": "His name was Eric Jarvis. A showman and grifter who was aging and looking to set down roots. Delores's parents did not abandon her so much as sell her — exhausted from the efforts of rearing her."
+   "text": "His name was Eric Jarvis. A showman and grifter who was aging and looking to set down roots. Delores's parents did not abandon her so much as sell her — exhausted from the efforts of rearing her.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/006.mp3"
   },
   {
    "t": "narrate",
-   "text": "No doubt they saw the charms of her youth slowly twisted into a parody of adolescence."
+   "text": "No doubt they saw the charms of her youth slowly twisted into a parody of adolescence.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/007.mp3"
   },
   {
    "t": "narrate",
-   "text": "I did not learn the daily details of her life. But I could imagine them unpleasant."
+   "text": "I did not learn the daily details of her life. But I could imagine them unpleasant.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/008.mp3"
   },
   {
    "t": "narrate",
-   "text": "To sell his attraction, Jarvis stripped young Delores naked and had someone carry her onto a small, semi-aquatic stage with an unnatural island — for her to pine at young men from a distance. All for the cost of a few coins."
+   "text": "To sell his attraction, Jarvis stripped young Delores naked and had someone carry her onto a small, semi-aquatic stage with an unnatural island — for her to pine at young men from a distance. All for the cost of a few coins.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/009.mp3"
   },
   {
    "t": "narrate",
-   "text": "I don't know why I started researching the mermaid. But I was intrigued. I knew of the Fiji Mermaid — a con job of P.T. Barnum — and wondered if this Siren may also be the somewhat convincing chimerical concoction of an over-stimulated taxidermist."
+   "text": "I don't know why I started researching the mermaid. But I was intrigued. I knew of the Fiji Mermaid — a con job of P.T. Barnum — and wondered if this Siren may also be the somewhat convincing chimerical concoction of an over-stimulated taxidermist.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/010.mp3"
   },
   {
    "t": "narrate",
-   "text": "But Ms. Wiebe was no shaved monkey fused to a tuna. I found no other pictures or photographs of her beyond the initial discovery of the carved wooden advertisement."
+   "text": "But Ms. Wiebe was no shaved monkey fused to a tuna. I found no other pictures or photographs of her beyond the initial discovery of the carved wooden advertisement.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/011.mp3"
   },
   {
    "t": "narrate",
-   "text": "In Small Wood's Elk Lodge, a newspaper clipping existed to reinforce her historical existence. I will return to its significance later on."
+   "text": "In Small Wood's Elk Lodge, a newspaper clipping existed to reinforce her historical existence. I will return to its significance later on.",
+   "voice": "assets/audio/voice/vol2_ch2_seagash/012.mp3"
   },
   {
    "t": "jump",

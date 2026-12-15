@@ -21,11 +21,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]EXT. DRIVING AROUND — NIGHT"
+   "text": "[mood:night]EXT. DRIVING AROUND — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/003.mp3"
   },
   {
    "t": "narrate",
-   "text": "Good music is playing. Everyone is tuned in and excited."
+   "text": "Good music is playing. Everyone is tuned in and excited.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/004.mp3"
   },
   {
    "t": "show",
@@ -49,55 +51,64 @@
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[shot:closeup person]All right."
+   "text": "[shot:closeup person]All right.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/008.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "The night is young. Let us find some bitches."
+   "text": "The night is young. Let us find some bitches.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/009.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "If bitches ye seek — bitches you'll find."
+   "text": "If bitches ye seek — bitches you'll find.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/010.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Which is why I look for ladies."
+   "text": "Which is why I look for ladies.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/011.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Whatever mood strikes me, I do little to resist — as we are complex animals, fighting flawed-up nature."
+   "text": "Whatever mood strikes me, I do little to resist — as we are complex animals, fighting flawed-up nature.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/012.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "How can you both engage in and hope to supplant base instinct?"
+   "text": "How can you both engage in and hope to supplant base instinct?",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/013.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]Easy to just go with it. Recognize and learn from experience."
+   "text": "[shot:closeup person_b]Easy to just go with it. Recognize and learn from experience.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/014.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Which is why the world needs new mythology. We three shall be the Handsome Triumvirate — but aren't we already? I mean, look at us."
+   "text": "Which is why the world needs new mythology. We three shall be the Handsome Triumvirate — but aren't we already? I mean, look at us.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/015.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[beat:lift]Living in this land of milk and honey."
+   "text": "[beat:lift]Living in this land of milk and honey.",
+   "voice": "assets/audio/voice/vol1_ch3_judgement_day/016.mp3"
   },
   {
    "t": "flag",

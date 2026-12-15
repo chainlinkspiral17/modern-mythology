@@ -25,85 +25,99 @@
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[mood:night]Flight, telekinesis — there's a long list."
+   "text": "[mood:night]Flight, telekinesis — there's a long list.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/003.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Cool and all. How about you?"
+   "text": "Cool and all. How about you?",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/004.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "I skate."
+   "text": "I skate.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/005.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "See — that being like flying."
+   "text": "See — that being like flying.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/006.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Jacob also flies. But in planes, though."
+   "text": "Jacob also flies. But in planes, though.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/007.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person]I'm the earthbound one — push come to shove."
+   "text": "[shot:closeup person]I'm the earthbound one — push come to shove.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/008.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Never say never, my friend."
+   "text": "Never say never, my friend.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/009.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I had a thought."
+   "text": "I had a thought.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/010.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Just now — about what?"
+   "text": "Just now — about what?",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/011.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[beat:chill]A strange one. About a black lodge. People coming and going."
+   "text": "[beat:chill]A strange one. About a black lodge. People coming and going.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/012.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]Getting any ideears? Or are you just ruminating?"
+   "text": "[shot:closeup person_b]Getting any ideears? Or are you just ruminating?",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/013.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Only expressing myself in words — when perhaps it should be painted on canvas. Or worked into something useful."
+   "text": "Only expressing myself in words — when perhaps it should be painted on canvas. Or worked into something useful.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/014.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Ah, yes. I remember those days well — and want to return to projects old."
+   "text": "Ah, yes. I remember those days well — and want to return to projects old.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/015.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "We need to work on something again. Create other worlds to run to."
+   "text": "We need to work on something again. Create other worlds to run to.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/016.mp3"
   },
   {
    "t": "flag",
@@ -112,7 +126,8 @@
   },
   {
    "t": "narrate",
-   "text": "They are rejoined."
+   "text": "They are rejoined.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/018.mp3"
   },
   {
    "t": "retired",
@@ -150,37 +165,43 @@
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "It is a good idea, my friend."
+   "text": "It is a good idea, my friend.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/024.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person]Yours are always the best."
+   "text": "[shot:closeup person]Yours are always the best.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/025.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Next to mine, you mean."
+   "text": "Next to mine, you mean.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/026.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I'd say they sit fairly center on all things."
+   "text": "I'd say they sit fairly center on all things.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/027.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Good ideas just drift amongst us."
+   "text": "Good ideas just drift amongst us.",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/028.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "Enough of this boys' club. Who wants to dance?"
+   "text": "Enough of this boys' club. Who wants to dance?",
+   "voice": "assets/audio/voice/vol1_ch3_outside_b/029.mp3"
   },
   {
    "t": "jump",

@@ -35563,5 +35563,1808 @@
     "kind": "art",
     "input": "godot/assets/concept/meshy/new_orleans_apartment_window_e/front.png",
     "output": "godot/assets/art/hero/new_orleans_apartment_window_e.png"
+  },
+  {
+    "at": "2026-11-08T21:58:44+00:00",
+    "stage": "art",
+    "slug": "portland_bookstore_corner_sign",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/portland_bookstore_corner_sign/front.png",
+    "output": "godot/assets/art/hero/portland_bookstore_corner_sign.png"
+  },
+  {
+    "at": "2026-11-08T22:01:43+00:00",
+    "stage": "image",
+    "slug": "vol5_prelude_crystal_lattice",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes inside the doohickey's crystal: the lattice like this: Sitting at the water\u2019s edge, having gotten some distance from the frog, the youth polishes the crystal, real careful like sonic cleaner, sun scatter revealing enfolded intricacies within the ball itself. The child goes lost, holding the crystal ball up to an eye, squinting in with the other. Inside, something more than all the collected wonder and beauty of the known universe, just possibly maybe. Additional direction: The view inside a small dark crystal sphere, held up to the light at a river's edge in late sun: a deep, luminous void of lattices \u2014 webs and tendrils of light floating at many depths, geometric and organic shapes drifting and meeting, blooms of colour like slow fireworks, all enfolded within the sphere's curve. The polished rim of the crystal frames the vision; sun glints off the mudflat beyond. Wonder. No people, no text.\nA single full-screen still for a literary visual novel set in the Gulf Coast of Texas and Louisiana: inside the doohickey's crystal: the lattice. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol5_prelude_crystal_lattice/vol5_prelude_crystal_lattice_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:01:48+00:00",
+    "stage": "scene2d",
+    "slug": "vol5_prelude_crystal_lattice",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol5_prelude_crystal_lattice/front.png",
+    "output": "godot/assets/cg/vol5_prelude_crystal_lattice.jpg"
+  },
+  {
+    "at": "2026-11-08T22:02:05+00:00",
+    "stage": "image",
+    "slug": "vol5_prelude_gallery_paper",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the sheet of paper above the lit crystal in the gallery like this: The child goes to the crystal ball, when it lights up, the portraits sitting idly in the gallery, shimmer with activity, but remain dim and shadowy. Above the crystal ball shines a piece of paper. The child goes up to read it. Additional direction: In a dim, tiered portrait gallery like the decks of an old steamship, a crystal ball on a brass stand has just lit up from within; above it a single sheet of old paper floats in the air, glowing softly, its writing shown as faint unreadable lines. Behind, rows of framed portraits at many levels shimmer faintly but stay dim and shadowy. Hushed and mysterious, the moment before reading. No people, no readable text.\nA single full-screen still for a literary visual novel set in the Gulf Coast of Texas and Louisiana: the sheet of paper above the lit crystal in the gallery. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol5_prelude_gallery_paper/vol5_prelude_gallery_paper_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:02:10+00:00",
+    "stage": "scene2d",
+    "slug": "vol5_prelude_gallery_paper",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol5_prelude_gallery_paper/front.png",
+    "output": "godot/assets/cg/vol5_prelude_gallery_paper.jpg"
+  },
+  {
+    "at": "2026-11-08T22:03:45+00:00",
+    "stage": "image",
+    "slug": "vol1_joan_painted_back",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "16:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Paint me how you see me like this: He traces a faint line with his fingernail, etching in basic lines. Additional direction: A quiet room by day, window light. On a wooden table: open jars of warm, strong paint, a palette smeared with ochre, red and umber, a jar of brushes. A man's hand holds a coarse brush loaded with colour, lifted mid-stroke, the bristles wet; beside it a fingertip has scratched faint guide lines into a dried test swatch of the same design, bold and fierce, half finished. Patient, tender, an artist about to begin. Only the hand, the brush and the paints are in frame: no other body, no faces.\nA single full-screen still for a literary visual novel set in an American city: Paint me how you see me. Cinematic 16:9 composition that reads at a glance, painted realism at full modern resolution \u2014 natural light, real materials, depth and atmosphere, the colour of the hour the text names. Show what the description shows and nothing it does not. Never a retro or pixel-art look, never an old game's screen, no scanlines, no CRT curve, no film grain filter.\nThis is a CG \u2014 one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.\nThe reference images are the story's own people and things (image 1: Joan; image 2: Faust). Every person in the picture who is one of them is THAT person: the same face, age, build, skin, hair and, unless the text says otherwise, clothes. Draw them as the scene needs them (pose, angle, light), never as a copy of the reference's pose; anyone else in the picture is someone new.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/vol1_joan_painted_back/vol1_joan_painted_back_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:03:53+00:00",
+    "stage": "scene2d",
+    "slug": "vol1_joan_painted_back",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vol1_joan_painted_back/front.png",
+    "output": "godot/assets/cg/vol1_joan_painted_back.jpg"
+  },
+  {
+    "at": "2026-11-08T22:04:09+00:00",
+    "stage": "image",
+    "slug": "alex_daycare",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Alex (the beach daycare story) like this: The scarf around his neck was tight and made him sweat in the southern California heat. Alex spread out on a sleeping mat, his back on the floor, chewing nails as stillness descended. Additional direction: Alex, about six, a boy at a southern California beach-house daycare: a scarf tight around his neck in the heat, a striped t-shirt, shorts, sneakers, nails bitten; watchful, a little scared, brave.\nFull-body concept render of Alex (the beach daycare story), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:05:00+00:00",
+    "stage": "image",
+    "slug": "alex_daycare",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Alex (the beach daycare story) like this: The scarf around his neck was tight and made him sweat in the southern California heat. Alex spread out on a sleeping mat, his back on the floor, chewing nails as stillness descended. Additional direction: Alex, about six, a boy at a southern California beach-house daycare: a scarf tight around his neck in the heat, a striped t-shirt, shorts, sneakers, nails bitten; watchful, a little scared, brave.\nFull-body concept render of Alex (the beach daycare story), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/alex_daycare/alex_daycare_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:06:07+00:00",
+    "stage": "image",
+    "slug": "imaginary_friend",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes the I.F. (the imaginary friend) like this: The Imaginary Friend is a cloud of colorful images and strange particle effects. suddenly snaps into focus, a strange neon outline of a person. Additional direction: The Imaginary Friend: a person-shaped cloud of colourful images and strange particle effects that snaps into focus as a strange neon outline of a person \u2014 glowing line-work edges, translucent inside, shy posture.\nFull-body concept render of the I.F. (the imaginary friend), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/imaginary_friend/imaginary_friend_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:06:49+00:00",
+    "stage": "image",
+    "slug": "video_test_woman",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes the young woman (video tests) like this: A young woman is accompanied by her imaginary friend, strolling through a vacant lot. They stop near a stump, the young woman sits and takes a picture of her friend. Additional direction: A young woman in her early twenties from a set of short video tests: thoughtful, playful, a small camera in her hands; a long olive coat, a striped shirt, jeans, ankle boots, a metal key on a cord around her neck.\nFull-body concept render of the young woman (video tests), a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/video_test_woman/video_test_woman_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-11-08T22:07:32+00:00",
+    "stage": "image",
+    "slug": "all_smiles",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes All Smiles like this: The girl who is ALL SMILES comes up and dances. A cut-out of Carrie's head is worn like a mask over ALL SMILES' face. Glitter is stuck to it in fact. Additional direction: All Smiles, a girl around twenty dancing at a party, a paper cut-out of another girl's face (Carrie's) worn like a mask over her own, glitter stuck to it; her eyes show through; a sequined party dress.\nFull-body concept render of All Smiles, a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/all_smiles/all_smiles_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/all_smiles/all_smiles_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/all_smiles/all_smiles_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T14:26:48+00:00",
+    "stage": "image",
+    "slug": "salty_tome_sign",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "21:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Salty Tome's hanging sign, 2052, like this: The bookstore was on the ground floor of the same building. Petra's front door was on Hemlock. Additional direction: A hand-painted hanging wooden sign inside a small second-hand bookstore on the Oregon coast: a long cedar board painted deep sea-green, the shop's name in cream serif letters, a small painted open book at the left with a curl of surf rising off its pages, the paint a little worn at the edges from years over the door. Wide, flat-on, evenly lit.\nSIZE: the real object is 1.90 m wide by 40 cm tall, narrower than this 21:9 image, so the game shows only a horizontal strip through the middle 49% of the image's height. Put the whole design inside that strip; let the background simply continue beyond it.\nA single flat image of the Salty Tome's hanging sign, 2052, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE SALTY TOME. Spell it exactly so. The rest of the writing on it, in full, readable, spelled exactly: Small under the name: SMOLVUD \u00b7 HEMLOCK STREET No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/salty_tome_sign/salty_tome_sign_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T14:26:58+00:00",
+    "stage": "art",
+    "slug": "salty_tome_sign",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/salty_tome_sign/front.png",
+    "output": "godot/assets/art/hero/salty_tome_sign.png"
+  },
+  {
+    "at": "2026-12-03T16:26:21+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_octopus",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's octopus study, pinned by the bedroom door, like this: Tem had not, until Lena's face, understood that Lena had been making the octopus her whole life. The octopus in spring of 2050 on the wall had been the visible part. A crow on a fencepost at the level of the rim, head turned three-quarters to the viewer. An octopus a quarter of the way around, eight arms in the careful uncoiled arrangement of an octopus moving over a tide-pool floor. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: an octopus drawn in ink line and washes of violet and indigo gouache, moving over a tide-pool floor, its eight arms uncoiled in a careful arrangement, each sucker a small pale ring, the mantle spotted. Pencil construction lines still showing under the paint, colour notes written small in pencil down one margin, a coffee ring in a corner.\nSIZE: the real object is 34 cm wide by 46 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's octopus study, pinned by the bedroom door, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_octopus/lena_apartment_study_octopus_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:26:48+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_kite",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:2",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's study of the kite of starfish like this: The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: a triangular kite made of starfish \u2014 a dozen five-armed sea stars in ochre, rose and cream arranged point to point into a kite shape with a tail of smaller stars \u2014 floating over the dark blue wash of a tide pool. Gouache over pencil, the kite's geometry ruled lightly first, a measurement written beside it in feet.\nSIZE: the real object is 32 cm wide by 22 cm tall \u2014 a landscape picture, aspect 3:2. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's study of the kite of starfish, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_kite/lena_apartment_study_kite_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:27:24+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_tidepool",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Lena's tide-pool study like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. Additional direction: A working study on a single sheet of heavy paper, seen flat and straight-on, filling the frame edge to edge, the paper's deckled edge and a strip of masking tape at each corner just inside the frame, evenly lit: a tide pool seen from straight above: anemones in sea-green and rust, a purple sea star, mussels, bull kelp, the dark rim of basalt, the water's surface indicated by a few white gouache glints. Loose, fast, painted on the rocks \u2014 a grain of sand stuck in the paint, a date in pencil from the spring of 2050.\nSIZE: the real object is 28 cm wide by 30 cm tall \u2014 a portrait picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Lena's tide-pool study, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_tidepool/lena_apartment_study_tidepool_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:27:42+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_mural",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "21:9",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Starfish Nebula colour study in Lena's nook like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool. Tem had not, until Lena's face, understood that Lena had been making the octopus her whole life. The octopus in spring of 2050 on the wall had been the visible part. Additional direction: A long horizontal colour study for a thirty-foot alley mural, gouache on a strip of heavy paper, seen flat and straight-on, filling the frame edge to edge, masking tape at its corners, evenly lit: a deep indigo night-sky ground swirling into nebula bands of violet, teal and dusty rose; at the centre a huge cream five-armed starfish glowing like a constellation; an octopus to one side, a triangular kite of starfish, tide-pool creatures drifting through the cosmic wash. A pencil grid drawn over the whole for scaling up to the wall, the squares numbered along the bottom edge, drips of paint on the margin.\nSIZE: the real object is 92 cm wide by 42 cm tall \u2014 a landscape picture, aspect 21:9. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Starfish Nebula colour study in Lena's nook, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_mural/lena_apartment_study_mural_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "image",
+    "slug": "lena_apartment_study_swatches",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the swatch card on Lena's wall by the easel like this: They drank. The window over the kitchen sink looked out on the alley and on the wall of the building opposite, and on that wall was the Starfish Nebula mural Lena had painted across two months in the spring of 2050. Additional direction: A painter's swatch card, seen flat and straight-on, filling the frame edge to edge, masking tape at its corners: a sheet of heavy paper with four rows of hand-brushed rectangles of exterior masonry paint \u2014 indigos, violets, teals, a dusty rose, a cream \u2014 each with a handwritten note in pencil beside it (a paint code, a mixing ratio, a tick or a cross), one swatch circled twice. Thumbprints of paint at the edge.\nSIZE: the real object is 22 cm wide by 30 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the swatch card on Lena's wall by the easel, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lena_apartment_study_swatches/lena_apartment_study_swatches_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_octopus",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_octopus/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_octopus.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_kite",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_kite/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_kite.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_tidepool",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_tidepool/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_tidepool.png"
+  },
+  {
+    "at": "2026-12-03T16:28:08+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_mural",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_mural/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_mural.png"
+  },
+  {
+    "at": "2026-12-03T16:28:11+00:00",
+    "stage": "art",
+    "slug": "lena_apartment_study_swatches",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/lena_apartment_study_swatches/front.png",
+    "output": "godot/assets/art/hero/lena_apartment_study_swatches.png"
+  },
+  {
+    "at": "2026-12-03T16:28:45+00:00",
+    "stage": "image",
+    "slug": "hans_bakery_wedding_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Hans's wedding photograph, on the bakery wall, like this: Greta was at the kettle. Sixty-six. The kind of woman who had been keeping a house and a bakery and a Swiss husband running for forty-five years by being competent at every job nobody had thought to thank her for. She had a wool sweater on under the apron. She had the same brown eyes as Hans's wedding-photo on the wall behind her. She turned when Marina came in. Additional direction: A framed wedding photograph seen flat and straight-on, filling the frame edge to edge: a young couple on their wedding day standing close outside a small wooden church, the bride in a plain white dress with brown eyes looking straight at the camera, the groom in a dark suit beside her, both in their early twenties, a little stiff, a little amused. Overcast daylight, the soft colour and slight fade of a print that has hung on a kitchen wall for decades.\nSIZE: the real object is 32 cm wide by 42 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Hans's wedding photograph, on the bakery wall, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/hans_bakery_wedding_photo/hans_bakery_wedding_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:28:50+00:00",
+    "stage": "art",
+    "slug": "hans_bakery_wedding_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/hans_bakery_wedding_photo/front.png",
+    "output": "godot/assets/art/hero/hans_bakery_wedding_photo.png"
+  },
+  {
+    "at": "2026-12-03T16:29:19+00:00",
+    "stage": "image",
+    "slug": "houston_office_mother_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Erica's photograph of her mother in Galveston, on the corner of her desk, like this: She looked at the small framed photograph on the corner of the desk, the only personal item in the office \u2014 her mother, age fifty-one, in a sun hat in Galveston in 1996, smiling at someone outside the frame whose identity Erica had never been told. Additional direction: A small framed snapshot seen flat and straight-on, filling the frame edge to edge: a Black woman of fifty-one in a wide sun hat on the beach at Galveston in 1996, smiling warmly at someone just outside the frame, the Gulf and a pale summer sky behind her, wind in the hat brim. The colour and soft grain of a 1990s drugstore print, a little faded.\nSIZE: the real object is 16 cm wide by 12 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Erica's photograph of her mother in Galveston, on the corner of her desk, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/houston_office_mother_photo/houston_office_mother_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:29:25+00:00",
+    "stage": "art",
+    "slug": "houston_office_mother_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/houston_office_mother_photo/front.png",
+    "output": "godot/assets/art/hero/houston_office_mother_photo.png"
+  },
+  {
+    "at": "2026-12-03T16:30:03+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_photo_sam_one",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the family-room photo: Sam at one like this: The photographs are of Sam, at various ages, from one through fourteen. Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed family snapshot, seen flat and straight-on, filling the frame edge to edge, the print itself and nothing around it: a one-year-old girl with fine brown hair sitting on a kitchen floor in a yellow sleeper, one hand in a mixing bowl of dry cereal, looking up at the camera with her mouth open. Late-2000s point-and-shoot, direct flash, a strip of linoleum and a cabinet door behind her, colours a little warm with age.\nSIZE: the real object is 28 cm wide by 20 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the family-room photo: Sam at one, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_photo_sam_one/miller_kitchen_photo_sam_one_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:35:39+00:00",
+    "stage": "image",
+    "slug": "sam_miller",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Sam Miller like this: Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. She is in the t-shirt and pajama pants she sleeps in. She is barefoot. Her hair is on one side of her head in the way it always is when she wakes \u2014 the small tilt that has been the same since she was three. She is in her Kwik Stop polo. She is carrying her backpack. She has, Bianca registers, the specific clean morning face of a seventeen-year-old who has, this Friday, slept better than she has been sleeping. At seven thirty-one Sam comes downstairs in her Kwik Stop polo. Sammy has been up since seven, has come downstairs in her Kwik Stop polo and the jeans she has been wearing too many days in a row she has decided she wants Jen to see her with her hair up and her eyes clear and her back straight Sammy is, this afternoon, in the soft cotton shorts and the old t-shirt she wears at home on Sundays. Her hair is, in fact, exactly as she has worn it for the past two years.\nFull-body concept render of Sam Miller, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/sam_miller/sam_miller_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/sam_miller/sam_miller_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/sam_miller/sam_miller_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-03T16:45:23+00:00",
+    "stage": "mesh",
+    "slug": "sam_miller",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23cca-4f86-71f8-b258-b43aae951fd4",
+    "inputs": [
+      "godot/assets/concept/meshy/sam_miller/front.png",
+      "godot/assets/concept/meshy/sam_miller/side.png",
+      "godot/assets/concept/meshy/sam_miller/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/sam_miller.glb",
+    "file_size_kb": 65671.3
+  },
+  {
+    "at": "2026-12-04T03:01:23+00:00",
+    "stage": "image",
+    "slug": "helen",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "Helen, 30s, one of the bar's regulars in Faust's circle. Dark curls pinned up, a red lipstick mouth, a black slip dress under a man's tweed jacket, stockings, low heels, a cigarette held unlit.\nFull-body concept render of Helen, a character from a literary visual novel set in an American city. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/helen/helen_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/helen/helen_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/helen/helen_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-04T03:09:02+00:00",
+    "stage": "mesh",
+    "slug": "helen",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f05-8471-714c-84e9-c758a68a6661",
+    "inputs": [
+      "godot/assets/concept/meshy/helen/front.png",
+      "godot/assets/concept/meshy/helen/side.png",
+      "godot/assets/concept/meshy/helen/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/helen.glb",
+    "file_size_kb": 53240.0
+  },
+  {
+    "at": "2026-12-04T03:11:19+00:00",
+    "stage": "mesh",
+    "slug": "jordan",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f07-a3a0-767e-9bc2-ffe991c26306",
+    "inputs": [
+      "godot/assets/concept/meshy/jordan/front.png",
+      "godot/assets/concept/meshy/jordan/side.png",
+      "godot/assets/concept/meshy/jordan/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jordan.glb",
+    "file_size_kb": 44332.2
+  },
+  {
+    "at": "2026-12-04T03:13:20+00:00",
+    "stage": "mesh",
+    "slug": "olivia",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f08-f42d-713b-bc14-a2881515665f",
+    "inputs": [
+      "godot/assets/concept/meshy/olivia/front.png",
+      "godot/assets/concept/meshy/olivia/side.png",
+      "godot/assets/concept/meshy/olivia/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/olivia.glb",
+    "file_size_kb": 54991.5
+  },
+  {
+    "at": "2026-12-04T03:15:51+00:00",
+    "stage": "mesh",
+    "slug": "the_fool",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0a-cc6a-762f-8fee-8c9b56455981",
+    "inputs": [
+      "godot/assets/concept/meshy/the_fool/front.png",
+      "godot/assets/concept/meshy/the_fool/side.png",
+      "godot/assets/concept/meshy/the_fool/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_fool.glb",
+    "file_size_kb": 85547.6
+  },
+  {
+    "at": "2026-12-04T03:17:55+00:00",
+    "stage": "mesh",
+    "slug": "corpse_painted_boy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0d-1a9b-70d6-bf1d-a02a5f9d70e7",
+    "inputs": [
+      "godot/assets/concept/meshy/corpse_painted_boy/front.png",
+      "godot/assets/concept/meshy/corpse_painted_boy/side.png",
+      "godot/assets/concept/meshy/corpse_painted_boy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/corpse_painted_boy.glb",
+    "file_size_kb": 69227.0
+  },
+  {
+    "at": "2026-12-04T03:19:46+00:00",
+    "stage": "mesh",
+    "slug": "old_woman_pharmacy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f0e-fcbf-73cf-a247-735d1635f04a",
+    "inputs": [
+      "godot/assets/concept/meshy/old_woman_pharmacy/front.png",
+      "godot/assets/concept/meshy/old_woman_pharmacy/side.png",
+      "godot/assets/concept/meshy/old_woman_pharmacy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/old_woman_pharmacy.glb",
+    "file_size_kb": 63812.8
+  },
+  {
+    "at": "2026-12-04T03:21:11+00:00",
+    "stage": "mesh",
+    "slug": "margaret_vol1",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f10-aec4-764b-a415-76cfee76a76b",
+    "inputs": [
+      "godot/assets/concept/meshy/margaret_vol1/front.png",
+      "godot/assets/concept/meshy/margaret_vol1/side.png",
+      "godot/assets/concept/meshy/margaret_vol1/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/margaret_vol1.glb",
+    "file_size_kb": 45885.9
+  },
+  {
+    "at": "2026-12-04T03:22:48+00:00",
+    "stage": "mesh",
+    "slug": "joe_ku",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f11-faab-762d-bc99-3e58d5ed96a0",
+    "inputs": [
+      "godot/assets/concept/meshy/joe_ku/front.png",
+      "godot/assets/concept/meshy/joe_ku/side.png",
+      "godot/assets/concept/meshy/joe_ku/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/joe_ku.glb",
+    "file_size_kb": 47092.4
+  },
+  {
+    "at": "2026-12-04T03:24:16+00:00",
+    "stage": "mesh",
+    "slug": "becca",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f13-76b3-7678-b16f-3845012ba102",
+    "inputs": [
+      "godot/assets/concept/meshy/becca/front.png",
+      "godot/assets/concept/meshy/becca/side.png",
+      "godot/assets/concept/meshy/becca/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/becca.glb",
+    "file_size_kb": 59283.2
+  },
+  {
+    "at": "2026-12-04T03:26:47+00:00",
+    "stage": "mesh",
+    "slug": "pastor_tim",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f14-ccd4-7114-be4e-b73dc31cd230",
+    "inputs": [
+      "godot/assets/concept/meshy/pastor_tim/front.png",
+      "godot/assets/concept/meshy/pastor_tim/side.png",
+      "godot/assets/concept/meshy/pastor_tim/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/pastor_tim.glb",
+    "file_size_kb": 66803.3
+  },
+  {
+    "at": "2026-12-04T03:28:51+00:00",
+    "stage": "mesh",
+    "slug": "charles",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f17-1938-7351-8f4e-70b1a14d795f",
+    "inputs": [
+      "godot/assets/concept/meshy/charles/front.png",
+      "godot/assets/concept/meshy/charles/side.png",
+      "godot/assets/concept/meshy/charles/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/charles.glb",
+    "file_size_kb": 69101.3
+  },
+  {
+    "at": "2026-12-04T03:30:36+00:00",
+    "stage": "mesh",
+    "slug": "jay_rose",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f18-fabe-77eb-98f0-df248b6372f5",
+    "inputs": [
+      "godot/assets/concept/meshy/jay_rose/front.png",
+      "godot/assets/concept/meshy/jay_rose/side.png",
+      "godot/assets/concept/meshy/jay_rose/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jay_rose.glb",
+    "file_size_kb": 74390.8
+  },
+  {
+    "at": "2026-12-04T03:32:19+00:00",
+    "stage": "mesh",
+    "slug": "jay_rose",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1a-958f-7554-9b6e-7a92a165b2a0",
+    "inputs": [
+      "godot/assets/concept/meshy/jay_rose/front.png",
+      "godot/assets/concept/meshy/jay_rose/side.png",
+      "godot/assets/concept/meshy/jay_rose/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jay_rose.glb",
+    "file_size_kb": 72597.7
+  },
+  {
+    "at": "2026-12-04T03:34:01+00:00",
+    "stage": "mesh",
+    "slug": "arthur_finch",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1c-2884-7482-8533-5bee5a6b647e",
+    "inputs": [
+      "godot/assets/concept/meshy/arthur_finch/front.png",
+      "godot/assets/concept/meshy/arthur_finch/side.png",
+      "godot/assets/concept/meshy/arthur_finch/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/arthur_finch.glb",
+    "file_size_kb": 66036.0
+  },
+  {
+    "at": "2026-12-04T03:35:44+00:00",
+    "stage": "mesh",
+    "slug": "katrina",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1d-b5a0-7704-abef-2b7f9ea7b6b7",
+    "inputs": [
+      "godot/assets/concept/meshy/katrina/front.png",
+      "godot/assets/concept/meshy/katrina/side.png",
+      "godot/assets/concept/meshy/katrina/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/katrina.glb",
+    "file_size_kb": 72315.4
+  },
+  {
+    "at": "2026-12-04T03:37:31+00:00",
+    "stage": "mesh",
+    "slug": "shannon",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1f-4aea-705b-a4ba-5550e06a71be",
+    "inputs": [
+      "godot/assets/concept/meshy/shannon/front.png",
+      "godot/assets/concept/meshy/shannon/side.png",
+      "godot/assets/concept/meshy/shannon/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/shannon.glb",
+    "file_size_kb": 80994.8
+  },
+  {
+    "at": "2026-12-04T03:40:30+00:00",
+    "stage": "mesh",
+    "slug": "delores_wiebe",
+    "kind": "hero",
+    "resource": "image-to-3d",
+    "task_id": "01a23f20-eb75-7787-b3b5-e34e3b042f6e",
+    "inputs": [
+      "godot/assets/concept/meshy/delores_wiebe/front.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/delores_wiebe.glb",
+    "file_size_kb": 134102.4
+  },
+  {
+    "at": "2026-12-04T03:42:10+00:00",
+    "stage": "mesh",
+    "slug": "andy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f23-a4ae-7171-8722-7b5310a2eaee",
+    "inputs": [
+      "godot/assets/concept/meshy/andy/front.png",
+      "godot/assets/concept/meshy/andy/side.png",
+      "godot/assets/concept/meshy/andy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/andy.glb",
+    "file_size_kb": 63944.4
+  },
+  {
+    "at": "2026-12-04T03:43:38+00:00",
+    "stage": "mesh",
+    "slug": "andy_1945",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f25-2c5d-716d-9b42-845353f5642e",
+    "inputs": [
+      "godot/assets/concept/meshy/andy_1945/front.png",
+      "godot/assets/concept/meshy/andy_1945/side.png",
+      "godot/assets/concept/meshy/andy_1945/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/andy_1945.glb",
+    "file_size_kb": 54662.0
+  },
+  {
+    "at": "2026-12-04T03:45:16+00:00",
+    "stage": "mesh",
+    "slug": "ron",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f26-8531-7190-b8b0-be3b7c49683d",
+    "inputs": [
+      "godot/assets/concept/meshy/ron/front.png",
+      "godot/assets/concept/meshy/ron/side.png",
+      "godot/assets/concept/meshy/ron/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/ron.glb",
+    "file_size_kb": 55211.9
+  },
+  {
+    "at": "2026-12-04T03:47:03+00:00",
+    "stage": "mesh",
+    "slug": "betty",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f28-0205-77bd-ad89-24024df2c193",
+    "inputs": [
+      "godot/assets/concept/meshy/betty/front.png",
+      "godot/assets/concept/meshy/betty/side.png",
+      "godot/assets/concept/meshy/betty/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/betty.glb",
+    "file_size_kb": 49805.7
+  },
+  {
+    "at": "2026-12-04T03:48:41+00:00",
+    "stage": "mesh",
+    "slug": "jack_parsons",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f29-a59e-770e-9a47-0269cd19a13e",
+    "inputs": [
+      "godot/assets/concept/meshy/jack_parsons/front.png",
+      "godot/assets/concept/meshy/jack_parsons/side.png",
+      "godot/assets/concept/meshy/jack_parsons/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jack_parsons.glb",
+    "file_size_kb": 61099.3
+  },
+  {
+    "at": "2026-12-04T03:50:05+00:00",
+    "stage": "mesh",
+    "slug": "jack_perkins",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2b-2489-7494-88cd-a67e13ab942e",
+    "inputs": [
+      "godot/assets/concept/meshy/jack_perkins/front.png",
+      "godot/assets/concept/meshy/jack_perkins/side.png",
+      "godot/assets/concept/meshy/jack_perkins/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jack_perkins.glb",
+    "file_size_kb": 45390.2
+  },
+  {
+    "at": "2026-12-04T03:50:49+00:00",
+    "stage": "image",
+    "slug": "janessa",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Janessa Link like this: Janessa carries a bottle of water with her everywhere she goes because she's big on hydration. Her eyes had been fuzzy since her arrival and she hadn't brought any spare contacts and slept in this pair once already. Additional direction: Janessa Link, about 22, Andy's younger sister, a Caltech geology student in 2003 \u2014 a brisk list-maker with gallows humour, packing for a month of fieldwork in Brazil while their father dies. Medium height, sturdy and outdoorsy, straight dark-brown hair in a practical ponytail, sun-browned, slightly bleary eyes. A faded orange t-shirt under a grey fleece vest, khaki field shorts with a rock-hammer loop, hiking sandals; a big water bottle in one hand and a folded checklist in the other.\nFull-body concept render of Janessa Link, a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/janessa/janessa_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/janessa/janessa_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/janessa/janessa_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-04T03:51:36+00:00",
+    "stage": "image",
+    "slug": "janessa",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Janessa Link like this: Janessa carries a bottle of water with her everywhere she goes because she's big on hydration. Her eyes had been fuzzy since her arrival and she hadn't brought any spare contacts and slept in this pair once already. Additional direction: Janessa Link, about 22, Andy's younger sister, a Caltech geology student in 2003 \u2014 a brisk list-maker with gallows humour, slightly stocky and frazzled, nerdy and wise, packing for a month of fieldwork in Brazil while their father dies. Medium height, sturdy and outdoorsy, straight dark-brown hair in a practical ponytail, sun-browned, slightly bleary eyes. A faded orange t-shirt under a grey fleece vest, khaki field shorts with a rock-hammer loop, hiking sandals; a big water bottle in one hand and a folded checklist in the other.\nFull-body concept render of Janessa Link, a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/janessa/janessa_front_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/janessa/janessa_side_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/janessa/janessa_back_openai_gpt-image-2.5-sunburst_03.png"
+    ]
+  },
+  {
+    "at": "2026-12-04T03:53:04+00:00",
+    "stage": "mesh",
+    "slug": "june_okimoto",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2d-d00a-749f-9ec6-b2f2e95eada7",
+    "inputs": [
+      "godot/assets/concept/meshy/june_okimoto/front.png",
+      "godot/assets/concept/meshy/june_okimoto/side.png",
+      "godot/assets/concept/meshy/june_okimoto/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/june_okimoto.glb",
+    "file_size_kb": 53257.4
+  },
+  {
+    "at": "2026-12-04T03:54:43+00:00",
+    "stage": "mesh",
+    "slug": "jane_sleep_study",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2f-2873-717f-9e0f-06fc25080dda",
+    "inputs": [
+      "godot/assets/concept/meshy/jane_sleep_study/front.png",
+      "godot/assets/concept/meshy/jane_sleep_study/side.png",
+      "godot/assets/concept/meshy/jane_sleep_study/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jane_sleep_study.glb",
+    "file_size_kb": 58609.9
+  },
+  {
+    "at": "2026-12-04T03:56:11+00:00",
+    "stage": "mesh",
+    "slug": "aunt_terry",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f30-abfa-7187-9d75-9b4326187c26",
+    "inputs": [
+      "godot/assets/concept/meshy/aunt_terry/front.png",
+      "godot/assets/concept/meshy/aunt_terry/side.png",
+      "godot/assets/concept/meshy/aunt_terry/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aunt_terry.glb",
+    "file_size_kb": 59209.3
+  },
+  {
+    "at": "2026-12-04T03:57:47+00:00",
+    "stage": "mesh",
+    "slug": "niles",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f32-027b-71e4-bb58-37d0c295deac",
+    "inputs": [
+      "godot/assets/concept/meshy/niles/front.png",
+      "godot/assets/concept/meshy/niles/side.png",
+      "godot/assets/concept/meshy/niles/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/niles.glb",
+    "file_size_kb": 54379.2
+  },
+  {
+    "at": "2026-12-15T02:58:26+00:00",
+    "stage": "mesh",
+    "slug": "elicia_temple_montreal",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a1-7bef-7784-86c1-ce257adb6b63",
+    "inputs": [
+      "godot/assets/concept/meshy/elicia_temple_montreal/front.png",
+      "godot/assets/concept/meshy/elicia_temple_montreal/side.png",
+      "godot/assets/concept/meshy/elicia_temple_montreal/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/elicia_temple_montreal.glb",
+    "file_size_kb": 87749.3
+  },
+  {
+    "at": "2026-12-15T03:00:42+00:00",
+    "stage": "mesh",
+    "slug": "aria_dean_teen",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a3-226d-7561-9e53-14058ea08af9",
+    "inputs": [
+      "godot/assets/concept/meshy/aria_dean_teen/front.png",
+      "godot/assets/concept/meshy/aria_dean_teen/side.png",
+      "godot/assets/concept/meshy/aria_dean_teen/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aria_dean_teen.glb",
+    "file_size_kb": 101686.6
+  },
+  {
+    "at": "2026-12-15T03:03:05+00:00",
+    "stage": "mesh",
+    "slug": "aria_dean_sighting",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a5-29e1-7297-9867-0a89245fba52",
+    "inputs": [
+      "godot/assets/concept/meshy/aria_dean_sighting/front.png",
+      "godot/assets/concept/meshy/aria_dean_sighting/side.png",
+      "godot/assets/concept/meshy/aria_dean_sighting/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aria_dean_sighting.glb",
+    "file_size_kb": 101900.1
+  },
+  {
+    "at": "2026-12-15T03:03:43+00:00",
+    "stage": "image",
+    "slug": "dickens_dean",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Mr. Dickens Dean like this: He wore a suit that was nicer than the suits the oil-exec types wore \u2014 not flashy, just correct, in a way that suggested he had not had to think about whether it was correct. The suit was charcoal. His eyes were kind, in the way a tax assessor's eyes are kind. He was perhaps fifty. His face was forgettable in an organized way \u2014 as if he had cultivated forgettability the way other men cultivated mustaches. Smoothing his lapels with the small unconscious gesture of a man who had once cared, deeply, about his appearance. Across the street, an older man Antonio did not recognize was leaning against a streetlight, smoking. He wore a charcoal suit. He wore lawyer-shoes. He was watching the warehouse. The older man had looked at her for a long time with eyes the color of nothing in particular. The older man had tipped his hat. He had turned. He had walked back down the flagstone path. a man of maybe forty, clean-shaven, wearing a charcoal suit that does not, in any way, fit the scene \u2014 a charcoal suit at a dock at dusk in Graustark in 1978. Plain face, plain shoes, the lapels-smoothing gesture of a man who once cared deeply about his appearance. He is forgettable in the practiced way you have encountered perhaps a dozen times in your life. The tie was muted. The shoes, glimpsed when he had crossed his legs, were lawyer-shoes.\nFull-body concept render of Mr. Dickens Dean, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T03:05:16+00:00",
+    "stage": "mesh",
+    "slug": "dickens_dean_daddy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a7-ee39-7628-b326-004d8ccc29b3",
+    "inputs": [
+      "godot/assets/concept/meshy/dickens_dean_daddy/front.png",
+      "godot/assets/concept/meshy/dickens_dean_daddy/side.png",
+      "godot/assets/concept/meshy/dickens_dean_daddy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/dickens_dean_daddy.glb",
+    "file_size_kb": 63839.6
+  },
+  {
+    "at": "2026-12-15T03:06:46+00:00",
+    "stage": "mesh",
+    "slug": "nate_kestrel",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a9-5745-7468-afd5-007327522143",
+    "inputs": [
+      "godot/assets/concept/meshy/nate_kestrel/front.png",
+      "godot/assets/concept/meshy/nate_kestrel/side.png",
+      "godot/assets/concept/meshy/nate_kestrel/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/nate_kestrel.glb",
+    "file_size_kb": 68783.4
+  },
+  {
+    "at": "2026-12-15T03:08:07+00:00",
+    "stage": "mesh",
+    "slug": "miriam_2025",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277aa-b7c3-73a4-8695-3c02b842f8cc",
+    "inputs": [
+      "godot/assets/concept/meshy/miriam_2025/front.png",
+      "godot/assets/concept/meshy/miriam_2025/side.png",
+      "godot/assets/concept/meshy/miriam_2025/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/miriam_2025.glb",
+    "file_size_kb": 63587.7
+  },
+  {
+    "at": "2026-12-15T03:08:46+00:00",
+    "stage": "image",
+    "slug": "the_drifter",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Drifter at the door like this: Indeterminate-age man in a wet army-surplus jacket, river mud on the boots. Stands in the threshold of the open bay door but doesn't step inside. The light hits his face from inside the warehouse (warm) while the river-night is behind him (cold blue). His eyes ask for water before his mouth does. Not threatening. Not comfortable. THE DRIFTER AT THE BAY \u2014 indeterminate-age man, wet army-surplus jacket, river mud on the boots. Stands in the threshold of the open bay door, asks for water. A man in a wet jacket, asking with his eyes before he asks with his mouth. A shadow in the bay door's gap. He nods once. Doesn't step inside the threshold. He drinks it standing in the open bay door. Hands the cup back wordless. He came up the river bank, not the road. He won't be back. He wasn't dangerous, but he wasn't comfortable either. The Drifter at the Bay** \u2014 the threshold figure in the army-surplus jacket.\nFull-body concept render of The Drifter at the door, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/the_drifter/the_drifter_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_drifter/the_drifter_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_drifter/the_drifter_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T03:10:30+00:00",
+    "stage": "mesh",
+    "slug": "the_birdwatcher",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ac-8e77-7386-beb1-25a2c8729f03",
+    "inputs": [
+      "godot/assets/concept/meshy/the_birdwatcher/front.png",
+      "godot/assets/concept/meshy/the_birdwatcher/side.png",
+      "godot/assets/concept/meshy/the_birdwatcher/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_birdwatcher.glb",
+    "file_size_kb": 75486.1
+  },
+  {
+    "at": "2026-12-15T03:12:03+00:00",
+    "stage": "mesh",
+    "slug": "the_critic",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ae-2306-70b7-8216-e4bb85a84809",
+    "inputs": [
+      "godot/assets/concept/meshy/the_critic/front.png",
+      "godot/assets/concept/meshy/the_critic/side.png",
+      "godot/assets/concept/meshy/the_critic/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_critic.glb",
+    "file_size_kb": 59263.0
+  },
+  {
+    "at": "2026-12-15T03:13:51+00:00",
+    "stage": "mesh",
+    "slug": "the_superfan",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277af-8c8b-7155-b21b-5a2d27bc65a6",
+    "inputs": [
+      "godot/assets/concept/meshy/the_superfan/front.png",
+      "godot/assets/concept/meshy/the_superfan/side.png",
+      "godot/assets/concept/meshy/the_superfan/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_superfan.glb",
+    "file_size_kb": 79701.7
+  },
+  {
+    "at": "2026-12-15T03:15:24+00:00",
+    "stage": "mesh",
+    "slug": "drunk_uncle",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b1-3360-7537-8e46-ad1d95ce3746",
+    "inputs": [
+      "godot/assets/concept/meshy/drunk_uncle/front.png",
+      "godot/assets/concept/meshy/drunk_uncle/side.png",
+      "godot/assets/concept/meshy/drunk_uncle/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/drunk_uncle.glb",
+    "file_size_kb": 74996.8
+  },
+  {
+    "at": "2026-12-15T03:17:13+00:00",
+    "stage": "mesh",
+    "slug": "mackenzie_remote",
+    "kind": "demon",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b2-9f7e-71cd-95f6-115768993e0a",
+    "inputs": [
+      "godot/assets/concept/meshy/mackenzie_remote/front.png",
+      "godot/assets/concept/meshy/mackenzie_remote/side.png",
+      "godot/assets/concept/meshy/mackenzie_remote/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/demons/mackenzie_remote.glb",
+    "file_size_kb": 87881.6
+  },
+  {
+    "at": "2026-12-15T03:18:43+00:00",
+    "stage": "mesh",
+    "slug": "jesse_henderson_dinner",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b4-47e1-7225-b59c-4328eb5241b7",
+    "inputs": [
+      "godot/assets/concept/meshy/jesse_henderson_dinner/front.png",
+      "godot/assets/concept/meshy/jesse_henderson_dinner/side.png",
+      "godot/assets/concept/meshy/jesse_henderson_dinner/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jesse_henderson_dinner.glb",
+    "file_size_kb": 65332.8
+  },
+  {
+    "at": "2026-12-15T03:20:01+00:00",
+    "stage": "mesh",
+    "slug": "chief_miller_offduty",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b5-a6eb-765a-8daf-da2e62649b5b",
+    "inputs": [
+      "godot/assets/concept/meshy/chief_miller_offduty/front.png",
+      "godot/assets/concept/meshy/chief_miller_offduty/side.png",
+      "godot/assets/concept/meshy/chief_miller_offduty/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/chief_miller_offduty.glb",
+    "file_size_kb": 64822.0
+  },
+  {
+    "at": "2026-12-15T03:21:32+00:00",
+    "stage": "mesh",
+    "slug": "hans_1994",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b6-d87a-7384-8116-8f474fa8c163",
+    "inputs": [
+      "godot/assets/concept/meshy/hans_1994/front.png",
+      "godot/assets/concept/meshy/hans_1994/side.png",
+      "godot/assets/concept/meshy/hans_1994/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/hans_1994.glb",
+    "file_size_kb": 67080.3
+  },
+  {
+    "at": "2026-12-15T03:23:02+00:00",
+    "stage": "mesh",
+    "slug": "aud_1994",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b8-3b58-7753-8085-4620b92aa613",
+    "inputs": [
+      "godot/assets/concept/meshy/aud_1994/front.png",
+      "godot/assets/concept/meshy/aud_1994/side.png",
+      "godot/assets/concept/meshy/aud_1994/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aud_1994.glb",
+    "file_size_kb": 65507.2
+  },
+  {
+    "at": "2026-12-15T03:24:20+00:00",
+    "stage": "mesh",
+    "slug": "fool_bindle",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b9-9c04-7520-a265-a7c2431276ca",
+    "inputs": [
+      "godot/assets/concept/meshy/fool_bindle/front.png",
+      "godot/assets/concept/meshy/fool_bindle/side.png",
+      "godot/assets/concept/meshy/fool_bindle/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/fool_bindle.glb",
+    "file_size_kb": 3848.2
+  },
+  {
+    "at": "2026-12-15T03:25:18+00:00",
+    "stage": "mesh",
+    "slug": "magician_iron",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ba-cb8b-7279-a1ab-38044f00fe36",
+    "inputs": [
+      "godot/assets/concept/meshy/magician_iron/front.png",
+      "godot/assets/concept/meshy/magician_iron/side.png",
+      "godot/assets/concept/meshy/magician_iron/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/magician_iron.glb",
+    "file_size_kb": 3226.3
+  },
+  {
+    "at": "2026-12-15T03:58:47+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Marty (Martin Link) like this: Marty built like the center lineman he once was wore khaki, Dodgers baseball cap. Facial stubble, ruggedly stooped, mostly muscle, intimidation in silhouette, eagerly approachable in profile. Marty had his cameras with him. Slung around his neck and shoulder, three of them, Minolta. Additional direction: Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big, mostly muscle, ruggedly stooped, facial stubble, black hair. Khaki field shirt and khaki trousers, a blue Dodgers ball cap, desert boots; three Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T04:00:27+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Marty (Martin Link) like this: Marty built like the center lineman he once was wore khaki, Dodgers baseball cap. Facial stubble, ruggedly stooped, mostly muscle, intimidation in silhouette, eagerly approachable in profile. Marty had his cameras with him. Slung around his neck and shoulder, three of them, Minolta. Additional direction: Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big but lean, mostly muscle, ruggedly handsome, clean cut, dark brown hair. Dress light blue short sleeved shirt and khaki trousers, hiking boots; two Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_03.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T04:01:53+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big, mostly muscle, ruggedly stooped, facial stubble, black hair. Khaki field shirt and khaki trousers, a blue Dodgers ball cap, desert boots; three Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_04.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_04.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_04.png"
+    ]
   }
 ]

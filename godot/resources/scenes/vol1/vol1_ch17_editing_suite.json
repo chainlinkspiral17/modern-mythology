@@ -33,245 +33,289 @@
     },
     {
       "t": "narrate",
-      "text": "Monitors. The last frame of the film is frozen on screen: Faust's back at the easel, brush up, the canvas still blank."
+      "text": "Monitors. The last frame of the film is frozen on screen: Faust's back at the easel, brush up, the canvas still blank.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]THE DIRECTOR is at the console. THE WRITER sits on the arm of the couch with a notebook. THE HUMAN BEING is on the floor with his back against the couch, eating holiday fudge out of the foil."
+      "text": "[shot:insert console]THE DIRECTOR is at the console. THE WRITER sits on the arm of the couch with a notebook. THE HUMAN BEING is on the floor with his back against the couch, eating holiday fudge out of the foil.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "THE ARTIST is at the window, looking out at nothing in particular."
+      "text": "THE ARTIST is at the window, looking out at nothing in particular.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "Silence."
+      "text": "Silence.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/009.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "[shot:insert console]Well. That's where it cuts."
+      "text": "[shot:insert console]Well. That's where it cuts.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/010.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "That's not an ending."
+      "text": "That's not an ending.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/011.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "It's a shot. It's a good shot. Back to camera, blank canvas, morning light. Audiences love a back to camera."
+      "text": "It's a shot. It's a good shot. Back to camera, blank canvas, morning light. Audiences love a back to camera.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/012.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "They'll want to know if he got the girl."
+      "text": "They'll want to know if he got the girl.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/013.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "neutral",
-      "text": "He got two friends and a third of a painting and a coffee date with someone he hasn't called in years."
+      "text": "He got two friends and a third of a painting and a coffee date with someone he hasn't called in years.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/014.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "[shot:establish]That's not the girl."
+      "text": "[shot:establish]That's not the girl.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/015.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "neutral",
-      "text": "That's better than the girl."
+      "text": "That's better than the girl.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/016.mp3"
     },
     {
       "t": "say",
       "char": "The Artist",
       "expr": "neutral",
-      "text": "(from the window) There wasn't one girl. That was the point. Depends who's looking."
+      "text": "(from the window) There wasn't one girl. That was the point. Depends who's looking.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/017.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "Can we at least get the father and the daughter. One shot. Reunion. Swell the strings. I've got strings."
+      "text": "Can we at least get the father and the daughter. One shot. Reunion. Swell the strings. I've got strings.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/018.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "She doesn't arrive yet."
+      "text": "She doesn't arrive yet.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/019.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "[shot:insert door]When does she arrive."
+      "text": "[shot:insert door]When does she arrive.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/020.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "Later. Much later. Somewhere else."
+      "text": "Later. Much later. Somewhere else.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/021.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "angry",
-      "text": "(throwing up his hands) That's not a release date that's a prophecy."
+      "text": "(throwing up his hands) That's not a release date that's a prophecy.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/022.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "neutral",
-      "text": "Most of the good ones are."
+      "text": "Most of the good ones are.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]THE FOOL bursts in through the door, disheveled, carrying a bucket of popcorn that is mostly empty, wearing a t-shirt with a painted wooden frame on it and nothing inside."
+      "text": "[shot:insert door]THE FOOL bursts in through the door, disheveled, carrying a bucket of popcorn that is mostly empty, wearing a t-shirt with a painted wooden frame on it and nothing inside.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/024.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Did I miss it. Did they make it. Did the boat come back."
+      "text": "[shot:closeup person_b]Did I miss it. Did they make it. Did the boat come back.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/025.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "[shot:closeup person]Boat came back."
+      "text": "[shot:closeup person]Boat came back.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/026.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]And the cat?"
+      "text": "[shot:closeup person_b]And the cat?",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/027.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "warm",
-      "text": "(gently) Cat crossed."
+      "text": "(gently) Cat crossed.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/028.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:establish](sitting down hard) Good. Good. She was tired."
+      "text": "[shot:establish](sitting down hard) Good. Good. She was tired.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/029.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "It isn't finished."
+      "text": "It isn't finished.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/030.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:closeup person_b](pointing at each in turn) Of course it's not finished, you said so on page one, you said I'm starting something I should never finish and then you were surprised when you didn't finish it. That's like being surprised your teeth fall out in the dream, where your teeth fall out."
+      "text": "[shot:closeup person_b](pointing at each in turn) Of course it's not finished, you said so on page one, you said I'm starting something I should never finish and then you were surprised when you didn't finish it. That's like being surprised your teeth fall out in the dream, where your teeth fall out.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/031.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "neutral",
-      "text": "[shot:closeup person]I said it has to be completed."
+      "text": "[shot:closeup person]I said it has to be completed.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/032.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Completed's not finished. Completed is you went all the way there and you came all the way back and you brought something. Finished is you put it in a frame, so it can't leave."
+      "text": "[shot:closeup person_b]Completed's not finished. Completed is you went all the way there and you came all the way back and you brought something. Finished is you put it in a frame, so it can't leave.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/033.mp3"
     },
     {
       "t": "say",
       "char": "The Artist",
       "expr": "sad",
-      "text": "[shot:establish](turning from the window, quietly) Then leave the frame empty."
+      "text": "[shot:establish](turning from the window, quietly) Then leave the frame empty.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person_b]They all look at the Fool's shirt."
+      "text": "[shot:closeup person_b]They all look at the Fool's shirt.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/035.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "(looking down at it) Oh. Oh, I've got the empty one. Who gave me this."
+      "text": "(looking down at it) Oh. Oh, I've got the empty one. Who gave me this.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Nobody answers."
+      "text": "[shot:establish]Nobody answers.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/037.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "[shot:closeup person](after a moment, to the Writer) So what do I tell them. The ones who came for an ending."
+      "text": "[shot:closeup person](after a moment, to the Writer) So what do I tell them. The ones who came for an ending.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/038.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "(closing his notebook) Tell them it's in production."
+      "text": "(closing his notebook) Tell them it's in production.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/039.mp3"
     },
     {
       "t": "say",
       "char": "The Human Being",
       "expr": "neutral",
-      "text": "Tell them thank you. Tell them thank the sun and moon and stars."
+      "text": "Tell them thank you. Tell them thank the sun and moon and stars.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/040.mp3"
     },
     {
       "t": "say",
       "char": "The Artist",
       "expr": "neutral",
-      "text": "[shot:establish]Tell them to paint something."
+      "text": "[shot:establish]Tell them to paint something.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/041.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Tell them it's four in the morning and they're awake, so that counts."
+      "text": "[shot:closeup person_b]Tell them it's four in the morning and they're awake, so that counts.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]THE DIRECTOR looks at the frozen frame a long time. He doesn't hit play. He doesn't hit stop. He leaves it there."
+      "text": "[shot:insert console]THE DIRECTOR looks at the frozen frame a long time. He doesn't hit play. He doesn't hit stop. He leaves it there.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/043.mp3"
     },
     {
       "t": "say",
       "char": "The Director",
       "expr": "neutral",
-      "text": "[shot:closeup person]Fine. Roll credits over the back to camera."
+      "text": "[shot:closeup person]Fine. Roll credits over the back to camera.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/044.mp3"
     },
     {
       "t": "say",
       "char": "The Writer",
       "expr": "neutral",
-      "text": "What's the last card."
+      "text": "What's the last card.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/045.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person_b]THE FOOL takes a fistful of popcorn, considers the screen, and says it like it's obvious, like it's what anyone would say."
+      "text": "[shot:closeup person_b]THE FOOL takes a fistful of popcorn, considers the screen, and says it like it's obvious, like it's what anyone would say.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/046.mp3"
     },
     {
       "t": "say",
       "char": "The Fool",
       "expr": "neutral",
-      "text": "fly not fall."
+      "text": "fly not fall.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]THE DIRECTOR types it. On the monitor, over Faust's back, over the blank canvas, small and lowercase:\nfly not fall."
+      "text": "[shot:insert console]THE DIRECTOR types it. On the monitor, over Faust's back, over the blank canvas, small and lowercase:\nfly not fall.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/048.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The suite goes dark, all but the monitor."
+      "text": "[shot:establish]The suite goes dark, all but the monitor.",
+      "voice": "assets/audio/voice/vol1_ch17_editing_suite/049.mp3"
     },
     {
       "t": "flag",

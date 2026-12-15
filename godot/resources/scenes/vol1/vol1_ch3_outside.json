@@ -29,11 +29,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]EXT. THE BAR — NIGHT"
+   "text": "[mood:night]EXT. THE BAR — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch3_outside/005.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jacob and Emily are talking outside. Faust is inside, talking to Wagner. The two other girls are getting more drinks."
+   "text": "Jacob and Emily are talking outside. Faust is inside, talking to Wagner. The two other girls are getting more drinks.",
+   "voice": "assets/audio/voice/vol1_ch3_outside/006.mp3"
   },
   {
    "t": "show",
@@ -51,7 +53,8 @@
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[shot:closeup person]What sort of superpower would you have?"
+   "text": "[shot:closeup person]What sort of superpower would you have?",
+   "voice": "assets/audio/voice/vol1_ch3_outside/009.mp3"
   },
   {
    "t": "choice",
@@ -74,7 +77,8 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "To be myself — only better."
+   "text": "To be myself — only better.",
+   "voice": "assets/audio/voice/vol1_ch3_outside/011.mp3"
   },
   {
    "t": "jump",
@@ -84,7 +88,8 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Flight. The earthbound thing tires me out — and I'm starting to notice it."
+   "text": "Flight. The earthbound thing tires me out — and I'm starting to notice it.",
+   "voice": "assets/audio/voice/vol1_ch3_outside/013.mp3"
   },
   {
    "t": "jump",
@@ -94,7 +99,8 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]I'd hear what people aren't saying. Which is, probably, half a curse."
+   "text": "[shot:closeup person_b]I'd hear what people aren't saying. Which is, probably, half a curse.",
+   "voice": "assets/audio/voice/vol1_ch3_outside/015.mp3"
   },
   {
    "t": "jump",

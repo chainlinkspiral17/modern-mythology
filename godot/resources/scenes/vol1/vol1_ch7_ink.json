@@ -29,7 +29,8 @@
     },
     {
       "t": "narrate",
-      "text": "Afterwards, Joan is dressing, her naked back visible to John."
+      "text": "Afterwards, Joan is dressing, her naked back visible to John.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/005.mp3"
     },
     {
       "t": "show",
@@ -47,67 +48,79 @@
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Tonight I go to battle. I'd like you to paint me with thoughts that are warm, strong, and fierce."
+      "text": "Tonight I go to battle. I'd like you to paint me with thoughts that are warm, strong, and fierce.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "John brushes her back. He traces a faint line with his fingernail, etching in basic lines."
+      "text": "John brushes her back. He traces a faint line with his fingernail, etching in basic lines.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/009.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I can do that."
+      "text": "I can do that.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/010.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "I don't ask that you do it. I ask that you do it well. All that you do not yet see is apparent to me. You have a gift, you are an artist."
+      "text": "I don't ask that you do it. I ask that you do it well. All that you do not yet see is apparent to me. You have a gift, you are an artist.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/011.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I was never very good at it."
+      "text": "I was never very good at it.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/012.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "You speak of the past as if it is ancient history. As long as you live and breathe, your will is a vital part of existence. Do not be afraid to exercise your will."
+      "text": "You speak of the past as if it is ancient history. As long as you live and breathe, your will is a vital part of existence. Do not be afraid to exercise your will.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert paint]Faust gets up to get his paint. He returns and prepares behind her."
+      "text": "[shot:insert paint]Faust gets up to get his paint. He returns and prepares behind her.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/014.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm a little afraid but mostly of myself."
+      "text": "I'm a little afraid but mostly of myself.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/015.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "That is the best fear. Be your own worst enemy and all others will seem trivial."
+      "text": "That is the best fear. Be your own worst enemy and all others will seem trivial.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/016.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "How did you get so strong."
+      "text": "How did you get so strong.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/017.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "I got hurt time after time, my body grew tired of hurting so it became strong."
+      "text": "I got hurt time after time, my body grew tired of hurting so it became strong.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert brush]John strokes her back with his brush."
+      "text": "[shot:insert brush]John strokes her back with his brush.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/019.mp3"
     },
     {
       "t": "cg",
@@ -118,69 +131,81 @@
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Your brush is coarse and scratches."
+      "text": "Your brush is coarse and scratches.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/021.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Would you like me to use one softer?"
+      "text": "Would you like me to use one softer?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/022.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Paint me how you see me, John Faust and power will come from that."
+      "text": "Paint me how you see me, John Faust and power will come from that.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert brush]John kisses her neck, she looks up. The brush comes down her spine."
+      "text": "[shot:insert brush]John kisses her neck, she looks up. The brush comes down her spine.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/024.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]You will be in my thoughts while I do what I must."
+      "text": "[shot:closeup person_b]You will be in my thoughts while I do what I must.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/025.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "worried",
-      "text": "[shot:closeup person]We've only just met. But come back to me in one piece, okay?"
+      "text": "[shot:closeup person]We've only just met. But come back to me in one piece, okay?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/026.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]What if this is all we get, John Faust?"
+      "text": "[shot:closeup person_b]What if this is all we get, John Faust?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/027.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I'm selfish and don't accept that."
+      "text": "[shot:closeup person]I'm selfish and don't accept that.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/028.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]And I repeat, what if this is it?"
+      "text": "[shot:closeup person_b]And I repeat, what if this is it?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/029.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]Wear my ink for as long as you can."
+      "text": "[shot:closeup person]Wear my ink for as long as you can.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Joan kisses Faust and gets dressed. He touches her dagger until she takes it from him."
+      "text": "[shot:establish]Joan kisses Faust and gets dressed. He touches her dagger until she takes it from him.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/031.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Goodbye John Faust."
+      "text": "Goodbye John Faust.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/032.mp3"
     },
     {
       "t": "hide",
@@ -188,7 +213,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert brush]She is gone. John looks at his brushes. Then gets up to paint."
+      "text": "[shot:insert brush]She is gone. John looks at his brushes. Then gets up to paint.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/034.mp3"
     },
     {
       "t": "choice",
@@ -205,21 +231,25 @@
     },
     {
       "t": "narrate",
-      "text": "The bristles are still wet with the colors of her back."
+      "text": "The bristles are still wet with the colors of her back.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert canvas]He paints Joan charging off into battle. Her clashes, her triumphs, her victory over many strange foe."
+      "text": "[shot:insert canvas]He paints Joan charging off into battle. Her clashes, her triumphs, her victory over many strange foe.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]A phone ringing interrupts him. Faust answers it."
+      "text": "[shot:establish_b]A phone ringing interrupts him. Faust answers it.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/038.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]Yellow?"
+      "text": "[shot:closeup person]Yellow?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/039.mp3"
     },
     {
       "via": "call",
@@ -227,13 +257,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "You and your friends headed by the club tonight?"
+      "text": "You and your friends headed by the club tonight?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/040.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "At some point."
+      "text": "At some point.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/041.mp3"
     },
     {
       "via": "call",
@@ -241,13 +273,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Stop worrying about her and come out and play."
+      "text": "Stop worrying about her and come out and play.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/042.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm sure she'll be okay."
+      "text": "I'm sure she'll be okay.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/043.mp3"
     },
     {
       "via": "call",
@@ -255,13 +289,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "You don't fool me."
+      "text": "You don't fool me.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/044.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:establish]I've only known her a day."
+      "text": "[shot:establish]I've only known her a day.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/045.mp3"
     },
     {
       "via": "call",
@@ -269,13 +305,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "You've known her a lot longer than that."
+      "text": "You've known her a lot longer than that.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/046.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "This is all some test, isn't it?"
+      "text": "This is all some test, isn't it?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/047.mp3"
     },
     {
       "via": "call",
@@ -283,13 +321,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "A worthy quest for a worthy hero."
+      "text": "A worthy quest for a worthy hero.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/048.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm not, though."
+      "text": "I'm not, though.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/049.mp3"
     },
     {
       "via": "call",
@@ -297,13 +337,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "You will be, soon enough."
+      "text": "You will be, soon enough.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/050.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "worried",
-      "text": "[shot:closeup person]How bad will things get, if you don't mind me asking?"
+      "text": "[shot:closeup person]How bad will things get, if you don't mind me asking?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/051.mp3"
     },
     {
       "via": "call",
@@ -311,13 +353,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "It's all coming down."
+      "text": "It's all coming down.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/052.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Just as we're building it all up?"
+      "text": "Just as we're building it all up?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/053.mp3"
     },
     {
       "via": "call",
@@ -325,13 +369,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Doesn't seem fair, does it?"
+      "text": "Doesn't seem fair, does it?",
+      "voice": "assets/audio/voice/vol1_ch7_ink/054.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm an optimist. Eternal optimist."
+      "text": "I'm an optimist. Eternal optimist.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/055.mp3"
     },
     {
       "via": "call",
@@ -339,13 +385,15 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Good. The world needs your kind, too."
+      "text": "Good. The world needs your kind, too.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/056.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Why I'm here."
+      "text": "Why I'm here.",
+      "voice": "assets/audio/voice/vol1_ch7_ink/057.mp3"
     },
     {
       "t": "flag",

@@ -76,48 +76,56 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert card]Jacob looks at the business card on his desk. Oneironautics."
+      "text": "[shot:insert card]Jacob looks at the business card on his desk. Oneironautics.",
+      "voice": "assets/audio/voice/vol1_ch6_office/013.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Funny, I had a dream about this."
+      "text": "Funny, I had a dream about this.",
+      "voice": "assets/audio/voice/vol1_ch6_office/014.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Dreams are what brought me here, so think of that what you will."
+      "text": "Dreams are what brought me here, so think of that what you will.",
+      "voice": "assets/audio/voice/vol1_ch6_office/015.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "So we're supposed to find Aria, and once that is done?"
+      "text": "So we're supposed to find Aria, and once that is done?",
+      "voice": "assets/audio/voice/vol1_ch6_office/016.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "You go about your lives, stronger for the experience."
+      "text": "You go about your lives, stronger for the experience.",
+      "voice": "assets/audio/voice/vol1_ch6_office/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert goggles]Faust sits at a desk, puts on the strange goggles."
+      "text": "[shot:insert goggles]Faust sits at a desk, puts on the strange goggles.",
+      "voice": "assets/audio/voice/vol1_ch6_office/018.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "This is all proprietary technology from another dimension, so please act like adults."
+      "text": "This is all proprietary technology from another dimension, so please act like adults.",
+      "voice": "assets/audio/voice/vol1_ch6_office/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust browses the channels of perception."
+      "text": "Faust browses the channels of perception.",
+      "voice": "assets/audio/voice/vol1_ch6_office/020.mp3"
     },
     {
       "t": "choice",
@@ -134,99 +142,114 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert goggles]One channel holds: the same office, a half-second out of step with itself."
+      "text": "[shot:insert goggles]One channel holds: the same office, a half-second out of step with itself.",
+      "voice": "assets/audio/voice/vol1_ch6_office/022.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "There are a great many presets, but you'll have to get creative when hunting down Aria. Because she is not from here, she can become anyone or anything, depending on how she is viewed by that individual."
+      "text": "There are a great many presets, but you'll have to get creative when hunting down Aria. Because she is not from here, she can become anyone or anything, depending on how she is viewed by that individual.",
+      "voice": "assets/audio/voice/vol1_ch6_office/023.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "These overlaps in reality produce strange effects, social ripples of unease and disorientation."
+      "text": "These overlaps in reality produce strange effects, social ripples of unease and disorientation.",
+      "voice": "assets/audio/voice/vol1_ch6_office/024.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Who exactly is Aria? To you, I mean."
+      "text": "Who exactly is Aria? To you, I mean.",
+      "voice": "assets/audio/voice/vol1_ch6_office/025.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "She's my daughter."
+      "text": "She's my daughter.",
+      "voice": "assets/audio/voice/vol1_ch6_office/026.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "amused",
-      "text": "[shot:insert card]You look younger than me, daddy-o."
+      "text": "[shot:insert card]You look younger than me, daddy-o.",
+      "voice": "assets/audio/voice/vol1_ch6_office/027.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "sad",
-      "text": "In my reality, I'm not very old at all. But to Aria, I'm much older. I showed her my true self and the results did not go so well."
+      "text": "In my reality, I'm not very old at all. But to Aria, I'm much older. I showed her my true self and the results did not go so well.",
+      "voice": "assets/audio/voice/vol1_ch6_office/028.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "To those people who think they know everything, truth is perhaps the most dangerous thing there is."
+      "text": "To those people who think they know everything, truth is perhaps the most dangerous thing there is.",
+      "voice": "assets/audio/voice/vol1_ch6_office/029.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I was only trying to show her the way."
+      "text": "I was only trying to show her the way.",
+      "voice": "assets/audio/voice/vol1_ch6_office/030.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Your way. The only true way would be the path she chooses for herself. You forced her to accept truths she was not yet ready to face. You're a bad dad."
+      "text": "Your way. The only true way would be the path she chooses for herself. You forced her to accept truths she was not yet ready to face. You're a bad dad.",
+      "voice": "assets/audio/voice/vol1_ch6_office/031.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "sad",
-      "text": "[shot:establish]I'm a bad dad and that's why I'm here, that's why you're here. I don't know how to be a good dad. All I've ever done is lie to the ones I've loved."
+      "text": "[shot:establish]I'm a bad dad and that's why I'm here, that's why you're here. I don't know how to be a good dad. All I've ever done is lie to the ones I've loved.",
+      "voice": "assets/audio/voice/vol1_ch6_office/032.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "We'll see if we can find her."
+      "text": "We'll see if we can find her.",
+      "voice": "assets/audio/voice/vol1_ch6_office/033.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I've included a tutorial. I suggest you complete it before venturing out on your own. These new tools should give you a significant advantage."
+      "text": "I've included a tutorial. I suggest you complete it before venturing out on your own. These new tools should give you a significant advantage.",
+      "voice": "assets/audio/voice/vol1_ch6_office/034.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "In what?"
+      "text": "In what?",
+      "voice": "assets/audio/voice/vol1_ch6_office/035.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Existence."
+      "text": "Existence.",
+      "voice": "assets/audio/voice/vol1_ch6_office/036.mp3"
     },
     {
       "t": "flag",

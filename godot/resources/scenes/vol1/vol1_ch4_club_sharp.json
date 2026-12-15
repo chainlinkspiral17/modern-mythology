@@ -29,11 +29,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:noir]Joan takes Faust by the hand and leads him to a beautiful car waiting outside. They get in, tear around town, and wind up at a club in the heart of nowhere, beating with life — people overflowing from its seams."
+   "text": "[mood:noir]Joan takes Faust by the hand and leads him to a beautiful car waiting outside. They get in, tear around town, and wind up at a club in the heart of nowhere, beating with life — people overflowing from its seams.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/005.mp3"
   },
   {
    "t": "narrate",
-   "text": "EXT. CLUB SHARP — NIGHT"
+   "text": "EXT. CLUB SHARP — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/006.mp3"
   },
   {
    "t": "bg",
@@ -41,7 +43,8 @@
   },
   {
    "t": "narrate",
-   "text": "Club Sharp has a # for a logo. Dickens Dean seems to have the run of the place. There is a gigantic arcade downstairs, several dance floors, and a bowling alley. Music and movement seem to flow from one area to the next."
+   "text": "Club Sharp has a # for a logo. Dickens Dean seems to have the run of the place. There is a gigantic arcade downstairs, several dance floors, and a bowling alley. Music and movement seem to flow from one area to the next.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/008.mp3"
   },
   {
    "t": "bg",
@@ -64,72 +67,83 @@
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "[shot:closeup person]We fled worlds of ruin and decay. Making something new. Because as ideas, Joan and I were strongest."
+   "text": "[shot:closeup person]We fled worlds of ruin and decay. Making something new. Because as ideas, Joan and I were strongest.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/012.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "We were each made in some way perfect — reflecting a singular point of view."
+   "text": "We were each made in some way perfect — reflecting a singular point of view.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/013.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "Have you met this creator yet? And do I get my chance?"
+   "text": "Have you met this creator yet? And do I get my chance?",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/014.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "Gosh, no. We seem to exist to please him — much as he exists to please his own creator."
+   "text": "Gosh, no. We seem to exist to please him — much as he exists to please his own creator.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/015.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "And so on, and so forth. Until we finite-loop back in on ourselves. But let's not get ahead of the narrative."
+   "text": "And so on, and so forth. Until we finite-loop back in on ourselves. But let's not get ahead of the narrative.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/016.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]But understand — this knowledge hides a terrible price."
+   "text": "[shot:closeup person_b]But understand — this knowledge hides a terrible price.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/017.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Doesn't it always?"
+   "text": "Doesn't it always?",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/018.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "Just by coming here and meeting with us — you've begun to split your reality into many pieces. You have to be careful with this wonderful life you've been given. Respect others in your journeys. Watch for signs and patterns."
+   "text": "Just by coming here and meeting with us — you've begun to split your reality into many pieces. You have to be careful with this wonderful life you've been given. Respect others in your journeys. Watch for signs and patterns.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/019.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "And reflect inwardly as often as you can."
+   "text": "And reflect inwardly as often as you can.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/020.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "Insanity will try to breach your firewall. Corrupt your data. So fortify your defense."
+   "text": "Insanity will try to breach your firewall. Corrupt your data. So fortify your defense.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/021.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "No joke. Mania creeps inside. So you either have to want it in you — or not."
+   "text": "No joke. Mania creeps inside. So you either have to want it in you — or not.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/022.mp3"
   },
   {
    "t": "choice",
@@ -155,13 +169,15 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person]What if insanity was a large part of me to begin with?"
+   "text": "[shot:closeup person]What if insanity was a large part of me to begin with?",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/024.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "You shouldn't joke. That's no joke."
+   "text": "You shouldn't joke. That's no joke.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/025.mp3"
   },
   {
    "t": "jump",
@@ -171,13 +187,15 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Then I'll fortify. I have things to make. I'll guard the walls."
+   "text": "Then I'll fortify. I have things to make. I'll guard the walls.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/027.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "Good answer. Mostly."
+   "text": "Good answer. Mostly.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/028.mp3"
   },
   {
    "t": "jump",
@@ -185,7 +203,8 @@
   },
   {
    "t": "narrate",
-   "text": "You watch the floors below shift and refract. The dancers are not quite synchronized but are not quite not, either. Joan lets the silence sit. Dickens Dean smiles in a register Faust has not seen."
+   "text": "You watch the floors below shift and refract. The dancers are not quite synchronized but are not quite not, either. Joan lets the silence sit. Dickens Dean smiles in a register Faust has not seen.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp/030.mp3"
   },
   {
    "t": "jump",

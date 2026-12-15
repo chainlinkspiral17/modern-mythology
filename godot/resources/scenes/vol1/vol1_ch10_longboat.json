@@ -51,227 +51,268 @@
     },
     {
       "t": "narrate",
-      "text": "The street outside the windshield goes soft and wet. Streetlights stretch into long reflections and the reflections turn into water. Judgement Day isn't on a road anymore."
+      "text": "The street outside the windshield goes soft and wet. Streetlights stretch into long reflections and the reflections turn into water. Judgement Day isn't on a road anymore.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert tires]The tires make the noise of oars."
+      "text": "[shot:insert tires]The tires make the noise of oars.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust has both hands on the wheel, which is now a tiller, which is now a wheel again."
+      "text": "Faust has both hands on the wheel, which is now a tiller, which is now a wheel again.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/011.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b](watching the water out the window) So we're a boat."
+      "text": "[shot:closeup person_b](watching the water out the window) So we're a boat.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/012.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Longboat. You said it the other day. Take the longboat out, prowl uncertain waters."
+      "text": "Longboat. You said it the other day. Take the longboat out, prowl uncertain waters.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I was being colorful."
+      "text": "[shot:closeup person]I was being colorful.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/014.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]You're always being colorful. It keeps happening."
+      "text": "[shot:closeup person_b]You're always being colorful. It keeps happening.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert diamond]On the shore, things go by. A strip mall. A Little League diamond with the lights still on. A tanooki leaf drifting down onto the water and floating there."
+      "text": "[shot:insert diamond]On the shore, things go by. A strip mall. A Little League diamond with the lights still on. A tanooki leaf drifting down onto the water and floating there.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/016.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "I know that ball field."
+      "text": "I know that ball field.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/017.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Grand slam. I was nine. That's not your ball field that's my ball field."
+      "text": "Grand slam. I was nine. That's not your ball field that's my ball field.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/018.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "It's everybody's ball field. Every ball field looks like that."
+      "text": "It's everybody's ball field. Every ball field looks like that.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/019.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Then it's everybody's grand slam. I'll allow it."
+      "text": "Then it's everybody's grand slam. I'll allow it.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]A figure on the bank raises a hand like he's hailing a cab. Faust slows the boat without meaning to."
+      "text": "[shot:establish]A figure on the bank raises a hand like he's hailing a cab. Faust slows the boat without meaning to.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/021.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "Don't stop for every hitchhiker. They aren't yours."
+      "text": "Don't stop for every hitchhiker. They aren't yours.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/022.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "How do I know which ones are mine."
+      "text": "How do I know which ones are mine.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/023.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "They'll have exact change."
+      "text": "They'll have exact change.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]Faust lets the figure slide by. It waves again, patient, unbothered, used to it."
+      "text": "[shot:closeup person]Faust lets the figure slide by. It waves again, patient, unbothered, used to it.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/025.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Okay hold up. Faust. I'm going to say a thing. You're driving the boat on the river with dead dudes waving at you."
+      "text": "[shot:closeup person_b]Okay hold up. Faust. I'm going to say a thing. You're driving the boat on the river with dead dudes waving at you.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/026.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I noticed."
+      "text": "[shot:closeup person]I noticed.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/027.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]You told Deborah, I feel like Charon ferrying and she said aptly put and now look."
+      "text": "[shot:closeup person_b]You told Deborah, I feel like Charon ferrying and she said aptly put and now look.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/028.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]That was a joke about pills."
+      "text": "[shot:closeup person]That was a joke about pills.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/029.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Funny how jokes keep coming home to roost."
+      "text": "[shot:closeup person_b]Funny how jokes keep coming home to roost.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/030.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "So who's paying the fare. Charon gets a coin. Coin on the eyes, coin under the tongue. History major. I know these things."
+      "text": "So who's paying the fare. Charon gets a coin. Coin on the eyes, coin under the tongue. History major. I know these things.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Faust pats his pockets. Receipts. A pen from work. A single blister-pack pill he doesn't remember pocketing."
+      "text": "[shot:establish]Faust pats his pockets. Receipts. A pen from work. A single blister-pack pill he doesn't remember pocketing.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/032.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I've got one Advil."
+      "text": "[shot:closeup person]I've got one Advil.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/033.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Ferryman's got to eat."
+      "text": "Ferryman's got to eat.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert toll]The water ahead is darker. A toll gate rises out of it, an old wooden arm painted red and white, a booth with nobody in it. The radio in the dash turns on by itself."
+      "text": "[shot:insert toll]The water ahead is darker. A toll gate rises out of it, an old wooden arm painted red and white, a booth with nobody in it. The radio in the dash turns on by itself.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/035.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "warm",
-      "text": "(over the radio, bored, kind) toll is something personal. can't sell what isn't personal. you said that. I heard you say that to the mirror."
+      "text": "(over the radio, bored, kind) toll is something personal. can't sell what isn't personal. you said that. I heard you say that to the mirror.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/036.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "You were in the back."
+      "text": "You were in the back.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/037.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "neutral",
-      "text": "walls are thin at a drugstore."
+      "text": "walls are thin at a drugstore.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/038.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]What counts as personal."
+      "text": "[shot:closeup person]What counts as personal.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/039.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "neutral",
-      "text": "you know already. you're stalling."
+      "text": "you know already. you're stalling.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/040.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert booth]Faust thinks about it. He pulls Judgement Day up to the booth."
+      "text": "[shot:insert booth]Faust thinks about it. He pulls Judgement Day up to the booth.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/041.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "(to the empty booth) Here's one. I've been telling people my grand-dad was either Jack Parsons or L. Ron Hubbard. Rocket fuel on one side, sailor boy on the other. And I tell it like a party trick, because it's a great story. But the personal part is I don't know. I really don't know whose I am."
+      "text": "(to the empty booth) Here's one. I've been telling people my grand-dad was either Jack Parsons or L. Ron Hubbard. Rocket fuel on one side, sailor boy on the other. And I tell it like a party trick, because it's a great story. But the personal part is I don't know. I really don't know whose I am.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/042.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I tell the story so nobody sees me not knowing."
+      "text": "I tell the story so nobody sees me not knowing.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/043.mp3"
     },
     {
       "t": "narrate",
-      "text": "Silence. Then the gate arm lifts."
+      "text": "Silence. Then the gate arm lifts.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/044.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "neutral",
-      "text": "that'll do."
+      "text": "that'll do.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/045.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "sad",
-      "text": "(quietly) Damn, man."
+      "text": "(quietly) Damn, man.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/046.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Sailor boy it is. Look at you. You're steering."
+      "text": "Sailor boy it is. Look at you. You're steering.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/047.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm steering."
+      "text": "I'm steering.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/048.mp3"
     },
     {
       "t": "narrate",
-      "text": "They go under the arm. Behind them it drops back down. The water goes still and very flat and very bright, a fluorescent kind of bright, and up ahead a building sits on the water with every light on."
+      "text": "They go under the arm. Behind them it drops back down. The water goes still and very flat and very bright, a fluorescent kind of bright, and up ahead a building sits on the water with every light on.",
+      "voice": "assets/audio/voice/vol1_ch10_longboat/049.mp3"
     },
     {
       "t": "flag",

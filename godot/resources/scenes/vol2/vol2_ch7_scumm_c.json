@@ -33,19 +33,23 @@
     },
     {
       "t": "narrate",
-      "text": "Aud."
+      "text": "Aud.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert aud]Missing Link is right where it's supposed to be and the light inside is the yellow of the inside of a pie. Aud's the only one in the whole dream drawn with more than sixteen colors. Sleeves rolled, glasses on the chain."
+      "text": "[shot:insert aud]Missing Link is right where it's supposed to be and the light inside is the yellow of the inside of a pie. Aud's the only one in the whole dream drawn with more than sixteen colors. Sleeves rolled, glasses on the chain.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert cup]She's pouring coffee into a cup that's already full and it goes over the rim, down the counter, onto the floor, out the door, and it doesn't stop, the way the river behind our house doesn't stop."
+      "text": "[shot:insert cup]She's pouring coffee into a cup that's already full and it goes over the rim, down the counter, onto the floor, out the door, and it doesn't stop, the way the river behind our house doesn't stop.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "> TALK TO Aud\n1. Where is everybody?\n2. How do I leave?\n3. What is this place?"
+      "text": "> TALK TO Aud\n1. Where is everybody?\n2. How do I leave?\n3. What is this place?",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/009.mp3"
     },
     {
       "t": "choice",
@@ -68,33 +72,39 @@
       "t": "say",
       "char": "Aud",
       "expr": "warm",
-      "text": "Everybody's here, hon."
+      "text": "Everybody's here, hon.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/011.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "amused",
-      "text": "Nobody leaves. That's the trouble with a good diner."
+      "text": "Nobody leaves. That's the trouble with a good diner.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert aud]When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open."
+      "text": "[shot:insert aud]When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/013.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "It's the one you're going to make,"
+      "text": "It's the one you're going to make,",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "she said."
+      "text": "she said.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/015.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "Pay at the register."
+      "text": "Pay at the register.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/016.mp3"
     },
     {
       "t": "flag",
@@ -109,33 +119,39 @@
       "t": "say",
       "char": "Aud",
       "expr": "amused",
-      "text": "Nobody leaves. That's the trouble with a good diner."
+      "text": "Nobody leaves. That's the trouble with a good diner.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/019.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "warm",
-      "text": "Everybody's here, hon."
+      "text": "Everybody's here, hon.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open."
+      "text": "[shot:insert door]When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/021.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "It's the one you're going to make,"
+      "text": "It's the one you're going to make,",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "she said."
+      "text": "she said.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/023.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "Pay at the register."
+      "text": "Pay at the register.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/024.mp3"
     },
     {
       "t": "flag",
@@ -148,35 +164,41 @@
     },
     {
       "t": "narrate",
-      "text": "When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open."
+      "text": "When I asked what this place was she put the pot down and looked out of the screen. Not at the boy. At me. At the bed in the rented house with my mouth open.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/027.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "It's the one you're going to make,"
+      "text": "It's the one you're going to make,",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/028.mp3"
     },
     {
       "t": "narrate",
-      "text": "she said."
+      "text": "she said.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/029.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "neutral",
-      "text": "Pay at the register."
+      "text": "Pay at the register.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/030.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "warm",
-      "text": "Everybody's here, hon."
+      "text": "Everybody's here, hon.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/031.mp3"
     },
     {
       "t": "say",
       "char": "Aud",
       "expr": "amused",
-      "text": "Nobody leaves. That's the trouble with a good diner."
+      "text": "Nobody leaves. That's the trouble with a good diner.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_c/032.mp3"
     },
     {
       "t": "flag",

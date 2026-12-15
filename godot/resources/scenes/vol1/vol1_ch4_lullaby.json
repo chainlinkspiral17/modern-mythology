@@ -19,27 +19,32 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[mood:night]I have to warn you — I generate a lot of heat."
+   "text": "[mood:night]I have to warn you — I generate a lot of heat.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/002.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "Just close your eyes and talk in your sleep."
+   "text": "Just close your eyes and talk in your sleep.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/003.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust sleeps."
+   "text": "Faust sleeps.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/004.mp3"
   },
   {
    "t": "narrate",
    "when_flag": "faust_dream_woman_held",
-   "text": "He sleeps with the weight of her arm across him and does not mind the heat."
+   "text": "He sleeps with the weight of her arm across him and does not mind the heat.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/005.mp3"
   },
 {
    "t": "narrate",
    "when_not_flag": "faust_dream_woman_held",
-   "text": "He sleeps alone in the middle of the bed, the way he asked to, and the room is colder for it."
+   "text": "He sleeps alone in the middle of the bed, the way he asked to, and the room is colder for it.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/006.mp3"
   },
   {
    "t": "interlude",
@@ -55,29 +60,34 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I remember what it was to be infant — further back even than that, maybe. I remember how beautiful childhood looked, sounded. How it all came rushing back to me."
+   "text": "I remember what it was to be infant — further back even than that, maybe. I remember how beautiful childhood looked, sounded. How it all came rushing back to me.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/009.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person]Words sounded like music — literally the most beautiful thing. That beauty, through infancy, the reason for my golden stares. The music of speech flowed into me. Much of that beauty transferred."
+   "text": "[shot:closeup person]Words sounded like music — literally the most beautiful thing. That beauty, through infancy, the reason for my golden stares. The music of speech flowed into me. Much of that beauty transferred.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/010.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Objects became the best thing ever. Naming them gave meaning, and power — to summon to our wills. Else the power of cry rendered them shrill."
+   "text": "Objects became the best thing ever. Naming them gave meaning, and power — to summon to our wills. Else the power of cry rendered them shrill.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/011.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "The more I could do, the more excited I became. Because I realized I was few and rare among other little ones. Perfect angels, figuring shit out, asking questions."
+   "text": "The more I could do, the more excited I became. Because I realized I was few and rare among other little ones. Perfect angels, figuring shit out, asking questions.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/012.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust is in dream."
+   "text": "Faust is in dream.",
+   "voice": "assets/audio/voice/vol1_ch4_lullaby/013.mp3"
   },
   {
    "t": "jump",

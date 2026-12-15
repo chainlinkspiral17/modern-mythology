@@ -29,7 +29,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]Dickens Dean is sipping on coffee."
+      "text": "[shot:insert coffee]Dickens Dean is sipping on coffee.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/005.mp3"
     },
     {
       "t": "show",
@@ -54,145 +55,167 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "amused",
-      "text": "[shot:closeup person]Feels pretty cool, don't it?"
+      "text": "[shot:closeup person]Feels pretty cool, don't it?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/009.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]How long have you possessed this technology?"
+      "text": "[shot:closeup person_b]How long have you possessed this technology?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/010.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]I was one of the first to know about it. It became available to the masses three of my years ago."
+      "text": "[shot:closeup person]I was one of the first to know about it. It became available to the masses three of my years ago.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/011.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "surprised",
-      "text": "You let shit like this out in public?"
+      "text": "You let shit like this out in public?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/012.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Of course. I can't deny my fellow man the glory of the multiverse."
+      "text": "Of course. I can't deny my fellow man the glory of the multiverse.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:establish]Good call. Democratize the imagination, seed it across the possibly maybes."
+      "text": "[shot:establish]Good call. Democratize the imagination, seed it across the possibly maybes.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/014.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]It's about getting your message out there. I'm just here to let you know things are getting better. Across the multiverse, things are getting better. Free thinking nerds must spreading the word."
+      "text": "[shot:closeup person]It's about getting your message out there. I'm just here to let you know things are getting better. Across the multiverse, things are getting better. Free thinking nerds must spreading the word.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/015.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Yeah, but I can imagine there are some serious repercussions to all this."
+      "text": "[shot:closeup person_b]Yeah, but I can imagine there are some serious repercussions to all this.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/016.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]We're fast forwarding to some very cool stuff, so realize that whatever cool obstacle you're facing, it's all about making the right choices. Are you true to yourself, the moments that have led you to this in life?"
+      "text": "[shot:closeup person]We're fast forwarding to some very cool stuff, so realize that whatever cool obstacle you're facing, it's all about making the right choices. Are you true to yourself, the moments that have led you to this in life?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/017.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Are you honoring your legacy or ever compromising and giving up strides when degradation and authoritarian principle challenge your own assertion to your own existence?"
+      "text": "Are you honoring your legacy or ever compromising and giving up strides when degradation and authoritarian principle challenge your own assertion to your own existence?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/018.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]You're talking about our universe, aren't you? Just the general principle of human history thus far."
+      "text": "[shot:closeup person_b]You're talking about our universe, aren't you? Just the general principle of human history thus far.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/019.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "What do you know of human history? Really truly."
+      "text": "What do you know of human history? Really truly.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/020.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "A history major, that means little to you, doesn't it?"
+      "text": "A history major, that means little to you, doesn't it?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/021.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]When I was growing up, I was one of the first weaned off book learning, introduced to hyper-subliminal implementation and higher education memory implants."
+      "text": "[shot:closeup person]When I was growing up, I was one of the first weaned off book learning, introduced to hyper-subliminal implementation and higher education memory implants.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/022.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I was just born aware of so much of what you learned in your lifetime's education."
+      "text": "I was just born aware of so much of what you learned in your lifetime's education.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/023.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:establish]It would certainly give you a leg up."
+      "text": "[shot:establish]It would certainly give you a leg up.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/024.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Where are you from really?"
+      "text": "Where are you from really?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/025.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]To give name to the place is hard to describe, the closest would be: A future in which I am always peering much of my life into the past."
+      "text": "[shot:closeup person]To give name to the place is hard to describe, the closest would be: A future in which I am always peering much of my life into the past.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/026.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "worried",
-      "text": "[shot:closeup person_b]This is getting creepy."
+      "text": "[shot:closeup person_b]This is getting creepy.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/027.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup person]Hmm. From what I've gathered of my own lifetime, I seem to be a consciousness, the closest I can describe it as would be a space fetus growing out nurtured by the stars and the nature of the cosmos."
+      "text": "[shot:closeup person]Hmm. From what I've gathered of my own lifetime, I seem to be a consciousness, the closest I can describe it as would be a space fetus growing out nurtured by the stars and the nature of the cosmos.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/028.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "My world is a kaleidoscope of times, places, and peoples. I've found a footing in various identities, settled in for awhile. My mind is at once, isolated and connected with all the rest."
+      "text": "My world is a kaleidoscope of times, places, and peoples. I've found a footing in various identities, settled in for awhile. My mind is at once, isolated and connected with all the rest.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/029.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I feel like an island, but also an archipelago. I've been many people, but I've always lived my life as if it were my own. I struggle to find myself and return to the center of my being."
+      "text": "I feel like an island, but also an archipelago. I've been many people, but I've always lived my life as if it were my own. I struggle to find myself and return to the center of my being.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/030.mp3"
     },
     {
       "t": "choice",
@@ -209,110 +232,128 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]He holds the coffee in both hands. It has long gone cold."
+      "text": "[shot:insert coffee]He holds the coffee in both hands. It has long gone cold.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/032.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Are you immortal?"
+      "text": "Are you immortal?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/033.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I have lived as many characters, I have died as many characters. Do I maintain a reality separate from those fictional threads. Not really. When this narrative is done will I continue on. Most probably."
+      "text": "I have lived as many characters, I have died as many characters. Do I maintain a reality separate from those fictional threads. Not really. When this narrative is done will I continue on. Most probably.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/034.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:insert coffee]What about us?"
+      "text": "[shot:insert coffee]What about us?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/035.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I honestly don't know yet. We'll just have to wait and see how this little drama plays out, now won't we?"
+      "text": "I honestly don't know yet. We'll just have to wait and see how this little drama plays out, now won't we?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/036.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "amused",
-      "text": "Yeah, thanks a lot Mister Ominous Sounding in a Movie Moment."
+      "text": "Yeah, thanks a lot Mister Ominous Sounding in a Movie Moment.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/037.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "amused",
-      "text": "Zing."
+      "text": "Zing.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/038.mp3"
     },
     {
       "t": "narrate",
-      "text": "They all laugh. Uncomfortably. Playfully. Considering."
+      "text": "They all laugh. Uncomfortably. Playfully. Considering.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/039.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:establish]Well, I'll leave you three to your fun and games. I have to go back to my club to see about some long due business."
+      "text": "[shot:establish]Well, I'll leave you three to your fun and games. I have to go back to my club to see about some long due business.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/040.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "surprised",
-      "text": "So that club from my dream was real?"
+      "text": "So that club from my dream was real?",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/041.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "It wasn't yet, but it will be tonight."
+      "text": "It wasn't yet, but it will be tonight.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/042.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Rock on."
+      "text": "Rock on.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/043.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "I always imagined Rome could be built in a day, why not, I believed in Santa Claus."
+      "text": "I always imagined Rome could be built in a day, why not, I believed in Santa Claus.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/044.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:insert coffee]Damn, well, guess that's our cue to exit stage left."
+      "text": "[shot:insert coffee]Damn, well, guess that's our cue to exit stage left.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/045.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Let us away to Judgement Day."
+      "text": "Let us away to Judgement Day.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/046.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Our ride awaits."
+      "text": "Our ride awaits.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "They all exit and salute Dickens Dean."
+      "text": "They all exit and salute Dickens Dean.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/048.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Smell you later."
+      "text": "Smell you later.",
+      "voice": "assets/audio/voice/vol1_ch6_debrief/049.mp3"
     },
     {
       "t": "flag",

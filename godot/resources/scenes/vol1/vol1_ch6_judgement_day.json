@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "The boys sit in near silence for a moment."
+      "text": "The boys sit in near silence for a moment.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/006.mp3"
     },
     {
       "t": "show",
@@ -57,13 +58,15 @@
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "I must say, of all the weird moments I've had in life, that's pretty high up there."
+      "text": "I must say, of all the weird moments I've had in life, that's pretty high up there.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/010.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Top three?"
+      "text": "Top three?",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/011.mp3"
     },
     {
       "t": "choice",
@@ -80,23 +83,27 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The street slides past the windshield, ordinary and bright."
+      "text": "[shot:establish]The street slides past the windshield, ordinary and bright.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/013.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Yeah, I'd say that makes the top three."
+      "text": "Yeah, I'd say that makes the top three.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/014.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Meh, top five."
+      "text": "Meh, top five.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "They all nod and shrug and mentally re-adjust. Judgement Day speeds off."
+      "text": "They all nod and shrug and mentally re-adjust. Judgement Day speeds off.",
+      "voice": "assets/audio/voice/vol1_ch6_judgement_day/016.mp3"
     },
     {
       "t": "flag",

@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "A page off a steno pad, written front and back. I couldn't tell you the year."
+      "text": "A page off a steno pad, written front and back. I couldn't tell you the year.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/006.mp3"
     },
     {
       "t": "bg",
@@ -41,7 +42,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert cup]A cold ugly night to spit into a cup on the porch. Chew, whiskey and hormonal cats circling and screeching."
+      "text": "[shot:insert cup]A cold ugly night to spit into a cup on the porch. Chew, whiskey and hormonal cats circling and screeching.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/008.mp3"
     },
     {
       "t": "bg",
@@ -49,7 +51,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert recliner]Dad is passed out, inside on his recliner, slumped at a precarious angle. We made the hard choice between the heating bill and fuel for the pick-up."
+      "text": "[shot:insert recliner]Dad is passed out, inside on his recliner, slumped at a precarious angle. We made the hard choice between the heating bill and fuel for the pick-up.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/010.mp3"
     },
     {
       "t": "choice",
@@ -70,7 +73,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]Held up to the window there's writing pressed through from whatever page used to sit on top of it. Directions, I think. I can make out Alsea and not much else."
+      "text": "[shot:insert window]Held up to the window there's writing pressed through from whatever page used to sit on top of it. Directions, I think. I can make out Alsea and not much else.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/013.mp3"
     },
     {
       "t": "bg",
@@ -78,19 +82,23 @@
     },
     {
       "t": "narrate",
-      "text": "Her fingers suffer. The neck musette, her vertebrae tremolo. Crooked upright, edge of seat. Her only posture, perfect, rigoured mortis."
+      "text": "Her fingers suffer. The neck musette, her vertebrae tremolo. Crooked upright, edge of seat. Her only posture, perfect, rigoured mortis.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "Eyes intent, scanning, waiting. Cello cradled, arachnid cuddled. Dressed in black, resin flecked, facial crane half ecstatic."
+      "text": "Eyes intent, scanning, waiting. Cello cradled, arachnid cuddled. Dressed in black, resin flecked, facial crane half ecstatic.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then a typed page, the title across the top with a pair of colons I must have thought were clever at the time."
+      "text": "Then a typed page, the title across the top with a pair of colons I must have thought were clever at the time.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "Small Wood Volumes :: Deluxe"
+      "text": "Small Wood Volumes :: Deluxe",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/018.mp3"
     },
     {
       "t": "bg",
@@ -98,11 +106,13 @@
     },
     {
       "t": "narrate",
-      "text": "When he brings her over, he doesn't mention his grandfather, stuck to the recliner at a forty-five degree decline, as he likes to think of it, slumped over to one side, the television glow never not emitting."
+      "text": "When he brings her over, he doesn't mention his grandfather, stuck to the recliner at a forty-five degree decline, as he likes to think of it, slumped over to one side, the television glow never not emitting.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "Under that, the two bits about the blinds. I'd forgotten I ever wrote them down. I must have been lying in that bed when I did."
+      "text": "Under that, the two bits about the blinds. I'd forgotten I ever wrote them down. I must have been lying in that bed when I did.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/021.mp3"
     },
     {
       "t": "bg",
@@ -110,11 +120,13 @@
     },
     {
       "t": "narrate",
-      "text": "The first three pages of a screenplay I wrote one winter, House of Glass. Revision four. There never was a revision five."
+      "text": "The first three pages of a screenplay I wrote one winter, House of Glass. Revision four. There never was a revision five.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "I gave Dean a copy back then. He liked it more than I did, which should have told me something."
+      "text": "I gave Dean a copy back then. He liked it more than I did, which should have told me something.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/024.mp3"
     },
     {
       "t": "bg",
@@ -128,11 +140,13 @@
     },
     {
       "t": "narrate",
-      "text": "An apartment building, modern and stylish, but not very big. Attractive people in the foreground talk, point, and walk inside. It quickly becomes apparent this is a piece of marketing."
+      "text": "An apartment building, modern and stylish, but not very big. Attractive people in the foreground talk, point, and walk inside. It quickly becomes apparent this is a piece of marketing.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "TEXT and Voice Over: What is the House of Glass?"
+      "text": "TEXT and Voice Over: What is the House of Glass?",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/028.mp3"
     },
     {
       "t": "bg",
@@ -146,49 +160,57 @@
     },
     {
       "t": "narrate",
-      "text": "A generic white room."
+      "text": "A generic white room.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/031.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Artist",
       "expr": "neutral",
-      "text": "A work in progress abstract expression of human yearning?"
+      "text": "A work in progress abstract expression of human yearning?",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/032.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Musician",
       "expr": "neutral",
-      "text": "A freestyle techno groove of postmodern living?"
+      "text": "A freestyle techno groove of postmodern living?",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/033.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Writer",
       "expr": "neutral",
-      "text": "A cohabitation community evoking equal parts Burroughs and Kafka?"
+      "text": "A cohabitation community evoking equal parts Burroughs and Kafka?",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/034.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Actor",
       "expr": "amused",
-      "text": "Or D. All of the above. Hi. I'm an actor, playing an actor. And I'm here to cut through the crap and tell it to you like it is."
+      "text": "Or D. All of the above. Hi. I'm an actor, playing an actor. And I'm here to cut through the crap and tell it to you like it is.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/035.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Actor",
       "expr": "neutral",
-      "text": "The House of Glass is your new home. There are ten cameras in every room. Anyone can watch you, and you can watch anyone else. It's pretty simple."
+      "text": "The House of Glass is your new home. There are ten cameras in every room. Anyone can watch you, and you can watch anyone else. It's pretty simple.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/036.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Actor",
       "expr": "neutral",
-      "text": "If you feel that your privacy is being invaded, that's because it is. If you have a problem with this, contact the manager and your contract will be terminated."
+      "text": "If you feel that your privacy is being invaded, that's because it is. If you have a problem with this, contact the manager and your contract will be terminated.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/037.mp3"
     },
     {
       "t": "say",
       "char": "Actor/Actor",
       "expr": "warm",
-      "text": "The only rule is this: If you break the law, and you get caught, it's your own damn fault. Have a pleasant stay!"
+      "text": "The only rule is this: If you break the law, and you get caught, it's your own damn fault. Have a pleasant stay!",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/038.mp3"
     },
     {
       "t": "interlude",
@@ -198,7 +220,8 @@
     },
     {
       "t": "narrate",
-      "text": "PENNY is watching this video. Boxes fill the room, opened and unopened. Penny sighs, picks up the remote and turns on the television."
+      "text": "PENNY is watching this video. Boxes fill the room, opened and unopened. Penny sighs, picks up the remote and turns on the television.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/040.mp3"
     },
     {
       "t": "bg",
@@ -212,23 +235,28 @@
     },
     {
       "t": "narrate",
-      "text": "Shooting through camera views. Situated high and low, they capture movement and sound. People by the dozen are displayed. Men and women, mostly young, still in their prime are brushing their teeth, reading the newspaper, watching television."
+      "text": "Shooting through camera views. Situated high and low, they capture movement and sound. People by the dozen are displayed. Men and women, mostly young, still in their prime are brushing their teeth, reading the newspaper, watching television.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/043.mp3"
     },
     {
       "t": "narrate",
-      "text": "We push through a hallway of an apartment building, doors line each side, staggered. Empty."
+      "text": "We push through a hallway of an apartment building, doors line each side, staggered. Empty.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/044.mp3"
     },
     {
       "t": "narrate",
-      "text": "Back to the hurried rush of the cameras. People. Lives."
+      "text": "Back to the hurried rush of the cameras. People. Lives.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/045.mp3"
     },
     {
       "t": "narrate",
-      "text": "Suddenly, maggots squirm, hundreds of them wriggling in extreme close-up."
+      "text": "Suddenly, maggots squirm, hundreds of them wriggling in extreme close-up.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "I only kept the first three pages. The rest wasn't worth the paper."
+      "text": "I only kept the first three pages. The rest wasn't worth the paper.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/047.mp3"
     },
     {
       "t": "bg",
@@ -236,11 +264,13 @@
     },
     {
       "t": "narrate",
-      "text": "The masthead off the Timberline from that winter term, after the vote. Editor, Dickens Dean. Photography, Katrina. Layout and design, me. I cut it out and kept it. Pride or the other thing, I'm not sure which."
+      "text": "The masthead off the Timberline from that winter term, after the vote. Editor, Dickens Dean. Photography, Katrina. Layout and design, me. I cut it out and kept it. Pride or the other thing, I'm not sure which.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/049.mp3"
     },
     {
       "t": "narrate",
-      "text": "Folded up behind it, a comic on notebook paper, a boy standing at the tide line looking out. One of Arthur Finch's, from before we ran any of them. Dean told him not yet. Arthur kept bringing them anyway."
+      "text": "Folded up behind it, a comic on notebook paper, a boy standing at the tide line looking out. One of Arthur Finch's, from before we ran any of them. Dean told him not yet. Arthur kept bringing them anyway.",
+      "voice": "assets/audio/voice/vol2_ch12x_loose_pages/050.mp3"
     },
     {
       "t": "flag",
