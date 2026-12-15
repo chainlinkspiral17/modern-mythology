@@ -346,7 +346,7 @@
 
         <h3>4 · GLB</h3>
         <div class="preview" id="preview-wrap" style="display:none">
-          <model-viewer id="preview" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="20deg"
+          <model-viewer id="preview" loading="eager" camera-controls auto-rotate auto-rotate-delay="0" rotation-per-second="20deg"
                         exposure="0.9" shadow-intensity="0.2" camera-orbit="0deg 75deg auto"></model-viewer>
         </div>
         <div id="glb-info" style="font:11px monospace;color:var(--fg-dim);margin-top:6px"></div>
@@ -820,6 +820,29 @@ function renderViews() {
   }
 }
 
+// the installed GLB's load, said under the viewer (2026-12-15): a blank box
+// was all a slow or failed load ever showed
+const GLB_STATE = { base: '', text: '' };
+function glbInfo() {
+  $('glb-info').textContent = GLB_STATE.base + (GLB_STATE.text ? ' · ' + GLB_STATE.text : '');
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const pv = $('preview'); if (!pv) return;
+  pv.addEventListener('progress', ev => {
+    const t = ev.detail?.totalProgress ?? 0;
+    if (state.droppedGlb) return;
+    GLB_STATE.text = t < 1 ? `loading ${Math.round(t * 100)} %` : 'shown';
+    glbInfo();
+  });
+  pv.addEventListener('load', () => { if (!state.droppedGlb) { GLB_STATE.text = 'shown'; glbInfo(); } });
+  pv.addEventListener('error', ev => {
+    if (state.droppedGlb) return;
+    GLB_STATE.text = 'COULD NOT LOAD (' + (ev.detail?.type || 'error') + ') — the file may be damaged or '
+      + 'still downloading; see the browser console (F12)';
+    glbInfo();
+  });
+});
+
 function renderPreview() {
   const e = entry(); if (!e) return;
   const st = e.status;
@@ -829,9 +852,17 @@ function renderPreview() {
     $('preview').src = state.previewURL; $('preview-wrap').style.display = '';
     $('glb-info').textContent = `dropped: ${state.droppedGlb.name} (${(state.droppedGlb.size / 1024).toFixed(0)} KB) → will install as ${e.file}`;
   } else if (st.glb_installed && state.connected) {
-    $('preview').src = imgUrl(st.glb_path);
+    // (2026-12-15, "glbs still aren't showing up in the hero viewer") a URL
+    // that only changes when the file does: the ?t=now one restarted the
+    // download on every re-render (any job change, pick or save), so a big
+    // 4k character never finished; and loading="eager" (above) fetches it
+    // without waiting to be scrolled on screen. GLB_STATE says how it went.
+    const url = '/' + st.glb_path.replace(/^godot\//, '') + '?v=' + (st.glb_size_kb || 0);
+    const pv = $('preview');
+    if (pv.getAttribute('src') !== url) { GLB_STATE.text = 'loading…'; pv.setAttribute('src', url); }
     $('preview-wrap').style.display = '';
-    $('glb-info').textContent = `installed: ${st.glb_path} (${st.glb_size_kb} KB)`;
+    GLB_STATE.base = `installed: ${st.glb_path} (${st.glb_size_kb} KB)`;
+    glbInfo();
   } else {
     $('preview-wrap').style.display = 'none';
     $('glb-info').textContent = st.glb_installed ? `installed: ${st.glb_path}` : 'no GLB installed yet';
