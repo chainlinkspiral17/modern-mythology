@@ -36276,5 +36276,531 @@
     },
     "output": "godot/assets/3d/characters/heroes/becca.glb",
     "file_size_kb": 59283.2
+  },
+  {
+    "at": "2026-12-04T03:26:47+00:00",
+    "stage": "mesh",
+    "slug": "pastor_tim",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f14-ccd4-7114-be4e-b73dc31cd230",
+    "inputs": [
+      "godot/assets/concept/meshy/pastor_tim/front.png",
+      "godot/assets/concept/meshy/pastor_tim/side.png",
+      "godot/assets/concept/meshy/pastor_tim/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/pastor_tim.glb",
+    "file_size_kb": 66803.3
+  },
+  {
+    "at": "2026-12-04T03:28:51+00:00",
+    "stage": "mesh",
+    "slug": "charles",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f17-1938-7351-8f4e-70b1a14d795f",
+    "inputs": [
+      "godot/assets/concept/meshy/charles/front.png",
+      "godot/assets/concept/meshy/charles/side.png",
+      "godot/assets/concept/meshy/charles/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/charles.glb",
+    "file_size_kb": 69101.3
+  },
+  {
+    "at": "2026-12-04T03:30:36+00:00",
+    "stage": "mesh",
+    "slug": "jay_rose",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f18-fabe-77eb-98f0-df248b6372f5",
+    "inputs": [
+      "godot/assets/concept/meshy/jay_rose/front.png",
+      "godot/assets/concept/meshy/jay_rose/side.png",
+      "godot/assets/concept/meshy/jay_rose/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jay_rose.glb",
+    "file_size_kb": 74390.8
+  },
+  {
+    "at": "2026-12-04T03:32:19+00:00",
+    "stage": "mesh",
+    "slug": "jay_rose",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1a-958f-7554-9b6e-7a92a165b2a0",
+    "inputs": [
+      "godot/assets/concept/meshy/jay_rose/front.png",
+      "godot/assets/concept/meshy/jay_rose/side.png",
+      "godot/assets/concept/meshy/jay_rose/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jay_rose.glb",
+    "file_size_kb": 72597.7
+  },
+  {
+    "at": "2026-12-04T03:34:01+00:00",
+    "stage": "mesh",
+    "slug": "arthur_finch",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1c-2884-7482-8533-5bee5a6b647e",
+    "inputs": [
+      "godot/assets/concept/meshy/arthur_finch/front.png",
+      "godot/assets/concept/meshy/arthur_finch/side.png",
+      "godot/assets/concept/meshy/arthur_finch/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/arthur_finch.glb",
+    "file_size_kb": 66036.0
+  },
+  {
+    "at": "2026-12-04T03:35:44+00:00",
+    "stage": "mesh",
+    "slug": "katrina",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1d-b5a0-7704-abef-2b7f9ea7b6b7",
+    "inputs": [
+      "godot/assets/concept/meshy/katrina/front.png",
+      "godot/assets/concept/meshy/katrina/side.png",
+      "godot/assets/concept/meshy/katrina/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/katrina.glb",
+    "file_size_kb": 72315.4
+  },
+  {
+    "at": "2026-12-04T03:37:31+00:00",
+    "stage": "mesh",
+    "slug": "shannon",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f1f-4aea-705b-a4ba-5550e06a71be",
+    "inputs": [
+      "godot/assets/concept/meshy/shannon/front.png",
+      "godot/assets/concept/meshy/shannon/side.png",
+      "godot/assets/concept/meshy/shannon/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/shannon.glb",
+    "file_size_kb": 80994.8
+  },
+  {
+    "at": "2026-12-04T03:40:30+00:00",
+    "stage": "mesh",
+    "slug": "delores_wiebe",
+    "kind": "hero",
+    "resource": "image-to-3d",
+    "task_id": "01a23f20-eb75-7787-b3b5-e34e3b042f6e",
+    "inputs": [
+      "godot/assets/concept/meshy/delores_wiebe/front.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/delores_wiebe.glb",
+    "file_size_kb": 134102.4
+  },
+  {
+    "at": "2026-12-04T03:42:10+00:00",
+    "stage": "mesh",
+    "slug": "andy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f23-a4ae-7171-8722-7b5310a2eaee",
+    "inputs": [
+      "godot/assets/concept/meshy/andy/front.png",
+      "godot/assets/concept/meshy/andy/side.png",
+      "godot/assets/concept/meshy/andy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/andy.glb",
+    "file_size_kb": 63944.4
+  },
+  {
+    "at": "2026-12-04T03:43:38+00:00",
+    "stage": "mesh",
+    "slug": "andy_1945",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f25-2c5d-716d-9b42-845353f5642e",
+    "inputs": [
+      "godot/assets/concept/meshy/andy_1945/front.png",
+      "godot/assets/concept/meshy/andy_1945/side.png",
+      "godot/assets/concept/meshy/andy_1945/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/andy_1945.glb",
+    "file_size_kb": 54662.0
+  },
+  {
+    "at": "2026-12-04T03:45:16+00:00",
+    "stage": "mesh",
+    "slug": "ron",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f26-8531-7190-b8b0-be3b7c49683d",
+    "inputs": [
+      "godot/assets/concept/meshy/ron/front.png",
+      "godot/assets/concept/meshy/ron/side.png",
+      "godot/assets/concept/meshy/ron/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/ron.glb",
+    "file_size_kb": 55211.9
+  },
+  {
+    "at": "2026-12-04T03:47:03+00:00",
+    "stage": "mesh",
+    "slug": "betty",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f28-0205-77bd-ad89-24024df2c193",
+    "inputs": [
+      "godot/assets/concept/meshy/betty/front.png",
+      "godot/assets/concept/meshy/betty/side.png",
+      "godot/assets/concept/meshy/betty/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/betty.glb",
+    "file_size_kb": 49805.7
+  },
+  {
+    "at": "2026-12-04T03:48:41+00:00",
+    "stage": "mesh",
+    "slug": "jack_parsons",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f29-a59e-770e-9a47-0269cd19a13e",
+    "inputs": [
+      "godot/assets/concept/meshy/jack_parsons/front.png",
+      "godot/assets/concept/meshy/jack_parsons/side.png",
+      "godot/assets/concept/meshy/jack_parsons/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jack_parsons.glb",
+    "file_size_kb": 61099.3
+  },
+  {
+    "at": "2026-12-04T03:50:05+00:00",
+    "stage": "mesh",
+    "slug": "jack_perkins",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2b-2489-7494-88cd-a67e13ab942e",
+    "inputs": [
+      "godot/assets/concept/meshy/jack_perkins/front.png",
+      "godot/assets/concept/meshy/jack_perkins/side.png",
+      "godot/assets/concept/meshy/jack_perkins/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jack_perkins.glb",
+    "file_size_kb": 45390.2
+  },
+  {
+    "at": "2026-12-04T03:50:49+00:00",
+    "stage": "image",
+    "slug": "janessa",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Janessa Link like this: Janessa carries a bottle of water with her everywhere she goes because she's big on hydration. Her eyes had been fuzzy since her arrival and she hadn't brought any spare contacts and slept in this pair once already. Additional direction: Janessa Link, about 22, Andy's younger sister, a Caltech geology student in 2003 \u2014 a brisk list-maker with gallows humour, packing for a month of fieldwork in Brazil while their father dies. Medium height, sturdy and outdoorsy, straight dark-brown hair in a practical ponytail, sun-browned, slightly bleary eyes. A faded orange t-shirt under a grey fleece vest, khaki field shorts with a rock-hammer loop, hiking sandals; a big water bottle in one hand and a folded checklist in the other.\nFull-body concept render of Janessa Link, a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/janessa/janessa_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/janessa/janessa_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/janessa/janessa_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-04T03:51:36+00:00",
+    "stage": "image",
+    "slug": "janessa",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Janessa Link like this: Janessa carries a bottle of water with her everywhere she goes because she's big on hydration. Her eyes had been fuzzy since her arrival and she hadn't brought any spare contacts and slept in this pair once already. Additional direction: Janessa Link, about 22, Andy's younger sister, a Caltech geology student in 2003 \u2014 a brisk list-maker with gallows humour, slightly stocky and frazzled, nerdy and wise, packing for a month of fieldwork in Brazil while their father dies. Medium height, sturdy and outdoorsy, straight dark-brown hair in a practical ponytail, sun-browned, slightly bleary eyes. A faded orange t-shirt under a grey fleece vest, khaki field shorts with a rock-hammer loop, hiking sandals; a big water bottle in one hand and a folded checklist in the other.\nFull-body concept render of Janessa Link, a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/janessa/janessa_front_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/janessa/janessa_side_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/janessa/janessa_back_openai_gpt-image-2.5-sunburst_03.png"
+    ]
+  },
+  {
+    "at": "2026-12-04T03:53:04+00:00",
+    "stage": "mesh",
+    "slug": "june_okimoto",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2d-d00a-749f-9ec6-b2f2e95eada7",
+    "inputs": [
+      "godot/assets/concept/meshy/june_okimoto/front.png",
+      "godot/assets/concept/meshy/june_okimoto/side.png",
+      "godot/assets/concept/meshy/june_okimoto/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/june_okimoto.glb",
+    "file_size_kb": 53257.4
+  },
+  {
+    "at": "2026-12-04T03:54:43+00:00",
+    "stage": "mesh",
+    "slug": "jane_sleep_study",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f2f-2873-717f-9e0f-06fc25080dda",
+    "inputs": [
+      "godot/assets/concept/meshy/jane_sleep_study/front.png",
+      "godot/assets/concept/meshy/jane_sleep_study/side.png",
+      "godot/assets/concept/meshy/jane_sleep_study/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jane_sleep_study.glb",
+    "file_size_kb": 58609.9
+  },
+  {
+    "at": "2026-12-04T03:56:11+00:00",
+    "stage": "mesh",
+    "slug": "aunt_terry",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f30-abfa-7187-9d75-9b4326187c26",
+    "inputs": [
+      "godot/assets/concept/meshy/aunt_terry/front.png",
+      "godot/assets/concept/meshy/aunt_terry/side.png",
+      "godot/assets/concept/meshy/aunt_terry/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aunt_terry.glb",
+    "file_size_kb": 59209.3
+  },
+  {
+    "at": "2026-12-04T03:57:47+00:00",
+    "stage": "mesh",
+    "slug": "niles",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a23f32-027b-71e4-bb58-37d0c295deac",
+    "inputs": [
+      "godot/assets/concept/meshy/niles/front.png",
+      "godot/assets/concept/meshy/niles/side.png",
+      "godot/assets/concept/meshy/niles/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/niles.glb",
+    "file_size_kb": 54379.2
   }
 ]
