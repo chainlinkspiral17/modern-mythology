@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-15 · pass 712: the enchiladas at one fifteen; Faust's pills (round 2 c205-c206).**
+- vol 6 ch22_foxhole n227-229 "Then he goes to the refrigerator. He gets the
+  leftover enchiladas ... He eats them at the table where his father had been
+  reading the lyric sheet. / He sleeps at one fifteen." cued `insert lyric_sheet`
+  — the sheet still on the table, though Jim had folded it into his breast pocket
+  at n223. n227 → `[view:henderson_kitchen_night_late][shot:insert plate]` (pass
+  597's 1:15 AM: Jesse's plate of enchiladas at the table, no sheet).
+- vol 1 ch2_pharmacy n7 "Faust grabs a handful of pills." held the office wide;
+  the office has `insert bottle` (the next choice: "Set the bottle down") — cued.
+- c205-c206 otherwise clean.
+- Note: vol 1 and vol 2 are voiced now (the 2026-12-14 import, 254 zips in the
+  state file); their chapters take only cue/text-prefix edits from here on, like
+  vols 5-7.
+
 **2026-12-15 · pass 711: the end of the dock; back to the lot (round 2 c197-c204).**
 - vol 6 ch8_lake_palestine n26 "They walk to the end of the dock. They sit on the
   edge with their feet over the water" held n25's plank insert; the chapter cut to

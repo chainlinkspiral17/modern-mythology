@@ -1228,7 +1228,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert lyric_sheet]Jesse stands at the kitchen doorway for a long count. Then he goes to the refrigerator. He gets the leftover enchiladas his mother had made Thursday. He heats them up. He eats them at the table where his father had been reading the lyric sheet.",
+   "text": "[view:henderson_kitchen_night_late][shot:insert plate]Jesse stands at the kitchen doorway for a long count. Then he goes to the refrigerator. He gets the leftover enchiladas his mother had made Thursday. He heats them up. He eats them at the table where his father had been reading the lyric sheet.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/225.mp3"
   },
   {
