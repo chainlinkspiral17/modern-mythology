@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-15 · pass 711: the end of the dock; back to the lot (round 2 c197-c204).**
+- vol 6 ch8_lake_palestine n26 "They walk to the end of the dock. They sit on the
+  edge with their feet over the water" held n25's plank insert; the chapter cut to
+  `lake_palestine_dock` ("sitting at the end of the dock, feet over the water")
+  only at n27. n26 → `[view:lake_palestine_dock]`.
+- vol 7 ch12_morning n159 "The crow flew with him along the spur trail to the
+  trailhead and then to the lot. The Subaru was still in the lot" held the
+  hexagon he had just folded into the bag (n157-158); → `insert truck` (the lot:
+  his truck, the car beside it).
+- c197-c204 otherwise clean (the map card's fourteen black, four red and one
+  blue in the Civic; Roy at the bakery's bell; Linda's wicker chair; Terry
+  holding on the dock; Sam's room dark at 01:17).
+
 **2026-12-11 · pass 710: out to the wagon (round 2 c196).**
 - vol 7 ch21_tower n48-49 (pass 709's draft N+1): "The three of them went out
   to the wagon. Tem locked the cabin door behind her ... / They got in the
