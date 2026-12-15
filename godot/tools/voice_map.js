@@ -121,7 +121,7 @@ window.MM_VOICE_MAP = {
    "appears": "vol5_prelude_arcana_ep* narrate"
   },
   "_chorus": {
-   "voice_id": "",
+   "voice_id": "HK3xkNbHTfHbcqlp7mXo",
    "casting": "Lines spoken in unison. Leave voice_id empty and the renderer uses the first named speaker who has a voice; or set a layered group take.",
    "appears": "multi-speaker lines, e.g. 'Faust, Jacob, Wagner'"
   },
@@ -146,7 +146,7 @@ window.MM_VOICE_MAP = {
    "appears": "vol1, meld (122 lines)"
   },
   "joan": {
-   "voice_id": "",
+   "voice_id": "ntWqHt79sx3DPANuoR1O",
    "casting": "Joan, the dream woman and muse ('Joan Charging Off Into Battle'): self-possessed, teasing, oracular. Late-20s female, low and certain, a warrior's calm. Also voices the unnamed 'Woman' in the vol1 ch4 dream scenes (see scene_aliases).",
    "appears": "vol1 (58 lines + the dream 'Woman')"
   },
@@ -186,7 +186,7 @@ window.MM_VOICE_MAP = {
    "appears": "vol1, meld"
   },
   "olivia": {
-   "voice_id": "",
+   "voice_id": "Gm4V1CcdBcNIc6ixcwHO",
    "casting": "Olivia, the cardigan-wearing secretary from the tutorial and drugstore reception: corporate-orientation cheer over a private sadness (her sick cat). 30s female, crisp and kind. 'Olivia (alternate)' and 'Secretary' resolve here.",
    "appears": "vol1"
   },
@@ -201,22 +201,22 @@ window.MM_VOICE_MAP = {
    "appears": "vol1"
   },
   "emily": {
-   "voice_id": "",
+   "voice_id": "RPdRfxxQOaNxn1LtRQqm",
    "casting": "Emily from the bar group: a tipsy, delighted nerd (Fifth Element pinball, 'multi-pass!'). 20s female, bright and giggly.",
    "appears": "vol1"
   },
   "helen": {
-   "voice_id": "",
+   "voice_id": "v8DWAeuEGQSfwxqdH9t2",
    "casting": "Helen, ringleader of the bar group: toasts and teasing ('How goes the noche?'). 20s female, confident, warm, a little brassy.",
    "appears": "vol1"
   },
   "margaret": {
-   "voice_id": "",
+   "voice_id": "0luPAj5RsdhmnkZaiYcb",
    "casting": "Margaret, the stressed one in the bar group, with mock-parliamentary humor. 20s female, softer, wry.",
    "appears": "vol1"
   },
   "corpse_painted_boy": {
-   "voice_id": "",
+   "voice_id": "Cx1u6YPIa1SPiAbYj3gJ",
    "casting": "Teenage black-metal kid in corpse paint at the deep end: quiet and unnervingly sincere ('we burned everything that wasn't the story'). Mid-teens male, flat, with a stillness that unsettles.",
    "appears": "vol1"
   },
@@ -236,17 +236,17 @@ window.MM_VOICE_MAP = {
    "appears": "vol1"
   },
   "wagners_partner": {
-   "voice_id": "",
+   "voice_id": "r1KmysJdVYZjJCm4mL3b",
    "casting": "Wagner's partner on the phone: fond and tired ('come home anyway'). 30s, either gender, warm.",
    "appears": "vol1"
   },
   "aunt_grace": {
-   "voice_id": "",
+   "voice_id": "H1GhCI6GEKiSXZcwmUkc",
    "casting": "Aunt Grace, once 'a little bit famous' as a painter, calls Faust 'Johnny' and 'honey': 60s+ female, grand, wry, affectionate.",
    "appears": "vol1"
   },
   "wood": {
-   "voice_id": "",
+   "voice_id": "jWKQ9ZMaw9ANaDZRrimc",
    "casting": "The wood of the easel/stretcher speaking inside the painting ('I hold. That's all I do'): slow, creaking, patient. Deep and old; either gender.",
    "appears": "vol1"
   },
@@ -734,6 +734,18 @@ window.MM_VOICE_MAP = {
   },
   "cale": {
    "voice_id": "C9fbwSpEaejywLWx722Z"
+  },
+  "bump_woman": {
+   "voice_id": "R3QJYqqioGZ3Zw1ia9En"
+  },
+  "not_chuck": {
+   "voice_id": "IDnQ7bZayM4vuzVVjGRe"
+  },
+  "out_of_towner": {
+   "voice_id": "3m7vfX9Fk5ZT5FdTpGPy"
+  },
+  "dj": {
+   "voice_id": "XFQFwy8OEb9lvFQIMZ5a"
   }
  },
  "aliases": {

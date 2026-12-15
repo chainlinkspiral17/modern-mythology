@@ -37303,5 +37303,68 @@
     },
     "output": "godot/assets/3d/props/magician_iron.glb",
     "file_size_kb": 3226.3
+  },
+  {
+    "at": "2026-12-15T03:58:47+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Marty (Martin Link) like this: Marty built like the center lineman he once was wore khaki, Dodgers baseball cap. Facial stubble, ruggedly stooped, mostly muscle, intimidation in silhouette, eagerly approachable in profile. Marty had his cameras with him. Slung around his neck and shoulder, three of them, Minolta. Additional direction: Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big, mostly muscle, ruggedly stooped, facial stubble, black hair. Khaki field shirt and khaki trousers, a blue Dodgers ball cap, desert boots; three Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T04:00:27+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Marty (Martin Link) like this: Marty built like the center lineman he once was wore khaki, Dodgers baseball cap. Facial stubble, ruggedly stooped, mostly muscle, intimidation in silhouette, eagerly approachable in profile. Marty had his cameras with him. Slung around his neck and shoulder, three of them, Minolta. Additional direction: Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big but lean, mostly muscle, ruggedly handsome, clean cut, dark brown hair. Dress light blue short sleeved shirt and khaki trousers, hiking boots; two Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_03.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_03.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T04:01:53+00:00",
+    "stage": "image",
+    "slug": "marty",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "Marty (Martin Link), late 30s in mid-1980s Tulsa: Andy's father, a geologist, raconteur and host of the slide-show evenings \u2014 gruff, evasive, funny. Built like the center lineman he once was: big, mostly muscle, ruggedly stooped, facial stubble, black hair. Khaki field shirt and khaki trousers, a blue Dodgers ball cap, desert boots; three Minolta cameras slung round his neck and shoulder and a tall glass of port in one hand.\nFull-body concept render of Marty (Martin Link), a character from a literary visual novel set in Texas and Southern California. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/marty/marty_front_openai_gpt-image-2.5-sunburst_04.png",
+      "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_04.png",
+      "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_04.png"
+    ]
   }
 ]
