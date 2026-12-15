@@ -285,8 +285,8 @@ def build_counter():
     make_box("Pickup_Plank", (5.05, cy - 0.10, TOP + 0.02), (0.80, 0.40, 0.04), COL_FIR)
     make_box("Pickup_Sign", (5.05, cy + 0.08, TOP + 0.14), (0.40, 0.02, 0.20), COL_CHALK)       # standing on the plank
     make_box("Pickup_Sign_Text", (5.05, cy + 0.068, TOP + 0.15), (0.28, 0.002, 0.06), COL_PAPER)
-    make_lathe("Wren_Hot_Chocolate", (4.85, cy - 0.16, TOP + 0.04), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], (0.30, 0.44, 0.58, 1.0), segments=10)
-    make_cyl("Wren_Hot_Chocolate_Top", (4.85, cy - 0.16, TOP + 0.124), 0.040, 0.004, (0.42, 0.26, 0.16, 1.0), segments=10)
+    make_lathe("Wren_Hot_Chocolate__daily_grind_interior_wren", (4.85, cy - 0.16, TOP + 0.04), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], (0.30, 0.44, 0.58, 1.0), segments=10)
+    make_cyl("Wren_Hot_Chocolate_Top__daily_grind_interior_wren", (4.85, cy - 0.16, TOP + 0.124), 0.040, 0.004, (0.42, 0.26, 0.16, 1.0), segments=10)
     make_box("Marshmallow", (4.86, cy - 0.155, TOP + 0.137), (0.022, 0.022, 0.022), (0.98, 0.97, 0.94, 1.0))
     make_cyl("Lid_Stack", (5.35, cy - 0.12, TOP + 0.02), 0.045, 0.04, COL_PAPER, segments=8)
     make_cyl("Cup_Stack", (5.35, cy + 0.10, TOP + 0.14), 0.045, 0.24, COL_PAPER, segments=8)
@@ -392,27 +392,33 @@ def build_corner_table():
     make_chair("CornerTable_Chair_W", tx - 0.62, ty, yaw=-math.pi / 2.0, wood=COL_WOOD, w=0.42)   # Kai's, back to the side window
     make_chair("CornerTable_Chair_E", tx + 0.62, ty, yaw=math.pi / 2.0, wood=COL_WOOD, w=0.42)    # Tem's, across from him
     t = 0.76
+    # (pass 582) THE TABLE BY CHAPTER. Wren's morning things (her paperback, her
+    # notebook; the hot chocolate at the hand-off) and Kai's afternoon ones (his
+    # laptop and phone, the two coffees, Finn's duffel) shared this table in all
+    # three scenes of the room. daily_grind_interior_wren is ch2_morning,
+    # daily_grind_interior_table ch2_afternoon; the plain view (ch7_bridge) has
+    # the table bare.
     # Kai's laptop (open) and his phone beside it
     # (pass 459) hinged on the far (E) edge, the display facing Kai in the W
     # chair: keys, trackpad, a lit page (it was three grey slabs)
     from _props.objects import make_laptop
-    make_laptop("Kai_Laptop", tx - 0.22, ty - 0.05, t, yaw=-1.5708, w=0.32, d=0.30, body=(0.60, 0.62, 0.64, 1.0), lid=False)   # d 0.30: its back edge meets the lid that stays
+    make_laptop("Kai_Laptop__daily_grind_interior_table", tx - 0.22, ty - 0.05, t, yaw=-1.5708, w=0.32, d=0.30, body=(0.60, 0.62, 0.64, 1.0), lid=False)   # d 0.30: its back edge meets the lid that stays
     # the lid and its display stay as they were: the hero-art pictures for the
     # screen are placed on these two parts by name
-    make_box("Kai_Laptop_Screen", (tx - 0.066, ty - 0.05, t + 0.12), (0.012, 0.32, 0.21), (0.60, 0.62, 0.64, 1.0))
-    make_box("Kai_Laptop_Display", (tx - 0.073, ty - 0.05, t + 0.12), (0.002, 0.29, 0.18), (0.40, 0.56, 0.70, 1.0))
-    make_smartphone("Kais_Phone", tx - 0.25, ty + 0.22, (t + 0.0055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    make_box("Kai_Laptop_Screen__daily_grind_interior_table", (tx - 0.066, ty - 0.05, t + 0.12), (0.012, 0.32, 0.21), (0.60, 0.62, 0.64, 1.0))
+    make_box("Kai_Laptop_Display__daily_grind_interior_table", (tx - 0.073, ty - 0.05, t + 0.12), (0.002, 0.29, 0.18), (0.40, 0.56, 0.70, 1.0))
+    make_smartphone("Kais_Phone__daily_grind_interior_table", tx - 0.25, ty + 0.22, (t + 0.0055) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
     # the Frequency paperback, Wren's notebook
-    make_box("Frequency_Book", (tx + 0.12, ty + 0.30, t + 0.010), (0.130, 0.200, 0.020), (0.62, 0.50, 0.36, 1.0))
-    make_cyl("Frequency_Book_Dial", (tx + 0.12, ty + 0.30, t + 0.0215), 0.035, 0.002, (0.28, 0.28, 0.30, 1.0), segments=10)
-    make_box("Wrens_Notebook", (tx + 0.30, ty + 0.20, t + 0.005), (0.110, 0.150, 0.010), (0.30, 0.44, 0.58, 1.0))
-    make_box("Wrens_Notebook_Wire", (tx + 0.361, ty + 0.20, t + 0.006), (0.010, 0.150, 0.012), (0.55, 0.56, 0.58, 1.0))
+    make_box("Frequency_Book__daily_grind_interior_wren", (tx + 0.12, ty + 0.30, t + 0.010), (0.130, 0.200, 0.020), (0.62, 0.50, 0.36, 1.0))
+    make_cyl("Frequency_Book_Dial__daily_grind_interior_wren", (tx + 0.12, ty + 0.30, t + 0.0215), 0.035, 0.002, (0.28, 0.28, 0.30, 1.0), segments=10)
+    make_box("Wrens_Notebook__daily_grind_interior_wren", (tx + 0.30, ty + 0.20, t + 0.005), (0.110, 0.150, 0.010), (0.30, 0.44, 0.58, 1.0))
+    make_box("Wrens_Notebook_Wire__daily_grind_interior_wren", (tx + 0.361, ty + 0.20, t + 0.006), (0.010, 0.150, 0.012), (0.55, 0.56, 0.58, 1.0))
     # the coffees: Kai's, and the one Lena set in front of Tem
-    make_lathe("CornerTable_Cup_Kai", (tx - 0.15, ty - 0.30, t), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], COL_CERAMIC, segments=10)
-    make_lathe("CornerTable_Cup_Tem", (tx + 0.28, ty - 0.10, t), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], (0.30, 0.44, 0.58, 1.0), segments=10)
+    make_lathe("CornerTable_Cup_Kai__daily_grind_interior_table", (tx - 0.15, ty - 0.30, t), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], COL_CERAMIC, segments=10)
+    make_lathe("CornerTable_Cup_Tem__daily_grind_interior_table", (tx + 0.28, ty - 0.10, t), [(0.0, 0.0), (0.04, 0.0), (0.045, 0.09), (0.0, 0.09)], (0.30, 0.44, 0.58, 1.0), segments=10)
     # Finn's duffel on the floor by the fourth chair
-    make_box("Duffel", (tx + 0.65, ty + 1.05, 0.15), (0.55, 0.28, 0.30), (0.36, 0.40, 0.34, 1.0))
-    make_box("Duffel_Strap", (tx + 0.65, ty + 1.05, 0.312), (0.42, 0.06, 0.024), (0.26, 0.28, 0.24, 1.0))
+    make_box("Duffel__daily_grind_interior_table", (tx + 0.65, ty + 1.05, 0.15), (0.55, 0.28, 0.30), (0.36, 0.40, 0.34, 1.0))
+    make_box("Duffel_Strap__daily_grind_interior_table", (tx + 0.65, ty + 1.05, 0.312), (0.42, 0.06, 0.024), (0.26, 0.28, 0.24, 1.0))
     # the pendant over it
     _pendant("Pendant_Corner", *tin_panel(tx, ty), 2.30)    # on its tin panel, over the table
 

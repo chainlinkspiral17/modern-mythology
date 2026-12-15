@@ -68,7 +68,7 @@
   },
   {
    "t": "narrate",
-   "text": "He opens the mirror to get his vitamins. He takes one with a tug of water.",
+   "text": "[shot:insert mirror]He opens the mirror to get his vitamins. He takes one with a tug of water.",
    "voice": "assets/audio/voice/vol1_ch2_act_one/011.mp3"
   },
   {

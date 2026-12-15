@@ -313,7 +313,7 @@
     },
     {
       "t": "narrate",
-      "text": "The charcoal snapped in her fingers. She stared at the broken pieces in her palm.",
+      "text": "[shot:insert charcoal]The charcoal snapped in her fingers. She stared at the broken pieces in her palm.",
       "voice": "assets/audio/voice/vol5_ch17_star/062.mp3"
     },
     {
@@ -343,7 +343,7 @@
     },
     {
       "t": "narrate",
-      "text": "She picked up another piece of charcoal.",
+      "text": "[shot:insert charcoal]She picked up another piece of charcoal.",
       "voice": "assets/audio/voice/vol5_ch17_star/068.mp3"
     },
     {
@@ -648,7 +648,7 @@
     },
     {
       "t": "narrate",
-      "text": "She folded it. She placed it in an envelope. She wrote the address again on the front. She set the envelope on the desk.",
+      "text": "[shot:insert envelope]She folded it. She placed it in an envelope. She wrote the address again on the front. She set the envelope on the desk.",
       "voice": "assets/audio/voice/vol5_ch17_star/127.mp3"
     },
     {

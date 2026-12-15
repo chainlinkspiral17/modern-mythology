@@ -151,6 +151,103 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-11 · a view's own lights are live in every other view's perf count (pass 701)
+
+The Kwik Stop's first exterior view (`kwik_stop_lot_night`) brought its own
+rig, tagged to the view: two canopy downlights, a sodium lot lamp, and an
+omni outside the glass for "the store's glow". In the game the tags strip
+them from every other view, but `perf_gate` (tools/PerfProbe.gd) loads the
+set with EVERY tagged node live, from the player camera inside the store.
+The lot lamp's omni shadow drew every caster six times, and the glow omni
+reached 9 m into the aisles' hundreds of parts: 884 → 6,005 draw calls (cap
+2,000). Without the shadow and the glow omni, and with the canopy omnis'
+range at 7.5 m, it fell to 920. For a view-tagged light: no omni shadow
+unless the frame needs that shadow; keep the range to the area the view
+shows; and let a lit interior seen through glass glow with its own tubes
+rather than adding a "spill" light. Run `perf_gate.py <room>` after adding
+lights, before the full suite.
+
+### 2026-12-08 · a night twin made from a day view inherits the day's light groups (pass 635)
+
+`view_twin.py` copies a view into every VIEW_GROUPS group the source belongs
+to, light groups included. Twinning `lena_apartment_bedroom_tem` (Monday at
+six) into a night view put the twin in `la_day`, whose only members are
+lights: the sun and the bedroom window's daylight practical. With the
+chapter's `candlelight_low` mood carried over (pass 611), "She lay in the
+dark" rendered warm and bright. When the twin changes the time of day:
+(1) take it out of the source's light groups; (2) give it the night rig
+of the view that already is that room at night, by turning that light's tag
+into a group both share (`lb_night`); (3) put the time's `[mood:]` on the
+cut line, because a mood set earlier in the chapter carries into the new view.
+`rig_twin_audit` then asks for a directional when the day twin has one. A
+dim moon through the window is the honest answer.
+
+### 2026-12-07 · weather is a time of day too (pass 607)
+
+**What happened.** A 6:45 PM June dinner is daylight by the clock, so the
+chapter sat in the kitchen's day group — but the text has "the window ...
+dark and full of rain". The sun came through the panes for ninety lines.
+
+**The rules.**
+- Read the chapter for what the WINDOW shows ("dark", "rain", "the lamp
+  was lit against the rain-darkened light"), not only the hour. A storm
+  evening takes the night recipe with a storm-dusk sky (top ~0.10, horizon
+  ~0.22) instead of a black one.
+- In a room with windows, every directional also lights the ground
+  outside them. A night or storm state strips ALL of them and lets the
+  practicals (pendants, hood, under-cabinet) carry the room; ambient
+  0.30-0.35, cool.
+
+### 2026-12-07 · a mood cannot dim a sun that is not tagged, and it never changes the sky (pass 593)
+
+**What happened.** El Rancho's two chapters are at 4 AM and 10 PM and both
+were cued `mood:night`. The set rendered at noon: its three directionals
+had no `metadata/daylight`, and its sky is the scene's own.
+
+**The rules.**
+- A set that is ever used at night: every directional sun carries
+  `metadata/daylight = true` (MoodCycler scales it by `DAYLIGHT_BY_MOOD`;
+  0 under night moods), and a lot or moon light may carry
+  `metadata/nightlight`.
+- The SKY and the ambient are the preset's: a night use needs `"env"` on
+  the preset (or a night twin). Check the cut windows of an interior too.
+- A DIRECTIONAL has no walls. An "overhead fill" authored as a
+  DirectionalLight3D lights the yard past the window exactly as it lights
+  the room: at night the window went pale with it (the Henderson kitchen,
+  pass 595). A night preset strips every directional and carries the room
+  on omnis at its fixtures.
+- For each locale, list the clock times its chapters state ("at
+  four-oh-six AM") and compare with the frame. A render batch is how this
+  one was found; three batches in a row showed it before it was read as a
+  finding rather than as the set's look.
+
+### 2026-12-06 · a rig's weather is a claim; and a mood cannot recolour a room (pass 577)
+
+**What happened.** Lena's apartment had one day rig for seven views: a
+golden key, a violet back, an orange glow at the kitchen window — a sunny
+morning. Every day scene in that apartment that names the weather names
+rain ("gray with the rain-light, the same gray it had been every morning of
+the last week"), and none names the sun. The first fix tried was a style
+pack (`[mood:]` with the storm-front lighting): four packs rendered almost
+alike, because the room's colour came from its own tagged rig and the
+kitchen-window practical, which a mood's lighting preset barely moves.
+
+**The rules.**
+- Before keeping (or authoring) a daylight key, collect every line in the
+  view's scenes that names the weather or the light — rain, sun, gray,
+  fog, "the light through the window" — and light THAT. A golden key is a
+  claim that the sun is out. `godot/tools/audit/weather_light_scan.py`
+  (a report: rain-named segments against their view's key colour) lists
+  the candidates.
+- Rain-light is not a dim golden hour: a cool, soft key (about 0.78, 0.84,
+  0.92) at lower energy, neutral fill and back, a gray-blue glow at the
+  windows, an overcast `env` on the preset (gray sky, cool ambient) — and
+  the room's lamps left warm. The warm pools in cool light are what make
+  the room read as lived-in on a wet morning.
+- To change what colour a room IS, change the rig and the preset's `env`.
+  A `[mood:]` changes the post (and, through a style pack, the generic
+  sun), not a set's own tagged lights.
+
 ### 2026-11-30 · light the faces the camera sees, and light the line's light (passes 486-487)
 
 **What happened.** Three sets were lit for something other than the

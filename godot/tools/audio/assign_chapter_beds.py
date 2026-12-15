@@ -76,6 +76,7 @@ PLACES = {
         "cliffside_circus": "vol2_seagash_drone",
         "sapo_falls": "vol2_seagash_drone",
         "grunion_beach": "vol2_seagash_drone",
+        "grunion_beach_day": "vol2_seagash_drone",   # (view_twin) grunion_beach's bed
         "beach_night": "vol2_seagash_drone",
         "centro_dock": "vol2_seagash_drone",
         "parish_cemetery": "vol2_graveyard_solo",
@@ -97,13 +98,17 @@ PLACES = {
         "pharmacy_floor": "vol5_store_ambient",
         "christian_ice_co": "vol5_store_ambient",
         "natalie_apartment": "vol5_domestic_roomtone",
+        "natalie_apartment_gale": "vol5_domestic_roomtone",   # (view_twin) natalie_apartment's bed
+        "natalie_apartment_cat": "vol5_domestic_roomtone",   # (view_twin) natalie_apartment's bed
         "new_orleans_apartment": "vol5_domestic_roomtone",
         "elicia_apartment": "vol5_domestic_roomtone",
         "roberts_kitchen": "vol5_domestic_roomtone",
+        "roberts_kitchen_world": "vol5_domestic_roomtone",   # (view_twin) roberts_kitchen's bed
         "graustark_cottage": "vol5_domestic_roomtone",
         "bungalow_interior": "vol5_domestic_roomtone",
         "hospice_room": "vol5_domestic_roomtone",
         "safehouse_bedroom": "vol5_domestic_roomtone",
+        "safehouse_bedroom_night": "vol5_domestic_roomtone",   # (view_twin) safehouse_bedroom's bed
         "graustark_chalk_wall": "vol5_cicadas_dusk",
         "graustark_wreck": "vol5_cicadas_dusk",
         "graustark_ruins": "vol5_cicadas_dusk",
@@ -114,16 +119,26 @@ PLACES = {
     },
     6: {
         "kwik_stop_interior": "vol6_kwik_stop_interior",
+        "kwik_stop_interior_van": "vol6_kwik_stop_interior",   # (view_twin) kwik_stop_interior's bed
+        "kwik_stop_interior_card": "vol6_kwik_stop_interior",   # (view_twin) kwik_stop_interior's bed
         "centro_grocery_aisle": "vol6_kwik_stop_interior",
         "centro_break_room": "vol6_kwik_stop_interior",
+        "centro_break_room_book": "vol6_kwik_stop_interior",   # (view_twin) centro_break_room's bed
+        "centro_break_room_horchata": "vol6_kwik_stop_interior",   # (view_twin) centro_break_room's bed
         "centro_stockroom": "vol6_kwik_stop_interior",
         "pit_stop_interior": "vol6_kwik_stop_interior",
         "pit_stop_kitchen": "vol6_kwik_stop_interior",
+        "pit_stop_kitchen_phone": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_kitchen's bed
+        "pit_stop_kitchen_ten": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_kitchen's bed
         "pit_stop_office": "vol6_kwik_stop_interior",
         "pit_stop_back_booth": "vol6_kwik_stop_interior",
+        "pit_stop_back_booth_bill": "vol6_kwik_stop_interior",   # (view_twin) pit_stop_back_booth's bed
         "cosmic_comics_interior": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office": "vol6_cosmic_comics_interior",
+        "cosmic_comics_back_office_coda": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office's bed
         "bindery": "vol6_cosmic_comics_interior",
+        "bindery_lot": "vol6_cosmic_comics_interior",   # (view_twin) bindery's bed
+        "bindery_night": "vol6_cosmic_comics_interior",   # (view_twin) bindery's bed
         "nexcorp_gas_go": "vol6_gas_and_go_interior",
         "nexcorp_fueling_station": "vol6_gas_and_go_interior",
         "el_rancho_taqueria": "vol6_el_rancho_interior",
@@ -133,37 +148,71 @@ PLACES = {
         "equipment_shed": "vol6_live_oak_field",
         "caldwell_radio_room_night": "vol6_substation_nine",
         "henderson_garage": "vol6_substation_nine",
+        "henderson_garage_closed": "vol6_substation_nine",   # (view_twin) henderson_garage's bed
         "nightmare_cell": "vol6_corporate_hum",
         "meadowlark_circle": "vol6_ambient",
         "meadowlark_circle_night": "vol6_ambient",
         "meadowlark_circle_storm": "vol6_ambient",
         "meadowlark_circle_henderson": "vol6_ambient",
+        "meadowlark_circle_henderson_chief": "vol6_ambient",   # (view_twin) meadowlark_circle_henderson's bed
+        "meadowlark_circle_henderson_ben": "vol6_ambient",   # (view_twin) meadowlark_circle_henderson's bed
         "miller_kitchen": "vol6_new_auburn_kitchen",
         "miller_back_porch": "vol6_new_auburn_kitchen",
         "miller_office": "vol6_new_auburn_kitchen",
         "miller_office_bianca": "vol6_new_auburn_kitchen",
         "miller_garage": "vol6_new_auburn_kitchen",
         "henderson_kitchen": "vol6_new_auburn_kitchen",
+        "henderson_kitchen_tea": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen's bed
+        "henderson_kitchen_night": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen's bed
+        "henderson_kitchen_night_late": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen_night's bed
         "henderson_porch_front": "vol6_new_auburn_kitchen",
         "kowalski_kitchen": "vol6_new_auburn_kitchen",
+        "kowalski_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_stickers": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_dinner": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_stickers's bed
+        "kowalski_kitchen_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_friday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_friday_feet": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_friday's bed
+        "kowalski_kitchen_morning": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
+        "kowalski_kitchen_morning_phone": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning's bed
+        "kowalski_kitchen_morning_eggs": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_morning_phone's bed
         "kowalski_kitchen_night": "vol6_new_auburn_kitchen",   # ch7 (2026-11-09)
+        "kowalski_kitchen_night_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_night's bed
         "kowalski_backyard": "vol6_new_auburn_kitchen",
         "caldwell_kitchen_night": "vol6_new_auburn_kitchen",
         "caldwell_porch_night": "vol6_new_auburn_kitchen",
+        "caldwell_porch_night_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
+        "caldwell_porch_night_blanket": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
+        "caldwell_porch_night_blanket_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
+        "caldwell_porch_night_car": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "bianca_kitchen_morning": "vol6_new_auburn_kitchen",
         "ramos_kitchen_morning": "vol6_new_auburn_kitchen",
+        "ramos_kitchen_soup": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
+        "ramos_kitchen_eggs": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
         "grandmother_kitchen_morning": "vol6_new_auburn_kitchen",
+        "grandmother_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
+        "grandmother_kitchen_sunday_plate": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_sunday's bed
+        "grandmother_kitchen_evening": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_morning's bed
+        "grandmother_kitchen_night": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_evening's bed
+        "grandmother_kitchen_evening_caldo": "vol6_new_auburn_kitchen",   # (view_twin) grandmother_kitchen_evening's bed
         "roberts_kitchen": "vol6_new_auburn_kitchen",
+        "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
         "sam_bedroom": "vol6_new_auburn_kitchen",
+        "sam_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
         "maya_bedroom": "vol6_new_auburn_kitchen",
+        "maya_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
+        "maya_bedroom_supplies": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
         "jesse_bedroom": "vol6_new_auburn_kitchen",
         "diego_bedroom": "vol6_new_auburn_kitchen",
         "graciela_bedroom": "vol6_new_auburn_kitchen",
         "ben_bedroom": "vol6_new_auburn_kitchen",
         "coach_k_bedroom": "vol6_new_auburn_kitchen",
         "safehouse_bedroom": "vol6_new_auburn_kitchen",
+        "safehouse_bedroom_night": "vol6_new_auburn_kitchen",   # (view_twin) safehouse_bedroom's bed
         "cypress_motel": "vol6_new_auburn_kitchen",
         "vehicle_cab": "vol6_two_lane",
+        "vehicle_cab_miller": "vol6_two_lane",   # (view_twin) vehicle_cab's bed
+        "vehicle_cab_miller_worn": "vol6_two_lane",   # (view_twin) vehicle_cab_miller's bed
         "vehicle_cab_side": "vol6_two_lane",
         "vehicle_cab_rear": "vol6_two_lane",
         "vehicle_cab_altima": "vol6_two_lane",
@@ -183,18 +232,34 @@ PLACES = {
     7: {
         "cabin_interior": "vol7_cabin_woodstove",
         "cabin_interior_bed": "vol7_cabin_woodstove",
+        "cabin_interior_bed_night": "vol7_cabin_woodstove",   # (view_twin) cabin_interior_bed's bed
         "cabin_road": "vol7_cabin_woodstove",
         "cabin_road_truck": "vol7_cabin_woodstove",
+        "cabin_road_truck_hexagon": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
+        "cabin_road_truck_kai_night": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
+        "cabin_road_truck_kai": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
+        "cabin_road_truck_two": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
+        "cabin_road_truck_wood": "vol7_cabin_woodstove",   # (view_twin) cabin_road_truck's bed
         "cabin_porch": "vol7_cabin_woodstove",   # Tem's porch (2026-10-08: was the Millers' Texas porch)
+        "cabin_porch_ch13": "vol7_cabin_woodstove",   # (view_twin) cabin_porch's bed
+        "cabin_porch_eight": "vol7_cabin_woodstove",   # (view_twin) cabin_porch's bed
         "lena_apartment": "vol7_apartment_rain",
         "salty_tome_alley": "vol7_painting_room",
+        "salty_tome_alley_after": "vol7_painting_room",   # (view_twin) salty_tome_alley's bed
+        "salty_tome_alley_eight": "vol7_painting_room",   # (view_twin) salty_tome_alley_after's bed
         "salty_tome_arrive": "vol7_painting_room",      # (pass 378)
+        "salty_tome_arrive_bowls": "vol7_painting_room",   # (view_twin) salty_tome_arrive's bed
+        "salty_tome_arrive_empty": "vol7_painting_room",   # (view_twin) salty_tome_arrive's bed
         "salty_tome_gather": "vol7_painting_room",      # (passes 373-374) the alley's last morning, by the clock
+        "salty_tome_gather_held": "vol7_painting_room",   # (view_twin) salty_tome_gather's bed
         "salty_tome_vigil": "vol7_painting_room",
         "salty_tome_leaving": "vol7_painting_room",
         "salty_tome_thinning": "vol7_painting_room",
         "salty_tome_twelve": "vol7_painting_room",
         "salty_tome_interior": "vol7_shop_signal_bell",
+        "salty_tome_interior_aria": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior's bed
+        "salty_tome_interior_aria_tote": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior_aria's bed
+        "salty_tome_interior_coat": "vol7_shop_signal_bell",   # (view_twin) salty_tome_interior's bed
         "salty_tome_kitchenette": "vol7_shop_signal_bell",
         "board_lords_interior": "vol7_shop_signal_bell",
         "hans_bakery_back_kitchen": "vol7_bread_table",
@@ -205,6 +270,7 @@ PLACES = {
         "cathedral_interior": "vol5_cathedral_drone",
         "missing_link_interior": "vol1_diner_ambient",
         "missing_link_interior_noon": "vol1_diner_ambient",   # ch16 at noon (2026-11-09)
+        "missing_link_interior_food": "vol1_diner_ambient",   # ch9's supper, the plate down (pass 581)
     },
 }
 

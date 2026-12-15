@@ -59,7 +59,7 @@
   },
   {
    "char": "crow",
-   "text": "[shot:closeup person]Aria.",
+   "text": "[shot:insert crow]Aria.",
    "t": "say"
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person]What.",
+   "text": "[shot:insert phone]What.",
    "t": "say"
   },
   {
@@ -164,7 +164,7 @@
   },
   {
    "char": "finn",
-   "text": "[shot:closeup person]Tem — the crow.",
+   "text": "[shot:insert crow]Tem — the crow.",
    "t": "say"
   },
   {
@@ -218,7 +218,7 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person]The cedar.",
+   "text": "[shot:insert phone]The cedar.",
    "t": "say"
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person]Finn.",
+   "text": "[shot:insert phone]Finn.",
    "t": "say"
   },
   {

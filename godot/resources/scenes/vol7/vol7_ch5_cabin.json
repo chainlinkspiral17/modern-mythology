@@ -160,7 +160,7 @@
       "t": "say"
     },
     {
-      "text": "Kai sat. The crow on the chair-back did not move.",
+      "text": "[shot:insert crow]Kai sat. The crow on the chair-back did not move.",
       "t": "narrate"
     },
     {
@@ -506,7 +506,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:cabin_road_truck",
+      "src": "3d:cabin_road_truck_two",
       "t": "bg"
     },
     {

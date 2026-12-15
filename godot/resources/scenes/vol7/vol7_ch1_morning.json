@@ -74,7 +74,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert stove]She lay on her side and watched the cedars and let the cold of the room arrive at her face by degrees. The wood stove in the main room had banked for the night.",
+      "text": "[shot:insert window]She lay on her side and watched the cedars and let the cold of the room arrive at her face by degrees. The wood stove in the main room had banked for the night.",
       "voice": "assets/audio/voice/vol7_ch1_morning/014.mp3"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]The main room held the wood stove, the small wooden table beside the kerosene lamp, two armchairs, a daybed where Kai had slept. Kai was still on the daybed.",
+      "text": "[shot:establish]The main room held the wood stove, the small wooden table beside the kerosene lamp, two armchairs, a daybed where Kai had slept. Kai was still on the daybed.",
       "voice": "assets/audio/voice/vol7_ch1_morning/021.mp3"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tem had built the fire back up. The kettle was on. The kettle was a copper kettle the cabin had had since before Lena had known the cabin, with a small dent in the side from some accident in some year nobody talked about.",
+      "text": "[shot:insert kettle]Tem had built the fire back up. The kettle was on. The kettle was a copper kettle the cabin had had since before Lena had known the cabin, with a small dent in the side from some accident in some year nobody talked about.",
       "voice": "assets/audio/voice/vol7_ch1_morning/024.mp3"
     },
     {
@@ -135,7 +135,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "I was about to wake you. The kettle was going to do it.",
+      "text": "[shot:closeup tem]I was about to wake you. The kettle was going to do it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_morning/026.mp3"
     },
@@ -165,7 +165,7 @@
     },
     {
       "t": "narrate",
-      "text": "She crossed the room and sat at the small wooden table beside the kerosene lamp. The lamp was not lit; the gray light through the south-facing window was enough.",
+      "text": "[shot:insert table]She crossed the room and sat at the small wooden table beside the kerosene lamp. The lamp was not lit; the gray light through the south-facing window was enough.",
       "voice": "assets/audio/voice/vol7_ch1_morning/030.mp3"
     },
     {
@@ -309,12 +309,12 @@
     },
     {
       "t": "narrate",
-      "text": "Tem made coffee on a small camp stove with a metal cone filter that had been the cabin's coffee setup since 2031, when the previous coffee setup had broken and Tem's grandfather had bought the cone at an estate sale in the cheese-factory-town.",
+      "text": "[shot:insert camp_stove]Tem made coffee on a small camp stove with a metal cone filter that had been the cabin's coffee setup since 2031, when the previous coffee setup had broken and Tem's grandfather had bought the cone at an estate sale in the cheese-factory-town.",
       "voice": "assets/audio/voice/vol7_ch1_morning/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "The coffee was good. The coffee was always good at the cabin in a way it was never quite as good in town. Lena had thought, at various points, about the reasons.",
+      "text": "[shot:insert coffee]The coffee was good. The coffee was always good at the cabin in a way it was never quite as good in town. Lena had thought, at various points, about the reasons.",
       "voice": "assets/audio/voice/vol7_ch1_morning/055.mp3"
     },
     {
@@ -389,7 +389,7 @@
     },
     {
       "t": "narrate",
-      "text": "Outside the cabin's south-facing window the rain came down through the cedars at the steady rate it had been coming down since Tuesday afternoon. The forest beyond the small porch was the wet dark green of cedar at this hour.",
+      "text": "[shot:insert south_window]Outside the cabin's south-facing window the rain came down through the cedars at the steady rate it had been coming down since Tuesday afternoon. The forest beyond the small porch was the wet dark green of cedar at this hour.",
       "voice": "assets/audio/voice/vol7_ch1_morning/067.mp3"
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "t": "narrate",
-      "text": "Tem was in the wool sweater she had been in last night, jeans, and the wool socks the cabin kept on a small shelf by the door for anyone who arrived without their own.",
+      "text": "[shot:insert socks]Tem was in the wool sweater she had been in last night, jeans, and the wool socks the cabin kept on a small shelf by the door for anyone who arrived without their own.",
       "voice": "assets/audio/voice/vol7_ch1_morning/099.mp3"
     },
     {
       "t": "narrate",
-      "text": "The blue of her dreadlocks had faded since Saturday in the way the blue did, toward the soft blue that was almost gray.",
+      "text": "[shot:closeup tem]The blue of her dreadlocks had faded since Saturday in the way the blue did, toward the soft blue that was almost gray.",
       "voice": "assets/audio/voice/vol7_ch1_morning/100.mp3"
     },
     {
@@ -630,7 +630,7 @@
     },
     {
       "t": "narrate",
-      "text": "She moved through the cabin the way a person moves through a room that is hers in a way that has been hers since her childhood.",
+      "text": "[shot:establish]She moved through the cabin the way a person moves through a room that is hers in a way that has been hers since her childhood.",
       "voice": "assets/audio/voice/vol7_ch1_morning/102.mp3"
     },
     {
@@ -794,12 +794,12 @@
     },
     {
       "t": "narrate",
-      "text": "Lena and Kai stayed at the table. Through the south-facing window the rain came down at the steady rate.",
+      "text": "[shot:insert south_window]Lena and Kai stayed at the table. Through the south-facing window the rain came down at the steady rate.",
       "voice": "assets/audio/voice/vol7_ch1_morning/124.mp3"
     },
     {
       "t": "narrate",
-      "text": "Tem at the wood stove cracked four eggs into the small cast-iron skillet that had been at the cabin since 2005 and that Tem had been cooking in for the past nineteen years.",
+      "text": "[shot:insert stove]Tem at the wood stove cracked four eggs into the small cast-iron skillet that had been at the cabin since 2005 and that Tem had been cooking in for the past nineteen years.",
       "voice": "assets/audio/voice/vol7_ch1_morning/125.mp3"
     },
     {
@@ -934,7 +934,7 @@
     },
     {
       "t": "narrate",
-      "text": "She had already cut the bread that had come up with the supplies on Wednesday afternoon. She had toasted four slices on the wood stove in the small wire rack.",
+      "text": "[shot:insert toast]She had already cut the bread that had come up with the supplies on Wednesday afternoon. She had toasted four slices on the wood stove in the small wire rack.",
       "voice": "assets/audio/voice/vol7_ch1_morning/143.mp3"
     },
     {
@@ -1406,7 +1406,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drank her coffee. She looked at the rain through the south-facing window.",
+      "text": "[shot:insert south_window]She drank her coffee. She looked at the rain through the south-facing window.",
       "voice": "assets/audio/voice/vol7_ch1_morning/205.mp3"
     },
     {
@@ -1674,7 +1674,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lena, at the table, watched him through the south-facing window and did not, for the fifteen minutes, say anything to Tem.",
+      "text": "[shot:insert south_window]Lena, at the table, watched him through the south-facing window and did not, for the fifteen minutes, say anything to Tem.",
       "voice": "assets/audio/voice/vol7_ch1_morning/243.mp3"
     },
     {
@@ -1684,7 +1684,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tem put another piece of cedar in the wood stove.",
+      "text": "[shot:insert stove]Tem put another piece of cedar in the wood stove.",
       "voice": "assets/audio/voice/vol7_ch1_morning/245.mp3"
     },
     {

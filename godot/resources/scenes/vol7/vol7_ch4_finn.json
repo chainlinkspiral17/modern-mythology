@@ -81,7 +81,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/013.mp3"
     },
     {
-      "text": "He poured himself a cup at the stove and brought it to the table. He sat across from her and pulled the wool cap off his head and ran a hand through his hair, which was wet from the walk up from the truck.",
+      "text": "[shot:insert stove]He poured himself a cup at the stove and brought it to the table. He sat across from her and pulled the wool cap off his head and ran a hand through his hair, which was wet from the walk up from the truck.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/014.mp3"
     },
@@ -484,7 +484,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/076.mp3"
     },
     {
-      "text": "He looked at the package on the table.",
+      "text": "[shot:insert package]He looked at the package on the table.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/077.mp3"
     },
@@ -600,7 +600,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/096.mp3"
     },
     {
-      "text": "[shot:insert charred_wood]He did. The piece was, like the others, charred wood. The grain was the same yellow grain as the first two. He set the third piece on the table and took the first two from a small inside pocket of his coat and laid them out beside it.",
+      "text": "[view:cabin_interior_day_package_open][shot:insert charred_wood]He did. The piece was, like the others, charred wood. The grain was the same yellow grain as the first two. He set the third piece on the table and took the first two from a small inside pocket of his coat and laid them out beside it.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/097.mp3"
     },
@@ -669,7 +669,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/107.mp3"
     },
     {
-      "text": "[shot:insert package]He nodded once. He wrapped the three pieces back in the wax paper. He put the package in his coat pocket on the peg by the door rather than back on the table.",
+      "text": "[view:cabin_interior_day_package_away][shot:insert coat]He nodded once. He wrapped the three pieces back in the wax paper. He put the package in his coat pocket on the peg by the door rather than back on the table.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/108.mp3"
     },
@@ -763,7 +763,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/123.mp3"
     },
     {
-      "src": "3d:cabin_porch",
+      "src": "3d:cabin_porch_day",
       "t": "bg"
     },
     {
@@ -795,7 +795,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:candlelight_low]She came back inside. She banked the stove. She washed the cups.",
+      "text": "[mood:candlelight_low][shot:insert stove]She came back inside. She banked the stove. She washed the cups.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/131.mp3"
     },
@@ -810,7 +810,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/133.mp3"
     },
     {
-      "text": "[shot:insert table]She put her palm flat on the table beside the bowl. The table was cool. She put her palm on the bowl. The bowl was warm. The warmth was not heat from a fire. The warmth was the warmth of a thing that had [wave amp=6 freq=2]something inside it[/wave].",
+      "text": "[shot:insert bowl]She put her palm flat on the table beside the bowl. The table was cool. She put her palm on the bowl. The bowl was warm. The warmth was not heat from a fire. The warmth was the warmth of a thing that had [wave amp=6 freq=2]something inside it[/wave].",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/134.mp3"
     },

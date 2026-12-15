@@ -53,7 +53,7 @@
       "t": "narrate"
     },
     {
-      "text": "Per had been quiet for some count after sitting down. He had set the wooden box on the table in front of him and had opened the hinged lid and had taken out a bowl.",
+      "text": "[shot:insert wooden_box]Per had been quiet for some count after sitting down. He had set the wooden box on the table in front of him and had opened the hinged lid and had taken out a bowl.",
       "t": "narrate"
     },
     {
@@ -69,7 +69,7 @@
       "t": "narrate"
     },
     {
-      "text": "Not pressed in. Risen, the way a thing rises in wood when the carver has cut around it for long enough that what is left is what was always there.",
+      "text": "[shot:insert bowl]Not pressed in. Risen, the way a thing rises in wood when the carver has cut around it for long enough that what is left is what was always there.",
       "t": "narrate"
     },
     {
@@ -81,7 +81,7 @@
       "t": "narrate"
     },
     {
-      "text": "Between the totems other figures, smaller, that Kai could not at this angle resolve — a tower with too many windows, a young woman in a long coat with the hood up, a hanged man hanging from a tree by one foot.",
+      "text": "[shot:insert bowl]Between the totems other figures, smaller, that Kai could not at this angle resolve — a tower with too many windows, a young woman in a long coat with the hood up, a hanged man hanging from a tree by one foot.",
       "t": "narrate"
     },
     {
@@ -657,7 +657,7 @@
       "t": "say"
     },
     {
-      "text": "Per opened the bowl on the table in front of him. He held it up. The spiral on the outside ran from the rim to the base. The inside was not, as Kai had assumed from across the table when he had first seen it, sanded smooth. The inside had work on it too.",
+      "text": "[shot:insert bowl]Per opened the bowl on the table in front of him. He held it up. The spiral on the outside ran from the rim to the base. The inside was not, as Kai had assumed from across the table when he had first seen it, sanded smooth. The inside had work on it too.",
       "t": "narrate"
     },
     {

@@ -192,10 +192,29 @@ def build_north_run():
         make_taper_cyl(f"Sink_Window_Sill_Pot_{k}", (WIN_N[0] + dx, YN - 0.08, sill + 0.05), 0.045, 0.06, 0.10, (0.70, 0.40, 0.26, 1.0), segments=8)
         make_blob(f"Sink_Window_Sill_Pot_{k}_Leaves", (WIN_N[0] + dx, YN - 0.08, sill + 0.15), 0.07, col, noise=0.25, seed=k)
     # the coffee corner and the counter's working things
-    make_box("Coffee_Maker_Base", (-3.15, YN - 0.24, TOP_Z + 0.02), (0.24, 0.26, 0.04), (0.14, 0.14, 0.15, 1.0))
-    make_box("Coffee_Maker_Body", (-3.15, YN - 0.12, TOP_Z + 0.20), (0.24, 0.12, 0.40), (0.14, 0.14, 0.15, 1.0))
-    make_lathe("Coffee_Maker_Carafe", (-3.15, YN - 0.26, TOP_Z + 0.04), [(0.07, 0.0), (0.08, 0.06), (0.07, 0.14), (0.04, 0.17), (0.0, 0.17)],
-               (0.30, 0.22, 0.16, 1.0), segments=10)
+    # THE COFFEE MAKER (pass 496): "At five forty-seven she gets up and starts
+    # the second pot" (ch11) framed a black block — the carafe was a solid
+    # brown lathe lost in its shadow. A drip machine: the base and its
+    # warming plate, the reservoir tower with a water window, the hood over
+    # the carafe, a glass carafe with coffee in it, its lid and handle, the
+    # switch and the red power light.
+    CMX, CMY = -3.15, YN - 0.30
+    CM_BLACK = (0.10, 0.10, 0.11, 1.0)
+    make_box("Coffee_Maker_Base", (CMX, YN - 0.25, TOP_Z + 0.0175), (0.24, 0.26, 0.035), CM_BLACK)
+    make_cyl("Coffee_Maker_Warming_Plate", (CMX, CMY, TOP_Z + 0.038), 0.075, 0.006, (0.52, 0.52, 0.54, 1.0), segments=12)
+    make_box("Coffee_Maker_Body", (CMX, YN - 0.12, TOP_Z + 0.18), (0.24, 0.12, 0.36), CM_BLACK)
+    make_box("Coffee_Maker_Water_Window", (CMX + 0.1215, YN - 0.12, TOP_Z + 0.17), (0.004, 0.06, 0.20), (0.62, 0.70, 0.76, 1.0))
+    make_box("Coffee_Maker_Hood", (CMX, YN - 0.235, TOP_Z + 0.33), (0.24, 0.23, 0.07), CM_BLACK)
+    make_box("Coffee_Maker_Hood_Trim", (CMX, YN - 0.3515, TOP_Z + 0.33), (0.24, 0.003, 0.012), (0.62, 0.62, 0.64, 1.0))
+    make_lathe("Coffee_Maker_Carafe", (CMX, CMY, TOP_Z + 0.041), [(0.07, 0.0), (0.08, 0.05), (0.072, 0.11), (0.055, 0.14), (0.06, 0.16), (0.0, 0.16)],
+               (0.74, 0.76, 0.78, 0.40), segments=14)
+    make_lathe("Coffee_Maker_Carafe_Coffee", (CMX, CMY, TOP_Z + 0.044), [(0.066, 0.0), (0.075, 0.03), (0.0, 0.03)],
+               (0.20, 0.11, 0.06, 1.0), segments=14)
+    make_cyl("Coffee_Maker_Carafe_Band", (CMX, CMY, TOP_Z + 0.172), 0.058, 0.02, CM_BLACK, segments=12)
+    make_cyl("Coffee_Maker_Carafe_Lid", (CMX, CMY, TOP_Z + 0.204), 0.052, 0.012, CM_BLACK, segments=12)
+    make_box("Coffee_Maker_Carafe_Handle", (CMX + 0.092, CMY, TOP_Z + 0.135), (0.02, 0.03, 0.10), CM_BLACK)
+    make_box("Coffee_Maker_Switch", (CMX + 0.035, YN - 0.3815, TOP_Z + 0.018), (0.03, 0.003, 0.02), (0.22, 0.22, 0.24, 1.0))
+    make_box("Coffee_Maker_Power_Light", (CMX + 0.08, YN - 0.3815, TOP_Z + 0.018), (0.012, 0.003, 0.012), (1.0, 0.20, 0.12, 1.0))
     make_box("Coffee_Canister", (-2.90, YN - 0.15, TOP_Z + 0.10), (0.12, 0.12, 0.20), (0.86, 0.84, 0.80, 1.0))
     # the morning paper, folded on the island's west end behind the coffee
     # corner ("He crosses to the coffee pot. He pours a mug. He looks at the
@@ -453,38 +472,68 @@ def build_ceiling():
 
 
 # ── through the windows ────────────────────────────────────────────
-def build_outside(sedan):
+def build_outside(sedan, tag="", night=False):
     """North (the street side, through the sink window): the front lawn,
     the walk, the curb, the street, the Gellers' house across the
     cul-de-sac with its porch light; the white sedan at the curb when
     the vigil is on. East (through the east window and the back door):
     the drive and the garage, its one window lit. South (through the
-    family room window): the backyard, the fence, a crape myrtle."""
+    family room window): the backyard, the fence, a crape myrtle.
+
+    (pass 543) `tag` suffixes every part to one view; `night` darkens it.
+    The dawn kitchen builds it twice: day colours for bianca_kitchen_day,
+    and for bianca_kitchen_morning (4:11-5:02 AM: "At four thirty-two, the
+    cul-de-sac is dark", ch11; "The cul-de-sac through the kitchen window
+    is dark", ch22) the same yard at night — the room's light rig lit the
+    lawn bright green through the sink window. What is lit at that hour
+    keeps its colour: the garage's one window, Don's porch lamp."""
+    sfx = ("__" + tag) if tag else ""
+    LIT = ("Don_Porch_Light", "Thru_E_Garage_Window")
+
+    def _c(nm, col):
+        if not night or nm.startswith(LIT):
+            return col
+        return (col[0] * 0.24, col[1] * 0.26, col[2] * 0.34, col[3])
+
+    def _B(nm, *a, **k):
+        make_box(nm + sfx, a[0], a[1], _c(nm, a[2]), *a[3:], **k)
+
+    def _C(nm, *a, **k):
+        make_cyl(nm + sfx, a[0], a[1], a[2], _c(nm, a[3]), *a[4:], **k)
+
+    def _CH(nm, *a, **k):
+        make_chamfer_box(nm + sfx, a[0], a[1], _c(nm, a[2]), *a[3:], **k)
+
+    def _T(nm, *a, **k):
+        make_taper_cyl(nm + sfx, a[0], a[1], a[2], a[3], _c(nm, a[4]), *a[5:], **k)
+
+    def _BL(nm, *a, **k):
+        make_blob(nm + sfx, a[0], a[1], _c(nm, a[2]), *a[3:], **k)
     grass = (0.38, 0.50, 0.28, 1.0)
-    make_box("Thru_N_Lawn", (0.0, 11.0, -0.04), (30.0, 7.8, 0.05), grass)
-    make_box("Thru_N_Sidewalk", (0.0, 15.3, -0.02), (30.0, 1.2, 0.05), (0.62, 0.60, 0.56, 1.0))
-    make_box("Thru_N_Curb", (0.0, 16.0, -0.02), (30.0, 0.15, 0.10), (0.56, 0.54, 0.50, 1.0))
-    make_box("Thru_N_Street", (0.0, 20.0, -0.04), (30.0, 7.8, 0.05), (0.32, 0.32, 0.33, 1.0))
-    make_box("Thru_N_Lawn_Far", (0.0, 27.0, -0.04), (30.0, 6.2, 0.05), grass)
+    _B("Thru_N_Lawn", (0.0, 11.0, -0.04), (30.0, 7.8, 0.05), grass)
+    _B("Thru_N_Sidewalk", (0.0, 15.3, -0.02), (30.0, 1.2, 0.05), (0.62, 0.60, 0.56, 1.0))
+    _B("Thru_N_Curb", (0.0, 16.0, -0.02), (30.0, 0.15, 0.10), (0.56, 0.54, 0.50, 1.0))
+    _B("Thru_N_Street", (0.0, 20.0, -0.04), (30.0, 7.8, 0.05), (0.32, 0.32, 0.33, 1.0))
+    _B("Thru_N_Lawn_Far", (0.0, 27.0, -0.04), (30.0, 6.2, 0.05), grass)
     for k, (hx, col) in enumerate(((-9.0, (0.86, 0.80, 0.70, 1.0)), (1.0, (0.80, 0.82, 0.78, 1.0)), (11.0, (0.88, 0.78, 0.66, 1.0)))):
-        make_box(f"Thru_N_House_{k}", (hx, 33.0, 1.8), (8.0, 6.0, 3.6), col)
-        make_box(f"Thru_N_House_{k}_Roof", (hx, 33.0, 4.0), (8.6, 6.6, 0.8), (0.36, 0.32, 0.28, 1.0))
-        make_box(f"Thru_N_House_{k}_Door", (hx + 1.2, 29.98, 1.05), (0.95, 0.04, 2.10), (0.42, 0.30, 0.22, 1.0))
-        make_box(f"Thru_N_House_{k}_Window", (hx - 2.0, 29.98, 1.60), (1.60, 0.04, 1.10), (0.30, 0.34, 0.38, 1.0))
+        _B(f"Thru_N_House_{k}", (hx, 33.0, 1.8), (8.0, 6.0, 3.6), col)
+        _B(f"Thru_N_House_{k}_Roof", (hx, 33.0, 4.0), (8.6, 6.6, 0.8), (0.36, 0.32, 0.28, 1.0))
+        _B(f"Thru_N_House_{k}_Door", (hx + 1.2, 29.98, 1.05), (0.95, 0.04, 2.10), (0.42, 0.30, 0.22, 1.0))
+        _B(f"Thru_N_House_{k}_Window", (hx - 2.0, 29.98, 1.60), (1.60, 0.04, 1.10), (0.30, 0.34, 0.38, 1.0))
     # DON GELLER'S PORCH LIGHT, by his door across the way (the middle house)
-    make_box("Don_Porch_Bracket", (2.75, 29.97, 2.22), (0.06, 0.04, 0.06), (0.20, 0.20, 0.22, 1.0))
-    make_cyl("Don_Porch_Light", (2.75, 29.93, 2.10), 0.06, 0.12, (0.98, 0.86, 0.56, 1.0), segments=8)
+    _B("Don_Porch_Bracket", (2.75, 29.97, 2.22), (0.06, 0.04, 0.06), (0.20, 0.20, 0.22, 1.0))
+    _C("Don_Porch_Light", (2.75, 29.93, 2.10), 0.06, 0.12, (0.98, 0.86, 0.56, 1.0), segments=8)
     for k, sx in enumerate((-2.6, 0.4, 3.4)):
-        make_cyl(f"Thru_N_Sprinkler_{k}", (sx, 9.0, 0.03), 0.03, 0.07, (0.30, 0.32, 0.30, 1.0), segments=6)
-    make_cyl("Thru_N_Mailbox_Post", (3.4, 15.75, 0.55), 0.05, 1.10, (0.30, 0.30, 0.32, 1.0), segments=6)
-    make_box("Thru_N_Mailbox", (3.4, 15.75, 1.18), (0.22, 0.48, 0.24), (0.20, 0.20, 0.22, 1.0))
+        _C(f"Thru_N_Sprinkler_{k}", (sx, 9.0, 0.03), 0.03, 0.07, (0.30, 0.32, 0.30, 1.0), segments=6)
+    _C("Thru_N_Mailbox_Post", (3.4, 15.75, 0.55), 0.05, 1.10, (0.30, 0.30, 0.32, 1.0), segments=6)
+    _B("Thru_N_Mailbox", (3.4, 15.75, 1.18), (0.22, 0.48, 0.24), (0.20, 0.20, 0.22, 1.0))
     if sedan:
         white = (0.90, 0.90, 0.88, 1.0)
-        make_box("White_Sedan_Body__miller_kitchen_night", (-1.6, 17.0, 0.62), (4.20, 1.70, 0.60), white)
-        make_box("White_Sedan_Cabin__miller_kitchen_night", (-1.9, 17.0, 1.13), (2.20, 1.50, 0.42), (0.82, 0.83, 0.82, 1.0))
-        make_box("White_Sedan_Glass__miller_kitchen_night", (-1.9, 16.24, 1.13), (2.00, 0.02, 0.32), (0.22, 0.26, 0.30, 1.0))
+        _B("White_Sedan_Body__miller_kitchen_night", (-1.6, 17.0, 0.62), (4.20, 1.70, 0.60), white)
+        _B("White_Sedan_Cabin__miller_kitchen_night", (-1.9, 17.0, 1.13), (2.20, 1.50, 0.42), (0.82, 0.83, 0.82, 1.0))
+        _B("White_Sedan_Glass__miller_kitchen_night", (-1.9, 16.24, 1.13), (2.00, 0.02, 0.32), (0.22, 0.26, 0.30, 1.0))
         for wi, (wx2, wy2) in enumerate(((-3.0, 16.12), (-0.2, 16.12), (-3.0, 17.88), (-0.2, 17.88))):
-            make_cyl(f"White_Sedan_Wheel_{wi}__miller_kitchen_night", (wx2, wy2, 0.33), 0.33, 0.25, (0.14, 0.14, 0.15, 1.0), axis='Y', segments=10)
+            _C(f"White_Sedan_Wheel_{wi}__miller_kitchen_night", (wx2, wy2, 0.33), 0.33, 0.25, (0.14, 0.14, 0.15, 1.0), axis='Y', segments=10)
     # east (2026-11-10): the garage is ATTACHED, forward on the street side,
     # reached through the mudroom ("He goes to the mudroom ... Sam hears him
     # leave through the garage. The garage door motor hums", ch4) — it was a
@@ -494,35 +543,35 @@ def build_outside(sedan):
     # is at the back porch with the wicker chair", ch15); a fence, the
     # neighbour's wall past it.
     siding = (0.86, 0.84, 0.78, 1.0)
-    make_box("Thru_E_Lawn_Near", (6.85, -1.25, -0.04), (4.3, 10.5, 0.05), grass)          # x 4.7 .. 9.0, y -6.5 .. 4.0
-    make_box("Thru_E_Lawn", (12.0, 3.0, -0.04), (6.0, 20.0, 0.05), grass)
-    make_box("Thru_E_Lawn_Far", (19.0, 3.0, -0.04), (8.0, 20.0, 0.05), grass)
-    make_box("Thru_E_Mud_Siding", ((X1 + 0.1 + MUD_X1 + 0.1) / 2.0, MUD_Y0 - 0.115, 1.5), (MUD_X1 - X1, 0.03, 3.0), siding)   # from the house wall's outer face
-    make_box("Thru_E_Garage_Wall", (10.4, MUD_Y0, 1.5), (7.0, 0.25, 3.0), siding)          # x 6.9 .. 13.9
-    make_box("Thru_E_Garage_Roofline", (9.3, MUD_Y0 - 0.10, 3.2), (9.6, 0.6, 0.4), (0.40, 0.38, 0.35, 1.0))
-    make_box("Thru_E_Garage_Window", (9.2, MUD_Y0 - 0.14, 1.6), (0.9, 0.03, 0.7), (0.95, 0.85, 0.55, 1.0))
-    make_box("Thru_E_Garage_Mullion", (9.2, MUD_Y0 - 0.16, 1.6), (0.06, 0.02, 0.72), (0.30, 0.30, 0.34, 1.0))
-    make_box("Thru_E_Fence", (15.0, 3.0, 0.90), (0.05, 20.0, 1.80), (0.62, 0.52, 0.40, 1.0))
-    make_box("Thru_E_Neighbor_Wall", (19.5, 2.0, 1.8), (6.0, 9.0, 3.6), (0.80, 0.82, 0.78, 1.0))
-    make_box("Thru_E_Neighbor_Roof", (19.5, 2.0, 4.0), (6.6, 9.6, 0.8), (0.36, 0.32, 0.28, 1.0))
+    _B("Thru_E_Lawn_Near", (6.85, -1.25, -0.04), (4.3, 10.5, 0.05), grass)          # x 4.7 .. 9.0, y -6.5 .. 4.0
+    _B("Thru_E_Lawn", (12.0, 3.0, -0.04), (6.0, 20.0, 0.05), grass)
+    _B("Thru_E_Lawn_Far", (19.0, 3.0, -0.04), (8.0, 20.0, 0.05), grass)
+    _B("Thru_E_Mud_Siding", ((X1 + 0.1 + MUD_X1 + 0.1) / 2.0, MUD_Y0 - 0.115, 1.5), (MUD_X1 - X1, 0.03, 3.0), siding)   # from the house wall's outer face
+    _B("Thru_E_Garage_Wall", (10.4, MUD_Y0, 1.5), (7.0, 0.25, 3.0), siding)          # x 6.9 .. 13.9
+    _B("Thru_E_Garage_Roofline", (9.3, MUD_Y0 - 0.10, 3.2), (9.6, 0.6, 0.4), (0.40, 0.38, 0.35, 1.0))
+    _B("Thru_E_Garage_Window", (9.2, MUD_Y0 - 0.14, 1.6), (0.9, 0.03, 0.7), (0.95, 0.85, 0.55, 1.0))
+    _B("Thru_E_Garage_Mullion", (9.2, MUD_Y0 - 0.16, 1.6), (0.06, 0.02, 0.72), (0.30, 0.30, 0.34, 1.0))
+    _B("Thru_E_Fence", (15.0, 3.0, 0.90), (0.05, 20.0, 1.80), (0.62, 0.52, 0.40, 1.0))
+    _B("Thru_E_Neighbor_Wall", (19.5, 2.0, 1.8), (6.0, 9.0, 3.6), (0.80, 0.82, 0.78, 1.0))
+    _B("Thru_E_Neighbor_Roof", (19.5, 2.0, 4.0), (6.6, 9.6, 0.8), (0.36, 0.32, 0.28, 1.0))
     # the back porch: a slab outside the back door, the wicker chair, its little table
-    make_box("Back_Porch_Slab", (5.85, 0.80, -0.02), (2.3, 3.0, 0.06), (0.62, 0.60, 0.56, 1.0))
+    _B("Back_Porch_Slab", (5.85, 0.80, -0.02), (2.3, 3.0, 0.06), (0.62, 0.60, 0.56, 1.0))
     wicker = (0.76, 0.64, 0.44, 1.0)
     wicker_dk = (0.62, 0.50, 0.32, 1.0)
     wcx, wcy = 5.95, 1.55
-    make_chamfer_box("Porch_Wicker_Seat", (wcx, wcy, 0.24), (0.62, 0.60, 0.44), wicker, chamfer=0.03)
-    make_chamfer_box("Porch_Wicker_Cushion", (wcx - 0.02, wcy, 0.49), (0.52, 0.52, 0.07), (0.56, 0.62, 0.52, 1.0), chamfer=0.025)
-    make_chamfer_box("Porch_Wicker_Back", (wcx + 0.27, wcy, 0.72), (0.10, 0.62, 0.60), wicker_dk, chamfer=0.03)
+    _CH("Porch_Wicker_Seat", (wcx, wcy, 0.24), (0.62, 0.60, 0.44), wicker, chamfer=0.03)
+    _CH("Porch_Wicker_Cushion", (wcx - 0.02, wcy, 0.49), (0.52, 0.52, 0.07), (0.56, 0.62, 0.52, 1.0), chamfer=0.025)
+    _CH("Porch_Wicker_Back", (wcx + 0.27, wcy, 0.72), (0.10, 0.62, 0.60), wicker_dk, chamfer=0.03)
     for sgn in (-1, 1):
-        make_chamfer_box(f"Porch_Wicker_Arm_{sgn:+d}", (wcx, wcy + sgn * 0.30, 0.56), (0.56, 0.08, 0.22), wicker_dk, chamfer=0.025)
-    make_cyl("Porch_Table_Top", (6.00, 2.08, 0.46), 0.20, 0.03, wicker_dk, segments=12)
-    make_cyl("Porch_Table_Post", (6.00, 2.08, 0.225), 0.04, 0.45, wicker_dk, segments=8)
+        _CH(f"Porch_Wicker_Arm_{sgn:+d}", (wcx, wcy + sgn * 0.30, 0.56), (0.56, 0.08, 0.22), wicker_dk, chamfer=0.025)
+    _C("Porch_Table_Top", (6.00, 2.08, 0.46), 0.20, 0.03, wicker_dk, segments=12)
+    _C("Porch_Table_Post", (6.00, 2.08, 0.225), 0.04, 0.45, wicker_dk, segments=8)
     # south: the backyard past the family room window
-    make_box("Thru_S_Lawn", (0.0, FR_Y - 6.0, -0.04), (22.0, 11.8, 0.05), grass)
-    make_box("Thru_S_Fence", (0.0, FR_Y - 9.0, 0.90), (22.0, 0.05, 1.80), (0.62, 0.52, 0.40, 1.0))
-    make_taper_cyl("Thru_S_Myrtle_Trunk", (-3.0, FR_Y - 5.0, 1.1), 0.10, 0.06, 2.2, (0.56, 0.44, 0.38, 1.0), segments=8)
-    make_blob("Thru_S_Myrtle_Canopy", (-3.0, FR_Y - 5.0, 2.8), 1.4, (0.72, 0.40, 0.52, 1.0), noise=0.25, seed=7, squash=0.8)
-    make_box("Thru_S_Patio", (0.5, FR_Y - 1.4, -0.02), (4.0, 2.6, 0.06), (0.62, 0.60, 0.56, 1.0))
+    _B("Thru_S_Lawn", (0.0, FR_Y - 6.0, -0.04), (22.0, 11.8, 0.05), grass)
+    _B("Thru_S_Fence", (0.0, FR_Y - 9.0, 0.90), (22.0, 0.05, 1.80), (0.62, 0.52, 0.40, 1.0))
+    _T("Thru_S_Myrtle_Trunk", (-3.0, FR_Y - 5.0, 1.1), 0.10, 0.06, 2.2, (0.56, 0.44, 0.38, 1.0), segments=8)
+    _BL("Thru_S_Myrtle_Canopy", (-3.0, FR_Y - 5.0, 2.8), 1.4, (0.72, 0.40, 0.52, 1.0), noise=0.25, seed=7, squash=0.8)
+    _B("Thru_S_Patio", (0.5, FR_Y - 1.4, -0.02), (4.0, 2.6, 0.06), (0.62, 0.60, 0.56, 1.0))
 
 
 # ── the dressings ──────────────────────────────────────────────────
@@ -555,13 +604,22 @@ def dress_french_toast(tag=""):
     make_cyl("FrenchToast_Cinnamon" + tag, (-1.20, YN - 0.20, TOP_Z + 0.0375), 0.028, 0.075, (0.55, 0.34, 0.18, 1.0), segments=8)
 
 
-def dress_four_thirty_table(roll="", kolache="", jar=None):
+def dress_four_thirty_table(roll="", kolache="", jar=None, pastries=True):
     """The four-thirty table: the hands' worn patches, Eileen's cinnamon roll,
-    the kolaches, the jar — shared by both kitchens."""
+    the kolaches, the jar — shared by both kitchens. (pass 574) `pastries`
+    False leaves the roll, the bag and the kolaches out (the dawn kitchen:
+    they are ch11e's and ch17's, which play in the family kitchen's views);
+    `jar` may be a list of (tag, x, y) — one jar per view."""
     top = 0.77
     # the table: hands' worn patches, the cinnamon roll, the kolaches, the jar, the Sentinel
     make_box("Hands_Worn_Patch_A", (TX, TY - 0.28, top + 0.001), (0.16, 0.12, 0.002), (0.52, 0.40, 0.27, 1.0))
     make_box("Hands_Worn_Patch_B", (TX + 0.60, TY, top + 0.001), (0.12, 0.16, 0.002), (0.52, 0.40, 0.27, 1.0))
+    if isinstance(jar, list):
+        for jt, jx, jy in jar:
+            make_cyl("Mason_Jar" + jt, (jx, jy, TOP_Z + 0.065), 0.045, 0.130, (0.72, 0.76, 0.70, 0.75), segments=10)
+            make_cyl("Mason_Jar_Lid" + jt, (jx, jy, TOP_Z + 0.1375), 0.047, 0.015, (0.62, 0.52, 0.30, 1.0), segments=10)
+    if not pastries:
+        return
     make_cyl("Small_Plate" + roll, (TX + 0.35, TY + 0.25, top + 0.006), 0.090, 0.012, PAPER, segments=12)
     make_cyl("Cinnamon_Roll" + roll, (TX + 0.35, TY + 0.25, top + 0.0345), 0.055, 0.045, (0.72, 0.50, 0.28, 1.0), segments=10)
     make_cyl("Cinnamon_Roll_Swirl" + roll, (TX + 0.35, TY + 0.25, top + 0.059), 0.030, 0.004, (0.90, 0.84, 0.72, 1.0), segments=8)
@@ -572,7 +630,9 @@ def dress_four_thirty_table(roll="", kolache="", jar=None):
         make_cyl(f"Kolache_{ki}" + kolache, (TX - 0.05 + kx, TY + 0.24 + ky, top + 0.027), 0.045, 0.030, kc, segments=8)
     # the peach jar — "a peach jar on the counter" (ch17): `jar` = (tag, x, y)
     # puts it there in the family kitchen
-    if jar is None:
+    if isinstance(jar, list):
+        pass
+    elif jar is None:
         make_cyl("Mason_Jar", (TX - 0.55, TY - 0.30, top + 0.065), 0.045, 0.130, (0.72, 0.76, 0.70, 0.75), segments=10)
         make_cyl("Mason_Jar_Lid", (TX - 0.55, TY - 0.30, top + 0.1375), 0.047, 0.015, (0.62, 0.52, 0.30, 1.0), segments=10)
     else:
@@ -625,6 +685,12 @@ def dress_family():
     make_smartphone("Phone_Cell", -3.34, YN - 0.51, TOP_Z, state="text")   # clear of the range: ch11's skillet handle lay across it
     dress_four_thirty_table(roll="__miller_kitchen_ch11e", kolache="__miller_kitchen_ch17",
                             jar=("__miller_kitchen_ch17", -1.40, YN - 0.40))
+    # (pass 574) "Anita goes to the coffee pot — Eileen's French press — and
+    # pours herself a cup ... She drinks the first half of the cup standing at
+    # the counter" (ch17 n95-96): on the north counter by the peach jar
+    make_french_press("__miller_kitchen_ch17", -1.70, YN - 0.40, TOP_Z)
+    # (pass 575) and the loaf in its foil, unopened till Eileen has gone (n336)
+    make_foil_loaf("__miller_kitchen_ch17", -1.16, YN - 0.42, TOP_Z)
     # (pass 405) ch17: Anita's "small white bakery bag" ("her empty kolache bag")
     make_box("Bakery_Bag_White__miller_kitchen_ch17", (TX + 0.40, TY + 0.22, 0.77 + 0.08), (0.16, 0.10, 0.16), (0.94, 0.93, 0.90, 1.0))
     make_box("Sentinel_Folded__miller_kitchen_ch3", (TX + 0.55, TY - 0.15, top + 0.0075), (0.30, 0.20, 0.015), (0.86, 0.84, 0.78, 1.0))
@@ -703,6 +769,39 @@ def dress_ch4_dinner():
     make_cyl("Late_Coffee_Cup_His_Coffee" + L, (TX + 0.50, TY + 0.02, top + 0.088), 0.034, 0.004, (0.20, 0.12, 0.08, 1.0), segments=10)
 
 
+def make_french_press(tag, x, y, base_z):
+    """EILEEN'S FRENCH PRESS (pass 574). "She is carrying the small
+    French-press insulated coffee pot she had been threatening to bring on
+    Monday" (vol6 ch17 n19); "Anita goes to the coffee pot — Eileen's French
+    press — and pours herself a cup" (n95). Insulated: a brushed-steel
+    cylinder, not glass — the lid with its plunger knob, the spout, a black
+    D handle."""
+    steel = (0.74, 0.75, 0.76, 1.0)
+    black = (0.12, 0.12, 0.13, 1.0)
+    make_cyl("French_Press" + tag, (x, y, base_z + 0.095), 0.052, 0.19, steel, segments=14)
+    make_cyl("French_Press_Band" + tag, (x, y, base_z + 0.012), 0.054, 0.024, (0.56, 0.57, 0.58, 1.0), segments=14)
+    make_cyl("French_Press_Lid" + tag, (x, y, base_z + 0.198), 0.054, 0.016, black, segments=14)
+    make_cyl("French_Press_Plunger_Rod" + tag, (x, y, base_z + 0.228), 0.005, 0.044, steel, segments=6)
+    make_cyl("French_Press_Plunger_Knob" + tag, (x, y, base_z + 0.258), 0.017, 0.018, black, segments=10)
+    make_box("French_Press_Spout" + tag, (x - 0.058, y, base_z + 0.178), (0.022, 0.030, 0.018), steel)
+    make_tube("French_Press_Handle" + tag, [(x + 0.050, y, base_z + 0.165), (x + 0.098, y, base_z + 0.150),
+                                              (x + 0.098, y, base_z + 0.055), (x + 0.050, y, base_z + 0.040)], 0.008, black, segments=6)
+
+
+def make_foil_loaf(tag, x, y, base_z):
+    """THE LOAF IN ITS FOIL (pass 575): "a loaf of something wrapped in foil"
+    (vol6 ch17 n20) — unopened until n336. A foil-wrapped loaf lying along Y:
+    the wrapped body, the long crimped seam folded over on top, the two
+    twisted ends."""
+    foil = (0.78, 0.80, 0.82, 1.0)
+    foil_dk = (0.62, 0.64, 0.67, 1.0)
+    make_chamfer_box("Foil_Loaf" + tag, (x, y, base_z + 0.043), (0.115, 0.24, 0.086), foil, chamfer=0.022)
+    make_box("Foil_Loaf_Seam" + tag, (x + 0.008, y, base_z + 0.089), (0.030, 0.21, 0.006), foil_dk)
+    make_box("Foil_Loaf_Seam_Fold" + tag, (x - 0.012, y, base_z + 0.0875), (0.012, 0.20, 0.004), (0.86, 0.87, 0.88, 1.0))
+    for sgn in (-1, 1):
+        make_chamfer_box(f"Foil_Loaf_End_{sgn:+d}" + tag, (x, y + sgn * 0.128, base_z + 0.040), (0.070, 0.022, 0.050), foil_dk, chamfer=0.008)
+
+
 def dress_dawn():
     """bianca_kitchen_morning: the 4:11 coffee in the dark — the kettle on
     the burner, the grinder, her cup at Mike's end; the cordless on the
@@ -716,18 +815,58 @@ def dress_dawn():
     make_cyl("Coffee_Cup_Bianca", (TX + 0.55, TY, top + 0.045), 0.04, 0.09, (0.94, 0.92, 0.88, 1.0), segments=10)
     from .objects import make_cordless
     make_cordless("Cordless_Handset", TX + 0.35, TY - 0.25, top, yaw=0.25, body=(0.18, 0.18, 0.20, 1.0))   # (pass 456) a handset, not a bar
-    make_box("Stationery_Sheet", (TX - 0.20, TY - 0.20, top + 0.001), (0.16, 0.21, 0.002), PAPER)
+    # (pass 574) THE TABLE BY CHAPTER. Every chapter's things stood on it at
+    # once: Sammy's cereal and the stationery (ch23, Sunday afternoon), the
+    # French toast makings (ch11, Monday), Eileen's roll and Anita's kolaches
+    # (ch11e and ch17, which play in the FAMILY kitchen's views), the peach jar
+    # (ch17). Each belongs to its chapter's view now:
+    #   bianca_kitchen_morning       ch11 Monday: her cup, the French toast
+    #   bianca_kitchen_morning_ch17  Friday with Eileen: the French press, the
+    #                                second cup, the coffee cake in its foil,
+    #                                the tote, the peach jar by the coffee pot
+    #   bianca_kitchen_morning_sat   ch22 Saturday in the dark: her cup; the jar
+    #                                still by the coffee pot from Friday
+    #   bianca_kitchen_day           ch23 Sunday: Sammy's cereal, the stationery
+    DAY = "__bianca_kitchen_day"
+    MON = "__bianca_kitchen_morning"
+    FRI = "__bianca_kitchen_morning_ch17"
+    SAT = "__bianca_kitchen_morning_sat"
+    make_box("Stationery_Sheet" + DAY, (TX - 0.20, TY - 0.20, top + 0.001), (0.16, 0.21, 0.002), PAPER)
     for k in range(5):
-        make_box(f"Stationery_Line_{k}", (TX - 0.20, TY - 0.13 - k * 0.025, top + 0.0025), (0.12, 0.004, 0.001), (0.24, 0.26, 0.40, 1.0))
-    make_cyl("Stationery_Pen", (TX - 0.05, TY - 0.20, top + 0.005), 0.005, 0.130, (0.18, 0.18, 0.22, 1.0), axis='Y', segments=6)
-    make_box("Stationery_Drawer", (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.135), (0.40, 0.12, 0.10), KK.WHITE_SHAKER)
-    make_box("Stationery_Drawer_Box", (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.10), (0.30, 0.10, 0.02), PAPER)
-    make_taper_cyl("Cereal_Bowl_Sammy", (TX - 0.55, TY, top + 0.03), 0.04, 0.075, 0.06, (0.86, 0.36, 0.30, 1.0), segments=12)
-    make_cyl("Cereal_Bowl_Sammy_Milk", (TX - 0.55, TY, top + 0.055), 0.065, 0.004, (0.96, 0.94, 0.88, 1.0), segments=10)
-    make_box("Cereal_Box", (TX - 0.62, TY + 0.30, top + 0.15), (0.20, 0.07, 0.30), (0.86, 0.62, 0.20, 1.0))
-    make_box("Cereal_Spoon", (TX - 0.45, TY - 0.05, top + 0.003), (0.02, 0.15, 0.005), STEEL)
-    dress_french_toast()
-    dress_four_thirty_table()
+        make_box(f"Stationery_Line_{k}" + DAY, (TX - 0.20, TY - 0.13 - k * 0.025, top + 0.0025), (0.12, 0.004, 0.001), (0.24, 0.26, 0.40, 1.0))
+    make_cyl("Stationery_Pen" + DAY, (TX - 0.05, TY - 0.20, top + 0.005), 0.005, 0.130, (0.18, 0.18, 0.22, 1.0), axis='Y', segments=6)
+    make_box("Stationery_Drawer" + DAY, (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.135), (0.40, 0.12, 0.10), KK.WHITE_SHAKER)
+    make_box("Stationery_Drawer_Box" + DAY, (-1.20, YN - 0.62 - 0.07, TOP_Z - 0.10), (0.30, 0.10, 0.02), PAPER)
+    make_taper_cyl("Cereal_Bowl_Sammy" + DAY, (TX - 0.55, TY, top + 0.03), 0.04, 0.075, 0.06, (0.86, 0.36, 0.30, 1.0), segments=12)
+    make_cyl("Cereal_Bowl_Sammy_Milk" + DAY, (TX - 0.55, TY, top + 0.055), 0.065, 0.004, (0.96, 0.94, 0.88, 1.0), segments=10)
+    make_box("Cereal_Box" + DAY, (TX - 0.62, TY + 0.30, top + 0.15), (0.20, 0.07, 0.30), (0.86, 0.62, 0.20, 1.0))
+    make_box("Cereal_Spoon" + DAY, (TX - 0.45, TY - 0.05, top + 0.003), (0.02, 0.15, 0.005), STEEL)
+    dress_french_toast(MON)
+    # (pass 554) the peach jar on the counter by the coffee maker: "Bianca
+    # takes the jar. She puts it on the counter next to the coffee pot"
+    # (ch17 n34-35) — Friday, and still there on Saturday
+    dress_four_thirty_table(pastries=False, jar=[(FRI, -2.96, 6.36), (SAT, -2.96, 6.36)])
+    # FRIDAY WITH EILEEN (ch17 n19-85): her French press on the north counter
+    # (where the family kitchen's ch17 view has it: "Anita goes to the coffee
+    # pot — Eileen's French press", n95), her cup at the guest side, the "loaf
+    # of something wrapped in foil" on the counter, and her tote by the guest
+    # chair with the second jar ("The other one is for Anita") at its top
+    make_french_press(FRI, -1.70, YN - 0.40, TOP_Z)
+    make_cyl("Coffee_Cup_Eileen" + FRI, (TX - 0.10, TY + 0.27, top + 0.045), 0.04, 0.09, (0.80, 0.86, 0.90, 1.0), segments=10)
+    # (pass 575) the loaf stays WRAPPED, on the counter, all morning: "She
+    # puts the peach jar on the counter beside the loaf of whatever Eileen had
+    # brought wrapped in foil, which Bianca had, during the morning, forgotten
+    # to ask about and which she now, opening the foil, discovers is a small
+    # cinnamon coffee cake" (ch17 n336, after Eileen leaves at 8:11). Pass 574
+    # laid it opened on the table with two slices cut.
+    make_foil_loaf(FRI, -1.30, YN - 0.42, TOP_Z)
+    tx_, ty_ = TX + 0.62, TY + 0.98
+    canvas = (0.80, 0.74, 0.60, 1.0)
+    make_chamfer_box("Eileen_Tote" + FRI, (tx_, ty_, 0.17), (0.34, 0.13, 0.34), canvas, chamfer=0.03)
+    for sgn in (-1, 1):
+        make_tube(f"Eileen_Tote_Strap_{sgn:+d}" + FRI, [(tx_ - 0.10, ty_ + sgn * 0.05, 0.33), (tx_ - 0.08, ty_ + sgn * 0.07, 0.44),
+                                                        (tx_ + 0.08, ty_ + sgn * 0.07, 0.44), (tx_ + 0.10, ty_ + sgn * 0.05, 0.33)], 0.008, (0.62, 0.54, 0.40, 1.0), segments=5)
+    make_cyl("Eileen_Tote_Jar_Lid" + FRI, (tx_ - 0.06, ty_, 0.348), 0.047, 0.016, (0.62, 0.52, 0.30, 1.0), segments=10)
 
 
 def build_wear_and_infra():
@@ -875,7 +1014,12 @@ def build_kitchen(variant):
     build_east_window()
     build_mudroom()
     build_wear_and_infra()
-    build_outside(sedan=(variant == "family"))
+    if variant == "family":
+        build_outside(sedan=True)
+    else:
+        # (pass 543) the dawn kitchen's yard: lit by day, dark before five
+        build_outside(sedan=False, tag="bianca_kitchen_day")
+        build_outside(sedan=False, tag="bk_dawn", night=True)   # (pass 574) every dawn view (Background3D.VIEW_GROUPS)
     if variant == "family":
         make_wall_clock("Clock", (2.55, YN, 1.95), frozen_hour=6, frozen_min=24, facing='-Y')   # (pass 432) over the toaster
         dress_family()

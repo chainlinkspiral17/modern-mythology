@@ -539,9 +539,13 @@ def make_laptop(prefix, x, y, base_z, *, yaw=0.0, w=0.34, d=0.24, body=(0.16, 0.
     screen facing -v."""
     from .geometry import make_rot_box
     at = _local(x, y, yaw)
+    # (pass 582) a view tag rides at the END of every part's name, as for the
+    # phones: make_laptop("Kai_Laptop__view", ...) -> Kai_Laptop_Base__view
+    head, _, tag = prefix.partition("__")
+    tag = "__" + tag if tag else ""
     def B(part, u, v, z, su, sv, sz, col, pitch=0.0):
         px, py = at(u, v)
-        make_rot_box(f"{prefix}{part}", (px, py, base_z + z), (su, sv, sz), col, yaw=yaw, pitch=pitch)
+        make_rot_box(f"{head}{part}{tag}", (px, py, base_z + z), (su, sv, sz), col, yaw=yaw, pitch=pitch)
     B("_Base", 0.0, 0.0, 0.009, w, d, 0.018, body)
     key = (0.30, 0.30, 0.33, 1.0)
     for r in range(5):

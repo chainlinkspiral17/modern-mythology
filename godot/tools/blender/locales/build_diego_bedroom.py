@@ -191,13 +191,16 @@ def build_desk():
     make_lathe("Water_Glass", (dx - 0.16, dy + 0.40, dz), [(0.0, 0.0), (0.032, 0.0), (0.036, 0.11), (0.033, 0.11), (0.029, 0.006), (0.0, 0.006)], (0.80, 0.86, 0.90, 0.6), segments=10)
     make_cyl("Water_Glass_Water", (dx - 0.16, dy + 0.40, dz + 0.02), 0.029, 0.025, (0.62, 0.74, 0.82, 0.7), segments=10)
     make_box("Textbook", (dx + 0.02, dy + 0.34, dz + 0.025), (0.22, 0.28, 0.05), (0.30, 0.46, 0.36, 1.0))
-    make_box("Letter_Paper", (dx - 0.13, dy - 0.32, dz + 0.001), (0.21, 0.28, 0.002), (0.96, 0.96, 0.94, 1.0))
+    # (pass 581) the letter is ch18's ("At three forty-five he writes the letter to his
+    # father") and ch23 Sunday's ("He writes the second letter"): the page and its lines are
+    # those two views' (db_letter); the envelope is ch18's; the pen stays
+    make_box("Letter_Paper__db_letter", (dx - 0.13, dy - 0.32, dz + 0.001), (0.21, 0.28, 0.002), (0.96, 0.96, 0.94, 1.0))
     # "The letter is fourteen lines." — in the blue pen
     for k in range(14):
         ln = 0.15 - 0.05 * ((k * 7) % 3) / 2.0 if k not in (0, 13) else 0.06
-        make_box(f"Letter_Line_{k}", (dx - 0.13 - (0.15 - ln) / 2.0, dy - 0.40 + k * 0.016, dz + 0.0025), (ln, 0.004, 0.0005), (0.24, 0.30, 0.56, 1.0))
+        make_box(f"Letter_Line_{k}__db_letter", (dx - 0.13 - (0.15 - ln) / 2.0, dy - 0.40 + k * 0.016, dz + 0.0025), (ln, 0.004, 0.0005), (0.24, 0.30, 0.56, 1.0))
     make_box("Blue_Pen", (dx - 0.02, dy - 0.32, dz + 0.006), (0.01, 0.14, 0.01), (0.18, 0.26, 0.62, 1.0))
-    make_box("Letter_Envelope", (dx + 0.17, dy - 0.42, dz + 0.0025), (0.22, 0.11, 0.005), (0.94, 0.93, 0.90, 1.0))
+    make_box("Letter_Envelope__diego_bedroom_letter", (dx + 0.17, dy - 0.42, dz + 0.0025), (0.22, 0.11, 0.005), (0.94, 0.93, 0.90, 1.0))
     make_lamp("Lamp", dx + 0.12, dy + 0.12, base_z=dz, h=0.42, shade_col=(0.86, 0.82, 0.70, 1.0), body_col=(0.30, 0.30, 0.32, 1.0))
     make_wall_outlet("Outlet_Desk", (ROOM_W / 2.0, dy - 0.60), axis='Y', face_sign=-1)
     # THE PERIODIC TABLE "he has had since seventh grade", over the desk

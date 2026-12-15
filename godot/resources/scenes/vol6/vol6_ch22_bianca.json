@@ -7,7 +7,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "3d:bianca_kitchen_morning"
+   "src": "3d:bianca_kitchen_morning_sat"
   },
   {
    "t": "hide",
@@ -29,7 +29,7 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:night]Bianca wakes at four eleven.",
+   "text": "[view:miller_master_bedroom_dark][trip:1.2][mood:night]Bianca wakes at four eleven.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/005.mp3"
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "t": "narrate",
-   "text": "She does not, this morning, turn on the lamp. She has been making coffee in the dark on Saturdays since the third Saturday. The kitchen knows where things are.",
+   "text": "[view:bianca_kitchen_morning_sat]She does not, this morning, turn on the lamp. She has been making coffee in the dark on Saturdays since the third Saturday. The kitchen knows where things are.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/010.mp3"
   },
   {
@@ -69,12 +69,12 @@
   },
   {
    "t": "narrate",
-   "text": "The cul-de-sac through the kitchen window is dark.",
+   "text": "[shot:insert window]The cul-de-sac through the kitchen window is dark.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/013.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]She drinks her coffee at the table.",
+   "text": "[view:bianca_kitchen_morning_sat_worn][shot:insert table]She drinks her coffee at the table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/014.mp3"
   },
   {
@@ -312,7 +312,7 @@
   },
   {
    "t": "narrate",
-   "text": "The cordless on the back porch in the wicker chair on a Saturday morning at nine seventeen — Sammy out of the house, Don's light long off, the cicadas warming up — is, possibly, the medium.",
+   "text": "[shot:insert cordless]The cordless on the back porch in the wicker chair on a Saturday morning at nine seventeen — Sammy out of the house, Don's light long off, the cicadas warming up — is, possibly, the medium.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/056.mp3"
   },
   {
@@ -526,7 +526,7 @@
   },
   {
    "t": "narrate",
-   "text": "The wicker chair is the wicker chair.",
+   "text": "[shot:insert wicker]The wicker chair is the wicker chair.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/088.mp3"
   },
   {
@@ -935,7 +935,7 @@
   },
   {
    "t": "narrate",
-   "text": "She puts the cordless down on the patio table.",
+   "text": "[shot:insert cordless]She puts the cordless down on the patio table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/154.mp3"
   },
   {
@@ -1034,7 +1034,7 @@
   },
   {
    "t": "narrate",
-   "text": "Bianca opens the door.",
+   "text": "[shot:insert doorway]Bianca opens the door.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/173.mp3"
   },
   {
@@ -1065,7 +1065,7 @@
   },
   {
    "t": "narrate",
-   "text": "Eileen comes in. Bianca closes the door behind her.",
+   "text": "[shot:insert doorway]Eileen comes in. Bianca closes the door behind her.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/178.mp3"
   },
   {
@@ -1090,12 +1090,12 @@
   },
   {
    "t": "narrate",
-   "text": "The two of them sit at the kitchen table.",
+   "text": "[shot:insert table]The two of them sit at the kitchen table.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/183.mp3"
   },
   {
    "t": "narrate",
-   "text": "The cicadas, outside the kitchen window, are at their late-morning volume.",
+   "text": "[shot:insert window]The cicadas, outside the kitchen window, are at their late-morning volume.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/184.mp3"
   },
   {

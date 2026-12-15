@@ -294,7 +294,30 @@ def build_kitchen():
     # Pour-over cone + carafe ("She had made coffee in the cabin's
     # cone… the run of the water through the grounds")
     make_cyl("Counter_Carafe", (-1.85, 4.10, 1.06), 0.075, 0.18, COL_GLASS, segments=10)
-    make_cyl("Counter_Cone", (-1.85, 4.10, 1.20), 0.07, 0.09, (0.86, 0.82, 0.74, 1.0), segments=8)
+    # (pass 576) "Tem made coffee on a small camp stove with a metal cone
+    # filter that had been the cabin's coffee setup since 2031 ... Tem's
+    # grandfather had bought the cone at an estate sale" (ch1_morning n54).
+    # The cone was a beige cylinder and there was no camp stove: a steel
+    # cone on the carafe, and a single-burner stove beside it (one mesh).
+    steel = (0.70, 0.71, 0.72, 1.0)
+    make_lathe("Counter_Cone", (-1.85, 4.10, 1.15),
+               [(0.016, 0.0), (0.030, 0.004), (0.076, 0.084), (0.082, 0.090), (0.070, 0.088), (0.024, 0.012), (0.0, 0.012)],
+               steel, segments=14)
+    csx, csy, csz = -1.92, 4.50, 0.97
+    make_lathe("Counter_Camp_Stove_Tank", (csx, csy, csz),
+               [(0.060, 0.0), (0.078, 0.008), (0.080, 0.050), (0.066, 0.066), (0.022, 0.072), (0.0, 0.072)],
+               (0.22, 0.36, 0.27, 1.0), segments=14)
+    make_cyl("Counter_Camp_Stove_Stem", (csx, csy, csz + 0.092), 0.014, 0.04, (0.62, 0.50, 0.26, 1.0), segments=8)
+    make_cyl("Counter_Camp_Stove_Burner", (csx, csy, csz + 0.121), 0.040, 0.018, (0.20, 0.20, 0.21, 1.0), segments=12)
+    for ki in range(3):
+        a_ = ki * 2.0 * _m.pi / 3.0 + 0.5
+        make_rot_box(f"Counter_Camp_Stove_Support_{ki}", (csx + 0.052 * _m.cos(a_), csy + 0.052 * _m.sin(a_), csz + 0.137),
+                     (0.105, 0.008, 0.014), steel, yaw=a_)
+    make_cyl("Counter_Camp_Stove_Valve", (csx + 0.030, csy - 0.034, csz + 0.092), 0.006, 0.060, (0.62, 0.50, 0.26, 1.0), axis='X', segments=6)
+    make_cyl("Counter_Camp_Stove_Valve_Knob", (csx + 0.066, csy - 0.034, csz + 0.092), 0.016, 0.012, (0.14, 0.14, 0.15, 1.0), axis='X', segments=8)
+    make_cyl("Counter_Camp_Stove_Pump", (csx - 0.052, csy + 0.040, csz + 0.040), 0.007, 0.050, (0.62, 0.50, 0.26, 1.0), axis='Y', segments=6)
+    from _props.geometry import join_prefix as _jp_stove
+    _jp_stove("Counter_Camp_Stove")
     # Mason jars, capped inside the room now
     # Mason jars: the shoulder, the threaded neck, the ring lid — and
     # what is in them, at four different levels (draft 5: lathes)
@@ -682,11 +705,13 @@ def build_table():
     for bxn, btag, stripe in (("Box_Per", "cab_box", True), ("Box_Third", "cabin_interior_hexagon", False),
                               ("Box_Olaus", "cab_ch19", False)):
         cx_, cy_ = tx - 0.52, ty + 0.30
-        make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.065), (0.30, 0.16, 0.130), cedar_md)
-        make_box("%s_Lid__%s" % (bxn, btag), (cx_, cy_, top_z + 0.139), (0.31, 0.17, 0.018), cedar_lt)
-        make_cyl("%s_Lid_Spiral__%s" % (bxn, btag), (cx_, cy_, top_z + 0.1485), 0.045, 0.001, cedar_dk, segments=14)
+        # (pass 604) A BOX THE BOWL FITS IN: 30 x 16 x 13 cm beside a bowl 24 cm across
+        # that came out of it. A foot long, six inches deep, as wide as the bowl needs.
+        make_box("%s_Body__%s" % (bxn, btag), (cx_, cy_, top_z + 0.0775), (0.305, 0.27, 0.155), cedar_md)
+        make_box("%s_Lid__%s" % (bxn, btag), (cx_, cy_, top_z + 0.164), (0.315, 0.28, 0.018), cedar_lt)
+        make_cyl("%s_Lid_Spiral__%s" % (bxn, btag), (cx_, cy_, top_z + 0.1735), 0.060, 0.001, cedar_dk, segments=14)
         if stripe:
-            make_box("%s_Stripe__%s" % (bxn, btag), (cx_, cy_ - 0.0805, top_z + 0.065), (0.30, 0.001, 0.022), (0.84, 0.70, 0.52, 1.0))
+            make_box("%s_Stripe__%s" % (bxn, btag), (cx_, cy_ - 0.1355, top_z + 0.0775), (0.305, 0.001, 0.022), (0.84, 0.70, 0.52, 1.0))
 
     # Braided oval rug under the table
     for i, (rr, col) in enumerate([(1.6, (0.46, 0.30, 0.24, 1.0)),
@@ -698,10 +723,21 @@ def build_table():
     make_lathe("Lantern_Base", (0.35, 2.6, 0.785),
                [(0.055, 0.0), (0.06, 0.01), (0.05, 0.03), (0.055, 0.07), (0.035, 0.085), (0.03, 0.09)],
                COL_IRON, segments=10)
+    # (pass 575) LIT BY NIGHT, NOT BY DAY: "She crossed the room and sat at
+    # the small wooden table beside the kerosene lamp. The lamp was not lit;
+    # the gray light through the south-facing window was enough" (ch1_morning
+    # n30) — it burned amber in every view. The globe is clear glass; its
+    # amber glow and the flame belong to the night views (`cab_night`: "The
+    # lamp was lit against the rain-darkened light", ch11_per; "stayed lit at
+    # the low setting", ch19), and so does its light in the .tscn.
     make_lathe("Lantern_Glass", (0.35, 2.6, 0.875),
                [(0.03, 0.0), (0.045, 0.02), (0.052, 0.07), (0.045, 0.12), (0.03, 0.145)],
-               (0.96, 0.86, 0.55, 0.8), segments=10)
-    make_cyl("Lantern_Flame", (0.35, 2.6, 0.94), 0.010, 0.05, (1.0, 0.7, 0.2, 1.0), segments=5)
+               (0.80, 0.85, 0.84, 0.40), segments=10)
+    make_lathe("Lantern_Glow__cab_night", (0.35, 2.6, 0.877),
+               [(0.026, 0.0), (0.041, 0.02), (0.048, 0.07), (0.041, 0.118), (0.026, 0.141)],
+               (0.98, 0.84, 0.48, 0.85), segments=10)
+    make_cyl("Lantern_Flame__cab_night", (0.35, 2.6, 0.94), 0.010, 0.05, (1.0, 0.7, 0.2, 1.0), segments=5)
+    make_cyl("Lantern_Wick", (0.35, 2.6, 0.890), 0.006, 0.03, (0.20, 0.18, 0.16, 1.0), segments=5)
     make_lathe("Lantern_Cap", (0.35, 2.6, 1.02),
                [(0.03, 0.0), (0.05, 0.015), (0.045, 0.035), (0.025, 0.05), (0.02, 0.06), (0.0, 0.06)],
                COL_IRON, segments=10)
@@ -1167,6 +1203,24 @@ def build_draft13_2026_10():
     for pi_, px in enumerate((-0.72, -0.90)):
         make_cyl(f"Coat_Peg_{pi_}", (px, 0.10 + 0.05, 1.75), 0.012, 0.10, COL_WOOD_DK, axis='Y', segments=6)
     make_chamfer_box("Coat_Peg_Coat", (-0.90, 0.10 + 0.08, 1.30), (0.26, 0.10, 0.86), (0.28, 0.30, 0.34, 1.0), chamfer=0.02)
+    # (pass 576) THE SOCK SHELF: "the wool socks the cabin kept on a small
+    # shelf by the door for anyone who arrived without their own"
+    # (ch1_morning n99). A cedar board over the pegs, three folded pairs.
+    # One joined mesh (the cabin stands 57 draw calls under its cap).
+    skx, sky, skz = -0.80, 0.10 + 0.085, 1.94
+    make_box("Sock_Shelf_Board", (skx, sky, skz), (0.50, 0.17, 0.024), COL_WOOD)
+    for bi_, bx_ in enumerate((-0.19, 0.19)):
+        make_box(f"Sock_Shelf_Bracket_{bi_}", (skx + bx_, sky - 0.07, skz - 0.07), (0.022, 0.016, 0.12), COL_WOOD_DK)
+        make_box(f"Sock_Shelf_Bracket_{bi_}_Arm", (skx + bx_, sky - 0.01, skz - 0.02), (0.022, 0.13, 0.016), COL_WOOD_DK)
+    for si_, (sx_, wool_, cuff_) in enumerate(((-0.155, (0.56, 0.55, 0.52, 1.0), (0.42, 0.20, 0.16, 1.0)),
+                                               (0.0, (0.76, 0.70, 0.58, 1.0), (0.50, 0.50, 0.48, 1.0)),
+                                               (0.155, (0.36, 0.38, 0.34, 1.0), (0.72, 0.66, 0.54, 1.0)))):
+        # a pair folded over on itself: the foot under, the leg laid back on it
+        make_chamfer_box(f"Sock_Shelf_Pair_{si_}", (skx + sx_, sky, skz + 0.012 + 0.024), (0.105, 0.145, 0.048), wool_, chamfer=0.016)
+        make_chamfer_box(f"Sock_Shelf_Pair_{si_}_Fold", (skx + sx_, sky + 0.008, skz + 0.012 + 0.048 + 0.019), (0.100, 0.125, 0.038), wool_, chamfer=0.014)
+        make_box(f"Sock_Shelf_Pair_{si_}_Cuff", (skx + sx_, sky + 0.062, skz + 0.012 + 0.048 + 0.019), (0.102, 0.022, 0.040), cuff_)
+    from _props.geometry import join_prefix as _jp_sock
+    _jp_sock("Sock_Shelf")
 
 
 def build_draft15_2026_10():
@@ -1515,7 +1569,9 @@ def build_hero_props_2026_09():
     # shifted (+1.0 in y). The hexagon ch13 (cab_hex); ch4's three on the wax
     # paper; ch1's one piece on its cloth.
     make_hexagon(0.0, 4.40, T + 0.004, tag="cab_hex", aria=(0.155, -0.145))
-    make_charred_pieces("Charred_Wood3", "cabin_interior_day_package", -0.45, 3.30, T + 0.003,
+    # (pass 599) ch4's three pieces lie out only between "Open the package" (n96-97) and
+    # "He wrapped the three pieces back in the wax paper" (n108): view _package_open.
+    make_charred_pieces("Charred_Wood3", "cabin_interior_day_package_open", -0.45, 3.30, T + 0.003,
                         ((0, 0.004, 0.04), (1, 0.0, 0.0), (2, 0.003, -0.05)))
     make_charred_pieces("Charred_Wood1", "cabin_interior_piece", -0.45, 3.245, T + 0.008, ((1, 0.0, 0.25),))
     with _shift(0.0, 1.0):   # the table and everything on it
@@ -1536,7 +1592,21 @@ def build_hero_props_2026_09():
             make_box(f"Stick_Label_{si2}__cab_sticks", (-0.50, sy2, T + 0.021), (0.10, 0.05, 0.002), (0.96, 0.95, 0.92, 1.0))
         # ── THE PACKAGE · table south-west: ch4, opened on the three pieces
         # ("He wrapped the three pieces back in the wax paper") ──
-        make_box("Charred_Package__cabin_interior_day_package", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
+        # (pass 599) THREE STATES. The open paper with the three pieces on it lay here from
+        # the chapter's first line — through "a wax-paper package in his right hand" (n6),
+        # "He set the package on the table beside the lamp" (n12) and two looks at it
+        # (n19, n77) — eighty lines before "Open the package" (n96). Now:
+        #   cabin_interior_day_package        the package, WRAPPED (n0-96)
+        #   cabin_interior_day_package_open   the paper open, the three pieces (n97-107)
+        #   cabin_interior_day_package_away   nothing: "He put the package in his coat
+        #                                     pocket on the peg by the door rather than
+        #                                     back on the table" (n108 on)
+        make_box("Charred_Package__cabin_interior_day_package_open", (-0.45, 2.35, T + 0.0015), (0.30, 0.26, 0.003), waxpaper)
+        WR = "__cabin_interior_day_package"
+        make_chamfer_box("Charred_Package_Wrapped" + WR, (-0.45, 2.35, T + 0.020), (0.150, 0.105, 0.040), waxpaper, chamfer=0.010)
+        make_box("Charred_Package_Wrapped_Fold" + WR, (-0.45, 2.35, T + 0.0405), (0.150, 0.016, 0.001), (0.78, 0.74, 0.62, 1.0))
+        for sgn in (-1, 1):
+            make_box(f"Charred_Package_Wrapped_Tuck_{sgn:+d}" + WR, (-0.45 + sgn * 0.0755, 2.35, T + 0.018), (0.001, 0.070, 0.024), (0.80, 0.76, 0.64, 1.0))
         # ── THE ONE PIECE · ch1's night, on "the small folded cloth" ──
         make_box("Charred_Wood_Cloth__cabin_interior_piece", (-0.45, 2.35, T + 0.004), (0.22, 0.18, 0.008), (0.78, 0.74, 0.64, 1.0))
         # ── THE COFFEE · table north-east (pass 454). The cup was a bare
@@ -1611,6 +1681,32 @@ def build_hero_props_2026_09():
         for ei, (ex2, ey2) in enumerate(((-0.50, 3.35), (-0.40, 3.35), (-0.50, 3.45), (-0.40, 3.45))):
             make_cyl(f"Egg_White_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.049), 0.030, 0.012, (0.96, 0.94, 0.90, 1.0), segments=8)
             make_cyl(f"Egg_Yolk_{ei}__cabin_interior_day_breakfast", (ex2, ey2, T + 0.058), 0.013, 0.006, (0.94, 0.72, 0.20, 1.0), segments=8)
+        # (pass 500) ch1 Morning n142-144: "Tem brought three plates." / "She had
+        # toasted four slices on the wood stove in the small wire rack." / "The
+        # butter was in a small pottery dish that had been the cabin's butter
+        # dish for twenty years." The skillet stood alone: the toast on its
+        # plate (two stacks of two), the three plates at three places, the
+        # butter on its pottery dish
+        BK = "__cabin_interior_day_breakfast"
+        cream = (0.92, 0.89, 0.82, 1.0)
+        toast = (0.78, 0.56, 0.28, 1.0)
+        make_cyl("Toast_Plate" + BK, (0.15, 3.25, T + 0.006), 0.11, 0.012, cream, segments=14)
+        for k, (dx, dy) in enumerate(((-0.045, 0.0), (0.045, 0.0))):
+            for lv in range(2):
+                make_box(f"Toast_Slice_{k}_{lv}" + BK, (0.15 + dx, 3.25 + dy + lv * 0.008, T + 0.018 + lv * 0.012), (0.085, 0.095, 0.012), toast)
+                make_box(f"Toast_Slice_{k}_{lv}_Crust" + BK, (0.15 + dx, 3.25 + dy + lv * 0.008 + 0.0475, T + 0.018 + lv * 0.012), (0.085, 0.004, 0.012), (0.52, 0.34, 0.16, 1.0))
+        for k, (px2, py2) in enumerate(((0.02, 2.30), (0.30, 2.60), (-0.25, 2.50))):
+            make_cyl(f"Breakfast_Plate_{k}" + BK, (px2, py2, T + 0.006), 0.12, 0.012, cream, segments=14)
+            make_cyl(f"Breakfast_Plate_{k}_Well" + BK, (px2, py2, T + 0.0125), 0.08, 0.001, (0.88, 0.85, 0.78, 1.0), segments=14)
+        make_lathe("Butter_Dish" + BK, (0.25, 3.50, T), [(0.05, 0.0), (0.06, 0.012), (0.062, 0.022), (0.0, 0.016)],
+                   (0.40, 0.50, 0.46, 1.0), segments=14)
+        make_box("Butter_Dish_Butter" + BK, (0.25, 3.50, T + 0.030), (0.06, 0.035, 0.028), (0.96, 0.88, 0.54, 1.0))
+        # one object per group (perf_gate: the cabin is lamp-crowded, so its
+        # small parts are not merged at load — the breakfast's 25 parts cost
+        # ~200 draw calls; the eggs' ten parts go with them)
+        from _props.geometry import join_prefix
+        for pfx in ("Toast", "Breakfast", "Butter", "Egg"):
+            join_prefix(pfx)
         # ── THE FACE · relief inside Marit's bowl, flush on the rim disc ──
         make_cyl("Bowl_Face_Inlay__cab_marit", (0.0, 3.06, 0.9155), 0.040, 0.003, (0.60, 0.44, 0.30, 1.0), segments=10)
     with _shift(-1.0, 0.6):   # the daybed
@@ -2176,6 +2272,36 @@ def build_roy_f100_2026_11():
     V.check()
 
 
+def build_clearing_cars_2026_12():
+    """(pass 621) THE CLEARING BY CHAPTER. Finn's Toyota and Tem's wagon were the
+    only cars, and stood in every cabin view. The text's clearing (the porch views):
+    ch10_cabin Kai's truck (Per with him) and the wagon; ch13 "Finn's Toyota ...
+    Kai's truck. Tem's wagon" (ch13_cale n11), "Per's old Buick at an angle on the
+    porch side" (n12), "Cale parked behind Tem's wagon" (n12); ch16_eight Kai's truck
+    and the wagon; ch19_per "Tem's wagon in the clearing ... Per parked beside the
+    wagon"; ch19_cedar Cale's F-150 and Finn's Toyota come up together. The Toyota
+    leaves by `strip` where Finn is not there. Kai's paint is the cab views'
+    (build_cabin_road KAI_COL); the text gives the Buick and the F-150 none — a
+    cream Buick and a charcoal Ford, so neither reads as anyone else's car.
+    No person's name in the part names: a part named for a person becomes that
+    person's close-up subject (pass 600)."""
+    from _props import vehicles as _veh
+    from _props.view_tags import Views
+    V = Views("cab", {"k": "cabin_porch_day_kai", "e": "cabin_porch_eight", "t": "cabin_porch_ch13",
+                      "p": "cabin_porch_day_per", "c": "cabin_porch_day_cedar"})
+    # Kai's truck: nose-in between Finn's spot and the steps
+    with V.tagged("ket", _veh):
+        _veh.make_car("Blue_Pickup_Truck", -3.30, -6.30, 5.0, (0.20, 0.27, 0.40, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    # Per's old Buick, on the porch side past the wagon, at an angle
+    with V.tagged("tpc", _veh):
+        _veh.make_car("Old_Buick", 6.45, -6.10, 5.0, (0.82, 0.78, 0.68, 1.0), along="Y", z0=YARD_Z)
+    # Cale's F-150, last in: "Cale parked behind Tem's wagon" — straight behind it is the
+    # forest's edge, so at the end of the line, in the mouth of the road out
+    with V.tagged("tc", _veh):
+        _veh.make_car("F150_Truck", -0.85, -12.60, 5.6, (0.28, 0.28, 0.30, 1.0), pickup=True, along="Y", z0=YARD_Z)
+    V.check()
+
+
 def main():
     clear_scene()
     build_shell()
@@ -2210,6 +2336,7 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/cabin_interior.glb"))
     build_door_infill_front_door_2026_09()
+    build_clearing_cars_2026_12()
     print(f"\n[build_cabin_interior] exporting to {out}")
     export_glb(out)
 

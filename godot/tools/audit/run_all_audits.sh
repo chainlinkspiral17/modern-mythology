@@ -722,6 +722,13 @@ echo "── scene_open_bg_audit.py ── t+${SECONDS}s"
 python3 scene_open_bg_audit.py || { echo "REGRESSION  scene_open_bg_audit (ceiling 0)"; DEFERRED="$DEFERRED scene_open_bg_audit"; }
 echo ""
 
+# speaker_field_audit (pass 697): a line's two speaker fields (`c` and the
+# `char` the engine shows and the Voice Studio voices) name the same person
+# (vol 5 ch19-20 had 38 lines shown and voiced as the wrong speaker).
+echo "── speaker_field_audit.py ── t+${SECONDS}s"
+python3 speaker_field_audit.py || { echo "REGRESSION  speaker_field_audit (ceiling 0)"; DEFERRED="$DEFERRED speaker_field_audit"; }
+echo ""
+
 # inline_view (pass 447): a line that changes the room itself ([view:preset])
 # — the tag is FIRST in its text, names a real camera preset, and sits only
 # on a line (a tag after a [shot:] would cut the room out from under it).
@@ -738,6 +745,11 @@ echo ""
 
 echo "── prop_budget_audit.py ── t+${SECONDS}s"
 python3 prop_budget_audit.py || { echo "REGRESSION  prop_budget_audit (ceiling 0)"; DEFERRED="$DEFERRED prop_budget_audit"; }
+
+# (pass 602) a named vehicle is one vehicle in every set: Finn's Toyota was
+# grey-green, red and beige across five sets; Tem's wagon a green sedan in one
+echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
+python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""
 
 # FLOAT reached 2 on 2026-09-09 (two palmetto trunks on terrain samples)

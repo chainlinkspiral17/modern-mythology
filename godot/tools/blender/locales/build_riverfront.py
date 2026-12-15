@@ -4456,7 +4456,7 @@ def build_park_horizon_2026_08():
                    sides="W", cx=-49.0, cy=24.0, profile="roofline")
     make_far_bands("ParkFarWood", (0.18, 0.26, 0.16),
                    [(210.0, 170.0, 11.0, 0.58), (400.0, 290.0, 14.0, 0.44)],
-                   sides="NW", cx=-49.0, cy=24.0, profile="treeline")
+                   sides="NW", cx=-49.0, cy=24.0, profile="treeline", corners=True)
     _mc("ParkFar_WaterTower", (-120.0, 105.0, 24.0), 6.0, 7.0,
         (0.32, 0.31, 0.33, 1.0), segments=10)
     _mc("ParkFar_WaterTower_Stem", (-120.0, 105.0, 10.0), 1.0, 21.0,

@@ -205,11 +205,17 @@ def build_hero_props():
     make_tube("Sink_Faucet", [(2.66, 4.60, 0.935), (2.66, 4.60, 1.12), (2.58, 4.60, 1.16), (2.50, 4.60, 1.10)], 0.012, (0.80, 0.82, 0.84, 1.0), segments=6)
     make_box("Sink_Cabinet", (2.725, 4.60, 1.70), (0.35, 0.55, 0.60), (0.66, 0.62, 0.56, 1.0))   # on the E wall (2026-09-23: 2.5 cm off it)
     make_box("UnderCab_Light", (2.505, 4.60, 1.395), (0.30, 0.45, 0.03), (0.98, 0.90, 0.72, 1.0))
-    # The beach print — on the west wall by the clock (draft 3: over
-    # the bed it hung inside the window's opening)
-    make_box("Beach_Print_Frame", (-2.88, 2.2, 1.70), (0.04, 0.70, 0.50), (0.42, 0.36, 0.28, 1.0))
-    make_box("Beach_Print_Sky", (-2.855, 2.2, 1.80), (0.03, 0.60, 0.24), (0.66, 0.74, 0.78, 1.0))
-    make_box("Beach_Print_Sand", (-2.855, 2.2, 1.59), (0.03, 0.60, 0.18), (0.78, 0.70, 0.54, 1.0))
+    # The beach print — "On the wall above the bed: a print of a beach Alice
+    # did not recognize" (ch13 n21). (draft 3: over the bed it hung inside
+    # the window's opening, so it went to the west wall by the clock; pass
+    # 544: back over the headboard, on the north wall's west run, clear of
+    # the window's west curtain)
+    px_, py_ = -0.20, ROOM_D - 0.12
+    # (the two Hero Studio pictures, sky and sand, moved with it: the
+    # roster's apply centres face -y here)
+    make_box("Beach_Print_Frame", (px_, py_, 1.70), (0.70, 0.04, 0.50), (0.42, 0.36, 0.28, 1.0))
+    make_box("Beach_Print_Sky", (px_, py_ - 0.025, 1.80), (0.60, 0.03, 0.24), (0.66, 0.74, 0.78, 1.0))
+    make_box("Beach_Print_Sand", (px_, py_ - 0.025, 1.59), (0.60, 0.03, 0.18), (0.78, 0.70, 0.54, 1.0))
     # The Book of Common Prayer, closed, doing its quiet work on the
     # bed table (draft 3: the SE corner — it sat in the lamp's base)
     make_box("Prayer_Book", (1.10, 4.50, 0.785), (0.13, 0.19, 0.04), (0.24, 0.20, 0.28, 1.0))

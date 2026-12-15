@@ -104,7 +104,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]It sat on the kitchen table at the cabin at two-oh-eight in the afternoon of the first of September of 2052 between the two bowls and the cedar bell-piece.",
+      "text": "[shot:insert disc]It sat on the kitchen table at the cabin at two-oh-eight in the afternoon of the first of September of 2052 between the two bowls and the cedar bell-piece.",
       "t": "narrate"
     },
     {
@@ -233,7 +233,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she did not, on most days, lock it, but she locked it now.",
+      "text": "[view:cabin_porch_day][shot:establish]The three of them went out to the wagon. Tem locked the cabin door behind her — she did not, on most days, lock it, but she locked it now.",
       "t": "narrate"
     },
     {

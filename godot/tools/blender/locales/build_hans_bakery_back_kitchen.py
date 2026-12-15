@@ -511,13 +511,19 @@ def build_pers_box_2026_08():
     make_box("DoorBench_Seat", (bx, by, 0.44), (1.10, 0.34, 0.05), wood)
     for li, lx in enumerate((bx - 0.46, bx + 0.46)):
         make_box("DoorBench_Leg_%d" % li, (lx, by, 0.21), (0.05, 0.30, 0.42), wood_dk)
-    # The box: ~0.30 x 0.15, hinged lid sitting a hair proud.
-    make_box("PersBox_Body", (bx - 0.22, by, 0.525), (0.305, 0.155, 0.115), wood)
-    make_box("PersBox_Lid", (bx - 0.22, by, 0.590), (0.315, 0.165, 0.022), wood_dk)
-    for hi, hy in enumerate((by - 0.05, by + 0.05)):
-        make_box("PersBox_Hinge_%d" % hi, (bx - 0.065, hy, 0.578),
+    # The box: hinged lid sitting a hair proud.
+    # (pass 604) A BOX THE BOWL FITS IN. "About a foot long and six inches deep": it was
+    # 30.5 x 15.5 x 11.5 cm, and the bowl Per lifts out of it on Tem's table is 24 cm
+    # across and 14 tall (_props/cedar_bowls). A foot long, six inches DEEP (its height),
+    # and wide enough for the bowl: 0.305 x 0.27 x 0.155 — here, in the truck
+    # (build_cabin_road) and on the cabin's table (build_cabin_interior: Per's, Marina's
+    # and Roy's, each "the size of Per's box").
+    make_box("PersBox_Body", (bx - 0.22, by, 0.465 + 0.0775), (0.305, 0.27, 0.155), wood)
+    make_box("PersBox_Lid", (bx - 0.22, by, 0.465 + 0.155 + 0.011), (0.315, 0.28, 0.022), wood_dk)
+    for hi, hy in enumerate((by - 0.08, by + 0.08)):
+        make_box("PersBox_Hinge_%d" % hi, (bx - 0.065, hy, 0.465 + 0.150),
                  (0.014, 0.030, 0.020), brass)
-    make_box("PersBox_Clasp", (bx - 0.375, by, 0.560), (0.010, 0.035, 0.030), brass)
+    make_box("PersBox_Clasp", (bx - 0.375, by, 0.465 + 0.132), (0.010, 0.035, 0.030), brass)
     # The coat peg row above the bench (the canvas coat's home).
     for pi2, py2 in enumerate((by - 0.10, by + 0.14)):
         # out of the S wall beside the door (2026-09-23: two pegs in the air
@@ -623,13 +629,49 @@ def build_hero_props_2026_09():
     # ── 2026-09-01 second pass: the three cues the first wave's
     # truncated listing hid (brioche / coffee / bag; coffee aims
     # at the existing press) ──
-    # THE BRIOCHE ("The brioche on the table held the room."):
-    # plate + three braided lobes, table south-east
-    make_cyl("Brioche_Plate__hans_bakery_sunday", (0.32, 1.95, 0.786), 0.110, 0.012,
-             (0.92, 0.90, 0.86, 1.0), segments=12)
-    for li2, lx2 in enumerate((0.26, 0.32, 0.38)):
-        make_cyl(f"Brioche_Lobe_{li2}__hans_bakery_sunday", (lx2, 1.95, 0.817), 0.038, 0.050,
-                 (0.78, 0.56, 0.28, 1.0), segments=8)
+    # THE BRIOCHE ("The brioche on the table held the room."). (pass 592) It was
+    # three orange drums on a saucer. The text: "three loaves of the morning's
+    # bread: the seeded rye, the dark country, and a brioche he had made
+    # specifically for today ... a brioche the way Hans's grandmother had made
+    # on Sundays in Bern in 1962" (ch17_bakery n8-10); "The seeded rye and the
+    # dark country were beside it" (n99); "He cut ten pieces — careful slices"
+    # (n116). So: a LOAF that slices ten times — a plaited Sunday loaf, glazed,
+    # on its board — and the other two loaves beside it, which were not here.
+    SUN = "__hb_sunday"                  # the Sunday table: hans_bakery_sunday and _sunday_cut
+    WHOLE = "__hans_bakery_sunday"       # the brioche before Cale cuts it
+    CUT = "__hb_cut"                     # (pass 604: the group — _sunday_cut and its twin _sunday_roy) (pass 597) and after: "He cut ten pieces ... Cale passed the pieces around.
+    #                                      The ten of them held the brioche" (n116-117); ch17_roy n22 "The brioche is cut."
+    wood_bd = (0.70, 0.54, 0.34, 1.0)
+    bx0, by0, tt = 0.26, 1.95, 0.78
+    make_box("Brioche_Board" + SUN, (bx0, by0, tt + 0.009), (0.40, 0.20, 0.018), wood_bd)
+    for k in range(7):
+        r = (0.036, 0.042, 0.046, 0.047, 0.046, 0.042, 0.036)[k]
+        for tg in ((WHOLE, CUT) if k >= 5 else (WHOLE,)):     # the heel — the last two turns — is what the cutting leaves
+            make_blob(f"Brioche_Plait_{k}" + tg, (bx0 - 0.135 + k * 0.045, by0 + (0.016 if k % 2 else -0.016), tt + 0.018 + 0.75 * r - 0.004), r,
+                      (0.80, 0.55, 0.24, 1.0) if k % 2 else (0.74, 0.47, 0.19, 1.0), noise=0.05, seed=40 + k, rings=6, segments=10, squash=0.75)
+    # the cut: the heel's pale crumb face, crumbs where the ten slices lay, the bread knife left on the board
+    crumb = (0.96, 0.86, 0.56, 1.0)
+    make_box("Brioche_Cut_Face" + CUT, (bx0 - 0.135 + 5 * 0.045 - 0.030, by0 + 0.008, tt + 0.018 + 0.030), (0.004, 0.074, 0.056), crumb)
+    for ci, (cxo, cyo) in enumerate(((-0.150, 0.030), (-0.105, -0.045), (-0.060, 0.052), (-0.020, -0.020), (0.020, 0.040), (-0.125, -0.010), (0.045, -0.050))):
+        make_box(f"Brioche_Crumb_{ci}" + CUT, (bx0 + cxo, by0 + cyo, tt + 0.0195), (0.009, 0.007, 0.003), crumb)
+    make_rot_box("Brioche_Knife_Blade" + CUT, (bx0 - 0.075, by0 - 0.010, tt + 0.020), (0.200, 0.024, 0.004), (0.78, 0.80, 0.82, 1.0), yaw=0.32)
+    make_rot_box("Brioche_Knife_Handle" + CUT, (bx0 - 0.075 + 0.148 * 0.949, by0 - 0.010 + 0.148 * 0.315, tt + 0.024), (0.100, 0.026, 0.012), (0.30, 0.20, 0.13, 1.0), yaw=0.32)
+    # the seeded rye: a long dark loaf on its own board, south of the brioche
+    rye, seed_c = (0.36, 0.24, 0.16, 1.0), (0.84, 0.76, 0.56, 1.0)
+    rx0, ry0 = 0.02, 1.66
+    make_box("Sunday_Rye_Board" + SUN, (rx0, ry0, tt + 0.008), (0.32, 0.15, 0.016), wood_bd)
+    make_cyl("Sunday_Rye" + SUN, (rx0, ry0, tt + 0.016 + 0.046), 0.050, 0.17, rye, axis='X', segments=10)
+    for sgn in (-1, 1):
+        make_blob(f"Sunday_Rye_End_{sgn:+d}" + SUN, (rx0 + sgn * 0.085, ry0, tt + 0.016 + 0.046), 0.050, rye, noise=0.04, seed=50 + sgn, rings=5, segments=10, squash=1.0)
+    for sd, (sx2, sy2) in enumerate(((-0.07, 0.012), (-0.04, -0.016), (-0.01, 0.02), (0.02, -0.01), (0.05, 0.016), (0.08, -0.014), (0.0, 0.0), (-0.055, 0.0))):
+        make_box(f"Sunday_Rye_Seed_{sd}" + SUN, (rx0 + sx2, ry0 + sy2, tt + 0.016 + 0.046 + (0.0495 ** 2 - sy2 ** 2) ** 0.5), (0.008, 0.004, 0.002), seed_c)
+    # the dark country: a round boule, scored, north of it
+    cx0, cy0 = 0.0, 2.26
+    make_cyl("Sunday_Country_Board" + SUN, (cx0, cy0, tt + 0.008), 0.135, 0.016, wood_bd, segments=14)
+    make_lathe("Sunday_Country" + SUN, (cx0, cy0, tt + 0.016), [(0.0, 0.0), (0.100, 0.0), (0.112, 0.022), (0.104, 0.060), (0.070, 0.088), (0.030, 0.098), (0.0, 0.100)],
+               (0.30, 0.20, 0.13, 1.0), segments=12)
+    for sc, yaw_ in enumerate((0.5, 2.07)):
+        make_rot_box(f"Sunday_Country_Score_{sc}" + SUN, (cx0, cy0, tt + 0.016 + 0.0985), (0.085, 0.007, 0.003), (0.62, 0.50, 0.36, 1.0), yaw=yaw_)
     # (pass 406) no floured hand-prints: no line names them, and the touch
     # (ch17: "Aud put her hand briefly on Marit's hand") was at another seat.
 
@@ -755,7 +797,7 @@ def build_back_door_2026_10():
     # the gravel side lot, Finn's truck (the crow on its dashboard), the paper bag on the hood
     make_box("Hemlock_Lot_Gravel", (-7.2, 5.0, -0.02), (5.2, 11.6, 0.03), (0.52, 0.50, 0.44, 1.0))
     with _VT.tagged("d", _VEH):        # (pass 406) ch18's lot only
-        make_car("Pickup_Toyota", -8.6, 7.0, 4.9, (0.56, 0.54, 0.48, 1.0), pickup=True, along="Y")
+        make_car("Pickup_Toyota", -8.6, 7.0, 4.9, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y")   # (pass 602) the clearing's grey-green: it was a third colour for Finn's truck
     # (pass 473) "a brown paper bag in her hand" (ch18_stick n8, n17): it was a
     # plain box on the crates — a stranger read a box. The shared paper bag:
     # rolled cuff, centre fold, gusset creases.
@@ -768,7 +810,7 @@ def build_back_door_2026_10():
     make_box("Hemlock_Street_Centerline", (-16.15, 4.0, -0.038), (0.10, 40.0, 0.004), (0.84, 0.78, 0.30, 1.0))
     make_box("Hemlock_Curb_Parking_Asphalt", (-12.45, 4.0, -0.055), (2.3, 40.0, 0.03), (0.28, 0.28, 0.30, 1.0))   # the parking strip along the curb
     with _VT.tagged("d", _VEH):
-        make_car("Station_Wagon", -12.45, 8.5, 4.9, (0.34, 0.40, 0.36, 1.0), along="Y")
+        make_car("Station_Wagon", -12.45, 8.5, 4.9, (0.48, 0.36, 0.26, 1.0), along="Y", wagon=True)   # (pass 602) Tem's wagon as it stands at the cabin and the tower: brown, a WAGON (it was a green sedan)
     make_box("Hemlock_Far_Ground", (-22.0, 4.0, -0.03), (8.0, 40.0, 0.03), (0.22, 0.30, 0.16, 1.0))
     for hi, hy in enumerate((-4.0, 6.0, 16.0)):
         make_box(f"Hemlock_House_{hi}", (-21.5, hy, 1.6), (7.0, 7.0, 3.2), ((0.56, 0.52, 0.48, 1.0), (0.64, 0.60, 0.52, 1.0), (0.50, 0.54, 0.50, 1.0))[hi])
@@ -947,9 +989,31 @@ def build_main_room_2026_11():
     # set the box on the long table at the end nearest the back door"; Roy's
     # is "the size of Per's box" and sits "on the table in front of him".
     # [shot:insert box] aimed at Per's box on the door bench until draft 6. ──
-    make_box("Table_Box_Body__hb_box", (0.22, 4.90, 0.8375), (0.305, 0.155, 0.115), (0.52, 0.40, 0.28, 1.0))
-    make_box("Table_Box_Lid__hb_box", (0.22, 4.90, 0.906), (0.315, 0.165, 0.022), (0.40, 0.30, 0.20, 1.0))
-    make_box("Table_Box_Clasp__hb_box", (0.22, 4.819, 0.875), (0.035, 0.008, 0.030), (0.62, 0.52, 0.30, 1.0))
+    # (pass 603) TEM'S box is not Per's. It was built at Per's size (a foot by six inches:
+    # one bowl), and the text has it carry three up and four back: "Tem put the four bowls
+    # in the box she had brought the three up in. The box held the four" (ch17_aria n162);
+    # Roy's and Marina's are the ones "the size of Per's box". Half a metre by a third now,
+    # deep enough for bowls "the size of two cupped hands" two by two.
+    make_box("Table_Box_Body__hb_box", (0.22, 4.90, 0.78 + 0.10), (0.50, 0.32, 0.20), (0.52, 0.40, 0.28, 1.0))
+    make_box("Table_Box_Lid__hb_box", (0.22, 4.90, 0.78 + 0.20 + 0.012), (0.515, 0.335, 0.024), (0.40, 0.30, 0.20, 1.0))
+    make_box("Table_Box_Clasp__hb_box", (0.22, 4.736, 0.78 + 0.165), (0.045, 0.008, 0.040), (0.62, 0.52, 0.30, 1.0))
+    for hs in (-0.16, 0.16):
+        make_box(f"Table_Box_Handle_{'W' if hs < 0 else 'E'}__hb_box", (0.22 + (0.254 if hs > 0 else -0.254), 4.90, 0.78 + 0.13), (0.008, 0.12, 0.022), (0.40, 0.30, 0.20, 1.0))
+    # (pass 604) ROY'S BOX. "He set the wooden box on the table at the head opposite Hans.
+    # He sat down" (ch17_roy n29); "Roy stopped. He looked at the box on the table in
+    # front of him" (n111); "Then he opened the box" (n121) — those `insert box` lines
+    # framed TEM'S box, the only one on the table. "The box was the size of Per's box.
+    # The box was old. The box had a spiral carved into the lid": the cabin's Box_Olaus
+    # (build_cabin_interior), at his place at the far head, from the line he sets it
+    # down (the twin view hans_bakery_sunday_roy) until the bowls are out (ch17_aria,
+    # where his bowl stands on this spot).
+    from _props.cedar_bowls import CEDAR_MD, CEDAR_LT, CEDAR_DK
+    RB = "__hans_bakery_sunday_roy"
+    rbx, rby = -0.27, 4.98
+    make_box("Roys_Box_Body" + RB, (rbx, rby, 0.78 + 0.0775), (0.305, 0.27, 0.155), CEDAR_MD)
+    make_box("Roys_Box_Lid" + RB, (rbx, rby, 0.78 + 0.155 + 0.009), (0.315, 0.28, 0.018), CEDAR_LT)
+    make_cyl("Roys_Box_Lid_Spiral" + RB, (rbx, rby, 0.78 + 0.155 + 0.0185), 0.060, 0.001, CEDAR_DK, segments=14)
+    make_box("Roys_Box_Clasp" + RB, (rbx, rby - 0.139, 0.78 + 0.125), (0.035, 0.008, 0.030), (0.52, 0.44, 0.26, 1.0))
     # ── the aprons, on the W wall by the front ──
     wx = -ROOM_W/2.0 + 0.10
     make_box("Apron_Hook_Board", (wx + 0.022, 0.95, 1.66), (0.02, 0.80, 0.08), wood_dk)

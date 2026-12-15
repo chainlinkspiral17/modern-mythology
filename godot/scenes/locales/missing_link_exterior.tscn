@@ -259,9 +259,9 @@ omni_range = 3.5
 ; "headlights crawl over the wet asphalt": low past the trash can, the
 ; wet apron, the nose and the open doors
 [node name="shot_insert_apron__shuttle_bench_bus" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(9.0, 0.9, -6.6)
-rotation = Vector3(-0.0716, 1.7783, 0.0)
-metadata/fov = 44.0
+position = Vector3(9.600, 0.950, -7.200)
+rotation = Vector3(-0.0600, 1.9400, 0.0)
+metadata/fov = 50.0
 
 ; (2026-11-03) "The doors do not close": the Shillelagh's doors from the curb (1.8 m off, one glow)
 [node name="shot_insert_doors__shuttle_bench_bus" type="Marker3D" parent="." groups=["vn_shot"]]

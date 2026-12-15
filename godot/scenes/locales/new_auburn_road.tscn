@@ -433,7 +433,8 @@ offset_bottom = 980.0
 script = ExtResource("14_dbgm")
 
 ; ── Live Oak + the Cypress (2026-09-03) ───────────────────────────
-[node name="Unit_Door_Gap" type="OmniLight3D" parent="."]
+; (pass 622) ch14's night only: the door is open two inches there; ch20 and ch22 the unit is dark
+[node name="Unit_Door_Gap__new_auburn_strip_mall_early" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.6, 1.2, -43.9)
 light_color = Color(1, 0.88, 0.62, 1)
 light_energy = 0.6
@@ -664,17 +665,7 @@ position = Vector3(10.617, 2.051, -42.025)
 rotation = Vector3(-0.2618, -1.4408, 0.0)
 metadata/fov = 35.0
 
-; insert: the dark sedan's plate in the sodium light (it framed the Civic's own plate)
-[node name="shot_insert_plate__new_auburn_strip_mall" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(28.000, 0.900, -48.300)
-rotation = Vector3(-0.1752, -3.1416, 0.0)
-metadata/fov = 34.0
 
-; (view_twin) new_auburn_strip_mall's frame in new_auburn_strip_mall_early
-[node name="shot_insert_plate__new_auburn_strip_mall_early" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(28.000, 0.900, -48.300)
-rotation = Vector3(-0.1752, -3.1416, 0.0)
-metadata/fov = 34.0
 
 
 
@@ -734,3 +725,15 @@ font = ExtResource("433_chalk")
 font_size = 230
 horizontal_alignment = 0
 vertical_alignment = 0
+
+; (pass 504) the Foxhole's back door from the service lot, its lamp and kegs ("He walks across the lot to the propped-open door", vol6 ch20; "He walks to the back door of the venue", ch22). The plain insert door faces Jesse's Civic (ch22 n11, the trunk).
+[node name="shot_insert_back_door" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(8.600, 1.500, -47.200)
+rotation = Vector3(-0.1100, -1.2007, 0.0)
+metadata/fov = 40.0
+
+; (pass 604) vol6 ch14 n27 'At ten twenty-three, Jesse takes out his phone': the lit screen through the Civic's windshield, from over the nose
+[node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(7.250, 1.750, -40.300)
+rotation = Vector3(-0.4300, 2.8550, 0.0)
+metadata/fov = 40.0

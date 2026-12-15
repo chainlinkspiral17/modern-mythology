@@ -176,12 +176,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze][shot:insert van]There is no construction on Linden. She drives it anyway. She notices, at the intersection with Fifth, a NexCorp van parked at the corner lot of a dental office that is closed on Tuesdays. The van's engine is running. The van is facing her direction.",
+      "text": "[view:kwik_stop_interior_van][mood:macro_haze][shot:insert van]There is no construction on Linden. She drives it anyway. She notices, at the intersection with Fifth, a NexCorp van parked at the corner lot of a dental office that is closed on Tuesdays. The van's engine is running. The van is facing her direction.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not slow down. She does not speed up. She drives the posted limit.",
+      "text": "[view:vehicle_cab_corolla][mood:day_bright]She does not slow down. She does not speed up. She drives the posted limit.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/031.mp3"
     },
     {
@@ -192,7 +192,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She drives home.",
+      "text": "She drives home.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/033.mp3"
     },
     {

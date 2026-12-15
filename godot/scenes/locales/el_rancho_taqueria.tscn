@@ -175,18 +175,21 @@ transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 4,
 light_color = Color(1.00, 0.92, 0.68, 1)
 light_energy = 1.1
 shadow_enabled = false
+metadata/daylight = true
 
 [node name="Fill" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, -3, 4, 0)
 light_color = Color(0.96, 0.78, 0.52, 1)
 light_energy = 0.45
 shadow_enabled = false
+metadata/daylight = true
 
 [node name="Back" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, 0, 4, -6)
 light_color = Color(0.62, 0.74, 0.86, 1)
 light_energy = 0.2
 shadow_enabled = false
+metadata/daylight = true
 
 ; Warm overhead pools over the dining floor (festoon/pendant practicals)
 [node name="Practical_Overhead_W" type="OmniLight3D" parent="."]
@@ -226,6 +229,26 @@ light_color = Color(1.00, 0.78, 0.46, 1)
 light_energy = 2.2
 shadow_enabled = false
 omni_range = 12.00
+
+; (pass 593) THE SET IS ONLY EVER NIGHT: vol6 ch16 "at four-oh-six AM", ch22_vinton "at ten forty-two
+; PM". The three suns above follow the mood now (metadata/daylight; both chapters are on mood:night),
+; both presets carry a night sky, and outside the pole light throws as far as the wall and the car.
+[node name="Lot_Pole_Lamp_Throw__el_rancho_drive_thru" type="OmniLight3D" parent="."]
+position = Vector3(-12.910, 5.600, -7.500)
+light_color = Color(1.00, 0.78, 0.46, 1)
+light_energy = 3.0
+shadow_enabled = false
+omni_range = 21.00
+
+; the painted sign over the front, washed from the canopy edge
+[node name="Sign_Wash__el_rancho_drive_thru" type="SpotLight3D" parent="."]
+position = Vector3(0.000, 3.000, 2.200)
+rotation = Vector3(0.5020, 0.0000, 0)
+light_color = Color(1.0, 0.92, 0.78, 1)
+light_energy = 3.0
+shadow_enabled = false
+spot_range = 7.0
+spot_angle = 52.0
 
 [node name="Interior" parent="." instance=ExtResource("1_glb")]
 

@@ -43,12 +43,12 @@
     },
     {
       "t": "narrate",
-      "text": "In the darkroom at 3017 Verbena, Mr. Henderson has taken three new photographs. He is developing them now.",
+      "text": "[view:darkroom][shot:insert tray]In the darkroom at 3017 Verbena, Mr. Henderson has taken three new photographs. He is developing them now.",
       "voice": "assets/audio/voice/vol6_ch2_coda/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "In his bedroom, Jesse Henderson is not asleep. He is on his phone, reading, for the eleventh time, a text from Sam Miller that had come through at 21:44 reading only — you up.",
+      "text": "[view:jesse_bedroom_late][shot:insert phone]In his bedroom, Jesse Henderson is not asleep. He is on his phone, reading, for the eleventh time, a text from Sam Miller that had come through at 21:44 reading only — you up.",
       "voice": "assets/audio/voice/vol6_ch2_coda/009.mp3"
     },
     {
@@ -58,17 +58,17 @@
     },
     {
       "t": "narrate",
-      "text": "At the Kwik Stop, Jen the day manager is closing up.",
+      "text": "[view:kwik_stop_interior][mood:convenience_night]At the Kwik Stop, Jen the day manager is closing up.",
       "voice": "assets/audio/voice/vol6_ch2_coda/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "At the Pit Stop, Ben is on a double. He is still on the grill. He is also, between orders, watching the parking lot.",
+      "text": "[view:pit_stop_kitchen]At the Pit Stop, Ben is on a double. He is still on the grill. He is also, between orders, watching the parking lot.",
       "voice": "assets/audio/voice/vol6_ch2_coda/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:closeup sam]At Sam Miller's house, Sam is at her desk. Her bedroom door is closed. She is holding her phone in her lap. The text she sent Jesse at 21:44 is marked delivered, not read.",
+      "text": "[view:sam_bedroom][mood:night][shot:closeup sam]At Sam Miller's house, Sam is at her desk. Her bedroom door is closed. She is holding her phone in her lap. The text she sent Jesse at 21:44 is marked delivered, not read.",
       "voice": "assets/audio/voice/vol6_ch2_coda/013.mp3"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "t": "narrate",
-      "text": "The summer is three days old. The hum, everywhere, holds.",
+      "text": "[view:meadowlark_circle_night]The summer is three days old. The hum, everywhere, holds.",
       "voice": "assets/audio/voice/vol6_ch2_coda/016.mp3"
     },
     {

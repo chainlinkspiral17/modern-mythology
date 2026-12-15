@@ -588,3 +588,9 @@ metadata/fov = 45.0
 position = Vector3(1.600, 6.500, -2.600)
 rotation = Vector3(-0.0805, -3.1416, 0.0)
 metadata/fov = 45.0
+
+; (pass 507) the studio's east wall, the last of Dean's framed photographs ("The last photograph on the east wall: Dean in '41", vol7 ch22); the plain photograph is the lobby desk's
+[node name="shot_insert_photograph__cedar_tower_studio" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.850, 6.550, -5.800)
+rotation = Vector3(0.0400, -1.0430, 0.0)
+metadata/fov = 30.0

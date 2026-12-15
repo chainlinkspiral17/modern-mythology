@@ -256,7 +256,7 @@
       "t": "say"
     },
     {
-      "text": "Marina walked to her wagon. She drove north on 101.",
+      "text": "[shot:establish c]Marina walked to her wagon. She drove north on 101.",
       "t": "narrate"
     },
     {

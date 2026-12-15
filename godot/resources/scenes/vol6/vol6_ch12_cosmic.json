@@ -183,7 +183,7 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off]She closes the notebook.",
+      "text": "[shot:insert notebook][panel:off]She closes the notebook.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/036.mp3"
     },
     {
@@ -212,7 +212,7 @@
     },
     {
       "t": "narrate",
-      "text": "She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert door]She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/042.mp3"
     },
     {
@@ -222,7 +222,7 @@
     },
     {
       "t": "narrate",
-      "text": "The shop, opened, makes a different sound than the shop, closed. The HVAC, set for daytime, comes on with its standard clunk. The Galactus light on the floor shifts as the morning sun moves. The brass bell hangs still above the door.",
+      "text": "[shot:insert bell]The shop, opened, makes a different sound than the shop, closed. The HVAC, set for daytime, comes on with its standard clunk. The Galactus light on the floor shifts as the morning sun moves. The brass bell hangs still above the door.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/044.mp3"
     },
     {
@@ -236,7 +236,7 @@
     },
     {
       "t": "narrate",
-      "text": "She makes a coffee from the Mr. Coffee on the file cabinet that has, by Rick's report, been the Mr. Coffee since 2008.",
+      "text": "[shot:insert coffee_maker]She makes a coffee from the Mr. Coffee on the file cabinet that has, by Rick's report, been the Mr. Coffee since 2008.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/047.mp3"
     },
     {
@@ -743,7 +743,7 @@
     },
     {
       "t": "narrate",
-      "text": "The back office is small. The desk is small. The file cabinet is small. The Speak & Spell is on the shelf above the file cabinet, dim.",
+      "text": "[shot:insert speak_spell]The back office is small. The desk is small. The file cabinet is small. The Speak & Spell is on the shelf above the file cabinet, dim.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/134.mp3"
     },
     {

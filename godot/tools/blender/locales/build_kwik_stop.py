@@ -1345,6 +1345,12 @@ def build_exterior_through_windows():
     for sgn in (-1, 1):
         make_box(f"Canopy_Skirt_{'E' if sgn > 0 else 'W'}", (sgn * 6.94, canopy_y, 4.30),
                  (0.12, 7.76, 0.60), COL_CANOPY_TRIM)
+    # (pass 701) the downlight panels in the deck's underside (the night
+    # view's canopy lights hang from these)
+    for li, (lx, ly) in enumerate(((-2.0, canopy_y + 1.7), (2.0, canopy_y + 1.7),
+                                   (-2.0, canopy_y - 1.7), (2.0, canopy_y - 1.7))):
+        make_box(f"Canopy_Downlight_{li}", (lx, ly, canopy_z - 0.315),
+                 (0.70, 0.70, 0.03), (0.95, 0.96, 0.92, 1.0))
     # the band faces the store (the side the windows see)
     make_box("Canopy_Skirt_Branding",
              (0.0, canopy_y + 4.0 + 0.0025, 4.30),
@@ -3093,7 +3099,9 @@ def build_hero_props_2026_09():
     from _props.objects import make_smartphone
     make_smartphone("Counter_Phone", 5.38, 3.75, (1.0755) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
     # ── THE CARD · by the register ──
-    make_box("Roofing_Card", (5.00, 3.75, 1.0705), (0.089, 0.051, 0.001),
+    # (pass 585) ch4's only: "She had tucked it into her Kwik Stop apron pocket" — it is not
+    # on the counter in any other scene
+    make_box("Roofing_Card__kwik_stop_interior_card", (5.00, 3.75, 1.0705), (0.089, 0.051, 0.001),
              (0.93, 0.91, 0.84, 1.0))
     # ── THE SLUSHIE · WinTable_1 (top 0.76) ──
     make_cyl("Slushie_Cup", (-3.55, 0.98, 0.832), 0.045, 0.140,
@@ -3104,18 +3112,22 @@ def build_hero_props_2026_09():
              (0.86, 0.24, 0.20, 1.0), segments=6)
     make_box("Folded_Paper", (-3.78, 1.12, 0.766), (0.200, 0.140, 0.008),
              (0.86, 0.84, 0.78, 1.0))
+    # (pass 585) the van is ONE LINE's: "She notices, at the intersection with
+    # Fifth, a NexCorp van parked at the corner lot of a dental office" (ch3
+    # n30, on her drive home). Untagged, a NexCorp van stood at the curb
+    # outside the Kwik Stop in all ten scenes of the store. Its view only.
     # ── THE NEXCORP VAN · at the north curb of Linden, past the lot
     #    (2026-10-27: Linden is the real street now, build_forecourt_world;
     #    the van keeps its place relative to its insert marker)
     vy = -21.43
-    make_box("NexCorp_Van_Body", (2.9, vy, 1.02), (4.60, 1.90, 1.50), white)
-    make_box("NexCorp_Van_Windows", (2.9, vy + 0.965, 1.35), (1.40, 0.030, 0.50),
+    make_box("NexCorp_Van_Body__kwik_stop_interior_van", (2.9, vy, 1.02), (4.60, 1.90, 1.50), white)
+    make_box("NexCorp_Van_Windows__kwik_stop_interior_van", (2.9, vy + 0.965, 1.35), (1.40, 0.030, 0.50),
              (0.28, 0.32, 0.38, 1.0))
-    make_box("NexCorp_Van_Stripe", (2.9, vy + 0.965, 0.85), (3.80, 0.030, 0.25),
+    make_box("NexCorp_Van_Stripe__kwik_stop_interior_van", (2.9, vy + 0.965, 0.85), (3.80, 0.030, 0.25),
              (0.20, 0.45, 0.48, 1.0))
     for wi, (wx2, wy2) in enumerate(((1.6, vy + 0.825), (4.2, vy + 0.825),
                                      (1.6, vy - 0.825), (4.2, vy - 0.825))):
-        make_cyl(f"NexCorp_Van_Wheel_{wi}", (wx2, wy2, 0.35), 0.35, 0.25,
+        make_cyl(f"NexCorp_Van_Wheel_{wi}__kwik_stop_interior_van", (wx2, wy2, 0.35), 0.35, 0.25,
                  (0.14, 0.14, 0.15, 1.0), axis='Y', segments=10)
 
 
@@ -3278,6 +3290,31 @@ def _group_tagged(groups):
         pass
 
 
+COL_SEDAN_WHITE = (0.88, 0.88, 0.86, 1.0)
+REPORTER_SEDAN_XY = (-9.80, -4.40)   # the west stall nearest Gallatin, under the lot light
+REPORTER_SEDAN_L = 4.80
+
+
+def build_reporter_sedan():
+    """THE WHITE SEDAN (vol 6 ch3-4; pass 701). "There are two people in a
+    white sedan parked at the Kwik Stop for the past two days" (ch3
+    back_room) · "White sedan in Kwik Stop lot, two people, press lanyard"
+    (ch3 pit_stop_office) · ch4_kitchen n82: "Outside the rain comes down. At
+    nine-seventeen, in the Kwik Stop parking lot half a mile away, the white
+    sedan pulls up. The reporter and her partner sit in the car. They are
+    waiting." Backed into the west stall by Gallatin, nose out to the lot
+    (a stakeout parks to leave), under the lot light; only in the night
+    view (kwik_stop_lot_night), its parts under a tagged empty.
+
+    Draft N+1: the two of them as shapes behind the windshield (a phone's
+    glow on one face); rain on the asphalt (puddle plates catching the
+    canopy light); n83's empty stall once the sedan has gone — a second
+    view, or the cut to the unmapped east-side building and the van."""
+    cx, cy = REPORTER_SEDAN_XY
+    _kit_car("ReporterSedan", cx, cy, REPORTER_SEDAN_L, COL_SEDAN_WHITE, along="-Y")
+    _group_tagged((("ReporterSedan__kwik_stop_lot_night", ("ReporterSedan_",)),))
+
+
 def build_forecourt_world():
     """The streets and the ground past the lot (2026-10-27) — the edge of
     the set. The windows look onto 18 m of lot now; past it was void.
@@ -3345,6 +3382,7 @@ def main():
     build_hero_props_2026_09()
     build_forecourt_world()
     build_red_peugeot()
+    build_reporter_sedan()
     build_window_table_2026_11()
     export_glb()
 

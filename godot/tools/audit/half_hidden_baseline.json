@@ -11,6 +11,7 @@
   "cabin_interior:shot_insert_coat__cabin_interior_day_sticks": "pass 401: the cabin_interior_day frame's twin (view_twin), as judged in pass 390",
   "cabin_interior:shot_insert_coat__cabin_interior_three": "(view_twin) cabin_interior's frame, as judged: pass 390: the coat on its peg by the window reads",
   "(pass 414) the three left": "cosmic back office safe x2, editing suite cables: no line cues them (orphans); the frames are deleted",
-  "cosmic_comics_interior:shot_insert_bars__cosmic_comics_interior_morning": "(view_twin) cosmic_comics_interior's frame, as judged: pass 390: the purple light bars read on the floor past the bin"
+  "cosmic_comics_interior:shot_insert_bars__cosmic_comics_interior_morning": "(view_twin) cosmic_comics_interior's frame, as judged: pass 390: the purple light bars read on the floor past the bin",
+  "cabin_interior:shot_insert_coat__cabin_interior_day_package_away": "(pass 599) cabin_interior_day's frame placed by hand in its twin, as judged: pass 390: as the night frame"
  }
 }

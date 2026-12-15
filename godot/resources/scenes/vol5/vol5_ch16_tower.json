@@ -55,7 +55,7 @@
     },
     {
       "t": "narrate",
-      "text": "The teacup that had belonged to her mother — the one she had not, in Graustark, packed; the one she had carried separately, in her purse,",
+      "text": "[shot:insert teacup]The teacup that had belonged to her mother — the one she had not, in Graustark, packed; the one she had carried separately, in her purse,",
       "voice": "assets/audio/voice/vol5_ch16_tower/010.ogg"
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "t": "narrate",
-      "text": "The notice was on the table now, still in its envelope. She had not opened it. She did not, for once, need to open it to know what it said.",
+      "text": "[shot:insert table]The notice was on the table now, still in its envelope. She had not opened it. She did not, for once, need to open it to know what it said.",
       "voice": "assets/audio/voice/vol5_ch16_tower/030.ogg"
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "t": "narrate",
-      "text": "She set the award down on the table beside the eviction notice. The two objects, side by side. They went well together. They could, conceivably, be a still life. Two Aspects of a Career, Late October, Montreal, Mixed Media.",
+      "text": "[shot:insert award]She set the award down on the table beside the eviction notice. The two objects, side by side. They went well together. They could, conceivably, be a still life. Two Aspects of a Career, Late October, Montreal, Mixed Media.",
       "voice": "assets/audio/voice/vol5_ch16_tower/040.mp3"
     },
     {
@@ -305,12 +305,12 @@
     },
     {
       "t": "narrate",
-      "text": "They had — she knew this, dimly, from the brief Christmas card she had received and that had also, like the eviction notice, sat unopened on the table for several weeks before she had finally pried it open with her thumbnail one bad evening — they had had the second baby.",
+      "text": "[shot:insert card]They had — she knew this, dimly, from the brief Christmas card she had received and that had also, like the eviction notice, sat unopened on the table for several weeks before she had finally pried it open with her thumbnail one bad evening — they had had the second baby.",
       "voice": "assets/audio/voice/vol5_ch16_tower/060.ogg"
     },
     {
       "t": "narrate",
-      "text": "The card had a photograph of two small girls. Mackenzie had named the older one for the brother she had lost in the Sinkhole.",
+      "text": "[shot:insert card]The card had a photograph of two small girls. Mackenzie had named the older one for the brother she had lost in the Sinkhole.",
       "voice": "assets/audio/voice/vol5_ch16_tower/061.ogg"
     },
     {
@@ -559,7 +559,7 @@
     },
     {
       "t": "narrate",
-      "text": "She returned to the table. The eviction notice. The award. The little still life she had refused to photograph.",
+      "text": "[shot:insert table]She returned to the table. The eviction notice. The award. The little still life she had refused to photograph.",
       "voice": "assets/audio/voice/vol5_ch16_tower/111.mp3"
     },
     {
@@ -634,7 +634,7 @@
     },
     {
       "t": "narrate",
-      "text": "She closed the laptop.",
+      "text": "[shot:insert laptop]She closed the laptop.",
       "voice": "assets/audio/voice/vol5_ch16_tower/126.mp3"
     },
     {
@@ -706,7 +706,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drank her tea. She let the camera record her drinking it.",
+      "text": "[shot:insert camera]She drank her tea. She let the camera record her drinking it.",
       "voice": "assets/audio/voice/vol5_ch16_tower/140.mp3"
     },
     {

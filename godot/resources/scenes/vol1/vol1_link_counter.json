@@ -16,7 +16,7 @@
   },
   {
    "t": "narrate",
-   "text": "After a moment the door swings open and an arm comes through and sets a mug down in front of you. The arm withdraws. The door swings shut.",
+   "text": "[shot:insert mug]After a moment the door swings open and an arm comes through and sets a mug down in front of you. The arm withdraws. The door swings shut.",
    "voice": "assets/audio/voice/vol1_link_counter/002.mp3"
   },
   {
@@ -26,7 +26,7 @@
   },
   {
    "t": "narrate",
-   "text": "A second mug appears, by the same method, a foot to your left. Empty. Right side up. Waiting.",
+   "text": "[shot:insert mug]A second mug appears, by the same method, a foot to your left. Empty. Right side up. Waiting.",
    "voice": "assets/audio/voice/vol1_link_counter/004.mp3"
   },
   {

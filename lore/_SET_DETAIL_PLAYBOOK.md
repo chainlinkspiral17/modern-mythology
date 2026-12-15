@@ -84,6 +84,344 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-10 · the thing the prose LOOKS AT must exist, and the eye must reach it (pass 676)
+
+- **What happened:** vol 7's hinge (ch12_morning n131-144, the figure in the
+  yellow slicker on the second sea-stack) played over the hexagon at Finn's
+  feet: the overlook had been built from the platform's description and nobody
+  built what he looks out at. When the stacks went in, two Sitkas below the rail
+  stood 3-4 m over the eye and walled the view; a row run straight away from the
+  eye read as one block (no "water between the stacks"); and a closeup on a
+  figure 3.5° over the eye framed the rock face (closeups are levelled to
+  CLOSEUP_PITCH_MAX 0.035).
+- **Rule:** for any line where a character LOOKS (out at, across, up to), build
+  the object of the look and check the sightline from the vantage before
+  framing: nothing between the eye and the subject, the subject spread ACROSS
+  the frame when the text counts its parts, and a far, high subject framed from
+  its bearing at its height (perspective from 150 m+ does not change). An event
+  that comes and goes (the figure; "the fog closed") is a twin view
+  (`view_twin.py`) entered and left with `[view:]` on the lines, the shared
+  dressing in a VIEW_GROUP (`_props.view_tags.Views`).
+
+### 2026-12-06 · a twin does not inherit a part tagged to its source by name (pass 589)
+
+**What happened.** The Salty Tome's Monday view had parts tagged to it by
+name (`Picture_Book_Third__salty_tome_interior`, the door sign). Twinning
+that view for Roy's coat would have dropped them from the twin: a view tag
+names exactly one view, and `view_twin.py` extends tscn nodes and groups
+but only LISTS builder parts ("BUILDER ... tags FROM — add by hand").
+
+**The rules.**
+- Read view_twin's whole output, not its last lines. Every `BUILDER` line
+  is a part the twin will not have.
+- When a view gains its first twin, move its name-tagged parts to a group
+  (`st_monday`: the view and its twins) in the same pass. Later twins of
+  the same view join the group automatically (step 9).
+- To check after the fact: list the builder's parts that are in FROM's
+  view and not in TO's; the only ones left should be the difference the
+  twin was made for.
+
+### 2026-12-08 · a parked car is a fact of one scene (pass 619)
+
+**What happened.** The cars at a curb were built once for the night they
+are in the text and then tagged into every view of the street. The Chief's
+patrol car — parked at the Hendersons' for forty seconds in one chapter —
+stood there through six others; Sam's Corolla was there before Sam arrived.
+
+**The rules.**
+- A vehicle at a place is a STATE: list the lines that put it there (and
+  the line it leaves on) before tagging it to a view. Default is absent.
+- Arrivals in sequence ("X arrives first ... Y arrives second") are a
+  twin per arrival, cut back on the line the next one arrives.
+- A Blender empty whose name lists its views runs out of room at three
+  (63 characters): give the group a short VIEW_GROUPS name instead.
+
+### 2026-12-07 · an untagged prop is in every chapter before it (pass 608)
+
+**What happened.** The four bowls "on the asphalt at the wall" were built
+untagged for a late chapter, with each later view stripping them. The one
+view that existed BEFORE that chapter — the plain alley of three earlier
+chapters — never did: bowls in the alley a week before the story carries
+them there.
+
+**The rules.**
+- A thing that ARRIVES in the story is tagged for the views from its
+  arrival on. "Untagged, and the views without it strip it" is only safe
+  for things that are in the place from the first chapter.
+- When adding an arriving prop, list the set's presets in chapter order
+  and check the earliest one by render.
+
+### 2026-12-07 · stand a thing beside what it holds, and what it stands on (pass 604)
+
+**What happened.** Pass 603 made Per's box the same box in three sets — at
+30.5 x 15.5 cm, beside a bowl 24 cm across that the text lifts out of it.
+On the alley crate the same four bowls were 9 cm drums, because four bowls
+of the real size do not fit a 35 cm crate. Each prop had been sized from its
+own line ("about a foot long and six inches deep"; "the milk crate") and
+never against the thing it carries.
+
+**The rules.**
+- When the text puts A in B or A on B, the pair is one measurement. Write
+  both sizes down before building either; the stated dimension is kept and
+  the unstated one gives ("a foot long, six inches deep" says nothing about
+  width — the bowl sets it).
+- Decide WHICH of the pair is fixed before resizing anything. Here the bowl
+  was: a user picture is fitted to its hollow (never resized), and another
+  prop ("the small cedar bowl") is sized against it. Check the roster
+  (`grep -n <Part> tools/meshy_roster.json`) before changing a hero prop's
+  size.
+- If the real container is too small for the text's arrangement, look for
+  the real larger one of the same name (the long dairy crate is a milk
+  crate) before shrinking the contents.
+- A shared `_props` module is imported by dozens of builders: a set-specific
+  variant goes in the set's builder, or every importing set turns stale for
+  the user's rebuild (`stale_sets.py`).
+
+### 2026-12-07 · a thing that appears in several sets is ONE thing (pass 602)
+
+**What happened.** Finn's Toyota was built five times in five sets by five
+passes: grey-green twice, red twice, beige once. Tem's brown wagon was a
+green sedan at the bakery. Sam's Corolla, both Civics and BT's Altima each
+had two paints. Every copy was right for its own frame; a cut from the porch
+to the cab changed the truck's colour.
+
+**The rules.**
+- Before `make_car(...)` for a NAMED vehicle (anyone's), grep the builders
+  for it (`grep -n "make_car(" tools/blender/locales/*.py | grep -i <owner>`)
+  and take the existing paint and body type. If the text gives a colour
+  ("a 2017, beige"), that is the paint everywhere.
+- The same holds for any object the story carries between places: a bowl,
+  a box, a coat, a bag. One palette constant, one silhouette.
+- When unifying, the copy the most scenes see wins; say so, and say that the
+  colour is the user's to change.
+
+### 2026-12-07 · when a set stops doubling for another place, strip the other place out of it (pass 601)
+
+**What happened.** Bianca's Texas back porch doubled for the vol7 cabin's
+porch for a month. The cabin got its own. The Miller porch kept Finn's
+truck in the yard, four cedar bowls on a milk crate, Tem's smokers' tin and
+a crow on the rail through five vol6 chapters. The builder's header still
+said "also reused as Tem's cabin porch in vol7".
+
+**The rules.**
+- A builder whose docstring says "doubles for", "also reused as", or "the
+  vol N chapters this set stands in for": check whether it still does
+  (`grep -l <preset> resources/scenes/vol*/`). If not, everything marked
+  for the other place goes, and the header changes.
+- Read every `build_hero_props_2026_09` (and any "HERO PROPS FOR THE BLIND
+  CUES") block against today's chapters: each prop there was built for ONE
+  cue. Either it is tagged to that cue's view, or the text has it there in
+  every scene, or it goes.
+- Where the text says where a thing is put ("on the table", in "the back
+  booth by the window"), that is where it is built — not the nearest
+  surface to the camera the cue was first tried from.
+
+### 2026-12-07 · a hero prop outlives the staging it was built for (pass 597)
+
+**What happened.** A Telecaster on a stand and a spiral notebook were built
+into the Henderson kitchen for two insert cues, when the bridge scenes
+played there. The scenes moved to Jesse's bedroom (which has its own guitar
+and notebook); the kitchen kept both for three months, in nine scenes, and
+two frames no cue reached.
+
+**The rules.**
+- When a scene is re-homed to another set, grep the OLD set's builder for
+  the hero props that scene had there (its "HERO PROPS FOR ..." block) and
+  take them out in the same pass.
+- An orphan insert marker is a lead: `orphan_marker_audit` lists frames no
+  cue reaches. For each, ask whether its SUBJECT still belongs in the room.
+  The ceiling is not a budget to sit under.
+
+### 2026-12-07 · a hero food is its own shape, and a meal is a state (passes 591-592)
+
+**What happened.** The brioche four cues look at was three orange drums; the
+kitchen table one family eats eggs, caldo and enchiladas at was laid with the
+eggs for all three.
+
+**The rules.**
+- For every `insert <food>` cue, read the line for how the food is USED
+  (sliced ten times → a loaf; poured over → a sauce; "a small bowl ... a
+  piece of bread on the side") and build that, with `make_blob` / `make_lathe`
+  rather than a drum: bread is rounded, a boule is a dome, a plait is lobes.
+- A table that serves several meals gets one group per meal and one twin per
+  serving ("She brings him ...": the view changes on that line). Before the
+  serving the place is empty.
+- Things the text ties to an hour ("the small bowl of fruit she eats in the
+  late afternoon") belong to that hour's group, not to the room.
+- When a line lists several things ("the seeded rye, the dark country, and a
+  brioche"), the frame holds all of them.
+
+### 2026-12-06 · before adding the prop a line names, list what is already on the surface (pass 589)
+
+**What happened.** The bookshop counter had a `CounterBell` from its first
+draft. A later pass, working from the line "the small brass bell on the
+counter", added a `Brass_Bell` a metre up the same counter. Neither was
+bell-shaped, and the new one sat behind whatever stood in front of it.
+
+**The rule.** Before building a named prop, dump the parts already on that
+surface from the GLB (name, x/y/z extents) and grep the builder for the
+noun. If the thing exists under another name, improve and rename that one;
+do not add a second.
+
+### 2026-12-06 · a hero station built for one scene is in every scene that shares the room (pass 580)
+
+**What happened.** Maya's loose floorboard — the rug pulled back, the board
+out, the envelope and the photograph lying on the planks — was built for
+the one chapter where she lifts it, with no view tag. Ten scenes play in
+that room. In nine of them a sealed envelope nobody has found yet lay in
+plain sight on her floor.
+
+**The rules.**
+- The day a hero station is built, count the scenes that share its view
+  (`grep -c "3d:<view>" resources/scenes/vol*/*.json`). More than one, and
+  the station is a STATE: twin the view for its scene (`view_twin.py`) and
+  tag the station's parts to the twin. The untagged room is the room as
+  it is the rest of the time.
+- A scene that changes the object as it goes (seated, lifted, put back) is
+  several states; an inline `[view:]` on the line that changes it moves
+  between them without a node.
+- When a marker's subject gains a view tag, the marker takes the same tag.
+  A plain marker whose subject has left the plain view resolves to the
+  nearest thing of that name — a fence board in the yard.
+- A hero picture on a state's stand-in is restricted with `not_presets`,
+  never moved or resized.
+
+### 2026-12-06 · a room the story sleeps in needs its own camera, and a bed is a state (pass 578)
+
+**What happened.** Lena's one-bedroom had a bedroom — bed, nightstand,
+thermostat, a ceiling crack built for one line — and no way to look at it
+but two close inserts. Three chapters open with her in that bed; all three
+played on the front room, where the bed is behind a closed door. And the
+room had no window, in a chapter that begins "The bedroom at six was gray
+with the rain-light".
+
+**The rules.**
+- Count the lines that play in each ROOM of a set, not in the set. A room
+  with a dozen lines and no preset of its own is a missing view: twin the
+  set's view, move the camera into the room, and give the twin its own
+  `establish_b` / `establish_c` — the rotating establish angle otherwise
+  falls back to the plain markers, which stand in the other room.
+- A lived-in room is lit by something the text can name. If a line gives
+  the room daylight, it has a window; build it before the light.
+- A bed is furniture plus a state: made (the views where nobody is in it),
+  slept in (the views that open in it), and who is beside her. Lay the
+  covers by view (`make_bed(blanket=False)`), and keep the made state
+  identical to what it replaced.
+- The cast is not built into sets. A sleeper is her bedding; anything
+  more (a head, hair, an arm) is the user's call, in the portrait's
+  colours.
+
+### 2026-12-06 · before inventing a fixture to fill a floor, grep the text for the room's own (pass 576)
+
+**What happened.** Pass 479 doubled the Salty Tome's depth and filled the
+new entry with "the new-arrivals table in the entry where everyone stops" —
+a sensible bookshop fixture, and invented. The chapter that plays in that
+room (vol7 ch8_monday) names the entry's furniture itself: "the
+new-arrivals SHELF" (twice), "the small table by the window display"
+(twice, in two chapters), "the children's section" with a carpet, and "the
+CLOSED sign". None of the four was built; the invented table stood where
+the shelf belonged. The cabin, the same day: "a small shelf by the door"
+for the socks and "a small camp stove with a metal cone filter" were one
+line each and neither existed.
+
+**The rules.**
+- When a pass enlarges a room or fills an empty floor, the first things
+  built are the fixtures the text places there. Grep the room's chapters
+  for the furniture nouns (shelf, table, counter, section, rack, sign,
+  door, window, rug / carpet, hook, stove) BEFORE the first `make_`, and
+  build those under the text's own names. Only then fill what is left with
+  the trade's usual fixtures.
+- The text's noun is the fixture. A "shelf" people walk is not a table; a
+  "small table" people set a coat on is not a display. The wrong noun puts
+  every later cue on the wrong object.
+- Say in the roadmap which part of a placement is the text's and which is
+  the reading (the third picture book: that Roy picks it up is the text;
+  that it lay on the shelf's end is the reading).
+
+### 2026-12-06 · read every line that names an object before dressing it (pass 575)
+
+**What happened.** Eileen's "loaf of something wrapped in foil" (ch17 n20)
+was laid on the table opened, two slices cut — from the one line that
+introduced it and a later mention of "the coffee cake". Line 336 of the
+same chapter says it sat on the COUNTER, wrapped, unasked-about all
+morning, and was opened only after everyone had gone. And the cabin's table
+lamp burned in every view; a breakfast line says "The lamp was not lit".
+
+**The rules.**
+- Before building a prop, grep the WHOLE chapter (and the chapters that
+  share the room) for every word it goes by — loaf, foil, cake. The line
+  that introduces a thing rarely says where it ends up; a later line does.
+- A lamp is two things: the fixture (always there) and its burning (a
+  state). Tag the glow, the flame and the fixture's light to the views
+  where the text has it lit (`cab_night`), and leave the dark fixture in
+  the rest. The same for a sink light, a porch lamp, an oven.
+
+### 2026-12-05 · a door the text opens needs its open state and somewhere to open onto (pass 545)
+
+**What happened.** "She opened the apartment door ... A figure arrived at
+the landing" (vol5 ch18): forty-five lines with Natalie's door open, and
+the set had one state, shut, and nothing behind it. The first open leaf
+swung into the room and stood in the establish frame and beside Natalie's
+closeup camera; flat to the wall it would have hit her coat on its hook.
+
+**The rules.**
+- A state that holds for a SEGMENT of lines is a view: `tools/view_twin.py
+  FROM TO --scenes file.json:line` copies the rig, the ambient and the face
+  frames and puts `[view:TO]` on the line; put the room's own `[view:]` on
+  the line the state ends. Tag the old state's parts to the old views and
+  the new state's to the twin.
+- Swing a door where the room's cameras are not: check the establish and
+  every face frame against the leaf before choosing in or out.
+- The doorway now opens: build what it opens onto for every view (a landing,
+  a stair, a hall), light it from inside (a bulb on the far side reads as
+  the place being real), and check it head-on — an unlit hall renders as
+  the same black as the void.
+
+### 2026-12-05 · look at the hero object from its insert before building more (pass 542)
+
+**What happened.** "Its front window features a painted mural of
+Galactus" — four lines in three chapters lean on that window, and from
+inside the shop it read as a blue board: a later pass had taped a 1.6 x
+0.9 poster across the middle of the paint, and the paint itself was a
+translucent slab with two smaller slabs on it. Natalie's ringing phone
+("The phone rang four times") read as a paperback: it was built in its
+lock state, a dim wallpaper inside a bright rim.
+
+**The rules.**
+- Before adding anything to a wall, a window or a table, check whether a
+  line names something already there. A prop that covers a named object
+  is a bug however well it is made (the poster now sits in the glass's
+  low corner).
+- A named object is a SHAPE first: a mural of a figure is the figure's
+  silhouette (helm and fins, face, raised arms) with clear glass between
+  the parts, not a tinted pane.
+- An object's state is part of what it is. If the line says it rings, the
+  insert shows the call screen; tag the state to the view the line plays
+  in (`__natalie_apartment_night`) and leave the other views their own.
+- A stand-in may carry the user's Hero Studio picture (the roster entry's
+  `apply` block: centre, size, facing, the part it hides). Moving or
+  resizing that part breaks the picture's fit (hero_art_placement_audit's
+  MISFIT / OFF-FACE). Move the picture WITH it — the apply centre and
+  facing in the roster, its size unchanged — and keep the stand-in the
+  picture's size (pass 544: the hospice beach print's sky and sand went
+  back over the bed; pass 542: the shop poster went to the east window).
+
+### 2026-12-04 · an insert's subject must read at insert size (pass 496)
+
+**What happened.** Two lines finally cut to their objects and the objects
+did not read. Jimmy's "yellowed lace curtain" was one translucent sheet
+the size of the window: at insert distance a flat yellow field between two
+shutters. Bianca's "second pot" framed a coffee maker that was a black box
+with a solid brown lathe for a carafe, lost in the box's own shadow.
+
+**The rule.** A prop built for the wide frame (a colour block in the right
+place) is not ready for its insert. When a line puts the camera on it, give
+it the parts that say what it is at that size: lace has a rod, ribs, folds,
+a hem and the half that was pushed aside, so the light through the gap
+shows it is cloth over glass; a coffee maker has a glass carafe with coffee
+IN it, a hood, a warming plate, a red light. Then frame it so it fills the
+frame. A 50° lens across a room makes any window a small yellow rectangle.
+
 ### 2026-11-30 · read the WIDE frames for the world's edge, and check the resume before blaming the director (pass 486)
 
 **What happened.** Three sets showed an empty plain and the horizon from

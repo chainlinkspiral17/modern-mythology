@@ -437,7 +437,7 @@
     },
     {
       "t": "narrate",
-      "text": "He hung up. He sat. He stared at the construction plans on the desk in front of him, plans he had loved when they were drafted and had loved less every week since.",
+      "text": "[shot:insert plans]He hung up. He sat. He stared at the construction plans on the desk in front of him, plans he had loved when they were drafted and had loved less every week since.",
       "voice": "assets/audio/voice/vol5_ch5_hierophant/084.mp3"
     },
     {
@@ -452,7 +452,7 @@
     },
     {
       "t": "narrate",
-      "text": "Outside, the New Orleans afternoon slid sideways into evening. The hammer downstairs stopped. The radio went off. The crew went home.",
+      "text": "[shot:insert window]Outside, the New Orleans afternoon slid sideways into evening. The hammer downstairs stopped. The radio went off. The crew went home.",
       "voice": "assets/audio/voice/vol5_ch5_hierophant/087.mp3"
     },
     {

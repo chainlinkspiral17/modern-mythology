@@ -13,7 +13,7 @@ import os, sys, math
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, make_tube, make_lathe, make_rot_box, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_tube, make_lathe, make_rot_box, make_chamfer_box, export_glb
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings
 from _props.store_fixtures import make_counter, make_register
 from _props.decor import make_wall_clock, make_floor_plant, make_faded_poster, make_calendar
@@ -167,7 +167,15 @@ def build_sales_counter():
     for si in range(4):
         make_box(f"CounterStack_{si}", (cx - 0.05, cy - 0.60, top_z + 0.03 + si*0.055),
                  (0.34, 0.24, 0.05), BOOK_SPINES[si % len(BOOK_SPINES)])
-    make_cyl("CounterBell", (cx - 0.10, cy - 1.00, top_z + 0.025), 0.05, 0.05, COL_BRASS, segments=12)   # on the top
+    # (pass 589) ONE bell, and bell-shaped. This was a 10 cm brass drum
+    # (CounterBell); a later pass added a second, 6 cm drum (Brass_Bell) up the
+    # counter for the line that names it ("the small brass bell on the counter",
+    # vol7 ch8_aria n57) — two bells, and the second sat behind whatever stood
+    # in front of it. Now the one turned hand bell, here; the aria views strip
+    # it and lay Bell_Brass_Upended in its place.
+    make_lathe("Brass_Bell", (cx - 0.10, cy - 1.00, top_z),
+               [(0.0, 0.0), (0.036, 0.0), (0.035, 0.008), (0.029, 0.034), (0.017, 0.050), (0.007, 0.056),
+                (0.007, 0.074), (0.011, 0.084), (0.011, 0.094), (0.0, 0.098)], COL_BRASS, segments=14)
     # Green banker's lamp
     make_cyl("DeskLamp_Base", (cx + 0.05, cy + 1.05, top_z + 0.03), 0.06, 0.04, COL_BRASS, segments=10)
     make_cyl("DeskLamp_Stem", (cx + 0.05, cy + 1.05, top_z + 0.14), 0.012, 0.20, COL_BRASS)
@@ -380,6 +388,17 @@ def build_office_2026_10():
     # Petra's wool blanket folded on the couch's west arm
     make_box("Office_Blanket", (2.15, 6.85, 0.40), (0.40, 0.56, 0.12), (0.36, 0.30, 0.34, 1.0))
     make_box("Office_Blanket_Fold", (2.15, 6.85, 0.475), (0.36, 0.50, 0.03), (0.40, 0.33, 0.37, 1.0))
+    # (pass 641) vol7 ch14_petra n94-95: "She lay down. Petra came in behind her with
+    # a wool blanket and put it over her ... Lena lay on the couch. She closed her eyes."
+    # The office view (that chapter's only) has the blanket spread the couch's length
+    # over a body lying on the seat; it strips the folded one (Office_Blanket).
+    from _props.geometry import make_soft_box as _msb, make_blob
+    _W = "__salty_tome_office"
+    _wool, _wool_dk = (0.36, 0.30, 0.34, 1.0), (0.31, 0.26, 0.30, 1.0)
+    _msb("Couch_Wool_Blanket" + _W, (2.95, 6.72, 0.56), (1.46, 0.50, 0.16), _wool, round=0.55, puff=0.3)
+    _msb("Couch_Wool_Blanket_Drop" + _W, (2.95, 6.46, 0.42), (1.40, 0.03, 0.24), _wool_dk, round=0.4)
+    make_blob("Couch_Wool_Blanket_Shoulder" + _W, (3.38, 6.74, 0.62), 0.17, _wool, noise=0.05, seed=31, squash=0.62)
+    make_blob("Couch_Wool_Blanket_Hip" + _W, (2.80, 6.72, 0.61), 0.18, _wool, noise=0.05, seed=37, squash=0.58)
     # the filing cabinet in the NE corner, the wastebasket, the rug, the desk chair
     make_box("Office_File_Cabinet", (3.72, 8.70, 0.36), (0.42, 0.56, 0.72), (0.44, 0.46, 0.44, 1.0))
     for di in range(2):
@@ -618,9 +637,40 @@ def build_hero_props_2026_09():
                                                            (0.026, 0.085), (0.010, 0.095), (0.0, 0.097)], brass, segments=16)
     make_cyl("Door_Bell_Clapper", (0.30, FRONT_Y + 0.26, 2.285), 0.012, 0.024,
              (0.30, 0.26, 0.20, 1.0), segments=8)
-    make_cyl("Brass_Bell", (2.82, 2.35, 1.028), 0.030, 0.045, brass, segments=8)
-    make_cyl("Brass_Bell_Handle", (2.82, 2.35, 1.065), 0.008, 0.030,
-             (0.55, 0.44, 0.22, 1.0), segments=6)
+    # (pass 589) THE COUNTER ON MONDAY AFTERNOON (ch8_aria). "Tem ... pulled the
+    # small stool Lena used when she was alone in the shop around to her side
+    # and sat on it" (n49) — there was no stool. It stands behind the counter
+    # (Counter_Stool_Home); in the aria views (st_aria) it is on the customer's
+    # side, the brass bell lies "upended on the wood" (n57, n66) and "the cup
+    # of cold coffee" stands in front of Tem (n66). Those two presets strip
+    # the upright bell and the stool's home place.
+    def _stool(nm, sx_, sy_):
+        make_cyl(nm + "_Seat", (sx_, sy_, 0.60), 0.155, 0.04, COL_WOOD, segments=12)
+        for li, (lx, ly) in enumerate(((-0.10, -0.10), (0.10, -0.10), (-0.10, 0.10), (0.10, 0.10))):
+            make_box(nm + "_Leg_%d" % li, (sx_ + lx, sy_ + ly, 0.29), (0.03, 0.03, 0.58), COL_WOOD_DK)
+        make_box(nm + "_Rung_X", (sx_, sy_ - 0.10, 0.20), (0.20, 0.02, 0.02), COL_WOOD_DK)
+        make_box(nm + "_Rung_Y", (sx_ + 0.10, sy_, 0.24), (0.02, 0.20, 0.02), COL_WOOD_DK)
+    _stool("Counter_Stool_Home", 3.42, 2.20)
+    AR = "__st_aria"
+    def _stool_tag(nm, sx_, sy_):
+        make_cyl(nm + "_Seat" + AR, (sx_, sy_, 0.60), 0.155, 0.04, COL_WOOD, segments=12)
+        for li, (lx, ly) in enumerate(((-0.10, -0.10), (0.10, -0.10), (-0.10, 0.10), (0.10, 0.10))):
+            make_box(nm + "_Leg_%d" % li + AR, (sx_ + lx, sy_ + ly, 0.29), (0.03, 0.03, 0.58), COL_WOOD_DK)
+        make_box(nm + "_Rung_X" + AR, (sx_, sy_ - 0.10, 0.20), (0.20, 0.02, 0.02), COL_WOOD_DK)
+        make_box(nm + "_Rung_Y" + AR, (sx_ + 0.10, sy_, 0.24), (0.02, 0.20, 0.02), COL_WOOD_DK)
+    _stool_tag("Tem_Stool", 1.95, 2.30)
+    ctop = 1.0055
+    # the bell on its side, mouth to the south, where the upright one stands
+    # (2.50, 1.60): lip, body, shoulder, handle, knob about one level axis
+    bz = ctop + 0.036
+    for nm, by_, br, bl, bc in (("", 1.561, 0.036, 0.012, brass), ("_Body", 1.579, 0.031, 0.024, brass),
+                                ("_Shoulder", 1.599, 0.020, 0.016, brass), ("_Handle", 1.630, 0.008, 0.046, (0.55, 0.44, 0.22, 1.0)),
+                                ("_Knob", 1.657, 0.011, 0.010, (0.55, 0.44, 0.22, 1.0)),
+                                ("_Mouth", 1.5545, 0.031, 0.002, (0.20, 0.15, 0.08, 1.0))):
+        make_cyl("Bell_Brass_Upended" + nm + AR, (2.50, by_, bz), br, bl, bc, axis='Y', segments=12)
+    make_lathe("Counter_Cup_Tem" + AR, (2.34, 2.22, ctop), [(0.034, 0.0), (0.039, 0.006), (0.041, 0.082), (0.043, 0.092), (0.037, 0.092), (0.0, 0.086)],
+               (0.84, 0.82, 0.76, 1.0), segments=14)
+    make_cyl("Counter_Cup_Tem_Coffee" + AR, (2.34, 2.22, ctop + 0.080), 0.035, 0.004, (0.20, 0.12, 0.07, 1.0), segments=14)
 
 
 def build_alley_2026_09():
@@ -677,16 +727,52 @@ def build_alley_2026_09():
     make_box("Face_Hair_Brick", (-0.8, AL_Y1 - 0.135, 1.715), (1.60, 0.002, 1.93), (0.50, 0.33, 0.26, 1.0))
     # the milk crate at the foot of the wall + what is on it
     from _props.objects import make_milk_crate
-    make_milk_crate("Wall_Crate", -1.6, 11.55, 0.0, s=0.35, h=0.32, upside_down=True)   # (pass 456) "the milk crate at the foot of the wall": a crate, not a cube
+    # (pass 456) "the milk crate at the foot of the wall": a crate, not a cube.
+    # (pass 604) THE LONG DAIRY CRATE, 0.50 x 0.36: ch20 stands FOUR of Olaf's bowls on
+    # it ("arranged them on the crate in the order they had been at the bakery"), then
+    # the cedar "at the center" and the notebook "beside the cedar". On the 0.35 m square
+    # crate that row was four 9 cm cylinders — a third the size of the same bowls on
+    # Hans's table three chapters back. The bowl keeps its size in every room
+    # (_props/cedar_bowls; a picture is fitted to its hollow), so the crate is the long
+    # one, built here (not in _props/objects: the square crate is in a dozen sets).
+    def _long_crate(prefix, x, y, sx, sy, h, color=(0.20, 0.34, 0.60, 1.0)):
+        hx, hy, t = sx / 2.0, sy / 2.0, 0.022
+        for i, (ex, ey) in enumerate(((-1, -1), (1, -1), (1, 1), (-1, 1))):
+            make_box(f"{prefix}_Post_{i}", (x + ex * (hx - t / 2), y + ey * (hy - t / 2), h / 2.0), (t, t, h), color)
+        for nm, z, hh in (("Rim", h - 0.018, 0.036), ("Band", h * 0.48, 0.030), ("Foot", 0.012, 0.024)):
+            for e in (-1, 1):
+                make_box(f"{prefix}_{nm}_X{e:+d}", (x, y + e * (hy - 0.007), z), (sx - 2 * t, 0.014, hh), color)
+                make_box(f"{prefix}_{nm}_Y{e:+d}", (x + e * (hx - 0.007), y, z), (0.014, sy - 2 * t, hh), color)
+        for k in range(4):
+            off = -hx + t + (k + 0.5) * (sx - 2 * t) / 4
+            for e in (-1, 1):
+                make_box(f"{prefix}_Slat_X{e:+d}_{k}", (x + off, y + e * (hy - 0.007), h / 2.0), (0.020, 0.010, h - 0.05), color)
+        for k in range(3):
+            off = -hy + t + (k + 0.5) * (sy - 2 * t) / 3
+            for e in (-1, 1):
+                make_box(f"{prefix}_Slat_Y{e:+d}_{k}", (x + e * (hx - 0.007), y + off, h / 2.0), (0.010, 0.020, h - 0.05), color)
+        for k in range(4):                       # upside down: the bottom's grid is the top
+            off = -hy + t + (k + 0.5) * (sy - 2 * t) / 4
+            make_box(f"{prefix}_Grid_X_{k}", (x, y + off, h - 0.008), (sx - 2 * t, 0.018, 0.012), color)
+        for k in range(6):
+            off = -hx + t + (k + 0.5) * (sx - 2 * t) / 6
+            make_box(f"{prefix}_Grid_Y_{k}", (x + off, y, h - 0.008), (0.018, sy - 2 * t, 0.012), color)
+    _long_crate("Wall_Crate", -1.6, 11.55, 0.50, 0.36, 0.32)
     make_cyl("Brush_Jar", (-1.70, 11.66, 0.375), 0.040, 0.11, (0.72, 0.76, 0.74, 0.6), segments=10)
     make_cyl("Paint_Brush", (-1.70, 11.66, 0.52), 0.007, 0.18, (0.62, 0.50, 0.32, 1.0), segments=6)
     make_box("Carved_Cedar", (-1.48, 11.66, 0.345), (0.07, 0.05, 0.05), cedar_dk)
-    make_box("Kai_Notebook", (-1.60, 11.47, 0.326), (0.11, 0.15, 0.012), (0.30, 0.44, 0.58, 1.0))
+    # (pass 604) at the crate's front-left corner: clear of the four bowls in ch20's views
+    make_box("Kai_Notebook", (-1.785, 11.455, 0.326), (0.11, 0.15, 0.012), (0.30, 0.44, 0.58, 1.0))
     make_box("Canvas_Bag", (-2.15, 11.55, 0.09), (0.28, 0.20, 0.18), (0.62, 0.58, 0.48, 1.0))
     # the four bowls on the asphalt at the wall
-    for bi, (bx, by) in enumerate(((-2.9, 11.5), (-3.25, 11.45), (-2.75, 11.72), (-3.5, 11.7))):
-        make_cyl(f"Cedar_Bowl_{bi}", (bx, by, 0.0275), 0.085, 0.055, cedar, segments=12)
-        make_cyl(f"Cedar_Bowl_Rim_{bi}", (bx, by, 0.0575), 0.068, 0.005, cedar_dk, segments=12)
+    # (pass 603) THE SAME FOUR BOWLS as on the cabin's table and Hans's (_props/cedar_bowls,
+    # pass 454): the spiral, the three totems, the flame-mark; the third is the palm-size
+    # substrate-bowl. Here they were four brown drums — ch20's and ch21's `insert bowls`
+    # looked at them. Untagged, as before: the views without them strip "Cedar_Bowl_".
+    from _props.cedar_bowls import make_olaf_bowl
+    for bi, (bx, by, sc, slk) in enumerate(((-2.9, 11.5, 1.0, False), (-3.25, 11.45, 1.0, False),
+                                            (-2.75, 11.72, 0.62, True), (-3.5, 11.7, 1.0, False))):
+        make_olaf_bowl(f"Cedar_Bowl_{bi}", bx, by, 0.0, "", s=sc, slicker=slk)
     # the crow on the dumpster lid
     make_crow("Alley_Crow", 2.0, 10.45, 1.28, facing=-1.0)
     # the laundromat's brick closes the far end
@@ -854,6 +940,10 @@ def build_vigil_2026_11():
     def T(m):
         m = "".join(ch for ch in "rgvabc" if ch in m)
         used.add(m)
+        # (pass 604) 6:59's view has a second state (salty_tome_gather_held, once Marit has
+        # lifted her bowl): what is in "g" alone is in both — the group st_g
+        if m == "g":
+            return "__st_g"
         return "__" + (VIEW[m] if len(m) == 1 else "st_" + m)
 
     class _tagged:
@@ -927,8 +1017,13 @@ def build_vigil_2026_11():
     #    Per behind her: "Per put his hand on her shoulder" ──
     cedar = (0.55, 0.38, 0.26, 1.0); cedar_dk = (0.44, 0.30, 0.20, 1.0); walnut = (0.34, 0.23, 0.16, 1.0)
     bx, by, bz = stand("Vv_Marit", -1.60, 11.03, 1.58, wool, white, "v", arms="front", stoop=0.10)
-    make_cyl("Vv_Marit_Bowl" + T("v"), (bx, by, bz + 0.03), 0.046, 0.045, cedar, segments=12)
-    make_cyl("Vv_Marit_Bowl_Rim" + T("v"), (bx, by, bz + 0.054), 0.036, 0.004, cedar_dk, segments=12)
+    # (pass 604) HER BOWL is Olaf's bowl (_props/cedar_bowls), the one that stood on the
+    # cabin's table: it was a 9 cm cylinder in her hands and in her lap. Held out from
+    # the chest by the bowl's own radius, the hands at its sides.
+    from _props.cedar_bowls import make_olaf_bowl as _olaf
+    _mh = face(-1.60, 11.03)
+    _md = max(0.0, 0.25 - math.hypot(bx + 1.60, by - 11.03))
+    _olaf("Vv_Marit_Bowl", bx + _md * math.sin(_mh), by + _md * math.cos(_mh), bz - 0.07, T("v")[2:], mark=False)
     from _props.objects import make_milk_crate
     make_milk_crate("Seat_Crate" + T("abc"), -0.95, 11.15, 0.0, s=0.35, h=0.32, color=(0.20, 0.42, 0.30, 1.0), upside_down=True)
     with _tagged("a"):
@@ -936,8 +1031,7 @@ def build_vigil_2026_11():
                                             coat=wool, hair=white, arms="lap")
     # on her thighs (the hands' height is 5 cm over them): "her bowl in her lap"
     lap = lz - 0.05 * (1.58 / 1.72)
-    make_cyl("Va_Marit_Bowl" + T("a"), (lx, ly, lap + 0.0225), 0.046, 0.045, cedar, segments=12)
-    make_cyl("Va_Marit_Bowl_Rim" + T("a"), (lx, ly, lap + 0.0465), 0.036, 0.004, cedar_dk, segments=12)
+    _olaf("Va_Marit_Bowl", lx, ly, lap, T("a")[2:], mark=False)
     stand("Va_Per", -0.95, 10.60, 1.84, (0.16, 0.20, 0.34, 1.0), blond, "a", heading=0.0, arms="front")
     # ── MARINA. 7:26 "She put her hand on her grandfather's bowl"; at 10:45 she is at the wall ──
     stand("Vv_Marina", -2.08, 11.55, 1.70, (0.46, 0.16, 0.18, 1.0), black, "v", heading=1.45, arms="front", stoop=0.45)
@@ -977,17 +1071,45 @@ def build_vigil_2026_11():
     # ── ON THE CRATE. The bakery's order: "Roy's at the right end, then Marit's, then the
     #    substrate-bowl, then Marina's grandfather's at the left". Marit takes hers at 7:10; Roy has
     #    his in the canvas bag by 10:45; Marina's is "wrapped in the cloth Marina had left it in". ──
-    def bowl(nm, cx, col, views):
-        make_cyl(f"Ch20_Bowl_{nm}" + T(views), (cx, 11.675, 0.3425), 0.046, 0.045, col, segments=12)
-        make_cyl(f"Ch20_Bowl_{nm}_Rim" + T(views), (cx, 11.675, 0.3665), 0.036, 0.004,
-                 (col[0] * 0.78, col[1] * 0.78, col[2] * 0.78, 1.0), segments=12)
-    bowl("Grandfather", -1.745, cedar, "rgva")
-    bowl("Substrate", -1.650, cedar_dk, "rgvabc")
-    bowl("Marit", -1.555, cedar, "r")          # in the row until she lifts it at 7:10
-    bowl("Roy", -1.460, walnut, "rgv")
-    make_blob("Ch21_Bowl_Wrapped" + T("bc"), (-1.745, 11.675, 0.362), 0.062, (0.84, 0.80, 0.70, 1.0), noise=0.10, seed=4, squash=0.70)
-    make_lathe("Ch20_Cedar_Bell" + T("rgv"), (-1.60, 11.585, 0.32),
+    # (pass 604) THE BOWLS THEMSELVES (make_olaf_bowl: the spiral, the totems, the rim;
+    # the substrate-bowl palm-size with its yellow slicker) in a STAGGERED row on the long
+    # crate, right to left as the line gives them — every foot on the crate, no rim
+    # through another. They were four 9 cm cylinders. All four are cedar: ch17_aria n9
+    # says of Roy's "The bowl was cedar"; ch20 n15 calls it "the walnut one" (KNOT,
+    # flagged in the roadmap, neither side changed).
+    CR_X, CR_Y, CR_Z = -1.60, 11.55, 0.32
+    spots = {"Roy": (0.198, -0.128), "Marit": (0.066, 0.128), "Substrate": (-0.066, -0.128), "Grandfather": (-0.198, 0.128)}
+
+    def bowl(nm, views, s=1.0, slicker=False, tag=None):
+        ox, oy = spots[nm]
+        _olaf(f"Ch20_Bowl_{nm}", CR_X + ox, CR_Y + oy, CR_Z, tag or T(views)[2:], s=s, slicker=slicker)
+    bowl("Grandfather", "rgva")
+    bowl("Substrate", "rgvabc", s=0.62, slicker=True)
+    # in the row until she lifts it: "She bent down. She picked up the bowl in both hands"
+    # (ch20 n51, 7:10) — st_marit is the arrival and 6:59 up to that line; the views after
+    # (salty_tome_gather_held on) do not have it
+    bowl("Marit", "", tag="st_marit")
+    bowl("Roy", "rgv")
+    gx_, gy_ = CR_X + spots["Grandfather"][0], CR_Y + spots["Grandfather"][1]
+    make_blob("Ch21_Bowl_Wrapped" + T("bc"), (gx_, gy_, CR_Z + 0.085), 0.135, (0.84, 0.80, 0.70, 1.0), noise=0.10, seed=4, squash=0.62)
+    # "He set the cedar on the crate beside the bowls, at the center"
+    make_lathe("Ch20_Cedar_Bell" + T("rgv"), (CR_X + 0.005, CR_Y - 0.012, CR_Z),
                [(0.0, 0.0), (0.032, 0.0), (0.030, 0.018), (0.020, 0.048), (0.012, 0.064), (0.0, 0.070)], cedar, segments=12)
+    # (pass 604) TEM'S BOX, open on the asphalt beside the crate: "She lifted out the wooden
+    # box with the four bowls. She brought the box to the milk crate. She knelt" (ch20 n12).
+    # The bakery's box (build_hans_bakery_back_kitchen Table_Box: 0.50 x 0.32 x 0.20, its
+    # wood and brass), the lid stood open on its hinge side. Nobody is said to move it
+    # before the crowd goes: r, g, v.
+    WB = T("rgv")
+    wbx, wby = -1.13, 11.58
+    box_wood, box_dk, box_brass = (0.52, 0.40, 0.28, 1.0), (0.40, 0.30, 0.20, 1.0), (0.62, 0.52, 0.30, 1.0)
+    make_box("Wall_Box_Floor" + WB, (wbx, wby, 0.012), (0.32, 0.50, 0.024), box_dk)
+    for e in (-1, 1):
+        make_box(f"Wall_Box_Side_X{e:+d}" + WB, (wbx + e * 0.152, wby, 0.10), (0.016, 0.50, 0.20), box_wood)
+        make_box(f"Wall_Box_Side_Y{e:+d}" + WB, (wbx, wby + e * 0.242, 0.10), (0.288, 0.016, 0.20), box_wood)
+        make_box(f"Wall_Box_Handle_Y{e:+d}" + WB, (wbx, wby + e * 0.254, 0.13), (0.12, 0.008, 0.022), box_dk)
+    make_box("Wall_Box_Lid" + WB, (wbx + 0.172, wby, 0.20 + 0.1675), (0.024, 0.515, 0.335), box_dk)
+    make_box("Wall_Box_Clasp" + WB, (wbx - 0.164, wby, 0.165), (0.008, 0.045, 0.040), box_brass)
     # "He had Olaus's bowl in the canvas bag at his feet at the wall"
     make_box("Wall_Canvas_Bag" + T("ab"), (0.35, 11.64, 0.14), (0.34, 0.18, 0.28), (0.62, 0.58, 0.48, 1.0))
     make_box("Wall_Canvas_Bag_Strap" + T("ab"), (0.35, 11.64, 0.30), (0.04, 0.20, 0.04), (0.50, 0.46, 0.38, 1.0))
@@ -1057,10 +1179,13 @@ def build_vigil_2026_11():
     # in EVERY view of the set (a crowd in the alley of ch14)
     gd = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "scripts", "vn", "Background3D.gd"))
     src = open(gd, encoding="utf-8").read()
+    # (pass 604: the list may run on past these — a view's twins join its groups)
     for m in sorted(used):
         if len(m) > 1:
-            want = '"st_%s": [%s]' % (m, ", ".join('"%s"' % VIEW[ch] for ch in m))
+            want = '"st_%s": [%s' % (m, ", ".join('"%s"' % VIEW[ch] for ch in m))
             assert want in src, "Background3D.VIEW_GROUPS lacks %s" % want
+    for want in ('"st_g": ["salty_tome_gather", "salty_tome_gather_held"]', '"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"]'):
+        assert want in src, "Background3D.VIEW_GROUPS lacks %s" % want
 
 
 def build_browsing_floor_2026_10():
@@ -1112,8 +1237,10 @@ def build_front_half_2026_11():
     keeps between its door and its counter: the walls shelved to the
     ceiling line both sides, a DISPLAY in each front window ("Petra was at
     the bookstore window, putting a book on the display" — books stood on
-    little stands, a stack, the light on them), the new-arrivals table in
-    the entry where everyone stops, a spinner of paperbacks and a bargain
+    little stands, a stack, the light on them), the new-arrivals shelf in
+    the entry where everyone stops (pass 576: it was a table; the text has
+    a shelf, and a small table by the window display, and a children's
+    section with a carpet), a spinner of paperbacks and a bargain
     cart, an umbrella stand and a mat at the door for the coast's weather,
     three more pendants down the length. Lanes kept ~1 m+ between fixtures.
     NEXT: section boards with their names (the store's own categories, if
@@ -1150,22 +1277,85 @@ def build_front_half_2026_11():
     make_box("WindowCat_Pillow", (-1.84, fy + 0.58, 0.535), (0.42, 0.40, 0.05), (0.66, 0.58, 0.46, 1.0))
     make_box("WindowCat_Pillow_Welt", (-1.84, fy + 0.58, 0.535), (0.44, 0.42, 0.012), (0.54, 0.46, 0.36, 1.0))
     make_cat("WindowCat_Loaf", -1.84, fy + 0.58, 0.56, heading='+Y', pose='loaf', scale=1.05)
-    # the new-arrivals table in the entry
-    tx, ty = 0.0, fy + 2.9
-    make_box("Arrivals_Table_Top", (tx, ty, 0.76), (1.40, 0.90, 0.05), COL_WOOD)
-    make_box("Arrivals_Table_Apron", (tx, ty, 0.69), (1.30, 0.80, 0.09), COL_WOOD_DK)
-    for li, (lx, ly) in enumerate(((-0.64, -0.39), (0.64, -0.39), (-0.64, 0.39), (0.64, 0.39))):
-        make_box(f"Arrivals_Table_Leg_{li}", (tx + lx, ty + ly, 0.3225), (0.06, 0.06, 0.645), COL_WOOD_DK)
-    k = 0
-    for gx in (-0.45, -0.15, 0.15, 0.45):
-        for gy in (-0.22, 0.22):
-            z = 0.785
-            for j in range(rnd.choice((1, 2, 3))):
-                hgt = rnd.choice((0.025, 0.03, 0.04))
-                make_box(f"Arrivals_Book_{k}_{j}", (tx + gx + rnd.uniform(-0.02, 0.02), ty + gy + rnd.uniform(-0.02, 0.02), z + hgt / 2.0),
-                         (0.17, 0.24, hgt), BOOK_SPINES[(k * 5 + j) % len(BOOK_SPINES)])
-                z += hgt
-            k += 1
+    # (pass 576) THE NEW-ARRIVALS SHELF, by the text. Pass 479 put a
+    # "new-arrivals table" in the entry; ch8_monday has "Edgar bought a book
+    # from the new-arrivals shelf" (n61) and Roy "walked the new-arrivals
+    # shelf, picking up two books and putting them down" (n99). A low
+    # freestanding case in the entry, its face to the door, low enough that
+    # the shop reads over it from the door (1.15 m).
+    make_bookshelf("New_Arrivals_Shelf", (0.0, fy + 2.9, 0.0), run_len=1.80, height=1.15, depth=0.34, shelves=3, axis='X', front_sign=-1)
+    # a few stood face-out on its top, the week's best
+    for fi, fx in enumerate((-0.66, -0.26, 0.14)):
+        make_rot_box(f"New_Arrivals_Shelf_Faceout_{fi}", (fx, fy + 2.93, 1.18 + 0.118), (0.16, 0.022, 0.235),
+                     BOOK_SPINES[(fi * 4 + 2) % len(BOOK_SPINES)], pitch=-0.16)
+        make_box(f"New_Arrivals_Shelf_Faceout_{fi}_Stand", (fx, fy + 2.99, 1.18 + 0.045), (0.09, 0.07, 0.09), COL_BLACK)
+    # "He picked up the picture book the girl had not been allowed to take
+    # and looked at the cover and put it down" (n100): the third of the
+    # three, left on the shelf's end on the way out (Monday's shop only).
+    make_rot_box("Picture_Book_Third__st_monday", (0.62, fy + 2.88, 1.18 + 0.009), (0.26, 0.21, 0.014), (0.86, 0.66, 0.22, 1.0), yaw=0.22)
+    make_rot_box("Picture_Book_Third_Art__st_monday", (0.62, fy + 2.88, 1.18 + 0.017), (0.20, 0.15, 0.002), (0.24, 0.46, 0.62, 1.0), yaw=0.22)
+    # THE SMALL TABLE BY THE WINDOW DISPLAY: "He set the wax canvas coat on
+    # the small table by the window display" (ch8_monday n99); "She set the
+    # tote bag on the table by the window display" (ch8_aria n66). Just
+    # inside the east display, on the way from the door to the counter;
+    # its top kept mostly clear, because people set things down on it.
+    wtx, wty = 1.75, fy + 1.32
+    make_box("Window_Table_Top", (wtx, wty, 0.71), (0.72, 0.48, 0.035), COL_WOOD)
+    make_box("Window_Table_Apron", (wtx, wty, 0.655), (0.62, 0.38, 0.075), COL_WOOD_DK)
+    for li, (lx, ly) in enumerate(((-0.31, -0.19), (0.31, -0.19), (-0.31, 0.19), (0.31, 0.19))):
+        make_box(f"Window_Table_Leg_{li}", (wtx + lx, wty + ly, 0.309), (0.045, 0.045, 0.618), COL_WOOD_DK)
+    for j, hgt in enumerate((0.03, 0.025)):
+        make_rot_box(f"Window_Table_Book_{j}", (wtx + 0.22, wty + 0.08, 0.7275 + sum((0.03, 0.025)[:j]) + hgt / 2.0), (0.16, 0.23, hgt),
+                     BOOK_SPINES[(j * 3 + 1) % len(BOOK_SPINES)], yaw=0.10 * (j + 1))
+    # (pass 589) WHAT IS SET DOWN ON IT. Roy's coat from n99 to "He picked the
+    # wax canvas off the table" (ch8_monday n135); Petra's tote from ch8_aria n66.
+    wax, wax_dk = (0.56, 0.47, 0.30, 1.0), (0.46, 0.38, 0.24, 1.0)
+    CT = "__salty_tome_interior_coat"
+    tz = 0.7275
+    make_chamfer_box("Window_Table_Coat" + CT, (wtx - 0.13, wty - 0.02, tz + 0.035), (0.44, 0.34, 0.07), wax, chamfer=0.02)
+    make_chamfer_box("Window_Table_Coat_Fold" + CT, (wtx - 0.10, wty - 0.03, tz + 0.092), (0.36, 0.27, 0.045), wax_dk, chamfer=0.015)
+    make_rot_box("Window_Table_Coat_Collar" + CT, (wtx - 0.06, wty + 0.09, tz + 0.122), (0.24, 0.06, 0.02), wax, yaw=0.12)
+    make_box("Window_Table_Coat_Sleeve" + CT, (wtx - 0.365, wty - 0.04, tz - 0.115), (0.03, 0.11, 0.30), wax_dk)
+    TT = "__salty_tome_interior_aria_tote"
+    canvas = (0.78, 0.74, 0.62, 1.0)
+    make_chamfer_box("Window_Table_Tote" + TT, (wtx - 0.14, wty - 0.02, tz + 0.13), (0.30, 0.12, 0.26), canvas, chamfer=0.02)
+    make_box("Window_Table_Tote_Papers" + TT, (wtx - 0.14, wty - 0.02, tz + 0.268), (0.24, 0.07, 0.016), (0.90, 0.88, 0.80, 1.0))
+    for hi, hy in enumerate((-0.062, 0.062)):
+        make_tube("Window_Table_Tote_Strap_%d" % hi + TT, [(wtx - 0.22, wty - 0.02 + hy, tz + 0.255), (wtx - 0.19, wty - 0.02 + hy, tz + 0.33),
+                                                             (wtx - 0.09, wty - 0.02 + hy, tz + 0.33), (wtx - 0.06, wty - 0.02 + hy, tz + 0.255)],
+                  0.008, (0.62, 0.56, 0.42, 1.0), segments=5)
+    # THE CHILDREN'S SECTION: "She walked the woman to the children's
+    # section and they looked together. The girl pulled three books off the
+    # shelf and sat down on the carpet with all three open in front of her"
+    # (ch8_monday n65-66); "take your time, the carpet's clean". A low case
+    # of picture books a four-year-old can reach, across a carpet from the
+    # east wall's shelves, a floor cushion on it.
+    ccx, ccy = 2.72, fy + 2.95
+    make_box("Childrens_Carpet", (ccx, ccy, 0.008), (1.50, 1.70, 0.016), (0.24, 0.42, 0.44, 1.0))
+    make_box("Childrens_Carpet_Border", (ccx, ccy, 0.0165), (1.30, 1.50, 0.003), (0.72, 0.60, 0.34, 1.0))
+    make_box("Childrens_Carpet_Field", (ccx, ccy, 0.0185), (1.18, 1.38, 0.003), (0.26, 0.46, 0.48, 1.0))
+    lcx, lcy = 2.93, fy + 1.98          # the low case, its face north to the carpet
+    make_box("Childrens_Case_Back", (lcx, lcy - 0.14, 0.40), (1.30, 0.02, 0.80), COL_WOOD)
+    for sgn in (-1, +1):
+        make_box(f"Childrens_Case_Side_{sgn:+d}", (lcx + sgn * 0.64, lcy, 0.40), (0.03, 0.30, 0.80), COL_WOOD)
+    make_box("Childrens_Case_Top", (lcx, lcy, 0.815), (1.34, 0.32, 0.03), COL_WOOD)
+    picture = [(0.86, 0.30, 0.22, 1.0), (0.94, 0.76, 0.24, 1.0), (0.26, 0.56, 0.70, 1.0), (0.36, 0.62, 0.36, 1.0),
+               (0.90, 0.52, 0.20, 1.0), (0.56, 0.34, 0.62, 1.0), (0.92, 0.88, 0.80, 1.0), (0.20, 0.36, 0.56, 1.0)]
+    for sh, sz in enumerate((0.06, 0.43)):
+        make_box(f"Childrens_Case_Shelf_{sh}", (lcx, lcy, sz), (1.25, 0.29, 0.025), COL_WOOD)
+        x = lcx - 0.60
+        bi = 0
+        while x < lcx + 0.585:
+            w = (0.012, 0.016, 0.010, 0.020, 0.014)[(sh * 2 + bi) % 5]     # picture books: thin, tall, bright
+            bh = (0.30, 0.26, 0.33, 0.28, 0.31)[(sh + bi * 3) % 5]
+            make_box(f"Childrens_Case_Book_{sh}_{bi}", (x + w / 2.0, lcy + 0.02, sz + 0.0125 + bh / 2.0), (w, 0.23, bh), picture[(sh * 3 + bi * 5) % len(picture)])
+            x += w + 0.004
+            bi += 1
+    for fi, fx in enumerate((-0.40, 0.02, 0.42)):                           # three stood face-out on the top
+        make_rot_box(f"Childrens_Case_Faceout_{fi}", (lcx + fx, lcy - 0.04, 0.83 + 0.135), (0.24, 0.016, 0.27), picture[(fi * 3 + 1) % len(picture)], pitch=-0.20)
+        make_box(f"Childrens_Case_Faceout_{fi}_Art", (lcx + fx, lcy - 0.028, 0.83 + 0.150), (0.17, 0.003, 0.15), picture[(fi * 3 + 4) % len(picture)])
+    make_chamfer_box("Childrens_Cushion", (ccx - 0.28, ccy + 0.34, 0.02 + 0.055), (0.46, 0.46, 0.11), (0.84, 0.58, 0.26, 1.0), chamfer=0.04)
+    make_chamfer_box("Childrens_Stool", (ccx + 0.42, ccy - 0.30, 0.02 + 0.13), (0.30, 0.30, 0.26), COL_WOOD, chamfer=0.02)
     # a spinner of paperbacks and a bargain cart either side of the lane
     sx, sy = 2.35, fy + 4.6
     make_cyl("Spinner_Base", (sx, sy, 0.03), 0.28, 0.06, COL_BLACK, segments=12)
@@ -1250,6 +1440,18 @@ def build_shop_door_2026_11():
     for s, nm in ((-1, "W"), (1, "E")):
         make_box(f"ShopDoor_Casing_{nm}", (s * 1.04, cy, 1.145), (0.08, 0.014, 2.29), wood)
     make_box("ShopDoor_Casing_Head", (0.0, cy, 2.245), (2.16, 0.014, 0.09), wood)
+    # (pass 576) THE DOOR SIGN: "She opened the front at nine. She turned the
+    # CLOSED sign" (ch8_monday n59). A card on a cord inside the door's
+    # light, hung from a hook on the top rail; the lettering is two Label3Ds
+    # in the .tscn — OPEN to the street, CLOSED on the face the shop sees.
+    # Monday's shop only: no other chapter says which way it hangs.
+    tg = "__st_monday"     # (pass 589) Monday's shop in all its states (the view has twins now)
+    sy_, sz_ = fy + 0.034, 1.50
+    make_box("ShopDoor_Sign_Hook" + tg, (0.0, fy + 0.0315, 2.03), (0.022, 0.018, 0.022), brass)
+    make_tube("ShopDoor_Sign_Cord" + tg, [(-0.12, sy_, sz_ + 0.075), (0.0, sy_, 2.03), (0.12, sy_, sz_ + 0.075)], 0.0025, (0.82, 0.78, 0.68, 1.0), segments=4)
+    make_box("ShopDoor_Sign_Card" + tg, (0.0, sy_, sz_), (0.30, 0.006, 0.16), (0.93, 0.90, 0.82, 1.0))
+    for k, (bx_, bz_, bw_, bh_) in enumerate(((0.0, 0.074, 0.29, 0.006), (0.0, -0.074, 0.29, 0.006), (-0.143, 0.0, 0.006, 0.15), (0.143, 0.0, 0.006, 0.15))):
+        make_box(f"ShopDoor_Sign_Card_Rule_{k}" + tg, (bx_, sy_, sz_ + bz_), (bw_, 0.008, bh_), (0.46, 0.16, 0.14, 1.0))
 
 
 def main():

@@ -153,11 +153,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hexagon]The six smaller pieces wanted to fit together. He laid the six smaller pieces in a ring — a rough hexagon, with each piece making one side. The hexagon had a hole in its center. The hole was the size and shape of the eighth piece.",
+      "text": "[view:finn_apartment_night_hole][shot:insert hexagon]The six smaller pieces wanted to fit together. He laid the six smaller pieces in a ring — a rough hexagon, with each piece making one side. The hexagon had a hole in its center. The hole was the size and shape of the eighth piece.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert hexagon]He laid the eighth piece into the hole. It fit.",
+      "text": "[view:finn_apartment_night][shot:insert hexagon]He laid the eighth piece into the hole. It fit.",
       "t": "narrate"
     },
     {
@@ -181,7 +181,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup finn]He looked at the hexagon. The face in the center was the face. The hair was curling. The eyes were closed.",
+      "text": "[shot:insert hexagon~]He looked at the hexagon. The face in the center was the face. The hair was curling. The eyes were closed.",
       "t": "narrate"
     },
     {
@@ -505,7 +505,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:finn_apartment_hexagon",
+      "src": "3d:finn_apartment_hexagon_hole",
       "t": "bg"
     },
     {
@@ -513,7 +513,7 @@
       "t": "narrate"
     },
     {
-      "text": "Finn took the eighth piece out of his pocket. He came to the table. He set the piece back into the hole at the center of the hexagon.",
+      "text": "[view:finn_apartment_hexagon_crow][shot:insert hexagon]Finn took the eighth piece out of his pocket. He came to the table. He set the piece back into the hole at the center of the hexagon.",
       "t": "narrate"
     },
     {
@@ -541,7 +541,7 @@
       "t": "narrate"
     },
     {
-      "text": "He took the road south.",
+      "text": "[view:cabin_road_truck_hexagon]He took the road south.",
       "t": "narrate"
     },
     {
@@ -595,7 +595,7 @@
       "t": "narrate"
     },
     {
-      "text": "The fog was in the trees below the platform.",
+      "text": "[shot:establish]The fog was in the trees below the platform.",
       "t": "narrate"
     },
     {
@@ -611,11 +611,11 @@
       "t": "narrate"
     },
     {
-      "text": "The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show. The sea-stacks came out of the fog one by one. The fog continued to lift.",
+      "text": "[view:cape_perpetua_overlook_lifted][shot:wide stacks]The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show. The sea-stacks came out of the fog one by one. The fog continued to lift.",
       "t": "narrate"
     },
     {
-      "text": "When the fog had lifted enough to see the water between the stacks Finn saw the figure.",
+      "text": "[view:cape_perpetua_overlook_figure][shot:wide stacks]When the fog had lifted enough to see the water between the stacks Finn saw the figure.",
       "t": "narrate"
     },
     {
@@ -671,7 +671,7 @@
       "t": "say"
     },
     {
-      "text": "The fog moved back in between the headland and the sea-stack. The figure on the stack was, for a moment, visible through the moving fog as a sliver of yellow. Then the fog closed. The figure was gone. The sea-stack was the sea-stack.",
+      "text": "[view:cape_perpetua_overlook_lifted][shot:wide stacks]The fog moved back in between the headland and the sea-stack. The figure on the stack was, for a moment, visible through the moving fog as a sliver of yellow. Then the fog closed. The figure was gone. The sea-stack was the sea-stack.",
       "t": "narrate"
     },
     {

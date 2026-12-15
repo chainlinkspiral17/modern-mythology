@@ -54,7 +54,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:grandmother_kitchen_morning"
+   "src": "3d:grandmother_kitchen_sunday"
   },
   {
    "t": "show",
@@ -75,7 +75,7 @@
   {
    "t": "say",
    "char": "Abuela",
-   "text": "There is a plate in the microwave.",
+   "text": "[shot:insert microwave]There is a plate in the microwave.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/014.mp3"
   },
@@ -94,7 +94,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert lime]He microwaves the plate. He sits across from her. The plate is enchiladas — the same enchiladas she has been making since he was four — and the small side of black beans she does with the cumin and the lime.",
+   "text": "[view:grandmother_kitchen_sunday_plate][shot:insert plate]He microwaves the plate. He sits across from her. The plate is enchiladas — the same enchiladas she has been making since he was four — and the small side of black beans she does with the cumin and the lime.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/017.mp3"
   },
   {
@@ -158,7 +158,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats the rest of the plate.",
+   "text": "[shot:insert plate]He eats the rest of the plate.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/027.mp3"
   },
   {
@@ -180,7 +180,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert letter]He writes the second letter.",
+   "text": "[view:diego_bedroom_night_letter][shot:insert letter]He writes the second letter.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/032.mp3"
   },
   {
@@ -330,7 +330,7 @@
   },
   {
    "t": "narrate",
-   "text": "Bill is by the cake, in his good Sunday shirt, doing the small specific Bill-thing of pretending he is annoyed about the ceremony while being, by anyone's read who has known him for more than ten minutes, deeply pleased.",
+   "text": "[shot:insert cake]Bill is by the cake, in his good Sunday shirt, doing the small specific Bill-thing of pretending he is annoyed about the ceremony while being, by anyone's read who has known him for more than ten minutes, deeply pleased.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/061.mp3"
   },
   {
@@ -1239,7 +1239,7 @@
   },
   {
    "t": "narrate",
-   "text": "She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in May and that she has been using since.",
+   "text": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in May and that she has been using since.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/211.mp3"
   },
   {

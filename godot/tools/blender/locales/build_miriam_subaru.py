@@ -159,7 +159,7 @@ def build_roadside():
             make_blob(f"Sugar_Mill_Steam_{si}_{pi}", (sx + pi * 4.0, 528.0 + pi * 2.0, 36.0 + 4.0 * si + pi * 5.0),
                       4.0 + pi * 1.5, (0.86, 0.86, 0.84, 1.0), noise=0.25, seed=si * 7 + pi, squash=0.7)
     make_far_bands("Far_Treeline", (0.30, 0.36, 0.26, 1.0),
-                   [(560.0, 600.0, 14.0, 0.85), (640.0, 680.0, 20.0, 0.70)], sides="NEW", profile="treeline")
+                   [(560.0, 600.0, 14.0, 0.85), (640.0, 680.0, 20.0, 0.70)], sides="NEW", profile="treeline", corners=True)
 
 
 # ── the gas station at the county line ───────────────────────────

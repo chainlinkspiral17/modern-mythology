@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:henderson_garage"
+      "src": "3d:henderson_garage_closed"
     },
     {
       "t": "hide",
@@ -115,11 +115,11 @@
     },
     {
       "t": "bg",
-      "src": "3d:meadowlark_circle_henderson"
+      "src": "3d:meadowlark_circle_henderson_ben"
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2]Ben arrives first. He is in his truck. He parks at the curb.",
+      "text": "[trip:1.2][shot:insert truck]Ben arrives first. He is in his truck. He parks at the curb.",
       "voice": "assets/audio/voice/vol6_ch5_garage/023.ogg"
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
+      "text": "[view:meadowlark_circle_henderson][shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
       "voice": "assets/audio/voice/vol6_ch5_garage/026.ogg"
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:henderson_garage"
+      "src": "3d:henderson_garage_closed"
     },
     {
       "t": "show",

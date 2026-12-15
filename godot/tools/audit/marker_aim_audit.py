@@ -85,6 +85,7 @@ KNOWN_UNRESOLVED = {
     # (pass 450) it "aimed" at the Peugeot only while view_tags could not read the builder's group
     # table and took the car for part of every view; the car is on the truck here
     ("kwik_stop", "shot_insert_lot__kwik_stop_towed"): "vol6 ch15: after the tow the frame holds the Peugeot's EMPTY corner of the lot — the cue reads the absence",
+    ("kwik_stop", "shot_insert_lot__kwik_stop_after"): "vol6 ch15 n275: the same empty corner, once they have watched it go (pass 668)",
 }
 
 MARKER_RE = re.compile(

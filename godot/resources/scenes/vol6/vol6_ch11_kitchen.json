@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:night]Bianca has been awake since four eleven.",
+      "text": "[view:miller_master_bedroom_dark][trip:1.2][mood:night]Bianca has been awake since four eleven.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/005.mp3"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
+      "text": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/011.ogg"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "t": "narrate",
-      "text": "At four thirty she gets up.",
+      "text": "[shot:establish]At four thirty she gets up.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/014.mp3"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts on the robe that is on the hook on the back of the bedroom door. The robe is the green one — not the green plaid Mr.",
+      "text": "[shot:insert robe]She puts on the robe that is on the hook on the back of the bedroom door. The robe is the green one — not the green plaid Mr.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/017.ogg"
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]She goes downstairs.",
+      "text": "[view:bianca_kitchen_morning][shot:establish_b]She goes downstairs.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/019.mp3"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stands at the counter while it brews.",
+      "text": "[shot:insert coffee_maker]She stands at the counter while it brews.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/028.mp3"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "t": "narrate",
-      "text": "The coffee finishes brewing at four thirty-eight.",
+      "text": "[shot:insert coffee_maker]The coffee finishes brewing at four thirty-eight.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/032.mp3"
     },
     {
@@ -190,7 +190,7 @@
     },
     {
       "t": "narrate",
-      "text": "Since June she has been sitting in Mike's chair, which is on the short side near the window. She had moved to it in the first week and had not moved back. She has not, with Sammy, discussed this. Sammy has noticed.",
+      "text": "[shot:insert table]Since June she has been sitting in Mike's chair, which is on the short side near the window. She had moved to it in the first week and had not moved back. She has not, with Sammy, discussed this. Sammy has noticed.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/037.ogg"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "t": "narrate",
-      "text": "Don, this morning, comes out at five oh-six. He is in his work clothes. He is carrying his lunch cooler. He gets in his truck.",
+      "text": "[shot:insert window]Don, this morning, comes out at five oh-six. He is in his work clothes. He is carrying his lunch cooler. He gets in his truck.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/043.ogg"
     },
     {
@@ -344,7 +344,7 @@
     },
     {
       "t": "narrate",
-      "text": "At five forty-seven she gets up and starts the second pot.",
+      "text": "[shot:insert coffee_maker]At five forty-seven she gets up and starts the second pot.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/068.mp3"
     },
     {
@@ -648,7 +648,7 @@
     },
     {
       "t": "narrate",
-      "text": "She brings the plate to the table.",
+      "text": "[shot:insert table]She brings the plate to the table.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/121.mp3"
     },
     {
@@ -1010,7 +1010,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts the French toast pan in the sink to soak.",
+      "text": "[shot:insert sink_light]She puts the French toast pan in the sink to soak.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/180.mp3"
     },
     {
@@ -1020,7 +1020,7 @@
     },
     {
       "t": "narrate",
-      "text": "She makes the third cup of coffee.",
+      "text": "[shot:insert coffee_maker]She makes the third cup of coffee.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/182.mp3"
     },
     {

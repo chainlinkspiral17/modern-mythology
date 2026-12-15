@@ -401,3 +401,27 @@ light_color = Color(0.950, 0.780, 0.500, 1)
 light_energy = 1.30
 shadow_enabled = false
 omni_range = 5.00
+
+; (pass 594) insert: the first station — the stone hut at the side of the path, its low door open (vol7 ch11_kestrel n23, n209)
+[node name="shot_insert_hut" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 2.400, 5.500)
+rotation = Vector3(-0.0700, 0.5100, 0.0)
+metadata/fov = 46.0
+
+; (pass 594) closeup: the old man on the wooden bench, from the hut's low door (n24, n32) — the set's one closeup frame stands at the foot of the path
+[node name="shot_closeup_man" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.850, 2.300, -2.000)
+rotation = Vector3(-0.2200, 1.5708, 0.0)
+metadata/fov = 54.0
+
+; (pass 594) insert: the second station — the stream out of the rocks, across the path, the plank over it (n43)
+[node name="shot_insert_stream" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 5.100, -23.600)
+rotation = Vector3(-0.5150, 0.5590, 0.0)
+metadata/fov = 45.0
+
+; (pass 594) insert: the third station — the stone bench at the turn (n63)
+[node name="shot_insert_bench" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.800, 6.300, -38.600)
+rotation = Vector3(-0.3000, 1.0060, 0.0)
+metadata/fov = 42.0

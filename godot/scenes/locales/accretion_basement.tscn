@@ -414,4 +414,8 @@ position = Vector3(12.357, -1.450, -9.670)
 rotation = Vector3(-0.0500, 0.2618, 0.0)
 metadata/fov = 45.0
 
-
+; (pass 635) insert: from the landing up the stairwell, the green handrail, the fluorescents at the head of the stairs — vol7 ch11_kestrel n198 'He came out of the basement into the stairwell'
+[node name="shot_insert_stairs" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(12.000, -1.350, -16.700)
+rotation = Vector3(0.2169, -0.0085, 0.0)
+metadata/fov = 50.0

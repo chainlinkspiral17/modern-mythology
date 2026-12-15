@@ -245,7 +245,7 @@
     },
     {
       "t": "narrate",
-      "text": "The room corrected itself. Nina Simone resumed her place. The Hanged Man card lay still on the rug.",
+      "text": "[shot:insert card]The room corrected itself. Nina Simone resumed her place. The Hanged Man card lay still on the rug.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/048.mp3"
     },
     {
@@ -320,7 +320,7 @@
     },
     {
       "t": "narrate",
-      "text": "The book she had been reading — a slim volume of Borges, dog-eared and annotated with cryptic symbols only she understood — lay open on the floor. Time forks perpetually toward innumerable futures. Indeed.",
+      "text": "[shot:insert borges]The book she had been reading — a slim volume of Borges, dog-eared and annotated with cryptic symbols only she understood — lay open on the floor. Time forks perpetually toward innumerable futures. Indeed.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/063.ogg"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "t": "narrate",
-      "text": "Then she turned, and crossed back to the cards on the floor, and crouched, and placed the deck on the small low table she used for readings — the table that was, in the daytime, a footstool, and that was, in the nighttime when occasion required, a sacred surface.",
+      "text": "[shot:insert deck]Then she turned, and crossed back to the cards on the floor, and crouched, and placed the deck on the small low table she used for readings — the table that was, in the daytime, a footstool, and that was, in the nighttime when occasion required, a sacred surface.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/110.mp3"
     },
     {
@@ -670,7 +670,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie crossed the room. Opened the door."
+      "text": "[view:natalie_apartment_night_open][shot:insert landing]Natalie crossed the room. Opened the door."
     },
     {
       "t": "narrate",
@@ -718,12 +718,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]Natalie closed the door.",
+      "text": "[view:natalie_apartment_night][shot:insert door]Natalie closed the door.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/137.mp3"
     },
     {
       "t": "narrate",
-      "text": "She lit the burner under the kettle. She sat on the floor across the low table from Nicola. The cards were waiting.",
+      "text": "[shot:insert kettle]She lit the burner under the kettle. She sat on the floor across the low table from Nicola. The cards were waiting.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/138.mp3"
     },
     {
@@ -746,7 +746,7 @@
     },
     {
       "t": "narrate",
-      "text": "A long silence. The kettle began, quietly, to wake.",
+      "text": "[shot:insert kettle]A long silence. The kettle began, quietly, to wake.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/142.mp3"
     },
     {
@@ -787,7 +787,7 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie picked up the deck.",
+      "text": "[shot:insert deck]Natalie picked up the deck.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/150.mp3"
     },
     {

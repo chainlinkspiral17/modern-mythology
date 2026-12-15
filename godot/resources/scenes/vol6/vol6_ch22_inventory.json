@@ -256,7 +256,7 @@
   },
   {
    "t": "narrate",
-   "text": "The scanner beeps.",
+   "text": "[shot:insert scanner]The scanner beeps.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/047.mp3"
   },
   {
@@ -810,7 +810,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol, at the table, lifts her thermos two inches in his direction.",
+   "text": "[shot:insert marisol_thermos]Marisol, at the table, lifts her thermos two inches in his direction.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/143.mp3"
   },
   {
@@ -904,7 +904,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol, at the table with her thermos, looks up.",
+   "text": "[shot:insert marisol_thermos]Marisol, at the table with her thermos, looks up.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/159.mp3"
   },
   {
@@ -963,7 +963,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol, at the table, has stopped lifting her thermos.",
+   "text": "[shot:insert marisol_thermos]Marisol, at the table, has stopped lifting her thermos.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/168.mp3"
   },
   {
@@ -1050,7 +1050,7 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol puts her thermos down.",
+   "text": "[shot:insert thermos]Marisol puts her thermos down.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/181.mp3"
   },
   {
@@ -1137,7 +1137,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paperback]Doug closes the Karamazov. He sets it on the floor beside his chair.",
+   "text": "[view:centro_break_room_book][shot:insert paperback]Doug closes the Karamazov. He sets it on the floor beside his chair.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/194.mp3"
   },
   {
@@ -1251,12 +1251,12 @@
   },
   {
    "t": "narrate",
-   "text": "Marisol packs her thermos. Russell folds the Express-News. Doug picks the Karamazov up off the floor and puts it in his jacket pocket. Each of them, on the way past Diego, does one small thing.",
+   "text": "[shot:insert thermos]Marisol packs her thermos. Russell folds the Express-News. Doug picks the Karamazov up off the floor and puts it in his jacket pocket. Each of them, on the way past Diego, does one small thing.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/213.mp3"
   },
   {
    "t": "narrate",
-   "text": "Marisol puts her hand briefly on the back of his head — the only time all summer she has touched him — and goes.",
+   "text": "[view:centro_break_room]Marisol puts her hand briefly on the back of his head — the only time all summer she has touched him — and goes.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/214.mp3"
   },
   {
@@ -1482,7 +1482,7 @@
   },
   {
    "t": "narrate",
-   "text": "He gets up. He puts his jacket on. He takes the Express-News under his arm. He walks out through the dock and gets in his truck.",
+   "text": "[shot:insert dock]He gets up. He puts his jacket on. He takes the Express-News under his arm. He walks out through the dock and gets in his truck.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/251.mp3"
   },
   {
@@ -1546,12 +1546,12 @@
   },
   {
    "t": "narrate",
-   "text": "She has the radio on the windowsill — the kitchen radio, just a radio — playing the morning Spanish-language news from San Antonio.",
+   "text": "[shot:insert radio]She has the radio on the windowsill — the kitchen radio, just a radio — playing the morning Spanish-language news from San Antonio.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/264.mp3"
   },
   {
    "t": "narrate",
-   "text": "She meets him at the porch. She kisses his temple.",
+   "text": "[shot:insert front_door]She meets him at the porch. She kisses his temple.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/265.mp3"
   },
   {
@@ -1575,7 +1575,7 @@
   },
   {
    "t": "narrate",
-   "text": "She makes the eggs. She brings them on the plate she has been bringing him eggs on since he was four. The plate is yellow with a small chip at the rim.",
+   "text": "[shot:insert eggs]She makes the eggs. She brings them on the plate she has been bringing him eggs on since he was four. The plate is yellow with a small chip at the rim.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/269.mp3"
   },
   {
@@ -1759,7 +1759,7 @@
   },
   {
    "t": "narrate",
-   "text": "He eats the eggs.",
+   "text": "[shot:insert eggs]He eats the eggs.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/299.mp3"
   },
   {
@@ -1792,7 +1792,7 @@
   },
   {
    "t": "narrate",
-   "text": "The room, behind the curtains, is dark.",
+   "text": "[shot:insert curtains]The room, behind the curtains, is dark.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/306.mp3"
   },
   {

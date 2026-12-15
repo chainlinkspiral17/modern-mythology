@@ -199,7 +199,7 @@
       "t": "narrate"
     },
     {
-      "src": "3d:salty_tome_alley",
+      "src": "3d:salty_tome_alley_after",
       "t": "bg"
     },
     {
@@ -223,7 +223,7 @@
       "t": "narrate"
     },
     {
-      "text": "He kept driving.",
+      "text": "[shot:establish]He kept driving.",
       "t": "narrate"
     },
     {
@@ -316,7 +316,7 @@
       "t": "narrate"
     },
     {
-      "text": "He made coffee at nine. Ate two slices of Hans's bread he had taken home last night. Drank the coffee. Sat at the table with the stick and the sleeve and the crow and looked at all three.",
+      "text": "[shot:insert table]He made coffee at nine. Ate two slices of Hans's bread he had taken home last night. Drank the coffee. Sat at the table with the stick and the sleeve and the crow and looked at all three.",
       "t": "narrate"
     },
     {
@@ -348,7 +348,7 @@
       "t": "narrate"
     },
     {
-      "text": "He set the crow on the back of the chair beside the bed — the chair Brandon had not, in his life, sat in, but which Finn had been carrying since '46 when his grandmother had given it to him.",
+      "text": "[shot:insert crow]He set the crow on the back of the chair beside the bed — the chair Brandon had not, in his life, sat in, but which Finn had been carrying since '46 when his grandmother had given it to him.",
       "t": "narrate"
     },
     {

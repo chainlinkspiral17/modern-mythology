@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://salty_tome_interior_locale"]
+[gd_scene load_steps=28 format=3 uid="uid://salty_tome_interior_locale"]
 
 [ext_resource type="PackedScene" path="res://assets/3d/locales/salty_tome_interior.glb" id="1_glb"]
 [ext_resource type="Script" path="res://scripts/DebugHUD.gd" id="3_hud"]
@@ -16,6 +16,7 @@
 [ext_resource type="Shader" path="res://assets/shaders/liminal_proximity.gdshader" id="15_lim"]
 [ext_resource type="Script" path="res://scripts/LiminalProximityController.gd" id="16_limc"]
 [ext_resource type="Script" path="res://scripts/HeroProp.gd" id="hp_hero_prop"]
+[ext_resource type="FontFile" path="res://resources/fonts/BebasNeue-Regular.ttf" id="576_print"]
 
 [sub_resource type="ShaderMaterial" id="Mat_Post"]
 shader = ExtResource("4_post")
@@ -470,8 +471,8 @@ metadata/fov = 55.0
 
 ; insert: the milk crate at the foot of the wall
 [node name="shot_insert_crate" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.750, 0.850, -10.850)
-rotation = Vector3(-0.7217, -0.2111, 0.0)
+position = Vector3(-1.720, 0.980, -10.720)
+rotation = Vector3(-0.6050, -0.1436, 0.0)
 metadata/fov = 40.0
 
 
@@ -490,8 +491,8 @@ metadata/fov = 42.0
 
 ; insert: Kai's notebook on the crate
 [node name="shot_insert_notebook" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.65, 0.85, -10.85)
-rotation = Vector3(-0.7001, -0.0805, 0.0)
+position = Vector3(-1.650, 0.850, -10.850)
+rotation = Vector3(-0.6980, 0.2195, 0.0)
 metadata/fov = 42.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10)
@@ -501,9 +502,33 @@ position = Vector3(0.509, 1.975, -9.667)
 rotation = Vector3(-0.0700, 0.6736, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_closeup_person__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_closeup_person__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_closeup_person_b__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_closeup_person_b__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.196, 1.975, -9.667)
 rotation = Vector3(-0.0700, -0.6736, 0.0)
 metadata/fov = 45.0
@@ -524,12 +549,48 @@ position = Vector3(-1.050, 0.950, -11.000)
 rotation = Vector3(-0.7470, 0.7509, 0)
 metadata/fov = 40.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_coffee__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 0.950, -11.000)
+rotation = Vector3(-0.7470, 0.7509, 0)
+metadata/fov = 40.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_insert_coffee__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 0.950, -11.000)
+rotation = Vector3(-0.7470, 0.7509, 0)
+metadata/fov = 40.0
+
 [node name="shot_establish_b__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-5.300, 1.620, -10.400)
 rotation = Vector3(0.0244, -1.4347, 0)
 metadata/fov = 58.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_establish_b__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_establish_b__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0)
+metadata/fov = 58.0
+
 [node name="shot_establish_c__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.000, 1.620, -10.200)
+rotation = Vector3(-0.0220, 1.5408, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_establish_c__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.000, 1.620, -10.200)
+rotation = Vector3(-0.0220, 1.5408, 0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_alley_after's frame in salty_tome_alley_eight
+[node name="shot_establish_c__salty_tome_alley_eight" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.000, 1.620, -10.200)
 rotation = Vector3(-0.0220, 1.5408, 0)
 metadata/fov = 58.0
@@ -605,6 +666,24 @@ position = Vector3(0.643, 1.409, -1.613)
 rotation = Vector3(-0.1650, -1.3537, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_aria
+[node name="shot_insert_counter__salty_tome_interior_aria" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.643, 1.409, -1.613)
+rotation = Vector3(-0.1650, -1.3537, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) salty_tome_interior_aria's frame in salty_tome_interior_aria_tote
+[node name="shot_insert_counter__salty_tome_interior_aria_tote" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.643, 1.409, -1.613)
+rotation = Vector3(-0.1650, -1.3537, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_coat
+[node name="shot_insert_counter__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.643, 1.409, -1.613)
+rotation = Vector3(-0.1650, -1.3537, 0.0)
+metadata/fov = 35.0
+
 [node name="shot_insert_kitchenette__salty_tome_kitchenette" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.300, 1.700, -6.200)
 rotation = Vector3(-0.3174, 1.2453, 0.0)
@@ -618,9 +697,9 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_blanket__salty_tome_office" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.458, 0.650, -6.465)
-rotation = Vector3(-0.2618, -1.0637, 0.0)
-metadata/fov = 35.0
+position = Vector3(2.550, 1.350, -5.550)
+rotation = Vector3(-0.5623, -0.3672, 0.0)
+metadata/fov = 48.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 ; (pass 380) pulled back and widened: at fov 35 from 1.7 m it was two green planes; now the dumpster, its lid and the wall behind
@@ -629,11 +708,12 @@ position = Vector3(0.300, 1.500, -9.200)
 rotation = Vector3(-0.2300, -1.1070, 0.0)
 metadata/fov = 55.0
 
-; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
-[node name="shot_insert_bowl__salty_tome_alley" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.738, 0.457, -10.862)
-rotation = Vector3(-0.2618, 1.0783, 0.0)
-metadata/fov = 35.0
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_dumpster__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.500, -9.200)
+rotation = Vector3(-0.2300, -1.1070, 0.0)
+metadata/fov = 55.0
+
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; every closeup of a person cued here cuts to it (the scene had no closeup marker)
@@ -649,6 +729,24 @@ position = Vector3(-1.138, 1.612, -1.772)
 rotation = Vector3(-0.0700, -1.0472, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_aria
+[node name="shot_closeup_person__salty_tome_interior_aria" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.138, 1.612, -1.772)
+rotation = Vector3(-0.0700, -1.0472, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_interior_aria's frame in salty_tome_interior_aria_tote
+[node name="shot_closeup_person__salty_tome_interior_aria_tote" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.138, 1.612, -1.772)
+rotation = Vector3(-0.0700, -1.0472, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_coat
+[node name="shot_closeup_person__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.138, 1.612, -1.772)
+rotation = Vector3(-0.0700, -1.0472, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__salty_tome_kitchenette" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -659,6 +757,24 @@ metadata/fov = 45.0
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.386, 1.612, -2.448)
+rotation = Vector3(-0.0700, 1.5708, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_aria
+[node name="shot_closeup_person_b__salty_tome_interior_aria" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.386, 1.612, -2.448)
+rotation = Vector3(-0.0700, 1.5708, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_interior_aria's frame in salty_tome_interior_aria_tote
+[node name="shot_closeup_person_b__salty_tome_interior_aria_tote" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.386, 1.612, -2.448)
+rotation = Vector3(-0.0700, 1.5708, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_coat
+[node name="shot_closeup_person_b__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.386, 1.612, -2.448)
 rotation = Vector3(-0.0700, 1.5708, 0.0)
 metadata/fov = 45.0
@@ -682,6 +798,12 @@ position = Vector3(-1.000, 1.600, -10.200)
 rotation = Vector3(0.0931, -1.4773, 0.0)
 metadata/fov = 50.0
 
+; (view_twin) salty_tome_alley's frame in salty_tome_alley_after
+[node name="shot_insert_laundromat__salty_tome_alley_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.000, 1.600, -10.200)
+rotation = Vector3(0.0931, -1.4773, 0.0)
+metadata/fov = 50.0
+
 ; ══ THE GATHER (pass 373, vol 7 ch20 6:59-7:15): the frames of `salty_tome_gather`, seventeen at the wall ══
 ; the alley pair, over the backs at the wall to the face
 [node name="shot_closeup_person__salty_tome_gather" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -689,8 +811,20 @@ position = Vector3(0.509, 1.820, -9.667)
 rotation = Vector3(-0.0500, 0.7200, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) salty_tome_gather's frame in salty_tome_gather_held
+[node name="shot_closeup_person__salty_tome_gather_held" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.820, -9.667)
+rotation = Vector3(-0.0500, 0.7200, 0.0)
+metadata/fov = 45.0
+
 ; the reverse, from the back door's side
 [node name="shot_closeup_person_b__salty_tome_gather" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.820, -9.667)
+rotation = Vector3(-0.0500, -0.7200, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_gather's frame in salty_tome_gather_held
+[node name="shot_closeup_person_b__salty_tome_gather_held" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.196, 1.820, -9.667)
 rotation = Vector3(-0.0500, -0.7200, 0.0)
 metadata/fov = 45.0
@@ -703,14 +837,26 @@ metadata/fov = 42.0
 
 ; "She bent down. She picked up the bowl in both hands ... She held the bowl": the row on the crate from the front, her bowl's place in it empty (her portrait is the picture of her; a frame of forearms from the side read as nothing)
 [node name="shot_insert_bowl__salty_tome_gather" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.600, 0.950, -10.900)
-rotation = Vector3(-0.6865, -0.0000, 0.0)
-metadata/fov = 38.0
+position = Vector3(-1.600, 1.050, -10.800)
+rotation = Vector3(-0.7140, 0.0000, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) salty_tome_gather's frame in salty_tome_gather_held
+[node name="shot_insert_bowl__salty_tome_gather_held" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.050, -10.800)
+rotation = Vector3(-0.7140, 0.0000, 0.0)
+metadata/fov = 42.0
 
 ; "She stood at the crate beside Marit": the crate, the three bowls left on it, Marit and Lena at it
 [node name="shot_insert_crate__salty_tome_gather" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.100, 1.000, -11.000)
-rotation = Vector3(-0.7109, 0.7378, 0.0)
+position = Vector3(-1.050, 1.200, -10.950)
+rotation = Vector3(-0.7890, 0.7420, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) salty_tome_gather's frame in salty_tome_gather_held
+[node name="shot_insert_crate__salty_tome_gather_held" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.050, 1.200, -10.950)
+rotation = Vector3(-0.7890, 0.7420, 0.0)
 metadata/fov = 42.0
 
 ; ══ THE VIGIL (pass 373, vol 7 ch20 from 7:15): the frames of `salty_tome_vigil`, thirty-six in the alley ══
@@ -765,8 +911,8 @@ metadata/fov = 45.0
 
 ; "She watched Marina at the milk crate with her hand on her grandfather's bowl": the crate, the three bowls, the bell-piece and the notebook, Marina stooped beside it
 [node name="shot_insert_crate__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.950, 1.050, -11.050)
-rotation = Vector3(-0.7041, 0.9297, 0.0)
+position = Vector3(-0.950, 1.250, -11.000)
+rotation = Vector3(-0.7960, 0.8680, 0.0)
 metadata/fov = 44.0
 
 ; "She watched the perhaps thirty-five people in the alley at the wall": along the wall from the entrance, the row at its foot
@@ -782,9 +928,9 @@ metadata/fov = 40.0
 
 ; "with the bowls and the bell-piece and the notebook at the milk crate at the foot": the crate's top
 [node name="shot_insert_notebook__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.050, 0.950, -11.200)
-rotation = Vector3(-0.7721, 1.0714, 0.0)
-metadata/fov = 40.0
+position = Vector3(-1.450, 1.150, -11.800)
+rotation = Vector3(-1.0400, 2.3710, 0.0)
+metadata/fov = 42.0
 
 ; "a basket of brioche Hans had baked yesterday and a basket of the morning's rye": the baskets, Petra's thermos and mugs
 [node name="shot_insert_basket__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -912,7 +1058,7 @@ metadata/fov = 58.0
 ; "The four bowls at the milk crate were now two ... Lindholm-Marina's was wrapped in the cloth Marina had left it in"
 [node name="shot_insert_bowls__salty_tome_twelve" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.600, 0.950, -10.900)
-rotation = Vector3(-0.6568, 0.1179, 0.0)
+rotation = Vector3(-0.7100, 0.1970, 0.0)
 metadata/fov = 38.0
 
 ; "The remaining twelve townspeople at the wall watched the three of them pack up": along the wall, the twelve at its foot
@@ -945,8 +1091,32 @@ position = Vector3(0.509, 1.975, -9.667)
 rotation = Vector3(-0.0700, 0.6736, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_bowls
+[node name="shot_closeup_person__salty_tome_arrive_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_empty
+[node name="shot_closeup_person__salty_tome_arrive_empty" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.509, 1.975, -9.667)
+rotation = Vector3(-0.0700, 0.6736, 0.0)
+metadata/fov = 45.0
+
 ; its reverse
 [node name="shot_closeup_person_b__salty_tome_arrive" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_bowls
+[node name="shot_closeup_person_b__salty_tome_arrive_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.196, 1.975, -9.667)
+rotation = Vector3(-0.0700, -0.6736, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_empty
+[node name="shot_closeup_person_b__salty_tome_arrive_empty" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.196, 1.975, -9.667)
 rotation = Vector3(-0.0700, -0.6736, 0.0)
 metadata/fov = 45.0
@@ -957,14 +1127,44 @@ position = Vector3(-5.300, 1.620, -10.400)
 rotation = Vector3(0.0244, -1.4347, 0.0)
 metadata/fov = 58.0
 
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_bowls
+[node name="shot_establish_b__salty_tome_arrive_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0.0)
+metadata/fov = 58.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_empty
+[node name="shot_establish_b__salty_tome_arrive_empty" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.300, 1.620, -10.400)
+rotation = Vector3(0.0244, -1.4347, 0.0)
+metadata/fov = 58.0
+
 ; "She took the four bowls out one at a time and arranged them on the crate in the order they had been at the bakery": the row of four (the plain alley's `bowls` are ch21's, on the asphalt three metres west)
 [node name="shot_insert_bowls__salty_tome_arrive" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.600, 0.950, -10.900)
-rotation = Vector3(-0.6865, -0.0000, 0.0)
-metadata/fov = 38.0
+position = Vector3(-1.600, 1.050, -10.800)
+rotation = Vector3(-0.7140, 0.0000, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_empty
+[node name="shot_insert_bowls__salty_tome_arrive_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.600, 1.050, -10.800)
+rotation = Vector3(-0.7140, 0.0000, 0.0)
+metadata/fov = 42.0
 
 ; "She set the thermos on the asphalt by the dumpster": the thermos and the four mugs
 [node name="shot_insert_thermos__salty_tome_arrive" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.500, 1.000, -10.420)
+rotation = Vector3(-0.7509, -2.2143, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_bowls
+[node name="shot_insert_thermos__salty_tome_arrive_bowls" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.500, 1.000, -10.420)
+rotation = Vector3(-0.7509, -2.2143, 0.0)
+metadata/fov = 42.0
+
+; (view_twin) salty_tome_arrive's frame in salty_tome_arrive_empty
+[node name="shot_insert_thermos__salty_tome_arrive_empty" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.500, 1.000, -10.420)
 rotation = Vector3(-0.7509, -2.2143, 0.0)
 metadata/fov = 42.0
@@ -990,3 +1190,111 @@ metadata/fov = 45.0
 position = Vector3(-1.450, 1.150, 4.400)
 rotation = Vector3(-0.4290, 2.7760, 0.0)
 metadata/fov = 36.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_aria
+[node name="shot_insert_cat__salty_tome_interior_aria" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.450, 1.150, 4.400)
+rotation = Vector3(-0.4290, 2.7760, 0.0)
+metadata/fov = 36.0
+
+; (view_twin) salty_tome_interior_aria's frame in salty_tome_interior_aria_tote
+[node name="shot_insert_cat__salty_tome_interior_aria_tote" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.450, 1.150, 4.400)
+rotation = Vector3(-0.4290, 2.7760, 0.0)
+metadata/fov = 36.0
+
+; (pass 576) the new-arrivals shelf in the entry, its face to the door; the small table by the east window display beyond it (ch8_monday n61, n99)
+[node name="shot_insert_arrivals__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.300, 1.550, 4.300)
+rotation = Vector3(-0.3024, -1.1240, 0.0)
+metadata/fov = 50.0
+
+; (pass 589) Roy's wax canvas coat on the window table, the new-arrivals shelf he walks behind it (ch8_monday n99)
+[node name="shot_insert_coat__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.750, 1.450, 5.350)
+rotation = Vector3(-0.3840, 0.9505, 0.0)
+metadata/fov = 50.0
+
+; (pass 576) the third picture book, left on the new-arrivals shelf's end (ch8_monday n100)
+[node name="shot_insert_picture_book__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.250, 1.620, 4.150)
+rotation = Vector3(-0.3210, 0.5880, 0.0)
+metadata/fov = 38.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_coat
+[node name="shot_insert_picture_book__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.250, 1.620, 4.150)
+rotation = Vector3(-0.3210, 0.5880, 0.0)
+metadata/fov = 38.0
+
+; (pass 576) the children's section: the low case of picture books and the carpet (ch8_monday n65-68)
+[node name="shot_insert_carpet__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.900, 1.500, 1.400)
+rotation = Vector3(-0.4558, -2.3695, 0.0)
+metadata/fov = 46.0
+
+; (pass 576) the door sign's lettering (ch8_monday n59 "She turned the CLOSED sign"):
+; the shop is open, so the street reads OPEN and the shop's side reads CLOSED
+[node name="ShopDoor_Sign_Closed__salty_tome_interior__salty_tome_interior_coat__salty_tome_interior_aria__salty_tome_interior_aria_tote" type="Label3D" parent="."]
+position = Vector3(0.0, 1.50, 5.9624)
+rotation = Vector3(0, 3.14159, 0)
+pixel_size = 0.0005
+shaded = false
+alpha_cut = 1
+modulate = Color(0.46, 0.16, 0.14, 1)
+outline_size = 0
+text = "CLOSED"
+font = ExtResource("576_print")
+font_size = 150
+
+[node name="ShopDoor_Sign_Open__salty_tome_interior__salty_tome_interior_coat__salty_tome_interior_aria__salty_tome_interior_aria_tote" type="Label3D" parent="."]
+position = Vector3(0.0, 1.50, 5.9696)
+pixel_size = 0.0005
+shaded = false
+alpha_cut = 1
+modulate = Color(0.46, 0.16, 0.14, 1)
+outline_size = 0
+text = "OPEN"
+font = ExtResource("576_print")
+font_size = 150
+
+; (pass 576) the door sign from inside, the street through the glass (ch8_monday n59)
+[node name="shot_insert_sign__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.520, 4.350)
+rotation = Vector3(-0.0120, 2.8100, 0.0)
+metadata/fov = 34.0
+
+; (view_twin) salty_tome_interior's frame in salty_tome_interior_coat
+[node name="shot_insert_sign__salty_tome_interior_coat" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.550, 1.520, 4.350)
+rotation = Vector3(-0.0120, 2.8100, 0.0)
+metadata/fov = 34.0
+
+; (pass 585) Petra at the bookstore's back door, from along the alley wall — a face frame, as Marit's: 'She watched Petra at the back door of the bookstore with her arms crossed' (ch20_wall n122)
+[node name="shot_closeup_petra__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.600, 1.550, -10.400)
+rotation = Vector3(-0.1458, -2.2730, 0.0)
+metadata/fov = 44.0
+
+; (pass 608) salty_tome_alley_eight — vol7 ch16_eight: "The streetlight at the entrance threw a
+; square of yellow into the asphalt at their feet" (the alley's mouth on Hemlock, its west end)
+[node name="Night_Entrance_Streetlight__salty_tome_alley_eight" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -6.2, 5.2, -10.5)
+light_color = Color(1.0, 0.78, 0.40, 1)
+light_energy = 5.0
+shadow_enabled = false
+spot_range = 8.0
+spot_angle = 34.0
+
+[node name="Night_Entrance_Glow__salty_tome_alley_eight" type="OmniLight3D" parent="."]
+position = Vector3(-5.200, 2.600, -10.500)
+light_color = Color(1.0, 0.78, 0.44, 1)
+light_energy = 0.7
+shadow_enabled = false
+omni_range = 6.5
+
+; (pass 618) vol7 ch8_monday n35 'stood at the front of the store looking out at Hemlock through the rain': the west front window from inside
+[node name="shot_insert_window__salty_tome_interior" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.000, 1.550, 3.600)
+rotation = Vector3(-0.0430, 2.9240, 0.0)
+metadata/fov = 50.0

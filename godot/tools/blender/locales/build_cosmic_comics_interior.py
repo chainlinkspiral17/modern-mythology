@@ -274,7 +274,11 @@ def build_window():
     for si in range(2):
         make_mini_statue(f"WinStatue_{si}", (-3.5+si*1.0, 0.35, 0.80), h=0.42,
                          body_col=HERO_COLS[si], accent_col=HERO_COLS[si+2])
-    make_box("WinPoster", (-3.0, 0.125, 1.70), (1.6, 0.01, 0.90), HERO_COLS[1])   # taped over the window paint (2026-09-22: 5 cm off the glass)
+    # (pass 542) the hero poster (Hero Studio's picture, 1.6 x 0.9) is taped in
+    # the EAST display window, above the graphic novels and west of the pull
+    # list card: taped over this window it hid the painted Galactus. The
+    # roster's apply centre moved with it.
+    make_box("WinPoster", (2.75, 0.125, 1.75), (1.6, 0.01, 0.90), HERO_COLS[1])
 
 def build_floor_tiles():
     # Checkerboard tile overlay — comic-shop floor.
@@ -330,6 +334,56 @@ def build_dressing():
     # Stool behind the register
     make_stool("Stool", 3.30 + CDX, 5.55 + CDY, h=0.60, wood=(0.30, 0.26, 0.30, 1.0))   # draft 4: the kit stool · draft 5: BEHIND the counter (it stood on the customer side)
 
+def build_galactus_mural_2026_12():
+    """THE PAINTED GALACTUS (pass 542). "Its front window features a
+    painted mural of Galactus that the owner has been meaning to update
+    since 2018 and has not" (vol6 ch1 n3); "the slanting ten-AM light
+    coming through the painted Galactus on the front window" (ch12, ch21).
+    It was a 2.5 x 1.4 translucent purple slab with two smaller slabs on
+    it, and a 1.6 x 0.9 poster taped over the middle: from inside the shop
+    the window read as a blue board. Now a figure painted on the glass,
+    seen from the shop as the reverse of the street's view (the figure is
+    symmetric): the purple helm with its two flaring side fins, the mauve
+    face with the eyes and the hard mouth, the purple collar, the blue
+    shoulders and chest with the purple emblem, both arms raised to the
+    corners, hands open; clear glass between the shapes, so the ten-AM
+    bars are the figure's light. Faded: the paint is eight years old.
+    Draft 2 targets: the paint's age — a scraped corner, sun-bleached
+    blue; the letters of the shop name arched over his head."""
+    gx, gy = -3.0, 0.094
+    PURPLE = (0.44, 0.24, 0.58, 0.82)
+    PURPLE_DK = (0.30, 0.14, 0.42, 0.88)
+    BLUE = (0.26, 0.38, 0.70, 0.78)
+    FACE = (0.70, 0.56, 0.74, 0.86)
+    INK = (0.10, 0.06, 0.14, 0.92)
+
+    def coat(nm, layer, cx, cz, w, h, col, tilt=0.0):
+        make_rot_box(f"Galactus_{nm}", (gx + cx, gy + 0.004 * layer, cz), (w, 0.004, h), col, pitch=tilt)
+    # the body: shoulders, chest, the emblem
+    coat("Shoulders", 0, 0.0, 1.22, 1.60, 0.30, BLUE)
+    coat("Chest", 0, 0.0, 0.98, 0.92, 0.36, BLUE)
+    coat("Emblem", 1, 0.0, 1.06, 0.34, 0.28, PURPLE)
+    coat("Emblem_Mark", 2, 0.0, 1.06, 0.06, 0.20, PURPLE_DK)
+    # the arms, raised to the corners, and the open hands
+    for sgn in (-1, 1):
+        coat(f"Arm_{sgn:+d}", 0, sgn * 0.93, 1.50, 0.16, 0.58, BLUE, tilt=sgn * 0.62)
+        coat(f"Cuff_{sgn:+d}", 1, sgn * 1.07, 1.70, 0.20, 0.08, PURPLE, tilt=sgn * 0.62)
+        coat(f"Hand_{sgn:+d}", 1, sgn * 1.13, 1.82, 0.14, 0.16, FACE)
+    # the collar, the helm and its fins
+    coat("Collar", 1, 0.0, 1.42, 0.70, 0.14, PURPLE)
+    coat("Helm", 1, 0.0, 1.80, 0.64, 0.62, PURPLE)
+    coat("Helm_Brow", 2, 0.0, 1.98, 0.50, 0.06, PURPLE_DK)
+    for sgn in (-1, 1):
+        coat(f"Helm_Fin_{sgn:+d}", 1, sgn * 0.40, 2.04, 0.12, 0.46, PURPLE, tilt=sgn * 0.32)
+        coat(f"Helm_Fin_Edge_{sgn:+d}", 2, sgn * 0.425, 2.06, 0.03, 0.40, PURPLE_DK, tilt=sgn * 0.32)
+    # the face, the eyes, the hard mouth
+    coat("Face", 2, 0.0, 1.72, 0.36, 0.38, FACE)
+    for sgn in (-1, 1):
+        coat(f"Eye_{sgn:+d}", 3, sgn * 0.085, 1.80, 0.09, 0.025, INK)
+    coat("Mouth", 3, 0.0, 1.62, 0.12, 0.018, INK)
+    coat("Nose", 3, 0.0, 1.71, 0.018, 0.08, (0.56, 0.42, 0.60, 0.9))
+
+
 def build_hero_props():
     """2026-08-03 hero-prop pass — the props the vol6 comics-floor
     scenes name. Frame: x -5..5, y 0 storefront .. 8 back wall."""
@@ -338,9 +392,8 @@ def build_hero_props():
     # THE PAINTED GALACTUS on the front window + the purple bars it
     # lays across the floor in the ten-AM light
     # painted ON the glass (2026-09-22: the layers hung 2-5 cm off it)
-    make_box("Galactus_Paint", (-3.0, 0.0955, 1.55), (2.50, 0.01, 1.40), (0.44, 0.26, 0.58, 0.55))
-    make_box("Galactus_Helm", (-3.0, 0.1055, 2.05), (1.30, 0.01, 0.55), (0.34, 0.18, 0.48, 0.7))
-    make_box("Galactus_Face", (-3.0, 0.1155, 1.70), (0.70, 0.01, 0.50), (0.62, 0.48, 0.72, 0.7))
+    # (pass 542) the figure, not three slabs: build_galactus_mural_2026_12
+    build_galactus_mural_2026_12()
     # draft 6: the bars are the MORNING's ("the slanting ten-AM light"; "The
     # Galactus light on the floor shifts as the morning sun moves") — laid only
     # in the morning view, slanting in from the window, long
@@ -558,8 +611,8 @@ def build_draft4_2026_09():
     for ji, (ay, row_w, row_x) in enumerate(ROWS):
         make_scuff_band(f"Wear_Kick_Row_{ji}", (row_x, ay - 0.26), row_w - 0.3, axis='X', height=0.06, band_z=0.04, tint=(0.22, 0.16, 0.10, 1.0))
     make_box("Wear_Push_Plate", (0.90, 0.0535, 1.00), (0.085, 0.002, 0.30), (0.34, 0.31, 0.28, 1.0))   # (pass 454) the hand-worn patch, on the new leaf's latch stile behind the pull
-    for ti, (tx, tz) in enumerate(((-4.0, 2.10), (-2.1, 2.05), (-3.9, 0.95))):
-        make_box(f"Wear_TapeGhost_{ti}", (tx, 0.1015, tz), (0.05, 0.002, 0.05), (0.62, 0.60, 0.52, 0.5))   # on the window paint
+    # (pass 542) the three tape ghosts sat on the old paint slab; the mural is a
+    # figure with clear (open) window between its parts now, so they hung in air
     # ── D3 ──
     make_light_switch("Switch_Door", (1.30, 0.0), axis='X', face_sign=1, z=1.20, aged=True)
     # draft 6: the counter is at the front now — the register's cord down its

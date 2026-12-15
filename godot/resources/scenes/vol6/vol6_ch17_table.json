@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:bianca_kitchen_morning"
+      "src": "3d:bianca_kitchen_morning_ch17"
     },
     {
       "t": "hide",
@@ -248,12 +248,12 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen has brought, in her French press, the coffee from the place on Magnolia that is, by Eileen's taste, better than what Bianca's Cuisinart produces.",
+      "text": "[shot:insert french_press]Eileen has brought, in her French press, the coffee from the place on Magnolia that is, by Eileen's taste, better than what Bianca's Cuisinart produces.",
       "voice": "assets/audio/voice/vol6_ch17_table/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "The Cuisinart is still on, running its own pot on the counter in the small ambient hum of a household appliance that has been running on every morning of the past sixteen weeks. The two coffees coexist.",
+      "text": "[shot:insert coffee_maker]The Cuisinart is still on, running its own pot on the counter in the small ambient hum of a household appliance that has been running on every morning of the past sixteen weeks. The two coffees coexist.",
       "voice": "assets/audio/voice/vol6_ch17_table/043.mp3"
     },
     {
@@ -569,7 +569,7 @@
     },
     {
       "t": "narrate",
-      "text": "Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
+      "text": "[shot:insert french_press]Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
       "voice": "assets/audio/voice/vol6_ch17_table/094.mp3"
     },
     {
@@ -2119,7 +2119,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts the peach jar on the counter beside the loaf of whatever Eileen had brought wrapped in foil, which Bianca had, during the morning, forgotten to ask about and which she now, opening the foil, discovers is a small cinnamon coffee cake from the bakery Eileen had mentioned.",
+      "text": "[shot:insert loaf]She puts the peach jar on the counter beside the loaf of whatever Eileen had brought wrapped in foil, which Bianca had, during the morning, forgotten to ask about and which she now, opening the foil, discovers is a small cinnamon coffee cake from the bakery Eileen had mentioned.",
       "voice": "assets/audio/voice/vol6_ch17_table/335.mp3"
     },
     {

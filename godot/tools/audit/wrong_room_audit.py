@@ -70,7 +70,12 @@ FAR = 12.0
 CUE = re.compile(r"\[shot:closeup ([^\]]+)\]")
 
 # (preset, cue id): reason — read and kept.
-DELIBERATE = {}
+DELIBERATE = {
+    # (pass 525) surfaced when the `~` drift mark stopped hiding these cues;
+    # both are the view's own marker, authored for the line, read by render
+    ("graustark_st_jude", "maya"): "Mr. Paul's gaze on Maya across the parish lot (vol5 ch5 n26-28) — her frame is by the picnic table, far from the preset's camera",
+    ("cedar_tower_portal", "aria"): "\"Standing at the far door, with her hand on the handle — Aria.\" (vol7 ch22 n23-24): her frame is the room's far door",
+}
 
 OBJ = re.compile(r"\[shot:(insert|wide)\s+(\w+)~?\]")
 NEAR = 8.0      # an object this near the camera is in the camera's own room
@@ -84,12 +89,14 @@ KEPT_INSERT = {
     ("cabin_road", "shot_insert_crow"): "\"The crow rode on Kai's dashboard\" — from the road to the truck in the convoy (vol7 ch15_loft)",
     # (pass 480) the field's day view looking at the lot past the track: the line is the lot
     ("school_field_day", "shot_insert_truck"): "\"The Civic is parked four spaces down from Coach K's truck\" — the lot, from the field (ch13's end)",
-    ("school_field_day", "shot_insert_corkboard"): "\"The corkboard is outside the field-house door\" — the field house by the lot (ch19)",
-    ("school_field_day", "shot_insert_bus"): "\"The Vinton bus pulls into the lot at four oh-three\" — the lot, from the field (ch22)",
+    ("school_field_day_chart", "shot_insert_corkboard"): "\"The corkboard is outside the field-house door\" — the field house by the lot (ch19)",
+    ("school_field_day_vinton", "shot_insert_bus"): "\"The Vinton bus pulls into the lot at four oh-three\" — the lot, from the field (ch22)",
+    # (pass 563) the evening field: Eileen crosses the lot to the gate
+    ("school_field_evening", "shot_insert_bus"): "\"She walks slowly across the lot. There is no one to be in a hurry for\" — the lot, at 4:11 (ch22_vinton n45)",
+    ("school_field_day_chart", "shot_insert_tacoma"): "\"Tucker goes to his Tacoma … Ben, at the corkboard, watches Tucker dial\" — the lot, from the field house (ch19)",
     ("graustark_wreck", "shot_insert_notebook"): "Sofia's notebook in Rio — no set of its own; the shotgun house's notebook stands in",
     ("graustark_wreck", "shot_insert_smoke_ring"): "the Frog on the bank over the wreck",
     ("graustark_ruins", "shot_insert_sinkhole"): "the sinkhole, across the ruins",
-    ("graustark_ruins_hermit", "shot_insert_sinkhole"): "the sinkhole, across the ruins (the hermit's twin, pass 441)",
     ("graustark_chalk_wall", "shot_wide_threshold"): "the shotgun house's threshold, from the wall",
     # (pass 446) the alcove IS the building's east end ("A brochure rack just inside the alcove")
     ("briar_falls_building", "shot_insert_flyer"): "the flyer taped inside the same alcove",
@@ -99,7 +106,12 @@ KEPT_INSERT = {
     ("daily_grind_interior", "shot_insert_tower"): "the tower on the hill, seen from town",
     ("kestrel_mountain", "shot_wide_town"): _KESTREL, ("kestrel_mountain_golden", "shot_wide_town"): _KESTREL,
     ("kestrel_mountain", "shot_insert_hedge"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_hedge"): _KESTREL,
-    ("kestrel_mountain", "shot_insert_bowl"): _KESTREL, ("kestrel_mountain_golden", "shot_insert_bowl"): _KESTREL,
+    ("kestrel_mountain", "shot_insert_bowl"): _KESTREL,
+    # (pass 635) ch11_kestrel n207, back at the bend in the golden light: "ate the rest of it standing at the bend"
+    ("kestrel_mountain_golden", "shot_insert_bench"): _KESTREL,
+    # (pass 635) ch11_kestrel n198 "He came out of the basement into the stairwell": the flight up from the basement's landing
+    ("accretion_corridor", "shot_insert_stairs"): "the stairwell he comes up out of the basement by",
+    ("kestrel_mountain", "shot_insert_stream"): _KESTREL, ("kestrel_mountain", "shot_insert_bench"): _KESTREL,   # (pass 594) the second and third stations, up the same path
     ("meadowlark_circle", "shot_insert_sprinklers"): "the lawns down the circle",
     ("small_wood_roadside", "shot_insert_coop"): "the coop beside the house up the road",
     ("small_wood_roadside", "shot_insert_house"): "the lit house up the road",
@@ -257,7 +269,11 @@ def main():
             tscn, cam = pre[pid]
             mk = markers(tscn)
             for who in CUE.findall(str(n.get("text") or "")):
-                cue = who.strip().split()[0]
+                # (pass 525) "closeup bianca~": the `~` is the director's drift
+                # mark, not part of the name — VnDirector strips it; the audit
+                # looked for shot_closeup_bianca~, missed, and judged the
+                # generic person frame (an inline [view:] showed it)
+                cue = who.strip().split()[0].rstrip("~")
                 name = None
                 if cue in ("person", "person_b") and n.get("t") == "say":
                     name = cast_frame(mk, str(n.get("char") or ""), pid)

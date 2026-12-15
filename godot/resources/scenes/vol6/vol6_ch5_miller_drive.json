@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:meadowlark_circle_henderson"
+      "src": "3d:meadowlark_circle_henderson_chief"
     },
     {
       "t": "hide",
@@ -60,7 +60,7 @@
     },
     {
       "t": "narrate",
-      "text": "He stops. He puts the patrol vehicle in park. He does not get out. He watches the garage for perhaps forty seconds. His phone, in the cupholder, is face-down.",
+      "text": "[shot:insert patrol]He stops. He puts the patrol vehicle in park. He does not get out. He watches the garage for perhaps forty seconds. His phone, in the cupholder, is face-down.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/011.ogg"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "t": "narrate",
-      "text": "His wife has, on the counter, a fresh plate of cacciatore leftovers warmed in the microwave, a glass of red wine, and a small stack of photographs she has pulled, over the course of the afternoon, from the album in the hall closet.",
+      "text": "[shot:insert photographs]His wife has, on the counter, a fresh plate of cacciatore leftovers warmed in the microwave, a glass of red wine, and a small stack of photographs she has pulled, over the course of the afternoon, from the album in the hall closet.",
       "voice": "assets/audio/voice/vol6_ch5_miller_drive/023.ogg"
     },
     {

@@ -55,7 +55,7 @@ COLS, ROWS = 9, 3
 # — the melds' 4 a.m. copier, close on its lid and its pink scan light.)
 # korean_bbq_table (2026-10-18) is seated at the booth over the grill: the
 # table, the dishes and the hood are the picture.
-DELIBERATE = {"amanda_fort_close", "copy_shop_copier", "korean_bbq_table", "vehicle_cab", "vehicle_cab_rear", "vehicle_cab_altima", "vehicle_cab_night", "vehicle_cab_rear_night", "vehicle_cab_altima_night", "miriam_subaru_night", "vehicle_cab_corolla", "vehicle_cab_corolla_night", "vehicle_cab_judgement_day", "cabin_road_truck", "lake_palestine_dock", "miriam_subaru", "nexcorp_van_cargo"}
+DELIBERATE = {"amanda_fort_close", "copy_shop_copier", "korean_bbq_table", "vehicle_cab", "vehicle_cab_miller", "vehicle_cab_miller_worn", "vehicle_cab_rear", "vehicle_cab_altima", "vehicle_cab_night", "vehicle_cab_rear_night", "vehicle_cab_altima_night", "miriam_subaru_night", "vehicle_cab_corolla", "vehicle_cab_civic", "vehicle_cab_corolla_night", "vehicle_cab_civic_night", "vehicle_cab_judgement_day", "cabin_road_truck", "cabin_road_truck_hexagon", "cabin_road_truck_wood", "cabin_road_truck_two", "cabin_road_truck_kai", "cabin_road_truck_kai_night", "lake_palestine_dock", "miriam_subaru", "nexcorp_van_cargo"}
 NEAR_M, NEAR_FRAC = 1.0, 0.30
 WALL_M, WALL_FRAC = 2.6, 0.45
 # EMPTY (2026-09-07 · the diner's first shot was a yellow field with a
@@ -78,7 +78,17 @@ DELIBERATE_MARKERS = {
     # through the window under its neon signs (a clearer pane is a next-draft aim)
     ("foxhole_bar", "shot_insert_stage__foxhole_bar"),
     ("salty_tome_interior", "shot_insert_laundromat__salty_tome_alley"),
+    # (pass 633) vol7 ch12 n105-n107: the crow stands ON the cloth and taps it
+    # ("The crow tapped the cloth once with its beak"); the wing in frame is the line.
+    ("finn_apartment", "shot_insert_cloth__finn_apartment_hexagon_crow"),
+    ("finn_apartment", "shot_insert_cloth__finn_apartment_hexagon_hole"),
     ("salty_tome_interior", "shot_insert_crate__salty_tome_leaving"),
+    # (pass 604) ch20: the four bowls STAND ON the crate (the long dairy crate, the bowls
+    # at their own size) — "Marit walked the rest of the way to the milk crate ... She
+    # looked down at the bowls"; the cue reads the crate with what is on it
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_gather"),
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_gather_held"),
+    ("salty_tome_interior", "shot_insert_crate__salty_tome_vigil"),
     ("kwik_stop", "shot_insert_lot"),
     # (2026-11-04) "standing by the meat counter": the lens looks at the meat
     # case's cuts under the glass; the back counter behind it is the audit's
@@ -132,6 +142,12 @@ DELIBERATE_MARKERS = {
     # (2026-10-10) the truck's bench seat: driver and passenger a cab-width apart
     ("cabin_road", "shot_closeup_person__cabin_road_truck"),
     ("cabin_road", "shot_closeup_person_b__cabin_road_truck"),
+    # (pass 590) Kai's truck in the same cab view: a BENCH, so the seat back runs
+    # unbroken behind both of them — read by render (vol7 ch10_cabin n48/n58/n70)
+    ("cabin_road", "shot_closeup_person__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_person_b__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_per__cabin_road_truck_kai"),
+    ("cabin_road", "shot_closeup_kai__cabin_road_truck_kai"),
     # (2026-10-10) the crow on the traffic light at the county line: a bird against the sky
     ("county_line_station", "shot_insert_crow"),
     # (2026-10-10) vol7 ch2 over the jetty: "the sky over Smolvud was empty" — the insert IS the sky
@@ -888,10 +904,15 @@ def main():
         return markers_pass(only, show_all)
     flagged = []
     n = 0
+    STRIPS.update(_strips())
     for pid, locale, o_g, rot, fov in presets():
         if only and pid not in only and locale not in only:
             continue
-        boxes = boxes_for(locale)
+        # (pass 681) a preset sees only ITS parts, as the marker pass does: the
+        # roll-up door built DOWN for henderson_garage_closed "walled" the two
+        # open garage views, which never draw it (Background3D frees a part
+        # tagged for other views, and a view's strip prefixes)
+        boxes = [b for b in boxes_for(locale) if _in_view(b[0], pid) and _not_stripped(b[0], pid)]
         if not boxes or sum(1 for b in boxes if not IGNORE.search(b[0])) < 20:
             continue      # unmeasured builder (records only fill) — not a verdict
         if locale in UNMEASURED:

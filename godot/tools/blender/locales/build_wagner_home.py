@@ -400,7 +400,7 @@ def build_outside():
     # the next street's roofs and trees north, behind the block
     from _props.detail import make_far_bands
     make_far_bands("Wagner_Far", (0.30, 0.34, 0.30), [(60.0, 120.0, 6.0, 0.9), (140.0, 220.0, 9.0, 0.7)], sides="NWE",
-                   cx=0.0, cy=4.0, profile="treeline")
+                   cx=0.0, cy=4.0, profile="treeline", corners=True)
     make_box("Driveway", (1.5, -4.15, -0.001), (2.8, 8.3, 0.008), (0.62, 0.60, 0.56, 1.0))   # to the walk's back edge (pass 421: 0.7 m into it)
     build_front()
     build_jacob_house()

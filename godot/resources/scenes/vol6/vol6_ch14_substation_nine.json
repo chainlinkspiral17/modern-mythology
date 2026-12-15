@@ -193,7 +193,7 @@
   },
   {
    "t": "narrate",
-   "text": "He picks the Telecaster back up.",
+   "text": "[shot:insert telecaster]He picks the Telecaster back up.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/036.mp3"
   },
   {
@@ -203,7 +203,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:vehicle_cab"
+   "src": "3d:vehicle_cab_civic"
   },
   {
    "t": "narrate",
@@ -803,7 +803,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert driveway]In the driveway, while Carl is at the curb, Em comes up to Jesse.",
+   "text": "[shot:establish]In the driveway, while Carl is at the curb, Em comes up to Jesse.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/142.mp3"
   },
   {

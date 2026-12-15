@@ -145,6 +145,28 @@ def build_table():
     for ci, (cx, cy, yaw) in enumerate([(tx-0.80, ty, -1.5708), (tx+0.80, ty, 1.5708), (tx, ty-0.62, 0.0), (tx, ty+0.62, 3.1416)]):
         make_chair(f"Chair_{ci}", cx, cy, yaw=yaw, wood=COL_WOOD)
 
+def build_daisy_under_table_2026_12():
+    """(pass 698) ... and vol6 ch13_home's Friday: "Daisy, the family's
+    twelve-year-old golden, is at Bill's feet" (n13) — kowalski_kitchen_friday_feet
+    joins kk_mpe (n8-34; she is on the couch again at n35).
+    (pass 636) vol6 ch8 Saturday morning: "Daisy the dog is under the table"
+    (n14) ... "Daisy comes out from under the table and puts her head on
+    Maya's foot" (n23). Daisy lay on the couch in every view; in the three
+    ch8 morning views she is under the table, her head out past its south
+    edge toward the chair, and the couch is left with her spot (the morning
+    views strip the couch dog, `Daisy_`)."""
+    import _props.creatures as _CR
+    from _props.view_tags import Views as _Views
+    # outside the _in(SH_TF) block: the shift moves the builder's own make_*
+    # calls, not the creature module's, so the table's final place is used
+    tx, ty = 0.0 + SH_TF[0], _OLD["ROOM_D"] / 2.0 + SH_TF[1]
+    _VK = _Views("kk", {"m": "kowalski_kitchen_morning", "p": "kowalski_kitchen_morning_phone",
+                        "e": "kowalski_kitchen_morning_eggs", "f": "kowalski_kitchen_friday_feet"})
+    with _VK.tagged("mpef", _CR):
+        _CR.make_dog("Morning_Daisy", tx + 0.18, ty - 0.22, 0.0, heading='-Y', pose='lying', scale=0.85)
+    _VK.check()
+
+
 def build_clock():
     make_wall_clock("Clock", (2.0, ROOM_D - 0.10, CEIL-0.22), frozen_hour=8, frozen_min=15, facing='-Y')
 
@@ -229,38 +251,136 @@ def build_hero_props_2026_09():
       of bacon. He sets it in front of Maya without comment."):
       the plate as served.
     """
-    make_smartphone("Kitchen_Phone", 0.30, 2.30, (0.7715) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
-    make_box("Crossword_Page", (-0.30, 2.60, 0.761), (0.200, 0.280, 0.002),
+    # (pass 600) THE TABLE BY SCENE. Anita's phone, Bill's crossword and Maya's plate of
+    # eggs lay here together in every Kowalski kitchen scene (eleven segments in six
+    # chapters). Each is now in the views whose lines put it here — see
+    # build_table_states_2026_12.
+    # (pass 698) the Friday things are in both Friday views (kk_fri: friday + friday_feet)
+    PH, FR, EG = "__kk_phone", "__kk_fri", "__kowalski_kitchen_morning_eggs"
+    make_smartphone("Kitchen_Phone" + PH, 0.30, 2.30, (0.7715) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    make_box("Crossword_Page" + FR, (-0.30, 2.60, 0.761), (0.200, 0.280, 0.002),
              (0.90, 0.88, 0.83, 1.0))
     # (pass 456) a GRID: it was one black square on a page. Seven by seven,
     # the white squares on the dark grid, a pattern of blocks, five filled in
     # pencil; the clue columns ruled beside and below it.
-    make_box("Crossword_Grid", (-0.30, 2.545, 0.7625), (0.122, 0.122, 0.001), (0.12, 0.12, 0.14, 1.0))
+    make_box("Crossword_Grid" + FR, (-0.30, 2.545, 0.7625), (0.122, 0.122, 0.001), (0.12, 0.12, 0.14, 1.0))
     _blk = {(0, 3), (1, 1), (1, 5), (2, 2), (3, 0), (3, 3), (3, 6), (4, 4), (5, 1), (5, 5), (6, 3)}
     _pen = {(0, 0), (0, 1), (0, 2), (2, 4), (2, 5)}
     for _r in range(7):
         for _c in range(7):
             if (_r, _c) in _blk:
                 continue
-            make_box(f"Crossword_Cell_{_r}_{_c}", (-0.351 + _c * 0.017, 2.596 - _r * 0.017, 0.7635), (0.0145, 0.0145, 0.001),
+            make_box(f"Crossword_Cell_{_r}_{_c}" + FR, (-0.351 + _c * 0.017, 2.596 - _r * 0.017, 0.7635), (0.0145, 0.0145, 0.001),
                      (0.62, 0.62, 0.60, 1.0) if (_r, _c) in _pen else (0.95, 0.94, 0.90, 1.0))
     for _k in range(5):
-        make_box(f"Crossword_Clue_A_{_k}", (-0.245, 2.70 - _k * 0.012, 0.7625), (0.07 if _k % 2 else 0.085, 0.004, 0.001), (0.36, 0.36, 0.38, 1.0))
-        make_box(f"Crossword_Clue_D_{_k}", (-0.345, 2.70 - _k * 0.012, 0.7625), (0.085 if _k % 2 else 0.07, 0.004, 0.001), (0.36, 0.36, 0.38, 1.0))
-    make_cyl("Crossword_Pencil", (-0.13, 2.70, 0.766), 0.005, 0.130,
-             (0.86, 0.72, 0.28, 1.0), axis='Y', segments=6)
-    make_cyl("Breakfast_Plate", (0.28, 2.66, 0.771), 0.120, 0.012,
+        make_box(f"Crossword_Clue_A_{_k}" + FR, (-0.245, 2.70 - _k * 0.012, 0.7625), (0.07 if _k % 2 else 0.085, 0.004, 0.001), (0.36, 0.36, 0.38, 1.0))
+        make_box(f"Crossword_Clue_D_{_k}" + FR, (-0.345, 2.70 - _k * 0.012, 0.7625), (0.085 if _k % 2 else 0.07, 0.004, 0.001), (0.36, 0.36, 0.38, 1.0))
+    # "doing the Friday crossword in pen" (ch13_home n11, ch19_depthchart n43) — it was a yellow pencil
+    make_cyl("Crossword_Pen" + FR, (-0.13, 2.70, 0.766), 0.0045, 0.140,
+             (0.12, 0.14, 0.30, 1.0), axis='Y', segments=6)
+    make_cyl("Crossword_Pen_Cap" + FR, (-0.13, 2.775, 0.766), 0.0052, 0.030,
+             (0.08, 0.09, 0.20, 1.0), axis='Y', segments=6)
+    make_cyl("Breakfast_Plate" + EG, (0.28, 2.66, 0.771), 0.120, 0.012,
              (0.92, 0.90, 0.86, 1.0), segments=14)
     for ei, (ex2, ey2) in enumerate(((0.235, 2.63), (0.30, 2.70))):
-        make_cyl(f"Egg_White_{ei}", (ex2, ey2, 0.783), 0.028, 0.012,
+        make_cyl(f"Egg_White_{ei}" + EG, (ex2, ey2, 0.783), 0.028, 0.012,
                  (0.96, 0.94, 0.90, 1.0), segments=10)
-        make_cyl(f"Egg_Yolk_{ei}", (ex2, ey2, 0.792), 0.012, 0.006,
+        make_cyl(f"Egg_Yolk_{ei}" + EG, (ex2, ey2, 0.792), 0.012, 0.006,
                  (0.94, 0.72, 0.20, 1.0), segments=8)
     for ti2, (tx3, ty3) in enumerate(((0.35, 2.585), (0.375, 2.66))):
-        make_box(f"Toast_{ti2}", (tx3, ty3, 0.781), (0.055, 0.040, 0.008),
+        make_box(f"Toast_{ti2}" + EG, (tx3, ty3, 0.781), (0.055, 0.040, 0.008),
                  (0.80, 0.62, 0.36, 1.0))
-    make_box("Bacon_Strip", (0.21, 2.72, 0.7795), (0.020, 0.090, 0.005),
+    make_box("Bacon_Strip" + EG, (0.21, 2.72, 0.7795), (0.020, 0.090, 0.005),
              (0.62, 0.30, 0.22, 1.0))
+
+
+def build_table_states_2026_12():
+    """THE KOWALSKI TABLE, SCENE BY SCENE (pass 600) — in the table's own
+    coordinates (called inside _in(SH_TF); the table is x -0.6..0.6, y
+    2.10..2.90, top 0.76).
+    - ch8, the morning after (kk_morning: _morning, _morning_phone,
+      _morning_eggs): "Anita is at the table in scrubs ... drinking coffee.
+      Gracie is at the counter eating cereal"; then "Anita slides her phone
+      across the table" (n24, kk_phone) and "Bill brings over a plate. Two
+      eggs over-easy, two pieces of toast, a strip of bacon" (n30).
+    - the Fridays (ch13_home, ch19_depthchart; _friday): "Bill is, by Bill
+      tradition, doing the Friday crossword in pen."
+    - ch19_chains: "Anita is at the kitchen table with a cup of coffee"
+      (_coffee, n25; Ben's phone when Maya texts, n50/n73 — kk_phone); "the
+      second-to-last page of the sticker activity book" (_stickers, n105);
+      "Anita has made enchiladas for the main ... Ben eats two. Gracie eats
+      one. Bill ... eats three", the "cinnamon coffee cake" for dessert
+      (_dinner, n130); "the small under-cabinet light on, drinking her
+      morning coffee ... ten-fifteen PM" (_night_coffee, n189).
+    - ch23_sleep (_sunday): "the small specific Anita-Sunday dinner —
+      chicken and rice ... the small specific Sunday glass of red wine."
+    kk_coffee = every view with her cup."""
+    T = 0.76
+    CHROME_ = (0.74, 0.75, 0.76, 1.0)
+    # ── her coffee, south side ──
+    CF = "__kk_coffee"
+    make_lathe("Anita_Coffee" + CF, (0.02, 2.26, T), [(0.030, 0.0), (0.038, 0.006), (0.040, 0.085), (0.042, 0.092), (0.036, 0.092), (0.0, 0.086)],
+               (0.86, 0.84, 0.78, 1.0), segments=12)
+    make_cyl("Anita_Coffee_Top" + CF, (0.02, 2.26, T + 0.082), 0.034, 0.004, (0.22, 0.13, 0.08, 1.0), segments=12)
+    make_box("Anita_Coffee_Handle" + CF, (0.066, 2.26, T + 0.048), (0.016, 0.012, 0.050), (0.86, 0.84, 0.78, 1.0))
+    # ── Gracie's cereal, on the counter between the dish rack and the range (world 2.25, 5.86) ──
+    MO = "__kk_morning"
+    gx, gy, ct = 2.25 - SH_TF[0], 5.86 - SH_TF[1], 0.92
+    make_lathe("Gracie_Cereal_Bowl" + MO, (gx, gy, ct), [(0.035, 0.0), (0.060, 0.012), (0.078, 0.050), (0.080, 0.056), (0.072, 0.056), (0.0, 0.030)],
+               (0.90, 0.56, 0.20, 1.0), segments=12)
+    make_cyl("Gracie_Cereal_Milk" + MO, (gx, gy, ct + 0.046), 0.068, 0.004, (0.96, 0.95, 0.90, 1.0), segments=12)
+    for k, (ox, oy) in enumerate(((-0.02, 0.01), (0.025, -0.02), (0.0, 0.03), (0.03, 0.025), (-0.03, -0.025))):
+        make_box(f"Gracie_Cereal_Piece_{k}" + MO, (gx + ox, gy + oy, ct + 0.050), (0.014, 0.014, 0.006), (0.86, 0.66, 0.30, 1.0))
+    make_box("Gracie_Cereal_Spoon" + MO, (gx + 0.12, gy - 0.02, ct + 0.003), (0.016, 0.14, 0.006), CHROME_)
+    make_chamfer_box("Gracie_Cereal_Box" + MO, (gx + 0.30, gy + 0.10, ct + 0.14), (0.19, 0.07, 0.28), (0.86, 0.30, 0.22, 1.0), chamfer=0.004)
+    make_box("Gracie_Cereal_Box_Panel" + MO, (gx + 0.30, gy + 0.0645, ct + 0.15), (0.14, 0.001, 0.16), (0.96, 0.86, 0.40, 1.0))
+    # ── the sticker activity book, west side (where the crossword lies on Fridays) ──
+    ST = "__kowalski_kitchen_stickers"
+    make_box("Sticker_Book" + ST, (-0.30, 2.58, T + 0.004), (0.40, 0.28, 0.008), (0.94, 0.93, 0.88, 1.0))
+    make_box("Sticker_Book_Gutter" + ST, (-0.30, 2.58, T + 0.0085), (0.004, 0.28, 0.001), (0.60, 0.60, 0.58, 1.0))
+    make_box("Sticker_Book_Scene" + ST, (-0.20, 2.58, T + 0.0085), (0.17, 0.24, 0.001), (0.62, 0.82, 0.90, 1.0))
+    _cols = ((0.90, 0.30, 0.34, 1.0), (0.98, 0.80, 0.24, 1.0), (0.36, 0.70, 0.40, 1.0), (0.56, 0.40, 0.80, 1.0), (0.96, 0.56, 0.20, 1.0))
+    for k, (ox, oy) in enumerate(((-0.25, 0.06), (-0.17, -0.04), (-0.21, -0.08), (-0.14, 0.07), (-0.26, -0.03), (-0.18, 0.02))):
+        make_cyl(f"Sticker_Placed_{k}" + ST, (-0.0 + ox, 2.58 + oy, T + 0.0095), 0.013, 0.001, _cols[k % 5], segments=8)
+    for k in range(8):       # the sheet still on the left page: two rows, three already peeled
+        if k in (1, 4, 6):
+            continue
+        make_cyl(f"Sticker_Sheet_{k}" + ST, (-0.455 + (k % 4) * 0.036, 2.62 - (k // 4) * 0.05, T + 0.0085), 0.013, 0.001, _cols[k % 5], segments=8)
+    # ── Friday night's dinner: the enchiladas, the coffee cake ──
+    DN = "__kowalski_kitchen_dinner"
+    sauce, cheese, plate = (0.66, 0.22, 0.14, 1.0), (0.97, 0.88, 0.56, 1.0), (0.93, 0.91, 0.86, 1.0)
+    make_chamfer_box("Dinner_Baking_Dish" + DN, (0.0, 2.72, T + 0.030), (0.34, 0.22, 0.060), (0.86, 0.84, 0.80, 1.0), chamfer=0.012)
+    make_box("Dinner_Baking_Dish_Sauce" + DN, (0.0, 2.72, T + 0.0605), (0.30, 0.18, 0.002), sauce)
+    for k in range(4):
+        make_cyl(f"Dinner_Dish_Enchilada_{k}" + DN, (-0.105 + k * 0.070, 2.72, T + 0.066), 0.020, 0.16, (0.74, 0.30, 0.18, 1.0), axis='Y', segments=8)
+        make_box(f"Dinner_Dish_Cheese_{k}" + DN, (-0.105 + k * 0.070, 2.72, T + 0.087), (0.022, 0.12, 0.003), cheese)
+    # (places, not names: a part named for a person becomes that person's closeup subject)
+    for nm, (px, py), cnt in (("NE", (0.28, 2.62), 2), ("NW", (-0.30, 2.60), 1), ("SW", (-0.32, 2.30), 3)):   # Ben's two, Gracie's one, Bill's three
+        make_cyl(f"Dinner_Plate_{nm}" + DN, (px, py, T + 0.006), 0.115, 0.012, plate, segments=16)
+        for k in range(cnt):
+            ey = py + (cnt - 1) * 0.019 - k * 0.038
+            make_cyl(f"Dinner_Plate_{nm}_Enchilada_{k}" + DN, (px - 0.01, ey, T + 0.029), 0.017, 0.12, sauce, axis='X', segments=8)
+            make_box(f"Dinner_Plate_{nm}_Cheese_{k}" + DN, (px - 0.01, ey, T + 0.047), (0.085, 0.016, 0.004), cheese)
+        make_box(f"Dinner_Fork_{nm}" + DN, (px + 0.15 if px > 0 else px - 0.15, py, T + 0.003), (0.02, 0.18, 0.004), CHROME_)
+    make_cyl("Dinner_Cake_Plate" + DN, (0.36, 2.26, T + 0.005), 0.13, 0.010, plate, segments=16)
+    make_lathe("Dinner_Coffee_Cake" + DN, (0.36, 2.26, T + 0.010), [(0.035, 0.0), (0.105, 0.0), (0.112, 0.020), (0.100, 0.052), (0.070, 0.064), (0.040, 0.052), (0.035, 0.0)],
+               (0.78, 0.58, 0.32, 1.0), segments=14, loop=True)
+    for k in range(7):
+        import math as _m
+        a = k * 0.898
+        make_box(f"Dinner_Coffee_Cake_Cinnamon_{k}" + DN, (0.36 + 0.074 * _m.cos(a), 2.26 + 0.074 * _m.sin(a), T + 0.0745), (0.020, 0.012, 0.002), (0.50, 0.30, 0.16, 1.0))
+    # ── Sunday: chicken and rice, her glass of red ──
+    SU = "__kowalski_kitchen_sunday"
+    for nm, (px, py) in (("NE", (0.28, 2.62)), ("NW", (-0.30, 2.60)), ("SW", (-0.32, 2.30)), ("SE", (0.26, 2.30))):
+        make_cyl(f"Sunday_Plate_{nm}" + SU, (px, py, T + 0.006), 0.115, 0.012, plate, segments=16)
+        make_blob(f"Sunday_Rice_{nm}" + SU, (px - 0.035, py + 0.01, T + 0.030), 0.050, (0.96, 0.95, 0.90, 1.0), noise=0.12, seed=30 + ord(nm[0]) + ord(nm[1]), squash=0.5)
+        make_blob(f"Sunday_Chicken_{nm}" + SU, (px + 0.045, py - 0.01, T + 0.030), 0.040, (0.74, 0.52, 0.28, 1.0), noise=0.16, seed=40 + ord(nm[0]) + 2 * ord(nm[1]), squash=0.6)
+        make_box(f"Sunday_Fork_{nm}" + SU, (px + 0.15 if px > 0 else px - 0.15, py, T + 0.003), (0.02, 0.18, 0.004), CHROME_)
+    make_cyl("Sunday_Wine_Foot" + SU, (0.10, 2.20, T + 0.002), 0.032, 0.004, (0.84, 0.90, 0.92, 0.40), segments=12)
+    make_cyl("Sunday_Wine_Stem" + SU, (0.10, 2.20, T + 0.044), 0.004, 0.080, (0.84, 0.90, 0.92, 0.40), segments=6)
+    make_lathe("Sunday_Wine_Bowl" + SU, (0.10, 2.20, T + 0.084), [(0.006, 0.0), (0.034, 0.020), (0.040, 0.050), (0.034, 0.090), (0.030, 0.090), (0.0, 0.004)],
+               (0.84, 0.90, 0.92, 0.40), segments=12)
+    make_cyl("Sunday_Wine" + SU, (0.10, 2.20, T + 0.120), 0.034, 0.030, (0.46, 0.08, 0.14, 0.90), segments=12)
 
 
 def build_draft4_2026_09():
@@ -329,7 +449,7 @@ def build_family_room():
     make_chamfer_box("Wear_Daisy_Spot", (cx_ - 0.50, cy_ - 0.07, 0.535), (0.55, 0.50, 0.02), (0.42, 0.36, 0.30, 1.0), chamfer=0.008)
     for hi in range(6):
         make_rot_box(f"Wear_Hair_{hi}", (cx_ - 0.58 + 0.08 * (hi % 3), cy_ - 0.20 + 0.10 * (hi // 3), 0.548), (0.03, 0.004, 0.002), (0.80, 0.72, 0.56, 1.0), yaw=0.6 * hi)
-    make_dog("Daisy", cx_ - 0.50, cy_ - 0.24, 0.545, heading='-Y', pose='lying', scale=0.85)
+    make_dog("Couch_Daisy", cx_ - 0.50, cy_ - 0.24, 0.545, heading='-Y', pose='lying', scale=0.85)   # (pass 636) the morning views strip it
     # the TV on its stand against the S wall, the noon news on
     tvx, tvy = -3.0, 0.31
     make_box("TV_Stand", (tvx, tvy, 0.25), (1.30, 0.42, 0.50), MAPLE_DK)
@@ -458,7 +578,11 @@ def build_hall_2026_11():
     depth = ST_N * ST_RISE
     make_box("Basement_Well_N", ((BS_X0 + bx1 + 1.0) / 2.0, ST_Y1 + 0.05, -depth / 2.0 - 0.02), (bx1 + 1.0 - BS_X0, 0.10, depth), dark)
     make_box("Basement_Well_S", ((BS_X0 + bx1 + 1.0) / 2.0, HY0 - 0.05, -depth / 2.0 - 0.02), (bx1 + 1.0 - BS_X0, 0.10, depth), dark)
-    make_box("Basement_Well_End", (bx1 + 1.05, sy, -depth / 2.0 - 0.02), (0.10, sw + 0.2, depth), (0.08, 0.07, 0.07, 1.0))
+    # (pass 564) the well's end is the basement bedroom's W wall, its door
+    # facing the flight's foot (build_basement_bedroom_2026_12); the corners
+    # between the well's side walls and that wall
+    for sgn, wy_ in ((-1, HY0 - 0.05), (1, ST_Y1 + 0.05)):
+        make_box(f"Basement_Well_Corner_{'S' if sgn < 0 else 'N'}", (bx1 + 1.05, wy_, -depth / 2.0 - 0.02), (0.10, 0.10, depth), dark)
     # the basement's slab, the whole length of the well (the grammar audit
     # reads anything with no floor under it as standing outside the set)
     make_box("Basement_Well_Floor", ((BS_X0 + bx1 + 1.1) / 2.0, sy, -depth - 0.03), (bx1 + 1.1 - BS_X0, sw + 0.2, 0.06), (0.14, 0.13, 0.12, 1.0))
@@ -561,6 +685,119 @@ def _in(sh):
     return shifted(globals(), sh[0], sh[1], extra=("make_wall_clock", "make_floor_plant", "make_calendar", "make_coffee_pots"), **_OLD)
 
 
+def build_basement_bedroom_2026_12():
+    """THE BASEMENT BEDROOM (pass 564). "Sweetheart. There's a bed
+    downstairs. There's a glass of water on the nightstand. There are clean
+    clothes on the chair, my old t-shirt, you'll swim in it" (vol6 ch7 n64);
+    "made up the bed in the basement ... set out a clean towel and a
+    toothbrush still in its package" (n59); "Maya wakes up in the basement.
+    The basement is, as Ben had promised, a real bedroom with a real door.
+    It has a small high window through which the morning light comes in low
+    and yellow. The bed is a queen with a quilt that Maya does not recognize
+    ... She puts on the t-shirt and jeans Anita has left on the chair"
+    (ch8 n5-8). Those lines played on the kitchen: the house had a basement
+    flight and no room at its foot. The room east of the flight's foot, a
+    storey down (floor -2.60, ceiling -0.25): carpet, painted walls, the
+    door in its W wall (shut), the small high window in the E wall with its
+    window well outside, the queen bed against the N wall under the quilt,
+    the nightstand with the glass of water and a lamp,
+    the chair with the folded t-shirt and jeans, a low dresser with the
+    towel and the toothbrush in its package, a rag rug. View
+    kowalski_basement (the twin of the morning kitchen; [view:] at ch8 n5,
+    back at n9). Draft 2 targets: the door into the flight's foot (the well
+    end is a dark wall); the bathroom "at the bottom of the stairs"; the
+    quilt's patchwork as hero art (the user generates)."""
+    import math
+    from _props.furniture import make_bed, make_lamp
+    FZ, CZ = -2.60, -0.25
+    X0, X1, Y0, Y1 = 2.02, 6.00, -5.40, -0.60          # the room's inside faces
+    wall = (0.88, 0.84, 0.76, 1.0)
+    base = (0.94, 0.92, 0.86, 1.0)
+    carpet = (0.62, 0.56, 0.50, 1.0)
+    xc, yc = (X0 + X1) / 2.0, (Y0 + Y1) / 2.0
+    W, D = X1 - X0, Y1 - Y0
+    H = CZ - FZ
+    # the slab, the carpet, the ceiling
+    make_box("Basement_Room_Slab", (xc, yc, FZ - 0.05), (W + 0.40, D + 0.40, 0.10), (0.30, 0.29, 0.27, 1.0))
+    make_box("Basement_Room_Carpet", (xc, yc, FZ + 0.006), (W, D, 0.012), carpet)
+    make_box("Basement_Room_Ceiling", (xc, yc, CZ + 0.05), (W + 0.40, D + 0.40, 0.10), (0.92, 0.91, 0.88, 1.0))
+    # walls (boxes: the kit's make_wall stands on z 0)
+    make_box("Basement_Room_Wall_W", (X0 - 0.10, yc, FZ + H / 2.0), (0.20, D + 0.40, H), wall)
+    make_box("Basement_Room_Wall_N", (xc, Y1 + 0.10, FZ + H / 2.0), (W, 0.20, H), wall)
+    make_box("Basement_Room_Wall_S", (xc, Y0 - 0.10, FZ + H / 2.0), (W, 0.20, H), wall)
+    # the E wall round the small high window (y -3.40..-2.40, z -0.85..-0.40)
+    WY0, WY1, WZ0, WZ1 = -3.40, -2.40, -0.85, -0.40
+    make_box("Basement_Room_Wall_E_Low", (X1 + 0.10, yc, (FZ + WZ0) / 2.0), (0.20, D + 0.40, WZ0 - FZ), wall)
+    make_box("Basement_Room_Wall_E_High", (X1 + 0.10, yc, (WZ1 + CZ) / 2.0), (0.20, D + 0.40, CZ - WZ1), wall)
+    make_box("Basement_Room_Wall_E_S", (X1 + 0.10, (Y0 - 0.20 + WY0) / 2.0, (WZ0 + WZ1) / 2.0), (0.20, WY0 - Y0 + 0.20, WZ1 - WZ0), wall)
+    make_box("Basement_Room_Wall_E_N", (X1 + 0.10, (WY1 + Y1 + 0.20) / 2.0, (WZ0 + WZ1) / 2.0), (0.20, Y1 + 0.20 - WY1, WZ1 - WZ0), wall)
+    for nm, (bx, by, sx, sy) in (("W", (X0 + 0.008, yc, 0.016, D)), ("E", (X1 - 0.008, yc, 0.016, D)),
+                                 ("N", (xc, Y1 - 0.008, W, 0.016)), ("S", (xc, Y0 + 0.008, W, 0.016))):
+        make_box(f"Basement_Room_Baseboard_{nm}", (bx, by, FZ + 0.06), (sx, sy, 0.10), base)
+    # THE SMALL HIGH WINDOW: a frame in the opening, the glass, a sill; outside,
+    # the window well (its corrugated wall, gravel) and the lawn's edge above
+    wyc, wzc = (WY0 + WY1) / 2.0, (WZ0 + WZ1) / 2.0
+    frame = (0.94, 0.94, 0.92, 1.0)
+    for nm, (fy, fz, sy, sz) in (("T", (wyc, WZ1 - 0.02, WY1 - WY0, 0.04)), ("B", (wyc, WZ0 + 0.02, WY1 - WY0, 0.04)),
+                                 ("S", (WY0 + 0.02, wzc, 0.04, WZ1 - WZ0)), ("N", (WY1 - 0.02, wzc, 0.04, WZ1 - WZ0)),
+                                 ("M", (wyc, wzc, 0.03, WZ1 - WZ0))):
+        make_box(f"Basement_Window_Frame_{nm}", (X1 + 0.10, fy, fz), (0.08, sy, sz), frame)
+    make_box("Basement_Window_Glass", (X1 + 0.10, wyc, wzc), (0.01, WY1 - WY0 - 0.06, WZ1 - WZ0 - 0.06), (0.86, 0.90, 0.92, 0.12))
+    make_box("Basement_Window_Sill", (X1 - 0.04, wyc, WZ0 - 0.015), (0.12, WY1 - WY0 + 0.10, 0.03), frame)
+    make_box("Basement_Window_Well_Gravel", (X1 + 0.55, wyc, WZ0 - 0.10), (0.70, 1.50, 0.06), (0.56, 0.52, 0.46, 1.0))
+    for k in range(9):
+        a = math.pi * (k + 0.5) / 9.0
+        make_box(f"Basement_Window_Well_Rib_{k}", (X1 + 0.20 + 0.70 * math.sin(a), wyc - 0.75 * math.cos(a), (WZ0 - 0.07 + 0.10) / 2.0),
+                 (0.05, 0.30, 0.10 - (WZ0 - 0.07)), (0.62, 0.64, 0.66, 1.0) if k % 2 else (0.54, 0.56, 0.58, 1.0))
+    make_box("Basement_Window_Well_Lawn", (X1 + 2.5, wyc, -0.02), (4.0, 6.0, 0.04), (0.40, 0.54, 0.28, 1.0))
+    # THE REAL DOOR, shut, in the W wall (to the flight's foot)
+    dy_ = (HY0 + ST_Y1) / 2.0            # on the flight's axis: it opens from the foot
+    make_box("Basement_Room_Door", (X0 + 0.02, dy_, FZ + 1.01), (0.04, 0.82, 2.02), (0.92, 0.90, 0.84, 1.0))
+    for k, (pz, ph) in enumerate(((FZ + 1.50, 0.80), (FZ + 0.48, 0.70))):
+        make_box(f"Basement_Room_Door_Panel_{k}", (X0 + 0.042, dy_, pz), (0.004, 0.62, ph), (0.86, 0.84, 0.78, 1.0))
+    make_box("Basement_Room_Door_Casing_Head", (X0 + 0.02, dy_, FZ + 2.07), (0.04, 0.94, 0.08), frame)
+    for sgn in (-1, 1):
+        make_box(f"Basement_Room_Door_Casing_{sgn:+d}", (X0 + 0.02, dy_ + sgn * 0.45, FZ + 1.03), (0.04, 0.06, 2.06), frame)
+    make_cyl("Basement_Room_Door_Knob", (X0 + 0.065, dy_ + 0.32, FZ + 0.98), 0.028, 0.05, (0.72, 0.62, 0.36, 1.0), axis='X', segments=8)
+    # the same door from the flight's foot: its other face on the wall's W side
+    make_box("Basement_Room_Door_Back", (X0 - 0.22, dy_, FZ + 1.01), (0.04, 0.82, 2.02), (0.92, 0.90, 0.84, 1.0))
+    make_cyl("Basement_Room_Door_Back_Knob", (X0 - 0.265, dy_ + 0.32, FZ + 0.98), 0.028, 0.05, (0.72, 0.62, 0.36, 1.0), axis='X', segments=8)
+    # THE QUEEN BED against the N wall, slept in: the quilt thrown back
+    oak = (0.52, 0.38, 0.24, 1.0)
+    quilt = (0.72, 0.46, 0.48, 1.0)
+    # (the heap read as a red blob: the quilt laid over the bed, its edge rolled back)
+    make_bed("Basement_Bed", 4.05, -1.74, head="+Y", w=1.52, d=2.03, style="frame", frame_col=oak,
+             blanket_col=quilt, made=True, z0=FZ)
+    # the nightstand, the glass of water, the lamp (off: morning)
+    nx, ny = 2.96, -1.02
+    make_box("Basement_Nightstand", (nx, ny, FZ + 0.275), (0.46, 0.40, 0.55), oak)
+    make_box("Basement_Nightstand_Drawer", (nx, ny - 0.205, FZ + 0.42), (0.38, 0.012, 0.12), (0.44, 0.32, 0.20, 1.0))
+    make_cyl("Basement_Water_Glass", (nx + 0.10, ny - 0.08, FZ + 0.55 + 0.055), 0.035, 0.11, (0.84, 0.90, 0.94, 0.35), segments=10)
+    make_cyl("Basement_Water", (nx + 0.10, ny - 0.08, FZ + 0.55 + 0.04), 0.031, 0.08, (0.72, 0.84, 0.92, 0.5), segments=10)
+    make_lamp("Basement_Nightstand_Lamp", nx - 0.09, ny + 0.07, base_z=FZ + 0.55, h=0.40,
+              shade_col=(0.94, 0.90, 0.80, 1.0), body_col=(0.80, 0.78, 0.74, 1.0))
+    # THE CHAIR with the clothes Anita left: her old t-shirt, the jeans
+    from _props.furniture import make_chair
+    cx_, cy_ = 5.30, -3.95
+    make_chair("Basement_Chair", cx_, cy_, yaw=math.radians(135), wood=oak, z0=FZ)
+    sz_ = FZ + 0.45 + 0.02
+    make_chamfer_box("Basement_Chair_Jeans", (cx_, cy_, sz_ + 0.025), (0.30, 0.26, 0.05), (0.26, 0.36, 0.56, 1.0), chamfer=0.012)
+    make_chamfer_box("Basement_Chair_Tshirt", (cx_ + 0.01, cy_ + 0.01, sz_ + 0.07), (0.28, 0.24, 0.04), (0.70, 0.72, 0.74, 1.0), chamfer=0.012)
+    # the low dresser on the S wall: the clean towel, the toothbrush in its package
+    dx_, dyd = 3.30, Y0 + 0.24
+    make_box("Basement_Dresser", (dx_, dyd, FZ + 0.40), (1.10, 0.46, 0.80), oak)
+    for k in range(3):
+        make_box(f"Basement_Dresser_Drawer_{k}", (dx_, dyd + 0.235, FZ + 0.16 + k * 0.24), (1.00, 0.012, 0.20), (0.44, 0.32, 0.20, 1.0))
+    top_ = FZ + 0.80
+    make_chamfer_box("Basement_Towel", (dx_ - 0.20, dyd + 0.02, top_ + 0.04), (0.34, 0.26, 0.08), (0.62, 0.78, 0.86, 1.0), chamfer=0.02)
+    make_box("Basement_Toothbrush_Card", (dx_ + 0.15, dyd + 0.05, top_ + 0.004), (0.06, 0.20, 0.008), (0.94, 0.92, 0.88, 1.0))
+    make_box("Basement_Toothbrush_Blister", (dx_ + 0.15, dyd + 0.05, top_ + 0.016), (0.026, 0.17, 0.016), (0.86, 0.90, 0.94, 0.45))
+    make_box("Basement_Toothbrush", (dx_ + 0.15, dyd + 0.05, top_ + 0.016), (0.012, 0.15, 0.010), (0.30, 0.52, 0.80, 1.0))
+    # a rag rug beside the bed, a flush light on the ceiling (off)
+    make_box("Basement_Rug", (3.05, -2.30, FZ + 0.018), (0.80, 1.20, 0.012), (0.56, 0.40, 0.36, 1.0))
+    make_cyl("Basement_Ceiling_Light", (xc, yc, CZ - 0.03), 0.16, 0.06, (0.94, 0.92, 0.86, 1.0), segments=12)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -571,13 +808,15 @@ def main():
     build_wear_counter()
     with _in(SH_TF):
         build_table(); build_table_dressing(); build_fridge(); build_window(); build_ceiling_infra()
-        build_hero_props_2026_09(); build_wear_table(); build_wear_fridge(); build_eyard()
+        build_hero_props_2026_09(); build_table_states_2026_12(); build_wear_table(); build_wear_fridge(); build_eyard()
     with _in(SH_W):
         build_plant(); build_calendar()
     build_hero_props()
+    build_daisy_under_table_2026_12()
     build_family_room()
     build_family_fill()
     build_draft4_2026_09()
+    build_basement_bedroom_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/kowalski_kitchen.glb"))
     print(f"\n[build_kowalski_kitchen] exporting to {out}")

@@ -155,9 +155,11 @@ func _reset(party: String, via: String) -> void:
 	_call_box.visible = calling
 	_title.get_parent().visible = not calling
 	(_screen.get_theme_stylebox("panel") as StyleBoxFlat).bg_color = C_CALL if calling else C_SCREEN
-	_title.text = party
+	# (pass 673) vol 7 keys its cast in lower case ("tem"): the card shows a name
+	var shown: String = party.capitalize() if party == party.to_lower() else party
+	_title.text = shown
 	_sub.text = "text message"
-	_call_name.text = party
+	_call_name.text = shown
 	_call_time.text = "0:00"
 
 

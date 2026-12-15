@@ -387,7 +387,25 @@ position = Vector3(0.703, 1.300, -1.412)
 rotation = Vector3(-0.6890, 0.5133, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_hexagon__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
 [node name="shot_insert_hexagon__finn_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_crow
+[node name="shot_insert_hexagon__finn_apartment_hexagon_crow" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.703, 1.300, -1.412)
+rotation = Vector3(-0.6890, 0.5133, 0.0)
+metadata/fov = 40.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_hexagon__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.703, 1.300, -1.412)
 rotation = Vector3(-0.6890, 0.5133, 0.0)
 metadata/fov = 40.0
@@ -397,7 +415,7 @@ position = Vector3(1.150, 1.250, -1.650)
 rotation = Vector3(-0.6400, 0.7069, 0.0)
 metadata/fov = 40.0
 
-[node name="shot_insert_cedar" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_cedar__finn_apartment_night_stick" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.500, 1.020, -0.880)
 rotation = Vector3(-0.5833, 2.8198, 0.0)
 metadata/fov = 34.0
@@ -511,13 +529,37 @@ position = Vector3(-2.749, 1.366, -1.351)
 rotation = Vector3(-0.2618, 1.6727, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_kettle__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.749, 1.366, -1.351)
+rotation = Vector3(-0.2618, 1.6727, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_coffee__finn_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.286, 1.138, -1.799)
 rotation = Vector3(-0.5236, 1.6574, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) finn_apartment_night's frame in finn_apartment_night_hole
+[node name="shot_insert_coffee__finn_apartment_night_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.286, 1.138, -1.799)
+rotation = Vector3(-0.5236, 1.6574, 0.0)
+metadata/fov = 35.0
+
 [node name="shot_insert_cloth__finn_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.379, 1.092, -1.968)
+rotation = Vector3(-0.2618, 1.5854, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_crow
+[node name="shot_insert_cloth__finn_apartment_hexagon_crow" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.379, 1.092, -1.968)
+rotation = Vector3(-0.2618, 1.5854, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_cloth__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.379, 1.092, -1.968)
 rotation = Vector3(-0.2618, 1.5854, 0.0)
 metadata/fov = 35.0
@@ -571,6 +613,12 @@ position = Vector3(1.250, 1.300, -1.550)
 rotation = Vector3(-0.1360, 0.6350, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) finn_apartment_hexagon's frame in finn_apartment_hexagon_hole
+[node name="shot_insert_crow__finn_apartment_hexagon_hole" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.250, 1.300, -1.550)
+rotation = Vector3(-0.3962, 0.9911, 0.0)
+metadata/fov = 40.0
+
 [node name="shot_insert_crow__finn_apartment_stick" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.250, 1.300, -1.550)
 rotation = Vector3(-0.1360, 0.6350, 0.0)
@@ -587,3 +635,9 @@ metadata/fov = 46.0
 position = Vector3(2.750, 1.400, -6.000)
 rotation = Vector3(-0.0760, -3.0240, 0.0)
 metadata/fov = 42.0
+
+; (pass 677) Finn at the kitchen table, in the S chair ("The crow was on the back of the chair across from Finn" — the N chair, ch5/ch9): from across the table over the N chair's seat. Every closeup finn here (vol7 ch5, ch9, ch12, ch18; 7 cues) fell back to a generic frame — a doorway in the yellow wall
+[node name="shot_closeup_finn" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.300, 1.000, -2.600)
+rotation = Vector3(-0.0700, 3.1416, 0.0)
+metadata/fov = 52.0

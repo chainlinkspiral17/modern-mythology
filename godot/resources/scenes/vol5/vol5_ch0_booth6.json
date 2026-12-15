@@ -98,7 +98,7 @@
     },
     {
       "t": "narrate",
-      "text": "[beat:still]The bell over the front door rang once.",
+      "text": "[beat:still][shot:insert bell]The bell over the front door rang once.",
       "voice": "assets/audio/voice/vol5_ch0_booth6/010.mp3"
     },
     {

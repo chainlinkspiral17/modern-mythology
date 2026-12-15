@@ -43,8 +43,15 @@ const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## their groups against this table (a tag that names nothing would put the
 ## part in EVERY view); tools/audit/view_tags.py reads it for the gates.
 const VIEW_GROUPS := {
+	# (pass 574) Bianca's 4 AM kitchen by chapter: the dark cul-de-sac (the night
+	# yard) belongs to every dawn view — Monday's (ch11), Friday's with Eileen
+	# (ch17), Saturday's in the dark (ch22); the twins join it (view_twin)
+	# (pass 574) the views where the sink's under-cabinet light and the hood
+	# lamp are ON: every view of Bianca's kitchen but Saturday's in the dark
+	"bk_sink": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_day"],
+	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat", "bianca_kitchen_morning_sat_worn"],
 	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
-	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after"],
+	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after", "kwik_stop_interior_card", "kwik_stop_interior_van"],
 	# (pass 450) vol 6 ch15: Mark and Lucy's table by the window — the two water bottles and her brochure,
 	# from the hood going up to Sam's lunch at that table after they have gone
 	"ks_htda": ["kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after"],
@@ -55,17 +62,18 @@ const VIEW_GROUPS := {
 	"fa_stick": ["finn_apartment_stick", "finn_apartment_night_stick"],
 	# (pass 399) the wood on Tem's cloth: the cloth in ch5, ch9, ch12; the
 	# assembled hexagon in ch12's two views
-	"fa_wood": ["finn_apartment", "finn_apartment_day", "finn_apartment_night", "finn_apartment_hexagon"],
-	"fa_hex": ["finn_apartment_night", "finn_apartment_hexagon"],
+	"fa_wood": ["finn_apartment", "finn_apartment_day", "finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow", "finn_apartment_night_hole"],
+	"fa_hc": ["finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],   # (pass 633) ch12_morning: the crow on the cloth
+	"fa_hex": ["finn_apartment_night", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow", "finn_apartment_night_hole"],
 	# (pass 399) each light rig with the twin views that share its hour
 	# (a rig tagged to one view went dark in the views copied from it)
 	"fa_base": ["finn_apartment", "finn_apartment_stick"],
-	"fa_day": ["finn_apartment_day", "finn_apartment_hexagon"],
-	"fa_night": ["finn_apartment_night", "finn_apartment_night_stick"],
+	"fa_day": ["finn_apartment_day", "finn_apartment_hexagon", "finn_apartment_hexagon_hole", "finn_apartment_hexagon_crow"],
+	"fa_night": ["finn_apartment_night", "finn_apartment_night_stick", "finn_apartment_night_hole"],
 	# (pass 401) TEM'S CABIN TABLE by chapter: each state its own view (twins of
 	# cabin_interior_day / cabin_interior, made by tools/view_twin.py); the
 	# rigs belong to every twin of their hour
-	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow"],
+	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away"],
 	"cab_night": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_early", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_four_perch", "cabin_interior_four_crow"],
 	# (pass 404) the bowls by count (pass 402: none before ch11). Marit's and
 	# the substrate-bowl ch11-ch20; Marina's grandfather's from ch13's night;
@@ -84,7 +92,7 @@ const VIEW_GROUPS := {
 	"cab_shelf": ["cabin_interior", "cabin_interior_marit", "cabin_interior_four", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_early",
 		"cabin_interior_piece", "cabin_interior_hexagon", "cabin_interior_day_four", "cabin_interior_day_early",
 		"cabin_interior_day_hexagon", "cabin_interior_day_package", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_breakfast",
-		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
+		"cabin_porch", "cabin_porch_dawn", "cabin_porch_day", "cabin_porch_day_rail", "cabin_porch_day_roy", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away", "cabin_porch_day_kai", "cabin_porch_day_per", "cabin_porch_day_cedar", "cabin_porch_eight", "cabin_porch_ch13"],
 	"cab_third": ["cabin_interior_hexagon", "cabin_interior_three", "cabin_porch_day_rail", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_ch19": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
 	"cab_bell": ["cabin_interior_four", "cabin_interior_day_four", "cabin_interior_day", "cabin_interior_day_disc", "cabin_interior_four_perch", "cabin_interior_four_crow", "cabin_interior_day_four_crow"],
@@ -98,8 +106,47 @@ const VIEW_GROUPS := {
 	# (pass 403) LENA'S APARTMENT by chapter (twins of lena_apartment /
 	# _night by tools/view_twin.py): the rigs, ch8's four coats ("Four hooks,
 	# four coats"), the bread ch8 cuts and ch10 finishes
-	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater"],
+	# (pass 580) MAYA'S FLOOR by state: the rug over the boards (every scene but ch4's),
+	# and ch4_maya_floor's two halves with it pulled back
+	# (pass 581) DIEGO'S LETTERS: the page on his desk in ch18 (the first) and ch23 Sunday (the second)
+	"db_letter": ["diego_bedroom_letter", "diego_bedroom_night_letter"],
+	# (pass 583) the Caldwell porch after "She drapes the blanket over her grandmother"
+	"cp_blanket": ["caldwell_porch_night_blanket", "caldwell_porch_night_car", "caldwell_porch_night_blanket_off"],
+	# (pass 584) the Vinton bus: ch22's afternoon lot and the game
+	"sf_vinton": ["school_field_day_vinton", "school_field_evening"],
+	# (pass 589) THE SALTY TOME ON MONDAY (vol7 ch8): the shop's Monday view and its states
+	"st_monday": ["salty_tome_interior", "salty_tome_interior_coat", "salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
+	"st_aria": ["salty_tome_interior_aria", "salty_tome_interior_aria_tote"],
+	"ct_kai": ["cabin_road_truck_kai", "cabin_road_truck_kai_night"],   # (pass 590) Kai's truck in the cab view
+	"vc_miller": ["vehicle_cab_miller", "vehicle_cab_miller_worn"],   # (pass 613) vol6 ch8 Miller's truck at dawn: the thermos
+	"vc_civic": ["vehicle_cab_civic", "vehicle_cab_civic_night"],   # (pass 598) the Civic in the vehicle set
+	"hk_night": ["henderson_kitchen_night", "henderson_kitchen_lyrics", "henderson_kitchen_night_late"],   # (pass 595) the Henderson kitchen after dark
+	"kk_morning": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],   # (pass 600) the Kowalski table by scene
+	"kk_phone": ["kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_coffee"],
+	"kk_coffee": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_coffee", "kowalski_kitchen_night_coffee"],
+	"gk_eggs": ["grandmother_kitchen_morning"],   # (pass 591) Graciela's table by meal: the eggs mornings
+	"gk_evening": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo"],   # Friday's early dinner (ch18_letter)
+	"gk_sunday": ["grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],   # Sunday at four (ch23_sunday)
+	"gk_pm": ["grandmother_kitchen_evening", "grandmother_kitchen_evening_caldo", "grandmother_kitchen_sunday", "grandmother_kitchen_sunday_plate"],
+	"mb_base": ["maya_bedroom", "maya_bedroom_day", "maya_bedroom_supplies", "maya_bedroom_asleep"],
+	"mb_floor": ["maya_bedroom_floor", "maya_bedroom_floor_open"],
+	# (pass 635) Tem asleep under the wool blanket: Monday at six, and ch8_dark's rainy night
+	# (pass 636) vol6 ch8 Saturday morning: Daisy under the table
+	"kk_mpe": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs"],
+	"kk_mpef": ["kowalski_kitchen_morning", "kowalski_kitchen_morning_phone", "kowalski_kitchen_morning_eggs", "kowalski_kitchen_friday_feet"],   # (pass 698) Daisy under the table: the ch8 mornings + ch13 Friday at Bill's feet
+	"lb_tem": ["lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
+	# (pass 635) the bedroom at night: its window's night light, with Tem or without
+	"lb_night": ["lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
+	"la_day": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_couch", "lena_apartment_bedroom", "lena_apartment_bedroom_tem"],
 	"la_night": ["lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor"],
+	# (pass 577) the wool blanket FOLDED over the couch's back: every view but
+	# ch3's morning (lena_apartment_couch), when Tem has slept under it
+	"la_folded": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_bedroom", "lena_apartment_bedroom_night"],
+	# (pass 578) the bed MADE (every front-room view) / SLEPT IN (the two bedroom views)
+	"la_made": ["lena_apartment", "lena_apartment_hexagon", "lena_apartment_letter", "lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_ch8_sweater", "lena_apartment_night", "lena_apartment_night_ch8", "lena_apartment_night_ch10", "lena_apartment_night_ch10_floor", "lena_apartment_couch"],
+	"lb_slept": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem", "lena_apartment_bedroom_tem_night"],
+	# (pass 579) the duvet's west half: every bedroom view (the night one too, with her in it)
+	"lb_bed": ["lena_apartment_bedroom", "lena_apartment_bedroom_tem", "lena_apartment_bedroom_night", "lena_apartment_bedroom_tem_night"],
 	"la_coats4": ["lena_apartment_ch8", "lena_apartment_supper", "lena_apartment_night_ch8", "lena_apartment_ch8_sweater"],
 	# (pass 494) Kai's wool sweater on the kitchen chair, from vol7 ch8_kitchen n6 through the night
 	"la_sweater": ["lena_apartment_ch8_sweater", "lena_apartment_supper", "lena_apartment_night_ch8"],
@@ -116,10 +163,12 @@ const VIEW_GROUPS := {
 	# (pass 406) HANS'S BAKERY by chapter (twins of hans_bakery_back_kitchen):
 	# the coffee press at Saturday's breakfast and on Sunday, the box from
 	# Sunday at six on; the back door shut except in ch18's view
-	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
+	"hb_press": ["hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
 	"hb_bowls": ["hans_bakery_bowls", "hans_bakery_bowls_crow"],
-	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
-	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow"],
+	"hb_box": ["hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
+	"hb_cut": ["hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],   # (pass 604) the cut brioche, in both of the cut table's states
+	"hb_sunday": ["hans_bakery_sunday", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],   # (pass 597) the Sunday table's loaves and boards, before and after the cutting
+	"hb_inside": ["hans_bakery_back_kitchen", "hans_bakery_ovens", "hans_bakery_breakfast", "hans_bakery_sunday", "hans_bakery_bowls", "hans_bakery_bowls_crow", "hans_bakery_sunday_cut", "hans_bakery_sunday_roy"],
 	# (pass 407) THE SANDERLING AND ITS PATCH by chapter (Board Lords' window
 	# and Main Street): "about three feet on a side, in the center of the
 	# sanderling's body" (ch2, ch6); "taken the head this week" (ch9-ch12, the
@@ -127,9 +176,12 @@ const VIEW_GROUPS := {
 	# patch was bare" (ch16)
 	# (pass 411) Small Wood's night road: the night car, its spill, the town far up
 	"swr_night": ["small_wood_road_night", "small_wood_road_christmas"],
-	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early"],
+	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
 	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street"],
-	"bl_early": ["board_lords_interior_early", "main_street_early"],
+	"bl_early": ["board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
+	"na_shut": ["natalie_apartment", "natalie_apartment_night", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) Natalie's front door, shut (the cat twin had lost it)
+	"na_lock": ["natalie_apartment", "natalie_apartment_night_open", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) her phone on the counter, its lock screen
+	"bl_brk": ["board_lords_interior_early_deck", "board_lords_interior_early_decks"],   # (pass 702) Jameson's broken deck on the counter (vol7 ch2_morning n98-112)
 	"bl_late": ["board_lords_interior_late", "board_lords_interior_late_note", "main_street_late"],
 	# (pass 412) Kai's counter and door by the clock: Hans's bread (ch9 n53+, ch10
 	# n12+) and the Tuesday note taped to the door (ch10 n65 to ch16 n8)
@@ -140,20 +192,29 @@ const VIEW_GROUPS := {
 		"chau_steven_room", "chau_steven_desk", "chau_mom_room"],
 	# vol 7 ch20-21, the alley behind the Salty Tome by the clock:
 	# g 6:59 gather · v 7:15 vigil · a 10:45 leaving · b 11:00 thinning · c 11:30 twelve
-	"st_gv": ["salty_tome_gather", "salty_tome_vigil"],
-	"st_gva": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving"],
-	"st_gvab": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
-	"st_gvabc": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
+	# (pass 604) st_g: what 6:59 alone has, in both of its states; st_marit: her bowl on the crate until she lifts it (ch20 n51)
+	"hg_up": ["henderson_garage", "henderson_garage_day"],   # (pass 681) the roll-up door UP (stowed overhead): every Henderson garage view but ch5's closed one (build_henderson_garage)
+	"kk_fri": ["kowalski_kitchen_friday", "kowalski_kitchen_friday_feet"],   # (pass 698) Bill's Friday crossword / Sentinel, both Friday views (build_kowalski_kitchen)
+	"cpo_stk": ["cape_perpetua_overlook_lifted", "cape_perpetua_overlook_figure"],   # (pass 688) the sea-stacks: in the fog until n131 "The fog lifted enough that the row of sea-stacks ... began to show" (build_cape_perpetua_overlook)
+	"cpo_mf": ["cape_perpetua_overlook", "cape_perpetua_overlook_figure", "cape_perpetua_overlook_lifted"],   # (pass 676) ch12's morning on the overlook (the bag, the hexagon, the boot prints), before and while the figure stands on the second stack (build_cape_perpetua_overlook)
+	"mc_curb": ["meadowlark_circle_henderson", "meadowlark_circle_henderson_ben", "meadowlark_circle_henderson_chief"],   # (pass 619) the cars at the Hendersons' curb (build_meadowlark_circle VIEW_GROUPS)
+	"kb_ch7": ["kowalski_backyard", "kowalski_front_yard_night"],   # (pass 626) ch7: Ben's green pickup in the driveway (the Civic is ch13 on)
+	"st_g": ["salty_tome_gather", "salty_tome_gather_held"],
+	"st_marit": ["salty_tome_arrive", "salty_tome_arrive_bowls", "salty_tome_gather"],
+	"st_gv": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_gather_held"],
+	"st_gva": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_gather_held"],
+	"st_gvab": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_gather_held"],
+	"st_gvabc": ["salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve", "salty_tome_gather_held"],
 	"st_va": ["salty_tome_vigil", "salty_tome_leaving"],
 	"st_vab": ["salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
 	"st_ab": ["salty_tome_leaving", "salty_tome_thinning"],
 	"st_abc": ["salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
 	"st_bc": ["salty_tome_thinning", "salty_tome_twelve"],
 	# r 6:43 arrive (pass 378): the seven's things, before anyone else comes
-	"st_rgv": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil"],
-	"st_rgva": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving"],
-	"st_rgvab": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning"],
-	"st_rgvabc": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve"],
+	"st_rgv": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgva": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgvab": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
+	"st_rgvabc": ["salty_tome_arrive", "salty_tome_gather", "salty_tome_vigil", "salty_tome_leaving", "salty_tome_thinning", "salty_tome_twelve", "salty_tome_arrive_empty", "salty_tome_arrive_bowls", "salty_tome_gather_held"],
 	# vol 6 ch22, The Foxhole by the clock: k 5:45 sound check · s 9:00 the set · t 10:00 Chess's set
 	"fx_ks": ["foxhole_check", "foxhole_show"],
 	"fx_st": ["foxhole_show", "foxhole_after"],
@@ -171,7 +232,11 @@ const VIEW_GROUPS := {
 	# I left her there last night") have her there. The kitchen-sill crow that
 	# stood in 21 views (cab_wcrow, "which is where it always is") had no line
 	# behind it — the text never sets the crow on the cabin's sill — and is gone.
-	"cab_dash": ["cabin_interior_three_dawn", "cabin_porch_day", "cabin_porch"],
+	# (pass 621) the cabin clearing by chapter (build_cabin_interior.build_clearing_cars_2026_12)
+	"cab_ket": ["cabin_porch_day_kai", "cabin_porch_eight", "cabin_porch_ch13"],   # Kai's truck
+	"cab_tpc": ["cabin_porch_ch13", "cabin_porch_day_per", "cabin_porch_day_cedar"],   # Per's Buick
+	"cab_tc": ["cabin_porch_ch13", "cabin_porch_day_cedar"],   # Cale's F-150
+	"cab_dash": ["cabin_interior_three_dawn", "cabin_porch_day", "cabin_porch", "cabin_porch_day_kai", "cabin_porch_day_per", "cabin_porch_day_cedar", "cabin_porch_eight", "cabin_porch_ch13"],
 }
 
 const CAMERA_PRESETS := {
@@ -446,6 +511,21 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"cathedral_exterior_night": {
+		# (pass 605) vol6 ch7 n97-102, 12:14 AM: Frasier 'looks out at the dark of the parking lot' — the warehouse at night
+		"scene": "res://scenes/locales/graustark.tscn",
+		"strip": ["Back_PrairieSky"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		# (2026-10-05) in the lot by the kudzu fence, the warehouse looming —
+		# it stood 57 m off on an empty plain.
+		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		"camera_origin": Vector3(265.50, 3.00, -343.50),
+		"camera_rotation": Vector3(0.056, -0.378, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"graustark_st_jude": {
 		"scene": "res://scenes/locales/graustark.tscn",
 		"requires_glb": "res://assets/3d/locales/graustark.glb",
@@ -659,6 +739,37 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"roberts_kitchen_world": {
+		# (pass 587) ch21, the epilogue: the kitchen without ch6's Polaroid, its envelope and the wrench
+		"scene": "res://scenes/locales/roberts_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/roberts_kitchen.glb",
+		# SURVEYED: the old yaw-180 vantage faced the SOUTH wall from
+		# 1.5m (comment said north; rotation said south). Now from
+		# the SE open floor looking NW across the island to the sink
+		# corner (faucet blender (-2.0,5.4)) — the Lovers chapter's
+		# whole geography (sink, island, doorway) in one wide.
+		# RE-VANTAGED 2026-10-02 (the Deck: "direction still isn't strong
+		# at all, vol 5. camera and director attention not where they
+		# should be"): from just inside the FRONT DOOR looking north
+		# across the island to the sink, where Philip is under it with
+		# the faucet — the coffee pots and the returned casserole on the
+		# island, the dish rack and the open cabinet behind, the loom in
+		# the west corner, the east window at the frame's right. The
+		# 09-03 vantage from the SE corner put all of it out of frame.
+		# (2026-10-21) THE HOUSE GREW: 11×7.2 (godot x∈[-5.5,5.5], z∈[0,-7.2]),
+		# re-planned by zones (plan.zoned) — the living room 1.5 m W, the
+		# dining room 1.5 m E, the kitchen run 1.2 m N, the island 0.6 m N;
+		# the foyer and this vantage stay. The island no longer fills the lens.
+		# (2026-10-29, vol 5 pass) from the front door the lens looked down the
+		# island's long axis through the foyer's cased opening: the header,
+		# a post and the island's end filled the near frame. From the SE of
+		# the kitchen it looks NW across the island (a stool at its side) to
+		# the sink under the window, the hood, the uppers and the fridge.
+		"camera_origin": Vector3(2.80, 1.62, -2.10),
+		"camera_rotation": Vector3(-0.09, 0.798, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	"roberts_kitchen_ch20": {
 		# (pass 486) the Roberts kitchen in the earthquake, vol5 ch20: the tomato seedlings on the east sill ("The tomato seedlings shed their leaves in a single small gasp", n204), parts tagged __roberts_kitchen_ch20
 		"scene": "res://scenes/locales/roberts_kitchen.tscn",
@@ -708,7 +819,70 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"natalie_apartment_gale": {
+		# (pass 703) THE GALE (vol5 ch20 n153-156): 'The tarot cards scattered across her floor flew upward as if caught in a gale. Spinning. Revealing every face at once' — the floor's cards in the air over the rug, the Hanged Man at shoulder height; n157 returns to the room
+		"strip": ["Tarot_Card_", "Floor_Fan_Card_"],   # the floor's cards are in the air (build_gale_2026_12)
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"natalie_apartment_cat": {
+		# (pass 631) vol5 ch18 n192 on: 'The cat from down the hall had ... let itself in through the window and was asleep on the futon in the exact spot Nicola had slept' — and n196 she sleeps on the rug beside it
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"natalie_apartment_night": {
+		"scene": "res://scenes/locales/natalie_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
+		# (2026-10-10) THE SAME ROOM AT NIGHT: ch12 Hanged (after midnight to
+		# 3:42 AM, "moonlight slanting through the blinds") and ch18 Moon (5:00
+		# to 5:31 AM, before the Simons dawn) played on the afternoon light. The
+		# three daylight directionals are suffixed to natalie_apartment; this
+		# preset brings a moon through the W window and a dark env; the lamps
+		# and the candle serve both.
+		# Hanged Man / Moon. Living room 7×5.5 (godot x∈[-3.5,3.5],
+		# z∈[0,-5.5], ceil 2.6) + an east wing (bedroom, bathroom) to x 7.3.
+		# Draft 5 (2026-10-21): the futon on the E wall facing the W window,
+		# the low reading table in front of it on the rug, the rug running
+		# west to the record player in the SW corner; kitchenette NW with the
+		# fridge, the spare corner NE, the bedroom doorway and the shut
+		# bathroom door in the E wall, the desk under the SE window. Camera
+		# in the SW corner looking ENE: the rug and the futon facing the
+		# lens, the bedroom's lamp through the doorway beyond.
+		"camera_origin": Vector3(-2.6, 1.62, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-60.7), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1), "ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.34, 0.46, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.14, 0.20, 1)},
+		"suppress_input": true,
+	},
+	"natalie_apartment_night_open": {
+		# (pass 545) the night with the front door open: Miriam at the door, ch18 n78-123
 		"scene": "res://scenes/locales/natalie_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/natalie_apartment.glb",
 		# (2026-10-10) THE SAME ROOM AT NIGHT: ch12 Hanged (after midnight to
@@ -1102,6 +1276,13 @@ const CAMERA_PRESETS := {
 		# (pass 405) ch4: "He goes to the mudroom. Sam hears him put on his uniform" (the
 		# uniform on its hanger, group mk_mike).
 		"scene": "res://scenes/locales/miller_kitchen.tscn",
+		# (pass 607) ch4 is a RAINY EVENING — "the window, which faces the cul-de-sac, which is dark
+		# and full of rain and empty" (n15) — and it played in the day rig's sun: the window key
+		# and the yard's sky light stripped, a storm-dusk sky in the panes, the room on its own light
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # every directional lights the street past the window too; the pendants carry the room
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
 		"requires_glb": "res://assets/3d/locales/miller_kitchen.glb",
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
@@ -1202,6 +1383,28 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"centro_break_room_book": {
+		# (pass 601) ch22_inventory n194-213: the Karamazov on the floor beside Doug's chair
+		"scene": "res://scenes/locales/centro_break_room.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_break_room.glb",
+		# DRAFT 3 (2026-10-09): 7.2 x 5.6; camera in the corridor doorway
+		# looking N over the crew table to Doug's chair and the kitchenette.
+		"camera_origin": Vector3(0.60, 1.62, -0.65),
+		"camera_rotation": Vector3(-0.162, deg_to_rad(20.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"centro_break_room_horchata": {
+		# (pass 601) ch16_dawn n21-28: the medium horchata on the table in front of Doug
+		"scene": "res://scenes/locales/centro_break_room.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_break_room.glb",
+		# DRAFT 3 (2026-10-09): 7.2 x 5.6; camera in the corridor doorway
+		# looking N over the crew table to Doug's chair and the kitchenette.
+		"camera_origin": Vector3(0.60, 1.62, -0.65),
+		"camera_rotation": Vector3(-0.162, deg_to_rad(20.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"kowalski_kitchen": {
 		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
@@ -1210,6 +1413,131 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(3.70, 1.62, -0.85),
 		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
 		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_sunday": {
+		# (pass 600) ch23_sleep n57: the Sunday dinner, chicken and rice, her glass of red
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_stickers": {
+		# (pass 600) ch19_chains n105: 'the second-to-last page of the sticker activity book'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_dinner": {
+		# (pass 600) ch19_chains n130: Anita's enchiladas, the cinnamon coffee cake for dessert
+		# (pass 600) ch19_chains n105: 'the second-to-last page of the sticker activity book'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_coffee": {
+		# (pass 600) ch19_chains n25: 'Anita is at the kitchen table with a cup of coffee'; Ben's phone when Maya texts
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_friday": {
+		# (pass 600) the Fridays (vol6 ch13_home, ch19_depthchart): 'Bill is, by Bill tradition, doing the Friday crossword in pen'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_friday_feet": {
+		"strip": ["Couch_Daisy_"],   # (pass 698) she is at Bill's feet, under the table (kk_mpe's Morning_Daisy)
+		# (pass 698) vol6 ch13_home n8-34: 'Daisy, the family's twelve-year-old golden, is at Bill's feet' (n13) — under the table at Bill's chair, not on the couch; back to kowalski_kitchen_friday at n35 'He sits with Daisy on the couch'
+		# (pass 600) the Fridays (vol6 ch13_home, ch19_depthchart): 'Bill is, by Bill tradition, doing the Friday crossword in pen'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning": {
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning_phone": {
+		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_kitchen_morning_eggs": {
+		# (pass 600) ch8 n30: 'Bill brings over a plate. Two eggs over-easy, two pieces of toast, a strip of bacon'
+		# (pass 600) ch8 n24: 'Anita slides her phone across the table'
+		# (pass 600) the morning after (vol6 ch8): Anita's coffee at the table, Gracie's cereal on the counter
+		# (pass 636) Daisy is under the table this morning (n14, n23), not on the couch
+		"strip": ["Couch_Daisy_"],
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# DRAFT 5 (2026-10-09): kitchen E + family room W, 10 x 6.4 (godot x in
+		# [-5,5], z in [0,-6.4]); camera inside the garage door looking NW.
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"kowalski_basement": {
+		# (pass 564) the basement bedroom a storey down: Maya wakes there, ch8 n5-8
+		# ("a real bedroom with a real door ... a small high window through which
+		# the morning light comes in low and yellow"). The room is godot x 2.0..6.0,
+		# z 0.6..5.4, floor y -2.60 (build_basement_bedroom_2026_12); camera in its
+		# SW corner looking NE over the bed to the window. Its own light rig
+		# (Basement_*__kowalski_basement), not the kitchen's.
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		"camera_origin": Vector3(2.50, -1.05, 5.00),
+		"camera_rotation": Vector3(-0.151, -0.688, 0.0),
+		"fov": 62.0,
 		"suppress_input": true,
 	},
 	"kowalski_kitchen_night": {
@@ -1231,7 +1559,135 @@ const CAMERA_PRESETS := {
 			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.42, "fog_color": Color(0.12, 0.10, 0.10, 1)},
 		"suppress_input": true,
 	},
+	"kowalski_kitchen_night_coffee": {
+		# (pass 600) ch19_chains n189, 10:15 PM: 'the small under-cabinet light on, drinking her morning coffee'
+		"scene": "res://scenes/locales/kowalski_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/kowalski_kitchen.glb",
+		# (2026-11-09) THE SAME KITCHEN AT NIGHT: vol 6 ch7, home from the
+		# hospital late on a Saturday — "The Kowalski house, when they arrive,
+		# is dark except for the kitchen light"; "Outside, the Texas night does
+		# its small late-Saturday work." The daylight key and fill and the
+		# family room's lamps are suffixed to the day key; here the pendant
+		# and the under-cabinet light carry the room, a low moon through the
+		# back windows, and the window shows the yard at night
+		# (kowalski_kitchen_window_night — to generate).
+		"camera_origin": Vector3(3.70, 1.62, -0.85),
+		"camera_rotation": Vector3(-0.100, deg_to_rad(51.4), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.42, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"suppress_input": true,
+	},
 	"henderson_kitchen": {
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_tea": {
+		# (pass 705) vol6 ch6_jesse_bedroom n29-30: 'She makes a pitcher of iced tea' — Eileen's pitcher on the counter between the sink and the stove, a glass poured beside it
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_night": {
+		# (pass 595) THE SAME KITCHEN AT NIGHT: ch14_live_oak n65 (after practice), ch22_sunday n6 (1:15 AM), ch23_sleep n130 (11:18 PM). The window sun stripped, a night sky in the cut windows, the room on its ceiling light
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # (pass 595) night: every directional lit the yard past the window too
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_night_late": {
+		# (pass 597) 1:15 AM (vol6 ch22_sunday n6-8): Jesse's plate of enchiladas at the table
+		# (pass 595) THE SAME KITCHEN AT NIGHT: ch14_live_oak n65 (after practice), ch22_sunday n6 (1:15 AM), ch23_sleep n130 (11:18 PM). The window sun stripped, a night sky in the cut windows, the room on its ceiling light
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # (pass 595) night: every directional lit the yard past the window too
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_lyrics": {
+		# (pass 581) ch22, after the show: the lyric sheet on the table in front of Jim — "at twelve thirty-one. The kitchen light is on" (pass 595: night)
+		"strip": ["Key_KitchenWindow", "Back_BackYardCool", "Fill_Overhead"],   # (pass 595) night: every directional lit the yard past the window too
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.40, 0.34, 0.30, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"scene": "res://scenes/locales/henderson_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
+		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
+		# 2.6). Table centre (godot 0,-2.75), sink under its window NW
+		# (-1.625,-5.1), stove N (1.625,-5.1), fridge and the basement
+		# door on the E wall. Draft 5 (2026-11-10): the S wall is the
+		# house front (closed, one window); the kitchen DOORWAY is in the
+		# W wall (z -0.95..-2.05) onto the front hall (x -5.55..-3.35:
+		# front door, the stair up) and the dining room past it (the lamp
+		# on its small table at x -9.6). Camera in the SE corner looking
+		# NW across the table: the sink wall, and the doorway with the
+		# hall and the lamp through it at frame left.
+		"camera_origin": Vector3(2.2, 1.58, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"henderson_kitchen_prints": {
+		# (pass 581) ch20: Jim's contact prints on the kitchen table
 		"scene": "res://scenes/locales/henderson_kitchen.tscn",
 		"requires_glb": "res://assets/3d/locales/henderson_kitchen.glb",
 		# Family kitchen 6.5×5.5 (godot x∈[-3.25,3.25], z∈[0,-5.5], ceil
@@ -1333,6 +1789,22 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"cosmic_comics_back_office_coda": {
+		# (pass 587) ch3's coda, Tuesday night: the folder open on Rick's desk — the map, the Polaroid, the envelope
+		"scene": "res://scenes/locales/cosmic_comics_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cosmic_comics_interior.glb",
+		# ONE SET WITH THE SHOP (2026-10-09): the office is built behind the
+		# shop's back-office doorway (godot x 1.3..5.9, z -8.0..-13.2) from the
+		# office builder's own functions (BO_ parts); its markers + rig are
+		# the `__cosmic_comics_back_office` ones in the shop scene. Camera
+		# just inside the doorway looking NW across the office: filing
+		# cabinets frame-left, the desk + monitor at the N end.
+		# (pass 481) the shop runs 16 m now: the office stands 8 m further back
+		"camera_origin": Vector3(5.10, 1.60, -16.60),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"ben_bedroom": {
 		"scene": "res://scenes/locales/ben_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/ben_bedroom.glb",
@@ -1374,8 +1846,46 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"kowalski_front_yard_night": {
+		# (pass 605) vol6 ch7 n92 / n108: 'Outside, the Texas night does its small late-Saturday work' — the Kowalski house from the street past midnight, the kitchen window lit (Anita waiting up)
+		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce", "Driveway_Civic"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
+		# (2026-10-10) vol6 ch19 "The Chains": the FRONT of the Kowalski house
+		# (godot z 5.2 to the street at z 18): the stoop and the bed beside it
+		# where Bill pulls weeds on Friday afternoons, the garage, the
+		# driveway with Ben's Civic, the lawn, the street. From the sidewalk,
+		# NE up the lawn to the house front, the bed at left.
+		"camera_origin": Vector3(-4.00, 1.65, 13.80),
+		"camera_rotation": Vector3(-0.024, -0.626, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"kowalski_front_yard_dark": {
+		# (pass 606) vol6 ch23_sleep n141, Sunday 11:30 PM: 'the Kowalski house is dark. Ben is asleep' — the stoop light off; the street lamp and the moon only
+		# (pass 605) vol6 ch7 n92 / n108: 'Outside, the Texas night does its small late-Saturday work' — the Kowalski house from the street past midnight, the kitchen window lit (Anita waiting up)
+		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Sun", "Sky_Fill", "Back_Rim", "Patio_Bounce", "Night_Porch_Light"],
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
+		# (2026-10-10) vol6 ch19 "The Chains": the FRONT of the Kowalski house
+		# (godot z 5.2 to the street at z 18): the stoop and the bed beside it
+		# where Bill pulls weeds on Friday afternoons, the garage, the
+		# driveway with Ben's Civic, the lawn, the street. From the sidewalk,
+		# NE up the lawn to the house front, the bed at left.
+		"camera_origin": Vector3(-4.00, 1.65, 13.80),
+		"camera_rotation": Vector3(-0.024, -0.626, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"kowalski_backyard": {
 		"scene": "res://scenes/locales/kowalski_backyard.tscn",
+		"strip": ["Driveway_Civic"],   # (pass 626) ch7: Ben's truck, not the Civic
 		"requires_glb": "res://assets/3d/locales/kowalski_backyard.glb",
 		# The Kowalski back yard (vol6 ch7 "Daisy and the Butterfly").
 		# 11×9 bright Saturday: mow-striped lawn, patio + sliding door,
@@ -1488,6 +1998,20 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"henderson_garage_closed": {
+		# (pass 681) vol6 ch5 'The garage door is closed against the rain' (Thursday 19:14-20:30, it opens two feet for Eileen at n92 and closes): the roll-up DOWN, the camera inside with the band
+		"scene": "res://scenes/locales/henderson_garage.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_garage.glb",
+		# The same bay with the roll-up DOWN (Door_Closed_* in the builder;
+		# the stowed overhead panels are the open views' — group hg_up).
+		# Camera INSIDE, in the SE corner by the closed door, looking NW
+		# across the swept floor to the kit at the back, the amps W, the
+		# workbench E: the band's room, sealed against the rain.
+		"camera_origin": Vector3(2.2, 1.6, -0.5),
+		"camera_rotation": Vector3(-0.123, 0.473, 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
 	"henderson_garage_day": {
 		"scene": "res://scenes/locales/henderson_garage.tscn",
 		"requires_glb": "res://assets/3d/locales/henderson_garage.glb",
@@ -1524,6 +2048,48 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
 		"fov": 58.0,
 		"env": {"ambient_color": Color(0.84, 0.80, 0.72, 1), "ambient_energy": 1.05, "fog_color": Color(0.70, 0.64, 0.54, 1)},
+		"suppress_input": true,
+	},
+	"bindery_lot": {
+		# (pass 616) vol6 ch2 n36-50 OUTSIDE: 'As she crosses the parking lot to her bike ... she glances back at the shop's front window' — from the lot, the storefront, Maya's bike at the rack
+		"scene": "res://scenes/locales/bindery.tscn",
+		"requires_glb": "res://assets/3d/locales/bindery.glb",
+		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
+		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
+		# 3.2). Storefront window + belled door at z=0; tall walnut
+		# cases down both walls; Hal's counter east mid-shop; display
+		# tables make one aisle under three green-shaded pendants; the
+		# Borges bay is back-left. Camera just inside the door looking
+		# N down the aisle: counter frame-right, ladder far-left, the
+		# window display catching daylight behind. Eye 1.6.
+		"camera_origin": Vector3(1.20, 1.45, 8.20),
+		"camera_rotation": Vector3(-0.03, 0.150, 0.0),
+		"fov": 56.0,
+		"env": {"sky_top": Color(0.36, 0.52, 0.76, 1), "sky_horizon": Color(0.80, 0.80, 0.74, 1),
+			"ground_horizon": Color(0.44, 0.42, 0.34, 1), "ground_bottom": Color(0.20, 0.20, 0.18, 1),
+			"ambient_color": Color(0.80, 0.78, 0.72, 1), "ambient_energy": 0.90, "fog_color": Color(0.74, 0.72, 0.64, 1)},
+		"far": 220.0,
+		"suppress_input": true,
+	},
+	"bindery_night": {
+		# (pass 606) 'In the bookshop in New Auburn ... Hal locks up at nine' (ch6_sam_bedroom n30): no sun in the window, the pendants on
+		"scene": "res://scenes/locales/bindery.tscn",
+		"strip": ["Sun_Window"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.14, 0.12, 0.16, 1),
+			"ground_horizon": Color(0.09, 0.08, 0.09, 1), "ground_bottom": Color(0.04, 0.04, 0.04, 1),
+			"ambient_color": Color(0.52, 0.44, 0.34, 1), "ambient_energy": 0.95, "fog_color": Color(0.12, 0.10, 0.10, 1)},
+		"requires_glb": "res://assets/3d/locales/bindery.glb",
+		# The Bindery, Live Oak Street, New Auburn (vol6 ch2). Narrow
+		# 4.2×9.0 used-bookshop (godot x∈[-2.1,2.1], z∈[0,-9.0], ceil
+		# 3.2). Storefront window + belled door at z=0; tall walnut
+		# cases down both walls; Hal's counter east mid-shop; display
+		# tables make one aisle under three green-shaded pendants; the
+		# Borges bay is back-left. Camera just inside the door looking
+		# N down the aisle: counter frame-right, ladder far-left, the
+		# window display catching daylight behind. Eye 1.6.
+		"camera_origin": Vector3(0.85, 1.6, -1.1),
+		"camera_rotation": Vector3(-0.044, 0.206, 0.0),
+		"fov": 58.0,
 		"suppress_input": true,
 	},
 	"centro_stockroom": {
@@ -1658,6 +2224,22 @@ const CAMERA_PRESETS := {
 			"ambient_color": Color(0.30, 0.32, 0.42, 1), "ambient_energy": 0.30, "fog_color": Color(0.08, 0.08, 0.12, 1)},
 		"suppress_input": true,
 	},
+	"miller_master_bedroom_dark": {
+		# (pass 611) Bianca's bed with the lamp OFF: awake at four eleven (ch11 n5-18, ch22 n5-9) and asleep (ch19 n238) — the lamp is on only for the lines she reads by it (ch23)
+		"scene": "res://scenes/locales/miller_office.tscn",
+		"strip": ["Bedside_Lamp_Practical"],
+		"requires_glb": "res://assets/3d/locales/miller_office.glb",
+		# (2026-10-12) vol6 ch23: "Bianca is in her bed at eleven-oh-two. The book ...
+		# is on the nightstand." It played over Diego's room. The master bedroom built
+		# into this set (blender x 25.2..28.2), at night: the moon and the bedside lamp.
+		"camera_origin": Vector3(26.00, 1.55, -0.35),
+		"camera_rotation": Vector3(-0.3306, -0.3964, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.04, 0.05, 0.11, 1), "sky_horizon": Color(0.12, 0.13, 0.20, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.08, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.32, 0.42, 1), "ambient_energy": 0.30, "fog_color": Color(0.08, 0.08, 0.12, 1)},
+		"suppress_input": true,
+	},
 	"miller_office": {
 		"scene": "res://scenes/locales/miller_office.tscn",
 		"requires_glb": "res://assets/3d/locales/miller_office.glb",
@@ -1745,6 +2327,83 @@ const CAMERA_PRESETS := {
 		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
 		"suppress_input": true,
 	},
+	"maya_bedroom_asleep": {
+		# (pass 606) 'Maya, in her bed at her grandmother's, is asleep' (ch19 n234): the lamp off, the fairy string and the hall's light only
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"strip": ["Key_DeskLamp", "Fill_Window", "Practical_DeskLamp", "Shortwave_Dial_Practical", "Linda_Lamp_Bulb_Practical"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
+		"suppress_input": true,
+	},
+	"maya_bedroom_supplies": {
+		# (pass 596) the night before senior year (vol6 ch23_sleep n98-106): her school supplies laid out on the desk in packing order, the emptied box on the floor
+		"strip": ["Desk_Book", "Spiral_Notebook", "Spiral_Coil"],   # the row of supplies lies where the books and the open notebook do
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
+		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"maya_bedroom_floor": {
+		# (pass 580) ch4, the night of the floor: the rug pulled back, the knife on the boards, the third board still seated
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
+		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"maya_bedroom_floor_open": {
+		# (pass 580) ch4 from 'The board lifts': the board out, the cavity, the envelope, the photograph
+		# (pass 580) ch4, the night of the floor: the rug pulled back, the knife on the boards, the third board still seated
+		"scene": "res://scenes/locales/maya_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
+		# Teen-girl bedroom 4×5 (godot x∈[-2,2], z∈[0,-5], ceil 2.6). Bed
+		# along the W side (blender -1,2.5 → godot -1,-2.5), desk+lamp E
+		# (godot 1,-1.5), vanity dresser E wall (godot 1.7,-3.8), rug
+		# centre, N window, fairy lights. Camera in the SE corner just
+		# inside the door looking NW across to the bed: bed centre-back,
+		# window light beyond, vanity at frame right. Tight FOV, small room.
+		"camera_origin": Vector3(1.4, 1.55, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 58.0,
+		# (pass 60) the room is authored at night but its ambient (0.7 on a lamp key) rendered
+		# it as bright as the day twin: a night env so the night is night.
+		"env": {"ambient_color": Color(0.46, 0.42, 0.56, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
 	"maya_bedroom_day": {
 		"scene": "res://scenes/locales/maya_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/maya_bedroom.glb",
@@ -1766,6 +2425,87 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"grandmother_kitchen_morning": {
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_sunday": {
+		# (pass 591) Sunday at four (vol6 ch23_sunday n10-16): her Sentinel and the bowl of fruit, the plate still in the microwave
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_sunday_plate": {
+		# (pass 591) the enchiladas and the black beans at his place (vol6 ch23_sunday n17-27)
+		# (pass 591) Sunday at four (vol6 ch23_sunday n10-16): her Sentinel and the bowl of fruit, the plate still in the microwave
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_evening": {
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_night": {
+		# (pass 605) vol6 ch7 n93 / n104, past midnight Saturday: 'the shortwave radio sits dark, untouched' — the house asleep: no sun, a night sky in the window, the hall lamp only
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
+		"strip": ["Key_MorningSun", "Fill_Bounce", "Back_Cool", "Window_Sky_Fill", "Practical_Overhead", "Practical_FanLight", "Practical_HoodLamp"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
+		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
+		# ramos_kitchen_morning, built by _props/ramos_kitchen.py). From the
+		# back-door corner looking NW: the small round table under the
+		# window (the radio on the sill, the drive and his truck outside),
+		# the counter run, the range with the clock above it.
+		"camera_origin": Vector3(1.90, 1.58, -0.55),
+		"camera_rotation": Vector3(-0.128, 0.887, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"grandmother_kitchen_evening_caldo": {
+		# (pass 591) the small bowl of caldo, the bread, the glass of water at his place (vol6 ch18_letter n58-67)
+		# (pass 591) Friday's early dinner (vol6 ch18_letter n44-57): the caldo on, the onion and the bay leaf on the board, his place not yet laid
+		"strip": ["Key_MorningSun"],   # (pass 591) the sun is in the west window (Key_AfternoonSun__gk_pm)
 		"scene": "res://scenes/locales/grandmother_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/grandmother_kitchen_morning.glb",
 		# Graciela's kitchen, the eggs mornings (2026-10-06: one room with
@@ -1843,6 +2583,9 @@ const CAMERA_PRESETS := {
 	# (`__jesse_bedroom__jesse_bedroom_late`); the evening's hall light under the
 	# door (`Hall_Spill_Under_Door__jesse_bedroom`) does not.
 	"jesse_bedroom_late": {
+		# (pass 650) every line on it is lamp-off: "He turns off the lamp. ... The room is dark" (ch14 n116-118),
+		# the phone in bed (ch2_coda), asleep (ch19): the desk and bedside lamps off, the window and the phone only
+		"strip": ["Key_DeskLamp", "Bedside_Lamp_Shade_Practical", "Lamp_Head_Practical"],
 		"scene": "res://scenes/locales/jesse_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/jesse_bedroom.glb",
 		"camera_origin": Vector3(1.4, 1.55, -0.7),
@@ -1884,7 +2627,42 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"diego_bedroom_letter": {
+		# (pass 581) ch18 from three forty-five: the letter to his father on the desk, then its envelope
+		"scene": "res://scenes/locales/diego_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
+		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
+		# (godot x in [-2.2,2.2], z in [0,-4.8]) — plain, as the prose says:
+		# the twin bed W, the small desk E under the periodic table, the
+		# dresser + mirror (Sam's photo) by the door, the window's two
+		# curtains N, the fan. Camera inside the door looking NW at the bed.
+		"camera_origin": Vector3(1.20, 1.58, -0.70),
+		"camera_rotation": Vector3(-0.156, deg_to_rad(36.9), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"diego_bedroom_night": {
+		"scene": "res://scenes/locales/diego_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
+		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
+		# (godot x in [-2.2,2.2], z in [0,-4.8]) — plain, as the prose says:
+		# the twin bed W, the small desk E under the periodic table, the
+		# dresser + mirror (Sam's photo) by the door, the window's two
+		# curtains N, the fan. Camera inside the door looking NW at the bed.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch23 Sleep (ten PM at the desk), ch23 Sunday (mood:night, the blackout
+		# curtains), ch16 Dawn and ch22 Inventory (he sleeps the day behind the
+		# blackout curtains) on the day rig and its day sky.
+		# The authored rig is suffixed to diego_bedroom; this twin has its own lights and env.
+		"camera_origin": Vector3(1.20, 1.58, -0.70),
+		"camera_rotation": Vector3(-0.156, deg_to_rad(36.9), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
+	"diego_bedroom_night_letter": {
+		# (pass 581) ch23 Sunday night: the second letter on the desk
 		"scene": "res://scenes/locales/diego_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/diego_bedroom.glb",
 		# DRAFT 5 (2026-10-09): Diego's room at his grandmother's, 4.4 x 4.8
@@ -1930,6 +2708,7 @@ const CAMERA_PRESETS := {
 	# ── VOL 6/7/8 — batch 2 additions ────────────────────
 	"caldwell_yard_afternoon": {
 		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"strip": ["Slow_Car"],   # (pass 609) the car that comes down the street is ch21 n73's night (caldwell_porch_night_car)
 		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
 		# (2026-10-10) vol6 ch23 "Sunday": the Caldwell front yard at 3:45 PM
 		# — the side lawn E of the porch (godot x 6..16), the folding table
@@ -1946,6 +2725,76 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"caldwell_porch_night": {
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_off": {
+		# (pass 606) vol6 ch23_sleep n140, Sunday 11:30 PM: 'the Caldwell porch light is off. Linda is asleep. Maya is asleep' — the carriage lamp, the key and the phone's glow off; the street's lamps only
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car", "Practical_PorchLamp", "Phone_Glow", "Key__caldwell", "Fill__caldwell"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_blanket": {
+		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car"],   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_blanket_off": {
+		# (pass 637) 'She turns off the porch light. She sits in the second chair in the dark' (ch12 n86-87, ch21 n71); still off at ten when Linda wakes (ch12 n106): the blanket on the wicker, the carriage lamp off
+		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
+		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
+		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
+		# Two rockers face the S railing (godot ±1.5,-2.0) with a side
+		# table between them (godot 0,-2.0); balustrade + screen door along
+		# the S edge (godot z≈-0.1), cordwood stack NW, wall-mounted
+		# carriage lamp (warm), hanging planter, house wall N. Camera in
+		# the NE corner (by the house wall) looking SW across the rockers
+		# toward the railing: furniture lit warm in the fore, night beyond.
+		"camera_origin": Vector3(2.3, 1.62, -3.4),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(118.9), 0.0),
+		"fov": 62.0,
+		"strip": ["Slow_Car", "Practical_PorchLamp", "Phone_Glow", "Key__caldwell", "Fill__caldwell"],   # (pass 637) the porch light off, as caldwell_porch_night_off   # (pass 583) the car that comes down the street is ch21 n73's (caldwell_porch_night_car)
+		"suppress_input": true,
+	},
+	"caldwell_porch_night_car": {
+		# (pass 583) ch21 n73: 'A car comes down the street at nine fifty-three ... going slow'
+		# (pass 583) 'She drapes the blanket over her grandmother' (ch12 n85, ch21 n70): the blanket on the wicker from that line
 		"scene": "res://scenes/locales/caldwell_porch_night.tscn",
 		"requires_glb": "res://assets/3d/locales/caldwell_porch_night.glb",
 		# Covered porch at NIGHT 6×4 (godot x∈[-3,3], z∈[0,-4], ceil 2.8).
@@ -2108,7 +2957,54 @@ const CAMERA_PRESETS := {
 		# fluorescent kitchen, not the dining room's white key
 		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
 	},
+	"pit_stop_kitchen_phone": {
+		# (pass 601) ch6: Ben's phone, the stand-in for the two lines that look at it
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# KITCHEN DRAFT 2 (2026-10-09): the kitchen is y 6.1..10.9 in build
+		# coords (godot z -6.1..-10.9). The cook line on the N wall under
+		# one hood (flat-top godot -0.5,-10.45), Ben's window + hand sink
+		# left of it, the plating island mid-kitchen, walk-in + milk crate
+		# W, dish pit E. Camera inside the swing door looking NW down the
+		# line past the island.
+		"camera_origin": Vector3(3.70, 1.65, -6.75),
+		"camera_rotation": Vector3(-0.099, deg_to_rad(54.1), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+		# fluorescent kitchen, not the dining room's white key
+		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
+	},
+	"pit_stop_kitchen_ten": {
+		# (pass 601) ch4 n49-54: the ten-dollar bill Mr. Henderson leaves on the back booth's table
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# KITCHEN DRAFT 2 (2026-10-09): the kitchen is y 6.1..10.9 in build
+		# coords (godot z -6.1..-10.9). The cook line on the N wall under
+		# one hood (flat-top godot -0.5,-10.45), Ben's window + hand sink
+		# left of it, the plating island mid-kitchen, walk-in + milk crate
+		# W, dish pit E. Camera inside the swing door looking NW down the
+		# line past the island.
+		"camera_origin": Vector3(3.70, 1.65, -6.75),
+		"camera_rotation": Vector3(-0.099, deg_to_rad(54.1), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+		# fluorescent kitchen, not the dining room's white key
+		"env": {"ambient_color": Color(0.84, 0.90, 0.84, 1), "ambient_energy": 0.62},
+	},
 	"pit_stop_back_booth": {
+		"scene": "res://scenes/locales/pit_stop_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
+		# vol6_ch7 — the back corner booth, "three from the kitchen,
+		# with a window": SW corner at godot (-4.9,-0.85), W window
+		# beside it, water glass + check folder on the table. Camera
+		# mid-floor looking SW into the booth.
+		"camera_origin": Vector3(-1.4, 1.60, -3.4),
+		"camera_rotation": Vector3(-0.04, 2.23, 0.0),
+		"fov": 55.0,
+		"suppress_input": true,
+	},
+	"pit_stop_back_booth_bill": {
+		# (pass 601) ch7 n39-45: the bill, folded in thirds, on the table between them
 		"scene": "res://scenes/locales/pit_stop_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/pit_stop_interior.glb",
 		# vol6_ch7 — the back corner booth, "three from the kitchen,
@@ -2215,6 +3111,46 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"sam_bedroom_asleep": {
+		# (pass 606) 'Sam ... is asleep' (ch19 n236; ch7 n105, her father's text face-up on the dresser): every lamp off, a night sky in the window
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"strip": ["Key", "Fill", "Bedside_Lamp_Bulb_Practical", "Desk_Lamp_Bulb_Practical", "Fan_Light_Kit_Practical"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"sam_bedroom_list": {
+		# (pass 581) ch4, the morning she writes it: the WEDNESDAY LIST on the legal pad
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		# (pass 670) ch4 Wednesday, just before six in the storm: "The rain is hitting the window hard ...
+		# catching the overhead streetlight" (n21-23). The view had no weather and showed a bright day
+		# street; the ch4 storm-dusk sky (miller_kitchen_ch4, meadowlark_circle_storm).
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
+		"suppress_input": true,
+	},
 	"sam_bedroom_ch9": {
 		# (pass 489) Sam's room in October (vol6 ch9's coda, inline from n86 to n92): the notebook on the shelf above the desk beside the bayou photograph and the cracked mirror shard (parts tagged __sam_bedroom_ch9)
 		"scene": "res://scenes/locales/sam_bedroom.tscn",
@@ -2255,6 +3191,78 @@ const CAMERA_PRESETS := {
 		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"school_field_day": {
+		"scene": "res://scenes/locales/school_field_evening.tscn",
+		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
+		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;
+		# y downfield, south end line 0 -> north 109.7; godot (x, z, -y)).
+		# Draft 5 (2026-10-09): the HOME stands and press box are EAST,
+		# behind the home bench ("third row, behind the home bench"); a
+		# visitors' stand west; the lot and the field gate south. Camera
+		# just past the south end line by the gate, looking downfield NW:
+		# striped turf and both goalposts, the home stands frame-right.
+		# (2026-10-11, pass 61) THE SAME PLACE at the other hour: two-a-days at dawn and seven-thirty (ch13), the depth chart at twelve
+		# forty (ch19), the six PM walk-through "is light" (ch19), Vinton's bus (ch22)
+		# played under the floods.
+		# The authored rig is suffixed to school_field_evening; this twin has its own lights and env.
+		# (2026-10-27, the Deck: "football field and stadium is still nonsense
+		# … illogical") the lens stood behind the south goalpost looking down
+		# the long axis: 110 m of field going grey into the haze, the people a
+		# speck. It stands now where a person at the game stands — the walk
+		# in front of the HOME stands at the home 40, eye height — looking
+		# across the bench and the practice at midfield to the visitors'
+		# stands, the lights both sides.
+		# (pass 480, draft 6) a 400 m track rings the field now ("the back
+		# stretch of the synthetic track"): this lens stands on the infield
+		# between the home bench and the track; ch13's first thirty lines
+		# play in the lot (school_field_lot).
+		"camera_origin": Vector3(29.4, 2.0, -46.0),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(71.2), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1),
+			"fog_density": 0.0012},   # (2026-10-27) the scene's 0.0045 greyed the turf across 110 m
+		"suppress_input": true,
+		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"school_field_day_chart": {
+		# (pass 584) ch19, the depth chart: Tucker's Tacoma with its door open
+		"scene": "res://scenes/locales/school_field_evening.tscn",
+		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
+		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;
+		# y downfield, south end line 0 -> north 109.7; godot (x, z, -y)).
+		# Draft 5 (2026-10-09): the HOME stands and press box are EAST,
+		# behind the home bench ("third row, behind the home bench"); a
+		# visitors' stand west; the lot and the field gate south. Camera
+		# just past the south end line by the gate, looking downfield NW:
+		# striped turf and both goalposts, the home stands frame-right.
+		# (2026-10-11, pass 61) THE SAME PLACE at the other hour: two-a-days at dawn and seven-thirty (ch13), the depth chart at twelve
+		# forty (ch19), the six PM walk-through "is light" (ch19), Vinton's bus (ch22)
+		# played under the floods.
+		# The authored rig is suffixed to school_field_evening; this twin has its own lights and env.
+		# (2026-10-27, the Deck: "football field and stadium is still nonsense
+		# … illogical") the lens stood behind the south goalpost looking down
+		# the long axis: 110 m of field going grey into the haze, the people a
+		# speck. It stands now where a person at the game stands — the walk
+		# in front of the HOME stands at the home 40, eye height — looking
+		# across the bench and the practice at midfield to the visitors'
+		# stands, the lights both sides.
+		# (pass 480, draft 6) a 400 m track rings the field now ("the back
+		# stretch of the synthetic track"): this lens stands on the infield
+		# between the home bench and the track; ch13's first thirty lines
+		# play in the lot (school_field_lot).
+		"camera_origin": Vector3(29.4, 2.0, -46.0),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(71.2), 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1),
+			"fog_density": 0.0012},   # (2026-10-27) the scene's 0.0045 greyed the turf across 110 m
+		"suppress_input": true,
+		"far": 700.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"school_field_day_vinton": {
+		# (pass 584) ch22, four oh-three: the Vinton bus in the lot
 		"scene": "res://scenes/locales/school_field_evening.tscn",
 		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
 		# OUTDOOR: the true-scale gridiron (x sideline-to-sideline, +-24.4;
@@ -2639,7 +3647,75 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"ramos_kitchen_soup": {
+		# (pass 586) ch10 at four thirty-eight: 'She brings the soup'
+		"scene": "res://scenes/locales/ramos_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/ramos_kitchen_morning.glb",
+		# Graciela's kitchen, the rosary afternoon (2026-10-06: one room
+		# with grandmother_kitchen_morning, built by _props/ramos_kitchen.py).
+		# From the hall doorway looking NW at "the small round table under
+		# the window" — the rosary, the coffee, the cordless phone — the
+		# canisters and the sink beyond.
+		"camera_origin": Vector3(-0.25, 1.58, -0.45),
+		"camera_rotation": Vector3(-0.179, 0.517, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"ramos_kitchen_eggs": {
+		# (pass 586) ch10's morning: the eggs with chorizo in the skillet
+		"scene": "res://scenes/locales/ramos_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/ramos_kitchen_morning.glb",
+		# Graciela's kitchen, the rosary afternoon (2026-10-06: one room
+		# with grandmother_kitchen_morning, built by _props/ramos_kitchen.py).
+		# From the hall doorway looking NW at "the small round table under
+		# the window" — the rosary, the coffee, the cordless phone — the
+		# canisters and the sink beyond.
+		"camera_origin": Vector3(-0.25, 1.58, -0.45),
+		"camera_rotation": Vector3(-0.179, 0.517, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"bianca_kitchen_morning": {
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# (pass 604) ch11 n17-19: "She puts on the robe ... She goes downstairs" — she is wearing it; the hook by the back door is bare
+		"strip": ["Green_Robe"],
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_sat": {
+		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_sat_worn": {
+		# (pass 604) the robe is ON her: Saturday from the table on ('the green terrycloth robe she is wearing', ch22 n21) and Sunday 1:20 AM in from the porch (ch22_sunday n15 'She is wearing the green terrycloth robe') — the hook by the back door is bare
+		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		"strip": ["Green_Robe"],
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_ch17": {
+		# (pass 574) Friday's four-thirty table with Eileen (ch17 n0-85): her French press, the coffee cake, the tote, the peach jar
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
@@ -2669,6 +3745,25 @@ const CAMERA_PRESETS := {
 	},
 	"hospital_room": {
 		"scene": "res://scenes/locales/hospital_room.tscn",
+		"requires_glb": "res://assets/3d/locales/hospital_room.glb",
+		# Hospital room 5×5 (godot x∈[-2.5,2.5], z∈[0,-5], ceil 2.8).
+		# Adjustable bed centre-N (godot -0.2,-2.6, incline toward the N
+		# window), vitals monitor at the bed's right (godot 1.1,-3.5), IV
+		# stand at its left (godot -1.4,-3.4), visitor armchair south of the
+		# bed (godot -1.7,-1.6), N window glow. Camera on the visitor side
+		# (SW) looking NE at the bed + vitals monitor — clinical framing.
+		"camera_origin": Vector3(-1.8, 1.55, -0.8),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(-44.0), 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+	},
+	"hospital_room_night": {
+		# (pass 612) vol6 ch7 n94, past midnight: 'Linda Caldwell sleeps the patient sleep' — the room lights off, the monitor and the corridor through the door, a night sky in the window
+		"scene": "res://scenes/locales/hospital_room.tscn",
+		"strip": ["Key", "Fill", "Back", "Practical_Overhead_S", "Practical_Overhead_N"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.32, 0.38, 0.44, 1), "ambient_energy": 0.38, "fog_color": Color(0.10, 0.11, 0.14, 1)},
 		"requires_glb": "res://assets/3d/locales/hospital_room.glb",
 		# Hospital room 5×5 (godot x∈[-2.5,2.5], z∈[0,-5], ceil 2.8).
 		# Adjustable bed centre-N (godot -0.2,-2.6, incline toward the N
@@ -2712,6 +3807,26 @@ const CAMERA_PRESETS := {
 			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.80, "fog_color": Color(0.80, 0.82, 0.80, 1)},
 		"suppress_input": true,
 	},
+	"safehouse_bedroom_night": {
+		# (pass 605) vol6 ch7 n107: 'Diego and his mother, at the safehouse, both asleep in the same bed' — night: no sun, the lamps off, the hall bulb through the door
+		"scene": "res://scenes/locales/safehouse_bedroom.tscn",
+		"strip": ["Sun_Key", "Sky_Fill", "Fan_Globe_Practical", "Bedside_Lamp_Bulb_Practical", "Kitchen_Fill"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/safehouse_bedroom.glb",
+		# The safehouse's back bedroom (draft 3, 2026-10-10: a sickroom in
+		# Linda Caldwell's old frame house, not a spy's hideout). 5.2 x 4.8
+		# (godot x in [-2.6,2.6], z in [0,-4.8], ceil 2.7). Camera by the
+		# dresser inside the door, looking NW at the bed, the IV pole, the
+		# bedside table and chair, the porch window.
+		"camera_origin": Vector3(2.0, 1.62, -0.55),
+		"camera_rotation": Vector3(-0.139, 0.957, 0.0),
+		"fov": 60.0,
+		# (pass 61) the set's sky is authored at night but ch6 Yes (afternoon), ch7 Family Only
+		# (day_bright) and ch9 Hi, Sam (afternoon) are its only cuts: a day sky by env.
+		"suppress_input": true,
+	},
 	"safehouse_porch": {
 		"scene": "res://scenes/locales/safehouse_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/safehouse_bedroom.glb",
@@ -2736,6 +3851,10 @@ const CAMERA_PRESETS := {
 		# steer's head on the W side, BT's Altima "in the spot under the
 		# steer's head" (the segment played on the dining room). Camera in
 		# the side lot by the pole light, looking at the car and the wall.
+		# (pass 593) it is "four-oh-six AM": a night sky, the lot under its sodium pole
+		"env": {"sky_top": Color(0.03, 0.04, 0.08, 1), "sky_horizon": Color(0.10, 0.09, 0.11, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.07, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.36, 0.38, 0.50, 1), "ambient_energy": 0.34, "fog_color": Color(0.08, 0.07, 0.07, 1)},
 		"camera_origin": Vector3(-13.50, 1.65, -0.20),   # (2026-10-21: the W wall moved 1.5 m west with the 10 x 9 dining room)
 		"camera_rotation": Vector3(-0.023, -1.212, 0.0),
 		"fov": 58.0,
@@ -2751,6 +3870,10 @@ const CAMERA_PRESETS := {
 		# the menu board, the drive-thru window behind it, the salsa station
 		# by the door. Camera SW just inside the door looking NE across the
 		# room: the six-tops near left, the booth at the back, the register.
+		# (pass 593) ch22_vinton sits here "at ten forty-two PM": night in the cut windows, the room on its own lamps
+		"env": {"sky_top": Color(0.03, 0.04, 0.08, 1), "sky_horizon": Color(0.10, 0.09, 0.11, 1),
+			"ground_horizon": Color(0.06, 0.06, 0.07, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.96, 0.84, 0.62, 1), "ambient_energy": 0.72},
 		"camera_origin": Vector3(-4.4, 1.9, -0.6),
 		"camera_rotation": Vector3(-0.07, deg_to_rad(-44.0), 0.0),
 		"fov": 66.0,
@@ -2795,6 +3918,38 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"cape_perpetua_overlook": {
+		"scene": "res://scenes/locales/cape_perpetua_overlook.tscn",
+		"requires_glb": "res://assets/3d/locales/cape_perpetua_overlook.glb",
+		# The platform (blender -4,12; earthen disc r1.55), the rail on
+		# its seaward edge (x -5.35), the bench at the inner edge (x
+		# -2.85), the hexagon on the earth at (-4.75,12.15), the fog bank
+		# west below the bluff. Camera at the spur trail's last bend
+		# (blender -1.5, 9.5) looking north-west: bench near-right, rail
+		# + crow mid, the fog in the trees beyond.
+		"camera_origin": Vector3(-1.5, 1.65, -9.5),
+		"camera_rotation": Vector3(-0.06, 0.785, 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+		"far": 550.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cape_perpetua_overlook_lifted": {
+		# (pass 688) the fog lifted: 'The fog lifted enough that the row of sea-stacks two hundred yards out from the headland began to show' (vol7 ch12_morning n131, and n144-160 after the figure is gone — 'The sea-stack was the sea-stack'). Before n131 the stacks are in the fog (the base view has none)
+		"scene": "res://scenes/locales/cape_perpetua_overlook.tscn",
+		"requires_glb": "res://assets/3d/locales/cape_perpetua_overlook.glb",
+		# The platform (blender -4,12; earthen disc r1.55), the rail on
+		# its seaward edge (x -5.35), the bench at the inner edge (x
+		# -2.85), the hexagon on the earth at (-4.75,12.15), the fog bank
+		# west below the bluff. Camera at the spur trail's last bend
+		# (blender -1.5, 9.5) looking north-west: bench near-right, rail
+		# + crow mid, the fog in the trees beyond.
+		"camera_origin": Vector3(-1.5, 1.65, -9.5),
+		"camera_rotation": Vector3(-0.06, 0.785, 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+		"far": 550.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cape_perpetua_overlook_figure": {
+		# (pass 676) the figure in the yellow slicker on the second sea-stack (vol7 ch12_morning n132-143): the fog lifts, she is there; at n144 the fog closes and the view returns to cape_perpetua_overlook
 		"scene": "res://scenes/locales/cape_perpetua_overlook.tscn",
 		"requires_glb": "res://assets/3d/locales/cape_perpetua_overlook.glb",
 		# The platform (blender -4,12; earthen disc r1.55), the rail on
@@ -2938,11 +4093,20 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(-0.02, -1.5708, 0.0),
 		"fov": 60.0,
 		"wide": "expand",          # the street runs past a 21:9 frame on both sides
+		# (pass 653) ch4 "Static on the Line": "The thunderstorm arrives early ... At six-oh-four the
+		# first thunder rolls across the subdivision ... the rain comes down" (n5-9). The view had no
+		# weather and rendered the street's clear pink dusk: the sun stripped, a storm-dusk sky
+		# (miller_kitchen_ch4's, pass 607), the porch lights and the lit windows carrying the street.
+		"strip": ["Sun"],
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
 		"suppress_input": true,
 		"far": 650.0,
 	},
 	"meadowlark_circle_night": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# Midnight in mid-August, from the bulb (blender 48, 4) looking
 		# WEST back down the block: porch lights, the lit Marin kitchen
@@ -3005,6 +4169,37 @@ const CAMERA_PRESETS := {
 		"far": 850.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
 	"vehicle_cab": {
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# Truck at the origin facing blender +Y; camera at the center
+		# console between the front buckets, eye 1.28 under a 1.72
+		# roof, looking forward over the dash through the windshield
+		# at the two-lane road and the scrub beyond. Wide lens: a cab
+		# is a small room.
+		"camera_origin": Vector3(0.0, 1.28, -0.10),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_miller": {
+		# (pass 613) vol6 ch8, Miller's truck at dawn: 'She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap' (n10)
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# Truck at the origin facing blender +Y; camera at the center
+		# console between the front buckets, eye 1.28 under a 1.72
+		# roof, looking forward over the dash through the windshield
+		# at the two-lane road and the scrub beyond. Wide lens: a cab
+		# is a small room.
+		"camera_origin": Vector3(0.0, 1.28, -0.10),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_miller_worn": {
+		# (pass 613) ch8 n26 on: 'She unfolds the jacket. She puts it on.' — the jacket is off the seat
+		# (pass 613) vol6 ch8, Miller's truck at dawn: 'She is in the passenger seat with a thermos of coffee her mother had made at five and a denim jacket on her lap' (n10)
 		"scene": "res://scenes/locales/vehicle_cab.tscn",
 		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
 		# Truck at the origin facing blender +Y; camera at the center
@@ -3130,7 +4325,42 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"vehicle_cab_civic": {
+		# (pass 598) THE CIVIC by day: Jesse to practice (vol6 ch14_substation_nine n38-54), Ben home with the depth chart (ch19_chains n0-8). Stands where the Corolla does; strips it
+		"strip": ["Corolla_"],   # the Civic stands where Sam's Corolla does (Civic_*__vc_civic)
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin
+		# (-14, 0.5), the cab 16 cm lower than the truck's): ch7 Family Only —
+		# "Sam, in her Corolla in the parking lot of the Kwik Stop", on her break,
+		# the call with Graciela. Camera at the centre console looking forward.
+		"camera_origin": Vector3(-14.0, 1.12, -0.60),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"vehicle_cab_corolla_night": {
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin
+		# (-14, 0.5), the cab 16 cm lower than the truck's): ch7 Family Only —
+		# "Sam, in her Corolla in the parking lot of the Kwik Stop", on her break,
+		# the call with Graciela. Camera at the centre console looking forward.
+		# THE NIGHT: ch2 Gas & Go lot — parked in the Kwik Stop lot for eleven
+		# minutes, watching the Gas & Go through her windshield; Maya's reply.
+		"camera_origin": Vector3(-14.0, 1.12, -0.60),
+		"camera_rotation": Vector3(-0.14, 0.0, 0.0),
+		"fov": 72.0,
+		"env": {"sky_top": Color(0.04, 0.05, 0.11, 1), "sky_horizon": Color(0.16, 0.15, 0.20, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.36, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"vehicle_cab_civic_night": {
+		# (pass 598) THE CIVIC at night: Jesse in the Foxhole's lot at ten-fifteen (vol6 ch20_bridge n214-225)
+		"strip": ["Corolla_"],   # the Civic stands where Sam's Corolla does (Civic_*__vc_civic)
 		"scene": "res://scenes/locales/vehicle_cab.tscn",
 		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
 		# (pass 78, 2026-10-11) SAM'S COROLLA, west of the turnout (blender origin
@@ -3217,6 +4447,48 @@ const CAMERA_PRESETS := {
 	},
 	"meadowlark_circle_henderson": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
+		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
+		# at the foot of the driveway in the street, looking north up
+		# the drive at the closed garage door with its lit vent, Ben's
+		# truck at the curb frame-right, the Corolla behind it, Maya's
+		# bike chained to the light post frame-left.
+		"camera_origin": Vector3(0.0, 1.5, -1.5),
+		"camera_rotation": Vector3(0.02, -0.11, 0.0),
+		"fov": 58.0,
+		# (pass 62) the Hendersons' drive at night, on the day sky added to the set
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"meadowlark_circle_henderson_chief": {
+		# (pass 619) vol6 ch5_miller_drive: the Chief's patrol vehicle at the Hendersons' curb — 'He stops. He puts the patrol vehicle in park' (n11); no other view has it (ch4 n86 puts him in his OWN driveway)
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
+		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
+		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
+		# at the foot of the driveway in the street, looking north up
+		# the drive at the closed garage door with its lit vent, Ben's
+		# truck at the curb frame-right, the Corolla behind it, Maya's
+		# bike chained to the light post frame-left.
+		"camera_origin": Vector3(0.0, 1.5, -1.5),
+		"camera_rotation": Vector3(0.02, -0.11, 0.0),
+		"fov": 58.0,
+		# (pass 62) the Hendersons' drive at night, on the day sky added to the set
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"meadowlark_circle_henderson_ben": {
+		# (pass 619) vol6 ch5_garage n22-25: 'Ben arrives first' — Sam's Corolla and Maya's bike are not here yet ('Sam arrives second ... Maya arrives third', n26)
+		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["Corolla_", "Maya_Bike", "Bike_Chain", "Patrol_"],
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
 		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
@@ -3282,6 +4554,8 @@ const CAMERA_PRESETS := {
 	# descending light". The scene's morning key is suffixed to kestrel_mountain;
 	# this view and the square take the low western sun (Key_Golden__…).
 	"kestrel_mountain_golden": {
+		# (pass 635) the plank is empty: "He picked the bowl up off the plank" (ch11_kestrel n57); "The bowl was in the inside pocket" (n207)
+		"strip": ["Bowl_"],
 		"scene": "res://scenes/locales/kestrel_mountain.tscn",
 		"requires_glb": "res://assets/3d/locales/kestrel_mountain.glb",
 		"camera_origin": Vector3(0.2, 1.6, 9.0),
@@ -3294,6 +4568,8 @@ const CAMERA_PRESETS := {
 		"far": 450.0,
 	},
 	"kestrel_mountain_square": {
+		# (pass 635) the plank is empty: "He picked the bowl up off the plank" (ch11_kestrel n57); "The bowl was in the inside pocket" (n207)
+		"strip": ["Bowl_"],
 		"scene": "res://scenes/locales/kestrel_mountain.tscn",
 		"requires_glb": "res://assets/3d/locales/kestrel_mountain.glb",
 		# Walked out: the square at the foot, the fountain at its center
@@ -3736,6 +5012,44 @@ const CAMERA_PRESETS := {
 		"fov": 66.0,
 		"suppress_input": true,
 	},
+	"board_lords_interior_early_decks": {
+		# (pass 702) the new deck from the March run set on the counter beside the broken one (vol7 ch2_morning n106-112)
+		# (pass 407) the shop in ch2 and ch5: the patch "about three feet on a side, in the center
+		# of the sanderling's body. The bird's head and tail and feet were intact".
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
+	"board_lords_interior_early_deck": {
+		# (pass 702) Jameson's broken deck on the counter (vol7 ch2_morning n98-105): the two halves, the front half turned over to Lena's octopus
+		# (pass 407) the shop in ch2 and ch5: the patch "about three feet on a side, in the center
+		# of the sanderling's body. The bird's head and tail and feet were intact".
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# Board Lords, Kai's skate shop (vol 7) 9×7.6 (godot x∈[-4.5,4.5],
+		# z∈[0,-7.6], ceil 2.8). "The wall of decks" behind its glass on the
+		# W wall, the board rack mid-floor, the repair bench and lathe on the
+		# N wall, the counter NE with the back office behind it, the bench
+		# under the front window SW. (2026-10-22: the lens was in the SW
+		# corner looking NE — from the board-game shop this set used to be —
+		# with the deck wall behind it; now from the SE by the wheel bin
+		# looking NW: the deck wall, the rack, the repair bench, the counter.)
+		"camera_origin": Vector3(3.4, 1.70, -0.9),
+		"camera_rotation": Vector3(-0.07, deg_to_rad(50.0), 0.0),
+		"fov": 66.0,
+		"suppress_input": true,
+	},
 	# THE SAME BUILDING IN THE 1990s (2026-10-28; Andy: the vol 2 bookstores
 	# "can be 1990s Salty Tome"): Frances's Blue Heron on the sea wall (ch5,
 	# "a reader's store", the store room "a very well furnished lounge and study
@@ -3811,7 +5125,61 @@ const CAMERA_PRESETS := {
 		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
 		# hanging shop sign, front window. (pass 479) The shop runs 12 m
 		# deep now (godot z 6..-6): the camera just inside the door, the
-		# length of the shop ahead — the arrivals table, the gondola, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"salty_tome_interior_aria": {
+		# (pass 589) Monday afternoon from n57: the stool pulled round to Tem's side, the brass bell upended, her cup of cold coffee
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"strip": ["Brass_Bell", "Counter_Stool_Home"],   # (pass 589) the bell lies upended, the stool is round on Tem's side
+		"suppress_input": true,
+	},
+	"salty_tome_interior_aria_tote": {
+		# (pass 589) from n66: Petra's tote on the table by the window display
+		# (pass 589) Monday afternoon from n57: the stool pulled round to Tem's side, the brass bell upended, her cup of cold coffee
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
+		# counter on the right, the doorway to the back at the far end.
+		"camera_origin": Vector3(-1.4, 1.65, 5.0),
+		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
+		"fov": 62.0,
+		"strip": ["Brass_Bell", "Counter_Stool_Home"],   # (pass 589) the bell lies upended, the stool is round on Tem's side
+		"suppress_input": true,
+	},
+	"salty_tome_interior_coat": {
+		# (pass 589) Monday noon, n99-134: Roy's wax canvas coat on the small table by the window display
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# Second-hand bookshop 8×6 (godot x∈[-4,4], z∈[0,-6], ceil 2.8).
+		# Wall bookcases N/W/E, a double-sided center gondola (godot
+		# -0.4,-3.0, 3.4m E-W run), sales counter + antique register on the
+		# E side (godot 2.6,-2.6), reading nook + rug SW, rolling ladder,
+		# hanging shop sign, front window. (pass 479) The shop runs 12 m
+		# deep now (godot z 6..-6): the camera just inside the door, the
+		# length of the shop ahead — the new-arrivals shelf, the gondola, the
 		# counter on the right, the doorway to the back at the far end.
 		"camera_origin": Vector3(-1.4, 1.65, 5.0),
 		"camera_rotation": Vector3(-0.05, -0.359, 0.0),
@@ -3846,6 +5214,8 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"salty_tome_office": {
+		# (pass 641) the blanket is over Lena on the couch (ch14 n94), not folded on the arm
+		"strip": ["Office_Blanket"],
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# (pass 67, 2026-10-11) Petra's BACK OFFICE behind the annex partition:
@@ -3862,6 +5232,9 @@ const CAMERA_PRESETS := {
 	"salty_tome_alley": {
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook"],
 		# The alley behind the store (godot z∈[-9,-12]): the MURAL
 		# WALL with the painted three-foot face (godot -0.8,-12,
 		# hair to waist height), the dumpster (2.4,-10.2), Lena's
@@ -3877,6 +5250,55 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
 			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
 			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"suppress_input": true,
+	},
+	"salty_tome_alley_after": {
+		# (pass 608) the alley once the painting is done: 'She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag' (ch14_figure n32) — ch14 from n33, ch16_aud, ch18_stick
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook", "Carved_Cedar", "Canvas_Bag", "Paint_Brush"],
+		# The alley behind the store (godot z∈[-9,-12]): the MURAL
+		# WALL with the painted three-foot face (godot -0.8,-12,
+		# hair to waist height), the dumpster (2.4,-10.2), Lena's
+		# crate, the back door behind camera. Camera near the back
+		# door looking NW so the face fills frame-left.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 350) the Oregon coast under cloud: every alley scene
+		# is first light, dusk or rain ("the gray-blue of late August on the
+		# Oregon coast at the hour before the sun", "dim — rain on the asphalt",
+		# "the gray-blue going to dark"); it took the bookstore's clear blue.
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"suppress_input": true,
+	},
+	"salty_tome_alley_eight": {
+		# (pass 608) ch16_eight, Saturday 8 to 9 PM: 'The alley at the hour was in the dim. The streetlight at the entrance threw a square of yellow into the asphalt at their feet. The wall at the far end was visible by the back-door light Petra had turned on' — it played under the day's overcast
+		# (pass 608) the alley once the painting is done: 'She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag' (ch14_figure n32) — ch14 from n33, ch16_aud, ch18_stick
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 608) the four bowls and the notebook reach the alley on the first of September
+		# (ch20); they stood on its asphalt and its crate through ch14, ch16 and ch18
+		"strip": ["Cedar_Bowl_", "Kai_Notebook", "Carved_Cedar", "Canvas_Bag", "Paint_Brush", "Key", "Fill"],
+		# The alley behind the store (godot z∈[-9,-12]): the MURAL
+		# WALL with the painted three-foot face (godot -0.8,-12,
+		# hair to waist height), the dumpster (2.4,-10.2), Lena's
+		# crate, the back door behind camera. Camera near the back
+		# door looking NW so the face fills frame-left.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 350) the Oregon coast under cloud: every alley scene
+		# is first light, dusk or rain ("the gray-blue of late August on the
+		# Oregon coast at the hour before the sun", "dim — rain on the asphalt",
+		# "the gray-blue going to dark"); it took the bookstore's clear blue.
+		"env": {"sky_top": Color(0.05, 0.07, 0.13, 1), "sky_horizon": Color(0.14, 0.16, 0.22, 1),
+			"ground_horizon": Color(0.08, 0.09, 0.11, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.38, 0.50, 1), "ambient_energy": 0.38, "fog_color": Color(0.10, 0.12, 0.16, 1)},
 		"suppress_input": true,
 	},
 	"salty_tome_arrive": {
@@ -3896,7 +5318,62 @@ const CAMERA_PRESETS := {
 		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_"],
 		"suppress_input": true,
 	},
+	"salty_tome_arrive_bowls": {
+		# (pass 604) ch20 n13-21: 'She took the four bowls out one at a time and arranged them on the crate' — the four and Tem's open box; the cedar and the notebook come at n22
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 378) vol 7 ch20, 6:43: "The seven of them got out." The plain
+		# alley's vantage with ch20's things in it — the four bowls on the
+		# crate (the plain alley has ch21's, on the asphalt), the cedar, the
+		# notebook, Petra's thermos by the dumpster, the wagon and the trucks
+		# past the mouth. No figures: all seven are walking in these lines.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_", "Ch20_Cedar_Bell", "Kai_Notebook"],
+		"suppress_input": true,
+	},
+	"salty_tome_arrive_empty": {
+		# (pass 604) ch20 n0-12, before the bowls: 'Lena went to the milk crate at the foot of the wall' (n9) — the crate is BARE until Tem kneels at it (n12-13); no box, no bowls, no cedar, no notebook
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 378) vol 7 ch20, 6:43: "The seven of them got out." The plain
+		# alley's vantage with ch20's things in it — the four bowls on the
+		# crate (the plain alley has ch21's, on the asphalt), the cedar, the
+		# notebook, Petra's thermos by the dumpster, the wagon and the trucks
+		# past the mouth. No figures: all seven are walking in these lines.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_", "Ch20_Bowl_", "Ch20_Cedar_Bell", "Kai_Notebook", "Wall_Box_"],
+		"suppress_input": true,
+	},
 	"salty_tome_gather": {
+		"scene": "res://scenes/locales/salty_tome_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
+		# (pass 373) vol 7 ch20, 6:59 to 7:15: the alley's own vantage with
+		# the seventeen who are at the wall by then (parts tagged
+		# `__salty_tome_gather__salty_tome_vigil`), Petra's thermos and mugs
+		# by the dumpster, the bowls on the crate. Its frames are its own
+		# (`…__salty_tome_gather`): the plain alley's are authored for an
+		# empty alley.
+		"camera_origin": Vector3(0.8, 1.60, -9.5),
+		"camera_rotation": Vector3(-0.02, 0.58, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.40, 0.45, 0.52, 1), "sky_horizon": Color(0.64, 0.67, 0.70, 1),
+			"ground_horizon": Color(0.36, 0.38, 0.40, 1), "ground_bottom": Color(0.16, 0.17, 0.18, 1),
+			"ambient_color": Color(0.70, 0.73, 0.78, 1), "ambient_energy": 0.85, "fog_color": Color(0.56, 0.60, 0.64, 1)},
+		"strip": ["Brush_Jar", "Paint_Brush", "Alley_Coffee_Cup", "Canvas_Bag", "Cedar_Bowl_", "Carved_Cedar", "Alley_Crow", "HP_Alley_Crow", "View_W_Parked_Car_"],
+		"suppress_input": true,
+	},
+	"salty_tome_gather_held": {
+		# (pass 604; from n52 since pass 619) ch20 n52-62: 'She bent down. She picked up the bowl in both hands' (n51) — Marit's bowl has left the crate; the three stay
 		"scene": "res://scenes/locales/salty_tome_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/salty_tome_interior.glb",
 		# (pass 373) vol 7 ch20, 6:59 to 7:15: the alley's own vantage with
@@ -4054,6 +5531,47 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"hans_bakery_sunday_cut": {
+		# (pass 597) the same table after Cale cuts the brioche (vol7 ch17_bakery n116-117 'He cut ten pieces ... Cale passed the pieces around'; ch17_roy n22 'The brioche is cut'): the heel, the crumbs and the knife on the board
+		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
+		# "on the long table at the end nearest the back door" (the bowls still in it).
+		"scene": "res://scenes/locales/hans_bakery_back_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/hans_bakery_back_kitchen.glb",
+		# DRAFT 6 (2026-11-10): THE MAIN ROOM (the id is historical: 664 of
+		# its 695 lines are at the dining table, not in a back kitchen).
+		# godot x in [-4.5,4.5], z from +4.4 (the street wall: the belled
+		# door, the front window, the front counter) to -7.6 (the
+		# kitchenette wall, the wedding photograph, the doorway to the back
+		# kitchen at x 3.05). The dining table mid-room (godot 0,-1.8..-5.2),
+		# the worktable in the E aisle, the cooling rack table on the E
+		# wall, the Hemlock window and the back door W. Camera SE, just W of
+		# the cooling rack table, looking NW across the dining table.
+		"camera_origin": Vector3(3.20, 1.62, -0.90),
+		"camera_rotation": Vector3(-0.093, deg_to_rad(46.6), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"hans_bakery_sunday_roy": {
+		# (pass 604) ch17_roy n29 on: 'He set the wooden box on the table at the head opposite Hans' — Roy's box at his place (Roys_Box_*); the box lines before it are Roy at the door with it against his hip
+		# (pass 597) the same table after Cale cuts the brioche (vol7 ch17_bakery n116-117 'He cut ten pieces ... Cale passed the pieces around'; ch17_roy n22 'The brioche is cut'): the heel, the crumbs and the knife on the board
+		# (pass 406) ch17's Sunday: the brioche "made specifically for today", the press, the box
+		# "on the long table at the end nearest the back door" (the bowls still in it).
+		"scene": "res://scenes/locales/hans_bakery_back_kitchen.tscn",
+		"requires_glb": "res://assets/3d/locales/hans_bakery_back_kitchen.glb",
+		# DRAFT 6 (2026-11-10): THE MAIN ROOM (the id is historical: 664 of
+		# its 695 lines are at the dining table, not in a back kitchen).
+		# godot x in [-4.5,4.5], z from +4.4 (the street wall: the belled
+		# door, the front window, the front counter) to -7.6 (the
+		# kitchenette wall, the wedding photograph, the doorway to the back
+		# kitchen at x 3.05). The dining table mid-room (godot 0,-1.8..-5.2),
+		# the worktable in the E aisle, the cooling rack table on the E
+		# wall, the Hemlock window and the back door W. Camera SE, just W of
+		# the cooling rack table, looking NW across the dining table.
+		"camera_origin": Vector3(3.20, 1.62, -0.90),
+		"camera_rotation": Vector3(-0.093, deg_to_rad(46.6), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"hans_bakery_breakfast": {
 		# (pass 406) ch15's Saturday breakfast: "coffee in a press for the table", the basket of
 		# brötchen "in the center of the table", the plum preserves, the butter.
@@ -4107,6 +5625,38 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"daily_grind_interior": {
+		"scene": "res://scenes/locales/daily_grind_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/daily_grind_interior.glb",
+		# DRAFT 3 (2026-10-10): the corner storefront on Main, 12 x 10 m
+		# (godot x in [-6,6], z in [0,-10], pressed tin at 3.6), glass on
+		# the S (Main) and W (cross street) walls. The bar runs along the
+		# back facing the front window: pastry case, register, the two-group
+		# machine with the milk pitchers, the hand-off; the back bar, shelves
+		# and chalkboard behind. Camera from by the window bar, past the
+		# round tables to the bar; the corner table is behind-left of it.
+		"camera_origin": Vector3(-3.40, 1.65, -1.30),
+		"camera_rotation": Vector3(-0.032, -0.688, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"daily_grind_interior_table": {
+		# (pass 582) Friday afternoon: Kai's laptop and phone on the corner table, the two coffees, Finn's duffel on the floor
+		"scene": "res://scenes/locales/daily_grind_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/daily_grind_interior.glb",
+		# DRAFT 3 (2026-10-10): the corner storefront on Main, 12 x 10 m
+		# (godot x in [-6,6], z in [0,-10], pressed tin at 3.6), glass on
+		# the S (Main) and W (cross street) walls. The bar runs along the
+		# back facing the front window: pastry case, register, the two-group
+		# machine with the milk pitchers, the hand-off; the back bar, shelves
+		# and chalkboard behind. Camera from by the window bar, past the
+		# round tables to the bar; the corner table is behind-left of it.
+		"camera_origin": Vector3(-3.40, 1.65, -1.30),
+		"camera_rotation": Vector3(-0.032, -0.688, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"daily_grind_interior_wren": {
+		# (pass 582) Friday at six-eleven: Wren's hot chocolate, her paperback and her notebook; the corner table otherwise bare
 		"scene": "res://scenes/locales/daily_grind_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/daily_grind_interior.glb",
 		# DRAFT 3 (2026-10-10): the corner storefront on Main, 12 x 10 m
@@ -4183,6 +5733,141 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom": {
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom_night": {
+		# (pass 579) two-something in the morning, the rain hard on the roof (ch3_studio n67): the bedroom dark, the window's night in it
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 579) the room at two-something: a night sky in the window, a low cool ambient
+		"env": {"sky_top": Color(0.05, 0.06, 0.12, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1),
+			"ground_horizon": Color(0.10, 0.09, 0.11, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.30, 0.32, 0.44, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom_tem": {
+		# (pass 578) Monday at six: Tem asleep beside her under the wool blanket
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_bedroom_tem_night": {
+		# (pass 635) vol7 ch8_dark n12: 'She lay in the dark with Tem beside her and listened to the rain on the roof' — the bedroom with Tem in it, at night, the rain
+		# (pass 578) Monday at six: Tem asleep beside her under the wool blanket
+		# (pass 578) THE BEDROOM: three chapters open in Lena's bed and played on the front room
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		# (pass 578) THE BEDROOM (godot x -3.4..-0.83, z -3.68..-6.5): from the corner by its
+		# door, across the bed to the N wall — the headboard, the thermostat above it, the
+		# window over the nightstand with the rain-light in it, the posters on the W wall.
+		"camera_origin": Vector3(-1.12, 1.45, -3.98),
+		"camera_rotation": Vector3(-0.17, 0.6795, 0.0),
+		"fov": 62.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.05, 0.06, 0.12, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1),
+			"ground_horizon": Color(0.10, 0.09, 0.11, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.30, 0.32, 0.44, 1), "ambient_energy": 0.42, "fog_color": Color(0.14, 0.12, 0.18, 1)},
+		"suppress_input": true,
+	},
+	"lena_apartment_couch": {
+		# (pass 577) ch3's morning: Tem has slept on the couch — the pillow, the blanket slept under, her cup on the end table
+		"scene": "res://scenes/locales/lena_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/lena_apartment.glb",
+		# (2026-11-10: this comment still described the 5 x 5 dorm studio.)
+		# A one-bedroom over the Salty Tome, 7 x 6.6 (godot x∈[-3.5,3.5],
+		# z∈[0,-6.6], ceil 2.6): the front door in the S wall; the kitchen
+		# down the W wall behind its own partition (godot x -0.1) with a
+		# cased doorway; the front room E of it — the window chair, the
+		# easel in the SE corner, the bathroom door in the E wall; behind
+		# the partition at godot z -3.6 the bedroom (W) and the couch nook
+		# (E) with its two back windows. Camera in the front room looking
+		# NW through the kitchen doorway: the table, the counter, the
+		# mural window; the bedroom door and her pinned studies beside it.
+		"camera_origin": Vector3(1.5, 1.58, -0.7),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
+		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_supper": {
@@ -4203,6 +5888,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_ch8": {
@@ -4223,6 +5912,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_ch8_sweater": {
@@ -4244,6 +5937,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_letter": {
@@ -4265,6 +5962,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_hexagon": {
@@ -4286,6 +5987,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(1.5, 1.58, -0.7),
 		"camera_rotation": Vector3(-0.05, deg_to_rad(50.0), 0.0),
 		"fov": 60.0,
+		# (pass 577) rain-light: the week is rain in every day scene that names the weather
+		"env": {"sky_top": Color(0.52, 0.56, 0.62, 1), "sky_horizon": Color(0.72, 0.75, 0.78, 1),
+			"ground_horizon": Color(0.50, 0.52, 0.54, 1), "ground_bottom": Color(0.22, 0.23, 0.25, 1),
+			"ambient_color": Color(0.66, 0.69, 0.76, 1), "ambient_energy": 0.62, "fog_color": Color(0.52, 0.55, 0.60, 1)},
 		"suppress_input": true,
 	},
 	"lena_apartment_night": {
@@ -4405,6 +6110,23 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"missing_link_interior": {
+		"scene": "res://scenes/locales/missing_link_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/missing_link_interior.glb",
+		# DRAFT 4 (2026-10-09): the Bigfoot diner, 10 x 7 (godot x in [-5,5],
+		# z in [0,-7], ceil 2.8), one building with the exterior (interior =
+		# exterior + (1.5, -8)). Door at the front's EAST end (godot 3.9,0);
+		# four booths under four front windows; the counter (godot z -4.95)
+		# with five stools facing the kitchen door; the corner booth + the
+		# photo wall NW; the Sasquatch on the W wall; the jukebox on the E
+		# wall by the door. Camera just inside the door looking NW across
+		# the room: "You step in out of the rain."
+		"camera_origin": Vector3(3.60, 1.65, -0.90),
+		"camera_rotation": Vector3(-0.089, deg_to_rad(50.0), 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"missing_link_interior_food": {
+		# (pass 581) vol7 ch9 from 'The food came': Finn's plate at the fourth stool
 		"scene": "res://scenes/locales/missing_link_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/missing_link_interior.glb",
 		# DRAFT 4 (2026-10-09): the Bigfoot diner, 10 x 7 (godot x in [-5,5],
@@ -4900,6 +6622,74 @@ const CAMERA_PRESETS := {
 		"style_pack": "raw_observation",
 		"suppress_input": true,
 	},
+	"cabin_interior_day_package_away": {
+		# (pass 599) the package gone into his coat pocket on the peg (vol7 ch4_finn n108-123)
+		# (pass 401) ch4: Finn's wax-paper package on the table, opened on the three pieces
+		# ("He set the package on the table beside the lamp" … "Finn looked at the three pieces").
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_interior_day_package_open": {
+		# (pass 599) the wax paper open on the table, the three charred pieces on it (vol7 ch4_finn n97-107)
+		# (pass 401) ch4: Finn's wax-paper package on the table, opened on the three pieces
+		# ("He set the package on the table beside the lamp" … "Finn looked at the three pieces").
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
+		# the south door. RE-SURVEYED 2026-09-03 (user: "first view of
+		# the cabin, 90 percent obstructed/wall"): x=2.0 stood INSIDE
+		# the bed alcove east of the East_Part partition (x 1.0,
+		# y 0..2.6), so the partition filled the left of frame. Now just
+		# inside the door WEST of the partition (blender 0.3, 0.9),
+		# looking NNW across the table + rockers to the kitchenette
+		# counter and the wood stove. Eye 1.62 (ceiling 3.4).
+		# (2026-10-11) THE SAME ROOM BY DAY: vol7 plays fourteen cabin cuts in
+		# daylight (ch1 Morning, ch1 Finn, ch2, ch10, ch11 Stick, ch13 Marina,
+		# ch19 Cedar/Per, ch21, ch22, ch4 Finn, the epilogue) on the lamp-lit
+		# dusk rig. The night directionals are suffixed to cabin_interior; this
+		# preset brings the sun through the south windows, a sky fill, the
+		# windows' light on the floor, and a day sky. Lamps and stove serve both.
+		"camera_origin": Vector3(0.3, 1.62, -0.9),
+		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
+		"fov": 62.0,
+		# (2026-11-12, pass 347) an overcast coast morning, not a lamp-lit
+		# room: "the gray hour before the rain became visible". The warm
+		# pine read deep orange and dark under a near-white ambient at 0.95
+		# with every oil lamp lit; the ambient is the cool grey of the sky
+		# through four windows now, brighter, and the fog grey with it.
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
 	"cabin_interior_day_sticks": {
 		# (pass 401) the three sticks on the cabin table: ch10 ("on the table") and ch11's
 		# morning, when Tem picks up "the one in the middle".
@@ -5019,6 +6809,45 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"cabin_porch_ch13": {
+		# (pass 621) ch13_porch, 10:50 PM: 'Finn's Toyota ... Kai's truck. Tem's wagon. Per's old Buick ... Cale parked behind Tem's wagon' (ch13_cale n11-13)
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (2026-10-08) Tem's porch — twelve vol 7 scenes ("Tem was on the
+		# porch with a coffee in her hand", the cedar with Eddvard's hand on
+		# the rail, the smokers' tin, the crow on the railing) were shot on
+		# the Millers' Texas back porch. The cabin set grew an outside for
+		# it: roof, foundation, the porch on the south wall, the turnaround,
+		# the clearing. Camera in the turnaround between the truck and the
+		# wagon (blender -0.6, -8.0, eye 1.65 over the yard), looking NNW at
+		# the whole front: the porch, the door, the two south windows and
+		# Olaf's shop to the west under its lower gable.
+		# Its own markers are suffixed __cabin_porch in the cabin's .tscn.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
+	"cabin_porch_eight": {
+		# (pass 621) ch16_eight from n111, the night: Kai's truck and the wagon; Finn is at his apartment (no Toyota)
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (2026-10-08) Tem's porch — twelve vol 7 scenes ("Tem was on the
+		# porch with a coffee in her hand", the cedar with Eddvard's hand on
+		# the rail, the smokers' tin, the crow on the railing) were shot on
+		# the Millers' Texas back porch. The cabin set grew an outside for
+		# it: roof, foundation, the porch on the south wall, the turnaround,
+		# the clearing. Camera in the turnaround between the truck and the
+		# wagon (blender -0.6, -8.0, eye 1.65 over the yard), looking NNW at
+		# the whole front: the porch, the door, the two south windows and
+		# Olaf's shop to the west under its lower gable.
+		# Its own markers are suffixed __cabin_porch in the cabin's .tscn.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"cabin_porch_dawn": {
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
@@ -5036,6 +6865,56 @@ const CAMERA_PRESETS := {
 	},
 	"cabin_porch_day": {
 		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_cedar": {
+		# (pass 621) ch19_cedar n11-12: Cale's F-150 and Finn's Toyota come up together; Tem's wagon and Per's Buick are there
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_per": {
+		# (pass 621) ch19_per from n33: 'Tem's wagon in the clearing. Cale's truck not there ... Per parked beside the wagon' - the Buick, no Toyota
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
+		# the wagon — the same camera in the turnaround, the interior-day sky and
+		# light; its nodes are the porch's, cloned with the __cabin_porch_day suffix.
+		"camera_origin": Vector3(-0.60, 1.25, 8.00),
+		"camera_rotation": Vector3(0.0921, 0.1732, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.40, 0.44, 0.36, 1), "ground_bottom": Color(0.20, 0.22, 0.18, 1),
+			"ambient_color": Color(0.86, 0.86, 0.82, 1), "ambient_energy": 1.25, "fog_color": Color(0.82, 0.84, 0.82, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
+	"cabin_porch_day_kai": {
+		# (pass 621) ch10_cabin from n81: Kai's truck (Per with him) and Tem's wagon (Lena driving it) - no Toyota
+		"scene": "res://scenes/locales/cabin_interior.tscn",
+		"strip": ["Toyota_Truck", "Truck_Crow", "HP_Truck_Crow"],
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
 		# (pass 91, 2026-10-12) THE PORCH BY DAY: ch1 Finn's morning, ch5, ch10, ch15
 		# the wagon — the same camera in the turnaround, the interior-day sky and
@@ -5117,6 +6996,44 @@ const CAMERA_PRESETS := {
 		"style_pack": "raw_observation",
 		"suppress_input": true,
 	},
+	"cabin_interior_bed_night": {
+		# (pass 610) the east bedroom before dawn: 'She lay in the bedroom with Lena's breath beside her and listened to the cabin' (ch17_dawn n13-20, 3:48 AM) — no daylight in the window, the candle she lights at the basin
+		"scene": "res://scenes/locales/cabin_interior_bed.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
+		# vol7 ch1 (The Cabin, Morning): Lena waking in the east bed
+		# alcove — "the window above the bed gave her the gray-green of
+		# cedars." Camera at the pillow end, low (eye 1.0), looking
+		# ESE along the bed at the window in the east wall; its own
+		# scene so [shot:insert window] frames THAT window, not the
+		# kitchen's.
+		# RE-VANTAGED 2026-09-03 by vantage_obstruction_audit --propose
+		# (user: "another establishing shot that is 90 percent wall").
+		# 2026-09-30 (draft 2 of this frame): the 09-03 --propose pass
+		# stood it at blender (-1.5, 2.15) — in the MAIN room, west of
+		# the east room's partition (x 1.0), pitched 20° up; the 09-26
+		# sheet saw the partition and the ceiling. It is at the pillow
+		# end INSIDE the east room now (blender 1.2, 2.5, eye 1.05),
+		# between the partition and the bed, looking ESE: the made bed
+		# in the lower frame, the window over it (E wall, 2.85, 1.45).
+		# 2026-10-09: the room is 8 x 8 and the east room 2.4 m wide (the
+		# partition at x 1.4, the bed +1 m) — the camera moved with the bed.
+		"camera_origin": Vector3(1.95, 1.05, -2.50),
+		# down the bed's length toward its foot and the desk, the window
+		# over the bed 24° left of centre (sheet 42: pitched 0.20 at the E
+		# wall it was all wall; square on, the wall filled 67 % at 1.8 m)
+		"camera_rotation": Vector3(0.05, -2.55, 0.0),
+		"fov": 58.0,
+		# (2026-11-12, pass 347) "Lena woke at the cabin in the gray hour before
+		# the rain became visible": the view had no env, so it took the night
+		# rig's lamp-orange ambient with neither rig's directionals. The grey
+		# of first light through the window over the bed.
+		"strip": ["Key", "Fill", "Back"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.09, 1), "sky_horizon": Color(0.10, 0.11, 0.15, 1),
+			"ground_horizon": Color(0.06, 0.07, 0.08, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.34, 0.40, 1), "ambient_energy": 0.36, "fog_color": Color(0.08, 0.09, 0.12, 1)},
+		"style_pack": "raw_observation",
+		"suppress_input": true,
+	},
 	"finn_apartment": {
 		"scene": "res://scenes/locales/finn_apartment.tscn",
 		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",
@@ -5161,6 +7078,29 @@ const CAMERA_PRESETS := {
 		# (2026-11-10, pass 331) the crow is on the chair beside the bed in
 		# these chapters: the kitchen bird leaves this view.
 		"strip": ["Kitchen_Crow_", "HP_Kitchen_Crow"],
+		"camera_origin": Vector3(3.60, 1.62, -2.00),
+		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.16, 0.15, 0.21, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.36, 0.36, 0.46, 1), "ambient_energy": 0.40, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+	},
+	"finn_apartment_night_hole": {
+		# (pass 645) vol7 ch12_morning n34, five AM: 'He laid the six smaller pieces in a ring ... The hexagon had a hole in its center' — the eighth piece not yet in (n35 lays it)
+		"scene": "res://scenes/locales/finn_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",
+		# DRAFT 4 (2026-10-09): one-bedroom over the kayak shop, 8.4 x 7.6
+		# (godot x in [-4.2,4.2], z in [0,-7.6], ceil 2.7). Kitchen S: the run
+		# on the W wall under the alley window, the table with the charred
+		# wood (godot 0.3,-1.95), Finn's desk SW, the space heater + duffel
+		# E; bedroom N through the doorway (godot 1.6,-3.9). Camera inside
+		# the entry door (E wall) looking W across the kitchen.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch18 Aria (mood:night) and ch12 Morning's 4:42 on the dusk rig.
+		# The authored rig is suffixed to finn_apartment; this twin has its own lights and env.
+		# (2026-11-10, pass 331) the crow is on the chair beside the bed in
+		# these chapters: the kitchen bird leaves this view.
+		"strip": ["Hexagon_Eighth_Piece", "Hexagon_Face_", "Kitchen_Crow_", "HP_Kitchen_Crow"],
 		"camera_origin": Vector3(3.60, 1.62, -2.00),
 		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
 		"fov": 62.0,
@@ -5235,6 +7175,60 @@ const CAMERA_PRESETS := {
 		# (2026-11-10, pass 331) ch5: "The crow was on the back of the chair
 		# across from him" — the kitchen bird; the bedroom one leaves this view.
 		"strip": ["Crow_", "HP_Crow"],
+		"camera_origin": Vector3(3.60, 1.62, -2.00),
+		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1)},
+		"suppress_input": true,
+	},
+	"finn_apartment_hexagon_crow": {
+		# (pass 633) vol7 ch12_morning n107-109: the eighth piece set in the hole, the crow still on the cloth ('The crow tapped the cloth once with its beak')
+		# (pass 399) finn_apartment_day with the assembled hexagon on the cloth
+		# (parts tagged __fa_hex): vol 7 ch12 after the bakery and at noon.
+		# ch5 keeps finn_apartment_day, its three pieces.
+		"scene": "res://scenes/locales/finn_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",
+		# DRAFT 4 (2026-10-09): one-bedroom over the kayak shop, 8.4 x 7.6
+		# (godot x in [-4.2,4.2], z in [0,-7.6], ceil 2.7). Kitchen S: the run
+		# on the W wall under the alley window, the table with the charred
+		# wood (godot 0.3,-1.95), Finn's desk SW, the space heater + duffel
+		# E; bedroom N through the doorway (godot 1.6,-3.9). Camera inside
+		# the entry door (E wall) looking W across the kitchen.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch12 Kai (11:15), ch12 Morning (after the bakery, morning), ch5 (morning_bright)
+		# on the dusk rig.
+		# The authored rig is suffixed to finn_apartment; this twin has its own lights and env.
+		# (2026-11-10, pass 331) ch5: "The crow was on the back of the chair
+		# across from him" — the kitchen bird; the bedroom one leaves this view.
+		"strip": ["Crow_", "HP_Crow", "Kitchen_Crow", "HP_Kitchen_Crow"],
+		"camera_origin": Vector3(3.60, 1.62, -2.00),
+		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1)},
+		"suppress_input": true,
+	},
+	"finn_apartment_hexagon_hole": {
+		# (pass 633) vol7 ch12_morning n105-106: 'The crow was on the kitchen table ... on the cloth, between the AR I A piece and the eighth piece's empty hole in the hexagon's center' — the eighth piece in Finn's pocket, the crow on the cloth
+		# (pass 399) finn_apartment_day with the assembled hexagon on the cloth
+		# (parts tagged __fa_hex): vol 7 ch12 after the bakery and at noon.
+		# ch5 keeps finn_apartment_day, its three pieces.
+		"scene": "res://scenes/locales/finn_apartment.tscn",
+		"requires_glb": "res://assets/3d/locales/finn_apartment.glb",
+		# DRAFT 4 (2026-10-09): one-bedroom over the kayak shop, 8.4 x 7.6
+		# (godot x in [-4.2,4.2], z in [0,-7.6], ceil 2.7). Kitchen S: the run
+		# on the W wall under the alley window, the table with the charred
+		# wood (godot 0.3,-1.95), Finn's desk SW, the space heater + duffel
+		# E; bedroom N through the doorway (godot 1.6,-3.9). Camera inside
+		# the entry door (E wall) looking W across the kitchen.
+		# (2026-10-11, pass 60) THE SAME ROOM at the other hour: ch12 Kai (11:15), ch12 Morning (after the bakery, morning), ch5 (morning_bright)
+		# on the dusk rig.
+		# The authored rig is suffixed to finn_apartment; this twin has its own lights and env.
+		# (2026-11-10, pass 331) ch5: "The crow was on the back of the chair
+		# across from him" — the kitchen bird; the bedroom one leaves this view.
+		"strip": ["Crow_", "HP_Crow", "Kitchen_Crow", "HP_Kitchen_Crow", "Hexagon_Eighth_Piece", "Hexagon_Face_"],
 		"camera_origin": Vector3(3.60, 1.62, -2.00),
 		"camera_rotation": Vector3(-0.109, deg_to_rad(83.5), 0.0),
 		"fov": 62.0,
@@ -7100,6 +9094,76 @@ const CAMERA_PRESETS := {
 		"fov": 64.0,
 		"suppress_input": true,
 	},
+	"kwik_stop_interior_van": {
+		# (pass 585) ch3 n30: the NexCorp van she notices on her drive
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		# SAM'S POV — behind the east-wall counter looking west into
+		# the store. Counter is at Blender X=+5, Y∈[3,7]; Sam stands
+		# at X≈+5.5 (just east of counter), Y≈+5 (mid-run), 1.65m
+		# eye-level. Looking west (-X) sees: register edge in the
+		# near foreground, aisles running E-W down the middle, the
+		# coffee/slurpee station on the far west wall, and the front
+		# door at south-left framing in some streetlight.
+		# Counter front box spans Blender X∈[+4.5,+5.5] — camera must
+		# sit EAST of that edge (clerk-side aisle, X∈[+5.5,+6.0]) or
+		# we render from inside the counter geometry. Use +5.78 so
+		# we're firmly in Sam's stance band but still ~12cm from the
+		# east wall at +5.9 (WALL_THICK=0.20, wall centered at +6.0).
+		# Camera height 2.05m — Sam-on-a-rubber-mat eye level, lifted
+		# so she looks DOWN over the counter top (top at Z≈1.0)
+		# instead of having the counter-front face fill mid-frame
+		# (that was the "pink box" — counter formica catching warm
+		# ambient + saturation adjustment, reading as a flat panel).
+		# Pitch is positive-ish (+0.04 rad slight UP) so the gaze
+		# clears the counter top and lands on the aisles + west wall.
+		# Blender (+5.78, +5.0, 2.05) → Godot (+5.78, 2.05, -5.0).
+		# +90° Y rotation swings default -Z gaze to -X (west, into
+		# the store). (Right-hand rule around +Y: -Z → -X under +π/2.
+		# The diner_interior preset uses -π/2 because its "front
+		# door" actually faces +X-out; the kwik_stop east wall is a
+		# solid backing for Sam, so the camera looks the OTHER way.)
+		# RE-VANTAGED 2026-09-03: vantage_obstruction_audit --propose (the register edge filled a third of frame within 1 m)
+		"camera_origin": Vector3(5.28, 2.05, -3.00),
+		"camera_rotation": Vector3(0.04, 1.178, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
+	"kwik_stop_interior_card": {
+		# (pass 585) ch4: the roofer's card ('He had handed her a card')
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		# SAM'S POV — behind the east-wall counter looking west into
+		# the store. Counter is at Blender X=+5, Y∈[3,7]; Sam stands
+		# at X≈+5.5 (just east of counter), Y≈+5 (mid-run), 1.65m
+		# eye-level. Looking west (-X) sees: register edge in the
+		# near foreground, aisles running E-W down the middle, the
+		# coffee/slurpee station on the far west wall, and the front
+		# door at south-left framing in some streetlight.
+		# Counter front box spans Blender X∈[+4.5,+5.5] — camera must
+		# sit EAST of that edge (clerk-side aisle, X∈[+5.5,+6.0]) or
+		# we render from inside the counter geometry. Use +5.78 so
+		# we're firmly in Sam's stance band but still ~12cm from the
+		# east wall at +5.9 (WALL_THICK=0.20, wall centered at +6.0).
+		# Camera height 2.05m — Sam-on-a-rubber-mat eye level, lifted
+		# so she looks DOWN over the counter top (top at Z≈1.0)
+		# instead of having the counter-front face fill mid-frame
+		# (that was the "pink box" — counter formica catching warm
+		# ambient + saturation adjustment, reading as a flat panel).
+		# Pitch is positive-ish (+0.04 rad slight UP) so the gaze
+		# clears the counter top and lands on the aisles + west wall.
+		# Blender (+5.78, +5.0, 2.05) → Godot (+5.78, 2.05, -5.0).
+		# +90° Y rotation swings default -Z gaze to -X (west, into
+		# the store). (Right-hand rule around +Y: -Z → -X under +π/2.
+		# The diner_interior preset uses -π/2 because its "front
+		# door" actually faces +X-out; the kwik_stop east wall is a
+		# solid backing for Sam, so the camera looks the OTHER way.)
+		# RE-VANTAGED 2026-09-03: vantage_obstruction_audit --propose (the register edge filled a third of frame within 1 m)
+		"camera_origin": Vector3(5.28, 2.05, -3.00),
+		"camera_rotation": Vector3(0.04, 1.178, 0.0),
+		"fov": 64.0,
+		"suppress_input": true,
+	},
 	"kwik_stop_after": {
 		# AFTER (vol 6 ch15 n274-, pass 450): the store once Mark and Lucy have gone — 'The two empty water bottles are on the table. The brochure-fan is on the table.' The plain view with their table as they left it (ML_* parts).
 		"scene": "res://scenes/locales/kwik_stop.tscn",
@@ -7207,6 +9271,28 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(0.04, 1.178, 0.0),
 		"fov": 64.0,
 		"suppress_input": true,
+	},
+	# (pass 701) THE LOT AT NIGHT, IN THE RAIN (vol 6 ch4_kitchen n82-85): "At
+	# nine-seventeen, in the Kwik Stop parking lot half a mile away, the white
+	# sedan pulls up. The reporter and her partner sit in the car." It played
+	# over the Millers' kitchen. Every other Kwik Stop view is Sam's by day from
+	# behind the counter; this one stands OUTSIDE, under the canopy by the east
+	# island (blender 3, -12.5), looking northwest across the wet lot at the
+	# sedan backed into the west stall under the lot light, the lit storefront
+	# to its right. The day lights leave; the canopy downlights, the sodium lot
+	# lamp and the store's glow through the glass carry it (tagged in the tscn).
+	"kwik_stop_lot_night": {
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		"strip": ["Sun_SouthWindows", "Key_FluorescentOverhead", "Back_CoolerGlow"],
+		"camera_origin": Vector3(3.00, 1.55, 12.50),
+		"camera_rotation": Vector3(-0.045, 0.85, 0.0),
+		"fov": 52.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.10, 1), "sky_horizon": Color(0.15, 0.15, 0.19, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.32, 0.34, 0.44, 1), "ambient_energy": 0.30, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,
 	},
 	# ── Vols 1-2 · 3D migration (2026-08-03) ─────────────────────
 	# "Visual novel backgrounds are 3d scenes." The legacy 2D JPEG
@@ -7518,6 +9604,28 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 500.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"grunion_beach_day": {
+		# (pass 663) vol2 ch2_interlude_two n6-17: 'It all started earlier in the day. There was a beach cleanup my family was a part of' — the beach by day, before the night of n2-5
+		"scene": "res://scenes/locales/grunion_beach.tscn",
+		"requires_glb": "res://assets/3d/locales/grunion_beach.glb",
+		# Same set, low at the tide's edge looking W along the wet
+		# band — the silver run receding up the beach to the vanishing
+		# point, surf frame right (draft 2: the beach runs 200 m each
+		# way now; eye 0.9 on the wet band, the run at your feet).
+		"camera_origin": Vector3(2.0, 0.9, -8.6),
+		"camera_rotation": Vector3(-0.14, deg_to_rad(78.0), 0.0),
+		"fov": 60.0,
+		# (2026-10-29) the ghost scene has no fire: the bonfire is beach_bonfire's
+		"strip": ["Bonfire_", "Moon_Key", "Hidden_Moon", "Fill"],   # (pass 663) the night rig out; Sun__grunion_beach_day lights the cleanup
+		# (2026-10-30, draft 3) "the moon could not be seen behind the clouds":
+		# an overcast sky, so the deck reads as its darker underside and not
+		# as cut-outs on a clear night
+		"env": {"sky_top": Color(0.36, 0.54, 0.80, 1), "sky_horizon": Color(0.80, 0.84, 0.86, 1),
+			"ground_horizon": Color(0.52, 0.50, 0.44, 1), "ground_bottom": Color(0.24, 0.23, 0.20, 1),
+			"ambient_color": Color(0.74, 0.76, 0.80, 1), "ambient_energy": 0.70, "fog_color": Color(0.72, 0.76, 0.80, 1)},
+		"suppress_input": true,
+		"far": 500.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"bar_exterior_night": {
 		"scene": "res://scenes/locales/bar_exterior.tscn",
 		"requires_glb": "res://assets/3d/locales/bar_exterior.glb",
@@ -7817,6 +9925,93 @@ const CAMERA_PRESETS := {
 	},
 	# ── Vols 5-7 · hero-prop pass (2026-08-03) ───────────────────
 	"cabin_road_truck": {
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_hexagon": {
+		# (pass 621) vol7 ch12_morning n114-120: Finn driving south to Cape Perpetua, 'The rain on the windshield was steady' — the crow with him, the hexagon in the canvas grocery bag (ch2's duffel and charred wood are not in the cab)
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"strip": ["Duffel", "Charred_Wood"],
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_kai_night": {
+		# (pass 590) Kai's truck up the road at ten at night, the headlights pushing through the stand (vol7 ch16_eight n108-110)
+		"strip": ["FinnTruck_", "HP_FinnTruck_Crow", "Overcast_Key", "Fill", "Back_Clearing"],
+		"env": {"sky_top": Color(0.03, 0.04, 0.07, 1), "sky_horizon": Color(0.07, 0.08, 0.11, 1),
+			"ground_horizon": Color(0.05, 0.05, 0.06, 1), "ground_bottom": Color(0.02, 0.02, 0.03, 1),
+			"ambient_color": Color(0.30, 0.34, 0.44, 1), "ambient_energy": 0.30, "fog_color": Color(0.05, 0.06, 0.08, 1)},
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_kai": {
+		# (pass 590) KAI'S truck, Per's wooden box on the bench seat between them (vol7 ch10_cabin n37-75)
+		"strip": ["FinnTruck_", "HP_FinnTruck_Crow"],   # Kai's truck stands where Finn's does (KaiTruck_*__ct_kai)
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_two": {
+		# (pass 590) Finn's truck with Kai in the passenger seat, the crow on Finn's shoulder (vol7 ch5_cabin n91-116): no crow on the dash, no duffel on the seat
+		"strip": ["FinnTruck_Crow", "HP_FinnTruck_Crow", "FinnTruck_Duffel", "FinnTruck_Shortwave"],
+		"scene": "res://scenes/locales/cabin_road.tscn",
+		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
+		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel
+		# pull-out off the approach (blender cab origin (-3.7, -8.2)),
+		# behind the road preset's camera. From the bench seat, forward
+		# over the dash (the crow on it, rain on the glass) up the road
+		# to the transition, the crossing and the stand (2026-10-09:
+		# it rendered in Ben's pickup on a Texas turnout).
+		"camera_origin": Vector3(-3.7, 1.33, 8.10),
+		"camera_rotation": Vector3(-0.10, 0.0, 0.0),
+		"fov": 72.0,
+		"suppress_input": true,
+		"far": 900.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
+	"cabin_road_truck_wood": {
+		# (pass 590) the cloth open on the duffel, the charred wood on it (vol7 ch2_morning n157-159)
 		"scene": "res://scenes/locales/cabin_road.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_road.glb",
 		# vol7 ch2: inside Finn's grandfather's Toyota on the gravel

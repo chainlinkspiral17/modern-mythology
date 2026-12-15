@@ -247,6 +247,12 @@ def build_front_yard_2026_10():
     make_box("Front_Lawn", (-2.0, (FY - 13.4) / 2.0, -0.02), (15.0, 13.4 + FY, 0.04), COL_LAWN)
     make_box("Driveway_Concrete", (7.5, (FY - 13.4) / 2.0, -0.015), (3.8, 13.4 + FY, 0.05), COL_PATIO)
     make_car("Driveway_Civic", 7.5, -9.4, 4.4, (0.42, 0.46, 0.52, 1.0), along="Y")
+    # (pass 626) BEN'S TRUCK IN CH7: he drives "The Green Pickup" through ch5-ch7 and the
+    # Civic from ch13 ("Ben, on his way to the Civic", ch13_two_a_days n170). The two ch7
+    # views — the backyard (ch7_ben_room) and the front at night (ch7_hospital's montage) —
+    # have the pickup in the driveway (vehicle_paint_audit: Ben's truck's paint), the Civic
+    # stripped there.
+    make_car("Driveway_Ben_Truck__kb_ch7", 7.5, -9.6, 5.6, (0.22, 0.34, 0.24, 1.0), pickup=True, along="Y")
     make_box("Front_Sidewalk", (1.0, -14.0, -0.01), (26.0, 1.2, 0.06), COL_PATIO)
     from _props.streets import make_cut_curb
     make_cut_curb("Front_Curb", -12.0, 14.0, -14.72, -14.60, -0.05, 0.09, [(7.5 - 2.2, 7.5 + 2.2)],

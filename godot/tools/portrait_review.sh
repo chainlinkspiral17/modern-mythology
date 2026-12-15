@@ -7,6 +7,10 @@
 #   bash godot/tools/portrait_review.sh --pairs         # the cast two at a time, as the VN
 #                                                       #   shows them (mcu + cu, warm/night/day),
 #                                                       #   eye lines and the box top drawn in
+#   bash godot/tools/portrait_review.sh --eyes          # every hero front-on, the eye line the
+#                                                       #   portraits frame on drawn across the
+#                                                       #   face: it must run through the pupils
+#                                                       #   (→ ~/hero_review/eyes_sheet.png)
 #
 # Values that suit one hero go into Portrait3D.gd's CHARACTER_SHADING
 # (lift, lift_knee, normal_scale, sat, tint, look overrides).
@@ -36,6 +40,14 @@ BG=""
 for c in godot/qa/contact/diner_interior/*.jpg godot/qa/contact/diner_interior/*.png; do
 	[ -f "$c" ] && BG="$(realpath "$c")" && break
 done
+if [ "${1:-}" = "--eyes" ]; then
+	shift
+	echo "checking every hero's eye line into $OUT (a few seconds a hero) …"
+	$GODOT --path godot --rendering-driver opengl3 --resolution 1280x720 res://tools/PortraitCastSheet.tscn -- \
+		--out "$OUT" --eyes "$@" 2>&1 | grep -E "PortraitCastSheet|eye line|ERROR" || true
+	echo "done: $OUT/eyes_sheet.png (the order: $OUT/eyes_sheet.txt; sources: $OUT/_eye_sources.json)"
+	exit 0
+fi
 if [ "${1:-}" = "--pairs" ]; then
 	shift
 	echo "rendering the cast in pairs into $OUT (about 10 s a pair) …"

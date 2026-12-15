@@ -104,7 +104,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert letter]At three forty-five he writes the letter to his father.",
+      "text": "[view:diego_bedroom_letter][shot:insert letter]At three forty-five he writes the letter to his father.",
       "voice": "assets/audio/voice/vol6_ch18_letter/020.mp3"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "t": "narrate",
-      "text": "The letter is fourteen lines.",
+      "text": "[shot:insert letter]The letter is fourteen lines.",
       "voice": "assets/audio/voice/vol6_ch18_letter/022.mp3"
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "t": "narrate",
-      "text": "He writes the address on the envelope — the small house in San Luis Potosí his father has been at since 2017, the address his aunt in Monterrey had sent him in July.",
+      "text": "[shot:insert envelope]He writes the address on the envelope — the small house in San Luis Potosí his father has been at since 2017, the address his aunt in Monterrey had sent him in July.",
       "voice": "assets/audio/voice/vol6_ch18_letter/037.mp3"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "t": "bg",
-      "src": "3d:grandmother_kitchen_morning"
+      "src": "3d:grandmother_kitchen_evening"
     },
     {
       "t": "show",
@@ -240,7 +240,7 @@
     {
       "t": "say",
       "char": "abuela",
-      "text": "[shot:insert letter]*The letter.*",
+      "text": "*The letter.*",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch18_letter/047.mp3"
     },
@@ -297,7 +297,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stirs the *caldo*.",
+      "text": "[shot:insert pot]She stirs the *caldo*.",
       "voice": "assets/audio/voice/vol6_ch18_letter/056.mp3"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "t": "narrate",
-      "text": "She brings him a small bowl of the *caldo* with a piece of bread on the side. She brings him a glass of water.",
+      "text": "[view:grandmother_kitchen_evening_caldo][shot:insert caldo]She brings him a small bowl of the *caldo* with a piece of bread on the side. She brings him a glass of water.",
       "voice": "assets/audio/voice/vol6_ch18_letter/058.mp3"
     },
     {

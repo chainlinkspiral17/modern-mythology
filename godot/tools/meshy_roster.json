@@ -8476,7 +8476,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         },
         {
@@ -8723,7 +8728,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -8780,7 +8790,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -9071,7 +9086,12 @@
             "salty_tome_leaving",
             "salty_tome_thinning",
             "salty_tome_twelve",
-            "salty_tome_arrive"
+            "salty_tome_arrive",
+            "salty_tome_arrive_empty",
+            "salty_tome_arrive_bowls",
+            "salty_tome_gather_held",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ],
@@ -11872,7 +11892,9 @@
             "board_lords_interior_bread",
             "board_lords_interior_closed",
             "board_lords_interior_note",
-            "board_lords_interior_late_note"
+            "board_lords_interior_late_note",
+            "board_lords_interior_early_deck",
+            "board_lords_interior_early_decks"
           ]
         }
       ],
@@ -14633,6 +14655,10 @@
           "facing": "up",
           "hide": [
             "Corolla_Map_Folded"
+          ],
+          "not_presets": [
+            "vehicle_cab_civic",
+            "vehicle_cab_civic_night"
           ]
         }
       ],
@@ -15563,7 +15589,10 @@
           "not_presets": [
             "pit_stop_interior",
             "pit_stop_kitchen",
-            "pit_stop_back_booth"
+            "pit_stop_back_booth",
+            "pit_stop_kitchen_ten",
+            "pit_stop_back_booth_bill",
+            "pit_stop_kitchen_phone"
           ]
         }
       ],
@@ -15613,7 +15642,10 @@
           "not_presets": [
             "pit_stop_interior",
             "pit_stop_kitchen",
-            "pit_stop_back_booth"
+            "pit_stop_back_booth",
+            "pit_stop_kitchen_ten",
+            "pit_stop_back_booth_bill",
+            "pit_stop_kitchen_phone"
           ]
         }
       ],
@@ -15663,6 +15695,14 @@
           "facing": "up",
           "hide": [
             "Contact_Prints_Sheet"
+          ],
+          "not_presets": [
+            "henderson_kitchen",
+            "henderson_kitchen_supper",
+            "henderson_kitchen_lyrics",
+            "henderson_kitchen_night",
+            "henderson_kitchen_night_late",
+            "henderson_kitchen_tea"
           ]
         }
       ],
@@ -15879,7 +15919,8 @@
             "Window_E_Glass"
           ],
           "not_presets": [
-            "kowalski_kitchen_night"
+            "kowalski_kitchen_night",
+            "kowalski_kitchen_night_coffee"
           ]
         }
       ]
@@ -15930,7 +15971,17 @@
             "Window_E_Glass"
           ],
           "not_presets": [
-            "kowalski_kitchen"
+            "kowalski_kitchen",
+            "kowalski_basement",
+            "kowalski_kitchen_morning",
+            "kowalski_kitchen_morning_phone",
+            "kowalski_kitchen_morning_eggs",
+            "kowalski_kitchen_friday",
+            "kowalski_kitchen_coffee",
+            "kowalski_kitchen_stickers",
+            "kowalski_kitchen_dinner",
+            "kowalski_kitchen_sunday",
+            "kowalski_kitchen_friday_feet"
           ]
         }
       ]
@@ -18129,7 +18180,11 @@
           "hide": [
             "Kai_Laptop_Display"
           ],
-          "glow": 0.9
+          "glow": 0.9,
+          "not_presets": [
+            "daily_grind_interior",
+            "daily_grind_interior_wren"
+          ]
         }
       ],
       "text_body": "Photos · Library\nRecents   Patch   Skate   Shop   Shared\nFri 23 Aug 2052 · Main St · 3 items\nIMG_4471   IMG_4472   IMG_4473\nsanderling mural — across from the shop\nThu 22 Aug 2052 · Board Lords · 14 items\ndeck wall — new stock\nSun 18 Aug 2052 · cannery stairs · 22 items\nJameson — ollie, the stair set\nInfo: IMG_4472 · 4032 × 3024 · 7:52 AM\nShare   Edit   Favorite   Delete"
@@ -18169,6 +18224,10 @@
           "facing": "+x",
           "hide": [
             "Kai_Laptop_Screen"
+          ],
+          "not_presets": [
+            "daily_grind_interior",
+            "daily_grind_interior_wren"
           ]
         }
       ],
@@ -18887,7 +18946,8 @@
             "Window_0_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -18930,7 +18990,8 @@
             "Window_1_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -18973,7 +19034,8 @@
             "Window_2_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -19021,7 +19083,8 @@
             "Window_3_Glass"
           ],
           "not_presets": [
-            "missing_link_interior"
+            "missing_link_interior",
+            "missing_link_interior_food"
           ]
         }
       ]
@@ -20689,7 +20752,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder splits the print into Beach_Print_Sky (0.66,0.74,0.78) over Beach_Print_Sand; this is the top band and must join the sand band below (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) builder splits the print into Beach_Print_Sky (0.66,0.74,0.78) over Beach_Print_Sand; this is the top band and must join the sand band below (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-05, pass 544) moved with the print to the north wall over the headboard: \"On the wall above the bed: a print of a beach Alice did not recognize\" (vol5 ch13 n21); the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 131,
       "score_mentions": 4,
@@ -20698,15 +20761,15 @@
           "locale": "hospice_room",
           "label": "Beach_Print",
           "center": [
-            -2.855,
-            2.2,
+            -0.2,
+            5.355,
             1.8
           ],
           "size": [
             0.6,
             0.24
           ],
-          "facing": "+x",
+          "facing": "-y",
           "hide": [
             "Beach_Print_Sky"
           ]
@@ -20734,7 +20797,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Beach_Print_Sand (0.78,0.70,0.54); the print stays unidentifiable by canon, so no landmark (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Beach_Print_Sand (0.78,0.70,0.54); the print stays unidentifiable by canon, so no landmark (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-05, pass 544) moved with the print to the north wall over the headboard: \"On the wall above the bed: a print of a beach Alice did not recognize\" (vol5 ch13 n21); the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 131,
       "score_mentions": 4,
@@ -20743,15 +20806,15 @@
           "locale": "hospice_room",
           "label": "Beach_Print",
           "center": [
-            -2.855,
-            2.2,
+            -0.2,
+            5.355,
             1.59
           ],
           "size": [
             0.6,
             0.18
           ],
-          "facing": "+x",
+          "facing": "-y",
           "hide": [
             "Beach_Print_Sand"
           ]
@@ -24228,7 +24291,7 @@
       "prompt": "Flat, straight-on promotional comic-shop poster, landscape format: a deep blue (about RGB 66,92,158) cosmic illustration of an invented caped hero hovering before a huge cratered moon, comet streaks and a scatter of stars, dramatic upward-lit comic-book rendering, a bold logo block and the line NEW ISSUES EVERY WEEK at the bottom. Glossy poster paper sun-faded toward pale blue along the top where the window light hits, curled corners held with yellowed clear tape. Invented character, no real publisher marks. Evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: blue poster 'taped over the window paint' (the painted Galactus mural); content and words invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Invented hero poster's logo, tagline and the shop stamp/promo fine print (Linden from vol6 ch1).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: blue poster 'taped over the window paint' (the painted Galactus mural); content and words invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Invented hero poster's logo, tagline and the shop stamp/promo fine print (Linden from vol6 ch1). (2026-12-05, pass 542) moved whole to the EAST display window (centre 2.75, 0.125, 1.75): taped over the west window it covered the painted Galactus that vol6 ch1/ch12/ch21 name — the picture keeps its size.",
       "art_cat": "PICTURE",
       "score_lines": 660,
       "score_mentions": 0,
@@ -24237,9 +24300,9 @@
           "locale": "cosmic_comics_interior",
           "label": "WinPoster",
           "center": [
-            -3.0,
+            2.75,
             0.125,
-            1.7
+            1.75
           ],
           "size": [
             1.6,
@@ -24606,7 +24669,10 @@
             "kwik_stop_godseye",
             "kwik_stop_interior",
             "kwik_stop_peugeot",
-            "kwik_stop_morning"
+            "kwik_stop_morning",
+            "kwik_stop_interior_card",
+            "kwik_stop_interior_van",
+            "kwik_stop_lot_night"
           ]
         }
       ]
@@ -48443,6 +48509,11 @@
           "facing": "up",
           "hide": [
             "BO_Envelope_Flap_Line"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ]
@@ -48567,7 +48638,14 @@
             "cabin_porch_day",
             "cabin_interior_day_arrival",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -48860,6 +48938,11 @@
             "BO_Map",
             "BO_Map_Street_",
             "BO_Map_Red_Circle"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ],
@@ -48905,6 +48988,11 @@
           "hide": [
             "BO_Polaroid_Image",
             "BO_Polaroid_Figure"
+          ],
+          "not_presets": [
+            "cosmic_comics_interior",
+            "cosmic_comics_interior_morning",
+            "cosmic_comics_back_office"
           ]
         }
       ],
@@ -49439,7 +49527,12 @@
             "lena_apartment_night_ch8",
             "lena_apartment_night_ch10",
             "lena_apartment_night_ch10_floor",
-            "lena_apartment_ch8_sweater"
+            "lena_apartment_ch8_sweater",
+            "lena_apartment_couch",
+            "lena_apartment_bedroom",
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_night",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ],
@@ -49482,7 +49575,14 @@
             0.11
           ],
           "facing": "up",
-          "hide": []
+          "hide": [],
+          "not_presets": [
+            "maya_bedroom",
+            "maya_bedroom_day",
+            "maya_bedroom_floor",
+            "maya_bedroom_supplies",
+            "maya_bedroom_asleep"
+          ]
         }
       ],
       "lettering": "for whoever is ready",
@@ -49540,6 +49640,13 @@
           "hide": [
             "Dock_Photograph",
             "Photograph_Border"
+          ],
+          "not_presets": [
+            "maya_bedroom",
+            "maya_bedroom_day",
+            "maya_bedroom_floor",
+            "maya_bedroom_supplies",
+            "maya_bedroom_asleep"
           ]
         }
       ]
@@ -49818,6 +49925,10 @@
           "facing": "up",
           "hide": [
             "The_Polaroid"
+          ],
+          "not_presets": [
+            "roberts_kitchen_ch20",
+            "roberts_kitchen_world"
           ]
         }
       ],
@@ -57616,7 +57727,18 @@
           ],
           "not_presets": [
             "kowalski_kitchen",
-            "kowalski_kitchen_night"
+            "kowalski_kitchen_night",
+            "kowalski_basement",
+            "kowalski_kitchen_morning",
+            "kowalski_kitchen_morning_phone",
+            "kowalski_kitchen_morning_eggs",
+            "kowalski_kitchen_friday",
+            "kowalski_kitchen_coffee",
+            "kowalski_kitchen_stickers",
+            "kowalski_kitchen_dinner",
+            "kowalski_kitchen_sunday",
+            "kowalski_kitchen_night_coffee",
+            "kowalski_kitchen_friday_feet"
           ]
         }
       ],
@@ -57667,7 +57789,8 @@
           ],
           "not_presets": [
             "roberts_kitchen",
-            "roberts_kitchen_ch20"
+            "roberts_kitchen_ch20",
+            "roberts_kitchen_world"
           ]
         }
       ]
@@ -57720,7 +57843,9 @@
             "Win_S_0_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57740,7 +57865,9 @@
             "Win_S_1_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57760,7 +57887,9 @@
             "Win_S_2_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         }
       ]
@@ -57809,7 +57938,9 @@
             "Win_W_0_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         },
         {
@@ -57829,7 +57960,9 @@
             "Win_W_1_Glass"
           ],
           "not_presets": [
-            "daily_grind_interior"
+            "daily_grind_interior",
+            "daily_grind_interior_wren",
+            "daily_grind_interior_table"
           ]
         }
       ]
@@ -58025,7 +58158,9 @@
           ],
           "not_presets": [
             "sam_bedroom",
-            "sam_bedroom_ch9"
+            "sam_bedroom_ch9",
+            "sam_bedroom_list",
+            "sam_bedroom_asleep"
           ]
         }
       ],
@@ -61275,7 +61410,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61338,7 +61478,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61402,7 +61547,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61459,7 +61609,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61516,7 +61671,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61573,7 +61733,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61635,7 +61800,12 @@
             "cabin_interior_four_crow",
             "cabin_interior_three_dawn",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -61683,7 +61853,8 @@
             "lena_apartment_night",
             "lena_apartment_night_ch8",
             "lena_apartment_night_ch10",
-            "lena_apartment_night_ch10_floor"
+            "lena_apartment_night_ch10_floor",
+            "lena_apartment_bedroom_night"
           ]
         }
       ]
@@ -61726,7 +61897,8 @@
             "lena_apartment_night",
             "lena_apartment_night_ch8",
             "lena_apartment_night_ch10",
-            "lena_apartment_night_ch10_floor"
+            "lena_apartment_night_ch10_floor",
+            "lena_apartment_bedroom_night"
           ]
         }
       ]
@@ -61769,7 +61941,8 @@
             "lena_apartment_night",
             "lena_apartment_night_ch8",
             "lena_apartment_night_ch10",
-            "lena_apartment_night_ch10_floor"
+            "lena_apartment_night_ch10_floor",
+            "lena_apartment_bedroom_night"
           ]
         }
       ]
@@ -61814,7 +61987,9 @@
           "facing": "+y",
           "hide": [],
           "not_presets": [
-            "salty_tome_alley"
+            "salty_tome_alley",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ]
@@ -62034,7 +62209,8 @@
           ],
           "not_presets": [
             "finn_apartment_night",
-            "finn_apartment_night_stick"
+            "finn_apartment_night_stick",
+            "finn_apartment_night_hole"
           ]
         }
       ]
@@ -62082,7 +62258,8 @@
           ],
           "not_presets": [
             "finn_apartment_night",
-            "finn_apartment_night_stick"
+            "finn_apartment_night_stick",
+            "finn_apartment_night_hole"
           ]
         }
       ]
@@ -62684,7 +62861,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -62756,7 +62941,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -62825,7 +63018,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -62896,7 +63097,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -62967,7 +63176,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -63038,7 +63255,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -63109,7 +63334,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -63180,7 +63413,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -63251,7 +63492,15 @@
             "cabin_interior_day_arrival",
             "cabin_interior_day_four_crow",
             "cabin_porch_day_rail",
-            "cabin_porch_day_roy"
+            "cabin_porch_day_roy",
+            "cabin_interior_day_package_open",
+            "cabin_interior_day_package_away",
+            "cabin_interior_bed_night",
+            "cabin_porch_day_kai",
+            "cabin_porch_day_per",
+            "cabin_porch_day_cedar",
+            "cabin_porch_eight",
+            "cabin_porch_ch13"
           ]
         }
       ]
@@ -63305,7 +63554,11 @@
             "lena_apartment_letter",
             "lena_apartment_ch8",
             "lena_apartment_supper",
-            "lena_apartment_ch8_sweater"
+            "lena_apartment_ch8_sweater",
+            "lena_apartment_couch",
+            "lena_apartment_bedroom",
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]
@@ -63359,7 +63612,11 @@
             "lena_apartment_letter",
             "lena_apartment_ch8",
             "lena_apartment_supper",
-            "lena_apartment_ch8_sweater"
+            "lena_apartment_ch8_sweater",
+            "lena_apartment_couch",
+            "lena_apartment_bedroom",
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]
@@ -63413,7 +63670,11 @@
             "lena_apartment_letter",
             "lena_apartment_ch8",
             "lena_apartment_supper",
-            "lena_apartment_ch8_sweater"
+            "lena_apartment_ch8_sweater",
+            "lena_apartment_couch",
+            "lena_apartment_bedroom",
+            "lena_apartment_bedroom_tem",
+            "lena_apartment_bedroom_tem_night"
           ]
         }
       ]
@@ -63703,7 +63964,9 @@
             "finn_apartment",
             "finn_apartment_day",
             "finn_apartment_hexagon",
-            "finn_apartment_stick"
+            "finn_apartment_stick",
+            "finn_apartment_hexagon_hole",
+            "finn_apartment_hexagon_crow"
           ]
         }
       ]
@@ -63753,7 +64016,9 @@
             "finn_apartment",
             "finn_apartment_day",
             "finn_apartment_hexagon",
-            "finn_apartment_stick"
+            "finn_apartment_stick",
+            "finn_apartment_hexagon_hole",
+            "finn_apartment_hexagon_crow"
           ]
         }
       ]
@@ -64286,7 +64551,15 @@
             "salty_tome_vigil",
             "salty_tome_leaving",
             "salty_tome_thinning",
-            "salty_tome_twelve"
+            "salty_tome_twelve",
+            "salty_tome_interior_coat",
+            "salty_tome_interior_aria",
+            "salty_tome_interior_aria_tote",
+            "salty_tome_arrive_empty",
+            "salty_tome_arrive_bowls",
+            "salty_tome_gather_held",
+            "salty_tome_alley_after",
+            "salty_tome_alley_eight"
           ]
         }
       ],

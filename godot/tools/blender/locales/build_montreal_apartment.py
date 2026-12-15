@@ -8,7 +8,7 @@ if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
 from _props.objects import make_smartphone
 from _props.furniture import make_lamp
-from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box
+from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box, make_rot_box
 from _props.structure import make_floor, make_wall, make_ceiling, make_window, make_crown_molding
 from _props.store_fixtures import make_counter, make_counter_bullnose
 from _props.decor import make_wall_clock, make_faded_poster, make_floor_plant
@@ -50,7 +50,7 @@ def build_shell():
                              ("Window_N_Frame_L", -1.07, 1.60, 0.06, 2.00), ("Window_N_Frame_R", 1.07, 1.60, 0.06, 2.00),
                              ("Window_N_Mullion_V", 0.0, 1.60, 0.04, 1.88), ("Window_N_Mullion_H", 0.0, 1.60, 2.08, 0.04)):
         make_box(nm, (cx, ROOM_D-0.12, cz), (w, 0.04, h), P.METAL_STEEL)
-    make_box("Window_N_Glass", (0.0, ROOM_D-0.1425, 1.60), (2.00, 0.005, 1.80), (0.78, 0.84, 0.92, 0.22))   # (2026-10-03: glass is glass now — at 0.65 the alley was a pale wash; the brick, the moss and the drainpipe show)
+    make_box("Window_N_Glass", (0.0, ROOM_D-0.1425, 1.60), (2.00, 0.005, 1.80), (0.78, 0.84, 0.92, 0.12))   # (pass 553: 0.22 still washed the alley grey) (2026-10-03: glass is glass now — at 0.65 the alley was a pale wash; the brick, the moss and the drainpipe show)
     # Heavy curtains either side
     for cs in (-1, +1):
         make_box(f"Curtain_{cs:+d}", (cs*1.30, ROOM_D-0.08, 1.60), (0.20, 0.06, 2.00), COL_CURTAIN)
@@ -224,10 +224,27 @@ def build_hero_props():
             make_box(f"Alley_Brick_Win_{r}_{c}_Sill", (-7.0 + c * 3.0, 7.27, wz - 0.70), (1.04, 0.06, 0.06), (0.66, 0.62, 0.56, 1.0))
     make_box("Alley_Ground", (0.0, 6.25, -0.02), (26.0, 2.1, 0.04), (0.40, 0.39, 0.37, 1.0))
     make_box("Alley_Moss", (-1.2, 7.28, 0.9), (1.6, 0.03, 1.2), (0.30, 0.40, 0.26, 1.0))
+    # (pass 553) "a surprisingly persistent patch of moss on the opposite brick
+    # wall": the patch in two greens, thick at the foot where the wall stays
+    # wet, thinning up the brick in tongues
+    make_box("Alley_Moss_Dense", (-1.25, 7.26, 0.55), (1.30, 0.02, 0.50), (0.22, 0.40, 0.18, 1.0))
+    for mi, (mx, mz, mw, mh) in enumerate(((-1.75, 1.35, 0.30, 0.50), (-0.95, 1.45, 0.24, 0.60), (-0.55, 1.10, 0.28, 0.40))):
+        make_box(f"Alley_Moss_Tongue_{mi}", (mx, 7.255, mz), (mw, 0.02, mh), (0.34, 0.50, 0.26, 1.0))
     make_cyl("Alley_Drainpipe", (1.4, 7.25, 4.5), 0.06, 9.0, (0.36, 0.38, 0.40, 1.0), segments=8)
     make_box("Drainpipe_Graffiti", (1.33, 7.20, 1.3), (0.02, 0.03, 0.35), (0.72, 0.32, 0.52, 1.0))
     for bi, bx in enumerate((-0.8, 0.2)):
         make_box(f"Alley_Bin_{bi}", (bx, 6.6, 0.55), (0.55, 0.5, 1.1), (0.26, 0.40, 0.52, 1.0))
+    # (pass 553) OVERFLOWING: each bin's lid propped open on what is heaped in
+    # it — a white bag, a black bag, flattened cardboard standing up out of
+    # the blue one — and the recycling mark on its front
+    for bi, bx in enumerate((-0.8, 0.2)):
+        make_rot_box(f"Alley_Bin_{bi}_Lid", (bx, 6.86, 1.30), (0.57, 0.04, 0.48), (0.22, 0.34, 0.46, 1.0), roll=-0.35)
+        make_box(f"Alley_Bin_{bi}_Mark", (bx, 6.345, 0.75), (0.16, 0.01, 0.16), (0.90, 0.92, 0.88, 1.0))
+    make_chamfer_box("Alley_Bin_0_Bag_White", (-0.90, 6.58, 1.25), (0.36, 0.36, 0.30), (0.88, 0.88, 0.86, 1.0), chamfer=0.08)
+    make_chamfer_box("Alley_Bin_0_Bag_Black", (-0.59, 6.52, 1.22), (0.24, 0.26, 0.24), (0.12, 0.12, 0.14, 1.0), chamfer=0.07)
+    for ci, (cx, cr) in enumerate(((0.10, 0.18), (0.30, -0.12))):
+        make_rot_box(f"Alley_Bin_1_Cardboard_{ci}", (cx, 6.58, 1.33), (0.38, 0.02, 0.44), (0.70, 0.56, 0.38, 1.0), yaw=cr, pitch=0.12 * (1 if ci else -1))
+    make_chamfer_box("Alley_Bin_1_Bag_Black", (0.75, 6.60, 0.20), (0.40, 0.34, 0.40), (0.12, 0.12, 0.14, 1.0), chamfer=0.09)
 
 
 

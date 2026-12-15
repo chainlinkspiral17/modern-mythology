@@ -158,6 +158,152 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-11 · a builder that imports a private helper records half a set (pass 703)
+
+The audits record a builder under stubs (`record_builder` + `install_stubs`),
+not in Blender. Natalie's gale (`build_gale_2026_12`) imported `_rot3` from
+`_props.geometry` inside its card loop. Blender built every card; the recorder
+stopped at the first card that called it, and silently: marker_aim judged
+`insert card` against a part that was not the Hanged Man, because the Hanged
+Man was never recorded. `marker_reaim --tight` then "fixed" both gale frames to
+aim at the wrong cluster — one at the rug, one with the card under the text
+box. Rules: (1) a builder does its own small math (a local `_turn`), and
+imports only the public `make_*` helpers; (2) when the audit's subject is a
+part you did not mean, check that the part you meant was recorded before
+re-aiming; (3) never take `marker_reaim --tight` for a set without diffing it —
+it re-aimed a passing frame on the landing as well; (4) name a cloud's parts so
+the cue's word finds the hero, not the crowd (`Gale_Aloft_Tarot_*` for the
+cards in the air, `Gale_Aloft_HangedMan_Card` for the one the line names,
+`insert gale` for the whole); and a thing in the air by design carries the
+name part `Aloft`, or support_audit counts each one floating.
+
+### 2026-12-10 · the preset pass must see only the preset's parts (pass 681)
+
+- **What happened:** pass 681 built the Hendersons' roll-up door DOWN for one
+  new view (`Door_Closed_*__henderson_garage_closed`). vantage_obstruction_audit's
+  PRESET pass flagged the two OPEN garage views as walled by that door: it cast
+  every box of the set into every preset, while its MARKER pass (since
+  2026-10-18) already filtered by `__<view>` tags and (2026-10-30) strips.
+- **Rule:** any gate that casts a view filters the set's boxes the way
+  Background3D does — `view_tags.owners` (tags + VIEW_GROUPS) and the view's
+  `strip` prefixes — before judging. A state built into one twin (a door down, a
+  car in the drive, a figure on a stack) is otherwise "in" every view of the set.
+
+### 2026-12-07 · marker_reaim.py writes on every invocation (pass 604)
+
+**What happened.** `marker_reaim.py --help` (to read its options) ran the
+tool over every locale and re-aimed a marker in airport_cabin before the
+pipe closed; `marker_reaim.py <locale> --tight --dry` re-aimed five more in
+the bakery — there is no help flag and no dry run.
+
+**The rules.**
+- Never run it without a locale argument. After any run, `git diff --stat
+  scenes/` and revert the frames you did not mean to move — a re-aim to
+  "the nearest named part" undoes a frame that was composed by render.
+- A twin view's group lists grow (view_twin appends the twin): a builder
+  that asserts a group's exact text must match the list's START, not its
+  closing bracket (build_salty_tome_interior, pass 604).
+
+### 2026-12-07 · what a part is NAMED decides whose subject it is (pass 600)
+
+**What happened.** Dinner plates named `Dinner_Plate_Ben_*` made
+`shot_closeup_ben` misaim: the aim gate found "ben" on the table, 44° off
+the face frame. And `shot_insert_plate` aimed dead at one plate was "17° off
+axis": with four plates on the table the gate's subject is the CLUSTER, and
+its centre is the middle of the table.
+
+**The rules.**
+- Never put a character's name in a prop's part name. Name the PLACE
+  (`Dinner_Plate_NE`) and say whose it is in a comment. (A person's own
+  effects that a cue names — `Lena_Phone` — are a different, deliberate case.)
+- An insert cue whose word matches several parts frames their cluster. If
+  the line is about one of them, give that one its own word; otherwise
+  frame the group.
+- A cue word must be IN the part names as written: `supplies` does not find
+  `Supply_*`, `stickers` does not find `Sticker_*`. Pick the cue word and
+  the part name together.
+- Compute an aim from the built GLB's part centre (a ten-line script), not
+  from the builder's local coordinates through a shift you have to remember.
+- Read a surface's HEIGHT to four decimals (`%.4f`) or from the builder
+  line (centre + half the thickness). A two-decimal listing turned a table
+  top at 0.765 into 0.76 and a banknote was built 4 mm inside it; nothing
+  gated it until a render showed an empty table (pass 601-602).
+
+### 2026-12-06 · a twin of a close-by-design view is close by design (pass 590)
+
+**What happened.** Four twins of the truck's cab failed
+`vantage_obstruction_audit` in the full suite ("FinnTruck_Dash_Top fills 67%
+at 1.0m"): the cab is on the gate's `DELIBERATE` list, its twins were not.
+The scoped gates run per locale had passed; only the preset pass in the
+suite reads that list.
+
+**The rules.**
+- `view_twin.py` step 11 now lists the twin beside its source in
+  `DELIBERATE`. `DELIBERATE_MARKERS` (per frame) is still by hand, and only
+  after the frame has been read by render.
+- After twinning a vehicle or any arm's-length view, run the PRESET pass
+  too (`vantage_obstruction_audit.py` with no arguments), not only
+  `--markers <locale>`.
+
+### 2026-12-06 · a part that gains a view tag changes its NAME for every tool that matches names exactly (passes 580-587)
+- Giving a prop a view tag (`Manila_Envelope__maya_bedroom_floor_open`) is
+  the right fix for a one-scene state, and it renames the part. Three
+  things then went wrong, each caught by a gate: plain shot markers
+  resolved to other geometry of the same word (a fence board, a hall
+  photograph — vantage_obstruction OCCLUDED), so the frame takes the tag
+  too; a hero picture's labelled stand-in stopped matching its label
+  (hero_art MISFIT — the audit matches base names now); and a kept-insert
+  entry keyed on the old view went STALE (wrong_room_audit).
+- After tagging, run for that locale: marker_aim, vantage_obstruction
+  --markers, hero_art_placement --gate, wrong_room, locale_ambient. And
+  restrict any picture on the stand-in with `not_presets` (never move it).
+
+### 2026-12-06 · name a frame for its subject; `marker_reaim --tight` re-aims more than the marker you meant (pass 585)
+- A frame of Petra standing at the back door was authored `insert
+  back_door`. marker_aim_audit then asked for the DOOR's cluster on axis,
+  and the re-aim tool tipped the lens 22 degrees down onto the door's
+  lower half: her head left the frame. Renamed `closeup petra`, the gate
+  treats it as a face frame and the aim is the author's. Name the marker
+  for what the line is about; a person at a thing is a `closeup <name>`.
+- `marker_reaim.py --tight <locale>` re-aims EVERY insert in that locale
+  that is more than its tight angle off, not only the one the audit just
+  reported: it moved an older, passing marker too. Read `git diff` on the
+  .tscn after running it and restore what you did not mean to change.
+
+### 2026-12-05 · the audit tools that FIX take no --help (pass 566)
+
+- `marker_reaim.py` reads every argument as a room filter and re-aims what
+  it finds: `--help` matched nothing as a filter and ran over every locale,
+  turning a marker in airport_cabin before it was stopped. Read the tool's
+  docstring (`sed -n 1,40p`) before running it; run a fixer on the one room
+  by name; check `git status` after.
+
+### 2026-12-05 · a part's name decides what the gates think it is (pass 547)
+
+- support_audit drops anything whose name reads as FOLIAGE (`_leaf_`,
+  `_curtain_`, `_drape_`, `_steam_` ...) unless it also reads as a
+  DOOR_LEAF (`door_leaf`, `window_leaf`, `lid_leaf` ...). A closet's bifold
+  `Closet_Leaf_0` was dropped as a leaf, so its pull hung on nothing:
+  `Closet_Door_Leaf_0` is a door. And marker_aim_audit wants the cue word
+  in the subject's name (`insert paperback` misaimed at a book named
+  `Dougs_Karamazov`, pass 542). Name a part for what it is AND for the cue
+  that frames it.
+
+### 2026-12-04 · in a lamp-crowded room, a new prop group is joined as it is built (pass 500)
+
+**What happened.** Twenty-five breakfast parts (toast, plates, butter) on
+the cabin table put cabin_interior 195 draw calls over its cap (10,298 vs
+10,103) — about eight draw calls a part. The cabin is lit by more lamps
+than the renderer lights per object, so StaticMerge cannot merge its small
+parts at load; each part is its own object in every shadow and depth pass.
+
+**The rule.** In such a room (the cabin, the Foxhole, the courtroom) end
+every new prop group with `join_prefix(<prefix>)` — one object per group,
+same view tag on every part — and fold in the older loose groups beside it
+(the eggs' ten parts went with the toast). The cabin came back at 10,022,
+under where it started. Check the room's headroom (`perf_baseline.json`
+× 1.15) before adding parts, not after the gate fails.
+
 ### 2026-11-27 · a NAME is not a surface; a TERRAIN is not its bounding box (pass 475)
 
 **What happened.** The user: "The sign is hovering over the pole." The

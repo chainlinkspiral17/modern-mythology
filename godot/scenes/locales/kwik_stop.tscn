@@ -467,7 +467,7 @@ rotation = Vector3(-0.0726, 0.1205, 0.0)
 metadata/fov = 40.0
 
 ; insert: the MARTINEZ RE-ROOFING & SIDING card (ch15)
-[node name="shot_insert_card" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_card__kwik_stop_interior_card" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7, 1.4, -3.4)
 rotation = Vector3(-0.6206, -0.7086, 0.0)
 metadata/fov = 42.0
@@ -485,7 +485,7 @@ metadata/fov = 50.0
 ; insert: the NexCorp van, engine running, facing her (ch15)
 ; (2026-10-27: the van parks at the curb of Linden past the real-scale lot;
 ; insert: the NexCorp van at the dental lot, three-quarter (its flat side filled the old frame)
-[node name="shot_insert_van" type="Marker3D" parent="." groups=["vn_shot"]]
+[node name="shot_insert_van__kwik_stop_interior_van" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.500, 1.700, 17.400)
 rotation = Vector3(-0.1604, -2.5536, 0.0)
 metadata/fov = 44.0
@@ -670,6 +670,12 @@ position = Vector3(4.150, 1.660, -4.420)
 rotation = Vector3(-0.3251, -1.5850, 0.0)
 metadata/fov = 35.0
 
+; (view_twin) kwik_stop_interior's frame in kwik_stop_interior_card
+[node name="shot_insert_roller__kwik_stop_interior_card" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.150, 1.660, -4.420)
+rotation = Vector3(-0.3251, -1.5850, 0.0)
+metadata/fov = 35.0
+
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_receipt__kwik_stop_interior" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(5.837, 1.661, -2.214)
@@ -683,3 +689,95 @@ metadata/fov = 35.0
 position = Vector3(3.300, 1.950, -8.050)
 rotation = Vector3(0.0387, -1.6289, 0.0)
 metadata/fov = 30.0
+
+; (pass 546) the convex security mirror over the door, from the counter's end — "She watches them, peripherally, in the convex security mirror above the door" (vol6 ch15 n151)
+[node name="shot_insert_mirror" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.300, 1.750, -2.000)
+rotation = Vector3(0.3800, 2.5880, 0.0)
+metadata/fov = 30.0
+
+; (pass 556) the window decals — the lottery game, the cigarette brand, the one-eyed TASTE HOME hamburger (vol6 ch1_stranger n7)
+[node name="shot_insert_burger" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.600, 1.550, -2.400)
+rotation = Vector3(-0.1076, 3.0116, 0.0)
+metadata/fov = 44.0
+
+; (pass 563) the microwave's green LED clock, nine minutes fast — "The clock on the microwave, which is set nine minutes fast on purpose" (vol6 ch1_stranger n10)
+[node name="shot_insert_microwave" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.600, 1.350, -2.200)
+rotation = Vector3(-0.3226, 0.3857, 0.0)
+metadata/fov = 40.0
+
+; (pass 624) vol6 ch15 n38-41 the red Peugeot in the lot's far corner, through the front glass past the counter's gumball machines
+[node name="shot_insert_car__kwik_stop_peugeot" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.450, 1.250, -0.360)
+rotation = Vector3(-0.0200, 2.4113, 0.0)
+metadata/fov = 22.0
+
+; (pass 668) the towed view's lot frame in the after view: vol6 ch15 n275 'Mark and Lucy stand in the lot ... watch the Peugeot disappear up Gallatin' — the Peugeot's empty corner through the front glass
+[node name="shot_insert_lot__kwik_stop_after" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(5.750, 1.620, -1.200)
+rotation = Vector3(-0.0403, 2.3096, 0.0)
+metadata/fov = 28.0
+
+; (pass 701) THE LOT AT NIGHT (kwik_stop_lot_night only): the canopy downlights (the Canopy_Downlight_*
+; panels in the deck) and the sodium lot lamp on the west edge (Streetlamp_Head); the store's own tubes
+; glow through the glass. The view strips the day sun and the room's directionals. No shadows and short
+; ranges: perf_gate loads the set with every tagged light live (a shadowed omni and a store-glow omni
+; reaching into the aisles took the room from 884 to 6,005 draw calls).
+[node name="Lot_Canopy_Down_W__kwik_stop_lot_night" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0, 4.25, 13.5)
+light_color = Color(0.92, 0.96, 1.0, 1)
+light_energy = 3.0
+omni_range = 7.5
+shadow_enabled = false
+
+[node name="Lot_Canopy_Down_E__kwik_stop_lot_night" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0, 4.25, 13.5)
+light_color = Color(0.92, 0.96, 1.0, 1)
+light_energy = 3.0
+omni_range = 7.5
+shadow_enabled = false
+
+[node name="Lot_Sodium_Lamp__kwik_stop_lot_night" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.0, 6.85, 7.0)
+light_color = Color(1.0, 0.70, 0.38, 1)
+light_energy = 4.0
+omni_range = 11.0
+shadow_enabled = false
+
+; (pass 701) the lot at night from under the canopy: the white sedan in the west stall, the storefront lit (vol6 ch4_kitchen n82)
+[node name="shot_establish__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.000, 1.550, 12.500)
+rotation = Vector3(-0.0450, 0.8500, 0.0)
+metadata/fov = 52.0
+
+; (pass 701) the white sedan backed into the west stall under the sodium lamp: 'The reporter and her partner sit in the car. They are waiting.'
+[node name="shot_insert_sedan__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.500, 1.400, 9.500)
+rotation = Vector3(-0.0620, 0.8900, 0.0)
+metadata/fov = 40.0
+
+; (pass 701) the lot at night from the store's front walk by the door: the canopy, Linden past it, the sedan at the right edge
+[node name="shot_establish_b__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.500, 1.600, 1.200)
+rotation = Vector3(-0.0460, 2.5350, 0.0)
+metadata/fov = 58.0
+
+; (pass 701) from the corner of Linden and Gallatin: the sedan under the sodium lamp, the lit store behind
+[node name="shot_establish_c__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-14.000, 1.600, 19.500)
+rotation = Vector3(-0.0330, -0.4520, 0.0)
+metadata/fov = 55.0
+
+; (pass 701) the sedan's windshield, nose out: the reporter and her partner, waiting (the view's own face frame, so no generic closeup or establish falls back into the store)
+[node name="shot_closeup_person__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-9.300, 1.300, 9.000)
+rotation = Vector3(-0.0410, 0.1380, 0.0)
+metadata/fov = 40.0
+
+; (pass 701) the windshield from the passenger side
+[node name="shot_closeup_person_b__kwik_stop_lot_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-10.600, 1.300, 8.600)
+rotation = Vector3(-0.0410, -0.2450, 0.0)
+metadata/fov = 40.0

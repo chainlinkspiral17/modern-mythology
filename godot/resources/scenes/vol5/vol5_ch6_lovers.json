@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "The faucet dripped.",
+      "text": "[shot:insert faucet]The faucet dripped.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/019.mp3"
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "t": "narrate",
-      "text": "She poured herself coffee into a chipped mug that declared World's Okayest Weaver. The mug had been a gift from her sister three Christmases ago. The sister had meant it ironically. Mackenzie used the mug sincerely.",
+      "text": "[shot:insert mug]She poured herself coffee into a chipped mug that declared World's Okayest Weaver. The mug had been a gift from her sister three Christmases ago. The sister had meant it ironically. Mackenzie used the mug sincerely.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/024.mp3"
     },
     {
@@ -429,7 +429,7 @@
     },
     {
       "t": "narrate",
-      "text": "He turned the envelope over. His name, in handwriting he did not recognize, on the front. No return address. The envelope was crumpled in the way envelopes are crumpled when a person has held them too tightly while deciding whether to deliver them.",
+      "text": "[shot:insert envelope]He turned the envelope over. His name, in handwriting he did not recognize, on the front. No return address. The envelope was crumpled in the way envelopes are crumpled when a person has held them too tightly while deciding whether to deliver them.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/082.mp3"
     },
     {
@@ -464,12 +464,12 @@
     },
     {
       "t": "narrate",
-      "text": "There was no note inside the envelope. Just the photograph.",
+      "text": "[shot:insert envelope]There was no note inside the envelope. Just the photograph.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/089.mp3"
     },
     {
       "t": "narrate",
-      "text": "Philip turned it over. On the back, in the same careful handwriting that had addressed the envelope, two words:",
+      "text": "[shot:insert polaroid]Philip turned it over. On the back, in the same careful handwriting that had addressed the envelope, two words:",
       "voice": "assets/audio/voice/vol5_ch6_lovers/090.mp3"
     },
     {
@@ -488,7 +488,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
+      "text": "[shot:insert faucet]The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/094.ogg"
     },
     {
@@ -552,7 +552,7 @@
     },
     {
       "t": "narrate",
-      "text": "Mackenzie set the photograph on the small table by the door — the table where they kept the keys and the unopened mail and the bowl of pinecones she had collected on a hike four Octobers ago and never thrown out.",
+      "text": "[shot:insert polaroid]Mackenzie set the photograph on the small table by the door — the table where they kept the keys and the unopened mail and the bowl of pinecones she had collected on a hike four Octobers ago and never thrown out.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/106.ogg"
     },
     {
@@ -576,7 +576,7 @@
     },
     {
       "t": "narrate",
-      "text": "The mug — the World's Okayest Weaver mug — was still half-full, but she poured the rest down the sink and started over, because the previous coffee belonged to the previous version of the morning, and the previous version of the morning was over.",
+      "text": "[shot:insert mug]The mug — the World's Okayest Weaver mug — was still half-full, but she poured the rest down the sink and started over, because the previous coffee belonged to the previous version of the morning, and the previous version of the morning was over.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/111.mp3"
     },
     {

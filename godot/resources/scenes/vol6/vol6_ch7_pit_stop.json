@@ -225,7 +225,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bill]He takes the bill out of his front pocket. It has been folded in thirds for three days. The fold is precise. He sets it on the table between them, fold up.",
+   "text": "[view:pit_stop_back_booth_bill][shot:insert bill]He takes the bill out of his front pocket. It has been folded in thirds for three days. The fold is precise. He sets it on the table between them, fold up.",
    "voice": "assets/audio/voice/vol6_ch7_pit_stop/039.mp3"
   },
   {
@@ -263,7 +263,7 @@
   {
    "t": "say",
    "char": "Eileen",
-   "text": "[panel:off]Okay. Second.",
+   "text": "[view:pit_stop_back_booth][panel:off]Okay. Second.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_pit_stop/046.mp3"
   },

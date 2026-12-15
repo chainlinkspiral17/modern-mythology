@@ -146,7 +146,9 @@ def make_pendant(prefix, x, y, bulb_z, ceil_z, shade_col=(0.30, 0.30, 0.32, 1.0)
 def make_bed(prefix, x, y, head="+Y", w=1.4, d=2.0, style="frame",
              frame_col=WOOD, mattress_col=(0.90, 0.89, 0.85, 1.0), sheet_col=(0.93, 0.92, 0.88, 1.0),
              blanket_col=(0.38, 0.44, 0.54, 1.0), pillow_col=(0.94, 0.93, 0.90, 1.0),
-             pillows=2, made=True, headboard=True, z0=0.0):
+             pillows=2, made=True, headboard=True, z0=0.0, blanket=True):
+    # blanket=False (pass 578): no covers at all — the caller lays them, for a
+    # bed whose covers are a STATE (made in one chapter, slept in in another)
     assert style in _BED_STYLES, style
     # local frame: u across the bed (width), v along the bed toward the HEAD
     yaw = {"+Y": 0.0, "-Y": math.pi, "+X": -math.pi / 2.0, "-X": math.pi / 2.0}[head]
@@ -229,7 +231,9 @@ def make_bed(prefix, x, y, head="+Y", w=1.4, d=2.0, style="frame",
                           yaw=yaw + (0.06 if pi % 2 else -0.05), round=0.45, puff=0.25)
 
     # ── blanket: made = folded from the foot to 60 %, a rolled edge; else heaped
-    if made:
+    if not blanket:
+        pass
+    elif made:
         bl_len = mat_d * 0.60
         make_soft_box(f"{prefix}_Blanket", P(0.0, -hd + 0.07 + bl_len / 2.0 + 0.02, top + 0.02), S(mat_w + 0.08, bl_len, 0.04), blanket_col,
                       round=0.35, puff=0.4)

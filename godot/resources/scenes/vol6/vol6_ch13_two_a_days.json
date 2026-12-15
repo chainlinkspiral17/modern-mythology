@@ -872,7 +872,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben drinks again. He fills a second cup. He drinks that one too. He goes back to the bench.",
+   "text": "[shot:insert cooler]Ben drinks again. He fills a second cup. He drinks that one too. He goes back to the bench.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/161.mp3"
   },
   {
@@ -887,7 +887,7 @@
   },
   {
    "t": "narrate",
-   "text": "Africa is on the cab speakers from the truck across the lot — Coach K had unlocked and opened the truck for the last drill, music as the closing ritual. Ben had registered the song from a hundred yards out.",
+   "text": "[shot:insert truck]Africa is on the cab speakers from the truck across the lot — Coach K had unlocked and opened the truck for the last drill, music as the closing ritual. Ben had registered the song from a hundred yards out.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/164.ogg"
   },
   {

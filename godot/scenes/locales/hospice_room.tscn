@@ -415,3 +415,9 @@ metadata/fov = 40.0
 position = Vector3(0.250, 0.750, -1.050)
 rotation = Vector3(-0.5329, 2.1815, 0.0)
 metadata/fov = 35.0
+
+; (pass 544) the beach print over the headboard — "On the wall above the bed: a print of a beach Alice did not recognize" (vol5 ch13 n21)
+[node name="shot_insert_print" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(0.600, 1.350, -2.600)
+rotation = Vector3(0.0696, 0.2826, 0.0)
+metadata/fov = 44.0

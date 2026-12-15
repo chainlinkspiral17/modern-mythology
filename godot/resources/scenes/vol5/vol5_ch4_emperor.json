@@ -250,7 +250,7 @@
   },
   {
    "t": "narrate",
-   "text": "He did not go through the front door. He exited through the side entrance, the one nearest the river. He moved with the unhurried economy of a man who knew his way around the boat better than he had any reason to.",
+   "text": "[shot:insert door]He did not go through the front door. He exited through the side entrance, the one nearest the river. He moved with the unhurried economy of a man who knew his way around the boat better than he had any reason to.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/049.mp3"
   },
   {
@@ -270,7 +270,7 @@
   },
   {
    "t": "narrate",
-   "text": "He set the bourbon down. He moved to the small intercom that connected the helm to the bar. He depressed the button.",
+   "text": "[shot:insert bourbon]He set the bourbon down. He moved to the small intercom that connected the helm to the bar. He depressed the button.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/053.mp3"
   },
   {
@@ -437,7 +437,7 @@
   },
   {
    "t": "narrate",
-   "text": "Dante stood at the desk for a long moment, looking at the card.",
+   "text": "[shot:insert card]Dante stood at the desk for a long moment, looking at the card.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/083.mp3"
   },
   {
@@ -467,7 +467,7 @@
   },
   {
    "t": "narrate",
-   "text": "He poured another bourbon. He drank it standing. He looked at the card, and he looked at the photograph of his wife on the wall opposite the desk — the photograph he had not replaced in twenty-three years,",
+   "text": "[shot:insert photo]He poured another bourbon. He drank it standing. He looked at the card, and he looked at the photograph of his wife on the wall opposite the desk — the photograph he had not replaced in twenty-three years,",
    "voice": "assets/audio/voice/vol5_ch4_emperor/089.ogg"
   },
   {
@@ -532,7 +532,7 @@
   },
   {
    "t": "narrate",
-   "text": "He drained the bourbon."
+   "text": "[shot:insert bourbon]He drained the bourbon."
   },
   {
    "t": "narrate",

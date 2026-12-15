@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "The tonearm had lifted itself.",
+      "text": "[shot:insert tonearm]The tonearm had lifted itself.",
       "voice": "assets/audio/voice/vol5_ch18_moon/025.ogg"
     },
     {
@@ -408,7 +408,7 @@
     },
     {
       "t": "narrate",
-      "text": "She opened the apartment door. She stepped back into the middle of the room.",
+      "text": "[view:natalie_apartment_night_open]She opened the apartment door. She stepped back into the middle of the room.",
       "voice": "assets/audio/voice/vol5_ch18_moon/078.ogg"
     },
     {
@@ -428,7 +428,7 @@
     },
     {
       "t": "narrate",
-      "text": "A figure arrived at the landing.",
+      "text": "[shot:insert landing]A figure arrived at the landing.",
       "voice": "assets/audio/voice/vol5_ch18_moon/082.ogg"
     },
     {
@@ -682,12 +682,12 @@
     },
     {
       "t": "narrate",
-      "text": "Natalie locked the door behind them. She did not, in the small ceremony she performed when leaving the apartment for unusual business, turn out the under-cabinet light. She let it stay on.",
+      "text": "[view:natalie_apartment_night]Natalie locked the door behind them. She did not, in the small ceremony she performed when leaving the apartment for unusual business, turn out the under-cabinet light. She let it stay on.",
       "voice": "assets/audio/voice/vol5_ch18_moon/124.ogg"
     },
     {
       "t": "narrate",
-      "text": "She had been leaving it on for a reason, and the reason had, this morning, revealed itself to be: the apartment sometimes needed to be lit from within in her absence, because the apartment was the kind of place that could be reached from other directions, and an unlit apartment was a closed door.",
+      "text": "[shot:insert light]She had been leaving it on for a reason, and the reason had, this morning, revealed itself to be: the apartment sometimes needed to be lit from within in her absence, because the apartment was the kind of place that could be reached from other directions, and an unlit apartment was a closed door.",
       "voice": "assets/audio/voice/vol5_ch18_moon/125.ogg"
     },
     {
@@ -697,7 +697,7 @@
     },
     {
       "t": "narrate",
-      "text": "The cards, on the low table, she left spread. They had done their work. She would tidy them when she returned.",
+      "text": "[shot:insert deck]The cards, on the low table, she left spread. They had done their work. She would tidy them when she returned.",
       "voice": "assets/audio/voice/vol5_ch18_moon/127.ogg"
     },
     {
@@ -891,7 +891,7 @@
     },
     {
       "t": "narrate",
-      "text": "She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye.",
+      "text": "[view:miriam_subaru][shot:closeup nicola]She looked at Nicola, who had woken at the gas-station stop and was looking at her with the exhausted red-eyed gaze of a young woman who had just understood that she was being taken somewhere and that the taking was going to include a goodbye.",
       "voice": "assets/audio/voice/vol5_ch18_moon/164.mp3"
     },
     {
@@ -951,7 +951,7 @@
     },
     {
       "t": "narrate",
-      "text": "She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
+      "text": "[view:county_line_station][shot:establish]She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
       "voice": "assets/audio/voice/vol5_ch18_moon/174.ogg"
     },
     {
@@ -1030,12 +1030,12 @@
     },
     {
       "t": "narrate",
-      "text": "She walked the three blocks to her apartment. She let herself in. The under-cabinet light was still on, as she had left it. The cards were on the low table, as she had left them.",
+      "text": "[shot:insert deck]She walked the three blocks to her apartment. She let herself in. The under-cabinet light was still on, as she had left it. The cards were on the low table, as she had left them.",
       "voice": "assets/audio/voice/vol5_ch18_moon/190.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert futon]The cat from down the hall had, at some point in the past four hours, let itself in through the window and was asleep on the futon in the exact spot Nicola had slept. Natalie did not, this morning, evict it.",
+      "text": "[view:natalie_apartment_cat][shot:insert futon]The cat from down the hall had, at some point in the past four hours, let itself in through the window and was asleep on the futon in the exact spot Nicola had slept. Natalie did not, this morning, evict it.",
       "voice": "assets/audio/voice/vol5_ch18_moon/191.ogg"
     },
     {

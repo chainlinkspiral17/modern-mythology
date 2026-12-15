@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:sam_bedroom"
+      "src": "3d:sam_bedroom_asleep"
     },
     {
       "t": "hide",

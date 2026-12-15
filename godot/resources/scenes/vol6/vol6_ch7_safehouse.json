@@ -126,6 +126,7 @@
       "voice": "assets/audio/voice/vol6_ch7_safehouse/020.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Graciela Ramos",
       "text": "I will, mija.",
@@ -154,9 +155,10 @@
       "voice": "assets/audio/voice/vol6_ch7_safehouse/024.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Graciela Ramos",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup sam]Yes.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_safehouse/025.mp3"
     },
@@ -168,6 +170,7 @@
       "voice": "assets/audio/voice/vol6_ch7_safehouse/026.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Graciela Ramos",
       "text": "Mija. Always.",

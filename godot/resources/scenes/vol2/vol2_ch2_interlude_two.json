@@ -37,7 +37,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]It all started earlier in the day. There was a beach cleanup my family was a part of. We scoured the coast for whatever nugget of refuse we could find.",
+      "text": "[view:grunion_beach_day][mood:day_bright][shot:establish]It all started earlier in the day. There was a beach cleanup my family was a part of. We scoured the coast for whatever nugget of refuse we could find.",
       "voice": "assets/audio/voice/vol2_ch2_interlude_two/006.mp3"
     },
     {

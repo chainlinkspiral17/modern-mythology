@@ -225,7 +225,7 @@
     },
     {
       "t": "narrate",
-      "text": "The basil plant looked back at her with the steady incurious patience of all things that have decided, on the inside, that they are dying, and no longer need to participate in the social fictions of survival."
+      "text": "[shot:insert basil]The basil plant looked back at her with the steady incurious patience of all things that have decided, on the inside, that they are dying, and no longer need to participate in the social fictions of survival."
     },
     {
       "t": "think",
@@ -306,7 +306,7 @@
     },
     {
       "t": "narrate",
-      "text": "Elicia stared at the screen for a long time.",
+      "text": "[shot:insert screen]Elicia stared at the screen for a long time.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/046.mp3"
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "t": "narrate",
-      "text": "The mirror shard, on the table, caught the failing light and threw it back in twelve different directions — none of which led out of the room."
+      "text": "[shot:insert mirror_shard]The mirror shard, on the table, caught the failing light and threw it back in twelve different directions — none of which led out of the room."
     },
     {
       "t": "narrate",
@@ -357,7 +357,7 @@
     },
     {
       "t": "narrate",
-      "text": "Then she opened the laptop again. The cursor blinked.",
+      "text": "[shot:insert screen]Then she opened the laptop again. The cursor blinked.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/054.mp3"
     },
     {

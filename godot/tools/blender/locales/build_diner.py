@@ -795,26 +795,30 @@ def build_the_leap_dressing():
     # so the player "can hear the door." Brass shopkeeper bell on
     # a spring, mounted to the lintel.
     door_x = D_W / 2 - 0.10   # just inside the front door
-    door_y = -1.0             # on the door-side window mullion (2026-09-22:
-                              # it hung in a glass pane half a metre south)
+    door_y = -1.0             # the door-side window mullion, where the
+                              # vestibule partition meets the front glass
     door_lintel_z = 2.05
-    # Bracket from the mullion (x 9.03) to the spring's top
+    # (pass 573) the bell hangs 14 cm NORTH of the partition's face, from a
+    # bracket off that face: at y -1.0 it hung INSIDE the 5 cm partition and
+    # no lens could see it (2026-09-22: it had been moved there off a glass
+    # pane, before the partition was built)
+    by = door_y + 0.14
     make_box("DoorBell_Bracket",
-             (door_x + 0.08, door_y, door_lintel_z + 0.02),
-             (0.18, 0.03, 0.02), COL_BRASS)
-    # Spring — a thin vertical brass coil-like cylinder
+             (door_x, door_y + 0.095, door_lintel_z + 0.025),
+             (0.03, 0.11, 0.02), COL_BRASS)
+    # Spring — a thin vertical brass coil-like cylinder, under the bracket's end
     make_cyl("DoorBell_Spring",
-             (door_x, door_y, door_lintel_z - 0.03),   # into the lintel
+             (door_x, by, door_lintel_z - 0.03),
              0.012, 0.10, COL_BRASS,
              segments=4, axis='Z')
-    # Bell body (a small dome — using a low-poly sphere)
+    # Bell body (a small dome — using a low-poly sphere), on the spring's foot
     make_sphere_low("DoorBell_Body",
-                    (door_x, door_y, door_lintel_z - 0.16),
+                    (door_x, by, door_lintel_z - 0.12),
                     0.045,
                     COL_BRASS, rings=2, segments=8)
     # Clapper (small box hanging just under the bell)
     make_box("DoorBell_Clapper",
-             (door_x, door_y, door_lintel_z - 0.19),
+             (door_x, by, door_lintel_z - 0.175),
              (0.012, 0.012, 0.040),
              (0.42, 0.32, 0.22, 1.0))
 
@@ -6140,7 +6144,7 @@ def build_far_town_2026_09():
     from _props.detail import make_far_bands
     make_far_bands("FarTown", (0.30, 0.28, 0.26),
                    [(140.0, 200.0, 9.0, 0.92), (280.0, 320.0, 12.0, 0.74), (520.0, 480.0, 16.0, 0.56)],
-                   sides="NSEW", cx=-28.0, cy=-2.0, profile="roofline")
+                   sides="NSEW", cx=-28.0, cy=-2.0, profile="roofline", corners=True)
 
 
 def main():

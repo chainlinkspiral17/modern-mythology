@@ -34,9 +34,15 @@ does the copy the same way every time:
   8. A copied frame already judged by render (half_hidden_baseline.json
      `judged`) is judged in TO too: it is the same frame.
   9. Background3D.VIEW_GROUPS: every group FROM is in gains TO (pass 450).
+ 10. tools/audio/assign_chapter_beds.PLACES: where FROM is declared a
+     cross-volume bed (the Missing Link in vol 7), TO is declared too
+     (pass 581).
 
     python3 godot/tools/view_twin.py FROM TO --scenes vol7/vol7_ch13_marina.json:0 \
         [--note "why this view exists"] [--dry]
+ 11. tools/audit/vantage_obstruction_audit.DELIBERATE: a vantage that is
+     close by design (a cab's dash a metre off) — FROM's listing is the
+     twin's too (pass 590: four cab twins failed the suite for it).
 """
 import argparse
 import glob
@@ -53,6 +59,8 @@ GODOT = os.path.normpath(os.path.join(HERE, ".."))
 B3D = os.path.join(GODOT, "scripts", "vn", "Background3D.gd")
 AMBIENT = os.path.join(GODOT, "resources", "audio", "locale_ambient.json")
 WIDE = os.path.join(GODOT, "resources", "vn", "wide_views.json")
+BEDS = os.path.join(GODOT, "tools", "audio", "assign_chapter_beds.py")
+VANT = os.path.join(GODOT, "tools", "audit", "vantage_obstruction_audit.py")
 SCENES = os.path.join(GODOT, "resources", "scenes")
 LOCALES = os.path.join(GODOT, "tools", "blender", "locales")
 CUE = re.compile(r"\[shot:(\w+)(?: (\w+))?~?\]")
@@ -197,6 +205,28 @@ def main():
             log.append("wide_views: held, copied")
     json.loads(wide)
 
+    # the cross-volume beds (pass 581): a place another volume visits keeps its
+    # own bed there by declaration (tools/audio/assign_chapter_beds.PLACES). A twin
+    # of such a view used by the visiting volume failed locale_ambient_audit
+    # ("hum is vol1_diner_ambient.wav") until its line was added by hand.
+    beds = open(BEDS, encoding="utf-8").read()
+    nbeds = 0
+    declared = re.search(r'^\s+"%s": ' % re.escape(TO), beds, re.M) is not None
+    for bm in ([] if declared else list(re.finditer(r'^(\s+)"%s": ("[^"]+"),[^\n]*\n' % re.escape(FROM), beds, re.M))[::-1]):
+        beds = beds[:bm.end()] + '%s"%s": %s,   # (view_twin) %s\'s bed\n' % (bm.group(1), TO, bm.group(2), FROM) + beds[bm.end():]
+        nbeds += 1
+    if nbeds:
+        log.append("assign_chapter_beds.PLACES: %d line(s) for %s" % (nbeds, TO))
+
+    # 11. a vantage that is close by design: FROM's listing covers the twin
+    vant = open(VANT, encoding="utf-8").read()
+    dm = re.search(r'^DELIBERATE = \{[^\n]*$', vant, re.M)
+    ndel = 0
+    if dm and '"%s"' % FROM in dm.group(0) and '"%s"' % TO not in dm.group(0):
+        vant = vant.replace(dm.group(0), dm.group(0).replace('"%s"' % FROM, '"%s", "%s"' % (FROM, TO), 1), 1)
+        ndel = 1
+        log.append("vantage_obstruction_audit.DELIBERATE: %s listed beside %s" % (TO, FROM))
+
     # builder parts tagged FROM: listed
     loc = os.path.splitext(os.path.basename(scene))[0]
     bpath = os.path.join(LOCALES, "build_%s.py" % loc)
@@ -239,7 +269,9 @@ def main():
         lst = nodes if isinstance(nodes, list) else nodes["nodes"]
         if lst[n].get("t") in IV.TEXT:
             old = lst[n]["text"]
-            vm = re.match(r"\[view:\S+( [^\]\r\n]+)?\]", old)
+            # (pass 597) [^\s\]]+, not \S+: greedy \S+ ran through the tags after it and took a
+            # word of a later one as the transition ("[view:X jesse]" from "[shot:closeup jesse]")
+            vm = re.match(r"\[view:[^\s\]]+( [^\]\r\n]+)?\]", old)
             new = "[view:%s%s]" % (TO, (vm.group(1) or "") if vm else "") + IV.strip(old)
             for asc in (False, True):
                 eo = '"text": ' + json.dumps(old, ensure_ascii=asc)
@@ -273,6 +305,10 @@ def main():
         open(tpath, "w", encoding="utf-8").write(tscn)
         open(AMBIENT, "w", encoding="utf-8").write(amb)
         open(WIDE, "w", encoding="utf-8").write(wide)
+        if nbeds:
+            open(BEDS, "w", encoding="utf-8").write(beds)
+        if ndel:
+            open(VANT, "w", encoding="utf-8").write(vant)
         if nskip:
             open(rpath, "w", encoding="utf-8").write(rout)
         if nj:

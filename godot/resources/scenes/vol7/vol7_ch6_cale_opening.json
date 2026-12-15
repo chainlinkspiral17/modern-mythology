@@ -31,15 +31,15 @@
     },
     {
       "t": "narrate",
-      "text": "She slept until eight-twelve."
+      "text": "[view:lena_apartment_bedroom]She slept until eight-twelve."
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]When she woke the rain on the roof had thinned to a sound that was almost not a sound. She lay there a minute and then sat up and reached for her phone."
+      "text": "When she woke the rain on the roof had thinned to a sound that was almost not a sound. She lay there a minute and then sat up and reached for her phone."
     },
     {
       "t": "narrate",
-      "text": "There was a message from Tem at twelve-fourteen the night before. Kai and Finn just got here. Something happened. Come up when you can."
+      "text": "[view:lena_apartment_letter][shot:insert phone]There was a message from Tem at twelve-fourteen the night before. Kai and Finn just got here. Something happened. Come up when you can."
     },
     {
       "t": "narrate",

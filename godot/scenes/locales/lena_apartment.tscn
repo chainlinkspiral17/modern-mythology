@@ -170,22 +170,29 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
+; (pass 577) THE DAY RIG IS RAIN-LIGHT. It was a golden key (0.96, 0.78, 0.46),
+; a violet back and an orange glow at the kitchen window: a sunny morning. Every
+; day scene here that names the weather names rain — "The bedroom at six was gray
+; with the rain-light, the same gray it had been every morning of the last week"
+; (ch8_monday), "The rain on the roof dropped a notch" (ch3_apartment), "the rain
+; on the roof had thinned" (ch6) — and none names the sun. Cool, soft and lower;
+; the floor lamp and the fairy lights (untagged, warm) carry the warmth.
 [node name="Key__la_day" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 3, 3, 1)
-light_color = Color(0.96, 0.78, 0.46, 1)
-light_energy = 1.05
+light_color = Color(0.78, 0.84, 0.92, 1)
+light_energy = 0.80
 shadow_enabled = false
 
 [node name="Fill__la_day" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, -6)
-light_color = Color(0.86, 0.92, 0.98, 1)
-light_energy = 0.45
+light_color = Color(0.80, 0.84, 0.90, 1)
+light_energy = 0.42
 shadow_enabled = false
 
 [node name="Back__la_day" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.866, 0.354, -0.354, 0, 0.707, 0.707, 0.5, 0.612, -0.612, -3, 4, 2)
-light_color = Color(0.86, 0.62, 0.96, 1)
-light_energy = 0.28
+light_color = Color(0.72, 0.74, 0.84, 1)
+light_energy = 0.18
 shadow_enabled = false
 
 ; ── vn_shot (2026-08-12) · Lena's working canvas ───────────────
@@ -518,10 +525,40 @@ light_energy = 1.10
 shadow_enabled = false
 omni_range = 3.60
 
+; (pass 579) the bedroom at night (ch3_studio n67): the window's own dim light and a breath of fill —
+; no lamp is on ("She was in bed by eight. She slept.")
+; (pass 635) the rain night through the bedroom window, low and blue: both night views of the bedroom (lb_night)
+[node name="Moon__lb_night" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, -2, 3, -6)
+light_color = Color(0.52, 0.58, 0.78, 1)
+light_energy = 0.18
+shadow_enabled = false
+
+[node name="Night_Window__lb_night" type="OmniLight3D" parent="."]
+position = Vector3(-1.320, 1.550, -6.050)
+light_color = Color(0.460, 0.540, 0.760, 1)
+light_energy = 0.55
+shadow_enabled = false
+omni_range = 3.60
+
+[node name="Night_Fill__lena_apartment_bedroom_night" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, -6)
+light_color = Color(0.40, 0.46, 0.64, 1)
+light_energy = 0.12
+shadow_enabled = false
+
+; (pass 578) the bedroom window's rain-light ("The bedroom at six was gray with the rain-light")
+[node name="Bedroom_Window_Practical__la_day" type="OmniLight3D" parent="."]
+position = Vector3(-1.320, 1.550, -6.150)
+light_color = Color(0.740, 0.820, 0.920, 1)
+light_energy = 0.70
+shadow_enabled = false
+omni_range = 3.20
+
 [node name="Kitchen_Window_Practical__la_day" type="OmniLight3D" parent="."]
 position = Vector3(-3.300, 1.500, -1.300)
-light_color = Color(1.000, 0.620, 0.260, 1)
-light_energy = 1.00
+light_color = Color(0.740, 0.820, 0.920, 1)
+light_energy = 0.75
 shadow_enabled = false
 omni_range = 3.40
 
@@ -569,15 +606,15 @@ metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_door__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
 
 ; (view_twin) lena_apartment_night's frame in lena_apartment_night_ch8
 [node name="shot_insert_door__lena_apartment_night_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
 
 ; insert: the sink bowl (it looked at the rug ring on the floor in front of it)
 [node name="shot_insert_sink__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -676,16 +713,34 @@ position = Vector3(-2.330, 1.760, -5.720)
 rotation = Vector3(0.1203, 0.2303, 0.0)
 metadata/fov = 30.0
 
+; (view_twin) lena_apartment's frame in lena_apartment_bedroom
+[node name="shot_insert_thermostat__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.330, 1.760, -5.720)
+rotation = Vector3(0.1203, 0.2303, 0.0)
+metadata/fov = 30.0
+
 [node name="shot_insert_pillow__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.500, 1.350, -4.300)
 rotation = Vector3(-0.3980, 0.0, 0.0)
 metadata/fov = 40.0
+
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_pillow__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.750, 1.150, -3.050)
+rotation = Vector3(-0.3563, 0.5191, 0.0)
+metadata/fov = 38.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_table__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.390, 0.650, -0.296)
 rotation = Vector3(-0.1307, -0.2661, 0.0)
 metadata/fov = 35.0
+
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_table__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.950, 1.100, -3.150)
+rotation = Vector3(-0.3262, -0.5249, 0.0)
+metadata/fov = 36.0
 
 ; (pass 425) every supper cue is the kitchen table ("Kai brought the soup to the small kitchen
 ; table", "The four chairs were not a matched set"): from the kitchen's south-east corner over it,
@@ -699,6 +754,12 @@ metadata/fov = 42.0
 ; (pass 403) "She made the coffee": the pour-over cone on the counter (the
 ; cup on the table it framed is ch6's letter's, on that view alone)
 [node name="shot_insert_coffee__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.350, 1.350, -2.050)
+rotation = Vector3(-0.3511, 1.2849, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_coffee__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.350, 1.350, -2.050)
 rotation = Vector3(-0.3511, 1.2849, 0.0)
 metadata/fov = 35.0
@@ -724,35 +785,47 @@ position = Vector3(1.150, 1.300, -1.750)
 rotation = Vector3(-0.4590, -2.5629, 0.0)
 metadata/fov = 40.0
 
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_radiator__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.150, 1.300, -1.750)
+rotation = Vector3(-0.4590, -2.5629, 0.0)
+metadata/fov = 40.0
+
 [node name="shot_insert_door__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
+
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_door__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
 
 ; (pass 488) ch12 n10, "He went up the stairs. He knocked." — the hexagon
 ; view's door (the plain apartment's frame)
 [node name="shot_insert_door__lena_apartment_hexagon" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
 
 ; (pass 403) the older ch7 six o'clock file plays on the supper view
 [node name="shot_insert_door__lena_apartment_supper" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(2.205, 1.662, -1.688)
-rotation = Vector3(-0.3347, 2.4158, 0.0)
-metadata/fov = 35.0
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_coat__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.852, 1.878, -0.798)
-rotation = Vector3(-0.2494, 2.0975, 0.0)
-metadata/fov = 35.0
+position = Vector3(-1.950, 1.450, -2.100)
+rotation = Vector3(-0.0460, 3.0135, 0.0)
+metadata/fov = 42.0
 
 ; (pass 403) the coat on the hook by the door at night (ch8: the stick in its pocket)
 [node name="shot_insert_coat__lena_apartment_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.852, 1.878, -0.798)
-rotation = Vector3(-0.2494, 2.0975, 0.0)
-metadata/fov = 35.0
+position = Vector3(-1.950, 1.450, -2.100)
+rotation = Vector3(-0.0460, 3.0135, 0.0)
+metadata/fov = 42.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_couch__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -786,6 +859,12 @@ rotation = Vector3(-0.3900, 1.2130, 0.0)
 metadata/fov = 38.0
 
 [node name="shot_insert_kettle__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.157, 1.263, -0.414)
+rotation = Vector3(-0.2618, 1.6489, 0.0)
+metadata/fov = 35.0
+
+; (view_twin) lena_apartment's frame in lena_apartment_couch
+[node name="shot_insert_kettle__lena_apartment_couch" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.157, 1.263, -0.414)
 rotation = Vector3(-0.2618, 1.6489, 0.0)
 metadata/fov = 35.0
@@ -831,3 +910,87 @@ metadata/fov = 40.0
 position = Vector3(3.200, 1.400, -2.400)
 rotation = Vector3(-0.6100, 1.1550, 0.0)
 metadata/fov = 45.0
+
+; (pass 523) the bread board and its knife in the sweater view (ch8_the_daughter n12, n18: Kai sets the knife down, picks it back up)
+[node name="shot_insert_bread__lena_apartment_ch8_sweater" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.700, 1.320, -1.660)
+rotation = Vector3(-0.5964, 0.7945, 0.0)
+metadata/fov = 36.0
+
+; (pass 536) the front door in ch8's evening: "She opened the door before they knocked." (vol7 ch8_six_oclock n13; the plain door frame looks at the Starfish Nebula)
+[node name="shot_insert_door__lena_apartment_ch8" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 1.600, -2.800)
+rotation = Vector3(-0.1717, 2.8242, 0.0)
+metadata/fov = 48.0
+
+; (pass 578) from her pillow, the crack in the ceiling above the closet (ch8_monday n8)
+[node name="shot_insert_crack" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.170, 0.850, -5.950)
+rotation = Vector3(0.6574, -2.5890, 0.0)
+metadata/fov = 46.0
+
+; (pass 578) the bedroom door from the kitchen, as ch10's: 'She pulled the door of the bedroom closed behind her' (ch8_monday n11)
+[node name="shot_insert_bedroom_door__lena_apartment" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.900, 1.550, -1.600)
+rotation = Vector3(-0.2577, 0.2003, 0.0)
+metadata/fov = 40.0
+
+; (pass 578) the bedroom's reverse: from the W wall at the bed's foot — her side, the nightstand, the window, the dresser
+[node name="shot_establish_b__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom's frame in lena_apartment_bedroom_night
+[node name="shot_establish_b__lena_apartment_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
+[node name="shot_establish_c__lena_apartment_bedroom" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom's frame in lena_apartment_bedroom_night
+[node name="shot_establish_c__lena_apartment_bedroom_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom's reverse: from the W wall at the bed's foot — her side, the nightstand, the window, the dresser
+[node name="shot_establish_b__lena_apartment_bedroom_tem" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom_tem's frame in lena_apartment_bedroom_tem_night
+[node name="shot_establish_b__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-3.100, 1.500, -4.050)
+rotation = Vector3(-0.2563, -0.6303, 0.0)
+metadata/fov = 62.0
+
+; (pass 578) the bedroom from the window corner: across the bed to its door and the closet
+[node name="shot_establish_c__lena_apartment_bedroom_tem" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (view_twin) lena_apartment_bedroom_tem's frame in lena_apartment_bedroom_tem_night
+[node name="shot_establish_c__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.100, 1.550, -6.200)
+rotation = Vector3(-0.3098, 2.4469, 0.0)
+metadata/fov = 62.0
+
+; (pass 635) the night coat frame in the bedroom-with-Tem night view: ch8_dark n16 'the coat hanging on the hook by the door', thought from the bed
+[node name="shot_insert_coat__lena_apartment_bedroom_tem_night" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.950, 1.450, -2.100)
+rotation = Vector3(-0.0460, 3.0135, 0.0)
+metadata/fov = 42.0
+
+; (pass 706) Kai on his back on the floor bed, looking up: 'The ceiling had three water stains' (vol7 ch10_morning n8) — the Ceil_Stain_* over the couch nook
+[node name="shot_insert_stains__lena_apartment_night_ch10_floor" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.600, 0.350, -3.400)
+rotation = Vector3(0.9371, 0.2329, 0.0)
+metadata/fov = 50.0

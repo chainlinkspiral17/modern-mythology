@@ -61,7 +61,7 @@
     },
     {
       "t": "narrate",
-      "text": "Ben walks to the counter. He picks up a blue raspberry slushie cup. He fills it. He brings it to the counter. He sets it down.",
+      "text": "[shot:insert slushie]Ben walks to the counter. He picks up a blue raspberry slushie cup. He fills it. He brings it to the counter. He sets it down.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/011.mp3"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam puts the five in the register. She gives Ben his change. The change is one dollar and seventy-one cents. She places the change in his palm. She closes his fingers over it, gently, with both of her hands.",
+      "text": "[shot:insert register]Sam puts the five in the register. She gives Ben his change. The change is one dollar and seventy-one cents. She places the change in his palm. She closes his fingers over it, gently, with both of her hands.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/019.mp3"
     },
     {

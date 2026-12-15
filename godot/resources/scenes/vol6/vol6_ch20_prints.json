@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:henderson_kitchen"
+      "src": "3d:henderson_kitchen_prints"
     },
     {
       "t": "hide",
@@ -95,7 +95,7 @@
     },
     {
       "t": "narrate",
-      "text": "His father is at the kitchen table.",
+      "text": "[shot:insert table]His father is at the kitchen table.",
       "voice": "assets/audio/voice/vol6_ch20_prints/014.mp3"
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "t": "narrate",
-      "text": "The recovery, by mid-August, is, by Eileen's report and by his own observation, substantial. His father is, this evening, sitting at the kitchen table with contact prints of the back of the shed.",
+      "text": "[shot:insert prints]The recovery, by mid-August, is, by Eileen's report and by his own observation, substantial. His father is, this evening, sitting at the kitchen table with contact prints of the back of the shed.",
       "voice": "assets/audio/voice/vol6_ch20_prints/048.mp3"
     },
     {
@@ -875,7 +875,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:miller_master_bedroom_night dissolve]In yet a different cul-de-sac, Bianca is asleep. Sam is asleep.",
+      "text": "[view:miller_master_bedroom_dark dissolve]In yet a different cul-de-sac, Bianca is asleep. Sam is asleep.",
       "voice": "assets/audio/voice/vol6_ch20_prints/140.mp3"
     },
     {

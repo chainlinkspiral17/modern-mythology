@@ -37,6 +37,16 @@ DELIBERATE = {
     ("centro_grocery_aisle", "Milk_Crate_Prop"),
     ("centro_grocery_aisle", "Cooler_Door_Milk_Crate_Prop"),
 }
+# (pass 542) whole staged fixtures, by name prefix. Doug's stocking cart: "Doug
+# is restocking the half-gallons ... propped against the lower shelf where his
+# break thermos sits, a paperback" (vol6 ch10 n58-62). It stands 0.95 m off
+# the dairy doors' faces; the zone here runs from the PROPPED door leaf
+# (swung 45 degrees into the aisle), which pulls the row's face 0.8 m out.
+DELIBERATE_PREFIX = {
+    ("centro_grocery_aisle", "Dougs_Cart"),
+    ("centro_grocery_aisle", "Dougs_Crate"),
+    ("centro_grocery_aisle", "Dougs_Paperback"),
+}
 SKIP = re.compile(r"(floor|ground|rug|mat\b|mat_|runner|stain|wear|scuff|decal|grout|tile|threshold|slab|lot_|stripe|ceil)", re.I)
 
 
@@ -90,7 +100,7 @@ def audit(loc):
             zone = (x0, y0 - ACCESS, x1, y0)
         hit = None
         for n, c, h in boxes:
-            if n.startswith(stem) or WALL.search(n) or SKIP.search(n) or CASE.match(n) or (loc, n) in DELIBERATE:
+            if n.startswith(stem) or WALL.search(n) or SKIP.search(n) or CASE.match(n) or (loc, n) in DELIBERATE or any(loc == pl and n.startswith(pp) for pl, pp in DELIBERATE_PREFIX):
                 continue
             if c[2] - h[2] > 0.30 or 2 * h[2] < 0.25:
                 continue

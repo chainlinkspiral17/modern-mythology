@@ -108,7 +108,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert horchata]Diego sets the medium horchata on the table in front of Doug.",
+   "text": "[view:centro_break_room_horchata][shot:insert horchata]Diego sets the medium horchata on the table in front of Doug.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/020.mp3"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "t": "narrate",
-   "text": "Doug returns to Karamazov.",
+   "text": "[view:centro_break_room]Doug returns to Karamazov.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/028.mp3"
   },
   {
@@ -464,7 +464,7 @@
   },
   {
    "t": "narrate",
-   "text": "Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is — Diego registers, walking past — still in the lot. BT is at the Altima, in the driver's seat with the door open, looking at the seat.",
+   "text": "[shot:insert truck]Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is — Diego registers, walking past — still in the lot. BT is at the Altima, in the driver's seat with the door open, looking at the seat.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/086.mp3"
   },
   {
@@ -534,7 +534,7 @@
   },
   {
    "t": "narrate",
-   "text": "He goes to his truck. He gets the paper towels — the half-roll he keeps in the cab for the small occasions a man with a truck needs a paper towel. He brings the roll over.",
+   "text": "[shot:insert truck]He goes to his truck. He gets the paper towels — the half-roll he keeps in the cab for the small occasions a man with a truck needs a paper towel. He brings the roll over.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/097.mp3"
   },
   {
@@ -919,11 +919,11 @@
   },
   {
    "t": "bg",
-   "src": "3d:grandmother_kitchen_morning"
+   "src": "3d:grandmother_kitchen_evening"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert recipe]His grandmother is making sopa de pollo downstairs — the recipe she does it with, not Linda's, the small Graciela-recipe with the lime and the avocado on top.",
+   "text": "[shot:insert pot]His grandmother is making sopa de pollo downstairs — the recipe she does it with, not Linda's, the small Graciela-recipe with the lime and the avocado on top.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/167.mp3"
   },
   {
@@ -933,7 +933,7 @@
   },
   {
    "t": "narrate",
-   "text": "He drives to Centro at nine forty.",
+   "text": "[view:vehicle_cab_night][mood:night]He drives to Centro at nine forty.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/169.mp3"
   },
   {

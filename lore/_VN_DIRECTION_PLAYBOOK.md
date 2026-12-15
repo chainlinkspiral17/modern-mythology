@@ -339,6 +339,176 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-07 · a scene's mood carries across its cuts — and renders are resumes (pass 611)
+
+**What happened.** Every set has its own MoodCycler. A cut to another set
+started that set at its default look; the `[mood:]` cued earlier in the
+scene did not follow. The review renders never showed it: VnLineShot
+starts the engine at a line through the save resume, which re-asserts the
+last mood. Fifty cuts made in passes 605-606 were checked that way.
+
+**The rules.**
+- `GameEngine._live_mood` re-applies the scene's last mood to every set it
+  loads. A new chapter starts clear; cue `[mood:]` on its first line.
+- To change the grade on a cut, cue `[mood:]` on the cut's line (after the
+  `[view:]`): it is applied after the carried one.
+- When a fix concerns state that lives across lines (mood, shot holds,
+  panels, trip level), verify it with `VnLineShot --next k` from a line
+  before the change. The default render only proves the resume.
+
+### 2026-12-07 · an insert lasts three lines unless the lines name it (pass 609)
+
+**What happened.** An eight-line description of one bowl cut back to the
+room at line four: `VnDirector.INSERT_HOLD` is 3 (the cue's line and two
+more), extended only while a line contains the cue's word; a `say` ends it
+at once; and a trailing `~` is a camera drift, not a hold.
+
+**The rules.**
+- For a description longer than three lines, repeat the cue every third
+  line — or cue a word the lines keep using.
+- Do NOT fill every gap between two cues of the same object: read it. Of
+  37 such gaps, 35 were the text looking away (a party's arrivals between
+  two looks at the cake) and the room was the right frame.
+- A dialogue line after an insert returns to the room by design; put the
+  object's cue on the narration line, not before a `say`.
+
+### 2026-12-07 · a sweep of the town is a cut per house, and each house needs its night (pass 605)
+
+**What happened.** A chapter's closing paragraph — "In Maya's grandmother's
+house ... In a hospital recovery room ... In the Henderson house ..." — is
+written as a montage and played as nineteen lines in the room the scene
+before it ended in. The two lines that did carry a cue (`insert couch`)
+resolved to that room's couch: the wrong family's, unlit.
+
+**The rules.**
+- A line that opens "In <another place>," or names a household the scene
+  is not in, is a CUT: give it `[view:<that place>]` (an inline view is
+  allowed in a voiced chapter). Read the last twenty lines of every chapter
+  for this — the sweep is a habit of the text's (vol6 ch7, ch22_sunday).
+- Before cutting to a set, render it at the hour the line gives. Most sets
+  have one daytime rig; a night twin is `env` (a night sky) + `strip` of
+  every directional + one motivated practical left on. Four of seven here
+  needed one.
+- An object cue in a montage line resolves in the CURRENT view. If the
+  place has no set, cut to its exterior and drop the cue rather than let a
+  like-named prop in the wrong house stand in.
+
+### 2026-12-07 · a wrapped thing is wrapped until the line that opens it (pass 599)
+
+**What happened.** Finn's wax-paper package was built OPEN, its three
+charred pieces laid out, for the chapter it arrives in. He opens it at line
+97 of 139; two of the three pieces are in his coat pocket until then; and at
+108 he pockets all of it. Three earlier `insert package` cues showed the
+reveal.
+
+**The rules.**
+- For anything that arrives closed — a package, a box, an envelope, a bag,
+  a case — find the line that opens it and the line that puts it away. The
+  set needs the CLOSED state first; the open state is a twin from the
+  opening line; "away" is a third if the story clears the table.
+- Check an `insert X` cue EARLIER than the reveal against what the frame
+  shows at that moment, not at the chapter's end.
+- A cue tried on a marker with the right NAME can still be the wrong
+  thing (a crow on a traffic signal for a crow on a car roof). Render one
+  frame before keeping any cue added from an orphan-marker list.
+
+### 2026-12-07 · a set's stations are frames; walk the chapter's nouns against the marker list (pass 594)
+
+**What happened.** Kestrel Mountain was built with a hut, a stream with a
+plank, a stone bench and a hedge — the chapter's four stations — and had
+frames for the bowl and the hedge only. The diner's two counter mugs were
+modelled for two lines and had no frame. Each was found by a random render
+that showed the establishing frame under a line about something else.
+
+**The rules.**
+- After building a set from a chapter, list the chapter's PLACES and THINGS
+  in order ("the first station was a stone hut") and check each has a
+  marker and a cue. `grep shot_insert <scene>.tscn` against the builder's
+  docstring is ten minutes.
+- A closeup in a set with one generic closeup frame goes to that frame,
+  wherever the speaker is. A speaker who is somewhere particular (on the
+  bench in the hut) needs a named closeup there.
+- When a line names the object and the NEXT line has the cue, move or
+  repeat the cue: the long line is the one being read.
+- `insert X~` holds across the lines that keep looking at X.
+
+### 2026-12-06 · a vehicle view is ONE vehicle; check whose it is in every scene that uses it (pass 590)
+
+**What happened.** `cabin_road_truck` was Finn's truck, dressed for the one
+chapter it was built for (his crow on the dash, his duffel on the seat). The
+view's name says "truck", so three later drives were pointed at it — two of
+them in Kai's truck, one at night. Per's whole confession played beside
+Finn's crow.
+
+**The rules.**
+- For each `bg` that is a vehicle interior, read the line that puts the
+  characters in it ("They went down to Kai's truck"). Whose vehicle, who is
+  in which seat, what is on the seat between them, what hour.
+- Dress belongs to the owner and the scene, not the view: a second owner is
+  a second set of parts on the same spot (`KaiTruck_*__ct_kai`, the presets
+  strip the first owner's prefix), not the first one with a few things hidden.
+- A passenger means the passenger seat is empty of luggage.
+- A night drive needs its own preset: env, headlights, a gauge glow. The
+  mood stack will not make a daylit cab into ten at night.
+
+### 2026-12-06 · an empty box in a render is a finding (pass 578)
+- A verification frame for a line I had just prefixed with `[view:]` came
+  back with an EMPTY text box. The easy reading was "my prefix broke the
+  line" or "the capture was early". Rendering an UNTOUCHED sibling (another
+  bracketed slug line in the same interlude) showed the same empty box: the
+  typewriter counted every `[...]` as markup, so a line written in brackets
+  had zero characters to reveal and the game showed nothing until a click.
+- When a frame shows something wrong that the change should not have
+  caused, render a line the change did not touch before explaining it away.
+  If the sibling is wrong too, it is the game's bug, and older than the
+  pass.
+- Text the engine measures in two places (the label's own parser, and a
+  hand counter beside it) must agree on what is markup. The label prints an
+  unknown tag as text; the counter now skips only the tags the label knows.
+
+### 2026-12-06 · a table that serves several chapters is laid for ONE of them at a time (pass 574)
+- Bianca's four-thirty kitchen carried Monday's French toast, Friday's
+  kolaches, Sunday's cereal and stationery all at once, in every chapter
+  that used the room: each line's insert was right and the table behind it
+  was a week deep. When a set's props come from more than one chapter, list
+  the chapters that play in it (bg and `[view:]` segments), read each
+  segment for what is on the table THAT morning, and give each a view:
+  `tools/view_twin.py` for the view, a view tag on each prop, a
+  VIEW_GROUPS group for what several views share (the night yard, the
+  lights that are on). Light is state too: "She does not, this morning,
+  turn on the lamp" is a view with the lamp's light out of it.
+- Before writing "the set has no X", grep the builder for X. Pass 573's
+  note said D'Ambrosio's had no hundred and no folded note; it had both
+  and a frame for them — the two lines were simply uncued.
+
+### 2026-12-04 · check who is on screen in reading order, not by jumping to the line (pass 513)
+- VnLineShot's plain mode fast-forwards to a line (the save resume): it
+  re-asserts the shows, the place and the last shot, but it does not run the
+  per-line rules — the cast's idle step-out among them. A figure the text
+  has left reads as still standing there. When the question is "who is on
+  screen here", render from a few lines before with `--next k`, which
+  advances as a reader does.
+- A phone call's far party has no exit in many scenes. Do not guess an exit
+  from "hung up" (the one who hangs up is often in the room); put the lines
+  after the call on the near party's things — the inserts step the portraits
+  back, and the idle rule takes the caller out before the wide returns.
+
+### 2026-12-04 · check an eye line against the pupils, not against itself (pass 495)
+- A frame that PUTS a computed point on a guide line will always show the
+  point on the line. The pair sheets drew each hero's computed eye line and
+  it sat at 35 % for every face, while the faces' real eyes were 2 cm apart:
+  the guide checked the arithmetic, not the face. Check a reading against
+  something it did not produce — here the pupils, front-on, with 1 cm ticks
+  (`bash godot/tools/portrait_review.sh --eyes`).
+- A table read by eye from one take goes stale as models are regenerated; a
+  measure re-reads each model. Let the measure lead and keep the table for
+  what the measure cannot read (shades, a hood).
+- Anything that scales or zooms a portrait must do it ABOUT THE EYES: the
+  CharLayer step-in grew about 0.26 of the slot (eyes at 0.35), the mood
+  zoom about the frame's centre — each moved one face off the line the
+  others held. A move along the lens→eyes ray (a dolly for a zoom) keeps the
+  eyes exactly where they are.
+
 ### 2026-11-27 · what vol 7's close-ups taught (passes 471-474)
 - A cue's WORD is matched against part NAMES: name the parts by what the
   prose calls them, and name the neighbours so they do not steal the word

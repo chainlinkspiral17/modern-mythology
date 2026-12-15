@@ -542,7 +542,7 @@
     },
     {
       "t": "narrate",
-      "text": "He set a single bill on the table — a hundred — and a folded piece of paper next to it. He did not slide the paper toward her. He simply set it down where it could be seen, and let it be her decision whether to pick it up.",
+      "text": "[shot:insert note]He set a single bill on the table — a hundred — and a folded piece of paper next to it. He did not slide the paper toward her. He simply set it down where it could be seen, and let it be her decision whether to pick it up.",
       "voice": "assets/audio/voice/vol5_ch3_empress/086.mp3"
     },
     {
@@ -574,7 +574,7 @@
     },
     {
       "t": "narrate",
-      "text": "Nicola picked up the paper. She unfolded it. Inside, in clear, careful handwriting, three words and a phone number.",
+      "text": "[shot:insert note]Nicola picked up the paper. She unfolded it. Inside, in clear, careful handwriting, three words and a phone number.",
       "voice": "assets/audio/voice/vol5_ch3_empress/092.mp3"
     },
     {

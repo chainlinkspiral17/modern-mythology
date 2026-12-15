@@ -214,6 +214,16 @@ def build_kitchen_table():
     make_chair("KT_Chair_S", tx, ty - 0.72, yaw=0.0, wood=wood, w=0.40)
     make_chair("KT_Chair_N", tx, ty + 0.72, yaw=math.pi, wood=wood, w=0.40)
     make_chair("KT_Chair_E", tx + 0.92, ty, yaw=math.pi / 2.0, wood=wood, w=0.40)
+    # (pass 677) HIS PLACE: the S chair, across from the crow's ("The crow was on
+    # the back of the chair across from Finn"). His coat over its back — the coat
+    # the cedar bell-piece rides in (ch20/ch21) — so the frame that holds his place
+    # (shot_closeup_finn: vol 7 has no figures) reads as his chair, not a chair.
+    COAT = (0.30, 0.30, 0.22, 1.0)
+    cy_ = ty - 0.72 - 0.17
+    make_chamfer_box("Finns_Coat_Shoulders", (tx, cy_, 0.885), (0.46, 0.09, 0.05), COAT, chamfer=0.015)
+    make_box("Finns_Coat_Back", (tx, cy_ - 0.04, 0.70), (0.44, 0.03, 0.34), COAT)
+    make_box("Finns_Coat_Front", (tx, cy_ + 0.035, 0.76), (0.40, 0.025, 0.22), (0.27, 0.27, 0.20, 1.0))
+    make_box("Finns_Coat_Sleeve", (tx - 0.20, cy_ - 0.05, 0.58), (0.09, 0.05, 0.40), (0.27, 0.27, 0.20, 1.0))
     # (pass 399) THE WOOD ON TEM'S CLOTH, by chapter. It stood here as five
     # pieces on one cloth AND the finished hexagon on another, in every
     # chapter. One cloth ("the small folded cloth Tem had set down for it",
@@ -238,6 +248,19 @@ def build_kitchen_table():
                         ((0, 0.003, 0.03), (1, 0.0, 0.0), (2, 0.002, -0.04), (4, 0.004, 0.05), (5, 0.016, -0.08)))
     # ch12: the hexagon (_props/charred_wood.py)
     make_hexagon(cx, cy, C, tag="fa_hex")
+    # (pass 633) "The crow was on the kitchen table when he came back in — on the cloth,
+    # between the AR I A piece and the eighth piece's empty hole in the hexagon's center.
+    # The crow was looking at the empty hole" (ch12_morning n106) ... "The crow tapped the
+    # cloth once with its beak" (n109). On the cloth's north edge facing the room, head
+    # and beak reaching over the empty centre (make_crow faces only along Y; standing on
+    # the ring's east side it read as a dark plate over the pieces in render, pass 633);
+    # the chair-back bird is stripped in those two views.
+    import _props.creatures as _CR
+    from _props.view_tags import Views as _Views
+    _VC = _Views("fa", {"h": "finn_apartment_hexagon_hole", "c": "finn_apartment_hexagon_crow"})
+    with _VC.tagged("hc", _CR):
+        _CR.make_crow("Table_Crow", cx + 0.01, cy + 0.17, C, facing=1.0, scale=0.75)
+    _VC.check()
     # THE STICK in its waxed-paper sleeve, east end
     # (pass 397) the stick, its sleeve and Hans's brown paper bag reach this
     # table in vol 7 ch18 ("He set the bag on the kitchen table … The stick
@@ -283,7 +306,10 @@ def build_living():
     # n17): a 3 x 2 x 5 cm block — a speck on the desk. Olaf's carved hand
     # with its bell (_props/cedar_bowls.make_cedar_hand), at 1.2x.
     from _props.cedar_bowls import make_cedar_hand
-    make_cedar_hand("Carved_Cedar", DESK_X + 0.38, DESK_Y + 0.10, 0.76, "", bell=True, s=1.2)
+    # (pass 588) ch18_home's only: the substrate gives it to him that night
+    # ("the cedar was going to be in his shirt pocket", n15). Untagged, it sat
+    # on his desk in ch5, ch9 and ch12 — and in ch18_stick, before he goes in.
+    make_cedar_hand("Carved_Cedar", DESK_X + 0.38, DESK_Y + 0.10, 0.76, "finn_apartment_night_stick", bell=True, s=1.2)
     for bi in range(3):
         make_box(f"Desk_Book_{bi}", (DESK_X - 0.12 + bi * 0.08, DESK_Y - 0.20, 0.86), (0.06, 0.18, 0.20), P.SNACK_TINTS[bi % len(P.SNACK_TINTS)])
     make_wall_outlet("Outlet_Desk", (DESK_X - 0.60, 0.0), axis='X', face_sign=1, z=0.30, aged=True)

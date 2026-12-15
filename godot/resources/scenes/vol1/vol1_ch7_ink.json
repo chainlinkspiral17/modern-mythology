@@ -222,6 +222,7 @@
       "text": "[shot:closeup person]Yellow?"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -235,6 +236,7 @@
       "text": "At some point."
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -248,6 +250,7 @@
       "text": "I'm sure she'll be okay."
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -261,6 +264,7 @@
       "text": "[shot:establish]I've only known her a day."
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -274,6 +278,7 @@
       "text": "This is all some test, isn't it?"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -287,6 +292,7 @@
       "text": "I'm not, though."
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -300,6 +306,7 @@
       "text": "[shot:closeup person]How bad will things get, if you don't mind me asking?"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -313,6 +320,7 @@
       "text": "Just as we're building it all up?"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
@@ -326,6 +334,7 @@
       "text": "I'm an optimist. Eternal optimist."
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",

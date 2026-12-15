@@ -11,7 +11,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][stage:john counter_post]The bell over the kitchen door — the back door, the one customers were not supposed to use — did not jingle. It jangled. A discordant chord slicing through the hum, snapping the fluorescents back into focus.",
+      "text": "[shot:insert bell][mood:night][stage:john counter_post]The bell over the kitchen door — the back door, the one customers were not supposed to use — did not jingle. It jangled. A discordant chord slicing through the hum, snapping the fluorescents back into focus.",
       "voice": "assets/audio/voice/vol5_ch0_frasier/000.mp3"
     },
     {

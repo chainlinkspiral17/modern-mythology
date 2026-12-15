@@ -15,6 +15,7 @@ extends Control
 ##     [--look look_bleed=0,look_rim=0]                     # look trial values
 ##     [--clean]                                            # the painted look off
 ##     [--amount 0.6]                                       # the painted look's strength
+##     [--eyes]                     # front-on eye check per hero instead of pairs (_run_eyes)
 ##
 ## Writes <out>/pair_<shot>_<light>_<a>__<b>.png for consecutive pairs of
 ## every hero GLB on disk (the last pairs with the first), and
@@ -149,8 +150,95 @@ func _guides(pa: SubViewportContainer, pb: SubViewportContainer) -> Control:
 	return g
 
 
+## --eyes (2026-12-04): every hero FRONT-ON, the head 30 cm tall in an
+## orthographic frame, the eye line the portraits frame on drawn across the
+## face (green) with 1 cm ticks down the left edge. The pair renders cannot
+## show a wrong eye line — the frame puts the computed line at 35 % of the
+## slot whatever it is — so a stale table sat 2 cm off John's pupils for two
+## months. Here the line either runs through the pupils or it does not.
+## Writes eyes_<hero>.png, eyes_sheet.png (the cast in a grid, the order in
+## eyes_sheet.txt) and _eye_sources.json (which reading each hero used).
+func _run_eyes(out: String) -> void:
+	const TILE := 360
+	const SPAN := 0.30
+	var heroes: Array[String] = _heroes()
+	var sources: Dictionary = {}
+	var tiles: Array[Image] = []
+	var names: PackedStringArray = []
+	for hero: String in heroes:
+		var holder := Control.new()
+		holder.size = Vector2(TILE, TILE)
+		add_child(holder)
+		var p: SubViewportContainer = PORTRAIT_SCENE.instantiate() as SubViewportContainer
+		holder.add_child(p)
+		p.size = Vector2(TILE, TILE)
+		if not bool(p.call("load_character", ROOT + hero + ".glb", "neutral")):
+			holder.queue_free()
+			continue
+		p.set_process(false)
+		p.call("set_look_enabled", false)
+		var rep: Dictionary = p.call("eye_report")
+		if rep.is_empty():
+			holder.queue_free()
+			continue
+		var eye: float = float(rep["eye"])
+		var vp: SubViewport = p.get_node("SubViewport") as SubViewport
+		var cam: Camera3D = p.get_node("SubViewport/Camera3D") as Camera3D
+		var cy: float = eye + 0.02
+		cam.projection = Camera3D.PROJECTION_ORTHOGONAL
+		cam.size = SPAN
+		cam.fov = 30.0
+		cam.position = Vector3(float(rep["head_x"]), cy, 2.0)
+		cam.rotation = Vector3.ZERO
+		vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+		for f in 10:
+			await get_tree().process_frame
+		await RenderingServer.frame_post_draw
+		var img: Image = vp.get_texture().get_image()
+		img.convert(Image.FORMAT_RGBA8)
+		var px_per_m: float = float(TILE) / SPAN
+		var top_y: float = cy + SPAN * 0.5
+		for k in range(-14, 15):
+			var ty: int = int(round((top_y - (eye + k * 0.01)) * px_per_m))
+			if ty < 0 or ty >= TILE:
+				continue
+			var w: int = 26 if k % 5 == 0 else 12
+			img.fill_rect(Rect2i(0, ty, w, 1), Color(1, 0.9, 0.2))
+		var ey: int = int(round((top_y - eye) * px_per_m))
+		img.fill_rect(Rect2i(30, ey, TILE - 30, 1), Color(0.2, 1.0, 0.4))
+		img.save_png("%s/eyes_%s.png" % [out, hero])
+		tiles.append(img)
+		names.append(hero)
+		sources[hero] = rep
+		print("[PortraitCastSheet] eyes %s: %.3f m from the %s" % [hero, eye, String(rep["src"])])
+		holder.queue_free()
+		await get_tree().process_frame
+	if not tiles.is_empty():
+		var cols: int = 6
+		var rows: int = int(ceil(float(tiles.size()) / cols))
+		var sheet := Image.create(cols * TILE, rows * TILE, false, Image.FORMAT_RGBA8)
+		sheet.fill(Color(0, 0, 0))
+		for i in tiles.size():
+			sheet.blit_rect(tiles[i], Rect2i(0, 0, TILE, TILE), Vector2i((i % cols) * TILE, (i / cols) * TILE))
+		sheet.save_png(out + "/eyes_sheet.png")
+		var ft := FileAccess.open(out + "/eyes_sheet.txt", FileAccess.WRITE)
+		if ft != null:
+			for i in names.size():
+				ft.store_line("row %d col %d  %s  (%s)" % [i / cols + 1, i % cols + 1, names[i], String((sources[names[i]] as Dictionary)["src"])])
+			ft.close()
+	var fs := FileAccess.open(out + "/_eye_sources.json", FileAccess.WRITE)
+	if fs != null:
+		fs.store_string(JSON.stringify(sources, "  "))
+		fs.close()
+	get_tree().quit(0)
+
+
 func _run() -> void:
 	var out: String = String(_args.get("out", "/tmp/castsheet"))
+	if _args.has("eyes"):
+		DirAccess.make_dir_recursive_absolute(out)
+		await _run_eyes(out)
+		return
 	var ro: Dictionary = _rig_override()
 	if not ro.is_empty():
 		P3D.rig_override = ro

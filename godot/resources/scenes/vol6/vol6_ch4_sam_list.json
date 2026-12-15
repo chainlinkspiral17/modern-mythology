@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:sam_bedroom"
+      "src": "3d:sam_bedroom_list"
     },
     {
       "t": "hide",
@@ -28,7 +28,7 @@
     },
     {
       "t": "narrate",
-      "text": "She has in front of her a notebook she bought at the Kwik Stop last night on her way home — one of the small cheap spiral-bound ones they stock for high-school kids, ninety-nine cents, lined pages, stapled on the short edge.",
+      "text": "[shot:insert notebook]She has in front of her a notebook she bought at the Kwik Stop last night on her way home — one of the small cheap spiral-bound ones they stock for high-school kids, ninety-nine cents, lined pages, stapled on the short edge.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/005.ogg"
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam]She looks at the list. She crosses out item 3. She rewrites it: If Maya contacts me, answer in under five minutes. If Maya does not contact me, do not worry — she is working.",
+      "text": "[shot:insert list]She looks at the list. She crosses out item 3. She rewrites it: If Maya contacts me, answer in under five minutes. If Maya does not contact me, do not worry — she is working.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/017.mp3"
     },
     {

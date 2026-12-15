@@ -115,9 +115,19 @@ def build_hero_props():
     make_box("Desk_Drawer", (1.10, 4.30, 0.62), (0.60, 0.02, 0.12), (0.30, 0.22, 0.14, 1.0))
     # on the desk, W of the basin (2026-09-23: the three stayed at the
     # desk's old x 0 when the top moved to 1.1 — over the pillow, on air)
-    make_box("Letter_Paper", (0.78, 4.50, 0.7675), (0.16, 0.22, 0.005), (0.92, 0.90, 0.84, 1.0))
-    make_box("Letter_Pen", (0.90, 4.48, 0.770), (0.02, 0.13, 0.01), (0.14, 0.14, 0.16, 1.0))
-    make_box("Addressed_Envelope", (1.06, 4.64, 0.7675), (0.20, 0.10, 0.005), (0.90, 0.88, 0.82, 1.0))
+    # (pass 509) BY VIEW. The night (vol5 ch8, Douglas writing: "He took out a
+    # piece of paper from the drawer. He took out a pen.") keeps the paper,
+    # the pen and the envelope he addresses. The day (ch20, what he left:
+    # "On the desk, centered, was a sealed envelope. The envelope was
+    # addressed, in Doug's careful third-grade handwriting, to J.") is the
+    # one sealed envelope in the middle of the desk, the J. on it.
+    make_box("Letter_Paper__new_orleans_room", (0.78, 4.50, 0.7675), (0.16, 0.22, 0.005), (0.92, 0.90, 0.84, 1.0))
+    make_box("Letter_Pen__new_orleans_room", (0.90, 4.48, 0.770), (0.02, 0.13, 0.01), (0.14, 0.14, 0.16, 1.0))
+    make_box("Addressed_Envelope__new_orleans_room", (1.06, 4.64, 0.7675), (0.20, 0.10, 0.005), (0.90, 0.88, 0.82, 1.0))
+    make_box("Sealed_Envelope__new_orleans_room_day", (1.10, 4.55, 0.7675), (0.22, 0.11, 0.005), (0.90, 0.88, 0.82, 1.0))
+    make_box("Sealed_Envelope_Flap__new_orleans_room_day", (1.10, 4.585, 0.7705), (0.22, 0.04, 0.001), (0.84, 0.82, 0.76, 1.0))
+    make_box("Sealed_Envelope_J__new_orleans_room_day", (1.10, 4.535, 0.7705), (0.012, 0.035, 0.001), (0.12, 0.12, 0.16, 1.0))
+    make_box("Sealed_Envelope_J_Hook__new_orleans_room_day", (1.093, 4.519, 0.7705), (0.016, 0.006, 0.001), (0.12, 0.12, 0.16, 1.0))
     # Dresser + the small mirror
     make_box("Dresser", (-1.675, 2.60, 0.44), (0.45, 1.00, 0.88), wood)   # against the W wall face (2026-09-24: 7.5 cm into it)
     for di in range(3):

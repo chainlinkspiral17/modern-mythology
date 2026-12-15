@@ -203,7 +203,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lot]The red car pulls into the lot at nine forty-seven.",
+      "text": "[shot:insert car]The red car pulls into the lot at nine forty-seven.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/037.mp3"
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "t": "narrate",
-      "text": "The car is European. The car is — she registers, in the way she has been registering things this summer — red, in the way of a car that has been red for forty years and that has,",
+      "text": "[shot:insert car]The car is European. The car is — she registers, in the way she has been registering things this summer — red, in the way of a car that has been red for forty years and that has,",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/039.ogg"
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "t": "narrate",
-      "text": "He goes to the back cooler. He gets two bottles. He brings them up. He sets them on the counter.",
+      "text": "[shot:insert cooler]He goes to the back cooler. He gets two bottles. He brings them up. He sets them on the counter.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/072.ogg"
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam, behind the counter, does the small careful thing she has been training herself to do all summer when an adult is at the counter and is not, quite, asking for the thing he needs to ask for.",
+      "text": "[shot:closeup sam]Sam, behind the counter, does the small careful thing she has been training herself to do all summer when an adult is at the counter and is not, quite, asking for the thing he needs to ask for.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/093.mp3"
     },
     {
@@ -712,7 +712,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lucy goes to the table by the window.",
+      "text": "[shot:insert table]Lucy goes to the table by the window.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/125.mp3"
     },
     {
@@ -857,12 +857,12 @@
     },
     {
       "t": "narrate",
-      "text": "She rings up a customer. She wipes the counter. She watches them, peripherally, in the convex security mirror above the door. They are not, she registers, talking.",
+      "text": "[shot:insert mirror]She rings up a customer. She wipes the counter. She watches them, peripherally, in the convex security mirror above the door. They are not, she registers, talking.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/149.ogg"
     },
     {
       "t": "narrate",
-      "text": "They are sitting across from each other with the two bottles of water between them and Lucy is fanning herself with the brochure and Mark is looking at his phone with the screen off,",
+      "text": "[shot:insert table]They are sitting across from each other with the two bottles of water between them and Lucy is fanning herself with the brochure and Mark is looking at his phone with the screen off,",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/150.ogg"
     },
     {
@@ -986,7 +986,7 @@
     },
     {
       "t": "narrate",
-      "text": "Mark, at the table, does not respond.",
+      "text": "[shot:insert table]Mark, at the table, does not respond.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/171.mp3"
     },
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lucy, at the table, does not, immediately, respond.",
+      "text": "[shot:insert table]Lucy, at the table, does not, immediately, respond.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/176.mp3"
     },
     {
@@ -1086,7 +1086,7 @@
     },
     {
       "t": "narrate",
-      "text": "The math she does, in her head, while wiping the counter: she can spare one twenty.",
+      "text": "[shot:insert register]The math she does, in her head, while wiping the counter: she can spare one twenty.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/189.ogg"
     },
     {
@@ -1131,7 +1131,7 @@
     },
     {
       "t": "narrate",
-      "text": "She crosses the floor to the table by the window.",
+      "text": "[shot:insert table]She crosses the floor to the table by the window.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/198.mp3"
     },
     {
@@ -1403,7 +1403,7 @@
     },
     {
       "t": "narrate",
-      "text": "Mark and Lucy, at the table, drink their water and talk in the small quiet way Sam can hear without being able to make out the words.",
+      "text": "[shot:insert table]Mark and Lucy, at the table, drink their water and talk in the small quiet way Sam can hear without being able to make out the words.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/244.mp3"
     },
     {
@@ -1514,7 +1514,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam, behind the counter, does not, immediately, respond.",
+      "text": "[shot:closeup sam]Sam, behind the counter, does not, immediately, respond.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/261.mp3"
     },
     {
@@ -1536,7 +1536,7 @@
     },
     {
       "t": "narrate",
-      "text": "At eleven oh-eight the tow truck pulls into the lot.",
+      "text": "[shot:insert lot]At eleven oh-eight the tow truck pulls into the lot.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/265.mp3"
     },
     {
@@ -1864,7 +1864,7 @@
     },
     {
       "t": "narrate",
-      "text": "Inside, the brochure has the small information a national-park brochure has — hours, fees, recommended hikes. On the inside back panel, in pencil, in handwriting she does not recognize but which she presumes is Lucy's, there is a small list.",
+      "text": "[shot:insert brochure]Inside, the brochure has the small information a national-park brochure has — hours, fees, recommended hikes. On the inside back panel, in pencil, in handwriting she does not recognize but which she presumes is Lucy's, there is a small list.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/321.mp3"
     },
     {
@@ -1879,7 +1879,7 @@
     },
     {
       "t": "narrate",
-      "text": "She refolds the brochure. She puts it back on the table where Lucy had left it.",
+      "text": "[shot:insert brochure]She refolds the brochure. She puts it back on the table where Lucy had left it.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/324.mp3"
     },
     {
@@ -1934,7 +1934,7 @@
     },
     {
       "t": "narrate",
-      "text": "She leaves the brochure where it was.",
+      "text": "[shot:insert brochure]She leaves the brochure where it was.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/335.mp3"
     },
     {
@@ -1959,7 +1959,7 @@
     },
     {
       "t": "narrate",
-      "text": "At three forty-six Sam's phone, on the counter, vibrates.",
+      "text": "[shot:insert phone]At three forty-six Sam's phone, on the counter, vibrates.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/340.mp3"
     },
     {

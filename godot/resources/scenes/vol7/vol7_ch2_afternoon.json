@@ -6,7 +6,7 @@
   "title": "Smolvud, Friday Afternoon",
   "nodes": [
     {
-      "src": "3d:daily_grind_interior",
+      "src": "3d:daily_grind_interior_table",
       "t": "bg"
     },
     {
@@ -196,12 +196,12 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/032.mp3"
     },
     {
-      "text": "Lena said yeah. She went back to the counter.",
+      "text": "[shot:establish]Lena said yeah. She went back to the counter.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/033.mp3"
     },
     {
-      "text": "The bell over the door rang at five-thirty-something.",
+      "text": "[shot:insert door]The bell over the door rang at five-thirty-something.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/034.mp3"
     },
@@ -435,7 +435,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/069.mp3"
     },
     {
-      "text": "He got up. He looked at the three of them at the table for a beat. He went to the door. The bell rang. He was gone.",
+      "text": "[shot:insert door]He got up. He looked at the three of them at the table for a beat. He went to the door. The bell rang. He was gone.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/070.mp3"
     },
@@ -643,7 +643,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/104.mp3"
     },
     {
-      "text": "[view:daily_grind_interior dissolve]Tem sat at the corner table. Lena came back from the back with her bag and her coat. The two of them walked the four blocks to Lena's apartment in the rain.",
+      "text": "[view:daily_grind_interior_table dissolve]Tem sat at the corner table. Lena came back from the back with her bag and her coat. The two of them walked the four blocks to Lena's apartment in the rain.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/105.mp3"
     },

@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "She opened the door before they knocked."
+      "text": "[shot:insert door]She opened the door before they knocked."
     },
     {
       "t": "show",

@@ -355,3 +355,8 @@ position = Vector3(-2.000, 2.100, 4.600)
 rotation = Vector3(-0.6435, -0.0000, 0.0)
 metadata/fov = 50.0
 
+; (pass 686) "The path to the second pool visible in the basalt — a slight wear in the rock from the boots of people who had walked it." (vol7 ch18_pool n39): from the first pool along the Players_Path segments toward the second
+[node name="shot_insert_path" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.500, 2.800, 4.200)
+rotation = Vector3(-0.1546, -0.7372, 0.0)
+metadata/fov = 50.0

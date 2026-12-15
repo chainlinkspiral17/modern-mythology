@@ -129,7 +129,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen has put the bakery bag on the table between them. Bianca has poured two coffees. Eileen takes hers black.",
+      "text": "[shot:insert table]Eileen has put the bakery bag on the table between them. Bianca has poured two coffees. Eileen takes hers black.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/024.ogg"
     },
     {
@@ -493,7 +493,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen reaches across the table and squeezes Bianca's hand. The squeeze is brief, firm, the squeeze of a woman who has, in the past four months, become a person who knows how to squeeze a hand without making a thing of it.",
+      "text": "[shot:insert table]Eileen reaches across the table and squeezes Bianca's hand. The squeeze is brief, firm, the squeeze of a woman who has, in the past four months, become a person who knows how to squeeze a hand without making a thing of it.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/082.mp3"
     },
     {
@@ -503,7 +503,7 @@
     },
     {
       "t": "narrate",
-      "text": "She picks up the cinnamon roll.",
+      "text": "[shot:insert cinnamon_roll]She picks up the cinnamon roll.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/084.mp3"
     },
     {
@@ -611,7 +611,7 @@
     },
     {
       "t": "narrate",
-      "text": "Then she closes the door. She goes back to the kitchen. She picks up the coffee cups. She takes them to the sink. She rinses them. She puts them in the dishwasher.",
+      "text": "[shot:insert sink_light]Then she closes the door. She goes back to the kitchen. She picks up the coffee cups. She takes them to the sink. She rinses them. She puts them in the dishwasher.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/105.mp3"
     },
     {
@@ -707,7 +707,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drinks the last of her coffee.",
+      "text": "[shot:insert coffee]She drinks the last of her coffee.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/124.mp3"
     },
     {

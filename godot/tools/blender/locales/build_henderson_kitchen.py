@@ -358,44 +358,38 @@ def build_hero_props_2026_09():
     - THE LYRIC SHEET ("Jim has, on the table in front of him, a
       sheet of paper. Jesse ... recognizes the sheet of paper."):
       at the north-east corner beside the pot-roast lid.
-    - THE NOTEBOOK (the bridge lyrics, in Jesse's kid's-hand):
-      the small spiral at the south-west corner.
-    - THE GUITAR: the Telecaster on its stand by the stairs — he
-      carries it down to the kitchen doorway in the bridge
-      chapters.
+    - (pass 597: the notebook and the Telecaster built here are gone —
+      their cues play in jesse_bedroom.)
     """
     T = 0.76
     # ── THE CONTACT PRINTS · table NW corner ──
-    make_box("Contact_Prints_Sheet", (-0.42, 3.05, T + 0.001), (0.20, 0.13, 0.002),
+    # (pass 581) ch20_prints' table / ch22_foxhole's table: each sheet is its own night's
+    make_box("Contact_Prints_Sheet__henderson_kitchen_prints", (-0.42, 3.05, T + 0.001), (0.20, 0.13, 0.002),
              (0.90, 0.88, 0.84, 1.0))
     for fi2 in range(6):
-        make_box(f"Contact_Print_{fi2}", (-0.49 + (fi2 % 3) * 0.062, 3.02 + (fi2 // 3) * 0.06, T + 0.0025),
+        make_box(f"Contact_Print_{fi2}__henderson_kitchen_prints", (-0.49 + (fi2 % 3) * 0.062, 3.02 + (fi2 // 3) * 0.06, T + 0.0025),
                  (0.050, 0.045, 0.001), (0.22, 0.22, 0.24, 1.0))
     # ── THE LYRIC SHEET · table NE corner ──
-    make_box("Lyric_Sheet", (0.47, 3.05, T + 0.001), (0.15, 0.20, 0.002),
+    make_box("Lyric_Sheet__henderson_kitchen_lyrics", (0.47, 3.05, T + 0.001), (0.15, 0.20, 0.002),
              (0.94, 0.93, 0.88, 1.0))
-    make_box("Lyric_Sheet_Lines", (0.47, 3.08, T + 0.0025), (0.10, 0.10, 0.001),
+    make_box("Lyric_Sheet_Lines__henderson_kitchen_lyrics", (0.47, 3.08, T + 0.0025), (0.10, 0.10, 0.001),
              (0.40, 0.40, 0.44, 1.0))
-    # ── THE NOTEBOOK · table SW corner ──
-    make_box("Bridge_Notebook", (-0.45, 2.45, T + 0.006), (0.110, 0.150, 0.012),
-             (0.30, 0.44, 0.58, 1.0))
-    make_box("Bridge_Notebook_Wire", (-0.511, 2.45, T + 0.007), (0.010, 0.150, 0.014),
-             (0.55, 0.56, 0.58, 1.0))
-    # ── THE GUITAR · Telecaster on its stand by the stairs ──
-    # (draft 5: in the SW corner beside the kitchen doorway, its face to
-    # the room — it stood by three stub treads with its face to the wall)
-    gx, gy = -2.70, 0.42
-    make_box("Guitar_Body", (gx, gy, 0.22), (0.32, 0.06, 0.40), (0.72, 0.60, 0.34, 1.0))   # body on the stand's cradle (2026-09-08)
-    make_box("Guitar_Guard", (gx - 0.05, gy + 0.032, 0.20), (0.16, 0.004, 0.22), (0.12, 0.12, 0.12, 1.0))
-    make_box("Guitar_Neck", (gx + 0.02, gy, 0.695), (0.05, 0.04, 0.55), (0.62, 0.50, 0.32, 1.0))
-    make_box("Guitar_Head", (gx + 0.02, gy, 1.05), (0.07, 0.04, 0.16), (0.72, 0.60, 0.34, 1.0))
-    for sgn in (-1, 1):
-        make_box(f"Guitar_Stand_Leg_{'W' if sgn < 0 else 'E'}", (gx + sgn * 0.12, gy - 0.10, 0.15),
-                 (0.03, 0.03, 0.30), (0.20, 0.20, 0.22, 1.0))
-    make_box("Guitar_Stand_Foot", (gx, gy - 0.10, 0.015), (0.30, 0.06, 0.03), (0.20, 0.20, 0.22, 1.0))
-    # the cradle the body sits in (2026-09-24: the body stood 2 cm up,
-    # 4.5 cm in front of the stand, touching none of it)
-    make_box("Guitar_Stand_Cradle", (gx, gy - 0.035, 0.035), (0.30, 0.07, 0.03), (0.20, 0.20, 0.22, 1.0))
+    # ── (pass 597) 1:15 AM, vol6 ch22_sunday n6: "Jesse is at the kitchen table eating
+    # enchiladas his mother heated for him before going up to bed" — his place, the
+    # south side; view henderson_kitchen_night_late ──
+    LP = "__henderson_kitchen_night_late"
+    make_cyl("Late_Plate" + LP, (0.0, 2.52, T + 0.008), 0.115, 0.016, (0.93, 0.91, 0.86, 1.0), segments=16)
+    for k in range(2):
+        make_cyl(f"Late_Plate_Enchilada_{k}" + LP, (-0.01, 2.54 - k * 0.04, T + 0.033), 0.017, 0.12, (0.66, 0.22, 0.14, 1.0), axis='X', segments=8)
+        make_box(f"Late_Plate_Enchilada_{k}_Cheese" + LP, (-0.01, 2.54 - k * 0.04, T + 0.051), (0.085, 0.016, 0.004), (0.97, 0.88, 0.56, 1.0))
+    make_box("Late_Plate_Fork" + LP, (0.15, 2.52, T + 0.003), (0.02, 0.18, 0.004), (0.74, 0.75, 0.76, 1.0))
+    make_cyl("Late_Plate_Glass" + LP, (0.22, 2.68, T + 0.055), 0.032, 0.11, (0.80, 0.88, 0.92, 0.35), segments=12)
+    # (pass 597) NO notebook on this table and NO Telecaster by the doorway. Both were
+    # built (2026-09-01) for `insert notebook` / `insert guitar`, cues that have only
+    # ever played in his bedroom — "his Telecaster — the one in his bedroom" (ch14_
+    # live_oak n108), "the small spiral notebook ... on Jesse's nightstand" (ch20_
+    # prints n145) — and no kitchen line names either. They stood in every kitchen
+    # scene; their two frames here were orphans.
 
 
 def build_detail_2026_10():
@@ -619,6 +613,34 @@ def build_front_wall_2026_11():
     make_wall_outlet("Outlet_S", (0.55, 0.0), axis='X', face_sign=1, z=0.30)
 
 
+
+def build_iced_tea_2026_12():
+    """EILEEN'S ICED TEA (vol 6 ch6_jesse_bedroom n29-30; pass 705). "She
+    makes a pitcher of iced tea, because making iced tea is the small steady
+    thing she does when she does not, otherwise, know what to do, and because
+    by the time the pitcher is full, the song will be over, and Jesse will come
+    down for lunch". Only in henderson_kitchen_tea: the glass pitcher on the
+    counter between the sink and the stove, full, a glass poured beside it,
+    the long spoon in the pitcher.
+
+    Draft N+1: the tea box and the sugar out; the ice tray from the freezer;
+    Jesse's song from upstairs (the ceiling, the stair)."""
+    T = "__henderson_kitchen_tea"
+    px, py = -0.40, Y_BACK - 0.32
+    glass = (0.86, 0.90, 0.92, 0.22)
+    tea = (0.50, 0.24, 0.06, 1.0)     # strong, sun-tea dark: it read pale through the glass
+    make_lathe("Tea_Pitcher_Glass" + T, (px, py, TOP_Z),
+               [(0.0, 0.0), (0.075, 0.0), (0.080, 0.02), (0.078, 0.20), (0.070, 0.24), (0.0, 0.24)], glass, segments=16)
+    make_lathe("Tea_Pitcher_Tea" + T, (px, py, TOP_Z + 0.006),
+               [(0.0, 0.0), (0.070, 0.0), (0.073, 0.02), (0.071, 0.19), (0.0, 0.19)], tea, segments=16)
+    make_box("Tea_Pitcher_Handle" + T, (px - 0.095, py, TOP_Z + 0.13), (0.022, 0.03, 0.16), glass)
+    make_cyl("Tea_Pitcher_Spoon" + T, (px + 0.03, py + 0.02, TOP_Z + 0.21), 0.004, 0.30, (0.70, 0.70, 0.72, 1.0), segments=6)
+    gx, gy = px + 0.20, py + 0.05
+    make_lathe("Tea_Glass" + T, (gx, gy, TOP_Z),
+               [(0.0, 0.0), (0.032, 0.0), (0.036, 0.12), (0.0, 0.12)], glass, segments=14)
+    make_lathe("Tea_Glass_Tea" + T, (gx, gy, TOP_Z + 0.004),
+               [(0.0, 0.0), (0.029, 0.0), (0.032, 0.09), (0.0, 0.09)], tea, segments=14)
+
 def main():
     clear_scene()
     build_shell()
@@ -634,6 +656,7 @@ def main():
     build_fridge()
     build_ceiling_infra()
     build_hero_props_2026_09()
+    build_iced_tea_2026_12()
     # what is outside the window (2026-10-07, _props/views.py)
     make_view("View_S", "S", 0.0, -2.5, kind="front", ground_z=0.0, span=40.0, seed=2)
     # the ground past the far lawns (draft 5): between the houses across the

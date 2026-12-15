@@ -1,9 +1,10 @@
-"""Miller Back Porch — vol6's screened Texas porch (Bianca's), also
-reused as Tem's cabin porch in vol7. Rebuilt 2026-08-03 hero-prop
-pass: the prose specifies a SCREENED porch, her mother's wicker
-chair from Lubbock, the crepe myrtle in the yard corner, the door
-to the house, steps down to the browning yard, and (vol7) the
-smokers' tin + Eddvard's thumb-sized carved cedar on the rail.
+"""Miller Back Porch — vol6's screened Texas porch (Bianca's). It was
+once reused as Tem's cabin porch in vol7; the cabin has had its own porch
+since (cabin_porch*, in cabin_interior), and (pass 601) what that reuse
+left here is gone — see the note in build_hero_props_2026_09. Rebuilt
+2026-08-03 hero-prop pass: the prose specifies a SCREENED porch, her
+mother's wicker chair from Lubbock, the crepe myrtle in the yard corner,
+the door to the house, steps down to the browning yard.
 
 DRAFT 3 (2026-09-18, lore/_VISUAL_PROGRAM.md §3): the primitive
 upgrade — turned balusters on a bottom rail, the rocker on curved
@@ -116,10 +117,7 @@ def build_railing():
         make_lathe(f"Rail_Bal_{vi}", (vx, 0.10, 0.12),
                    [(0.022, 0.0), (0.022, 0.10), (0.032, 0.16), (0.02, 0.24), (0.026, 0.42), (0.02, 0.60),
                     (0.03, 0.70), (0.022, 0.78), (0.022, 0.86)], COL_WOOD, segments=8)
-    # vol7's rail-corner props: the small tin Tem keeps for the
-    # people who smoke, and the thumb-sized carved cedar Eddvard left
-    make_cyl("Smokers_Tin", (-2.20, 0.10, 1.05), 0.05, 0.03, (0.62, 0.62, 0.60, 1.0), segments=10)
-    make_box("Carved_Cedar", (2.30, 0.10, 1.06), (0.03, 0.02, 0.05), (0.52, 0.34, 0.22, 1.0))
+    # (pass 601) vol7's rail-corner props — Tem's smokers' tin, Eddvard's carved cedar — are gone.
 
 
 def build_chairs():
@@ -157,11 +155,24 @@ def build_chairs():
     for bi, bz in enumerate((0.56, 0.66, 0.76, 0.86, 0.96, 1.06)):
         make_box(f"Wicker_Back_Weave_{bi}", (wx, wy+0.195, bz), (0.44, 0.012, 0.04),
                  (0.74, 0.62, 0.42, 1.0) if bi % 2 == 0 else (0.86, 0.74, 0.52, 1.0))
+    # (pass 496) "The wicker chair is the wicker chair." (ch22) — its insert
+    # read the six bands as slats: the strands that cross them, the rolled
+    # rim along the back's top and the arms' fronts, the weave down the arm
+    # sides, so it is basketwork at insert distance
+    for si, sx_ in enumerate([wx - 0.20 + k * 0.05 for k in range(9)]):
+        make_box(f"Wicker_Back_Weave_Strand_{si}", (sx_, wy + 0.1875, 0.81), (0.012, 0.009, 0.56),
+                 (0.70, 0.58, 0.38, 1.0) if si % 2 == 0 else (0.80, 0.68, 0.46, 1.0))
+    make_tube("Wicker_Back_Rim", [(wx - 0.27, wy + 0.24, 1.15), (wx + 0.27, wy + 0.24, 1.15)], 0.028, (0.76, 0.64, 0.44, 1.0), segments=8)
     # Wide flat arms — "She puts the coffee cup down on the wicker
     # chair's arm"
     for ai, ax in enumerate((wx-0.34, wx+0.34)):
         make_box(f"Wicker_Arm_{ai}", (ax, wy, 0.60), (0.14, 0.52, 0.05), COL_WICKER)
         make_box(f"Wicker_ArmSide_{ai}", (ax, wy, 0.42), (0.10, 0.46, 0.32), COL_WICKER)
+        make_tube(f"Wicker_Arm_{ai}_Roll", [(ax - 0.07, wy - 0.26, 0.60), (ax + 0.07, wy - 0.26, 0.60)], 0.03, (0.76, 0.64, 0.44, 1.0), segments=8)
+        out = -1 if ai == 0 else 1
+        for bi, bz in enumerate((0.32, 0.40, 0.48)):
+            make_box(f"Wicker_ArmSide_{ai}_Weave_{bi}", (ax + out * 0.0515, wy, bz), (0.004, 0.42, 0.03),
+                     (0.72, 0.60, 0.40, 1.0) if bi % 2 == 0 else (0.86, 0.74, 0.52, 1.0))
     for li, (lx, ly) in enumerate(((-0.20, -0.18), (0.20, -0.18), (-0.20, 0.20), (0.20, 0.20))):
         make_lathe(f"Wicker_Leg_{li}", (wx+lx, wy+ly, 0.0), [(0.03, 0.0), (0.025, 0.04), (0.025, 0.30), (0.03, 0.37)], COL_WICKER, segments=8)
     # The coffee cup on the arm
@@ -274,11 +285,8 @@ def build_dressing():
     make_box("Doormat", (0.0, 0.55, 0.012), (0.90, 0.55, 0.02), (0.34, 0.26, 0.18, 1.0))
     make_floor_plant("Plant", (ROOM_W/2.0 - 0.55, ROOM_D - 0.6, 0.0),
                      palette={"leaf": COL_LEAF, "pot": COL_TERRA})
-    for row in range(3):
-        for col in range(4):
-            make_cyl(f"Firewood_{row}_{col}",
-                     (ROOM_W/2.0 - 0.38, 0.7 + col * 0.16, 0.072 + row * 0.15),   # the bottom row on the deck (was 5 cm up)
-                     0.072, 0.5, (0.40, 0.28, 0.18, 1.0), axis='X', segments=8)
+    # (pass 601) no firewood: a cabin's stack, on a screened porch in a Texas August. "The back
+    # porch is small. It is screened in. It has, against the back wall, a wicker chair" (ch11_kitchen n186-187).
     make_cyl("Hanger_Cord", (1.5, cy - 0.5, CEIL - 0.35), 0.004, 0.70, P.METAL_BLACK)
     make_cyl("Hanger_Pot", (1.5, cy - 0.5, CEIL - 0.78), 0.14, 0.14, COL_TERRA, segments=12)
     for li in range(6):
@@ -288,56 +296,24 @@ def build_dressing():
 
 
 def build_crow_2026_08():
-    """THE CROW (shot_marker_audit --props, 2026-08-12): cued 12+
-    times across vol 7 and never modeled anywhere. It waits on the
-    Millers' porch rail — the bird the prose keeps cutting to.
-    Rail_Top runs at z=1.00, y=0.10.
-    """
-    from _props.creatures import make_crow
-    make_crow("Crow", -1.15, 0.10, 1.03, facing=-1.0)
+    """(pass 601) NOTHING. This put vol 7's crow on the Millers' porch rail
+    ("cued 12+ times across vol 7 and never modeled anywhere") when vol 7's
+    porch scenes played here. They play on the cabin's own porch now; no
+    vol 6 line on this porch has a bird."""
+    return
 
 
 def build_hero_props_2026_09():
-    """HERO PROPS FOR THE BLIND CUES (shot_marker_audit, 2026-09-01).
-
-    Four distinct cues from the vol7 cabin chapters this porch
-    doubles for. The house door existed but as "HouseDoor" — one
-    unsplit token the cue matcher cannot see; renamed House_Door.
-    Built:
-
-    - THE CIGARETTE ("He put the cigarette out in the small tin
-      Tem kept on the porch"): a spent butt resting across the
-      Smokers_Tin's rim.
-    - THE BOWLS (ch20-21: the four at the milk crate): a milk
-      crate on the porch's east side with four spiral-rim cedar
-      bowls — the same bowl grammar as the bakery's.
-    - THE TRUCK ("an older Toyota that had belonged to Finn's
-      grandfather"): on a gravel turnaround in the yard, nose
-      toward the porch, headlights faced where the prose aims
-      them.
-    """
-    cedar = (0.55, 0.38, 0.26, 1.0)
-    cedar_dk = (0.44, 0.30, 0.20, 1.0)
-    # ── THE CIGARETTE · across the tin's rim (rim z 1.065) ──
-    make_cyl("Cigarette_Butt", (-2.20, 0.10, 1.072), 0.006, 0.050,
-             (0.90, 0.88, 0.82, 1.0), axis='X', segments=6)
-    # ── THE BOWLS · milk crate, porch east ──
-    make_box("Milk_Crate", (2.0, 1.3, 0.14), (0.38, 0.38, 0.28),
-             (0.72, 0.30, 0.24, 1.0))
-    for bi2, (bx3, by3) in enumerate(((1.912, 1.212), (2.088, 1.212),
-                                      (1.912, 1.388), (2.088, 1.388))):
-        make_cyl(f"Cedar_Bowl_{bi2}", (bx3, by3, 0.3075), 0.085, 0.055,
-                 cedar, segments=12)
-        make_cyl(f"Cedar_Bowl_Rim_{bi2}", (bx3, by3, 0.3375), 0.068, 0.005,
-                 cedar_dk, segments=12)
-    # ── THE TRUCK · gravel turnaround, yard (grade -0.44) ──
-    make_box("Gravel_Turnaround", (-2.2, -5.0, -0.415), (4.20, 3.20, 0.05),
-             (0.55, 0.52, 0.47, 1.0))
-    # draft 3: the pickup from the vehicle kit (profile body, lathed
-    # wheels, lights, grille, mirrors), nose toward the porch along Y,
-    # standing on the gravel at grade
-    from _props.vehicles import make_car
-    make_car("Finn_Truck", -2.2, -4.9, 4.6, (0.44, 0.48, 0.42, 1.0), pickup=True, along="Y", z0=-0.39)
+    """(pass 601) NOTHING. On 2026-09-01 this built four cues "from the vol7
+    cabin chapters this porch doubles for": a cigarette butt on Tem's
+    smokers' tin, a milk crate with the four cedar bowls, and Finn's
+    grandfather's Toyota on a gravel turnaround in the yard. The cabin has
+    its own porch (cabin_porch*); those cues play there. Here they stood in
+    five vol 6 chapters — Bianca in her mother's wicker chair at seven in
+    the morning, with a Toyota pickup in her back yard and four cedar bowls
+    on a crate beside her. No line on this porch names any of them (read:
+    ch11_eileen, ch11_kitchen, ch17_porch, ch22_bianca, ch22_sunday)."""
+    return
 
 
 def build_draft3_2026_09():

@@ -271,7 +271,7 @@ def build_sprinklers():
     # in the grass, half a metre behind the walk it etches
     mx = NORTH[4][1] - LOT_W / 2.0 + 0.9
     make_cyl("Miller_Cracked_Head", (mx, WALK_BACK + 0.5, 0.03), 0.03, 0.06, (0.24, 0.26, 0.24, 1.0), segments=6)
-    make_box("Miller_Head_Crack", (mx + 0.02, WALK_BACK + 0.5, 0.06), (0.012, 0.012, 0.02), (0.10, 0.10, 0.10, 1.0))
+    make_box("Miller_Sprinkler_Crack", (mx + 0.02, WALK_BACK + 0.5, 0.06), (0.012, 0.012, 0.02), (0.10, 0.10, 0.10, 1.0))
     # the surgical stream is a particle emitter too (Miller_Cracked_Head)
     make_box("Miller_Arc_Splash", (mx - 0.9, 4.25, 0.075), (0.60, 0.30, 0.004), (0.50, 0.52, 0.56, 1.0))
     make_box("Sidewalk_Etch_Stripe", (mx - 0.9, 4.25, 0.0715), (0.55, 0.10, 0.003), (0.46, 0.46, 0.44, 1.0))
@@ -371,22 +371,59 @@ def build_henderson_2026_09():
     bt = curb_park(0.0, 3.5, "X", +1, -4.2)
     make_car("Ben_Truck", bt[0], bt[1], 5.6, (0.22, 0.34, 0.24, 1.0), pickup=True)
     co = curb_park(0.0, 3.5, "X", +1, -13.0)
-    make_car("Corolla", co[0], co[1], 4.3, (0.72, 0.70, 0.64, 1.0))
+    make_car("Corolla", co[0], co[1], 4.3, (0.60, 0.64, 0.68, 1.0))   # (pass 602) vehicle_cab.COROLLA: one paint for Sam's car
     pv = curb_park(0.0, 3.5, "X", -1, 5.0)
     make_car("Patrol_Vehicle", pv[0], pv[1], 4.9, (0.92, 0.92, 0.90, 1.0), light_bar=True)
     make_box("Patrol_Door_Stripe", (5.05, -1.635, 0.62), (2.4, 0.01, 0.30), (0.16, 0.22, 0.40, 1.0))   # on the car's street-side flank (2026-09-22: 4 m west of the car)
     # the light post at the end of the Henderson driveway, on the sidewalk edge
     make_cyl("Henderson_Light_Post", (3.4, 5.3, 1.57), 0.06, 3.14, (0.30, 0.30, 0.32, 1.0), segments=8)   # from the ground
     make_box("Henderson_Light_Post_Head", (3.4, 5.3, 3.24), (0.30, 0.30, 0.20), (0.96, 0.92, 0.78, 1.0))
-    # Maya's bike, chained to the post, wet
+    # Maya's bike, chained to the post, wet.
+    # (pass 507) "Maya arrives third. She is on her bike" (ch5 n26-28): its
+    # insert framed two black twelve-sided discs and four red sticks. A
+    # bicycle: tyres and rims round the hubs, spokes, the diamond frame
+    # (top, down and seat tubes, paired chain- and seat-stays, the fork), the
+    # seatpost and saddle, stem, bars and grips, the chainring, cranks and
+    # pedals. One object (join_prefix) — the street's draw calls stay put.
+    import math as _m
+    BX = 3.8
+    RED = (0.62, 0.22, 0.24, 1.0)
+    TYRE = (0.12, 0.12, 0.13, 1.0)
+    STEEL = (0.62, 0.63, 0.66, 1.0)
+    def _ring(name, cy, cz, r, tr, col, n=24):
+        pts = [(BX, cy + r * _m.cos(2 * _m.pi * k / n), cz + r * _m.sin(2 * _m.pi * k / n)) for k in range(n + 1)]
+        make_tube(name, pts, tr, col, segments=6)
     for wi, wy in enumerate((5.0, 6.05)):
-        make_cyl(f"Maya_Bike_Wheel_{wi}", (3.8, wy, 0.33), 0.33, 0.04, (0.14, 0.14, 0.15, 1.0), axis="X", segments=12)
-    make_box("Maya_Bike_Frame_Top", (3.8, 5.52, 0.86), (0.03, 0.62, 0.03), (0.62, 0.22, 0.24, 1.0))
-    make_box("Maya_Bike_Frame_Down", (3.8, 5.52, 0.62), (0.03, 0.46, 0.03), (0.62, 0.22, 0.24, 1.0))
-    make_box("Maya_Bike_SeatTube", (3.8, 5.35, 0.765), (0.03, 0.03, 0.31), (0.62, 0.22, 0.24, 1.0))   # down bar to seat (2026-09-22: the seat, top bar and bars hung loose)
-    make_box("Maya_Bike_HeadTube", (3.8, 5.88, 0.80), (0.03, 0.03, 0.36), (0.62, 0.22, 0.24, 1.0))
-    make_box("Maya_Bike_Seat", (3.8, 5.25, 0.94), (0.10, 0.20, 0.05), (0.14, 0.14, 0.15, 1.0))
-    make_box("Maya_Bike_Bars", (3.8, 5.90, 0.98), (0.44, 0.03, 0.03), (0.30, 0.30, 0.32, 1.0))
+        _ring(f"Maya_Bike_Tyre_{wi}", wy, 0.33, 0.305, 0.026, TYRE)
+        _ring(f"Maya_Bike_Rim_{wi}", wy, 0.33, 0.272, 0.009, STEEL)
+        make_cyl(f"Maya_Bike_Hub_{wi}", (BX, wy, 0.33), 0.022, 0.09, STEEL, axis="X", segments=10)
+        for k in range(12):
+            a = 2 * _m.pi * k / 12
+            make_tube(f"Maya_Bike_Spoke_{wi}_{k}", [(BX, wy + 0.02 * _m.cos(a), 0.33 + 0.02 * _m.sin(a)),
+                                                    (BX, wy + 0.268 * _m.cos(a), 0.33 + 0.268 * _m.sin(a))], 0.0025, STEEL, segments=3)
+    R, BB, ST, HT, HB, F = (5.0, 0.33), (5.42, 0.30), (5.30, 0.86), (5.86, 0.86), (5.90, 0.64), (6.05, 0.33)
+    def _tube(name, a, b, r=0.016, x=BX):
+        make_tube(name, [(x, a[0], a[1]), (x, b[0], b[1])], r, RED, segments=8)
+    _tube("Maya_Bike_Top_Tube", ST, HT)
+    _tube("Maya_Bike_Down_Tube", HB, BB, r=0.019)
+    _tube("Maya_Bike_Seat_Tube", BB, ST)
+    _tube("Maya_Bike_Head_Tube", HB, HT, r=0.02)
+    for sx, nm in ((-0.04, "L"), (0.04, "R")):
+        _tube(f"Maya_Bike_Chainstay_{nm}", R, BB, r=0.010, x=BX + sx)
+        _tube(f"Maya_Bike_Seatstay_{nm}", R, ST, r=0.009, x=BX + sx)
+        _tube(f"Maya_Bike_Fork_{nm}", HB, F, r=0.011, x=BX + sx)
+    make_tube("Maya_Bike_Seatpost", [(BX, 5.30, 0.86), (BX, 5.28, 0.94)], 0.012, STEEL, segments=8)
+    make_box("Maya_Bike_Seat", (BX, 5.265, 0.955), (0.09, 0.22, 0.04), (0.14, 0.14, 0.15, 1.0))
+    make_tube("Maya_Bike_Stem", [(BX, 5.86, 0.86), (BX, 5.88, 0.97)], 0.012, STEEL, segments=8)
+    make_tube("Maya_Bike_Bars", [(BX - 0.22, 5.93, 0.99), (BX - 0.08, 5.90, 0.975), (BX + 0.08, 5.90, 0.975), (BX + 0.22, 5.93, 0.99)], 0.011, STEEL, segments=8)
+    for sx, nm in ((-0.20, "L"), (0.20, "R")):
+        make_cyl(f"Maya_Bike_Grip_{nm}", (BX + sx, 5.925, 0.988), 0.016, 0.09, (0.14, 0.14, 0.15, 1.0), axis="X", segments=8)
+    make_cyl("Maya_Bike_Chainring", (BX + 0.045, BB[0], BB[1]), 0.085, 0.008, STEEL, axis="X", segments=16)
+    for sx, sgn, nm in ((0.06, 1, "R"), (-0.06, -1, "L")):
+        tip = (BB[0] + 0.10 * sgn, BB[1] - 0.12 * sgn)
+        make_tube(f"Maya_Bike_Crank_{nm}", [(BX + sx, BB[0], BB[1]), (BX + sx, tip[0], tip[1])], 0.009, STEEL, segments=4)
+        make_box(f"Maya_Bike_Pedal_{nm}", (BX + sx + 0.04 * (1 if sx > 0 else -1), tip[0], tip[1]), (0.08, 0.06, 0.02), (0.20, 0.20, 0.22, 1.0))
+    join_prefix("Maya_Bike")
     make_box("Bike_Chain", (3.6, 5.30, 0.75), (0.34, 0.02, 0.02), (0.36, 0.36, 0.38, 1.0))
     # the garage door's single open vent at the top, the Telecaster light in it
     make_box("Henderson_Garage_Vent", (1.1, FRONT_Y - 0.065, 2.30), (0.60, 0.01, 0.10), (0.98, 0.86, 0.58, 1.0))   # on the garage header (2026-09-22: 4 cm off it)
@@ -424,7 +461,7 @@ def build_home_cars_2026_11():
     south = dict(SOUTH)
     gx_n = lambda tag: north[tag] + 3.1          # build_house: the garage side of a north lot
     gx_s = lambda tag: south[tag] - 3.1
-    make_car("Home_Corolla", gx_n("Miller"), 10.60, 4.3, (0.72, 0.70, 0.64, 1.0), along="Y", z0=DRIVE_TOP)
+    make_car("Home_Corolla", gx_n("Miller"), 10.60, 4.3, (0.60, 0.64, 0.68, 1.0), along="Y", z0=DRIVE_TOP)
     make_car("Home_Jim_Truck", gx_n("Lot1414"), 10.30, 5.6, (0.20, 0.24, 0.32, 1.0), pickup=True, along="Y", z0=DRIVE_TOP)
     make_car("Home_1408_Car", gx_n("Lot1408"), 10.50, 4.5, (0.46, 0.16, 0.14, 1.0), along="Y", z0=DRIVE_TOP)
     make_car("Home_1420_Car", gx_n("Lot1420"), 10.70, 4.1, (0.30, 0.42, 0.52, 1.0), hatch=True, along="Y", z0=DRIVE_TOP)
@@ -435,13 +472,15 @@ def build_home_cars_2026_11():
 # `<Group>__<preset>[__<preset>…]`; Background3D drops a tagged node (and so
 # its group) for every preset it does not name (the Kwik Stop's Peugeot does
 # the same). Names stay under Blender's 63 characters.
-#   the curb at the Hendersons' — ch5's rainy night, and the night view
-#     whose `insert cars` frames one of them
+#   the curb at the Hendersons' — ch5's rainy night and its states (pass 627: not
+#     the night street, whose chapters never park Ben or Sam there)
 #   the vigil's white sedan — the night views, and ch4's storm (its
 #     `insert sedan`); not the Sunday-dawn prelude
 #   the cars at home — the dawn street and the storm
 VIEW_GROUPS = (
-    ("Curb5__meadowlark_circle_henderson__meadowlark_circle_night", ("Ben_Truck", "Corolla", "Patrol_")),
+    # (pass 619) a group name: the curb is in three views now (+ meadowlark_circle_henderson_ben,
+    # ch5's "Ben arrives first", which strips the Corolla) and three names overran 63 characters
+    ("Curb5__mc_curb", ("Ben_Truck", "Corolla", "Patrol_")),
     ("Vigil__meadowlark_circle_night__meadowlark_circle_storm", ("White_Sedan", "Vigil_Thermos")),
     ("AtHome__meadowlark_circle__meadowlark_circle_storm", ("Home_",)),
 )

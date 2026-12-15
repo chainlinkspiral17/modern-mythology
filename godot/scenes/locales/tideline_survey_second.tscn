@@ -354,3 +354,9 @@ metadata/fov = 45.0
 position = Vector3(9.000, 2.150, -3.500)
 rotation = Vector3(-0.4951, -0.0000, 0.0)
 metadata/fov = 50.0
+
+; (pass 682) "At the edge: an old man. In waders to the waist. Kneeling at the edge. White hair under a wool cap." (vol7 ch18_pool n43): from where Finn stands across the pool, at the old man on his knee hollows at the west rim
+[node name="shot_closeup_old_man" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(10.600, 2.600, -5.000)
+rotation = Vector3(-0.0575, 1.2791, 0.0)
+metadata/fov = 35.0

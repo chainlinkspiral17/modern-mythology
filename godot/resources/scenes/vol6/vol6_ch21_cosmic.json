@@ -53,7 +53,7 @@
     },
     {
       "t": "narrate",
-      "text": "The brass bell above the door — the one from the 1994 estate sale that the previous owner had heard something in — chimes its small dry chime.",
+      "text": "[shot:insert bell]The brass bell above the door — the one from the 1994 estate sale that the previous owner had heard something in — chimes its small dry chime.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/010.mp3"
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "t": "narrate",
-      "text": "She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
+      "text": "[shot:insert door]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/013.mp3"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "t": "narrate",
-      "text": "She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert coffee_maker]She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/019.mp3"
     },
     {
@@ -131,7 +131,7 @@
     },
     {
       "t": "narrate",
-      "text": "He talks, at the counter while Maya rings him up, about a panel he had streamed from Comicpalooza on Friday night.",
+      "text": "[shot:insert register]He talks, at the counter while Maya rings him up, about a panel he had streamed from Comicpalooza on Friday night.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/026.mp3"
     },
     {
@@ -484,7 +484,7 @@
     },
     {
       "t": "narrate",
-      "text": "She continues to the counter. She steps behind it. She sets the Speak & Spell on the shelf under the register where she has been keeping her wallet during the shift. She does not put the Speak & Spell back in the office.",
+      "text": "[shot:insert speak_spell]She continues to the counter. She steps behind it. She sets the Speak & Spell on the shelf under the register where she has been keeping her wallet during the shift. She does not put the Speak & Spell back in the office.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/087.mp3"
     },
     {
@@ -812,12 +812,12 @@
     },
     {
       "t": "narrate",
-      "text": "She picks up the Speak & Spell from under the register. She carries it back to the office. She does not put it back on the shelf above the file cabinet.",
+      "text": "[shot:insert speak_spell]She picks up the Speak & Spell from under the register. She carries it back to the office. She does not put it back on the shelf above the file cabinet.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/144.mp3"
     },
     {
       "t": "narrate",
-      "text": "She sets it instead on Rick's desk, next to the spiral notebook, with a small folded sticky-note on which she writes, in her own handwriting: Saturday — went red for a customer named Tom Bell, recovered fast.",
+      "text": "[shot:insert notebook]She sets it instead on Rick's desk, next to the spiral notebook, with a small folded sticky-note on which she writes, in her own handwriting: Saturday — went red for a customer named Tom Bell, recovered fast.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/145.mp3"
     },
     {

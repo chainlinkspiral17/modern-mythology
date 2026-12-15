@@ -128,12 +128,12 @@
       "voice": "assets/audio/voice/vol7_ch4_alone/024.mp3"
     },
     {
-      "text": "She built the fire back up with the cedar in the basket beside the stove, set the kettle, sat at the small wooden table beside the kerosene lamp, and let the cabin come up to temperature around her.",
+      "text": "[shot:insert stove]She built the fire back up with the cedar in the basket beside the stove, set the kettle, sat at the small wooden table beside the kerosene lamp, and let the cabin come up to temperature around her.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_alone/025.mp3"
     },
     {
-      "text": "She made coffee at one and drank it at the table. Through the south window the rain came down through the cedars at the rate it had been coming down all week. The creek behind the cabin was running. The forest dripped.",
+      "text": "[shot:insert south_window]She made coffee at one and drank it at the table. Through the south window the rain came down through the cedars at the rate it had been coming down all week. The creek behind the cabin was running. The forest dripped.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_alone/026.mp3"
     },

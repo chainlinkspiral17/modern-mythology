@@ -460,7 +460,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
+      "text": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/082.mp3"
     },
     {
@@ -470,7 +470,7 @@
     },
     {
       "t": "narrate",
-      "text": "At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
+      "text": "[shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/084.ogg"
     },
     {
@@ -480,7 +480,7 @@
     },
     {
       "t": "narrate",
-      "text": "At eleven-fifty-one, Chief Miller — who has been at the east-side building since eight-thirty — is back in his truck in his own driveway. He sits. He does not go inside. He is on the phone. At eleven-fifty-five, he hangs up.",
+      "text": "[view:meadowlark_circle_night]At eleven-fifty-one, Chief Miller — who has been at the east-side building since eight-thirty — is back in his truck in his own driveway. He sits. He does not go inside. He is on the phone. At eleven-fifty-five, he hangs up.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/086.ogg"
     },
     {

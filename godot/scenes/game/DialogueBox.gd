@@ -900,14 +900,49 @@ func _pause_mult_after(shown: String) -> float:
 			return 1.0
 
 
+# (pass 578) WHICH BRACKETS ARE MARKUP. The two counters below skipped every
+# `[...]` as a BBCode tag. A line written in brackets — interlude ii's slug
+# lines, "[ FINN — Cape Perpetua trail, 6:42 AM, fog bank approaching ]" —
+# then counted ZERO visible characters: the reveal never ran, never ended,
+# and the box stood empty until a click finished the "typing". The label
+# itself prints an unknown tag as text, so only the tags it knows are
+# markup; anything else in brackets is the line.
+const _BBCODE_TAGS: Dictionary = {
+	"b": true, "i": true, "u": true, "s": true, "code": true, "p": true, "br": true, "hr": true,
+	"center": true, "left": true, "right": true, "fill": true, "indent": true,
+	"url": true, "img": true, "font": true, "font_size": true, "color": true, "bgcolor": true,
+	"fgcolor": true, "outline_size": true, "outline_color": true, "table": true, "cell": true,
+	"ul": true, "ol": true, "lb": true, "rb": true, "hint": true, "dropcap": true,
+	"opentype_features": true, "lang": true, "char": true,
+	"pulse": true, "wave": true, "tornado": true, "shake": true, "fade": true, "rainbow": true,
+}
+
+
+# The index just past the BBCode tag that opens at text[i] ("[" there), or
+# -1 when the bracket is not a tag the label knows.
+func _tag_end(text: String, i: int) -> int:
+	var end: int = text.find("]", i)
+	if end == -1:
+		return -1
+	var inner: String = text.substr(i + 1, end - i - 1)
+	if inner.begins_with("/"):
+		inner = inner.substr(1)
+	var stop: int = inner.length()
+	for sep: String in [" ", "="]:
+		var at: int = inner.find(sep)
+		if at != -1 and at < stop:
+			stop = at
+	return end + 1 if _BBCODE_TAGS.has(inner.substr(0, stop)) else -1
+
+
 func _substr_visible(text: String, n: int) -> String:
 	var count := 0
 	var i     := 0
 	while i < text.length() and count < n:
 		if text[i] == "[":
-			var end: int = text.find("]", i)
+			var end: int = _tag_end(text, i)
 			if end != -1:
-				i = end + 1
+				i = end
 				continue
 		count += 1
 		i     += 1
@@ -919,9 +954,9 @@ func _count_visible(text: String) -> int:
 	var i     := 0
 	while i < text.length():
 		if text[i] == "[":
-			var end: int = text.find("]", i)
+			var end: int = _tag_end(text, i)
 			if end != -1:
-				i = end + 1
+				i = end
 				continue
 		count += 1
 		i     += 1

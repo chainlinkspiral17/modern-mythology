@@ -107,9 +107,24 @@ def build_shell():
                  (0.20, 0.22, CEIL), COL_WALL)
     # The door itself is UP: rolled panel sections lying under the
     # ceiling along the tracks, plus the curved track pair.
+    # (pass 681) UP in the open views only (group hg_up); ch5's
+    # henderson_garage_closed has it DOWN — "The garage door is closed
+    # against the rain" (vol6 ch5 n17, 19:14 to the end of practice) — four
+    # sections stacked in the opening, inside the jambs, a pull handle,
+    # the bottom seal on the slab.
     for k in range(4):
-        make_box(f"Door_Panel_{k}", (0.0, 0.55 + k * 0.42, CEIL - 0.10),
+        make_box(f"Door_Panel_{k}__hg_up", (0.0, 0.55 + k * 0.42, CEIL - 0.10),
                  (ROOM_W - 0.7, 0.40, 0.05), COL_DOOR)
+    DC = "__henderson_garage_closed"
+    sec_h = (CEIL - 0.30) / 4.0
+    for k in range(4):
+        make_box(f"Door_Closed_{k}" + DC, (0.0, 0.08, 0.02 + sec_h * (k + 0.5)),
+                 (ROOM_W - 0.42, 0.05, sec_h - 0.012), COL_DOOR)
+        # the sections' raised-panel rails, read from inside
+        make_box(f"Door_Closed_Rail_{k}" + DC, (0.0, 0.112, 0.02 + sec_h * k + 0.03),
+                 (ROOM_W - 0.50, 0.012, 0.04), COL_TRACK)
+    make_box("Door_Closed_Handle" + DC, (0.0, 0.12, 0.62), (0.22, 0.03, 0.04), COL_STEEL_DK)
+    make_box("Door_Closed_Seal" + DC, (0.0, 0.08, 0.01), (ROOM_W - 0.42, 0.07, 0.02), (0.08, 0.08, 0.09, 1.0))
     for sgn in (-1, 1):
         make_box(f"Door_Track_{sgn:+d}", (sgn * (ROOM_W / 2.0 - 0.32), 1.2, CEIL - 0.16),
                  (0.05, 2.4, 0.05), COL_TRACK)

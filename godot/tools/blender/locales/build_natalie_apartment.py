@@ -543,11 +543,16 @@ def build_hero_props_2026_09():
     wood = (0.46, 0.34, 0.24, 1.0)
     wood_dk = (0.38, 0.28, 0.19, 1.0)
     # ── THE DOOR · hung on the existing hinges (x -1.10) ──
-    make_box("Front_Door", (-0.65, 0.06, 1.05), (0.90, 0.05, 2.10),
+    # (pass 545) SHUT in the room's two views; natalie_apartment_night_open
+    # (ch18 n78-123, Miriam at the door) swings it in: build_door_open_2026_12
+    # (pass 703) a group: the cat (pass 631) and gale twins lost the door —
+    # the tag that listed every view overran Blender's 63-character names
+    SHUT = "__na_shut"
+    make_box("Front_Door" + SHUT, (-0.65, 0.06, 1.05), (0.90, 0.05, 2.10),
              (0.52, 0.40, 0.28, 1.0))
-    make_cyl("Front_Door_Knob", (-0.30, 0.105, 1.02), 0.030, 0.040,
+    make_cyl("Front_Door_Knob" + SHUT, (-0.30, 0.105, 1.02), 0.030, 0.040,
              (0.66, 0.56, 0.34, 1.0), axis='Y', segments=8)
-    make_box("Front_Door_Chain_Plate", (-0.36, 0.09, 1.45), (0.060, 0.010, 0.030),
+    make_box("Front_Door_Chain_Plate" + SHUT, (-0.36, 0.09, 1.45), (0.060, 0.010, 0.030),
              (0.62, 0.62, 0.60, 1.0))
     # ── THE DESK · under the SE window ──
     make_box("Writing_Desk_Top", (1.75, 0.70, 0.74), (0.90, 0.50, 0.04), wood)
@@ -567,7 +572,12 @@ def build_hero_props_2026_09():
     # ── NATALIE'S PHONE · kitchen counter north (top 0.98) ──
     # (2026-10-02: "Natalies_Phone" carried the closeup-natalie cue word)
     # its screen lit: it rings (ch12) — the phone was a black slab on a dark counter
-    make_smartphone("Her_Phone", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
+    # (pass 542) at night it RINGS: "Her phone, on the kitchen counter, rang
+    # ... The screen said NICOLA G." (ch12 n66-73) — the incoming-call
+    # screen (name bar, red and green buttons); on the lock screen at fov 24
+    # its rim and dim wallpaper read as a paperback. By day, the lock screen.
+    make_smartphone("Her_Phone__natalie_apartment_night", -1.85, 5.05, (0.9855) - 0.0055, state="call", along="Y", w=0.070, l=0.140)
+    make_smartphone("Her_Phone__na_lock", -1.85, 5.05, (0.9855) - 0.0055, state="lock", along="Y", w=0.070, l=0.140)   # (pass 456) a phone, not a dark slab
 
 
 def build_draft3_2026_09():
@@ -601,7 +611,11 @@ def build_draft3_2026_09():
     make_box("Out_W_LitWin", (-7.78, 3.4, 1.6), (0.02, 1.0, 1.2), (0.96, 0.82, 0.52, 1.0))
     make_lathe("Out_W_Oak_Trunk", (-6.2, 4.6, 0.0), [(0.30, 0.0), (0.24, 2.0), (0.18, 3.4), (0.0, 3.4)], (0.30, 0.24, 0.18, 1.0), segments=8)
     make_blob("Out_W_Oak_Canopy", (-6.2, 4.4, 4.6), 2.6, (0.24, 0.34, 0.22, 1.0), noise=0.22, seed=17, squash=0.7)
-    make_box("Out_S_Ground", (0.0, -4.0, -0.03), (16.0, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    # (pass 545) the ground in three, round the stairwell below the front
+    # door's landing (x -1.40..0.10, y to -3.9: build_door_open_2026_12)
+    make_box("Out_S_Ground", (-4.70, -4.0, -0.03), (6.60, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    make_box("Out_S_Ground_E", (4.05, -4.0, -0.03), (7.90, 7.0, 0.05), (0.30, 0.30, 0.32, 1.0))
+    make_box("Out_S_Ground_S", (-0.65, -5.70, -0.03), (1.50, 3.60, 0.05), (0.30, 0.30, 0.32, 1.0))
     make_box("Out_S_Facade", (0.0, -8.0, 2.4), (16.0, 0.4, 4.8), (0.52, 0.46, 0.40, 1.0))
     make_lathe("Out_S_Lamp_Pole", (3.2, -3.2, 0.0), [(0.12, 0.0), (0.06, 0.1), (0.05, 3.6), (0.0, 3.6)], (0.28, 0.28, 0.30, 1.0), segments=8)
     make_lathe("Out_S_Lamp_Globe", (3.2, -3.2, 3.6), [(0.0, 0.0), (0.16, 0.06), (0.14, 0.28), (0.0, 0.32)], (0.98, 0.88, 0.66, 1.0), segments=10)
@@ -658,6 +672,175 @@ def build_draft4_2026_10():
         make_rot_box(f"Floor_Fan_Card_{ci}", (RUG_X + 0.35 + 0.10 * math.sin(a), RUG_Y + 0.35 + 0.10 * math.cos(a), 0.0235 + ci * 0.0006), (0.07, 0.11, 0.0008), (0.86, 0.82, 0.70, 1.0), yaw=-a)
 
 
+def build_door_open_2026_12():
+    """THE DOOR OPEN (pass 545). "She opened the apartment door. She stepped
+    back into the middle of the room ... Then feet, climbing the narrow
+    stair ... A figure arrived at the landing" (vol5 ch18 n78-82); "Miriam
+    set her canvas bag down at the door" (n96); "Natalie locked the door
+    behind them" (n123). The door stood shut in every view and the doorway
+    opened on nothing. The view natalie_apartment_night_open (a twin of the
+    night, cued [view:] at n78 and back at n124) swings the leaf out onto
+    the landing on its hinges, and the landing is built behind it for every
+    view: a 1.3 m stair hall, the landing a metre deep, the narrow stair
+    dropping away south, its rail and newel, a bare bulb (its light is the
+    twin view's, in the .tscn). Draft 2 targets: the stair's lower flight
+    and the street door at its foot; the chain hanging loose on the open
+    leaf; the bulb's glow on the landing's ceiling."""
+    OPEN = "__natalie_apartment_night_open"
+    door = (0.52, 0.40, 0.28, 1.0)
+    # out onto the landing, 95 degrees, back against the stair hall's west
+    # wall: swung in, it stood in the room's establish frame and Natalie's
+    # closeup, and flat against the room's wall it would hit her coat
+    th = math.radians(-95.0)
+    hx, hy, L = -1.10, -0.06, 0.90
+    cx, cy = hx + math.cos(th) * L / 2.0, hy + math.sin(th) * L / 2.0
+    make_rot_box("Front_Door_Open" + OPEN, (cx, cy, 1.05), (L, 0.05, 2.10), door, yaw=th)
+    kx, ky = hx + math.cos(th) * 0.78 + 0.045 * math.sin(th), hy + math.sin(th) * 0.78 - 0.045 * math.cos(th)
+    make_cyl("Front_Door_Open_Knob" + OPEN, (kx, ky, 1.02), 0.030, 0.040, (0.66, 0.56, 0.34, 1.0), axis='X', segments=8)
+    # ── the stair hall: x -1.40..0.10, from the wall's outer face south ──
+    hall_wall = (0.60, 0.56, 0.48, 1.0)
+    floor_c = (0.36, 0.28, 0.20, 1.0)
+    tread = (0.40, 0.31, 0.22, 1.0)
+    nose = (0.30, 0.23, 0.16, 1.0)
+    X0, X1, Y_IN, Y_END = -1.40, 0.10, -0.10, -3.90
+    make_box("Landing_Floor", ((X0 + X1) / 2.0, -0.50, -0.02), (X1 - X0, 1.00, 0.04), floor_c)   # under the threshold to the stair's head
+    make_box("Landing_Wall_W", (X0 - 0.05, (Y_IN + Y_END) / 2.0, 0.10), (0.10, Y_IN - Y_END, 5.00), hall_wall)
+    make_box("Landing_Wall_E", (X1 + 0.05, (Y_IN + Y_END) / 2.0, 0.10), (0.10, Y_IN - Y_END, 5.00), hall_wall)
+    make_box("Landing_Wall_S", ((X0 + X1) / 2.0, Y_END - 0.05, 0.10), (X1 - X0 + 0.20, 0.10, 5.00), hall_wall)
+    make_box("Landing_Ceiling", ((X0 + X1) / 2.0, (Y_IN + Y_END) / 2.0, 2.65), (X1 - X0 + 0.20, Y_IN - Y_END, 0.10), (0.70, 0.68, 0.62, 1.0))
+    # the narrow stair, dropping south from the landing's edge
+    for k in range(12):
+        top = -0.18 * (k + 1)
+        y0 = -1.0 - 0.24 * k
+        make_box(f"Landing_Stair_Step_{k}", ((X0 + X1) / 2.0, y0 - 0.12, top - 0.09), (X1 - X0, 0.24, 0.18), tread)
+        make_box(f"Landing_Stair_Nose_{k}", ((X0 + X1) / 2.0, y0 - 0.012, top - 0.012), (X1 - X0, 0.024, 0.024), nose)
+    make_box("Landing_Stair_Foot", ((X0 + X1) / 2.0, (-1.0 - 0.24 * 12 + Y_END) / 2.0, -2.18), (X1 - X0, -1.0 - 0.24 * 12 - Y_END, 0.04), floor_c)
+    # the rail on the east wall and the newel at the landing's edge
+    rail = (0.34, 0.26, 0.18, 1.0)
+    make_tube("Landing_Stair_Rail", [(X1 - 0.06, -1.0, 0.90), (X1 - 0.06, -1.0 - 0.24 * 12, 0.90 - 0.18 * 12)], 0.022, rail, segments=6)
+    for k in (0, 1):
+        make_box(f"Landing_Stair_Rail_Bracket_{k}", (X1 - 0.02, -1.4 - k * 1.6, 0.87 - (0.4 + k * 1.6) * 0.75), (0.06, 0.03, 0.03), (0.30, 0.30, 0.32, 1.0))
+    make_box("Landing_Newel", (X1 - 0.08, -1.0, 0.48), (0.09, 0.09, 0.96), rail)
+    make_box("Landing_Newel_Cap", (X1 - 0.08, -1.0, 0.98), (0.12, 0.12, 0.04), rail)
+    # the bare bulb over the landing
+    make_box("Landing_Bulb_Base", ((X0 + X1) / 2.0, -0.55, 2.585), (0.10, 0.10, 0.03), (0.86, 0.84, 0.80, 1.0))
+    make_cyl("Landing_Bulb", ((X0 + X1) / 2.0, -0.55, 2.525), 0.035, 0.09, (1.00, 0.92, 0.70, 1.0), segments=8)
+
+
+def build_borges_2026_12():
+    """THE BORGES (pass 549). "The book she had been reading — a slim volume
+    of Borges, dog-eared and annotated with cryptic symbols only she
+    understood — lay open on the floor. Time forks perpetually toward
+    innumerable futures." (vol5 ch12 n63). Open face-up on the floorboards
+    between the futon and the low table, at the futon's north end where she
+    curled up (n62): the dark cover, the two page blocks splayed up off the
+    spine, lines of type, her red marks in the margins, a dog-eared corner.
+    Draft 2 targets: the title on its spine as hero art (the user
+    generates); a pencil beside it."""
+    bx, by, th = 2.38, 3.22, math.radians(24.0)
+    c_, s_ = math.cos(th), math.sin(th)
+
+    def W(u, v):
+        return (bx + u * c_ - v * s_, by + u * s_ + v * c_)
+
+    cover = (0.18, 0.26, 0.36, 1.0)
+    page = (0.92, 0.88, 0.78, 1.0)
+    ink = (0.22, 0.20, 0.20, 1.0)
+    red = (0.70, 0.16, 0.14, 1.0)
+    x, y = W(0.0, 0.0)
+    make_rot_box("Borges_Book_Cover", (x, y, 0.003), (0.272, 0.205, 0.006), cover, yaw=th)
+    for side, sg in (("L", -1), ("R", 1)):
+        x, y = W(sg * 0.066, 0.0)
+        make_rot_box(f"Borges_Book_Page_{side}", (x, y, 0.0135), (0.126, 0.196, 0.015), page, yaw=th, pitch=-sg * 0.07)
+        for li in range(5):
+            x, y = W(sg * 0.068, 0.062 - li * 0.030)
+            make_rot_box(f"Borges_Book_Line_{side}_{li}", (x, y, 0.0215 + 0.004 * (0.5 if sg > 0 else 0.5)), (0.088 - 0.01 * (li % 2), 0.004, 0.001), ink, yaw=th)
+    for mi, (u, v) in enumerate(((0.118, 0.030), (-0.120, -0.040), (0.112, -0.070))):
+        x, y = W(u, v)
+        make_rot_box(f"Borges_Book_Mark_{mi}", (x, y, 0.0225), (0.010, 0.018, 0.001), red, yaw=th + 0.6)
+    x, y = W(0.110, 0.080)
+    make_rot_box("Borges_Book_Dog_Ear", (x, y, 0.0225), (0.026, 0.026, 0.002), (0.82, 0.78, 0.68, 1.0), yaw=th + math.radians(45))
+
+
+def build_cat_2026_12():
+    """(pass 631) "The cat from down the hall had, at some point in the past four
+    hours, let itself in through the window and was asleep on the futon in the exact
+    spot Nicola had slept. Natalie did not, this morning, evict it" (Moon n192) —
+    and "went to sleep on the rug beside the cat" (n196). A grey loaf on the
+    futon's seat (top z 0.45), only in natalie_apartment_cat (n192 on)."""
+    from _props.creatures import make_cat
+    make_cat("Hall_Cat__natalie_apartment_cat", 2.94, 2.72, 0.45, heading='-X', pose='loaf', scale=1.15)
+
+
+
+def build_gale_2026_12():
+    """THE GALE (vol 5 ch20 n153-156; pass 703). "The tarot cards scattered
+    across her floor flew upward as if caught in a gale. Spinning. Revealing
+    every face at once — Hanged Man, ..." · "The Hanged Man card — the one she
+    had taken with her to the county line ... spun once in the air at shoulder
+    height, and settled, face-up, on the low reading table". Only in
+    natalie_apartment_gale (`Gale_Aloft_*`: in the air by design, support_audit's
+    "aloft"), which strips the floor's cards (Tarot_Card_*,
+    Floor_Fan_Card_*): forty cards in the air over the rug, tumbling at
+    every angle — faces and lavender backs, a colour plate on the faces — and
+    the Hanged Man at shoulder height by the low table, face to the room.
+
+    Draft N+1: motion (the cards are still; a slow spin is a per-part
+    animation this pipeline does not have); the faces' figures; the record
+    player's corner and the window's light caught on them."""
+    import random as _r
+    rnd = _r.Random(1153)
+    G = "__natalie_apartment_gale"
+    face = (0.88, 0.84, 0.72, 1.0)
+    back = (0.56, 0.50, 0.66, 1.0)
+    arts = ((0.62, 0.22, 0.20, 1.0), (0.22, 0.34, 0.58, 1.0), (0.74, 0.60, 0.22, 1.0),
+            (0.30, 0.48, 0.32, 1.0), (0.46, 0.26, 0.50, 1.0))
+    for ci in range(40):
+        a = rnd.uniform(0.0, 2.0 * math.pi)
+        r = rnd.uniform(0.15, 1.15)
+        x = RUG_X + 0.25 + r * math.cos(a)
+        y = RUG_Y + 0.75 * r * math.sin(a)
+        z = rnd.uniform(0.40, 1.85)
+        yaw, pitch, roll = rnd.uniform(-3.1, 3.1), rnd.uniform(-1.3, 1.3), rnd.uniform(-1.3, 1.3)
+        up = ci % 3 != 2          # two in three show a face
+        make_rot_box(f"Gale_Aloft_Tarot_{ci}" + G, (x, y, z), (0.07, 0.12, 0.002), face if up else back,
+                     yaw=yaw, pitch=pitch, roll=roll)
+        if up:
+            # the art plate rides the card's face: offset along the card's normal
+            n = _card_normal(yaw, pitch, roll)
+            make_rot_box(f"Gale_Aloft_Tarot_{ci}_Art" + G, (x + n[0] * 0.0016, y + n[1] * 0.0016, z + n[2] * 0.0016),
+                         (0.052, 0.080, 0.0008), arts[ci % len(arts)], yaw=yaw, pitch=pitch, roll=roll)
+    # the Hanged Man at shoulder height by the low table, face to the room's
+    # southwest (the insert's lens): an inverted figure, a halo
+    hx, hy, hz = LOW_X - 0.25, LOW_Y - 0.05, 1.40
+    yaw, pitch, roll = math.atan2(1.1, -0.9) + 0.35, 0.0, 0.30   # turned off the wall's plane, tipped: in the air
+    def on_face(u, w):
+        d = _turn((u, 0.0016, w), yaw, pitch, roll)   # local +y faces the lens
+        return (hx + d[0], hy + d[1], hz + d[2])
+    make_rot_box("Gale_Aloft_HangedMan_Card" + G, (hx, hy, hz), (0.075, 0.002, 0.125), face, yaw=yaw, pitch=pitch, roll=roll)
+    for nm, (u, w), size, col in (("Figure", (0.0, -0.008), (0.012, 0.0008, 0.060), (0.24, 0.30, 0.52, 1.0)),
+                                  ("Halo", (0.0, -0.045), (0.024, 0.0008, 0.024), (0.92, 0.76, 0.26, 1.0)),
+                                  ("Bar", (0.0, 0.040), (0.050, 0.0008, 0.008), (0.40, 0.30, 0.20, 1.0))):   # the gallows bar ("Beam" reads as a building member to support_audit)
+        make_rot_box(f"Gale_Aloft_HangedMan_Card_{nm}" + G, on_face(u, w), size, col, yaw=yaw, pitch=pitch, roll=roll)
+
+
+def _turn(v, yaw, pitch, roll):
+    """A local offset turned as make_rot_box turns its box (_props.geometry
+    _rot3: roll about X, pitch about Y, yaw about Z). Local, not imported:
+    the audits record this builder under stubs, and an import of a private
+    helper stopped the recording at the first card (pass 703)."""
+    x, y, z = v
+    y, z = y * math.cos(roll) - z * math.sin(roll), y * math.sin(roll) + z * math.cos(roll)
+    x, z = x * math.cos(pitch) + z * math.sin(pitch), -x * math.sin(pitch) + z * math.cos(pitch)
+    x, y = x * math.cos(yaw) - y * math.sin(yaw), x * math.sin(yaw) + y * math.cos(yaw)
+    return (x, y, z)
+
+
+def _card_normal(yaw, pitch, roll):
+    """The local +Z of a make_rot_box under (yaw, pitch, roll)."""
+    return _turn((0.0, 0.0, 1.0), yaw, pitch, roll)
+
+
 def main():
     clear_scene()
     build_shell()
@@ -676,6 +859,10 @@ def main():
     build_use_states_d4()
     build_draft3_2026_09()
     build_draft4_2026_10()
+    build_door_open_2026_12()
+    build_borges_2026_12()
+    build_cat_2026_12()
+    build_gale_2026_12()
     export_glb(out_path)
 
 
