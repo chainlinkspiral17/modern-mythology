@@ -36802,5 +36802,506 @@
     },
     "output": "godot/assets/3d/characters/heroes/niles.glb",
     "file_size_kb": 54379.2
+  },
+  {
+    "at": "2026-12-15T02:58:26+00:00",
+    "stage": "mesh",
+    "slug": "elicia_temple_montreal",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a1-7bef-7784-86c1-ce257adb6b63",
+    "inputs": [
+      "godot/assets/concept/meshy/elicia_temple_montreal/front.png",
+      "godot/assets/concept/meshy/elicia_temple_montreal/side.png",
+      "godot/assets/concept/meshy/elicia_temple_montreal/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/elicia_temple_montreal.glb",
+    "file_size_kb": 87749.3
+  },
+  {
+    "at": "2026-12-15T03:00:42+00:00",
+    "stage": "mesh",
+    "slug": "aria_dean_teen",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a3-226d-7561-9e53-14058ea08af9",
+    "inputs": [
+      "godot/assets/concept/meshy/aria_dean_teen/front.png",
+      "godot/assets/concept/meshy/aria_dean_teen/side.png",
+      "godot/assets/concept/meshy/aria_dean_teen/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aria_dean_teen.glb",
+    "file_size_kb": 101686.6
+  },
+  {
+    "at": "2026-12-15T03:03:05+00:00",
+    "stage": "mesh",
+    "slug": "aria_dean_sighting",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a5-29e1-7297-9867-0a89245fba52",
+    "inputs": [
+      "godot/assets/concept/meshy/aria_dean_sighting/front.png",
+      "godot/assets/concept/meshy/aria_dean_sighting/side.png",
+      "godot/assets/concept/meshy/aria_dean_sighting/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aria_dean_sighting.glb",
+    "file_size_kb": 101900.1
+  },
+  {
+    "at": "2026-12-15T03:03:43+00:00",
+    "stage": "image",
+    "slug": "dickens_dean",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Mr. Dickens Dean like this: He wore a suit that was nicer than the suits the oil-exec types wore \u2014 not flashy, just correct, in a way that suggested he had not had to think about whether it was correct. The suit was charcoal. His eyes were kind, in the way a tax assessor's eyes are kind. He was perhaps fifty. His face was forgettable in an organized way \u2014 as if he had cultivated forgettability the way other men cultivated mustaches. Smoothing his lapels with the small unconscious gesture of a man who had once cared, deeply, about his appearance. Across the street, an older man Antonio did not recognize was leaning against a streetlight, smoking. He wore a charcoal suit. He wore lawyer-shoes. He was watching the warehouse. The older man had looked at her for a long time with eyes the color of nothing in particular. The older man had tipped his hat. He had turned. He had walked back down the flagstone path. a man of maybe forty, clean-shaven, wearing a charcoal suit that does not, in any way, fit the scene \u2014 a charcoal suit at a dock at dusk in Graustark in 1978. Plain face, plain shoes, the lapels-smoothing gesture of a man who once cared deeply about his appearance. He is forgettable in the practiced way you have encountered perhaps a dozen times in your life. The tie was muted. The shoes, glimpsed when he had crossed his legs, were lawyer-shoes.\nFull-body concept render of Mr. Dickens Dean, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/dickens_dean/dickens_dean_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T03:05:16+00:00",
+    "stage": "mesh",
+    "slug": "dickens_dean_daddy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a7-ee39-7628-b326-004d8ccc29b3",
+    "inputs": [
+      "godot/assets/concept/meshy/dickens_dean_daddy/front.png",
+      "godot/assets/concept/meshy/dickens_dean_daddy/side.png",
+      "godot/assets/concept/meshy/dickens_dean_daddy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/dickens_dean_daddy.glb",
+    "file_size_kb": 63839.6
+  },
+  {
+    "at": "2026-12-15T03:06:46+00:00",
+    "stage": "mesh",
+    "slug": "nate_kestrel",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277a9-5745-7468-afd5-007327522143",
+    "inputs": [
+      "godot/assets/concept/meshy/nate_kestrel/front.png",
+      "godot/assets/concept/meshy/nate_kestrel/side.png",
+      "godot/assets/concept/meshy/nate_kestrel/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/nate_kestrel.glb",
+    "file_size_kb": 68783.4
+  },
+  {
+    "at": "2026-12-15T03:08:07+00:00",
+    "stage": "mesh",
+    "slug": "miriam_2025",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277aa-b7c3-73a4-8695-3c02b842f8cc",
+    "inputs": [
+      "godot/assets/concept/meshy/miriam_2025/front.png",
+      "godot/assets/concept/meshy/miriam_2025/side.png",
+      "godot/assets/concept/meshy/miriam_2025/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/miriam_2025.glb",
+    "file_size_kb": 63587.7
+  },
+  {
+    "at": "2026-12-15T03:08:46+00:00",
+    "stage": "image",
+    "slug": "the_drifter",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Drifter at the door like this: Indeterminate-age man in a wet army-surplus jacket, river mud on the boots. Stands in the threshold of the open bay door but doesn't step inside. The light hits his face from inside the warehouse (warm) while the river-night is behind him (cold blue). His eyes ask for water before his mouth does. Not threatening. Not comfortable. THE DRIFTER AT THE BAY \u2014 indeterminate-age man, wet army-surplus jacket, river mud on the boots. Stands in the threshold of the open bay door, asks for water. A man in a wet jacket, asking with his eyes before he asks with his mouth. A shadow in the bay door's gap. He nods once. Doesn't step inside the threshold. He drinks it standing in the open bay door. Hands the cup back wordless. He came up the river bank, not the road. He won't be back. He wasn't dangerous, but he wasn't comfortable either. The Drifter at the Bay** \u2014 the threshold figure in the army-surplus jacket.\nFull-body concept render of The Drifter at the door, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/the_drifter/the_drifter_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_drifter/the_drifter_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_drifter/the_drifter_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-15T03:10:30+00:00",
+    "stage": "mesh",
+    "slug": "the_birdwatcher",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ac-8e77-7386-beb1-25a2c8729f03",
+    "inputs": [
+      "godot/assets/concept/meshy/the_birdwatcher/front.png",
+      "godot/assets/concept/meshy/the_birdwatcher/side.png",
+      "godot/assets/concept/meshy/the_birdwatcher/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_birdwatcher.glb",
+    "file_size_kb": 75486.1
+  },
+  {
+    "at": "2026-12-15T03:12:03+00:00",
+    "stage": "mesh",
+    "slug": "the_critic",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ae-2306-70b7-8216-e4bb85a84809",
+    "inputs": [
+      "godot/assets/concept/meshy/the_critic/front.png",
+      "godot/assets/concept/meshy/the_critic/side.png",
+      "godot/assets/concept/meshy/the_critic/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_critic.glb",
+    "file_size_kb": 59263.0
+  },
+  {
+    "at": "2026-12-15T03:13:51+00:00",
+    "stage": "mesh",
+    "slug": "the_superfan",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277af-8c8b-7155-b21b-5a2d27bc65a6",
+    "inputs": [
+      "godot/assets/concept/meshy/the_superfan/front.png",
+      "godot/assets/concept/meshy/the_superfan/side.png",
+      "godot/assets/concept/meshy/the_superfan/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_superfan.glb",
+    "file_size_kb": 79701.7
+  },
+  {
+    "at": "2026-12-15T03:15:24+00:00",
+    "stage": "mesh",
+    "slug": "drunk_uncle",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b1-3360-7537-8e46-ad1d95ce3746",
+    "inputs": [
+      "godot/assets/concept/meshy/drunk_uncle/front.png",
+      "godot/assets/concept/meshy/drunk_uncle/side.png",
+      "godot/assets/concept/meshy/drunk_uncle/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/drunk_uncle.glb",
+    "file_size_kb": 74996.8
+  },
+  {
+    "at": "2026-12-15T03:17:13+00:00",
+    "stage": "mesh",
+    "slug": "mackenzie_remote",
+    "kind": "demon",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b2-9f7e-71cd-95f6-115768993e0a",
+    "inputs": [
+      "godot/assets/concept/meshy/mackenzie_remote/front.png",
+      "godot/assets/concept/meshy/mackenzie_remote/side.png",
+      "godot/assets/concept/meshy/mackenzie_remote/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/demons/mackenzie_remote.glb",
+    "file_size_kb": 87881.6
+  },
+  {
+    "at": "2026-12-15T03:18:43+00:00",
+    "stage": "mesh",
+    "slug": "jesse_henderson_dinner",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b4-47e1-7225-b59c-4328eb5241b7",
+    "inputs": [
+      "godot/assets/concept/meshy/jesse_henderson_dinner/front.png",
+      "godot/assets/concept/meshy/jesse_henderson_dinner/side.png",
+      "godot/assets/concept/meshy/jesse_henderson_dinner/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jesse_henderson_dinner.glb",
+    "file_size_kb": 65332.8
+  },
+  {
+    "at": "2026-12-15T03:20:01+00:00",
+    "stage": "mesh",
+    "slug": "chief_miller_offduty",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b5-a6eb-765a-8daf-da2e62649b5b",
+    "inputs": [
+      "godot/assets/concept/meshy/chief_miller_offduty/front.png",
+      "godot/assets/concept/meshy/chief_miller_offduty/side.png",
+      "godot/assets/concept/meshy/chief_miller_offduty/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/chief_miller_offduty.glb",
+    "file_size_kb": 64822.0
+  },
+  {
+    "at": "2026-12-15T03:21:32+00:00",
+    "stage": "mesh",
+    "slug": "hans_1994",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b6-d87a-7384-8116-8f474fa8c163",
+    "inputs": [
+      "godot/assets/concept/meshy/hans_1994/front.png",
+      "godot/assets/concept/meshy/hans_1994/side.png",
+      "godot/assets/concept/meshy/hans_1994/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/hans_1994.glb",
+    "file_size_kb": 67080.3
+  },
+  {
+    "at": "2026-12-15T03:23:02+00:00",
+    "stage": "mesh",
+    "slug": "aud_1994",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b8-3b58-7753-8085-4620b92aa613",
+    "inputs": [
+      "godot/assets/concept/meshy/aud_1994/front.png",
+      "godot/assets/concept/meshy/aud_1994/side.png",
+      "godot/assets/concept/meshy/aud_1994/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aud_1994.glb",
+    "file_size_kb": 65507.2
+  },
+  {
+    "at": "2026-12-15T03:24:20+00:00",
+    "stage": "mesh",
+    "slug": "fool_bindle",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277b9-9c04-7520-a265-a7c2431276ca",
+    "inputs": [
+      "godot/assets/concept/meshy/fool_bindle/front.png",
+      "godot/assets/concept/meshy/fool_bindle/side.png",
+      "godot/assets/concept/meshy/fool_bindle/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/fool_bindle.glb",
+    "file_size_kb": 3848.2
+  },
+  {
+    "at": "2026-12-15T03:25:18+00:00",
+    "stage": "mesh",
+    "slug": "magician_iron",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a277ba-cb8b-7279-a1ab-38044f00fe36",
+    "inputs": [
+      "godot/assets/concept/meshy/magician_iron/front.png",
+      "godot/assets/concept/meshy/magician_iron/side.png",
+      "godot/assets/concept/meshy/magician_iron/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/magician_iron.glb",
+    "file_size_kb": 3226.3
   }
 ]

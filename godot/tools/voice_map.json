@@ -259,7 +259,7 @@
       "appears": "vol2, meld, vol7"
     },
     "bernard": {
-      "voice_id": "",
+      "voice_id": "GoGUcAZovo4MFeLxJdZd",
       "casting": "Bernard 'Saint', an ex with scary friends (apple-peddler chapter): rambling and defensive, self-pitying menace that slumps into apology. 30s-40s working-class Pacific Northwest male, smoker's rasp.",
       "appears": "vol2"
     },
@@ -269,27 +269,27 @@
       "appears": "vol2"
     },
     "hans": {
-      "voice_id": "",
+      "voice_id": "omLr0bN17lYIC1JWLSYV",
       "casting": "Hans the baker, whose one refrain is 'Bread for the morning': older male, gentle, flour-dusted warmth; one take should nearly break. Accent unspecified. Also resolves Vol 7's 'hans' (183 lines; family Greta, Marit, Per). Probably the same man older, but split with scene_aliases if not.",
       "appears": "vol2, meld, vol7"
     },
     "joe_ku": {
-      "voice_id": "",
+      "voice_id": "8Rau9Y3kCmIgWXDiZhEL",
       "casting": "Joe, a high-school student defending Frank's novel at the school-board hearing: teen male, earnest and a little nervous, building conviction.",
       "appears": "vol2"
     },
     "becca": {
-      "voice_id": "",
+      "voice_id": "uIZsnBL0YK1S5j69bAih",
       "casting": "Becca, the teacher at the hearing who can't teach the book: 40s female, measured, voice catching.",
       "appears": "vol2"
     },
     "pastor_tim": {
-      "voice_id": "",
+      "voice_id": "QIhD5ivPGEoYZQDocuHI",
       "casting": "Pastor Tim objecting at the hearing: 50s male, pulpit-righteous, clipped.",
       "appears": "vol2"
     },
     "charles": {
-      "voice_id": "",
+      "voice_id": "MnXpgT0t34GbXS2z7PH2",
       "casting": "Charles, greying and ripe around the middle, the man who talks for hours (lessons in leaves): 50s male, learned, rich, faintly mystical.",
       "appears": "vol2"
     },
