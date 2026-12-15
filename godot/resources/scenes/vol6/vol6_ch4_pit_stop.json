@@ -268,12 +268,12 @@
   },
   {
    "t": "narrate",
-   "text": "Mr. Henderson, Jesse's father, walks in. He does not look at the counter. He walks directly to the back booth by the window. He sits. He does not take out his phone. He does not order. He sits.",
+   "text": "[shot:closeup henderson]Mr. Henderson, Jesse's father, walks in. He does not look at the counter. He walks directly to the back booth by the window. He sits. He does not take out his phone. He does not order. He sits.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/046.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jesse, at the kitchen pass-through, sees him. Ben, through the office door, sees him. Jesse looks at Ben. Ben nods, once. Jesse goes back to work.",
+   "text": "[shot:establish]Jesse, at the kitchen pass-through, sees him. Ben, through the office door, sees him. Jesse looks at Ben. Ben nods, once. Jesse goes back to work.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/047.mp3"
   },
   {

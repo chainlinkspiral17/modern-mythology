@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-15 · pass 713: Mr. Henderson in the back booth (round 2 c207-c210).**
+- vol 6 ch4_pit_stop n46-48: "He walks directly to the back booth by the window.
+  He sits." · "[closeup henderson] Mr. Henderson sits in the booth for forty-one
+  minutes" — the kitchen views had no Henderson frame, so the closeup fell back
+  to the kitchen line. New `shot_closeup_henderson__pit_stop_kitchen`: the back
+  booth by the window across the dining room at seated height (the kitchen views
+  already cross to the booth for the ten-dollar bill, pass 601). n46 → closeup
+  henderson, n47 (Jesse at the pass-through) → the kitchen's establish, n48 holds.
+- c207-c210 otherwise clean (Dean's card "Mr. D. Dean. Consulting.", BT's fifth
+  flauta in its box, the rose on the windowsill, the bulb in the cell, Coach K's
+  stopwatch).
+- Draft N+1: Mr. Henderson has no hero model (the booth is empty at n46-48).
+
 **2026-12-15 · pass 712: the enchiladas at one fifteen; Faust's pills (round 2 c205-c206).**
 - vol 6 ch22_foxhole n227-229 "Then he goes to the refrigerator. He gets the
   leftover enchiladas ... He eats them at the table where his father had been

@@ -672,3 +672,9 @@ metadata/fov = 30.0
 position = Vector3(-4.350, 1.250, -0.550)
 rotation = Vector3(-0.7700, 0.9270, 0.0)
 metadata/fov = 30.0
+
+; (pass 713) Mr. Henderson in the back booth by the window, seen across the dining room (vol6 ch4_pit_stop n46-48: 'He walks directly to the back booth by the window. He sits.' · 'sits in the booth for forty-one minutes') — the kitchen views had no frame of him and the closeup fell back to the kitchen
+[node name="shot_closeup_henderson__pit_stop_kitchen" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.200, 1.450, -2.600)
+rotation = Vector3(-0.0700, 2.1860, 0.0)
+metadata/fov = 45.0
