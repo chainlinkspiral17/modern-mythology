@@ -51,185 +51,220 @@
     },
     {
       "t": "narrate",
-      "text": "Judgement Day is waiting at the edge of the canvas, where the painted water meets the real water, engine idling. It came back, the way Olivia said it would. The front seat is warm where the cat was."
+      "text": "Judgement Day is waiting at the edge of the canvas, where the painted water meets the real water, engine idling. It came back, the way Olivia said it would. The front seat is warm where the cat was.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "A gray hair or two are stuck to the upholstery."
+      "text": "A gray hair or two are stuck to the upholstery.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert windshield]The three get in. Faust takes the wheel. The empty shirt hangs from the rearview, and Dickens is in it now, a small dark figure in the middle of the frame, the size of a postage stamp."
+      "text": "[shot:insert windshield]The three get in. Faust takes the wheel. The empty shirt hangs from the rearview, and Dickens is in it now, a small dark figure in the middle of the frame, the size of a postage stamp.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/011.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "(tiny, from the mirror) I'll ride back like this. If no one minds."
+      "text": "(tiny, from the mirror) I'll ride back like this. If no one minds.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/012.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "I mind a little."
+      "text": "I mind a little.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/013.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "We'll allow it."
+      "text": "We'll allow it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "The boat pulls away from the shore. Behind them the drugstore glows and gets smaller, all the lights on, the customers still reading their boxes. Olivia waves from the window."
+      "text": "The boat pulls away from the shore. Behind them the drugstore glows and gets smaller, all the lights on, the customers still reading their boxes. Olivia waves from the window.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then it's just a bright smudge, then a star."
+      "text": "Then it's just a bright smudge, then a star.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Out in the middle of the river it's very quiet. There's no shore on either side."
+      "text": "Out in the middle of the river it's very quiet. There's no shore on either side.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust opens his hand. His palm is covered in Joan's paint, warm, moving a little, still alive."
+      "text": "Faust opens his hand. His palm is covered in Joan's paint, warm, moving a little, still alive.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/018.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I can't hold this."
+      "text": "[shot:closeup person]I can't hold this.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/019.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Then don't."
+      "text": "[shot:closeup person_b]Then don't.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/020.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "If I hold it, I'm the frame. If I drop it, it's gone."
+      "text": "If I hold it, I'm the frame. If I drop it, it's gone.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/021.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "There's three of us."
+      "text": "There's three of us.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/022.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I know."
+      "text": "I know.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/023.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "So there's three hands."
+      "text": "So there's three hands.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]They look at each other. It's the oldest thing they know how to do. Fifteen years of it: jogging, the skatepark, the bar, Judgement Day."
+      "text": "[shot:establish]They look at each other. It's the oldest thing they know how to do. Fifteen years of it: jogging, the skatepark, the bar, Judgement Day.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert windshield]Jacob holds out his hand, palm up. Wagner holds out his. Faust lays his paint-covered hand flat across both, and the paint spreads three ways. It goes up their arms, onto the shirts, into the cotton."
+      "text": "[shot:insert windshield]Jacob holds out his hand, palm up. Wagner holds out his. Faust lays his paint-covered hand flat across both, and the paint spreads three ways. It goes up their arms, onto the shirts, into the cotton.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/026.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jacob's Air has a stripe of Joan's spine through the middle of her. Wagner's Fire has the curve of a shoulder. Faust's Water has the bottom of a dagger, the hilt, the place a hand goes."
+      "text": "Jacob's Air has a stripe of Joan's spine through the middle of her. Wagner's Fire has the curve of a shoulder. Faust's Water has the bottom of a dagger, the hilt, the place a hand goes.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "None of the three shirts shows her whole. Put side by side, they make one picture: a woman charging off into battle, in three panels."
+      "text": "None of the three shirts shows her whole. Put side by side, they make one picture: a woman charging off into battle, in three panels.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/028.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b](looking down at his chest) Well. That's going to start conversations."
+      "text": "[shot:closeup person_b](looking down at his chest) Well. That's going to start conversations.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/029.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Triptych."
+      "text": "Triptych.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/030.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Bless you."
+      "text": "Bless you.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The river starts to move. There's current now, real current, carrying them somewhere. The banks come back, far off, and they're not the banks they came in on."
+      "text": "[shot:establish]The river starts to move. There's current now, real current, carrying them somewhere. The banks come back, far off, and they're not the banks they came in on.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "Judgement Day rocks."
+      "text": "Judgement Day rocks.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/033.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "[shot:insert windshield](from the mirror) This is the hard part. Coming back, you lose more than going in. Hold on to something that's yours."
+      "text": "[shot:insert windshield](from the mirror) This is the hard part. Coming back, you lose more than going in. Hold on to something that's yours.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/034.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Like what."
+      "text": "Like what.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/035.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "Something you'd say even if nobody heard."
+      "text": "Something you'd say even if nobody heard.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]The boat bucks. Water comes over the side. All three earbuds click at once, and the lifelines come up together, all of them, the whole queue, out loud, overlapping. It's a bar at closing time, a whole night in one breath."
+      "text": "[shot:closeup person]The boat bucks. Water comes over the side. All three earbuds click at once, and the lifelines come up together, all of them, the whole queue, out loud, overlapping. It's a bar at closing time, a whole night in one breath.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/037.mp3"
     },
     {
       "t": "say",
       "char": "Helen",
       "expr": "neutral",
-      "text": "to finding gainful not painful employment —"
+      "text": "to finding gainful not painful employment —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/038.mp3"
     },
     {
       "t": "say",
       "char": "Margaret",
       "expr": "neutral",
-      "text": "thanks for helping me forget my troubles if but for a moment —"
+      "text": "thanks for helping me forget my troubles if but for a moment —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/039.mp3"
     },
     {
       "t": "say",
       "char": "Emily",
       "expr": "neutral",
-      "text": "multi-pass! —"
+      "text": "multi-pass! —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/040.mp3"
     },
     {
       "t": "say",
       "char": "Eric",
       "expr": "neutral",
-      "text": "yo yo ma in the hizzouse —"
+      "text": "yo yo ma in the hizzouse —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/041.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "neutral",
-      "text": "bit early to tell —"
+      "text": "bit early to tell —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/042.mp3"
     },
     {
       "t": "say",
       "char": "Old Woman",
       "expr": "neutral",
-      "text": "be young and happy forever —"
+      "text": "be young and happy forever —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/043.mp3"
     },
     {
       "t": "say",
@@ -241,17 +276,20 @@
       "t": "say",
       "char": "Wagner's Partner",
       "expr": "neutral",
-      "text": "come home anyway —"
+      "text": "come home anyway —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/045.mp3"
     },
     {
       "t": "say",
       "char": "Aunt Grace",
       "expr": "neutral",
-      "text": "don't overwork it, honey —"
+      "text": "don't overwork it, honey —",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert windshield]And under them, last, a text-message chime, and a voice Faust hasn't heard out loud in a very long time."
+      "text": "[shot:insert windshield]And under them, last, a text-message chime, and a voice Faust hasn't heard out loud in a very long time.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/047.mp3"
     },
     {
       "t": "say",
@@ -261,141 +299,166 @@
     },
     {
       "t": "narrate",
-      "text": "Faust closes his eyes."
+      "text": "Faust closes his eyes.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/049.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]That one's mine. That one's all mine."
+      "text": "[shot:closeup person]That one's mine. That one's all mine.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/050.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The boat steadies, a little. Not enough. The current is very strong."
+      "text": "[shot:establish]The boat steadies, a little. Not enough. The current is very strong.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/051.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Something we'd say even if nobody heard."
+      "text": "Something we'd say even if nobody heard.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/052.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]I've got one. You've got one. We all three have the same one. We said it in the car."
+      "text": "[shot:closeup person_b]I've got one. You've got one. We all three have the same one. We said it in the car.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/053.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "That was a joke too."
+      "text": "That was a joke too.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/054.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Everything you say is a joke until it isn't. Say it."
+      "text": "Everything you say is a joke until it isn't. Say it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/055.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust looks at both of them. The water is coming up fast now. The shirts are glowing a little, Air, Fire, Water, each with its third of her."
+      "text": "Faust looks at both of them. The water is coming up fast now. The shirts are glowing a little, Air, Fire, Water, each with its third of her.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/056.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]We three shall be the Handsome Triumvirate."
+      "text": "[shot:closeup person]We three shall be the Handsome Triumvirate.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/057.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "But aren't we already. I mean look at us."
+      "text": "But aren't we already. I mean look at us.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/058.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b](and he means it, completely, the most sincere thing anyone has said in the whole picture) Living in this land of milk honey."
+      "text": "[shot:closeup person_b](and he means it, completely, the most sincere thing anyone has said in the whole picture) Living in this land of milk honey.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/059.mp3"
     },
     {
       "t": "narrate",
-      "text": "They say it again, together, not as a joke this time. It's a vow, the way you'd say it at a wedding or a grave or a gas station at two a.m."
+      "text": "They say it again, together, not as a joke this time. It's a vow, the way you'd say it at a wedding or a grave or a gas station at two a.m.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/060.mp3"
     },
     {
       "t": "say",
       "char": "Faust, Jacob, Wagner",
       "expr": "neutral",
-      "text": "Living in this land of milk honey."
+      "text": "Living in this land of milk honey.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/061.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]Here. This one. Not the next one. Not a better one. This one with the cheap fluorescents and the impulse buys and the drugstore and the bar and the overpriced drinks and the crusted restrooms and the ball fields and the downwind list and the girl in the square and the riff. I'll take it. I'll take all of it."
+      "text": "[shot:closeup person]Here. This one. Not the next one. Not a better one. This one with the cheap fluorescents and the impulse buys and the drugstore and the bar and the overpriced drinks and the crusted restrooms and the ball fields and the downwind list and the girl in the square and the riff. I'll take it. I'll take all of it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/062.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm not trading it."
+      "text": "I'm not trading it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/063.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Not trading it."
+      "text": "[shot:closeup person_b]Not trading it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/064.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Not trading it. Not for superpowers, not for rockstar, not for a whole multiverse."
+      "text": "Not trading it. Not for superpowers, not for rockstar, not for a whole multiverse.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/065.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "sad",
-      "text": "[shot:insert windshield](in the mirror, very small, almost to himself) Nobody's ever turned it down like that before. They usually counter."
+      "text": "[shot:insert windshield](in the mirror, very small, almost to himself) Nobody's ever turned it down like that before. They usually counter.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/066.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "We're not countering. We're declining. Politely."
+      "text": "We're not countering. We're declining. Politely.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/067.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "amused",
-      "text": "(something like a laugh) Yes. That's what I needed to see. I think."
+      "text": "(something like a laugh) Yes. That's what I needed to see. I think.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/068.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The current lets go. The river goes flat. Up ahead, on the bank, there's a building with the lights low: Club #, with no line and no sign, just a door."
+      "text": "[shot:establish]The current lets go. The river goes flat. Up ahead, on the bank, there's a building with the lights low: Club #, with no line and no sign, just a door.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/069.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust steers for it."
+      "text": "Faust steers for it.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/070.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "sad",
-      "text": "(from his chest, very quietly, the last thing she says) good job, captain."
+      "text": "(from his chest, very quietly, the last thing she says) good job, captain.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/071.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Thanks. Thanks for sitting for me."
+      "text": "Thanks. Thanks for sitting for me.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/072.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "anytime. next time take a reference photo."
+      "text": "anytime. next time take a reference photo.",
+      "voice": "assets/audio/voice/vol1_ch15_river_turn/073.mp3"
     },
     {
       "t": "flag",

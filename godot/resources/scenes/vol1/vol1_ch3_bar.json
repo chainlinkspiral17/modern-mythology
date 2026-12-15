@@ -29,11 +29,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:bar_pendant_amber]INT. A HIP BAR — NIGHT"
+   "text": "[mood:bar_pendant_amber]INT. A HIP BAR — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch3_bar/005.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]The Handsome Triumvirate wander in and make their way to the chalk table."
+   "text": "[shot:insert table]The Handsome Triumvirate wander in and make their way to the chalk table.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/006.mp3"
   },
   {
    "t": "show",
@@ -43,13 +45,15 @@
   },
   {
    "t": "narrate",
-   "text": "Wagner is on the phone."
+   "text": "Wagner is on the phone.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/008.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Be home later. Drinking with the boys. To steer them out of trouble. Love you too."
+   "text": "Be home later. Drinking with the boys. To steer them out of trouble. Love you too.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/009.mp3"
   },
   {
    "t": "show",
@@ -67,25 +71,29 @@
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Shots all around."
+   "text": "Shots all around.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/012.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "None for me. Ginger beer, thanks."
+   "text": "None for me. Ginger beer, thanks.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/013.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I'll help carry. Chalk table's open."
+   "text": "I'll help carry. Chalk table's open.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/014.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Going out for a smoke — join you so on."
+   "text": "Going out for a smoke — join you so on.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/015.mp3"
   },
   {
    "t": "hide",
@@ -93,37 +101,43 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]Faust and Jacob sit at the table."
+   "text": "[shot:insert table]Faust and Jacob sit at the table.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/017.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Emily, Helen, and Margaret are on their way."
+   "text": "Emily, Helen, and Margaret are on their way.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/018.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "They're trying to set me up with Margaret."
+   "text": "They're trying to set me up with Margaret.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/019.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Yeah. We boned."
+   "text": "Yeah. We boned.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/020.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Figured."
+   "text": "Figured.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/021.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Already drawing up some wacky shit. Still hot for teacher or star pupil — move, but quick, else some one will. There's timing, and then there's timing."
+   "text": "Already drawing up some wacky shit. Still hot for teacher or star pupil — move, but quick, else some one will. There's timing, and then there's timing.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/022.mp3"
   },
   {
    "t": "choice",
@@ -146,7 +160,8 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Time and place for everything. You know this."
+   "text": "Time and place for everything. You know this.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/024.mp3"
   },
   {
    "t": "jump",
@@ -156,7 +171,8 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "From where you look, sure. From where I sit — no. Don't count me out."
+   "text": "From where you look, sure. From where I sit — no. Don't count me out.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/026.mp3"
   },
   {
    "t": "jump",
@@ -164,7 +180,8 @@
   },
   {
    "t": "narrate",
-   "text": "You let it sit. Jacob shrugs, half-respectful. He has known you long enough to read a silence."
+   "text": "You let it sit. Jacob shrugs, half-respectful. He has known you long enough to read a silence.",
+   "voice": "assets/audio/voice/vol1_ch3_bar/028.mp3"
   },
   {
    "t": "jump",

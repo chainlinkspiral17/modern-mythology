@@ -16,6 +16,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol5_ch12_hanged.zip"
   },
+  "016805d96aa366c95d53578d439bcf89": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch8_apple_peddler",
+   "skipped": 0,
+   "wired": 63,
+   "zip": "voice_dropin_vol2_ch8_apple_peddler.zip"
+  },
   "016c88030d6252dc971ddda6d1b6fa78": {
    "at": "2026-10-01",
    "kept": 27,
@@ -64,6 +72,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch18_stockroom.zip"
   },
+  "0826a5b399ef4adb57bcf9c8437e4cff": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_club_sharp_b",
+   "skipped": 0,
+   "wired": 14,
+   "zip": "voice_dropin_vol1_ch4_club_sharp_b.zip"
+  },
   "0897fe870c90af203db14656cc9d1435": {
    "at": "2026-10-19",
    "kept": 0,
@@ -87,6 +103,22 @@
    "skipped": 1,
    "wired": 0,
    "zip": "voice_dropin_vol5_ch18_moon.zip"
+  },
+  "0f76ae20748ae93e0f33cfc4b71ee9a9": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch14_painting",
+   "skipped": 0,
+   "wired": 109,
+   "zip": "voice_dropin_vol1_ch14_painting.zip"
+  },
+  "0f91d55128631660367df594c97aa666": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch6_tutorial",
+   "skipped": 0,
+   "wired": 28,
+   "zip": "voice_dropin_vol1_ch6_tutorial.zip"
   },
   "105431be86ede554d499eea40121798e": {
    "at": "2026-10-19",
@@ -136,6 +168,14 @@
    "wired": 23,
    "zip": "voice_dropin_meld_seam_1_2.zip"
   },
+  "1298a6236b3ca65a87140302db382a20": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_title",
+   "skipped": 0,
+   "wired": 23,
+   "zip": "voice_dropin_vol2_title.zip"
+  },
   "133931b588c945b34d1a002094fdc4d6": {
    "at": "2026-10-01",
    "kept": 107,
@@ -159,6 +199,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch7_pit_stop.zip"
+  },
+  "143a0ab9338d8de3cef98474b9bc9ad6": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch9_truck",
+   "skipped": 0,
+   "wired": 82,
+   "zip": "voice_dropin_vol2_ch9_truck.zip"
   },
   "145805805d3fbf41761c081d27f2ce69": {
    "at": "2026-10-01",
@@ -208,6 +256,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch2_cosmic.zip"
   },
+  "19a203765030950ac31184599797c835": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch7_ink",
+   "skipped": 0,
+   "wired": 48,
+   "zip": "voice_dropin_vol1_ch7_ink.zip"
+  },
   "1ae35c0678acac60cb6e64d05cdfe832": {
    "at": "2026-10-01",
    "kept": 20,
@@ -232,6 +288,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol5_ch0_model_city.zip"
   },
+  "1ed3cbeaa1dc73d96da3e0e6d1409680": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch12x_loose_pages",
+   "skipped": 0,
+   "wired": 30,
+   "zip": "voice_dropin_vol2_ch12x_loose_pages.zip"
+  },
   "1f42b84236e5e0ee89306366af41506b": {
    "at": "2026-10-27",
    "kept": 0,
@@ -247,6 +311,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch18_letter.zip"
+  },
+  "1fb47edc4c19d974f185ad0dc3065a80": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch6_watcher",
+   "skipped": 0,
+   "wired": 50,
+   "zip": "voice_dropin_vol2_ch6_watcher.zip"
   },
   "2051ae6491bc9266df57caafd0948623": {
    "at": "2026-10-01",
@@ -280,6 +352,14 @@
    "wired": 124,
    "zip": "voice_dropin_vol7_ch4_finn.zip"
   },
+  "2284314af34329e63a05d57d1c0edc00": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch6_triptych",
+   "skipped": 0,
+   "wired": 16,
+   "zip": "voice_dropin_vol2_ch6_triptych.zip"
+  },
   "26cdd53878f77a7b1a7dbac6667158ec": {
    "at": "2026-10-19",
    "kept": 0,
@@ -287,6 +367,14 @@
    "skipped": 0,
    "wired": 48,
    "zip": "voice_dropin_vol2_ch1_history_one.zip"
+  },
+  "2799c0b2ecb3a48c037a0e1b84648142": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_introduction",
+   "skipped": 0,
+   "wired": 48,
+   "zip": "voice_dropin_vol1_introduction (1).zip"
   },
   "283bb55fb6f44d6a8ca9d013942a81e2": {
    "at": "2026-10-01",
@@ -304,6 +392,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch3_circle_k.zip"
   },
+  "2b17a93861dc788e04343caa350b9d55": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch12x_field_notes",
+   "skipped": 0,
+   "wired": 17,
+   "zip": "voice_dropin_vol2_ch12x_field_notes.zip"
+  },
   "2bfdd183c7bc7b3159d26ac6a256a018": {
    "at": "2026-10-01",
    "kept": 119,
@@ -311,6 +407,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch9_room.zip"
+  },
+  "2cc0327c364e8b225351c4a8e38ae1de": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_waking",
+   "skipped": 0,
+   "wired": 10,
+   "zip": "voice_dropin_vol1_ch4_waking.zip"
   },
   "2e99a4b726f92459fe0a7f622a1e2914": {
    "at": "2026-10-19",
@@ -376,6 +480,22 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch3_sam_bedroom.zip"
   },
+  "3673bf48bfec92d7a08368668b15ebf8": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch6_office",
+   "skipped": 0,
+   "wired": 23,
+   "zip": "voice_dropin_vol1_ch6_office.zip"
+  },
+  "37c90e973e00312bf2f7a6ed3bcd9d6b": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_dream_states",
+   "skipped": 0,
+   "wired": 16,
+   "zip": "voice_dropin_vol1_ch4_dream_states.zip"
+  },
   "38270edff6f8873720a2a805e6e0c19b": {
    "at": "2026-10-19",
    "kept": 0,
@@ -424,6 +544,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch16_dawn.zip"
   },
+  "40689558b2aebd6e0b09e158fdfd0ff5": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_dream_bar",
+   "skipped": 0,
+   "wired": 35,
+   "zip": "voice_dropin_vol1_ch4_dream_bar.zip"
+  },
   "4132b57aa39f3b43e91fe384176db068": {
    "at": "2026-10-01",
    "kept": 4,
@@ -464,6 +592,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch1_maya_bedroom (1).zip"
   },
+  "4765d28bbef6ea024cbc27f132ab23cd": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_club_sharp",
+   "skipped": 0,
+   "wired": 19,
+   "zip": "voice_dropin_vol1_ch4_club_sharp.zip"
+  },
   "492c15a8a3355923b08fc3a20c0e1c52": {
    "at": "2026-10-01",
    "kept": 45,
@@ -495,6 +631,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch14_live_oak.zip"
+  },
+  "4e4905e5ff13810d5c8ab90fc649c87c": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch9_art_class",
+   "skipped": 0,
+   "wired": 46,
+   "zip": "voice_dropin_vol2_ch9_art_class.zip"
   },
   "504734ffdf465e79a3e1e14caebe9e47": {
    "at": "2026-10-01",
@@ -544,6 +688,38 @@
    "wired": 23,
    "zip": "voice_dropin_vol2_ch2_cliffside.zip"
   },
+  "5676e616ec69b202a22366eb2bf0e12e": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch2_seagash",
+   "skipped": 0,
+   "wired": 10,
+   "zip": "voice_dropin_vol2_ch2_seagash.zip"
+  },
+  "5865dc229d6c683bc51fa98b5ccf7737": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch12x_beach_blanket_bingo",
+   "skipped": 0,
+   "wired": 42,
+   "zip": "voice_dropin_vol2_ch12x_beach_blanket_bingo.zip"
+  },
+  "5afaf6e34e0daef924e1708721ef8e43": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch11_drugstore",
+   "skipped": 0,
+   "wired": 60,
+   "zip": "voice_dropin_vol1_ch11_drugstore.zip"
+  },
+  "5c5f6096a8c0e45ac4459c23c009adbe": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch17_editing_suite",
+   "skipped": 0,
+   "wired": 44,
+   "zip": "voice_dropin_vol1_ch17_editing_suite.zip"
+  },
   "5d58792498178644ae577852b041254f": {
    "at": "2026-10-01",
    "kept": 214,
@@ -551,6 +727,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch12_cosmic.zip"
+  },
+  "5d6922b2c0e0edc9928e7b3bbc4f739a": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_judgement_day",
+   "skipped": 0,
+   "wired": 11,
+   "zip": "voice_dropin_vol1_ch3_judgement_day.zip"
   },
   "5e07ff4e6e2af63b460a78e602e30d72": {
    "at": "2026-10-27",
@@ -560,6 +744,14 @@
    "wired": 32,
    "zip": "voice_dropin_vol7_ch4_alone.zip"
   },
+  "5f6d97e53f8b8325c783a0cdabb3a16a": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch6_ark",
+   "skipped": 0,
+   "wired": 20,
+   "zip": "voice_dropin_vol2_ch6_ark.zip"
+  },
   "5fd9f64df9993fba4d4e355e501d9085": {
    "at": "2026-10-01",
    "kept": 13,
@@ -568,6 +760,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch2_gas_oracles.zip"
   },
+  "605f5133d6035446430056630fb3c749": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch8_club",
+   "skipped": 0,
+   "wired": 52,
+   "zip": "voice_dropin_vol1_ch8_club.zip"
+  },
   "6189716ac71ec372d445da44b0adac88": {
    "at": "2026-10-01",
    "kept": 82,
@@ -575,6 +775,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch5_garage.zip"
+  },
+  "63133c011032c02866cb1210558ed4af": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch6_debrief",
+   "skipped": 0,
+   "wired": 41,
+   "zip": "voice_dropin_vol1_ch6_debrief.zip"
   },
   "640a906142657b5a2af6eba1cd1b241d": {
    "at": "2026-10-01",
@@ -624,6 +832,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch3_coda.zip"
   },
+  "66d5575509aa22b2a7badec0d3145946": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch7_scumm_a",
+   "skipped": 0,
+   "wired": 26,
+   "zip": "voice_dropin_vol2_ch7_scumm_a.zip"
+  },
   "670ebc0006f9cf122544dbf4548da33c": {
    "at": "2026-10-01",
    "kept": 74,
@@ -639,6 +855,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch1_cosmic_comics (1).zip"
+  },
+  "69afb5eb3d3141a9633bc0ee6d0d22b1": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_club",
+   "skipped": 0,
+   "wired": 8,
+   "zip": "voice_dropin_vol1_ch3_club.zip"
   },
   "6a2183889b257c7c855b56b35bddf02b": {
    "at": "2026-10-01",
@@ -663,6 +887,22 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch6_sam_bedroom.zip"
+  },
+  "7151c302ad67295ae820e56a0cc6c785": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch13_deep_end",
+   "skipped": 0,
+   "wired": 80,
+   "zip": "voice_dropin_vol1_ch13_deep_end.zip"
+  },
+  "71b5540b3bc4b4f7c55e9257f3c5d306": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch12_history",
+   "skipped": 0,
+   "wired": 88,
+   "zip": "voice_dropin_vol1_ch12_history.zip"
   },
   "72c7b3a7d34baaec2c3350d22b58f438": {
    "at": "2026-10-01",
@@ -744,6 +984,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch6_tome.zip"
   },
+  "813bbb8891bac5bf5b1f36616435caf7": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch5_egretta",
+   "skipped": 0,
+   "wired": 41,
+   "zip": "voice_dropin_vol2_ch5_egretta.zip"
+  },
   "81df445646b2db4fa161c62b8da36e0d": {
    "at": "2026-10-01",
    "kept": 103,
@@ -751,6 +999,14 @@
    "skipped": 1,
    "wired": 0,
    "zip": "voice_dropin_vol5_ch16_tower.zip"
+  },
+  "821797762a8efcb3ed2b55cce09e4f1d": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch4_lighthouse",
+   "skipped": 0,
+   "wired": 45,
+   "zip": "voice_dropin_vol2_ch4_lighthouse.zip"
   },
   "83b9da489dd3da9813d2740b4358c48f": {
    "at": "2026-10-01",
@@ -775,6 +1031,22 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol5_ch5_hierophant.zip"
+  },
+  "84c6e9694e4f5514fba2e816f2cc7d7b": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch15_river_turn",
+   "skipped": 0,
+   "wired": 63,
+   "zip": "voice_dropin_vol1_ch15_river_turn.zip"
+  },
+  "84db41ea42f7f11a1ed03ef6708c31b4": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_interlude_demographic",
+   "skipped": 0,
+   "wired": 19,
+   "zip": "voice_dropin_vol1_interlude_demographic (1).zip"
   },
   "8538ae8354361161a05d5bb4a6a5a6c3": {
    "at": "2026-10-19",
@@ -808,6 +1080,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol5_ch1_magician.zip"
   },
+  "87dfb021a65d3b174aafc140452dd831": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch10_longboat",
+   "skipped": 0,
+   "wired": 41,
+   "zip": "voice_dropin_vol1_ch10_longboat.zip"
+  },
   "88588bbed6a5dc7c4d8a52b346f1e47f": {
    "at": "2026-10-19",
    "kept": 0,
@@ -831,6 +1111,14 @@
    "skipped": 0,
    "wired": 10,
    "zip": "voice_dropin_vol2_briar_falls_interlude.zip"
+  },
+  "8b924af59e1bcc653271cf0f6beade94": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_lullaby",
+   "skipped": 0,
+   "wired": 10,
+   "zip": "voice_dropin_vol1_ch4_lullaby.zip"
   },
   "8be68435d2059457956d091688679985": {
    "at": "2026-10-19",
@@ -864,6 +1152,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch4_kwik_stop.zip"
   },
+  "8e8ec6597cb4346ad9d6dcae5bcf42fa": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_bar",
+   "skipped": 0,
+   "wired": 17,
+   "zip": "voice_dropin_vol1_ch3_bar.zip"
+  },
   "8f31018f80379f0807ab2604aa70efaa": {
    "at": "2026-10-19",
    "kept": 0,
@@ -871,6 +1167,14 @@
    "skipped": 0,
    "wired": 3,
    "zip": "voice_dropin_vol1_link_q_cold.zip"
+  },
+  "9156a57973a112f25323d32d995d2b85": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch9_flotsam",
+   "skipped": 0,
+   "wired": 18,
+   "zip": "voice_dropin_vol2_ch9_flotsam.zip"
   },
   "91f4efdb68bd6a5a78900a56d2324f5c": {
    "at": "2026-10-01",
@@ -936,6 +1240,22 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch1_shift_change.zip"
   },
+  "961268e20e500b7cec3b0b65930e2813": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch6_sacrificial_pair",
+   "skipped": 0,
+   "wired": 29,
+   "zip": "voice_dropin_vol2_ch6_sacrificial_pair.zip"
+  },
+  "9aa744be58ae49617f8046c654c21aac": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_dream_bed",
+   "skipped": 0,
+   "wired": 15,
+   "zip": "voice_dropin_vol1_ch4_dream_bed.zip"
+  },
   "9af94531b91d37cfc2ba24ae9b47db19": {
    "at": "2026-10-27",
    "kept": 0,
@@ -943,6 +1263,14 @@
    "skipped": 0,
    "wired": 152,
    "zip": "voice_dropin_vol7_ch3_apartment.zip"
+  },
+  "9b0abdec562eaf11bf43a1c558becf2e": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch3_points_of_impact",
+   "skipped": 0,
+   "wired": 48,
+   "zip": "voice_dropin_vol2_ch3_points_of_impact.zip"
   },
   "9b2fe9f33c4238bbb152c3184f6e703b": {
    "at": "2026-10-01",
@@ -984,6 +1312,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch5_radio.zip"
   },
+  "9f02b195839c35096f8fd245268d6192": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch9_street",
+   "skipped": 0,
+   "wired": 42,
+   "zip": "voice_dropin_vol1_ch9_street.zip"
+  },
   "9f1272170dd324d36f440e52d0ad51cf": {
    "at": "2026-10-01",
    "kept": 79,
@@ -999,6 +1335,14 @@
    "skipped": 0,
    "wired": 202,
    "zip": "voice_dropin_vol6_ch22_vinton.zip"
+  },
+  "a1a039d203f8120f8ad8c07c427254ee": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch11_terminal_velocity",
+   "skipped": 0,
+   "wired": 24,
+   "zip": "voice_dropin_vol2_ch11_terminal_velocity.zip"
   },
   "a2bc861ecf9f1b2019827b9c7252261c": {
    "at": "2026-10-01",
@@ -1032,6 +1376,30 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch2_dumpster.zip"
   },
+  "a84d4ee6ad61a076dc56e286ff589502": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch10_spawning_grounds",
+   "skipped": 0,
+   "wired": 26,
+   "zip": "voice_dropin_vol2_ch10_spawning_grounds.zip"
+  },
+  "a99b11f78c985382e10137f7ea003a3b": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_outside_b",
+   "skipped": 0,
+   "wired": 21,
+   "zip": "voice_dropin_vol1_ch3_outside_b.zip"
+  },
+  "a9e13c2a0e9d089570af9fe465dac2f8": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch7_scumm_c",
+   "skipped": 0,
+   "wired": 22,
+   "zip": "voice_dropin_vol2_ch7_scumm_c.zip"
+  },
   "aa0f75fa45d8a80a0ad1ae7695f6b7dd": {
    "at": "2026-10-27",
    "kept": 0,
@@ -1064,6 +1432,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch2_bindery.zip"
   },
+  "aee60836f477cc65d0c801f37b8a40b8": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch5_lessons_in_leaves",
+   "skipped": 0,
+   "wired": 46,
+   "zip": "voice_dropin_vol2_ch5_lessons_in_leaves.zip"
+  },
   "af5b854e78acf0c2580534275ec0f3b1": {
    "at": "2026-10-01",
    "kept": 34,
@@ -1071,6 +1447,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol5_ch2_priestess (1).zip"
+  },
+  "b0754774500eaf1a124d2b1f80b83247": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch3_rewind",
+   "skipped": 0,
+   "wired": 24,
+   "zip": "voice_dropin_vol2_ch3_rewind.zip"
   },
   "b24c56c64e84bf6d7838e40112209145": {
    "at": "2026-10-19",
@@ -1112,6 +1496,22 @@
    "wired": 0,
    "zip": "voice_dropin_vol5_ch20_judgement.zip"
   },
+  "b84586a931a38e61823040fec3e67cfe": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_outside",
+   "skipped": 0,
+   "wired": 6,
+   "zip": "voice_dropin_vol1_ch3_outside.zip"
+  },
+  "b92a4ede54401f8419fa5fbfb95d5d48": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch8_stories",
+   "skipped": 0,
+   "wired": 42,
+   "zip": "voice_dropin_vol2_ch8_stories.zip"
+  },
   "b9d13df45ec37d4ac64968ade3eaefc4": {
    "at": "2026-10-19",
    "kept": 0,
@@ -1152,6 +1552,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch8_kowalski_kitchen.zip"
   },
+  "c5cf9028fe9fdbf0274bd70307b154ee": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch5_morning",
+   "skipped": 0,
+   "wired": 42,
+   "zip": "voice_dropin_vol1_ch5_morning.zip"
+  },
   "c9383c1c5548e920f8763c16c62705f2": {
    "at": "2026-10-01",
    "kept": 108,
@@ -1175,6 +1583,14 @@
    "skipped": 0,
    "wired": 8,
    "zip": "voice_dropin_vol2_bf_picnic.zip"
+  },
+  "cca73b2a1e5a816faee351c8aea71d1f": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch7_scumm_d",
+   "skipped": 0,
+   "wired": 44,
+   "zip": "voice_dropin_vol2_ch7_scumm_d.zip"
   },
   "cdb01fb634152752e0a8880cf419c073": {
    "at": "2026-10-19",
@@ -1208,6 +1624,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch16_el_rancho.zip"
   },
+  "d2383d8d99454b74def646e96334ad57": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch10_frank",
+   "skipped": 0,
+   "wired": 24,
+   "zip": "voice_dropin_vol2_ch10_frank.zip"
+  },
   "d2cb0409ac9e2336030af1964bb00c30": {
    "at": "2026-10-19",
    "kept": 0,
@@ -1232,6 +1656,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch1_stranger (1).zip"
   },
+  "da70be27a6db9d018bfee111588722ff": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch5_proposition",
+   "skipped": 0,
+   "wired": 52,
+   "zip": "voice_dropin_vol1_ch5_proposition.zip"
+  },
   "daac0e6ed20d7e4bd290daa1587d7c25": {
    "at": "2026-10-19",
    "kept": 0,
@@ -1255,6 +1687,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch10_home.zip"
+  },
+  "dc6fef041321f6967d02e1432bf6d0e4": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch16_four_am",
+   "skipped": 0,
+   "wired": 58,
+   "zip": "voice_dropin_vol1_ch16_four_am.zip"
   },
   "dd6bc399aa5a16da0db29d7739c60843": {
    "at": "2026-10-01",
@@ -1296,6 +1736,14 @@
    "wired": 0,
    "zip": "voice_dropin_vol6_ch6_maya_bedroom.zip"
   },
+  "dff2ac691bb10da733f69f14027b71ce": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch7_scumm_b",
+   "skipped": 0,
+   "wired": 25,
+   "zip": "voice_dropin_vol2_ch7_scumm_b.zip"
+  },
   "e068c7ca88de98f36a4869cc73276ee0": {
    "at": "2026-10-01",
    "kept": 2,
@@ -1303,6 +1751,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch1_garage (1).zip"
+  },
+  "e0cade0d4f6a864fe1b64325b8cc234d": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch8_triumvirate",
+   "skipped": 0,
+   "wired": 24,
+   "zip": "voice_dropin_vol1_ch8_triumvirate.zip"
   },
   "e1037e80185546758b9c267157dc1e57": {
    "at": "2026-10-01",
@@ -1352,6 +1808,22 @@
    "wired": 19,
    "zip": "voice_dropin_vol1_interlude_demographic.zip"
   },
+  "e51c023dbd73e175db0f294e975436d5": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch7_joan",
+   "skipped": 0,
+   "wired": 31,
+   "zip": "voice_dropin_vol1_ch7_joan.zip"
+  },
+  "e69d9d46a9cb6c78c2376004312d3f81": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch4_night_lights",
+   "skipped": 0,
+   "wired": 57,
+   "zip": "voice_dropin_vol2_ch4_night_lights.zip"
+  },
   "e7a02990d89c6bb5ba0c6171f66ee41d": {
    "at": "2026-10-01",
    "kept": 53,
@@ -1359,6 +1831,14 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch4_maya_floor.zip"
+  },
+  "e94a4c1af074dd4634e32b401d176e41": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch3_bar_b",
+   "skipped": 0,
+   "wired": 38,
+   "zip": "voice_dropin_vol1_ch3_bar_b.zip"
   },
   "ea10c7a2357e66d640817ed251ea01d6": {
    "at": "2026-10-19",
@@ -1375,6 +1855,14 @@
    "skipped": 0,
    "wired": 27,
    "zip": "voice_dropin_vol2_ch2_ghost.zip"
+  },
+  "ebaca2fababec0ac4d592e05fda7b2c4": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch11_dickens_dean",
+   "skipped": 0,
+   "wired": 27,
+   "zip": "voice_dropin_vol2_ch11_dickens_dean.zip"
   },
   "ebd448488b5a6ac0c39489749c3b3aa5": {
    "at": "2026-10-01",
@@ -1416,6 +1904,22 @@
    "wired": 288,
    "zip": "voice_dropin_vol6_ch22_inventory (1).zip"
   },
+  "f07b0b64307865b68b5b60bb426f96e9": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch10_salmon",
+   "skipped": 0,
+   "wired": 24,
+   "zip": "voice_dropin_vol2_ch10_salmon.zip"
+  },
+  "f23c330bbd632c167fcbd92f6c0424f3": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch11_the_room",
+   "skipped": 0,
+   "wired": 14,
+   "zip": "voice_dropin_vol2_ch11_the_room.zip"
+  },
   "f2d97375343f6ff972f56ad3a84d89fc": {
    "at": "2026-10-19",
    "kept": 0,
@@ -1439,6 +1943,22 @@
    "skipped": 0,
    "wired": 0,
    "zip": "voice_dropin_vol6_ch6_kwik_stop_slushie.zip"
+  },
+  "f480f7ec9ebc742484c7b15723349e00": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch6_mayhune",
+   "skipped": 0,
+   "wired": 43,
+   "zip": "voice_dropin_vol2_ch6_mayhune.zip"
+  },
+  "f4ba0b27e2e9e6fe7d43a05f507dfac2": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch4_interstitial",
+   "skipped": 0,
+   "wired": 17,
+   "zip": "voice_dropin_vol1_ch4_interstitial.zip"
   },
   "f4ccfe0d011b7ac1ec1956aa5a019659": {
    "at": "2026-10-01",
@@ -1464,6 +1984,14 @@
    "wired": 7,
    "zip": "voice_dropin_vol1_link_jukebox.zip"
   },
+  "f5b3c031bc0022798199b3916ce8a7b8": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch6_judgement_day",
+   "skipped": 0,
+   "wired": 7,
+   "zip": "voice_dropin_vol1_ch6_judgement_day.zip"
+  },
   "f812e40bc28968cadb9e4f1928186b1a": {
    "at": "2026-10-19",
    "kept": 0,
@@ -1479,6 +2007,22 @@
    "skipped": 0,
    "wired": 285,
    "zip": "voice_dropin_vol7_ch1_morning.zip"
+  },
+  "fa06a8c9d7e85e287c87568f4e0ef427": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol1_ch8_lifelines",
+   "skipped": 0,
+   "wired": 37,
+   "zip": "voice_dropin_vol1_ch8_lifelines.zip"
+  },
+  "fcb40a1d3ce4c2c6329ecbd8f6d5dc71": {
+   "at": "2026-12-15",
+   "kept": 0,
+   "scene": "vol2_ch12_drift_wood_intro",
+   "skipped": 0,
+   "wired": 14,
+   "zip": "voice_dropin_vol2_ch12_drift_wood_intro.zip"
   },
   "ffb9e920e4cb3cbf8ed2bd596181b2f8": {
    "at": "2026-10-19",

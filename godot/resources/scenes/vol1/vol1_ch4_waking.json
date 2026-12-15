@@ -25,34 +25,39 @@
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[mood:dream_blur]As far as drunken dreams go — this one is ridiculous."
+      "text": "[mood:dream_blur]As far as drunken dreams go — this one is ridiculous.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/003.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "John Faust — you need to wake up. See? It's all the same, silly."
+      "text": "John Faust — you need to wake up. See? It's all the same, silly.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/004.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
       "when_flag": "faust_asked_for_joan",
-      "text": "You asked to see me tomorrow. It is tomorrow."
+      "text": "You asked to see me tomorrow. It is tomorrow.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/005.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
       "when_not_flag": "faust_asked_for_joan",
-      "text": "You went back to your friends. Good. They're the ones who'll remember you."
+      "text": "You went back to your friends. Good. They're the ones who'll remember you.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/006.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Worlds will speak to you in signs. Show you the way to the center of it all."
+      "text": "Worlds will speak to you in signs. Show you the way to the center of it all.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/007.mp3"
     },
     {
       "t": "hide",
@@ -74,7 +79,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert alarm][beat:hit][mood:night]John Faust wakes up in his bed. His alarm is ringing. It is 4:00 am. He turns the alarm off and goes back to bed."
+      "text": "[shot:insert alarm][beat:hit][mood:night]John Faust wakes up in his bed. His alarm is ringing. It is 4:00 am. He turns the alarm off and goes back to bed.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/012.mp3"
     },
     {
       "t": "show",
@@ -86,15 +92,18 @@
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I clearly have no grip — and feel my world spin fast and loose."
+      "text": "I clearly have no grip — and feel my world spin fast and loose.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert toilet]John gets up. To the bathroom. Pukes in the toilet."
+      "text": "[shot:insert toilet]John gets up. To the bathroom. Pukes in the toilet.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "An abrupt and ugly scene end."
+      "text": "An abrupt and ugly scene end.",
+      "voice": "assets/audio/voice/vol1_ch4_waking/016.mp3"
     },
     {
       "t": "flag",
@@ -103,7 +112,8 @@
     },
     {
       "t": "narrate",
-      "text": "— End of Act One, Part III —"
+      "text": "— End of Act One, Part III —",
+      "voice": "assets/audio/voice/vol1_ch4_waking/018.mp3"
     },
     {
       "t": "jump",

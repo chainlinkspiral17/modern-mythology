@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:chillwave]INTERCUT — scenes of the group dancing at the club."
+      "text": "[mood:chillwave]INTERCUT — scenes of the group dancing at the club.",
+      "voice": "assets/audio/voice/vol1_ch3_club/006.mp3"
     },
     {
       "t": "show",
@@ -57,13 +58,15 @@
       "t": "say",
       "char": "Helen",
       "expr": "neutral",
-      "text": "[shot:closeup person]Aye —"
+      "text": "[shot:closeup person]Aye —",
+      "voice": "assets/audio/voice/vol1_ch3_club/010.mp3"
     },
     {
       "t": "say",
       "char": "Margaret",
       "expr": "neutral",
-      "text": "And seconded. Any of the males want to ratify this amendment?"
+      "text": "And seconded. Any of the males want to ratify this amendment?",
+      "voice": "assets/audio/voice/vol1_ch3_club/011.mp3"
     },
     {
       "t": "hide",
@@ -99,25 +102,29 @@
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]I think we're being bullied — into moving in place quickly, to loud music."
+      "text": "[shot:closeup person_b]I think we're being bullied — into moving in place quickly, to loud music.",
+      "voice": "assets/audio/voice/vol1_ch3_club/018.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Overpriced drinks. Cover charges. Restrooms crusted wiv sex and excess."
+      "text": "Overpriced drinks. Cover charges. Restrooms crusted wiv sex and excess.",
+      "voice": "assets/audio/voice/vol1_ch3_club/019.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Well, that I can abide. But see no reason to invite back ghosts of dramas past."
+      "text": "Well, that I can abide. But see no reason to invite back ghosts of dramas past.",
+      "voice": "assets/audio/voice/vol1_ch3_club/020.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[beat:still]A most suitable entrance into the underworld — for all its modern limitations."
+      "text": "[beat:still]A most suitable entrance into the underworld — for all its modern limitations.",
+      "voice": "assets/audio/voice/vol1_ch3_club/021.mp3"
     },
     {
       "t": "flag",
@@ -126,7 +133,8 @@
     },
     {
       "t": "narrate",
-      "text": "— End of Act One, Part II —"
+      "text": "— End of Act One, Part II —",
+      "voice": "assets/audio/voice/vol1_ch3_club/023.mp3"
     },
     {
       "t": "jump",

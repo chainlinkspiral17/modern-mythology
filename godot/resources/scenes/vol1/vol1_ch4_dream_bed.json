@@ -29,11 +29,13 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:dream_blur]INT. DREAM BED — NIGHT"
+   "text": "[mood:dream_blur]INT. DREAM BED — NIGHT",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/005.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust sits up, checking his watch. It glows purple with gibberish. Next to him in bed is the woman. Both of them are naked under the covers. The windows glow with a yellow sort of barrier. Paintings on walls and floors pulse with life."
+   "text": "Faust sits up, checking his watch. It glows purple with gibberish. Next to him in bed is the woman. Both of them are naked under the covers. The windows glow with a yellow sort of barrier. Paintings on walls and floors pulse with life.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/006.mp3"
   },
   {
    "t": "show",
@@ -45,73 +47,86 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person]I'm afraid I'm going to have to kick you out."
+   "text": "[shot:closeup person]I'm afraid I'm going to have to kick you out.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/008.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "Do you do this to all your dreamgirls?"
+   "text": "Do you do this to all your dreamgirls?",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/009.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Trying to be a gentleman. But let me have this corner pocket of unfettered thought, and slumber."
+   "text": "Trying to be a gentleman. But let me have this corner pocket of unfettered thought, and slumber.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/010.mp3"
   },
   {
    "t": "narrate",
-   "text": "The woman gets out of bed, her body glowing colder as it leaves the heat of the bed."
+   "text": "The woman gets out of bed, her body glowing colder as it leaves the heat of the bed.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/011.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "Fine, Faust. Your thoughts are your own."
+   "text": "Fine, Faust. Your thoughts are your own.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/012.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust leans in close, kissing her as she pulls away."
+   "text": "Faust leans in close, kissing her as she pulls away.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/013.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Thanks for respecting my secret scheming, baby."
+   "text": "Thanks for respecting my secret scheming, baby.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/014.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]I just hope you keep me reasonably near."
+   "text": "[shot:closeup person_b]I just hope you keep me reasonably near.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/015.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "You may be more real than all else."
+   "text": "You may be more real than all else.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/016.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "No wonder you keep secrets from me, Faust."
+   "text": "No wonder you keep secrets from me, Faust.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/017.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I may not be able to answer all your questions — but I'll strive for honesty in all things."
+   "text": "I may not be able to answer all your questions — but I'll strive for honesty in all things.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/018.mp3"
   },
   {
    "t": "say",
    "char": "Woman",
    "expr": "neutral",
-   "text": "Honesty screws up the world, Faust. There are degrees."
+   "text": "Honesty screws up the world, Faust. There are degrees.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/019.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust lets go of the woman. She fades away."
+   "text": "Faust lets go of the woman. She fades away.",
+   "voice": "assets/audio/voice/vol1_ch4_dream_bed/020.mp3"
   },
   {
    "t": "hide",

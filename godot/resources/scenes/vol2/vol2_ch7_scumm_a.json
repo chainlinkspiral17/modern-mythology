@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "Dream journal. N. Dean. Psychology, 4th period, Mr. Okada."
+      "text": "Dream journal. N. Dean. Psychology, 4th period, Mr. Okada.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/006.mp3"
     },
     {
       "t": "interlude",
@@ -43,43 +44,53 @@
     },
     {
       "t": "narrate",
-      "text": "Mr. Okada says if you write them down the second you wake up you keep more of them, so this is me keeping more of them. He also says nobody else reads these. Good."
+      "text": "Mr. Okada says if you write them down the second you wake up you keep more of them, so this is me keeping more of them. He also says nobody else reads these. Good.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "Same dream again. Fourth time since Christmas. It's the town but it's a game, the old kind, the kind that came on six disks and made you swap them in the dark."
+      "text": "Same dream again. Fourth time since Christmas. It's the town but it's a game, the old kind, the kind that came on six disks and made you swap them in the dark.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sky]Everything flat. The sky is three blues stacked like paint chips at the hardware store. Under the bottom of the world there's a black strip with words in it:"
+      "text": "[shot:insert sky]Everything flat. The sky is three blues stacked like paint chips at the hardware store. Under the bottom of the world there's a black strip with words in it:",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "WALK TO    PICK UP    USE      OPEN     LOOK AT\nTALK TO    PUSH       PULL     GIVE     CLOSE"
+      "text": "WALK TO    PICK UP    USE      OPEN     LOOK AT\nTALK TO    PUSH       PULL     GIVE     CLOSE",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pointer]I'm not in my body. I'm the pointer. A white crosshair that goes where I mean it to go, a beat behind the meaning, like the mouse on Ray's dad's computer."
+      "text": "[shot:insert pointer]I'm not in my body. I'm the pointer. A white crosshair that goes where I mean it to go, a beat behind the meaning, like the mouse on Ray's dad's computer.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert boy]Down in the street there's a boy in a coat too big for him and when I hover over him the line above the verbs says *Dean*. That's all. Not Nate."
+      "text": "[shot:insert boy]Down in the street there's a boy in a coat too big for him and when I hover over him the line above the verbs says *Dean*. That's all. Not Nate.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "Just the name off the mailbox."
+      "text": "Just the name off the mailbox.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "> LOOK AT Dean\nIt's you. You have always lived here."
+      "text": "> LOOK AT Dean\nIt's you. You have always lived here.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "I've lived here two years. Before that, Caracas: the apartment on the hill, Dad's company car, the dogs in the barrio going all night. I tried to tell it."
+      "text": "I've lived here two years. Before that, Caracas: the apartment on the hill, Dad's company car, the dogs in the barrio going all night. I tried to tell it.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "There's no verb for that."
+      "text": "There's no verb for that.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/017.mp3"
     },
     {
       "t": "interlude",
@@ -89,19 +100,23 @@
     },
     {
       "t": "narrate",
-      "text": "Wrote down more this time. The minivans."
+      "text": "Wrote down more this time. The minivans.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert minivans]Every car in the dream town is the same minivan. Woodgrain down the sides, that brown-on-tan like a rec room wall, the long sliding door. They're parked nose to tail all down Hemlock and up past the Elk Lodge, more than the town has people."
+      "text": "[shot:insert minivans]Every car in the dream town is the same minivan. Woodgrain down the sides, that brown-on-tan like a rec room wall, the long sliding door. They're parked nose to tail all down Hemlock and up past the Elk Lodge, more than the town has people.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "They're running. Every one of them, engines on, headlights on in the daytime, wipers going though the rain in the dream doesn't land on anything. No drivers."
+      "text": "They're running. Every one of them, engines on, headlights on in the daytime, wipers going though the rain in the dream doesn't land on anything. No drivers.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/021.mp3"
     },
     {
       "t": "narrate",
-      "text": "The sliding doors open and shut in two frames, open, shut, open, shut, the same clunk every time, the clunk of ours at the Portland airport the day we got here, Mom saying *look at the trees, look how tall*, my forehead against the window."
+      "text": "The sliding doors open and shut in two frames, open, shut, open, shut, the same clunk every time, the clunk of ours at the Portland airport the day we got here, Mom saying *look at the trees, look how tall*, my forehead against the window.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/022.mp3"
     },
     {
       "t": "choice",
@@ -122,11 +137,13 @@
     },
     {
       "t": "narrate",
-      "text": "> LOOK AT minivan\nIt's yours. They're all yours.\n\n> OPEN minivan\nIt's already open.\n\n> CLOSE minivan\nIt's already open."
+      "text": "> LOOK AT minivan\nIt's yours. They're all yours.\n\n> OPEN minivan\nIt's already open.\n\n> CLOSE minivan\nIt's already open.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/024.mp3"
     },
     {
       "t": "narrate",
-      "text": "When I walked the boy past them the doors went faster. Like they were trying to get his attention. Like a dog that wants to go out."
+      "text": "When I walked the boy past them the doors went faster. Like they were trying to get his attention. Like a dog that wants to go out.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/025.mp3"
     },
     {
       "t": "interlude",
@@ -136,11 +153,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert hans]Hans in the bakery window. Real Hans wipes his hands on his apron before he shakes yours. Dream Hans is eleven pictures of a man lifting a loaf off a tray and setting it back, lifting it, setting it back, and the flour puffs off the bread the same puff every time down to the dot."
+      "text": "[shot:insert hans]Hans in the bakery window. Real Hans wipes his hands on his apron before he shakes yours. Dream Hans is eleven pictures of a man lifting a loaf off a tray and setting it back, lifting it, setting it back, and the flour puffs off the bread the same puff every time down to the dot.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "> TALK TO Hans\n1. What are you baking?\n2. Have you seen my father?\n3. Nothing. Goodbye."
+      "text": "> TALK TO Hans\n1. What are you baking?\n2. Have you seen my father?\n3. Nothing. Goodbye.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/028.mp3"
     },
     {
       "t": "choice",
@@ -163,21 +182,25 @@
       "t": "say",
       "char": "Hans",
       "expr": "neutral",
-      "text": "Bread for the morning."
+      "text": "Bread for the morning.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "All three get *Bread for the morning.* But when I picked 3 and the boy turned away, Hans said it to his back, in a voice the speaker could barely hold:"
+      "text": "All three get *Bread for the morning.* But when I picked 3 and the boy turned away, Hans said it to his back, in a voice the speaker could barely hold:",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/031.mp3"
     },
     {
       "t": "say",
       "char": "Hans",
       "expr": "warm",
-      "text": "Bread for the morning, Dickens. You'll want it later."
+      "text": "Bread for the morning, Dickens. You'll want it later.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "Nobody here calls me that. Mom when she's mad. Never Dad."
+      "text": "Nobody here calls me that. Mom when she's mad. Never Dad.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/033.mp3"
     },
     {
       "t": "flag",
@@ -190,17 +213,20 @@
     },
     {
       "t": "narrate",
-      "text": "All three get *Bread for the morning.* But when I picked 3 and the boy turned away, Hans said it to his back, in a voice the speaker could barely hold:"
+      "text": "All three get *Bread for the morning.* But when I picked 3 and the boy turned away, Hans said it to his back, in a voice the speaker could barely hold:",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/036.mp3"
     },
     {
       "t": "say",
       "char": "Hans",
       "expr": "warm",
-      "text": "Bread for the morning, Dickens. You'll want it later."
+      "text": "Bread for the morning, Dickens. You'll want it later.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "Nobody here calls me that. Mom when she's mad. Never Dad."
+      "text": "Nobody here calls me that. Mom when she's mad. Never Dad.",
+      "voice": "assets/audio/voice/vol2_ch7_scumm_a/038.mp3"
     },
     {
       "t": "flag",

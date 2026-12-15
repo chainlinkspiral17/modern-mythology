@@ -29,7 +29,8 @@
     },
     {
       "t": "narrate",
-      "text": "The Handsome Triumvirate are left alone with the body of young Aria."
+      "text": "The Handsome Triumvirate are left alone with the body of young Aria.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/005.mp3"
     },
     {
       "t": "show",
@@ -53,89 +54,105 @@
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]All right. We need to think."
+      "text": "[shot:closeup person_b]All right. We need to think.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/009.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "angry",
-      "text": "Jesus, he just ditched us, didn't he."
+      "text": "Jesus, he just ditched us, didn't he.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/010.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "No, he's still here — this is just a moment we need to share together without his voice in our heads."
+      "text": "No, he's still here — this is just a moment we need to share together without his voice in our heads.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/011.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:establish]The air is different, a certain dramatic gloom hangs about it. The music in my head is dredg, nordic runes etched into my back."
+      "text": "[shot:establish]The air is different, a certain dramatic gloom hangs about it. The music in my head is dredg, nordic runes etched into my back.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/012.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Still we carry with us primal tools he gave to which we possess these gifts of elseworld make — perhaps Disingenuous design."
+      "text": "Still we carry with us primal tools he gave to which we possess these gifts of elseworld make — perhaps Disingenuous design.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Quiet, I hear him in your voice — wait, no, he's in all our voices. I can feel his presence in this world. He's always been here, always looking."
+      "text": "[shot:closeup person_b]Quiet, I hear him in your voice — wait, no, he's in all our voices. I can feel his presence in this world. He's always been here, always looking.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/014.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "worried",
-      "text": "Have you gone mad, Faust? You were the one who introduced him to us. How can he be in us when you yourself were the source?"
+      "text": "Have you gone mad, Faust? You were the one who introduced him to us. How can he be in us when you yourself were the source?",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/015.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "worried",
-      "text": "Did not dream this. This is no dream, or is it? Don't know what to make of any. Don't like how words feel coming out my mouth."
+      "text": "Did not dream this. This is no dream, or is it? Don't know what to make of any. Don't like how words feel coming out my mouth.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Wagner puts his hand on his friend's shoulder."
+      "text": "[shot:establish]Wagner puts his hand on his friend's shoulder.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/017.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "warm",
-      "text": "We're here for you, dude. Don't get all knocked askew. Life is all about shattering these doors of perception wide open."
+      "text": "We're here for you, dude. Don't get all knocked askew. Life is all about shattering these doors of perception wide open.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jacob grimaces and does the same."
+      "text": "Jacob grimaces and does the same.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/019.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]You got us into this mess, you'll get us out, and you'll become a cliche and get the girl in the end."
+      "text": "[shot:closeup person_b]You got us into this mess, you'll get us out, and you'll become a cliche and get the girl in the end.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust stands up, wiping tears from his eyes."
+      "text": "Faust stands up, wiping tears from his eyes.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/021.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "sad",
-      "text": "[shot:establish]Some part of me is always a stupid child, learning so much from every moment. How can adults turn this off and forget the joy of discovery?"
+      "text": "[shot:establish]Some part of me is always a stupid child, learning so much from every moment. How can adults turn this off and forget the joy of discovery?",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust stands a beat."
+      "text": "Faust stands a beat.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/023.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "warm",
-      "text": "[shot:closeup person_b]Yeah, he's in us. Rock on."
+      "text": "[shot:closeup person_b]Yeah, he's in us. Rock on.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/024.mp3"
     },
     {
       "t": "choice",
@@ -152,11 +169,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The office is very quiet without his voice in it."
+      "text": "[shot:establish]The office is very quiet without his voice in it.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/026.mp3"
     },
     {
       "t": "narrate",
-      "text": "They proceed to leave the club."
+      "text": "They proceed to leave the club.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/027.mp3"
     },
     {
       "t": "bg",
@@ -168,31 +187,36 @@
     },
     {
       "t": "narrate",
-      "text": "Outside, the world is a wash of color and activity. They see everything in strange new ways, so bright shiny new and overwhelming."
+      "text": "Outside, the world is a wash of color and activity. They see everything in strange new ways, so bright shiny new and overwhelming.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/030.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "surprised",
-      "text": "Whoa."
+      "text": "Whoa.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/031.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "amused",
-      "text": "Now we're playing with power."
+      "text": "Now we're playing with power.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/032.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "amused",
-      "text": "If this is what being close to death is like, then sign me up because I'm sold. I feel like a full blown rockstar, every step I take trembles ridiculous."
+      "text": "If this is what being close to death is like, then sign me up because I'm sold. I feel like a full blown rockstar, every step I take trembles ridiculous.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/033.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "warm",
-      "text": "There is a guitar riff buried deep, echoing out a lonesome wail into the stardust aether of 'all and right' — and we Sirs are most definitely all and right."
+      "text": "There is a guitar riff buried deep, echoing out a lonesome wail into the stardust aether of 'all and right' — and we Sirs are most definitely all and right.",
+      "voice": "assets/audio/voice/vol1_ch8_triumvirate/034.mp3"
     },
     {
       "t": "hide",

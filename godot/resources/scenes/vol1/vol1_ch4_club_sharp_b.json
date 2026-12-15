@@ -25,58 +25,68 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[mood:noir]Coming from my feminine ideal — hello there. Are you trying to seduce me?"
+   "text": "[mood:noir]Coming from my feminine ideal — hello there. Are you trying to seduce me?",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/003.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "You've had too much to drink. Stop skipping script."
+   "text": "You've had too much to drink. Stop skipping script.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/004.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I play my part well enough, lovely miss. But — clearly — I presume."
+   "text": "I play my part well enough, lovely miss. But — clearly — I presume.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/005.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "[shot:insert absinthe]Clearly, you need a shot of absinthe to clear away cobwebs."
+   "text": "[shot:insert absinthe]Clearly, you need a shot of absinthe to clear away cobwebs.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/006.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "You are a mean one when you're beguiled."
+   "text": "You are a mean one when you're beguiled.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/007.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "[shot:closeup person]I've got my own hero's journey to complete. So stop making eyes at me — the both of you."
+   "text": "[shot:closeup person]I've got my own hero's journey to complete. So stop making eyes at me — the both of you.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/008.mp3"
   },
   {
    "t": "narrate",
-   "text": "Dickens Dean shrugs. Faust looks at her, trying to get at her. He leans in close."
+   "text": "Dickens Dean shrugs. Faust looks at her, trying to get at her. He leans in close.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/009.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I can see every last eyelash and blemish of skin. You are far too real in my mind's eye to be a dream."
+   "text": "I can see every last eyelash and blemish of skin. You are far too real in my mind's eye to be a dream.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/010.mp3"
   },
   {
    "t": "say",
    "char": "Joan",
    "expr": "neutral",
-   "text": "To me — you aren't real enough yet. You're so much smoke and ash. I don't know whether to breathe you in or spit you out."
+   "text": "To me — you aren't real enough yet. You're so much smoke and ash. I don't know whether to breathe you in or spit you out.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/011.mp3"
   },
   {
    "t": "narrate",
-   "text": "Faust straightens up."
+   "text": "Faust straightens up.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/012.mp3"
   },
   {
    "t": "choice",
@@ -95,14 +105,16 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup person_b]Can I see you again tomorrow?"
+   "text": "[shot:closeup person_b]Can I see you again tomorrow?",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/014.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "Her — no. Me — yes."
+   "text": "Her — no. Me — yes.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/015.mp3"
   },
   {
    "t": "flag",
@@ -117,14 +129,16 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "I have to go. The friends I came with. I shouldn't leave them."
+   "text": "I have to go. The friends I came with. I shouldn't leave them.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/018.mp3"
   },
   {
    "t": "say",
    "char": "Dickens Dean",
    "role": "Antagonist",
    "expr": "neutral",
-   "text": "[shot:closeup person]A loyal man. We'll see you again. You won't have to find us."
+   "text": "[shot:closeup person]A loyal man. We'll see you again. You won't have to find us.",
+   "voice": "assets/audio/voice/vol1_ch4_club_sharp_b/019.mp3"
   },
   {
    "t": "flag",

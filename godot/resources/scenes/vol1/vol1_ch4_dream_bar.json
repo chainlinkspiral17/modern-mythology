@@ -29,11 +29,13 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dream_blur]Faust lands in a bar. It materializes around him as he goes through the motions of entering, sitting down, and drawing. He sketches a portrait, quickly. It comes to life with a sudden urgency."
+      "text": "[mood:dream_blur]Faust lands in a bar. It materializes around him as he goes through the motions of entering, sitting down, and drawing. He sketches a portrait, quickly. It comes to life with a sudden urgency.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/005.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Faust is now sitting across the table from this young person — tall, attractive. The man is watching Faust draw."
+      "text": "[shot:insert table]Faust is now sitting across the table from this young person — tall, attractive. The man is watching Faust draw.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/006.mp3"
     },
     {
       "t": "show",
@@ -45,86 +47,100 @@
       "t": "say",
       "char": "Man",
       "expr": "neutral",
-      "text": "It seems you have summoned me."
+      "text": "It seems you have summoned me.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/008.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]What I just did right there is draw a picture. Plain and simple."
+      "text": "[shot:closeup faust]What I just did right there is draw a picture. Plain and simple.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/009.mp3"
     },
     {
       "t": "say",
       "char": "Man",
       "expr": "neutral",
-      "text": "[shot:closeup dickens]No — you clearly summoned me. Dreams have dream rules."
+      "text": "[shot:closeup dickens]No — you clearly summoned me. Dreams have dream rules.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/010.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "You assume too much of any one thing. It is you instigating this whole encounter."
+      "text": "You assume too much of any one thing. It is you instigating this whole encounter.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/011.mp3"
     },
     {
       "t": "say",
       "char": "Man",
       "expr": "neutral",
-      "text": "Well — we're skipping along quick. Sort of hoped this played out the old way."
+      "text": "Well — we're skipping along quick. Sort of hoped this played out the old way.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/012.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]Exactly the jazz I'm working on. This table, right here. See — I'm ahead of your game, Antagonist. I know why you're here. And I'm going to lay it out early."
+      "text": "[shot:closeup faust]Exactly the jazz I'm working on. This table, right here. See — I'm ahead of your game, Antagonist. I know why you're here. And I'm going to lay it out early.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm going to win you to me. Not as an enemy — but as a friend who knows how to make this world so frigging awesome. I welcome your intrusion upon my life."
+      "text": "I'm going to win you to me. Not as an enemy — but as a friend who knows how to make this world so frigging awesome. I welcome your intrusion upon my life.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/014.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "And any attacks against my own happiness will be taken as a threat — implied, because one of us is the intruder, though I'm still not sure which."
+      "text": "And any attacks against my own happiness will be taken as a threat — implied, because one of us is the intruder, though I'm still not sure which.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/015.mp3"
     },
     {
       "t": "say",
       "char": "Man",
       "expr": "neutral",
-      "text": "[shot:closeup dickens]Not too shabby. But still — awful sloppy. Speed up. Not slow down."
+      "text": "[shot:closeup dickens]Not too shabby. But still — awful sloppy. Speed up. Not slow down.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Faust is drawing the man. He looks at his picture with strange recognition."
+      "text": "[shot:insert table]Faust is drawing the man. He looks at his picture with strange recognition.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/017.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]Not that I trust you, or want anything to do with you. But if you aren't leaving — the name is John Faust. I've got this fantastic destiny ahead of me. And I want to know who you are, and what you're hoping to do with it."
+      "text": "[shot:closeup faust]Not that I trust you, or want anything to do with you. But if you aren't leaving — the name is John Faust. I've got this fantastic destiny ahead of me. And I want to know who you are, and what you're hoping to do with it.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/018.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup dickens]Good to meet you, John. A name I go by is Dickens Dean. And you have in fact guessed it — I am a traveller from another realm. A world much like this one. More of a time-traveller, really."
+      "text": "[shot:closeup dickens]Good to meet you, John. A name I go by is Dickens Dean. And you have in fact guessed it — I am a traveller from another realm. A world much like this one. More of a time-traveller, really.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/019.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Been so many places. Done so many things. And I'm sorry if my presence here is an intrusion. Usually, my presence generates excitement and intrigue. I mostly just observe. Watch. Enjoy."
+      "text": "Been so many places. Done so many things. And I'm sorry if my presence here is an intrusion. Usually, my presence generates excitement and intrigue. I mostly just observe. Watch. Enjoy.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/020.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Sometimes I get involved with awesome amazing people. You, sir — and your friends — may be awesome amazing people."
+      "text": "Sometimes I get involved with awesome amazing people. You, sir — and your friends — may be awesome amazing people.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/021.mp3"
     },
     {
       "t": "flag",
@@ -133,24 +149,28 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]Faust extends a hand, staring across at his Nemesis. The two shake — comfortably familiar."
+      "text": "[shot:establish_b]Faust extends a hand, staring across at his Nemesis. The two shake — comfortably familiar.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/023.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]I feel we've met somewhere."
+      "text": "[shot:closeup faust]I feel we've met somewhere.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/024.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup dickens]In a dream, perhaps. I have a friend you need to meet."
+      "text": "[shot:closeup dickens]In a dream, perhaps. I have a friend you need to meet.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table]Dickens beckons Joan over. She looks down at the table and realizes Faust has drawn her, too."
+      "text": "[shot:insert table]Dickens beckons Joan over. She looks down at the table and realizes Faust has drawn her, too.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/026.mp3"
     },
     {
       "t": "show",
@@ -163,85 +183,100 @@
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "Joan, meet John Faust. Artist — in this dream space we find ourselves."
+      "text": "Joan, meet John Faust. Artist — in this dream space we find ourselves.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/028.mp3"
     },
     {
       "t": "narrate",
-      "text": "Joan sits next to Faust, close, looking in on the drawings."
+      "text": "Joan sits next to Faust, close, looking in on the drawings.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/029.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup joan]So you're the one people they've been talking about."
+      "text": "[shot:closeup joan]So you're the one people they've been talking about.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/030.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]I find it strange — people are coming up to me in dreams now."
+      "text": "[shot:closeup faust]I find it strange — people are coming up to me in dreams now.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "Joan looks at Faust funny. Suddenly reality snaps into focus."
+      "text": "Joan looks at Faust funny. Suddenly reality snaps into focus.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/032.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup joan]This isn't a dream, honey."
+      "text": "[shot:closeup joan]This isn't a dream, honey.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/033.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]Faust gets up out of his chair — drunk and staggering."
+      "text": "[shot:establish_b]Faust gets up out of his chair — drunk and staggering.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/034.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "How many have I had? I seem to have lost count."
+      "text": "How many have I had? I seem to have lost count.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/035.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "Some first impression you are."
+      "text": "Some first impression you are.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/036.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]Where are my friends? I came with my friends."
+      "text": "[shot:closeup faust]Where are my friends? I came with my friends.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/037.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "[shot:closeup dickens]Relax, good sir. I think the effects of Joan have just kicked in. Sit back down — I have a story to tell."
+      "text": "[shot:closeup dickens]Relax, good sir. I think the effects of Joan have just kicked in. Sit back down — I have a story to tell.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/038.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust sits. Dickens Dean signals the bar wench for more booze."
+      "text": "Faust sits. Dickens Dean signals the bar wench for more booze.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/039.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup faust]Make it quick. Feels I may wake any minute."
+      "text": "[shot:closeup faust]Make it quick. Feels I may wake any minute.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/040.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "role": "Antagonist",
       "expr": "neutral",
-      "text": "This is our world. We've got you a spell."
+      "text": "This is our world. We've got you a spell.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/041.mp3"
     },
     {
       "t": "say",
       "char": "Joan",
       "expr": "neutral",
-      "text": "[shot:closeup joan]No spoilers."
+      "text": "[shot:closeup joan]No spoilers.",
+      "voice": "assets/audio/voice/vol1_ch4_dream_bar/042.mp3"
     },
     {
       "t": "jump",

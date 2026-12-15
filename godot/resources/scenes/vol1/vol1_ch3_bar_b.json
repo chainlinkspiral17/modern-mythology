@@ -25,17 +25,20 @@
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "[mood:bar_pendant_amber]From where I look — seems missed opportunity."
+   "text": "[mood:bar_pendant_amber]From where I look — seems missed opportunity.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/003.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "You're right. But don't count me out."
+   "text": "You're right. But don't count me out.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/004.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert seat]The girls join them. Helen pushes Margaret into the seat next to Faust and sits next to Jacob. Emily puts her purse next to Faust and heads outside to join Wagner for a smoke."
+   "text": "[shot:insert seat]The girls join them. Helen pushes Margaret into the seat next to Faust and sits next to Jacob. Emily puts her purse next to Faust and heads outside to join Wagner for a smoke.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/005.mp3"
   },
   {
    "t": "show",
@@ -59,81 +62,95 @@
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "Hello, boys. How goes the noche?"
+   "text": "Hello, boys. How goes the noche?",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/009.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "[shot:closeup jacob]Agreeably laid back. Productive."
+   "text": "[shot:closeup jacob]Agreeably laid back. Productive.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/010.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup faust]Cool drinks. Swell friends. Cozy corner."
+   "text": "[shot:closeup faust]Cool drinks. Swell friends. Cozy corner.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/011.mp3"
   },
   {
    "t": "say",
    "char": "Margaret",
    "expr": "neutral",
-   "text": "[shot:closeup margaret]Sounds most affirming. I got yelled at."
+   "text": "[shot:closeup margaret]Sounds most affirming. I got yelled at.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/012.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "By your useless boss — for what small trifle?"
+   "text": "By your useless boss — for what small trifle?",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/013.mp3"
   },
   {
    "t": "say",
    "char": "Margaret",
    "expr": "neutral",
-   "text": "My fault, this time. He's constantly stressing me out."
+   "text": "My fault, this time. He's constantly stressing me out.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/014.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup faust]That's no good."
+   "text": "[shot:closeup faust]That's no good.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/015.mp3"
   },
   {
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "Girlie shots coming up."
+   "text": "Girlie shots coming up.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/016.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]They all hold to toast and drink."
+   "text": "[shot:insert table]They all hold to toast and drink.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/017.mp3"
   },
   {
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "To finding gainful — not painful — employment."
+   "text": "To finding gainful — not painful — employment.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/018.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "[shot:closeup jacob]May stupid jerkfaces in workforce get rightful comeuppance."
+   "text": "[shot:closeup jacob]May stupid jerkfaces in workforce get rightful comeuppance.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/019.mp3"
   },
   {
    "t": "say",
    "char": "Margaret",
    "expr": "neutral",
-   "text": "[shot:closeup margaret]Thanks for helping me forget my troubles. If but for a moment."
+   "text": "[shot:closeup margaret]Thanks for helping me forget my troubles. If but for a moment.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/020.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "[shot:closeup faust]Cheers — to the simple magic in this."
+   "text": "[shot:closeup faust]Cheers — to the simple magic in this.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/021.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert table]Wagner and Emily return to the table."
+   "text": "[shot:insert table]Wagner and Emily return to the table.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/022.mp3"
   },
   {
    "t": "hide",
@@ -155,123 +172,144 @@
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "(to Emily) A deft maneuver — please, to rejoin the group."
+   "text": "(to Emily) A deft maneuver — please, to rejoin the group.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/026.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "[shot:closeup emily]I didn't know they had pinball here."
+   "text": "[shot:closeup emily]I didn't know they had pinball here.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/027.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "[shot:closeup jacob]Yes. And Missile Command, too."
+   "text": "[shot:closeup jacob]Yes. And Missile Command, too.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/028.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "Fifth Element pinball is my favorite. Corbin Dallas — multi-pass, multi-ball."
+   "text": "Fifth Element pinball is my favorite. Corbin Dallas — multi-pass, multi-ball.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/029.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "Forswoon — for she is as beautiful as she is nerdy."
+   "text": "Forswoon — for she is as beautiful as she is nerdy.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/030.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "I dressed as Leeloo Minai Lekarariba-Lamina-Tchai Ekbat De Sebat for Halloween."
+   "text": "I dressed as Leeloo Minai Lekarariba-Lamina-Tchai Ekbat De Sebat for Halloween.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/031.mp3"
   },
   {
    "t": "say",
    "char": "Margaret",
    "expr": "neutral",
-   "text": "[shot:closeup margaret]Stop showing off, Emily. Else we'll leave you home next time."
+   "text": "[shot:closeup margaret]Stop showing off, Emily. Else we'll leave you home next time.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/032.mp3"
   },
   {
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "[shot:closeup helen]Hey — we've all got our nerd triggers. Be it Star Trek, wrestling, pin-up photography."
+   "text": "[shot:closeup helen]Hey — we've all got our nerd triggers. Be it Star Trek, wrestling, pin-up photography.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/033.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[shot:closeup wagner]It's times like these I could thank the suffragettes in person."
+   "text": "[shot:closeup wagner]It's times like these I could thank the suffragettes in person.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/034.mp3"
   },
   {
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "Okay. What does that mean?"
+   "text": "Okay. What does that mean?",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/035.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "Without them, I would not be having this fine evening under these circumstances."
+   "text": "Without them, I would not be having this fine evening under these circumstances.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/036.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "[shot:closeup emily]Continue."
+   "text": "[shot:closeup emily]Continue.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/037.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "[shot:closeup wagner]Sad fact is — left to their own devices — white men would have ruled this world completely."
+   "text": "[shot:closeup wagner]Sad fact is — left to their own devices — white men would have ruled this world completely.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/038.mp3"
   },
   {
    "t": "say",
    "char": "Emily",
    "expr": "neutral",
-   "text": "There has always been opposition. And in this connected age, their grip has slipped."
+   "text": "There has always been opposition. And in this connected age, their grip has slipped.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/039.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "It is a glorious thing to see my own primal archetype subverted."
+   "text": "It is a glorious thing to see my own primal archetype subverted.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/040.mp3"
   },
   {
    "t": "say",
    "char": "Helen",
    "expr": "neutral",
-   "text": "[shot:closeup helen]If we're saying — down with white men — hear, hear."
+   "text": "[shot:closeup helen]If we're saying — down with white men — hear, hear.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/041.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish_b]The men all say, in chorus —"
+   "text": "[shot:establish_b]The men all say, in chorus —",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/042.mp3"
   },
   {
    "t": "say",
    "char": "Wagner",
    "expr": "neutral",
-   "text": "We suck!"
+   "text": "We suck!",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/043.mp3"
   },
   {
    "t": "say",
    "char": "Jacob",
    "expr": "neutral",
-   "text": "We suck!"
+   "text": "We suck!",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/044.mp3"
   },
   {
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "We suck!"
+   "text": "We suck!",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/045.mp3"
   },
   {
    "t": "narrate",
-   "text": "And cheer."
+   "text": "And cheer.",
+   "voice": "assets/audio/voice/vol1_ch3_bar_b/046.mp3"
   },
   {
    "t": "jump",

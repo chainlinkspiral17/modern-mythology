@@ -33,7 +33,8 @@
     },
     {
       "t": "narrate",
-      "text": "Last in the back pocket, something I typed up a good while later on the backs of crab derby flyers, the only paper in the rental. It's meant to be a movie. Mostly it's a weekend I had."
+      "text": "Last in the back pocket, something I typed up a good while later on the backs of crab derby flyers, the only paper in the rental. It's meant to be a movie. Mostly it's a weekend I had.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/006.mp3"
     },
     {
       "t": "bg",
@@ -41,11 +42,13 @@
     },
     {
       "t": "narrate",
-      "text": "Random assorted shots play out over music: A beach bonfire, a man with long mixed gray hair, beach shorts, and a hoodie with hands tucked in bops along to the music, the time of day growing either bright or dim. Feet rushing up precarious stone steps."
+      "text": "Random assorted shots play out over music: A beach bonfire, a man with long mixed gray hair, beach shorts, and a hoodie with hands tucked in bops along to the music, the time of day growing either bright or dim. Feet rushing up precarious stone steps.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "People loading up cars, throwing a kayak up top, a bbq with a bag of charcoal in the trunk, binders of CDs, and albums in a box, a turntable with speakers in the backseat."
+      "text": "People loading up cars, throwing a kayak up top, a bbq with a bag of charcoal in the trunk, binders of CDs, and albums in a box, a turntable with speakers in the backseat.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/009.mp3"
     },
     {
       "t": "bg",
@@ -53,19 +56,23 @@
     },
     {
       "t": "narrate",
-      "text": "People milling about at a venue, old folk lining up for a smoke outside as an act finishes. The instruments are quickly taken away for a BINGO caller to set up and begin calling numbers without so much as an introduction or sound check."
+      "text": "People milling about at a venue, old folk lining up for a smoke outside as an act finishes. The instruments are quickly taken away for a BINGO caller to set up and begin calling numbers without so much as an introduction or sound check.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/011.mp3"
     },
     {
       "t": "narrate",
-      "text": "The lady at the sound booth swats away a young man talking on his phone."
+      "text": "The lady at the sound booth swats away a young man talking on his phone.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/012.mp3"
     },
     {
       "t": "narrate",
-      "text": "The overhead projector the Bingo Caller uses for the numbers combines with slides of old postcards from an impossible coastal theme park. Then a fluid dribbled down dissolves large swaths of color in a psychedelic haze. The numbers keep coming, sound carrying over the radio…"
+      "text": "The overhead projector the Bingo Caller uses for the numbers combines with slides of old postcards from an impossible coastal theme park. Then a fluid dribbled down dissolves large swaths of color in a psychedelic haze. The numbers keep coming, sound carrying over the radio…",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "which carries out over to…"
+      "text": "which carries out over to…",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/014.mp3"
     },
     {
       "t": "bg",
@@ -79,85 +86,101 @@
     },
     {
       "t": "narrate",
-      "text": "Light from fire and car headlamps and human headlamps and assorted glowy fun bits reveal A DJ playing inside a small tent. A few dancers come and go and bob along or get into it. The Bingo Caller's voice is one of many, a beat more so than a chorus."
+      "text": "Light from fire and car headlamps and human headlamps and assorted glowy fun bits reveal A DJ playing inside a small tent. A few dancers come and go and bob along or get into it. The Bingo Caller's voice is one of many, a beat more so than a chorus.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "A man keeps catching the DJ's eye. Before he can approach her, he is stopped by some guy who seems to recognize him."
+      "text": "A man keeps catching the DJ's eye. Before he can approach her, he is stopped by some guy who seems to recognize him.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/018.mp3"
     },
     {
       "t": "say",
       "char": "Passing Stranger",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Chuck right?"
+      "text": "[shot:closeup person_b]Chuck right?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/019.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "Not Chuck."
+      "text": "Not Chuck.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Not Chuck takes a step further and bumps into a woman, or rather, she clings to him."
+      "text": "[shot:establish]Not Chuck takes a step further and bumps into a woman, or rather, she clings to him.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/021.mp3"
     },
     {
       "t": "say",
       "char": "Bump Woman",
       "expr": "tired",
-      "text": "[shot:closeup person]The day I've been having."
+      "text": "[shot:closeup person]The day I've been having.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/022.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "I think it's night—"
+      "text": "I think it's night—",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/023.mp3"
     },
     {
       "t": "say",
       "char": "Bump Woman",
       "expr": "worried",
-      "text": "My ex fell in love with a biker and now the whole gang is after me."
+      "text": "My ex fell in love with a biker and now the whole gang is after me.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/024.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "That's entirely too much for me to deal with right now."
+      "text": "That's entirely too much for me to deal with right now.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person_b]Not Chuck approaches the DJ who keeps her head low."
+      "text": "[shot:closeup person_b]Not Chuck approaches the DJ who keeps her head low.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/026.mp3"
     },
     {
       "t": "say",
       "char": "DJ",
       "expr": "neutral",
-      "text": "No requests."
+      "text": "No requests.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "Not Chuck stops to think for a second."
+      "text": "Not Chuck stops to think for a second.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/028.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "Do you have any Bingo cards?"
+      "text": "Do you have any Bingo cards?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]DJ pulls out a pad of cards and tears off Not Chuck one."
+      "text": "[shot:establish]DJ pulls out a pad of cards and tears off Not Chuck one.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/030.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "amused",
-      "text": "Thanks. I think I've kept track of the first few."
+      "text": "Thanks. I think I've kept track of the first few.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "DJ nods and continues nodding along with the beat. Not Chuck exits the tent and looks out over the campground."
+      "text": "DJ nods and continues nodding along with the beat. Not Chuck exits the tent and looks out over the campground.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/032.mp3"
     },
     {
       "t": "interlude",
@@ -167,7 +190,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]It's just off the beach, a glow of lights, followed by a dune and a stretch of sand, leading to a white-capped moonlit beach, dotted with campfires and larger bonfires and other odd structures."
+      "text": "[shot:closeup person]It's just off the beach, a glow of lights, followed by a dune and a stretch of sand, leading to a white-capped moonlit beach, dotted with campfires and larger bonfires and other odd structures.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/034.mp3"
     },
     {
       "t": "choice",
@@ -184,11 +208,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert far]From the top of the dune the fires run on down the beach as far as anybody can see, one and then another, like porch lights along a county road."
+      "text": "[shot:insert far]From the top of the dune the fires run on down the beach as far as anybody can see, one and then another, like porch lights along a county road.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert quilt]Two women are sitting on a patchwork quilt by the fire. One is holding a guitar, the other is lying on her back looking up at the stars."
+      "text": "[shot:insert quilt]Two women are sitting on a patchwork quilt by the fire. One is holding a guitar, the other is lying on her back looking up at the stars.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/037.mp3"
     },
     {
       "t": "say",
@@ -222,7 +248,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Star gal stretches out, and hikes up her colorful dress to her knees."
+      "text": "[shot:establish]Star gal stretches out, and hikes up her colorful dress to her knees.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/043.mp3"
     },
     {
       "t": "say",
@@ -256,79 +283,93 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert quilt]Guitar gal begins strumming something."
+      "text": "[shot:insert quilt]Guitar gal begins strumming something.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/049.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]An OUT OF TOWNER is unloading a car in front of the car headlights. Not Chuck passes by without a look back."
+      "text": "[shot:establish]An OUT OF TOWNER is unloading a car in front of the car headlights. Not Chuck passes by without a look back.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/050.mp3"
     },
     {
       "t": "say",
       "char": "Out of Towner",
       "expr": "neutral",
-      "text": "A little help here would be nice."
+      "text": "A little help here would be nice.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/051.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Sure would. Bringing half your life with you to the beach is always a choice."
+      "text": "[shot:closeup person_b]Sure would. Bringing half your life with you to the beach is always a choice.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/052.mp3"
     },
     {
       "t": "narrate",
-      "text": "Not Chuck stops and considers for a moment."
+      "text": "Not Chuck stops and considers for a moment.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/053.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "Who did you leave behind?"
+      "text": "Who did you leave behind?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/054.mp3"
     },
     {
       "t": "say",
       "char": "Out of Towner",
       "expr": "surprised",
-      "text": "[shot:closeup person]What?"
+      "text": "[shot:closeup person]What?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/055.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Not Chuck waits for a beat, then TOURISTA enters."
+      "text": "[shot:establish]Not Chuck waits for a beat, then TOURISTA enters.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/056.mp3"
     },
     {
       "t": "say",
       "char": "Tourista",
       "expr": "neutral",
-      "text": "I hope this is our spot, else there could be some drama."
+      "text": "I hope this is our spot, else there could be some drama.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/057.mp3"
     },
     {
       "t": "say",
       "char": "Out of Towner",
       "expr": "neutral",
-      "text": "I don't know for sure. Do you know for sure?"
+      "text": "I don't know for sure. Do you know for sure?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/058.mp3"
     },
     {
       "t": "say",
       "char": "Tourista",
       "expr": "neutral",
-      "text": "[shot:closeup person]I signed up on a government website and picked a spot on a little map, but it's dark and I can't see anything past five feet in front of me."
+      "text": "[shot:closeup person]I signed up on a government website and picked a spot on a little map, but it's dark and I can't see anything past five feet in front of me.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/059.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Getting in late can do that. Where'd y'all come in from?"
+      "text": "[shot:closeup person_b]Getting in late can do that. Where'd y'all come in from?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/060.mp3"
     },
     {
       "t": "say",
       "char": "Out of Towner",
       "expr": "neutral",
-      "text": "From out of town?"
+      "text": "From out of town?",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/061.mp3"
     },
     {
       "t": "say",
       "char": "Not Chuck",
       "expr": "warm",
-      "text": "Good answer. Make light, find some light to share, or wait till dawn. Have fun, you two."
+      "text": "Good answer. Make light, find some light to share, or wait till dawn. Have fun, you two.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/062.mp3"
     },
     {
       "t": "bg",
@@ -336,7 +377,8 @@
     },
     {
       "t": "narrate",
-      "text": "Clipped to the last flyer, the bingo card, half daubed. I never did win."
+      "text": "Clipped to the last flyer, the bingo card, half daubed. I never did win.",
+      "voice": "assets/audio/voice/vol2_ch12x_beach_blanket_bingo/064.mp3"
     },
     {
       "t": "flag",

@@ -51,423 +51,503 @@
     },
     {
       "t": "narrate",
-      "text": "The MUSIC aisle doesn't end. It slopes and curves downward and turns into concrete, smooth and pale, an empty swimming pool so big the far wall is out of sight, painted at the bottom with a faded blue that used to be water."
+      "text": "The MUSIC aisle doesn't end. It slopes and curves downward and turns into concrete, smooth and pale, an empty swimming pool so big the far wall is out of sight, painted at the bottom with a faded blue that used to be water.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert kids]The coping is lined with kids sitting in a row with their boards across their knees, waiting to drop in. All of them are dead, and none of them seem bothered by it."
+      "text": "[shot:insert kids]The coping is lined with kids sitting in a row with their boards across their knees, waiting to drop in. All of them are dead, and none of them seem bothered by it.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "Somewhere, from everywhere, there's a guitar riff, one note held, a lonesome wail."
+      "text": "Somewhere, from everywhere, there's a guitar riff, one note held, a lonesome wail.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/011.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "warm",
-      "text": "(reverent) There it is. That's the riff. I said there was a riff buried deep."
+      "text": "(reverent) There it is. That's the riff. I said there was a riff buried deep.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/012.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "You did say that."
+      "text": "You did say that.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/013.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Out the club door. I said it and I didn't know I knew it."
+      "text": "Out the club door. I said it and I didn't know I knew it.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner's shirt-Fire peels off his chest and sits on the coping, swinging her legs, giving off heat."
+      "text": "Wagner's shirt-Fire peels off his chest and sits on the coping, swinging her legs, giving off heat.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/015.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "Somebody bring a board?"
+      "text": "Somebody bring a board?",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner looks down. He's holding his deck, the one from his house, the one he put up on the wall the afternoon they played Burzum."
+      "text": "Wagner looks down. He's holding his deck, the one from his house, the one he put up on the wall the afternoon they played Burzum.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/017.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "I didn't bring it."
+      "text": "I didn't bring it.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/018.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "You always bring it."
+      "text": "You always bring it.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/019.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "worried",
-      "text": "(peering over the edge, gray) Nope. Absolutely not. I just landed a plane on a desk."
+      "text": "(peering over the edge, gray) Nope. Absolutely not. I just landed a plane on a desk.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/020.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "You don't have to drop. Sit on the edge. Keep the radio on me."
+      "text": "You don't have to drop. Sit on the edge. Keep the radio on me.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/021.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Gladly."
+      "text": "Gladly.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert corpse]Further down the coping there's a different crowd: boys in corpse paint, black and white, leather and spikes, sitting around a record player that plays the riff backward. They're arguing in low voices, and they've been arguing a long time."
+      "text": "[shot:insert corpse]Further down the coping there's a different crowd: boys in corpse paint, black and white, leather and spikes, sitting around a record player that plays the riff backward. They're arguing in low voices, and they've been arguing a long time.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/023.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "(to Wagner) You came to hear it."
+      "text": "(to Wagner) You came to hear it.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/024.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "I came for a friend."
+      "text": "I came for a friend.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/025.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "Everybody says that. Then they stay for the story."
+      "text": "Everybody says that. Then they stay for the story.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/026.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "I know who you are. I've got the records."
+      "text": "I know who you are. I've got the records.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/027.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "Then you know we burned everything that wasn't the story. Churches. Each other. We got so far inside it, we couldn't see out. It was beautiful in there."
+      "text": "Then you know we burned everything that wasn't the story. Churches. Each other. We got so far inside it, we couldn't see out. It was beautiful in there.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/028.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "warm",
-      "text": "(gently) It was a story. You made it. You could have put it down."
+      "text": "(gently) It was a story. You made it. You could have put it down.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/029.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "Could you? You're standing at the edge of the biggest pool in the world, listening to the riff. You going to put it down?"
+      "text": "Could you? You're standing at the edge of the biggest pool in the world, listening to the riff. You going to put it down?",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/030.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pool]Wagner looks at the pool."
+      "text": "[shot:insert pool]Wagner looks at the pool.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/031.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "sad",
-      "text": "(quietly, to Wagner) He's not wrong, he's just not you. Drop in. Don't fall in. Those are different."
+      "text": "(quietly, to Wagner) He's not wrong, he's just not you. Drop in. Don't fall in. Those are different.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner sets his tail on the coping and steps on, and he drops in."
+      "text": "Wagner sets his tail on the coping and steps on, and he drops in.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/033.mp3"
     },
     {
       "t": "narrate",
-      "text": "He's beautiful at it, which is no surprise. He carves the wall, rides it up, turns high off the far side and comes back down. The riff follows him, or he follows the riff."
+      "text": "He's beautiful at it, which is no surprise. He carves the wall, rides it up, turns high off the far side and comes back down. The riff follows him, or he follows the riff.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "Every pass he goes higher."
+      "text": "Every pass he goes higher.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/035.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "(watching, to Jacob) I feel old just coming out here."
+      "text": "(watching, to Jacob) I feel old just coming out here.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/036.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "(watching too) Not so bad. Giving me hope for the future."
+      "text": "(watching too) Not so bad. Giving me hope for the future.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "They hear themselves. They both laugh."
+      "text": "They hear themselves. They both laugh.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/038.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner goes higher, too high. On the next pass he's up past the coping, past where the walls stop, hanging in the air above the pool, and the riff holds that one note and doesn't let him come back down."
+      "text": "Wagner goes higher, too high. On the next pass he's up past the coping, past where the walls stop, hanging in the air above the pool, and the riff holds that one note and doesn't let him come back down.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/039.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "warm",
-      "text": "(up there, dreamy) Oh. Oh this is it. This is the part where you stay."
+      "text": "(up there, dreamy) Oh. Oh this is it. This is the part where you stay.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/040.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Wagner."
+      "text": "Wagner.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/041.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "I could live here. I could be the riff."
+      "text": "I could live here. I could be the riff.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/042.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "(satisfied) See."
+      "text": "(satisfied) See.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/043.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "worried",
-      "text": "(to Faust, urgent) He's doing the thing. He's getting lost in the story. Dickens said, the closer we get the more we lose of ourselves."
+      "text": "(to Faust, urgent) He's doing the thing. He's getting lost in the story. Dickens said, the closer we get the more we lose of ourselves.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/044.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jacob's hand goes to his pocket, to the needle."
+      "text": "Jacob's hand goes to his pocket, to the needle.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/045.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Not yet. Lifeline first. Needle's last."
+      "text": "Not yet. Lifeline first. Needle's last.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust presses his own earbud, hard, and holds it up to the sky like he's tuning in a radio."
+      "text": "Faust presses his own earbud, hard, and holds it up to the sky like he's tuning in a radio.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner's partner's sample plays, out loud now, through the whole pool."
+      "text": "Wagner's partner's sample plays, out loud now, through the whole pool.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/048.mp3"
     },
     {
       "t": "say",
       "char": "Wagner's Partner",
       "expr": "neutral",
-      "text": "drinking with the boys, steering them out of trouble, I know, I know, come home anyway."
+      "text": "drinking with the boys, steering them out of trouble, I know, I know, come home anyway.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/049.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pool]Wagner hears it. He looks down. Below him the pool is huge and blue and very far."
+      "text": "[shot:insert pool]Wagner hears it. He looks down. Below him the pool is huge and blue and very far.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/050.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Ah. Ah, there she is."
+      "text": "Ah. Ah, there she is.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/051.mp3"
     },
     {
       "t": "narrate",
-      "text": "He starts to fall. He comes straight down, not carving, the board spinning away from his feet."
+      "text": "He starts to fall. He comes straight down, not carving, the board spinning away from his feet.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/052.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "Don't fall. Fly."
+      "text": "Don't fall. Fly.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/053.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "worried",
-      "text": "(standing up, terrified) Somebody —"
+      "text": "(standing up, terrified) Somebody —",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/054.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust drops in."
+      "text": "Faust drops in.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/055.mp3"
     },
     {
       "t": "narrate",
-      "text": "He has no board, and he's never once done this. He runs down the wall of the empty pool in his sneakers, arms out, and he's going to break every bone he owns."
+      "text": "He has no board, and he's never once done this. He runs down the wall of the empty pool in his sneakers, arms out, and he's going to break every bone he owns.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/056.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Break tailbone later!"
+      "text": "Break tailbone later!",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/057.mp3"
     },
     {
       "t": "narrate",
-      "text": "He doesn't fall. The water on his shirt spills out and spreads across the bottom of the pool, the faded blue turning back into real water, cold and deep, and Wagner comes down into it with a splash like a cannonball at a summer pool party."
+      "text": "He doesn't fall. The water on his shirt spills out and spreads across the bottom of the pool, the faded blue turning back into real water, cold and deep, and Wagner comes down into it with a splash like a cannonball at a summer pool party.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/058.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust comes down after him. Then Jacob, who didn't decide to and is shrieking."
+      "text": "Faust comes down after him. Then Jacob, who didn't decide to and is shrieking.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/059.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pool]All three come up for air in the deep end. Wagner is laughing, and he can't stop."
+      "text": "[shot:insert pool]All three come up for air in the deep end. Wagner is laughing, and he can't stop.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/060.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "You dropped in."
+      "text": "You dropped in.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/061.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I dropped in."
+      "text": "I dropped in.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/062.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "angry",
-      "text": "(spitting water) I did NOT drop in I was DROPPED in."
+      "text": "(spitting water) I did NOT drop in I was DROPPED in.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/063.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Earn mad skills through trial and error."
+      "text": "Earn mad skills through trial and error.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/064.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Error! All error!"
+      "text": "Error! All error!",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/065.mp3"
     },
     {
       "t": "narrate",
-      "text": "The riff resolves. It finally lets that held note go and lands on the next one, and it's a whole song now, and they can hear the words even though nobody is singing them."
+      "text": "The riff resolves. It finally lets that held note go and lands on the next one, and it's a whole song now, and they can hear the words even though nobody is singing them.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/066.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert corpse]Up on the coping the corpse-painted boys watch. One of them takes off his spiked armband and sets it on the concrete, like he isn't going to need it anymore. He doesn't come down, but he stops arguing."
+      "text": "[shot:insert corpse]Up on the coping the corpse-painted boys watch. One of them takes off his spiked armband and sets it on the concrete, like he isn't going to need it anymore. He doesn't come down, but he stops arguing.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/067.mp3"
     },
     {
       "t": "say",
       "char": "Corpse-Painted Boy",
       "expr": "neutral",
-      "text": "(to nobody) Huh."
+      "text": "(to nobody) Huh.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/068.mp3"
     },
     {
       "t": "say",
       "char": "Fire",
       "expr": "neutral",
-      "text": "(swimming over, steaming) That's what I came to see."
+      "text": "(swimming over, steaming) That's what I came to see.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/069.mp3"
     },
     {
       "t": "narrate",
-      "text": "Wagner floats on his back."
+      "text": "Wagner floats on his back.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/070.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Pebbles on the water's surface. Smallest thing changes the big picture completely."
+      "text": "Pebbles on the water's surface. Smallest thing changes the big picture completely.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/071.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "You quoting yourself now."
+      "text": "You quoting yourself now.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/072.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Somebody should."
+      "text": "Somebody should.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/073.mp3"
     },
     {
       "t": "narrate",
-      "text": "Something floats up beside Faust, a guitar pick, black, thin, worn down on one side."
+      "text": "Something floats up beside Faust, a guitar pick, black, thin, worn down on one side.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/074.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "That's for you."
+      "text": "That's for you.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/075.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I don't play."
+      "text": "I don't play.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/076.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "It's not for playing. It's what you strum the riff with when you need to get back here. Or get back from here. Either way."
+      "text": "It's not for playing. It's what you strum the riff with when you need to get back here. Or get back from here. Either way.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/077.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust pockets it next to the page and the Advil."
+      "text": "Faust pockets it next to the page and the Advil.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/078.mp3"
     },
     {
       "t": "narrate",
-      "text": "The pool drains, gently, a bath when the plug comes out. They're standing in the aisle, soaked, dripping on the floor wax next to the cough drops. A sign on a yellow tripod says CAUTION WET FLOOR."
+      "text": "The pool drains, gently, a bath when the plug comes out. They're standing in the aisle, soaked, dripping on the floor wax next to the cough drops. A sign on a yellow tripod says CAUTION WET FLOOR.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/079.mp3"
     },
     {
       "t": "narrate",
-      "text": "It wasn't there before."
+      "text": "It wasn't there before.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/080.mp3"
     },
     {
       "t": "narrate",
-      "text": "The third aisle, ART, is lit."
+      "text": "The third aisle, ART, is lit.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/081.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Your turn, captain."
+      "text": "Your turn, captain.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/082.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "(not moving) Give me a second."
+      "text": "(not moving) Give me a second.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/083.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "You okay."
+      "text": "You okay.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/084.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm scared of my own paintings."
+      "text": "I'm scared of my own paintings.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/085.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "(from his shirt) that's the best fear."
+      "text": "(from his shirt) that's the best fear.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/086.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Somebody already told me that."
+      "text": "Somebody already told me that.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/087.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "I know. I was on the wall."
+      "text": "I know. I was on the wall.",
+      "voice": "assets/audio/voice/vol1_ch13_deep_end/088.mp3"
     },
     {
       "t": "flag",

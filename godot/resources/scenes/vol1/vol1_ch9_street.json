@@ -51,119 +51,141 @@
     },
     {
       "t": "narrate",
-      "text": "The street hums. Every streetlight has a halo and each halo has its own halo. A bus goes by with an ad on the side for a product that doesn't exist yet."
+      "text": "The street hums. Every streetlight has a halo and each halo has its own halo. A bus goes by with an ad on the side for a product that doesn't exist yet.",
+      "voice": "assets/audio/voice/vol1_ch9_street/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "The three stand on the curb in their new t-shirts. They haven't decided which way to walk."
+      "text": "The three stand on the curb in their new t-shirts. They haven't decided which way to walk.",
+      "voice": "assets/audio/voice/vol1_ch9_street/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]The audio devices in their ears crackle on all at once."
+      "text": "[shot:closeup person]The audio devices in their ears crackle on all at once.",
+      "voice": "assets/audio/voice/vol1_ch9_street/011.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "sad",
-      "text": "(static, far off, finishing a thought he started a long time ago) — how you come back. And what you carry when you do."
+      "text": "(static, far off, finishing a thought he started a long time ago) — how you come back. And what you carry when you do.",
+      "voice": "assets/audio/voice/vol1_ch9_street/012.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Oh good, he's in the earbuds now."
+      "text": "Oh good, he's in the earbuds now.",
+      "voice": "assets/audio/voice/vol1_ch9_street/013.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "Sorry. Lag. Time runs different on my end. I'll be with you mostly as a voice, sometimes as a shirt."
+      "text": "Sorry. Lag. Time runs different on my end. I'll be with you mostly as a voice, sometimes as a shirt.",
+      "voice": "assets/audio/voice/vol1_ch9_street/014.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Sometimes as a what?"
+      "text": "Sometimes as a what?",
+      "voice": "assets/audio/voice/vol1_ch9_street/015.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]They look down. The prints on their shirts are moving."
+      "text": "[shot:insert judgement_day]They look down. The prints on their shirts are moving.",
+      "voice": "assets/audio/voice/vol1_ch9_street/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Jacob's shirt is Air, a figure made of wind with her hair going every which way. Wagner's is Fire, curled up and grinning. Faust's is Water, and she's looking right up at him off his own chest."
+      "text": "Jacob's shirt is Air, a figure made of wind with her hair going every which way. Wagner's is Fire, curled up and grinning. Faust's is Water, and she's looking right up at him off his own chest.",
+      "voice": "assets/audio/voice/vol1_ch9_street/017.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I painted these. These are my girls, from the easel, from the afternoon."
+      "text": "I painted these. These are my girls, from the easel, from the afternoon.",
+      "voice": "assets/audio/voice/vol1_ch9_street/018.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "(small, off his shirt) hi."
+      "text": "(small, off his shirt) hi.",
+      "voice": "assets/audio/voice/vol1_ch9_street/019.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Hi."
+      "text": "Hi.",
+      "voice": "assets/audio/voice/vol1_ch9_street/020.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:establish]Dude your shirt just said hi."
+      "text": "[shot:establish]Dude your shirt just said hi.",
+      "voice": "assets/audio/voice/vol1_ch9_street/021.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "She's polite."
+      "text": "She's polite.",
+      "voice": "assets/audio/voice/vol1_ch9_street/022.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Where's the fourth one."
+      "text": "Where's the fourth one.",
+      "voice": "assets/audio/voice/vol1_ch9_street/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "Faust holds up the fourth shirt, still folded, still on its hanger from Dickens's office. It's a border of painted wood grain, knots and rings, and inside it nothing at all, just white cotton."
+      "text": "Faust holds up the fourth shirt, still folded, still on its hanger from Dickens's office. It's a border of painted wood grain, knots and rings, and inside it nothing at all, just white cotton.",
+      "voice": "assets/audio/voice/vol1_ch9_street/024.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "That's his? He gets the blank one?"
+      "text": "That's his? He gets the blank one?",
+      "voice": "assets/audio/voice/vol1_ch9_street/025.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "It isn't blank. It's the frame."
+      "text": "It isn't blank. It's the frame.",
+      "voice": "assets/audio/voice/vol1_ch9_street/026.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "Tie it to the mirror of your car if you would. I can't wear it from here."
+      "text": "Tie it to the mirror of your car if you would. I can't wear it from here.",
+      "voice": "assets/audio/voice/vol1_ch9_street/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]Faust ties the shirt by its sleeves to the rearview of Judgement Day, which is parked at the curb where nobody parked it. It hangs there like fuzzy dice."
+      "text": "[shot:insert judgement_day]Faust ties the shirt by its sleeves to the rearview of Judgement Day, which is parked at the curb where nobody parked it. It hangs there like fuzzy dice.",
+      "voice": "assets/audio/voice/vol1_ch9_street/028.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "[shot:establish]Now your lifelines. Each of you press play. What you hear is yours. If you get lost, it's what you swim toward."
+      "text": "[shot:establish]Now your lifelines. Each of you press play. What you hear is yours. If you get lost, it's what you swim toward.",
+      "voice": "assets/audio/voice/vol1_ch9_street/029.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]Wagner presses play. A woman's voice, close, half-asleep."
+      "text": "[shot:closeup person]Wagner presses play. A woman's voice, close, half-asleep.",
+      "voice": "assets/audio/voice/vol1_ch9_street/030.mp3"
     },
     {
       "t": "say",
@@ -173,17 +195,20 @@
     },
     {
       "t": "narrate",
-      "text": "Wagner shuts his eyes a second."
+      "text": "Wagner shuts his eyes a second.",
+      "voice": "assets/audio/voice/vol1_ch9_street/032.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "That's from the phone. That's the other half of the phone call. I never heard her side of it. I just said love you too."
+      "text": "That's from the phone. That's the other half of the phone call. I never heard her side of it. I just said love you too.",
+      "voice": "assets/audio/voice/vol1_ch9_street/033.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person_b]Jacob presses play. A kid, maybe three, talking with his mouth full."
+      "text": "[shot:closeup person_b]Jacob presses play. A kid, maybe three, talking with his mouth full.",
+      "voice": "assets/audio/voice/vol1_ch9_street/034.mp3"
     },
     {
       "t": "say",
@@ -195,95 +220,112 @@
       "t": "say",
       "char": "Jacob",
       "expr": "amused",
-      "text": "(laughing despite himself) No buddy. No it is not. (to the others) I'd forgotten he asked me that. Where'd this guy get that."
+      "text": "(laughing despite himself) No buddy. No it is not. (to the others) I'd forgotten he asked me that. Where'd this guy get that.",
+      "voice": "assets/audio/voice/vol1_ch9_street/036.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "[shot:establish]Personal samples. From your library."
+      "text": "[shot:establish]Personal samples. From your library.",
+      "voice": "assets/audio/voice/vol1_ch9_street/037.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "I don't have a library. I have a phone and a crib."
+      "text": "I don't have a library. I have a phone and a crib.",
+      "voice": "assets/audio/voice/vol1_ch9_street/038.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "Then that's your library."
+      "text": "Then that's your library.",
+      "voice": "assets/audio/voice/vol1_ch9_street/039.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]Faust presses play. Fluorescent hum, a register drawer."
+      "text": "[shot:closeup person]Faust presses play. Fluorescent hum, a register drawer.",
+      "voice": "assets/audio/voice/vol1_ch9_street/040.mp3"
     },
     {
       "t": "say",
       "char": "Deborah",
       "expr": "neutral",
-      "text": "bit early to tell."
+      "text": "bit early to tell.",
+      "voice": "assets/audio/voice/vol1_ch9_street/041.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "That's it? That's mine? My coworker telling me it's early?"
+      "text": "That's it? That's mine? My coworker telling me it's early?",
+      "voice": "assets/audio/voice/vol1_ch9_street/042.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Could be worse. Could be Eric."
+      "text": "[shot:closeup person_b]Could be worse. Could be Eric.",
+      "voice": "assets/audio/voice/vol1_ch9_street/043.mp3"
     },
     {
       "t": "say",
       "char": "Eric",
       "expr": "neutral",
-      "text": "(on Faust's line, uninvited) yo yo ma —"
+      "text": "(on Faust's line, uninvited) yo yo ma —",
+      "voice": "assets/audio/voice/vol1_ch9_street/044.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]Faust slaps the earbud. It goes quiet."
+      "text": "[shot:closeup person]Faust slaps the earbud. It goes quiet.",
+      "voice": "assets/audio/voice/vol1_ch9_street/045.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "There's more on here. I can feel it queued up. I just don't get to pick the order."
+      "text": "There's more on here. I can feel it queued up. I just don't get to pick the order.",
+      "voice": "assets/audio/voice/vol1_ch9_street/046.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "[shot:establish]Nobody does. Get in the car."
+      "text": "[shot:establish]Nobody does. Get in the car.",
+      "voice": "assets/audio/voice/vol1_ch9_street/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]Jacob tries the driver's door. Locked. Wagner tries it. Locked. Faust reaches past them both and it opens like it was waiting on him."
+      "text": "[shot:insert judgement_day]Jacob tries the driver's door. Locked. Wagner tries it. Locked. Faust reaches past them both and it opens like it was waiting on him.",
+      "voice": "assets/audio/voice/vol1_ch9_street/048.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Since when do you drive JD. JD's Wagner's."
+      "text": "Since when do you drive JD. JD's Wagner's.",
+      "voice": "assets/audio/voice/vol1_ch9_street/049.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "JD's nobody's. JD's a state of mind."
+      "text": "JD's nobody's. JD's a state of mind.",
+      "voice": "assets/audio/voice/vol1_ch9_street/050.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]I think tonight I'm the one who drives."
+      "text": "[shot:closeup person]I think tonight I'm the one who drives.",
+      "voice": "assets/audio/voice/vol1_ch9_street/051.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]He gets in. The others pile in. The engine starts before he turns the key."
+      "text": "[shot:insert judgement_day]He gets in. The others pile in. The engine starts before he turns the key.",
+      "voice": "assets/audio/voice/vol1_ch9_street/052.mp3"
     },
     {
       "t": "flag",

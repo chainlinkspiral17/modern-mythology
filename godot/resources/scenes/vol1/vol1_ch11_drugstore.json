@@ -51,89 +51,105 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pumps]It's Faust's drugstore, or a cousin of it. Same impulse racks, same cheap fluorescent buzz, same chalky smell. It's also a gas station: pumps outside on the water, a methane torch burning on a pole, a bucket of filthy window-wash fluid by the door."
+      "text": "[shot:insert pumps]It's Faust's drugstore, or a cousin of it. Same impulse racks, same cheap fluorescent buzz, same chalky smell. It's also a gas station: pumps outside on the water, a methane torch burning on a pole, a bucket of filthy window-wash fluid by the door.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "Every light is on, inside and out."
+      "text": "Every light is on, inside and out.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "There are customers who aren't buying anything. They stand in the aisles reading the backs of things, and some of them have been reading the same box a long time."
+      "text": "There are customers who aren't buying anything. They stand in the aisles reading the backs of things, and some of them have been reading the same box a long time.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/011.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "(low) This place."
+      "text": "(low) This place.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/012.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "I've been in this place. Every road trip. Two in the morning, you need gas and Funyuns."
+      "text": "I've been in this place. Every road trip. Two in the morning, you need gas and Funyuns.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/013.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "This is my store."
+      "text": "This is my store.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/014.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "It's everybody's store."
+      "text": "It's everybody's store.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/015.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Stop doing that."
+      "text": "Stop doing that.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter]Behind the front counter, where Deborah should be, there's a reception desk. Olivia is behind it, the secretary from the tutorial, in the same cardigan, typing. A cat carrier sits on the counter beside her keyboard with the little door open."
+      "text": "[shot:insert counter]Behind the front counter, where Deborah should be, there's a reception desk. Olivia is behind it, the secretary from the tutorial, in the same cardigan, typing. A cat carrier sits on the counter beside her keyboard with the little door open.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/017.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "Greetings gentlemen. I'm here to help you adjust."
+      "text": "Greetings gentlemen. I'm here to help you adjust.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/018.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "Olivia? From the lobby? From the hazy?"
+      "text": "Olivia? From the lobby? From the hazy?",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/019.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "I'm a very real person. I keep saying that. Nobody ever writes it down."
+      "text": "I'm a very real person. I keep saying that. Nobody ever writes it down.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/020.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Is this still the tutorial."
+      "text": "Is this still the tutorial.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/021.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "It's always still the tutorial. Try adjusting your viewpoint to Empathetic."
+      "text": "It's always still the tutorial. Try adjusting your viewpoint to Empathetic.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "The three touch their earbuds. Her voice breaks up and the subtitles come."
+      "text": "The three touch their earbuds. Her voice breaks up and the subtitles come.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/023.mp3"
     },
     {
       "t": "say",
       "char": "Olivia (alternate)",
       "expr": "neutral",
-      "text": "She's been tired for weeks. I brought her to work because I didn't want her to be alone for it. I keep the door open, so she can decide."
+      "text": "She's been tired for weeks. I brought her to work because I didn't want her to be alone for it. I keep the door open, so she can decide.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/024.mp3"
     },
     {
       "t": "bg",
@@ -142,45 +158,53 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert cat]They all look at the carrier. A gray cat comes out slowly, the way old cats get up, and sits on the counter facing Faust."
+      "text": "[shot:insert cat]They all look at the carrier. A gray cat comes out slowly, the way old cats get up, and sits on the counter facing Faust.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/026.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "(to the cat) Hey there."
+      "text": "(to the cat) Hey there.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]The cat looks at him. Then at the door. Then at the water outside, where Judgement Day is waiting with its engine idling."
+      "text": "[shot:insert judgement_day]The cat looks at him. Then at the door. Then at the water outside, where Judgement Day is waiting with its engine idling.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/028.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "She wants a ride."
+      "text": "She wants a ride.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/029.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I'm not taking a cat to — I'm not taking a cat."
+      "text": "I'm not taking a cat to — I'm not taking a cat.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/030.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "You're the one with the boat."
+      "text": "You're the one with the boat.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/031.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "warm",
-      "text": "(gentle, for Jacob) Faust. That's the job, right. That's what the job is. Not bringing them back. Taking them over."
+      "text": "(gentle, for Jacob) Faust. That's the job, right. That's what the job is. Not bringing them back. Taking them over.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert entry]Faust stands there. Then he picks up the cat, carefully, the way you pick up something that already hurts. He carries her out the door, down to the boat, and sets her on the front seat. She turns around once and lies down."
+      "text": "[shot:insert entry]Faust stands there. Then he picks up the cat, carefully, the way you pick up something that already hurts. He carries her out the door, down to the boat, and sets her on the front seat. She turns around once and lies down.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/033.mp3"
     },
     {
       "t": "bg",
@@ -189,195 +213,231 @@
     },
     {
       "t": "narrate",
-      "text": "He comes back in without her. Out on the water Judgement Day pulls away from the dock with nobody at the wheel, slow and steady, the cat's shape small in the window, and heads off into the bright."
+      "text": "He comes back in without her. Out on the water Judgement Day pulls away from the dock with nobody at the wheel, slow and steady, the cat's shape small in the window, and heads off into the bright.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/035.mp3"
     },
     {
       "t": "narrate",
-      "text": "Olivia watches it go. She keeps typing."
+      "text": "Olivia watches it go. She keeps typing.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/036.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "[shot:insert counter]Thank you."
+      "text": "[shot:insert counter]Thank you.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/037.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "I didn't do anything."
+      "text": "I didn't do anything.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/038.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "You opened the door and held it. That's mostly what anybody does."
+      "text": "You opened the door and held it. That's mostly what anybody does.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/039.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "How do we get our ride back."
+      "text": "How do we get our ride back.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/040.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "It comes back. It always comes back. It's a car."
+      "text": "It comes back. It always comes back. It's a car.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/041.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]An OLD WOMAN, the happy one from the pharmacy counter, comes up to the counter with her prescription bag still stapled shut."
+      "text": "[shot:establish_b]An OLD WOMAN, the happy one from the pharmacy counter, comes up to the counter with her prescription bag still stapled shut.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/042.mp3"
     },
     {
       "t": "say",
       "char": "Old Woman",
       "expr": "neutral",
-      "text": "I'm early. They said I'd be early."
+      "text": "I'm early. They said I'd be early.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/043.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "You told me to be young and happy forever."
+      "text": "You told me to be young and happy forever.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/044.mp3"
     },
     {
       "t": "say",
       "char": "Old Woman",
       "expr": "neutral",
-      "text": "And are you."
+      "text": "And are you.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/045.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "Working on it."
+      "text": "Working on it.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/046.mp3"
     },
     {
       "t": "say",
       "char": "Old Woman",
       "expr": "neutral",
-      "text": "That's the most anybody gets. Working on it. (she pats his hand) Go on. You're blocking the counter."
+      "text": "That's the most anybody gets. Working on it. (she pats his hand) Go on. You're blocking the counter.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/047.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert desk]Olivia slides three forms across the desk. On each one the boxes have been filled in already in Faust's handwriting, which he doesn't remember doing."
+      "text": "[shot:insert desk]Olivia slides three forms across the desk. On each one the boxes have been filled in already in Faust's handwriting, which he doesn't remember doing.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/048.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "[shot:closeup person]To go further in you need a pass."
+      "text": "[shot:closeup person]To go further in you need a pass.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/049.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]What kind of pass."
+      "text": "[shot:closeup person_b]What kind of pass.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/050.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "Any kind of pass. But it has to be yours."
+      "text": "Any kind of pass. But it has to be yours.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/051.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]They have nothing. Faust's earbud clicks and another sample comes up out of the queue."
+      "text": "[shot:establish]They have nothing. Faust's earbud clicks and another sample comes up out of the queue.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/052.mp3"
     },
     {
       "t": "say",
       "char": "Emily",
       "expr": "amused",
-      "text": "(from the bar, delighted, a little drunk) Corbin Dallas. Multi-pass. Multi-pass!"
+      "text": "(from the bar, delighted, a little drunk) Corbin Dallas. Multi-pass. Multi-pass!",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/053.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "amused",
-      "text": "[shot:closeup person_b](cracking up) Emily. Oh my god."
+      "text": "[shot:closeup person_b](cracking up) Emily. Oh my god.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/054.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Say it."
+      "text": "Say it.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/055.mp3"
     },
     {
       "t": "say",
       "char": "Faust, Jacob, Wagner",
       "expr": "neutral",
-      "text": "[shot:establish](together, terrible Leeloo accent) Multi-pass."
+      "text": "[shot:establish](together, terrible Leeloo accent) Multi-pass.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/056.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert desk]Olivia stamps all three forms."
+      "text": "[shot:insert desk]Olivia stamps all three forms.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/057.mp3"
     },
     {
       "t": "say",
       "char": "Olivia",
       "expr": "neutral",
-      "text": "[shot:closeup person]Pinball is a valid form of identification. Through the back. You'll see."
+      "text": "[shot:closeup person]Pinball is a valid form of identification. Through the back. You'll see.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/058.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]At the rear of the store, where the pharmacy window should be, there are three aisles. The hanging signs over them read, in the same corporate font as COUGH & COLD:\nHISTORY. MUSIC. ART."
+      "text": "[shot:establish_b]At the rear of the store, where the pharmacy window should be, there are three aisles. The hanging signs over them read, in the same corporate font as COUGH & COLD:\nHISTORY. MUSIC. ART.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/059.mp3"
     },
     {
       "t": "narrate",
-      "text": "The air coming out of each one is different. HISTORY smells like paper and jet fuel, MUSIC like hot asphalt and amplifier dust, and ART like linseed oil and something burning low."
+      "text": "The air coming out of each one is different. HISTORY smells like paper and jet fuel, MUSIC like hot asphalt and amplifier dust, and ART like linseed oil and something burning low.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/060.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Jacob's shirt-Air leans toward HISTORY. Wagner's shirt-Fire leans toward MUSIC. Faust's shirt-Water doesn't lean anywhere."
+      "text": "[shot:establish]Jacob's shirt-Air leans toward HISTORY. Wagner's shirt-Fire leans toward MUSIC. Faust's shirt-Water doesn't lean anywhere.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/061.mp3"
     },
     {
       "t": "narrate",
-      "text": "She's looking up at him."
+      "text": "She's looking up at him.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/062.mp3"
     },
     {
       "t": "say",
       "char": "Water",
       "expr": "neutral",
-      "text": "your call, captain."
+      "text": "your call, captain.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/063.mp3"
     },
     {
       "t": "say",
       "char": "Dickens Dean",
       "expr": "neutral",
-      "text": "(faint) This is the step. The one I warned you about."
+      "text": "(faint) This is the step. The one I warned you about.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/064.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Switch to Target Demographic real quick. I want to see what they're selling."
+      "text": "[shot:closeup person_b]Switch to Target Demographic real quick. I want to see what they're selling.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/065.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]They do. The signs flicker. HISTORY: A Heritage You Can Trust. MUSIC: Feel Something Today. ART: Express Yourself (Terms Apply)."
+      "text": "[shot:establish_b]They do. The signs flicker. HISTORY: A Heritage You Can Trust. MUSIC: Feel Something Today. ART: Express Yourself (Terms Apply).",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/066.mp3"
     },
     {
       "t": "say",
       "char": "Wagner",
       "expr": "neutral",
-      "text": "Gross. Switch it back."
+      "text": "Gross. Switch it back.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/067.mp3"
     },
     {
       "t": "narrate",
-      "text": "They switch it back."
+      "text": "They switch it back.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/068.mp3"
     },
     {
       "t": "say",
       "char": "Faust",
       "expr": "neutral",
-      "text": "[shot:closeup person]Whoever goes first leads. The other two follow and keep him tethered. Then we switch."
+      "text": "[shot:closeup person]Whoever goes first leads. The other two follow and keep him tethered. Then we switch.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/069.mp3"
     },
     {
       "t": "say",
       "char": "Jacob",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]Who goes first."
+      "text": "[shot:closeup person_b]Who goes first.",
+      "voice": "assets/audio/voice/vol1_ch11_drugstore/070.mp3"
     },
     {
       "t": "flag",
