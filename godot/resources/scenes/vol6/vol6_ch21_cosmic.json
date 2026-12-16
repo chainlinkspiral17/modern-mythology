@@ -184,7 +184,7 @@
     },
     {
       "t": "narrate",
-      "text": "Phil pays. He leaves. The bell chimes.",
+      "text": "[sfx:vn_shop_bell @58%]Phil pays. He leaves. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/034.mp3"
     },
     {
@@ -569,7 +569,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tom Bell leaves. The bell chimes.",
+      "text": "[sfx:vn_shop_bell @52%]Tom Bell leaves. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/101.mp3"
     },
     {
@@ -608,7 +608,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bell chimes.",
+      "text": "[sfx:vn_shop_bell]The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/109.mp3"
     },
     {
@@ -768,7 +768,7 @@
     },
     {
       "t": "narrate",
-      "text": "The regular buys five. The regular leaves at seven fifty-two. The bell chimes. The shop is empty.",
+      "text": "[sfx:vn_shop_bell @64%]The regular buys five. The regular leaves at seven fifty-two. The bell chimes. The shop is empty.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/135.mp3"
     },
     {

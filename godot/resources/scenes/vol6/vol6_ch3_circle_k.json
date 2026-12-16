@@ -334,7 +334,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:macro_haze][shot:insert phone]At 07:33, her phone buzzes. A text from an unknown number, no area code visible.",
+   "text": "[mood:macro_haze][shot:insert phone][sfx:vn_phone_buzz]At 07:33, her phone buzzes. A text from an unknown number, no area code visible.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/054.mp3"
   },
   {

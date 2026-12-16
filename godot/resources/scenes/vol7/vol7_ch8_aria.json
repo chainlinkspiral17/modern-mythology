@@ -327,7 +327,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]The bell rang.",
+      "text": "[shot:establish][sfx:vn_shop_bell]The bell rang.",
       "t": "narrate"
     },
     {

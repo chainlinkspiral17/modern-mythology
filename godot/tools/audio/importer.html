@@ -1670,7 +1670,120 @@ function sfx_harbor_bell(sr) {
   }
   return out;
 }
+// ─── VN FOLEY (2026-12-17) · twins of slowstick_synth.py's sfx_vn_* ───
+// (tones match the Python to the sample; noise ticks do not — makeNoiseRng
+// multiplies in floats — as for every preset here that uses noise)
+function _vnModal(sr, seconds, modes, hits, seed, click, ringS) {
+  const n = Math.floor(seconds * sr);
+  const out = new Float32Array(n);
+  const dt = 1 / sr;
+  const rng = makeNoiseRng(seed);
+  for (const [t0, g] of hits) {
+    const i0 = Math.floor(t0 * sr);
+    const i1 = (ringS > 0) ? Math.min(n, i0 + Math.floor(ringS * sr)) : n;
+    for (let i = i0; i < i1; i++) {
+      const t = (i - i0) * dt;
+      let s = 0;
+      for (const [hz, amp, dec] of modes) s += Math.sin(2 * Math.PI * hz * t) * amp * Math.exp(-t * dec);
+      out[i] += (s + rng() * click * Math.exp(-t * 900)) * g;
+    }
+  }
+  return out;
+}
+function _vnScale(a, k) { for (let i = 0; i < a.length; i++) a[i] *= k; return a; }
+function sfx_vn_shop_bell(sr) {
+  const modes = [[2350,1.0,4.5],[2361,0.6,4.5],[4700,0.25,6.0],[6486,0.40,8.0],[9560,0.20,11.0]];
+  const hits = [[0,1.0],[0.16,0.55],[0.29,0.35],[0.47,0.18]];
+  return _vnScale(_vnModal(sr, 1.6, modes, hits, 7101, 0.25, 0), 0.16);
+}
+function sfx_vn_knock(sr) {
+  const modes = [[165,1.0,38],[410,0.6,55],[820,0.3,80],[1400,0.12,120]];
+  return _vnScale(_vnModal(sr, 0.9, modes, [[0,1.0],[0.19,0.85],[0.38,0.95]], 7102, 0.5, 0), 0.42);
+}
+function sfx_vn_knock_two(sr) {
+  const modes = [[165,1.0,38],[410,0.6,55],[820,0.3,80],[1400,0.12,120]];
+  return _vnScale(_vnModal(sr, 0.7, modes, [[0,1.0],[0.21,0.9]], 7111, 0.5, 0), 0.42);
+}
+function sfx_vn_phone_buzz(sr) {
+  const n = Math.floor(1.1 * sr);
+  const out = new Float32Array(n);
+  const dt = 1 / sr;
+  const rng = makeNoiseRng(7103);
+  let y = 0;
+  const a = dt / (1 / (2 * Math.PI * 1800) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    let u = -1;
+    if (t < 0.42) u = t; else if (t >= 0.56 && t < 0.98) u = t - 0.56;
+    let env = 0;
+    if (u >= 0) env = Math.min(1, u / 0.02) * Math.min(1, (0.42 - u) / 0.04);
+    const turn = Math.sin(2 * Math.PI * 172 * t);
+    const motor = Math.tanh(3 * turn) * 0.5;
+    y += a * (rng() * Math.pow(Math.max(0, turn), 4) - y);
+    const wob = 0.85 + 0.15 * Math.sin(2 * Math.PI * 13 * t);
+    out[i] = (motor * 0.55 + y * 1.6) * env * wob * 0.35;
+  }
+  return out;
+}
+function sfx_vn_phone_chirp(sr) {
+  const n = Math.floor(0.30 * sr);
+  const out = new Float32Array(n);
+  const dt = 1 / sr;
+  for (const [t0, hz, dur] of [[0, 1568, 0.07], [0.10, 2093, 0.11]]) {
+    const i0 = Math.floor(t0 * sr);
+    const i1 = Math.min(n, i0 + Math.floor((dur + 0.08) * sr));
+    for (let i = i0; i < i1; i++) {
+      const t = (i - i0) * dt;
+      const env = Math.min(1, t / 0.005) * Math.exp(-Math.max(0, t - dur * 0.5) * 38);
+      out[i] += (Math.sin(2 * Math.PI * hz * t) + 0.2 * Math.sin(4 * Math.PI * hz * t)) * env * 0.30;
+    }
+  }
+  return out;
+}
+function sfx_vn_door_close(sr) {
+  const n = Math.floor(0.5 * sr);
+  const out = new Float32Array(n);
+  const dt = 1 / sr;
+  const rng = makeNoiseRng(7105);
+  let y = 0, ph = 0;
+  const a = dt / (1 / (2 * Math.PI * 700) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    ph += (60 + 35 * Math.exp(-t * 30)) * dt;
+    const thump = Math.sin(2 * Math.PI * ph) * Math.exp(-t * 22) * 0.9;
+    y += a * (rng() * Math.exp(-t * 60) - y);
+    out[i] = thump + y * 0.9;
+  }
+  const latch = _vnModal(sr, 0.5, [[2600,0.25,300],[1250,0.30,200]], [[0,0.5],[0.045,1.0]], 7106, 0.5, 0);
+  for (let i = 0; i < n; i++) out[i] = (out[i] + latch[i]) * 0.5;
+  return out;
+}
+function sfx_vn_landline_ring(sr) {
+  const lo = [[1480,1.0,9],[3996,0.35,14]], hi = [[1730,1.0,9],[4671,0.35,14]];
+  const hl = [], hh = [];
+  for (let k = 0; k < 30; k++) { hl.push([k * 0.05, 1.0]); hh.push([0.025 + k * 0.05, 0.9]); }
+  const a = _vnModal(sr, 2.2, lo, hl, 7107, 0.15, 0.7);
+  const b = _vnModal(sr, 2.2, hi, hh, 7108, 0.15, 0.7);
+  for (let i = 0; i < a.length; i++) a[i] = (a[i] + b[i]) * 0.10;
+  return a;
+}
+function sfx_vn_fan_click(sr) {
+  return _vnScale(_vnModal(sr, 0.12, [[1900,0.5,220],[3300,0.25,300]], [[0,1.0]], 7109, 0.8, 0), 0.35);
+}
+function sfx_vn_cup_down(sr) {
+  const modes = [[310,0.8,45],[690,0.4,60],[2100,0.35,25],[3400,0.2,30]];
+  return _vnScale(_vnModal(sr, 0.5, modes, [[0,1.0],[0.035,0.3]], 7110, 0.4, 0), 0.34);
+}
 const SFX_PRESETS = {
+  vn_shop_bell:               sfx_vn_shop_bell,
+  vn_knock:                   sfx_vn_knock,
+  vn_knock_two:               sfx_vn_knock_two,
+  vn_phone_buzz:              sfx_vn_phone_buzz,
+  vn_phone_chirp:             sfx_vn_phone_chirp,
+  vn_door_close:              sfx_vn_door_close,
+  vn_landline_ring:           sfx_vn_landline_ring,
+  vn_fan_click:               sfx_vn_fan_click,
+  vn_cup_down:                sfx_vn_cup_down,
   harbor_bell:                sfx_harbor_bell,
   silk_cast:                  sfx_silk_cast,
   thread_pluck:               sfx_thread_pluck,

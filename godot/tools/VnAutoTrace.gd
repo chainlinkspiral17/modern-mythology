@@ -21,6 +21,9 @@ extends Node
 ##   v_start   the voice player began a stream (detail: its length, s)
 ##   v_end     the voice player stopped
 ##   bg        the room changed (detail: the preset)
+##   sfx       a spot effect started (detail: its SFXBank preset)
+##   hitch     a frame that took over 80 ms of REAL time (detail: ms) — a
+##             load on the line; the picture froze and the voice came late
 ##   card      a title card
 ## Not HUD; quits when done.
 
@@ -37,6 +40,8 @@ var _max_lines: int = 60
 var _nodes: Array = []
 var _running: bool = false
 var _idle_t: float = 0.0
+var _sfx_seen: Dictionary = {}      # pool player id -> [stream, last position]
+var _last_usec: int = 0
 var _frames: int = 0
 var _worst_dt: float = 0.0
 
@@ -83,6 +88,10 @@ func _process(delta: float) -> void:
 	if not _running or _eng == null:
 		return
 	_t += delta
+	var now_usec: int = Time.get_ticks_usec()
+	if _last_usec > 0 and now_usec - _last_usec > 80000:
+		_row("hitch", "%d" % int((now_usec - _last_usec) / 1000.0), int(_eng.get("_node_idx")) - 1)
+	_last_usec = now_usec
 	_frames += 1
 	_worst_dt = maxf(_worst_dt, delta)
 	var idx: int = int(_eng.get("_node_idx")) - 1      # the node now on the page
@@ -98,6 +107,7 @@ func _process(delta: float) -> void:
 		_row("v_end", "", _last_idx)
 	_was_voice = playing
 	_last_stream = stream if playing else null
+	_watch_sfx(idx)
 	if idx != _last_idx:
 		_idle_t = 0.0
 		for j in range(max(_last_idx + 1, 0), idx + 1):
@@ -123,6 +133,30 @@ func _process(delta: float) -> void:
 	# for two game minutes (a choice auto-play cannot leave, a stalled page)
 	if _lines > _max_lines or idx >= _nodes.size() - 1 or _idle_t > 120.0:
 		_finish()
+
+
+## A pool player that has a new stream, or has started its stream over, has
+## just been played.
+func _watch_sfx(idx: int) -> void:
+	var pool: Variant = SFXBank.get("_pool")
+	var cache: Variant = SFXBank.get("_cache")
+	if not (pool is Array) or not (cache is Dictionary):
+		return
+	for pv: Variant in (pool as Array):
+		var p: AudioStreamPlayer = pv as AudioStreamPlayer
+		if p == null:
+			continue
+		var key: int = p.get_instance_id()
+		var pos: float = p.get_playback_position() if p.playing else -1.0
+		var was: Array = _sfx_seen.get(key, [null, -1.0])
+		if p.playing and (p.stream != was[0] or float(was[1]) < 0.0 or pos < float(was[1]) - 0.01):
+			var preset: String = "?"
+			for k: Variant in (cache as Dictionary):
+				if (cache as Dictionary)[k] == p.stream:
+					preset = String(k)
+					break
+			_row("sfx", preset, idx)
+		_sfx_seen[key] = [p.stream, pos]
 
 
 func _finish() -> void:

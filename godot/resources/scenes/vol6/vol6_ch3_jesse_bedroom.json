@@ -44,7 +44,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]His phone pings.",
+   "text": "[shot:insert phone][sfx:vn_phone_chirp]His phone pings.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/008.mp3"
   },
   {

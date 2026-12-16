@@ -3835,6 +3835,49 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · THE SOUND PASS, draft 2: scene changes, spot effects, no load on a line (round 2 c218).**
+- SCENE CHANGES. A change of PLACE (`_place_of`) is now made the way a radio
+  play makes one: 1.10 s after the last word, the music comes UP through the
+  transition (it stayed ducked at 32%; the next line ducks it again), and in
+  auto-play the new room is heard 0.5 s before anyone speaks. Another view of
+  the same place (the lamp going off, the next room) is continuous: 0.70 s.
+- SPOT EFFECTS. The novel had none. `[sfx:name]` in a line's text (level,
+  `@seconds`, or `@NN%` of the voice's take) plays an SFXBank preset;
+  `vn_story_audit` refuses a name the bank cannot play. Nine VN foley presets
+  synthesized (`sfx_vn_*`: shop bell, phone buzz, text chirp, three knocks, two
+  knocks, door close, landline bell, fan tick, mug down), each with its JS twin;
+  93 cues placed across vols 1, 5, 6, 7 by regex and then by reading every hit
+  (45 shop bells, 25 phone buzzes, 10 knocks, 6 doors, 3 chirps, 3 fan ticks, 2
+  landline rings). NOT HEARD by Claude: levels and spectrograms only.
+- NOTHING LOADS ON A LINE. The trace's new `hitch` rows (a frame over 80 ms of
+  real time) explained the last irregular pauses: every entrance of a hero read
+  the GLB from disk again (230 ms) and re-measured the neck / head / eye line
+  (70 ms) — on a return after "stepping out" as well. `Portrait3D.warm_cast`
+  (the scene's cast, on a thread, as the scene opens) + the model held for the
+  scene + the readings remembered: 334 → 96 ms first entrance, 318 → 0 on a
+  return.
+- `tools/audio/render_missing_sfx.py`: new audio binaries are not committed, so
+  the Deck renders the foley it lacks (never over an existing file).
+- The trace also logs `sfx` rows (which effect, how far into which take).
+- c218 clean (twelve lines, vols 1, 5, 6, 7).
+- THE DECK: `python3 godot/tools/audio/render_missing_sfx.py && python3 godot/tools/sound_survey.py`.
+- Draft 3 targets:
+  (a) LISTEN. The effects, the pauses, the scene changes were set by numbers.
+      A recorded sound saved over `assets/audio/sfx/vn/<name>.wav` replaces a
+      synthesized one for every cue at once;
+  (b) the sounds that cannot be synthesized to the bar — a truck starting and
+      pulling out, a screen door, footsteps on stairs, a
+      doorbell, a desk phone — a list for the user;
+  (c) `@end` (in the pause after the last word) and a held pre-roll ("the knock,
+      THEN the line");
+  (d) room tones per room (438 views on 38 tones) and tone events in the text
+      ("the rain on the roof had thinned", "the cicadas are loud", "the fridge
+      cycled") as bed changes, not one-shots;
+  (e) the duck ridden by the voice; the Deck's survey report (holes, wrong
+      takes); unvoiced chapters' pace; an AUTO PACE setting;
+  (f) the first entrance still costs ~95 ms (instantiate + first readings):
+      build the cast's portraits under the title card.
+
 **2026-12-17 · THE SOUND PASS, draft 1: auto-play gets an edit.**
 The user: "there will need to be a sound design pass ... for cleaning up voice
 lines and timing, sound effects, music and ambient noise ... one of the roughest
@@ -23105,7 +23148,7 @@ Current ledger (draft counts are honest, not aspirational):
 | **The VN score (2026-09-11)** | **1** (33 beds authored from the catalog's own descriptions; 6 orphan vol5 room tones adopted; 10 already-rendered beds repointed; `normalize_bank` taught to walk `bgm/` itself; every non-stub scene assigned — 174 by place, 23 on the volume floor; `music_coverage_audit` gates SILENT + NOFILE at zero) | draft 2 (2026-09-12): SEAMLESS — every looping bed re-rendered with the synth's new `loop` crossfade at its normalized level; the legacy 16 get a runtime loop-end trim. Deck-gated: 22050 Hz on the hiss-forward beds, the five `.ogg` tracks normalize can't read, the 16 legacy compositions re-rendered with `loop` + the enveloped `rain`. Then the 74 remaining ghosts — the Magician's 7 finale stingers + the Priestess's 6 (the loss screen already picks the finale and unlocks its milestone; it plays nothing), gauntlet_win/loss, and the 22 character themes (a signature per principal on `show`) |
 | **Signatures (2026-09-12)** | **2** (34 character themes authored — 19 principals on first show/line, 15 gauntlet visitors on the arrival card — every theme whose character is shown or speaks in its volume; `faust3`→`faust`; cue once per scene on first show OR first line, one-shot that hands the bed back; the duck inverts under a signature — hum to 20%, theme to full; `bed(trim=)` levels the set; 304 cues / 184 scenes) | Deck: the once-per-scene rate, the 0.20 floor, the translations that miss (Rick, Carl, the Superfan's paper bag); the 12 themes left name characters no scene or board has |
 | **Gauntlet audio (2026-09-11)** | **1** (15 scenario B-sides authored and wired as `_BGM_BY_SCENARIO`, arcana × difficulty, ahead of the location drone; the 12 dead `gauntlet_*.ogg` fallbacks deleted — every key was already on an SFXBank preset) | the finale stingers at the loss screen; a bed for the other seventeen arcana (they still share four vol5 drones by tonal fit); then Deck: does the hard-mode bed read as "the small hours" against the easy one? |
-| **THE SOUND EDIT (auto-play as a radio drama · 2026-12-17)** | **1** (the trace + survey instruments; the pause after a voiced line is an edit, pages follow the voice, a levels table, the card double-dismiss fixed) | draft 2: the Deck's survey report (holes, wrong takes) · inline `[sfx:]` + a cue sheet · room tone pre-roll at a scene change · the duck ridden by the voice · cast loaded at scene open · a Deck LISTENING pass (the constants are from numbers, not ears) — `lore/_SOUND_EDIT_PLAYBOOK.md` |
+| **THE SOUND EDIT (auto-play as a radio drama · 2026-12-17)** | **2** (draft 1: the trace + survey instruments, the pause after a voiced line is an edit, pages follow the voice, a levels table, the card double-dismiss fixed · draft 2: a change of place as a scene change, `[sfx:]` + nine synthesized foley + 93 cues, the cast warmed so no model loads on a line) | draft 3: a Deck LISTENING pass (everything was set by numbers) · recordings for what synthesis cannot do (truck, screen door, stairs) · `@end` + pre-roll cues · room tones per room and tone events · the duck ridden by the voice · the Deck's survey report (holes, wrong takes) — `lore/_SOUND_EDIT_PLAYBOOK.md` |
 | Model chapters (diner, kwik stop, cathedral, henderson) | many | the BAR — mine them for what a finished space has |
 
 ### Workstream · THE STUMP HUNT (2026-08-04)

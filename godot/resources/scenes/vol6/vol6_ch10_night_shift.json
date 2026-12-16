@@ -959,7 +959,7 @@
     },
     {
       "t": "narrate",
-      "text": "His phone, in his back pocket, vibrates once.",
+      "text": "[sfx:vn_phone_buzz]His phone, in his back pocket, vibrates once.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/178.mp3"
     },
     {

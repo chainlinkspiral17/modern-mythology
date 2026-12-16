@@ -261,7 +261,7 @@
     },
     {
       "t": "narrate",
-      "text": "He leaves. The door closes, and for a moment the outline of it is still there in the wall. Then the wall is just a wall.",
+      "text": "[sfx:vn_door_close 0.45]He leaves. The door closes, and for a moment the outline of it is still there in the wall. Then the wall is just a wall.",
       "voice": "assets/audio/voice/vol1_ch16_four_am/043.mp3"
     },
     {

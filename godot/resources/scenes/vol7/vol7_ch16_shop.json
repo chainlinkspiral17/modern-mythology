@@ -33,7 +33,7 @@
    "t": "show"
   },
   {
-   "text": "[shot:insert bell][mood:morning_bright]Kai opened Board Lords at nine twenty-eight. The shop had been sitting since Wednesday morning at seven twenty, holding the dust, waiting for the bell to ring. The bell rang when he unlocked it.",
+   "text": "[shot:insert bell][mood:morning_bright][sfx:vn_shop_bell @82%]Kai opened Board Lords at nine twenty-eight. The shop had been sitting since Wednesday morning at seven twenty, holding the dust, waiting for the bell to ring. The bell rang when he unlocked it.",
    "t": "narrate"
   },
   {

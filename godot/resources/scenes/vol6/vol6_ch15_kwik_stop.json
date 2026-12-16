@@ -344,7 +344,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bell chimes.",
+      "text": "[sfx:vn_shop_bell]The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/062.mp3"
     },
     {
@@ -656,7 +656,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bell chimes.",
+      "text": "[sfx:vn_shop_bell]The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/114.mp3"
     },
     {
@@ -908,7 +908,7 @@
     },
     {
       "t": "narrate",
-      "text": "You don't see those around here. Sam says: yeah. Stan leaves. The bell chimes.",
+      "text": "[sfx:vn_shop_bell @79%]You don't see those around here. Sam says: yeah. Stan leaves. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/159.ogg"
     },
     {
@@ -1388,7 +1388,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bell chimes at ten thirty-eight.",
+      "text": "[sfx:vn_shop_bell]The bell chimes at ten thirty-eight.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/241.mp3"
     },
     {
@@ -1398,7 +1398,7 @@
     },
     {
       "t": "narrate",
-      "text": "Stan's wife says, on her way out: Stan said the Peugeot was something. He was right. Sam says: yeah. Stan's wife leaves. The bell chimes.",
+      "text": "[sfx:vn_shop_bell @88%]Stan's wife says, on her way out: Stan said the Peugeot was something. He was right. Sam says: yeah. Stan's wife leaves. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/243.ogg"
     },
     {
@@ -1959,7 +1959,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]At three forty-six Sam's phone, on the counter, vibrates.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz @33%]At three forty-six Sam's phone, on the counter, vibrates.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/340.mp3"
     },
     {

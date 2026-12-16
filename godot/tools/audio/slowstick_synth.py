@@ -2310,7 +2310,157 @@ def sfx_harbor_bell(sr):
     return out
 
 
+# ─── VN FOLEY (2026-12-17 · THE SOUND PASS draft 2) ──────────────────
+# The visual novel's spot effects: a real room's small sounds, not a
+# game's. The VN is the modern frame — no chip register here. Each is a
+# few struck resonances (a bell, a door, a mug are all "hit a thing and
+# it rings"); cued from the text with [sfx:name]. A recorded sound of
+# the same name dropped over the WAV replaces it.
+
+def _vn_modal(sr, seconds, modes, hits, seed, click=0.3, ring_s=0.0):
+    """Struck resonances. modes: [(hz, amp, decay_per_s)]; hits: [(t0,
+    gain)] — each hit rings every mode from t0, a noise tick at its head.
+    ring_s > 0 stops a hit's ring that long after it (a fast ringer)."""
+    n = int(seconds * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [seed]
+    for (t0, g) in hits:
+        i0 = int(t0 * sr)
+        i1 = n if ring_s <= 0.0 else min(n, i0 + int(ring_s * sr))
+        for i in range(i0, i1):
+            t = (i - i0) * dt
+            s = 0.0
+            for (hz, amp, dec) in modes:
+                s += math.sin(2.0 * math.pi * hz * t) * amp * math.exp(-t * dec)
+            out[i] += (s + osc_noise(rng) * click * math.exp(-t * 900.0)) * g
+    return out
+
+
+def _vn_scale(samples, k):
+    return [x * k for x in samples]
+
+
+def sfx_vn_shop_bell(sr):
+    # The bell over a shop door: small brass on a spring, struck as the
+    # door opens and bouncing three more times, each softer.
+    modes = [(2350.0, 1.0, 4.5), (2361.0, 0.6, 4.5), (4700.0, 0.25, 6.0),
+             (6486.0, 0.40, 8.0), (9560.0, 0.20, 11.0)]
+    hits = [(0.0, 1.0), (0.16, 0.55), (0.29, 0.35), (0.47, 0.18)]
+    return _vn_scale(_vn_modal(sr, 1.6, modes, hits, 7101, click=0.25), 0.16)
+
+
+def sfx_vn_knock(sr):
+    # Three knuckles on a wooden door.
+    modes = [(165.0, 1.0, 38.0), (410.0, 0.6, 55.0), (820.0, 0.3, 80.0), (1400.0, 0.12, 120.0)]
+    hits = [(0.0, 1.0), (0.19, 0.85), (0.38, 0.95)]
+    return _vn_scale(_vn_modal(sr, 0.9, modes, hits, 7102, click=0.5), 0.42)
+
+
+def sfx_vn_knock_two(sr):
+    # Two knocks, the way a neighbour knocks.
+    modes = [(165.0, 1.0, 38.0), (410.0, 0.6, 55.0), (820.0, 0.3, 80.0), (1400.0, 0.12, 120.0)]
+    return _vn_scale(_vn_modal(sr, 0.7, modes, [(0.0, 1.0), (0.21, 0.9)], 7111, click=0.5), 0.42)
+
+
+def sfx_vn_phone_buzz(sr):
+    # A phone on a hard surface: two pulses of the motor, the case
+    # rattling against the wood on each turn.
+    n = int(1.1 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [7103]
+    y = 0.0
+    a = dt / (1.0 / (2.0 * math.pi * 1800.0) + dt)
+    for i in range(n):
+        t = i * dt
+        if t < 0.42:
+            u = t
+        elif 0.56 <= t < 0.98:
+            u = t - 0.56
+        else:
+            u = -1.0
+        env = 0.0
+        if u >= 0.0:
+            env = min(1.0, u / 0.02) * min(1.0, (0.42 - u) / 0.04)
+        ph = 172.0 * t
+        turn = math.sin(2.0 * math.pi * ph)
+        motor = math.tanh(3.0 * turn) * 0.5
+        y += a * (osc_noise(rng) * max(0.0, turn) ** 4 - y)
+        wob = 0.85 + 0.15 * math.sin(2.0 * math.pi * 13.0 * t)
+        out[i] = (motor * 0.55 + y * 1.6) * env * wob * 0.35
+    return out
+
+
+def sfx_vn_phone_chirp(sr):
+    # A text arriving: two soft rising blips.
+    n = int(0.30 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    for (t0, hz, dur) in [(0.0, 1568.0, 0.07), (0.10, 2093.0, 0.11)]:
+        i0 = int(t0 * sr)
+        for i in range(i0, min(n, i0 + int((dur + 0.08) * sr))):
+            t = (i - i0) * dt
+            env = min(1.0, t / 0.005) * math.exp(-max(0.0, t - dur * 0.5) * 38.0)
+            out[i] += (math.sin(2.0 * math.pi * hz * t) + 0.2 * math.sin(4.0 * math.pi * hz * t)) * env * 0.30
+    return out
+
+
+def sfx_vn_door_close(sr):
+    # A house door pulled to: the slab's low thump, the latch a moment after.
+    n = int(0.5 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [7105]
+    y = 0.0
+    a = dt / (1.0 / (2.0 * math.pi * 700.0) + dt)
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        ph += (60.0 + 35.0 * math.exp(-t * 30.0)) * dt
+        thump = math.sin(2.0 * math.pi * ph) * math.exp(-t * 22.0) * 0.9
+        y += a * (osc_noise(rng) * math.exp(-t * 60.0) - y)
+        out[i] = thump + y * 0.9
+    latch = _vn_modal(sr, 0.5, [(2600.0, 0.25, 300.0), (1250.0, 0.30, 200.0)],
+                      [(0.0, 0.5), (0.045, 1.0)], 7106, click=0.5)
+    return [(out[i] + latch[i]) * 0.5 for i in range(n)]
+
+
+def sfx_vn_landline_ring(sr):
+    # An old telephone's bell: a clapper between two gongs, twenty times
+    # a second for a second and a half, then the gongs ringing down.
+    lo = [(1480.0, 1.0, 9.0), (3996.0, 0.35, 14.0)]
+    hi = [(1730.0, 1.0, 9.0), (4671.0, 0.35, 14.0)]
+    hits_lo = [(k * 0.05, 1.0) for k in range(30)]
+    hits_hi = [(0.025 + k * 0.05, 0.9) for k in range(30)]
+    a = _vn_modal(sr, 2.2, lo, hits_lo, 7107, click=0.15, ring_s=0.7)
+    b = _vn_modal(sr, 2.2, hi, hits_hi, 7108, click=0.15, ring_s=0.7)
+    return [(a[i] + b[i]) * 0.10 for i in range(len(a))]
+
+
+def sfx_vn_fan_click(sr):
+    # The ceiling fan's tick on its third rotation.
+    return _vn_scale(_vn_modal(sr, 0.12, [(1900.0, 0.5, 220.0), (3300.0, 0.25, 300.0)],
+                               [(0.0, 1.0)], 7109, click=0.8), 0.35)
+
+
+def sfx_vn_cup_down(sr):
+    # A mug set down on a wooden table: the table's knock, the ceramic's ring.
+    modes = [(310.0, 0.8, 45.0), (690.0, 0.4, 60.0), (2100.0, 0.35, 25.0), (3400.0, 0.2, 30.0)]
+    return _vn_scale(_vn_modal(sr, 0.5, modes, [(0.0, 1.0), (0.035, 0.3)], 7110, click=0.4), 0.34)
+
+
 SFX_PRESETS = {
+    # VN foley · the visual novel's spot effects ([sfx:name] in a line)
+    'vn_shop_bell':       sfx_vn_shop_bell,
+    'vn_knock':           sfx_vn_knock,
+    'vn_knock_two':       sfx_vn_knock_two,
+    'vn_phone_buzz':      sfx_vn_phone_buzz,
+    'vn_phone_chirp':     sfx_vn_phone_chirp,
+    'vn_door_close':      sfx_vn_door_close,
+    'vn_landline_ring':   sfx_vn_landline_ring,
+    'vn_fan_click':       sfx_vn_fan_click,
+    'vn_cup_down':        sfx_vn_cup_down,
     # Salmonberry · Oneironautics coastal RPG
     'harbor_bell':        sfx_harbor_bell,
     # Spiderdrops · PDP Toys physics arcade

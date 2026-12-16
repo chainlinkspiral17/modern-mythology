@@ -234,7 +234,7 @@
       "t": "say"
     },
     {
-      "text": "The three of them went out. The bell rang twice. Mateo had the board. Hannes had finally put the phone away.",
+      "text": "[sfx:vn_shop_bell @26%]The three of them went out. The bell rang twice. Mateo had the board. Hannes had finally put the phone away.",
       "t": "narrate"
     },
     {
@@ -559,7 +559,7 @@
       "t": "say"
     },
     {
-      "text": "He went out. The bell rang. Hans walked back across Main in the rain to the bakery without a coat.",
+      "text": "[sfx:vn_shop_bell @13%]He went out. The bell rang. Hans walked back across Main in the rain to the bakery without a coat.",
       "t": "narrate"
     },
     {
@@ -605,7 +605,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door]While he was at the Grind he went up the back stairwell and knocked on Soren's apartment door.",
+      "text": "[shot:insert door][sfx:vn_knock @64%]While he was at the Grind he went up the back stairwell and knocked on Soren's apartment door.",
       "t": "narrate"
     },
     {

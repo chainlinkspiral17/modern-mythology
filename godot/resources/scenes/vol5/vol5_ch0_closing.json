@@ -99,7 +99,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The bell over the front door rang.",
+      "text": "[shot:establish][sfx:vn_shop_bell]The bell over the front door rang.",
       "voice": "assets/audio/voice/vol5_ch0_closing/007.mp3"
     },
     {

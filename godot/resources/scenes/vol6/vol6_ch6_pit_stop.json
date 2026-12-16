@@ -40,7 +40,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone, at 09:18, buzzes.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]The phone, at 09:18, buzzes.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/007.mp3"
     },
     {

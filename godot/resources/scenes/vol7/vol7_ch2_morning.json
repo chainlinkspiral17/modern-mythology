@@ -133,7 +133,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/025.mp3"
     },
     {
-      "text": "[shot:insert door]The bell over the door rang at six-eleven.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at six-eleven.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/026.mp3"
     },
@@ -495,7 +495,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/083.mp3"
     },
     {
-      "text": "[shot:establish]She drank her hot chocolate. The bell rang. The cortado man came in.",
+      "text": "[shot:establish][sfx:vn_shop_bell @43%]She drank her hot chocolate. The bell rang. The cortado man came in.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/084.mp3"
     },

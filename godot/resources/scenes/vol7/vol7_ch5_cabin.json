@@ -40,7 +40,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]He knocked twice. Nothing. He knocked again. He could hear the radio going faintly through the door. He tried the knob. It turned. Finn never locked it during the day.",
+      "text": "[shot:establish][sfx:vn_knock_two][sfx:vn_knock_two @16%]He knocked twice. Nothing. He knocked again. He could hear the radio going faintly through the door. He tried the knob. It turned. Finn never locked it during the day.",
       "t": "narrate"
     },
     {

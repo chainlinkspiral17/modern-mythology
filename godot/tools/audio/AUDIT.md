@@ -266,6 +266,39 @@ recurring Rocha melody, quoted exactly from `hnn_one_melody` at its
 source (`compositions/salmonberry_coast.json`) — the catalog's whole
 soundtrack, at the kitchen it came from.
 
+## VN FOLEY · the visual novel's spot effects (2026-12-17)
+
+The novel had no scripted effects at all. These are cued from a line's
+text with `[sfx:name]` (`lore/_SOUND_EDIT_PLAYBOOK.md`); 93 cues placed in
+the first pass. A real room's small sounds, not a game's — struck
+resonances, no chip register. A recorded sound saved over the WAV (same
+name) replaces the synthesized one; `render_missing_sfx.py` never
+overwrites a file that exists.
+
+| slot | tag | file |
+|---|---|---|
+| the bell over a shop door (45 cues) | `[preset]` | sfx/vn/vn_shop_bell.wav |
+| a phone buzzing on a hard surface (25) | `[preset]` | sfx/vn/vn_phone_buzz.wav |
+| a text arriving (3) | `[preset]` | sfx/vn/vn_phone_chirp.wav |
+| three knocks on a wooden door (5) | `[preset]` | sfx/vn/vn_knock.wav |
+| two knocks (5) | `[preset]` | sfx/vn/vn_knock_two.wav |
+| a house door pulled to (6) | `[preset]` | sfx/vn/vn_door_close.wav |
+| an old telephone's bell (2) | `[preset]` | sfx/vn/vn_landline_ring.wav |
+| the ceiling fan's tick (3) | `[preset]` | sfx/vn/vn_fan_click.wav |
+| a mug set down on a table | `[defer]` | sfx/vn/vn_cup_down.wav (rendered, no cues yet) |
+| a truck starting and pulling out | `[new]` | not synthesizable to the bar — a recording |
+| a screen door (spring, slap) | `[new]` | a recording |
+| a desk phone's electronic ring | `[new]` | (vol 6 ch12_cosmic n71) |
+| a doorbell (vol 5 ch12_hanged n127) | `[new]` | |
+| footsteps on stairs / porch boards | `[new]` | a recording |
+
+All nine have a Python + importer.html JS twin. New audio binaries are
+not committed, so on another machine:
+
+```bash
+python3 godot/tools/audio/render_missing_sfx.py
+```
+
 ## Adding a new preset
 
 1. Write a function `sfx_<name>(sr)` in `slowstick_synth.py`

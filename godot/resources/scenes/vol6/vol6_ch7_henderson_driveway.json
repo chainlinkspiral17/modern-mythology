@@ -217,7 +217,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone~]In the truck, before he starts it, his phone buzzes.",
+      "text": "[shot:insert phone~][sfx:vn_phone_buzz @67%]In the truck, before he starts it, his phone buzzes.",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/034.mp3"
     },
     {

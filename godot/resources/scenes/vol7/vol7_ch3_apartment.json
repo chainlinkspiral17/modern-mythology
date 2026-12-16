@@ -1015,7 +1015,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:insert door]The door closed. The apartment, after she was gone, was quieter than it had been in any morning Lena could remember.",
+      "text": "[shot:insert door][sfx:vn_door_close 0.45]The door closed. The apartment, after she was gone, was quieter than it had been in any morning Lena could remember.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/156.mp3"
     },

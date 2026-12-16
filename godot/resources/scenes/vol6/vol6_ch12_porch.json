@@ -49,7 +49,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]At a stoplight three blocks from her grandmother's house, her phone buzzes.",
+   "text": "[shot:insert phone][sfx:vn_phone_buzz @77%]At a stoplight three blocks from her grandmother's house, her phone buzzes.",
    "voice": "assets/audio/voice/vol6_ch12_porch/009.mp3"
   },
   {

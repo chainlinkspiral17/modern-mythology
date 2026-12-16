@@ -21,12 +21,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][mood:dusk]She goes inside. She goes upstairs. She closes her bedroom door. She sits on the edge of her bed. Her phone buzzes. Graciela Ramos: You came home okay? Sam types back: Yes. Talking to him tomorrow. Sleep tonight.",
+      "text": "[shot:insert phone][mood:dusk][sfx:vn_phone_buzz @46%]She goes inside. She goes upstairs. She closes her bedroom door. She sits on the edge of her bed. Her phone buzzes. Graciela Ramos: You came home okay? Sam types back: Yes. Talking to him tomorrow. Sleep tonight.",
       "voice": "assets/audio/voice/vol6_ch1_bedroom/003.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert fan]She looks around her cornflower blue bedroom. The fan is still going. The fan still clicks on the third rotation, then the sixth, then the ninth. She watches the fan. She counts the clicks.",
+      "text": "[shot:insert fan][sfx:vn_fan_click 0.35 @37%]She looks around her cornflower blue bedroom. The fan is still going. The fan still clicks on the third rotation, then the sixth, then the ninth. She watches the fan. She counts the clicks.",
       "voice": "assets/audio/voice/vol6_ch1_bedroom/004.mp3"
     },
     {

@@ -125,7 +125,7 @@
     },
     {
       "t": "narrate",
-      "text": "The phone buzzed for twenty-seven seconds.",
+      "text": "[sfx:vn_phone_buzz]The phone buzzed for twenty-seven seconds.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/024.mp3"
     },
     {
@@ -848,7 +848,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]Jimmy left through the back stair. The office door clicked shut. Antonio sat at the desk and listened to the salsa from the crew's radio downstairs and the slow grinding death of the air-conditioner and the small interior sound —",
+      "text": "[shot:insert door][sfx:vn_door_close 0.45 @15%]Jimmy left through the back stair. The office door clicked shut. Antonio sat at the desk and listened to the salsa from the crew's radio downstairs and the slow grinding death of the air-conditioner and the small interior sound —",
       "voice": "assets/audio/voice/vol5_ch7_chariot/155.ogg"
     },
     {

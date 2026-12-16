@@ -74,7 +74,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell]At eleven-oh-six the bell over the door rang.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell @38%]At eleven-oh-six the bell over the door rang.",
       "t": "narrate"
     },
     {
@@ -350,7 +350,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert door]He turned. He walked to the door at the same speed he had walked in. The bell rang. He was gone.",
+      "text": "[shot:insert door][sfx:vn_shop_bell @72%]He turned. He walked to the door at the same speed he had walked in. The bell rang. He was gone.",
       "t": "narrate"
     },
     {

@@ -78,6 +78,21 @@ def camera_presets():
     return keys
 
 
+_SFX = None
+
+
+def sfx_presets():
+    """The names SFXBank.PRESET_MAP can play."""
+    global _SFX
+    if _SFX is None:
+        src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..",
+                                "autoload", "SFXBank.gd"), encoding="utf-8").read()
+        body = src[src.index("const PRESET_MAP := {"):]
+        body = body[:body.index("\n}")]
+        _SFX = set(re.findall(r'^\s*"([a-z0-9_]+)":\s*\[', body, re.M))
+    return _SFX
+
+
 def registers():
     """The register names TripSync.REGISTERS defines."""
     src = open(os.path.join(GODOT, "autoload", "TripSync.gd"),
@@ -301,6 +316,18 @@ def main():
                         if arg.lower() not in registers() | {"reset", ""}:
                             problems.append(
                                 (where, "[register:%s] unknown" % arg))
+                    elif kind == "sfx":
+                        # `[sfx:name [level] [@seconds | @NN%]]` (2026-12-17): the
+                        # name must be one SFXBank can play, or the cue is
+                        # a warning nobody reads and a silence
+                        bits = arg.split()
+                        if not bits or bits[0] not in sfx_presets():
+                            problems.append((where, "[sfx:%s] is not an SFXBank preset" % arg))
+                        for b in bits[1:]:
+                            try:
+                                float(b.lstrip("@").rstrip("%"))
+                            except ValueError:
+                                problems.append((where, "[sfx:%s] level / @seconds / @NN%% must be numbers" % arg))
                     elif kind == "panel" and arg.lower() not in ("off", ""):
                         if not os.path.exists(
                                 os.path.join(PANELS, arg.lower() + ".json")):

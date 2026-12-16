@@ -215,7 +215,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]At eight forty-seven AM her assistant Marcus, who was not supposed to be at the office on a Saturday but who had texted her at six and asked if she needed anything and to whom Erica had said no thank you and who had come in anyway, knocked on her door and pushed it open carrying two coffees.",
+      "text": "[shot:establish][sfx:vn_knock_two @79%]At eight forty-seven AM her assistant Marcus, who was not supposed to be at the office on a Saturday but who had texted her at six and asked if she needed anything and to whom Erica had said no thank you and who had come in anyway, knocked on her door and pushed it open carrying two coffees.",
       "voice": "assets/audio/voice/vol5_ch11_justice/042.mp3"
     },
     {
@@ -528,7 +528,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Her phone buzzed. Ben.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Her phone buzzed. Ben.",
       "voice": "assets/audio/voice/vol5_ch11_justice/100.mp3"
     },
     {
@@ -709,7 +709,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone buzzed.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]The phone buzzed.",
       "voice": "assets/audio/voice/vol5_ch11_justice/135.mp3"
     },
     {

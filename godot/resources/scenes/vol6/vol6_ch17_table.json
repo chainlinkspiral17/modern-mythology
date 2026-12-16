@@ -1990,7 +1990,7 @@
     },
     {
       "t": "narrate",
-      "text": "The back door closes.",
+      "text": "[sfx:vn_door_close 0.45]The back door closes.",
       "voice": "assets/audio/voice/vol6_ch17_table/314.mp3"
     },
     {

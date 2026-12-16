@@ -137,7 +137,7 @@
       "t": "bg"
     },
     {
-      "text": "[mood:dusk][shot:establish]ChillWave Video at four-twelve was quiet in the way Cale ran the place on Saturday afternoons. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
+      "text": "[mood:dusk][shot:establish][sfx:vn_shop_bell @48%]ChillWave Video at four-twelve was quiet in the way Cale ran the place on Saturday afternoons. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_studio/027.mp3"
     },

@@ -576,7 +576,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]The bell over the door chimes. A customer comes in. Mrs. Delacroix, mid-sixties, buys a new Archie collection every Wednesday, tips Maya fifty cents each time. Maya resumes her counter face. Rick returns to the office.",
+   "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door chimes. A customer comes in. Mrs. Delacroix, mid-sixties, buys a new Archie collection every Wednesday, tips Maya fifty cents each time. Maya resumes her counter face. Rick returns to the office.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/098.mp3"
   },
   {

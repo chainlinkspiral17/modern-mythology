@@ -339,7 +339,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:studio][shot:insert phone]His phone, on the desk, buzzed once.",
+      "text": "[mood:studio][shot:insert phone][sfx:vn_phone_buzz]His phone, on the desk, buzzed once.",
       "voice": "assets/audio/voice/vol5_ch14_temperance/067.mp3"
     },
     {

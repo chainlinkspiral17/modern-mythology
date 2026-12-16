@@ -63,7 +63,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The bell over the door chimes.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door chimes.",
       "voice": "assets/audio/voice/vol6_ch1_stranger/011.mp3"
     },
     {

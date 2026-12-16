@@ -127,7 +127,9 @@ const GAP_EXCHANGE := 0.30      # a reply, speaker to speaker
 const GAP_SAME_VOICE := 0.42    # the same speaker going on
 const GAP_TURN := 0.48          # narration to speech, speech to narration
 const GAP_NARRATION := 0.60     # paragraph to paragraph
-const GAP_SCENE := 1.25         # before another place, a title card, the end
+const GAP_SCENE := 1.10         # before another place, a title card, the end
+const GAP_MOVE := 0.70          # before another view of the SAME place (the lamp goes off, the next room)
+const SCENE_IN_S := 0.50        # auto-play: the new place is heard before anyone speaks
 const GAP_CUT_OFF := 0.12       # "I don't know how to —"
 const GAP_TRAIL_ADD := 0.35     # "…" hangs
 const GAP_CHOICE := 0.50
@@ -204,7 +206,7 @@ var _music:      MusicDirector = null
 # [shot:...] / [panel:...] directives lead narrate/say/think text;
 # they're stripped before display and dispatched to the director.
 var _director:   Node        = null
-var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait):([^\\]\\r\\n]+)\\]\\s*")
+var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx):([^\\]\\r\\n]+)\\]\\s*")
 
 
 func _ready() -> void:
@@ -709,6 +711,7 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	_bg_place = ""
 	# The layer picks a hero's LOOK (age, costume) by the scene it is in.
 	_chars.call("set_scene_context", int(_scene_data.get("vol", _vol)), _scene_data.get("chapter", 0), scene_id)
+	_warm_cast()
 	_auto_load_substrate(scene_id)
 	_unlock_gallery_for_scene(scene_id)
 	_apply_chapter_music_context(scene_id)
@@ -1208,6 +1211,11 @@ func _directed(n: Dictionary) -> Dictionary:
 		if m.get_string(1) == "shot" and _frame_2d_live():
 			# a painting has no set to cut in: it reframes (pass 300)
 			_frame_shot(arg, _s(n, "char") if _s(n, "t") == "say" else "")
+		if m.get_string(1) == "sfx":
+			# a spot effect is the engine's, with or without a director
+			_cue_sfx(arg)
+			stripped = stripped.substr(m.get_end(0))
+			continue
 		if _director != null:
 			match m.get_string(1):
 				"shot":  _director.call("apply_shot", arg)
@@ -1232,6 +1240,70 @@ func _directed(n: Dictionary) -> Dictionary:
 	var n2 := n.duplicate()
 	n2["text"] = stripped
 	return n2
+
+
+## `[sfx:name]` — a spot effect on this line (THE SOUND PASS draft 2). The
+## name is an SFXBank preset (the vn_* foley).
+##   [sfx:vn_knock]            as the line begins
+##   [sfx:vn_knock 0.4]        at that level (0 – 1; default SFX_CUE_VOL,
+##                             under the voice, not over it)
+##   [sfx:vn_shop_bell @62%]   when the VOICE is 62% through its take —
+##                             "Phil pays. He leaves. The bell chimes."
+##                             (an unvoiced line: 62% of a reader's time)
+##   [sfx:vn_shop_bell @1.5]   that many seconds into the line
+## A late cue does not play if the reader has moved on by then.
+const SFX_CUE_VOL := 0.5
+var _sfx_pending: Array[Dictionary] = []      # percent cues waiting for this line's voice
+
+func _cue_sfx(arg: String) -> void:
+	var parts: PackedStringArray = arg.split(" ", false)
+	if parts.is_empty():
+		return
+	var cue: Dictionary = {"preset": parts[0], "vol": SFX_CUE_VOL, "at": 0.0, "frac": -1.0}
+	for i in range(1, parts.size()):
+		var bit: String = parts[i]
+		if bit.begins_with("@") and bit.ends_with("%"):
+			cue["frac"] = clampf(bit.substr(1, bit.length() - 2).to_float() / 100.0, 0.0, 1.0)
+		elif bit.begins_with("@"):
+			cue["at"] = maxf(bit.substr(1).to_float(), 0.0)
+		else:
+			cue["vol"] = clampf(bit.to_float(), 0.0, 1.0)
+	if float(cue["frac"]) >= 0.0:
+		_sfx_pending.append(cue)      # timed once the line's voice has started
+	elif float(cue["at"]) > 0.0:
+		_sfx_after(String(cue["preset"]), float(cue["vol"]), float(cue["at"]), false)
+	else:
+		SFXBank.play(String(cue["preset"]), float(cue["vol"]))
+
+
+## Percent cues, once the line is up: a share of the take's length when it
+## has a voice, of a silent reader's time when it has none.
+func _sfx_schedule_pending(n: Dictionary, voiced: bool) -> void:
+	if _sfx_pending.is_empty():
+		return
+	var span_s: float = AudioMgr.voice_length() if voiced else float(_spoken_len(n)) / AUTO_READ_CPS
+	for cue: Dictionary in _sfx_pending:
+		var at: float = span_s * float(cue["frac"])
+		if at <= 0.05:
+			SFXBank.play(String(cue["preset"]), float(cue["vol"]))
+		else:
+			_sfx_after(String(cue["preset"]), float(cue["vol"]), at, voiced)
+	_sfx_pending.clear()
+
+
+func _sfx_after(preset: String, vol: float, at: float, with_voice: bool) -> void:
+	var scene_was: String = _scene_id
+	var node_was: int = _node_idx
+	var span_was: int = _vspan_first
+	get_tree().create_timer(at).timeout.connect(func() -> void:
+		if _scene_id != scene_was:
+			return
+		# a voiced line: the same take must still be playing (its pages may
+		# have turned); an unvoiced one: the same page
+		var still: bool = (_vspan_first == span_was and AudioMgr.is_voice_playing()) if with_voice \
+				else _node_idx == node_was
+		if still:
+			SFXBank.play(preset, vol))
 
 
 ## _directed() + the director's eye on the art in the room (2026-10-14):
@@ -1777,6 +1849,7 @@ var _trip_fb: Control = null
 # who belongs in the new place is shown by the scene's `show` after the
 # cut, or comes back by itself on its next line (_ensure_portrait).
 const BG3D_SCRIPT := preload("res://scripts/vn/Background3D.gd")
+const PORTRAIT3D_SCRIPT := preload("res://scripts/vn/Portrait3D.gd")
 var _bg_place: String = ""
 
 
@@ -1901,7 +1974,17 @@ func _bg_cut(n: Dictionary, inline: bool = false) -> void:
 		_do_bg(n)
 		return
 	_transition_lock = true
+	# THE EDIT (draft 2): a change of PLACE is a scene change as a radio play
+	# makes one — the music comes up through it (the next line ducks it
+	# again), and in auto-play the new room is heard before anyone speaks.
+	# Another view of the same place (a lamp going off, the next room) is
+	# continuous action and gets neither.
+	var new_place: bool = _bg_place != "" and _place_of(src) != _bg_place
+	if new_place:
+		AudioMgr.unduck()
 	await _transition_play(n, style)
+	if new_place and _auto_mode and Settings.auto_advance_ms <= 0:
+		await get_tree().create_timer(SCENE_IN_S).timeout
 	_transition_lock = false
 
 
@@ -3322,6 +3405,27 @@ func _advance() -> void:
 	_run_next()
 
 
+## The scene's speakers, asked for as the scene opens: their models load
+## off the main thread while the title card is up, so the first line each
+## one speaks does not freeze the picture and hold its own voice back.
+func _warm_cast() -> void:
+	if _chars == null or not _chars.has_method("_resolve_portrait_3d_glb"):
+		return
+	var paths: Array = []
+	var nodes: Array = _scene_data.get("nodes", [])
+	for nv: Variant in nodes:
+		if not (nv is Dictionary):
+			continue
+		var n: Dictionary = nv
+		var who: String = _s(n, "char")
+		if who == "" or not (_s(n, "t") in ["say", "think", "show"]):
+			continue
+		var glb: String = String(_chars.call("_resolve_portrait_3d_glb", String(_chars.call("char_key", who))))
+		if glb != "" and not paths.has(glb):
+			paths.append(glb)
+	PORTRAIT3D_SCRIPT.warm_cast(paths)
+
+
 ## A line's voice starts here. A recording that page_split spread over
 ## several pages is measured out: which pages it covers, and how far
 ## through it each page ends (by characters spoken).
@@ -3329,6 +3433,13 @@ func _play_line_voice(n: Dictionary) -> void:
 	var src: String = _s(n, "voice")
 	AudioMgr.play_voice(src)
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
+	if src != "":
+		# this take is the one a late spot effect belongs to (set before
+		# the cues are timed: they check it is still the take playing)
+		_vspan_first = _node_idx - 1
+		_vspan_last = _vspan_first
+		_vspan_cum = PackedFloat32Array([1.0])
+	_sfx_schedule_pending(n, _line_has_voice)
 	if src == "":
 		return          # a later page of a reading, or an unvoiced line
 	var first: int = _node_idx - 1
@@ -3435,8 +3546,11 @@ func _voice_tail() -> float:
 		said = said.substr(0, said.length() - 1).strip_edges()
 	var last: String = said.substr(said.length() - 1) if said.length() > 0 else ""
 	var gap: float = GAP_NARRATION
-	if nxt.is_empty() or nt in ["bg", "interlude", "cg", "end", "jump", "videoscene"] \
-			or _s(nxt, "text").begins_with("[view:"):
+	if nt == "bg" or _inline_view(nxt) != "":
+		# another place is a scene change; another view of this one is not
+		var to: String = _s(nxt, "src") if nt == "bg" else "3d:" + _inline_view(nxt).split(" ", false)[0]
+		gap = GAP_SCENE if _place_of(to) != _bg_place else GAP_MOVE
+	elif nxt.is_empty() or nt in ["interlude", "cg", "end", "jump", "videoscene"]:
 		gap = GAP_SCENE
 	elif nt == "choice":
 		gap = GAP_CHOICE

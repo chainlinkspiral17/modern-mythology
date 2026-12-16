@@ -469,7 +469,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The bell over the door chimed again.",
+      "text": "[shot:establish][sfx:vn_shop_bell]The bell over the door chimed again.",
       "voice": "assets/audio/voice/vol5_ch19_sun/085.ogg"
     },
     {

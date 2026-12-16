@@ -201,7 +201,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/033.mp3"
     },
     {
-      "text": "[shot:insert door]The bell over the door rang at five-thirty-something.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at five-thirty-something.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/034.mp3"
     },
@@ -435,7 +435,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/069.mp3"
     },
     {
-      "text": "[shot:insert door]He got up. He looked at the three of them at the table for a beat. He went to the door. The bell rang. He was gone.",
+      "text": "[shot:insert door][sfx:vn_shop_bell @77%]He got up. He looked at the three of them at the table for a beat. He went to the door. The bell rang. He was gone.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/070.mp3"
     },

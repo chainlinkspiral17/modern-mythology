@@ -32,7 +32,7 @@
       "t": "narrate"
     },
     {
-      "text": "The bell rang as she came in and she stood there a count and then walked around the counter and through the doorway to the back, because Cale had told her two years ago that if she ever needed something from the back when he was not at the counter she should just go and get it.",
+      "text": "[sfx:vn_shop_bell]The bell rang as she came in and she stood there a count and then walked around the counter and through the doorway to the back, because Cale had told her two years ago that if she ever needed something from the back when he was not at the counter she should just go and get it.",
       "t": "narrate"
     },
     {
@@ -712,7 +712,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:insert stick]She went out through the front. The bell rang twice. Outside the rain had started up again and her hair was wet through by the time she was at the corner. The stick in her inside pocket pressed against her hip.",
+      "text": "[shot:insert stick][sfx:vn_shop_bell @15%]She went out through the front. The bell rang twice. Outside the rain had started up again and her hair was wet through by the time she was at the corner. The stick in her inside pocket pressed against her hip.",
       "t": "narrate"
     },
     {

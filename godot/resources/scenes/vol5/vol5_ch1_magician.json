@@ -150,7 +150,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:arcana_ink][shot:insert phone]His phone chirped.",
+      "text": "[trip:1.2][mood:arcana_ink][shot:insert phone][sfx:vn_phone_chirp]His phone chirped.",
       "voice": "assets/audio/voice/vol5_ch1_magician/024.mp3"
     },
     {
@@ -507,7 +507,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone chirped.",
+      "text": "[shot:insert phone][sfx:vn_phone_chirp]The phone chirped.",
       "voice": "assets/audio/voice/vol5_ch1_magician/068.mp3"
     },
     {

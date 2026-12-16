@@ -298,7 +298,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell]The bell rang at nine-thirty-two.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell rang at nine-thirty-two.",
       "t": "narrate"
     },
     {
@@ -338,7 +338,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bell]The bell rang at eleven-fifty-eight.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell rang at eleven-fifty-eight.",
       "t": "narrate"
     },
     {
@@ -674,7 +674,7 @@
       "t": "say"
     },
     {
-      "text": "[view:salty_tome_interior][shot:insert sign]He picked the wax canvas off the table. He walked to the door. He opened it. The bell rang. He turned in the doorway.",
+      "text": "[view:salty_tome_interior][shot:insert sign][sfx:vn_shop_bell @66%]He picked the wax canvas off the table. He walked to the door. He opened it. The bell rang. He turned in the doorway.",
       "t": "narrate"
     },
     {

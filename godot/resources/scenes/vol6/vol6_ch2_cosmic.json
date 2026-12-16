@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter][mood:morning_bright]Maya is at the counter when the bell above the door chimes.",
+      "text": "[shot:insert counter][mood:morning_bright][sfx:vn_shop_bell @47%]Maya is at the counter when the bell above the door chimes.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/006.mp3"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The bell chimes. A woman Maya does not recognize comes in.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell chimes. A woman Maya does not recognize comes in.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/011.mp3"
     },
     {
@@ -217,7 +217,7 @@
     },
     {
       "t": "narrate",
-      "text": "She returns to alphabetizing. Twenty minutes later, the reporter leaves. She nods at Maya again on the way out. She does not speak. The bell chimes.",
+      "text": "[sfx:vn_shop_bell @89%]She returns to alphabetizing. Twenty minutes later, the reporter leaves. She nods at Maya again on the way out. She does not speak. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/037.mp3"
     },
     {
@@ -479,7 +479,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She leaves. The bell chimes as she goes.",
+      "text": "[shot:establish][sfx:vn_shop_bell]She leaves. The bell chimes as she goes.",
       "voice": "assets/audio/voice/vol6_ch2_cosmic/077.mp3"
     },
     {

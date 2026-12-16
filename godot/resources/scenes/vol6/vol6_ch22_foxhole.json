@@ -471,7 +471,7 @@
   },
   {
    "t": "narrate",
-   "text": "At eight fifty-eight Ricky knocks on the door. He says: Five. He goes.",
+   "text": "[sfx:vn_knock_two @30%]At eight fifty-eight Ricky knocks on the door. He says: Five. He goes.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/082.mp3"
   },
   {

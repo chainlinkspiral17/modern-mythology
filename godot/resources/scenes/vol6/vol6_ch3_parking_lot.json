@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]At 12:31, her phone buzzes.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]At 12:31, her phone buzzes.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/023.mp3"
     },
     {

@@ -27,11 +27,23 @@ const SFX_NH_ROOT := "res://assets/audio/sfx/nh/"
 const SFX_PMG_ROOT := "res://assets/audio/sfx/pmg/"
 const SFX_SD_ROOT := "res://assets/audio/sfx/sd/"
 const SFX_SB_ROOT := "res://assets/audio/sfx/sb/"
+const SFX_VN_ROOT := "res://assets/audio/sfx/vn/"
 const POOL_SIZE := 8
 
 # Preset → (root, filename). Kept explicit so the audit doc doubles
 # as the registry. Wave A lives under e3/; Wave C under cp/.
 const PRESET_MAP := {
+	# VN foley (2026-12-17) · the visual novel's spot effects, cued from a
+	# line's text with [sfx:name] (lore/_SOUND_EDIT_PLAYBOOK.md)
+	"vn_shop_bell":           ["vn", "vn_shop_bell.wav"],
+	"vn_knock":               ["vn", "vn_knock.wav"],
+	"vn_knock_two":           ["vn", "vn_knock_two.wav"],
+	"vn_phone_buzz":          ["vn", "vn_phone_buzz.wav"],
+	"vn_phone_chirp":         ["vn", "vn_phone_chirp.wav"],
+	"vn_door_close":          ["vn", "vn_door_close.wav"],
+	"vn_landline_ring":       ["vn", "vn_landline_ring.wav"],
+	"vn_fan_click":           ["vn", "vn_fan_click.wav"],
+	"vn_cup_down":            ["vn", "vn_cup_down.wav"],
 	# Patient Mister Glass kitchen foley
 	"kettle_hiss":            ["pmg", "kettle_hiss.wav"],
 	"knife_board":            ["pmg", "knife_board.wav"],
@@ -163,6 +175,7 @@ func _preset_path(preset: String) -> String:
 		"pmg":      root = SFX_PMG_ROOT
 		"sd":       root = SFX_SD_ROOT
 		"sb":       root = SFX_SB_ROOT
+		"vn":       root = SFX_VN_ROOT
 		_:          root = SFX_E3_ROOT
 	return root + String(entry[1])
 

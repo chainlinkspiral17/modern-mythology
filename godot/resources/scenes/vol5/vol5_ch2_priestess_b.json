@@ -31,7 +31,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Her phone, on the kitchen counter, buzzed. She did not look at it. It would be Philip, or Mackenzie, or both — Philip and Mackenzie Roberts, her designated stabilizers.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Her phone, on the kitchen counter, buzzed. She did not look at it. It would be Philip, or Mackenzie, or both — Philip and Mackenzie Roberts, her designated stabilizers.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/004.mp3"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Her phone buzzed again. She ignored it again.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Her phone buzzed again. She ignored it again.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/008.mp3"
     },
     {
@@ -246,7 +246,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Her phone buzzed a third time. She picked it up this time.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Her phone buzzed a third time. She picked it up this time.",
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/040.mp3"
     },
     {

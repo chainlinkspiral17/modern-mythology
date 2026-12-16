@@ -51,7 +51,8 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    | the same speaker going on | 0.42 s |
    | narration ↔ speech | 0.48 s |
    | narration → narration | 0.60 s |
-   | another place, a title card, the end | 1.25 s (plus the transition) |
+   | another place, a title card, the end | 1.10 s (plus the transition; see 7b) |
+   | another view of the same place | 0.70 s |
    | a choice | 0.50 s |
    | the line is cut off ("— ") | 0.12 s at most |
    | the line trails off ("…") | + 0.35 s |
@@ -74,10 +75,40 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    disarm the other way when one fires. A second continue skips a line
    and stops its voice.
 
-7. **A sound effect is a node or a sting, never a baked-in recording.**
-   `{"t":"sfx","src":…}` exists in the engine; beats carry stings
-   (`VnDirector.BEATS`). Voiced chapters take no new nodes, so a spot
-   effect there needs an inline directive (not built yet — draft N+1).
+7. **A spot effect is a cue in the line's text.** Voiced chapters take
+   no new nodes, so an effect is a directive, after any `[view:]`:
+
+   | cue | plays |
+   |---|---|
+   | `[sfx:vn_knock]` | as the line begins |
+   | `[sfx:vn_knock 0.4]` | at that level (0 – 1; default 0.5, under the voice) |
+   | `[sfx:vn_shop_bell @62%]` | when the voice is 62% through its take |
+   | `[sfx:vn_shop_bell @1.5]` | 1.5 s into the line |
+
+   The name is an `SFXBank` preset (`vn_story_audit` refuses any other).
+   Use `@NN%` for a sound the line reaches late ("Phil pays. He leaves.
+   The bell chimes."): the share is the phrase's place in the reading by
+   characters, over ALL the pages of the take. A late cue does not play
+   if the reader has moved on. Cue only what the text says happens — "his
+   phone has not vibrated" matched the first regex; read every line.
+   The foley is synthesized (`slowstick_synth.py` `sfx_vn_*`, JS twins in
+   `importer.html`, inventory in `tools/audio/AUDIT.md`) and NOT in git:
+   `python3 godot/tools/audio/render_missing_sfx.py` renders what a
+   machine lacks and never overwrites — a recorded sound saved under the
+   same name wins.
+
+7b. **A change of PLACE is a scene change; another view of the same
+   place is not.** `_place_of()` decides. A new place: 1.10 s after the
+   last word, the music comes up through the transition (the next line
+   ducks it again), and in auto-play the new room is heard 0.5 s before
+   anyone speaks. The same place (the lamp goes off, the next room):
+   0.70 s and straight on.
+
+7c. **Nothing loads on a line.** A load on the line freezes the picture
+   and holds the line's own voice back by as long. The trace's `hitch`
+   rows (a frame over 80 ms of real time) find them. A scene's cast is
+   asked for as the scene opens (`Portrait3D.warm_cast`), a model is
+   read from disk once per scene and measured once per run.
 
 8. **The user generates; Claude lists.** New voice takes, generated
    sound effects and music are the user's to make. The survey report
@@ -128,6 +159,31 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 - A portrait's first entrance costs about half a second of frozen frame
   (the model loads on the line). Draft N+1: load the scene's cast when
   the scene opens.
+
+### 2026-12-17 — draft 2: every entrance read the model from disk again
+
+- The irregular pauses left after draft 1 (0.5 s over the grammar, on
+  some lines only) were frozen frames: `Portrait3D.load_character` called
+  `load()` on the hero's GLB at every entrance, and nothing held the last
+  copy, so it was read and parsed again — 230 ms — plus 70 ms of neck /
+  head / eye readings that are the same every time. A figure who "steps
+  out" after six quiet lines and comes back paid it again. Now the
+  scene's cast is requested on a thread as the scene opens, held for the
+  scene, and the readings are remembered: 334 ms → 96 ms on a first
+  entrance, 318 ms → nothing on a return.
+- The trace needs a REAL-time column as well as a game-time one: the
+  hitch never showed as a long frame in game time (Godot clamps the
+  step), only as a pause nobody could explain.
+- 93 spot effects cued from the text in one pass, by regex and then by
+  reading every hit. One false positive in 94 ("has not vibrated"); one
+  bell that is a doorbell, not a shop bell; one desk phone that is not a
+  landline bell. The reading is the pass; the regex is the index.
+- The foley cannot be judged from here (no ears): checked by level
+  (peaks −4.5 to −9 dB, under the voice's −2) and by spectrogram (the
+  bell's four strikes and partials, three knocks, two buzz pulses). The
+  first listening is the user's.
+- A cue timed by seconds is wrong for every take but one. `@NN%` rides
+  the take's own length.
 
 ## TEMPLATE
 

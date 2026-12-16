@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:dusk][shot:insert phone]Sam's phone, on her dresser, buzzes. She picks it up. She reads the message. She reads it twice.",
+      "text": "[trip:1.2][mood:dusk][shot:insert phone][sfx:vn_phone_buzz]Sam's phone, on her dresser, buzzes. She picks it up. She reads the message. She reads it twice.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/006.mp3"
     },
     {

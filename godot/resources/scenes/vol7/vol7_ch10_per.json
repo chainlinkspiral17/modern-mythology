@@ -305,7 +305,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]He went. The bell rang. Hans walked back in the rain without a coat.",
+      "text": "[shot:establish][sfx:vn_shop_bell]He went. The bell rang. Hans walked back in the rain without a coat.",
       "t": "narrate"
     },
     {

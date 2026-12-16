@@ -1205,7 +1205,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert porch]She comes to the back porch. She knocks on the door frame.",
+      "text": "[shot:insert porch][sfx:vn_knock_two @50%]She comes to the back porch. She knocks on the door frame.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/219.mp3"
     },
     {
@@ -1308,7 +1308,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]The door closes.",
+      "text": "[shot:insert door][sfx:vn_door_close 0.45]The door closes.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/236.mp3"
     },
     {

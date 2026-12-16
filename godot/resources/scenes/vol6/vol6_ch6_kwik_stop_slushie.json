@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:lunch][shot:insert door]The bell over the door chimes.",
+      "text": "[mood:lunch][shot:insert door][sfx:vn_shop_bell]The bell over the door chimes.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/006.mp3"
     },
     {
@@ -157,7 +157,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bell chimes. He leaves.",
+      "text": "[sfx:vn_shop_bell]The bell chimes. He leaves.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/027.mp3"
     },
     {

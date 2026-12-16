@@ -690,6 +690,29 @@ func _process(delta: float) -> void:
 
 
 # ── Public API ────────────────────────────────────────────────────
+## ONE LOAD AND ONE READING PER MODEL (2026-12-17, THE SOUND PASS draft 2).
+## tools/VnAutoTrace's "hitch" rows: every time a figure stepped into a
+## scene — or back in, six lines after stepping out — the picture froze a
+## third of a second and the line's voice came late by it. 230 ms of that
+## was the GLB read from disk again (nothing held the last copy), 70 ms the
+## neck / head / eye-line readings, which are facts of the model.
+static var _scene_keep: Dictionary = {}       # glb path → PackedScene, the current scene's cast
+static var _measure_memo: Dictionary = {}     # glb path → {neck, head, eyes, profile, shades}
+
+
+## The cast a scene is about to use (GameEngine, as the scene opens): each
+## model starts loading off the main thread, and the models of the scene
+## before are let go.
+static func warm_cast(paths: Array) -> void:
+	for k: Variant in _scene_keep.keys():
+		if not paths.has(k):
+			_scene_keep.erase(k)
+	for pv: Variant in paths:
+		var p: String = String(pv)
+		if p != "" and not _scene_keep.has(p) and ResourceLoader.exists(p):
+			ResourceLoader.load_threaded_request(p)
+
+
 func load_character(glb_path: String, expression: String = "") -> bool:
 	if glb_path == _loaded_glb_path and _current_character != null:
 		if expression != "":
@@ -704,10 +727,15 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 	# have something to render
 	if _placeholder != null:
 		_placeholder.visible = false
-	var ps: PackedScene = load(glb_path) as PackedScene
+	var ps: PackedScene = _scene_keep.get(glb_path) as PackedScene
+	if ps == null:
+		# warm_cast asked for it as the scene opened; load() takes that
+		# request's result (or waits out what is left of it)
+		ps = load(glb_path) as PackedScene
 	if ps == null:
 		push_warning("[Portrait3D] Could not load GLB at %s" % glb_path)
 		return false
+	_scene_keep[glb_path] = ps
 	var inst: Node = ps.instantiate()
 	if inst == null:
 		return false
@@ -725,14 +753,24 @@ func load_character(glb_path: String, expression: String = "") -> bool:
 	_shading = _resolve_shading(glb_path)
 	_apply_rig()
 	_matte_materials(_current_character)
-	_neck_y = _measure_neck(_current_character)
-	if _neck_y <= 0.0:
-		_neck_y = NECK_FALLBACK * TARGET_HEIGHT_M
-		print("[Portrait3D] no neck found — framing from the cast's median (%.2f m)" % _neck_y)
-	_head_xz = _measure_head(_current_character, _neck_y)
 	_eyes_cache = -1.0
-	_eyes_measured = _measure_eyes(_current_character, _neck_y)
-	_eyes_profile = _measure_profile(_current_character, _neck_y)
+	var memo: Dictionary = _measure_memo.get(glb_path, {})
+	if memo.is_empty():
+		_neck_y = _measure_neck(_current_character)
+		if _neck_y <= 0.0:
+			_neck_y = NECK_FALLBACK * TARGET_HEIGHT_M
+			print("[Portrait3D] no neck found — framing from the cast's median (%.2f m)" % _neck_y)
+		_head_xz = _measure_head(_current_character, _neck_y)
+		_eyes_measured = _measure_eyes(_current_character, _neck_y)
+		_eyes_profile = _measure_profile(_current_character, _neck_y)
+		_measure_memo[glb_path] = {"neck": _neck_y, "head": _head_xz, "eyes": _eyes_measured,
+				"profile": _eyes_profile, "shades": _eyes_shades}
+	else:
+		_neck_y = float(memo["neck"])
+		_head_xz = memo["head"]
+		_eyes_measured = float(memo["eyes"])
+		_eyes_profile = float(memo["profile"])
+		_eyes_shades = bool(memo["shades"])
 	_albedo_cache.clear()
 	# Per-character lighting palette (e.g. Sam under sodium-buzz
 	# Kwik Stop fluorescents). Rewrites the resting key/fill/back

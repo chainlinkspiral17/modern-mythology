@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]His phone buzzes.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]His phone buzzes.",
       "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/008.mp3"
     },
     {

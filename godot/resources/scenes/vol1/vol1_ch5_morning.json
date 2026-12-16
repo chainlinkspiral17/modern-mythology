@@ -323,7 +323,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Faust's phone vibrates. He checks his text message.",
+      "text": "[shot:establish][sfx:vn_phone_buzz]Faust's phone vibrates. He checks his text message.",
       "voice": "assets/audio/voice/vol1_ch5_morning/051.mp3"
     },
     {
