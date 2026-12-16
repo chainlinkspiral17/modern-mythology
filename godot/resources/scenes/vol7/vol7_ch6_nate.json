@@ -13,7 +13,7 @@
       "t": "say",
       "char": "Cale",
       "expr": "neutral",
-      "text": "[mood:candlelight_low][shot:establish]\"I knew Nate Dean.\""
+      "text": "[mood:candlelight_low][shot:establish][air:rain_light]\"I knew Nate Dean.\""
     },
     {
       "t": "narrate",

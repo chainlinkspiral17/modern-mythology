@@ -22,7 +22,7 @@
       "t": "hide"
     },
     {
-      "text": "Chapter 4",
+      "text": "[air:rain]Chapter 4",
       "sub": "Tem at the Cabin",
       "duration": 3000,
       "t": "interlude"
@@ -104,7 +104,7 @@
       "voice": "assets/audio/voice/vol7_ch4_alone/019.mp3"
     },
     {
-      "text": "The wagon climbed. By the time the road came out of the alders into the Sitka stand below the cabin clearing she had stopped replaying and started watching the road. The rain had picked up in the last quarter hour.",
+      "text": "[air:rain_heavy]The wagon climbed. By the time the road came out of the alders into the Sitka stand below the cabin clearing she had stopped replaying and started watching the road. The rain had picked up in the last quarter hour.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_alone/020.mp3"
     },
@@ -123,7 +123,7 @@
       "t": "bg"
     },
     {
-      "text": "[mood:candlelight_low][shot:establish]The wood stove had been out since Thursday evening. The cabin was at fifty-eight by the thermometer above the door.",
+      "text": "[mood:candlelight_low][shot:establish][air:rain]The wood stove had been out since Thursday evening. The cabin was at fifty-eight by the thermometer above the door.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_alone/024.mp3"
     },

@@ -19,7 +19,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[mood:kitchen_practical][shot:establish]\"Bread. Cheese. The soup from Wednesday. I haven't eaten since this morning.\""
+   "text": "[mood:kitchen_practical][shot:establish][air:rain]\"Bread. Cheese. The soup from Wednesday. I haven't eaten since this morning.\""
   },
   {
    "t": "say",

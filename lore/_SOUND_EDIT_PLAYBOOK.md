@@ -110,6 +110,27 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    anyone speaks. The same place (the lamp goes off, the next room):
    0.70 s and straight on.
 
+7d. **The weather belongs to the scene, the room tone to the view.**
+   `[air:rain]` (`rain_light`, `rain_heavy`, `storm`, `clear`) starts a
+   layer over the room tone that stays through every cut of view; AudioMgr
+   re-voices it by where the view is (`resources/audio/weather.json`:
+   `outdoors` open, a `cabs` view close on the roof, anything else through
+   a low-pass filter and lower). Rules for placing it:
+   - The cue for a scene already in the rain goes on the scene's FIRST
+     line of text (the title card if that is first): a scene that opens on
+     the weather already up keeps it without a dip, any other scene starts
+     dry. A scene with no text at all (a choice hub) leaves it alone.
+   - A change the text states is a cue on that line ("the rain briefly
+     thinned" → `rain_light`; "had thickened again" → `rain`).
+   - Leave it out of rendered worlds (Kestrel Mountain, the Tideline
+     Survey): the body is in the rain, the scene is not.
+   - A new outdoor view or car interior is added to `weather.json`, or it
+     will hear the rain as if through a wall (`locale_ambient_audit`
+     checks the names are real views).
+   - Thunder is a spot effect (`[sfx:vn_thunder]`, `vn_thunder_far`), cued
+     where the text has it.
+   The trace writes an `air` row at each change (`rain|in`, `storm|cab`).
+
 7c. **Nothing loads on a line.** A load on the line freezes the picture
    and holds the line's own voice back by as long. The trace's `hitch`
    rows (a frame over 80 ms of real time) find them. A scene's cast is
@@ -245,6 +266,31 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
   the line reaches late keeps `@NN%`.
 - vols 3-4 name few sounds (seven hits for every regex together); vol 3
   ch19's typewriter is the exception and got its own preset.
+
+### 2026-12-18 — draft 7: the rain volume had no rain
+
+- Volume 7 says "the rain on the cedar roof was the rain" in most
+  chapters, and the cabin's bed carried one noise track at 0.11 under a
+  chord. The room tone could not hold it: the hum is per VIEW, and the
+  rain is over the whole week, indoors and out. Weather needed its own
+  layer and its own directive (`[air:]`), with the scene as its unit.
+- Read the weather across scenes, not per line. Vol 6's storm day: three
+  of its eight scenes never mention the rain, and the neighbours say it
+  "has not stopped" at ten and "settled" by evening — those three are
+  cued from the day, and the roadmap says so. Vol 7's end of rain is one
+  clause in ch21 ("still gray but no longer raining"); the cue list was
+  built from the scene order and the lines that change it.
+- A directive on a title card works (the engine strips them since
+  2026-09-11) and is the right place for weather: the rain is up before
+  the first line. No interlude in the repo carried one before this.
+- The text keeps two counts of the same rain ("since Tuesday afternoon"
+  in ch1, ch2 and ch10; "since Wednesday ... five days" in ch17, ch19 and
+  ch21). Left as written: a knot for the timeline, not an edit.
+- Loop-bed trap: the synth holds any note that ENDS in the last bar to the
+  loop point, so a 60 ms drop there becomes a four-second burst. Keep
+  short notes out of the last bar; at 240 bpm the bar is one second.
+- The noise instrument seeds from its pitch: every drop at one pitch is
+  the same burst. Thirty pitches, scattered, hide it.
 
 ## TEMPLATE
 

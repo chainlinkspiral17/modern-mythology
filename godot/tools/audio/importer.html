@@ -2043,7 +2043,45 @@ function sfx_vn_typewriter(sr) {
   const stop = _vnModal(sr, 1.9, [[180,1.0,40],[420,0.5,60]], [[1.52,1.0]], 7315, 0.5, 0);
   return _vnMix(1.0, _vnScale(keys, 0.26), _vnScale(bell, 0.16), _vnScale(ratchet, 0.22), _vnScale(stop, 0.35));
 }
+function _vnThunder(sr, seconds, bumps, seed, crack, lo, k) {
+  const n = Math.floor(seconds * sr), dt = 1 / sr;
+  const rng = makeNoiseRng(seed), rng2 = makeNoiseRng(seed + 17);
+  const a1 = dt / (1 / (2 * Math.PI * lo) + dt);
+  const a2 = dt / (1 / (2 * Math.PI * (lo * 2.2)) + dt);
+  const af = dt / (1 / (2 * Math.PI * 7) + dt);
+  const acHi = dt / (1 / (2 * Math.PI * 1800) + dt);
+  const acLo = dt / (1 / (2 * Math.PI * 500) + dt);
+  let y1 = 0, y2 = 0, fl = 0, c1 = 0, c2 = 0;
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    let env = 0;
+    for (const [t0, g, rise, fall] of bumps) {
+      if (t >= t0) { const u = t - t0; env += g * Math.min(1, u / rise) * Math.exp(-u / fall); }
+    }
+    const x = rng();
+    y1 += a1 * (x - y1);
+    y2 += a2 * (y1 - y2);
+    fl += af * (rng2() - fl);
+    let v = y2 * 6 * env * (1 + 2.5 * fl);
+    if (crack > 0 && t < 0.5) {
+      c1 += acHi * (x - c1);
+      c2 += acLo * (x - c2);
+      v += (c1 - c2) * crack * Math.exp(-t / 0.09);
+    }
+    out[i] = v * Math.min(1, (seconds - t) / 0.8) * k;
+  }
+  return out;
+}
+function sfx_vn_thunder(sr) {
+  return _vnThunder(sr, 6.5, [[0,1.0,0.03,0.9],[0.7,0.7,0.15,1.3],[1.8,0.5,0.25,1.6],[3.1,0.3,0.30,1.8]], 7321, 0.5, 320, 0.30);
+}
+function sfx_vn_thunder_far(sr) {
+  return _vnThunder(sr, 6.5, [[0,0.6,0.5,1.6],[1.4,0.5,0.6,2.0],[3.0,0.3,0.6,2.0]], 7322, 0, 200, 0.42);
+}
 const SFX_PRESETS = {
+  vn_thunder:                 sfx_vn_thunder,
+  vn_thunder_far:             sfx_vn_thunder_far,
   vn_typewriter:              sfx_vn_typewriter,
   vn_typewriter_bell:         sfx_vn_typewriter_bell,
   vn_crow_bell:               sfx_vn_crow_bell,

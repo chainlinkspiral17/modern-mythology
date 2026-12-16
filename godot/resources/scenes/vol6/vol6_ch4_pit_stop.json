@@ -23,7 +23,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:lunch]Jesse comes in at 14:22 for his three-PM shift. He is early. He is early because he has been asked to be.",
+   "text": "[mood:lunch][air:rain]Jesse comes in at 14:22 for his three-PM shift. He is early. He is early because he has been asked to be.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/004.mp3"
   },
   {

@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "[mood:candlelight_low][shot:establish]\"I'm not — I'm not mad.\""
+   "text": "[mood:candlelight_low][shot:establish][air:rain]\"I'm not — I'm not mad.\""
   },
   {
    "t": "say",

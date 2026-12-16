@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "[mood:candlelight_low][shot:establish]\"I have known for two years that the patches were going to start showing up. I have known for two years that the tower was leaking."
+   "text": "[mood:candlelight_low][shot:establish][air:rain]\"I have known for two years that the patches were going to start showing up. I have known for two years that the tower was leaking."
   },
   {
    "t": "say",

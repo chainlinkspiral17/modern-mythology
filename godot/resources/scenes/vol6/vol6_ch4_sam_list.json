@@ -23,7 +23,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lamp][mood:rain_interior]Sam has been awake since five-fifty-two. She is at her desk now, in her pajamas, with the lamp on against the grey of the storm.",
+      "text": "[shot:insert lamp][mood:rain_interior][air:storm]Sam has been awake since five-fifty-two. She is at her desk now, in her pajamas, with the lamp on against the grey of the storm.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/004.ogg"
     },
     {

@@ -189,7 +189,7 @@
     },
     {
       "t": "narrate",
-      "text": "At 14:31 the judge enters.",
+      "text": "[shot:insert bench]At 14:31 the judge enters.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/035.mp3"
     },
     {

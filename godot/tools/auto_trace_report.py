@@ -39,6 +39,8 @@ def report(path):
         elif ev == "sfx":
             into = (" %.1f s into n%d's %.1f s take" % (t - vstart[0], vstart[2], vstart[1])) if vstart and t - vstart[0] <= vstart[1] + 0.05 else ""
             sfx.append("   sfx %-18s at n%d%s" % (det, idx, into))
+        elif ev == "air":
+            sfx.append("   air %-18s at n%d (t %.1f s)" % (det, idx, t))
         elif ev == "line":
             kind, _chars, voiced, name = det.split("|")
             who[idx] = name or kind

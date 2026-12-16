@@ -16,7 +16,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]He considers the question, briefly, the way a person considers whether they have left the stove on.",
+   "text": "[mood:night][air:rain]He considers the question, briefly, the way a person considers whether they have left the stove on.",
    "voice": "assets/audio/voice/vol1_link_q_cold/002.mp3"
   },
   {

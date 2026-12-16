@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[mood:dusk][shot:establish]\"I can't get up there. The bus doesn't run.\""
+   "text": "[mood:dusk][shot:establish][air:rain_light]\"I can't get up there. The bus doesn't run.\""
   },
   {
    "t": "say",

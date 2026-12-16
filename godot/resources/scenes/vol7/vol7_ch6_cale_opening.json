@@ -15,7 +15,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dawn_warm]Lena did not write to Jorgen."
+      "text": "[mood:dawn_warm][air:rain]Lena did not write to Jorgen."
     },
     {
       "t": "narrate",
@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "When she woke the rain on the roof had thinned to a sound that was almost not a sound. She lay there a minute and then sat up and reached for her phone."
+      "text": "[air:rain_light]When she woke the rain on the roof had thinned to a sound that was almost not a sound. She lay there a minute and then sat up and reached for her phone."
     },
     {
       "t": "narrate",

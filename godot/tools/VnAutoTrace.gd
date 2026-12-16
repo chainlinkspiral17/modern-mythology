@@ -22,6 +22,7 @@ extends Node
 ##   v_end     the voice player stopped
 ##   bg        the room changed (detail: the preset)
 ##   sfx       a spot effect started (detail: its SFXBank preset)
+##   air       the weather changed (detail: layer|where — "rain|in", "clear")
 ##   hitch     a frame that took over 80 ms of REAL time (detail: ms) — a
 ##             load on the line; the picture froze and the voice came late
 ##   card      a title card
@@ -41,6 +42,7 @@ var _nodes: Array = []
 var _running: bool = false
 var _idle_t: float = 0.0
 var _sfx_seen: Dictionary = {}      # pool player id -> [stream, last position]
+var _last_air: String = ""          # "layer|where" last written
 var _last_usec: int = 0
 var _restore_pace: String = "edited"
 var _frames: int = 0
@@ -112,6 +114,11 @@ func _process(delta: float) -> void:
 	_was_voice = playing
 	_last_stream = stream if playing else null
 	_watch_sfx(idx)
+	var air_now: String = String(AudioMgr.weather())
+	air_now = "clear" if air_now == "" else air_now + "|" + String(AudioMgr.weather_where())
+	if air_now != _last_air and not (_last_air == "" and air_now == "clear"):
+		_row("air", air_now, idx)
+	_last_air = air_now
 	if idx != _last_idx:
 		_idle_t = 0.0
 		for j in range(max(_last_idx + 1, 0), idx + 1):

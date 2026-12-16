@@ -86,6 +86,26 @@ def main():
                 print("ok      %-28s vol%d %s" % (preset, vol, bed.split("/")[-1]))
             continue
         problems.append(("OTHER", preset, vol, "hum is %s" % bed.split("/")[-1]))
+    # THE WEATHER (2026-12-18): weather.json's lists name real views, and
+    # its layers are beds the tools can render
+    wpath = os.path.join(GODOT, "resources", "audio", "weather.json")
+    if os.path.exists(wpath):
+        w = json.load(open(wpath, encoding="utf-8"))
+        b3d = open(os.path.join(GODOT, "scripts", "vn", "Background3D.gd"), encoding="utf-8").read()
+        presets = set(re.findall(r'^\t"([a-z0-9_]+)": \{', b3d, re.M))
+        import author_vn_beds as AV
+        for key in ("outdoors", "cabs"):
+            for name in w.get(key, []):
+                if name not in presets:
+                    problems.append(("NOVIEW", name, 0, "weather.json %s names no Background3D preset" % key))
+        both = set(w.get("outdoors", [])) & set(w.get("cabs", []))
+        for name in sorted(both):
+            problems.append(("TWICE", name, 0, "weather.json lists it as outdoors AND a cab"))
+        for air, layer in sorted(w.get("air", {}).items()):
+            bed = str(layer.get("bed", ""))
+            tid = os.path.splitext(os.path.basename(bed))[0]
+            if tid not in AV.ROOM_TONES and not os.path.exists(os.path.join(GODOT, bed)):
+                problems.append(("NOFILE", "air:" + air, 0, bed))
     for kind, preset, vol, why in problems:
         print("%-7s %-28s vol%d  %s" % (kind, preset, vol, why))
     print("\nlocale_ambient_audit · %d preset(s) a chapter uses · %d problem(s)"

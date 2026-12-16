@@ -3835,6 +3835,60 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 7: the weather (unheard); pass 731: the judge enters.**
+- The novel's rain was silent. Volume 7 is a week of it ("the rain on the
+  cedar roof was the rain"), volume 6 ch4 is a storm day, the Missing Link
+  is a rainy night; the only rain in the sound was a noise track at 0.11
+  inside two beds. A room tone could not carry it (it is per view).
+- NEW: `[air:NAME]`, the weather from that line on, through every cut of
+  view, until `[air:clear]` or a scene that opens without it
+  (`GameEngine._cue_air`, `_opening_air`; replayed on load). `AudioMgr`
+  plays it on a Weather bus behind a low-pass filter and re-voices it by
+  the view: outdoors open, indoors duller and lower, in a car close on
+  the roof (`resources/audio/weather.json`: four layers, 102 outdoor
+  views, 20 cab views, levels). It follows the music volume.
+- Three layers authored through `author_vn_beds.py` (noise and scattered
+  drops, no pitch, 40 s loops, level within 2.5 dB second to second, measured):
+  `air_rain`, `air_rain_light`, `air_storm` (`rain_heavy` is the storm bed
+  a step lower). Two foley presets with JS twins: `vn_thunder`,
+  `vn_thunder_far`. `render_missing_sfx.py` renders all five.
+- 113 `[air:]` cues, placed by reading the scenes in order: vol 6 ch4-ch5
+  (the first thunder at 06:04 on its line, the storm from "and the rain
+  comes down", steady rain at the Kwik Stop, lighter by evening, tapering
+  in the garage, cleared when practice starts); vol 7 ch1 to ch21 (rain
+  from the first title card; `rain_light` where the text thins it, e.g.
+  the whole ChillWave Sunday, "not quite raining"; `rain_heavy` where it
+  "picked up"; cleared at "no longer raining"; none in Kestrel Mountain,
+  the Tideline Survey or the tower chapters); vol 1's Missing Link night
+  (14 scenes and hubs); vol 2 ch7's last page, vol 2 ch8's diner, the
+  kaleidoscope's "It starts to rain."
+- Checked: `vn_story_audit` validates the layer names; `locale_ambient_audit`
+  checks weather.json's views are real; the trace writes `air` rows
+  (vol 6 ch4: thunder 23.4 s, `storm|out` 30.9 s, `storm|cab` at the cut
+  into the sedan; vol 7 ch1_finn: `rain|in` on the card, `rain_light` at
+  "briefly thinned", `rain|out` on the porch).
+- HONEST: three vol 6 scenes (speak_spell, pit_stop, maya_floor) do not
+  mention the rain themselves; they are cued from the same Wednesday's
+  other scenes ("The rain has not stopped" at ten, "settled" by evening).
+  The same holds for vol 7 scenes that never name it inside a week the
+  text says did not let up. The garage's `clear` at n56 is an edit (the
+  text has it "tapering" at n19 and "stopped entirely" that night).
+  Nobody has heard any of it; levels are guesses in weather.json.
+- KNOT (text, left as written): vol 7 dates the rain "since Tuesday
+  afternoon" (ch1, ch2, ch10) and "since Wednesday ... five days" (ch17,
+  ch19, ch21).
+- Pass 731 (c236 read, eleven clean): vol 6 ch8_courthouse n35-38, "At
+  14:31 the judge enters" and her description, held Dean's closeup from
+  four lines earlier. Cued to the bench insert (the seal, the flags).
+- Draft 8 targets: the user's ear on the rain (levels, the indoor filter
+  at 1.5-2 kHz, whether the apartment's own rain bed doubles it); wind
+  and surf (the synth needs an instrument with a slow swell, in both
+  twins); vol 3 ch11's rain montage; the rain mood's picture and the
+  rain's sound started by one cue; thunder for the storm scenes that do
+  not name a strike (none cued); a `[air:]` line in the trace report's
+  summary; field recordings of rain on a cedar roof to replace the
+  synthesis.
+
 **2026-12-18 · THE SOUND PASS draft 6: what the air sounds like outside (unheard).**
 - Found from the lot above: a view's ROOM TONE (`locale_ambient.json`, the bed
   the Ambient bus plays while the music ducks to 14%) came from the same table

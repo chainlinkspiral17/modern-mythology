@@ -46,7 +46,7 @@ sys.path.insert(0, HERE)
 import shot_marker_audit as SM
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
-DIRECT_RX = re.compile(r"^\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx):([^\]\r\n]+)\]\s*")
+DIRECT_RX = re.compile(r"^\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx|air):([^\]\r\n]+)\]\s*")
 SHOT_RX = re.compile(r"\[shot:([^\]~]+)~?\]")
 
 MIN_GAP_CLOSEUP = 3

@@ -320,9 +320,32 @@ prose names most:
 | coffee poured (19 lines) | `[new]` | liquid: a recording |
 | a dog barking, a crow's call | `[new]` | a recording |
 | a truck pulling out / passing | `[new]` | a recording |
-| rain starting, thunder | `[defer]` | a bed change, not a one-shot |
+| thunder: a strike a mile or two off; thunder a long way off (vol 6 ch4, 2) | `[preset]` | sfx/vn/vn_thunder.wav · sfx/vn/vn_thunder_far.wav |
+| rain (113 `[air:]` cues) | `[bed]` | THE WEATHER: bgm/air_rain.wav · air_rain_light.wav · air_storm.wav (below) |
+| wind (28 lines), surf | `[defer]` | needs a slow swell the synth's noise instrument does not have |
 
-302 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
+### THE WEATHER (2026-12-18, the sound pass draft 7)
+
+Rain is not a one-shot and not a room: `[air:rain]` on a line starts a
+layer that plays OVER the view's room tone and stays through every cut of
+view until `[air:clear]`, or until a scene opens without it
+(`GameEngine._cue_air`, `AudioMgr.set_weather`). The layers, their levels
+and which views hear them as outdoors or as a car's roof are
+`resources/audio/weather.json`:
+
+| layer | bed | read |
+|-------|-----|------|
+| `rain` | bgm/air_rain.wav | steady rain |
+| `rain_light` | bgm/air_rain_light.wav | "thinned", "not quite raining", "a person walks in without getting wet" |
+| `rain_heavy` | bgm/air_storm.wav, a step lower | "picked up", "hard now on the roof" |
+| `storm` | bgm/air_storm.wav | a thunderstorm's rain; the thunder is `[sfx:vn_thunder]` |
+
+The beds are `author_vn_beds.py` ROOM_TONES (noise and drops, no pitch;
+40 s loops; never catalog tracks). 113 cues: vol 6's storm day (ch4-ch5,
+12), vol 7 from ch1 to "no longer raining" in ch21 (85), the Missing
+Link's night in vol 1 (14), three single scenes.
+
+304 `[sfx:]` cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
 not committed, so on another machine:
 
 ```bash

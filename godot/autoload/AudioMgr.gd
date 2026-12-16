@@ -74,6 +74,29 @@ var _signature_srcs_built: bool = false
 var _ambient_cfg:     Dictionary        = {}
 var _ambient_cfg_loaded: bool           = false
 
+# ── The weather ("the air", THE SOUND PASS draft 7) ───────────────
+# A room tone is the ROOM. The weather is over every room in the scene:
+# `[air:rain]` on a line starts a rain layer that stays through each cut
+# of view until `[air:clear]`, or until a scene that does not open on it.
+# It is a second bed, on its own bus behind a low-pass filter: outdoors
+# the filter is open; indoors it is the same rain through a roof and a
+# wall (duller, lower); in a car it is close on the roof.
+# resources/audio/weather.json holds the layers, their levels and which
+# views are outdoors or a cab.
+const WEATHER_CFG        := "res://resources/audio/weather.json"
+const WEATHER_FADE       := 2.5     # the weather arriving or leaving
+const WEATHER_SWAP       := 0.7     # one layer giving way to another
+const WEATHER_PLACE_FADE := 0.9     # a cut from the yard to the kitchen
+const WEATHER_OPEN_HZ    := 20000.0
+var _weather:        AudioStreamPlayer        = null
+var _weather_lp:     AudioEffectLowPassFilter = null
+var _weather_tween:  Tween                    = null
+var _weather_id:     String = ""    # the layer now up ("" = none)
+var _weather_place:  String = ""    # the view it is heard from
+var _weather_force:  String = ""    # "in" / "out" from the cue, until the view changes
+var _weather_cfg:    Dictionary = {}
+var _weather_cfg_loaded: bool = false
+
 var _music_heard: Dictionary = {}
 
 # ── Stillness (2026-10-14) ────────────────────────────────────────
@@ -146,7 +169,7 @@ func _ready() -> void:
 
 
 func _setup_buses() -> void:
-	for bus_name in ["BGM", "SFX", "Voice", "Ambient"]:
+	for bus_name in ["BGM", "SFX", "Voice", "Ambient", "Weather"]:
 		if AudioServer.get_bus_index(bus_name) == -1:
 			AudioServer.add_bus()
 			var idx := AudioServer.get_bus_count() - 1
@@ -158,6 +181,13 @@ func _setup_buses() -> void:
 	# Ambient starts silent — a locale bed fades it up when it takes
 	# the room, and back to silence on exit.
 	set_bus_volume("Ambient", 0.0001)
+	# the weather's own bus: the filter that puts the rain outside the wall
+	var weather_idx := AudioServer.get_bus_index("Weather")
+	if weather_idx != -1 and AudioServer.get_bus_effect_count(weather_idx) == 0:
+		_weather_lp = AudioEffectLowPassFilter.new()
+		_weather_lp.cutoff_hz = WEATHER_OPEN_HZ
+		_weather_lp.resonance = 0.5
+		AudioServer.add_bus_effect(weather_idx, _weather_lp)
 	# a limiter on the Voice bus: a quiet line raised by THE LEVELS never clips
 	var voice_idx := AudioServer.get_bus_index("Voice")
 	if voice_idx != -1 and AudioServer.get_bus_effect_count(voice_idx) == 0:
@@ -214,6 +244,13 @@ func _setup_players() -> void:
 	_ambient.bus = "Ambient"
 	add_child(_ambient)
 
+	# the weather: its own player and bus (the level is the player's, so
+	# the bus stays at unity and only carries the filter)
+	_weather = AudioStreamPlayer.new()
+	_weather.bus = "Weather"
+	_weather.volume_db = linear_to_db(0.0001)
+	add_child(_weather)
+
 	# the stillness bed: its own player (and its own fades, on the
 	# player, so the locale hum's bus tweens never touch it)
 	_still = AudioStreamPlayer.new()
@@ -248,6 +285,9 @@ func set_bus_volume(bus_name: String, vol: float) -> void:
 	var idx := AudioServer.get_bus_index(bus_name)
 	if idx != -1:
 		AudioServer.set_bus_volume_db(idx, linear_to_db(maxf(vol, 0.0001)))
+	# the weather's level is a share of the music volume: follow the slider
+	if bus_name == "BGM" and _weather != null and _weather_id != "":
+		_retarget_weather.call_deferred(0.2)
 
 
 func play_bgm(src: String) -> void:
@@ -503,6 +543,171 @@ func exit_locale_ambient() -> void:
 	_ambient_bed = ""
 	_tween_ambient_bus(0.0, AMBIENT_FADE, true)
 	_retarget_bgm_bus(UNDUCK_FADE)
+
+
+# ── The weather ───────────────────────────────────────────────────
+
+## Start, change or end the weather. `air` is a layer in weather.json
+## ("rain", "rain_light", "storm"); "" / "clear" / "off" ends it. `where`
+## ("in" / "out") overrides the view's own place until the view changes.
+func set_weather(air: String, where: String = "") -> void:
+	_ensure_weather_cfg()
+	if air == "clear" or air == "off" or air == "none":
+		air = ""
+	if air != "" and not _weather_layers().has(air):
+		push_warning("AudioMgr: no weather layer '%s' in weather.json" % air)
+		return
+	_weather_force = where if (where == "in" or where == "out") else ""
+	if air == _weather_id:
+		_retarget_weather(WEATHER_FADE)
+		return
+	if air == "":
+		_weather_id = ""
+		_fade_weather_out(WEATHER_FADE)
+		return
+	var bed: String = String(_weather_layer(air).get("bed", ""))
+	var stream: AudioStream = _load_audio(bed) if bed != "" else null
+	if stream == null:
+		# not rendered on this machine yet: no rain, and no error
+		_weather_id = ""
+		_fade_weather_out(WEATHER_FADE)
+		return
+	_set_stream_loop(stream, true)
+	var was_up: bool = _weather.playing
+	_weather_id = air
+	if _weather_tween and _weather_tween.is_valid():
+		_weather_tween.kill()
+	_weather_tween = create_tween()
+	if was_up:
+		_weather_tween.tween_method(_set_weather_linear, db_to_linear(_weather.volume_db), 0.0, WEATHER_SWAP)
+	_weather_tween.tween_callback(_start_weather_stream.bind(stream))
+	_weather_tween.tween_method(_set_weather_linear, 0.0, _weather_target(), WEATHER_FADE)
+
+
+## The layer now up ("" = none).
+func weather() -> String:
+	return _weather_id
+
+
+## Where the weather is heard from: "out", "in" or "cab".
+func weather_where() -> String:
+	if _weather_force != "":
+		return _weather_force
+	_ensure_weather_cfg()
+	if _weather_place != "":
+		if _weather_names("cabs").has(_weather_place):
+			return "cab"
+		if _weather_names("outdoors").has(_weather_place):
+			return "out"
+	return "in"
+
+
+## The view changed (GameEngine): the same rain, from another place.
+func set_weather_place(view: String) -> void:
+	if view == _weather_place:
+		return
+	_weather_place = view
+	_weather_force = ""
+	_retarget_weather(WEATHER_PLACE_FADE)
+
+
+func _start_weather_stream(stream: AudioStream) -> void:
+	_weather.stream = stream
+	_weather.volume_db = linear_to_db(0.0001)
+	if _weather_lp != null:
+		_weather_lp.cutoff_hz = _weather_cutoff()
+	_weather.play()
+
+
+func _set_weather_linear(v: float) -> void:
+	_weather.volume_db = linear_to_db(maxf(v, 0.0001))
+
+
+func _fade_weather_out(duration: float) -> void:
+	if _weather_tween and _weather_tween.is_valid():
+		_weather_tween.kill()
+	if not _weather.playing:
+		return
+	_weather_tween = create_tween()
+	_weather_tween.tween_method(_set_weather_linear, db_to_linear(_weather.volume_db), 0.0, duration)
+	_weather_tween.tween_callback(_stop_weather_if_clear)
+
+
+func _stop_weather_if_clear() -> void:
+	if _weather_id == "":
+		_weather.stop()
+
+
+func _retarget_weather(duration: float) -> void:
+	if _weather_id == "" or not _weather.playing:
+		return
+	if _weather_tween and _weather_tween.is_valid():
+		_weather_tween.kill()
+	_weather_tween = create_tween()
+	_weather_tween.tween_method(_set_weather_linear, db_to_linear(_weather.volume_db), _weather_target(), duration)
+	if _weather_lp != null:
+		_weather_tween.parallel().tween_property(_weather_lp, "cutoff_hz", _weather_cutoff(), duration)
+
+
+func _weather_target() -> float:
+	if _weather_id == "":
+		return 0.0
+	var layer: Dictionary = _weather_layer(_weather_id)
+	var g: float = float(layer.get("gain", 0.5))
+	match weather_where():
+		"in":
+			g = float(layer.get("indoor_gain", g * 0.6))
+		"cab":
+			g = float(layer.get("cab_gain", g * 0.9))
+	return Settings.bgm_vol * g
+
+
+func _weather_cutoff() -> float:
+	if _weather_id == "":
+		return WEATHER_OPEN_HZ
+	var layer: Dictionary = _weather_layer(_weather_id)
+	match weather_where():
+		"in":
+			return float(layer.get("indoor_cutoff_hz", 1600.0))
+		"cab":
+			return float(layer.get("cab_cutoff_hz", 3200.0))
+	return WEATHER_OPEN_HZ
+
+
+func _weather_layers() -> Dictionary:
+	var v: Variant = _weather_cfg.get("air", {})
+	if v is Dictionary:
+		return v as Dictionary
+	return {}
+
+
+func _weather_layer(air: String) -> Dictionary:
+	var v: Variant = _weather_layers().get(air, {})
+	if v is Dictionary:
+		return v as Dictionary
+	return {}
+
+
+func _weather_names(key: String) -> Array:
+	var v: Variant = _weather_cfg.get(key, [])
+	if v is Array:
+		return v as Array
+	return []
+
+
+func _ensure_weather_cfg() -> void:
+	if _weather_cfg_loaded:
+		return
+	_weather_cfg_loaded = true
+	if not FileAccess.file_exists(WEATHER_CFG):
+		return
+	var f := FileAccess.open(WEATHER_CFG, FileAccess.READ)
+	if f == null:
+		return
+	var parsed: Variant = JSON.parse_string(f.get_as_text())
+	f.close()
+	if parsed is Dictionary:
+		_weather_cfg = parsed as Dictionary
 
 
 ## Begin a stillness moment. Returns the bed's src ("" = the music only

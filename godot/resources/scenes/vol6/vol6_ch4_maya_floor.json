@@ -23,7 +23,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:candlelight_low][shot:insert floorboards]Maya is on her hands and knees on the floor of her bedroom. The rug has been pulled back. The floorboards of the bedroom are the original 1991 pine, worn to a soft honey color by three decades of Ms. Caldwell's careful footsteps.",
+      "text": "[mood:candlelight_low][shot:insert floorboards][air:rain_light]Maya is on her hands and knees on the floor of her bedroom. The rug has been pulled back. The floorboards of the bedroom are the original 1991 pine, worn to a soft honey color by three decades of Ms. Caldwell's careful footsteps.",
       "voice": "assets/audio/voice/vol6_ch4_maya_floor/004.ogg"
     },
     {

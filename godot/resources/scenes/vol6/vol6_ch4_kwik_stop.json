@@ -23,7 +23,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:rain_interior]The rain has not stopped. It has settled into the steady insistent pattern that Texas rain settles into about once a season — heavy enough to turn the parking lot into a shallow lake at the low corner by the dumpster,",
+   "text": "[mood:rain_interior][air:rain]The rain has not stopped. It has settled into the steady insistent pattern that Texas rain settles into about once a season — heavy enough to turn the parking lot into a shallow lake at the low corner by the dumpster,",
    "voice": "assets/audio/voice/vol6_ch4_kwik_stop/004.ogg"
   },
   {

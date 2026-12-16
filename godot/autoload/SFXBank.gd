@@ -70,6 +70,9 @@ const PRESET_MAP := {
 	"vn_ringback":             ["vn", "vn_ringback.wav"],
 	"vn_typewriter":          ["vn", "vn_typewriter.wav"],
 	"vn_typewriter_bell":     ["vn", "vn_typewriter_bell.wav"],
+	# the weather's one-shots (THE SOUND PASS draft 7)
+	"vn_thunder":             ["vn", "vn_thunder.wav"],
+	"vn_thunder_far":         ["vn", "vn_thunder_far.wav"],
 	# Patient Mister Glass kitchen foley
 	"kettle_hiss":            ["pmg", "kettle_hiss.wav"],
 	"knife_board":            ["pmg", "knife_board.wav"],

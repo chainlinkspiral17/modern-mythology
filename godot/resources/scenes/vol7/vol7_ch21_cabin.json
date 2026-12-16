@@ -21,7 +21,7 @@
       "t": "hide"
     },
     {
-      "text": "Back to the Cabin",
+      "text": "[air:rain]Back to the Cabin",
       "sub": "Noon",
       "duration": 3,
       "t": "interlude"
@@ -180,7 +180,7 @@
       "t": "narrate"
     },
     {
-      "text": "The rain on the cedar roof — which had been falling since Wednesday — had dropped to a mist. Kai ate some of Hans's rye. Finn ate one slice. Tem ate half of one. The cabin held them.",
+      "text": "[air:rain_light]The rain on the cedar roof — which had been falling since Wednesday — had dropped to a mist. Kai ate some of Hans's rye. Finn ate one slice. Tem ate half of one. The cabin held them.",
       "t": "narrate"
     },
     {

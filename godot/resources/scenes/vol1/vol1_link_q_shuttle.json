@@ -18,7 +18,7 @@
    "t": "say",
    "char": "Stranger",
    "expr": "neutral",
-   "text": "[mood:night]\"I'm waiting for the shuttle, yes. The Shillelagh comes through here once and then doesn't.\""
+   "text": "[mood:night][air:rain]\"I'm waiting for the shuttle, yes. The Shillelagh comes through here once and then doesn't.\""
   },
   {
    "t": "say",

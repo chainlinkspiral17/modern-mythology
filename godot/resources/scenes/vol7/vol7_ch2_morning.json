@@ -22,7 +22,7 @@
       "t": "hide"
     },
     {
-      "text": "Chapter 2",
+      "text": "[air:rain]Chapter 2",
       "sub": "Smolvud, Friday",
       "duration": 3000,
       "t": "interlude"
@@ -916,12 +916,12 @@
       "t": "show"
     },
     {
-      "text": "Lena came outside at eleven-eleven when Kai's text arrived. She crossed the four blocks to Board Lords at a pace that was faster than her normal pace. The rain had thinned briefly.",
+      "text": "[air:rain_light]Lena came outside at eleven-eleven when Kai's text arrived. She crossed the four blocks to Board Lords at a pace that was faster than her normal pace. The rain had thinned briefly.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/165.mp3"
     },
     {
-      "text": "By the time she got to the corner across from the laundromat the rain had thickened again.",
+      "text": "[air:rain]By the time she got to the corner across from the laundromat the rain had thickened again.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/166.mp3"
     },

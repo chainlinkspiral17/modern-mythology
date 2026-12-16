@@ -21,7 +21,7 @@
       "t": "hide"
     },
     {
-      "text": "The Tower",
+      "text": "[air:rain_light]The Tower",
       "sub": "Old-Yachats",
       "duration": 3,
       "t": "interlude"
@@ -245,7 +245,7 @@
       "t": "bg"
     },
     {
-      "text": "The mist on the cedars opened to a coastal afternoon that was still gray but no longer raining. They drove north toward old-Yachats.",
+      "text": "[air:clear]The mist on the cedars opened to a coastal afternoon that was still gray but no longer raining. They drove north toward old-Yachats.",
       "t": "narrate"
     },
     {

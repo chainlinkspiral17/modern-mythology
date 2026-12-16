@@ -16,7 +16,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night]He looks down at his cuffs, like the question reminded him of something he had been meaning to check.",
+   "text": "[mood:night][air:rain]He looks down at his cuffs, like the question reminded him of something he had been meaning to check.",
    "voice": "assets/audio/voice/vol1_link_q_coat/002.mp3"
   },
   {

@@ -150,7 +150,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert easel]It starts to rain. Faust drags the easel inside and the paint runs anyway."
+      "text": "[shot:insert easel][air:rain]It starts to rain. Faust drags the easel inside and the paint runs anyway."
     },
     {
       "t": "flag",

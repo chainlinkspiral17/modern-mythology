@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:candlelight_low]Jesse has swept the garage. He does not, generally, sweep the garage. His father sweeps the garage, on the first Saturday of each month, with the thoroughness of a man who believes that a floor is a kind of moral statement.",
+      "text": "[trip:1.2][mood:candlelight_low][air:rain_light]Jesse has swept the garage. He does not, generally, sweep the garage. His father sweeps the garage, on the first Saturday of each month, with the thoroughness of a man who believes that a floor is a kind of moral statement.",
       "voice": "assets/audio/voice/vol6_ch5_garage/005.ogg"
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert workbench][trip:1.2]Jesse, when he sees the three of them coming up the driveway together, makes the small unguarded sound a person makes when a thing he had not, consciously, expected to be given is, in fact, given. He hops off the workbench. He meets them at the door.",
+      "text": "[shot:insert workbench][trip:1.2][air:clear]Jesse, when he sees the three of them coming up the driveway together, makes the small unguarded sound a person makes when a thing he had not, consciously, expected to be given is, in fact, given. He hops off the workbench. He meets them at the door.",
       "voice": "assets/audio/voice/vol6_ch5_garage/056.mp3"
     },
     {

@@ -21,7 +21,7 @@
       "t": "hide"
     },
     {
-      "text": "Eight",
+      "text": "[air:rain_light]Eight",
       "sub": "Saturday night",
       "duration": 3,
       "t": "interlude"
@@ -224,7 +224,7 @@
       "t": "narrate"
     },
     {
-      "text": "Nobody, for the hour, spoke. The rain on the asphalt was steady. The streetlight at the entrance buzzed at a small interval.",
+      "text": "[air:rain]Nobody, for the hour, spoke. The rain on the asphalt was steady. The streetlight at the entrance buzzed at a small interval.",
       "t": "narrate"
     },
     {

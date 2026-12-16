@@ -44,12 +44,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]At six-oh-four the first thunder rolls across the subdivision, deep and sustained in the way thunder rolls when it has been gathering off the Gulf since midnight,",
+      "text": "[shot:establish][sfx:vn_thunder 0.5]At six-oh-four the first thunder rolls across the subdivision, deep and sustained in the way thunder rolls when it has been gathering off the Gulf since midnight,",
       "voice": "assets/audio/voice/vol6_ch4_storm/008.ogg"
     },
     {
       "t": "narrate",
-      "text": "and the rain comes down not in the typical Texas way — fast, heavy, gone in twenty minutes — but in the slower more insistent way storms come down when they have decided, for some private reason, to stay a while.",
+      "text": "[air:storm]and the rain comes down not in the typical Texas way — fast, heavy, gone in twenty minutes — but in the slower more insistent way storms come down when they have decided, for some private reason, to stay a while.",
       "voice": "assets/audio/voice/vol6_ch4_storm/009.ogg"
     },
     {

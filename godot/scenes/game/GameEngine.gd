@@ -206,7 +206,7 @@ var _music:      MusicDirector = null
 # [shot:...] / [panel:...] directives lead narrate/say/think text;
 # they're stripped before display and dispatched to the director.
 var _director:   Node        = null
-var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx):([^\\]\\r\\n]+)\\]\\s*")
+var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx|air):([^\\]\\r\\n]+)\\]\\s*")
 
 
 func _ready() -> void:
@@ -697,6 +697,11 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 		_director.set("scene_key", scene_id)
 	_node_idx   = start_at
 	_scene_data = SceneDataDB.get_scene(scene_id)
+	# the weather is the scene's: a scene that does not open on it starts dry
+	var nodes_v: Variant = _scene_data.get("nodes", [])
+	var opens_on: String = _opening_air(nodes_v as Array) if nodes_v is Array else ""
+	if _air != "" and opens_on != "*" and opens_on != _air:
+		_cue_air("clear")
 	_build_scene_cast()
 	if _scene_data.is_empty():
 		push_error("GameEngine: scene not found: " + scene_id)
@@ -797,6 +802,7 @@ func _fast_forward_to(target: int) -> void:
 	var authoritative: Dictionary = _flags.duplicate()
 	var last_env: Dictionary = {}   # node type -> last node index
 	var last_mood: String = ""
+	var last_air: String = ""       # the weather cue in force at the resume point
 	var last_trip: String = "reset"
 	var last_register: String = "reset"
 	var last_shot: String = ""
@@ -894,6 +900,7 @@ func _fast_forward_to(target: int) -> void:
 								had_shot = false
 								since_shot.clear()
 							"mood": last_mood = arg
+							"air": last_air = arg
 							"shot":
 								last_shot = arg
 								had_shot = true
@@ -933,6 +940,8 @@ func _fast_forward_to(target: int) -> void:
 			_director.call("apply_mood", last_mood)
 		if last_panel != "":
 			_director.call("apply_panel", last_panel)
+	if last_air != "":
+		_cue_air(last_air)
 	_apply_trip_cue(last_trip)
 	_apply_register_cue(last_register)
 	# Save-file flags win over replayed flag nodes.
@@ -1216,6 +1225,11 @@ func _directed(n: Dictionary) -> Dictionary:
 			_cue_sfx(arg)
 			stripped = stripped.substr(m.get_end(0))
 			continue
+		if m.get_string(1) == "air":
+			# the weather, likewise
+			_cue_air(arg)
+			stripped = stripped.substr(m.get_end(0))
+			continue
 		if _director != null:
 			match m.get_string(1):
 				"shot":  _director.call("apply_shot", arg)
@@ -1240,6 +1254,56 @@ func _directed(n: Dictionary) -> Dictionary:
 	var n2 := n.duplicate()
 	n2["text"] = stripped
 	return n2
+
+
+## `[air:name]` — the weather from this line on (THE SOUND PASS draft 7).
+## A room tone belongs to a view; the weather belongs to the SCENE: it
+## stays through every cut of view (AudioMgr re-voices it for indoors,
+## outdoors or a car) until `[air:clear]`, or until the next scene opens
+## without it.
+##   [air:rain]         steady rain          [air:rain_light]   thin rain
+##   [air:storm]        a thunderstorm's rain (thunder is `[sfx:vn_thunder]`)
+##   [air:clear]        it stops
+##   [air:rain out]     heard as outdoors (or `in`) whatever the view is,
+##                      until the view changes
+var _air: String = ""           # the scene's weather cue, as written ("" = none)
+
+func _cue_air(arg: String) -> void:
+	var parts: PackedStringArray = arg.split(" ", false)
+	if parts.is_empty():
+		return
+	var name_s: String = parts[0]
+	if name_s == "clear" or name_s == "off" or name_s == "none":
+		_air = ""
+		AudioMgr.set_weather("")
+		return
+	_air = name_s
+	AudioMgr.set_weather(name_s, parts[1] if parts.size() > 1 else "")
+
+
+## The weather a scene OPENS on: an `[air:]` cue on its first line of text
+## ("" = none). A scene that opens on the weather already up keeps it
+## without a dip; any other scene starts dry. A scene with no line of text
+## at all (a menu of choices: the Missing Link's hubs) returns "*": it is
+## not a scene change to the ear, and the weather stays as it is.
+func _opening_air(nodes: Array) -> String:
+	for nv: Variant in nodes:
+		if not (nv is Dictionary):
+			continue
+		var n: Dictionary = nv
+		var t: String = _s(n, "t")
+		if t != "narrate" and t != "say" and t != "think" and t != "interlude":
+			continue
+		var text: String = _s(n, "text")
+		while text.begins_with("["):
+			var m := _direct_rx.search(text)
+			if m == null:
+				break
+			if m.get_string(1) == "air":
+				return m.get_string(2).strip_edges().get_slice(" ", 0)
+			text = text.substr(m.get_end(0))
+		return ""
+	return "*"
 
 
 ## `[sfx:name]` — a spot effect on this line (THE SOUND PASS draft 2). The
@@ -2271,6 +2335,7 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	# the GLB is present (below) — the scene IS this locale either way,
 	# and a locale with no bed configured is a silent no-op.
 	AudioMgr.enter_locale_ambient(preset_id)
+	AudioMgr.set_weather_place(preset_id)     # the same rain, from this view
 	# Locale bust tint — like the ambient bed, the scene IS this locale
 	# whether or not the GLB is built, so tint before the GLB check.
 	if _chars != null:
@@ -2360,6 +2425,7 @@ func _clear_bg_3d() -> void:
 	# Leaving the locale: crossfade the ambient bed back out and let
 	# the Music Player return to full volume.
 	AudioMgr.exit_locale_ambient()
+	AudioMgr.set_weather_place("")
 	if _director != null:
 		_director.call("on_locale_changed")
 	if _chars != null:
@@ -3650,6 +3716,13 @@ func _record_vn_reading(scene_id: String) -> void:
 		OneironauticsTokens.add("vn_read_" + arc)
 
 
+## Leaving the novel (to the menu, to a slowstick): the weather and the
+## room tone are the scene's and go with it.
+func _exit_tree() -> void:
+	AudioMgr.set_weather("")
+	AudioMgr.exit_locale_ambient()
+
+
 func _end_scene() -> void:
 	_record_vn_reading(_scene_id)
 	_dlg.visible = false
@@ -3658,6 +3731,7 @@ func _end_scene() -> void:
 	if next == "":
 		AudioMgr.unduck()
 		AudioMgr.stop_scene_bgm()
+		_cue_air("clear")
 		await _fade_veil_in(0.3)
 		await _play_volume_movie(_vol, "closing")
 		if _director != null:

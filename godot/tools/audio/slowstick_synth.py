@@ -2831,7 +2831,63 @@ def sfx_vn_typewriter(sr):
     return _vn_mix(1.0, _vn_scale(keys, 0.26), _vn_scale(bell, 0.16), _vn_scale(ratchet, 0.22), _vn_scale(stop, 0.35))
 
 
+def _vn_thunder(sr, seconds, bumps, seed, crack=0.0, lo=320.0, k=1.0):
+    """Thunder: noise under `lo` Hz, shaped by rolls. bumps: [(t0, gain,
+    rise_s, fall_s)] — each roll comes up over `rise` and dies away over
+    `fall`; a slow flutter keeps a roll from being a steady rumble.
+    `crack` adds the mid-band tear a near strike opens with."""
+    n = int(seconds * sr)
+    dt = 1.0 / sr
+    rng = [seed]
+    rng2 = [seed + 17]
+    a1 = dt / (1.0 / (2.0 * math.pi * lo) + dt)
+    a2 = dt / (1.0 / (2.0 * math.pi * (lo * 2.2)) + dt)
+    af = dt / (1.0 / (2.0 * math.pi * 7.0) + dt)
+    ac_hi = dt / (1.0 / (2.0 * math.pi * 1800.0) + dt)
+    ac_lo = dt / (1.0 / (2.0 * math.pi * 500.0) + dt)
+    y1 = 0.0
+    y2 = 0.0
+    fl = 0.0
+    c1 = 0.0
+    c2 = 0.0
+    out = [0.0] * n
+    for i in range(n):
+        t = i * dt
+        env = 0.0
+        for (t0, g, rise, fall) in bumps:
+            if t >= t0:
+                u = t - t0
+                env += g * min(1.0, u / rise) * math.exp(-u / fall)
+        x = osc_noise(rng)
+        y1 += a1 * (x - y1)
+        y2 += a2 * (y1 - y2)
+        fl += af * (osc_noise(rng2) - fl)
+        v = y2 * 6.0 * env * (1.0 + 2.5 * fl)
+        if crack > 0.0 and t < 0.5:
+            c1 += ac_hi * (x - c1)
+            c2 += ac_lo * (x - c2)
+            v += (c1 - c2) * crack * math.exp(-t / 0.09)
+        out[i] = v * min(1.0, (seconds - t) / 0.8) * k
+    return out
+
+
+def sfx_vn_thunder(sr):
+    # A strike a mile or two off: the tear, then three rolls going away.
+    return _vn_thunder(sr, 6.5, [(0.0, 1.0, 0.03, 0.9), (0.7, 0.7, 0.15, 1.3),
+                                 (1.8, 0.5, 0.25, 1.6), (3.1, 0.3, 0.30, 1.8)],
+                       7321, crack=0.5, lo=320.0, k=0.30)
+
+
+def sfx_vn_thunder_far(sr):
+    # Thunder a long way off: no tear, only the ground of it.
+    return _vn_thunder(sr, 6.5, [(0.0, 0.6, 0.5, 1.6), (1.4, 0.5, 0.6, 2.0), (3.0, 0.3, 0.6, 2.0)],
+                       7322, crack=0.0, lo=200.0, k=0.42)
+
+
 SFX_PRESETS = {
+    # the weather's one-shots (draft 7)
+    'vn_thunder':         sfx_vn_thunder,
+    'vn_thunder_far':     sfx_vn_thunder_far,
     'vn_typewriter':      sfx_vn_typewriter,
     'vn_typewriter_bell': sfx_vn_typewriter_bell,
     # VN foley, kit 3

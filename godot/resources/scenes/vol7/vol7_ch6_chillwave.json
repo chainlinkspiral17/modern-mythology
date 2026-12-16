@@ -11,7 +11,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter][mood:studio]Cale was not at the counter. The lights were on."
+      "text": "[shot:insert counter][mood:studio][air:rain_light]Cale was not at the counter. The lights were on."
     },
     {
       "t": "narrate",

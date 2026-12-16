@@ -23,7 +23,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dusk]Sam gets home from the Kwik Stop at a quarter to seven. The rain has settled into the lighter more ambient variation it always settles into by evening. The driveway is a shallow puddle. She parks.",
+      "text": "[mood:dusk][air:rain_light]Sam gets home from the Kwik Stop at a quarter to seven. The rain has settled into the lighter more ambient variation it always settles into by evening. The driveway is a shallow puddle. She parks.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/004.ogg"
     },
     {
@@ -512,7 +512,7 @@
     },
     {
       "t": "narrate",
-      "text": "Somewhere, on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van at three cars' distance through a thunderstorm that is, itself, just easing.",
+      "text": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere, on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van at three cars' distance through a thunderstorm that is, itself, just easing.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/093.ogg"
     },
     {

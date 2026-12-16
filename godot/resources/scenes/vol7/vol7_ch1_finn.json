@@ -23,7 +23,7 @@
     },
     {
       "t": "interlude",
-      "text": "Finn",
+      "text": "[air:rain]Finn",
       "sub": "2:14 PM — The Cabin",
       "duration": 2000
     },
@@ -54,7 +54,7 @@
     },
     {
       "t": "narrate",
-      "text": "At twelve-twenty the rain briefly thinned.",
+      "text": "[air:rain_light]At twelve-twenty the rain briefly thinned.",
       "voice": "assets/audio/voice/vol7_ch1_finn/010.mp3"
     },
     {
@@ -131,7 +131,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck]The truck pulled up to the small gravel turnaround in front of the cabin's porch.",
+      "text": "[shot:insert truck][air:rain]The truck pulled up to the small gravel turnaround in front of the cabin's porch.",
       "voice": "assets/audio/voice/vol7_ch1_finn/022.mp3"
     },
     {

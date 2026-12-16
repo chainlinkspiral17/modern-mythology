@@ -186,7 +186,9 @@ Rules:
    the voice, a levels table beside the recordings, never the recordings
    themselves). Read before touching `GameEngine`'s AUTO code,
    `AudioMgr.play_voice`, `InterludePanel`, `tools/VnAutoTrace`, or
-   `tools/sound_survey.py`. Measure with the trace before and after.
+   `tools/sound_survey.py`, and before placing `[sfx:]` (spot effects) or
+   `[air:]` (the weather: `resources/audio/weather.json`) cues or adding
+   an outdoor view. Measure with the trace before and after.
 16. The latest commit message on the working branch — recent context.
 17. If working on a specific volume, the relevant `lore/_VOL{N}_WIKI.md`.
 18. `lore/_COMIC_PIPELINE_PLAYBOOK.md` — the Vol 10 strip run: JSON

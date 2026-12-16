@@ -19,7 +19,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "surprised",
-   "text": "[mood:candlelight_low][shot:establish]\"A what.\""
+   "text": "[mood:candlelight_low][shot:establish][air:rain]\"A what.\""
   },
   {
    "t": "say",

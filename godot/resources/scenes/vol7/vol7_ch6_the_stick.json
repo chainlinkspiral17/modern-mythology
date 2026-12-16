@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Cale",
    "expr": "neutral",
-   "text": "[mood:night][shot:establish]\"The stick.\""
+   "text": "[mood:night][shot:establish][air:rain_light]\"The stick.\""
   },
   {
    "t": "say",

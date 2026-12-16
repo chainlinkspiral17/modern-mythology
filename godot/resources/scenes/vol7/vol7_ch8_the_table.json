@@ -11,7 +11,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table][mood:lunch]Kai brought the soup to the small kitchen table at six-twenty-something."
+      "text": "[shot:insert table][mood:lunch][air:rain]Kai brought the soup to the small kitchen table at six-twenty-something."
     },
     {
       "t": "narrate",

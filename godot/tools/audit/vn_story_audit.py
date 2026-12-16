@@ -93,6 +93,19 @@ def sfx_presets():
     return _SFX
 
 
+_AIR = None
+
+
+def air_layers():
+    """The weather layers `[air:NAME]` can start (resources/audio/weather.json)."""
+    global _AIR
+    if _AIR is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..",
+                            "resources", "audio", "weather.json")
+        _AIR = set(json.load(open(path, encoding="utf-8")).get("air", {}))
+    return _AIR
+
+
 def registers():
     """The register names TripSync.REGISTERS defines."""
     src = open(os.path.join(GODOT, "autoload", "TripSync.gd"),
@@ -346,6 +359,15 @@ def main():
                                 float(b.lstrip("@").rstrip("%"))
                             except ValueError:
                                 problems.append((where, "[sfx:%s] level / @seconds / @NN%% must be numbers" % arg))
+                    elif kind == "air":
+                        # `[air:NAME [in|out]]` (2026-12-18): the weather from
+                        # this line on. An unknown layer is a warning in a
+                        # log and no rain.
+                        bits = arg.split()
+                        if not bits or bits[0] not in air_layers() | {"clear", "off", "none"}:
+                            problems.append((where, "[air:%s] is not a weather.json layer (or clear)" % arg))
+                        if len(bits) > 2 or (len(bits) == 2 and bits[1] not in ("in", "out")):
+                            problems.append((where, "[air:%s] takes one layer and, at most, in / out" % arg))
                     elif kind == "panel" and arg.lower() not in ("off", ""):
                         if not os.path.exists(
                                 os.path.join(PANELS, arg.lower() + ".json")):

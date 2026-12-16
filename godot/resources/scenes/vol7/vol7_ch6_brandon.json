@@ -13,7 +13,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "[mood:candlelight_low][shot:establish]\"Brandon told you about her.\""
+   "text": "[mood:candlelight_low][shot:establish][air:rain_light]\"Brandon told you about her.\""
   },
   {
    "t": "say",

@@ -385,6 +385,62 @@ bed("vol6_new_auburn_day", 60,
            hold(["G3", "B3", "D4"], 1, 20, 0.22)
            + hold(["E3", "G3", "B3"], 6, 20, 0.20))])
 
+# ── THE WEATHER (2026-12-18, THE SOUND PASS draft 7) ───────────────
+# Layers, not rooms: `[air:rain]` on a line plays one of these OVER the
+# view's room tone, through every cut of view, until `[air:clear]`
+# (AudioMgr.set_weather; resources/audio/weather.json holds their levels
+# indoors, outdoors and in a car). Noise only — a pad here would be a
+# second chord against whatever the room is humming. The drops are short
+# bursts of the same noise at many pitches (each pitch seeds its own
+# burst), scattered by a fixed sequence so every render is the same file.
+_DROP_PITCHES = ["C4", "D4", "E4", "F#4", "G#4", "A#4", "C5", "D5", "E5", "F#5",
+                 "G#5", "A#5", "C6", "D6", "E6", "F#6", "C#4", "D#4", "F4", "G4",
+                 "A4", "B4", "C#5", "D#5", "F5", "G5", "A5", "B5", "C#6", "D#6"]
+
+
+def _drops(count, beats, seed, lo_vel, hi_vel, lo_dur=0.14, hi_dur=0.42):
+    """`count` drops over `beats` beats (the caller keeps them out of the
+    last bar: the synth holds a note that ends there to the loop point)."""
+    out = []
+    x = seed
+    for _k in range(count):
+        x = (x * 1103515245 + 12345) & 0x7fffffff
+        pos = (x >> 8) % 100000 / 100000.0 * beats
+        x = (x * 1103515245 + 12345) & 0x7fffffff
+        pitch = _DROP_PITCHES[(x >> 8) % len(_DROP_PITCHES)]
+        x = (x * 1103515245 + 12345) & 0x7fffffff
+        vel = lo_vel + (hi_vel - lo_vel) * ((x >> 8) % 1000 / 1000.0)
+        x = (x * 1103515245 + 12345) & 0x7fffffff
+        dur = lo_dur + (hi_dur - lo_dur) * ((x >> 8) % 1000 / 1000.0)
+        out.append(n(pitch, 1 + int(pos // 4), 1 + round(pos % 4, 3), round(dur, 3), round(vel, 3)))
+    return out
+
+
+# 240 bpm: a beat is a quarter second, a bar one second, so the tickless
+# last bar of the loop is one second in forty.
+bed("air_rain", 240,
+    "Steady rain: the hiss of it on everything, a body under the hiss, "
+    "and the nearer drops. No pitch, no rhythm.",
+    [track("rain", 0.30, [n("G5", 1, 1, 160, 0.30)]),
+     track("rain", 0.20, [n("C4", 1, 1, 160, 0.28)]),
+     track("rain", 0.12, [n("C2", 1, 1, 160, 0.24)]),
+     track("rain", 0.26, _drops(520, 154.0, 7401, 0.10, 0.40))])
+
+bed("air_rain_light", 240,
+    "Thin rain, the kind a person walks in without getting wet: mostly "
+    "the separate drops, a little hiss behind them.",
+    [track("rain", 0.16, [n("G5", 1, 1, 160, 0.26)]),
+     track("rain", 0.08, [n("C4", 1, 1, 160, 0.22)]),
+     track("rain", 0.24, _drops(260, 154.0, 7402, 0.08, 0.34))])
+
+bed("air_storm", 240,
+    "A thunderstorm's rain: heavy, close, the low end of it up; the "
+    "thunder is a spot effect (vn_thunder), not part of the loop.",
+    [track("rain", 0.36, [n("G5", 1, 1, 160, 0.34)]),
+     track("rain", 0.30, [n("C4", 1, 1, 160, 0.32)]),
+     track("rain", 0.26, [n("C2", 1, 1, 160, 0.30)]),
+     track("rain", 0.30, _drops(900, 154.0, 7403, 0.14, 0.46))])
+
 bed("vol6_two_lane", 62,
     "The New Auburn two-lane from inside the cab. Tire hiss, the "
     "engine's note, and a figure that comes around every eight bars "
@@ -1524,7 +1580,9 @@ def retitle_catalog(cat_path):
 # chapter list — so --catalog leaves them out, and tools/audio/
 # render_missing_sfx.py renders them on a machine that lacks the file (new
 # audio binaries are not committed).
-ROOM_TONES = ("vol6_new_auburn_night", "vol6_new_auburn_day", "vol7_headland")
+ROOM_TONES = ("vol6_new_auburn_night", "vol6_new_auburn_day", "vol7_headland",
+              # the weather layers (weather.json), likewise not tracks
+              "air_rain", "air_rain_light", "air_storm")
 ROOM_TONE_PEAK = 0.63
 
 
