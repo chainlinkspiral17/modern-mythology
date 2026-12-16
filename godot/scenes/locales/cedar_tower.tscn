@@ -594,3 +594,9 @@ metadata/fov = 45.0
 position = Vector3(4.850, 6.550, -5.800)
 rotation = Vector3(0.0400, -1.0430, 0.0)
 metadata/fov = 30.0
+
+; (pass 724) vol7 ch22_floors n29-32 "Tem walked along the south wall. / Tideline Survey, 2018. ... / Kestrel Mountain, 2034. ... / Cape Perpetua, 2023.": the south wall's framed posters, two rows, from the room
+[node name="shot_insert_poster__cedar_tower_studio" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(1.200, 6.500, -3.400)
+rotation = Vector3(-0.0956, -2.6879, 0.0)
+metadata/fov = 52.0

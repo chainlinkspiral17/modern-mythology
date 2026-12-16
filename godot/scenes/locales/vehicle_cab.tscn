@@ -913,18 +913,18 @@ position = Vector3(-0.861, 1.439, -1.512)
 rotation = Vector3(-0.1359, -2.4503, 0.0)
 metadata/fov = 35.0
 
-; the truck's night closeup frame (pass 294): from off the left fender through the windshield at the driver's seat under the dome light — the scene's generic pair stands outside the cab, black at night
+; the truck's night closeup frame (pass 294; pass 724: INSIDE the cab — from over the dash at the driver's seat under the dome light. The frame from off the fender through the windshield rendered black: a whole conversation in ch5 played on it)
 [node name="shot_closeup_person__vehicle_cab_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.400, 1.350, -3.300)
-rotation = Vector3(-0.0551, -2.8765, 0.0)
-metadata/fov = 45.0
+position = Vector3(0.120, 1.260, -0.740)
+rotation = Vector3(-0.0500, 2.5540, 0.0)
+metadata/fov = 56.0
 
 
-; the truck's night reverse closeup frame (pass 294): from off the right fender through the windshield at the passenger's seat under the dome light
+; the truck's night reverse closeup frame (pass 294; pass 724: inside, from over the dash at the passenger's seat and the night in her window)
 [node name="shot_closeup_person_b__vehicle_cab_night" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.400, 1.350, -3.300)
-rotation = Vector3(-0.0551, 2.8765, 0.0)
-metadata/fov = 45.0
+position = Vector3(-0.120, 1.260, -0.740)
+rotation = Vector3(-0.0500, -2.5540, 0.0)
+metadata/fov = 56.0
 
 
 ; the truck's night closeup frame (pass 294): from off the left fender through the windshield at the driver's seat under the dome light — the scene's generic pair stands outside the cab, black at night

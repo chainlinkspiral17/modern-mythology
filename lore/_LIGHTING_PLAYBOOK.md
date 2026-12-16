@@ -163,6 +163,10 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 - "Unlit" is a part, not a light setting: the sign's tubes are vertex-coloured
   pink in every view. The view that needs them dead strips the lit parts and
   shows grey twins tagged to it.
+- (pass 724) A night frame that looks INTO a lit room through glass from
+  outside renders black here: the truck's dome light never showed through the
+  windshield, and a conversation played on a dark fender. At night put the
+  frame on the lit side of the glass.
 
 ### 2026-12-16 · a night mood on a day view is still a day room (passes 708, 714)
 

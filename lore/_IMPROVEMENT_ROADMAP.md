@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 724: the truck at night from INSIDE; the wall of posters (round 2 c225).**
+- vol 6 ch5_radio n8-18 (Ben and Maya in the truck, "Maya smiles in the dark of
+  the passenger seat"): eleven lines on a frame that was black but for a blue
+  fender. The night cab's face frames (pass 294) stood off the front fenders
+  looking in through the windshield; the cab behind the glass renders black. Both
+  `shot_closeup_person(_b)__vehicle_cab_night` are now INSIDE, over the dash at
+  each seat under the dome light, the night in the side glass (listed in
+  vantage_obstruction's DELIBERATE_MARKERS, as the cab's presets are: a seat back
+  is a metre off in a cab). Serves ch7_henderson_driveway and ch20_bridge too.
+- vol 7 ch22_floors n27-32: "The walls were the room's archive — covered, floor
+  to ceiling, in framed posters ... Tem walked along the south wall. / Tideline
+  Survey, 2018. ... / Kestrel Mountain, 2034. ... / Cape Perpetua, 2023." played
+  on the wide studio. New frame `shot_insert_poster__cedar_tower_studio` (the
+  south wall's two rows of frames, receding); n29 `[shot:insert poster]`, held
+  to n33's Estuary 7 insert.
+- c225 otherwise clean (twelve lines, vols 1, 2, 6, 7).
+- Draft N+1: the posters are tints — the named titles (Tideline Survey's two
+  pools, Kestrel Mountain's desk, Cape Perpetua's headland) as pictures: a list
+  for the user's hero art; nobody sits in the truck's seats.
+
 **2026-12-17 · pass 723: Brent's black F-150; sound draft 3, second step (round 2 c224).**
 - vol 6 ch13_two_a_days n26-40: "The other kids start arriving at five
   fifty-six. / Brent Kowalski's truck is the second to pull in — ... a black

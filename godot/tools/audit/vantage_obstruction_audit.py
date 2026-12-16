@@ -69,6 +69,11 @@ EMBED_TOL = 0.18
 # sky rule and is right to (2026-09-10; each read by hand).
 DELIBERATE_MARKERS = {
     ("cabin_road", "shot_insert_drone"), ("cabin_road", "shot_insert_crow"),
+    # (pass 724) the truck's night face frames are INSIDE the cab (from off the
+    # fender through the windshield they rendered black): a cab is a small
+    # room, a seat back a metre off — as the cab's presets are in DELIBERATE
+    ("vehicle_cab", "shot_closeup_person__vehicle_cab_night"),
+    ("vehicle_cab", "shot_closeup_person_b__vehicle_cab_night"),
     # (pass 434) read by render when the gate began judging the aim gate's subject
     # (the part nearest the AXIS, not the lens): vol6 ch20 n106 the stage reads past
     # the rail, which clips the deck's front edge only; vol7 ch14_figure n39 the
