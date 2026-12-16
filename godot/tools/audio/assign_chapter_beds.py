@@ -207,6 +207,7 @@ PLACES = {
         "diego_bedroom": "vol6_new_auburn_kitchen",
         "graciela_bedroom": "vol6_new_auburn_kitchen",
         "ben_bedroom": "vol6_new_auburn_kitchen",
+        "ben_bedroom_dark": "vol6_new_auburn_kitchen",   # (view_twin) ben_bedroom's bed
         "coach_k_bedroom": "vol6_new_auburn_kitchen",
         "safehouse_bedroom": "vol6_new_auburn_kitchen",
         "safehouse_bedroom_night": "vol6_new_auburn_kitchen",   # (view_twin) safehouse_bedroom's bed

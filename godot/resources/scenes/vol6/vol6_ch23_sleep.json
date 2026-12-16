@@ -311,7 +311,7 @@
     },
     {
       "t": "narrate",
-      "text": "He turns out the light.",
+      "text": "[view:jesse_bedroom_late][shot:establish]He turns out the light.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/051.mp3"
     },
     {
@@ -551,7 +551,7 @@
     },
     {
       "t": "narrate",
-      "text": "The room is dark.",
+      "text": "[view:ben_bedroom_dark]The room is dark.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/092.mp3"
     },
     {

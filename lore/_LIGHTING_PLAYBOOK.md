@@ -161,6 +161,12 @@ afternoon. A room needs a night VIEW: the sun and overheads stripped, a night
 `sam_bedroom_asleep`: nothing). To find them: list every `[mood:night]` /
 `candlelight_low` cue whose view has no `env` and no night word in its name,
 then judge by render — most hits are rooms that are dark by design.
+(pass 717) The same holds inside a scene: "He turns off the lamp. / The room is
+dark." needs the lamp-off view cued ON that line (`[view:<room>_late|_dark]`),
+or the next five lines play lit. Scan for lights-out lines with no `[view:]`
+on them or just after. And a dark view must still read: Ben's at ambient 0.34
+rendered its lamp insert and the cat black; 0.80 with a cool ambient is dark
+and legible.
 
 ### 2026-12-11 · a view's own lights are live in every other view's perf count (pass 701)
 

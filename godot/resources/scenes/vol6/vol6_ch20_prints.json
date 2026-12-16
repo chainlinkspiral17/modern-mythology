@@ -840,7 +840,7 @@
     },
     {
       "t": "narrate",
-      "text": "He turns off the lamp.",
+      "text": "[view:jesse_bedroom_late][shot:establish]He turns off the lamp.",
       "voice": "assets/audio/voice/vol6_ch20_prints/133.mp3"
     },
     {
@@ -855,7 +855,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:ben_bedroom dissolve]Across town, at a different house in a different cul-de-sac, Ben is asleep with the alarm set for ten and Mister the cat at his feet.",
+      "text": "[view:ben_bedroom_dark dissolve]Across town, at a different house in a different cul-de-sac, Ben is asleep with the alarm set for ten and Mister the cat at his feet.",
       "voice": "assets/audio/voice/vol6_ch20_prints/136.mp3"
     },
     {

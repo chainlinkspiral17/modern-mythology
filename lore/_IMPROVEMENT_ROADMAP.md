@@ -3835,6 +3835,29 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-16 · pass 717: the lamp goes off (round 2 c215).**
+- From c215 (vol 6 ch23_sleep n51 "He turns out the light." in Jesse's lamp-lit
+  room) a scan for lights-out lines with no change of view after them (eleven;
+  five worth a view):
+  - ch23_sleep n51-55 (Jesse: "He turns out the light. / He gets in bed. ... /
+    He sleeps.") → `[view:jesse_bedroom_late]` (pass 650's lamp-off room).
+  - ch20_prints n133-135 (Jesse: "He turns off the lamp. / The room is dark.")
+    → `jesse_bedroom_late`.
+  - New twin `ben_bedroom_dark` (view_twin): the desk lamp and the key stripped,
+    the moon, the cool fill and the bounce at the foot of the bed kept, a night
+    env bright enough to read (at ambient 0.34 the lamp insert and the cat were
+    black; 0.80). ch19_chains n213-218 ("He turns off the lamp. / The room is
+    dark. / ... Mister ... curls up at Ben's feet"), ch23_sleep n92-96 ("The
+    room is dark."), ch20_prints n136 ("Ben is asleep", was the lit room).
+    `shot_insert_lamp__ben_bedroom_dark` so n213's lamp frame shows it off.
+- Coach K's room (ch19 n231) is near-dark by build (the clock glow, the curtain
+  moon); left.
+- c215 otherwise clean.
+- Draft N+1, the scan's remainder: vol 6 ch2_maya_bedroom n52 ("She turns off
+  the lamp", the radio room); ch3_coda n22 ("He turns off the lamp. He sits in
+  the dark", the comic shop's back office); ch12_porch n90-97 switches to
+  Maya's bedroom five lines before she climbs the stairs.
+
 **2026-12-16 · pass 716: Maya's bed under the pale yellow ceiling.**
 - A scan of closeup markers authored steeper than the closeup clamp (270 of
   them; the clamp is deliberate — faces at eye level) and a render of the seven

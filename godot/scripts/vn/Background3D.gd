@@ -1819,6 +1819,25 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"ben_bedroom_dark": {
+		# (pass 717) Ben's room with the lamp off: 'He turns off the lamp. / The room is dark.' (ch19 n213-218), 'The room is dark.' (ch23_sleep n92-96), 'Ben is asleep' (ch20_prints n136) — the desk lamp and the room's key stripped; the moon in the window and the bounce at the foot of the bed where Mister curls
+		"strip": ["DeskLamp_Practical", "Fill_Door_Backpack", "Key"],   # the lamp and the room's key; the moon, the cool fill and the foot-of-the-bed bounce stay
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.40, 0.46, 0.64, 1), "ambient_energy": 0.80, "fog_color": Color(0.10, 0.10, 0.14, 1)},   # dark, and legible: at 0.34 the lamp insert and the cat were black
+		"scene": "res://scenes/locales/ben_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/ben_bedroom.glb",
+		# Ben Kowalski's room (vol6 ch23 "Sleep", ch19). Tidy athlete's
+		# 3.6×4.0 (godot x∈[-1.8,1.8], z∈[0,-4.0], ceil 2.5). Twin-XL
+		# headboard EAST (unique footprint), Mister the cat curled at
+		# the foot, the door cracked the canon way, desk + 9:48 clock
+		# WEST with the depth chart taped above, gear corner NW.
+		# Camera SW by the cracked door looking NE at the bed.
+		"camera_origin": Vector3(-1.2, 1.5, -0.7),
+		"camera_rotation": Vector3(-0.253, -0.712, 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"coach_k_bedroom": {
 		"scene": "res://scenes/locales/coach_k_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/coach_k_bedroom.glb",
