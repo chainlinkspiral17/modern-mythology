@@ -40,7 +40,7 @@
     },
     {
       "t": "narrate",
-      "text": "He pulls into the parking lot at ten oh-eight. The lot is \u2014 at this hour, on a Wednesday \u2014 mostly empty. The Coin Wash next door is dark. The Bindery is dark. The other small storefronts are dark.",
+      "text": "[sfx:vn_pull_in 0.4]He pulls into the parking lot at ten oh-eight. The lot is \u2014 at this hour, on a Wednesday \u2014 mostly empty. The Coin Wash next door is dark. The Bindery is dark. The other small storefronts are dark.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/007.ogg"
     },
     {
@@ -302,7 +302,7 @@
     },
     {
       "t": "narrate",
-      "text": "The man pulls out of the lot \u2014 in the direction away from where Jesse is parked, which Jesse registers with the small relief of a kid whose pulse has, in the past forty seconds, gotten higher than he was prepared for.",
+      "text": "[sfx:vn_pull_away 0.4]The man pulls out of the lot \u2014 in the direction away from where Jesse is parked, which Jesse registers with the small relief of a kid whose pulse has, in the past forty seconds, gotten higher than he was prepared for.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/052.mp3"
     },
     {
@@ -366,7 +366,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:wide driveway]He pulls into his driveway at ten forty-eight. His parents' house is mostly dark. The kitchen light is on \u2014 his mother has, all summer, been leaving the kitchen light on for him on practice nights.",
+      "text": "[shot:wide driveway][sfx:vn_pull_in 0.4]He pulls into his driveway at ten forty-eight. His parents' house is mostly dark. The kitchen light is on \u2014 his mother has, all summer, been leaving the kitchen light on for him on practice nights.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/062.ogg"
     },
     {
@@ -643,7 +643,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He puts the phone down on the counter. He pours a glass of water. He stands at the kitchen sink for a long minute.",
+      "text": "[shot:establish][sfx:vn_pour 0.35 @34%]He puts the phone down on the counter. He pours a glass of water. He stands at the kitchen sink for a long minute.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/099.mp3"
     },
     {

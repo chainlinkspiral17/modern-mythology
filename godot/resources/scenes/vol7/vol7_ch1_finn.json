@@ -131,7 +131,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck][air:rain]The truck pulled up to the small gravel turnaround in front of the cabin's porch.",
+      "text": "[shot:insert truck][air:rain][sfx:vn_pull_in 0.4]The truck pulled up to the small gravel turnaround in front of the cabin's porch.",
       "voice": "assets/audio/voice/vol7_ch1_finn/022.mp3"
     },
     {

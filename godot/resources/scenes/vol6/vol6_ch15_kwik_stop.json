@@ -203,7 +203,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert car]The red car pulls into the lot at nine forty-seven.",
+      "text": "[shot:insert car][sfx:vn_pull_in 0.25]The red car pulls into the lot at nine forty-seven.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/037.mp3"
     },
     {
@@ -1536,7 +1536,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lot]At eleven oh-eight the tow truck pulls into the lot.",
+      "text": "[shot:insert lot][sfx:vn_pull_in 0.25 @37%]At eleven oh-eight the tow truck pulls into the lot.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/265.mp3"
     },
     {
@@ -1564,7 +1564,7 @@
     },
     {
       "t": "narrate",
-      "text": "The truck pulls out of the lot.",
+      "text": "[sfx:vn_pull_away 0.25]The truck pulls out of the lot.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/269.mp3"
     },
     {
@@ -1859,7 +1859,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:lunch][shot:closeup sam~]She unfolds it, slowly.",
+      "text": "[mood:lunch][shot:closeup sam~][sfx:vn_paper 0.4]She unfolds it, slowly.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/320.mp3"
     },
     {

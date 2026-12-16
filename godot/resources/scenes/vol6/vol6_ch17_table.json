@@ -569,7 +569,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert french_press]Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
+      "text": "[shot:insert french_press][sfx:vn_pour 0.35 @29%]Anita goes to the coffee pot — Eileen's French press — and pours herself a cup. She adds two sugars and a small splash of half-and-half Bianca has, since Eileen's first visit, started keeping in the fridge.",
       "voice": "assets/audio/voice/vol6_ch17_table/094.mp3"
     },
     {
@@ -1809,7 +1809,7 @@
     },
     {
       "t": "narrate",
-      "text": "Sam pours herself coffee. She puts the coffee in a travel mug. She kisses her mother on the temple. She says goodbye to Eileen and Anita. She leaves out the front door.",
+      "text": "[sfx:vn_pour 0.35]Sam pours herself coffee. She puts the coffee in a travel mug. She kisses her mother on the temple. She says goodbye to Eileen and Anita. She leaves out the front door.",
       "voice": "assets/audio/voice/vol6_ch17_table/283.mp3"
     },
     {
@@ -1818,7 +1818,7 @@
     },
     {
       "t": "narrate",
-      "text": "The Corolla starts in the driveway. The Corolla pulls out. The Corolla is gone.",
+      "text": "[sfx:vn_pull_away 0.25 @46%]The Corolla starts in the driveway. The Corolla pulls out. The Corolla is gone.",
       "voice": "assets/audio/voice/vol6_ch17_table/285.mp3"
     },
     {

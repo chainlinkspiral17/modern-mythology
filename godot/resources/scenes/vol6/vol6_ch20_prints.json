@@ -34,7 +34,7 @@
     },
     {
       "t": "narrate",
-      "text": "He pulls into his parents' driveway at ten thirty-eight. His mother's car is in the driveway. His father's truck is also in the driveway. The kitchen light is on.",
+      "text": "[sfx:vn_pull_in 0.25]He pulls into his parents' driveway at ten thirty-eight. His mother's car is in the driveway. His father's truck is also in the driveway. The kitchen light is on.",
       "voice": "assets/audio/voice/vol6_ch20_prints/006.mp3"
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert prints]Jesse, at the counter, pours himself a cup. He sits across from his father at the table. The contact prints are between them.",
+      "text": "[shot:insert prints][sfx:vn_pour 0.35 @18%]Jesse, at the counter, pours himself a cup. He sits across from his father at the table. The contact prints are between them.",
       "voice": "assets/audio/voice/vol6_ch20_prints/029.mp3"
     },
     {

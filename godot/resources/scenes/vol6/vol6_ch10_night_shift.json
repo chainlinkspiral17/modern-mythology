@@ -1528,7 +1528,7 @@
     },
     {
       "t": "narrate",
-      "text": "He pulls out.",
+      "text": "[sfx:vn_pull_away 0.4]He pulls out.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/281.mp3"
     },
     {

@@ -647,7 +647,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert coffee][sfx:vn_kettle_whistle 0.3]The kettle whistled. Lena got up and pulled it off and brought it back to the table and poured into the cups that needed it. The four of them sat with the new coffee.",
+      "text": "[shot:insert coffee][sfx:vn_kettle_whistle 0.3][sfx:vn_pour 0.35 @53%]The kettle whistled. Lena got up and pulled it off and brought it back to the table and poured into the cups that needed it. The four of them sat with the new coffee.",
       "t": "narrate"
     },
     {

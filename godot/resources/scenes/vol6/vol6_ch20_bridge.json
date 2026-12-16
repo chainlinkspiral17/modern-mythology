@@ -449,7 +449,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Em gets in her car. She pulls out.",
+      "text": "[shot:establish][sfx:vn_pull_away 0.3 @59%]Em gets in her car. She pulls out.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/077.mp3"
     },
     {
@@ -555,7 +555,7 @@
     },
     {
       "t": "narrate",
-      "text": "He pulls past the marquee. He pulls into the strip mall's main lot. He intends, in the moment of pulling in, to just circle the lot and leave. He does not intend to stop.",
+      "text": "[sfx:vn_pull_in 0.4 @16%]He pulls past the marquee. He pulls into the strip mall's main lot. He intends, in the moment of pulling in, to just circle the lot and leave. He does not intend to stop.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/098.mp3"
     },
     {

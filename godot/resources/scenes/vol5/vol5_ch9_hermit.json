@@ -325,7 +325,7 @@
     },
     {
       "t": "narrate",
-      "text": "She unfolded it.",
+      "text": "[sfx:vn_paper 0.4]She unfolded it.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/064.mp3"
     },
     {

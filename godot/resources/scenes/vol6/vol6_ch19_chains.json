@@ -53,7 +53,7 @@
   },
   {
    "t": "narrate",
-   "text": "He pulls into the Kowalski driveway at one fifty-three.",
+   "text": "[sfx:vn_pull_in 0.4]He pulls into the Kowalski driveway at one fifty-three.",
    "voice": "assets/audio/voice/vol6_ch19_chains/009.mp3"
   },
   {
@@ -513,7 +513,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert bleachers]Coach K, at the bench, claps once.",
+   "text": "[shot:insert bleachers][sfx:vn_clap 0.5 @68%]Coach K, at the bench, claps once.",
    "voice": "assets/audio/voice/vol6_ch19_chains/089.mp3"
   },
   {
@@ -1098,7 +1098,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:kowalski_front_yard_dark]He pulls into the Kowalski driveway at ten-fourteen.",
+   "text": "[view:kowalski_front_yard_dark][sfx:vn_pull_in 0.4]He pulls into the Kowalski driveway at ten-fourteen.",
    "voice": "assets/audio/voice/vol6_ch19_chains/190.mp3"
   },
   {

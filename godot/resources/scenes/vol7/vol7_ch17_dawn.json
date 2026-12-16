@@ -126,7 +126,7 @@
       "t": "narrate"
     },
     {
-      "text": "Kai came off the daybed at four forty-five. He came to the table without speaking and Tem poured him a cup.",
+      "text": "[sfx:vn_pour 0.35 @80%]Kai came off the daybed at four forty-five. He came to the table without speaking and Tem poured him a cup.",
       "t": "narrate"
     },
     {
@@ -136,7 +136,7 @@
       "t": "show"
     },
     {
-      "text": "Lena came out at four fifty-five. Tem poured her a cup.",
+      "text": "[sfx:vn_pour 0.35 @62%]Lena came out at four fifty-five. Tem poured her a cup.",
       "t": "narrate"
     },
     {

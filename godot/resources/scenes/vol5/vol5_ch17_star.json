@@ -628,7 +628,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:wide house]She closed the door of the shotgun house behind her. Lit the candle. Sat at the desk-that-was-a-door-on-bricks. Took out a single piece of paper.",
+      "text": "[shot:wide house][sfx:vn_strike_light 0.4 @37%]She closed the door of the shotgun house behind her. Lit the candle. Sat at the desk-that-was-a-door-on-bricks. Took out a single piece of paper.",
       "voice": "assets/audio/voice/vol5_ch17_star/123.mp3"
     },
     {

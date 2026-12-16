@@ -36,7 +36,7 @@
   },
   {
    "t": "narrate",
-   "text": "They pull out of the lot. You watch the rear plate until the curve takes it.",
+   "text": "[sfx:vn_pull_away 0.4]They pull out of the lot. You watch the rear plate until the curve takes it.",
    "voice": "assets/audio/voice/vol2_bf_end/006.mp3"
   },
   {

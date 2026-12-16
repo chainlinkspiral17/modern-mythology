@@ -2917,6 +2917,201 @@ def sfx_vn_typewriter(sr):
     return _vn_mix(1.0, _vn_scale(keys, 0.26), _vn_scale(bell, 0.16), _vn_scale(ratchet, 0.22), _vn_scale(stop, 0.35))
 
 
+# ─── VN FOLEY, KIT 4 (2026-12-18) · the sounds the text asks for most
+# often after kits 1-3: a vehicle arriving or leaving (113 lines), a drink
+# poured (71), paper handled, a light struck ───
+
+def _vn_rand(rng):
+    """0 .. 1 from the synth's noise generator."""
+    return (osc_noise(rng) + 1.0) * 0.5
+
+
+def sfx_vn_pour(sr):
+    # Coffee poured into a mug: the stream, and under it the bubbles, each
+    # a short rising note; their pitch climbs as the cup fills.
+    T = 2.3
+    n = int(T * sr)
+    dt = 1.0 / sr
+    out = [0.0] * n
+    rng = [7401]
+    for _k in range(170):
+        t0 = 0.06 + _vn_rand(rng) * 1.85
+        fill = t0 / 1.9
+        f0 = (620.0 + 900.0 * fill) * (0.70 + 0.75 * _vn_rand(rng))
+        tau = 0.010 + 0.016 * _vn_rand(rng)
+        amp = (0.10 + 0.30 * _vn_rand(rng)) * min(1.0, t0 / 0.15) * min(1.0, (1.95 - t0) / 0.25 + 0.2)
+        i0 = int(t0 * sr)
+        m = int(tau * 6.0 * sr)
+        ph = 0.0
+        for j in range(m):
+            if i0 + j >= n:
+                break
+            u = j * dt
+            ph += f0 * (1.0 + 0.18 * u / tau) * dt
+            out[i0 + j] += math.sin(2.0 * math.pi * ph) * amp * math.exp(-u / tau)
+    # the bubbles' sum carries a rumble no cup makes: take it out
+    lo = 0.0
+    a_lo = dt / (1.0 / (2.0 * math.pi * 220.0) + dt)
+    for i in range(n):
+        lo += a_lo * (out[i] - lo)
+        out[i] -= lo
+    stream = _vn_band_noise(sr, T, [(0.02, 1.95, 0.20)], 7402, lo=900.0, hi=4200.0)
+    return _vn_mix(0.50, out, stream)
+
+
+def sfx_vn_pull_away(sr):
+    # A car pulling out: off idle, up through first, the tyres on the lot,
+    # and away down the road.
+    T = 3.8
+    def rpm(t):
+        if t < 0.3:
+            return 850.0
+        if t < 1.7:
+            return 850.0 + 1500.0 * ((t - 0.3) / 1.4) ** 0.8
+        if t < 1.95:
+            return 2350.0 - 800.0 * (t - 1.7) / 0.25          # the shift
+        return 1550.0 + 500.0 * min(1.0, (t - 1.95) / 1.5)
+    def gain(t):
+        away = 1.0 / (1.0 + max(0.0, t - 1.0) ** 2 * 1.1)
+        return min(1.0, t / 0.12) * away * min(1.0, (T - t) / 0.6)
+    eng = _vn_engine(sr, T, rpm, gain, 7403)
+    tyres = _vn_band_noise(sr, T, [(0.35, 2.6, 0.22)], 7404, lo=350.0, hi=2200.0)
+    return _vn_mix(0.40, eng, tyres)
+
+
+def sfx_vn_pull_in(sr):
+    # A car arriving: coming on from down the road, slowing, the tyres on
+    # the gravel, stopped at idle. (The engine cut is its own cue.)
+    T = 3.6
+    def rpm(t):
+        if t < 1.8:
+            return 1900.0 - 900.0 * (t / 1.8)
+        return max(800.0, 1000.0 - 200.0 * (t - 1.8) / 0.5)
+    def gain(t):
+        near = 1.0 / (1.0 + max(0.0, 1.9 - t) ** 2 * 1.6)
+        return near * min(1.0, t / 0.4) * min(1.0, (T - t) / 0.5)
+    eng = _vn_engine(sr, T, rpm, gain, 7405)
+    tyres = _vn_band_noise(sr, T, [(0.6, 1.9, 0.24), (2.45, 0.25, 0.10)], 7406, lo=350.0, hi=2600.0)
+    return _vn_mix(0.40, eng, tyres)
+
+
+def sfx_vn_paper(sr):
+    # Paper handled: an envelope opened, a letter unfolded. Two soft
+    # strokes and the crackle of the folds giving.
+    T = 1.1
+    n = int(T * sr)
+    out = [0.0] * n
+    rng = [7407]
+    for _k in range(46):
+        t0 = 0.04 + _vn_rand(rng) * 0.92
+        amp = 0.12 + 0.5 * _vn_rand(rng) ** 2
+        i0 = int(t0 * sr)
+        m = max(2, int((0.0015 + 0.004 * _vn_rand(rng)) * sr))
+        hp = 0.0
+        for j in range(m):
+            if i0 + j >= n:
+                break
+            x = osc_noise(rng)
+            hp += 0.35 * (x - hp)
+            out[i0 + j] += (x - hp) * amp * (1.0 - j / m)
+    strokes = _vn_band_noise(sr, T, [(0.05, 0.38, 0.30), (0.55, 0.42, 0.26)], 7408, lo=1800.0, hi=7000.0)
+    return _vn_mix(0.80, out, strokes)
+
+
+def sfx_vn_strike_light(sr):
+    # A light struck — a match, a lighter's wheel: the scratch, the flare,
+    # the flame settling.
+    T = 1.2
+    n = int(T * sr)
+    dt = 1.0 / sr
+    rng = [7409]
+    out = [0.0] * n
+    lp = 0.0
+    a = dt / (1.0 / (2.0 * math.pi * 900.0) + dt)
+    for i in range(n):
+        t = i * dt
+        x = osc_noise(rng)
+        lp += a * (x - lp)
+        flare = 0.0
+        if t >= 0.16:
+            u = t - 0.16
+            flare = min(1.0, u / 0.02) * (0.85 * math.exp(-u / 0.10) + 0.15 * math.exp(-u / 0.45))
+        out[i] = lp * flare * 2.2 * min(1.0, (T - t) / 0.2)
+    scratch = _vn_band_noise(sr, T, [(0.0, 0.17, 0.55)], 7410, lo=2500.0, hi=8000.0)
+    return _vn_mix(0.55, out, scratch)
+
+
+def _vn_claps(sr, seconds, events, seed):
+    """Hand claps. events: [(t0, amp, decay_s, bright)] — each a burst of
+    band noise (800 Hz to 2-4.5 kHz by `bright`, 0..1) with a hard front
+    and a short tail."""
+    n = int(seconds * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [seed]
+    a_lo = dt / (1.0 / (2.0 * math.pi * 800.0) + dt)
+    for (t0, amp, dec, bright) in events:
+        hi = 2000.0 + 2500.0 * bright
+        a_hi = dt / (1.0 / (2.0 * math.pi * hi) + dt)
+        i0 = int(t0 * sr)
+        m = int(dec * 6.0 * sr)
+        y1 = 0.0
+        y2 = 0.0
+        for j in range(m):
+            if i0 + j >= n:
+                break
+            x = osc_noise(rng)
+            y1 += a_hi * (x - y1)
+            y2 += a_lo * (x - y2)
+            out[i0 + j] += (y1 - y2) * amp * math.exp(-(j * dt) / dec)
+    return out
+
+
+def _vn_applause_events(seconds, peak_rate, rise, fall_at, seed):
+    """A room clapping: the rate comes up over `rise`, holds, and from
+    `fall_at` thins out to the last few hands."""
+    rng = [seed]
+    ev = []
+    t = 0.02
+    while t < seconds - 0.15:
+        if t < rise:
+            shape = 0.25 + 0.75 * t / rise
+        elif t < fall_at:
+            shape = 1.0
+        else:
+            shape = max(0.0, 1.0 - (t - fall_at) / (seconds - 0.15 - fall_at)) ** 1.6
+        rate = max(2.0, peak_rate * shape)
+        t += (0.35 + 1.3 * _vn_rand(rng)) / rate
+        ev.append((t, 0.25 + 0.75 * _vn_rand(rng), 0.010 + 0.014 * _vn_rand(rng), _vn_rand(rng)))
+    return ev
+
+
+def sfx_vn_applause(sr):
+    # A bar room applauding a band: forty-odd people, up fast, held, dying off.
+    T = 4.6
+    return _vn_scale(_vn_claps(sr, T, _vn_applause_events(T, 75.0, 0.45, 2.6, 7421), 7422), 0.62)
+
+
+def sfx_vn_applause_small(sr):
+    # A dozen people clapping, briefly: a living room, a polite room.
+    T = 2.6
+    return _vn_scale(_vn_claps(sr, T, _vn_applause_events(T, 22.0, 0.30, 1.2, 7423), 7424), 0.85)
+
+
+def sfx_vn_clap(sr):
+    # One clap: a coach's, flat-handed.
+    return _vn_scale(_vn_claps(sr, 0.5, [(0.01, 1.0, 0.022, 0.7), (0.013, 0.5, 0.030, 0.2)], 7425), 0.95)
+
+
+def sfx_vn_clap_slow(sr):
+    # One person clapping slowly, alone: four, evenly, each the same.
+    ev = []
+    for k in range(4):
+        ev.append((0.02 + k * 0.82, 1.0, 0.024, 0.55))
+        ev.append((0.023 + k * 0.82, 0.5, 0.034, 0.15))
+    return _vn_scale(_vn_claps(sr, 3.2, ev, 7426), 0.90)
+
+
 def _vn_thunder(sr, seconds, bumps, seed, crack=0.0, lo=320.0, k=1.0):
     """Thunder: noise under `lo` Hz, shaped by rolls. bumps: [(t0, gain,
     rise_s, fall_s)] — each roll comes up over `rise` and dies away over
@@ -2971,6 +3166,16 @@ def sfx_vn_thunder_far(sr):
 
 
 SFX_PRESETS = {
+    # VN foley, kit 4
+    'vn_pour':            sfx_vn_pour,
+    'vn_pull_away':       sfx_vn_pull_away,
+    'vn_pull_in':         sfx_vn_pull_in,
+    'vn_paper':           sfx_vn_paper,
+    'vn_strike_light':    sfx_vn_strike_light,
+    'vn_applause':        sfx_vn_applause,
+    'vn_applause_small':  sfx_vn_applause_small,
+    'vn_clap':            sfx_vn_clap,
+    'vn_clap_slow':       sfx_vn_clap_slow,
     # the weather's one-shots (draft 7)
     'vn_thunder':         sfx_vn_thunder,
     'vn_thunder_far':     sfx_vn_thunder_far,

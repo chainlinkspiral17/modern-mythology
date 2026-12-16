@@ -476,7 +476,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Lena came back from the stove with the coffee pot. She poured five cups. She poured a sixth for herself and sat in the chair Finn had moved over for her.",
+      "text": "[shot:establish][sfx:vn_pour 0.35 @33%]Lena came back from the stove with the coffee pot. She poured five cups. She poured a sixth for herself and sat in the chair Finn had moved over for her.",
       "t": "narrate"
     },
     {

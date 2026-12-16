@@ -64,7 +64,7 @@
   },
   {
    "t": "narrate",
-   "text": "She pours the water.",
+   "text": "[sfx:vn_pour 0.35]She pours the water.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/012.mp3"
   },
   {

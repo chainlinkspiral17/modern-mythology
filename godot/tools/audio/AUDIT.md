@@ -317,9 +317,16 @@ prose names most:
 | a ring down the line, as the caller hears it (6) | `[preset]` | sfx/vn/vn_ringback.wav |
 | a manual typewriter: a burst, the bell, the carriage (vol 3 ch19, 6) | `[preset]` | sfx/vn/vn_typewriter.wav |
 | the typewriter's margin bell alone | `[defer]` | sfx/vn/vn_typewriter_bell.wav (rendered, no cue yet) |
-| coffee poured (19 lines) | `[new]` | liquid: a recording |
+| a drink poured: coffee, tea, bourbon, water (43 cues) | `[preset]` | sfx/vn/vn_pour.wav — kit 4: a stream and bubbles whose pitch climbs as the cup fills; a recording will beat it |
+| a vehicle arriving (33) | `[preset]` | sfx/vn/vn_pull_in.wav — kit 4 |
+| a vehicle pulling out and away (23) | `[preset]` | sfx/vn/vn_pull_away.wav — kit 4 |
+| paper: an envelope opened, a letter unfolded (7) | `[preset]` | sfx/vn/vn_paper.wav — kit 4 |
+| a light struck: a match, a lighter (5) | `[preset]` | sfx/vn/vn_strike_light.wav — kit 4 |
 | a dog barking, a crow's call | `[new]` | a recording |
-| a truck pulling out / passing | `[new]` | a recording |
+| a bus (the Vinton team's, the Greyhound into Simons) | `[new]` | a diesel: a recording. The kit's engine is a four-cylinder |
+| a room applauding; a dozen people clapping (6) | `[preset]` | sfx/vn/vn_applause.wav · sfx/vn/vn_applause_small.wav — kit 4 |
+| one clap (Coach K, 2); one person clapping slowly (vol 2 ch7) | `[preset]` | sfx/vn/vn_clap.wav · sfx/vn/vn_clap_slow.wav — kit 4 |
+| a crowd's cheer, a whoop | `[new]` | voices: a recording |
 | thunder: a strike a mile or two off; thunder a long way off (vol 6 ch4, 2) | `[preset]` | sfx/vn/vn_thunder.wav · sfx/vn/vn_thunder_far.wav |
 | rain (113 `[air:]` cues) | `[bed]` | THE WEATHER: bgm/air_rain.wav · air_rain_light.wav · air_storm.wav (below) |
 | wind, surf | `[instrument]` | `wind` and `surf` in slowstick_synth.py INSTRUMENTS (JS twins in importer.html), draft 8: used by the room tones vol7_cedar_stand, vol7_headland, vol7_shore, vol1_apron_night. No `[air:wind]` layer yet: the text names a wind eight times in vols 6-7, none of them weather |
@@ -345,7 +352,7 @@ The beds are `author_vn_beds.py` ROOM_TONES (noise and drops, no pitch;
 12), vol 7 from ch1 to "no longer raining" in ch21 (85), the Missing
 Link's night in vol 1 (14), three single scenes.
 
-304 `[sfx:]` cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
+424 `[sfx:]` cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
 not committed, so on another machine:
 
 ```bash

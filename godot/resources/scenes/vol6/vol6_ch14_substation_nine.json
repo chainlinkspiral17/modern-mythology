@@ -295,7 +295,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:dusk][shot:establish]He pulls into Nate's driveway at seven oh-two.",
+   "text": "[mood:dusk][shot:establish][sfx:vn_pull_in 0.4]He pulls into Nate's driveway at seven oh-two.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/056.mp3"
   },
   {

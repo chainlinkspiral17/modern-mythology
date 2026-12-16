@@ -137,7 +137,7 @@
     },
     {
       "t": "narrate",
-      "text": "He lights the cigarette. Inhales deep.",
+      "text": "[sfx:vn_strike_light 0.4]He lights the cigarette. Inhales deep.",
       "voice": "assets/audio/voice/vol5_ch21_world/025.mp3"
     },
     {
@@ -630,7 +630,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:macro_haze][shot:insert smoke_ring~]He lights the cigarette. He inhales.",
+      "text": "[mood:macro_haze][shot:insert smoke_ring~][sfx:vn_strike_light 0.4]He lights the cigarette. He inhales.",
       "voice": "assets/audio/voice/vol5_ch21_world/116.ogg"
     },
     {

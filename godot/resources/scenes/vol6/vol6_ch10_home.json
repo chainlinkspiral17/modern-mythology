@@ -35,7 +35,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:morning_bright][shot:closeup graciela]His grandmother is at the kitchen window when he pulls into the driveway. She has been at the window since six forty-five, the same as every morning since June. She has a cup of espresso.",
+   "text": "[mood:morning_bright][shot:closeup graciela][sfx:vn_pull_in 0.25 @25%]His grandmother is at the kitchen window when he pulls into the driveway. She has been at the window since six forty-five, the same as every morning since June. She has a cup of espresso.",
    "voice": "assets/audio/voice/vol6_ch10_home/006.ogg"
   },
   {

@@ -855,7 +855,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:wide station]They reached the county line at seven fifty-two AM.\n\nMiriam pulled into a gas station just past the sign. She got out, stretched, filled the tank, came back. She turned to Natalie.",
+      "text": "[shot:wide station][sfx:vn_pull_in 0.35 @29%]They reached the county line at seven fifty-two AM.\n\nMiriam pulled into a gas station just past the sign. She got out, stretched, filled the tank, came back. She turned to Natalie.",
       "voice": "assets/audio/voice/vol5_ch18_moon/158.mp3"
     },
     {
@@ -951,7 +951,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:county_line_station][shot:establish]She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
+      "text": "[view:county_line_station][shot:establish][sfx:vn_pull_away 0.4 @58%]She stood at the edge of the gas station parking lot and watched the Subaru pull out, turn west, cross the overpass, and disappear.",
       "voice": "assets/audio/voice/vol5_ch18_moon/174.ogg"
     },
     {

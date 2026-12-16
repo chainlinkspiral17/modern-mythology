@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:kowalski_front_yard]He pulls into the driveway at eleven fifty-two.",
+   "text": "[view:kowalski_front_yard][sfx:vn_pull_in 0.4]He pulls into the driveway at eleven fifty-two.",
    "voice": "assets/audio/voice/vol6_ch13_home/006.mp3"
   },
   {

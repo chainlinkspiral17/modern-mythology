@@ -61,7 +61,7 @@
     },
     {
       "t": "narrate",
-      "text": "She pulls up outside his house and lights a cigarette. She shouldn’t, but she is."
+      "text": "[sfx:vn_strike_light 0.4 @43%]She pulls up outside his house and lights a cigarette. She shouldn’t, but she is."
     },
     {
       "t": "narrate",

@@ -493,7 +493,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bourbon]Antonio stood at the desk. The bottle of bourbon at his elbow looked, suddenly, less like a bad decision and more like a tool whose specific function he was about to need. He uncapped it. Poured one finger into the chipped glass on the desk. Drank it.",
+      "text": "[shot:insert bourbon][sfx:vn_pour 0.3 @75%]Antonio stood at the desk. The bottle of bourbon at his elbow looked, suddenly, less like a bad decision and more like a tool whose specific function he was about to need. He uncapped it. Poured one finger into the chipped glass on the desk. Drank it.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/092.mp3"
     },
     {
@@ -883,7 +883,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Outside, somewhere around the corner, the older man in the charcoal suit was walking, unhurried, back toward the dark sedan he had parked carefully in the shadow of the dumpster. He flicked the cigarette into the gutter. He got into the sedan. He drove away.",
+      "text": "[shot:establish][sfx:vn_pull_away 0.25 @95%]Outside, somewhere around the corner, the older man in the charcoal suit was walking, unhurried, back toward the dark sedan he had parked carefully in the shadow of the dumpster. He flicked the cigarette into the gutter. He got into the sedan. He drove away.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/162.mp3"
     },
     {

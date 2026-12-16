@@ -29,7 +29,7 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:dawn_warm]The truck is in the lot when Ben pulls in at five fifty-three.",
+   "text": "[trip:1.2][mood:dawn_warm][sfx:vn_pull_in 0.4 @47%]The truck is in the lot when Ben pulls in at five fifty-three.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/005.mp3"
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:school_field_lot_arrivals cut]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
+   "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg"
   },
   {
@@ -168,7 +168,7 @@
   },
   {
    "t": "narrate",
-   "text": "Tucker Mitchell pulls in third at five fifty-seven in the Tacoma his father gave him in May. Tucker is six-foot-five and weighs two-sixty and has, over the past year, been the team's left tackle.",
+   "text": "[sfx:vn_pull_in 0.3]Tucker Mitchell pulls in third at five fifty-seven in the Tacoma his father gave him in May. Tucker is six-foot-five and weighs two-sixty and has, over the past year, been the team's left tackle.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/032.ogg"
   },
   {
@@ -594,7 +594,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:day_bright][shot:establish]Coach K, at the field gate, claps once.",
+   "text": "[mood:day_bright][shot:establish][sfx:vn_clap 0.5 @72%]Coach K, at the field gate, claps once.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/111.mp3"
   },
   {

@@ -426,7 +426,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert coffee]She poured the eighth coffee.",
+      "text": "[shot:insert coffee][sfx:vn_pour 0.35]She poured the eighth coffee.",
       "t": "narrate"
     },
     {

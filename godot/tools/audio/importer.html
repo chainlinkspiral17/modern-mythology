@@ -2111,6 +2111,151 @@ function sfx_vn_typewriter(sr) {
   const stop = _vnModal(sr, 1.9, [[180,1.0,40],[420,0.5,60]], [[1.52,1.0]], 7315, 0.5, 0);
   return _vnMix(1.0, _vnScale(keys, 0.26), _vnScale(bell, 0.16), _vnScale(ratchet, 0.22), _vnScale(stop, 0.35));
 }
+// VN foley, kit 4 (2026-12-18) · twins of slowstick_synth.py's
+function _vnRand(rng) { return (rng() + 1.0) * 0.5; }
+function sfx_vn_pour(sr) {
+  const T = 2.3, n = Math.floor(T * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(7401);
+  for (let k = 0; k < 170; k++) {
+    const t0 = 0.06 + _vnRand(rng) * 1.85;
+    const fill = t0 / 1.9;
+    const f0 = (620.0 + 900.0 * fill) * (0.70 + 0.75 * _vnRand(rng));
+    const tau = 0.010 + 0.016 * _vnRand(rng);
+    const amp = (0.10 + 0.30 * _vnRand(rng)) * Math.min(1, t0 / 0.15) * Math.min(1, (1.95 - t0) / 0.25 + 0.2);
+    const i0 = Math.floor(t0 * sr), m = Math.floor(tau * 6.0 * sr);
+    let ph = 0;
+    for (let j = 0; j < m; j++) {
+      if (i0 + j >= n) break;
+      const u = j * dt;
+      ph += f0 * (1.0 + 0.18 * u / tau) * dt;
+      out[i0 + j] += Math.sin(2 * Math.PI * ph) * amp * Math.exp(-u / tau);
+    }
+  }
+  let lo = 0;
+  const aLo = dt / (1 / (2 * Math.PI * 220) + dt);
+  for (let i = 0; i < n; i++) { lo += aLo * (out[i] - lo); out[i] -= lo; }
+  const stream = _vnBandNoise(sr, T, [[0.02, 1.95, 0.20]], 7402, 900, 4200);
+  return _vnMix(0.50, out, stream);
+}
+function sfx_vn_pull_away(sr) {
+  const T = 3.8;
+  const rpm = (t) => {
+    if (t < 0.3) return 850;
+    if (t < 1.7) return 850 + 1500 * Math.pow((t - 0.3) / 1.4, 0.8);
+    if (t < 1.95) return 2350 - 800 * (t - 1.7) / 0.25;
+    return 1550 + 500 * Math.min(1, (t - 1.95) / 1.5);
+  };
+  const gain = (t) => {
+    const away = 1 / (1 + Math.pow(Math.max(0, t - 1.0), 2) * 1.1);
+    return Math.min(1, t / 0.12) * away * Math.min(1, (T - t) / 0.6);
+  };
+  const eng = _vnEngine(sr, T, rpm, gain, 7403);
+  const tyres = _vnBandNoise(sr, T, [[0.35, 2.6, 0.22]], 7404, 350, 2200);
+  return _vnMix(0.40, eng, tyres);
+}
+function sfx_vn_pull_in(sr) {
+  const T = 3.6;
+  const rpm = (t) => (t < 1.8) ? 1900 - 900 * (t / 1.8) : Math.max(800, 1000 - 200 * (t - 1.8) / 0.5);
+  const gain = (t) => {
+    const near = 1 / (1 + Math.pow(Math.max(0, 1.9 - t), 2) * 1.6);
+    return near * Math.min(1, t / 0.4) * Math.min(1, (T - t) / 0.5);
+  };
+  const eng = _vnEngine(sr, T, rpm, gain, 7405);
+  const tyres = _vnBandNoise(sr, T, [[0.6, 1.9, 0.24], [2.45, 0.25, 0.10]], 7406, 350, 2600);
+  return _vnMix(0.40, eng, tyres);
+}
+function sfx_vn_paper(sr) {
+  const T = 1.1, n = Math.floor(T * sr);
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(7407);
+  for (let k = 0; k < 46; k++) {
+    const t0 = 0.04 + _vnRand(rng) * 0.92;
+    const amp = 0.12 + 0.5 * Math.pow(_vnRand(rng), 2);
+    const i0 = Math.floor(t0 * sr);
+    const m = Math.max(2, Math.floor((0.0015 + 0.004 * _vnRand(rng)) * sr));
+    let hp = 0;
+    for (let j = 0; j < m; j++) {
+      if (i0 + j >= n) break;
+      const x = rng();
+      hp += 0.35 * (x - hp);
+      out[i0 + j] += (x - hp) * amp * (1 - j / m);
+    }
+  }
+  const strokes = _vnBandNoise(sr, T, [[0.05, 0.38, 0.30], [0.55, 0.42, 0.26]], 7408, 1800, 7000);
+  return _vnMix(0.80, out, strokes);
+}
+function sfx_vn_strike_light(sr) {
+  const T = 1.2, n = Math.floor(T * sr), dt = 1 / sr;
+  const rng = makeNoiseRng(7409);
+  const out = new Float32Array(n);
+  let lp = 0;
+  const a = dt / (1 / (2 * Math.PI * 900) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const x = rng();
+    lp += a * (x - lp);
+    let flare = 0;
+    if (t >= 0.16) {
+      const u = t - 0.16;
+      flare = Math.min(1, u / 0.02) * (0.85 * Math.exp(-u / 0.10) + 0.15 * Math.exp(-u / 0.45));
+    }
+    out[i] = lp * flare * 2.2 * Math.min(1, (T - t) / 0.2);
+  }
+  const scratch = _vnBandNoise(sr, T, [[0.0, 0.17, 0.55]], 7410, 2500, 8000);
+  return _vnMix(0.55, out, scratch);
+}
+function _vnClaps(sr, seconds, events, seed) {
+  const n = Math.floor(seconds * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(seed);
+  const aLo = dt / (1 / (2 * Math.PI * 800) + dt);
+  for (const [t0, amp, dec, bright] of events) {
+    const hi = 2000 + 2500 * bright;
+    const aHi = dt / (1 / (2 * Math.PI * hi) + dt);
+    const i0 = Math.floor(t0 * sr), m = Math.floor(dec * 6.0 * sr);
+    let y1 = 0, y2 = 0;
+    for (let j = 0; j < m; j++) {
+      if (i0 + j >= n) break;
+      const x = rng();
+      y1 += aHi * (x - y1);
+      y2 += aLo * (x - y2);
+      out[i0 + j] += (y1 - y2) * amp * Math.exp(-(j * dt) / dec);
+    }
+  }
+  return out;
+}
+function _vnApplauseEvents(seconds, peakRate, rise, fallAt, seed) {
+  const rng = makeNoiseRng(seed);
+  const ev = [];
+  let t = 0.02;
+  while (t < seconds - 0.15) {
+    let shape;
+    if (t < rise) shape = 0.25 + 0.75 * t / rise;
+    else if (t < fallAt) shape = 1.0;
+    else shape = Math.pow(Math.max(0, 1.0 - (t - fallAt) / (seconds - 0.15 - fallAt)), 1.6);
+    const rate = Math.max(2.0, peakRate * shape);
+    t += (0.35 + 1.3 * _vnRand(rng)) / rate;
+    ev.push([t, 0.25 + 0.75 * _vnRand(rng), 0.010 + 0.014 * _vnRand(rng), _vnRand(rng)]);
+  }
+  return ev;
+}
+function sfx_vn_applause(sr) {
+  const T = 4.6;
+  return _vnScale(_vnClaps(sr, T, _vnApplauseEvents(T, 75.0, 0.45, 2.6, 7421), 7422), 0.62);
+}
+function sfx_vn_applause_small(sr) {
+  const T = 2.6;
+  return _vnScale(_vnClaps(sr, T, _vnApplauseEvents(T, 22.0, 0.30, 1.2, 7423), 7424), 0.85);
+}
+function sfx_vn_clap(sr) {
+  return _vnScale(_vnClaps(sr, 0.5, [[0.01, 1.0, 0.022, 0.7], [0.013, 0.5, 0.030, 0.2]], 7425), 0.95);
+}
+function sfx_vn_clap_slow(sr) {
+  const ev = [];
+  for (let k = 0; k < 4; k++) { ev.push([0.02 + k * 0.82, 1.0, 0.024, 0.55]); ev.push([0.023 + k * 0.82, 0.5, 0.034, 0.15]); }
+  return _vnScale(_vnClaps(sr, 3.2, ev, 7426), 0.90);
+}
 function _vnThunder(sr, seconds, bumps, seed, crack, lo, k) {
   const n = Math.floor(seconds * sr), dt = 1 / sr;
   const rng = makeNoiseRng(seed), rng2 = makeNoiseRng(seed + 17);
@@ -2148,6 +2293,15 @@ function sfx_vn_thunder_far(sr) {
   return _vnThunder(sr, 6.5, [[0,0.6,0.5,1.6],[1.4,0.5,0.6,2.0],[3.0,0.3,0.6,2.0]], 7322, 0, 200, 0.42);
 }
 const SFX_PRESETS = {
+  vn_pour:                    sfx_vn_pour,
+  vn_pull_away:               sfx_vn_pull_away,
+  vn_pull_in:                 sfx_vn_pull_in,
+  vn_paper:                   sfx_vn_paper,
+  vn_strike_light:            sfx_vn_strike_light,
+  vn_applause:                sfx_vn_applause,
+  vn_applause_small:          sfx_vn_applause_small,
+  vn_clap:                    sfx_vn_clap,
+  vn_clap_slow:               sfx_vn_clap_slow,
   vn_thunder:                 sfx_vn_thunder,
   vn_thunder_far:             sfx_vn_thunder_far,
   vn_typewriter:              sfx_vn_typewriter,

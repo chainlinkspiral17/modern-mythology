@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:night]Her grandmother is on the porch when she pulls up.",
+      "text": "[trip:1.2][mood:night][sfx:vn_pull_in 0.4 @74%]Her grandmother is on the porch when she pulls up.",
       "voice": "assets/audio/voice/vol6_ch21_porch/005.mp3"
     },
     {

@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_engine_off 0.35 @72%]Jesse pulls into the lot at five fifty-two. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
+   "text": "[sfx:vn_engine_off 0.35 @72%][sfx:vn_pull_in 0.4]Jesse pulls into the lot at five fifty-two. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/006.mp3"
   },
   {
@@ -616,7 +616,7 @@
   },
   {
    "t": "narrate",
-   "text": "Grid Failure ends. The applause is louder than the band's previous applause averages. By Jesse's count, the applause is the loudest applause the band has gotten for this song in twelve playings. The kid's whoop comes a quarter-second before the rest.",
+   "text": "[sfx:vn_applause 0.45]Grid Failure ends. The applause is louder than the band's previous applause averages. By Jesse's count, the applause is the loudest applause the band has gotten for this song in twelve playings. The kid's whoop comes a quarter-second before the rest.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/111.mp3"
   },
   {
@@ -773,7 +773,7 @@
   },
   {
    "t": "narrate",
-   "text": "The applause is not the Grid Failure applause. The applause is shorter. Quieter. The kind of applause a room gives a song that has just done something to it. The kid at the rail does not whoop.",
+   "text": "[sfx:vn_applause_small 0.4]The applause is not the Grid Failure applause. The applause is shorter. Quieter. The kind of applause a room gives a song that has just done something to it. The kid at the rail does not whoop.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/142.mp3"
   },
   {
@@ -805,7 +805,7 @@
   },
   {
    "t": "narrate",
-   "text": "The set ends at nine forty-three. The applause is what a small Texas venue audience gives a band that, in forty-five minutes, they have decided to remember.",
+   "text": "[sfx:vn_applause 0.4 @22%]The set ends at nine forty-three. The applause is what a small Texas venue audience gives a band that, in forty-five minutes, they have decided to remember.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/148.mp3"
   },
   {

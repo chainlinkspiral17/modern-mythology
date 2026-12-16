@@ -263,7 +263,7 @@
   },
   {
    "t": "narrate",
-   "text": "She pours a cup.",
+   "text": "[sfx:vn_pour 0.35]She pours a cup.",
    "voice": "assets/audio/voice/vol6_ch17_porch/052.mp3"
   },
   {

@@ -579,7 +579,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:macro_haze][shot:establish]He pulled into the lot at Cape Perpetua at eight-eighteen. Two other vehicles — a foundation maintenance truck with a Vestergaard plaque on its tailgate, and an older Subaru he did not recognize.",
+      "text": "[mood:macro_haze][shot:establish][sfx:vn_pull_in 0.35]He pulled into the lot at Cape Perpetua at eight-eighteen. Two other vehicles — a foundation maintenance truck with a Vestergaard plaque on its tailgate, and an older Subaru he did not recognize.",
       "t": "narrate"
     },
     {

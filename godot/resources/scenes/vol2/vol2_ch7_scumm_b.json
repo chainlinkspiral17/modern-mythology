@@ -81,7 +81,7 @@
     },
     {
       "t": "narrate",
-      "text": "Someone in the dark starts clapping. Slow, and it doesn't stop when it should. Nobody joins in. I raised the pointer to find who it was and every head in every row turned around at once and they don't have faces.",
+      "text": "[sfx:vn_clap_slow 0.4 @9%]Someone in the dark starts clapping. Slow, and it doesn't stop when it should. Nobody joins in. I raised the pointer to find who it was and every head in every row turned around at once and they don't have faces.",
       "voice": "assets/audio/voice/vol2_ch7_scumm_b/015.mp3"
     },
     {

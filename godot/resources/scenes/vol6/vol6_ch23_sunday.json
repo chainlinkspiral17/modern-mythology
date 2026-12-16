@@ -544,7 +544,7 @@
   },
   {
    "t": "narrate",
-   "text": "The small group claps.",
+   "text": "[sfx:vn_applause_small 0.4]The small group claps.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/094.mp3"
   },
   {

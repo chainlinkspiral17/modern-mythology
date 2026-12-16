@@ -95,7 +95,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:candlelight_low][shot:insert bourbon]He poured himself a bourbon. Neat. No ice. Ice was for the weak. Ice diluted the truth of the thing.",
+   "text": "[mood:candlelight_low][shot:insert bourbon][sfx:vn_pour 0.3]He poured himself a bourbon. Neat. No ice. Ice was for the weak. Ice diluted the truth of the thing.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/018.mp3"
   },
   {
@@ -467,7 +467,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert photo]He poured another bourbon. He drank it standing. He looked at the card, and he looked at the photograph of his wife on the wall opposite the desk — the photograph he had not replaced in twenty-three years,",
+   "text": "[shot:insert photo][sfx:vn_pour 0.3]He poured another bourbon. He drank it standing. He looked at the card, and he looked at the photograph of his wife on the wall opposite the desk — the photograph he had not replaced in twenty-three years,",
    "voice": "assets/audio/voice/vol5_ch4_emperor/089.ogg"
   },
   {
@@ -584,7 +584,7 @@
   },
   {
    "t": "narrate",
-   "text": "He poured another, at the bar. Sammy pretended not to notice.",
+   "text": "[sfx:vn_pour 0.3]He poured another, at the bar. Sammy pretended not to notice.",
    "voice": "assets/audio/voice/vol5_ch4_emperor/112.mp3"
   },
   {

@@ -127,7 +127,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert mug]She poured herself coffee into a chipped mug that declared World's Okayest Weaver. The mug had been a gift from her sister three Christmases ago. The sister had meant it ironically. Mackenzie used the mug sincerely.",
+      "text": "[shot:insert mug][sfx:vn_pour 0.35]She poured herself coffee into a chipped mug that declared World's Okayest Weaver. The mug had been a gift from her sister three Christmases ago. The sister had meant it ironically. Mackenzie used the mug sincerely.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/024.mp3"
     },
     {
@@ -413,7 +413,7 @@
     },
     {
       "t": "narrate",
-      "text": "Theriot, maybe, from the volunteer crew that had cleared the storm drains last spring — gave him a tight little wave and pulled away.",
+      "text": "[sfx:vn_pull_away 0.3 @91%]Theriot, maybe, from the volunteer crew that had cleared the storm drains last spring — gave him a tight little wave and pulled away.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/079.ogg"
     },
     {

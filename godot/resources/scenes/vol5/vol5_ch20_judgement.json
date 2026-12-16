@@ -689,7 +689,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert letter]Jimmy sat down at the desk. He opened the envelope. He read the letter. He read it twice. He set it down.",
+      "text": "[shot:insert letter][sfx:vn_paper 0.4 @27%]Jimmy sat down at the desk. He opened the envelope. He read the letter. He read it twice. He set it down.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/126.ogg"
     },
     {

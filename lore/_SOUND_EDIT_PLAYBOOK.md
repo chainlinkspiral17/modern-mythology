@@ -310,6 +310,23 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
   at the same peak where steady wind is -18). Set the view's `gain` in
   `locale_ambient.json` by the MEAN, measured.
 
+### 2026-12-18 — kit 4: the picture decides whether a car is heard
+
+- "He pulls into the driveway" is the driver's line, but the PICTURE is
+  the yard: the audience is outside the car and hears it arrive. Cue a
+  vehicle by the view, not by whose sentence it is: an outdoor view at
+  0.35-0.4, an indoor view at 0.25 (heard through the wall), a cab view
+  not at all (the cab bed is the engine). `weather.json`'s `outdoors` and
+  `cabs` lists answer it per node.
+- The regex for "pulls out" also finds a dagger, a Capri Sun, a five and a
+  chair. 133 vehicle hits read, 56 cued; 71 pour hits read, 43 cued (not
+  syrup, not a sink, not "had poured").
+- A long one-shot late in a line (`@90%`) runs on over the next line. For
+  a car going away that is right; do not shorten the sound to fit.
+- A procedural pour is bubbles: short rising sines whose pitch climbs as
+  the cup fills, over a band of noise. High-pass their sum (a decaying
+  sine has a DC step; 170 of them make a rumble).
+
 ## TEMPLATE
 
 ```

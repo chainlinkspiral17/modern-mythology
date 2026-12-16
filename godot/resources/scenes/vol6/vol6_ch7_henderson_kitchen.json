@@ -112,7 +112,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]Eileen pours coffee. She pours one for herself, one for Ben, one for Jesse — even though Jesse does not drink coffee, has never drunk coffee, has, on the occasions Eileen has offered, declined politely. Tonight Jesse takes the cup.",
+      "text": "[shot:insert coffee][sfx:vn_pour 0.35]Eileen pours coffee. She pours one for herself, one for Ben, one for Jesse — even though Jesse does not drink coffee, has never drunk coffee, has, on the occasions Eileen has offered, declined politely. Tonight Jesse takes the cup.",
       "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/021.mp3"
     },
     {

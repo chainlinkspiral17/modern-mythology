@@ -44,7 +44,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
+      "text": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%][sfx:vn_pull_in 0.3]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/008.mp3"
     },
     {

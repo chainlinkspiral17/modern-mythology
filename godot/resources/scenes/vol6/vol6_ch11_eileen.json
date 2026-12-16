@@ -597,7 +597,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen goes to her Honda. Eileen pulls out. Eileen drives off.",
+      "text": "[sfx:vn_pull_away 0.25 @42%]Eileen goes to her Honda. Eileen pulls out. Eileen drives off.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/102.mp3"
     },
     {

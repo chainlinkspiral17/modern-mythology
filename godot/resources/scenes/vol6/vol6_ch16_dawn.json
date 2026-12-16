@@ -609,7 +609,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish][sfx:vn_engine_start 0.35 @38%]BT gets in the Altima. He starts the engine. He pulls out of the lot.",
+   "text": "[shot:establish][sfx:vn_engine_start 0.35 @38%][sfx:vn_pull_away 0.4 @65%]BT gets in the Altima. He starts the engine. He pulls out of the lot.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/109.mp3"
   },
   {
@@ -669,7 +669,7 @@
   },
   {
    "t": "narrate",
-   "text": "His grandmother is at the kitchen window when he pulls in.",
+   "text": "[sfx:vn_pull_in 0.25 @79%]His grandmother is at the kitchen window when he pulls in.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/121.mp3"
   },
   {

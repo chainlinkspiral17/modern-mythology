@@ -548,7 +548,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]He reads it twice. He puts the phone on the counter. He pours his coffee.",
+      "text": "[shot:insert phone][sfx:vn_pour 0.35 @73%]He reads it twice. He puts the phone on the counter. He pours his coffee.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/105.mp3"
     },
     {

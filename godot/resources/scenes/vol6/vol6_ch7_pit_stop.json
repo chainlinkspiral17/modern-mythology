@@ -237,7 +237,7 @@
   },
   {
    "t": "narrate",
-   "text": "She unfolds it.",
+   "text": "[sfx:vn_paper 0.4]She unfolds it.",
    "voice": "assets/audio/voice/vol6_ch7_pit_stop/041.mp3"
   },
   {
@@ -341,7 +341,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish_diner]Lydia arrives with the coffee. They both pause. Lydia pours. Lydia leaves.",
+   "text": "[shot:establish_diner][sfx:vn_pour 0.35 @65%]Lydia arrives with the coffee. They both pause. Lydia pours. Lydia leaves.",
    "voice": "assets/audio/voice/vol6_ch7_pit_stop/058.mp3"
   },
   {

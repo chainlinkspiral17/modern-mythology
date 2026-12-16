@@ -574,7 +574,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert note]Nicola picked up the paper. She unfolded it. Inside, in clear, careful handwriting, three words and a phone number.",
+      "text": "[shot:insert note][sfx:vn_paper 0.4 @24%]Nicola picked up the paper. She unfolded it. Inside, in clear, careful handwriting, three words and a phone number.",
       "voice": "assets/audio/voice/vol5_ch3_empress/092.mp3"
     },
     {

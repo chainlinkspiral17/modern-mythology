@@ -291,7 +291,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]I nodded and he poured coffee for himself and the other men in the room. He pulled his pin from the clip on his notebook and tapped the butt, clicking it ready.",
+      "text": "[shot:insert coffee][sfx:vn_pour 0.35 @8%]I nodded and he poured coffee for himself and the other men in the room. He pulled his pin from the clip on his notebook and tapped the butt, clicking it ready.",
       "voice": "assets/audio/voice/vol2_ch9_truck/056.mp3"
     },
     {

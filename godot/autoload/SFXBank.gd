@@ -70,6 +70,16 @@ const PRESET_MAP := {
 	"vn_ringback":             ["vn", "vn_ringback.wav"],
 	"vn_typewriter":          ["vn", "vn_typewriter.wav"],
 	"vn_typewriter_bell":     ["vn", "vn_typewriter_bell.wav"],
+	# VN foley, kit 4 (draft 9): vehicles, a drink poured, paper, a light struck
+	"vn_pour":                ["vn", "vn_pour.wav"],
+	"vn_pull_away":           ["vn", "vn_pull_away.wav"],
+	"vn_pull_in":             ["vn", "vn_pull_in.wav"],
+	"vn_paper":               ["vn", "vn_paper.wav"],
+	"vn_strike_light":        ["vn", "vn_strike_light.wav"],
+	"vn_applause":            ["vn", "vn_applause.wav"],
+	"vn_applause_small":      ["vn", "vn_applause_small.wav"],
+	"vn_clap":                ["vn", "vn_clap.wav"],
+	"vn_clap_slow":           ["vn", "vn_clap_slow.wav"],
 	# the weather's one-shots (THE SOUND PASS draft 7)
 	"vn_thunder":             ["vn", "vn_thunder.wav"],
 	"vn_thunder_far":         ["vn", "vn_thunder_far.wav"],

@@ -109,7 +109,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:insert cup]Tem poured. The cup was the cup Tem had given her Thursday night — a heavy ceramic cup that Tem had said her grandfather had bought at the estate sale of a woman who had run a pottery in the cheese-factory-town until 1991.",
+   "text": "[shot:insert cup][sfx:vn_pour 0.35]Tem poured. The cup was the cup Tem had given her Thursday night — a heavy ceramic cup that Tem had said her grandfather had bought at the estate sale of a woman who had run a pottery in the cheese-factory-town until 1991.",
    "t": "narrate"
   },
   {

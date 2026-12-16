@@ -564,7 +564,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert eviction_notice]She picked up the eviction notice. She tore the envelope open with her thumbnail. She read the notice. The notice said exactly what she had known it would say. The notice gave her thirty days.",
+      "text": "[shot:insert eviction_notice][sfx:vn_paper 0.4 @18%]She picked up the eviction notice. She tore the envelope open with her thumbnail. She read the notice. The notice said exactly what she had known it would say. The notice gave her thirty days.",
       "voice": "assets/audio/voice/vol5_ch16_tower/112.mp3"
     },
     {

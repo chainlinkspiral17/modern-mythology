@@ -382,7 +382,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:lunch][shot:establish]A customer at the counter asks for a refill on her coffee. Jesse pours it. Jesse smiles at her, the warm professional smile he has been using at the Pit Stop since he was fifteen. The customer smiles back. The customer does not know. The rain keeps coming.",
+   "text": "[mood:lunch][shot:establish][sfx:vn_pour 0.35 @23%]A customer at the counter asks for a refill on her coffee. Jesse pours it. Jesse smiles at her, the warm professional smile he has been using at the Pit Stop since he was fifteen. The customer smiles back. The customer does not know. The rain keeps coming.",
    "voice": "assets/audio/voice/vol6_ch4_pit_stop/067.mp3"
   },
   {

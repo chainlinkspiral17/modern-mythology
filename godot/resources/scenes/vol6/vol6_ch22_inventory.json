@@ -1541,7 +1541,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup abuela]His grandmother is at the kitchen window when he pulls in. She has been at the kitchen window every morning since June. She has her coffee.",
+   "text": "[shot:closeup abuela][sfx:vn_pull_in 0.25 @33%]His grandmother is at the kitchen window when he pulls in. She has been at the kitchen window every morning since June. She has her coffee.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/263.mp3"
   },
   {

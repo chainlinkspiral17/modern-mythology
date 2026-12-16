@@ -427,7 +427,7 @@
     },
     {
       "t": "narrate",
-      "text": "The sheet, at twelve forty-two when Ben pulls into the lot, is already up. It has, by his angle from the lot, been up long enough that two of the kids — Marcus and Tucker — are already at the corkboard reading.",
+      "text": "[sfx:vn_pull_in 0.4 @17%]The sheet, at twelve forty-two when Ben pulls into the lot, is already up. It has, by his angle from the lot, been up long enough that two of the kids — Marcus and Tucker — are already at the corkboard reading.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/077.mp3"
     },
     {
@@ -571,7 +571,7 @@
     },
     {
       "t": "narrate",
-      "text": "Marcus, at the lot, gets in his mother's car. Marcus's mother, in the driver's seat, has been waiting. Marcus's mother waves at Ben from the car. Ben waves back. The car pulls out.",
+      "text": "[sfx:vn_pull_away 0.4 @90%]Marcus, at the lot, gets in his mother's car. Marcus's mother, in the driver's seat, has been waiting. Marcus's mother waves at Ben from the car. Ben waves back. The car pulls out.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/102.mp3"
     },
     {
@@ -675,7 +675,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tucker hangs up. Tucker gets in the Tacoma. Tucker pulls out.",
+      "text": "[sfx:vn_pull_away 0.4 @72%]Tucker hangs up. Tucker gets in the Tacoma. Tucker pulls out.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/119.mp3"
     },
     {

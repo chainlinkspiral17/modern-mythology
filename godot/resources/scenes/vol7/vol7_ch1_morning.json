@@ -175,7 +175,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee][sfx:vn_cup_down 0.35 @45%]Tem brought the coffee. Tem poured Lena's cup first. When she set the cup down she put two fingers against the back of Lena's wrist for a beat. Just two fingers. Just a beat.",
+      "text": "[shot:insert coffee][sfx:vn_cup_down 0.35 @45%][sfx:vn_pour 0.35 @14%]Tem brought the coffee. Tem poured Lena's cup first. When she set the cup down she put two fingers against the back of Lena's wrist for a beat. Just two fingers. Just a beat.",
       "voice": "assets/audio/voice/vol7_ch1_morning/032.mp3"
     },
     {
@@ -954,7 +954,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert eggs]After the eggs Tem made a second pot of coffee. She poured the three of them and sat back down. The rain on the roof had not changed. The cabin was at sixty-one degrees by the thermometer.",
+      "text": "[shot:insert eggs][sfx:vn_pour 0.35 @26%]After the eggs Tem made a second pot of coffee. She poured the three of them and sat back down. The rain on the roof had not changed. The cabin was at sixty-one degrees by the thermometer.",
       "voice": "assets/audio/voice/vol7_ch1_morning/147.mp3"
     },
     {

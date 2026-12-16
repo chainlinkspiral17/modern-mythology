@@ -52,7 +52,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pickup]At 15:04, a black pickup truck with Louisiana plates pulls into the lot. The truck does not pull up to a pump.",
+      "text": "[shot:insert pickup][sfx:vn_pull_in 0.25]At 15:04, a black pickup truck with Louisiana plates pulls into the lot. The truck does not pull up to a pump.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/009.ogg"
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert van]The pickup window goes up. The van pulls out of the lot and turns south on Gallatin.",
+      "text": "[shot:insert van][sfx:vn_pull_away 0.25 @32%]The pickup window goes up. The van pulls out of the lot and turns south on Gallatin.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/017.ogg"
     },
     {
@@ -158,7 +158,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright][shot:establish]The pickup pulls out of the lot and turns north on Gallatin.",
+      "text": "[mood:day_bright][shot:establish][sfx:vn_pull_away 0.25]The pickup pulls out of the lot and turns north on Gallatin.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/028.mp3"
     },
     {

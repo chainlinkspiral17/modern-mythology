@@ -169,7 +169,7 @@
     },
     {
       "t": "narrate",
-      "text": "Applause, of course. Joe KU, the oldest son stands up and walks to the podium. The senior son in my psychology class. He is dressed the nicest in the room, wearing a three-piece suit.",
+      "text": "[sfx:vn_applause 0.4]Applause, of course. Joe KU, the oldest son stands up and walks to the podium. The senior son in my psychology class. He is dressed the nicest in the room, wearing a three-piece suit.",
       "voice": "assets/audio/voice/vol2_ch10_frank/031.mp3"
     },
     {

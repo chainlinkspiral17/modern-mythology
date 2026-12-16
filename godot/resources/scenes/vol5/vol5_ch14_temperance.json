@@ -99,7 +99,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert mug]He poured coffee into a mug that inexplicably featured a cartoon narwhal.",
+      "text": "[shot:insert mug][sfx:vn_pour 0.35]He poured coffee into a mug that inexplicably featured a cartoon narwhal.",
       "voice": "assets/audio/voice/vol5_ch14_temperance/019.mp3"
     },
     {

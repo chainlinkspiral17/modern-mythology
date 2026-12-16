@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 9: foley kit 4 — cars, a drink poured, paper, a light (unheard).**
+- Ranked what the text still asked for after kits 1-3: a vehicle arriving
+  or leaving (133 lines, 64 of them vol 6), a drink poured (71), paper
+  handled (13), a cigarette or candle lit (5).
+- Nine presets in `slowstick_synth.py` with JS twins (levels agree to 10%):
+  `vn_pull_in` (coming on, slowing, tyres on gravel, at idle),
+  `vn_pull_away` (off idle, up through first, gone), `vn_pour` (a stream
+  and bubbles whose pitch climbs as the cup fills), `vn_paper`,
+  `vn_strike_light`, `vn_applause` (a bar room: up fast, held, down to the
+  last few hands), `vn_applause_small`, `vn_clap`, `vn_clap_slow`. In
+  SFXBank; `render_missing_sfx.py` renders them.
+- 120 cues by reading every hit: 33 arrivals, 23 departures, 43 pours, 7
+  papers, 5 lights, 6 applauses (the Foxhole set x3, Sunday's small
+  group, vol 2 ch10, vol 3 ch4), Coach K's one clap x2, the slow clap in
+  the dark (vol 2 ch7). A vehicle is cued by the PICTURE: an outdoor view
+  at 0.35-0.4, an indoor one at 0.25, a cab view not at all. 424 `[sfx:]`
+  cues in the novel now.
+- Not cued, with the reason: the Shillelagh (the text says "without
+  sound"); the Vinton bus and the Greyhound (a diesel; the kit's engine is
+  a four-cylinder); BT's own driving at El Rancho (cab views); syrup,
+  sauce packets, coffee down a sink.
+- c238 and c239 read (twenty-four lines, vols 5, 6, 7): clean.
+- Trace: vol 6 ch16_dawn n110 fires the starter and then the pull-away on
+  one line; vol 7 ch1 n32 the pour and then the cup.
+- Draft 10 targets: the user's ear on kit 4 (the pour is the riskiest
+  sound in the bank); a crowd's cheer and the kid's whoop at the Foxhole
+  (voices: recordings); a diesel;
+  `pre` on arrivals where the line reports a car already there; the
+  survey report from the Deck.
+
 **2026-12-18 · THE SOUND PASS draft 8: wind and surf; the cabin from outside (unheard).**
 - Two instruments in `slowstick_synth.py` (and their JS twins in
   importer.html): `wind` (noise through a low-pass whose cutoff and level

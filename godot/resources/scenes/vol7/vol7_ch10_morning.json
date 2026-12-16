@@ -218,7 +218,7 @@
       "t": "narrate"
     },
     {
-      "text": "Kai poured. He brought one cup to the bedroom door and stood there a beat without knocking and decided against. He set the cup on the side table outside the bedroom where Lena kept the lamp she did not use.",
+      "text": "[sfx:vn_pour 0.35]Kai poured. He brought one cup to the bedroom door and stood there a beat without knocking and decided against. He set the cup on the side table outside the bedroom where Lena kept the lamp she did not use.",
       "t": "narrate"
     },
     {
@@ -308,7 +308,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert table]Kai poured himself a cup and sat at the table. Lena moved over from the chair. Finn brought his plate. The three of them ate.",
+      "text": "[shot:insert table][sfx:vn_pour 0.35]Kai poured himself a cup and sat at the table. Lena moved over from the chair. Finn brought his plate. The three of them ate.",
       "t": "narrate"
     },
     {
@@ -374,7 +374,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish_b]She poured. She came back to the table with the second pot.",
+      "text": "[shot:establish_b][sfx:vn_pour 0.35]She poured. She came back to the table with the second pot.",
       "t": "narrate"
     },
     {
@@ -720,7 +720,7 @@
       "t": "say"
     },
     {
-      "text": "She came to the table. Lena got up and got her a cup and poured. Tem sat in the chair Lena had been in. Lena stood by the kitchen counter behind her. The four of them looked at each other.",
+      "text": "[sfx:vn_pour 0.35 @28%]She came to the table. Lena got up and got her a cup and poured. Tem sat in the chair Lena had been in. Lena stood by the kitchen counter behind her. The four of them looked at each other.",
       "t": "narrate"
     },
     {

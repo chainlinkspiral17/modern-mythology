@@ -56,7 +56,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck]Her father pulls into the lot near the north boat ramp.",
+      "text": "[shot:insert truck][sfx:vn_pull_in 0.4]Her father pulls into the lot near the north boat ramp.",
       "voice": "assets/audio/voice/vol6_ch8_lake_palestine/010.mp3"
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "t": "narrate",
-      "text": "She pours coffee for both of them.",
+      "text": "[sfx:vn_pour 0.35]She pours coffee for both of them.",
       "voice": "assets/audio/voice/vol6_ch8_lake_palestine/029.mp3"
     },
     {

@@ -108,7 +108,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert paper]He crosses to the coffee pot. He pours a mug. He looks at the paper.",
+   "text": "[shot:insert paper][sfx:vn_pour 0.35 @44%]He crosses to the coffee pot. He pours a mug. He looks at the paper.",
    "voice": "assets/audio/voice/vol6_ch3_circle_k/018.mp3"
   },
   {

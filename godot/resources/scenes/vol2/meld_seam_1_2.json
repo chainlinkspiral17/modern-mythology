@@ -145,7 +145,7 @@
     },
     {
       "t": "narrate",
-      "text": "Aud poured. She never asked if you wanted more, she filled it to where it shook at the rim and didn't spill.",
+      "text": "[sfx:vn_pour 0.35]Aud poured. She never asked if you wanted more, she filled it to where it shook at the rim and didn't spill.",
       "voice": "assets/audio/voice/meld_seam_1_2/025.mp3"
     },
     {
