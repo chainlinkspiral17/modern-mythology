@@ -285,7 +285,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert crow]The crow, on the I-beam, made the small clicking sound it made when it had something to add to the conversation.",
+      "text": "[shot:insert crow][sfx:vn_crow_click 0.4 @22%]The crow, on the I-beam, made the small clicking sound it made when it had something to add to the conversation.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/056.mp3"
     },
     {

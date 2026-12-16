@@ -479,7 +479,7 @@
    "t": "say"
   },
   {
-   "text": "The crow made a single click in the throat.",
+   "text": "[sfx:vn_crow_click 0.4]The crow made a single click in the throat.",
    "t": "narrate"
   },
   {

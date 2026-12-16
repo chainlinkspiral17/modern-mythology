@@ -309,12 +309,18 @@ prose names most:
 | a doorbell (2) | `[preset]` | sfx/vn/vn_doorbell.wav |
 | a desk phone (1) | `[preset]` | sfx/vn/vn_desk_phone.wav |
 | a screen door slapping shut (1) | `[preset]` | sfx/vn/vn_screen_door.wav |
+| the crow's bell-note (vol 7 ch19, once) | `[preset]` | sfx/vn/vn_crow_bell.wav |
+| the crow's click in the throat (2) | `[preset]` | sfx/vn/vn_crow_click.wav |
+| an earbud's click (vol 1, 4) | `[preset]` | sfx/vn/vn_earbud_click.wav |
+| a stock scanner's beep (vol 6 ch22, 4) | `[preset]` | sfx/vn/vn_scanner_beep.wav |
+| a faucet's drip (vol 5 ch6, 7) | `[preset]` | sfx/vn/vn_tap_drip.wav |
+| a ring down the line, as the caller hears it (6) | `[preset]` | sfx/vn/vn_ringback.wav |
 | coffee poured (19 lines) | `[new]` | liquid: a recording |
 | a dog barking, a crow's call | `[new]` | a recording |
 | a truck pulling out / passing | `[new]` | a recording |
 | rain starting, thunder | `[defer]` | a bed change, not a one-shot |
 
-260 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
+292 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
 not committed, so on another machine:
 
 ```bash

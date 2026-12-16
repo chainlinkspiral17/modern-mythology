@@ -300,7 +300,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jimmy answered on the second ring. He always did. It was one of Jimmy's few unambiguous virtues.",
+      "text": "[sfx:vn_ringback 0.3]Jimmy answered on the second ring. He always did. It was one of Jimmy's few unambiguous virtues.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/059.mp3"
     },
     {

@@ -324,7 +324,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]They have nothing. Faust's earbud clicks and another sample comes up out of the queue.",
+      "text": "[shot:establish][sfx:vn_earbud_click 0.4 @31%]They have nothing. Faust's earbud clicks and another sample comes up out of the queue.",
       "voice": "assets/audio/voice/vol1_ch11_drugstore/052.mp3"
     },
     {

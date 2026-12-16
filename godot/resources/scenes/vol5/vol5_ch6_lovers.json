@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert faucet]The drip — drip — drip from the kitchen faucet was Philip Roberts's metronome this morning.",
+      "text": "[shot:insert faucet][sfx:vn_tap_drip 0.4][sfx:vn_tap_drip 0.4 @15%][sfx:vn_tap_drip 0.4 @24%]The drip — drip — drip from the kitchen faucet was Philip Roberts's metronome this morning.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/008.mp3"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert faucet]The faucet dripped.",
+      "text": "[shot:insert faucet][sfx:vn_tap_drip 0.4 @95%]The faucet dripped.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/019.mp3"
     },
     {
@@ -349,7 +349,7 @@
     },
     {
       "t": "narrate",
-      "text": "The drip continued its steady rhythm.",
+      "text": "[sfx:vn_tap_drip 0.4]The drip continued its steady rhythm.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/067.mp3"
     },
     {
@@ -488,7 +488,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert faucet]The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
+      "text": "[shot:insert faucet][sfx:vn_tap_drip 0.4 @99%]The bird outside the kitchen window had stopped chirping. The faucet kept dripping.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/094.ogg"
     },
     {
@@ -603,7 +603,7 @@
     },
     {
       "t": "narrate",
-      "text": "The drip continued.",
+      "text": "[sfx:vn_tap_drip 0.4]The drip continued.",
       "voice": "assets/audio/voice/vol5_ch6_lovers/116.mp3"
     },
     {

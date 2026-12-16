@@ -39,7 +39,7 @@
   },
   {
    "t": "narrate",
-   "text": "not whispering, exactly, but pitched under the fluorescents — and Diego at the shelf with the chain-issued scanner, beeping the codes back. The scanner beeps. Diego moves one can to the left. Beep. One can. Beep. One can.",
+   "text": "[sfx:vn_scanner_beep 0.35 @63%]not whispering, exactly, but pitched under the fluorescents — and Diego at the shelf with the chain-issued scanner, beeping the codes back. The scanner beeps. Diego moves one can to the left. Beep. One can. Beep. One can.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/007.mp3"
   },
   {
@@ -121,7 +121,7 @@
   },
   {
    "t": "narrate",
-   "text": "The beep.",
+   "text": "[sfx:vn_scanner_beep 0.35]The beep.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/020.mp3"
   },
   {
@@ -256,7 +256,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert scanner]The scanner beeps.",
+   "text": "[shot:insert scanner][sfx:vn_scanner_beep 0.35]The scanner beeps.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/047.mp3"
   },
   {
@@ -341,7 +341,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert scanner]The scanner beeps. He moves to the next can.",
+   "text": "[shot:insert scanner][sfx:vn_scanner_beep 0.35]The scanner beeps. He moves to the next can.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/064.mp3"
   },
   {

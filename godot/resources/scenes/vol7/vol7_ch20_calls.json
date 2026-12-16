@@ -315,7 +315,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert phone]Tem made one call. She called Marina in Eugene. The phone rang four times. Marina picked up on the fifth.",
+      "text": "[shot:insert phone][sfx:vn_ringback 0.3 @46%]Tem made one call. She called Marina in Eugene. The phone rang four times. Marina picked up on the fifth.",
       "t": "narrate"
     },
     {

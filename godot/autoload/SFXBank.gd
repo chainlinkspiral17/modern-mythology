@@ -61,6 +61,13 @@ const PRESET_MAP := {
 	"vn_text_send":            ["vn", "vn_text_send.wav"],
 	"vn_engine_start":        ["vn", "vn_engine_start.wav"],
 	"vn_engine_off":          ["vn", "vn_engine_off.wav"],
+	# kit 3 (2026-12-18)
+	"vn_crow_bell":            ["vn", "vn_crow_bell.wav"],
+	"vn_crow_click":           ["vn", "vn_crow_click.wav"],
+	"vn_earbud_click":         ["vn", "vn_earbud_click.wav"],
+	"vn_scanner_beep":         ["vn", "vn_scanner_beep.wav"],
+	"vn_tap_drip":             ["vn", "vn_tap_drip.wav"],
+	"vn_ringback":             ["vn", "vn_ringback.wav"],
 	# Patient Mister Glass kitchen foley
 	"kettle_hiss":            ["pmg", "kettle_hiss.wav"],
 	"knife_board":            ["pmg", "knife_board.wav"],

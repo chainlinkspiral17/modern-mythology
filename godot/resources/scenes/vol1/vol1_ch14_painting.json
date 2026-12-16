@@ -327,7 +327,7 @@
     },
     {
       "t": "narrate",
-      "text": "Faust's earbud clicks. A new sample comes up from the queue, an older woman's voice, smoky, warm, from the seventies.",
+      "text": "[sfx:vn_earbud_click 0.4]Faust's earbud clicks. A new sample comes up from the queue, an older woman's voice, smoky, warm, from the seventies.",
       "voice": "assets/audio/voice/vol1_ch14_painting/051.mp3"
     },
     {

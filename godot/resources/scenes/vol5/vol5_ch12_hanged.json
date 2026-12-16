@@ -665,7 +665,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Three forty-two AM. The bell rang.",
+      "text": "[shot:establish][sfx:vn_shop_bell 0.45 @26%]Three forty-two AM. The bell rang.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/127.mp3"
     },
     {

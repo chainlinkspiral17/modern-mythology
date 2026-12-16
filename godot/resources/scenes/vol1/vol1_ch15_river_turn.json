@@ -221,7 +221,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup person]The boat bucks. Water comes over the side. All three earbuds click at once, and the lifelines come up together, all of them, the whole queue, out loud, overlapping. It's a bar at closing time, a whole night in one breath.",
+      "text": "[shot:closeup person][sfx:vn_earbud_click 0.4 @24%]The boat bucks. Water comes over the side. All three earbuds click at once, and the lifelines come up together, all of them, the whole queue, out loud, overlapping. It's a bar at closing time, a whole night in one breath.",
       "voice": "assets/audio/voice/vol1_ch15_river_turn/037.mp3"
     },
     {

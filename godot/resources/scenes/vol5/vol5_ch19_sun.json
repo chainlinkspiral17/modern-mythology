@@ -394,7 +394,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]At ten twenty-three, the bell over the café door chimed.",
+      "text": "[shot:insert door][sfx:vn_shop_bell 0.5 @38%]At ten twenty-three, the bell over the café door chimed.",
       "voice": "assets/audio/voice/vol5_ch19_sun/070.ogg"
     },
     {

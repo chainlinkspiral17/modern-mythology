@@ -79,7 +79,7 @@
   },
   {
    "t": "narrate",
-   "text": "He dials a different number, one he has had saved for nine years, one he does not, himself, fully understand the identity of. The line picks up on the second ring.",
+   "text": "[sfx:vn_ringback 0.3 @77%]He dials a different number, one he has had saved for nine years, one he does not, himself, fully understand the identity of. The line picks up on the second ring.",
    "voice": "assets/audio/voice/vol6_ch4_speak_spell/015.ogg"
   },
   {

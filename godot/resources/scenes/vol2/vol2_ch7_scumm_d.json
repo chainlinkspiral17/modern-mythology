@@ -261,7 +261,7 @@
     },
     {
       "t": "narrate",
-      "text": "Called Cale at quarter past four and he picked up on the first ring because he's a senior and seniors don't sleep. Didn't tell him about the theater or Aud or the faces like spoons or the crab. Told him about the stick.",
+      "text": "[sfx:vn_ringback 0.3 @18%]Called Cale at quarter past four and he picked up on the first ring because he's a senior and seniors don't sleep. Didn't tell him about the theater or Aud or the faces like spoons or the crab. Told him about the stick.",
       "voice": "assets/audio/voice/vol2_ch7_scumm_d/051.mp3"
     },
     {

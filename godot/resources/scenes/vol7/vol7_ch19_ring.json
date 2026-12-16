@@ -356,7 +356,7 @@
       "t": "narrate"
     },
     {
-      "text": "The crow made a sound.",
+      "text": "[sfx:vn_crow_bell 0.45]The crow made a sound.",
       "t": "narrate"
     },
     {
@@ -376,7 +376,7 @@
       "t": "narrate"
     },
     {
-      "text": "[beat:hit][shot:insert door]Outside, on the porch of the cabin, somebody knocked.",
+      "text": "[beat:hit][shot:insert door][sfx:vn_knock 0.5 @68%]Outside, on the porch of the cabin, somebody knocked.",
       "t": "narrate"
     },
     {

@@ -398,7 +398,7 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off][shot:insert door]At five fourteen the bell at the street-level door rang.",
+      "text": "[panel:off][shot:insert door][sfx:vn_shop_bell 0.45 @30%]At five fourteen the bell at the street-level door rang.",
       "voice": "assets/audio/voice/vol5_ch18_moon/076.ogg"
     },
     {

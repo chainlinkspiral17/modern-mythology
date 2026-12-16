@@ -1987,7 +1987,57 @@ function sfx_vn_engine_off(sr) {
   const gain = (t) => t < 0.35 ? Math.min(1, t / 0.08) : Math.exp(-(t - 0.35) * 3.2) * Math.min(1, (1.3 - t) / 0.2);
   return _vnScale(_vnEngine(sr, 1.3, rpm, gain, 7233), 0.36);
 }
+// ─── VN FOLEY, KIT 3 (2026-12-18) ───
+function sfx_vn_crow_bell(sr) {
+  return _vnScale(_vnModal(sr, 4.5, [[196,1.0,0.9],[197.3,0.6,0.9],[392.5,0.45,1.2],[541,0.30,1.6],[1058,0.12,2.4]], [[0,1.0]], 7301, 0.0, 0), 0.22);
+}
+function sfx_vn_crow_click(sr) {
+  return _vnScale(_vnModal(sr, 0.18, [[1700,0.6,180],[2900,0.35,240],[700,0.3,150]], [[0,1.0]], 7302, 0.7, 0), 0.30);
+}
+function sfx_vn_earbud_click(sr) {
+  return _vnScale(_vnModal(sr, 0.08, [[3200,0.4,500],[1200,0.3,350]], [[0,1.0]], 7303, 0.5, 0), 0.25);
+}
+function sfx_vn_scanner_beep(sr) {
+  const n = Math.floor(0.12 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const env = Math.min(1, t / 0.005) * Math.min(1, Math.max(0, (0.09 - t) / 0.005));
+    out[i] = (Math.sin(2 * Math.PI * 2700 * t) + 0.3 * Math.sin(2 * Math.PI * 8100 * t)) * env * 0.14;
+  }
+  return out;
+}
+function sfx_vn_tap_drip(sr) {
+  const n = Math.floor(0.35 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  for (const [t0, f0, f1, g] of [[0.0, 650, 1550, 1.0], [0.09, 1100, 2100, 0.35]]) {
+    let ph = 0;
+    const i0 = Math.floor(t0 * sr);
+    for (let i = i0; i < n; i++) {
+      const t = (i - i0) * dt;
+      ph += (f0 + (f1 - f0) * Math.min(1, t / 0.045)) * dt;
+      out[i] += Math.sin(2 * Math.PI * ph) * Math.exp(-t * 55) * Math.min(1, t / 0.002) * g * 0.30;
+    }
+  }
+  return out;
+}
+function sfx_vn_ringback(sr) {
+  const n = Math.floor(1.8 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const env = Math.min(1, t / 0.02) * Math.min(1, Math.max(0, (1.6 - t) / 0.02));
+    out[i] = (Math.sin(2 * Math.PI * 440 * t) + Math.sin(2 * Math.PI * 480 * t)) * env * 0.08;
+  }
+  return out;
+}
 const SFX_PRESETS = {
+  vn_crow_bell:               sfx_vn_crow_bell,
+  vn_crow_click:              sfx_vn_crow_click,
+  vn_earbud_click:            sfx_vn_earbud_click,
+  vn_scanner_beep:            sfx_vn_scanner_beep,
+  vn_tap_drip:                sfx_vn_tap_drip,
+  vn_ringback:                sfx_vn_ringback,
   vn_engine_start:            sfx_vn_engine_start,
   vn_engine_off:              sfx_vn_engine_off,
   vn_light_switch:            sfx_vn_light_switch,

@@ -486,7 +486,7 @@
     },
     {
       "t": "narrate",
-      "text": "His earbud clicks.",
+      "text": "[sfx:vn_earbud_click 0.4]His earbud clicks.",
       "voice": "assets/audio/voice/vol1_ch12_history/078.mp3"
     },
     {

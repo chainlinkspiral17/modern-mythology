@@ -286,6 +286,17 @@ def main():
                                 problems.append((where, "opt %d check %s=%d "
                                                  "is the choice itself — "
                                                  "infinite loop" % (oi, k, i)))
+            # (2026-12-18) READ, NOT SPOKEN: a `say` whose role says it is a
+            # text, a chat or a letter must say HOW it arrives ("via"), or the
+            # engine stands its sender in the room (fourteen texts and F.T.'s
+            # note did). text / chat → "text"; letter / handwritten → "letter".
+            if t == "say":
+                role = str(n.get("role", "")).lower()
+                via = str(n.get("via", ""))
+                if ("letter" in role or "handwritten" in role) and via != "letter":
+                    problems.append((where, 'role "%s" needs "via": "letter"' % n.get("role")))
+                elif re.search(r"\b(text|chat)\b", role) and via not in ("text", "call"):
+                    problems.append((where, 'role "%s" needs "via": "text"' % n.get("role")))
             if t in ("say", "think", "show"):
                 cn = str(n.get("char", "")).strip()
                 if cn:

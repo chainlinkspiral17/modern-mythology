@@ -424,7 +424,7 @@
     },
     {
       "t": "narrate",
-      "text": "Upstairs, she hears the small creak of Sammy's bedroom door.",
+      "text": "[sfx:vn_door_open 0.3 @33%]Upstairs, she hears the small creak of Sammy's bedroom door.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/084.mp3"
     },
     {

@@ -234,7 +234,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]She reached for the phone. She thumbed the painter's contact. She pressed call. He picked up on the second ring.",
+      "text": "[shot:insert phone][sfx:vn_ringback 0.3 @70%]She reached for the phone. She thumbed the painter's contact. She pressed call. He picked up on the second ring.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/045.ogg"
     },
     {
@@ -426,7 +426,7 @@
     },
     {
       "t": "narrate",
-      "text": "Outside, the morning was already not what any morning had been. The sky had stopped being a sky. The sky had become a pressure.",
+      "text": "[view:graustark_chalk_wall_morning][shot:establish]Outside, the morning was already not what any morning had been. The sky had stopped being a sky. The sky had become a pressure.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/078.ogg"
     },
     {
@@ -704,7 +704,7 @@
     },
     {
       "t": "narrate",
-      "text": "His daughter picked up on the fourth ring.",
+      "text": "[sfx:vn_ringback 0.3]His daughter picked up on the fourth ring.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/129.ogg"
     },
     {

@@ -2751,7 +2751,76 @@ def sfx_vn_engine_off(sr):
     return _vn_scale(_vn_engine(sr, 1.3, rpm, gain, 7233), 0.36)
 
 
+# ─── VN FOLEY, KIT 3 (2026-12-18) · sounds that belong to one book each ───
+
+def sfx_vn_crow_bell(sr):
+    # vol 7 ch19: "The crow made a sound. ... quiet. One note. At a pitch Per
+    # felt before he heard. It moved through the cabin the way a sound moves
+    # through cedar. It was the bell. The crow rang." One low bell note,
+    # no strike to speak of, a long ring with a slow beat in it.
+    modes = [(196.0, 1.0, 0.9), (197.3, 0.6, 0.9), (392.5, 0.45, 1.2), (541.0, 0.30, 1.6), (1058.0, 0.12, 2.4)]
+    return _vn_scale(_vn_modal(sr, 4.5, modes, [(0.0, 1.0)], 7301, click=0.0), 0.22)
+
+
+def sfx_vn_crow_click(sr):
+    # The crow's click in the throat: dry, woody, once.
+    modes = [(1700.0, 0.6, 180.0), (2900.0, 0.35, 240.0), (700.0, 0.3, 150.0)]
+    return _vn_scale(_vn_modal(sr, 0.18, modes, [(0.0, 1.0)], 7302, click=0.7), 0.30)
+
+
+def sfx_vn_earbud_click(sr):
+    # vol 1: Faust's earbud clicks and another sample comes up.
+    return _vn_scale(_vn_modal(sr, 0.08, [(3200.0, 0.4, 500.0), (1200.0, 0.3, 350.0)], [(0.0, 1.0)], 7303, click=0.5), 0.25)
+
+
+def sfx_vn_scanner_beep(sr):
+    # A stock scanner taking a code.
+    n = int(0.12 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    for i in range(n):
+        t = i * dt
+        env = min(1.0, t / 0.005) * min(1.0, max(0.0, (0.09 - t) / 0.005))
+        out[i] = (math.sin(2.0 * math.pi * 2700.0 * t) + 0.3 * math.sin(2.0 * math.pi * 8100.0 * t)) * env * 0.14
+    return out
+
+
+def sfx_vn_tap_drip(sr):
+    # One drop from a kitchen faucet into the sink: the bubble's rising
+    # note, the smaller drop it throws up.
+    n = int(0.35 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    for (t0, f0, f1, g) in [(0.0, 650.0, 1550.0, 1.0), (0.09, 1100.0, 2100.0, 0.35)]:
+        ph = 0.0
+        i0 = int(t0 * sr)
+        for i in range(i0, n):
+            t = (i - i0) * dt
+            ph += (f0 + (f1 - f0) * min(1.0, t / 0.045)) * dt
+            out[i] += math.sin(2.0 * math.pi * ph) * math.exp(-t * 55.0) * min(1.0, t / 0.002) * g * 0.30
+    return out
+
+
+def sfx_vn_ringback(sr):
+    # What the caller hears: one ring down the line (440 + 480 Hz).
+    n = int(1.8 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    for i in range(n):
+        t = i * dt
+        env = min(1.0, t / 0.02) * min(1.0, max(0.0, (1.6 - t) / 0.02))
+        out[i] = (math.sin(2.0 * math.pi * 440.0 * t) + math.sin(2.0 * math.pi * 480.0 * t)) * env * 0.08
+    return out
+
+
 SFX_PRESETS = {
+    # VN foley, kit 3
+    'vn_crow_bell':       sfx_vn_crow_bell,
+    'vn_crow_click':      sfx_vn_crow_click,
+    'vn_earbud_click':    sfx_vn_earbud_click,
+    'vn_scanner_beep':    sfx_vn_scanner_beep,
+    'vn_tap_drip':        sfx_vn_tap_drip,
+    'vn_ringback':        sfx_vn_ringback,
     'vn_engine_start':    sfx_vn_engine_start,
     'vn_engine_off':      sfx_vn_engine_off,
     # VN foley, kit 2
