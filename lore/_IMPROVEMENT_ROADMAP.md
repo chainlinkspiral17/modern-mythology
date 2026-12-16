@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-16 · pass 716: Maya's bed under the pale yellow ceiling.**
+- A scan of closeup markers authored steeper than the closeup clamp (270 of
+  them; the clamp is deliberate — faces at eye level) and a render of the seven
+  steepest that frame something low: six fine. vol 6 ch12_porch n103 "She lies
+  on her back and looks at the pale yellow ceiling" cued `closeup maya` — authored
+  looking down at the bedspread from the foot of the bed, clamped level onto the
+  window and the wall. The room has `insert bed` (pass 520, made for this line)
+  — now cued. n100 "She goes to her own room." held her grandmother's turned-
+  back bed (n98-99's insert) → `establish` (Maya's room: the bed, the vanity,
+  the ceiling).
+- Draft N+1: a ceiling frame from her pillow for n103 itself (as Kai's water
+  stains, pass 706); the other `closeup maya` cues (38 across vol 6) land on a
+  level frame at the foot of her bed — fine with her portrait up, worth a read
+  where she is lying down.
+
 **2026-12-16 · pass 715: the bench in the first station's hut (round 2 c213-c214).**
 - vol 7 ch11_kestrel n24-36 (the old man's teaching, `closeup man`): the frame
   stood at standing height in the hut's low door with a -0.22 tilt, and a

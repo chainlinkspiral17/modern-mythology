@@ -574,7 +574,7 @@
   },
   {
    "t": "narrate",
-   "text": "She goes to her own room.",
+   "text": "[shot:establish]She goes to her own room.",
    "voice": "assets/audio/voice/vol6_ch12_porch/099.mp3"
   },
   {
@@ -589,7 +589,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup maya]She lies on her back and looks at the pale yellow ceiling.",
+   "text": "[shot:insert bed]She lies on her back and looks at the pale yellow ceiling.",
    "voice": "assets/audio/voice/vol6_ch12_porch/102.mp3"
   },
   {
