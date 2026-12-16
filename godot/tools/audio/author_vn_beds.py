@@ -441,6 +441,14 @@ bed("air_storm", 240,
      track("rain", 0.26, [n("C2", 1, 1, 160, 0.30)]),
      track("rain", 0.30, _drops(900, 154.0, 7403, 0.14, 0.46))])
 
+bed("vol1_apron_night", 240,
+    "The Missing Link's apron at night: an open lot beside a highway "
+    "nobody is on, the wind across it, the hum of the awning's tube "
+    "lights. The rain on it is the weather layer's.",
+    [track("wind", 0.44, [n("D2", 1, 1, 160, 0.30)]),
+     track("wind", 0.12, [n("C4", 1, 1, 160, 0.20)]),
+     track("fluorescent_hum", 0.30, [n("A#2", 1, 1, 160, 0.30)])])
+
 bed("vol6_two_lane", 62,
     "The New Auburn two-lane from inside the cab. Tire hiss, the "
     "engine's note, and a figure that comes around every eight bars "
@@ -533,15 +541,37 @@ bed("vol7_marina_morning", 62,
             n("A5", 8, 2.2, 0.15, 0.15), n("A5", 10, 1.7, 0.15, 0.13)]),
      track("soft_sine", 0.10, [n("D6", 6, 1, 1.2, 0.14)])])
 
-bed("vol7_headland", 50,
-    "Cape Perpetua. The wind off the water over the spruce and the "
-    "surf under it, low and wide; no town in it.",
-    [track("rain", 0.22, [n("E2", 1, 1, 42, 0.28)]),
-     track("rain", 0.12, [n("B4", 1, 1, 42, 0.22)]),
-     track("ambient_drone", 0.22, [n("E1", 1, 1, 42, 0.34)]),
-     track("slowstick_pad", 0.13,
-           hold(["E3", "G3", "B3"], 1, 20, 0.22)
-           + hold(["C3", "E3", "G3"], 6, 20, 0.20))])
+bed("vol7_headland", 240,
+    "Cape Perpetua. The wind off the water over the spruce and the surf "
+    "under it, low and wide; no town in it. (Draft 8: real wind and a "
+    "ten-second swell; draft 6 had a chord and a hiss.)",
+    [track("wind", 0.50, [n("D2", 1, 1, 160, 0.34)]),
+     track("wind", 0.20, [n("A3", 1, 1, 160, 0.26)]),
+     track("surf", 0.42, [n("B3", 1, 1, 160, 0.34)])])
+
+bed("vol7_cedar_stand", 240,
+    "Outside Tem's cabin: the porch, the clearing, the road up through "
+    "the Sitka stand. Wind high in the cedars, the creek behind the "
+    "cabin (\"a small cold thread of sound\"), the forest dripping. The "
+    "rain itself is the weather layer's, not this tone's.",
+    [track("wind", 0.46, [n("C2", 1, 1, 160, 0.32)]),
+     track("wind", 0.16, [n("G3", 1, 1, 160, 0.24)]),
+     track("rain", 0.07, [n("E5", 1, 1, 160, 0.22)]),
+     track("rain", 0.16, _drops(90, 154.0, 7411, 0.10, 0.30, 0.10, 0.30))])
+
+bed("vol7_smolvud_street", 240,
+    "Main Street, Smolvud: a town of seventeen hundred a few blocks from "
+    "the water. The wind down the street, the surf far off under it. No "
+    "traffic to speak of. The rain on it is the weather layer's.",
+    [track("wind", 0.40, [n("E2", 1, 1, 160, 0.30)]),
+     track("wind", 0.14, [n("D4", 1, 1, 160, 0.22)]),
+     track("surf", 0.14, [n("B3", 1, 1, 160, 0.26)])])
+
+bed("vol7_shore", 240,
+    "The jetty at the river mouth, Smolvud: a shorter wave than the "
+    "headland's, close, and the wind along the water.",
+    [track("surf", 0.46, [n("D4", 1, 1, 128, 0.34)]),
+     track("wind", 0.30, [n("E2", 1, 1, 128, 0.30)])])
 
 bed("vol7_painting_room", 50,
     "The painting room. Turpentine uncorked, a brush tap, the close "
@@ -1581,6 +1611,7 @@ def retitle_catalog(cat_path):
 # render_missing_sfx.py renders them on a machine that lacks the file (new
 # audio binaries are not committed).
 ROOM_TONES = ("vol6_new_auburn_night", "vol6_new_auburn_day", "vol7_headland",
+              "vol7_cedar_stand", "vol7_shore", "vol7_smolvud_street", "vol1_apron_night",
               # the weather layers (weather.json), likewise not tracks
               "air_rain", "air_rain_light", "air_storm")
 ROOM_TONE_PEAK = 0.63

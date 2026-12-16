@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "title": "vol7_smolvud_street",
+  "composer": "authored for the VN score",
+  "for": "music_catalog.json \u00b7 vol7_smolvud_street",
+  "notes": "Main Street, Smolvud: a town of seventeen hundred a few blocks from the water. The wind down the street, the surf far off under it. No traffic to speak of. The rain on it is the weather layer's."
+ },
+ "tempo_bpm": 240,
+ "time_sig": [
+  4,
+  4
+ ],
+ "sample_rate": 22050,
+ "loop": true,
+ "tracks": [
+  {
+   "instrument": "wind",
+   "gain": 0.4,
+   "notes": [
+    {
+     "pitch": "E2",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.3
+    }
+   ]
+  },
+  {
+   "instrument": "wind",
+   "gain": 0.14,
+   "notes": [
+    {
+     "pitch": "D4",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.22
+    }
+   ]
+  },
+  {
+   "instrument": "surf",
+   "gain": 0.14,
+   "notes": [
+    {
+     "pitch": "B3",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.26
+    }
+   ]
+  }
+ ]
+}

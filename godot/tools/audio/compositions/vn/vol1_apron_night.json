@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "title": "vol1_apron_night",
+  "composer": "authored for the VN score",
+  "for": "music_catalog.json \u00b7 vol1_apron_night",
+  "notes": "The Missing Link's apron at night: an open lot beside a highway nobody is on, the wind across it, the hum of the awning's tube lights. The rain on it is the weather layer's."
+ },
+ "tempo_bpm": 240,
+ "time_sig": [
+  4,
+  4
+ ],
+ "sample_rate": 22050,
+ "loop": true,
+ "tracks": [
+  {
+   "instrument": "wind",
+   "gain": 0.44,
+   "notes": [
+    {
+     "pitch": "D2",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.3
+    }
+   ]
+  },
+  {
+   "instrument": "wind",
+   "gain": 0.12,
+   "notes": [
+    {
+     "pitch": "C4",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.2
+    }
+   ]
+  },
+  {
+   "instrument": "fluorescent_hum",
+   "gain": 0.3,
+   "notes": [
+    {
+     "pitch": "A#2",
+     "bar": 1,
+     "beat": 1,
+     "dur": 160,
+     "vel": 0.3
+    }
+   ]
+  }
+ ]
+}

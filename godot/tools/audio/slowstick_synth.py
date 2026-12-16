@@ -332,6 +332,90 @@ def instr_rain(freq, seconds, sr):
     return out
 
 
+def instr_wind(freq, seconds, sr):
+    # Wind (2026-12-18, the sound pass draft 8): noise through a low-pass
+    # whose cutoff and level wander. `freq` sets the register (cutoff
+    # centre = freq * 4, 150-2400 Hz): low notes are wind in tall trees,
+    # high notes wind round a corner. The wander is three slow sines whose
+    # periods never line up, so a long note does not pulse; their phases
+    # come from the pitch, so two notes gust at different times.
+    n = int(seconds * sr)
+    out = [0.0] * n
+    rng = [1103515245 ^ int(freq * 100)]
+    dt = 1.0 / sr
+    centre = max(150.0, min(2400.0, freq * 4.0))
+    p0 = (freq * 0.0137) % 1.0
+    y1 = 0.0
+    y2 = 0.0
+    atk_n = max(1, int(1.5 * sr))
+    rel_n = max(1, int(2.0 * sr))
+    two_pi = 2.0 * math.pi
+    for i in range(n):
+        t = i * dt
+        g = (0.50 * math.sin(two_pi * (t / 11.0 + p0))
+             + 0.30 * math.sin(two_pi * (t / 4.7 + p0 * 2.0))
+             + 0.20 * math.sin(two_pi * (t / 1.9 + p0 * 3.0)))
+        cutoff = centre * (1.0 + 0.55 * g)
+        a = dt / (1.0 / (two_pi * cutoff) + dt)
+        x = osc_noise(rng)
+        y1 += a * (x - y1)
+        y2 += a * (y1 - y2)
+        env = 1.0
+        if i < atk_n:
+            env = i / atk_n
+        if n - i <= rel_n:
+            env = min(env, (n - i) / rel_n)
+        out[i] = y2 * (0.62 + 0.38 * g) * env * 1.5
+    return out
+
+
+_SURF_WAVES = (1.0, 0.72, 0.90, 0.80)   # no two waves in a row the same size
+
+
+def instr_surf(freq, seconds, sr):
+    # Surf: a wave every `period` seconds (period = 2400 / freq rounded to
+    # a whole second, 5-14 s: B3 is ten, a long Pacific swell). Each wave
+    # is a low rush that rises, breaks brighter, and draws back as hiss.
+    # Whole seconds and a four-wave size pattern, so a loop that is a
+    # multiple of four periods closes on itself.
+    n = int(seconds * sr)
+    out = [0.0] * n
+    rng = [1103515245 ^ int(freq * 100)]
+    dt = 1.0 / sr
+    period = float(max(5, min(14, int(round(2400.0 / max(freq, 1.0))))))
+    tail = math.exp(-0.65 * 4.2)
+    y1 = 0.0
+    y2 = 0.0
+    h = 0.0
+    atk_n = max(1, int(1.0 * sr))
+    rel_n = max(1, int(2.0 * sr))
+    two_pi = 2.0 * math.pi
+    a_h = dt / (1.0 / (two_pi * 2500.0) + dt)
+    for i in range(n):
+        t = i * dt
+        u = (t % period) / period
+        size = _SURF_WAVES[int(t / period) % 4]
+        if u < 0.35:
+            swell = tail + (1.0 - tail) * (u / 0.35) ** 2
+        else:
+            swell = math.exp(-(u - 0.35) * 4.2)
+        swell *= size
+        cutoff = 180.0 + 1500.0 * swell
+        a = dt / (1.0 / (two_pi * cutoff) + dt)
+        x = osc_noise(rng)
+        y1 += a * (x - y1)
+        y2 += a * (y1 - y2)
+        h += a_h * (x - h)
+        hiss = (x - h) * 0.10 * size * math.exp(-abs(u - 0.45) * 9.0)
+        env = 1.0
+        if i < atk_n:
+            env = i / atk_n
+        if n - i <= rel_n:
+            env = min(env, (n - i) / rel_n)
+        out[i] = (y2 * (0.25 + 0.75 * swell) * 1.6 + hiss) * env
+    return out
+
+
 def instr_soft_sine(freq, seconds, sr):
     n = int(seconds * sr)
     out = [0.0] * n
@@ -354,6 +438,8 @@ INSTRUMENTS = {
     'ambient_drone':    instr_ambient_drone,
     'fluorescent_hum':  instr_fluorescent_hum,
     'rain':             instr_rain,
+    'wind':             instr_wind,
+    'surf':             instr_surf,
     'soft_sine':        instr_soft_sine,
 }
 

@@ -322,7 +322,7 @@ prose names most:
 | a truck pulling out / passing | `[new]` | a recording |
 | thunder: a strike a mile or two off; thunder a long way off (vol 6 ch4, 2) | `[preset]` | sfx/vn/vn_thunder.wav · sfx/vn/vn_thunder_far.wav |
 | rain (113 `[air:]` cues) | `[bed]` | THE WEATHER: bgm/air_rain.wav · air_rain_light.wav · air_storm.wav (below) |
-| wind (28 lines), surf | `[defer]` | needs a slow swell the synth's noise instrument does not have |
+| wind, surf | `[instrument]` | `wind` and `surf` in slowstick_synth.py INSTRUMENTS (JS twins in importer.html), draft 8: used by the room tones vol7_cedar_stand, vol7_headland, vol7_shore, vol1_apron_night. No `[air:wind]` layer yet: the text names a wind eight times in vols 6-7, none of them weather |
 
 ### THE WEATHER (2026-12-18, the sound pass draft 7)
 

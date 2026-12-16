@@ -162,3 +162,4 @@ godot/tools/audit/.box_cache/
 
 # sound_survey.py: its measurement cache (the report and the levels table are tracked)
 godot/tools/.sound_survey_cache.json
+godot/tools/audio/.rendered_tones.json

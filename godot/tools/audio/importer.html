@@ -370,10 +370,76 @@ function instr_rain(freq, seconds, sr) {
   const rc = 1.0 / (2.0 * Math.PI * cutoff);
   const a = dt / (rc + dt);
   let y = 0.0;
+  // the short attack and release the Python has had since 2026-09-12
+  // (noise that starts and stops at full level clicks at both ends)
+  const atkN = Math.max(1, Math.floor(0.008 * sr)), relN = Math.max(1, Math.floor(0.030 * sr));
   for (let i = 0; i < n; i++) {
     const x = rng() * 0.7;
     y += a * (x - y);
-    out[i] = y;
+    let env = 1.0;
+    if (i < atkN) env = i / atkN;
+    if (n - i <= relN) env = Math.min(env, (n - i) / relN);
+    out[i] = y * env;
+  }
+  return out;
+}
+// wind / surf (2026-12-18) · twins of slowstick_synth.py's instr_wind / instr_surf
+function instr_wind(freq, seconds, sr) {
+  const n = Math.floor(seconds * sr);
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(1103515245 ^ Math.floor(freq * 100));
+  const dt = 1.0 / sr;
+  const centre = Math.max(150, Math.min(2400, freq * 4));
+  const p0 = (freq * 0.0137) % 1.0;
+  let y1 = 0.0, y2 = 0.0;
+  const atkN = Math.max(1, Math.floor(1.5 * sr)), relN = Math.max(1, Math.floor(2.0 * sr));
+  const twoPi = 2.0 * Math.PI;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const g = 0.50 * Math.sin(twoPi * (t / 11.0 + p0))
+            + 0.30 * Math.sin(twoPi * (t / 4.7 + p0 * 2.0))
+            + 0.20 * Math.sin(twoPi * (t / 1.9 + p0 * 3.0));
+    const cutoff = centre * (1.0 + 0.55 * g);
+    const a = dt / (1.0 / (twoPi * cutoff) + dt);
+    const x = rng();
+    y1 += a * (x - y1);
+    y2 += a * (y1 - y2);
+    let env = 1.0;
+    if (i < atkN) env = i / atkN;
+    if (n - i <= relN) env = Math.min(env, (n - i) / relN);
+    out[i] = y2 * (0.62 + 0.38 * g) * env * 1.5;
+  }
+  return out;
+}
+const _SURF_WAVES = [1.0, 0.72, 0.90, 0.80];
+function instr_surf(freq, seconds, sr) {
+  const n = Math.floor(seconds * sr);
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(1103515245 ^ Math.floor(freq * 100));
+  const dt = 1.0 / sr;
+  const period = Math.max(5, Math.min(14, Math.round(2400.0 / Math.max(freq, 1.0))));
+  const tail = Math.exp(-0.65 * 4.2);
+  let y1 = 0.0, y2 = 0.0, h = 0.0;
+  const atkN = Math.max(1, Math.floor(1.0 * sr)), relN = Math.max(1, Math.floor(2.0 * sr));
+  const twoPi = 2.0 * Math.PI;
+  const aH = dt / (1.0 / (twoPi * 2500.0) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const u = (t % period) / period;
+    const size = _SURF_WAVES[Math.floor(t / period) % 4];
+    let swell = (u < 0.35) ? tail + (1.0 - tail) * Math.pow(u / 0.35, 2) : Math.exp(-(u - 0.35) * 4.2);
+    swell *= size;
+    const cutoff = 180.0 + 1500.0 * swell;
+    const a = dt / (1.0 / (twoPi * cutoff) + dt);
+    const x = rng();
+    y1 += a * (x - y1);
+    y2 += a * (y1 - y2);
+    h += aH * (x - h);
+    const hiss = (x - h) * 0.10 * size * Math.exp(-Math.abs(u - 0.45) * 9.0);
+    let env = 1.0;
+    if (i < atkN) env = i / atkN;
+    if (n - i <= relN) env = Math.min(env, (n - i) / relN);
+    out[i] = (y2 * (0.25 + 0.75 * swell) * 1.6 + hiss) * env;
   }
   return out;
 }
@@ -399,6 +465,8 @@ const INSTRUMENTS = {
   ambient_drone:    instr_ambient_drone,
   fluorescent_hum:  instr_fluorescent_hum,
   rain:             instr_rain,
+  wind:             instr_wind,
+  surf:             instr_surf,
   soft_sine:        instr_soft_sine,
 };
 

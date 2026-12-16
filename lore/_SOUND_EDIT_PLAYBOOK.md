@@ -292,6 +292,24 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 - The noise instrument seeds from its pitch: every drop at one pitch is
   the same burst. Thirty pitches, scattered, hide it.
 
+### 2026-12-18 — draft 8: wind and surf, and what a tone should not contain
+
+- The synth had one noise voice with a fixed filter, so every "outdoor"
+  bed before this was a hiss under a chord. Two instruments were missing:
+  `wind` (a low-pass whose cutoff and level wander on three slow sines
+  that never line up) and `surf` (a wave on a whole-second period: rise,
+  break, hiss drawing back; four wave sizes in rotation). Both have JS
+  twins; noise twins agree in level, not sample for sample.
+- A room tone that plays under the WEATHER must not contain the weather.
+  The cabin's outdoor tone is wind, creek and drip; its rain is the
+  `[air:]` layer's. Otherwise the porch rains twice and "the rain
+  thinned" cannot be heard.
+- A periodic voice in a loop: make the period divide the loop (a 10 s
+  swell in 40 s, an 8 s one in 32 s), or the seam is a wave cut in half.
+- Peak-normalised tones are not equally loud: surf is peaky (mean -24 dB
+  at the same peak where steady wind is -18). Set the view's `gain` in
+  `locale_ambient.json` by the MEAN, measured.
+
 ## TEMPLATE
 
 ```

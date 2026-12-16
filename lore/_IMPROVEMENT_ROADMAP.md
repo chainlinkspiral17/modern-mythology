@@ -3835,6 +3835,55 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 8: wind and surf; the cabin from outside (unheard).**
+- Two instruments in `slowstick_synth.py` (and their JS twins in
+  importer.html): `wind` (noise through a low-pass whose cutoff and level
+  wander; the pitch sets the register) and `surf` (a wave every 5-14
+  whole seconds: rise, break, the hiss drawing back; four sizes in
+  rotation). Python and JS agree in level to 6%.
+- Room tones through `author_vn_beds.py`, none a catalog track:
+  - `vol7_cedar_stand`: wind high in the cedars, the creek ("a small cold
+    thread of sound"), the forest dripping. Tem's porch (ten views) and
+    the cabin road (two) were on the WOODSTOVE bed, outdoors.
+  - `vol7_headland` re-authored: real wind and a ten-second swell (draft
+    6's was a hiss under a chord).
+  - `vol7_shore`: the jetty at the river mouth, an eight-second wave.
+  - `vol1_apron_night`: the Missing Link's lot and shuttle bench (three
+    views), which hummed like the diner's interior.
+  - `vol7_smolvud_street`: Main Street (three views): the wind down the
+    street, the surf far off under it.
+- `HUMS` grew by 27 views: those, and in vol 6 the cul-de-sac at night and
+  at Thursday dusk (four), the Kwik Stop lot at night, the Foxhole's lot,
+  the safehouse porch → the night yard tone; Meadowlark by day → the day
+  tone. `locale_ambient_audit` 0 problems.
+- Levels measured (peak -4 dB each; means -18 to -24 dB: the surf tones
+  are peaky, so their view gains are 0.95-1.0).
+- The importer's `rain` twin gets the attack and release the Python has
+  had since 2026-09-12 (in the browser every rain note clicked at both
+  ends).
+- `render_missing_sfx.py` now re-renders a tone whose SPEC changed (a Deck
+  that rendered draft 6's headland would otherwise keep it for ever: the
+  script never overwrote). It records each render's size and spec in
+  `tools/audio/.rendered_tones.json` (not in git) and only replaces a file
+  that is still the size it rendered; a recording dropped over a tone is
+  left alone. Tested four ways (stale own render, another size, the old
+  headland by its byte size, steady state).
+- c237 read (twelve lines, vols 5, 6, 7): clean. vol 5 ch21_world n95
+  (Natalie "in Simons, clearing the spare corner of her apartment" over
+  the Graustark wreck's smoke ring) is one beat of a seven-person
+  where-they-are-now montage held on the wreck's objects; kept.
+- Left alone, with the reason: `meadowlark_circle` (dawn, sprinklers: no
+  dawn tone) and `meadowlark_circle_storm`; `nate_driveway` (on the band's
+  bed, the garage two doors down); `centro_dock` (five to seven AM);
+  `lake_palestine` x2 (needs a lake); vol 2's beaches (on the seagash
+  drone, an existing piece); `highway_101` x3; `new_auburn_lot` and
+  `new_auburn_strip_mall_early` (hour not read yet).
+- Draft 9 targets: the user's ear on all seven tones and four weather
+  layers; a dawn tone and a lake tone for vol 6; vol 5's outdoor views
+  read the same way (cathedral_exterior, the riverfront, Graustark are on
+  the cicadas or the volume floor); the Salty Tome alley's four views
+  (three on the painting room's bed, one on the volume floor).
+
 **2026-12-18 · THE SOUND PASS draft 7: the weather (unheard); pass 731: the judge enters.**
 - The novel's rain was silent. Volume 7 is a week of it ("the rain on the
   cedar roof was the rain"), volume 6 ch4 is a storm day, the Missing Link

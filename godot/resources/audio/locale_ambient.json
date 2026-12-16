@@ -118,44 +118,44 @@
       "gain": 0.7
     },
     "cabin_porch": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_ch13": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_eight": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_dawn": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day_cedar": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day_per": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day_kai": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day_roy": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_porch_day_rail": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "caldwell_yard_afternoon": {
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
@@ -222,8 +222,8 @@
       "gain": 0.82
     },
     "kwik_stop_lot_night": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.72
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "nexcorp_fueling_station": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
@@ -582,8 +582,8 @@
       "gain": 0.85
     },
     "safehouse_porch": {
-      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
-      "gain": 0.85
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "elicia_apartment": {
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
@@ -1127,35 +1127,35 @@
     },
     "cape_perpetua_overlook": {
       "bed": "assets/audio/bgm/vol7_headland.wav",
-      "gain": 0.85
+      "gain": 0.95
     },
     "cape_perpetua_overlook_lifted": {
       "bed": "assets/audio/bgm/vol7_headland.wav",
-      "gain": 0.85
+      "gain": 0.95
     },
     "cape_perpetua_overlook_figure": {
       "bed": "assets/audio/bgm/vol7_headland.wav",
-      "gain": 0.85
+      "gain": 0.95
     },
     "cape_perpetua_trail": {
       "bed": "assets/audio/bgm/vol7_headland.wav",
-      "gain": 0.85
+      "gain": 0.95
     },
     "main_street": {
-      "bed": "assets/audio/bgm/vol7_ambient.wav",
+      "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
       "gain": 0.8
     },
     "main_street_late": {
-      "bed": "assets/audio/bgm/vol7_ambient.wav",
+      "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
       "gain": 0.8
     },
     "main_street_early": {
-      "bed": "assets/audio/bgm/vol7_ambient.wav",
+      "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
       "gain": 0.8
     },
     "smolvud_jetty": {
-      "bed": "assets/audio/bgm/vol7_ambient.wav",
-      "gain": 0.9
+      "bed": "assets/audio/bgm/vol7_shore.wav",
+      "gain": 1.0
     },
     "smolvud_coop": {
       "bed": "assets/audio/bgm/vol5_store_ambient.wav",
@@ -1170,12 +1170,12 @@
       "gain": 0.72
     },
     "meadowlark_circle_day": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.72
+      "bed": "assets/audio/bgm/vol6_new_auburn_day.wav",
+      "gain": 0.7
     },
     "meadowlark_circle_night": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.72
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "meadowlark_circle_storm": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
@@ -1262,16 +1262,16 @@
       "gain": 0.64
     },
     "meadowlark_circle_henderson": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.66
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "meadowlark_circle_henderson_chief": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.66
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "meadowlark_circle_henderson_ben": {
-      "bed": "assets/audio/bgm/vol6_ambient.wav",
-      "gain": 0.66
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "tideline_survey": {
       "bed": "assets/audio/bgm/vol7_ambient.wav",
@@ -1306,8 +1306,8 @@
       "gain": 0.62
     },
     "new_auburn_strip_mall": {
-      "bed": "assets/audio/bgm/vol6_two_lane.wav",
-      "gain": 0.62
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
     },
     "new_auburn_strip_mall_early": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
@@ -1398,12 +1398,12 @@
       "gain": 0.82
     },
     "cabin_road": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_road_dusk": {
-      "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol7_cedar_stand.wav",
+      "gain": 0.85
     },
     "cabin_road_truck": {
       "bed": "assets/audio/bgm/vol7_cabin_woodstove.wav",
@@ -1566,8 +1566,8 @@
       "gain": 0.82
     },
     "missing_link_exterior": {
-      "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol1_apron_night.wav",
+      "gain": 0.8
     },
     "nexcorp_gas_go": {
       "bed": "assets/audio/bgm/vol6_gas_and_go_interior.wav",
@@ -1754,12 +1754,12 @@
       "gain": 0.82
     },
     "shuttle_bench": {
-      "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol1_apron_night.wav",
+      "gain": 0.8
     },
     "shuttle_bench_bus": {
-      "bed": "assets/audio/bgm/vol1_diner_ambient.wav",
-      "gain": 0.82
+      "bed": "assets/audio/bgm/vol1_apron_night.wav",
+      "gain": 0.8
     },
     "skatepark_day": {
       "bed": "assets/audio/bgm/vol1_ambient.wav",

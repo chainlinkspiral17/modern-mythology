@@ -304,6 +304,12 @@ OVERRIDES = {
 # rebuild_locale_ambient.py reads this first; locale_ambient_audit.py holds
 # resources/audio/locale_ambient.json to it.
 HUMS = {
+    1: {
+        # the Missing Link's apron (draft 8)
+        "missing_link_exterior": "vol1_apron_night",
+        "shuttle_bench": "vol1_apron_night",
+        "shuttle_bench_bus": "vol1_apron_night",
+    },
     6: {
         # after dark
         "caldwell_porch_night": "vol6_new_auburn_night",
@@ -315,6 +321,13 @@ HUMS = {
         "henderson_porch_front": "vol6_new_auburn_night",
         "kowalski_front_yard_night": "vol6_new_auburn_night",
         "kowalski_front_yard_dark": "vol6_new_auburn_night",
+        "meadowlark_circle_night": "vol6_new_auburn_night",
+        "meadowlark_circle_henderson": "vol6_new_auburn_night",       # Thursday at dusk
+        "meadowlark_circle_henderson_ben": "vol6_new_auburn_night",
+        "meadowlark_circle_henderson_chief": "vol6_new_auburn_night",
+        "kwik_stop_lot_night": "vol6_new_auburn_night",
+        "new_auburn_strip_mall": "vol6_new_auburn_night",             # the Foxhole's lot, night and midnight
+        "safehouse_porch": "vol6_new_auburn_night",                   # dusk in ch6 (ch7's hour is not given)
         # by day
         "miller_back_porch_morning": "vol6_new_auburn_day",
         "kowalski_front_yard": "vol6_new_auburn_day",
@@ -322,12 +335,30 @@ HUMS = {
         "pit_stop_back_lot": "vol6_new_auburn_day",
         "bindery_lot": "vol6_new_auburn_day",
         "centro_lot_morning": "vol6_new_auburn_day",
+        "meadowlark_circle_day": "vol6_new_auburn_day",
     },
     7: {
         "cape_perpetua_overlook": "vol7_headland",
         "cape_perpetua_overlook_lifted": "vol7_headland",
         "cape_perpetua_overlook_figure": "vol7_headland",
         "cape_perpetua_trail": "vol7_headland",
+        # Tem's cabin from outside: the porch, the clearing, the road (draft 8)
+        "cabin_porch": "vol7_cedar_stand",
+        "cabin_porch_ch13": "vol7_cedar_stand",
+        "cabin_porch_dawn": "vol7_cedar_stand",
+        "cabin_porch_day": "vol7_cedar_stand",
+        "cabin_porch_day_cedar": "vol7_cedar_stand",
+        "cabin_porch_day_kai": "vol7_cedar_stand",
+        "cabin_porch_day_per": "vol7_cedar_stand",
+        "cabin_porch_day_rail": "vol7_cedar_stand",
+        "cabin_porch_day_roy": "vol7_cedar_stand",
+        "cabin_porch_eight": "vol7_cedar_stand",
+        "cabin_road": "vol7_cedar_stand",
+        "cabin_road_dusk": "vol7_cedar_stand",
+        "smolvud_jetty": "vol7_shore",
+        "main_street": "vol7_smolvud_street",
+        "main_street_early": "vol7_smolvud_street",
+        "main_street_late": "vol7_smolvud_street",
     },
 }
 

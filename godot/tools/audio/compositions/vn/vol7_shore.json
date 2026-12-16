@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "title": "vol7_shore",
+  "composer": "authored for the VN score",
+  "for": "music_catalog.json \u00b7 vol7_shore",
+  "notes": "The jetty at the river mouth, Smolvud: a shorter wave than the headland's, close, and the wind along the water."
+ },
+ "tempo_bpm": 240,
+ "time_sig": [
+  4,
+  4
+ ],
+ "sample_rate": 22050,
+ "loop": true,
+ "tracks": [
+  {
+   "instrument": "surf",
+   "gain": 0.46,
+   "notes": [
+    {
+     "pitch": "D4",
+     "bar": 1,
+     "beat": 1,
+     "dur": 128,
+     "vel": 0.34
+    }
+   ]
+  },
+  {
+   "instrument": "wind",
+   "gain": 0.3,
+   "notes": [
+    {
+     "pitch": "E2",
+     "bar": 1,
+     "beat": 1,
+     "dur": 128,
+     "vel": 0.3
+    }
+   ]
+  }
+ ]
+}
