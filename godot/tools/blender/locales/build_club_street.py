@@ -24,6 +24,10 @@ Blender: x east, y north, z up; Godot (x, z, -y). The club's facade stands
 on x 0 (the building west of it), the street runs N-S at x 4..14, the far
 side's frontages from x 18. Everything inside 200 m of every camera.
 
+                                                  → club_street_arrive (pass 720): ch8 n11-20, the three
+   arrive — "I walk by this lot all the time" / "Above the door, the # logo
+   hangs unlit." Square on to the door from the roadway; the # dead.
+
 DRAFT 2 targets: the club's door opening onto club_sharp's floor (one
 building); passers-by as sprites' marks; the bus's motion; the far side's
 frontages as real shop interiors behind their glass.
@@ -39,6 +43,7 @@ CONC = (0.56, 0.55, 0.52, 1.0); ASPHALT = (0.20, 0.20, 0.22, 1.0)
 CLUB = (0.12, 0.11, 0.14, 1.0)
 CURB_VIEW = "__club_street_curb"
 NIGHT_ONLY = "__club_street_door__club_street_curb"
+ARRIVE_VIEW = "__club_street_arrive"      # ch8: the three arrive; the sign unlit, no bus, no Judgement Day yet
 
 
 def build_club_front():
@@ -54,6 +59,12 @@ def build_club_front():
     for s in (-1, 1):
         make_rot_box(f"Club_Hash_Upright_{s:+d}", (0.065, s * 0.24, 3.4), (0.05, 0.10, 1.2), (0.86, 0.30, 0.60, 1.0), roll=0.18)
         make_box(f"Club_Hash_Bar_{s:+d}", (0.065, 0.0, 3.4 + s * 0.24), (0.05, 1.1, 0.10), (0.86, 0.30, 0.60, 1.0))
+    # (pass 720) vol1 ch8 "Above the door, the # logo hangs unlit.": the same
+    # four tubes dead — grey glass on the plate — in the view where the three
+    # arrive (club_street_arrive strips the lit ones)
+    for s in (-1, 1):
+        make_rot_box(f"Club_Hash_Unlit_Upright_{s:+d}{ARRIVE_VIEW}", (0.065, s * 0.24, 3.4), (0.05, 0.10, 1.2), (0.26, 0.24, 0.28, 1.0), roll=0.18)
+        make_box(f"Club_Hash_Unlit_Bar_{s:+d}{ARRIVE_VIEW}", (0.065, 0.0, 3.4 + s * 0.24), (0.05, 1.1, 0.10), (0.26, 0.24, 0.28, 1.0))
     for k, y in enumerate((-9.0, -5.0, 5.0, 9.0)):
         make_box(f"Club_Window_Blacked_{k}", (0.03, y, 4.8), (0.04, 2.0, 1.6), (0.04, 0.04, 0.05, 1.0))
     make_box("Club_Door_Lamp_Mounted", (0.05, 1.3, 2.7), (0.10, 0.16, 0.24), (0.96, 0.84, 0.60, 1.0))

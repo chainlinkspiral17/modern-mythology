@@ -3835,6 +3835,44 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 721: the repair is at the repair bench (round 2 c220).**
+- vol 7 ch9_tuesday n31-35: "Kai took the board to the back bench, turned on the
+  work lamp, and started. / The repair took ninety minutes. ... / Kai opened the
+  crack with the small palette knife ... clamped it, and let it sit." held on
+  the KIDS' bench at the front window (n31's `[shot:insert bench]`, rightly: the
+  line seats them there) for the whole repair. New base frame
+  `shot_insert_repair` (the bench at the back wall: the board on it, the vise,
+  the clamp lamp's post); n32 `[shot:insert repair]`, n35 "He went back to the
+  front of the shop" `[shot:establish]`.
+- c220 otherwise clean (twelve lines, vols 6, 7); c221 clean (vols 1, 3, 6, 7).
+- Draft N+1: the board on the bench is the set's blue stock deck, whole — the
+  Tess Mariana board with its crack and the missing tail chunk (a part tagged to
+  a ch9 view); a palette knife, the syringe, a clamp on the board.
+
+**2026-12-17 · pass 720: the three arrive OUTSIDE Club # (round 2 c219).**
+- vol 1 ch8_club n11-20: "The three friends arrive at the club and investigate.
+  It is opened, but there seems to be no activity." / Wagner: "I don't remember
+  this ever being here. I walk by this lot all the time." / "Above the door, the
+  # logo hangs unlit." — all of it played INSIDE, at the cage (the chapter's one
+  bg). The street set (club_street) already had the facade, the double door and
+  the #. New view `club_street_arrive` (view_twin of the curb view): from the
+  roadway square on to the door; the lit pink # stripped and four dead grey tubes
+  in its place (`Club_Hash_Unlit_*__club_street_arrive`, builder); Judgement Day
+  stripped (ch9: "parked at the curb where nobody parked it" — so not there yet);
+  a sodium wash on the black facade tied to the streetlight 3 m along the kerb
+  (the door lamp alone left a frame of darkness with one dot in it); the kerb
+  view's face frames along the pavement (frames across the street were nine-tenths
+  far backdrop: vantage_obstruction EMPTY); `shot_insert_hash` for n20.
+  n11 `[view:club_street_arrive]`, n20 `[shot:insert hash]`, n21 ("The trio
+  enter the building") `[view:club_sharp_cage]`.
+  Room tone: the vol 1 night-street bed the bar's exterior uses (locale_ambient
+  NOHUM — a view a chapter uses needs one).
+- c219 otherwise clean (twelve lines, vols 1, 5, 6, 7).
+- Deck must REBUILD club_street.
+- Draft N+1: the three have no hero models, so the pavement frames are a street
+  with nobody on it; the club door ajar ("It is opened"); vol 5 ch18_moon n81
+  "Then feet, climbing the narrow stair" holds on the sofa — the landing.
+
 **2026-12-17 · THE SOUND PASS, draft 2: scene changes, spot effects, no load on a line (round 2 c218).**
 - SCENE CHANGES. A change of PLACE (`_place_of`) is now made the way a radio
   play makes one: 1.10 s after the last word, the music comes UP through the

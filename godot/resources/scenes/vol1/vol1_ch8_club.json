@@ -61,7 +61,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The three friends arrive at the club and investigate. It is opened, but there seems to be no activity.",
+      "text": "[view:club_street_arrive][shot:establish]The three friends arrive at the club and investigate. It is opened, but there seems to be no activity.",
       "voice": "assets/audio/voice/vol1_ch8_club/011.mp3"
     },
     {
@@ -123,12 +123,12 @@
     },
     {
       "t": "narrate",
-      "text": "Above the door, the # logo hangs unlit.",
+      "text": "[shot:insert hash]Above the door, the # logo hangs unlit.",
       "voice": "assets/audio/voice/vol1_ch8_club/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]The trio enter the building. There is low lighting, lit like a stage in the middle of a bar.",
+      "text": "[view:club_sharp_cage][shot:establish_b]The trio enter the building. There is low lighting, lit like a stage in the middle of a bar.",
       "voice": "assets/audio/voice/vol1_ch8_club/021.mp3"
     },
     {

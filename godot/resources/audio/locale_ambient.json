@@ -1597,6 +1597,10 @@
       "bed": "assets/audio/bgm/vol5_venue_ambient.wav",
       "gain": 0.6
     },
+    "club_street_arrive": {
+      "bed": "assets/audio/bgm/vol1_drive_night.wav",
+      "gain": 0.72
+    },
     "dead_store_roof": {
       "bed": "assets/audio/bgm/vol4_ambient.wav",
       "gain": 0.82

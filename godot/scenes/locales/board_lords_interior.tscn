@@ -698,3 +698,9 @@ metadata/fov = 45.0
 position = Vector3(-1.315, 1.612, 2.818)
 rotation = Vector3(-0.2618, 2.8798, 0.0)
 metadata/fov = 45.0
+
+; (pass 721) vol7 ch9_tuesday n32-34 "Kai took the board to the back bench, turned on the work lamp" / "clamped it, and let it sit": the REPAIR bench at the back wall — the board on it, the vise, the clamp lamp (the cue showed the kids' bench at the front window)
+[node name="shot_insert_repair" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-0.600, 1.600, -4.900)
+rotation = Vector3(-0.4607, -0.5734, 0.0)
+metadata/fov = 40.0

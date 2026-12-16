@@ -8970,6 +8970,22 @@ const CAMERA_PRESETS := {
 		"env": {"sky_top": Color(0.04, 0.05, 0.11, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1), "ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1), "ambient_color": Color(0.58, 0.58, 0.74, 1), "ambient_energy": 0.85, "fog_color": Color(0.12, 0.11, 0.15, 1)},
 		"suppress_input": true,
 	},
+	"club_street_arrive": {
+		# vol1 ch8 n11-20: the three ARRIVE at the club, on the street — "I walk by this lot all the time" / "Above the door, the # logo hangs unlit." (it played inside, at the cage). From the kerb across the pavement at the double door and the # over it.
+		"scene": "res://scenes/locales/club_street.tscn",
+		"requires_glb": "res://assets/3d/locales/club_street.glb",
+		# From the roadway, square on to the black facade: the double door, the
+		# door lamp, the # over it — UNLIT here (the pink tubes are the lit
+		# sign of the other views; this one's are Club_Hash_Unlit_*).
+		"camera_origin": Vector3(6.5, 1.6, 2.2),
+		"camera_rotation": Vector3(0.116, 1.244, 0.0),
+		"fov": 58.0,
+		# ch9: Judgement Day is "parked at the curb where nobody parked it" — so
+		# it is not there yet when they arrive
+		"strip": ["Club_Hash_Upright", "Club_Hash_Bar", "Judgement_Day"],
+		"env": {"sky_top": Color(0.04, 0.05, 0.11, 1), "sky_horizon": Color(0.16, 0.14, 0.20, 1), "ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1), "ambient_color": Color(0.58, 0.58, 0.74, 1), "ambient_energy": 0.85, "fog_color": Color(0.12, 0.11, 0.15, 1)},
+		"suppress_input": true,
+	},
 	"club_street_neon_wide": {
 		"scene": "res://scenes/locales/club_street.tscn",
 		"requires_glb": "res://assets/3d/locales/club_street.glb",

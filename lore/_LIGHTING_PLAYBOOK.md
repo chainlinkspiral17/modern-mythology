@@ -151,6 +151,19 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-17 · a dark thing at night needs the street's light brought to it (pass 720)
+
+- Club #'s facade is black and the first frame square on to it at night was a
+  field of darkness with the door lamp as one dot: a 0.9-energy practical 5 m
+  in range cannot draw a wall whose albedo is 0.12. The fix is not ambient
+  (the far side of the street was already bright) but a WASH tied to a fixture
+  the street has: the nearest streetlight's sodium colour, placed between it
+  and the door, tagged to the one view, no shadow, short range (perf: a tagged
+  light is live in every view's count).
+- "Unlit" is a part, not a light setting: the sign's tubes are vertex-coloured
+  pink in every view. The view that needs them dead strips the lit parts and
+  shows grey twins tagged to it.
+
 ### 2026-12-16 · a night mood on a day view is still a day room (passes 708, 714)
 
 `[mood:night]` grades the picture; it does not turn off the sun, light a lamp
