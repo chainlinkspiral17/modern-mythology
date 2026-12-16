@@ -415,7 +415,7 @@
    "t": "narrate"
   },
   {
-   "text": "Hans opened the back door at five forty-eight. Hans was sixty-eight.",
+   "text": "[sfx:vn_door_open 0.4]Hans opened the back door at five forty-eight. Hans was sixty-eight.",
    "t": "narrate"
   },
   {

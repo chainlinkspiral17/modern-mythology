@@ -475,7 +475,7 @@
     },
     {
       "t": "narrate",
-      "text": "She starts the car. They drive west.",
+      "text": "[sfx:vn_engine_start 0.35]She starts the car. They drive west.",
       "voice": "assets/audio/voice/vol6_ch6_interstate/069.mp3"
     },
     {

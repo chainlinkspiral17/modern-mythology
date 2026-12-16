@@ -97,7 +97,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish c]He got in the van. Greta got in the passenger side. They drove back to the bakery.",
+      "text": "[shot:establish c][sfx:vn_car_door 0.45 @21%]He got in the van. Greta got in the passenger side. They drove back to the bakery.",
       "t": "narrate"
     },
     {
@@ -144,7 +144,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert wagon]She got in the wagon. Kai got in the passenger seat. Finn followed in his Toyota. They drove up Main to the cabin road. They reached the cabin at twelve-fifteen.",
+      "text": "[shot:insert wagon][sfx:vn_car_door 0.45 @12%]She got in the wagon. Kai got in the passenger seat. Finn followed in his Toyota. They drove up Main to the cabin road. They reached the cabin at twelve-fifteen.",
       "t": "narrate"
     },
     {

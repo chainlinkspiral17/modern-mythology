@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "He kills the engine. He sits. He watches the door for nine minutes.",
+      "text": "[sfx:vn_engine_off 0.35]He kills the engine. He sits. He watches the door for nine minutes.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/025.mp3"
     },
     {
@@ -697,7 +697,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert notebook]Then he puts the guitar down. He gets out his notebook \u2014 the small spiral one he has been writing lyrics in since 2023 \u2014 and he writes, on a fresh page: bridge \u2014 substation nine \u2014",
+      "text": "[shot:insert notebook][sfx:vn_pen 0.35 @72%]Then he puts the guitar down. He gets out his notebook \u2014 the small spiral one he has been writing lyrics in since 2023 \u2014 and he writes, on a fresh page: bridge \u2014 substation nine \u2014",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/109.ogg"
     },
     {
@@ -727,7 +727,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:jesse_bedroom_late]He turns off the lamp.",
+      "text": "[view:jesse_bedroom_late][sfx:vn_light_switch 0.5]He turns off the lamp.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/115.mp3"
     },
     {
@@ -830,7 +830,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert laptop]She sends it. She closes the laptop. She gets in bed.",
+      "text": "[shot:insert laptop][sfx:vn_text_send 0.3]She sends it. She closes the laptop. She gets in bed.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/134.mp3"
     },
     {

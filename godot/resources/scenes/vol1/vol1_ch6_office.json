@@ -33,7 +33,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]A modest modern looking building tucked into the quiet part of a neighborhood. Dickens Dean unlocks the door and goes in."
+      "text": "[shot:insert door][sfx:vn_lock 0.45 @76%]A modest modern looking building tucked into the quiet part of a neighborhood. Dickens Dean unlocks the door and goes in."
     },
     {
       "t": "show",

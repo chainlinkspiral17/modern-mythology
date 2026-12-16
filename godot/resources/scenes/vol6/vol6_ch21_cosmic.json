@@ -68,7 +68,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/013.mp3"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee_maker]She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert coffee_maker][sfx:vn_lock 0.45 @72%]She turns on the back-office computer. She starts the Mr. Coffee. She gets a coffee. She comes back to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/019.mp3"
     },
     {

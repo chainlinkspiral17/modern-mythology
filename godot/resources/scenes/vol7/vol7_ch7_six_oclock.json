@@ -84,7 +84,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert door]She opened the door before they knocked.",
+      "text": "[shot:insert door][sfx:vn_door_open 0.4]She opened the door before they knocked.",
       "t": "narrate"
     },
     {

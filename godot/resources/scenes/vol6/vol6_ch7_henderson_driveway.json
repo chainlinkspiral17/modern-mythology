@@ -240,7 +240,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He starts the truck.",
+      "text": "[shot:establish][sfx:vn_engine_start 0.35]He starts the truck.",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/038.mp3"
     },
     {

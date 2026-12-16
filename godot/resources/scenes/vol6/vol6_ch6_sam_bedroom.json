@@ -48,7 +48,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sends it. She sits on the edge of her bed, in the small soft Texas evening, and she holds the phone in her lap, and she watches the message marked delivered. It marks read in nine seconds.",
+      "text": "[sfx:vn_text_send 0.3]She sends it. She sits on the edge of her bed, in the small soft Texas evening, and she holds the phone in her lap, and she watches the message marked delivered. It marks read in nine seconds.",
       "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/008.mp3"
     },
     {

@@ -230,7 +230,7 @@
     },
     {
       "t": "narrate",
-      "text": "The truck starts. Don pulls out. The truck disappears around the corner.",
+      "text": "[sfx:vn_engine_start 0.35]The truck starts. Don pulls out. The truck disappears around the corner.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/045.ogg"
     },
     {

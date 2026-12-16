@@ -269,8 +269,7 @@ soundtrack, at the kitchen it came from.
 ## VN FOLEY · the visual novel's spot effects (2026-12-17)
 
 The novel had no scripted effects at all. These are cued from a line's
-text with `[sfx:name]` (`lore/_SOUND_EDIT_PLAYBOOK.md`); 107 cues placed so
-far. A real room's small sounds, not a game's — struck
+text with `[sfx:name]` (`lore/_SOUND_EDIT_PLAYBOOK.md`). A real room's small sounds, not a game's — struck
 resonances, no chip register. A recorded sound saved over the WAV (same
 name) replaces the synthesized one; `render_missing_sfx.py` never
 overwrites a file that exists.
@@ -286,13 +285,36 @@ overwrites a file that exists.
 | an old telephone's bell (2) | `[preset]` | sfx/vn/vn_landline_ring.wav |
 | the ceiling fan's tick (3) | `[preset]` | sfx/vn/vn_fan_click.wav |
 | a mug set down on a table (14 cues, as the phrase ends) | `[preset]` | sfx/vn/vn_cup_down.wav |
-| a truck starting and pulling out | `[new]` | not synthesizable to the bar — a recording |
-| a screen door (spring, slap) | `[new]` | a recording |
-| a desk phone's electronic ring | `[new]` | (vol 6 ch12_cosmic n71) |
 | a doorbell (vol 5 ch12_hanged n127) | `[new]` | |
-| footsteps on stairs / porch boards | `[new]` | a recording |
 
-All nine have a Python + importer.html JS twin. New audio binaries are
+**Kit 2 (2026-12-18 — "More sounds as needed.")**, ranked from what the
+prose names most:
+
+| slot | tag | file |
+|---|---|---|
+| a key in a lock, the bolt (22 cues) | `[preset]` | sfx/vn/vn_lock.wav |
+| a light or lamp switch (22) | `[preset]` | sfx/vn/vn_light_switch.wav |
+| a car door shut (17) | `[preset]` | sfx/vn/vn_car_door.wav |
+| an engine started (15) | `[preset]` | sfx/vn/vn_engine_start.wav — the weakest of the kit: a recording will beat it |
+| a house door opened (14) | `[preset]` | sfx/vn/vn_door_open.wav |
+| a pen on paper (9) | `[preset]` | sfx/vn/vn_pen.wav |
+| feet on a wooden stair (9) | `[preset]` | sfx/vn/vn_stairs.wav |
+| a message sent (9) | `[preset]` | sfx/vn/vn_text_send.wav |
+| a page turned (8) | `[existing]` | sfx/e3/page_turn.wav (the panels' paper sound) |
+| an engine cut (7) | `[preset]` | sfx/vn/vn_engine_off.wav |
+| a kettle's whistle (5) | `[preset]` | sfx/vn/vn_kettle_whistle.wav |
+| a glass set down (4) | `[preset]` | sfx/vn/vn_glass_down.wav |
+| a keyboard (4; phones type silently) | `[preset]` | sfx/vn/vn_typing.wav |
+| a fridge cycling on (3) | `[preset]` | sfx/vn/vn_fridge_cycle.wav |
+| a doorbell (2) | `[preset]` | sfx/vn/vn_doorbell.wav |
+| a desk phone (1) | `[preset]` | sfx/vn/vn_desk_phone.wav |
+| a screen door slapping shut (1) | `[preset]` | sfx/vn/vn_screen_door.wav |
+| coffee poured (19 lines) | `[new]` | liquid: a recording |
+| a dog barking, a crow's call | `[new]` | a recording |
+| a truck pulling out / passing | `[new]` | a recording |
+| rain starting, thunder | `[defer]` | a bed change, not a one-shot |
+
+260 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
 not committed, so on another machine:
 
 ```bash

@@ -37,6 +37,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 SCENES = os.path.join(ROOT, "godot", "resources", "scenes")
 
 MOOD_RX = re.compile(r"\[mood:([a-z0-9_]+)\]")
+DIRECTIVE_RX = re.compile(r"\[[a-z_]+:[^\]\r\n]*\]")
 
 # ── what hour each mood claims ────────────────────────────────────
 MOOD_HOUR = {}
@@ -188,7 +189,10 @@ def passages(nodes):
             cur = m.group(1)
             buf = []
         if cur is not None:
-            buf.append(t)
+            # the prose only: a directive is not evidence of the hour
+            # ([sfx:vn_lock 0.45] read as a quarter to one at night —
+            # six chapters failed the day they got a lock cue, 2026-12-18)
+            buf.append(DIRECTIVE_RX.sub(" ", t))
     if cur is not None:
         out.append((cur, opening(buf)))
     return out

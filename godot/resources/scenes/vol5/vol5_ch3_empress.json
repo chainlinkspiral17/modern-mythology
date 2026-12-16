@@ -578,6 +578,7 @@
       "voice": "assets/audio/voice/vol5_ch3_empress/092.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "Dean",
       "role": "— handwritten —",

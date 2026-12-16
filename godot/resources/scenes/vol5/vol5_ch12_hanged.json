@@ -660,7 +660,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert fridge]The fridge cycled. The fridge cycled again.",
+      "text": "[shot:insert fridge][sfx:vn_fridge_cycle 0.4][sfx:vn_fridge_cycle 0.4 @53%]The fridge cycled. The fridge cycled again.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/126.mp3"
     },
     {
@@ -772,7 +772,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The kettle, on the stove, began to sing.",
+      "text": "[shot:establish][sfx:vn_kettle_whistle 0.3 @65%]The kettle, on the stove, began to sing.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/147.mp3"
     },
     {

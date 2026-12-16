@@ -666,7 +666,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Jesse went inside. The screen door slapped shut behind him. Ben stood at the dumpster for another minute. He thought about the photograph of the man in the charcoal suit.",
+      "text": "[shot:establish][sfx:vn_screen_door 0.45 @14%]Jesse went inside. The screen door slapped shut behind him. Ben stood at the dumpster for another minute. He thought about the photograph of the man in the charcoal suit.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/102.ogg"
     },
     {

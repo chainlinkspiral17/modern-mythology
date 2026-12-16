@@ -3835,6 +3835,47 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 727: a letter is read, not spoken; fourteen texts that summoned their senders (round 2 c230).**
+- vol 6 ch3_coda n16-20: F.T.'s NOTE to Rick ("role": "— letter · F.T. —") stood
+  F.T. in the back office of Cosmic Comics beside the desk it lay on. New
+  `"via": "letter"` (GameEngine._do_say): the writer is not put on screen, no
+  phone. The five lines and vol 5 ch3_empress n106 (Dean's handwritten "When
+  you're ready.") carry it.
+- From the same scan (every `say` with a "— text —" role and no `via`): fourteen
+  text messages that put their sender in the room — Maya's replies in
+  ch2_gas_go_lot (Sam's side had it), Graciela in ch2_kwik_stop, M. in
+  ch3_circle_k, Sam to Jesse in ch3_jesse_bedroom, the Chief and Sam in
+  ch3_parking_lot, Elicia's sent text in vol 5 ch2_priestess_b. `"via": "text"`
+  on each: they read in the phone.
+- `mood_clock_audit` read `[sfx:vn_lock 0.45]` as a quarter to one at night (six
+  chapters failed the day they got a cue): it reads the prose without its
+  directives now.
+- c230 otherwise clean (twelve lines, vols 1, 6, 7).
+- Draft N+1: a guard — a `say` whose role says text / chat / letter must carry
+  the matching `via` (an audit, so the next one cannot be missed).
+
+**2026-12-18 · THE SOUND PASS, draft 4: foley kit 2 ("More sounds as needed.").**
+- Sixteen more synthesized presets, chosen by counting what the narration
+  names: a key in a lock, a light switch, a car door, an engine started and
+  cut, a house door opened, a pen, feet on a stair, a message sent, a kettle's
+  whistle, a glass set down, a keyboard, a fridge cycling on, a doorbell, a desk
+  phone, a screen door (`sfx_vn_*`, each with its JS twin; two new helpers:
+  band-noise strokes and a firing-pulse engine). The existing `page_turn` serves
+  "turns the page".
+- 153 cues placed by regex and then by reading every hit (22 locks, 22 light
+  switches, 17 car doors, 15 engine starts, 14 doors, 9 each of pen / stairs /
+  sent messages, 8 page turns, 7 engine cuts, …): 260 cues in the novel. Read
+  out: 39 "typing" lines that are thumbs on a phone, a car door that matched as
+  a house door, a shop key that matched as an ignition, kettles "about to"
+  whistle.
+- NOT HEARD by Claude: levels and spectrograms only. The engine is the weakest.
+- THE DECK: `python3 godot/tools/audio/render_missing_sfx.py` renders the
+  sixteen (it never overwrites a file that is there).
+- Draft 5 targets: listening notes; recordings for what synthesis cannot do
+  (coffee poured — 19 lines —, a dog, a crow, a truck pulling out); rain and
+  thunder as bed changes; a held pre-roll cue ("the knock, THEN the line"); the
+  duck ridden by the voice; the Deck's survey report.
+
 **2026-12-17 · pass 726: the kitchen light goes off; Finn walks home (round 2 c228).**
 - vol 6 ch12_porch n95-97 (pass 719's draft N+1): "She turns off the kitchen
   light. / She climbs the stairs." in the lit kitchen. New twin
@@ -23272,7 +23313,7 @@ Current ledger (draft counts are honest, not aspirational):
 | **The VN score (2026-09-11)** | **1** (33 beds authored from the catalog's own descriptions; 6 orphan vol5 room tones adopted; 10 already-rendered beds repointed; `normalize_bank` taught to walk `bgm/` itself; every non-stub scene assigned — 174 by place, 23 on the volume floor; `music_coverage_audit` gates SILENT + NOFILE at zero) | draft 2 (2026-09-12): SEAMLESS — every looping bed re-rendered with the synth's new `loop` crossfade at its normalized level; the legacy 16 get a runtime loop-end trim. Deck-gated: 22050 Hz on the hiss-forward beds, the five `.ogg` tracks normalize can't read, the 16 legacy compositions re-rendered with `loop` + the enveloped `rain`. Then the 74 remaining ghosts — the Magician's 7 finale stingers + the Priestess's 6 (the loss screen already picks the finale and unlocks its milestone; it plays nothing), gauntlet_win/loss, and the 22 character themes (a signature per principal on `show`) |
 | **Signatures (2026-09-12)** | **2** (34 character themes authored — 19 principals on first show/line, 15 gauntlet visitors on the arrival card — every theme whose character is shown or speaks in its volume; `faust3`→`faust`; cue once per scene on first show OR first line, one-shot that hands the bed back; the duck inverts under a signature — hum to 20%, theme to full; `bed(trim=)` levels the set; 304 cues / 184 scenes) | Deck: the once-per-scene rate, the 0.20 floor, the translations that miss (Rick, Carl, the Superfan's paper bag); the 12 themes left name characters no scene or board has |
 | **Gauntlet audio (2026-09-11)** | **1** (15 scenario B-sides authored and wired as `_BGM_BY_SCENARIO`, arcana × difficulty, ahead of the location drone; the 12 dead `gauntlet_*.ogg` fallbacks deleted — every key was already on an SFXBank preset) | the finale stingers at the loss screen; a bed for the other seventeen arcana (they still share four vol5 drones by tonal fit); then Deck: does the hard-mode bed read as "the small hours" against the easy one? |
-| **THE SOUND EDIT (auto-play as a radio drama · 2026-12-17)** | **2** (draft 1: the trace + survey instruments, the pause after a voiced line is an edit, pages follow the voice, a levels table, the card double-dismiss fixed · draft 2: a change of place as a scene change, `[sfx:]` + nine synthesized foley + 93 cues, the cast warmed so no model loads on a line) | draft 3: a Deck LISTENING pass (everything was set by numbers) · recordings for what synthesis cannot do (truck, screen door, stairs) · `@end` + pre-roll cues · room tones per room and tone events · the duck ridden by the voice · the Deck's survey report (holes, wrong takes) — `lore/_SOUND_EDIT_PLAYBOOK.md` |
+| **THE SOUND EDIT (auto-play as a radio drama · 2026-12-17)** | **4** (1: the trace + survey instruments, the pause after a voiced line is an edit, pages follow the voice, a levels table, the card double-dismiss fixed · 2: a change of place as a scene change, `[sfx:]` + foley kit 1, the cast warmed so no model loads on a line · 3: AUTO PACE + SPOT EFFECTS settings, `@100%` · 4: foley kit 2, 260 cues in all) | draft 5: a Deck LISTENING pass (everything was set by numbers) · recordings for what synthesis cannot do (coffee poured, a dog, a crow, a truck pulling out) · rain / thunder as bed changes · pre-roll cues · the duck ridden by the voice · the Deck's survey report (holes, wrong takes) — `lore/_SOUND_EDIT_PLAYBOOK.md` |
 | Model chapters (diner, kwik stop, cathedral, henderson) | many | the BAR — mine them for what a finished space has |
 
 ### Workstream · THE STUMP HUNT (2026-08-04)

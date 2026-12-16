@@ -101,7 +101,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert counter]Behind the front counter, where Deborah should be, there's a reception desk. Olivia is behind it, the secretary from the tutorial, in the same cardigan, typing. A cat carrier sits on the counter beside her keyboard with the little door open.",
+      "text": "[shot:insert counter][sfx:vn_typing 0.4 @63%]Behind the front counter, where Deborah should be, there's a reception desk. Olivia is behind it, the secretary from the tutorial, in the same cardigan, typing. A cat carrier sits on the counter beside her keyboard with the little door open.",
       "voice": "assets/audio/voice/vol1_ch11_drugstore/017.mp3"
     },
     {
@@ -218,7 +218,7 @@
     },
     {
       "t": "narrate",
-      "text": "Olivia watches it go. She keeps typing.",
+      "text": "[sfx:vn_typing 0.4 @56%]Olivia watches it go. She keeps typing.",
       "voice": "assets/audio/voice/vol1_ch11_drugstore/036.mp3"
     },
     {

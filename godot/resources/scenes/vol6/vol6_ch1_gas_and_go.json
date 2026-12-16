@@ -135,7 +135,7 @@
     },
     {
       "t": "narrate",
-      "text": "The driver removes the rubber band, fans the cards, and selects one. He looks at it for a moment. He puts it on the passenger seat. He puts the rest of the cards back in the glovebox. He starts the engine.",
+      "text": "[sfx:vn_engine_start 0.35 @91%]The driver removes the rubber band, fans the cards, and selects one. He looks at it for a moment. He puts it on the passenger seat. He puts the rest of the cards back in the glovebox. He starts the engine.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/024.ogg"
     },
     {

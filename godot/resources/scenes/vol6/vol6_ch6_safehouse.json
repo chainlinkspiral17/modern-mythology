@@ -141,7 +141,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He sends it. He hands the phone back to Dr. Patel. He closes his eyes. He sleeps.",
+      "text": "[shot:establish][sfx:vn_text_send 0.3]He sends it. He hands the phone back to Dr. Patel. He closes his eyes. He sleeps.",
       "voice": "assets/audio/voice/vol6_ch6_safehouse/024.mp3"
     },
     {

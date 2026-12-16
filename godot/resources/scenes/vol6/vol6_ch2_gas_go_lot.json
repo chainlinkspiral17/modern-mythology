@@ -106,6 +106,7 @@
       "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/018.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "role": "— text —",
@@ -133,6 +134,7 @@
       "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/022.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "role": "— text —",

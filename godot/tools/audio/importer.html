@@ -1774,7 +1774,236 @@ function sfx_vn_cup_down(sr) {
   const modes = [[310,0.8,45],[690,0.4,60],[2100,0.35,25],[3400,0.2,30]];
   return _vnScale(_vnModal(sr, 0.5, modes, [[0,1.0],[0.035,0.3]], 7110, 0.4, 0), 0.34);
 }
+// ─── VN FOLEY, KIT 2 (2026-12-18) · twins of slowstick_synth.py's kit 2 ───
+function _vnBandNoise(sr, seconds, segs, seed, lo, hi) {
+  const n = Math.floor(seconds * sr);
+  const out = new Float32Array(n);
+  const dt = 1 / sr;
+  const rng = makeNoiseRng(seed);
+  const aHi = dt / (1 / (2 * Math.PI * hi) + dt), aLo = dt / (1 / (2 * Math.PI * lo) + dt);
+  let y1 = 0, y2 = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    let env = 0;
+    for (const [t0, dur, g] of segs) if (t >= t0 && t < t0 + dur) env += g * Math.pow(Math.sin(Math.PI * (t - t0) / dur), 0.5);
+    const x = rng();
+    y1 += aHi * (x - y1); y2 += aLo * (x - y2);
+    out[i] = (y1 - y2) * env;
+  }
+  return out;
+}
+function _vnMix(k, ...parts) {
+  let n = 0; for (const p of parts) n = Math.max(n, p.length);
+  const out = new Float32Array(n);
+  for (const p of parts) for (let i = 0; i < p.length; i++) out[i] += p[i];
+  for (let i = 0; i < n; i++) out[i] *= k;
+  return out;
+}
+function sfx_vn_light_switch(sr) {
+  return _vnScale(_vnModal(sr, 0.12, [[2400,0.5,400],[900,0.4,250],[4200,0.2,500]], [[0,0.8],[0.018,1.0]], 7201, 0.9, 0), 0.35);
+}
+function sfx_vn_lock(sr) {
+  const key = _vnModal(sr, 0.7, [[3800,0.5,260],[5200,0.3,320]], [[0,0.30],[0.07,0.25],[0.13,0.30]], 7202, 0.6, 0);
+  const bolt = _vnModal(sr, 0.7, [[220,1.0,45],[520,0.5,70],[1700,0.25,150]], [[0.32,1.0],[0.345,0.4]], 7203, 0.5, 0);
+  return _vnMix(0.40, key, bolt);
+}
+function sfx_vn_door_open(sr) {
+  const n = Math.floor(0.7 * sr), dt = 1 / sr;
+  const latch = _vnModal(sr, 0.7, [[2600,0.25,300],[1250,0.30,200]], [[0,1.0]], 7204, 0.5, 0);
+  const creak = new Float32Array(n);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt, u = (t - 0.10) / 0.38;
+    if (u >= 0 && u < 1) {
+      ph += (380 + 140 * u) * dt;
+      const stick = 0.5 + 0.5 * Math.sin(2 * Math.PI * 33 * t);
+      creak[i] = (Math.sin(2 * Math.PI * ph) + 0.4 * Math.sin(4 * Math.PI * ph)) * stick * stick * Math.sin(Math.PI * u) * 0.10;
+    }
+  }
+  return _vnMix(0.5, latch, creak);
+}
+function sfx_vn_car_door(sr) {
+  const n = Math.floor(0.6 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(7205);
+  let y = 0, ph = 0;
+  const a = dt / (1 / (2 * Math.PI * 900) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    ph += (55 + 65 * Math.exp(-t * 40)) * dt;
+    y += a * (rng() * Math.exp(-t * 45) - y);
+    out[i] = Math.sin(2 * Math.PI * ph) * Math.exp(-t * 18) * 0.9 + y * 1.1;
+  }
+  const latch = _vnModal(sr, 0.6, [[1800,0.3,180],[3100,0.2,260]], [[0,0.6],[0.03,1.0]], 7206, 0.5, 0);
+  const panel = _vnModal(sr, 0.6, [[340,0.3,30],[610,0.2,40]], [[0.02,1.0]], 7207, 0.0, 0);
+  return _vnMix(0.42, out, latch, panel);
+}
+function sfx_vn_stairs(sr) {
+  const steps = [[0.00,0.90,1.00],[0.42,1.00,1.06],[0.84,0.85,0.97],[1.26,0.95,1.03]];
+  const parts = [];
+  steps.forEach(([t0, g, f], k) => {
+    parts.push(_vnModal(sr, 1.8, [[95*f,1.0,30],[210*f,0.6,45],[430*f,0.25,70]], [[t0,g],[t0+0.05,g*0.3]], 7210 + k, 0.35, 0));
+  });
+  const n = Math.floor(1.8 * sr), dt = 1 / sr;
+  const creak = new Float32Array(n);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt, u = (t - 0.86) / 0.20;
+    if (u >= 0 && u < 1) {
+      ph += (300 + 40 * u) * dt;
+      const stick = 0.5 + 0.5 * Math.sin(2 * Math.PI * 28 * t);
+      creak[i] = Math.sin(2 * Math.PI * ph) * stick * stick * Math.sin(Math.PI * u) * 0.10;
+    }
+  }
+  parts.push(creak);
+  return _vnMix(0.42, ...parts);
+}
+function sfx_vn_typing(sr) {
+  const hits = [[0.00,0.9],[0.11,0.7],[0.19,1.0],[0.33,0.8],[0.41,0.75],[0.56,1.0],[0.66,0.85]];
+  return _vnScale(_vnModal(sr, 0.85, [[1500,0.5,260],[3100,0.35,340],[520,0.3,200]], hits, 7220, 1.0, 0), 0.22);
+}
+function sfx_vn_pen(sr) {
+  return _vnScale(_vnBandNoise(sr, 1.0, [[0.00,0.18,1.0],[0.24,0.12,0.8],[0.42,0.22,1.0],[0.72,0.15,0.9]], 7221, 2000, 6000), 0.45);
+}
+function sfx_vn_doorbell(sr) {
+  const bar = (f, t0, seed) => _vnModal(sr, 1.9, [[f,1.0,3.0],[f*2.76,0.35,6.0],[f*5.40,0.15,10.0]], [[t0,1.0]], seed, 0.10, 0);
+  return _vnMix(0.16, bar(659.26, 0.0, 7222), bar(523.25, 0.45, 7223));
+}
+function sfx_vn_kettle_whistle(sr) {
+  const n = Math.floor(2.0 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(7224);
+  let y = 0, ph = 0;
+  const a = dt / (1 / (2 * Math.PI * 3000) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    let f = 1900 + 700 * Math.min(1, t / 0.8);
+    f *= 1 + 0.005 * Math.sin(2 * Math.PI * 9 * t);
+    ph += f * dt;
+    const env = Math.min(1, t / 0.5) * Math.min(1, (2.0 - t) / 0.3);
+    const x = rng();
+    y += a * (x - y);
+    const steam = (x - y) * 0.12;
+    out[i] = (Math.sin(2 * Math.PI * ph) + 0.2 * Math.sin(4 * Math.PI * ph) + steam) * env * 0.14;
+  }
+  return out;
+}
+function sfx_vn_glass_down(sr) {
+  const modes = [[280,0.7,50],[620,0.3,70],[3100,0.45,18],[5200,0.25,24],[7400,0.12,30]];
+  return _vnScale(_vnModal(sr, 0.5, modes, [[0,1.0]], 7225, 0.35, 0), 0.30);
+}
+function sfx_vn_desk_phone(sr) {
+  const n = Math.floor(1.1 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  let ph = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    let u = -1;
+    if (t < 0.40) u = t; else if (t >= 0.60 && t < 1.00) u = t - 0.60;
+    if (u < 0) continue;
+    const f = (Math.floor(t * 32) % 2 === 0) ? 1400 : 1150;
+    ph += f * dt;
+    const env = Math.min(1, u / 0.01) * Math.min(1, (0.40 - u) / 0.01);
+    out[i] = (Math.sin(2 * Math.PI * ph) + 0.25 * Math.sin(6 * Math.PI * ph)) * env * 0.20;
+  }
+  return out;
+}
+function sfx_vn_screen_door(sr) {
+  const slap = _vnModal(sr, 0.8, [[240,1.0,35],[560,0.6,50],[1100,0.3,80]], [[0,1.0],[0.09,0.35],[0.15,0.15]], 7226, 0.6, 0);
+  const spring = _vnModal(sr, 0.8, [[830,0.25,9],[1660,0.15,12],[2540,0.10,15]], [[0,1.0]], 7227, 0.0, 0);
+  return _vnMix(0.30, slap, spring);
+}
+function sfx_vn_fridge_cycle(sr) {
+  const n = Math.floor(2.5 * sr), dt = 1 / sr;
+  const relay = _vnScale(_vnModal(sr, 2.5, [[1300,0.5,180],[2700,0.3,260]], [[0,1.0]], 7228, 0.6, 0), 0.6);
+  const hum = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const env = Math.min(1, Math.max(0, (t - 0.03) / 0.4)) * Math.min(1, (2.5 - t) / 0.6);
+    const wob = 1 + 0.04 * Math.sin(2 * Math.PI * 1.3 * t);
+    hum[i] = (0.30 * Math.sin(2 * Math.PI * 59 * t) + 0.50 * Math.sin(2 * Math.PI * 118 * t)
+            + 0.30 * Math.sin(2 * Math.PI * 177 * t) + 0.15 * Math.sin(2 * Math.PI * 236 * t)) * env * wob;
+  }
+  return _vnMix(0.20, relay, hum);
+}
+function sfx_vn_text_send(sr) {
+  const n = Math.floor(0.35 * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(7229);
+  let y1 = 0, y2 = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const u = Math.min(1, t / 0.28);
+    const fc = 800 + 2700 * u * u;
+    const a1 = dt / (1 / (2 * Math.PI * fc * 1.6) + dt), a2 = dt / (1 / (2 * Math.PI * fc * 0.6) + dt);
+    const x = rng();
+    y1 += a1 * (x - y1); y2 += a2 * (x - y2);
+    const env = Math.pow(Math.sin(Math.PI * Math.min(1, t / 0.33)), 1.5);
+    out[i] = (y1 - y2) * env * 0.5;
+  }
+  return out;
+}
+function _vnEngine(sr, seconds, rpmFn, gainFn, seed) {
+  const n = Math.floor(seconds * sr), dt = 1 / sr;
+  const out = new Float32Array(n);
+  const rng = makeNoiseRng(seed);
+  let ph = 0, y = 0, lp = 0;
+  const aN = dt / (1 / (2 * Math.PI * 1200) + dt), aO = dt / (1 / (2 * Math.PI * 420) + dt);
+  for (let i = 0; i < n; i++) {
+    const t = i * dt;
+    const f = Math.max(1, rpmFn(t)) / 60 * 2;
+    ph += f * dt;
+    const frac = ph - Math.floor(ph);
+    const pulse = Math.exp(-frac * 6);
+    let tone = 0;
+    for (let h = 1; h < 7; h++) tone += Math.sin(2 * Math.PI * h * ph) / h;
+    y += aN * (rng() * pulse - y);
+    lp += aO * ((tone * 0.55 + y * 1.4) - lp);
+    out[i] = lp * gainFn(t);
+  }
+  return out;
+}
+function sfx_vn_engine_start(sr) {
+  const n = Math.floor(2.6 * sr), dt = 1 / sr;
+  const rng = makeNoiseRng(7231);
+  const starter = new Float32Array(n);
+  let y1 = 0, y2 = 0;
+  const a1 = dt / (1 / (2 * Math.PI * 2600) + dt), a2 = dt / (1 / (2 * Math.PI * 700) + dt);
+  const m = Math.floor(0.62 * sr);
+  for (let i = 0; i < m; i++) {
+    const t = i * dt;
+    const crank = 0.55 + 0.45 * Math.sin(2 * Math.PI * 8.5 * t);
+    const x = rng();
+    y1 += a1 * (x - y1); y2 += a2 * (x - y2);
+    const env = Math.min(1, t / 0.03) * Math.min(1, (0.62 - t) / 0.05);
+    starter[i] = ((y1 - y2) * 0.5 + Math.sin(2 * Math.PI * 410 * t) * 0.12) * crank * env * 0.55;
+  }
+  const rpm = (t) => { const u = t - 0.55; return u < 0 ? 250 : 800 + 900 * Math.exp(-u * 3.2) * Math.min(1, u / 0.12); };
+  const gain = (t) => { const u = t - 0.55; return u < 0 ? 0 : Math.min(1, u / 0.10) * Math.min(1, (2.6 - t) / 0.5) * (0.75 + 0.25 * Math.exp(-u * 3.0)); };
+  return _vnMix(0.36, starter, _vnEngine(sr, 2.6, rpm, gain, 7232));
+}
+function sfx_vn_engine_off(sr) {
+  const rpm = (t) => t < 0.35 ? 800 : Math.max(60, 800 * Math.exp(-(t - 0.35) * 4.5));
+  const gain = (t) => t < 0.35 ? Math.min(1, t / 0.08) : Math.exp(-(t - 0.35) * 3.2) * Math.min(1, (1.3 - t) / 0.2);
+  return _vnScale(_vnEngine(sr, 1.3, rpm, gain, 7233), 0.36);
+}
 const SFX_PRESETS = {
+  vn_engine_start:            sfx_vn_engine_start,
+  vn_engine_off:              sfx_vn_engine_off,
+  vn_light_switch:            sfx_vn_light_switch,
+  vn_lock:                    sfx_vn_lock,
+  vn_door_open:               sfx_vn_door_open,
+  vn_car_door:                sfx_vn_car_door,
+  vn_stairs:                  sfx_vn_stairs,
+  vn_typing:                  sfx_vn_typing,
+  vn_pen:                     sfx_vn_pen,
+  vn_doorbell:                sfx_vn_doorbell,
+  vn_kettle_whistle:          sfx_vn_kettle_whistle,
+  vn_glass_down:              sfx_vn_glass_down,
+  vn_desk_phone:              sfx_vn_desk_phone,
+  vn_screen_door:             sfx_vn_screen_door,
+  vn_fridge_cycle:            sfx_vn_fridge_cycle,
+  vn_text_send:               sfx_vn_text_send,
   vn_shop_bell:               sfx_vn_shop_bell,
   vn_knock:                   sfx_vn_knock,
   vn_knock_two:               sfx_vn_knock_two,

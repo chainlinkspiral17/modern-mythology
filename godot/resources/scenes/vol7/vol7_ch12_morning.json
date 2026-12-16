@@ -173,7 +173,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert kettle]The kettle whistled.",
+      "text": "[shot:insert kettle][sfx:vn_kettle_whistle 0.3]The kettle whistled.",
       "t": "narrate"
     },
     {
@@ -755,7 +755,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert truck]Finn got in the truck. The crow got onto the dashboard. Finn drove out of the lot.",
+      "text": "[shot:insert truck][sfx:vn_car_door 0.45 @26%]Finn got in the truck. The crow got onto the dashboard. Finn drove out of the lot.",
       "t": "narrate"
     },
     {

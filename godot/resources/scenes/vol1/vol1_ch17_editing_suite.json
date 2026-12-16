@@ -309,7 +309,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]THE DIRECTOR types it. On the monitor, over Faust's back, over the blank canvas, small and lowercase:\nfly not fall.",
+      "text": "[shot:insert console][sfx:vn_typing 0.4]THE DIRECTOR types it. On the monitor, over Faust's back, over the blank canvas, small and lowercase:\nfly not fall.",
       "voice": "assets/audio/voice/vol1_ch17_editing_suite/048.mp3"
     },
     {

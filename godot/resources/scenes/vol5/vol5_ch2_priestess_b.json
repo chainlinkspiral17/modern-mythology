@@ -315,6 +315,7 @@
       "voice": "assets/audio/voice/vol5_ch2_priestess_b/047.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Elicia",
       "role": "— text · sent —",

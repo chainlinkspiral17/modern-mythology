@@ -368,7 +368,7 @@
   },
   {
    "t": "narrate",
-   "text": "He starts the car.",
+   "text": "[sfx:vn_engine_start 0.35]He starts the car.",
    "voice": "assets/audio/voice/vol6_ch13_home/062.mp3"
   },
   {

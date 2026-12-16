@@ -169,7 +169,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She pushed the edge of the blankets under and over the tiny forms tight and checked the windows for cracks. The mother and wife closed the door, leaving a sliver of light to cut into the warm space. She walked down the stairs, grabbing an afghan blanket off the banister.",
+      "text": "[shot:insert door][sfx:vn_stairs 0.4 @75%]She pushed the edge of the blankets under and over the tiny forms tight and checked the windows for cracks. The mother and wife closed the door, leaving a sliver of light to cut into the warm space. She walked down the stairs, grabbing an afghan blanket off the banister.",
       "voice": "assets/audio/voice/vol2_ch3_points_of_impact/032.mp3"
     },
     {
@@ -230,12 +230,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She walked to the service porch, pulled on a jacket and unlocked the door. The smashing, shattering sound of glass again this time from right outside in the garage port not twenty feet from her. The wife and mother got very afraid now.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45 @24%]She walked to the service porch, pulled on a jacket and unlocked the door. The smashing, shattering sound of glass again this time from right outside in the garage port not twenty feet from her. The wife and mother got very afraid now.",
       "voice": "assets/audio/voice/vol2_ch3_points_of_impact/043.mp3"
     },
     {
       "t": "narrate",
-      "text": "She locked the door back up and retreated into the living room. There were two large picture windows that killed the heating bill, but provided a gorgeous view of the valley.",
+      "text": "[sfx:vn_lock 0.45]She locked the door back up and retreated into the living room. There were two large picture windows that killed the heating bill, but provided a gorgeous view of the valley.",
       "voice": "assets/audio/voice/vol2_ch3_points_of_impact/044.mp3"
     },
     {

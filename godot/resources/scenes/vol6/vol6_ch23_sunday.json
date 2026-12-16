@@ -1259,7 +1259,7 @@
   },
   {
    "t": "narrate",
-   "text": "She turns out the kitchen light.",
+   "text": "[sfx:vn_light_switch 0.5]She turns out the kitchen light.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/215.mp3"
   },
   {

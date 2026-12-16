@@ -51,7 +51,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert door]He parked in front of The Salty Tome. He took the canvas bag with him. He left the crow on the dashboard with the window cracked. He went up the stairs. He knocked.",
+   "text": "[shot:insert door][sfx:vn_stairs 0.4 @81%]He parked in front of The Salty Tome. He took the canvas bag with him. He left the crow on the dashboard with the window cracked. He went up the stairs. He knocked.",
    "t": "narrate"
   },
   {
@@ -223,7 +223,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:establish_b]She looked at the table. The kettle whistled. She got up and pulled it off and made two cups of coffee. She brought them to the table. She set one in front of Finn. She sat down with hers.",
+   "text": "[shot:establish_b][sfx:vn_kettle_whistle 0.3 @13%]She looked at the table. The kettle whistled. She got up and pulled it off and made two cups of coffee. She brought them to the table. She set one in front of Finn. She sat down with hers.",
    "t": "narrate"
   },
   {

@@ -565,7 +565,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Sam and Jesse get out. Ben starts the engine. Maya, in the passenger seat, looks at Ben.",
+   "text": "[shot:establish][sfx:vn_engine_start 0.35 @31%]Sam and Jesse get out. Ben starts the engine. Maya, in the passenger seat, looks at Ben.",
    "voice": "assets/audio/voice/vol6_ch5_truck/093.mp3"
   },
   {

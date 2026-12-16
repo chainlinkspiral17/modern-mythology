@@ -553,7 +553,7 @@
     },
     {
       "t": "narrate",
-      "text": "He picks the phone back up. He does not call the number. He types, instead: Understood. Give me the week. He sends it. He does not know if she will give him the week. He is buying time, which is the thing he does when he does not yet know what he thinks.",
+      "text": "[sfx:vn_text_send 0.3 @46%]He picks the phone back up. He does not call the number. He types, instead: Understood. Give me the week. He sends it. He does not know if she will give him the week. He is buying time, which is the thing he does when he does not yet know what he thinks.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/106.mp3"
     },
     {

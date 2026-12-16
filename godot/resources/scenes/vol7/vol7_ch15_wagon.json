@@ -245,7 +245,7 @@
    "t": "hide"
   },
   {
-   "text": "[shot:insert bowls]They got out of the wagon. They went up the porch. Tem put the kettle on. The three bowls were on the table where Tem had left them at four-fifty.",
+   "text": "[shot:insert bowls][sfx:vn_car_door 0.45 @17%]They got out of the wagon. They went up the porch. Tem put the kettle on. The three bowls were on the table where Tem had left them at four-fifty.",
    "t": "narrate"
   },
   {

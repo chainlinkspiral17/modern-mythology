@@ -499,7 +499,7 @@
       "t": "bg"
     },
     {
-      "text": "[mood:night]They walked the four blocks to Lena's apartment. She packed an overnight bag in five minutes. She turned off the lights. She locked the door.",
+      "text": "[mood:night][sfx:vn_light_switch 0.5 @70%][sfx:vn_lock 0.45 @89%]They walked the four blocks to Lena's apartment. She packed an overnight bag in five minutes. She turned off the lights. She locked the door.",
       "t": "narrate"
     },
     {
@@ -515,7 +515,7 @@
       "t": "bg"
     },
     {
-      "text": "They got in the truck. Kai turned the engine. He drove the road up.",
+      "text": "[sfx:vn_car_door 0.45 @31%][sfx:vn_engine_start 0.35 @40%]They got in the truck. Kai turned the engine. He drove the road up.",
       "t": "narrate"
     },
     {
@@ -539,7 +539,7 @@
       "t": "narrate"
     },
     {
-      "text": "Kai parked. He turned the engine off.",
+      "text": "[sfx:vn_engine_off 0.35 @41%]Kai parked. He turned the engine off.",
       "t": "narrate"
     },
     {
@@ -583,7 +583,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert truck]They got out of the truck. They went up the porch.",
+      "text": "[shot:insert truck][sfx:vn_car_door 0.45 @50%]They got out of the truck. They went up the porch.",
       "t": "narrate"
     },
     {
@@ -593,7 +593,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert door]Tem opened the door before they knocked.",
+      "text": "[shot:insert door][sfx:vn_door_open 0.4]Tem opened the door before they knocked.",
       "t": "narrate"
     },
     {

@@ -840,7 +840,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:jesse_bedroom_late][shot:establish]He turns off the lamp.",
+      "text": "[view:jesse_bedroom_late][shot:establish][sfx:vn_light_switch 0.5]He turns off the lamp.",
       "voice": "assets/audio/voice/vol6_ch20_prints/133.mp3"
     },
     {

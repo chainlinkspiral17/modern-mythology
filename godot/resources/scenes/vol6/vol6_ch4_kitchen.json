@@ -203,7 +203,7 @@
     },
     {
       "t": "narrate",
-      "text": "Her father nods. He picks up his wine. He drinks. He sets the glass down.",
+      "text": "[sfx:vn_glass_down 0.35 @99%]Her father nods. He picks up his wine. He drinks. He sets the glass down.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/036.mp3"
     },
     {

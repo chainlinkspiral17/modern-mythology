@@ -135,12 +135,12 @@
     },
     {
       "t": "narrate",
-      "text": "He gets out of the truck.",
+      "text": "[sfx:vn_car_door 0.45 @96%]He gets out of the truck.",
       "voice": "assets/audio/voice/vol6_ch8_lake_palestine/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert truck]She gets out of the truck.",
+      "text": "[shot:insert truck][sfx:vn_car_door 0.45 @96%]She gets out of the truck.",
       "voice": "assets/audio/voice/vol6_ch8_lake_palestine/024.mp3"
     },
     {

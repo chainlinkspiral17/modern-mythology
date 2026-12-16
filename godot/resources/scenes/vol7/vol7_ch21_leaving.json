@@ -484,7 +484,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish c]He walked to his F-150. He drove down Main to ChillWave Video. He unlocked the front door at twelve forty-eight.",
+      "text": "[shot:establish c][sfx:vn_lock 0.45 @59%]He walked to his F-150. He drove down Main to ChillWave Video. He unlocked the front door at twelve forty-eight.",
       "t": "narrate"
     },
     {

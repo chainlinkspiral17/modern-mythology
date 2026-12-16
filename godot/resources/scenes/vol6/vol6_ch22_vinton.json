@@ -225,7 +225,7 @@
   },
   {
    "t": "narrate",
-   "text": "She gets out of the car.",
+   "text": "[sfx:vn_car_door 0.45 @96%]She gets out of the car.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/041.mp3"
   },
   {

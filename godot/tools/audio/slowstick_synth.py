@@ -2450,7 +2450,325 @@ def sfx_vn_cup_down(sr):
     return _vn_scale(_vn_modal(sr, 0.5, modes, [(0.0, 1.0), (0.035, 0.3)], 7110, click=0.4), 0.34)
 
 
+# ─── VN FOLEY, KIT 2 (2026-12-18 · the user: "More sounds as needed.") ───
+# Ranked from the text: the sounds the prose names most that kit 1 did not
+# have — a light switch, a key in a lock, a door opening, a car door, feet
+# on the stairs, a keyboard, a pen, a doorbell, a kettle's whistle, a glass
+# set down, a desk phone, a screen door, a fridge cycling on, a text sent.
+
+def _vn_band_noise(sr, seconds, segs, seed, lo=2000.0, hi=6000.0):
+    """Strokes of noise between lo and hi Hz. segs: [(t0, dur, gain)] —
+    each a soft-edged burst (a pen stroke, a brush of cloth)."""
+    n = int(seconds * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [seed]
+    a_hi = dt / (1.0 / (2.0 * math.pi * hi) + dt)
+    a_lo = dt / (1.0 / (2.0 * math.pi * lo) + dt)
+    y1 = 0.0
+    y2 = 0.0
+    for i in range(n):
+        t = i * dt
+        env = 0.0
+        for (t0, dur, g) in segs:
+            if t0 <= t < t0 + dur:
+                env += g * math.sin(math.pi * (t - t0) / dur) ** 0.5
+        x = osc_noise(rng)
+        y1 += a_hi * (x - y1)
+        y2 += a_lo * (x - y2)
+        out[i] = (y1 - y2) * env
+    return out
+
+
+def _vn_mix(k, *parts):
+    n = max(len(p) for p in parts)
+    out = [0.0] * n
+    for p in parts:
+        for i in range(len(p)):
+            out[i] += p[i]
+    return [x * k for x in out]
+
+
+def sfx_vn_light_switch(sr):
+    # A wall switch or a lamp's: the lever's snap, the contact a hair after.
+    modes = [(2400.0, 0.5, 400.0), (900.0, 0.4, 250.0), (4200.0, 0.2, 500.0)]
+    return _vn_scale(_vn_modal(sr, 0.12, modes, [(0.0, 0.8), (0.018, 1.0)], 7201, click=0.9), 0.35)
+
+
+def sfx_vn_lock(sr):
+    # A key into a lock, the turn, the bolt going over.
+    key = _vn_modal(sr, 0.7, [(3800.0, 0.5, 260.0), (5200.0, 0.3, 320.0)],
+                    [(0.0, 0.30), (0.07, 0.25), (0.13, 0.30)], 7202, click=0.6)
+    bolt = _vn_modal(sr, 0.7, [(220.0, 1.0, 45.0), (520.0, 0.5, 70.0), (1700.0, 0.25, 150.0)],
+                     [(0.32, 1.0), (0.345, 0.4)], 7203, click=0.5)
+    return _vn_mix(0.40, key, bolt)
+
+
+def sfx_vn_door_open(sr):
+    # A house door opened: the latch let go, the hinge's short complaint.
+    n = int(0.7 * sr)
+    dt = 1.0 / sr
+    latch = _vn_modal(sr, 0.7, [(2600.0, 0.25, 300.0), (1250.0, 0.30, 200.0)], [(0.0, 1.0)], 7204, click=0.5)
+    creak = [0.0] * n
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        u = (t - 0.10) / 0.38
+        if 0.0 <= u < 1.0:
+            ph += (380.0 + 140.0 * u) * dt
+            stick = 0.5 + 0.5 * math.sin(2.0 * math.pi * 33.0 * t)      # stick-slip
+            env = math.sin(math.pi * u)
+            creak[i] = (math.sin(2.0 * math.pi * ph) + 0.4 * math.sin(4.0 * math.pi * ph)) * stick * stick * env * 0.10
+    return _vn_mix(0.5, latch, creak)
+
+
+def sfx_vn_car_door(sr):
+    # A car door shut: the slab of it, the latch, the panel's short rattle.
+    n = int(0.6 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [7205]
+    y = 0.0
+    a = dt / (1.0 / (2.0 * math.pi * 900.0) + dt)
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        ph += (55.0 + 65.0 * math.exp(-t * 40.0)) * dt
+        y += a * (osc_noise(rng) * math.exp(-t * 45.0) - y)
+        out[i] = math.sin(2.0 * math.pi * ph) * math.exp(-t * 18.0) * 0.9 + y * 1.1
+    latch = _vn_modal(sr, 0.6, [(1800.0, 0.3, 180.0), (3100.0, 0.2, 260.0)], [(0.0, 0.6), (0.03, 1.0)], 7206, click=0.5)
+    panel = _vn_modal(sr, 0.6, [(340.0, 0.3, 30.0), (610.0, 0.2, 40.0)], [(0.02, 1.0)], 7207, click=0.0)
+    return _vn_mix(0.42, out, latch, panel)
+
+
+def sfx_vn_stairs(sr):
+    # Four steps on a wooden stair, going up; the third tread creaks.
+    steps = [(0.00, 0.90, 1.00), (0.42, 1.00, 1.06), (0.84, 0.85, 0.97), (1.26, 0.95, 1.03)]
+    parts = []
+    for k, (t0, g, f) in enumerate(steps):
+        modes = [(95.0 * f, 1.0, 30.0), (210.0 * f, 0.6, 45.0), (430.0 * f, 0.25, 70.0)]
+        parts.append(_vn_modal(sr, 1.8, modes, [(t0, g), (t0 + 0.05, g * 0.3)], 7210 + k, click=0.35))
+    n = int(1.8 * sr)
+    dt = 1.0 / sr
+    creak = [0.0] * n
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        u = (t - 0.86) / 0.20
+        if 0.0 <= u < 1.0:
+            ph += (300.0 + 40.0 * u) * dt
+            stick = 0.5 + 0.5 * math.sin(2.0 * math.pi * 28.0 * t)
+            creak[i] = math.sin(2.0 * math.pi * ph) * stick * stick * math.sin(math.pi * u) * 0.10
+    parts.append(creak)
+    return _vn_mix(0.42, *parts)
+
+
+def sfx_vn_typing(sr):
+    # A few words on a keyboard: seven keys, not evenly.
+    modes = [(1500.0, 0.5, 260.0), (3100.0, 0.35, 340.0), (520.0, 0.3, 200.0)]
+    hits = [(0.00, 0.9), (0.11, 0.7), (0.19, 1.0), (0.33, 0.8), (0.41, 0.75), (0.56, 1.0), (0.66, 0.85)]
+    return _vn_scale(_vn_modal(sr, 0.85, modes, hits, 7220, click=1.0), 0.22)
+
+
+def sfx_vn_pen(sr):
+    # A pen on paper: four strokes of a word.
+    segs = [(0.00, 0.18, 1.0), (0.24, 0.12, 0.8), (0.42, 0.22, 1.0), (0.72, 0.15, 0.9)]
+    return _vn_scale(_vn_band_noise(sr, 1.0, segs, 7221, lo=2000.0, hi=6000.0), 0.45)
+
+
+def sfx_vn_doorbell(sr):
+    # Two chime bars behind a hall wall: ding, dong.
+    def bar(f, t0, seed):
+        return _vn_modal(sr, 1.9, [(f, 1.0, 3.0), (f * 2.76, 0.35, 6.0), (f * 5.40, 0.15, 10.0)], [(t0, 1.0)], seed, click=0.10)
+    return _vn_mix(0.16, bar(659.26, 0.0, 7222), bar(523.25, 0.45, 7223))
+
+
+def sfx_vn_kettle_whistle(sr):
+    # A kettle coming to its whistle: the note climbing, the steam under it.
+    n = int(2.0 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [7224]
+    y = 0.0
+    a = dt / (1.0 / (2.0 * math.pi * 3000.0) + dt)
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        f = 1900.0 + 700.0 * min(1.0, t / 0.8)
+        f *= 1.0 + 0.005 * math.sin(2.0 * math.pi * 9.0 * t)
+        ph += f * dt
+        env = min(1.0, t / 0.5) * min(1.0, (2.0 - t) / 0.3)
+        x = osc_noise(rng)
+        y += a * (x - y)
+        steam = (x - y) * 0.12                                   # the high half of the noise
+        out[i] = (math.sin(2.0 * math.pi * ph) + 0.2 * math.sin(4.0 * math.pi * ph) + steam) * env * 0.14
+    return out
+
+
+def sfx_vn_glass_down(sr):
+    # A drinking glass set down on wood: the table's knock, the glass's ring.
+    modes = [(280.0, 0.7, 50.0), (620.0, 0.3, 70.0), (3100.0, 0.45, 18.0), (5200.0, 0.25, 24.0), (7400.0, 0.12, 30.0)]
+    return _vn_scale(_vn_modal(sr, 0.5, modes, [(0.0, 1.0)], 7225, click=0.35), 0.30)
+
+
+def sfx_vn_desk_phone(sr):
+    # An office desk phone: two bursts of its electronic trill.
+    n = int(1.1 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    ph = 0.0
+    for i in range(n):
+        t = i * dt
+        if t < 0.40:
+            u = t
+        elif 0.60 <= t < 1.00:
+            u = t - 0.60
+        else:
+            u = -1.0
+        if u < 0.0:
+            continue
+        f = 1400.0 if int(t * 32.0) % 2 == 0 else 1150.0            # the trill: 16 turns a second
+        ph += f * dt
+        env = min(1.0, u / 0.01) * min(1.0, (0.40 - u) / 0.01)
+        out[i] = (math.sin(2.0 * math.pi * ph) + 0.25 * math.sin(6.0 * math.pi * ph)) * env * 0.20
+    return out
+
+
+def sfx_vn_screen_door(sr):
+    # A screen door let go: the frame's slap and two bounces, the spring ringing.
+    slap = _vn_modal(sr, 0.8, [(240.0, 1.0, 35.0), (560.0, 0.6, 50.0), (1100.0, 0.3, 80.0)],
+                     [(0.0, 1.0), (0.09, 0.35), (0.15, 0.15)], 7226, click=0.6)
+    spring = _vn_modal(sr, 0.8, [(830.0, 0.25, 9.0), (1660.0, 0.15, 12.0), (2540.0, 0.10, 15.0)], [(0.0, 1.0)], 7227, click=0.0)
+    return _vn_mix(0.30, slap, spring)
+
+
+def sfx_vn_fridge_cycle(sr):
+    # A refrigerator's compressor kicking in: the relay, then the hum coming up.
+    n = int(2.5 * sr)
+    dt = 1.0 / sr
+    relay = _vn_modal(sr, 2.5, [(1300.0, 0.5, 180.0), (2700.0, 0.3, 260.0)], [(0.0, 1.0)], 7228, click=0.6)
+    hum = [0.0] * n
+    for i in range(n):
+        t = i * dt
+        env = min(1.0, max(0.0, (t - 0.03) / 0.4)) * min(1.0, (2.5 - t) / 0.6)
+        wob = 1.0 + 0.04 * math.sin(2.0 * math.pi * 1.3 * t)
+        hum[i] = (0.30 * math.sin(2.0 * math.pi * 59.0 * t) + 0.50 * math.sin(2.0 * math.pi * 118.0 * t)
+                  + 0.30 * math.sin(2.0 * math.pi * 177.0 * t) + 0.15 * math.sin(2.0 * math.pi * 236.0 * t)) * env * wob
+    return _vn_mix(0.20, [x * 0.6 for x in relay], hum)
+
+
+def sfx_vn_text_send(sr):
+    # A message sent: the phone's short rising breath.
+    n = int(0.35 * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [7229]
+    y1 = 0.0
+    y2 = 0.0
+    for i in range(n):
+        t = i * dt
+        u = min(1.0, t / 0.28)
+        fc = 800.0 + 2700.0 * u * u
+        a1 = dt / (1.0 / (2.0 * math.pi * fc * 1.6) + dt)
+        a2 = dt / (1.0 / (2.0 * math.pi * fc * 0.6) + dt)
+        x = osc_noise(rng)
+        y1 += a1 * (x - y1)
+        y2 += a2 * (x - y2)
+        env = math.sin(math.pi * min(1.0, t / 0.33)) ** 1.5
+        out[i] = (y1 - y2) * env * 0.5
+    return out
+
+
+def _vn_engine(sr, seconds, rpm_fn, gain_fn, seed):
+    """A four-cylinder's exhaust note: a firing pulse train (two firings a
+    turn) with its harmonics rolled off, breath noise riding each pulse.
+    rpm_fn(t) and gain_fn(t) shape the run."""
+    n = int(seconds * sr)
+    out = [0.0] * n
+    dt = 1.0 / sr
+    rng = [seed]
+    ph = 0.0
+    y = 0.0
+    lp = 0.0
+    a_n = dt / (1.0 / (2.0 * math.pi * 1200.0) + dt)
+    a_o = dt / (1.0 / (2.0 * math.pi * 420.0) + dt)
+    for i in range(n):
+        t = i * dt
+        f = max(1.0, rpm_fn(t)) / 60.0 * 2.0
+        ph += f * dt
+        frac = ph - math.floor(ph)
+        pulse = math.exp(-frac * 6.0)
+        tone = 0.0
+        for h in range(1, 7):
+            tone += math.sin(2.0 * math.pi * h * ph) / h
+        y += a_n * (osc_noise(rng) * pulse - y)
+        lp += a_o * ((tone * 0.55 + y * 1.4) - lp)
+        out[i] = lp * gain_fn(t)
+    return out
+
+
+def sfx_vn_engine_start(sr):
+    # A truck started: the starter's two seconds of nothing much, the catch,
+    # the flare, the settle to idle. (Synthesized: a recording will beat it.)
+    n = int(2.6 * sr)
+    dt = 1.0 / sr
+    rng = [7231]
+    starter = [0.0] * n
+    y1 = 0.0
+    y2 = 0.0
+    a1 = dt / (1.0 / (2.0 * math.pi * 2600.0) + dt)
+    a2 = dt / (1.0 / (2.0 * math.pi * 700.0) + dt)
+    for i in range(int(0.62 * sr)):
+        t = i * dt
+        crank = 0.55 + 0.45 * math.sin(2.0 * math.pi * 8.5 * t)          # compression strokes
+        x = osc_noise(rng)
+        y1 += a1 * (x - y1)
+        y2 += a2 * (x - y2)
+        env = min(1.0, t / 0.03) * min(1.0, (0.62 - t) / 0.05)
+        starter[i] = ((y1 - y2) * 0.5 + math.sin(2.0 * math.pi * 410.0 * t) * 0.12) * crank * env * 0.55
+    def rpm(t):
+        u = t - 0.55
+        if u < 0.0:
+            return 250.0
+        return 800.0 + 900.0 * math.exp(-u * 3.2) * min(1.0, u / 0.12)
+    def gain(t):
+        u = t - 0.55
+        if u < 0.0:
+            return 0.0
+        return min(1.0, u / 0.10) * min(1.0, (2.6 - t) / 0.5) * (0.75 + 0.25 * math.exp(-u * 3.0))
+    run = _vn_engine(sr, 2.6, rpm, gain, 7232)
+    return _vn_mix(0.36, starter, run)
+
+
+def sfx_vn_engine_off(sr):
+    # The engine cut: a breath of idle, the turns running down, the last shudder.
+    def rpm(t):
+        return 800.0 if t < 0.35 else max(60.0, 800.0 * math.exp(-(t - 0.35) * 4.5))
+    def gain(t):
+        if t < 0.35:
+            return min(1.0, t / 0.08)
+        return math.exp(-(t - 0.35) * 3.2) * min(1.0, (1.3 - t) / 0.2)
+    return _vn_scale(_vn_engine(sr, 1.3, rpm, gain, 7233), 0.36)
+
+
 SFX_PRESETS = {
+    'vn_engine_start':    sfx_vn_engine_start,
+    'vn_engine_off':      sfx_vn_engine_off,
+    # VN foley, kit 2
+    'vn_light_switch':    sfx_vn_light_switch,
+    'vn_lock':            sfx_vn_lock,
+    'vn_door_open':       sfx_vn_door_open,
+    'vn_car_door':        sfx_vn_car_door,
+    'vn_stairs':          sfx_vn_stairs,
+    'vn_typing':          sfx_vn_typing,
+    'vn_pen':             sfx_vn_pen,
+    'vn_doorbell':        sfx_vn_doorbell,
+    'vn_kettle_whistle':  sfx_vn_kettle_whistle,
+    'vn_glass_down':      sfx_vn_glass_down,
+    'vn_desk_phone':      sfx_vn_desk_phone,
+    'vn_screen_door':     sfx_vn_screen_door,
+    'vn_fridge_cycle':    sfx_vn_fridge_cycle,
+    'vn_text_send':       sfx_vn_text_send,
     # VN foley · the visual novel's spot effects ([sfx:name] in a line)
     'vn_shop_bell':       sfx_vn_shop_bell,
     'vn_knock':           sfx_vn_knock,

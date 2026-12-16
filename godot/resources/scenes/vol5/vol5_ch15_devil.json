@@ -548,7 +548,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert microwave]He poured another finger of the warm bourbon. He drank it. He set the glass down. He looked at his reflection in the microwave door.",
+      "text": "[shot:insert microwave][sfx:vn_glass_down 0.35 @61%]He poured another finger of the warm bourbon. He drank it. He set the glass down. He looked at his reflection in the microwave door.",
       "voice": "assets/audio/voice/vol5_ch15_devil/107.mp3"
     },
     {
@@ -830,7 +830,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]He opened the door.",
+      "text": "[shot:insert door][sfx:vn_door_open 0.4]He opened the door.",
       "voice": "assets/audio/voice/vol5_ch15_devil/161.mp3"
     },
     {

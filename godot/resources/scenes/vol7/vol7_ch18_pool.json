@@ -55,7 +55,7 @@
       "t": "narrate"
     },
     {
-      "text": "He turned the page.",
+      "text": "[sfx:page_turn 0.4]He turned the page.",
       "t": "narrate"
     },
     {

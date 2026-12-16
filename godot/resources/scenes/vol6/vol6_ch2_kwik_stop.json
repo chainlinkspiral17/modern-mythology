@@ -219,6 +219,7 @@
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/035.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Graciela Ramos",
       "role": "— text —",

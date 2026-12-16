@@ -429,7 +429,7 @@
    "t": "hide"
   },
   {
-   "text": "[shot:establish]He carried the crow out to the truck. The crow walked from his shoulder to the dashboard. He got in. He turned the engine. He drove.",
+   "text": "[shot:establish][sfx:vn_engine_start 0.35 @79%]He carried the crow out to the truck. The crow walked from his shoulder to the dashboard. He got in. He turned the engine. He drove.",
    "t": "narrate"
   },
   {

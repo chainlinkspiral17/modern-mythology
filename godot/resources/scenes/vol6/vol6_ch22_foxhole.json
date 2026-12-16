@@ -34,7 +34,7 @@
   },
   {
    "t": "narrate",
-   "text": "Jesse pulls into the lot at five fifty-two. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
+   "text": "[sfx:vn_engine_off 0.35 @72%]Jesse pulls into the lot at five fifty-two. The Civic has been making a noise since June that he has been not addressing. The noise had been louder on the drive over. He cuts the engine. He sits for a count with both hands on the wheel.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/006.mp3"
   },
   {
@@ -1150,7 +1150,7 @@
   },
   {
    "t": "narrate",
-   "text": "He pulls into his parents' driveway at twelve thirty-one. The kitchen light is on. He gets out. He goes up the walk. He opens the front door quietly.",
+   "text": "[sfx:vn_door_open 0.4 @81%]He pulls into his parents' driveway at twelve thirty-one. The kitchen light is on. He gets out. He goes up the walk. He opens the front door quietly.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/211.mp3"
   },
   {
@@ -1219,7 +1219,7 @@
   },
   {
    "t": "narrate",
-   "text": "He goes up the stairs.",
+   "text": "[sfx:vn_stairs 0.4]He goes up the stairs.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/223.mp3"
   },
   {

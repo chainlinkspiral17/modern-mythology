@@ -83,7 +83,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sends it. The reply comes in twelve seconds.",
+      "text": "[sfx:vn_text_send 0.3]She sends it. The reply comes in twelve seconds.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/014.mp3"
     },
     {

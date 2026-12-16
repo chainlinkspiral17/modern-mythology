@@ -687,7 +687,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Russell turns the page.",
+      "text": "[shot:establish][sfx:page_turn 0.4]Russell turns the page.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/126.mp3"
     },
     {
@@ -744,7 +744,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert thermos]Doug, on his chair against the wall, turns a page of the Karamazov.",
+      "text": "[shot:insert thermos][sfx:page_turn 0.4 @55%]Doug, on his chair against the wall, turns a page of the Karamazov.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/135.mp3"
     },
     {
@@ -781,7 +781,7 @@
     },
     {
       "t": "narrate",
-      "text": "Russell turns the page.",
+      "text": "[sfx:page_turn 0.4]Russell turns the page.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/142.mp3"
     },
     {
@@ -944,7 +944,7 @@
     },
     {
       "t": "narrate",
-      "text": "He hits send.",
+      "text": "[sfx:vn_text_send 0.3]He hits send.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/175.mp3"
     },
     {
@@ -1523,7 +1523,7 @@
     },
     {
       "t": "narrate",
-      "text": "He starts the engine.",
+      "text": "[sfx:vn_engine_start 0.35]He starts the engine.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/280.mp3"
     },
     {

@@ -593,7 +593,7 @@
     },
     {
       "t": "narrate",
-      "text": "She wrote, at the top of a fresh page, the date.",
+      "text": "[sfx:vn_pen 0.35]She wrote, at the top of a fresh page, the date.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/115.mp3"
     },
     {

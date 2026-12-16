@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:morning_bright][shot:insert door]At eight oh-three the doorbell rings.",
+      "text": "[mood:morning_bright][shot:insert door][sfx:vn_doorbell 0.5 @59%]At eight oh-three the doorbell rings.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/006.mp3"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]She gets up. She puts the coffee cup down on the wicker chair's arm. She crosses through the kitchen to the front of the house. She opens the door.",
+      "text": "[shot:insert coffee][sfx:vn_door_open 0.4 @90%]She gets up. She puts the coffee cup down on the wicker chair's arm. She crosses through the kitchen to the front of the house. She opens the door.",
       "voice": "assets/audio/voice/vol6_ch11_eileen/008.mp3"
     },
     {

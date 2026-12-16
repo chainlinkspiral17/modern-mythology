@@ -1219,7 +1219,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:ben_bedroom_dark][shot:insert lamp]He turns off the lamp.",
+   "text": "[view:ben_bedroom_dark][shot:insert lamp][sfx:vn_light_switch 0.5]He turns off the lamp.",
    "voice": "assets/audio/voice/vol6_ch19_chains/212.mp3"
   },
   {
@@ -1308,7 +1308,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert lamp]He turns off the lamp.",
+   "text": "[shot:insert lamp][sfx:vn_light_switch 0.5]He turns off the lamp.",
    "voice": "assets/audio/voice/vol6_ch19_chains/230.mp3"
   },
   {

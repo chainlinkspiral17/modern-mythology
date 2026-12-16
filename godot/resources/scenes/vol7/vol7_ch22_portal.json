@@ -370,7 +370,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:establish]They got in the wagon. Tem turned the wagon around in the clearing. They drove back down Old Yachats Road. They went around the chain at the bottom. They turned south on 101.",
+      "text": "[shot:establish][sfx:vn_car_door 0.45 @12%]They got in the wagon. Tem turned the wagon around in the clearing. They drove back down Old Yachats Road. They went around the chain at the bottom. They turned south on 101.",
       "t": "narrate"
     },
     {

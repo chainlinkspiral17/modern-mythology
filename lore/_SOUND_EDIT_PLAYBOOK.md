@@ -190,6 +190,35 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 - A cue timed by seconds is wrong for every take but one. `@NN%` rides
   the take's own length.
 
+### 2026-12-18 — foley kit 2: rank the sounds by the text, then read every hit
+
+- The user: "More sounds as needed." Kit 2 was chosen by COUNTING what the
+  narration names (a regex per sound over vols 1, 2, 5, 6, 7), not by what
+  is easy to make: locks and light switches (22 each) outrank everything a
+  sound designer would reach for first.
+- The count lies until the lines are read. "Typing" matched 43 lines; four
+  are a keyboard — the rest are thumbs on a phone, which make no sound.
+  "The door opened" beside a parked wagon is a car door. "She turns the
+  key" at a shop door is a lock, not an ignition. "The kettle was about to
+  whistle" is not a whistle.
+- WHERE in the line: most sounds start as their phrase starts; a thing
+  set down, a car door after "got in the truck", a message after "hits
+  send" land as the phrase ENDS. Two or three cues on one line are fine
+  ("She locks the front door. She turns off the kitchen light. She climbs
+  the stairs.") — each rides its own share of the take.
+- Two helpers cover nearly everything: struck resonances (`_vn_modal`) and
+  band-limited noise strokes (`_vn_band_noise`). The engine is its own
+  thing (a firing pulse train, `_vn_engine`) and is the kit's weakest
+  sound; said so in the inventory.
+- A cue's numbers are in the TEXT, and things read the text.
+  `mood_clock_audit` took `[sfx:vn_lock 0.45]` for 00:45 and failed six
+  morning chapters as "prose says night". Anything that reads prose for
+  meaning strips `[kind:arg]` first; check the others when adding a
+  directive with numbers in it.
+- Levels by family, set by number: switches and bells 0.5, locks and car
+  doors 0.45, doors and stairs 0.4, pen / glass / engine 0.35, a sent
+  message and a kettle 0.3. All unheard: the first listening is the user's.
+
 ## TEMPLATE
 
 ```

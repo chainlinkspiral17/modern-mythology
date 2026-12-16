@@ -431,7 +431,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:caldwell_porch_night_blanket_off]She turns off the porch light. She sits in the second chair in the dark.",
+      "text": "[view:caldwell_porch_night_blanket_off][sfx:vn_light_switch 0.5]She turns off the porch light. She sits in the second chair in the dark.",
       "voice": "assets/audio/voice/vol6_ch21_porch/071.mp3"
     },
     {
@@ -466,7 +466,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She gets up. She goes inside. She locks the front door. She turns off the kitchen light. She climbs the stairs.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45 @31%][sfx:vn_light_switch 0.5 @54%][sfx:vn_stairs 0.4 @84%]She gets up. She goes inside. She locks the front door. She turns off the kitchen light. She climbs the stairs.",
       "voice": "assets/audio/voice/vol6_ch21_porch/078.mp3"
     },
     {

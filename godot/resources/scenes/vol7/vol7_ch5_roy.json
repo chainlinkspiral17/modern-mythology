@@ -54,7 +54,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert patch]The patch on the sanderling mural across from Board Lords was where it had been Friday. He looked at it for about ten seconds standing on the sidewalk, then unlocked the front door.",
+      "text": "[shot:insert patch][sfx:vn_lock 0.45 @87%]The patch on the sanderling mural across from Board Lords was where it had been Friday. He looked at it for about ten seconds standing on the sidewalk, then unlocked the front door.",
       "t": "narrate"
     },
     {
@@ -380,7 +380,7 @@
       "t": "narrate"
     },
     {
-      "text": "[mood:day_bright][shot:establish]Three minutes. Five. He stood at the front of the shop with the phone in his hand. At eleven-eighteen he flipped the OPEN to CLOSED, locked the front door, pulled the wax canvas back on, and walked.",
+      "text": "[mood:day_bright][shot:establish][sfx:vn_lock 0.45 @67%]Three minutes. Five. He stood at the front of the shop with the phone in his hand. At eleven-eighteen he flipped the OPEN to CLOSED, locked the front door, pulled the wax canvas back on, and walked.",
       "t": "narrate"
     },
     {

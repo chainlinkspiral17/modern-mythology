@@ -503,7 +503,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:lunch][shot:establish]The office door opened from the back stair. Jimmy slipped in, closed it behind him, set two coffees on the desk, glanced at the bottle, glanced at the empty glass, and chose — for once — not to comment.",
+      "text": "[mood:lunch][shot:establish][sfx:vn_door_open 0.4]The office door opened from the back stair. Jimmy slipped in, closed it behind him, set two coffees on the desk, glanced at the bottle, glanced at the empty glass, and chose — for once — not to comment.",
       "voice": "assets/audio/voice/vol5_ch7_chariot/094.mp3"
     },
     {

@@ -33,7 +33,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert console]John Faust is already lingering in the lobby. Jacob and Wagner pop into view. A cute secretary is typing at her console.",
+      "text": "[shot:insert console][sfx:vn_typing 0.4 @82%]John Faust is already lingering in the lobby. Jacob and Wagner pop into view. A cute secretary is typing at her console.",
       "voice": "assets/audio/voice/vol1_ch6_tutorial/006.mp3"
     },
     {

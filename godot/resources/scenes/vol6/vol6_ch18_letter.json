@@ -219,7 +219,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lamp]He turns off the lamp. He goes downstairs.",
+      "text": "[shot:insert lamp][sfx:vn_light_switch 0.5]He turns off the lamp. He goes downstairs.",
       "voice": "assets/audio/voice/vol6_ch18_letter/043.mp3"
     },
     {

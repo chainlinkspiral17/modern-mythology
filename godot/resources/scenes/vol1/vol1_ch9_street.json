@@ -324,7 +324,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert judgement_day]He gets in. The others pile in. The engine starts before he turns the key.",
+      "text": "[shot:insert judgement_day][sfx:vn_engine_start 0.35 @43%]He gets in. The others pile in. The engine starts before he turns the key.",
       "voice": "assets/audio/voice/vol1_ch9_street/052.mp3"
     },
     {

@@ -128,7 +128,7 @@
     },
     {
       "t": "narrate",
-      "text": "The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
+      "text": "[sfx:vn_kettle_whistle 0.18 @9%]The kettle was beginning to whistle the small soft pre-whistle it made before the full whistle. Tem heard Lena come in and turned her head slightly without turning her body.",
       "voice": "assets/audio/voice/vol7_ch1_morning/025.mp3"
     },
     {

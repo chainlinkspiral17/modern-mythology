@@ -293,7 +293,7 @@
     },
     {
       "t": "narrate",
-      "text": "that lets a man two aisles over hear a conversation if he is paying attention to whether the conversation is happening — turns the page of Karamazov.",
+      "text": "[sfx:page_turn 0.4 @81%]that lets a man two aisles over hear a conversation if he is paying attention to whether the conversation is happening — turns the page of Karamazov.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/055.mp3"
     },
     {
@@ -913,7 +913,7 @@
     },
     {
       "t": "narrate",
-      "text": "He kills the engine.",
+      "text": "[sfx:vn_engine_off 0.35]He kills the engine.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/166.mp3"
     },
     {
@@ -1226,7 +1226,7 @@
     },
     {
       "t": "narrate",
-      "text": "BT pulls into the turnout. He parks. He kills the engine.",
+      "text": "[sfx:vn_engine_off 0.35 @70%]BT pulls into the turnout. He parks. He kills the engine.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/220.mp3"
     },
     {
@@ -1769,7 +1769,7 @@
     },
     {
       "t": "narrate",
-      "text": "BT, who is still in the driver's seat and is the one who would, technically, be doing the pulling out, starts the engine.",
+      "text": "[sfx:vn_engine_start 0.35 @85%]BT, who is still in the driver's seat and is the one who would, technically, be doing the pulling out, starts the engine.",
       "voice": "assets/audio/voice/vol6_ch16_el_rancho/311.mp3"
     },
     {

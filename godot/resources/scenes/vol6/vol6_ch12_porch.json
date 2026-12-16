@@ -506,7 +506,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:caldwell_porch_night_blanket_off]She turns off the porch light.",
+   "text": "[view:caldwell_porch_night_blanket_off][sfx:vn_light_switch 0.5]She turns off the porch light.",
    "voice": "assets/audio/voice/vol6_ch12_porch/086.mp3"
   },
   {
@@ -544,17 +544,17 @@
   },
   {
    "t": "narrate",
-   "text": "She locks the front door.",
+   "text": "[sfx:vn_lock 0.45]She locks the front door.",
    "voice": "assets/audio/voice/vol6_ch12_porch/093.mp3"
   },
   {
    "t": "narrate",
-   "text": "[view:caldwell_kitchen_dark cut]She turns off the kitchen light.",
+   "text": "[view:caldwell_kitchen_dark cut][sfx:vn_light_switch 0.5]She turns off the kitchen light.",
    "voice": "assets/audio/voice/vol6_ch12_porch/094.mp3"
   },
   {
    "t": "narrate",
-   "text": "She climbs the stairs.",
+   "text": "[sfx:vn_stairs 0.4]She climbs the stairs.",
    "voice": "assets/audio/voice/vol6_ch12_porch/095.mp3"
   },
   {

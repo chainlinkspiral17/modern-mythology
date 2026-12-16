@@ -483,7 +483,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert notebook]He wrote, at the top of a fresh page, the date.",
+      "text": "[shot:insert notebook][sfx:vn_pen 0.35]He wrote, at the top of a fresh page, the date.",
       "voice": "assets/audio/voice/vol5_ch14_temperance/096.mp3"
     },
     {

@@ -83,6 +83,7 @@
       "voice": "assets/audio/voice/vol6_ch3_coda/015.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "F.T.",
       "role": "— letter · F.T. —",
@@ -91,6 +92,7 @@
       "voice": "assets/audio/voice/vol6_ch3_coda/016.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "F.T.",
       "role": "— letter · F.T. —",
@@ -99,6 +101,7 @@
       "voice": "assets/audio/voice/vol6_ch3_coda/017.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "F.T.",
       "role": "— letter · F.T. —",
@@ -107,6 +110,7 @@
       "voice": "assets/audio/voice/vol6_ch3_coda/018.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "F.T.",
       "role": "— letter · F.T. —",
@@ -115,6 +119,7 @@
       "voice": "assets/audio/voice/vol6_ch3_coda/019.mp3"
     },
     {
+      "via": "letter",
       "t": "say",
       "char": "F.T.",
       "role": "— letter · F.T. —",
@@ -129,7 +134,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:cosmic_comics_back_office_coda_dark]He turns off the lamp. He sits in the dark.",
+      "text": "[view:cosmic_comics_back_office_coda_dark][sfx:vn_light_switch 0.5]He turns off the lamp. He sits in the dark.",
       "voice": "assets/audio/voice/vol6_ch3_coda/022.mp3"
     },
     {

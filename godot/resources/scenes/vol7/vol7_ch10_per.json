@@ -46,7 +46,7 @@
       "t": "narrate"
     },
     {
-      "text": "He did not, this morning, do anything about it. He went into the shop. He flipped the CLOSED to OPEN. He turned on the back light. He put the kettle out.",
+      "text": "[sfx:vn_light_switch 0.5 @69%]He did not, this morning, do anything about it. He went into the shop. He flipped the CLOSED to OPEN. He turned on the back light. He put the kettle out.",
       "t": "narrate"
     },
     {
@@ -351,7 +351,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door]At nine-fifty he turned off the back light. He pulled the kettle off the burner. He flipped the OPEN to CLOSED. He wrote a note on a piece of register paper and taped it to the inside of the door above the sign: \"Family thing.",
+      "text": "[shot:insert door][sfx:vn_light_switch 0.5]At nine-fifty he turned off the back light. He pulled the kettle off the burner. He flipped the OPEN to CLOSED. He wrote a note on a piece of register paper and taped it to the inside of the door above the sign: \"Family thing.",
       "t": "narrate"
     },
     {

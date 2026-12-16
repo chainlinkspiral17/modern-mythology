@@ -529,7 +529,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Outside the window, somewhere in the parking lot below, a car door closed softly. A late-shift visitor or an early-shift staff member. Footsteps crossed the wet asphalt, paused, resumed.",
+      "text": "[shot:establish][sfx:vn_car_door 0.25 @39%]Outside the window, somewhere in the parking lot below, a car door closed softly. A late-shift visitor or an early-shift staff member. Footsteps crossed the wet asphalt, paused, resumed.",
       "voice": "assets/audio/voice/vol5_ch13_death/105.mp3"
     },
     {

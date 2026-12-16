@@ -42,7 +42,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door]He unlocked the front door, went in, flipped the CLOSED to OPEN, turned on the back light over the repair bench, pulled the kettle out from under the counter where he kept it, and put it on the small electric burner he had been using since the gas to the building got cut in 2049.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45][sfx:vn_light_switch 0.5 @23%]He unlocked the front door, went in, flipped the CLOSED to OPEN, turned on the back light over the repair bench, pulled the kettle out from under the counter where he kept it, and put it on the small electric burner he had been using since the gas to the building got cut in 2049.",
       "t": "narrate"
     },
     {
@@ -158,7 +158,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert bench]Jameson got them coffees. The three kids sat on the small bench against the front window that Kai kept for parents waiting on repairs. Kai took the board to the back bench, turned on the work lamp, and started.",
+      "text": "[shot:insert bench][sfx:vn_light_switch 0.5 @82%]Jameson got them coffees. The three kids sat on the small bench against the front window that Kai kept for parents waiting on repairs. Kai took the board to the back bench, turned on the work lamp, and started.",
       "t": "narrate"
     },
     {

@@ -1440,6 +1440,11 @@ func _do_say(n: Dictionary) -> void:
 		_phone.call("push", char_name, _directive_rx.sub(text, "", true).strip_edges(), outgoing, via)
 		_dlg.call("set_extra_occupied", phone_side)
 		_phone_idle = 0
+	elif via == "letter":
+		# (2026-12-18) a LETTER or a note read on the page ("via": "letter"):
+		# the writer is not in the room. F.T.'s note to Rick stood F.T. in the
+		# back office of Cosmic Comics beside the desk it lay on.
+		_phone_close()
 	else:
 		_ensure_portrait(char_name, expr)
 		_phone_close()

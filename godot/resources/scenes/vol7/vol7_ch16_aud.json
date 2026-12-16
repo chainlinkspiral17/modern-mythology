@@ -760,7 +760,7 @@
       "t": "narrate"
     },
     {
-      "text": "He locked the front door early. He flipped the OPEN to CLOSED. He turned off the back light. He pulled the kettle off.",
+      "text": "[sfx:vn_lock 0.45][sfx:vn_light_switch 0.5 @56%]He locked the front door early. He flipped the OPEN to CLOSED. He turned off the back light. He pulled the kettle off.",
       "t": "narrate"
     },
     {

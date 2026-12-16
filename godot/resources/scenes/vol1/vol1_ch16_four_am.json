@@ -441,7 +441,7 @@
     },
     {
       "t": "narrate",
-      "text": "He sends it. He puts the phone face down, picks up a brush and looks at it, picks a softer one, then puts that down and picks up the coarse one again.",
+      "text": "[sfx:vn_text_send 0.3]He sends it. He puts the phone face down, picks up a brush and looks at it, picks a softer one, then puts that down and picks up the coarse one again.",
       "voice": "assets/audio/voice/vol1_ch16_four_am/076.mp3"
     },
     {

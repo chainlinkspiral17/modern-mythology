@@ -134,6 +134,7 @@
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/023.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Chief Miller",
       "role": "— text · 12:31 —",
@@ -142,6 +143,7 @@
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/024.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Sam",
       "role": "— text —",
@@ -150,6 +152,7 @@
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/025.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Chief Miller",
       "role": "— text —",
@@ -158,6 +161,7 @@
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/026.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Sam",
       "role": "— text —",

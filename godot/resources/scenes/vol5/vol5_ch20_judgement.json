@@ -581,7 +581,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bourbon]Dante raised his bourbon glass to the card. He drank the glass dry, this time. He set the glass down on top of the card — not covering it, just touching it — and he walked out of the office onto the deck.",
+      "text": "[shot:insert bourbon][sfx:vn_glass_down 0.35 @49%]Dante raised his bourbon glass to the card. He drank the glass dry, this time. He set the glass down on top of the card — not covering it, just touching it — and he walked out of the office onto the deck.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/106.ogg"
     },
     {
@@ -925,7 +925,7 @@
     },
     {
       "t": "narrate",
-      "text": "She hit send before she could reconsider.",
+      "text": "[sfx:vn_text_send 0.3]She hit send before she could reconsider.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/166.ogg"
     },
     {

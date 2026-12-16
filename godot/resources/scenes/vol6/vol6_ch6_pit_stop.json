@@ -57,7 +57,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]H. Hal. The bookshop guy. Ben reads the message. He reads it again. He puts the phone back. He breathes for maybe four seconds. Then he opens the office door.",
+      "text": "[shot:insert phone][sfx:vn_door_open 0.4 @86%]H. Hal. The bookshop guy. Ben reads the message. He reads it again. He puts the phone back. He breathes for maybe four seconds. Then he opens the office door.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/010.ogg"
     },
     {

@@ -134,7 +134,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert clock]The kitchen clock, on the wall above the toaster, ticks. The refrigerator hum cycles up at four thirty-six and back down at four forty-two. The cul-de-sac stays dark.",
+   "text": "[shot:insert clock][sfx:vn_fridge_cycle 0.4 @37%]The kitchen clock, on the wall above the toaster, ticks. The refrigerator hum cycles up at four thirty-six and back down at four forty-two. The cul-de-sac stays dark.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/026.mp3"
   },
   {
@@ -999,7 +999,7 @@
   },
   {
    "t": "narrate",
-   "text": "At ten-fourteen the doorbell rings.",
+   "text": "[sfx:vn_doorbell 0.5 @57%]At ten-fourteen the doorbell rings.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/166.mp3"
   },
   {
@@ -1034,7 +1034,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert doorway]Bianca opens the door.",
+   "text": "[shot:insert doorway][sfx:vn_door_open 0.4]Bianca opens the door.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/173.mp3"
   },
   {

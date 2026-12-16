@@ -69,7 +69,7 @@
     },
     {
       "t": "narrate",
-      "text": "The deadbolt slides.",
+      "text": "[sfx:vn_lock 0.45]The deadbolt slides.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/013.mp3"
     },
     {
@@ -104,7 +104,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45]She locks the door behind her. She flips the CLOSED sign to face inward. She does not, yet, turn it.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/020.mp3"
     },
     {
@@ -212,7 +212,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
+      "text": "[shot:insert door][sfx:vn_lock 0.45 @40%]She crosses to the front. She unlocks the door. She flips the sign to OPEN.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/042.mp3"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone rings.",
+      "text": "[shot:insert phone][sfx:vn_desk_phone 0.45]The phone rings.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/071.mp3"
     },
     {
@@ -1466,7 +1466,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She locks the front door. She turns the OPEN sign to CLOSED. She does the walk to the back. She turns off the front fluorescents. She turns off the back-office computer. She picks up her bag from under the desk. She turns off the back-office light.",
+      "text": "[shot:establish][sfx:vn_lock 0.45]She locks the front door. She turns the OPEN sign to CLOSED. She does the walk to the back. She turns off the front fluorescents. She turns off the back-office computer. She picks up her bag from under the desk. She turns off the back-office light.",
       "voice": "assets/audio/voice/vol6_ch12_cosmic/262.mp3"
     },
     {

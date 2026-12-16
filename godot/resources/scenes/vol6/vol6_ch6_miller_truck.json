@@ -44,7 +44,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller~]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
+      "text": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/008.mp3"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]He gets out of the truck. He walks across the parking lot. Ramirez hands him a coffee.",
+      "text": "[shot:establish][sfx:vn_car_door 0.45 @28%]He gets out of the truck. He walks across the parking lot. Ramirez hands him a coffee.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/014.mp3"
     },
     {

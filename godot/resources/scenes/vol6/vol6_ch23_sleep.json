@@ -296,7 +296,7 @@
     },
     {
       "t": "narrate",
-      "text": "He writes in the second notebook a single line: the next song is the one about my mother and the piano.",
+      "text": "[sfx:vn_pen 0.35]He writes in the second notebook a single line: the next song is the one about my mother and the piano.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/048.mp3"
     },
     {
@@ -311,7 +311,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:jesse_bedroom_late][shot:establish]He turns out the light.",
+      "text": "[view:jesse_bedroom_late][shot:establish][sfx:vn_light_switch 0.5]He turns out the light.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/051.mp3"
     },
     {
@@ -828,17 +828,17 @@
     },
     {
       "t": "narrate",
-      "text": "She puts down the glass.",
+      "text": "[sfx:vn_glass_down 0.35 @96%]She puts down the glass.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/148.mp3"
     },
     {
       "t": "narrate",
-      "text": "She turns out the kitchen light.",
+      "text": "[sfx:vn_light_switch 0.5]She turns out the kitchen light.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/149.mp3"
     },
     {
       "t": "narrate",
-      "text": "She climbs the stairs.",
+      "text": "[sfx:vn_stairs 0.4]She climbs the stairs.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/150.mp3"
     },
     {

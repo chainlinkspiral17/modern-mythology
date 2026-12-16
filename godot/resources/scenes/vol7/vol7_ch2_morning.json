@@ -98,7 +98,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/018.mp3"
     },
     {
-      "text": "[shot:insert back_door]She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
+      "text": "[shot:insert back_door][sfx:vn_lock 0.45]She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/019.mp3"
     },
@@ -108,7 +108,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/020.mp3"
     },
     {
-      "text": "[shot:insert espresso]She turned on the lights. She turned on the espresso machine. She filled the ceramic milk pitchers from the cooler and set them on the bar in the order the morning regulars liked their drinks pulled.",
+      "text": "[shot:insert espresso][sfx:vn_light_switch 0.5]She turned on the lights. She turned on the espresso machine. She filled the ceramic milk pitchers from the cooler and set them on the bar in the order the morning regulars liked their drinks pulled.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/021.mp3"
     },
@@ -534,7 +534,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/091.mp3"
     },
     {
-      "text": "[shot:insert lathe]He unlocked the front door. He flipped the CLOSED sign. He went behind the counter and woke the small repair lathe in the back. He sat on the stool behind the counter and looked at his hands.",
+      "text": "[shot:insert lathe][sfx:vn_lock 0.45]He unlocked the front door. He flipped the CLOSED sign. He went behind the counter and woke the small repair lathe in the back. He sat on the stool behind the counter and looked at his hands.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/092.mp3"
     },
@@ -787,7 +787,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/139.mp3"
     },
     {
-      "text": "The crow tilted its head. Finn started the truck.",
+      "text": "[sfx:vn_engine_start 0.35 @63%]The crow tilted its head. Finn started the truck.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/140.mp3"
     },
@@ -837,7 +837,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/149.mp3"
     },
     {
-      "text": "[shot:insert radio]Finn pulled over. He stopped the truck on the small gravel shoulder at the bend of the road where the alders thinned. He turned off the engine. He sat looking through the windshield at the rain coming down through the alders.",
+      "text": "[shot:insert radio][sfx:vn_engine_off 0.35 @54%]Finn pulled over. He stopped the truck on the small gravel shoulder at the bend of the road where the alders thinned. He turned off the engine. He sat looking through the windshield at the rain coming down through the alders.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/150.mp3"
     },
@@ -886,7 +886,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/158.mp3"
     },
     {
-      "text": "He looked at it for a long minute. He wrapped it back in the cloth. He put the duffel back on the seat beside the crow. He started the truck. He drove.",
+      "text": "[sfx:vn_engine_start 0.35 @81%]He looked at it for a long minute. He wrapped it back in the cloth. He put the duffel back on the seat beside the crow. He started the truck. He drove.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/159.mp3"
     },

@@ -223,7 +223,7 @@
   },
   {
    "t": "narrate",
-   "text": "Doug turns the page.",
+   "text": "[sfx:page_turn 0.4]Doug turns the page.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/039.mp3"
   },
   {
@@ -609,7 +609,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]BT gets in the Altima. He starts the engine. He pulls out of the lot.",
+   "text": "[shot:establish][sfx:vn_engine_start 0.35 @38%]BT gets in the Altima. He starts the engine. He pulls out of the lot.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/109.mp3"
   },
   {
@@ -649,7 +649,7 @@
   },
   {
    "t": "narrate",
-   "text": "He starts the truck.",
+   "text": "[sfx:vn_engine_start 0.35]He starts the truck.",
    "voice": "assets/audio/voice/vol6_ch16_dawn/117.mp3"
   },
   {

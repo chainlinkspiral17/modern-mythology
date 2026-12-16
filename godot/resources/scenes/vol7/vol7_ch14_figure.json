@@ -633,7 +633,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup petra]Petra opened the back door of the bookstore at eight twenty-six. She came out into the alley to put a bag of trash in the dumpster.",
+      "text": "[shot:closeup petra][sfx:vn_door_open 0.4]Petra opened the back door of the bookstore at eight twenty-six. She came out into the alley to put a bag of trash in the dumpster.",
       "t": "narrate"
     },
     {

@@ -629,7 +629,7 @@
     },
     {
       "t": "narrate",
-      "text": "She hit send before she could revise it.",
+      "text": "[sfx:vn_text_send 0.3]She hit send before she could revise it.",
       "voice": "assets/audio/voice/vol5_ch16_tower/125.mp3"
     },
     {
