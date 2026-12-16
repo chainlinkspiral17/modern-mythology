@@ -50,6 +50,21 @@ def main():
         synth.write_wav(fn(sr), sr, path)
         print("  rendered %s" % os.path.relpath(path, GODOT))
         made += 1
+    # the room tones (author_vn_beds.ROOM_TONES): the same rule — a view's
+    # bed that is not on this machine is rendered; one that is, is left alone
+    import author_vn_beds as beds
+    for tid in beds.ROOM_TONES:
+        wav = os.path.join(GODOT, "assets", "audio", "bgm", tid + ".wav")
+        if os.path.exists(wav):
+            continue
+        if check:
+            print("  missing: assets/audio/bgm/%s.wav" % tid)
+        else:
+            import subprocess
+            subprocess.run([sys.executable, os.path.join(HERE, "author_vn_beds.py"), tid], check=False,
+                           stdout=subprocess.DEVNULL)
+            print("  rendered assets/audio/bgm/%s.wav" % tid if os.path.exists(wav) else "  FAILED %s" % tid)
+        made += 1
     if absent:
         print("  no file and no synth preset: " + ", ".join(absent))
     print("render_missing_sfx · %d %s · %d with nothing to render from" % (

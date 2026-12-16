@@ -353,6 +353,38 @@ bed("vol6_new_auburn_kitchen", 56,
      track("soft_sine", 0.11, [n("D5", 4, 3, 5, 0.16),
                                n("A#4", 9, 1, 6, 0.14)])])
 
+# ── OUTDOOR ROOM TONES (2026-12-18, THE SOUND PASS draft 6) ────────
+# Twenty-five outdoor views played an indoor tone: every New Auburn porch
+# and yard hummed like a kitchen ("a window unit two rooms over, a
+# refrigerator that cycles"), Cape Perpetua like a Louisiana apartment.
+# These three are ROOM TONES only (see ROOM_TONES below): they play on the
+# Ambient bus under a view and are not catalog tracks.
+bed("vol6_new_auburn_night", 54,
+    "A New Auburn yard after dark — the Caldwell porch, the Kowalski "
+    "driveway at ten, the Hendersons' front walk. The cicadas are loud "
+    "and are most of it; under them the neighbourhood's air "
+    "conditioners, a long way off. No refrigerator, no hall clock: this "
+    "is outside the house.",
+    [track("rain", 0.26, [n("D5", 1, 1, 42, 0.30)]),
+     track("rain", 0.07, [n("D#1", 1, 1, 42, 0.18)]),
+     track("ambient_drone", 0.18, [n("D1", 1, 1, 42, 0.30)]),
+     track("slowstick_pad", 0.12,
+           hold(["D3", "F3", "A3"], 1, 20, 0.20)
+           + hold(["A#2", "D3", "F3"], 6, 20, 0.18))])
+
+bed("vol6_new_auburn_day", 60,
+    "A New Auburn yard by day — heat on the lawn, the cicadas thinner "
+    "and higher than at night, a mower three streets off that never "
+    "gets nearer. A parking lot at eight in the morning is the same "
+    "air.",
+    [track("rain", 0.20, [n("F5", 1, 1, 42, 0.26)]),
+     track("ambient_drone", 0.20, [n("G1", 1, 1, 42, 0.32)]),
+     track("slowstick_bass", 0.07,
+           [n("G1", b, 1, 3.5, 0.18) for b in (2, 5, 8, 11)]),
+     track("slowstick_pad", 0.13,
+           hold(["G3", "B3", "D4"], 1, 20, 0.22)
+           + hold(["E3", "G3", "B3"], 6, 20, 0.20))])
+
 bed("vol6_two_lane", 62,
     "The New Auburn two-lane from inside the cab. Tire hiss, the "
     "engine's note, and a figure that comes around every eight bars "
@@ -444,6 +476,16 @@ bed("vol7_marina_morning", 62,
             n("A5", 5, 1.1, 0.15, 0.15), n("A5", 6, 3.4, 0.15, 0.13),
             n("A5", 8, 2.2, 0.15, 0.15), n("A5", 10, 1.7, 0.15, 0.13)]),
      track("soft_sine", 0.10, [n("D6", 6, 1, 1.2, 0.14)])])
+
+bed("vol7_headland", 50,
+    "Cape Perpetua. The wind off the water over the spruce and the "
+    "surf under it, low and wide; no town in it.",
+    [track("rain", 0.22, [n("E2", 1, 1, 42, 0.28)]),
+     track("rain", 0.12, [n("B4", 1, 1, 42, 0.22)]),
+     track("ambient_drone", 0.22, [n("E1", 1, 1, 42, 0.34)]),
+     track("slowstick_pad", 0.13,
+           hold(["E3", "G3", "B3"], 1, 20, 0.22)
+           + hold(["C3", "E3", "G3"], 6, 20, 0.20))])
 
 bed("vol7_painting_room", 50,
     "The painting room. Turpentine uncorked, a brush tap, the close "
@@ -1477,6 +1519,15 @@ def retitle_catalog(cat_path):
     print("\n%d entr(ies) retitled" % changed)
 
 
+# Room tones: beds a VIEW plays (resources/audio/locale_ambient.json) and
+# nothing else does. They are not catalog tracks — no Music Player entry, no
+# chapter list — so --catalog leaves them out, and tools/audio/
+# render_missing_sfx.py renders them on a machine that lacks the file (new
+# audio binaries are not committed).
+ROOM_TONES = ("vol6_new_auburn_night", "vol6_new_auburn_day", "vol7_headland")
+ROOM_TONE_PEAK = 0.63
+
+
 def adopt_into_catalog(cat_path):
     """Point the catalog at the files that exist: rewrite the authored
     beds' `src` to the rendered .wav, and add the orphan vol5 room
@@ -1490,6 +1541,8 @@ def adopt_into_catalog(cat_path):
         if e is None and tid not in BEDS:
             print("  MISSING CATALOG ENTRY  %s" % tid)
             continue
+        if e is None and tid in ROOM_TONES:
+            continue        # a view's tone, not a track
         if e is None:
             # A bed authored here that the catalog never imagined.
             cat.append({
@@ -1629,6 +1682,10 @@ def main():
             continue
         if old_peak is not None:
             match_peak(wav, old_peak)
+        elif tid in ROOM_TONES:
+            # a tone renders straight to the level the bank's beds sit at
+            # (normalize_bank brought the others to a peak near -4 dB)
+            match_peak(wav, ROOM_TONE_PEAK)
         print("%-32s %s" % (tid, r.stdout.strip()))
         total += 1
     print("\n%d bed(s) rendered" % total)

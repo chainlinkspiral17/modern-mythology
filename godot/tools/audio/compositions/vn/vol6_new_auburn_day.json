@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "title": "vol6_new_auburn_day",
+  "composer": "authored for the VN score",
+  "for": "music_catalog.json \u00b7 vol6_new_auburn_day",
+  "notes": "A New Auburn yard by day \u2014 heat on the lawn, the cicadas thinner and higher than at night, a mower three streets off that never gets nearer. A parking lot at eight in the morning is the same air."
+ },
+ "tempo_bpm": 60,
+ "time_sig": [
+  4,
+  4
+ ],
+ "sample_rate": 22050,
+ "loop": true,
+ "tracks": [
+  {
+   "instrument": "rain",
+   "gain": 0.2,
+   "notes": [
+    {
+     "pitch": "F5",
+     "bar": 1,
+     "beat": 1,
+     "dur": 42,
+     "vel": 0.26
+    }
+   ]
+  },
+  {
+   "instrument": "ambient_drone",
+   "gain": 0.2,
+   "notes": [
+    {
+     "pitch": "G1",
+     "bar": 1,
+     "beat": 1,
+     "dur": 42,
+     "vel": 0.32
+    }
+   ]
+  },
+  {
+   "instrument": "slowstick_bass",
+   "gain": 0.07,
+   "notes": [
+    {
+     "pitch": "G1",
+     "bar": 2,
+     "beat": 1,
+     "dur": 3.5,
+     "vel": 0.18
+    },
+    {
+     "pitch": "G1",
+     "bar": 5,
+     "beat": 1,
+     "dur": 3.5,
+     "vel": 0.18
+    },
+    {
+     "pitch": "G1",
+     "bar": 8,
+     "beat": 1,
+     "dur": 3.5,
+     "vel": 0.18
+    },
+    {
+     "pitch": "G1",
+     "bar": 11,
+     "beat": 1,
+     "dur": 3.5,
+     "vel": 0.18
+    }
+   ]
+  },
+  {
+   "instrument": "slowstick_pad",
+   "gain": 0.13,
+   "notes": [
+    {
+     "pitch": "G3",
+     "bar": 1,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.22
+    },
+    {
+     "pitch": "B3",
+     "bar": 1,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.22
+    },
+    {
+     "pitch": "D4",
+     "bar": 1,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.22
+    },
+    {
+     "pitch": "E3",
+     "bar": 6,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.2
+    },
+    {
+     "pitch": "G3",
+     "bar": 6,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.2
+    },
+    {
+     "pitch": "B3",
+     "bar": 6,
+     "beat": 1,
+     "dur": 20,
+     "vel": 0.2
+    }
+   ]
+  }
+ ]
+}

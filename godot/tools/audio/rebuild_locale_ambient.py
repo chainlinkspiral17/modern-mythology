@@ -16,6 +16,8 @@ bespoke room-tones … any locale can get a bespoke bed later." Forty-
 one bespoke beds exist now.
 
 THE RULE, per preset a scene uses:
+  0. an OUTDOOR view named in assign_chapter_beds.HUMS takes that tone
+     (2026-12-18: a porch is not the kitchen behind it);
   1. the PLACE bed from assign_chapter_beds.PLACES (the same table
      the chapters use — a room's hum and a room's music agree);
   2. else keep the map's existing bed IF it is one of the six generic
@@ -88,8 +90,10 @@ def main():
     for preset, vol in sorted(preset_volumes().items()):
         cur = loc.get(preset) if isinstance(loc.get(preset), dict) else None
         cur_bed = cur.get("bed") if cur else None
-        want = src_of(A.PLACES.get(vol, {}).get(preset, ""))
-        why = "place"
+        want = A.hum_src(vol, preset) or None   # rule 0: outdoors (HUMS)
+        why = "hum"
+        if want is None:
+            want, why = src_of(A.PLACES.get(vol, {}).get(preset, "")), "place"
         if want is None and cur_bed in GENERIC:
             want, why = cur_bed, "kind"
         if want is None:

@@ -3835,6 +3835,70 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 6: what the air sounds like outside (unheard).**
+- Found from the lot above: a view's ROOM TONE (`locale_ambient.json`, the bed
+  the Ambient bus plays while the music ducks to 14%) came from the same table
+  as its chapter music, so every outdoor view of a house hummed like the room
+  behind it. Twenty-five views were on an indoor tone: all five Caldwell porch
+  views, the Miller back porch, the Hendersons' front walk, the Kowalski yard
+  (day, night, dark) and backyard — on the KITCHEN bed ("a window unit two
+  rooms over, a refrigerator that cycles"); the Pit Stop's back lot and the
+  Centro lot on the kwik-stop's cooler hum; the bindery lot on the comic shop;
+  Cape Perpetua (overlook x3, trail) on vol 5's domestic room tone; Main Street
+  x3 on vol 5's store hum.
+- Volume 6 had no outdoor tone of its own (field, cab and HVAC beds only), and
+  the audit refuses another volume's bed. Three ROOM TONES authored through
+  `author_vn_beds.py` (`ROOM_TONES`: rendered, never catalog tracks, so no
+  Music Player entry): `vol6_new_auburn_night` (cicadas, far air
+  conditioners), `vol6_new_auburn_day` (thinner and higher, a far mower),
+  `vol7_headland` (wind over spruce, surf under it). They render at the level
+  the bank's other beds sit at (peak -4 dB, mean -16.7 dB; measured).
+- `assign_chapter_beds.HUMS` names the outdoor views and their tone (nine night,
+  six day, four headland); the music stays PLACES'. `rebuild_locale_ambient.py`
+  reads HUMS first (rule 0) and `locale_ambient_audit.py` holds the map to it
+  (new problem kind INDOORS; tested by breaking one entry). Main Street x3 moved
+  to the volume floor `vol7_ambient`. The Salty Tome alley keeps the painting
+  room's bed (the face is painted there).
+- `render_missing_sfx.py` renders the three tones on a machine that lacks them
+  (new audio is not committed): the Deck command already runs it.
+- HONEST: these are the synth's pitched noise and pads, the same vocabulary as
+  every other bed. Nobody has heard them; they are not field recordings of
+  cicadas or surf, and a recording would beat them.
+- Draft 7 targets: the user's ear on the three tones (and their gains: 0.8
+  night, 0.7 day, 0.85 headland); `safehouse_porch` (dusk in ch6, the next day
+  in ch7: the tone is per view, not per hour, so it needs two views or an
+  hour-aware hum); the cabin porch and cabin road (eighteen views on the
+  woodstove bed: a forest tone); `nate_driveway` (on the band's bed);
+  `kwik_stop_lot_night`, `centro_dock`, `lake_palestine_dock` on the volume
+  floor; vol 5's outdoor views checked the same way; field recordings
+  (cicadas, surf, a mower) through FIELD RECORDER to replace the synthesis.
+
+**2026-12-18 · pass 730: the lot at eight in the morning (a scan for travel played indoors; round 2 c235).**
+- From pass 729's fault, a scan: narration that travels ("The drive home",
+  "pulls out of the lot", "walked back") under a view that is a room. Sixty hits
+  read; most are someone ELSE leaving, seen from the room. Two were not:
+  - vol 6 ch16_dawn n87-119: "Diego clocks out. He goes out the back door. His
+    truck is in its usual spot. BT's Altima is ... still in the lot." — thirty
+    lines at the two vehicles (the El Diablito packet, the paper towels, BT
+    pulling out, Diego sitting in his truck) played in the GROCERY AISLE, bar one
+    insert of the truck. The set has the lot, the beige Altima and the red
+    pickup. New view `centro_lot_morning` (view_twin): from the lane behind the
+    team's row, the storefront behind the vehicles; the store's three
+    directionals stripped, a low eastern sun tagged to the view, a morning sky;
+    face frames at the Altima's door and by the pickup. Cued at n87.
+    Its room tone is the new day-yard tone (sound draft 6 above; the twin
+    had copied the sales floor's hum). Not cleared for wide screens (its face
+    frames are half sky at 21:9): it keeps its 16:9 frame there.
+  - vol 6 ch13_home n5: "The drive home is fifteen minutes." played one line in
+    the kitchen before n6's cut to the front yard. The chapter opens on the yard.
+- c235 clean (twelve lines, vols 5, 6, 7).
+- Deck: nothing to rebuild (a view, a light and frames).
+- Draft N+1: BT's Altima is still in its stall after n110 "He pulls out of the
+  lot" (a twin without it for n111-119); vol 7 ch12_lena n7-10 ("He pulled into
+  Smolvud ... He parked in front of The Salty Tome") and ch9_tuesday n7 ("The
+  walk over ... in the rain") open inside; vol 5 ch18_moon n189 "The bus pulled
+  into Simons" opens in Natalie's apartment.
+
 **2026-12-18 · pass 729: the ride home is on the road; the typewriter; "the knock, THEN the line" (round 2 c233).**
 - vol 6 ch12_porch n5-17: "The ride home is twenty-three minutes. / ... The cedar
   scrub on the route she takes ... / She rides. / At a stoplight three blocks from

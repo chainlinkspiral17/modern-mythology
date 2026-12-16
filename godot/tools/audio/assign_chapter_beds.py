@@ -292,6 +292,53 @@ OVERRIDES = {
 }
 
 
+# ── THE HUM OUTDOORS (2026-12-18, the sound pass draft 6) ──────────
+# PLACES gives a view its chapter MUSIC, and until now its room tone too:
+# "a room's hum and a room's music agree". That holds indoors. A porch, a
+# yard and a parking lot belong to the house's chapter and not to its air —
+# the Caldwell porch hummed like the kitchen behind it ("a window unit two
+# rooms over, a refrigerator that cycles"), and Cape Perpetua like a
+# Louisiana apartment. HUMS names the views whose TONE is the outdoor one;
+# their music stays whatever PLACES says. The tones are
+# author_vn_beds.ROOM_TONES (rendered, not catalog tracks).
+# rebuild_locale_ambient.py reads this first; locale_ambient_audit.py holds
+# resources/audio/locale_ambient.json to it.
+HUMS = {
+    6: {
+        # after dark
+        "caldwell_porch_night": "vol6_new_auburn_night",
+        "caldwell_porch_night_off": "vol6_new_auburn_night",
+        "caldwell_porch_night_blanket": "vol6_new_auburn_night",
+        "caldwell_porch_night_blanket_off": "vol6_new_auburn_night",
+        "caldwell_porch_night_car": "vol6_new_auburn_night",
+        "miller_back_porch": "vol6_new_auburn_night",
+        "henderson_porch_front": "vol6_new_auburn_night",
+        "kowalski_front_yard_night": "vol6_new_auburn_night",
+        "kowalski_front_yard_dark": "vol6_new_auburn_night",
+        # by day
+        "miller_back_porch_morning": "vol6_new_auburn_day",
+        "kowalski_front_yard": "vol6_new_auburn_day",
+        "kowalski_backyard": "vol6_new_auburn_day",
+        "pit_stop_back_lot": "vol6_new_auburn_day",
+        "bindery_lot": "vol6_new_auburn_day",
+        "centro_lot_morning": "vol6_new_auburn_day",
+    },
+    7: {
+        "cape_perpetua_overlook": "vol7_headland",
+        "cape_perpetua_overlook_lifted": "vol7_headland",
+        "cape_perpetua_overlook_figure": "vol7_headland",
+        "cape_perpetua_trail": "vol7_headland",
+    },
+}
+
+
+def hum_src(vol, preset):
+    """The outdoor tone a view is held to, as locale_ambient.json spells
+    a bed, or "" when the view has none."""
+    tid = HUMS.get(vol, {}).get(preset, "")
+    return "assets/audio/bgm/%s.wav" % tid if tid else ""
+
+
 def scenes():
     out = []
     for vol in sorted(os.listdir(SCENES)):

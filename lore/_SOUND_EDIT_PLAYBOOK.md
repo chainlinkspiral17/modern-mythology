@@ -220,6 +220,32 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
   doors 0.45, doors and stairs 0.4, pen / glass / engine 0.35, a sent
   message and a kettle 0.3. All unheard: the first listening is the user's.
 
+### 2026-12-18 — a twin view takes its parent's room tone with it
+
+- `view_twin` copies the parent's bed. When the twin is another KIND of
+  place — the grocery's parking lot made from the grocery's aisle — the lot
+  hums like a sales floor. Check `locale_ambient.json` whenever a twin goes
+  outdoors (or indoors).
+- The fault was wider than the twin: a view's tone came from the table that
+  picks its chapter MUSIC (`assign_chapter_beds.PLACES`), so twenty-five
+  outdoor views hummed like the room behind them (porches on the kitchen
+  bed, Cape Perpetua on a Louisiana apartment). An outdoor view is named in
+  `assign_chapter_beds.HUMS` with one of the outdoor ROOM TONES
+  (`author_vn_beds.ROOM_TONES`); `locale_ambient_audit` reports INDOORS when
+  the map disagrees. A new porch, yard, lot or street gets a HUMS line.
+- A tone is not a track: it stays out of `music_catalog.json` (no Music
+  Player entry, no chapter list) and renders straight to the bank's bed
+  level (`ROOM_TONE_PEAK`). Measure a new bed against the old ones with
+  `ffmpeg -af volumedetect` — the first render sat 14 dB under them because
+  the others had been through `normalize_bank`.
+- The audit holds a view to ITS OWN volume's beds. Reaching for vol 5's
+  cicadas on a vol 6 porch fails it; author the volume its own tone.
+- `[sfx:name pre]` exists for "the knock, THEN the line". Use it where the
+  sound IS the event the line reports and the line opens with it; a sound
+  the line reaches late keeps `@NN%`.
+- vols 3-4 name few sounds (seven hits for every regex together); vol 3
+  ch19's typewriter is the exception and got its own preset.
+
 ## TEMPLATE
 
 ```

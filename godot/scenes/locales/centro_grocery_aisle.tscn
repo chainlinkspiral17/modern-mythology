@@ -154,6 +154,14 @@ glow_hdr_scale = 2.4
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Env_Locale")
 
+; (pass 730) the lot at eight in the morning: a low sun out of the east, warm,
+; for the one outdoor view (no shadow: a tagged light is live in every view's count)
+[node name="Morning_Sun__centro_lot_morning" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0, 0.5736, -0.8192, 0, 0.8192, 0.5736, 1, 0, 0, 0, 8, 0)
+light_color = Color(1.0, 0.93, 0.82, 1)
+light_energy = 1.35
+shadow_enabled = false
+
 [node name="Key_Fluor1" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.643, 0.766, 0, -0.766, 0.643, 0, 8, 0)
 light_color = Color(0.96, 0.98, 0.92, 1)
@@ -552,3 +560,21 @@ metadata/fov = 40.0
 position = Vector3(1.200, 1.600, 2.000)
 rotation = Vector3(-0.1520, 2.5500, 0.0)
 metadata/fov = 40.0
+
+; (pass 730) BT at the Altima's open driver's door (ch16 n91, n96, n106)
+[node name="shot_closeup_bt__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-6.200, 1.550, 8.800)
+rotation = Vector3(-0.0500, 0.7090, 0.0)
+metadata/fov = 45.0
+
+; (pass 730) the lot's face frame: at the Altima
+[node name="shot_closeup_person__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-6.200, 1.550, 8.800)
+rotation = Vector3(-0.0500, 0.7090, 0.0)
+metadata/fov = 45.0
+
+; (pass 730) the lot's reverse: Diego by his red pickup
+[node name="shot_closeup_person_b__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-4.000, 1.500, 7.400)
+rotation = Vector3(-0.0500, -1.0850, 0.0)
+metadata/fov = 45.0

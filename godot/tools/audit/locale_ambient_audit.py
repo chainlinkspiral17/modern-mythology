@@ -14,6 +14,9 @@ Three checks, per preset a scene uses:
     generic room tones, or a same-place cross-volume bed that
     assign_chapter_beds.PLACES declares (the Foxhole is the Foxhole).
     Anything else is another volume's music in the room.
+  · OUTDOORS — a view assign_chapter_beds.HUMS names (a porch, a yard, a
+    lot, the headland) plays that outdoor tone and not the room behind
+    it (2026-12-18).
 
     python3 godot/tools/audit/locale_ambient_audit.py
     python3 godot/tools/audit/locale_ambient_audit.py --all
@@ -69,6 +72,11 @@ def main():
         base = os.path.splitext(os.path.join(GODOT, bed))[0]
         if not any(os.path.exists(x) for x in (os.path.join(GODOT, bed), base + ".wav", base + ".temp.ogg")):
             problems.append(("NOFILE", preset, vol, bed))
+            continue
+        held = A.hum_src(vol, preset)
+        if held and bed != held:
+            problems.append(("INDOORS", preset, vol, "an outdoor view (HUMS) on %s · wants %s"
+                             % (bed.split("/")[-1], held.split("/")[-1])))
             continue
         m = VOL_RX.search("/" + bed)
         bed_vol = int(m.group(1)) if m else None
