@@ -217,7 +217,7 @@ func _rebuild() -> void:
 	))
 
 	# (2026-12-17) the pauses between spoken lines are an edit; this scales it
-	vbox.add_child(_row_label("AUTO PACE  ·  the pauses between spoken lines in auto-play"))
+	vbox.add_child(_row_label("AUTO PACE  ·  the time auto-play gives each line"))
 	var ap_options := ["TIGHT", "AS EDITED", "ROOMY"]
 	var ap_values  := ["tight", "edited", "roomy"]
 	var ap_current := "AS EDITED"

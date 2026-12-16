@@ -133,7 +133,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/021.mp3"
     },
     {
-      "text": "She sat with her cup in her hands for a minute. She had thought about how she was going to say this on the drive up and the way she had thought about saying it now did not feel like the right way. She set the cup down.",
+      "text": "[sfx:vn_cup_down 0.35 @100%]She sat with her cup in her hands for a minute. She had thought about how she was going to say this on the drive up and the way she had thought about saying it now did not feel like the right way. She set the cup down.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/022.mp3"
     },

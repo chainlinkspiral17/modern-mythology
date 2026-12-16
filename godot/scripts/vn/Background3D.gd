@@ -3376,6 +3376,33 @@ const CAMERA_PRESETS := {
 			"ground_horizon": Color(0.40, 0.38, 0.36, 1), "ground_bottom": Color(0.16, 0.17, 0.16, 1),
 			"ambient_color": Color(0.70, 0.70, 0.78, 1), "ambient_energy": 0.75, "fog_color": Color(0.74, 0.68, 0.64, 1),
 			"fog_density": 0.0016},
+		# (pass 723) the lot BEFORE five fifty-six: Tucker's Tacoma is not in it
+		# yet (nor Brent's F-150, tagged to the arrivals view)
+		"strip": ["Tacoma"],
+		"suppress_input": true,
+		"far": 700.0,
+	},
+	"school_field_lot_arrivals": {
+		# vol6 ch13 n28-40: "The other kids start arriving at five fifty-six. / Brent Kowalski's truck is the second to pull in ... a black F-150 that is, like Coach K's, immaculate." The lot with the kids' trucks in it (the F-150, Tucker's Tacoma); school_field_lot is the lot before they come.
+		"scene": "res://scenes/locales/school_field_evening.tscn",
+		"requires_glb": "res://assets/3d/locales/school_field_evening.glb",
+		# (pass 480) ch13's LOT at five fifty-three: "The truck is in the lot
+		# when Ben pulls in"; "parked at the head of the lot, in the spot that
+		# has been Coach K's ... the spot closest to the field gate"; Coach K at
+		# the tailgate loading the cart; Brent's F-150, Tucker's Tacoma pulling
+		# in. Thirty lines played on the field from the home bench. From the
+		# lot behind Coach K's stall, looking NE: the white F-250 at the head of
+		# the lot right, the field gate centre, the track, the field and the
+		# home stands and poles beyond (its close-ups at the tailgate). Before sunrise: the
+		# lot lamps still lit. [view:school_field_day] at n41 ("Coach K does
+		# not, this morning, run with them") returns to the field.
+		"camera_origin": Vector3(2.0, 1.65, 45.5),
+		"camera_rotation": Vector3(-0.03, -0.785, 0.0),
+		"fov": 60.0,
+		"env": {"sky_top": Color(0.30, 0.40, 0.62, 1), "sky_horizon": Color(0.92, 0.76, 0.60, 1),
+			"ground_horizon": Color(0.40, 0.38, 0.36, 1), "ground_bottom": Color(0.16, 0.17, 0.16, 1),
+			"ambient_color": Color(0.70, 0.70, 0.78, 1), "ambient_energy": 0.75, "fog_color": Color(0.74, 0.68, 0.64, 1),
+			"fog_density": 0.0016},
 		"suppress_input": true,
 		"far": 700.0,
 	},

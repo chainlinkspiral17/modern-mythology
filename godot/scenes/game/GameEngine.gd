@@ -2673,7 +2673,10 @@ func _auto_hold() -> float:
 		chars = String((bl[bl.size() - 1] as Dictionary).get("text", "")).length()
 	# the whole line at a reading pace, less the time it has been on screen
 	var typed_s: float = _auto_line_t - _auto_read_t
-	return clampf(0.6 + float(chars) / AUTO_READ_CPS - typed_s, AUTO_MIN_S, AUTO_MAX_S)
+	# AUTO PACE scales a silent reader's time as it scales the pause after a
+	# voice (measured as edited: 22 – 25 characters a second, line after line)
+	var pace: float = Settings.auto_pace_scale()
+	return clampf((0.6 + float(chars) / AUTO_READ_CPS) * pace - typed_s, AUTO_MIN_S, AUTO_MAX_S * pace)
 
 
 # Background idle motion. Bg now displays in fit-mode (whole image

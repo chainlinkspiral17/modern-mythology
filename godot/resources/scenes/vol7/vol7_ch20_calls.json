@@ -412,7 +412,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:closeup lena]Lena set down the cup she had been holding. She looked at Tem.",
+      "text": "[shot:closeup lena][sfx:vn_cup_down 0.35 @34%]Lena set down the cup she had been holding. She looked at Tem.",
       "t": "narrate"
     },
     {

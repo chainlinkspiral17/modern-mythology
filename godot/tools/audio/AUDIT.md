@@ -269,8 +269,8 @@ soundtrack, at the kitchen it came from.
 ## VN FOLEY · the visual novel's spot effects (2026-12-17)
 
 The novel had no scripted effects at all. These are cued from a line's
-text with `[sfx:name]` (`lore/_SOUND_EDIT_PLAYBOOK.md`); 93 cues placed in
-the first pass. A real room's small sounds, not a game's — struck
+text with `[sfx:name]` (`lore/_SOUND_EDIT_PLAYBOOK.md`); 107 cues placed so
+far. A real room's small sounds, not a game's — struck
 resonances, no chip register. A recorded sound saved over the WAV (same
 name) replaces the synthesized one; `render_missing_sfx.py` never
 overwrites a file that exists.
@@ -285,7 +285,7 @@ overwrites a file that exists.
 | a house door pulled to (6) | `[preset]` | sfx/vn/vn_door_close.wav |
 | an old telephone's bell (2) | `[preset]` | sfx/vn/vn_landline_ring.wav |
 | the ceiling fan's tick (3) | `[preset]` | sfx/vn/vn_fan_click.wav |
-| a mug set down on a table | `[defer]` | sfx/vn/vn_cup_down.wav (rendered, no cues yet) |
+| a mug set down on a table (14 cues, as the phrase ends) | `[preset]` | sfx/vn/vn_cup_down.wav |
 | a truck starting and pulling out | `[new]` | not synthesizable to the bar — a recording |
 | a screen door (spring, slap) | `[new]` | a recording |
 | a desk phone's electronic ring | `[new]` | (vol 6 ch12_cosmic n71) |

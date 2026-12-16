@@ -270,7 +270,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Petra set the cup down half-empty, pulled her coat off the hook by the office door, and was out the back through the alley in under ninety seconds. Lena heard the wagon start and pull away.",
+      "text": "[shot:establish][sfx:vn_cup_down 0.35 @12%]Petra set the cup down half-empty, pulled her coat off the hook by the office door, and was out the back through the alley in under ninety seconds. Lena heard the wagon start and pull away.",
       "t": "narrate"
     },
     {

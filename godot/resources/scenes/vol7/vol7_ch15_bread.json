@@ -651,7 +651,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:closeup hans]Hans set his cup down.",
+      "text": "[shot:closeup hans][sfx:vn_cup_down 0.35 @95%]Hans set his cup down.",
       "t": "narrate"
     },
     {

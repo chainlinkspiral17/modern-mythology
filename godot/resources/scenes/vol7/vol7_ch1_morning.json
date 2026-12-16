@@ -175,7 +175,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert coffee]Tem brought the coffee. Tem poured Lena's cup first. When she set the cup down she put two fingers against the back of Lena's wrist for a beat. Just two fingers. Just a beat.",
+      "text": "[shot:insert coffee][sfx:vn_cup_down 0.35 @45%]Tem brought the coffee. Tem poured Lena's cup first. When she set the cup down she put two fingers against the back of Lena's wrist for a beat. Just two fingers. Just a beat.",
       "voice": "assets/audio/voice/vol7_ch1_morning/032.mp3"
     },
     {

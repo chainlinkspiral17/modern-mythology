@@ -103,7 +103,8 @@ var auto_play: bool:
 # AUTO PACE (2026-12-17, THE SOUND PASS draft 3). The pauses between spoken
 # lines in auto-play are an edit (GameEngine._voice_tail) set from numbers,
 # not by ear: this scales them — "tight" for a brisk reading, "roomy" for a
-# slower one — so the listener can settle what Claude could not hear.
+# slower one — so the listener can settle what Claude could not hear. A line
+# with no voice gets a silent reader's time scaled the same way.
 var auto_pace: String:
 	get: return _auto_pace
 	set(val):

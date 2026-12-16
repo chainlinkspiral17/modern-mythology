@@ -281,7 +281,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]He set the cup down.",
+      "text": "[shot:establish][sfx:vn_cup_down 0.35 @95%]He set the cup down.",
       "t": "narrate"
     },
     {

@@ -158,7 +158,7 @@
       "voice": "assets/audio/voice/vol7_ch3_apartment/026.mp3"
     },
     {
-      "text": "[shot:closeup tem]A long beat. Tem set the cup down.",
+      "text": "[shot:closeup tem][sfx:vn_cup_down 0.35 @97%]A long beat. Tem set the cup down.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/027.mp3"
     },
@@ -224,7 +224,7 @@
       "voice": "assets/audio/voice/vol7_ch3_apartment/036.mp3"
     },
     {
-      "text": "[shot:closeup lena]Lena set her cup down.",
+      "text": "[shot:closeup lena][sfx:vn_cup_down 0.35 @95%]Lena set her cup down.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch3_apartment/037.mp3"
     },

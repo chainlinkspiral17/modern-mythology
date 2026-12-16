@@ -16,7 +16,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert mug]After a moment the door swings open and an arm comes through and sets a mug down in front of you. The arm withdraws. The door swings shut.",
+   "text": "[shot:insert mug][sfx:vn_cup_down 0.35 @58%]After a moment the door swings open and an arm comes through and sets a mug down in front of you. The arm withdraws. The door swings shut.",
    "voice": "assets/audio/voice/vol1_link_counter/002.mp3"
   },
   {

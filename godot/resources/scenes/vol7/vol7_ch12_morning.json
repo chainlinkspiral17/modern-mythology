@@ -245,7 +245,7 @@
       "t": "say"
     },
     {
-      "text": "Finn set the coffee down. He looked at the crow. The crow looked at him. The crow said again, in the same quiet voice that was the voice of a crow that had only just figured out how to make the sound:",
+      "text": "[sfx:vn_cup_down 0.35 @12%]Finn set the coffee down. He looked at the crow. The crow looked at him. The crow said again, in the same quiet voice that was the voice of a crow that had only just figured out how to make the sound:",
       "t": "narrate"
     },
     {

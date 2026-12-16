@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 723: Brent's black F-150; sound draft 3, second step (round 2 c224).**
+- vol 6 ch13_two_a_days n26-40: "The other kids start arriving at five
+  fifty-six. / Brent Kowalski's truck is the second to pull in — ... a black
+  F-150 that is, like Coach K's, immaculate. Brent gets out." The lot held Coach
+  K's white F-250, Ben's Civic and (from the first line) Tucker's Tacoma; no
+  F-150 anywhere. Builder: `Brent_F150` two stalls down from Coach K's, nose
+  north, grouped under `Brent_F150__school_field_lot_arrivals`. New view
+  `school_field_lot_arrivals` (view_twin) cued at n28 with `cut` (the same
+  camera: the truck is simply there); `school_field_lot`, the lot BEFORE the
+  kids, now strips the Tacoma. n41's `[view:school_field_day]` ends it as before.
+- SOUND draft 3, second step: AUTO PACE also scales a silent reader's time on a
+  line with no voice (traced on vol 7 ch9: 22-25 characters a second as edited,
+  about 17 at ROOMY — the unvoiced chapters read at one steady pace, no
+  anomalies); `vn_cup_down` cued on 14 lines ("He set the cup down."), at the END
+  of the phrase, 0.35; glasses, a wicker arm, a paper cup and "without making
+  more sound" left alone. 107 cues in all.
+- c224 otherwise clean (twelve lines, vols 6, 7).
+- Deck must REBUILD school_field_evening.
+- Draft N+1: the lot's trucks through the practice day (the F-150 and the
+  Tacoma are in the arrivals view only; the day views show the lot from the
+  field); Brent himself has no hero model.
+
 **2026-12-17 · THE SOUND PASS, draft 3 (first step): the listener's hand on the edit; pass 722 (round 2 c222).**
 - Two settings, because every number in drafts 1-2 was set without ears:
   AUTO PACE (TIGHT / AS EDITED / ROOMY) scales every pause between spoken lines

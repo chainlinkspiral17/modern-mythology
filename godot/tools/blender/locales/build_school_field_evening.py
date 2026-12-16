@@ -110,6 +110,21 @@ COL_GOAL  = (0.94, 0.82, 0.28, 1.0)
 COL_LAMP  = (1.0, 0.98, 0.90, 1.0)
 
 
+def _group_tagged(groups):
+    """Parent each group's parts under its tagged empty (Blender only; the
+    audits' recorder has no scene, and records the parts as they are)."""
+    try:
+        import bpy
+        for empty_name, prefixes in groups:
+            empty = bpy.data.objects.new(empty_name, None)
+            bpy.context.scene.collection.objects.link(empty)
+            for obj in list(bpy.data.objects):
+                if obj is not empty and obj.parent is None and obj.name.startswith(prefixes):
+                    obj.parent = empty
+    except Exception:
+        pass
+
+
 def build_ground(digits=False):
     # End zones (their own turf color)
     make_box("Turf_EZ_S", (0.0, GL_S / 2.0, -0.02), (FIELD_W, EZ, 0.04), COL_EZ)
@@ -561,6 +576,13 @@ def build_hero_props():
     # stood 35 m off in the second row
     make_car("Civic", -4.0, -6.0 + S, 4.4, (0.42, 0.46, 0.52, 1.0), along="Y", z0=0.03)   # (pass 602) Ben's Civic as it is in his driveway (kowalski_backyard)
     make_car("Tacoma", -8.4, -12.9 + S, 5.0, (0.24, 0.30, 0.26, 1.0), pickup=True, along="Y", z0=0.03)
+    # (pass 723) "Brent Kowalski's truck is the second to pull in — Brent the
+    # senior captain, the team's center, in a black F-150 that is, like Coach
+    # K's, immaculate." (vol6 ch13 n28). Two stalls down from Coach K's (x 2..6),
+    # nose north. In the lot once the kids have come (school_field_lot_arrivals);
+    # school_field_lot is the lot before them, and strips the Tacoma too.
+    make_car("Brent_F150", 4.0, -6.5 + S, 5.8, (0.07, 0.07, 0.08, 1.0), pickup=True, along="Y", z0=0.03)
+    _group_tagged((("Brent_F150__school_field_lot_arrivals", ("Brent_F150_",)),))
     # (pass 498) "Tucker, at the truck, with the door open and one foot inside,
     # talks for about thirty seconds" (vol6 ch19 n117). The Tacoma (nose
     # north, along Y): its driver's door — the west flank — swung out 60°

@@ -169,7 +169,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert thermos]He drinks. He sets the cup down on the wood between them.",
+      "text": "[shot:insert thermos][sfx:vn_cup_down 0.35 @54%]He drinks. He sets the cup down on the wood between them.",
       "voice": "assets/audio/voice/vol6_ch8_lake_palestine/030.mp3"
     },
     {

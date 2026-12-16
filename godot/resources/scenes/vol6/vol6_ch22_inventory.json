@@ -1205,7 +1205,7 @@
   },
   {
    "t": "narrate",
-   "text": "She refills her cup. She takes one sip. She sets the cup down.",
+   "text": "[sfx:vn_cup_down 0.35 @98%]She refills her cup. She takes one sip. She sets the cup down.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/205.mp3"
   },
   {
@@ -1477,7 +1477,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert coffee]He picks up his coffee. He drinks the last of it. He puts the cup down.",
+   "text": "[shot:insert coffee][sfx:vn_cup_down 0.35 @99%]He picks up his coffee. He drinks the last of it. He puts the cup down.",
    "voice": "assets/audio/voice/vol6_ch22_inventory/250.mp3"
   },
   {
