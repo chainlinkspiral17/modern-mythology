@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-16 · pass 714: Sam's room at night; the truck at the curb; the dumpster (round 2 c211-c212).**
+- A scan for night moods on day views (`[mood:night]` / `candlelight_low` cued in
+  a view with no night sky of its own; 51 chapter/view pairs, most dark by
+  design) and a render of the twelve likeliest: Sam's bedroom played LIT AS DAY
+  in three more night chapters. New twin `sam_bedroom_night` (view_twin): the sun
+  and the ceiling light stripped, a night sky, her bedside and desk lamps on —
+  ch2_coda n13 ("Sam is at her desk ... The text she sent Jesse at 21:44") and all
+  of ch5_meadowlark ("a house that is ... completely dark"; her mother on her
+  bed; "Outside, the rain has stopped entirely"). ch4_kitchen n89-91 ("Upstairs,
+  Sam is in her bed, not asleep", after midnight) → `sam_bedroom_asleep`.
+- vol 6 ch5_garage n139 "They walk to the curb. Ben's truck. Bench seat. Four
+  people." cued `insert truck` inside the closed garage — a black shape filling
+  the frame. → `[view:meadowlark_circle_henderson]` (the street: its own truck
+  insert, the pickup at the curb, the houses behind). The garage's own truck
+  frame, which no line reaches now, is deleted.
+- vol 6 ch2_dumpster n7 "He is at the dumpster" opened on `closeup ben` — the
+  back door and the bread rack, no dumpster. → `insert dumpster` (the enclosure's
+  open side).
+- c211-c212 otherwise clean.
+- Draft N+1: the scan's other candidates, by render — the cabin at night
+  (cabin_interior, _four, _marit, _piece: [mood:night] on views with no env),
+  Faust's bedroom (vol 1), the Chillwave back room; Sam at her desk wants a desk
+  frame (`closeup sam` is the door side). (faust_apartment merging 0 of its 826
+  parts is StaticMerge's known shadow-lamp exception, "Draft 3: find the cause".)
+
 **2026-12-15 · pass 713: Mr. Henderson in the back booth (round 2 c207-c210).**
 - vol 6 ch4_pit_stop n46-48: "He walks directly to the back booth by the window.
   He sits." · "[closeup henderson] Mr. Henderson sits in the booth for forty-one

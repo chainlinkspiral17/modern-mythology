@@ -68,7 +68,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:sam_bedroom][mood:night][shot:closeup sam]At Sam Miller's house, Sam is at her desk. Her bedroom door is closed. She is holding her phone in her lap. The text she sent Jesse at 21:44 is marked delivered, not read.",
+      "text": "[view:sam_bedroom_night][mood:night][shot:closeup sam]At Sam Miller's house, Sam is at her desk. Her bedroom door is closed. She is holding her phone in her lap. The text she sent Jesse at 21:44 is marked delivered, not read.",
       "voice": "assets/audio/voice/vol6_ch2_coda/013.mp3"
     },
     {

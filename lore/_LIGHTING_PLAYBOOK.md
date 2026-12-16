@@ -151,6 +151,17 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-16 · a night mood on a day view is still a day room (passes 708, 714)
+
+`[mood:night]` grades the picture; it does not turn off the sun, light a lamp
+or change the sky in the window. Sam's bedroom played four night chapters in
+the day rig (lamps and sun on, a bright window) and read as an odd-coloured
+afternoon. A room needs a night VIEW: the sun and overheads stripped, a night
+`env`, the practicals the line names left on (`sam_bedroom_night`: her lamps;
+`sam_bedroom_asleep`: nothing). To find them: list every `[mood:night]` /
+`candlelight_low` cue whose view has no `env` and no night word in its name,
+then judge by render — most hits are rooms that are dark by design.
+
 ### 2026-12-11 · a view's own lights are live in every other view's perf count (pass 701)
 
 The Kwik Stop's first exterior view (`kwik_stop_lot_night`) brought its own

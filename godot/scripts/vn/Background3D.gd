@@ -3111,6 +3111,25 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"sam_bedroom_night": {
+		# (pass 714) Sam awake in her room at night — ch2_coda n13 (the 21:44 text, at her desk), ch5_meadowlark (she comes home to a dark house; her mother on her bed): a night sky in the window, the sun and the ceiling light off, her bedside and desk lamps on
+		"strip": ["Key", "Fill", "Fan_Light_Kit_Practical"],   # the sun and the ceiling light; the bedside and desk lamps stay on
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.34, 0.36, 0.48, 1), "ambient_energy": 0.42, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"sam_bedroom_asleep": {
 		# (pass 606) 'Sam ... is asleep' (ch19 n236; ch7 n105, her father's text face-up on the dresser): every lamp off, a night sky in the window
 		"scene": "res://scenes/locales/sam_bedroom.tscn",

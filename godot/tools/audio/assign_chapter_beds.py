@@ -198,6 +198,7 @@ PLACES = {
         "roberts_kitchen": "vol6_new_auburn_kitchen",
         "roberts_kitchen_world": "vol6_new_auburn_kitchen",   # (view_twin) roberts_kitchen's bed
         "sam_bedroom": "vol6_new_auburn_kitchen",
+        "sam_bedroom_night": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
         "sam_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
         "maya_bedroom": "vol6_new_auburn_kitchen",
         "maya_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
