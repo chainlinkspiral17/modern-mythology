@@ -31,7 +31,7 @@
  },
  "board_lords_interior": {
   "draw": 180,
-  "prims": 43588,
+  "prims": 45756,
   "objects": 350
  },
  "briar_falls": {
@@ -75,9 +75,9 @@
   "objects": 300
  },
  "cedar_tower": {
-  "draw": 132,
-  "prims": 68488,
-  "objects": 302
+  "draw": 140,
+  "prims": 125600,
+  "objects": 310
  },
  "centro_break_room": {
   "draw": 64,
@@ -461,7 +461,7 @@
  },
  "school_field_evening": {
   "draw": 240,
-  "prims": 268116,
+  "prims": 285060,
   "objects": 410
  },
  "sea_cave": {
@@ -545,9 +545,9 @@
   "objects": 44
  },
  "vehicle_cab": {
-  "draw": 390,
-  "prims": 17400,
-  "objects": 408
+  "draw": 596,
+  "prims": 46736,
+  "objects": 766
  },
  "vol3_rooms": {
   "draw": 266,

@@ -323,6 +323,11 @@ def main():
                         bits = arg.split()
                         if not bits or bits[0] not in sfx_presets():
                             problems.append((where, "[sfx:%s] is not an SFXBank preset" % arg))
+                        if t == "interlude" and any(b.startswith("@") and b.endswith("%") for b in bits[1:]):
+                            # a title card has no take and no reading time:
+                            # a share-of-the-line cue would wait for the
+                            # NEXT line and play there
+                            problems.append((where, "[sfx:%s] @NN%% on a title card has nothing to be a share of" % arg))
                         for b in bits[1:]:
                             try:
                                 float(b.lstrip("@").rstrip("%"))

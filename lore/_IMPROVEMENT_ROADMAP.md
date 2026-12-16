@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 725: the portrait comes back for Tem's line (round 2 c226-c227).**
+- vol 7 ch22_floors n15-18: Tem at the reception desk reads Dean's portrait
+  ("He was thirty-five here." / "The long shirt. The cuffs.") over the wide
+  lobby — the photograph's insert (n10) had lapsed by then. n15
+  `[shot:insert photograph]`.
+- `vn_story_audit`: an `[sfx: … @NN%]` on a title card is refused (a card has no
+  take to be a share of; the cue would wait and play on the next line).
+- perf baselines recorded for the five rooms these passes touched (vehicle_cab's
+  recorded figure was 390 draw calls; it measures 596 — the cause not traced;
+  cedar_tower 132 → 140).
+- c226, c227 otherwise clean (twenty-four lines, all seven volumes but 3 and 4).
+
 **2026-12-17 · pass 724: the truck at night from INSIDE; the wall of posters (round 2 c225).**
 - vol 6 ch5_radio n8-18 (Ben and Maya in the truck, "Maya smiles in the dark of
   the passenger seat"): eleven lines on a frame that was black but for a blue
