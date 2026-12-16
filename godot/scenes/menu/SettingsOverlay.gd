@@ -216,6 +216,25 @@ func _rebuild() -> void:
 		func(v: String) -> void: Settings.auto_play = v == "ON"
 	))
 
+	# (2026-12-17) the pauses between spoken lines are an edit; this scales it
+	vbox.add_child(_row_label("AUTO PACE  ·  the pauses between spoken lines in auto-play"))
+	var ap_options := ["TIGHT", "AS EDITED", "ROOMY"]
+	var ap_values  := ["tight", "edited", "roomy"]
+	var ap_current := "AS EDITED"
+	for i in ap_values.size():
+		if ap_values[i] == Settings.auto_pace:
+			ap_current = ap_options[i]
+	vbox.add_child(_button_row(ap_options, ap_current,
+		func(v: String) -> void:
+			var idx := ap_options.find(v)
+			Settings.auto_pace = ap_values[idx] if idx >= 0 else "edited"
+	))
+
+	vbox.add_child(_row_label("SPOT EFFECTS  ·  the bell, the knock, the phone — sounds the text names"))
+	vbox.add_child(_button_row(["OFF", "ON"], "ON" if Settings.spot_sfx else "OFF",
+		func(v: String) -> void: Settings.spot_sfx = v == "ON"
+	))
+
 	vbox.add_child(_row_label("TOP BAR  ·  auto: shows on an update or at the top edge"))
 	vbox.add_child(_button_row(["AUTO", "ALWAYS"], Settings.hud_bar.to_upper(),
 		func(v: String) -> void: Settings.hud_bar = v.to_lower()

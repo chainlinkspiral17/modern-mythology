@@ -27,6 +27,8 @@ var _trip_colour:    float  = 1.0    # THE TRIP mix · hue drift + wash in the f
 var _trip_beat:      float  = 1.0    # THE TRIP mix · how much the beat shows
 var _trip_trails:    float  = 1.0    # THE TRIP mix · the feedback buffer (Minter light trails)
 var _auto_play:      bool   = false  # AUTO-PLAY: every chapter reads itself, choices picked
+var _auto_pace:      String = "edited"   # AUTO PACE: tight | edited | roomy (the pauses between spoken lines)
+var _spot_sfx:       bool   = true       # SPOT EFFECTS: the [sfx:] cues in the text
 var _hud_bar:        String = "auto" # TOP BAR: "auto" (shows on an update / at the top edge) | "always"
 var _wide_screens:   String = "fill" # WIDE SCREENS (2026-11-08): "fill" (wide-ready surfaces use the whole screen) | "pillarbox"
 var _detail_3d:      String = "native" # 3D DETAIL: "native" (every pixel) | "balanced" (0.75) | "fast" (0.5)
@@ -96,6 +98,34 @@ var auto_play: bool:
 	set(val):
 		_auto_play = val
 		settings_changed.emit("auto_play", val)
+		_save()
+
+# AUTO PACE (2026-12-17, THE SOUND PASS draft 3). The pauses between spoken
+# lines in auto-play are an edit (GameEngine._voice_tail) set from numbers,
+# not by ear: this scales them — "tight" for a brisk reading, "roomy" for a
+# slower one — so the listener can settle what Claude could not hear.
+var auto_pace: String:
+	get: return _auto_pace
+	set(val):
+		_auto_pace = val if val in ["tight", "edited", "roomy"] else "edited"
+		settings_changed.emit("auto_pace", _auto_pace)
+		_save()
+
+
+func auto_pace_scale() -> float:
+	match _auto_pace:
+		"tight": return 0.72
+		"roomy": return 1.40
+	return 1.0
+
+
+# SPOT EFFECTS (2026-12-17): the bell, the knock, the phone — cued from the
+# text with [sfx:]. Off silences them (the beats' stings and the UI stay).
+var spot_sfx: bool:
+	get: return _spot_sfx
+	set(val):
+		_spot_sfx = val
+		settings_changed.emit("spot_sfx", val)
 		_save()
 
 # TOP BAR (2026-10-19, the user: "the top bar shouldn't be there unless it
@@ -404,6 +434,10 @@ func _load() -> void:
 	_trip_beat       = clampf(float(cfg.get_value("settings", "trip_beat", 1.0)), 0.0, 1.0)
 	_trip_trails     = clampf(float(cfg.get_value("settings", "trip_trails", 1.0)), 0.0, 1.0)
 	_auto_play       = bool(cfg.get_value("settings",  "auto_play",      false))
+	_auto_pace       = str(cfg.get_value("settings",   "auto_pace",      "edited"))
+	if not (_auto_pace in ["tight", "edited", "roomy"]):
+		_auto_pace = "edited"
+	_spot_sfx        = bool(cfg.get_value("settings",  "spot_sfx",       true))
 	_hud_bar         = str(cfg.get_value("settings",   "hud_bar",        "auto"))
 	# (2026-11-09) "wide_fill", not the old "wide_screens": the user's wide
 	# window showed the story in a 16:9 frame with bars — the look of a saved
@@ -438,5 +472,7 @@ func _save() -> void:
 	cfg.set_value("settings", "trip_beat",       _trip_beat)
 	cfg.set_value("settings", "trip_trails",     _trip_trails)
 	cfg.set_value("settings", "auto_play",       _auto_play)
+	cfg.set_value("settings", "auto_pace",       _auto_pace)
+	cfg.set_value("settings", "spot_sfx",        _spot_sfx)
 	cfg.set_value("settings", "hud_bar",         _hud_bar)
 	cfg.save(SAVE_PATH)

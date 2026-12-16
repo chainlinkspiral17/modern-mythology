@@ -58,6 +58,9 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    | the line trails off ("…") | + 0.35 s |
 
    AUTO ADVANCE (1 / 3 / 5 s) still overrides it when the player sets it.
+   AUTO PACE (settings: TIGHT / AS EDITED / ROOMY) scales the whole table
+   ×0.72 / ×1 / ×1.40 — the listener's hand on an edit made from numbers.
+   Tune the constants at AS EDITED; never tune them to make TIGHT right.
 
 4. **A long reading's pages follow the voice.** `page_split` spread one
    recording over several pages; each page turns when the voice reaches
@@ -84,8 +87,10 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    | `[sfx:vn_knock 0.4]` | at that level (0 – 1; default 0.5, under the voice) |
    | `[sfx:vn_shop_bell @62%]` | when the voice is 62% through its take |
    | `[sfx:vn_shop_bell @1.5]` | 1.5 s into the line |
+   | `[sfx:vn_door_close @100%]` | in the pause after the line's last word |
 
    The name is an `SFXBank` preset (`vn_story_audit` refuses any other).
+   SPOT EFFECTS in the settings turns every cue off (the player's choice).
    Use `@NN%` for a sound the line reaches late ("Phil pays. He leaves.
    The bell chimes."): the share is the phrase's place in the reading by
    characters, over ALL the pages of the take. A late cue does not play

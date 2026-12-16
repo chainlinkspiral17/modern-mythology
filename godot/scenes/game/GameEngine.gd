@@ -1257,7 +1257,7 @@ var _sfx_pending: Array[Dictionary] = []      # percent cues waiting for this li
 
 func _cue_sfx(arg: String) -> void:
 	var parts: PackedStringArray = arg.split(" ", false)
-	if parts.is_empty():
+	if parts.is_empty() or not Settings.spot_sfx:
 		return
 	var cue: Dictionary = {"preset": parts[0], "vol": SFX_CUE_VOL, "at": 0.0, "frac": -1.0}
 	for i in range(1, parts.size()):
@@ -1298,9 +1298,9 @@ func _sfx_after(preset: String, vol: float, at: float, with_voice: bool) -> void
 	get_tree().create_timer(at).timeout.connect(func() -> void:
 		if _scene_id != scene_was:
 			return
-		# a voiced line: the same take must still be playing (its pages may
-		# have turned); an unvoiced one: the same page
-		var still: bool = (_vspan_first == span_was and AudioMgr.is_voice_playing()) if with_voice \
+		# a voiced line: still on one of the take's pages (so `@100%` lands in
+		# the pause after the last word); an unvoiced one: the same page
+		var still: bool = (_vspan_first == span_was and _node_idx - 1 <= _vspan_last) if with_voice \
 				else _node_idx == node_was
 		if still:
 			SFXBank.play(preset, vol))
@@ -1984,7 +1984,7 @@ func _bg_cut(n: Dictionary, inline: bool = false) -> void:
 		AudioMgr.unduck()
 	await _transition_play(n, style)
 	if new_place and _auto_mode and Settings.auto_advance_ms <= 0:
-		await get_tree().create_timer(SCENE_IN_S).timeout
+		await get_tree().create_timer(SCENE_IN_S * Settings.auto_pace_scale()).timeout
 	_transition_lock = false
 
 
@@ -3562,7 +3562,8 @@ func _voice_tail() -> float:
 		gap = minf(gap, GAP_CUT_OFF) if gap < GAP_SCENE else gap
 	elif last == "…" or said.ends_with("..."):
 		gap += GAP_TRAIL_ADD
-	return gap
+	# AUTO PACE (settings): the listener's hand on the edit
+	return gap * Settings.auto_pace_scale()
 
 
 func _next_is_voiceless_text() -> bool:

@@ -6,7 +6,7 @@ extends Node
 ## pauses between lines are MEASURED (tools/auto_trace_report.py reads it).
 ##
 ##   godot --headless --path godot res://tools/VnAutoTrace.tscn -- \
-##     --scene vol5_ch1_magician [--from 1] [--lines 60] [--speed 4] --out /abs/trace.tsv
+##     --scene vol5_ch1_magician [--from 1] [--lines 60] [--speed 4] [--pace tight|edited|roomy] --out /abs/trace.tsv
 ##
 ## Run it --headless: a software renderer on a heavy set draws slower than
 ## Godot's longest frame step (133 ms), so the GAME clock falls behind the
@@ -42,6 +42,7 @@ var _running: bool = false
 var _idle_t: float = 0.0
 var _sfx_seen: Dictionary = {}      # pool player id -> [stream, last position]
 var _last_usec: int = 0
+var _restore_pace: String = "edited"
 var _frames: int = 0
 var _worst_dt: float = 0.0
 
@@ -68,6 +69,9 @@ func _run() -> void:
 		_nodes = raw
 	Settings.set("auto_play", true)
 	Settings.set("auto_advance_ms", 0)
+	var pace_was: String = String(Settings.get("auto_pace"))
+	Settings.set("auto_pace", String(_args.get("pace", "edited")))      # --pace tight | edited | roomy
+	_restore_pace = pace_was
 	_eng = ENGINE.instantiate()
 	get_tree().root.add_child(_eng)
 	await get_tree().process_frame
@@ -163,6 +167,7 @@ func _finish() -> void:
 	_running = false
 	Engine.time_scale = 1.0
 	AudioServer.playback_speed_scale = 1.0
+	Settings.set("auto_pace", _restore_pace)        # the tool leaves the player's setting as it found it
 	var out: String = String(_args.get("out", "/tmp/auto_trace.tsv"))
 	var f: FileAccess = FileAccess.open(out, FileAccess.WRITE)
 	if f != null:

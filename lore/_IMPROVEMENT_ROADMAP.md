@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · THE SOUND PASS, draft 3 (first step): the listener's hand on the edit; pass 722 (round 2 c222).**
+- Two settings, because every number in drafts 1-2 was set without ears:
+  AUTO PACE (TIGHT / AS EDITED / ROOMY) scales every pause between spoken lines
+  and the room-tone pre-roll (×0.72 / ×1 / ×1.40; traced: median 0.42 / 0.55 /
+  0.77 s on vol 5 ch0), and SPOT EFFECTS (ON / OFF) silences the `[sfx:]` cues
+  (the beats' stings and the UI stay).
+- `[sfx:name @100%]` now lands in the pause after the last word (the cue's guard
+  asked for the take to be still playing; it asks for the take's page instead).
+- `VnAutoTrace --pace tight|edited|roomy` (the player's own setting restored
+  after).
+- Pass 722 · vol 7 ch10_cabin n38-39: "Per's wooden box was on the bench seat"
+  held its insert through "The wagon Lena was driving ... passed them going the
+  other way on Hemlock ... Lena waved. He waved back." n39 `[shot:establish]`
+  (out the windshield, in the rain).
+- c222 otherwise clean (twelve lines, vols 1, 5, 6, 7); c223 clean (vols 1, 2, 6, 7).
+- Draft N+1: Tem's wagon oncoming in the truck's windshield at n39; the rest of
+  sound draft 3 (below, draft 2's list (a)-(f)).
+
 **2026-12-17 · pass 721: the repair is at the repair bench (round 2 c220).**
 - vol 7 ch9_tuesday n31-35: "Kai took the board to the back bench, turned on the
   work lamp, and started. / The repair took ninety minutes. ... / Kai opened the
