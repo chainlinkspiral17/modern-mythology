@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 729: the ride home is on the road; the typewriter; "the knock, THEN the line" (round 2 c233).**
+- vol 6 ch12_porch n5-17: "The ride home is twenty-three minutes. / ... The cedar
+  scrub on the route she takes ... / She rides. / At a stoplight three blocks from
+  her grandmother's house, her phone buzzes." played on her grandmother's PORCH
+  (the chapter's one bg) until she got there. The cedar route exists
+  (`new_auburn_cedar_route`, built for ch21's ride — the same sentence opens it).
+  n0's bg is the route; n18 "Her grandmother is on the porch."
+  `[view:caldwell_porch_night]`. Two cues written for the porch went with it
+  (n9's phone insert was a phone lying on the asphalt; n14's face frame was the
+  motel lot); the porch's now-unreached phone frame is deleted (orphan_marker).
+- SOUND · `vn_typewriter` + `vn_typewriter_bell` for vol 3 ch19: "He types.
+  Loud, a burst, a pause, a burst. The bell dings at the end of the line and he
+  slaps the carriage back without looking." (eight keys, the bell, the ratchet,
+  the stop); six cues. The first sweep of vols 3-4 with every cue regex: four
+  more (three light switches, a lock) — their prose names few sounds.
+- SOUND · `[sfx:name pre]`: the sound FIRST. The line's voice starts after a
+  share of the sound (0.6 of its length, 0.25 - 0.9 s) and auto-play waits with
+  it. On the two knocks that open voiced lines (vol 5 ch4 "There was a knock.",
+  ch6 "A knock at the front door interrupted the rhythm."). Traced on a test
+  line: bell at 9.60 s, voice at 11.02 s.
+- 302 cues, 33 sounds in use.
+- c233 otherwise clean (twelve lines, vols 1, 5, 6, 7); c234 clean (vols 5, 6, 7).
+- Draft N+1: the stoplight itself (the route has none); `pre` on bells and
+  buzzes once heard; Ron's typewriter under the dictation (a bed, not bursts).
+
 **2026-12-18 · pass 728: Joanna is outside (round 2 c231).**
 - vol 5 ch20_judgement n81-84: "Joanna went. / Outside, the morning was already
   not what any morning had been. The sky had stopped being a sky. ... / Her

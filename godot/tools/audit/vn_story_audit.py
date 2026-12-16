@@ -340,6 +340,8 @@ def main():
                             # NEXT line and play there
                             problems.append((where, "[sfx:%s] @NN%% on a title card has nothing to be a share of" % arg))
                         for b in bits[1:]:
+                            if b == "pre":
+                                continue
                             try:
                                 float(b.lstrip("@").rstrip("%"))
                             except ValueError:

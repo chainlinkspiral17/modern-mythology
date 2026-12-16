@@ -377,11 +377,7 @@ position = Vector3(2.000, 1.350, -2.300)
 rotation = Vector3(-0.3882, -3.0648, 0.0)
 metadata/fov = 44.0
 
-; insert: her phone buzzes at the stoplight
-[node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.78, 1.27, -0.62)
-rotation = Vector3(-0.4069, -2.9148, 0.0)
-metadata/fov = 34.0
+; (pass 729) the phone insert went with its line: ch12's stoplight is on the cedar route now, not this porch
 
 [node name="Phone_Glow__caldwell_porch_night__caldwell_porch_night_blanket__caldwell_porch_night_car__caldwell_porch_night_off__caldwell_porch_night_blanket_off" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 1.16, -0.1)

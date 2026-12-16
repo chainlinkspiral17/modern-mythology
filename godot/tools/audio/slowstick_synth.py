@@ -2813,7 +2813,27 @@ def sfx_vn_ringback(sr):
     return out
 
 
+def sfx_vn_typewriter_bell(sr):
+    # A manual typewriter's margin bell.
+    return _vn_scale(_vn_modal(sr, 0.9, [(2050.0, 1.0, 6.0), (5660.0, 0.3, 10.0)], [(0.0, 1.0)], 7311, click=0.1), 0.16)
+
+
+def sfx_vn_typewriter(sr):
+    # vol 3 ch19: "He types. Loud, a burst, a pause, a burst. The bell dings
+    # at the end of the line and he slaps the carriage back without looking."
+    keys = _vn_modal(sr, 1.9, [(900.0, 0.6, 160.0), (2300.0, 0.4, 260.0), (380.0, 0.5, 120.0)],
+                     [(0.00, 0.9), (0.09, 0.8), (0.17, 1.0), (0.24, 0.85), (0.44, 0.9), (0.52, 1.0), (0.60, 0.8), (0.68, 0.95)],
+                     7312, click=1.0)
+    bell = _vn_modal(sr, 1.9, [(2050.0, 1.0, 6.0), (5660.0, 0.3, 10.0)], [(0.86, 1.0)], 7313, click=0.1)
+    ratchet = _vn_modal(sr, 1.9, [(1300.0, 0.4, 400.0), (3000.0, 0.3, 500.0)],
+                        [(1.10 + k * 0.022, 0.4) for k in range(18)], 7314, click=0.8)
+    stop = _vn_modal(sr, 1.9, [(180.0, 1.0, 40.0), (420.0, 0.5, 60.0)], [(1.52, 1.0)], 7315, click=0.5)
+    return _vn_mix(1.0, _vn_scale(keys, 0.26), _vn_scale(bell, 0.16), _vn_scale(ratchet, 0.22), _vn_scale(stop, 0.35))
+
+
 SFX_PRESETS = {
+    'vn_typewriter':      sfx_vn_typewriter,
+    'vn_typewriter_bell': sfx_vn_typewriter_bell,
     # VN foley, kit 3
     'vn_crow_bell':       sfx_vn_crow_bell,
     'vn_crow_click':      sfx_vn_crow_click,

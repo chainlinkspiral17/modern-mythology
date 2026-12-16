@@ -100,7 +100,7 @@
     },
     {
       "t": "narrate",
-      "text": "He types. Loud, a burst, a pause, a burst. The bell dings at the end of the line and he slaps the carriage back without looking."
+      "text": "[sfx:vn_typewriter 0.5]He types. Loud, a burst, a pause, a burst. The bell dings at the end of the line and he slaps the carriage back without looking."
     },
     {
       "t": "say",
@@ -144,7 +144,7 @@
     },
     {
       "t": "narrate",
-      "text": "He types a long time on that."
+      "text": "[sfx:vn_typewriter 0.45]He types a long time on that."
     },
     {
       "t": "say",
@@ -249,7 +249,7 @@
     },
     {
       "t": "narrate",
-      "text": "He types. I don't look over his shoulder. I don't want to see what he does with it."
+      "text": "[sfx:vn_typewriter 0.45]He types. I don't look over his shoulder. I don't want to see what he does with it."
     },
     {
       "t": "cg",
@@ -294,7 +294,7 @@
     },
     {
       "t": "narrate",
-      "text": "He types that too, or something like it. The bell rings."
+      "text": "[sfx:vn_typewriter 0.45]He types that too, or something like it. The bell rings."
     },
     {
       "t": "say",
@@ -310,7 +310,7 @@
     },
     {
       "t": "narrate",
-      "text": "He types a long time on that and doesn't ask me anything for a while."
+      "text": "[sfx:vn_typewriter 0.45]He types a long time on that and doesn't ask me anything for a while."
     },
     {
       "t": "say",
@@ -342,7 +342,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]I lie back on his bed with the books. The typewriter keeps going, burst and pause and bell. Down the hall Betty is laughing at something Jack said. The window is open and the air comes in heavy with oranges."
+      "text": "[shot:insert window][sfx:vn_typewriter 0.35 @18%]I lie back on his bed with the books. The typewriter keeps going, burst and pause and bell. Down the hall Betty is laughing at something Jack said. The window is open and the air comes in heavy with oranges."
     },
     {
       "t": "narrate",

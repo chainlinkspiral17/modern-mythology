@@ -315,12 +315,14 @@ prose names most:
 | a stock scanner's beep (vol 6 ch22, 4) | `[preset]` | sfx/vn/vn_scanner_beep.wav |
 | a faucet's drip (vol 5 ch6, 7) | `[preset]` | sfx/vn/vn_tap_drip.wav |
 | a ring down the line, as the caller hears it (6) | `[preset]` | sfx/vn/vn_ringback.wav |
+| a manual typewriter: a burst, the bell, the carriage (vol 3 ch19, 6) | `[preset]` | sfx/vn/vn_typewriter.wav |
+| the typewriter's margin bell alone | `[defer]` | sfx/vn/vn_typewriter_bell.wav (rendered, no cue yet) |
 | coffee poured (19 lines) | `[new]` | liquid: a recording |
 | a dog barking, a crow's call | `[new]` | a recording |
 | a truck pulling out / passing | `[new]` | a recording |
 | rain starting, thunder | `[defer]` | a bed change, not a one-shot |
 
-292 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
+302 cues in the novel. Every preset has a Python + importer.html JS twin. New audio binaries are
 not committed, so on another machine:
 
 ```bash

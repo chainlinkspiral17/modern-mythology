@@ -122,7 +122,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]A shape and sound approached the door. Grandma Tulsa unlocked the door to let the stranger in. A storm of sand blew in, orange and yellow, a dervish of grit and salt."
+      "text": "[shot:insert door][sfx:vn_lock 0.45 @32%]A shape and sound approached the door. Grandma Tulsa unlocked the door to let the stranger in. A storm of sand blew in, orange and yellow, a dervish of grit and salt."
     },
     {
       "t": "narrate",

@@ -7,7 +7,7 @@
  "nodes": [
   {
    "t": "bg",
-   "src": "3d:caldwell_porch_night"
+   "src": "3d:new_auburn_cedar_route"
   },
   {
    "t": "hide",
@@ -49,7 +49,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone][sfx:vn_phone_buzz @77%]At a stoplight three blocks from her grandmother's house, her phone buzzes.",
+   "text": "[sfx:vn_phone_buzz @77%]At a stoplight three blocks from her grandmother's house, her phone buzzes.",
    "voice": "assets/audio/voice/vol6_ch12_porch/009.mp3"
   },
   {
@@ -79,7 +79,7 @@
    "t": "say",
    "via": "text",
    "char": "Maya",
-   "text": "[shot:closeup person]good. curtis is okay. truck wednesday confirmed late.",
+   "text": "good. curtis is okay. truck wednesday confirmed late.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch12_porch/014.mp3"
   },
@@ -103,7 +103,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night][shot:closeup linda]Her grandmother is on the porch.",
+   "text": "[view:caldwell_porch_night][mood:night][shot:closeup linda]Her grandmother is on the porch.",
    "voice": "assets/audio/voice/vol6_ch12_porch/018.mp3"
   },
   {

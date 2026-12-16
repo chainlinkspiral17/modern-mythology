@@ -81,7 +81,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lamp_bed]And then she turned off the light."
+      "text": "[shot:insert lamp_bed][sfx:vn_light_switch 0.5 @38%]And then she turned off the light."
     },
     {
       "t": "narrate",

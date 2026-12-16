@@ -55,7 +55,7 @@
     },
     {
       "t": "narrate",
-      "text": "Two young men open up the door, turn on the lights, find Andy Link sitting on the ground, looking groggy, holding his hand up to shield himself from the light."
+      "text": "[sfx:vn_light_switch 0.5 @20%]Two young men open up the door, turn on the lights, find Andy Link sitting on the ground, looking groggy, holding his hand up to shield himself from the light."
     },
     {
       "t": "show",

@@ -2031,7 +2031,21 @@ function sfx_vn_ringback(sr) {
   }
   return out;
 }
+function sfx_vn_typewriter_bell(sr) {
+  return _vnScale(_vnModal(sr, 0.9, [[2050,1.0,6],[5660,0.3,10]], [[0,1.0]], 7311, 0.1, 0), 0.16);
+}
+function sfx_vn_typewriter(sr) {
+  const keys = _vnModal(sr, 1.9, [[900,0.6,160],[2300,0.4,260],[380,0.5,120]],
+    [[0.00,0.9],[0.09,0.8],[0.17,1.0],[0.24,0.85],[0.44,0.9],[0.52,1.0],[0.60,0.8],[0.68,0.95]], 7312, 1.0, 0);
+  const bell = _vnModal(sr, 1.9, [[2050,1.0,6],[5660,0.3,10]], [[0.86,1.0]], 7313, 0.1, 0);
+  const rh = []; for (let k = 0; k < 18; k++) rh.push([1.10 + k * 0.022, 0.4]);
+  const ratchet = _vnModal(sr, 1.9, [[1300,0.4,400],[3000,0.3,500]], rh, 7314, 0.8, 0);
+  const stop = _vnModal(sr, 1.9, [[180,1.0,40],[420,0.5,60]], [[1.52,1.0]], 7315, 0.5, 0);
+  return _vnMix(1.0, _vnScale(keys, 0.26), _vnScale(bell, 0.16), _vnScale(ratchet, 0.22), _vnScale(stop, 0.35));
+}
 const SFX_PRESETS = {
+  vn_typewriter:              sfx_vn_typewriter,
+  vn_typewriter_bell:         sfx_vn_typewriter_bell,
   vn_crow_bell:               sfx_vn_crow_bell,
   vn_crow_click:              sfx_vn_crow_click,
   vn_earbud_click:            sfx_vn_earbud_click,

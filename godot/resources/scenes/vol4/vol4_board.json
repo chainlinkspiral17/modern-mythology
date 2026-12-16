@@ -195,7 +195,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert lamp]Headlights cross the ceiling. He turns off the lamp."
+      "text": "[shot:insert lamp][sfx:vn_light_switch 0.5 @63%]Headlights cross the ceiling. He turns off the lamp."
     },
     {
       "t": "flag",

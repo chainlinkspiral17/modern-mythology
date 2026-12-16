@@ -68,6 +68,8 @@ const PRESET_MAP := {
 	"vn_scanner_beep":         ["vn", "vn_scanner_beep.wav"],
 	"vn_tap_drip":             ["vn", "vn_tap_drip.wav"],
 	"vn_ringback":             ["vn", "vn_ringback.wav"],
+	"vn_typewriter":          ["vn", "vn_typewriter.wav"],
+	"vn_typewriter_bell":     ["vn", "vn_typewriter_bell.wav"],
 	# Patient Mister Glass kitchen foley
 	"kettle_hiss":            ["pmg", "kettle_hiss.wav"],
 	"knife_board":            ["pmg", "knife_board.wav"],
@@ -216,6 +218,15 @@ func _ready() -> void:
 		p.bus = "SFX"
 		add_child(p)
 		_pool.append(p)
+
+
+## How long a preset's sound is, in seconds (0 when it is unknown or missing).
+## The VN's `[sfx:name pre]` holds the line's voice by a share of it.
+func length_of(preset: String) -> float:
+	if not PRESET_MAP.has(preset):
+		return 0.0
+	var stream: AudioStream = _load_stream(preset)
+	return maxf(stream.get_length(), 0.0) if stream != null else 0.0
 
 
 func play(preset: String, volume_ratio: float = 1.0) -> void:

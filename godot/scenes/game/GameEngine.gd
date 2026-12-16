@@ -1251,8 +1251,16 @@ func _directed(n: Dictionary) -> Dictionary:
 ##                             "Phil pays. He leaves. The bell chimes."
 ##                             (an unvoiced line: 62% of a reader's time)
 ##   [sfx:vn_shop_bell @1.5]   that many seconds into the line
+##   [sfx:vn_knock pre]        the sound first: the line's voice starts after
+##                             it (auto-play waits with it)
 ## A late cue does not play if the reader has moved on by then.
 const SFX_CUE_VOL := 0.5
+const SFX_PRE_SHARE := 0.6      # `pre`: the voice waits this share of the sound's length …
+const SFX_PRE_MIN_S := 0.25     # … but at least this
+const SFX_PRE_MAX_S := 0.9      # … and never longer than this (a long ring is spoken over its tail)
+var _voice_hold_s: float = 0.0  # set by a `pre` cue for the line now starting
+var _voice_pending: bool = false   # the line's voice is waiting out a `pre` sound
+var _voice_pend_serial: int = 0
 var _sfx_pending: Array[Dictionary] = []      # percent cues waiting for this line's voice
 
 func _cue_sfx(arg: String) -> void:
@@ -1262,6 +1270,11 @@ func _cue_sfx(arg: String) -> void:
 	var cue: Dictionary = {"preset": parts[0], "vol": SFX_CUE_VOL, "at": 0.0, "frac": -1.0}
 	for i in range(1, parts.size()):
 		var bit: String = parts[i]
+		if bit == "pre":
+			# the sound FIRST, then the line: the voice is held a share of the
+			# sound's length ("There was a knock." after the knock, not over it)
+			_voice_hold_s = clampf(SFXBank.length_of(String(cue["preset"])) * SFX_PRE_SHARE, SFX_PRE_MIN_S, SFX_PRE_MAX_S)
+			continue
 		if bit.begins_with("@") and bit.ends_with("%"):
 			cue["frac"] = clampf(bit.substr(1, bit.length() - 2).to_float() / 100.0, 0.0, 1.0)
 		elif bit.begins_with("@"):
@@ -2621,6 +2634,9 @@ func _tick_reading_comfort(delta: float) -> void:
 		_auto_read_t = 0.0
 		return
 	_auto_line_t += delta           # since the line began to appear
+	if _voice_pending:
+		_auto_read_t = 0.0          # a `pre` sound is playing: the voice has not begun
+		return
 	if bool(_dlg.call("is_typing")):
 		if _line_has_voice and not AudioMgr.voice_speaking():
 			# the voice has said the whole line and the letters are still
@@ -3438,6 +3454,28 @@ func _warm_cast() -> void:
 ## several pages is measured out: which pages it covers, and how far
 ## through it each page ends (by characters spoken).
 func _play_line_voice(n: Dictionary) -> void:
+	_voice_pend_serial += 1
+	_voice_pending = false
+	var hold: float = _voice_hold_s
+	_voice_hold_s = 0.0
+	if hold > 0.0 and _s(n, "voice") != "":
+		# a `pre` cue: the sound has the room to itself first
+		_voice_pending = true
+		_line_has_voice = false
+		var serial: int = _voice_pend_serial
+		var scene_was: String = _scene_id
+		var node_was: int = _node_idx
+		get_tree().create_timer(hold).timeout.connect(func() -> void:
+			if serial != _voice_pend_serial:
+				return              # another line has begun since
+			_voice_pending = false
+			if _scene_id == scene_was and _node_idx == node_was:
+				_start_line_voice(n))
+		return
+	_start_line_voice(n)
+
+
+func _start_line_voice(n: Dictionary) -> void:
 	var src: String = _s(n, "voice")
 	AudioMgr.play_voice(src)
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()

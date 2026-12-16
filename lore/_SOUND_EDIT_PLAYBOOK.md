@@ -88,6 +88,7 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    | `[sfx:vn_shop_bell @62%]` | when the voice is 62% through its take |
    | `[sfx:vn_shop_bell @1.5]` | 1.5 s into the line |
    | `[sfx:vn_door_close @100%]` | in the pause after the line's last word |
+   | `[sfx:vn_knock pre]` | the sound first; the line's voice after 0.6 of its length (0.25 – 0.9 s) |
 
    The name is an `SFXBank` preset (`vn_story_audit` refuses any other).
    SPOT EFFECTS in the settings turns every cue off (the player's choice).
