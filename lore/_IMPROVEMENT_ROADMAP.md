@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 718: Maya's own room; Rick in the dark (round 2 c216).**
+- vol 6 ch2_maya_bedroom n50-54: "She goes back to her room. She closes her
+  door. / She does not, tonight, write in the notebook. She lies down. She turns
+  off the lamp. / She sleeps." played in her GRANDMOTHER's bedroom (the radio
+  room, where the talk before it is). n52 → `[view:maya_bedroom_asleep]` (her
+  own room, the lamp off).
+- vol 6 ch3_coda n22-27: "He turns off the lamp. He sits in the dark." New twin
+  `cosmic_comics_back_office_coda_dark` (view_twin): the bare bulb, the desk
+  lamp, the office's tagged rig AND the shop's three untagged directionals
+  stripped (they light the office through the wall), a cool ambient at 0.90 (0.36
+  was black). The folder's parts stay the lit coda's only — he puts them in the
+  fireproof box at n21, so the dark desk is rightly clear; their three pictures
+  (the map, the Polaroid, the envelope) skip the dark view too (`not_presets`).
+- c216 clean.
+- Draft N+1: vol 6 ch12_porch n90-97 switches to Maya's bedroom while she is
+  still downstairs (locks the door, the kitchen light, the stairs) — the hall /
+  kitchen for those lines.
+
 **2026-12-16 · pass 717: the lamp goes off (round 2 c215).**
 - From c215 (vol 6 ch23_sleep n51 "He turns out the light." in Jesse's lamp-lit
   room) a scan for lights-out lines with no change of view after them (eleven;

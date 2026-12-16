@@ -1805,6 +1805,27 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"cosmic_comics_back_office_coda_dark": {
+		# (pass 718) vol6 ch3_coda n22-23: 'He turns off the lamp. He sits in the dark.' — the bare bulb, the desk lamp and the office's key stripped; the shop's glow through the doorway only
+		# (pass 587) ch3's coda, Tuesday night: the folder open on Rick's desk — the map, the Polaroid, the envelope
+		# the folder's parts are the lit coda's only, and rightly: "He puts them in the fireproof box" at n21
+		"strip": ["Key_BareBulb", "Fill_Desk", "Back_Stack", "BO_Bulb_Glass_Practical", "BO_DeskLamp_Head_Practical",
+			"Key_FluorViolet", "Fill_CRTBlue", "Back_PurpleRack"],   # the shop's three directionals light the office too: closed for the night
+		"env": {"ambient_color": Color(0.40, 0.44, 0.64, 1), "ambient_energy": 0.90, "fog_color": Color(0.10, 0.10, 0.14, 1)},   # dark and legible (0.36 was black)
+		"scene": "res://scenes/locales/cosmic_comics_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/cosmic_comics_interior.glb",
+		# ONE SET WITH THE SHOP (2026-10-09): the office is built behind the
+		# shop's back-office doorway (godot x 1.3..5.9, z -8.0..-13.2) from the
+		# office builder's own functions (BO_ parts); its markers + rig are
+		# the `__cosmic_comics_back_office` ones in the shop scene. Camera
+		# just inside the doorway looking NW across the office: filing
+		# cabinets frame-left, the desk + monitor at the N end.
+		# (pass 481) the shop runs 16 m now: the office stands 8 m further back
+		"camera_origin": Vector3(5.10, 1.60, -16.60),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(43.7), 0.0),
+		"fov": 60.0,
+		"suppress_input": true,
+	},
 	"ben_bedroom": {
 		"scene": "res://scenes/locales/ben_bedroom.tscn",
 		"requires_glb": "res://assets/3d/locales/ben_bedroom.glb",

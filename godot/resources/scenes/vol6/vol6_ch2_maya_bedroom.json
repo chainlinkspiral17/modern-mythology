@@ -323,7 +323,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:establish]She does not, tonight, write in the notebook. She lies down. She turns off the lamp.",
+      "text": "[view:maya_bedroom_asleep][mood:night][shot:establish]She does not, tonight, write in the notebook. She lies down. She turns off the lamp.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/052.mp3"
     },
     {

@@ -136,6 +136,7 @@ PLACES = {
         "cosmic_comics_interior": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office": "vol6_cosmic_comics_interior",
         "cosmic_comics_back_office_coda": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office's bed
+        "cosmic_comics_back_office_coda_dark": "vol6_cosmic_comics_interior",   # (view_twin) cosmic_comics_back_office_coda's bed
         "bindery": "vol6_cosmic_comics_interior",
         "bindery_lot": "vol6_cosmic_comics_interior",   # (view_twin) bindery's bed
         "bindery_night": "vol6_cosmic_comics_interior",   # (view_twin) bindery's bed

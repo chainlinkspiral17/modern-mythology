@@ -428,19 +428,19 @@ omni_range = 3.20
 ; ═══ THE BACK OFFICE (2026-10-09): the cosmic_comics_back_office preset loads THIS scene now.
 ; Its markers and its rig, carried from the office set and translated (office x+3.6, z-8.0);
 ; every one suffixed for the preset, so the shop's own presets never see them.
-[node name="Key_BareBulb__cosmic_comics_back_office__cosmic_comics_back_office_coda" type="DirectionalLight3D" parent="."]
+[node name="Key_BareBulb__cosmic_comics_back_office__cosmic_comics_back_office_coda__cosmic_comics_back_office_coda_dark" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.5, 0.866, 0, -0.866, 0.5, 0.000, 6.000, -8.000)
 light_color = Color(0.96, 0.86, 0.46, 1)
 light_energy = 0.55
 shadow_enabled = false
 
-[node name="Fill_Desk__cosmic_comics_back_office__cosmic_comics_back_office_coda" type="DirectionalLight3D" parent="."]
+[node name="Fill_Desk__cosmic_comics_back_office__cosmic_comics_back_office_coda__cosmic_comics_back_office_coda_dark" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0.000, 3.000, -10.000)
 light_color = Color(0.96, 0.78, 0.42, 1)
 light_energy = 0.25
 shadow_enabled = false
 
-[node name="Back_Stack__cosmic_comics_back_office__cosmic_comics_back_office_coda" type="DirectionalLight3D" parent="."]
+[node name="Back_Stack__cosmic_comics_back_office__cosmic_comics_back_office_coda__cosmic_comics_back_office_coda_dark" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0.000, 3.000, -5.000)
 light_color = Color(0.42, 0.32, 0.22, 1)
 light_energy = 0.15
@@ -475,6 +475,12 @@ position = Vector3(4.200, 1.650, -20.400)
 rotation = Vector3(-0.179934, 2.89661, 0)
 metadata/fov = 56.0
 
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_establish_b__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.200, 1.650, -20.400)
+rotation = Vector3(-0.179934, 2.89661, 0)
+metadata/fov = 56.0
+
 ; rotation C: over the light table toward the longbox stacks and mini fridge
 [node name="shot_establish_c__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.100, 1.500, -19.500)
@@ -483,6 +489,12 @@ metadata/fov = 58.0
 
 ; (view_twin) cosmic_comics_back_office's frame in cosmic_comics_back_office_coda
 [node name="shot_establish_c__cosmic_comics_back_office_coda" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.100, 1.500, -19.500)
+rotation = Vector3(-0.296132, -1.94564, 0)
+metadata/fov = 58.0
+
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_establish_c__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.100, 1.500, -19.500)
 rotation = Vector3(-0.296132, -1.94564, 0)
 metadata/fov = 58.0
@@ -548,6 +560,12 @@ position = Vector3(3.986, 1.612, -17.810)
 rotation = Vector3(-0.2618, 0.7854, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_closeup_person__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.986, 1.612, -17.810)
+rotation = Vector3(-0.2618, 0.7854, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__cosmic_comics_back_office" type="Marker3D" parent="." groups=["vn_shot"]]
@@ -557,6 +575,12 @@ metadata/fov = 45.0
 
 ; (view_twin) cosmic_comics_back_office's frame in cosmic_comics_back_office_coda
 [node name="shot_closeup_person_b__cosmic_comics_back_office_coda" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.074, 1.612, -19.722)
+rotation = Vector3(-0.2618, -2.3562, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_closeup_person_b__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.074, 1.612, -19.722)
 rotation = Vector3(-0.2618, -2.3562, 0.0)
 metadata/fov = 45.0
@@ -606,6 +630,12 @@ position = Vector3(3.986, 1.612, -17.810)
 rotation = Vector3(-0.2618, 0.7854, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_closeup_rick__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(3.986, 1.612, -17.810)
+rotation = Vector3(-0.2618, 0.7854, 0.0)
+metadata/fov = 45.0
+
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 
@@ -617,6 +647,12 @@ metadata/fov = 45.0
 
 ; (view_twin) cosmic_comics_back_office's frame in cosmic_comics_back_office_coda
 [node name="shot_closeup_maya__cosmic_comics_back_office_coda" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(2.074, 1.612, -19.722)
+rotation = Vector3(-0.2618, -2.3562, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) cosmic_comics_back_office_coda's frame in cosmic_comics_back_office_coda_dark
+[node name="shot_closeup_maya__cosmic_comics_back_office_coda_dark" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(2.074, 1.612, -19.722)
 rotation = Vector3(-0.2618, -2.3562, 0.0)
 metadata/fov = 45.0

@@ -48513,7 +48513,8 @@
           "not_presets": [
             "cosmic_comics_interior",
             "cosmic_comics_interior_morning",
-            "cosmic_comics_back_office"
+            "cosmic_comics_back_office",
+            "cosmic_comics_back_office_coda_dark"
           ]
         }
       ]
@@ -48942,7 +48943,8 @@
           "not_presets": [
             "cosmic_comics_interior",
             "cosmic_comics_interior_morning",
-            "cosmic_comics_back_office"
+            "cosmic_comics_back_office",
+            "cosmic_comics_back_office_coda_dark"
           ]
         }
       ],
@@ -48992,7 +48994,8 @@
           "not_presets": [
             "cosmic_comics_interior",
             "cosmic_comics_interior_morning",
-            "cosmic_comics_back_office"
+            "cosmic_comics_back_office",
+            "cosmic_comics_back_office_coda_dark"
           ]
         }
       ],

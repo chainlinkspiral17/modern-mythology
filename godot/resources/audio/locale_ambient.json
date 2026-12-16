@@ -901,6 +901,10 @@
       "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
       "gain": 0.8
     },
+    "cosmic_comics_back_office_coda_dark": {
+      "bed": "assets/audio/bgm/vol6_cosmic_comics_interior.wav",
+      "gain": 0.8
+    },
     "darkroom": {
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.78
