@@ -154,7 +154,22 @@ func try_advance() -> void:
 		_dismiss()
 
 
+## True while the card is running a duration of its own (auto-play leaves
+## such a card to its timer and only turns the ones that would wait for a key).
+func has_timer() -> bool:
+	return _waiting and _duration_timer > 0.0
+
+
 func _dismiss() -> void:
+	# ONE dismissal per card (2026-12-17). A key (or auto-play's turn) on a
+	# card that also had a duration dismissed it — and then the duration ran
+	# out and dismissed it AGAIN, calling the engine's continue a second
+	# time: the line after the card was cut off a second in, its voice with
+	# it. Found by tools/VnAutoTrace (vol 5 ch1: line 3's 15.8 s reading
+	# stopped at 0.6 s).
+	_duration_timer = 0.0
+	if not _waiting:
+		return
 	_waiting = false
 	if _callback.is_valid():
 		_callback.call()

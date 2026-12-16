@@ -3835,6 +3835,78 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · THE SOUND PASS, draft 1: auto-play gets an edit.**
+The user: "there will need to be a sound design pass ... for cleaning up voice
+lines and timing, sound effects, music and ambient noise ... one of the roughest
+elements outside of the still primitive background work", and: "I want the
+visual novel to be played and look and sound professionally timed in auto-play,
+as smooth and well edited as a radio drama or audio book." Read
+`lore/_SOUND_EDIT_PLAYBOOK.md` (new) before touching any of it.
+- THE INSTRUMENTS. `godot/tools/VnAutoTrace.tscn` plays a chapter in auto-play
+  (headless, game and audio clocks sped together) and writes when each voice
+  starts and stops; `godot/tools/auto_trace_report.py` prints the dead air
+  between lines. `godot/tools/sound_survey.py` runs where the recordings are
+  and writes `resources/audio/voice_levels.json` + `tools/sound_survey_report.md`.
+- A BUG THE TRACE FOUND: a title card with its own duration, turned early by
+  auto-play (or a key), dismissed itself a second time when the duration ran
+  out — a second continue that cut the next line's voice off (vol 5 ch1: the
+  opening 15.8 s reading stopped at 0.6 s). 63 cards in auto-play; any timed
+  card on a key press. `InterludePanel._dismiss` is now one dismissal per card,
+  and auto-play leaves a card that has its own duration to it.
+- THE PAUSE IS AN EDIT. It was 0.72 s after every voiced line. Now
+  `GameEngine._voice_tail()`: a reply 0.30, the same speaker 0.42, narration ↔
+  speech 0.48, narration 0.60, before another place / a card / the end 1.25, a
+  cut-off line 0.12, a trailing "…" + 0.35.
+- PAGES FOLLOW THE VOICE. A recording spread over pages by page_split turned
+  its pages at a silent reader's pace (page 2 at 27% of the take, the text 6 –
+  18 s ahead by the end). Each page now turns when the voice reaches its share.
+- THE TEXT DOES NOT HOLD THE VOICE: a line typed slower than it is spoken
+  ("No. Fucking. Way.") finishes typing when the voice does.
+- LEVELS: `AudioMgr.play_voice` applies a per-line gain from the table (none
+  until the Deck writes it) and counts a take over at its last word, not its
+  last sample; a limiter sits on the Voice bus. The recordings are not touched.
+- `GameEngine._frame_drawn()`: with no renderer a dissolve waited for ever on a
+  drawn frame (why no headless tool could play past a place change).
+- Measured here (329 takes, vol 5 ch0-3): 9 dB between the quietest and loudest
+  take; head silence under 0.14 s; eight takes with 0.25 – 1.8 s of tail.
+- THE DECK: `python3 godot/tools/sound_survey.py` (first run measures ~15,000
+  takes, a few minutes; cached after). It writes the levels table and the
+  report; commit them with the Deck's work.
+- Draft 2 targets, in order:
+  (a) the report from the Deck: the HOLES (177 lines nobody reads in voiced
+      scenes — vol 6 ch8_hospital_318 n56-128 and ch19_chains are the bulk) and
+      the takes whose pace says wrong line / cut short — a list for the user to
+      record, not for Claude to generate;
+  (b) spot effects: the engine plays `{"t":"sfx"}` nodes and no scene has one;
+      voiced chapters take no new nodes, so an inline `[sfx:name]` directive,
+      then a cue sheet from the 389 lines that describe a sound (doors, phones,
+      bells, engines) — sounds authored through `slowstick_synth.py` or listed
+      for the user;
+  (c) scene changes as a radio play makes them: the room tone of the new place
+      up BEFORE the first word (a pre-roll), the old one ringing out under the
+      dissolve; 438 views share 38 room tones (91 on one kitchen bed) — tones
+      per room;
+  (d) music under dialogue: the duck is one ratio (0.32) for every line; ride
+      it by the voice (a sidechain on the Voice bus) and release it in pauses;
+  (e) a portrait's first entrance freezes the frame ~0.5 s (the model loads on
+      the line): load the scene's cast when the scene opens;
+  (f) unvoiced chapters (vols 3-4, most of vol 7) in auto-play: a reading pace
+      with the same grammar (a reply quicker than a paragraph);
+  (g) an AUTO PACE setting (tighter / as edited / roomier) scaling the GAP_*;
+  (h) a Deck listening pass — the constants were set from numbers, not by ear.
+
+**2026-12-17 · pass 719: Maya is still downstairs (round 2 c217).**
+- vol 6 ch12_porch n90-100 (pass 718's draft N+1): the picture went to Maya's
+  bedroom at n90 while "She gets up. / She goes inside. / She locks the front
+  door. / She turns off the kitchen light. / She climbs the stairs." The bg at
+  n90 is now `3d:caldwell_kitchen_night`; n98 ("She goes inside and turns back
+  the covers on her grandmother's bed") takes `[view:maya_bedroom]` with its bed
+  insert, and n100 "She goes to her own room." is her room as before.
+- c217 clean (twelve lines, vols 1, 6, 7).
+- Draft N+1: n95 "She turns off the kitchen light." plays in the lit kitchen —
+  a dark twin of caldwell_kitchen_night for n95-96; the stairs themselves
+  (n96-97) have no frame.
+
 **2026-12-17 · pass 718: Maya's own room; Rick in the dark (round 2 c216).**
 - vol 6 ch2_maya_bedroom n50-54: "She goes back to her room. She closes her
   door. / She does not, tonight, write in the notebook. She lies down. She turns
@@ -23033,6 +23105,7 @@ Current ledger (draft counts are honest, not aspirational):
 | **The VN score (2026-09-11)** | **1** (33 beds authored from the catalog's own descriptions; 6 orphan vol5 room tones adopted; 10 already-rendered beds repointed; `normalize_bank` taught to walk `bgm/` itself; every non-stub scene assigned — 174 by place, 23 on the volume floor; `music_coverage_audit` gates SILENT + NOFILE at zero) | draft 2 (2026-09-12): SEAMLESS — every looping bed re-rendered with the synth's new `loop` crossfade at its normalized level; the legacy 16 get a runtime loop-end trim. Deck-gated: 22050 Hz on the hiss-forward beds, the five `.ogg` tracks normalize can't read, the 16 legacy compositions re-rendered with `loop` + the enveloped `rain`. Then the 74 remaining ghosts — the Magician's 7 finale stingers + the Priestess's 6 (the loss screen already picks the finale and unlocks its milestone; it plays nothing), gauntlet_win/loss, and the 22 character themes (a signature per principal on `show`) |
 | **Signatures (2026-09-12)** | **2** (34 character themes authored — 19 principals on first show/line, 15 gauntlet visitors on the arrival card — every theme whose character is shown or speaks in its volume; `faust3`→`faust`; cue once per scene on first show OR first line, one-shot that hands the bed back; the duck inverts under a signature — hum to 20%, theme to full; `bed(trim=)` levels the set; 304 cues / 184 scenes) | Deck: the once-per-scene rate, the 0.20 floor, the translations that miss (Rick, Carl, the Superfan's paper bag); the 12 themes left name characters no scene or board has |
 | **Gauntlet audio (2026-09-11)** | **1** (15 scenario B-sides authored and wired as `_BGM_BY_SCENARIO`, arcana × difficulty, ahead of the location drone; the 12 dead `gauntlet_*.ogg` fallbacks deleted — every key was already on an SFXBank preset) | the finale stingers at the loss screen; a bed for the other seventeen arcana (they still share four vol5 drones by tonal fit); then Deck: does the hard-mode bed read as "the small hours" against the easy one? |
+| **THE SOUND EDIT (auto-play as a radio drama · 2026-12-17)** | **1** (the trace + survey instruments; the pause after a voiced line is an edit, pages follow the voice, a levels table, the card double-dismiss fixed) | draft 2: the Deck's survey report (holes, wrong takes) · inline `[sfx:]` + a cue sheet · room tone pre-roll at a scene change · the duck ridden by the voice · cast loaded at scene open · a Deck LISTENING pass (the constants are from numbers, not ears) — `lore/_SOUND_EDIT_PLAYBOOK.md` |
 | Model chapters (diner, kwik stop, cathedral, henderson) | many | the BAR — mine them for what a finished space has |
 
 ### Workstream · THE STUMP HUNT (2026-08-04)

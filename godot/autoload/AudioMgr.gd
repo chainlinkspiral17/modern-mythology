@@ -158,6 +158,12 @@ func _setup_buses() -> void:
 	# Ambient starts silent — a locale bed fades it up when it takes
 	# the room, and back to silence on exit.
 	set_bus_volume("Ambient", 0.0001)
+	# a limiter on the Voice bus: a quiet line raised by THE LEVELS never clips
+	var voice_idx := AudioServer.get_bus_index("Voice")
+	if voice_idx != -1 and AudioServer.get_bus_effect_count(voice_idx) == 0:
+		var lim := AudioEffectHardLimiter.new()
+		lim.ceiling_db = -1.0
+		AudioServer.add_bus_effect(voice_idx, lim)
 	# Add panner to SFX bus for positional dialogue audio
 	var sfx_idx := AudioServer.get_bus_index("SFX")
 	if sfx_idx != -1 and AudioServer.get_bus_effect_count(sfx_idx) == 0:
@@ -693,7 +699,65 @@ func play_voice(src: String) -> void:
 	var stream := _load_audio(src)
 	if stream:
 		_voice.stream = stream
+		_voice.volume_db = _voice_level_db(src)
 		_voice.play()
+
+
+## THE LEVELS (2026-12-17, THE SOUND PASS draft 1): one loudness for every
+## line. tools/sound_survey.py measures each recording where the files are
+## (the Deck) and writes the gain that brings it to the target into
+## resources/audio/voice_levels.json; the recordings themselves are never
+## touched. No table, or no entry: the line plays as recorded.
+const VOICE_LEVELS := "res://resources/audio/voice_levels.json"
+const VOICE_GAIN_MAX_DB := 9.0
+var _voice_levels: Dictionary = {}
+var _voice_tails: Dictionary = {}
+var _voice_tail_s: float = 0.0      # silence at the end of the take now playing
+var _voice_levels_loaded: bool = false
+
+
+func _voice_level_db(src: String) -> float:
+	if not _voice_levels_loaded:
+		_voice_levels_loaded = true
+		if FileAccess.file_exists(VOICE_LEVELS):
+			var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(VOICE_LEVELS))
+			if parsed is Dictionary:
+				var table: Dictionary = parsed
+				var lines: Variant = table.get("lines", {})
+				if lines is Dictionary:
+					_voice_levels = lines
+				var tails: Variant = table.get("tails", {})
+				if tails is Dictionary:
+					_voice_tails = tails
+	var key: String = src.trim_prefix("res://").trim_prefix("assets/audio/voice/")
+	_voice_tail_s = clampf(float(_voice_tails.get(key, 0.0)), 0.0, 5.0)
+	if not _voice_levels.has(key):
+		return 0.0
+	return clampf(float(_voice_levels[key]), -VOICE_GAIN_MAX_DB, VOICE_GAIN_MAX_DB)
+
+
+## True while the current line still has WORDS to say: the take is playing
+## and has not reached the silence at its end. AUTO's edit waits on this.
+func voice_speaking() -> bool:
+	if not _voice.playing:
+		return false
+	if _voice_tail_s <= 0.0 or _voice.stream == null:
+		return true
+	return _voice.stream.get_length() - _voice.get_playback_position() > _voice_tail_s
+
+
+## The current voice line's whole length and how far in it is (0 when none
+## is playing). AUTO turns a long reading's pages by these.
+func voice_length() -> float:
+	if _voice.stream == null:
+		return 0.0
+	return maxf(_voice.stream.get_length(), 0.0)
+
+
+func voice_position() -> float:
+	if not _voice.playing:
+		return 0.0
+	return _voice.get_playback_position()
 
 
 func stop_voice() -> void:

@@ -106,6 +106,38 @@ const AUTO_READ_CPS := 24.0
 const AUTO_MIN_S := 0.9
 const AUTO_MAX_S := 4.5
 const AUTO_VOICE_TAIL_S := 0.7
+# ── THE EDIT (2026-12-17, THE SOUND PASS draft 1) ──
+# The user: "I want the visual novel to be played and look and sound
+# professionally timed in auto-play, as smooth and well edited as a radio
+# drama or audio book." tools/VnAutoTrace measured what auto-play did: the
+# same 0.72 s after EVERY voiced line (a reply in an argument, the last
+# line before another place), and a long reading's pages turned at a
+# silent reader's pace — the text six seconds ahead of the voice by page
+# two. Now:
+#   · a recording that spans pages turns each page as the voice reaches
+#     that page's last word (its share of the reading, by characters);
+#   · the pause after a voiced line is the EDIT's (_voice_tail): tight in
+#     an exchange, a breath in narration, a held beat before the room
+#     changes, next to nothing after a line that is cut off.
+# AUTO ADVANCE (1 / 3 / 5 s), when set, still overrides the pause.
+const VOICE_CPS_REF := 13.5     # a reader's pace, characters a second (measured 11 – 15)
+const VOICE_CPS_MAX := 24.0     # past this, the pages are not all in the recording
+const PAGE_LEAD_S := 0.15       # a page arrives just before its first word
+const GAP_EXCHANGE := 0.30      # a reply, speaker to speaker
+const GAP_SAME_VOICE := 0.42    # the same speaker going on
+const GAP_TURN := 0.48          # narration to speech, speech to narration
+const GAP_NARRATION := 0.60     # paragraph to paragraph
+const GAP_SCENE := 1.25         # before another place, a title card, the end
+const GAP_CUT_OFF := 0.12       # "I don't know how to —"
+const GAP_TRAIL_ADD := 0.35     # "…" hangs
+const GAP_CHOICE := 0.50
+var _vspan_first: int = -1                              # the recording now playing: its first page …
+var _vspan_last: int = -1                               # … and its last
+var _vspan_cum: PackedFloat32Array = PackedFloat32Array()  # its share spoken by the end of each page
+var _line_has_voice: bool = false                       # this page started a recording
+var _fv_scene: String = ""
+var _fv_full: bool = false
+var _tag_rx: RegEx = RegEx.create_from_string("\\[[^\\]\\r\\n]*\\]")
 var _auto_line_t: float = 0.0
 var _auto_from_setting: bool = false
 var _auto_voiced: bool = false
@@ -1305,7 +1337,7 @@ func _do_narrate(n: Dictionary) -> void:
 	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_narrate", text)
-	AudioMgr.play_voice(_s(n, "voice"))
+	_play_line_voice(n)
 	_set_vn_focus(false)
 	_wait()
 
@@ -1361,7 +1393,7 @@ func _do_say(n: Dictionary) -> void:
 		# (show_say logs it), is complete at once, and one press moves on.
 		_dlg.call("finish_typing")
 		_dlg.visible = false
-	AudioMgr.play_voice(_s(n, "voice"))
+	_play_line_voice(n)
 	_set_vn_focus(true)
 	_wait()
 
@@ -1383,7 +1415,7 @@ func _do_think(n: Dictionary) -> void:
 	_chars.call("set_featured", String(_director.call("featured_key")) if _director != null else "")
 	_dlg.visible = true
 	_dlg.call("show_think", char_name, _s(n, "text"))
-	AudioMgr.play_voice(_s(n, "voice"))
+	_play_line_voice(n)
 	_set_vn_focus(true)
 	_wait()
 
@@ -1877,10 +1909,11 @@ func _transition_play(n: Dictionary, style: String) -> void:
 	print("[GameEngine] TRANSITION %s → %s" % [style, _s(n, "src")])
 	if style == "dissolve":
 		# hold the last frame as a still, change the place under it, melt
-		await RenderingServer.frame_post_draw
-		var img: Image = get_viewport().get_texture().get_image()
+		await _frame_drawn()
+		var img: Image = null if _no_renderer() else get_viewport().get_texture().get_image()
 		_xf_still = TextureRect.new()
-		_xf_still.texture = ImageTexture.create_from_image(img)
+		if img != null and not img.is_empty():
+			_xf_still.texture = ImageTexture.create_from_image(img)
 		_xf_still.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		_xf_still.stretch_mode = TextureRect.STRETCH_SCALE
 		_xf_still.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -1960,7 +1993,21 @@ func _xf_wait_ready() -> void:
 			or bool(_bg_3d_node.call("has_locale_loaded"))
 		if loaded and i >= 2:
 			break
-	await RenderingServer.frame_post_draw
+	await _frame_drawn()
+
+
+func _no_renderer() -> bool:
+	return DisplayServer.get_name() == "headless"
+
+
+## A drawn frame — or, with no renderer (--headless: tools/VnAutoTrace, the
+## sweeps), the next frame: frame_post_draw never comes there, and a
+## transition waited on it for ever (2026-12-17).
+func _frame_drawn() -> void:
+	if _no_renderer():
+		await get_tree().process_frame
+	else:
+		await RenderingServer.frame_post_draw
 
 
 # The director reads the text: the line before the place change and the
@@ -2457,6 +2504,9 @@ func _tick_reading_comfort(delta: float) -> void:
 	if _interlude.visible:
 		# a title card with no duration of its own waited for a key for ever
 		_auto_read_t = 0.0
+		if bool(_interlude.call("has_timer")):
+			_auto_wait_t = 0.0      # the card's own length is the edit
+			return
 		_auto_wait_t += delta
 		if _auto_wait_t >= AUTO_CARD_S:
 			_auto_wait_t = 0.0
@@ -2484,18 +2534,41 @@ func _tick_reading_comfort(delta: float) -> void:
 		return
 	_auto_line_t += delta           # since the line began to appear
 	if bool(_dlg.call("is_typing")):
-		_auto_read_t = 0.0
-		return
+		if _line_has_voice and not AudioMgr.voice_speaking():
+			# the voice has said the whole line and the letters are still
+			# arriving ("No. Fucking. Way." types its three stops slower than
+			# it is spoken): the text does not keep the edit waiting
+			_dlg.call("finish_typing")
+			_line_has_voice = false
+			_auto_voiced = true
+			_auto_voice_cap = 0.0
+		else:
+			_auto_read_t = 0.0
+			return
 	# a voiced line plays out before the page turns — unless the next page
 	# is the same passage's unvoiced continuation (the recording spans it)
-	if AudioMgr.is_voice_playing():
+	if AudioMgr.voice_speaking():
 		if not _auto_voiced:
 			_auto_voiced = true
 			# the longest this line's voice can hold the page: what it has
 			# left to say, and a second. A player that never reports its end
 			# (no audio device, a stalled stream) does not stop the story.
 			_auto_voice_cap = _auto_line_t + AudioMgr.voice_time_left() + 1.0
-		if not _next_is_voiceless_text() and _auto_line_t < _auto_voice_cap:
+		var cur: int = _node_idx - 1
+		if Settings.auto_advance_ms <= 0 and cur >= _vspan_first and cur <= _vspan_last \
+				and cur - _vspan_first < _vspan_cum.size():
+			_auto_read_t = 0.0
+			if cur == _vspan_last:
+				# the reading's last page: the voice plays out
+				if _auto_line_t < _auto_voice_cap:
+					return
+			else:
+				# a page of a longer reading turns when the voice reaches its end
+				var at: float = AudioMgr.voice_length() * _vspan_cum[cur - _vspan_first] - PAGE_LEAD_S
+				if AudioMgr.voice_position() >= at or _auto_line_t >= _auto_voice_cap:
+					_advance()
+				return
+		elif not _next_is_voiceless_text() and _auto_line_t < _auto_voice_cap:
 			_auto_read_t = 0.0
 			return
 	_auto_read_t += delta
@@ -2509,8 +2582,8 @@ func _auto_hold() -> float:
 	var ms: int = Settings.auto_advance_ms
 	if ms > 0:
 		return float(ms) / 1000.0
-	if _auto_voiced and (not AudioMgr.is_voice_playing() or _auto_line_t >= _auto_voice_cap):
-		return AUTO_VOICE_TAIL_S
+	if _auto_voiced and (not AudioMgr.voice_speaking() or _auto_line_t >= _auto_voice_cap):
+		return _voice_tail()
 	var chars: int = 0
 	var bl: Array = _dlg.get("backlog")
 	if not bl.is_empty():
@@ -3247,6 +3320,135 @@ func _advance() -> void:
 	_waiting    = false
 	_auto_timer = 0.0
 	_run_next()
+
+
+## A line's voice starts here. A recording that page_split spread over
+## several pages is measured out: which pages it covers, and how far
+## through it each page ends (by characters spoken).
+func _play_line_voice(n: Dictionary) -> void:
+	var src: String = _s(n, "voice")
+	AudioMgr.play_voice(src)
+	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
+	if src == "":
+		return          # a later page of a reading, or an unvoiced line
+	var first: int = _node_idx - 1
+	_vspan_first = first
+	_vspan_last = first
+	_vspan_cum = PackedFloat32Array([1.0])
+	var total_s: float = AudioMgr.voice_length()
+	var nodes: Array = _scene_data.get("nodes", [])
+	if total_s <= 0.0 or first < 0 or first >= nodes.size():
+		return
+	var kind: String = _s(n, "t")
+	var who: String = _s(n, "char")
+	var cum: Array[float] = [float(maxi(_spoken_len(n), 1))]
+	var j: int = first + 1
+	while j < nodes.size() and nodes[j] is Dictionary:
+		var m: Dictionary = nodes[j]
+		if _s(m, "t") != kind or _s(m, "char") != who or _s(m, "voice") != "":
+			break
+		cum.append(cum[cum.size() - 1] + float(_spoken_len(m)))
+		j += 1
+	var k: int = cum.size() - 1
+	if k > 0 and not (_scene_fully_voiced() and cum[k] / total_s <= VOICE_CPS_MAX):
+		# a chapter voiced only in part: an unvoiced line after this one may
+		# be its own line, not a page of this reading. Take the count of
+		# pages whose pace is nearest a reader's.
+		var best_err: float = INF
+		for i in cum.size():
+			var err: float = absf(log(cum[i] / total_s / VOICE_CPS_REF))
+			if err < best_err - 0.0001:
+				best_err = err
+				k = i
+	_vspan_last = first + k
+	_vspan_cum.resize(k + 1)
+	for i in k + 1:
+		_vspan_cum[i] = cum[i] / cum[k]
+
+
+## Characters a voice speaks: the text without its [directives] and marks.
+func _spoken_len(n: Dictionary) -> int:
+	return _tag_rx.sub(_s(n, "text"), "", true).strip_edges().length()
+
+
+## True when every text line of the scene is voiced or is a later page of a
+## voiced one (the same kind and speaker, straight after it) — then every
+## such page IS part of the recording, by page_split's construction.
+func _scene_fully_voiced() -> bool:
+	if _fv_scene == _scene_id:
+		return _fv_full
+	_fv_scene = _scene_id
+	var any: bool = false
+	var full: bool = true
+	var chain: bool = false
+	var kind: String = ""
+	var who: String = ""
+	var nodes: Array = _scene_data.get("nodes", [])
+	for nv: Variant in nodes:
+		if not (nv is Dictionary):
+			continue
+		var n: Dictionary = nv
+		var t: String = _s(n, "t")
+		if t != "narrate" and t != "say" and t != "think":
+			chain = false
+			continue
+		if _s(n, "voice") != "":
+			any = true
+			chain = true
+			kind = t
+			who = _s(n, "char")
+		elif not (chain and t == kind and _s(n, "char") == who) and _spoken_len(n) > 0:
+			full = false
+			break
+	_fv_full = any and full
+	return _fv_full
+
+
+## The node auto-play will reach next that a listener would notice (staging
+## and bookkeeping nodes pass in no time). {} at the scene's end.
+func _next_heard_node() -> Dictionary:
+	var nodes: Array = _scene_data.get("nodes", [])
+	var j: int = _node_idx
+	while j >= 0 and j < nodes.size():
+		if nodes[j] is Dictionary:
+			var n: Dictionary = nodes[j]
+			var t: String = _s(n, "t")
+			if not (t in ["show", "hide", "flag", "retired", "bgm", "music", "sfx", "substrate", "composition", "gallery"]):
+				return n
+		j += 1
+	return {}
+
+
+## THE EDIT: the pause between a voiced line's last word and the page
+## turning, from what the line is and what follows it.
+func _voice_tail() -> float:
+	var nodes: Array = _scene_data.get("nodes", [])
+	var cur: Dictionary = {}
+	if _node_idx - 1 >= 0 and _node_idx - 1 < nodes.size() and nodes[_node_idx - 1] is Dictionary:
+		cur = nodes[_node_idx - 1]
+	var nxt: Dictionary = _next_heard_node()
+	var nt: String = _s(nxt, "t")
+	var ct: String = _s(cur, "t")
+	var said: String = _tag_rx.sub(_s(cur, "text"), "", true).strip_edges()
+	# a closing quote or bracket is not the line's last mark
+	while said.length() > 0 and said[said.length() - 1] in ["\"", "”", "’", "'", ")", "*"]:
+		said = said.substr(0, said.length() - 1).strip_edges()
+	var last: String = said.substr(said.length() - 1) if said.length() > 0 else ""
+	var gap: float = GAP_NARRATION
+	if nxt.is_empty() or nt in ["bg", "interlude", "cg", "end", "jump", "videoscene"] \
+			or _s(nxt, "text").begins_with("[view:"):
+		gap = GAP_SCENE
+	elif nt == "choice":
+		gap = GAP_CHOICE
+	elif ct == "say" and nt == "say":
+		gap = GAP_SAME_VOICE if _s(cur, "char").to_lower() == _s(nxt, "char").to_lower() else GAP_EXCHANGE
+	elif ct != nt:
+		gap = GAP_TURN
+	if last == "—" or last == "–" or said.ends_with("--"):
+		gap = minf(gap, GAP_CUT_OFF) if gap < GAP_SCENE else gap
+	elif last == "…" or said.ends_with("..."):
+		gap += GAP_TRAIL_ADD
+	return gap
 
 
 func _next_is_voiceless_text() -> bool:

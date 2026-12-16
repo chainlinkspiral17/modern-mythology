@@ -159,3 +159,6 @@ lore/drift_wood/refs/**/*.webp
 godot/assets/3d/characters/*/_full/
 godot/assets/3d/props/_full/
 godot/tools/audit/.box_cache/
+
+# sound_survey.py: its measurement cache (the report and the levels table are tracked)
+godot/tools/.sound_survey_cache.json

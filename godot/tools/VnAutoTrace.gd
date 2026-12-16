@@ -1,0 +1,138 @@
+extends Node
+## VN AUTO TRACE (2026-12-17, THE SOUND PASS draft 1): a chapter played in
+## AUTO-PLAY, hands-free, with the clock written down — when each line's
+## voice starts and ends, when the page turns, when the room changes. The
+## edit decision list of the chapter as a listener would hear it, so the
+## pauses between lines are MEASURED (tools/auto_trace_report.py reads it).
+##
+##   godot --headless --path godot res://tools/VnAutoTrace.tscn -- \
+##     --scene vol5_ch1_magician [--from 1] [--lines 60] [--speed 4] --out /abs/trace.tsv
+##
+## Run it --headless: a software renderer on a heavy set draws slower than
+## Godot's longest frame step (133 ms), so the GAME clock falls behind the
+## audio clock and every voice seems to stop early. With no renderer the
+## frames are quick and the two clocks agree.
+##
+## --speed runs the game clock and the audio clock together at that rate
+## (Engine.time_scale + AudioServer.playback_speed_scale); the times
+## written are GAME seconds, what a player at speed 1 would hear.
+## Rows: t <tab> node <tab> event <tab> detail
+##   line      a text node's page came up (detail: kind|chars|voiced|speaker)
+##   v_start   the voice player began a stream (detail: its length, s)
+##   v_end     the voice player stopped
+##   bg        the room changed (detail: the preset)
+##   card      a title card
+## Not HUD; quits when done.
+
+const ENGINE := preload("res://scenes/game/GameEngine.tscn")
+var _args: Dictionary = {}
+var _eng: Node = null
+var _t: float = 0.0
+var _rows: PackedStringArray = PackedStringArray()
+var _last_idx: int = -1
+var _was_voice: bool = false
+var _last_stream: AudioStream = null
+var _lines: int = 0
+var _max_lines: int = 60
+var _nodes: Array = []
+var _running: bool = false
+var _idle_t: float = 0.0
+var _frames: int = 0
+var _worst_dt: float = 0.0
+
+
+func _ready() -> void:
+	var ua: PackedStringArray = OS.get_cmdline_user_args()
+	for i in ua.size():
+		if ua[i].begins_with("--"):
+			_args[ua[i].trim_prefix("--")] = ua[i + 1] if i + 1 < ua.size() and not ua[i + 1].begins_with("--") else ""
+	_run.call_deferred()
+
+
+func _run() -> void:
+	var speed: float = float(String(_args.get("speed", "4")))
+	_max_lines = int(String(_args.get("lines", "60")))
+	var scene_id: String = String(_args.get("scene", ""))
+	var sc: Dictionary = SceneDataDB.get_scene(scene_id)
+	if sc.is_empty():
+		push_error("no scene %s" % scene_id)
+		get_tree().quit(1)
+		return
+	var raw: Variant = sc.get("nodes", [])
+	if raw is Array:
+		_nodes = raw
+	Settings.set("auto_play", true)
+	Settings.set("auto_advance_ms", 0)
+	_eng = ENGINE.instantiate()
+	get_tree().root.add_child(_eng)
+	await get_tree().process_frame
+	var from: int = maxi(int(String(_args.get("from", "1"))), 1)
+	_eng.call("start", int(sc.get("vol", 1)), scene_id, -1, from)
+	if from > 1:
+		_last_idx = from - 1       # the lines before it are fast-forwarded, not played
+	Engine.time_scale = speed
+	AudioServer.playback_speed_scale = speed
+	_running = true
+
+
+func _row(ev: String, detail: String, idx: int) -> void:
+	_rows.append("%.3f\t%d\t%s\t%s" % [_t, idx, ev, detail])
+
+
+func _process(delta: float) -> void:
+	if not _running or _eng == null:
+		return
+	_t += delta
+	_frames += 1
+	_worst_dt = maxf(_worst_dt, delta)
+	var idx: int = int(_eng.get("_node_idx")) - 1      # the node now on the page
+	var player: AudioStreamPlayer = AudioMgr.get("_voice")
+	var playing: bool = player != null and player.playing
+	var stream: AudioStream = player.stream if player != null else null
+	# a new stream is a new line even when the player never fell silent
+	if playing and (not _was_voice or stream != _last_stream):
+		if _was_voice:
+			_row("v_end", "cut", _last_idx)
+		_row("v_start", "%.3f" % (stream.get_length() if stream != null else 0.0), idx)
+	elif _was_voice and not playing:
+		_row("v_end", "", _last_idx)
+	_was_voice = playing
+	_last_stream = stream if playing else null
+	if idx != _last_idx:
+		_idle_t = 0.0
+		for j in range(max(_last_idx + 1, 0), idx + 1):
+			if j < 0 or j >= _nodes.size() or not (_nodes[j] is Dictionary):
+				continue
+			var n: Dictionary = _nodes[j]
+			var kind: String = String(n.get("t", ""))
+			match kind:
+				"narrate", "say", "think":
+					var txt: String = String(n.get("text", ""))
+					_row("line", "%s|%d|%s|%s" % [kind, txt.length(), "v" if String(n.get("voice", "")) != "" else "-", String(n.get("char", ""))], j)
+					_lines += 1
+				"bg":
+					_row("bg", String(n.get("src", "")), j)
+				"interlude":
+					_row("card", String(n.get("text", "")), j)
+				"end", "jump":
+					_row(kind, "", j)
+		_last_idx = idx
+	else:
+		_idle_t += delta
+	# done: the asked-for lines played, the scene ended, or nothing has moved
+	# for two game minutes (a choice auto-play cannot leave, a stalled page)
+	if _lines > _max_lines or idx >= _nodes.size() - 1 or _idle_t > 120.0:
+		_finish()
+
+
+func _finish() -> void:
+	_running = false
+	Engine.time_scale = 1.0
+	AudioServer.playback_speed_scale = 1.0
+	var out: String = String(_args.get("out", "/tmp/auto_trace.tsv"))
+	var f: FileAccess = FileAccess.open(out, FileAccess.WRITE)
+	if f != null:
+		f.store_string("\n".join(_rows) + "\n")
+		f.close()
+	print("[VnAutoTrace] %d rows → %s (lines %d · node %d of %d · idle %.1f s · %d frames, %.0f ms a frame of game time, worst %.0f ms)" % [_rows.size(), out, _lines, _last_idx, _nodes.size(), _idle_t, _frames, 1000.0 * _t / maxf(float(_frames), 1.0), 1000.0 * _worst_dt])
+	get_tree().quit(0)

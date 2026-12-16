@@ -181,6 +181,12 @@ Rules:
    adding `{"t":"music"}` nodes. Temp tracks reach the game through
    the AUDIO DIRECTOR's APPROVE by default (`resources/music/temp_approvals.json`
    records each approval and rejected seed; never hand-edit it).
+15b. `lore/_SOUND_EDIT_PLAYBOOK.md` — THE SOUND EDIT: auto-play timed
+   like a radio drama (the pause after a line is an edit, pages follow
+   the voice, a levels table beside the recordings, never the recordings
+   themselves). Read before touching `GameEngine`'s AUTO code,
+   `AudioMgr.play_voice`, `InterludePanel`, `tools/VnAutoTrace`, or
+   `tools/sound_survey.py`. Measure with the trace before and after.
 16. The latest commit message on the working branch — recent context.
 17. If working on a specific volume, the relevant `lore/_VOL{N}_WIKI.md`.
 18. `lore/_COMIC_PIPELINE_PLAYBOOK.md` — the Vol 10 strip run: JSON
@@ -431,6 +437,9 @@ Playbooks currently maintained:
 - `lore/_MUSIC_DIRECTION_PLAYBOOK.md` — VN music direction: track
   priority, intensity inference + smoothing, cue sheets / beats /
   music nodes, replay on load, `direction.json` discipline.
+- `lore/_SOUND_EDIT_PLAYBOOK.md` — auto-play as a radio drama: the
+  auto-play trace, the pause grammar, pages that follow the voice, the
+  voice levels table, the survey report, one-dismissal-per-card.
 - `lore/_COMIC_PIPELINE_PLAYBOOK.md` — the Vol 10 strip scripts and
   render tools: JSON as source, id/date, the objects timeline,
   reserved facts, no lettering in prompts, the batch cycle,
