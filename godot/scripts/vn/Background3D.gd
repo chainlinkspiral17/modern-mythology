@@ -2864,6 +2864,26 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	"caldwell_kitchen_dark": {
+		# vol6 ch12 n95-97 (pass 719's draft N+1): "She turns off the kitchen light. / She climbs the stairs." The kitchen with its light off.
+		"scene": "res://scenes/locales/caldwell_kitchen_night.tscn",
+		"requires_glb": "res://assets/3d/locales/caldwell_kitchen_night.glb",
+		# Family kitchen at NIGHT 6×5 (godot x∈[-3,3], z∈[0,-5], ceil 2.6).
+		# Table dead-centre (godot 0,-2.5), sink+counter NW (godot
+		# -1.5,-4), stove centre-N (1.5,-4), fridge on the E wall (godot
+		# 2.45,-1). Camera in the SE quadrant just inside the door looking
+		# NW across the table toward the sink corner — the whole kitchen
+		# in one 3/4 wide.
+		# RE-VANTAGED 2026-09-03: the SE vantage at x 2.1 stood inside the fridge (E wall, x 2.1..2.8); moved west of it, same NW look across the table
+		"camera_origin": Vector3(1.20, 1.58, -0.80),
+		"camera_rotation": Vector3(-0.05, deg_to_rad(51.3), 0.0),
+		"fov": 60.0,
+		# the overhead and the set's three directionals off; a cool ambient that
+		# keeps the table and the window readable (0.36 rendered black elsewhere)
+		"strip": ["Key", "Fill", "Back", "Practical_Overhead"],
+		"env": {"ambient_color": Color(0.40, 0.44, 0.64, 1), "ambient_energy": 0.90, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"suppress_input": true,
+	},
 	"caldwell_radio_room_night": {
 		"scene": "res://scenes/locales/caldwell_radio_room_night.tscn",
 		"requires_glb": "res://assets/3d/locales/caldwell_radio_room_night.glb",

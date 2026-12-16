@@ -181,6 +181,7 @@ PLACES = {
         "kowalski_kitchen_night_coffee": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen_night's bed
         "kowalski_backyard": "vol6_new_auburn_kitchen",
         "caldwell_kitchen_night": "vol6_new_auburn_kitchen",
+        "caldwell_kitchen_dark": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_kitchen_night's bed
         "caldwell_porch_night": "vol6_new_auburn_kitchen",
         "caldwell_porch_night_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed
         "caldwell_porch_night_blanket": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night's bed

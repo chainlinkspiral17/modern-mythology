@@ -549,7 +549,7 @@
   },
   {
    "t": "narrate",
-   "text": "She turns off the kitchen light.",
+   "text": "[view:caldwell_kitchen_dark cut]She turns off the kitchen light.",
    "voice": "assets/audio/voice/vol6_ch12_porch/094.mp3"
   },
   {

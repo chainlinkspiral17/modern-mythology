@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 726: the kitchen light goes off; Finn walks home (round 2 c228).**
+- vol 6 ch12_porch n95-97 (pass 719's draft N+1): "She turns off the kitchen
+  light. / She climbs the stairs." in the lit kitchen. New twin
+  `caldwell_kitchen_dark` (view_twin): the overhead and the set's three
+  directionals stripped, a cool ambient at 0.90; cued at n95 with `cut` (a
+  switch is a cut).
+- vol 7 ch12_morning n104: "He went back out. The rain had not changed. He walked
+  the four blocks home." held inside the co-op. n104 `[view:main_street]
+  [shot:establish]` (the street the chapter already walks twice), before n105's
+  cut to his apartment.
+- c228 otherwise clean (twelve lines, vols 6, 7); c229 clean (vols 1, 2, 5, 6, 7).
+- Draft N+1: the stairs themselves (ch12 n96-97) have no frame; Main Street is
+  dry in a chapter of rain (a rain state for the street).
+
 **2026-12-17 · pass 725: the portrait comes back for Tem's line (round 2 c226-c227).**
 - vol 7 ch22_floors n15-18: Tem at the reception desk reads Dean's portrait
   ("He was thirty-five here." / "The long shirt. The cuffs.") over the wide
