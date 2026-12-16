@@ -409,10 +409,12 @@ rotation = Vector3(-0.0700, 0.5100, 0.0)
 metadata/fov = 46.0
 
 ; (pass 594) closeup: the old man on the wooden bench, from the hut's low door (n24, n32) — the set's one closeup frame stands at the foot of the path
+; (pass 715) from the hut's south-east corner at the bench's height, across to the bench and the corner behind it: a closeup's tilt is clamped to -0.07, so from 2.3 m the bench he
+; sits on fell under the text box and the frame was the hut's bare west wall (n32-36)
 [node name="shot_closeup_man" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.850, 2.300, -2.000)
-rotation = Vector3(-0.2200, 1.5708, 0.0)
-metadata/fov = 54.0
+position = Vector3(-2.300, 1.700, -0.950)
+rotation = Vector3(0.0000, 0.8880, 0.0)
+metadata/fov = 60.0
 
 ; (pass 594) insert: the second station — the stream out of the rocks, across the path, the plank over it (n43)
 [node name="shot_insert_stream" type="Marker3D" parent="." groups=["vn_shot"]]

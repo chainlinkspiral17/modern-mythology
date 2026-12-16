@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-16 · pass 715: the bench in the first station's hut (round 2 c213-c214).**
+- vol 7 ch11_kestrel n24-36 (the old man's teaching, `closeup man`): the frame
+  stood at standing height in the hut's low door with a -0.22 tilt, and a
+  closeup's tilt is clamped to -0.07 — so the wooden bench he sits on fell under
+  the text box and five lines played on the hut's bare west wall. The marker is
+  now in the hut's south-east corner at the bench's own height, level, looking
+  across to the bench and the corner behind it (straight-on at the wall failed
+  vantage_obstruction: one wall filled 56 % of the frame).
+- The night-on-day scan's other candidates rendered clean (the cabin views,
+  Faust's bedroom, the Chillwave back room, the strip mall's back lot): dark by
+  design already. Sam's room (pass 714) was its one fault.
+- c213-c214 otherwise clean.
+- Draft N+1: the wise old man has no hero model (the bench is empty); any other
+  closeup marker authored with a tilt past the clamp (-0.07 .. +0.035) frames
+  something other than what its author saw — a scan of the .tscn markers.
+
 **2026-12-16 · pass 714: Sam's room at night; the truck at the curb; the dumpster (round 2 c211-c212).**
 - A scan for night moods on day views (`[mood:night]` / `candlelight_low` cued in
   a view with no night sky of its own; 51 chapter/view pairs, most dark by
