@@ -29,6 +29,15 @@ uniform float soft : hint_range(0.1, 4.0) = 1.35;
 // leans on the dark, which is where feedback reads anyway.
 uniform float dark_bias : hint_range(0.0, 1.0) = 0.55;
 uniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear;
+// (2026-12-18) ART CLARITY for the trail. A generated picture (HeroArt) is
+// lettering and line on a flat ground: the Missing Link's menu board is
+// cream letters on black, and the trail — light caught from those letters,
+// re-projected a hair larger every frame, leaning on the dark — drew them
+// a second time under themselves (the Deck's screenshots: SANDERLING EGGS
+// twice, THE MISSING LINK twice). ArtMask's mask is white where a picture
+// is on screen; the trail does not land there.
+global uniform sampler2D art_mask;
+global uniform float art_keep;
 
 void fragment() {
 	vec3 b = texture(buf, UV).rgb * gain;
@@ -36,5 +45,8 @@ void fragment() {
 	float under = dot(texture(SCREEN_TEXTURE, SCREEN_UV).rgb,
 					  vec3(0.299, 0.587, 0.114));
 	float k = mix(1.0, 1.0 - smoothstep(0.45, 0.92, under), dark_bias);
+	if (art_keep > 0.001) {
+		k *= 1.0 - smoothstep(0.08, 0.55, texture(art_mask, UV).r);
+	}
 	COLOR = vec4(t * k, 1.0);
 }

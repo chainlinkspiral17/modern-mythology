@@ -151,6 +151,50 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-18 · a picture is exposed for its own light (the washed-out looks)
+
+- The user: "lighting is a mess, especially on 'look' washed out imagery."
+  Measured first: of 492 frames rendered WITHOUT the generated pictures one
+  was burnt over 5 %; of the Missing Link's look frames WITH pictures, 7 of
+  10. The rooms' lighting was not the mess — the pictures were. A box
+  stand-in is a mid-tone flat; a PAGE is 0.9 white, lit like a wall, with
+  0.22 of its own light on top, in a room on a linear tonemapper where
+  anything past 1.0 is white and past 0.95 blooms.
+- `scripts/vn/ArtExposure.gd` (a child of the room, added by HeroArt): a
+  few times a second it sums the light at each picture — ambient and every
+  Light3D by the renderer's own falloff, live, so a mood's lighting preset
+  is followed — and scales the picture's lit share so its bright end (the
+  90th percentile of its image) lands at 0.80 linear (0.91 on screen). A
+  glowing picture (a screen, neon) is held just under white and gives up
+  the room's light before its own.
+- LINEAR, and say so in the code. The light sums are linear (checked in
+  this renderer with a white quad: directional 0.5 → 0.50, omni 1.0 at 2 m
+  of a 5 m range → 0.47, ambient 0.5 → 0.50); an image's values and a
+  material's `albedo_color` are sRGB. Writing the lit share 0.30 as a
+  plain colour applied 0.07: the first render came out a third too dark
+  and the numbers would not reconcile until `--raw` (the room's post off)
+  proved the post-process was not the difference.
+- `tools/VnArtLookProbe` is the measure: the camera square in front of
+  each picture, as a look does, and the burnt share of the picture's own
+  pixels. `ART_EXPO_OFF=1` renders the before. Run it after any change to
+  a room's lights where pictures hang, or to HeroArt's material.
+- Not traced: shadows. The sum is an upper bound, so a picture in shade
+  is exposed a touch under, never over.
+- THE WHITE VEIL was under it. `StandardMaterial3D`'s emission operator
+  defaults to ADD: emission = (emission colour + emission texture) x
+  energy. HeroArt set the colour white "so the texture shows", which added
+  flat white to every picture: grey blacks at 0.22, a white card at a
+  screen's 0.9. Three screens stayed 97-100 % burnt after the exposure
+  fix and the numbers would not fit any light sum; a grey quad with no
+  lights at all read 0.089 linear instead of 0.047. An emissive PICTURE is
+  MULTIPLY. And the renderer converts colour x energy from sRGB AFTER
+  multiplying, so an energy of 0.9 arrives as 0.80: write
+  `HeroArt.own_light_energy(factor)`.
+- When a measurement will not reconcile with the model, build the smallest
+  scene that isolates one term (one quad, one light, no post) and read the
+  pixel. Three such scenes settled this pass: the light sums, the sRGB
+  albedo, the emission operator.
+
 ### 2026-12-17 · a dark thing at night needs the street's light brought to it (pass 720)
 
 - Club #'s facade is black and the first frame square on to it at night was a

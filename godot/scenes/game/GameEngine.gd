@@ -3465,8 +3465,18 @@ func _ensure_still_labels() -> void:
 	add_child(_still_hint)
 
 
-# The faint "◇ look" by the AUTO chip: only on a waiting line, the text
-# done typing, the room holding close-up pieces — and never through F4.
+# THE LOOK PROMPT. It was a faint "◇ look · J" in 12-point at half
+# strength (the user, 2026-12-17: "the look option needs to light up and
+# glow when it's available, it's too subtle right now"). Now a lit chip by
+# the AUTO chip: only on a waiting line, the text done typing, the room
+# holding close-up pieces — it ARRIVES with a flash, then breathes, a warm
+# halo around it; gone the moment a look is not on offer. Never through F4.
+const LOOK_GOLD := Color(1.0, 0.86, 0.52, 1.0)
+var _look_box: StyleBoxFlat = null
+var _look_was: bool = false
+var _look_t: float = 0.0
+var _look_flash: float = 0.0
+
 func _update_look_chip() -> void:
 	var want: bool = not _still_on and _can_enter_stillness() \
 		and not (_dlg.visible and bool(_dlg.call("is_typing")))
@@ -3474,19 +3484,50 @@ func _update_look_chip() -> void:
 		return
 	if _look_chip == null:
 		_look_chip = Label.new()
-		_look_chip.text = "◇ look · J"
-		_look_chip.add_theme_font_size_override("font_size", 12)
-		_look_chip.add_theme_color_override("font_color", Color(0.82, 0.76, 0.62, 0.50))
-		_look_chip.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.6))
-		_look_chip.add_theme_constant_override("outline_size", 3)
+		_look_chip.add_theme_font_size_override("font_size", 15)
+		_look_chip.add_theme_color_override("font_color", LOOK_GOLD)
+		_look_chip.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
+		_look_chip.add_theme_constant_override("outline_size", 4)
+		_look_box = StyleBoxFlat.new()
+		_look_box.bg_color = Color(0.10, 0.08, 0.05, 0.82)
+		_look_box.border_color = LOOK_GOLD
+		_look_box.set_border_width_all(1)
+		_look_box.set_corner_radius_all(12)
+		_look_box.content_margin_left = 13.0
+		_look_box.content_margin_right = 13.0
+		_look_box.content_margin_top = 4.0
+		_look_box.content_margin_bottom = 5.0
+		_look_box.shadow_color = Color(1.0, 0.76, 0.30, 0.5)     # the halo
+		_look_box.shadow_size = 10
+		_look_chip.add_theme_stylebox_override("normal", _look_box)
 		_look_chip.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
-		_look_chip.offset_left = -190
-		_look_chip.offset_top = -30
+		_look_chip.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+		_look_chip.grow_vertical = Control.GROW_DIRECTION_BEGIN
+		_look_chip.offset_right = -104.0        # left of the AUTO chip
+		_look_chip.offset_bottom = -8.0
 		_look_chip.z_index = UI_Z + 5
 		_look_chip.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		_look_chip.add_to_group("ui")
 		add_child(_look_chip)
+	if want and not _look_was:
+		# the pad's Y is the look (GamepadMgr); a keyboard's is J
+		_look_chip.text = "◆ LOOK  ·  %s" % ("Y" if not Input.get_connected_joypads().is_empty() else "J")
+		_look_flash = 1.0
+		_look_t = 0.0
+	_look_was = want
 	_look_chip.visible = want and FirstPersonController.hud_visible
+	if not _look_chip.visible:
+		return
+	var dt: float = get_process_delta_time()
+	_look_t += dt
+	_look_flash = maxf(_look_flash - dt / 0.55, 0.0)
+	# breathe: the halo and the letters swell and ease, never to nothing
+	var breath: float = 0.5 + 0.5 * sin(_look_t * TAU / 1.9)
+	var lift: float = 1.0 + 0.9 * _look_flash * _look_flash
+	_look_box.shadow_size = int(round(8.0 + 6.0 * breath + 10.0 * _look_flash))
+	_look_box.shadow_color = Color(1.0, 0.76, 0.30, 0.34 + 0.30 * breath + 0.30 * _look_flash)
+	_look_box.border_color = Color(LOOK_GOLD.r, LOOK_GOLD.g, LOOK_GOLD.b, 0.70 + 0.30 * breath)
+	_look_chip.self_modulate = Color(lift, lift, lift, 0.90 + 0.10 * breath)
 
 
 # True when the mouse is over a Button (or inside one — icon /

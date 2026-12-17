@@ -222,6 +222,15 @@ static func apply(root: Node, locale: String, preset_id: String = "") -> int:
 		placed += 1
 	if placed > 0:
 		print("[HeroArt] %s: %d picture(s) laid on their surfaces" % [locale, placed])
+		# (2026-12-18) each picture exposed for the light that falls on it
+		# (ArtExposure.gd): a white page under a counter lamp burnt out
+		var ex_script: GDScript = load("res://scripts/vn/ArtExposure.gd") as GDScript
+		# (ART_EXPO_OFF=1 in the environment leaves it out: an A/B render)
+		if ex_script != null and root.get_node_or_null("ArtExposure") == null \
+				and not OS.has_environment("ART_EXPO_OFF"):
+			var ex: Node = ex_script.new() as Node
+			ex.name = "ArtExposure"
+			root.add_child(ex)
 	return placed
 
 
@@ -366,7 +375,19 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 	mat.emission_enabled = true
 	mat.emission_texture = tex
 	mat.emission = Color(1, 1, 1)
-	mat.emission_energy_multiplier = glow if glow > 0.0 else ART_SELF_LIGHT
+	# (2026-12-18) THE WHITE VEIL. The default emission operator is ADD:
+	# the material gave off its picture times the energy PLUS the emission
+	# colour — white — at srgb_to_linear(energy). Measured on a mid-grey
+	# test quad: 0.089 linear at 0.22 where the picture alone is 0.047,
+	# and at 0.9 the quad was simply white. Every picture's blacks were
+	# lifted to a dark grey ("art is very murky"), and every screen and
+	# neon sign (`glow` 0.6 - 1.4, 171 rows) was washed to a white card
+	# with its picture faint on it. MULTIPLY gives off the picture and
+	# nothing else; own_light_energy() writes the energy so the factor
+	# that reaches the picture is the one asked for.
+	mat.emission_operator = BaseMaterial3D.EMISSION_OP_MULTIPLY
+	var own_light: float = glow if glow > 0.0 else ART_SELF_LIGHT
+	mat.emission_energy_multiplier = own_light_energy(own_light)
 	# (2026-10-13) never stretch: a backdrop card (`fit: tile`) far wider
 	# than any generator's widest frame (21:9) — a 150 m bluff, an 18 m
 	# treeline — repeats the picture across its width; any other surface
@@ -413,6 +434,10 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 			normal = Vector3(0, 1, 0)
 	mi.transform = Transform3D(basis, pos + normal * LIFT)
 	mi.layers = 1
+	# what ArtExposure needs to expose it: its bright end, and its own light
+	mi.set_meta("art_hi", _bright_end(tex))
+	mi.set_meta("art_self", own_light)
+	mi.set_meta("art_glow", glow > 0.0)
 	# the picture's twin for the art mask: the same quad, unshaded white,
 	# on ART_LAYER only (ArtMask's camera sees it; the main cameras do not)
 	var twin := MeshInstance3D.new()
@@ -442,6 +467,49 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 		back.transform = Transform3D(Basis(Vector3.UP, PI), Vector3(0, 0, -0.001))
 		mi.add_child(back)
 	return mi
+
+
+## The emission energy to WRITE so that a picture gives off `factor` times
+## itself, in linear light. The renderer multiplies the emission colour by
+## the energy and only then converts sRGB to linear (measured: an energy of
+## 0.9 reaches the picture as 0.80), so the energy is the sRGB encoding of
+## the factor — the same curve run past 1.0 for a neon sign's 1.4.
+static func own_light_energy(factor: float) -> float:
+	if factor <= 0.0031308:
+		return maxf(factor, 0.0) * 12.92
+	return 1.055 * pow(factor, 1.0 / 2.4) - 0.055
+
+
+## A picture's BRIGHT END: the 90th percentile of its own brightness (the
+## brightest channel, which is the one that clips), 0..1 in linear light.
+## A typed page is near 0.8 (0.9 on the screen); so is a black menu board
+## once its cream letters are a tenth of it: the letters are what clip.
+static var _bright_memo: Dictionary = {}
+
+static func _bright_end(tex: Texture2D) -> float:
+	if tex == null:
+		return 0.8
+	var key: int = tex.get_instance_id()
+	if _bright_memo.has(key):
+		return float(_bright_memo[key])
+	var hi: float = 0.8
+	var img: Image = tex.get_image()
+	if img != null and not img.is_empty():
+		var small: Image = img.duplicate() as Image
+		if small.is_compressed():
+			small.decompress()
+		small.resize(24, 24, Image.INTERPOLATE_BILINEAR)
+		var vals: Array[float] = []
+		for yy in 24:
+			for xx in 24:
+				var px: Color = small.get_pixel(xx, yy)
+				vals.append(maxf(px.r, maxf(px.g, px.b)))
+		vals.sort()
+		# in LINEAR light, where the renderer does its sums (the image is sRGB)
+		var top: float = clampf(vals[int(float(vals.size()) * 0.9)], 0.05, 1.0)
+		hi = Color(top, top, top).srgb_to_linear().r
+	_bright_memo[key] = hi
+	return hi
 
 
 static func _back_colour(tex: Texture2D) -> Color:

@@ -52,6 +52,8 @@ COVER_FRAC = 0.08
 NONSOLID = re.compile(r"glow|light|beam\b|shaft|spray|mist|steam|smoke|dust|fog|haze|halo|wear_|stain|"
                       r"^view_|sky|cloud|_ray|ray_", re.I)
 GLASSY = re.compile(r"glass|pane|window|_win\b|_win_|screen|curtain|sheer", re.I)
+# real things that lie ON a picture and belong there (a pen on the letter, a brush on the canvas)
+ON_IT = re.compile(r"pen\b|_pen_|brush|tape|pin\b|_pin_|tack|clip|magnet|nail", re.I)
 WIRY = re.compile(r"wire|cable|cord|string|chain|rod\b|_rod_", re.I)
 SLOPED = re.compile(r"roof|rafter|plank|purlin|eave", re.I)
 AXES = {"+x": (0, 1), "-x": (0, -1), "+y": (1, 1), "-y": (1, -1), "up": (2, 1), "+z": (2, 1)}
@@ -376,8 +378,28 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
     # STOP letters the hide list skipped): any overlap shows
     stems = {re.sub(r"[_\d+-]+$", "", p) for p in hide}
     stems = {s_ for s_ in stems if len(s_) >= 4}
+    # (2026-12-18, the Deck's screenshots of the Missing Link) the OBJECT's
+    # own stem too: a row that hides MenuBoard_BG and MenuBoard_Row_0..3
+    # replaces the MenuBoard, and MenuBoard_Logo_* (a box sasquatch) stood in
+    # front of the painted one; LinkSign_Enamel + LinkSign_Title left
+    # LinkSign_Figure_* on the enamel sign. The stem is what the hidden
+    # names share, cut back to an underscore. Not for a window (its frame
+    # and mullions belong in front of the view).
+    wide_stem = ""
+    if len(hide) >= 2 and row.get("_cat") != "WINDOW":
+        common = os.path.commonprefix([str(p) for p in hide])
+        common = common[:common.rfind("_") + 1]
+        if len(common) >= 5:
+            wide_stem = common
     for b in boxes:
-        if b[0] in skip or not any(b[0].startswith(s_) for s_ in stems):
+        own = any(b[0].startswith(s_) for s_ in stems)
+        # by the object's stem only a DRAWN detail counts — lettering, a
+        # painted figure, a logo: a box no thicker than 12 mm lying on the
+        # face. A pole, a frame rail, a jar on the sill are the object's
+        # real parts and stay.
+        drawn = bool(wide_stem) and b[0].startswith(wide_stem) and b[2][n] * 2.0 <= 0.012 \
+            and not WIRY.search(b[0]) and not ON_IT.search(b[0])
+        if b[0] in skip or not (own or drawn):
             continue
         bc, bh = b[1], b[2]
         near = (bc[n] - sg * bh[n] - c[n]) * sg
@@ -387,7 +409,7 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
             continue
         ov = _overlap_1d(q0[0], q0[1], bc[wa] - bh[wa], bc[wa] + bh[wa]) * \
              _overlap_1d(q1[0], q1[1], bc[ha] - bh[ha], bc[ha] + bh[ha])
-        if ov / area >= 0.01:
+        if ov / area >= (0.002 if (drawn and not own) else 0.01):
             out.append("LEFTOVER   %s: %s (the stand-in's own) stands %.3f m in front of the picture" % (
                 slug, b[0], far))
     if covers:

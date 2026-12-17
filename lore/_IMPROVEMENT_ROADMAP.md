@@ -3835,6 +3835,61 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE USER'S VERDICT, and pass 733: the pictures (stand-ins through them, the trail on them, their exposure).**
+- The user, after the sound drafts: "sound is a good start. the effects,
+  sound beds, and transitions are all a good start. happy with progress
+  across the board. scene direction is getting there, still needs work.
+  lighting is a mess, especially on 'look' washed out imagery." And, over
+  six screenshots of the Missing Link: "various issues with textured props
+  and duplicated stand-in props." And: "Not sure why working on areas that
+  are covered up by generated art is a priority."
+- WHY THESE WERE NEVER SEEN HERE: the generated pictures are not on this
+  machine. Every frame read in these passes showed box stand-ins.
+  `tools/art_placeholders.py` now installs a placeholder for each of the
+  786 (not in git; refuses where real pictures are), so a render here
+  shows where art sits. STANDING RULE: no pass polishes a surface a
+  picture covers.
+- STAND-INS THROUGH THE PICTURES: the menu board's box sasquatch
+  (`MenuBoard_Logo_*`) and the enamel sign's (`LinkSign_Figure_*`) were not
+  in their rows' hide lists. `hero_art_placement_audit` LEFTOVER widened
+  to the object's stem for drawn details; it found those two and five more
+  (two bungalow posters' title and sun boxes, a monitor's mic hint, two
+  Criterion posters' lines). Eight hide entries added; the gate is at 0.
+- GHOST LETTERING (SANDERLING EGGS twice, THE MISSING LINK twice): the
+  trip's feedback trail caught light from the pictures' letters and drew
+  it back offset. The two feedback shaders read ArtMask's mask now.
+  Not reproduced here as a double; the halo it leaves is gone in the test.
+- WASHED-OUT LOOKS: `scripts/vn/ArtExposure.gd` exposes each picture for
+  the light that falls on it. Measured with `tools/VnArtLookProbe` (the
+  camera square on each picture) across six rooms, 36 pictures:
+  11 burnt over 5 % of themselves before (pages 44-81 % burnt, three
+  screens 97-100 %), 0 after; pages land at 0.82-0.93 on screen, screens
+  at 0.77-0.85.
+- THE WHITE VEIL, found under that: HeroArt's material used the default
+  emission operator (ADD) with a white emission colour, so every picture
+  gave off itself PLUS flat white. At the self-light of 0.22 it lifted
+  every picture's blacks to dark grey; at a screen's or a neon sign's
+  `glow` (0.6-1.4, 171 rows) it turned the picture into a white card with
+  the art faint on it. Measured on a grey test quad (0.089 linear where
+  the picture alone is 0.047; at 0.9 simply white). The operator is
+  MULTIPLY now and the energy is written so the factor asked for is the
+  one that arrives.
+- THE LOOK PROMPT (the user: "the look option needs to light up and glow
+  when it's available, it's too subtle right now"): the 12-point half-
+  strength "◇ look · J" is a lit gold chip with a halo, "◆ LOOK · J" (Y
+  with a pad connected); it flashes as it arrives and breathes while a
+  look is on offer. Rendered before and after. F4 still hides it.
+- NOT TOUCHED, the user's call: the box cutout over the kitchen door, the
+  box order tickets under the board and the life-size box Sasquatch are
+  builder dressing with no picture (none is in the text). A picture for
+  any of them is a roster entry and a generation.
+- Deck: nothing to rebuild. Pull, play the Missing Link's menu.
+- Draft N+1: the Deck's eye on the exposure with the REAL pictures (the
+  bright-end target is 0.91 on screen; `CAP` in ArtExposure.gd is the one
+  number); looks at pictures in the other 144 rooms through the probe;
+  direction ("getting there, still needs work"): the look frames
+  themselves — the sign's insert crops its right edge at 16:9.
+
 **2026-12-18 · pass 732: the reporters' sedan in the storm (c240).**
 - vol 6 ch4_storm n15-34: "At six-oh-seven, in a white sedan parked at the
   gravel turnout" — four minutes after the first thunder, and the turnout

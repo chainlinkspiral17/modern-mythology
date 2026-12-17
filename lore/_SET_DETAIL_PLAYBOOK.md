@@ -84,6 +84,29 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-18 · do not polish what a picture covers; render with the pictures in
+
+- The user: "Not sure why working on areas that are covered up by
+  generated art is a priority." The generated pictures (786) are on the
+  Drive and the Deck. A cloud checkout had none, so every frame read there
+  showed the box stand-ins, and passes went into signs, menus and boards
+  the player never sees.
+- `python3 godot/tools/art_placeholders.py` writes a placeholder for every
+  roster picture that is not installed (the picture's shape, a tone for
+  its kind, its name, PLACEHOLDER in the corner). HeroArt lays them as it
+  would the real ones: the stand-in hides, and a frame shows where art
+  sits. Run it before a render read on a machine without the art. It
+  refuses to run where real pictures are.
+- Before a detail pass on any surface, check whether a roster `art` row
+  covers it (`hide` names it). If one does, the work is the PICTURE's:
+  its placement, its light, what still pokes through it.
+- What pokes through: a stand-in's drawn details (a box logo, lettering
+  bars, a painted figure) are separate parts with their own names, and a
+  row that hides `MenuBoard_BG` and `MenuBoard_Row_*` does not hide
+  `MenuBoard_Logo_*`. `hero_art_placement_audit` now reports LEFTOVER by
+  the object's stem (what the hidden names share) for any part under 12 mm
+  thick lying on the picture; seven pictures had one.
+
 ### 2026-12-10 · the thing the prose LOOKS AT must exist, and the eye must reach it (pass 676)
 
 - **What happened:** vol 7's hinge (ch12_morning n131-144, the figure in the

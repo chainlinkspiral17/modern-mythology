@@ -18702,7 +18702,8 @@
           "facing": "+y",
           "hide": [
             "LinkSign_Enamel",
-            "LinkSign_Title"
+            "LinkSign_Title",
+            "LinkSign_Figure_"
           ]
         }
       ],
@@ -18748,7 +18749,8 @@
             "MenuBoard_Row_0",
             "MenuBoard_Row_1",
             "MenuBoard_Row_2",
-            "MenuBoard_Row_3"
+            "MenuBoard_Row_3",
+            "MenuBoard_Logo_"
           ]
         }
       ],
@@ -20989,7 +20991,8 @@
           "hide": [
             "Poster_Criterion_A_Band",
             "Poster_Criterion_A_Figure",
-            "Poster_Criterion_A_Sheet"
+            "Poster_Criterion_A_Sheet",
+            "Poster_Criterion_A_Line_"
           ]
         }
       ],
@@ -21038,7 +21041,8 @@
           "hide": [
             "Poster_Criterion_B_Band",
             "Poster_Criterion_B_Figure",
-            "Poster_Criterion_B_Sheet"
+            "Poster_Criterion_B_Sheet",
+            "Poster_Criterion_B_Line_"
           ]
         }
       ],
@@ -21388,7 +21392,8 @@
           "facing": "-y",
           "hide": [
             "Priestess_AnyaMonitor_Face",
-            "Priestess_AnyaMonitor_Screen"
+            "Priestess_AnyaMonitor_Screen",
+            "Priestess_AnyaMonitor_MicHint"
           ],
           "glow": 0.9
         }
@@ -29532,7 +29537,8 @@
           "hide": [
             "Poster_0_Band",
             "Poster_0_Bg",
-            "Poster_0_Sun"
+            "Poster_0_Sun",
+            "Poster_0_Title"
           ]
         }
       ],
@@ -29575,7 +29581,9 @@
           "facing": "+x",
           "hide": [
             "Poster_1_Band",
-            "Poster_1_Bg"
+            "Poster_1_Bg",
+            "Poster_1_Sun",
+            "Poster_1_Title"
           ]
         }
       ],

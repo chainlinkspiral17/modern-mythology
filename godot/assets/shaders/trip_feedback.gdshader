@@ -61,6 +61,10 @@ uniform vec3 tint = vec3(1.0, 1.0, 1.0);              // the register's hue
 uniform float tint_mix : hint_range(0.0, 1.0) = 0.35;
 uniform float edge_amount : hint_range(0.0, 2.0) = 1.0;  // the aura, fed back
 uniform vec2 src_px = vec2(0.001, 0.0018);               // one source pixel
+// (2026-12-18) a generated picture leaves no wake: its letters are not
+// lamps (see trip_feedback_show.gdshader). White where a picture is.
+global uniform sampler2D art_mask;
+global uniform float art_keep;
 
 float luma3(vec3 c) {
 	return dot(c, vec3(0.299, 0.587, 0.114));
@@ -111,6 +115,9 @@ void fragment() {
 	vec3 aura = tint * edge * edge_amount * 0.55;
 	vec3 beat = vec3(0.72 + 0.88 * pulse);
 	vec3 emis = clamp((lit * e + aura) * gain * beat, 0.0, 1.0);
+	if (art_keep > 0.001) {
+		emis *= 1.0 - smoothstep(0.08, 0.55, texture(art_mask, UV).r);
+	}
 
 	// screen: 1 − (1−a)(1−b). Bounded, so the buffer cannot run away.
 	vec3 outc = 1.0 - (1.0 - clamp(trail, 0.0, 1.0)) * (1.0 - emis);

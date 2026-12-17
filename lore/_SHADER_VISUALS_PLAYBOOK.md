@@ -242,6 +242,22 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · the trail does not land on a picture, or leave one
+
+- The Deck's screenshots of the Missing Link's menu board: SANDERLING EGGS
+  drawn twice, the second faint and lower; THE MISSING LINK twice on the
+  enamel sign. The feedback trail (trip_feedback / trip_feedback_show)
+  catches light from anything over its luma threshold, re-projects it a
+  hair larger every frame and adds it back, leaning on the dark. Cream
+  letters on a black board are exactly that: bright marks on dark.
+- ART CLARITY (2026-11-09) already kept the painter and the trip's aura
+  off the pictures through ArtMask's `art_mask`; the two feedback shaders
+  had never been given it. Both read it now: no light is caught FROM a
+  picture and none is drawn ON one.
+- Not reproduced here as a displaced double (the software renderer's
+  static test shows the halo only; the halo is gone after). The Deck is
+  the check.
+
 ### 2026-11-14 · a canvas shader that writes COLOR drops the node's modulate (pass 380)
 - In a `canvas_item` fragment, assigning `COLOR = …` discards the vertex
   colour — which is where a node's `modulate`, `self_modulate` and every
