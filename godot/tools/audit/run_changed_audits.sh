@@ -87,6 +87,19 @@ if echo "$CHANGED" | grep -Eq 'godot/scenes/menu/(SettingsOverlay|MusicPlayerOve
         echo "menu gate · no GODOT_BIN: not run (godot --headless --path godot res://tools/VnMenuFlowProbe.tscn)"
     fi
 fi
+# MOOD LIGHTS GATE (2026-12-17, pass 736): from pass 188 to pass 735 no mood
+# moved a light in any frame a tool rendered (MoodCycler looked under
+# current_scene; the tools put the game under the root). A day/night room is
+# loaded where the tools put it and `night` must switch its suns off.
+if echo "$CHANGED" | grep -Eq 'godot/scripts/MoodCycler\.gd|godot/scripts/vn/(Background3D|VnDirector)\.gd|godot/tools/(MoodLightsGate|VnLineShot|VnAutoTrace)'; then
+    if [ -n "${GODOT_BIN:-}" ]; then
+        ML_OUT="$("$GODOT_BIN" --headless --path godot res://tools/MoodLightsGate.tscn 2>/dev/null | grep -E "✗|MoodLightsGate\]" || true)"
+        echo "$ML_OUT" | tail -1
+        echo "$ML_OUT" | grep -q " 0 finding(s)" || { echo "$ML_OUT" | grep "✗" | head -20; echo "EXIT 1"; exit 1; }
+    else
+        echo "mood lights gate · no GODOT_BIN: not run (godot --headless --path godot res://tools/MoodLightsGate.tscn)"
+    fi
+fi
 # BED GATE (2026-12-18): every room tone played at -80 dB for five months and
 # no gate could see it, because none listened. When the mix's code or tables
 # change, a passage is played headless and each bus's peak read: the room

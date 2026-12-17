@@ -3835,6 +3835,34 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 736: the nights re-read as the game draws them; a gate so the tools cannot lose the mood again.**
+- `tools/MoodLightsGate` (headless, in the scoped suite when MoodCycler,
+  Background3D, VnDirector or the render tools change): loads Tem's porch
+  and the motel road where the tools put the game (under the root),
+  applies `day_bright` then `night`, and fails if a daylight light stays
+  on at night or a nightlight stays off. 2 rooms, 8 lights, 0 findings.
+  Proven against the bug: with pass 735's MoodCycler put back it reports
+  8 findings (both suns on at night, the moon and lanterns on by day).
+- 48 frames read, the first line of the 48 busiest (set, night mood)
+  pairs on the 39 sets with day/night lights (7,205 lines in all). With
+  the fix most nights changed little (most night views already carried
+  their own env and rig); the porch lost its sun.
+- Fixed: vol 7 ch18 n17-20, Finn and the carved bell. `[mood:candlelight_low]`
+  under "He held it up to the bedroom's ceiling light" turned the desk
+  insert into a red-black field (0.08 mean). The room's electric light is
+  on: `kitchen_practical`. The cedar now reads on the desk.
+- Read and kept: Small Wood's roadside at night (0.04, tree silhouettes
+  on a blue sky, the opening line of vol 2 ch2); the Graustark chalk
+  wall at night and dusk (0.10, the chalk legible); the cabin porch at
+  10:50 PM (0.09, lit windows, the porch in their spill); the stadium's
+  second half under a sunset sky (late August, Texas, ~7:45 PM).
+- Draft targets: (1) the remaining 88 pairs in `nights.tsv` (smaller
+  scenes). (2) The Finn cedar insert frames the kitchen desk while the
+  text is in the bedroom ("The bedroom at sixty-something"): move the
+  carved cedar's insert to the bed, or the cedar to the bedside table.
+  (3) A night-brightness floor in the gate (a night view whose subject
+  reads under 0.05 mean).
+
 **2026-12-17 · pass 735: THE TOOLS NEVER SAW A MOOD'S LIGHT; three kitchens' inserts, Main before dawn, far scenery under the sky.**
 - THE FINDING. `MoodCycler` collected the lights it moves (the daylight
   and nightlight switches, a style pack's lighting preset, the ambient and
