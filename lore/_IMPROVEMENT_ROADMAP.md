@@ -3835,6 +3835,34 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 12: a gate that listens; the rest of the mix on the meter.**
+- `tools/audit/bed_alive_audit.py`, wired into `run_changed_audits.sh` as
+  the BED GATE (runs when AudioMgr, GameEngine, SFXBank, Settings,
+  `resources/audio/` or the trace change): plays two passages headless
+  with `--levels` and reads the bus peaks. The room tone and the weather
+  must be heard (Ambient over -55 dB, Weather over -50) and neither may
+  be as loud as a voice (under -14). Tested against the bug itself: with
+  the old mute line put back it reports SILENT twice and fails; restored,
+  Ambient -28 / -32 dB, Weather -35 dB, 0 problems. Without Godot or the
+  bed files it says so and passes.
+- THE REST OF THE MIX, bus peaks (a voice peaks near -4 dB, -19 RMS):
+  - a 3D room's tone: -28 to -38 dB peak;
+  - a 2D scene's music (no hum; vol 2's diner): -20 to -27 dB peak. A
+    painted scene's bed is 9-10 dB louder than a 3D room's. Left as it
+    is: the 2D level is the one bed the user HAS been hearing;
+  - spot effects: a pour -23, applause -21 to -23, a car arriving -19,
+    pulling away -17, thunder near -22: 13 to 19 dB under a voice's peak;
+  - rain: outdoors -21 to -23, indoors -34 to -37, a storm -19.
+- c240 read (twelve lines, vols 6, 7): eleven clean. One for the next
+  pass: vol 6 ch4_storm n15-34, the reporters' sedan at 06:07 in the
+  thunderstorm, plays in the turnout's bright day (`vehicle_cab_side` has
+  no storm state).
+- Draft 13 targets: the user's ear on ONE number first, `AMBIENT_TRIM`
+  (0.10 = rooms 20 dB under the voice; 0.32 would match the 2D scenes'
+  music at 11 dB under); then the 9 dB step between painted and 3D
+  scenes; the gate's passages on the Deck with real recordings; a third
+  passage for a cab view.
+
 **2026-12-18 · THE SOUND PASS draft 11: THE HUM WAS SILENT. The mix, measured for the first time.**
 - THE FIND: every room tone in the game has played at -80 dB since the
   per-locale ambient feature shipped (2026-07-13). `AudioMgr` muted the hum's player

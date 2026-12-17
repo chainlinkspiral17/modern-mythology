@@ -158,6 +158,9 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    4 dB over the rain. Between two lines the meter shows the bed; at
    -50 dBFS and under, no bed is playing. Do this after ANY change to a
    bus, a duck, a fade or a level, and before saying a sound is "in".
+   The BED GATE (`tools/audit/bed_alive_audit.py`, in the scoped suite)
+   does the headless half of this on every change to the mix: the room
+   tone and the weather must be heard, and not at a voice's level.
 
 8. **The user generates; Claude lists.** New voice takes, generated
    sound effects and music are the user's to make. The survey report

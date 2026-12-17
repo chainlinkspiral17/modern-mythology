@@ -87,6 +87,15 @@ if echo "$CHANGED" | grep -Eq 'godot/scenes/menu/(SettingsOverlay|MusicPlayerOve
         echo "menu gate · no GODOT_BIN: not run (godot --headless --path godot res://tools/VnMenuFlowProbe.tscn)"
     fi
 fi
+# BED GATE (2026-12-18): every room tone played at -80 dB for five months and
+# no gate could see it, because none listened. When the mix's code or tables
+# change, a passage is played headless and each bus's peak read: the room
+# tone and the weather must be heard, and neither as loud as a voice
+# (bed_alive_audit.py). Needs Godot and the bed files; without either it
+# says so and passes.
+if echo "$CHANGED" | grep -Eq 'godot/autoload/(AudioMgr|SFXBank|Settings)\.gd|godot/scenes/game/GameEngine\.gd|godot/resources/audio/|godot/tools/VnAutoTrace|godot/tools/audit/bed_alive_audit'; then
+    python3 godot/tools/audit/bed_alive_audit.py || { echo "EXIT 1"; exit 1; }
+fi
 HEAVY="$(echo "$CHANGED" | grep -Ev "$LIGHT" || true)"
 if [ -n "${FULL:-}" ] || [ -n "$HEAVY" ]; then
     [ -n "$HEAVY" ] && { echo "full suite — these can move the world:"; echo "$HEAVY" | head -20 | sed 's/^/   /'; }
