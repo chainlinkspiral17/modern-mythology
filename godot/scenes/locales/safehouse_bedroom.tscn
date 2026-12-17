@@ -394,10 +394,13 @@ rotation = Vector3(-0.5236, 1.7093, 0.0)
 metadata/fov = 40.0
 
 ; insert: the bed, the IV, the quilt
+; (pass 743) "Diego and his mother, at the safehouse, both asleep in the same bed"
+; (ch7 n107, ch6 n35): it looked 41 degrees down into the blanket heap at the
+; foot, a dark blob on white; back and wider, the whole bed to the headboard
 [node name="shot_insert_bed" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.200, 1.550, -2.600)
-rotation = Vector3(-0.7231, 1.4555, 0.0)
-metadata/fov = 44.0
+position = Vector3(0.400, 1.700, -2.400)
+rotation = Vector3(-0.5017, 1.4959, 0.0)
+metadata/fov = 52.0
 
 ; insert: the porch window, the glider, the yard
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]

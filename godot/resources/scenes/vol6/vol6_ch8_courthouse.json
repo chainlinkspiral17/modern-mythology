@@ -922,7 +922,7 @@
     },
     {
       "t": "narrate",
-      "text": "Miriam puts the Subaru in gear.",
+      "text": "[shot:insert subaru][sfx:vn_pull_away 0.3 @40%]Miriam puts the Subaru in gear.",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/166.mp3"
     },
     {

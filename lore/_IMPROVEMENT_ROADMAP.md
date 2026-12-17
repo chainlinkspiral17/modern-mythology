@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 743: the night re-read is done; a bed, a Subaru.**
+- The night list is read to the end: 135 (view, night mood) pairs on the
+  39 sets with day/night lights, the first line of each rendered as the
+  game lights it (passes 736-743). Fixed from it: a mood at the wrong
+  hour (Finn's bell, Kai and Lena at 6:05, the sinkhole), skies that were
+  day at night (the hospital, the ruins, the storm road), a kitchen whose
+  lamps were on in the dark, and the safehouse bed below.
+- vol 6 ch7 n107 and ch6 n35, "Diego and his mother, at the safehouse,
+  both asleep in the same bed": the bed insert looked 41 degrees down into
+  the blanket heap at the foot, a dark blob on white. Back and wider: the
+  bed to its headboard, the pillows, the IV pole, the lamp.
+- vol 6 ch8 n166, "Miriam puts the Subaru in gear": the frame had gone
+  back to the empty courtroom after the back-seat insert. The Subaru at
+  the curb, and it pulls away.
+- Read and kept (direction c249, nights n11): the Foxhole flyer, the
+  marquee's chalk, El Rancho's booth, the Gas & Go, Maya's floorboard,
+  Mrs. Miller's three things, the tideline pool, Hans's back door, the
+  crate in the alley; the candle in the shotgun house, the Caldwell porch
+  light off, the Kowalski house dark, Jen closing the Kwik Stop, the
+  hexagon, Highway 101 at a September dusk.
+- Draft target: the safehouse porch at dusk (ch6 n13, Claire on the phone)
+  is a bright wall a metre off; the porch view wants its own dusk sky and
+  a frame that finds the porch.
+
 **2026-12-17 · pass 742: the water tower's first frame; sprinklers in the rain.**
 - vol 6 prelude n87, "The Harmony Creek water tower stands at the south
   end of Gallatin Avenue, behind the NexCorp lot ... green privacy
