@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 739: two clocks the frames did not keep.**
+- vol 7 ch19_cedar n122, "Kai and Lena came up at six-oh-five": the
+  afternoon chapter (four thirty-eight, "this afternoon", Marina's text at
+  four-fifty) went to `[mood:night]` at 6:05 PM in late August on the
+  Oregon coast, in rain: the cabin went dark with day in its windows.
+  `rain_interior`; the night comes with ch19_ring's "At nine".
+- vol 6 ch7, the hospital waiting room, "Saturday — 23:48" to 12:28 AM:
+  its windows showed a blue noon sky. The view has hospital_room_night's
+  sky now, with its fluorescents on and a cooler ambient.
+- Read and kept (nights n6, direction c245): the shotgun house at dawn,
+  John Frank's Montreal sun, Harmony Creek's prelude, the motel road at
+  dusk, Bianca's back porch at night, the cabin dawns, the gym, Maya's
+  text on her bedroom wall, the jetty drones, Board Lords' kids.
+- LOOK probe so far: 197 pictures across the remaining rooms, one burn
+  (El Rancho's menu bars, pass 738).
+
 **2026-12-17 · pass 738: two inserts that missed their subject; 24 more frames read.**
 - vol 7 ch13_marina n80, "The light from the cabin's south window threw a
   square of yellow onto the porch boards": the porch's window insert looked

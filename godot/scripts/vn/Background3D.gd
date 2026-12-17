@@ -3921,6 +3921,12 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(-5.3, 1.6, -0.8),
 		"camera_rotation": Vector3(-0.1570, 0.6573, 0.0),
 		"fov": 60.0,
+		# (pass 739) ch7 is "Saturday — 23:48" to past midnight and the
+		# waiting room's windows showed a blue noon: the night sky of
+		# hospital_room_night; the fluorescents stay on
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.62, 0.70, 0.74, 1), "ambient_energy": 0.50, "fog_color": Color(0.10, 0.11, 0.14, 1)},
 		"suppress_input": true,
 	},
 	"safehouse_bedroom": {
