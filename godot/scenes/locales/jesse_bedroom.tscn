@@ -363,10 +363,12 @@ offset_bottom = 980.0
 script = ExtResource("14_dbgm")
 
 ; insert: his phone (pings / buzzes / texts Ben — face-down on the floor)
+; (pass 738) "His phone pings" (vol6 ch3 n8): from 1.35 m the lit phone on the carpet
+; was a speck mid-frame; now from where Jesse sits, over it
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.802, 0.386, -1.900)
-rotation = Vector3(-0.2618, 1.5708, 0.0)
-metadata/fov = 42.0
+position = Vector3(-0.150, 0.420, -1.900)
+rotation = Vector3(-0.7600, 1.5708, 0.0)
+metadata/fov = 36.0
 
 ; insert: the Telecaster from its stand, plugged into the practice setting
 [node name="shot_insert_telecaster" type="Marker3D" parent="." groups=["vn_shot"]]

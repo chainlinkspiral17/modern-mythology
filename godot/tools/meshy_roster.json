@@ -28468,7 +28468,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "MenuBoard"
+            "MenuBoard",
+            "Menu_"
           ]
         }
       ],

@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 738: two inserts that missed their subject; 24 more frames read.**
+- vol 7 ch13_marina n80, "The light from the cabin's south window threw a
+  square of yellow onto the porch boards": the porch's window insert looked
+  level at the glass and the lit boards were under the frame. From the
+  yard, higher, a wider lens: the window on the axis between the posts,
+  the warm boards and the bench below it. (Aimed down onto the boards
+  first; marker_aim_audit held the insert to its window, rightly.)
+- vol 6 ch3 n8 "His phone pings" (and n32, ch6 n8, ch2_coda n9, the same
+  jesse_bedroom marker): the lit phone on the carpet was a speck 1.35 m
+  away. From where he sits, over it: the screen and its bubbles read.
+- Read and kept (nights n5, direction c244): the county line at 7:52 AM,
+  Houston's tower, the New Orleans room at night, Jesse turning off the
+  lamp, the Kwik Stop in rain, the Hendersons' driveway at dusk, the
+  bypass at dawn, Roy's F-100, the cabin road in rain.
+- LOOK probe (draft 3 of the exposure work) is walking the remaining
+  rooms' look pieces; so far 0 burnt (school field, Daily Grind). The
+  Daily Grind's community-board flyers read dim (0.44 on screen): a DIM
+  floor for the probe is a draft target.
+- The probe's one "burn" so far was not light: El Rancho's menu board
+  (8 % white) had eight coloured price bars (`Menu_0_0`..`Menu_1_3`) left
+  across the painted board. Its row hid `MenuBoard`, a one-word name with
+  no stem, so LEFTOVER never looked; it now takes a one-word name's first
+  CamelCase word as the stem (`Menu_`). One row in the roster; hidden.
+
 **2026-12-17 · pass 737: Finn's carved bell, in the bedroom where the text has it.**
 - vol 7 ch18 n7-20 is in the bedroom ("The bedroom at sixty-something ...
   He held it up to the bedroom's ceiling light"); the `insert cedar` cut

@@ -874,10 +874,13 @@ metadata/fov = 55.0
 ; (pass 486) "The light from the cabin's south window threw a square of yellow
 ; onto the porch boards" (ch13_marina n80): from the yard, over the rail and
 ; under the eave, to the west window and its spill on the deck
+; (pass 738) it looked level at the glass from the deck and the square of
+; yellow was under the frame: back into the yard and up, the window on the
+; axis, the lit boards across the bottom of a wider lens
 [node name="shot_insert_window__cabin_porch" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.450, 1.500, 1.500)
-rotation = Vector3(0.0300, 0.3030, 0.0)
-metadata/fov = 52.0
+position = Vector3(-1.700, 2.200, 3.400)
+rotation = Vector3(-0.1820, 0.0850, 0.0)
+metadata/fov = 76.0
 
 ; (pass 488) "Per was asleep in the chair by the wood stove with the wool
 ; blanket pulled up to his shoulders. Cale was asleep in the other chair"

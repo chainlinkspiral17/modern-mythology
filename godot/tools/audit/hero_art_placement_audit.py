@@ -53,6 +53,7 @@ NONSOLID = re.compile(r"glow|light|beam\b|shaft|spray|mist|steam|smoke|dust|fog|
                       r"^view_|sky|cloud|_ray|ray_", re.I)
 GLASSY = re.compile(r"glass|pane|window|_win\b|_win_|screen|curtain|sheer", re.I)
 # real things that lie ON a picture and belong there (a pen on the letter, a brush on the canvas)
+CAMEL = re.compile(r"(?<=[a-z])(?=[A-Z])")
 ON_IT = re.compile(r"pen\b|_pen_|brush|tape|pin\b|_pin_|tack|clip|magnet|nail", re.I)
 WIRY = re.compile(r"wire|cable|cord|string|chain|rod\b|_rod_|grille|coil", re.I)
 SLOPED = re.compile(r"roof|rafter|plank|purlin|eave", re.I)
@@ -391,10 +392,18 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
     # painted board; the NAPD sign's white NAPD_Text bar read as a burn.
     wide_stem = ""
     if hide and row.get("_cat") != "WINDOW":
-        common = os.path.commonprefix([str(p) for p in hide])
-        common = common[:common.rfind("_") + 1]
+        whole = os.path.commonprefix([str(p) for p in hide])
+        common = whole[:whole.rfind("_") + 1]
         if len(common) >= 5:
             wide_stem = common
+        elif "_" not in whole and whole[:1].isupper():
+            common = whole
+            # (pass 738) a one-word name's first CamelCase word: El Rancho's
+            # menu board hid `MenuBoard` and left Menu_0_0..Menu_1_3, eight
+            # coloured price bars, across the painted board
+            first = CAMEL.split(common)[0]
+            if len(first) >= 4 and first != common:
+                wide_stem = first + "_"
     for b in boxes:
         own = any(b[0].startswith(s_) for s_ in stems)
         # by the object's stem only a DRAWN detail counts — lettering, a
