@@ -102,6 +102,7 @@ static func _load_roster() -> void:
 				continue
 			row = row.duplicate()
 			row["_name"] = String(e.get("name", ""))
+			row["_stem"] = stem
 			row["_inspect"] = bool(e.get("inspect", false))
 			row["_cat"] = String(e.get("art_cat", ""))
 			var words: PackedStringArray = _picture_words(String(e.get("slug", "")), String(e.get("name", "")), loc)
@@ -359,6 +360,10 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 	mat.roughness = 1.0
 	mat.metallic = 0.0
 	mat.metallic_specular = 0.12
+	# plain lambert: paper and paint, and the light ArtExposure sums for it
+	# is then the light it gets (the default diffuse lifts a raking light
+	# by up to 9 %)
+	mat.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT
 	# (2026-10-27, the Deck: a carved sign read "yadoT tisiV emoC") a picture
 	# is one-sided: seen from behind it showed its art MIRRORED — the back of
 	# a sign, a poster, a window view. The back is a plain board (below); a
@@ -435,7 +440,7 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 	mi.transform = Transform3D(basis, pos + normal * LIFT)
 	mi.layers = 1
 	# what ArtExposure needs to expose it: its bright end, and its own light
-	mi.set_meta("art_hi", _bright_end(tex))
+	mi.set_meta("art_hi", _bright_end(tex, String(row.get("_stem", ""))))
 	mi.set_meta("art_self", own_light)
 	mi.set_meta("art_glow", glow > 0.0)
 	# the picture's twin for the art mask: the same quad, unshaded white,
@@ -486,11 +491,15 @@ static func own_light_energy(factor: float) -> float:
 ## once its cream letters are a tenth of it: the letters are what clip.
 static var _bright_memo: Dictionary = {}
 
-static func _bright_end(tex: Texture2D) -> float:
+static func _bright_end(tex: Texture2D, stem: String = "") -> float:
 	if tex == null:
 		return 0.8
-	var key: int = tex.get_instance_id()
-	if _bright_memo.has(key):
+	# remembered by the picture's NAME. (By the texture's instance id it
+	# was wrong within minutes: a room's textures are freed with it and the
+	# ids are handed out again, so a neon sign took a dark photograph's
+	# bright end and was not exposed at all.)
+	var key: String = stem
+	if key != "" and _bright_memo.has(key):
 		return float(_bright_memo[key])
 	var hi: float = 0.8
 	var img: Image = tex.get_image()
@@ -508,7 +517,8 @@ static func _bright_end(tex: Texture2D) -> float:
 		# in LINEAR light, where the renderer does its sums (the image is sRGB)
 		var top: float = clampf(vals[int(float(vals.size()) * 0.9)], 0.05, 1.0)
 		hi = Color(top, top, top).srgb_to_linear().r
-	_bright_memo[key] = hi
+	if key != "":
+		_bright_memo[key] = hi
 	return hi
 
 

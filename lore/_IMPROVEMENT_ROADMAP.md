@@ -3835,6 +3835,72 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 734: HOW THIS RENDERER ADDS LIGHT (a sign in daylight still burnt); nine more pictures with their stand-ins showing, one behind its own lid.**
+- Draft 2 of the picture exposure (pass 733 was draft 1). Pass 733 left the
+  interiors at 0 burnt; the next rooms probed were not: on the New Auburn
+  road in daylight the Foxhole's front sign read 73 % white, the NAPD
+  monument sign 79 %, the payday loan sign 30 %, with lit shares the
+  linear light sum called safe.
+- THE FINDING (measured on a grey quad in the room, one term at a time):
+  the game's renderer (gl_compatibility, here and on the Steam Machine)
+  draws every light WITH SHADOWS as a pass of its own and adds it ON THE
+  SCREEN, after encoding. A 0.5 grey under ambient 0.3 and a shadowed sun
+  reads 0.42 + 0.49 = 0.91; the same two with the sun's shadows off read
+  0.63. Ambient, the picture's own light and unshadowed lights are summed
+  in linear light as expected. 43 lights in 35 locale scenes cast shadows
+  (mostly a sun or a window key). Also measured: a light's colour and the
+  ambient colour are sRGB and are made linear before use (the road's
+  ambient is 0.065, not the 0.18 pass 733 counted).
+- NOT A ROOM PROBLEM, checked before touching any room: seven rooms
+  rendered with their shadowed lights as they are and again with the
+  shadows off (cabin by day, Faust's apartment, the motel road, the Kwik
+  Stop by morning, the Wagner porch, the pharmacy, the Daily Grind) differ
+  by 0.01-0.05 in mean brightness and none has a pixel over 0.9 either
+  way. The rooms' flats are mid-tones and were tuned in this renderer. It
+  is the pictures' bright ends that go over. No room light was changed.
+- `ArtExposure.gd` rewritten to that model: per channel, the summed pass
+  and each shadowed pass encoded and added as the renderer does, the lit
+  share found by bisection. A plain picture now gives up its OWN light
+  first (it is there for dim rooms; in daylight it was half the screen
+  value by itself) and its lit share second; a glowing one the other way
+  round, as before. The light is read at nine points of the picture and
+  the brightest counts (the Missing Link's menu board burnt along its top
+  with the light averaged). The picture's material is plain lambert, so
+  the light summed is the light it gets. Pictures are exposed a few a
+  frame in turn (all at once on a room's first frame): thirty pictures by
+  thirty lights in one go was a hitch four times a second.
+- MEASURED after (`VnArtLookProbe`, six rooms, 45 pictures): 0 burnt by
+  light. The three road signs read 0 %; the Missing Link's menus 0 %. Six
+  pictures still showed 11-14 % at white, and that was not light:
+- THE KEY WALL'S HEADER stood across the top 7 cm of the top row of bagged
+  key issues at Cosmic Comics (header 2.31..2.59, bags to 2.38). Builder:
+  header to 2.54. **Deck must REBUILD cosmic_comics_interior.**
+- THE NAPD SIGN's "burn" was half a stand-in: `NAPD_Text`, a white bar,
+  left in front of the picture. `hero_art_placement_audit` LEFTOVER only
+  widened to the object's stem for rows hiding two or more parts; a row
+  hiding ONE part has a stem too. Widened (and corrected: a part whose
+  face is under the picture's 2 mm lift is behind it, not in front; a
+  grille, a coil and a part named for a view are not leftovers). It found
+  eight more pictures (thirteen placements), 22 hide entries added: Café Olimpico's chalk menu (its
+  seven line and price bars), the Foxhole's reader board (three chalk
+  bars), the hospice monitor and Room 318's vitals screen (waves, numbers),
+  the Chau game-room TV (banner, channel bug), D'Ambrosio's card wall
+  (fifteen box cards over the painted ones), the Gas & Go lockers (plates
+  and vents, six doors), the Roberts' foyer photo. Gate at 0.
+- DIEGO'S LAPTOP SCREEN was behind its own lid: the picture stood 17 mm
+  behind the lid's front face (past its back, facing into it), so the
+  screen showed a blank lid. Centre moved to the screen's face.
+- Draft 3 targets: (1) the Deck, with the real pictures: are pages paper
+  and screens screens, and is anything now too DIM (a real picture's
+  bright end is not the placeholder's cream); CAP 0.80 and K_MIN 0.20 are
+  the two numbers. (2) A sign that a builder lit with a lamp half a metre
+  in front of it (the payday loan sign, the Cypress Motel sign) now reads
+  dimmer than the wall the lamp also hits: give those rows `glow` and pull
+  the lamp back to a wash. (3) Probe the rest of the 70 rooms with look
+  pieces (`--inspect 1`; about 20 s a picture here). (4) COVERED is still
+  a read, not a gate (168 rows): sort the furniture-in-front from the
+  placement errors, as the header and the laptop were.
+
 **2026-12-18 · THE USER'S VERDICT, and pass 733: the pictures (stand-ins through them, the trail on them, their exposure).**
 - The user, after the sound drafts: "sound is a good start. the effects,
   sound beds, and transitions are all a good start. happy with progress

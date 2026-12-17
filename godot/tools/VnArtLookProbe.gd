@@ -8,6 +8,7 @@ extends Control
 ##
 ##   godot --path godot --rendering-driver opengl3 res://tools/VnArtLookProbe.tscn -- \
 ##       --presets missing_link_interior,kwik_stop_interior [--out /tmp/looks] [--max 12]
+##       [--inspect 1 : only the pieces the player's LOOK steps through] [--raw 1 : the room's post off]
 ##   ART_EXPO_OFF=1 … the same without ArtExposure (the before)
 ##
 ## One line a picture: `[ArtLook] preset slug burnt% bright-end mean lit-share`,
@@ -60,6 +61,9 @@ func _ready() -> void:
 			var quad: MeshInstance3D = a.get("quad") as MeshInstance3D
 			var cat: String = String(a.get("cat", ""))
 			if quad == null or not quad.is_visible_in_tree() or cat == "WINDOW" or cat == "BACKLOT":
+				continue
+			# --inspect 1: only the pieces the player's LOOK steps through
+			if String(args.get("inspect", "0")) == "1" and not bool(a.get("inspect", false)):
 				continue
 			var sz: Vector2 = a.get("size", Vector2.ONE)
 			if maxf(sz.x, sz.y) > 6.0:

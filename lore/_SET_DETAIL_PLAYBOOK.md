@@ -84,6 +84,26 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-17 · a row that hides one part still has a stem (pass 734)
+
+- Pass 733 widened `hero_art_placement_audit` LEFTOVER to the object's
+  stem only for rows hiding two or more parts. Most rows hide ONE
+  (`Menu_Board`, `Monitor_Screen`, `Marquee_Board`), and those are the rows
+  whose drawn details were never listed: chalk bars, a monitor's waves, a
+  locker's vents, fifteen box cards on a painted card wall. The stem of a
+  single name is the name cut back to its last underscore. Nine pictures.
+- Measure from where the picture IS. The quad stands `LIFT` (2 mm) off its
+  row's centre; a part 1 mm proud of the centre is behind the picture. The
+  audit counted 96 of those as in front.
+- A picture can be BEHIND its own host: Diego's laptop screen was written
+  17 mm behind the lid's front face, facing into its back. Nothing flagged it until the lid
+  (12 mm thin, same stem) counted as a drawn detail in front. When a thin
+  part of the same object stands a centimetre or more "in front", suspect
+  the picture's centre, not the part.
+- Not leftovers: a grille or a coil in front of a picture (real, see-
+  through), and a part named for a view (`…__<preset>`: that view's own
+  dressing, put there on purpose).
+
 ### 2026-12-18 · do not polish what a picture covers; render with the pictures in
 
 - The user: "Not sure why working on areas that are covered up by

@@ -157,8 +157,12 @@ def build_key_wall():
     # North-wall WALL OF BAGGED KEY ISSUES (cover-out grid) over a
     # header, with a lit shelf of collectible statues below it.
     cx = -2.0
-    make_box("KeyWall_Header", (cx, ROOM_D-0.11, 2.45), (3.8, 0.03, 0.28), COL_ACCENT)
-    make_box("KeyWall_HeaderTxt", (cx, ROOM_D-0.125, 2.45), (2.8, 0.01, 0.14), P.PAPER)
+    # (2026-12-17) 2.45 -> 2.54: the header ran 2.31..2.59 and the top row of
+    # bags reaches 2.38 — it stood across the top 7 cm of eight key issues
+    # (found with the pictures in: VnArtLookProbe read the band as a burn).
+    # 2.40..2.68 now, clear of the bags and under the crown.
+    make_box("KeyWall_Header", (cx, ROOM_D-0.11, 2.54), (3.8, 0.03, 0.28), COL_ACCENT)
+    make_box("KeyWall_HeaderTxt", (cx, ROOM_D-0.125, 2.54), (2.8, 0.01, 0.14), P.PAPER)
     for r in range(3):
         for c in range(8):
             kx = cx - 1.75 + c * 0.50

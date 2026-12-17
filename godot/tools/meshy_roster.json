@@ -17817,7 +17817,9 @@
           ],
           "facing": "-y",
           "hide": [
-            "Menu_Board"
+            "Menu_Board",
+            "Menu_Line_",
+            "Menu_Price_"
           ]
         }
       ],
@@ -19585,7 +19587,8 @@
           ],
           "facing": "-x",
           "hide": [
-            "Marquee_Board"
+            "Marquee_Board",
+            "Marquee_Chalk"
           ],
           "not_presets": [
             "new_auburn_strip_mall",
@@ -19690,7 +19693,8 @@
           ],
           "facing": "+x",
           "hide": [
-            "NAPD_Sign"
+            "NAPD_Sign",
+            "NAPD_Text"
           ]
         }
       ],
@@ -20199,7 +20203,8 @@
           ],
           "facing": "+x",
           "hide": [
-            "Foyer_Photo_Mat"
+            "Foyer_Photo_Mat",
+            "Foyer_Photo_Pic"
           ]
         }
       ],
@@ -26054,7 +26059,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "CardWall_Corkboard"
+            "CardWall_Corkboard",
+            "CardWall_Card_"
           ]
         }
       ],
@@ -27145,7 +27151,9 @@
           ],
           "facing": "-x",
           "hide": [
-            "Vitals_Screen"
+            "Vitals_Screen",
+            "Vitals_Num",
+            "Vitals_Wave"
           ],
           "glow": 0.9
         }
@@ -28623,7 +28631,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "Monitor_Screen"
+            "Monitor_Screen",
+            "Monitor_Wave_"
           ],
           "glow": 0.9
         }
@@ -28835,9 +28844,9 @@
           "locale": "diego_bedroom",
           "label": "Laptop_Screen",
           "center": [
-            1.918,
+            1.893,
             2.9,
-            0.84
+            0.844
           ],
           "size": [
             0.28,
@@ -31741,7 +31750,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_1_Door"
+            "Locker_1_Door",
+            "Locker_1_Plate",
+            "Locker_1_Vent"
           ]
         },
         {
@@ -31758,7 +31769,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_2_Door"
+            "Locker_2_Door",
+            "Locker_2_Plate",
+            "Locker_2_Vent"
           ]
         },
         {
@@ -31775,7 +31788,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_3_Door"
+            "Locker_3_Door",
+            "Locker_3_Plate",
+            "Locker_3_Vent"
           ]
         },
         {
@@ -31792,7 +31807,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_4_Door"
+            "Locker_4_Door",
+            "Locker_4_Plate",
+            "Locker_4_Vent"
           ]
         },
         {
@@ -31809,7 +31826,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_5_Door"
+            "Locker_5_Door",
+            "Locker_5_Plate",
+            "Locker_5_Vent"
           ]
         },
         {
@@ -31826,7 +31845,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "Locker_6_Door"
+            "Locker_6_Door",
+            "Locker_6_Plate",
+            "Locker_6_Vent"
           ]
         }
       ],
@@ -53490,7 +53511,9 @@
           ],
           "facing": "+y",
           "hide": [
-            "Game_TV_Screen"
+            "Game_TV_Screen",
+            "Game_TV_Banner",
+            "Game_TV_Channel"
           ],
           "glow": 0.8
         }

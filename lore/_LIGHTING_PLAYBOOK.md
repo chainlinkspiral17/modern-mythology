@@ -151,6 +151,41 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-17 · a light with shadows is added ON THE SCREEN (pass 734)
+
+- The game's renderer (gl_compatibility) sums ambient, emission and every
+  UNSHADOWED light in linear light, encodes the sum, and then draws each
+  light that casts shadows as a pass of its own, encoded on its own and
+  added on top. Measured on a 0.5 grey quad: ambient 0.3 alone reads 0.42
+  on screen, a shadowed sun alone 0.49, both 0.91; with the sun's shadows
+  off, 0.63. Turning the room's glow and colour adjustment on or off does
+  not change it.
+- What it means for a rig: a shadowed key counts for more than its energy
+  on anything bright. A mid-tone flat stays in range (seven rooms A/B'd
+  with shadows on and off: mean brightness within 0.05, nothing over 0.9),
+  which is why the rooms never showed it. A white page, a sign face, a
+  pale wall in a sunbeam goes to white. Before raising a shadowed light's
+  energy, or adding a second shadowed light over the same surface, read a
+  bright surface under both: their screen values ADD.
+- A light's colour and the ambient colour are sRGB and are made linear
+  before the sum. Ambient (0.42, 0.39, 0.33) at energy 0.44 is 0.065 of
+  light, not 0.18. A model that takes the colour's number as it is written
+  over-counts every tinted light.
+- `ArtExposure.gd` carries the model (`_shown`): use it, do not re-derive
+  it. `ART_EXPO_DEBUG=<part of a picture's name>` prints each light's share
+  at that picture and which lights are passes of their own.
+- The way it was found: the picture's exposure would not reconcile on an
+  exterior, so one quad in the real room was read with one term removed at
+  a time (glow, adjustment, fog, emission, every light but the sun, the
+  sun, the ambient). Sun alone 0.60, ambient alone 0.24, both 0.84: the
+  parts added up on the screen, not in light. Remove terms one at a time
+  IN THE ROOM when a clean test scene agrees with the model and the room
+  does not — the clean scene had no shadowed light in it.
+- A probe that reads "burnt" reads white pixels, not light. Two of this
+  pass's burns were a white stand-in bar in front of a sign and a header
+  board across the top of a row of covers. Look at the frame before
+  changing an exposure.
+
 ### 2026-12-18 · a picture is exposed for its own light (the washed-out looks)
 
 - The user: "lighting is a mess, especially on 'look' washed out imagery."
