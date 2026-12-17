@@ -443,6 +443,9 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 	mi.set_meta("art_hi", _bright_end(tex, String(row.get("_stem", ""))))
 	mi.set_meta("art_self", own_light)
 	mi.set_meta("art_glow", glow > 0.0)
+	# far scenery (a treeline, a skyline, a bluff): its own light follows the
+	# sky's (ArtExposure), or a forest wall glows at night
+	mi.set_meta("art_far", String(row.get("_cat", "")) == "BACKLOT" and glow <= 0.0)
 	# the picture's twin for the art mask: the same quad, unshaded white,
 	# on ART_LAYER only (ArtMask's camera sees it; the main cameras do not)
 	var twin := MeshInstance3D.new()

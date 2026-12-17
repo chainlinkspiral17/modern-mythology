@@ -290,7 +290,7 @@
     },
     {
       "t": "narrate",
-      "text": "She had decided, sometime around the eighth week, that the four-thirty hour was going to be, on purpose, not the tape. The four-thirty hour was going to be the hour she did not, deliberately, think about him.",
+      "text": "[shot:establish]She had decided, sometime around the eighth week, that the four-thirty hour was going to be, on purpose, not the tape. The four-thirty hour was going to be the hour she did not, deliberately, think about him.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/057.ogg"
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "t": "narrate",
-      "text": "The four-thirty hour, as it turns out, is the hour in which she watches the cul-de-sac and remembers things from her own life that she has not, in some years, remembered. Things from before she met Mike. Things from college.",
+      "text": "[shot:insert window]The four-thirty hour, as it turns out, is the hour in which she watches the cul-de-sac and remembers things from her own life that she has not, in some years, remembered. Things from before she met Mike. Things from college.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/060.ogg"
     },
     {
@@ -325,7 +325,7 @@
     },
     {
       "t": "narrate",
-      "text": "She thinks about her mother more than she has thought about her in some time.",
+      "text": "[shot:establish_b]She thinks about her mother more than she has thought about her in some time.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/064.mp3"
     },
     {

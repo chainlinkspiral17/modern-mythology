@@ -151,6 +151,33 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-17 · a tool must put the room where the game puts it (pass 735)
+
+- `MoodCycler` found its lights from `get_tree().current_scene`. The game
+  is a child of Main, so that worked there; the render tools add the game
+  to the tree's root and it found none. From 2026-10-27 (pass 188, the day
+  VnLineShot was written) every frame rendered on this machine had no mood
+  lighting at all: suns on at night, night rigs
+  on by day, no style pack's key. The rooms were tuned and judged in that
+  state. It collects from its own locale root now.
+- How it showed: a night frame where a far picture was lit at 0.78 on
+  screen. `ART_EXPO_DEBUG` named the light (the porch's sun, 0.95, at
+  10:50 PM); a three-line test scene that loaded the same room under the
+  current scene and applied `night` turned it off. Same code, different
+  parent: print what the system HOLDS (its light lists were empty), not
+  only what it was told.
+- A scene-wide lookup (`current_scene`, an absolute path, a group over the
+  whole tree) in a script that lives inside a locale is a trap: the locale
+  is a room in someone else's tree. Scope to the locale root.
+- When a tool exists to show what the game shows, check one thing the
+  game does at runtime in it (a mood, a strip, a style pack) before
+  trusting a run of frames. A gate for this one is draft work.
+- A set with one rig has one time of day. A mood grades the picture and
+  switches tagged lights; it does not make a day street a night street
+  (Main under `[mood:night]` was a blue-tinted noon). A night needs a
+  view with its own env, the day lights stripped or daylight-tagged, and
+  something lit that the text names.
+
 ### 2026-12-17 · a light with shadows is added ON THE SCREEN (pass 734)
 
 - The game's renderer (gl_compatibility) sums ambient, emission and every

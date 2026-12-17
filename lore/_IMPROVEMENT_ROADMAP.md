@@ -3835,6 +3835,57 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 735: THE TOOLS NEVER SAW A MOOD'S LIGHT; three kitchens' inserts, Main before dawn, far scenery under the sky.**
+- THE FINDING. `MoodCycler` collected the lights it moves (the daylight
+  and nightlight switches, a style pack's lighting preset, the ambient and
+  the sky) by walking from `get_tree().current_scene`. In the game the
+  locale sits under the game under Main, and the walk finds it. Every
+  render tool here (VnLineShot, VnAutoTrace, the probes) puts the game
+  under the tree's ROOT, beside the tool's own scene: the walk found
+  nothing. On this machine, since VnLineShot was written (2026-10-27,
+  pass 188), no mood ever dimmed a sun, lit a moon, moved a key or wrote
+  a sky. Found on Tem's porch at 10:50 PM: `[mood:night]`
+  applied, the cycler's daylight list empty, `Porch_Sun` at 0.95.
+  39 of 170 locale scenes carry daylight or nightlight lights and 34 style
+  packs carry a lighting preset. It collects from its own locale root now
+  (right in both places, and a second locale in the tree stays out of its
+  lists). NOT VERIFIED ON THE DECK: that the game there was unaffected is
+  read from Main.gd (the game is Main's child), not seen.
+- WHAT THAT MEANS FOR EVERY PASS BEFORE THIS ONE: a night frame read here
+  had its day rig on, and its night rig too. Frames judged fine at night
+  were brighter here than on the Deck; rooms on a style pack with a
+  lighting preset were read under the scene's own rig. Six frames
+  re-rendered after the fix: the two porch frames went from 0.17 and 0.14
+  mean brightness to 0.12 and 0.09 (the sun gone, the window squares
+  carrying it); four frames on sets with no such lights did not change.
+- DIRECTION (batches c241-c243, 36 frames read, placeholders in):
+  vol 6 ch17 n44 "They talk, at first, about Peggy" stayed on the coffee
+  maker (now the room); vol 6 ch11 n57-67, Bianca's four-thirty hour, sat
+  on the dishwasher for eight pages and the phone for five (the room at
+  n57, the window on the cul-de-sac at n60 "the hour in which she watches
+  the cul-de-sac", the room at n64); vol 7 ch15 n72-74, "The town at five
+  forty-six", played on the cabin road (now Main).
+- `main_street_predawn` (view_twin of main_street): Main had only a day
+  rig and moods do not darken a set. The shop's directionals, its window
+  daylight and its lamps are stripped, a pre-dawn sky and ambient, one
+  dim sky light, the streetlamp ("the only light on Main other than the
+  streetlight").
+- FAR SCENERY UNDER THE SKY: a backlot picture's own light (0.22, daylight
+  the rig cannot give a treeline 80 m off) is scaled by the sky's
+  brightness against a day sky's; about an eighth under a night or storm
+  sky. (Read as the cause of the porch's bright forest wall before the
+  finding above; it was the sun. Kept: a night env with no sun still left
+  the forest self-lit at day strength.)
+- Draft targets from here: (1) RE-READ THE NIGHTS. Every night and dusk
+  scene on the 39 sets, now that the frames are the game's: which are too
+  dark to read, which lost their subject with the sun. Start with the
+  cabin porch (ch13, ch16), New Auburn road, the Kwik Stop lot.
+  (2) Re-run the look probe under the scene's mood, not only its default
+  pack. (3) Main before dawn: bring a lit Daily Grind window or the
+  Charging Station's glow into the frame, and the streetlamp's pool.
+  (4) A gate: a tool that puts the game under root and asserts a night
+  mood leaves a daylight light at zero.
+
 **2026-12-17 · pass 734: HOW THIS RENDERER ADDS LIGHT (a sign in daylight still burnt); nine more pictures with their stand-ins showing, one behind its own lid.**
 - Draft 2 of the picture exposure (pass 733 was draft 1). Pass 733 left the
   interiors at 0 burnt; the next rooms probed were not: on the New Auburn

@@ -176,8 +176,8 @@ const VIEW_GROUPS := {
 	# patch was bare" (ch16)
 	# (pass 411) Small Wood's night road: the night car, its spill, the town far up
 	"swr_night": ["small_wood_road_night", "small_wood_road_christmas"],
-	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
-	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street"],
+	"bl_bird": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks", "main_street_predawn"],
+	"bl_mid": ["board_lords_interior", "board_lords_interior_bread", "board_lords_interior_closed", "board_lords_interior_note", "main_street", "main_street_predawn"],
 	"bl_early": ["board_lords_interior_early", "main_street_early", "board_lords_interior_early_deck", "board_lords_interior_early_decks"],
 	"na_shut": ["natalie_apartment", "natalie_apartment_night", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) Natalie's front door, shut (the cat twin had lost it)
 	"na_lock": ["natalie_apartment", "natalie_apartment_night_open", "natalie_apartment_cat", "natalie_apartment_gale"],   # (pass 703) her phone on the counter, its lock screen
@@ -4130,6 +4130,29 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(-1.0, 1.60, 1.2),
 		"camera_rotation": Vector3(0.03, 2.918, 0.0),
 		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"main_street_predawn": {
+		# (pass 735) vol 7 ch15 n72-74: Main at 5:46 on a late-August Saturday, 'the kind of quiet that came before the bakery was open ... the Charging Station was the only light on Main other than the streetlight'. The day rig stripped; a pre-dawn sky; the streetlamp carries the street.
+		"scene": "res://scenes/locales/board_lords_interior.tscn",
+		"requires_glb": "res://assets/3d/locales/board_lords_interior.glb",
+		# board_lords_interior's street: near sidewalk blender y -0.2..-2.0,
+		# Main to -8.65, far sidewalk, Across_Facade at y -9.05 with the
+		# mural at (-2.75, -8.9). Camera on the near sidewalk (blender
+		# -1.0, -1.2) looking across the street at the mural, Board Lords'
+		# awning just out of frame above-left.
+		"camera_origin": Vector3(-1.0, 1.60, 1.2),
+		"camera_rotation": Vector3(0.03, 2.918, 0.0),
+		"fov": 62.0,
+		# the shop's day leaves: its three directionals, the daylight through
+		# its glass and its own lamps (it is shut); the tscn's Sky_Predawn
+		# and the streetlamp stay. (Prefixes: no part of this set begins
+		# with Key, Fill or Back; check before naming one so.)
+		"strip": ["Key", "Fill", "Back", "Win_S_Daylight", "Front_Door_Daylight", "Practical_Overhead",
+			"Fluor_0_Tube_Practical", "Fluor_1_Tube_Practical", "Bench_Light_Tube_Practical", "Work_Lamp_Head_Practical"],
+		"env": {"sky_top": Color(0.07, 0.09, 0.17, 1), "sky_horizon": Color(0.26, 0.29, 0.40, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.14, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.44, 0.50, 0.68, 1), "ambient_energy": 0.46, "fog_color": Color(0.18, 0.21, 0.30, 1)},
 		"suppress_input": true,
 	},
 	"main_street_late": {

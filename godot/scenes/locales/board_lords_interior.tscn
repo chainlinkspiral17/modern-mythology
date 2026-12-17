@@ -514,6 +514,17 @@ shadow_enabled = false
 spot_range = 7.5
 spot_angle = 44.0
 
+; (pass 735) Main before dawn (vol 7 ch15, 5:46 on a late-August Saturday): the
+; day rig is stripped for main_street_predawn and this is the sky's first grey,
+; from over the near roofs onto the far side of the street. The streetlamp below
+; carries the sidewalk ("the only light on Main other than the streetlight").
+; Row-major; it shines along -basis.z, down and across the street.
+[node name="Sky_Predawn__main_street_predawn" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.9158, -0.3140, 0.2505, 0.0000, 0.6237, 0.7816, -0.4017, 0.7158, -0.5712, 0, 12, -4)
+light_color = Color(0.52, 0.60, 0.84, 1)
+light_energy = 0.30
+shadow_enabled = false
+
 [node name="Streetlamp_Head_Practical" type="OmniLight3D" parent="."]
 position = Vector3(-3.200, 4.250, 2.350)
 light_color = Color(1.000, 0.620, 0.260, 1)
@@ -666,7 +677,19 @@ position = Vector3(-1.315, 1.612, 2.818)
 rotation = Vector3(-0.2618, 2.8798, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) main_street's frame in main_street_predawn
+[node name="shot_closeup_person__main_street_predawn" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.315, 1.612, 2.818)
+rotation = Vector3(-0.2618, 2.8798, 0.0)
+metadata/fov = 45.0
+
 [node name="shot_closeup_person_b__main_street" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-2.015, 1.612, 5.430)
+rotation = Vector3(-0.2618, -0.2618, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) main_street's frame in main_street_predawn
+[node name="shot_closeup_person_b__main_street_predawn" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-2.015, 1.612, 5.430)
 rotation = Vector3(-0.2618, -0.2618, 0.0)
 metadata/fov = 45.0

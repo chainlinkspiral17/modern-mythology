@@ -358,6 +358,7 @@ HUMS = {
         "cabin_road_dusk": "vol7_cedar_stand",
         "smolvud_jetty": "vol7_shore",
         "main_street": "vol7_smolvud_street",
+        "main_street_predawn": "vol7_smolvud_street",   # (view_twin) main_street's bed
         "main_street_early": "vol7_smolvud_street",
         "main_street_late": "vol7_smolvud_street",
     },

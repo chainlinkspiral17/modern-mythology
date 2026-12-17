@@ -1544,10 +1544,24 @@ func _ready() -> void:
 		current_index = _strata_indices[0]
 		_apply(MOODS[current_index])
 	# Cache scene Light3Ds for the lightshow_extreme pulse system.
-	# Walks from this node's parent (scene root) downward.
-	var root := get_tree().current_scene
+	# Walks from this node's parent (the locale root) downward.
+	# (2026-12-17) It walked from get_tree().current_scene, which is the
+	# locale only in a walkable scene. As a VN background the locale sits
+	# under the game under Main, and the walk still found it — but every
+	# tool that puts the game under the tree's ROOT (VnLineShot, VnAutoTrace,
+	# the probes) collected nothing: no mood there ever dimmed a sun, moved
+	# a key or wrote a sky, and every night frame read on this machine had
+	# its day rig on (the cabin's porch at 10:50 PM under Porch_Sun 0.95).
+	# The locale root is the right scope in both, and keeps a second
+	# locale in the tree out of this one's lists.
+	var root: Node = get_parent()
+	if root == null:
+		root = get_tree().current_scene
 	if root:
 		_collect_lights(root)
+		if _daylight_lights.is_empty() and _directional_lights.is_empty() and _practical_lights.is_empty() \
+				and get_tree().current_scene != null and get_tree().current_scene != root:
+			_collect_lights(get_tree().current_scene)
 	for i in range(_scene_lights.size()):
 		_scene_light_phase.append(float(i) * 1.273)   # ~irrational so they don't sync
 	# Vertex colours ON for every locale mesh that carries them (2026-09-24:

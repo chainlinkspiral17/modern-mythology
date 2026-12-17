@@ -42,6 +42,15 @@ const CAP_GLOW: float = 0.92       # a screen, a neon sign: just under white, so
 const K_MIN: float = 0.20          # the lit share never falls under this
 const GLOW_MIN: float = 0.40       # … nor a glowing picture's own light under this share of what was authored
 const EASE_PER_S: float = 2.5      # the lit share moves this fast toward its target
+## FAR SCENERY UNDER THE SKY. A backlot's own light is daylight it cannot
+## get from the rig (a treeline 80 m off, facing away from the sun, in a room
+## whose ambient is 0.07). At night that same 0.22 made the forest wall round
+## Tem's cabin the brightest thing in the frame at 10:50 PM. Its own light
+## is scaled by the sky's brightness against a day sky's (the mean of the
+## sky's top and horizon, linear): 1.0 by day and at dusk, about an eighth
+## under a night or a storm sky.
+const SKY_DAY: float = 0.30
+const FAR_MIN: float = 0.12
 const PER_FRAME: int = 3           # pictures exposed a frame (all of them once, on the first frame)
 const RESCAN_S: float = 2.0        # the room's lights and pictures are listed again this often
 ## Where on a picture the light is read: a three-by-three grid out to 35 %
@@ -58,6 +67,7 @@ var _cursor: int = 0
 var _env: Environment = null
 var _ambient: Vector3 = Vector3.ZERO
 var _room_cap: float = 1.0
+var _sky_scale: float = 1.0
 ## ART_EXPO_DEBUG=<part of a picture's name> prints that picture's numbers
 ## and every light's share at it (ART_EXPO_DEBUG=1: every picture, one line)
 var _debug: bool = OS.has_environment("ART_EXPO_DEBUG")
@@ -94,7 +104,12 @@ func _process(delta: float) -> void:
 	# a sign exposed to 0.80 there was over the line before it was drawn.
 	_ambient = Vector3.ZERO
 	_room_cap = 1.0
+	_sky_scale = 1.0
 	if _env != null:
+		if _env.background_mode == Environment.BG_SKY and _env.sky != null and _env.sky.sky_material is ProceduralSkyMaterial:
+			var sm: ProceduralSkyMaterial = _env.sky.sky_material as ProceduralSkyMaterial
+			var sky: float = 0.5 * (sm.sky_top_color.srgb_to_linear().get_luminance() + sm.sky_horizon_color.srgb_to_linear().get_luminance())
+			_sky_scale = clampf(sky / SKY_DAY, FAR_MIN, 1.0)
 		var ac: Color = _env.ambient_light_color.srgb_to_linear()
 		_ambient = Vector3(ac.r, ac.g, ac.b) * _env.ambient_light_energy
 		var lift: float = 1.0
@@ -134,6 +149,8 @@ func _expose(quad: MeshInstance3D, fresh: bool, say: bool) -> void:
 	quad.set_meta("art_t", _clock)
 	var hi: float = maxf(float(quad.get_meta("art_hi")), 0.03)      # linear
 	var self_light: float = float(quad.get_meta("art_self"))
+	if bool(quad.get_meta("art_far", false)):
+		self_light *= _sky_scale
 	var glows: bool = bool(quad.get_meta("art_glow"))
 	# the light on it: what is summed with the ambient (`base`), and each
 	# shadow-casting light's own pass
@@ -160,7 +177,7 @@ func _expose(quad: MeshInstance3D, fresh: bool, say: bool) -> void:
 			want = _most_share(hi, 0.0, base, passes, top)
 		else:
 			own = _most_own(hi, 1.0, 0.0, self_light, base, passes, top)
-	var own_now: float = float(quad.get_meta("art_own_now", self_light))
+	var own_now: float = float(quad.get_meta("art_own_now", float(quad.get_meta("art_self"))))   # what the material holds
 	if not is_equal_approx(own_now, own):
 		own_now = own if fresh else move_toward(own_now, own, EASE_PER_S * step)
 		quad.set_meta("art_own_now", own_now)

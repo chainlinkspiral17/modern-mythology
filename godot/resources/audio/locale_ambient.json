@@ -1145,6 +1145,10 @@
       "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
       "gain": 0.8
     },
+    "main_street_predawn": {
+      "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
+      "gain": 0.8
+    },
     "main_street_late": {
       "bed": "assets/audio/bgm/vol7_smolvud_street.wav",
       "gain": 0.8
