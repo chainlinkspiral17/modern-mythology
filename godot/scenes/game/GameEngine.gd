@@ -1326,6 +1326,16 @@ var _voice_hold_s: float = 0.0  # set by a `pre` cue for the line now starting
 var _voice_pending: bool = false   # the line's voice is waiting out a `pre` sound
 var _voice_pend_serial: int = 0
 var _sfx_pending: Array[Dictionary] = []      # percent cues waiting for this line's voice
+# A LATE SOUND GETS ITS BEAT (draft 10): "…and drives away." — the car is
+# heard go before the next line speaks. A cue in the last fifth of a voiced
+# line, for a sound a second long or more, keeps auto-play on the page until
+# SFX_TAIL_SHARE of the sound has played (never more than SFX_TAIL_MAX_S).
+const SFX_TAIL_FROM := 0.80
+const SFX_TAIL_MIN_LEN_S := 1.0
+const SFX_TAIL_SHARE := 0.45
+const SFX_TAIL_MAX_S := 1.6
+var _sfx_tail_at: float = 0.0     # seconds into the take before which the page does not turn
+var _sfx_tail_line_at: float = 0.0   # the same for an UNVOICED line: seconds since the line came up
 
 func _cue_sfx(arg: String) -> void:
 	var parts: PackedStringArray = arg.split(" ", false)
@@ -1356,11 +1366,22 @@ func _cue_sfx(arg: String) -> void:
 ## Percent cues, once the line is up: a share of the take's length when it
 ## has a voice, of a silent reader's time when it has none.
 func _sfx_schedule_pending(n: Dictionary, voiced: bool) -> void:
+	_sfx_tail_line_at = 0.0        # each line of text starts owing no sound a beat
 	if _sfx_pending.is_empty():
 		return
 	var span_s: float = AudioMgr.voice_length() if voiced else float(_spoken_len(n)) / AUTO_READ_CPS
 	for cue: Dictionary in _sfx_pending:
 		var at: float = span_s * float(cue["frac"])
+		if float(cue["frac"]) >= SFX_TAIL_FROM:
+			var len_s: float = SFXBank.length_of(String(cue["preset"]))
+			if len_s >= SFX_TAIL_MIN_LEN_S:
+				var until: float = at + minf(len_s * SFX_TAIL_SHARE, SFX_TAIL_MAX_S)
+				if voiced:
+					_sfx_tail_at = maxf(_sfx_tail_at, until)
+				elif _s(n, "voice") == "" and not (_vspan_first >= 0 and _node_idx - 1 <= _vspan_last and _node_idx - 1 > _vspan_first):
+					# an unvoiced line (not a later page of a take): from the
+					# moment the line came up
+					_sfx_tail_line_at = maxf(_sfx_tail_line_at, until)
 		if at <= 0.05:
 			SFXBank.play(String(cue["preset"]), float(cue["vol"]))
 		else:
@@ -2763,7 +2784,11 @@ func _auto_hold() -> float:
 	# AUTO PACE scales a silent reader's time as it scales the pause after a
 	# voice (measured as edited: 22 – 25 characters a second, line after line)
 	var pace: float = Settings.auto_pace_scale()
-	return clampf((0.6 + float(chars) / AUTO_READ_CPS) * pace - typed_s, AUTO_MIN_S, AUTO_MAX_S * pace)
+	var hold: float = clampf((0.6 + float(chars) / AUTO_READ_CPS) * pace - typed_s, AUTO_MIN_S, AUTO_MAX_S * pace)
+	# a late sound on a silent line is heard out the same way (rule 7e)
+	if _sfx_tail_line_at > 0.0 and not _auto_voiced:
+		hold = maxf(hold, _auto_read_t + (_sfx_tail_line_at - _auto_line_t))
+	return hold
 
 
 # Background idle motion. Bg now displays in fit-mode (whole image
@@ -3543,9 +3568,14 @@ func _play_line_voice(n: Dictionary) -> void:
 
 func _start_line_voice(n: Dictionary) -> void:
 	var src: String = _s(n, "voice")
-	AudioMgr.play_voice(src)
+	# the far end of a call is heard through the phone (the speaker has no
+	# portrait in the room; the reader's own side of the call does)
+	var far_end: bool = _s(n, "via") == "call" and _chars != null \
+			and not bool(_chars.call("has_character", _s(n, "char")))
+	AudioMgr.play_voice(src, far_end)
 	_line_has_voice = src != "" and AudioMgr.is_voice_playing()
 	if src != "":
+		_sfx_tail_at = 0.0      # a new take: no sound is owed a beat yet
 		# this take is the one a late spot effect belongs to (set before
 		# the cues are timed: they check it is still the take playing)
 		_vspan_first = _node_idx - 1
@@ -3675,7 +3705,11 @@ func _voice_tail() -> float:
 	elif last == "…" or said.ends_with("..."):
 		gap += GAP_TRAIL_ADD
 	# AUTO PACE (settings): the listener's hand on the edit
-	return gap * Settings.auto_pace_scale()
+	gap *= Settings.auto_pace_scale()
+	# … and a sound that began as the line ended is heard before the next one
+	if _sfx_tail_at > 0.0:
+		gap = maxf(gap, _sfx_tail_at - AudioMgr.voice_length())
+	return gap
 
 
 func _next_is_voiceless_text() -> bool:

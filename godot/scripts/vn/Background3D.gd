@@ -4198,6 +4198,8 @@ const CAMERA_PRESETS := {
 	"meadowlark_circle_day": {
 		# MID-MORNING (vol 6 ch17 n76-80, pass 451): the cul-de-sac by day for the Friday montage — 'Linda, at her own porch, is watching the morning do its morning thing.' The dawn view's street under a day sky and a high sun (Sun_Day); the cars that are home at dawn are out.
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		# (2026-12-18) "The sprinklers have finished their cycle." (ch17_porch, before these lines)
+		"strip": ["SprinklerFX"],
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# The street runs E-W along blender y=0 from x=-80 to the bulb at
 		# x=46; lots 1402..1428 on the north side, 18 m apart (houses at
@@ -4231,7 +4233,10 @@ const CAMERA_PRESETS := {
 		# first thunder rolls across the subdivision ... the rain comes down" (n5-9). The view had no
 		# weather and rendered the street's clear pink dusk: the sun stripped, a storm-dusk sky
 		# (miller_kitchen_ch4's, pass 607), the porch lights and the lit windows carrying the street.
-		"strip": ["Sun"],
+		# (2026-12-18, found on the SFX bus by the auto-play trace's --levels) the sprinklers ran here,
+		# jets and chug, under "The sprinklers, on their schedule, do not run. Wednesdays are off days"
+		# (n10): the effect node goes; the heads stay in the lawns.
+		"strip": ["Sun", "SprinklerFX"],
 		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
 			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
 			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.32, "fog_color": Color(0.16, 0.17, 0.20, 1)},
@@ -4240,7 +4245,8 @@ const CAMERA_PRESETS := {
 	},
 	"meadowlark_circle_night": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
-		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
+		# (2026-12-18) and no sprinklers at midnight: the cycle is 6:12 to 6:28 in the morning (ch0, ch11)
+		"strip": ["Patrol_", "SprinklerFX"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# Midnight in mid-August, from the bulb (blender 48, 4) looking
 		# WEST back down the block: porch lights, the lit Marin kitchen

@@ -3835,6 +3835,72 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · THE SOUND PASS draft 11: THE HUM WAS SILENT. The mix, measured for the first time.**
+- THE FIND: every room tone in the game has played at -80 dB since the
+  per-locale ambient feature shipped (2026-07-13). `AudioMgr` muted the hum's player
+  "to start silent", faded the BUS up, and never raised the player. In a
+  3D room the music ducks to 14% for the hum (to nothing where both are
+  the same bed, which is most rooms), so under the voices there was the
+  ducked music or no sound at all: the game's own mixdown read -52 to
+  -67 dBFS between lines against voices at -19. This is most of "ambient
+  noise and music ... one of the roughest elements". Drafts 6-8 of this
+  pass built and tuned tones that could not be heard either.
+- HOW: a new instrument. Godot's movie writer records the mixdown on the
+  auto-play trace's clock; `tools/mix_report.py` reads each voiced line's
+  level, the level between lines and (with `--bed`, the Voice bus muted)
+  the bed second by second. `VnAutoTrace --levels` writes each bus's peak
+  once a second, headless.
+- FIXED AND CALIBRATED against voices at -19 dBFS:
+  - the hum plays (player at unity, the bus carries the level);
+    `AMBIENT_TRIM` puts a gain-1.0 tone 20 dB under the voice (unmuted it
+    measured as LOUD as the voice; after, -38.5 dBFS in the cathedral,
+    and "the bed sits 19 dB under the voice" on a voiced passage);
+  - a view on the same tone does not restart it; a change of tone dips
+    0.12 s and returns over 0.4 s;
+  - the weather gains down about 4.5 dB: rain outdoors 14 dB under the
+    voice (bus peak -21 to -23), a storm -19, indoors about 23 under.
+- ALSO FOUND by `--levels` (the SFX bus was busy in the storm): the
+  sprinklers ran, jets and chug, in every Meadowlark view, under "The
+  sprinklers, on their schedule, do not run" (ch4_storm n10), at midnight,
+  and after "The sprinklers have finished their cycle" (ch17). Stripped
+  from the storm, night and day views; rendered and checked (the prelude
+  still runs them).
+- THE FAR END OF A CALL is heard through the phone: `via: "call"` lines
+  whose speaker is not in the room play on a band-limited bus (320 Hz -
+  3.3 kHz). 69 voiced lines (the Speak & Spell's F.T., Cale on the
+  cabin's landline, the interstate calls). Measured on a test line.
+- NOT CHANGED, and the user's to decide by ear: the music under a hum
+  that is NOT the same bed stays at 14% x 32% (about 27 dB under the
+  voice: barely there); a 2D scene's music sits 11 dB under the voice,
+  9 dB louder than a 3D room's bed; whether 20 dB under is where the
+  user wants the rooms.
+- Draft 12 targets: the user's first listen with the rooms audible (every
+  gain in `locale_ambient.json` was set deaf); the same capture on the
+  Deck with the real recordings and the levels table; music-under-hum
+  level; a mixdown gate in the suite (a voiced passage whose bed reads
+  under -50 dBFS fails); phone makeup gain per voice.
+
+**2026-12-18 · THE SOUND PASS draft 10: a late sound gets its beat (measured).**
+- Kit 4 put long sounds at the ends of lines ("…and drives away." at
+  `@90%`, applause, bells), and auto-play's pause after a voice did not
+  know about them: an exchange reply came 0.3 s after the last word, over
+  the loudest second of the sound.
+- `GameEngine`: a cue at `@80%` or later on a voiced line, for a sound a
+  second long or more, holds the page until 45% of the sound has played
+  (at most 1.6 s). It only lengthens the grammar's pause; short sounds
+  change nothing. Twenty-one lines qualify today.
+- Measured with the trace at speed 1 (a temporary cue on vol 5 ch1, since
+  no recording for a real one is here; reverted): bell 1.6 s at `@85%`,
+  the reply 0.73 s after the bell began, was 0.55 s. A pull-away gets
+  1.6 s.
+- The same on an UNVOICED line (vols 3-4, and the holes), counted from the
+  moment the line comes up: a 3.8 s sound at `@90%` of a silent line,
+  the page 1.60 s after the sound began (1.03 s without the rule;
+  measured, temporary cue on vol 3 ch19, reverted).
+- Draft 11 targets: the user's ear on whether 45% is the right share;
+  `pre` for arrivals the line reports as already happened; a manual
+  reader is not held (their hand is the edit), which is deliberate.
+
 **2026-12-18 · THE SOUND PASS draft 9: foley kit 4 — cars, a drink poured, paper, a light (unheard).**
 - Ranked what the text still asked for after kits 1-3: a vehicle arriving
   or leaving (133 lines, 64 of them vol 6), a drink poured (71), paper

@@ -1,36 +1,36 @@
 {
- "_doc": "THE WEATHER (the sound pass draft 7). `[air:NAME]` on a line starts one of these layers over the view's room tone; it stays through every cut of view until `[air:clear]` or a scene that does not open on it (GameEngine._cue_air, AudioMgr.set_weather). gain = the layer's level outdoors as a fraction of the music volume; indoor_gain / indoor_cutoff_hz = the same rain through a roof and a wall (a low-pass filter on the Weather bus); cab_gain / cab_cutoff_hz = on a car's roof. `outdoors` and `cabs` say where a view hears it from; a view in neither list is indoors. The beds are author_vn_beds.py ROOM_TONES, rendered on each machine by tools/audio/render_missing_sfx.py (a missing file is silence, not an error). rain_heavy is the storm bed a step lower (rain that \"picks up\"; `storm` is for thunderstorms). Levels are unheard guesses: tune them here.",
+ "_doc": "THE WEATHER (the sound pass draft 7). `[air:NAME]` on a line starts one of these layers over the view's room tone; it stays through every cut of view until `[air:clear]` or a scene that does not open on it (GameEngine._cue_air, AudioMgr.set_weather). gain = the layer's level outdoors as a fraction of the music volume; indoor_gain / indoor_cutoff_hz = the same rain through a roof and a wall (a low-pass filter on the Weather bus); cab_gain / cab_cutoff_hz = on a car's roof. `outdoors` and `cabs` say where a view hears it from; a view in neither list is indoors. The beds are author_vn_beds.py ROOM_TONES, rendered on each machine by tools/audio/render_missing_sfx.py (a missing file is silence, not an error). rain_heavy is the storm bed a step lower (rain that \"picks up\"; `storm` is for thunderstorms). LEVELS (2026-12-18): set against the game's own mixdown, where the voices measure -19 dBFS — steady rain outdoors about 14 dB under the voice, indoors about 23 dB under, a storm 4 dB over the rain. Still unheard; tune them here.",
  "air": {
   "rain": {
    "bed": "assets/audio/bgm/air_rain.wav",
-   "gain": 0.5,
-   "indoor_gain": 0.3,
+   "gain": 0.3,
+   "indoor_gain": 0.18,
    "indoor_cutoff_hz": 1700,
-   "cab_gain": 0.44,
+   "cab_gain": 0.26,
    "cab_cutoff_hz": 3400
   },
   "rain_heavy": {
    "bed": "assets/audio/bgm/air_storm.wav",
-   "gain": 0.6,
-   "indoor_gain": 0.36,
+   "gain": 0.36,
+   "indoor_gain": 0.22,
    "indoor_cutoff_hz": 1600,
-   "cab_gain": 0.52,
+   "cab_gain": 0.32,
    "cab_cutoff_hz": 3200
   },
   "rain_light": {
    "bed": "assets/audio/bgm/air_rain_light.wav",
-   "gain": 0.4,
-   "indoor_gain": 0.22,
+   "gain": 0.25,
+   "indoor_gain": 0.14,
    "indoor_cutoff_hz": 2000,
-   "cab_gain": 0.34,
+   "cab_gain": 0.2,
    "cab_cutoff_hz": 3800
   },
   "storm": {
    "bed": "assets/audio/bgm/air_storm.wav",
-   "gain": 0.68,
-   "indoor_gain": 0.42,
+   "gain": 0.42,
+   "indoor_gain": 0.27,
    "indoor_cutoff_hz": 1500,
-   "cab_gain": 0.6,
+   "cab_gain": 0.38,
    "cab_cutoff_hz": 3000
   }
  },

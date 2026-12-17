@@ -188,7 +188,10 @@ Rules:
    `AudioMgr.play_voice`, `InterludePanel`, `tools/VnAutoTrace`, or
    `tools/sound_survey.py`, and before placing `[sfx:]` (spot effects) or
    `[air:]` (the weather: `resources/audio/weather.json`) cues or adding
-   an outdoor view. Measure with the trace before and after.
+   an outdoor view. Measure with the trace before and after, and measure
+   the MIX (`godot/tools/mix_report.py`: the game's own mixdown) after any
+   change to a bus, a duck, a fade or a level: every room tone played at
+   -80 dB for five months (2026-07-13 to 2026-12-17) because nobody had.
 16. The latest commit message on the working branch — recent context.
 17. If working on a specific volume, the relevant `lore/_VOL{N}_WIKI.md`.
 18. `lore/_COMIC_PIPELINE_PLAYBOOK.md` — the Vol 10 strip run: JSON

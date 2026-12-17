@@ -131,11 +131,33 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
      where the text has it.
    The trace writes an `air` row at each change (`rain|in`, `storm|cab`).
 
+7e. **A late sound gets its beat.** A cue in the last fifth of a voiced
+   line (`@80%` or later) for a sound a second long or more keeps
+   auto-play on the page until 45% of the sound has played, at most 1.6 s
+   (`SFX_TAIL_*` in GameEngine): "…and drives away." and the car is heard
+   go before the next line speaks. It only ever lengthens the pause the
+   grammar gives. Short sounds (a cup, a lock, a car door) change nothing.
+   An unvoiced line is held the same way, counted from when it came up.
+   Auto-play only: a reader turning pages by hand is their own editor.
+
 7c. **Nothing loads on a line.** A load on the line freezes the picture
    and holds the line's own voice back by as long. The trace's `hitch`
    rows (a frame over 80 ms of real time) find them. A scene's cast is
    asked for as the scene opens (`Portrait3D.warm_cast`), a model is
    read from disk once per scene and measured once per run.
+
+9. **Measure the MIX, not the files.** A file's level says nothing about
+   what leaves the game. Godot's movie writer records the game's own
+   mixdown on the trace's clock (`tools/mix_report.py` has the commands):
+   capture a passage, then again with `--bed` (the Voice bus muted), and
+   read each voiced line's level, the level between lines, and the bed
+   second by second. `--levels` on a headless trace writes each bus's
+   peak once a second (which bus is the bed; what is on a bus that
+   should be quiet). Targets, against voices at about -19 dBFS: a room
+   tone 20 dB under, rain outdoors 14 dB under and indoors 23, a storm
+   4 dB over the rain. Between two lines the meter shows the bed; at
+   -50 dBFS and under, no bed is playing. Do this after ANY change to a
+   bus, a duck, a fade or a level, and before saying a sound is "in".
 
 8. **The user generates; Claude lists.** New voice takes, generated
    sound effects and music are the user's to make. The survey report
@@ -326,6 +348,58 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 - A procedural pour is bubbles: short rising sines whose pitch climbs as
   the cup fills, over a band of noise. High-pass their sum (a decaying
   sine has a DC step; 170 of them make a rumble).
+
+### 2026-12-18 — draft 10: a late sound was being talked over
+
+- With kit 4, lines began to end on long sounds (a car pulling away at
+  `@90%`, applause, a bell) and the reply arrived 0.3 s after the voice,
+  on top of the loudest part. Rule 7e. Measured at speed 1 with a bell
+  (1.6 s) at `@85%` of an exchange line: the reply came 0.73 s after the
+  bell began (45% of it), where the grammar alone gave 0.55 s; a 3.8 s
+  pull-away earns the full 1.6 s.
+- Trace at `--speed 1` when the number matters. At speed 4 one frame is
+  67 ms of game time and a `hitch` row's real milliseconds are four times
+  that in the timeline: a 206 ms hitch looked like a 0.6 s error.
+- There are 21 such lines today (bells, pull-aways, stairs, starters,
+  pours, an engine cut). No recording for any of them is on this machine:
+  the test line was a temporary cue on vol 5 ch1, reverted.
+
+### 2026-12-18 — draft 11: the hum was silent; nobody had measured the mix
+
+- THE FIND. `AudioMgr.enter_locale_ambient` set the hum's PLAYER to
+  -80 dB "to start silent" and faded the BUS up; nothing raised the
+  player again. Every room tone in the game played at -80 dB from the
+  day the feature shipped (2026-07-13, commit 897709a1), while the music ducked to
+  14% to make room for it, or to nothing where the hum and the music are
+  the same bed, which is most rooms. Under the voices in a 3D room there
+  was the ducked music alone, or no sound at all: the mixdown read
+  -52 to -67 dBFS between lines against voices at -19.
+- It was found by measuring, not by reading code: the first capture of
+  the game's own mixdown (rule 9), made to check a phone filter. Ten
+  drafts of this pass, and the September "world hum" work before them,
+  had described and tuned tones nobody could have heard. The file
+  levels reported in drafts 6 and 8 were true of the FILES.
+- Unmuted, a tone at gain 1.0 measured -19 dBFS, as loud as the voices:
+  its level had never been tuned because it had never been heard.
+  `AMBIENT_TRIM` (0.10) puts a gain-1.0 tone 20 dB under the voice
+  (measured -38.5 dBFS in the cathedral); the weather gains came down
+  about 4.5 dB to sit 14 dB under outdoors (bus peaks -21 to -23 for
+  rain, -19 for the storm).
+- A view on the same tone as the last no longer restarts it; a change
+  of tone dips for 0.12 s and comes up over 0.4 s (it was a hard
+  switch, also never heard).
+- `--levels` found a second thing on the first run: the SFX bus busy in
+  the storm at 06:04. The sprinklers ran, jets and chug, in every
+  Meadowlark view, under "The sprinklers, on their schedule, do not
+  run." Stripped from the storm, the night and the Friday-morning views
+  (the cycle is 6:12 to 6:28; ch17 has it finished before those lines).
+- A signature inverts the duck for its 12-20 s: a bed measurement taken
+  across one reads the signature, not the room. Measure further in.
+- THE FAR END OF A CALL: a `via: "call"` line whose speaker is not in
+  the room plays on a `VoicePhone` bus, 320 Hz - 3.3 kHz at 24 dB an
+  octave, +4 dB, sent on into Voice. Measured on a test line: the share
+  of the take's energy above 3.4 kHz went from -5.6 dB to -27.1 dB.
+  69 voiced lines.
 
 ## TEMPLATE
 

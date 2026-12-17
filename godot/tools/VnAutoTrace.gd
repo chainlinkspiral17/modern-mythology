@@ -23,9 +23,17 @@ extends Node
 ##   bg        the room changed (detail: the preset)
 ##   sfx       a spot effect started (detail: its SFXBank preset)
 ##   air       the weather changed (detail: layer|where — "rain|in", "clear")
+##   lvl       (--levels) once a second, the loudest peak on each bus, dB:
+##             Voice | BGM | Ambient | Weather | SFX — which one is the bed
 ##   hitch     a frame that took over 80 ms of REAL time (detail: ms) — a
 ##             load on the line; the picture froze and the voice came late
 ##   card      a title card
+## THE MIX, MEASURED (draft 11): run it with a renderer and Godot's movie
+## writer and the audio track is the game's own mixdown, on the trace's clock:
+##   godot --path . --write-movie /tmp/mix.avi --fixed-fps 20 \
+##       res://tools/VnAutoTrace.tscn -- --scene … --speed 1 --out /tmp/mix.tsv
+## and again with --bed for the same passage without the voices. The voice's
+## level in the first, less the bed's in the second, is the balance.
 ## Not HUD; quits when done.
 
 const ENGINE := preload("res://scenes/game/GameEngine.tscn")
@@ -43,6 +51,9 @@ var _running: bool = false
 var _idle_t: float = 0.0
 var _sfx_seen: Dictionary = {}      # pool player id -> [stream, last position]
 var _last_air: String = ""          # "layer|where" last written
+var _lvl_t: float = 0.0             # --levels: time since the last `lvl` row
+var _lvl_peak: Dictionary = {}      # bus -> the loudest peak since then (dB)
+const LVL_BUSES: Array[String] = ["Voice", "BGM", "Ambient", "Weather", "SFX"]
 var _last_usec: int = 0
 var _restore_pace: String = "edited"
 var _frames: int = 0
@@ -77,6 +88,13 @@ func _run() -> void:
 	_eng = ENGINE.instantiate()
 	get_tree().root.add_child(_eng)
 	await get_tree().process_frame
+	# --bed: the Voice bus muted, for a mixdown (--write-movie) of everything
+	# BUT the voices: the bed's own level, line by line. The bus only; the
+	# player's voice-volume setting is not touched.
+	if _args.has("bed"):
+		var vb: int = AudioServer.get_bus_index("Voice")
+		if vb != -1:
+			AudioServer.set_bus_mute(vb, true)
 	var from: int = maxi(int(String(_args.get("from", "1"))), 1)
 	_eng.call("start", int(sc.get("vol", 1)), scene_id, -1, from)
 	if from > 1:
@@ -114,6 +132,21 @@ func _process(delta: float) -> void:
 	_was_voice = playing
 	_last_stream = stream if playing else null
 	_watch_sfx(idx)
+	if _args.has("levels"):
+		# which bus is carrying the bed: the loudest peak on each, once a second
+		for b: String in LVL_BUSES:
+			var bi: int = AudioServer.get_bus_index(b)
+			if bi != -1:
+				var pk: float = maxf(AudioServer.get_bus_peak_volume_left_db(bi, 0), AudioServer.get_bus_peak_volume_right_db(bi, 0))
+				_lvl_peak[b] = maxf(float(_lvl_peak.get(b, -200.0)), pk)
+		_lvl_t += delta
+		if _lvl_t >= 1.0:
+			var parts: PackedStringArray = PackedStringArray()
+			for b: String in LVL_BUSES:
+				parts.append("%s %.0f" % [b, maxf(float(_lvl_peak.get(b, -200.0)), -99.0)])
+			_row("lvl", " | ".join(parts), idx)
+			_lvl_t = 0.0
+			_lvl_peak.clear()
 	var air_now: String = String(AudioMgr.weather())
 	air_now = "clear" if air_now == "" else air_now + "|" + String(AudioMgr.weather_where())
 	if air_now != _last_air and not (_last_air == "" and air_now == "clear"):

@@ -15,6 +15,14 @@ const UNDUCK_FADE    := 0.70
 # crossfades back: ambient falls, BGM returns. The two are
 # inversely coupled, driven from the same enter/exit calls.
 const AMBIENT_DUCK   := 0.14   # BGM sinks to 14% under an active locale bed
+# THE HUM'S LEVEL (2026-12-18). Unmuted (see _start_ambient_stream) a tone at
+# gain 1.0 measured -19 dBFS in the mixdown: as loud as the voices, which
+# also sit at -19. A room tone belongs about 20 dB under the dialogue; this
+# trim puts a gain-1.0 tone there at the default volumes, and the per-view
+# `gain` in locale_ambient.json keeps its meaning (0.7 is 3 dB lower still).
+const AMBIENT_TRIM   := 0.10
+const AMBIENT_SWAP_OUT := 0.12   # one room's tone to another's: down …
+const AMBIENT_SWAP_IN  := 0.40   # … and up
 const AMBIENT_FADE   := 1.4    # slow, atmospheric crossfade (s)
 const AMBIENT_CFG    := "res://resources/audio/locale_ambient.json"
 
@@ -175,6 +183,25 @@ func _setup_buses() -> void:
 			var idx := AudioServer.get_bus_count() - 1
 			AudioServer.set_bus_name(idx, bus_name)
 			AudioServer.set_bus_send(idx, "Master")
+	# THE FAR END OF A CALL (the sound pass draft 11): a voice on the phone
+	# is heard through the phone. Its own bus, band-limited to a telephone's
+	# 300 Hz - 3.4 kHz, sent on into Voice so the voice volume and the
+	# limiter still govern it.
+	if AudioServer.get_bus_index(PHONE_BUS) == -1:
+		AudioServer.add_bus()
+		var pidx := AudioServer.get_bus_count() - 1
+		AudioServer.set_bus_name(pidx, PHONE_BUS)
+		AudioServer.set_bus_send(pidx, "Voice")
+		var hp := AudioEffectHighPassFilter.new()
+		hp.cutoff_hz = PHONE_LOW_HZ
+		hp.db = AudioEffectFilter.FILTER_24DB
+		AudioServer.add_bus_effect(pidx, hp)
+		var lp := AudioEffectLowPassFilter.new()
+		lp.cutoff_hz = PHONE_HIGH_HZ
+		lp.db = AudioEffectFilter.FILTER_24DB
+		AudioServer.add_bus_effect(pidx, lp)
+		# the band is narrower, so the same take is quieter: give some back
+		AudioServer.set_bus_volume_db(pidx, PHONE_MAKEUP_DB)
 	set_bus_volume("BGM",   Settings.bgm_vol)
 	set_bus_volume("SFX",   Settings.sfx_vol)
 	set_bus_volume("Voice", Settings.voice_vol)
@@ -439,7 +466,7 @@ func _retarget_bgm_bus(duration: float) -> void:
 func _ambient_target() -> float:
 	var sig_mult: float = SIGNATURE_HUM if _is_signature(_current_src) else 1.0
 	var still_mult: float = STILL_HUM_MULT if _still_active else 1.0
-	return Settings.bgm_vol * _ambient_gain * sig_mult * still_mult
+	return Settings.bgm_vol * _ambient_gain * AMBIENT_TRIM * sig_mult * still_mult
 
 
 func _retarget_ambient_bus(duration: float) -> void:
@@ -517,20 +544,59 @@ func enter_locale_ambient(locale_id: String) -> void:
 		return
 	if _ambient_active and _ambient_locale == locale_id:
 		return   # already humming this room
+	if _ambient_active and _ambient.playing and _ambient_bed == bed.trim_prefix("res://"):
+		# another view on the SAME tone (the porch lamp goes off, the next
+		# frame of the kitchen): the tone does not start again, it only
+		# takes this view's level
+		_ambient_locale = locale_id
+		_ambient_gain = float(cfg.get("gain", 1.0))
+		_tween_ambient_bus(_ambient_target(), AMBIENT_SWAP_IN)
+		return
 	var stream := _load_audio(bed)
 	if stream == null:
 		exit_locale_ambient()
 		return
 	_set_stream_loop(stream, true)
-	_ambient.stream = stream
-	_ambient.volume_db = linear_to_db(0.0001)
-	_ambient.play()
+	var was_up: bool = _ambient_active and _ambient.playing
 	_ambient_active = true
 	_ambient_locale = locale_id
 	_ambient_bed = bed.trim_prefix("res://")
 	_ambient_gain = float(cfg.get("gain", 1.0))
-	_tween_ambient_bus(_ambient_target(), AMBIENT_FADE)
+	if was_up:
+		# one room's tone to another's: a short dip under the cut. (It was a
+		# hard switch — never heard, because no tone ever was: see below.)
+		var idx := AudioServer.get_bus_index("Ambient")
+		if _ambient_tween and _ambient_tween.is_valid():
+			_ambient_tween.kill()
+		_ambient_tween = create_tween()
+		_ambient_tween.tween_method(_set_ambient_bus_linear,
+				db_to_linear(AudioServer.get_bus_volume_db(idx)), 0.0, AMBIENT_SWAP_OUT)
+		_ambient_tween.tween_callback(_start_ambient_stream.bind(stream))
+		_ambient_tween.tween_method(_set_ambient_bus_linear, 0.0, _ambient_target(), AMBIENT_SWAP_IN)
+	else:
+		_start_ambient_stream(stream)
+		_tween_ambient_bus(_ambient_target(), AMBIENT_FADE)
 	_retarget_bgm_bus(AMBIENT_FADE)
+
+
+## THE HUM WAS SILENT (2026-12-18, measured from the game's own mixdown —
+## tools/VnAutoTrace with Godot's movie writer and --bed). This used to set
+## the PLAYER to -80 dB "to start silent" and then fade the BUS up; nothing
+## ever raised the player again, so every room tone in the game played at
+## -80 dB from the day the feature shipped, while the music ducked to 14%
+## to make room for it. In a 3D room the whole bed under the voices was the
+## ducked music alone: 25 - 35 dB below the dialogue. The player now plays
+## at unity and the bus carries the level.
+func _start_ambient_stream(stream: AudioStream) -> void:
+	_ambient.stream = stream
+	_ambient.volume_db = 0.0
+	_ambient.play()
+
+
+func _set_ambient_bus_linear(v: float) -> void:
+	var idx := AudioServer.get_bus_index("Ambient")
+	if idx != -1:
+		AudioServer.set_bus_volume_db(idx, linear_to_db(maxf(v, 0.0001)))
 
 
 # Crossfade back to the Music Player: ambient falls to silence and
@@ -898,11 +964,20 @@ func set_sfx_pan(pan: float) -> void:
 		(effect as AudioEffectPanner).pan = clampf(pan, -1.0, 1.0)
 
 
-func play_voice(src: String) -> void:
+const PHONE_BUS := "VoicePhone"
+const PHONE_LOW_HZ := 320.0
+const PHONE_HIGH_HZ := 3300.0
+const PHONE_MAKEUP_DB := 4.0
+
+
+## `phone`: the line is the far end of a call ("via": "call", the speaker
+## not in the room) and is heard through the phone.
+func play_voice(src: String, phone: bool = false) -> void:
 	if src == "":
 		return
 	var stream := _load_audio(src)
 	if stream:
+		_voice.bus = PHONE_BUS if (phone and AudioServer.get_bus_index(PHONE_BUS) != -1) else "Voice"
 		_voice.stream = stream
 		_voice.volume_db = _voice_level_db(src)
 		_voice.play()
