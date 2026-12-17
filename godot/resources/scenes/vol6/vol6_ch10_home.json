@@ -243,7 +243,7 @@
   },
   {
    "t": "narrate",
-   "text": "She returns to the counter.",
+   "text": "[shot:establish]She returns to the counter.",
    "voice": "assets/audio/voice/vol6_ch10_home/041.mp3"
   },
   {

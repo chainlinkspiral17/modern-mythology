@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 741: a dark kitchen, the ruins at night, eggs.**
+- vol 6 ch22 n10-30, Bianca at 4:11 on Saturday: "She does not, this
+  morning, turn on the lamp ... The cul-de-sac through the kitchen window
+  is dark." Every lamp in the room was on (0.41 mean). The Saturday views
+  strip the pendants, the flushmount and the floor lamp (by their light
+  names; the fixtures stay), Don's porch light until it "comes on at five
+  oh-two" (n27, the _worn view), and halve the set's ambient: 0.33, a
+  blue pre-dawn room. Also serves ch22_sunday's 1:20 AM ("The room is
+  dark").
+- vol 5 ch17 n120-123, the Star's walk home past the sinkhole, "The void
+  was, tonight, finished asking": the ruins view was a day. 
+  `graustark_ruins_night` (view_twin) with the star night's sky; the
+  sinkhole reads as a dark basin.
+- vol 6 ch10 n41 "She returns to the counter" stayed on Diego's plate:
+  the kitchen.
+- Read and kept (nights n8-n9, direction c247): the post office on Elm,
+  the shotgun house desk, the porch with the blanket off, Maya's bed, the
+  car on the street at 9:53, Kowalski's yard at night, the cathedral at
+  12:14 AM, the drugstore, the club, the Caldwell yard, the alley wall,
+  101, the cabin ceiling.
+- LESSON (tools): a `strip` entry is a name PREFIX on every Node3D: an
+  `Island_Pendant_` would have taken the pendants' cords and shades with
+  their lights. Strip a light by its whole name.
+
 **2026-12-17 · pass 740: stand-ins of any name lying on a picture; Houston at dusk; the sinkhole.**
 - The LOOK probe's walk of the remaining rooms finished: 213 pictures,
   two burns, both stand-in parts on the picture's face, not light (El

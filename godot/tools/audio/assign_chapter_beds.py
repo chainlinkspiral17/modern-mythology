@@ -112,6 +112,7 @@ PLACES = {
         "graustark_chalk_wall": "vol5_cicadas_dusk",
         "graustark_wreck": "vol5_cicadas_dusk",
         "graustark_ruins": "vol5_cicadas_dusk",
+        "graustark_ruins_night": "vol5_cicadas_dusk",   # (view_twin) graustark_ruins's bed
         "riverfront_park": "vol5_cicadas_dusk",
         "chapel_exterior": "vol5_cicadas_dusk",
         "riverfront_exterior": "vol5_cicadas_dusk",

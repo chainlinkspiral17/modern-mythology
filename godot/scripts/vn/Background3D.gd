@@ -573,6 +573,30 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 1100.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"graustark_ruins_night": {
+		# (pass 741) vol5 ch17 n120-123, the Star's walk home past the sinkhole: 'The void was, tonight, finished asking.' The ruins played in day; the star night's sky of graustark_chalk_wall_star.
+		"scene": "res://scenes/locales/graustark.tscn",
+		"requires_glb": "res://assets/3d/locales/graustark.glb",
+		# THE RUIN QUARTER is at blender (−12..66, −300..−390) —
+		# sinkhole (10,−300), chalked wall (44,−374), rubble field
+		# (46,−368), cottage (50,−380), skyline shells + leaning
+		# chimneys ringing it. The old vantage stood at the
+		# riverfront ORIGIN looking west: 350m from every chapter's
+		# staging, i.e. flat brown dirt ("world/judgement/star all
+		# same plain brown"). Now SE of the quarter looking NW:
+		# rubble + chalked wall near-right, fallen arch mid, broken
+		# rooflines and chimneys on the skyline.
+		# blender cam (66, −390, 2.4) → godot (66, 2.4, +390);
+		# aim at shells (18,−335,4): yaw=atan2(48,55), slight down.
+		"camera_origin": Vector3(63.50, 3.20, 393.50),
+		"camera_rotation": Vector3(-0.037, 0.653, 0.0),
+		"fov": 58.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.13, 1), "sky_horizon": Color(0.18, 0.18, 0.26, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.38, 0.40, 0.54, 1), "ambient_energy": 0.42, "fog_color": Color(0.12, 0.12, 0.17, 1)},
+		"suppress_input": true,
+		"far": 1100.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	"graustark_ruins_hermit": {
 		# vol5 ch9 at the sinkhole: Joanna's animals with her (Rumpus, the calico, the crow on the fence post behind her — 'The crow, behind her, took flight')
 		"scene": "res://scenes/locales/graustark.tscn",
@@ -3843,12 +3867,20 @@ const CAMERA_PRESETS := {
 		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# (pass 741) 'She does not, this morning, turn on the lamp ... The
+		# cul-de-sac through the kitchen window is dark' (ch22 n10-13): every
+		# lamp in the room was on. The house's lamps go, and Don's porch
+		# light across the street until it comes on at 5:02 (n27, _sat_worn).
+		"strip": ["Table_Pendant_Practical", "Island_Pendant_0_Practical", "Island_Pendant_1_Practical", "Mud_Flushmount_Practical", "FR_Floor_Lamp_Practical", "Don_Porch_Light_Practical"],
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
 		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
 		"camera_origin": Vector3(3.90, 1.60, -6.00),
 		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
 		"fov": 62.0,
+		# (pass 741) with the lamps off the room still read at 0.41: the
+		# set's ambient (0.50) was doing the lighting. Half of it, cooler.
+		"env": {"ambient_color": Color(0.52, 0.58, 0.74, 1), "ambient_energy": 0.24},
 		"suppress_input": true,
 	},
 	"bianca_kitchen_morning_sat_worn": {
@@ -3856,13 +3888,16 @@ const CAMERA_PRESETS := {
 		# (pass 574) Saturday's kitchen in the dark (ch22 n0-31: 'She does not, this morning, turn on the lamp') and Sunday 1:20 AM (ch22_sunday n31)
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
-		"strip": ["Green_Robe"],
+		"strip": ["Green_Robe", "Table_Pendant_Practical", "Island_Pendant_0_Practical", "Island_Pendant_1_Practical", "Mud_Flushmount_Practical", "FR_Floor_Lamp_Practical"],   # (pass 741) the lamps off; Don's light stays (5:02, n27)
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
 		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
 		"camera_origin": Vector3(3.90, 1.60, -6.00),
 		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
 		"fov": 62.0,
+		# (pass 741) with the lamps off the room still read at 0.41: the
+		# set's ambient (0.50) was doing the lighting. Half of it, cooler.
+		"env": {"ambient_color": Color(0.52, 0.58, 0.74, 1), "ambient_energy": 0.24},
 		"suppress_input": true,
 	},
 	"bianca_kitchen_morning_ch17": {
