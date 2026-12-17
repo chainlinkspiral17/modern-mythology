@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 742: the water tower's first frame; sprinklers in the rain.**
+- vol 6 prelude n87, "The Harmony Creek water tower stands at the south
+  end of Gallatin Avenue, behind the NexCorp lot ... green privacy
+  screen": the line named the 52 m privacy-screen picture, the director
+  NOTICEd it, and the camera, held to 3.2 m of a picture 52 m long,
+  framed pale sky over a sliver of fence. The chapter's first frame of
+  the water tower showed no water tower. VnDirector: a picture whose long
+  side is over 12 m is not noticed, glanced at or offered to LOOK (only
+  the two fence screens among the inspect pieces; the backlot walls among
+  the rest). The establishing frame holds: tower, fence, van.
+- The Hendersons' street (ch5 Garage, after the rain; ch5 Miller drive at
+  dusk; ch7 past midnight): the 6:12 AM lawn sprinklers ran in all three
+  Henderson views, spraying beside Maya's bike in the rain. Stripped.
+- Read and kept (direction c248, nights n10): the drugstore, the club, the
+  1902 ice storm, Em to her car, Maya's F.T. text, Per in the truck, the
+  alley face, 101, the Salty Tome; the shotgun house by candle, the
+  blanket on the Caldwell porch, Bianca reading, Kowalski's at 10:14, the
+  hexagon, the truck at night, the porch at dawn.
+
 **2026-12-17 · pass 741: a dark kitchen, the ruins at night, eggs.**
 - vol 6 ch22 n10-30, Bianca at 4:11 on Saturday: "She does not, this
   morning, turn on the lamp ... The cul-de-sac through the kitchen window

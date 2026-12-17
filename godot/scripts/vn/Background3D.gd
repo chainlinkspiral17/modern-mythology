@@ -4687,7 +4687,10 @@ const CAMERA_PRESETS := {
 	},
 	"meadowlark_circle_henderson": {
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
-		"strip": ["Patrol_"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
+		# (pass 742) and the sprinklers: every Henderson view is an evening after
+		# the rain (ch5 "the rain, which has mostly stopped") or past midnight
+		# (ch7); the lawns' 6:12 AM sprinklers were spraying beside Maya's bike
+		"strip": ["Patrol_", "SprinklerFX"],   # (pass 619) the Chief's car is at this curb in ch5_miller_drive only (meadowlark_circle_henderson_chief)
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
 		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
@@ -4708,6 +4711,7 @@ const CAMERA_PRESETS := {
 	"meadowlark_circle_henderson_chief": {
 		# (pass 619) vol6 ch5_miller_drive: the Chief's patrol vehicle at the Hendersons' curb — 'He stops. He puts the patrol vehicle in park' (n11); no other view has it (ch4 n86 puts him in his OWN driveway)
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
+		"strip": ["SprinklerFX"],   # (pass 742) a dusk after the storm
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
 		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera
@@ -4728,7 +4732,7 @@ const CAMERA_PRESETS := {
 	"meadowlark_circle_henderson_ben": {
 		# (pass 619) vol6 ch5_garage n22-25: 'Ben arrives first' — Sam's Corolla and Maya's bike are not here yet ('Sam arrives second ... Maya arrives third', n26)
 		"scene": "res://scenes/locales/meadowlark_circle.tscn",
-		"strip": ["Corolla_", "Maya_Bike", "Bike_Chain", "Patrol_"],
+		"strip": ["Corolla_", "Maya_Bike", "Bike_Chain", "Patrol_", "SprinklerFX"],
 		"requires_glb": "res://assets/3d/locales/meadowlark_circle.glb",
 		# "Two Houses Down" (ch5_garage, ch5_miller_drive): the Henderson
 		# house is lot 1414 (blender hx -2, driveway at x -6.4). Camera

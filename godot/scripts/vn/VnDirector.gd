@@ -942,6 +942,11 @@ const ART_FILL_TEXT := 0.40
 const ART_TEXT_CENTER := 0.33
 const ART_MIN_DIST := 0.30
 const ART_MAX_DIST := 3.2
+## (pass 742) a picture wider than this is not a thing to look AT: the
+## NexCorp lot's 52 m privacy screen was noticed on "a chain-link fence with
+## green privacy screen" and the camera, held to ART_MAX_DIST, framed sky
+## over a sliver of it (vol6 prelude n87). A wall-length mural still frames.
+const ART_MAX_SPAN := 12.0
 const ART_YAW := 0.10             # rad off square, toward the room's side
 const ART_PITCH := -0.04          # rad: a touch from above, as eyes meet a wall
 const ART_DRIFT := 0.008          # slower than a cue's drift: the stillness push
@@ -1102,7 +1107,7 @@ func consider_line(text: String, kind: String, cued: bool, speaker: String = "")
 	for pv: Variant in HeroArtScript.placements():
 		var p: Dictionary = pv
 		var slug: String = String(p.get("slug", ""))
-		if _art_used.has(slug):
+		if _art_used.has(slug) or not _framable(p):
 			continue
 		var pw: PackedStringArray = p.get("words", PackedStringArray())
 		var hit: bool = false
@@ -1135,6 +1140,11 @@ func consider_line(text: String, kind: String, cued: bool, speaker: String = "")
 		_art_return = {}
 
 
+static func _framable(p: Dictionary) -> bool:
+	var sz: Vector2 = p.get("size", Vector2.ONE)
+	return maxf(sz.x, sz.y) <= ART_MAX_SPAN
+
+
 ## The room's `inspect` picture the current frame holds readably, or {}.
 func _glance_target(cam: Camera3D) -> Dictionary:
 	var vp: Viewport = cam.get_viewport()
@@ -1146,7 +1156,7 @@ func _glance_target(cam: Camera3D) -> Dictionary:
 	var eye: Vector3 = cam.global_position
 	for pv: Variant in HeroArtScript.placements():
 		var p: Dictionary = pv
-		if not bool(p.get("inspect", false)) or _art_used.has(String(p.get("slug", ""))):
+		if not bool(p.get("inspect", false)) or _art_used.has(String(p.get("slug", ""))) or not _framable(p):
 			continue
 		var quad: MeshInstance3D = p.get("quad") as MeshInstance3D
 		if quad == null:
@@ -1370,7 +1380,7 @@ func stillness_pieces() -> Array:
 	var out: Array = []
 	for pv: Variant in HeroArtScript.placements():
 		var p: Dictionary = pv
-		if bool(p.get("inspect", false)):
+		if bool(p.get("inspect", false)) and _framable(p):
 			out.append(p)
 	var cam: Camera3D = _art_cam()
 	if cam != null and out.size() > 1:
