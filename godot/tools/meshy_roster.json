@@ -12375,7 +12375,8 @@
           ],
           "facing": "+y",
           "hide": [
-            "ATM_Screen"
+            "ATM_Screen",
+            "ATM_DisplayHighlight"
           ],
           "glow": 0.9
         }
@@ -16235,7 +16236,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "BulletinBoard"
+            "BulletinBoard",
+            "Notice_"
           ]
         }
       ],
@@ -16277,7 +16279,8 @@
           ],
           "facing": "-x",
           "hide": [
-            "BBS_Screen_Diner"
+            "BBS_Screen_Diner",
+            "BBS_Scan_"
           ],
           "glow": 0.9
         }
@@ -16625,7 +16628,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "WestExt_FormalPartition_Sign"
+            "WestExt_FormalPartition_Sign",
+            "WestExt_FormalSign_Char_"
           ]
         }
       ],
@@ -20523,7 +20527,8 @@
           ],
           "facing": "up",
           "hide": [
-            "May_Calendar"
+            "May_Calendar",
+            "Red_Dot_"
           ]
         }
       ],
@@ -26775,7 +26780,8 @@
           ],
           "facing": "up",
           "hide": [
-            "Corridor_Map"
+            "Corridor_Map",
+            "Map_Ink_"
           ]
         }
       ],
@@ -27278,7 +27284,8 @@
           ],
           "facing": "+x",
           "hide": [
-            "Corkboard"
+            "Corkboard",
+            "Pin_"
           ]
         }
       ],
@@ -28267,7 +28274,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "Corkboard"
+            "Corkboard",
+            "Pinned_Photo_"
           ]
         }
       ],
@@ -28939,7 +28947,9 @@
           ],
           "facing": "+x",
           "hide": [
-            "BC_Bulletin_Board"
+            "BC_Bulletin_Board",
+            "BC_Notice_",
+            "BC_Schedule"
           ]
         }
       ],
@@ -48523,7 +48533,11 @@
             0.11
           ],
           "facing": "up",
-          "hide": []
+          "hide": [
+            "Plain_Envelope",
+            "Plain_Envelope_Flap_",
+            "Plain_Envelope_Seam_"
+          ]
         },
         {
           "locale": "cosmic_comics_interior",
@@ -54403,7 +54417,9 @@
           ],
           "facing": "+y",
           "hide": [
-            "TV_Screen_Glow"
+            "TV_Screen_Glow",
+            "TV_Shop_Price",
+            "TV_Shop_Ring"
           ],
           "glow": 0.8
         }

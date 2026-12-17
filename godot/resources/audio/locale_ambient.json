@@ -989,6 +989,10 @@
       "bed": "assets/audio/bgm/vol5_ambient.ogg",
       "gain": 0.8
     },
+    "houston_office_dusk": {
+      "bed": "assets/audio/bgm/vol5_ambient.ogg",
+      "gain": 0.8
+    },
     "houston_design_studio": {
       "bed": "assets/audio/bgm/vol5_ambient.ogg",
       "gain": 0.82

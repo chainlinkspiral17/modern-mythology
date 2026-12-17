@@ -84,6 +84,22 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-17 · names do not find every leftover; place does (pass 740)
+
+- Stems (pass 734) find a stand-in's drawn details when they share its
+  name. Most do not: `BulletinBoard` left `Notice_0..7`, `Corkboard` left
+  `Pinned_Photo_*` and `Pin_*`, `May_Calendar` left `Red_Dot_*`,
+  `TV_Screen_Glow` left `TV_Shop_Price`. What they share is a PLACE: thin,
+  flat on the face, wholly inside the picture's rectangle.
+- What else lies there, and is real: a window's muntins (the WINDOW
+  category is skipped), the substrate's void patches (VoidPass draws
+  them), a crayon lying on a child's drawing, a shelf talker clipped over
+  a comic bin. Name those in `REAL_ON_FACE` rather than loosening the
+  geometry.
+- The LOOK probe found both of this run's cases as "burns". A burn on a
+  page that the light sum says is safe is a stand-in until a frame says
+  otherwise.
+
 ### 2026-12-17 · a row that hides one part still has a stem (pass 734)
 
 - Pass 733 widened `hero_art_placement_audit` LEFTOVER to the object's

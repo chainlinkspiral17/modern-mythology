@@ -959,6 +959,23 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"houston_office_dusk": {
+		# (pass 740) vol5 ch10 n147: 'The Houston dusk was now full color. The city was moving through its slow rich evening transitions': the glass wall showed noon. A dusk sky; the room's own light.
+		"scene": "res://scenes/locales/houston_office.tscn",
+		"requires_glb": "res://assets/3d/locales/houston_office.glb",
+		# Erica Campbell's partner office, twelve stories up (draft 4,
+		# 2026-10-09: it was a cubicle floor). 9 x 7 (godot x in
+		# [-4.5,4.5], z in [0,-7], ceil 3.0); the N and W walls are
+		# floor-to-ceiling glass. Camera just inside her door, looking NW
+		# across the teak desk to the corner glass and the city below.
+		"camera_origin": Vector3(3.9, 1.62, -1.5),
+		"camera_rotation": Vector3(-0.046, 0.945, 0.0),
+		"fov": 62.0,
+		"env": {"sky_top": Color(0.20, 0.20, 0.38, 1), "sky_horizon": Color(0.92, 0.56, 0.34, 1),
+			"ground_horizon": Color(0.30, 0.24, 0.22, 1), "ground_bottom": Color(0.10, 0.09, 0.10, 1),
+			"ambient_color": Color(0.74, 0.60, 0.52, 1), "ambient_energy": 0.52, "fog_color": Color(0.58, 0.44, 0.38, 1)},
+		"suppress_input": true,
+	},
 	"houston_design_studio": {
 		"scene": "res://scenes/locales/houston_design_studio.tscn",
 		"requires_glb": "res://assets/3d/locales/houston_design_studio.glb",
@@ -4891,6 +4908,12 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(-0.6, 1.1, -290.0),
 		"camera_rotation": Vector3(0.0, 0.0, 0.0),
 		"fov": 50.0,
+		# (pass 740) "through a thunderstorm that is, itself, just easing" at
+		# night: the road set's sky and ambient read as a clear dusk with a
+		# tan road. The storm's low lid, its haze, a dim cool fill.
+		"env": {"sky_top": Color(0.05, 0.06, 0.09, 1), "sky_horizon": Color(0.14, 0.15, 0.19, 1),
+			"ground_horizon": Color(0.07, 0.07, 0.08, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.40, 0.44, 0.54, 1), "ambient_energy": 0.32, "fog_color": Color(0.11, 0.12, 0.15, 1)},
 		"suppress_input": true,
 		"far": 1100.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},

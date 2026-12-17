@@ -773,7 +773,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dusk][shot:establish]She crossed back to the glass wall. The Houston dusk was now full color. The city was moving through its slow rich evening transitions, from the working day to whatever came after.",
+      "text": "[view:houston_office_dusk][mood:dusk][shot:establish]She crossed back to the glass wall. The Houston dusk was now full color. The city was moving through its slow rich evening transitions, from the working day to whatever came after.",
       "voice": "assets/audio/voice/vol5_ch10_wheel/147.ogg"
     },
     {

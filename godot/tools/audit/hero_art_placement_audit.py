@@ -54,6 +54,7 @@ NONSOLID = re.compile(r"glow|light|beam\b|shaft|spray|mist|steam|smoke|dust|fog|
 GLASSY = re.compile(r"glass|pane|window|_win\b|_win_|screen|curtain|sheer", re.I)
 # real things that lie ON a picture and belong there (a pen on the letter, a brush on the canvas)
 CAMEL = re.compile(r"(?<=[a-z])(?=[A-Z])")
+REAL_ON_FACE = re.compile(r"patch|void|crayon|talker", re.I)
 ON_IT = re.compile(r"pen\b|_pen_|brush|tape|pin\b|_pin_|tack|clip|magnet|nail", re.I)
 WIRY = re.compile(r"wire|cable|cord|string|chain|rod\b|_rod_|grille|coil", re.I)
 SLOPED = re.compile(r"roof|rafter|plank|purlin|eave", re.I)
@@ -415,7 +416,22 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
         # dressing, put in front of the door on purpose.
         drawn = bool(wide_stem) and b[0].startswith(wide_stem) and b[2][n] * 2.0 <= 0.012 \
             and not WIRY.search(b[0]) and not ON_IT.search(b[0]) and "__" not in b[0]
-        if b[0] in skip or not (own or drawn):
+        # (pass 740) … and a part of ANY name that lies flat on the face,
+        # wholly inside the picture: the break room's corkboard hid
+        # `BulletinBoard` and left Notice_0..7, eight paper squares, across
+        # the painted board (the LOOK probe read them as a burn). A window's
+        # muntins, a void patch, a crayon or a pin ON the picture are real.
+        placed = False
+        if not (own or drawn) and row.get("_cat") != "WINDOW" and b[0] not in skip \
+                and b[2][n] * 2.0 <= 0.012 and not WIRY.search(b[0]) and not ON_IT.search(b[0]) \
+                and not REAL_ON_FACE.search(b[0]) and "__" not in b[0]:
+            bc0, bh0 = b[1], b[2]
+            tol = 0.01
+            inside = q0[0] - tol <= bc0[wa] - bh0[wa] and bc0[wa] + bh0[wa] <= q0[1] + tol and \
+                q1[0] - tol <= bc0[ha] - bh0[ha] and bc0[ha] + bh0[ha] <= q1[1] + tol
+            near0 = (bc0[n] - sg * bh0[n] - c[n]) * sg
+            placed = inside and -0.01 <= near0 <= 0.03
+        if b[0] in skip or not (own or drawn or placed):
             continue
         bc, bh = b[1], b[2]
         near = (bc[n] - sg * bh[n] - c[n]) * sg
@@ -427,9 +443,9 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
             continue
         ov = _overlap_1d(q0[0], q0[1], bc[wa] - bh[wa], bc[wa] + bh[wa]) * \
              _overlap_1d(q1[0], q1[1], bc[ha] - bh[ha], bc[ha] + bh[ha])
-        if ov / area >= (0.002 if (drawn and not own) else 0.01):
-            out.append("LEFTOVER   %s: %s (the stand-in's own) stands %.3f m in front of the picture" % (
-                slug, b[0], far))
+        if ov / area >= (0.002 if ((drawn or placed) and not own) else 0.01):
+            out.append("LEFTOVER   %s: %s (%s) stands %.3f m in front of the picture" % (
+                slug, b[0], "lies flat on its face" if placed and not (own or drawn) else "the stand-in's own", far))
     if covers:
         worst = ", ".join("%s %.0f%%" % (k, v * 100) for k, v in covers.most_common(3))
         out.append("COVERED    %s: %s" % (slug, worst))

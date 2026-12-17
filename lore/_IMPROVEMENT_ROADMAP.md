@@ -3835,6 +3835,43 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 740: stand-ins of any name lying on a picture; Houston at dusk; the sinkhole.**
+- The LOOK probe's walk of the remaining rooms finished: 213 pictures,
+  two burns, both stand-in parts on the picture's face, not light (El
+  Rancho's menu bars, pass 738; the night crew's bulletin board, eight
+  `Notice_*` paper squares over the painted board).
+- `hero_art_placement_audit` LEFTOVER by PLACE: a part of any name, no
+  thicker than 12 mm, lying flat on the picture's face and wholly inside
+  it. Not for a window (muntins are real), nor a void patch, a crayon or
+  a shelf talker on a picture. It found eleven pictures; 15 hide entries:
+  the break-room board, the diner's BBS screen (scan lines), the diner's
+  west-extension sign (its letters), Elicia's and Maya's corkboards
+  (pinned photos, pins), the Henderson garage's corridor map (ink), the
+  Kwik Stop ATM's highlight, Nick's TV (price and ring), the nightmare
+  cell's May calendar (eleven red dots), the riverboat's bulletin board,
+  the bindery's envelope on the floor (body, flaps, seams). Gate at 0.
+- vol 5 ch10 n147, "The Houston dusk was now full color": the glass wall
+  showed noon. `houston_office_dusk` (view_twin), a dusk sky to the end
+  of the chapter.
+- vol 5 ch9 n95, "At the lip of the sinkhole proper she paused" under
+  `[mood:night]`, while the chapter says "this evening" and returns to
+  dusk at n110: `dusk`. The insert looked 30 degrees down at one lip slab;
+  back and up behind the fence now, the lip, Rumpus, the bowl beyond.
+  DRAFT TARGET: the bowl still reads as flat olive ground at dusk. Its
+  terraced bands need to darken with depth (vertex colour by band, or a
+  cold light low in the bowl) so "the void breathed up at her" reads.
+- vol 6 ch4_kitchen n93, the Chronicle sedan tailing the van "through a
+  thunderstorm that is, itself, just easing" at night: a clear dusk sky
+  over a tan road. new_auburn_two_lane has a storm night's sky, haze and a
+  dim cool fill; the sky is a lid now. DRAFT TARGET: the road's shoulders
+  still read tan (the moon key on the set's dry dirt): wet them.
+- Read and kept (nights n7, direction c246): EXT. DRIVING AROUND — NIGHT,
+  the circus porch, the field at dawn, Jesse's bedroom, Finn waking, the
+  jetty, the club, the Graustark groan, Sam's bed, the Caldwell yard,
+  the Kwik Stop card, the truck cab, Highway 101, the cabin ceiling. The
+  alley's face insert is a cream field with the placeholder in; it is
+  framed on the face of a 1.4 x 1.9 m picture and reads with the art.
+
 **2026-12-17 · pass 739: two clocks the frames did not keep.**
 - vol 7 ch19_cedar n122, "Kai and Lena came up at six-oh-five": the
   afternoon chapter (four thirty-eight, "this afternoon", Marina's text at
