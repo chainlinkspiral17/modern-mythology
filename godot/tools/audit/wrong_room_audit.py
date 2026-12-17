@@ -133,7 +133,9 @@ KEPT_INSERT = {
     ("nick_drafting", "shot_insert_tv"): "the muted shopping channel in the next room, on a line about money",
     ("club_street_curb", "shot_insert_judgement_day"): "the car at the curb, the frame shirt on its glass",
     ("county_line_station", "shot_insert_crow"): "the crow up on the sign",
-    ("vehicle_cab_side", "shot_insert_sedan"): "Claire's white sedan across the turnout",
+    # (pass 732) ch4_storm's turnout is its storm twin now; the same two frames, read again there
+    ("vehicle_cab_side_storm", "shot_insert_sedan"): "Claire's white sedan across the turnout",
+    ("vehicle_cab_side_storm", "shot_insert_phone"): "a phone in a dash cradle, tight: the pickup's stands in for hers",
     ("vehicle_cab_side", "shot_insert_phone"): "a phone in a dash cradle, tight: the pickup's stands in for hers",
 }
 

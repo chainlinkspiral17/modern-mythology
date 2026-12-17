@@ -600,6 +600,7 @@
   "vehicle_cab_rear": "the frame: void 0%→0%, sky 15%→69%",
   "vehicle_cab_rear_night": "the frame: void 0%→0%, sky 15%→69%",
   "vehicle_cab_side": "shot_insert_phone: void 0%→0%, sky 82%→100%",
+  "vehicle_cab_side_storm": "shot_insert_phone: void 0%→0%, sky 82%→100%",
   "vol4_apartment_dawn": "the frame: void 0%→2%, sky 0%→6%",
   "wagner_house_steps": "the frame: void 4%→0%, sky 26%→40%",
   "wagner_porch_morning": "the frame: void 9%→22%, sky 19%→38%",

@@ -218,6 +218,7 @@ PLACES = {
         "vehicle_cab_miller": "vol6_two_lane",   # (view_twin) vehicle_cab's bed
         "vehicle_cab_miller_worn": "vol6_two_lane",   # (view_twin) vehicle_cab_miller's bed
         "vehicle_cab_side": "vol6_two_lane",
+        "vehicle_cab_side_storm": "vol6_two_lane",   # (view_twin) vehicle_cab_side's bed
         "vehicle_cab_rear": "vol6_two_lane",
         "vehicle_cab_altima": "vol6_two_lane",
         "new_auburn_two_lane": "vol6_two_lane",

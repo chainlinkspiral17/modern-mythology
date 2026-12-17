@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 732: the reporters' sedan in the storm (c240).**
+- vol 6 ch4_storm n15-34: "At six-oh-seven, in a white sedan parked at the
+  gravel turnout" — four minutes after the first thunder, and the turnout
+  played in its bright day while the street before it was storm-dark. New
+  view `vehicle_cab_side_storm` (view_twin): the sun stripped, the storm
+  sky of `meadowlark_circle_storm`, the sky fill kept; the phone's screen
+  now lights the cab. Rendered at n15, n19, n24, n30. Listed as a cab in
+  `weather.json` (the storm on the car's roof).
+- Deck: nothing to rebuild (a view and an environment).
+- Draft N+1: rain on the glass and on the gravel (the picture has the dark
+  and not the water); the same turnout in ch6_interstate is Friday's dry
+  morning and keeps the day view.
+
 **2026-12-18 · THE SOUND PASS draft 12: a gate that listens; the rest of the mix on the meter.**
 - `tools/audit/bed_alive_audit.py`, wired into `run_changed_audits.sh` as
   the BED GATE (runs when AudioMgr, GameEngine, SFXBank, Settings,

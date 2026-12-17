@@ -158,6 +158,7 @@
   "vehicle_cab_miller_worn",
   "vehicle_cab_night",
   "vehicle_cab_rear_night",
-  "vehicle_cab_side"
+  "vehicle_cab_side",
+  "vehicle_cab_side_storm"
  ]
 }

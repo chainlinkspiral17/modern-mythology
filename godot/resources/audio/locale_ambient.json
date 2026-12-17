@@ -1241,6 +1241,10 @@
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.72
     },
+    "vehicle_cab_side_storm": {
+      "bed": "assets/audio/bgm/vol6_two_lane.wav",
+      "gain": 0.72
+    },
     "lake_palestine": {
       "bed": "assets/audio/bgm/vol6_ambient.wav",
       "gain": 0.64

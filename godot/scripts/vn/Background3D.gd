@@ -4388,6 +4388,25 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
+	"vehicle_cab_side_storm": {
+		# (pass 732) vol 6 ch4_storm n15-34: the reporters' sedan at 06:07 in the thunderstorm ('The thunderstorm arrives early ... the rain comes down'). The turnout played in its bright day: the sun stripped, the storm sky of meadowlark_circle_storm.
+		"scene": "res://scenes/locales/vehicle_cab.tscn",
+		"requires_glb": "res://assets/3d/locales/vehicle_cab.glb",
+		# Claire's vantage: outside, at the east end of the gravel
+		# turnout, looking west-north-west past the picnic table at the
+		# pickup with the white sedan parked beyond it and the road
+		# running off behind (ch4_storm, ch6_interstate).
+		"camera_origin": Vector3(9.0, 1.6, 5.5),
+		"camera_rotation": Vector3(-0.04, 1.022, 0.0),
+		"fov": 55.0,
+		# the sun goes; the sky fill stays at a third (see the tscn) under a storm-dusk sky
+		"strip": ["Sun"],
+		"env": {"sky_top": Color(0.09, 0.11, 0.16, 1), "sky_horizon": Color(0.20, 0.22, 0.27, 1),
+			"ground_horizon": Color(0.10, 0.11, 0.12, 1), "ground_bottom": Color(0.04, 0.04, 0.05, 1),
+			"ambient_color": Color(0.36, 0.38, 0.46, 1), "ambient_energy": 0.42, "fog_color": Color(0.16, 0.17, 0.20, 1)},
+		"suppress_input": true,
+		"far": 650.0,   # (2026-10-31) its far scenery stood past the 200 m default
+	},
 	# ── VOL 6 — Lake Palestine, the north boat ramp (re-homed off
 	# louisiana_road 2026-09-03): ch8's accounting on the dock.
 	"lake_palestine": {

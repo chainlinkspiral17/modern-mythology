@@ -188,7 +188,7 @@ light_color = Color(1, 0.90, 0.74, 1)
 light_energy = 0.9
 shadow_enabled = false
 
-[node name="Sun__vehicle_cab_side" type="DirectionalLight3D" parent="."]
+[node name="Sun__vehicle_cab_side__vehicle_cab_side_storm" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 0, 4, 0)
 light_color = Color(1, 0.90, 0.74, 1)
 light_energy = 0.9
@@ -218,7 +218,7 @@ shadow_enabled = false
 ; Practicals: the dome light over the rear bench, the phone screen
 ; in the dash cradle, the radio display.
 
-[node name="Sky_Fill__vehicle_cab_side" type="DirectionalLight3D" parent="."]
+[node name="Sky_Fill__vehicle_cab_side__vehicle_cab_side_storm" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.707, -0.5, 0.5, 0, 0.707, 0.707, -0.707, -0.5, 0.5, 0, 4, 5)
 light_color = Color(0.74, 0.80, 0.92, 1)
 light_energy = 0.5
@@ -673,10 +673,22 @@ position = Vector3(7.614, 1.612, 4.612)
 rotation = Vector3(-0.2618, 1.0472, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) vehicle_cab_side's frame in vehicle_cab_side_storm
+[node name="shot_closeup_person__vehicle_cab_side_storm" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(7.614, 1.612, 4.612)
+rotation = Vector3(-0.2618, 1.0472, 0.0)
+metadata/fov = 45.0
+
 
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
 [node name="shot_closeup_person_b__vehicle_cab_side" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(4.711, 1.250, 2.936)
+rotation = Vector3(0.0000, -2.0944, 0.0)
+metadata/fov = 45.0
+
+; (view_twin) vehicle_cab_side's frame in vehicle_cab_side_storm
+[node name="shot_closeup_person_b__vehicle_cab_side_storm" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(4.711, 1.250, 2.936)
 rotation = Vector3(0.0000, -2.0944, 0.0)
 metadata/fov = 45.0
