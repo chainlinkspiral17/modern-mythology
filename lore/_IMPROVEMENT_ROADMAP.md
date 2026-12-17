@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-17 · pass 737: Finn's carved bell, in the bedroom where the text has it.**
+- vol 7 ch18 n7-20 is in the bedroom ("The bedroom at sixty-something ...
+  He held it up to the bedroom's ceiling light"); the `insert cedar` cut
+  across the flat to the kitchen desk, where pass 473 had set the piece.
+  Builder: the carved cedar (tagged to finn_apartment_night_stick only) on
+  the nightstand's free corner beside the reader. Marker: from beside the
+  bed's head, down onto the nightstand. A practical for the reader's
+  screen ("the reader on the side table beeping the end-of-stick beep"):
+  the nightstand top was black, the ceiling light 3 m off across the bed.
+  Rendered: the cedar and its bell read on the nightstand in the screen's
+  light. **Deck must REBUILD finn_apartment.**
+- LESSON (tools): a builder run here (`bpyenv`) writes the GLB, but Godot
+  draws the import cached in `.godot/imported` until `--import` runs. The
+  first render after the build showed the old layout, and a camera probe
+  of my own gave frames I could not explain (not resolved). Build, then
+  import, then render, and read the frame through VnLineShot.
+- Draft targets: n18's "held it up to the ceiling light" could cut to
+  Finn's hand raised under the light (a closeup marker in the bedroom),
+  not the nightstand again.
+
 **2026-12-17 · pass 736: the nights re-read as the game draws them; a gate so the tools cannot lose the mood again.**
 - `tools/MoodLightsGate` (headless, in the scoped suite when MoodCycler,
   Background3D, VnDirector or the render tools change): loads Tem's porch

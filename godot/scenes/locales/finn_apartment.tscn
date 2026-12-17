@@ -415,9 +415,20 @@ position = Vector3(1.150, 1.250, -1.650)
 rotation = Vector3(-0.6400, 0.7069, 0.0)
 metadata/fov = 40.0
 
+; (pass 737) the reader on the nightstand, lit: "The reader on the side table beeping
+; the end-of-stick beep" (ch18 n7). Its screen is the light on the nightstand top,
+; where the carved cedar is; the ceiling light is 3 m off across the bed.
+[node name="Reader_Screen_Practical__finn_apartment_night_stick" type="OmniLight3D" parent="."]
+position = Vector3(-3.790, 0.640, -6.590)
+light_color = Color(0.62, 0.76, 1.0, 1)
+light_energy = 0.55
+shadow_enabled = false
+omni_range = 1.2
+
+; (pass 737) the carved cedar on the nightstand (ch18 is in the bedroom), from beside the bed's head
 [node name="shot_insert_cedar__finn_apartment_night_stick" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.500, 1.020, -0.880)
-rotation = Vector3(-0.5833, 2.8198, 0.0)
+position = Vector3(-3.530, 0.850, -6.580)
+rotation = Vector3(-0.5880, 1.5950, 0.0)
 metadata/fov = 34.0
 
 [node name="shot_insert_phone" type="Marker3D" parent="." groups=["vn_shot"]]
