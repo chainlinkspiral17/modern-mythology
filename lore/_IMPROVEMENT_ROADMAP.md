@@ -3835,6 +3835,23 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 745: Diego asleep by day; a lesson on style packs.**
+- vol 6 ch17_porch n71, the Friday-morning roll call: "Diego, who had
+  gotten home at eight thirty [from the night shift] and had eaten eggs
+  with his grandmother and had climbed into bed by nine, is asleep." The
+  line dissolved to his bedroom in full morning light. `diego_bedroom_blackout`
+  (the curtains he sleeps his days behind, ch10 and ch23).
+- Lighting playbook: a `[mood:]` name may be a style pack carrying a
+  lighting preset; read its `lighting` before writing it on a line.
+- Read and kept (direction c252-c253): the pharmacy, the Briar Falls van
+  in neon line, Gloria by the road, the beach at night, Jimmy's call, the
+  armory park at dusk, the shotgun desk by candle, Bill and the crossword,
+  Diego's letter, the bindery, Jesse's bed; the lighthouse stair, the New
+  Orleans letter, the cicadas through Jesse's window, the visiting bench,
+  Ben home at 5:41, the Millers' microwave plate, Sam's 03:03 dream, Sam's
+  list, Gracie and Daisy, Kai's phone in the truck, Lena's bread, the one
+  wheel.
+
 **2026-12-18 · pass 744: a memory was a black frame; the safehouse porch at dusk.**
 - `memory_warm` is a style pack: the `silent_film_12` grade AND the
   `candlelight` lighting preset (directionals x0.15, ambient 0.28 brown, a

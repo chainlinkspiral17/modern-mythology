@@ -151,6 +151,19 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-18 · a style pack moves the lights; a mood name can hide a lighting preset (pass 744)
+
+- `[mood:X]` takes a STYLE_PACKS name first. A pack is a grade AND a
+  lighting preset (`"lighting": "candlelight"`: directionals x0.15, a
+  brown ambient, a black sky). `memory_warm` read as a colour treatment
+  and was written on four memories, two of them outdoors by day; the farm
+  in vol 2 ch1 played black in the game. A pack meant as a look over any
+  room takes `scene_default` lighting.
+- Before writing a pack name on a line, read its `lighting`. Before adding
+  a pack, decide whether it is a look (scene_default) or a time of day.
+- Pass 735's lesson made this visible: the render tools could not see a
+  lighting preset until the mood reached the room's lights.
+
 ### 2026-12-17 · a tool must put the room where the game puts it (pass 735)
 
 - `MoodCycler` found its lights from `get_tree().current_scene`. The game

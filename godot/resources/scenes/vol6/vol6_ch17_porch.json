@@ -357,7 +357,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:diego_bedroom dissolve][shot:establish~]Elsewhere in town, Diego, who had gotten home at eight thirty and had eaten eggs with his grandmother and had climbed into bed by nine, is asleep.",
+   "text": "[view:diego_bedroom_blackout dissolve][shot:establish~]Elsewhere in town, Diego, who had gotten home at eight thirty and had eaten eggs with his grandmother and had climbed into bed by nine, is asleep.",
    "voice": "assets/audio/voice/vol6_ch17_porch/071.mp3"
   },
   {
