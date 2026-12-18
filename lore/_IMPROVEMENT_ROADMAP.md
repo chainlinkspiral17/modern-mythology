@@ -3835,6 +3835,29 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 748: the rings round every lamp.**
+- Under the painter (every VN room) MoodCycler held a mood's palette at
+  24 levels with the dither off: a lamp's falloff across a plain wall
+  stepped into concentric rings, and warm darks rounded per channel into
+  green and magenta blotches. The palette is 256 under the paint now (no
+  quantizing; the painter's brush is the texture); the RMB strata warble
+  follows it. Shader playbook lesson.
+- A/B (mean / darkest 5 %, 0-255): Hans's bakery 133 / 52 → 133 / 55,
+  rings gone; Centro's break room 99 → 102, its green-and-orange wall
+  bands gone; vol 7 ch4 n132, Eddvard's bowl on the table by the lamp,
+  41 → 52, the green band across the table gone; Ben's dark room 21 → 25;
+  Diego's room with the letter, the Vinton taqueria: no visible change
+  beyond the bands.
+- Found by ranking 684 frames from the c200-c256 batches by their black
+  level: the top of the list was the bakery's orange rings, the taqueria,
+  the break room, the safehouse's green walls (the salty_tome alley wall
+  frames above them are the face picture's placeholder: left alone).
+- DRAFT 749+ TARGETS: the warm interiors still wash orange from the lamp
+  colour and a warm ambient together (Hans's bakery ovens, the taqueria,
+  the Salty Tome kitchenette); measure their ambient against their keys.
+  The face-on-the-wall insert is blurred round the placeholder: check it
+  once the picture is in.
+
 **2026-12-18 · pass 747: the grey veil was height fog.**
 - The washed-out exteriors: seven locale environments carried Godot height
   fog (fog_height 6-8 m, density 0.04-0.10), which veils every fragment

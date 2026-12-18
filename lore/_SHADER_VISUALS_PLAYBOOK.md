@@ -242,6 +242,23 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · no quantizer under the paint (pass 748)
+
+- Under the VN's painter, MoodCycler raised a mood's palette to 24 and
+  turned its dither off. 24 levels per channel step a lamp's falloff
+  across a plain wall into rings 4 % apart, and per-channel rounding of a
+  warm-dark gradient throws green and magenta blotches (Tem's candlelit
+  table in vol 7 ch4 had a green band across it). demoscene_post's dither
+  adds `bayer * dither_strength * 0.06`: at the mood values (0.02-0.3) it
+  is far under one step and never hid a band anyway.
+- Under the paint the palette is 256 now: no quantizing; the painter's
+  brush is the texture. Mean brightness moves 0-3 levels (the floor
+  bias); the dark rooms gain a few (ch4's table 41 → 52 mean).
+- Outside the paint (3D exploration, slowsticks, CP, the gauntlet) the
+  quantizer is unchanged. If it ever needs to lose its rings there, the
+  dither must be about one palette step: `floor(col * P + bayer)`, which
+  also keeps the floor's mean.
+
 ### 2026-12-18 · the trail does not land on a picture, or leave one
 
 - The Deck's screenshots of the Missing Link's menu board: SANDERLING EGGS

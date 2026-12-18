@@ -2035,7 +2035,7 @@ func _apply_warble(strata_warble: float, osc: float, pulse: float) -> void:
 		"chromatic_aberration": base["aberration"] + aberration_boost,
 		"dither_strength":      clamp(base["dither"] + dither_boost, 0.0, 1.0),
 		"scanline_strength":    clamp(base["scanline"] + scanline_boost, 0.0, 1.0),
-		"palette_size":         base["palette"],
+		"palette_size":         256.0 if painted else float(base["palette"]),   # (pass 748) as _apply
 	})
 
 
@@ -2073,7 +2073,12 @@ func _apply(preset_in: Dictionary) -> void:
 		nl.visible = night > 0.0
 	if painted:
 		preset = preset_in.duplicate()
-		preset["palette"] = maxf(float(preset.get("palette", 12.0)), 24.0)
+		# (pass 748) no quantizing under the paint at all. At 24 levels a lamp's
+		# falloff across a plain wall stepped into rings (4 % apart: the bakery's
+		# back wall, the taqueria, the break room read as targets round every
+		# lamp) and the dither that would hide them is off here. 256 is the
+		# screen's own depth: the painter's brush is the picture's texture.
+		preset["palette"] = 256.0
 		preset["dither"] = 0.0
 		preset["scanline"] = 0.0
 		preset["aberration"] = 0.0
