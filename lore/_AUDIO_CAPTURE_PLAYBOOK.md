@@ -186,6 +186,25 @@ context keeps running into a fake sink, and the meters still move.
 
 ## Recent lessons
 
+### 2026-12-18 · the Drive's public-domain / Creative Commons music, placed by file id
+
+- The user: "more music in the public domain and creative commons folder on
+  the drive. feel free to assign and incorporate into the visual novel."
+  `godot/resources/music/pd_cc_placements.json` fills 30 EXISTING catalog
+  tracks (their `src`, unchanged: no catalog or direction edit) with files
+  from `My Drive/public domain and creative commons tunes`, each with its
+  licence, credit and a flag (`none` cleared, `license_check` unverified,
+  `third_party` someone's copyright by the user's leave).
+- `python3 godot/tools/music_pd_pull.py` brings them to the Deck: a
+  drive-read (`rclone backend copyid` by file id through `gdrive_ro`) to the
+  src's stem with the file's own extension (AudioMgr plays .ogg / .wav /
+  .mp3 there) and a `.credits.txt` beside it. `--list` shows the plan.
+- `music_release_check.py` lists the flagged ones and `--strip` removes them
+  before an export, as it does the third-party temps.
+- The folder carries no licence files: about half of it is commercial
+  music, and the CC variants are unverified (inventory section 7). Check a
+  licence at its source before a release counts on it.
+
 ### 2026-10-27 — a `.wav` src falls back to its temp too
 
 **Context:** Twelve locale ambient beds (`locale_ambient.json`) name a

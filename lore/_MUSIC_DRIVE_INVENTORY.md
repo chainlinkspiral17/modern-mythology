@@ -802,3 +802,723 @@ These pairings are inferred from names. Confirm them against the scene text befo
 - Decide whether third-party placeholders may play as-is. If yes, that needs a flagged as-is import (a tool change, section 5).
 - Once picks land: the "+name" edits in `project/vn-music.jsx` / `direction.json` (rows 1 and 13, the section 6 wins, the Vol 4 zine family), then `music_direction.py validate` and the coverage audit.
 - A second Drive sweep by folder walk (not search) if the user wants certainty that nothing was missed.
+
+## 7 (follow-up). `My Drive/public domain and creative commons tunes`: files and licences
+
+**What the folder holds.** It was created 2026-12-18 and holds **671 MP3s** in 93 subfolders.
+- It has **no README, licence, credits or Internet Archive metadata file**, and the files carry no Drive description. Licence calls therefore come from collection names plus what is publicly known about each artist; "unverified" means check the release page before marking a file cleared.
+- Despite its name, **about half of the folder (334 of 671 files) is commercial, all-rights-reserved music**: the Taproot box, Human League albums, a Radiohead bootleg, the Deftones demo, Peterpan, 80s Italo hits, a JoJo anime theme, DJ mixes and a game soundtrack. Those can only be flagged placeholders.
+- The placements (30 catalog tracks) are in `pd_cc_placements.json` next to this file.
+
+**No flagged as-is path, again.** CC0 files can go in as-is with `field_ingest.py fill`, and so can CC-BY / BY-SA ones once verified, with the credit kept. Everything flagged `license_check` or `third_party` has no tool path that keeps the recording unaltered *and* flags it: the AUDIO DIRECTOR transforms it, and `fill` doesn't flag (section 5).
+- ND licences forbid derivatives, so a REMIX of an ND track is itself a derivative. NC forbids commercial use.
+- No tool records an attribution string for a real fill. The credits need a home, for example the catalog's `composer` field via `project/vn-music.jsx`.
+
+| Collection | Files | Licence (best call) | Flag | Evidence |
+|---|---|---|---|---|
+| `Wisp` | 158 | unknown (lean all-rights-reserved) | license_check | the IDM artist Wisp's discography (20 releases); no licence evidence, and the artist has label releases — 'SAW 2 Reworked' reworks Aphex Twin material |
+| `Taproot-Besides-8CD-2018-FLAC` | 115 | all rights reserved | third_party | Taproot's 8-CD B-sides/demos set (commercial band) |
+| `mp3` | 96 | all rights reserved (presumed) | third_party | a video-game soundtrack (cues for Central Ossex, Hollowers Guild, Nox's Bayou, Thorne — they match Yacht Club Games' Mina the Hollower); commercial |
+| `ecaclv2` | 81 | unknown | license_check | 'Exquisite Corpse Audio Chain Letter' vol 2, a collaborative chain-letter collage archive; no licence file in the Drive |
+| `The Human League` | 57 | all rights reserved | third_party | The Human League albums/rarities (commercial) |
+| `auboutdufil-archives` | 45 | CC (variant unverified) | license_check | a mirror of the au bout du fil blog's Creative Commons picks; each track's CC variant (BY / BY-SA / BY-NC …) lives on its release page, not in the Drive |
+| `Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)` | 28 | all rights reserved | third_party | a soundboard bootleg of Radiohead's 2006 Bonnaroo set — copyrighted songs; a bootleg is not a licence |
+| `deftoneslikelinus1993` | 15 | all rights reserved | third_party | Deftones' 1993 'Like Linus' demo (commercial band) |
+| `LeSangDesHommes` | 14 | unknown | license_check | archive item of a French band (Le Sang des Hommes); no licence evidence |
+| `(top level)` | 13 | all rights reserved | third_party | 6 80s Italo-disco singles, the JoJo 'Pillar Men' theme, 4 Mike Dred DJ mixtapes, 2 deep-house DJ mixes |
+| `Monplaisir-FreeToUse` | 13 | CC0 | none | Monplaisir publishes his catalogue as CC0 (public-domain dedication); the album is literally 'Free To Use'. Verify on the release page |
+| `grave-house` | 12 | unknown | license_check | archive item (horror-synth titles); no licence evidence |
+| `Nickolai-theInstallment` | 11 | unknown | license_check | netlabel-style archive item; no licence evidence in the Drive |
+| `peterpan-bintang-di-surga` | 10 | all rights reserved | third_party | Peterpan's album Bintang di Surga (commercial) |
+| `The Leon Suites` | 3 | unknown | license_check | three long suites; no artist or licence evidence |
+
+**Every file** (path under the folder · licence · flag · file id). Rows marked `→ <catalog id>` are placed.
+
+<details><summary>671 files</summary>
+
+| path | MB | licence | flag | file id | placed |
+|---|---|---|---|---|---|
+| 01. Lee Marrow - Don't Stop The Music ( 1987 ).mp3 | 14.5 | all rights reserved | third_party | `1FmkzaaMKunyhk7LMlaFl-ZUOiHvzOU96` |  |
+| 05. Radiorama - Vampires ( 1986 ).mp3 | 15.1 | all rights reserved | third_party | `1IoHsR6x4jfocjW1poG1pv29oklRiAN7I` |  |
+| 08. Laserdance - Humanoid Invasion ( Original Mix 1986 ).mp3 | 17.4 | all rights reserved | third_party | `18N7VF3rXvC_IP5dBPfjwEWwG0jtfyfFj` |  |
+| 10. C.C. Catch - Soul Survivor ( Long Version - Survivor Mix 1987 ).mp3 | 12.8 | all rights reserved | third_party | `1EM0EoB494m-4TjH_slm_oC2D3--2QYL9` |  |
+| 11. Alphaville - Big In Japan ( 1984 ).mp3 | 11.5 | all rights reserved | third_party | `1N-IhhnsLjAIB93BCzOR1m-Abwm1cPImQ` | → vol3_coast_radio |
+| 12. Baltimora - Tarzan Boy ( 1984 ).mp3 | 9.2 | all rights reserved | third_party | `1XZiIPYfoJjTJ2J7ABSeZmkYYgxKyDtfv` |  |
+| Awaken Pillar Men Theme.mp3 | 4.8 | all rights reserved | third_party | `1aBT-v7-eIibvUCFUUKoO3tzKdJN2JXzV` |  |
+| MC_Deep_House_A.mp3 | 111.4 | all rights reserved (presumed) | third_party | `1n4RJ1azmgy8sCjg9yiqmzOoYv6J0anbj` |  |
+| MC_Deep_House_B.mp3 | 112.9 | all rights reserved (presumed) | third_party | `1XJwPC7sycBhp5nAauQgPI_rT3eCseagO` |  |
+| MikeDredOriginalMixTapes_16.mp3 | 90.1 | all rights reserved (presumed) | third_party | `1q0mYvTTn1ZMNwjKishPjI7HGWcnYr9Sc` |  |
+| MikeDredOriginalMixTapes_19.mp3 | 99.1 | all rights reserved (presumed) | third_party | `1xP9DBgnG2877FWDPeaRijr3p7-QCgdbA` |  |
+| MikeDredOriginalMixTapes_21.mp3 | 93.7 | all rights reserved (presumed) | third_party | `1UYluwtccFAw6dFK0jvZggGd8RMXHNv1C` |  |
+| MikeDredOriginalMixTapes_Pro02.mp3 | 92.1 | all rights reserved (presumed) | third_party | `1d14AqAes6Faxb97jmiz_8kWwuUF1w6DM` |  |
+| LeSangDesHommes/01 - Intro Saxo-Lsdh N°1-L'Esnad Vaudou.mp3 | 20.0 | unknown | license_check | `1tNbDSL5_2KWxt8npHebFZmjFr8vUL4u7` |  |
+| LeSangDesHommes/02 - Le Vampire Est Las-Lsdh N°2.mp3 | 10.8 | unknown | license_check | `1HIVIl0hpY7TzWwhOXy1dwBa-KlSHSmXp` |  |
+| LeSangDesHommes/03 - Dorque.mp3 | 11.9 | unknown | license_check | `1WX8n0mowHzdK5x9ZOF--PIERL5XEeEzK` |  |
+| LeSangDesHommes/04 - Sans Requin.mp3 | 6.7 | unknown | license_check | `1KqyqXREVjw00X2PwMrnrbx5Bk_5tEGNN` |  |
+| LeSangDesHommes/05 - Lsdh N°3-Plus personne.mp3 | 10.8 | unknown | license_check | `1tB6oyoITXv_qDDbXZLynNfByRtYS11JI` |  |
+| LeSangDesHommes/06 - L'Escargot-Lsdh N°4.mp3 | 11.7 | unknown | license_check | `1AL22LrBGl5PiJrzU-jkYYqwYFkz7Qk0d` |  |
+| LeSangDesHommes/07 - Dans La Tête.mp3 | 7.7 | unknown | license_check | `1PjBPTmnOUiGR1PYSKapBOiMKwt5GrrOl` |  |
+| LeSangDesHommes/08 - Landru.mp3 | 13.9 | unknown | license_check | `1yVH5pafnl_15TzDNDoLMR4SgD-c7DnoT` |  |
+| LeSangDesHommes/09 - J'Attends.mp3 | 8.2 | unknown | license_check | `1ARwB7b3K7Ig7Zk_gV99PMqcO8T8WOelZ` |  |
+| LeSangDesHommes/10 - Lsdh N°5-Arzew.mp3 | 8.1 | unknown | license_check | `18zwnEmhYjI0RcOu4LifsW2vwj3aeJ4D2` |  |
+| LeSangDesHommes/11 - Madame Rêve.mp3 | 8.6 | unknown | license_check | `1o3O0zUucf_gQdz1j42MXxtcl_v1MrDhf` |  |
+| LeSangDesHommes/12 - Il A Réussi.mp3 | 9.3 | unknown | license_check | `1rIbwynSQq35p7bdmoijbthjI_3murYnB` |  |
+| LeSangDesHommes/13 - Hiroshima.mp3 | 11.8 | unknown | license_check | `1GAYrdmtfxkNRrr3ylIoxJI5SRjUcY4Qi` |  |
+| LeSangDesHommes/14 - Lsdh N°6-Bouffer Les Mains-Le Sang Des Hommes.mp3 | 49.0 | unknown | license_check | `1k9R-gJKGshjA1R4NaMJetB-VgkXP0p6H` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 01 Free To Use 1.mp3 | 4.6 | CC0 | none | `1etMgGfUiRdptlmYR3bTsj4ZpoHpwnAcH` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 02 Free To Use 2.mp3 | 3.9 | CC0 | none | `1J4yCh4wexfLfl0wBB5ZcsrITTNX_WTea` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 03 Free To Use 3.mp3 | 4.6 | CC0 | none | `1hmQwt-avW_mH8g3DlN8Jz1KL7MO8Mvcy` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 04 Free To Use 4.mp3 | 1.9 | CC0 | none | `18fcREh4PfKGtELlR8q0ABPiVWXsOZD_-` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 05 Free To Use 5.mp3 | 2.0 | CC0 | none | `1w6qvhwMg3LHUl4bizJ7kOxUYaIDulrTh` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 06 Free To Use 6.mp3 | 2.3 | CC0 | none | `1SpGUhcwD7FbJe4CR8XMQ4JsVW1SPSamL` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 07 Free To Use 7.mp3 | 1.2 | CC0 | none | `1yzhRPz5QcDD6EJ-uwdNFNlz6wFhPcK7c` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 08 Free To Use 8.mp3 | 1.4 | CC0 | none | `1PHO4rvovtbs428YD7TIkU1QcX3FS59us` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 09 Free To Use 9.mp3 | 4.3 | CC0 | none | `1YIPCxeNK4E-QNkonsKyigrbJ165V8nFW` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 10 Free To Use 10.mp3 | 1.7 | CC0 | none | `1rrPQxYpDHwgdlGtIhcH0fWRh1Q54gajk` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 11 Free To Use 11.mp3 | 4.1 | CC0 | none | `1H5Hxr1UE2hLEiGfbijHDyRknd6ZkVQgl` | → vol4_machine_hum |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 12 Free To Use 12.mp3 | 3.1 | CC0 | none | `16Nbyr25WhQaK80V9Gh4cr9wQrH4-iK52` |  |
+| Monplaisir-FreeToUse/Monplaisir - Free To Use - 13 Free To Use 13.mp3 | 5.0 | CC0 | none | `1MSzxJXvXva5o0P3OH7GdcwqdXof_2n70` | → vol4_xerox_hum |
+| Nickolai-theInstallment/01WildRice.mp3 | 1.9 | unknown | license_check | `10_zFPf2KEgJVOFCdKPK35zmiq3VDUtdE` |  |
+| Nickolai-theInstallment/02Apricot.mp3 | 1.4 | unknown | license_check | `1WbWXf9lX1TcWd3nGVMPX3hUVnmnPsjOr` |  |
+| Nickolai-theInstallment/03Rutabegga.mp3 | 1.3 | unknown | license_check | `1ED7VPRt_EYF0PYBKLkl50p53sIKsXFtZ` |  |
+| Nickolai-theInstallment/04Msg.mp3 | 2.8 | unknown | license_check | `13L9It2rYQywcBTA4u-TVTZ6ZuXtenuSv` |  |
+| Nickolai-theInstallment/05Ricksha.mp3 | 2.0 | unknown | license_check | `1zoM06Yb6uaEGcULJd_-YHSqw6jwzB1Ua` |  |
+| Nickolai-theInstallment/06Celery.mp3 | 3.7 | unknown | license_check | `1S1kjgsCh2gPTltxyI2IQZdOTOa5fyngG` |  |
+| Nickolai-theInstallment/07Manhattans.mp3 | 2.2 | unknown | license_check | `1qCPFnzcUholHHIeaQUs1w9rJ1sA7jeQY` |  |
+| Nickolai-theInstallment/08PorkChops.mp3 | 2.1 | unknown | license_check | `1GQcbG2U47JP5dQXeUO8n9cA9a1EHJMKq` |  |
+| Nickolai-theInstallment/09KittyCat.mp3 | 1.3 | unknown | license_check | `1h1nlX8xRtAqJN2c5yzOjcaGs5soNwOQq` |  |
+| Nickolai-theInstallment/10Lag-time.mp3 | 2.3 | unknown | license_check | `1pf1FiTBVDWD05AAfRaP6W71AVjeu_Lyh` |  |
+| Nickolai-theInstallment/Turmeric.mp3 | 3.1 | unknown | license_check | `1S1c3grXJC67cOf48uZIBnA9ZVMJJfyAw` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/01 - There There.mp3 | 9.4 | all rights reserved | third_party | `12f-I5C5L-J5vFF19DAvoALKgfsqNk8tQ` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/02 - 2+2=5.mp3 | 5.8 | all rights reserved | third_party | `1irFhW4YqKYXjP-jit8cyLWXyg1zHsiy1` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/03 - 15 Step.mp3 | 7.4 | all rights reserved | third_party | `1AZIwoQ7A0zHg84s-577fnX0RKbTPLtt7` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/04 - Weird Fishes-Arpeggi.mp3 | 6.7 | all rights reserved | third_party | `1V8ycKEnQxzJmDCElitJWzo-6MQH0m5AC` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/05 - Exit Music (For A Film).mp3 | 6.6 | all rights reserved | third_party | `1LtXBtsr6YyYvjpl-iTZLl81Tn0dse4_0` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/06 - Kid A.mp3 | 5.4 | all rights reserved | third_party | `1lE-SIp-OCs_NjghbPKueuw6YrfoybHjN` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/07 - Dollars And Cents.mp3 | 8.1 | all rights reserved | third_party | `12VFC_LKcSjRjjTKLWVJNYgfmKGFF7zYx` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/08 - Videotape.mp3 | 7.3 | all rights reserved | third_party | `1DTCssgrBH3XoKrsGGHAZYpW_PC55ld-J` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/09 - No Surprises.mp3 | 6.3 | all rights reserved | third_party | `1oAvvXtCKONcMqxwyCGGcLJXYkrEhdpgN` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/10 - Paranoid Android.mp3 | 9.5 | all rights reserved | third_party | `1Pm25RRJcrZUTpkn0JolNYVJha5ft4eE-` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/11 - The Gloaming.mp3 | 5.6 | all rights reserved | third_party | `1tD7MdisZqt7ad1JVFh5O8ELxdh0kLw6E` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/12 - The National Anthem.mp3 | 6.9 | all rights reserved | third_party | `1kDtRWrxvgHtBXRv_DhKcoObsKNu-Ke2n` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/13 - Climbing Up The Walls.mp3 | 7.4 | all rights reserved | third_party | `1DpJx6dGnCwvYgnxiz_VXFbekPTi9q4j0` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/14 - Nude.mp3 | 7.1 | all rights reserved | third_party | `18rFusDsrLOqbSf2DnSOYL7mVYjgzNB84` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 01/15 - Street Spirit (Fade Out).mp3 | 6.5 | all rights reserved | third_party | `11jXLxnm4BvgLTetTIro89qwgbW49ZUza` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/02 - Myxomatosis.mp3 | 6.2 | all rights reserved | third_party | `1POL8L81B2pJhSdDRGExdChHDPT5XYeEW` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/03 - How To Disappear Completely.mp3 | 12.8 | all rights reserved | third_party | `1xDtg9sUxUWUg6Ay1Ao7zDN-rH4L8BMMr` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/04 - (Encore Break 1).mp3 | 1.2 | all rights reserved | third_party | `1Gk8Q6zk7v49ymvTqhRwzeYy3f3pNFaX9` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/05 - You And Whose Army.mp3 | 4.9 | all rights reserved | third_party | `1GjLwNK0V_4N9yX0fPQ1uHm7ko6N3tTim` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/06 - Pyramid Song.mp3 | 7.0 | all rights reserved | third_party | `1yjOzPsz_mTGiWEYMRBGcSqrhTnTyYdjR` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/08 - Fake Plastic Trees.mp3 | 7.6 | all rights reserved | third_party | `1XrfxTiLIbEZsja2ryoSP1DVThwFLVerg` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/09 - Bodysnatchers.mp3 | 7.7 | all rights reserved | third_party | `1yDHJVNHzVlfNjVG3kX_gQ9h8ZhLoR8ye` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/10 - Lucky.mp3 | 6.5 | all rights reserved | third_party | `1ZpCxGhg-svKMSKrWtV0wzCkqB8PVOamr` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/11 - Idioteque.mp3 | 7.4 | all rights reserved | third_party | `12Rd1NXd9iWLwmiAGCvP7_LQ41ODDMDbY` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/12 - Karma Police.mp3 | 7.7 | all rights reserved | third_party | `1z9pE6ahbCjor7Z0DEgLwe9lfscynxkiA` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/13 - (Encore Break 2).mp3 | 2.0 | all rights reserved | third_party | `1Rp5COVd3E6Rc1gR-7sZt5-igJFDhpBwe` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/14 - House Of Cards.mp3 | 8.5 | all rights reserved | third_party | `1C2PF_IB47P97cTxGQhC-dTFD99BAtok0` |  |
+| Radiohead 2006-06-17 Bonnaroo Festival (Fixed SBD)/Disc 02/15 - Everything In It's Right Place.mp3 | 12.9 | all rights reserved | third_party | `1yWsfDOXE4NGg6rqaAqu2RbqsP0BekgY5` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/02 - Str8 Edge.mp3 | 5.0 | all rights reserved | third_party | `1p-RqdmXC5xi4SfITcvYsj6nSiP99C0xc` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/03 - Can't Not.mp3 | 3.9 | all rights reserved | third_party | `1a8AcDMhgzfnoJGIDqZtnphaUerj-Qid8` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/04 - Sick.mp3 | 3.4 | all rights reserved | third_party | `1H5mn64TalKXA3F8FrEW1CMjRXC-UWY33` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/05 - Lowlife (V1997).mp3 | 5.6 | all rights reserved | third_party | `1dCUo5qy-wbTkqhXQQsyJyJxagH5m2FOr` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/06 - Negative Rein4sment.mp3 | 6.3 | all rights reserved | third_party | `1cajumrf0UvzvlYKecqfU1nrwifCf4Ey1` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/07 - Clueless.mp3 | 4.1 | all rights reserved | third_party | `1ufBkyLQQPtkWE9_XxO4j5GifOdeHLofZ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/08 - Sound Control.mp3 | 7.3 | all rights reserved | third_party | `1-PTUNclTorq0mW6gzrhs06kYqWSLvIYK` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/09 - 11 Months.mp3 | 5.2 | all rights reserved | third_party | `135MWanDvYf8Y_Z1JPWqGnHgkaZ4Jm7-z` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/10 - Scapegoat, Get Outta My Dreams.mp3 | 10.0 | all rights reserved | third_party | `1V96EeAdWKzXkxlXZHYpJkINMMhzU8Csp` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/11 - Lowlife (V1998).mp3 | 4.4 | all rights reserved | third_party | `13BW41OqLj9C-xz0z-T6fFK_KOw1krTRn` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/13 - Flatline.mp3 | 6.0 | all rights reserved | third_party | `1AvYnYMOwKgi1hUGBdfQCnOTl-QqrmPnS` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/14 - Fear To See.mp3 | 5.0 | all rights reserved | third_party | `1RexrMDWBcMuFTEWQrRyNZykHLM02lhSX` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD1-Independent/15 - Outro.mp3 | 1.2 | all rights reserved | third_party | `1kg7vPWlQxV5JWHI67y_HvyL3mYBKOtnB` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/02 - Thriftwhore.mp3 | 4.9 | all rights reserved | third_party | `1mjDf4lPftRz0UeB8Q7BPFXBizq7GJdZm` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/03 - 1 Nite Stand (Indep).mp3 | 4.9 | all rights reserved | third_party | `1NjxmUXOZ_68STqzkg4abwuUan1SlidrW` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/05 - Comeback (Indep).mp3 | 5.4 | all rights reserved | third_party | `11jpdsnxCqOeX2yIcK9hhvdi6XGTTDM70` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/06 - Mentobe (Indep).mp3 | 5.3 | all rights reserved | third_party | `1-EKv0UD2isu8npeiORgbzolD7a87kPD6` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/07 - Mirror's Reflection (Indep).mp3 | 4.4 | all rights reserved | third_party | `1gxFzKoDtJ_gdytFeskljd-0-HL5DxoFA` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/08 - Believed (Indep).mp3 | 6.6 | all rights reserved | third_party | `1kp5hytoYxwHVzm4E1EmqNP2TaZ_tP479` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/10 - Emotional Times (Demo).mp3 | 4.3 | all rights reserved | third_party | `1t44s3f_ubGaV0rHBRbj3XklJeDTDC-0p` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/11 - Impact (Demo).mp3 | 3.8 | all rights reserved | third_party | `1fVOU6hiSQlC0DdTAElrLNji0FHpmL7be` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/12 - Day By Day (Demo).mp3 | 4.6 | all rights reserved | third_party | `1gVCzSPUHUJwiUDYIhAWGxwBAdG3JrUpP` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/13 - Thriftwore (Demo).mp3 | 4.5 | all rights reserved | third_party | `1Smuvnxd4MWQRF1JRIXBjR3AIIslVxohy` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/14 - Mirror's Reflection (Live 1998).mp3 | 3.8 | all rights reserved | third_party | `1w_qTVkG9G_wSgOGUGi0XAQuH4VYY42zu` | → vol5_prelude_low_bar |
+| Taproot-Besides-8CD-2018-FLAC/CD2-Gift Era/15 - Again & Again (Live Studio).mp3 | 5.8 | all rights reserved | third_party | `1cjdLDe1o4aKNlwWcXCPJpDVegCusBSlj` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/03 - Can't Believe.mp3 | 5.1 | all rights reserved | third_party | `1IWbIOdQYXQjLNodNV4alchE3KMeMh2T9` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/04 - Indecisive.mp3 | 4.4 | all rights reserved | third_party | `1-qJQhZLIpgehCSCCfYDxNMXo80pw43IT` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/05 - Can You.mp3 | 4.3 | all rights reserved | third_party | `1K9FAONWDflVCD3fjAKB2wAF8TQRfAjrj` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/06 - Lie In My Sleep.mp3 | 4.3 | all rights reserved | third_party | `1NaS42dyA95Dd1tpjeJZV0rSbKFS0hQo-` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/07 - Head In The Clouds.mp3 | 3.7 | all rights reserved | third_party | `1jVN_alhD37HiCazw4b1M0zDhqn5EWstJ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/08 - What Can I Say.mp3 | 5.6 | all rights reserved | third_party | `1ap1ODgoZuZG2TR1lKc0B3LZQh0ZWhbjB` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/09 - Effort.mp3 | 4.6 | all rights reserved | third_party | `1AeRHq1595Aw6-1bYHkEQSCnFCfqIqSMW` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/10 - Free (Demo).mp3 | 5.1 | all rights reserved | third_party | `1cm_qhcoNFy-pucmHvVRwLTQsajodCww7` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/11 - On My Own.mp3 | 5.1 | all rights reserved | third_party | `1zsl60oyFJHIFiMqjU7UtGFrv6nELYKPU` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/12 - Quitter.mp3 | 5.5 | all rights reserved | third_party | `1LIDDn_g3o1Ba6PILels4bRhPzWTkqKdi` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD3-Welcome Era Part I/13 - Boy.mp3 | 3.8 | all rights reserved | third_party | `1JIHhXvtIKVYSG4XewMXi7y3Q2KLXA18N` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/04 - Strive.mp3 | 5.7 | all rights reserved | third_party | `10TAi8ZbSwZ2VxjPf2XwclmvcjKQXkOjq` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/05 - Get Me.mp3 | 5.1 | all rights reserved | third_party | `1DIUALwgqcsolSA_cmLhydIeQhgiwVoT_` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/07 - Like (Demo).mp3 | 5.4 | all rights reserved | third_party | `1KzWr1bd-q7kwrk2wj-w4rPXUnoUkEsDU` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/08 - Sumtimes (Demo).mp3 | 5.3 | all rights reserved | third_party | `1XegRXdSmF8HS_DSIEnuh6iH7GJg59FDY` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/09 - Art (Demo).mp3 | 4.3 | all rights reserved | third_party | `1EmFW4Ud-Apluwm3iKzVyxt04euhyOeo3` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/10 - Transparent (Demo).mp3 | 5.3 | all rights reserved | third_party | `1J5onjiUJtAmE53WVjIiifLwGDuxbo1kX` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/11 - Dreams (Live Studio).mp3 | 5.5 | all rights reserved | third_party | `1UFNly8AG1_QEg-w2HmQBbYNvuZAhwj4g` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/12 - Poem (Live Studio).mp3 | 4.7 | all rights reserved | third_party | `17s3RrR1LvN69FMHMegkiM8TExhY2avJJ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/13 - Again & Again, Myself (Live Studio).mp3 | 10.1 | all rights reserved | third_party | `12l7oTuVduzzEZN7ATqEsFVMhWha4Nr5e` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD4-Welcome Era Part II/14 - Dreams, Poem (Live Studio).mp3 | 9.0 | all rights reserved | third_party | `1x_kGssNIy6rX1CA6Ztb73NaCBm3yWi8J` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/04 - Blue-Sky Research (Full Song).mp3 | 4.5 | all rights reserved | third_party | `1-6BO7uSLVFMdQ9y4XDxskWUqIeScXRkJ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/07 - Crying Tree.mp3 | 4.1 | all rights reserved | third_party | `1c9m-WCW4zVFkXLAsQOJjPigw9QWmnKaO` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/08 - Untitled 1 BSR.mp3 | 4.8 | all rights reserved | third_party | `12cEKUMX14TNr_VpfXE7XPD6cJpKL1jpt` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/09 - Nothing's What It Seems.mp3 | 4.4 | all rights reserved | third_party | `1v5eeDEhbE8ZOqIVGX1Y7S_CgcywUdqeR` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/10 - Bass Intro.mp3 | 4.5 | all rights reserved | third_party | `1S_7n7gm1mIqf7-4II3ycHvfgfSr1nAS_` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/11 - April Suits (Demo).mp3 | 4.5 | all rights reserved | third_party | `1o_YmyyksdoB4OyvN5Ce6oxkOdMXwtlmm` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/12 - Violent Seas (Early Demo).mp3 | 6.2 | all rights reserved | third_party | `1GKhesOhdTz78bp6n4CJMnSk7kc_QkG1k` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/13 - I Will Not Fall For You (Demo).mp3 | 4.5 | all rights reserved | third_party | `1xVuxCRKPF_vRZ7py_8yXd3t2Q8rNvIGw` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/14 - Nightmare (Demo).mp3 | 4.9 | all rights reserved | third_party | `1fg4LNOEJe2cnA9BdO5I2jy_a5uP3WbMp` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/15 - Forever Endeavor (Demo).mp3 | 5.5 | all rights reserved | third_party | `1zuBBLjaxNik1U8cP6cky1e2b0zSOKPFB` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/16 - Untitled 2 BSR.mp3 | 3.8 | all rights reserved | third_party | `1B44eYMGhmYk0s5bR8wUX6_QjxW5mWXY5` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/17 - Untitled 3 BSR.mp3 | 4.4 | all rights reserved | third_party | `10HT572_YAMcJmRtPE-hljyo4n1elGPyC` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD5-Blue-Sky Research Part I/18 - Birthday (Live Acoustic).mp3 | 6.0 | all rights reserved | third_party | `11_3MrM0BYGHHUbQKXfKFcgYVQV9YCc8Z` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/01 - Who's To Say.mp3 | 4.3 | all rights reserved | third_party | `1rLY-IICABhDVIXsCz6vkANzH8WRtfX8y` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/02 - So Eager (Rough Mix Entended Bridge).mp3 | 6.0 | all rights reserved | third_party | `1I4-2-oazCdaXHHhZyPYgX_rpR-4oD7KW` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/03 - Push And Pull.mp3 | 5.1 | all rights reserved | third_party | `1W1laIxKIAF7aSiE_pRMt9CdYmJJ_-w_Z` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/04 - Sock Party.mp3 | 3.9 | all rights reserved | third_party | `19740_ux90h_lHUJIrLn7MCx_iuuUIZBB` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/05 - Inside You.mp3 | 3.9 | all rights reserved | third_party | `1mWYKVW4-VJF1tZXIRlHor6mFRafYSLFJ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/06 - Be.mp3 | 5.9 | all rights reserved | third_party | `1a5vmg4DTgLI_7-8zHkzNEk7DsTjphWEW` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/07 - State Of Affairs.mp3 | 4.4 | all rights reserved | third_party | `1ouOcXJRgkIZmY91Ef2PoCJd6Fk-US75V` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/08 - Thank You.mp3 | 5.4 | all rights reserved | third_party | `1adRUIzeA69g6urBNQyw5mEgBQGRnpVk4` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/09 - Untitled 4 BSR.mp3 | 4.3 | all rights reserved | third_party | `1S4hAL1gqvN9aXq12KepIgjZGFAUGveek` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/10 - Promise (Demo).mp3 | 4.9 | all rights reserved | third_party | `1NgjR6YYz7mydHxWHBnGnAQx0pjIe6f3w` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/11 - Calling (Reverse Drums Demo).mp3 | 5.0 | all rights reserved | third_party | `12F3CmpOsckk0foCgwIzhJXKd2BlHSPP4` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/12 - Violent Seas (Demo).mp3 | 4.7 | all rights reserved | third_party | `1kOn4JwdkqbWeuRwnQPQC7bAyN5pPVmSE` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/13 - She (Demo).mp3 | 4.6 | all rights reserved | third_party | `1ahaJH2R6VfbC4p9Oyt7VvZMHvMWknkQ6` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/14 - Lost In The Woods (Demo).mp3 | 4.5 | all rights reserved | third_party | `1V_sMmE08rJjEGD_TwCvxSJwFLJz-4nen` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/15 - Untitled 5 BSR.mp3 | 3.6 | all rights reserved | third_party | `10uvUecjqLI36e8fPebvItAERxrc7tN1g` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/16 - Untitled 6 BSR.mp3 | 4.4 | all rights reserved | third_party | `1ETBsAfcbL2LHA4CTEHabMTkxGFiUqwRg` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/17 - Untitled 7 BSR.mp3 | 5.3 | all rights reserved | third_party | `1bpB1PAQf7YZ2lvtHEWfczP2run0241wI` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/18 - Untitled 8 BSR.mp3 | 5.2 | all rights reserved | third_party | `1Ft2zf3sAlUS1mg-HuEPB9lXR455Thne9` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD6-Blue-Sky Research Era Part II/19 - Shenanigans.mp3 | 2.4 | all rights reserved | third_party | `1s7qS5XM1IOGKsUvQc7UdivnWgds1noI5` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/02 - Made A Choice.mp3 | 5.1 | all rights reserved | third_party | `1OYWTsNfkFG1Cc1_Ocyofg-mu-qG8-eFi` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/03 - No One.mp3 | 6.6 | all rights reserved | third_party | `1p0_cDLY4YSoPl8sHJJuBlBSLr65yNxaZ` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/04 - Sick Of The Suffering.mp3 | 5.5 | all rights reserved | third_party | `1Gc326c1eEC-uV1vYNNXJtykxqfftUYcj` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/05 - These Eyes.mp3 | 3.7 | all rights reserved | third_party | `1r_Rs_XXDa6RXBke45z4IN1KfzAvxAePI` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/06 - Children Close Your Eyes.mp3 | 4.0 | all rights reserved | third_party | `1waeucnytpi7l2lgMGh5JMpVSzOKukBEP` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/07 - All Along.mp3 | 4.6 | all rights reserved | third_party | `1Je1GhJ6fuhA2B4JWSApeWAT7o5aDvTIj` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/08 - It's Natural (Stephen Only Version).mp3 | 5.0 | all rights reserved | third_party | `1FVfMBctVq3guWbSlsgAXM38re9C5s_3C` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/09 - As One (Demo V1).mp3 | 5.3 | all rights reserved | third_party | `1xpvkLs-Q84LEtD_anmDU3PP2QCm1XhaL` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/10 - As One (Demo V2).mp3 | 6.7 | all rights reserved | third_party | `1ldeianOJAEsbyj1mev4O_9-qA8C1doST` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/11 - As One (Demo V3).mp3 | 5.1 | all rights reserved | third_party | `1FvOBpgrTC7uLVvDHBWvNKFzKisfaO6If` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/12 - Hand That Holds True (Partial Demo).mp3 | 1.8 | all rights reserved | third_party | `1JV4oKcIQ3_DPbanoUMtBBYKbx2LlFuKE` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/13 - It's Natural (Early Demo).mp3 | 5.5 | all rights reserved | third_party | `1_o0bYuWvfVYbCXI2EAKAvHm34Z4_7Kks` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/14 - It's Natural (Later Demo).mp3 | 5.2 | all rights reserved | third_party | `1ltQJuD7GylruLGrstOY8wIDuwW7pUtxq` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/15 - These Walls V2.mp3 | 4.4 | all rights reserved | third_party | `1C7YQ1Tu6bA2iAUk2W1HL0D-0wTKbDioR` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/16 - These Walls (Demo).mp3 | 4.5 | all rights reserved | third_party | `1SWnbRbGJJiUn5iPcgtciq0wo8KJ3qa5x` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/17 - Untitled 1 OLRH.mp3 | 5.3 | all rights reserved | third_party | `1M-jjIfmkbzXGjQnz6X2t0k1Jf-Xn9kR5` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/18 - Untitled 2 OLRH.mp3 | 5.2 | all rights reserved | third_party | `1vDbEqizb-1LiS-q6c9XT4Km75JV0gHS_` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD7-Our Long Road Home Era Part I/19 - Untitled 3 OLRH.mp3 | 5.6 | all rights reserved | third_party | `1if_I51nrpSttCmGgph670CaheqJvkb9H` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/02 - Episode 1.mp3 | 4.4 | all rights reserved | third_party | `1OWFYihOmxeXHmD0Plv77W81AxGlio5r8` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/03 - Episode 2.mp3 | 5.6 | all rights reserved | third_party | `1nsGO7EvuuE6nzv52Py-S_D56IFxX4GT3` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/04 - Episode 3.mp3 | 5.2 | all rights reserved | third_party | `183tMmlmpYkyV39jQrU4WWZJGqXchr5Mx` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/05 - Episode 4.mp3 | 6.0 | all rights reserved | third_party | `16mW_JY9hArBtZE3WnXV0tbYHrA19BYvE` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/06 - Goodnight Goodbye.mp3 | 4.0 | all rights reserved | third_party | `1-PJck0LLcmo6CogRHTlBshpisdRDt5To` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/07 - Wherever I Stand (Early Demo).mp3 | 4.5 | all rights reserved | third_party | `1zrKsI2ZZ44IHL7K135swa65BCt1A5Sj4` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/08 - Wherever I Stand (Later Demo).mp3 | 5.0 | all rights reserved | third_party | `1FSBWINO2q_U2UdB-wecKYh_19JNbDjAs` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/09 - You're Not Home Tonight (Early Demo).mp3 | 4.4 | all rights reserved | third_party | `1pa_k4e4a3wTjj857m7OJcvGH8JA3yBed` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/10 - You're Not Home Tonight (Later Demo).mp3 | 4.4 | all rights reserved | third_party | `1BiiozWJnGPuSmNtqABwAUGUFbWRuweC2` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/11 - Wake Up (Demo).mp3 | 5.4 | all rights reserved | third_party | `12TVHZHSCAzP_UuLSI7DWs6eQJT5st5GX` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/12 - Be The 1 (Early Demo).mp3 | 4.9 | all rights reserved | third_party | `1OduW_srYyW6M0NHvcXq1wZdlDZ01yfHp` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/13 - Be The 1 (Later Demo).mp3 | 4.7 | all rights reserved | third_party | `1O99kAvta196J0f3H6rY96K18Cn7jIJAr` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/14 - Footprints (Early Demo).mp3 | 4.9 | all rights reserved | third_party | `15GrbZUjn9xeLH-x-xOlRgXuPXgUl8nxt` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/15 - Blessings (Footprints Demo).mp3 | 4.9 | all rights reserved | third_party | `1dmWG5fSUV-dU3TwXjzdQA3qxyYzANL9S` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/16 - Untitled 4 OLRH.mp3 | 2.5 | all rights reserved | third_party | `1zVwUNG4Gr7trP61NiJqaC7eOSCyVYJkF` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/17 - Untitled 5 OLRH.mp3 | 6.5 | all rights reserved | third_party | `1Wiks5erBKhBjkIjSwcmH-QlKR9dwI7Jk` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/18 - Untitled 6 OLRH.mp3 | 4.1 | all rights reserved | third_party | `1kJO1qPHNNKRlvDn6I33nN0J8bErlJEcN` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/19 - You're Not Home Tonight (Acoustic).mp3 | 4.5 | all rights reserved | third_party | `1VHhfoJHnwUYU4hT8vuJkRpbBABowYYdD` |  |
+| Taproot-Besides-8CD-2018-FLAC/CD8-Our Long Road Home Era Part II/21 - Growing Pains.mp3 | 1.4 | all rights reserved | third_party | `1ygU3Tq0qSnkgagI4BRJc13EmjL49Zf8f` |  |
+| The Human League/Love And Dancing/Do Or Die.mp3 | 11.1 | all rights reserved | third_party | `15rRMmNgEaXuSdWjEnMAckqKP7ZK2n4lG` |  |
+| The Human League/Love And Dancing/Don't You Want Me.mp3 | 17.3 | all rights reserved | third_party | `1aq5xwR0LUng2j124NhHUBxawN4pyfboz` |  |
+| The Human League/Love And Dancing/Hard Times.mp3 | 13.8 | all rights reserved | third_party | `1nRtqQKHPj5j6Nu3RjBSpPS0zNHT9jzdf` |  |
+| The Human League/Love And Dancing/Love Action (I Believe In Love).mp3 | 12.5 | all rights reserved | third_party | `1gXAg3GOBms85-86cKgAXbRekjfOR9jDA` |  |
+| The Human League/Love And Dancing/Open Your Heart.mp3 | 6.9 | all rights reserved | third_party | `1f64z0-g9BqLMqOtf7I897-DKRVgaZCO8` |  |
+| The Human League/Love And Dancing/Seconds.mp3 | 5.9 | all rights reserved | third_party | `119iyf2j9pify6iRnWO_9Xljr3vMwEIB5` |  |
+| The Human League/Love And Dancing/The Sound Of The Crowd.mp3 | 6.6 | all rights reserved | third_party | `1TDFiVwYvOPx_cc913GUxeDDYZpQ-HUcZ` |  |
+| The Human League/Love And Dancing/Things That Dreams Are Made Of.mp3 | 12.4 | all rights reserved | third_party | `1PLO8si8bBU9E7Le2tr8KHFrol-RWJdm6` |  |
+| The Human League/Original Remixes & Rarities/(Keep Feeling) Fascination (Improvisation).mp3 | 14.8 | all rights reserved | third_party | `1gLJPhIpwz9dFVWjXtWW7_ON_xFPGlvhh` |  |
+| The Human League/Original Remixes & Rarities/Being Boiled (Album Version).mp3 | 10.3 | all rights reserved | third_party | `1w2fcBWB9gtJR-fB0vduqi7EdgwXjsom4` |  |
+| The Human League/Original Remixes & Rarities/Don't You Want Me (Special Extended Dance Mix).mp3 | 18.0 | all rights reserved | third_party | `1bJbT-V7EBCHMFy8FDToNKKSXkUKW3mpM` |  |
+| The Human League/Original Remixes & Rarities/Hard Times (Love Action B-Side)(A. Wright; John Callis; Philip Oakley).mp3 | 11.8 | all rights reserved | third_party | `1s_nJvfqYwjH5obP93-X2q7XzXWx1zgt3` |  |
+| The Human League/Original Remixes & Rarities/Heart Like A Wheel (Extended Mix).mp3 | 16.4 | all rights reserved | third_party | `1vuDHuFtDmarmm0RIOrCH_WfexhkCtvQn` |  |
+| The Human League/Original Remixes & Rarities/Human (Extended Version).mp3 | 12.2 | all rights reserved | third_party | `1Ujf6e7_Os0mW7jJtuLL9yuy0rspahqGT` |  |
+| The Human League/Original Remixes & Rarities/Life On Your Own (Extended).mp3 | 13.9 | all rights reserved | third_party | `1_i-YyRZgAT6CCmoSvAZfeV59XFLG6Lh1` |  |
+| The Human League/Original Remixes & Rarities/Mirror Man (Extended Version).mp3 | 10.5 | all rights reserved | third_party | `19VN1m_Yjj0MDFNIoH-Q2zA6ocAeTyn2F` |  |
+| The Human League/Original Remixes & Rarities/Non-Stop (Open Your Heart B-Side).mp3 | 10.4 | all rights reserved | third_party | `1VNJGOem7YcJQnfTKHHLcwZzbuEDDKsA-` |  |
+| The Human League/Original Remixes & Rarities/The Lebanon (12'' Extended).mp3 | 14.2 | all rights reserved | third_party | `1Hu1AZYAViSqGF3qZ1bbIoQaJQnQUTGkQ` |  |
+| The Human League/Original Remixes & Rarities/The Sound Of The Crowd (12'' Version)(Complete).mp3 | 15.7 | all rights reserved | third_party | `1yFEfQG2X32EAeLvManqxSznejEyyui0l` |  |
+| The Human League/Original Remixes & Rarities/Together In Electric Dreams (Extended Giorgio Moroder Philip Oakley).mp3 | 15.4 | all rights reserved | third_party | `14X9IB-UNlLXNekRGF-RY68rDbwdg2frM` |  |
+| The Human League/Original Remixes & Rarities/Total Panic (Fascination B-Side).mp3 | 8.4 | all rights reserved | third_party | `1m5hjmwINuGV6E57KXHa_BBYAhsURlHwo` |  |
+| The Human League/Original Remixes & Rarities/You Remind Me Of Gold (Mirror Man B-Side).mp3 | 8.8 | all rights reserved | third_party | `1mDT8K_I4Woadv-U1ftC6dHb2tX1EybJO` |  |
+| The Human League/Reproduction/Almost Medieval.mp3 | 11.2 | all rights reserved | third_party | `1NvGCsKXSswsTsdOakxHsqZrKS_X_xVcb` |  |
+| The Human League/Reproduction/Austerity - Girl One [medley].mp3 | 16.1 | all rights reserved | third_party | `1H958NilH04BpajhFDuzTK_GWnHCaJoXW` |  |
+| The Human League/Reproduction/Being Boiled [Fast Version].mp3 | 9.3 | all rights reserved | third_party | `1-0qh0By95q7Luot0kQDREuPsYnb023X2` |  |
+| The Human League/Reproduction/Blind Youth.mp3 | 8.1 | all rights reserved | third_party | `1LZmrPMiQisocN3tLQhv7HYYzeDqJfCmJ` |  |
+| The Human League/Reproduction/Circus Of Death [fast Version].mp3 | 11.3 | all rights reserved | third_party | `1btWyE4WzsVKo4W0hgS2klqrBuRE8t3z9` |  |
+| The Human League/Reproduction/Circus Of Death.mp3 | 9.4 | all rights reserved | third_party | `1CHyBroWI2WU6MJe7YO5Al9G5GKINKPoF` |  |
+| The Human League/Reproduction/Empire State Human.mp3 | 7.8 | all rights reserved | third_party | `1HTHHJod4RM8Notqp4Q8YKagkJd1Gyyb3` |  |
+| The Human League/Reproduction/Flexi Disc.mp3 | 10.1 | all rights reserved | third_party | `1zjg6uqu9ZAk7VjTUa3JMV2XibRLsTh5t` |  |
+| The Human League/Reproduction/Introducing.mp3 | 7.9 | all rights reserved | third_party | `1xxNNHZQRlMrbYzTIdgv0YbWNvx54oan8` |  |
+| The Human League/Reproduction/Morale ... You've Lost That Loving Feeling.mp3 | 23.0 | all rights reserved | third_party | `1cAMkgiiVrtCcEIO3ZmURsq9JcmZpa9ux` |  |
+| The Human League/Reproduction/The Dignity Of Labour [part 1].mp3 | 10.6 | all rights reserved | third_party | `1DM4Xu8KgcDxdp_0jZrn1Udpw9aGEgiTZ` |  |
+| The Human League/Reproduction/The Dignity Of Labour [part 2].mp3 | 7.0 | all rights reserved | third_party | `1QZCu1KFs83kaA8JK-VRHxvjWkgZqhUuk` |  |
+| The Human League/Reproduction/The Dignity Of Labour [part 3].mp3 | 9.6 | all rights reserved | third_party | `1Yf3deqvrJg3qcRSdAycSCM-RutT_cjD-` |  |
+| The Human League/Reproduction/The Dignity Of Labour [part 4].mp3 | 9.4 | all rights reserved | third_party | `1PGkJyhtPPv63JX14K8DNeVfreYpNvo_9` |  |
+| The Human League/Reproduction/The Path Of Least Resistance.mp3 | 8.5 | all rights reserved | third_party | `1tXfQvd5AfgEScw5_pUHsCyLsnrrrzl93` |  |
+| The Human League/Reproduction/The World Before Last.mp3 | 9.7 | all rights reserved | third_party | `1O0JVzuxDOGqZzthgbV8tMARduJSWvpp6` |  |
+| The Human League/Reproduction/Zero As A Limit.mp3 | 10.0 | all rights reserved | third_party | `1o8LI5nBMekVLOTUn9g_NfvQ6TBZQ6zZs` |  |
+| The Human League/Travelogue/Being Boiled.mp3 | 10.6 | all rights reserved | third_party | `1Sl9UMGNI8V09E8fXy6zIwHNBm9SKFgTR` |  |
+| The Human League/Travelogue/Boys And Girls.mp3 | 7.9 | all rights reserved | third_party | `1xi90LALCvdISFNKVoEl8iTvStXDKBbTD` |  |
+| The Human League/Travelogue/Crow And A Baby.mp3 | 9.0 | all rights reserved | third_party | `1soXeY5mbxiLjmkH2UroXaxlIs2ZuSysB` |  |
+| The Human League/Travelogue/Cruel.mp3 | 11.3 | all rights reserved | third_party | `1pyEZ5BSF1yWdbmXobap6CQgXakoy-dLx` |  |
+| The Human League/Travelogue/Dancevision.mp3 | 5.8 | all rights reserved | third_party | `1CtRyIu9FDM1lXwJjWhzUh1do9LrUkLQs` |  |
+| The Human League/Travelogue/Dreams Of Leaving.mp3 | 14.2 | all rights reserved | third_party | `134j6e-uF4QOJIJO9r_qhdMn5kDZN567y` |  |
+| The Human League/Travelogue/Gordon's Gin.mp3 | 7.3 | all rights reserved | third_party | `1jDnZr3VUJhi_Cphqe5VdmAngFI_gbTwC` |  |
+| The Human League/Travelogue/I Don't Depend On You.mp3 | 11.1 | all rights reserved | third_party | `1ku6TMrYjX1b6GH016sn2-_h-NZS3ypcc` |  |
+| The Human League/Travelogue/Life Kills.mp3 | 7.6 | all rights reserved | third_party | `1uAf7hFRTtQ71q8d8DICcQHRjYYP7WyMM` |  |
+| The Human League/Travelogue/Marianne (Alternate Version  The 12inch Collection).mp3 | 8.3 | all rights reserved | third_party | `1fFpR1huGo_6A8KdkQm6A6LKC4ms_gwC6` |  |
+| The Human League/Travelogue/Marianne.mp3 | 8.0 | all rights reserved | third_party | `1rKt-izek_cyK-a2u01z4sFo6LYk3NvWo` |  |
+| The Human League/Travelogue/Only After Dark.mp3 | 9.3 | all rights reserved | third_party | `1Nnc2VbRXd3OzuRKM77EFcydPtKx-TODq` |  |
+| The Human League/Travelogue/Rock 'n' Roll  Night Clubbing.mp3 | 15.4 | all rights reserved | third_party | `1ETpls7Tnx55x035GIytNaL8kwwqcZnaH` |  |
+| The Human League/Travelogue/The Black Hit Of Space.mp3 | 10.1 | all rights reserved | third_party | `1R_XM-sSHWOZY_4sNeQgzQNwe8CVqqxc9` |  |
+| The Human League/Travelogue/Tom Baker.mp3 | 9.8 | all rights reserved | third_party | `102iV-3KskbhwOHv9FFNVrwh7-2wtVXnD` |  |
+| The Human League/Travelogue/Touchables.mp3 | 8.2 | all rights reserved | third_party | `10CIw3HQFUpeP9VfVhzg04nHgrGnX7OPm` |  |
+| The Human League/Travelogue/Toyota City.mp3 | 8.2 | all rights reserved | third_party | `1N8lvNrOoXjEKcOUGQE9pNGOb-gdgm9V0` |  |
+| The Human League/Travelogue/Wxjl Tonight.mp3 | 11.5 | all rights reserved | third_party | `11yPCP3kcEGmQ8Ggbbzaub06W2xK_VK1N` |  |
+| The Leon Suites/01. Suite 1- I Am With Name.mp3 | 35.9 | unknown | license_check | `1ukMBOl_TX5E26gm9jwhnFtX4g2yfvDw8` |  |
+| The Leon Suites/02. Suite 2- Leon Takes Us Outside.mp3 | 35.2 | unknown | license_check | `1Zv7qeQaKiimNgn2ueWORerGk794jUMnS` |  |
+| The Leon Suites/03. Suite 3- The Enemy Is Fragile.mp3 | 45.9 | unknown | license_check | `1qoR_N9HZ_zTpRaIiuuDY2pbT25eDrwsQ` |  |
+| Wisp/A Thousand Tomorrows/11 Years Old.mp3 | 1.7 | unknown (lean all-rights-reserved) | license_check | `1HtiJwfG-KG_rf9nyZRpVAH6T9EqI1cgg` |  |
+| Wisp/A Thousand Tomorrows/Courtyard Statues.mp3 | 3.1 | unknown (lean all-rights-reserved) | license_check | `1j3n4UPjltX1b0PpJADDyVV8FLWIf1Dzw` |  |
+| Wisp/A Thousand Tomorrows/Harvesting Sunlight.mp3 | 1.4 | unknown (lean all-rights-reserved) | license_check | `19fyrGlF0JtmK29XXkYTPLNyn0jlYQMCX` |  |
+| Wisp/A Thousand Tomorrows/Making Progress In The Icicle.mp3 | 4.1 | unknown (lean all-rights-reserved) | license_check | `1FO1EiX3xtZBTSVwIsrDlmh3Wkmk0EpBd` |  |
+| Wisp/A Thousand Tomorrows/The Old Mountain Pass.mp3 | 4.6 | unknown (lean all-rights-reserved) | license_check | `1Q_y-iqh_jqN6MMUw_96owFiXkXwM1hNQ` |  |
+| Wisp/A Thousand Tomorrows/Tin Splinters.mp3 | 5.9 | unknown (lean all-rights-reserved) | license_check | `1Lq4U1w6XwM7Tzk1BZ9eBnnIkzNw-nb4k` |  |
+| Wisp/A Thousand Tomorrows/Twiddle Thy Thumbs (Baroque Ed.mp3 | 5.8 | unknown (lean all-rights-reserved) | license_check | `11srLyuZ2Ik6rYM_uyfubG0IpmI8zX7qi` |  |
+| Wisp/A Thousand Tomorrows/Whisper.mp3 | 4.7 | unknown (lean all-rights-reserved) | license_check | `13TFFX7_iU6iiJUqTRtIM8sekw5IW0Ff4` |  |
+| Wisp/About Things That Never Were/Aboard My Submarine.mp3 | 2.7 | unknown (lean all-rights-reserved) | license_check | `1QMmfZCw8WF2TlcONQXrXRpD_TkZ0asCj` |  |
+| Wisp/About Things That Never Were/Arc Of Lens.mp3 | 6.3 | unknown (lean all-rights-reserved) | license_check | `1dOEKvfJcJH9lZq8oWeWk-c1f32npBK5t` |  |
+| Wisp/About Things That Never Were/Around Corners.mp3 | 1.6 | unknown (lean all-rights-reserved) | license_check | `1RjcNy3RCE8U07CNRY1hPjVwkg8zF56dJ` |  |
+| Wisp/About Things That Never Were/Bon P'ont V.2 (D.digit Mix).mp3 | 4.8 | unknown (lean all-rights-reserved) | license_check | `1blu_JCIOXrVxPBRcUNwbDv71ZeqTDyJR` |  |
+| Wisp/About Things That Never Were/Brown Books.mp3 | 6.2 | unknown (lean all-rights-reserved) | license_check | `1ujcRO__BDJhj-jKzBGFUYF3CSH_kBFUe` |  |
+| Wisp/About Things That Never Were/Chasing Ghosts.mp3 | 4.6 | unknown (lean all-rights-reserved) | license_check | `1xcWtw8VDx8oGP7OZnOHyhTupHA8pWfXu` |  |
+| Wisp/About Things That Never Were/Gentle Slopes.mp3 | 4.1 | unknown (lean all-rights-reserved) | license_check | `1C_5n6_Y_txrSsKSL2yyX_IvTHSMnkZqm` |  |
+| Wisp/About Things That Never Were/He Was A Happy Man.mp3 | 2.3 | unknown (lean all-rights-reserved) | license_check | `1mbGiMl8DJLkKCU_RR7KBPz6w9jZLU09X` |  |
+| Wisp/About Things That Never Were/My Regards, Dear Jonah.mp3 | 3.4 | unknown (lean all-rights-reserved) | license_check | `1fjVdGLUlcquIWpdgIKKWBP_82KP7vsA7` |  |
+| Wisp/About Things That Never Were/Rolling Into The Station..mp3 | 2.2 | unknown (lean all-rights-reserved) | license_check | `1zH9Gdh0awYGBXjFegB42ltTVK5wn2MyZ` |  |
+| Wisp/About Things That Never Were/Sad Story.mp3 | 5.2 | unknown (lean all-rights-reserved) | license_check | `17X3wqj7z1ST7N1hOTJgoxh1_cDZ7C_w-` |  |
+| Wisp/About Things That Never Were/Slopes.mp3 | 5.6 | unknown (lean all-rights-reserved) | license_check | `1HMhkpwqS8J_6erz7lTcjZZPi2nK2rmjf` |  |
+| Wisp/About Things That Never Were/The Sincere.mp3 | 5.1 | unknown (lean all-rights-reserved) | license_check | `17PR1bu_RZyuMsDfIagnBwcLdSX3WJbp9` |  |
+| Wisp/About Things That Never Were/This Will End In Tears.mp3 | 4.5 | unknown (lean all-rights-reserved) | license_check | `1RCYWyl_zpJjG2lXqIC5jb_5KYg_oNmsn` |  |
+| Wisp/About Things That Never Were/To Fiddlers Green.mp3 | 4.7 | unknown (lean all-rights-reserved) | license_check | `1mp2Kp6Xjkrppwwrmdmw21HqbyYjILnU8` |  |
+| Wisp/About Things That Never Were/Travellers Friend.mp3 | 3.3 | unknown (lean all-rights-reserved) | license_check | `1NdOZJMff86M-M4vv0LdC-QGRiUJlf4Li` |  |
+| Wisp/About Things That Never Were/Tundra Screams.mp3 | 5.7 | unknown (lean all-rights-reserved) | license_check | `1hpHXjz6G1NCysr2L6jiFvxrSXoJPL2DP` |  |
+| Wisp/About Things That Never Were/We Pretend.mp3 | 2.3 | unknown (lean all-rights-reserved) | license_check | `1cj43UAPV8v6gzmxajSmBN5l1DSuQRxuz` |  |
+| Wisp/About Things That Never Were/Yggdrasil.mp3 | 5.3 | unknown (lean all-rights-reserved) | license_check | `1dBdid5iQsWNKRDYFxwsOYvvi6dYaELaI` |  |
+| Wisp/About Things That Never Were/Ywasafet.mp3 | 2.2 | unknown (lean all-rights-reserved) | license_check | `1zJJdfxQKRScQFmRe3NdmSrs8FGsTAflx` |  |
+| Wisp/About Things That Never Were/Zoe.mp3 | 3.5 | unknown (lean all-rights-reserved) | license_check | `1_nWhKNouf_Zt0xZCsXi9QjWaalOfqwz5` |  |
+| Wisp/Building Dragons/Among The Pines.mp3 | 9.8 | unknown (lean all-rights-reserved) | license_check | `127W4lBVaqsezaMgzIjJqkkyjE-mIPocy` |  |
+| Wisp/Building Dragons/Esquire!.mp3 | 8.1 | unknown (lean all-rights-reserved) | license_check | `1qHgEEu-c_bUzn-rDpBMYmMDsWzC6BYlu` |  |
+| Wisp/Building Dragons/Hall Of Kings.mp3 | 7.2 | unknown (lean all-rights-reserved) | license_check | `1GZVxLrw6lbXg0iIqpJjlJkrFTckccmQy` |  |
+| Wisp/Building Dragons/Roads Up Over.mp3 | 7.2 | unknown (lean all-rights-reserved) | license_check | `1NWI8WUnwbTS8ZUJj4jPsBgWRphB0hhwf` |  |
+| Wisp/Building Dragons/Stoorworm.mp3 | 9.6 | unknown (lean all-rights-reserved) | license_check | `1jJq7sErRX1tjm5BX45aflXrau9ufpdVA` |  |
+| Wisp/Building Dragons/The Bard.mp3 | 8.7 | unknown (lean all-rights-reserved) | license_check | `1NFcrNVP9PuY4dWPONqxx4v_5lO9PRdOQ` |  |
+| Wisp/From Us To You/Balsam & Cedar.mp3 | 12.5 | unknown (lean all-rights-reserved) | license_check | `1xuLe55DcAzGhlXc1pOldMwjcYf0Wy_Jj` |  |
+| Wisp/From Us To You/God Rest Ye Merry, Gentlemen.mp3 | 16.2 | unknown (lean all-rights-reserved) | license_check | `15W1pnw6Rmq15pA30Z-2tbNXpC2wY7TDW` |  |
+| Wisp/From Us To You/Where It Falls.mp3 | 9.4 | unknown (lean all-rights-reserved) | license_check | `1idsyXWesZ9Yyhp-H9C52nUW_UoSdFyio` |  |
+| Wisp/Frozen Days/Holiday Behind Ice.mp3 | 8.1 | unknown (lean all-rights-reserved) | license_check | `1LrtX7QYI2ip6rfWWh06SXi_SjScHdfpy` |  |
+| Wisp/Frozen Days/Light Through Ice.mp3 | 1.7 | unknown (lean all-rights-reserved) | license_check | `1q0JvXz4WFTEGMEFzf7kDxxRrAQFk6Qff` |  |
+| Wisp/Frozen Days/No Salt On The Streets.mp3 | 6.4 | unknown (lean all-rights-reserved) | license_check | `18CIlrKk82z-HfJLDzloQIkJvIgM788LO` |  |
+| Wisp/Frozen Days/Reminder.mp3 | 7.0 | unknown (lean all-rights-reserved) | license_check | `1hYSgB-PcD9Hc2KltdaS5QK4FJPEJpNHc` |  |
+| Wisp/Frozen Days/White Out.mp3 | 6.4 | unknown (lean all-rights-reserved) | license_check | `1sXgSxkF3Z7WzENcV2dkpyEWzRMhzPaBz` |  |
+| Wisp/Fungusflap EP/Flabby Smuts.mp3 | 7.6 | unknown (lean all-rights-reserved) | license_check | `1HKoaUxKLeUjNUAMvZNpwvMJp8y-B0jed` |  |
+| Wisp/Fungusflap EP/Lavender Spore.mp3 | 8.3 | unknown (lean all-rights-reserved) | license_check | `1b3cHDqZ7Ti8Fc0GdTOKdN-OUCgyYqb0q` |  |
+| Wisp/Fungusflap EP/Peg Leg.mp3 | 7.8 | unknown (lean all-rights-reserved) | license_check | `1IYpy1BPMsvUNkZxYLNiL66yH-DzdgG4p` |  |
+| Wisp/Fungusflap EP/Serpent In The Maze.mp3 | 4.8 | unknown (lean all-rights-reserved) | license_check | `1MK41GL1_sjsBku9DQmAoy7rAuZgbhgad` |  |
+| Wisp/Fungusflap EP/Stubby Nubs.mp3 | 6.1 | unknown (lean all-rights-reserved) | license_check | `10wfro9e_WEDt8s5qQyQF3i8FE-w-L6O5` |  |
+| Wisp/Growth EP/Death.mp3 | 13.1 | unknown (lean all-rights-reserved) | license_check | `1MSzKh0LAKhb9KVGaZvguWT-vUtAnu14J` |  |
+| Wisp/Growth EP/Dormancy.mp3 | 3.1 | unknown (lean all-rights-reserved) | license_check | `1DSafAAbJQ2FbePpJ-3X5TAiasLC6aU2D` |  |
+| Wisp/Growth EP/Flower.mp3 | 11.4 | unknown (lean all-rights-reserved) | license_check | `1_QKtKLyOWu8HgkU4eYGK7ngyMyRv3vbz` |  |
+| Wisp/Growth EP/Growth I.mp3 | 10.6 | unknown (lean all-rights-reserved) | license_check | `1zOa18DAe3b4SFe14cnGDy8elCFXKWibS` |  |
+| Wisp/Growth EP/Growth II.mp3 | 14.3 | unknown (lean all-rights-reserved) | license_check | `1vVyMqCkR4GZp4VIX5maKq2un_OcjLO1i` |  |
+| Wisp/Growth EP/Seed.mp3 | 9.7 | unknown (lean all-rights-reserved) | license_check | `1s0PyW0f9GBZ9yiegflEOTNkqQJQTzJMH` |  |
+| Wisp/Honor Beats/Beadumægen.mp3 | 13.2 | unknown (lean all-rights-reserved) | license_check | `1PbhqPNqkm5ykIIIp7EGDsl-VqP6p5rbR` |  |
+| Wisp/Honor Beats/Clipian.mp3 | 18.2 | unknown (lean all-rights-reserved) | license_check | `1kPhKhomZjPl_HEgvKSgT9Q7EVx3qqVL8` |  |
+| Wisp/Honor Beats/Drycræft.mp3 | 5.6 | unknown (lean all-rights-reserved) | license_check | `1I_vx0y9NhFuK9CNz5BTAW5mcNVyhw-s5` |  |
+| Wisp/Honor Beats/Ealdgewyrht.mp3 | 9.7 | unknown (lean all-rights-reserved) | license_check | `1fKp-usDPSCU5YcFteJb72rrjd6l78u4p` |  |
+| Wisp/Honor Beats/Foldbold (The Siege).mp3 | 10.8 | unknown (lean all-rights-reserved) | license_check | `1cjgidjOy33ahhHsoQ4togqUva33UouoD` |  |
+| Wisp/Honor Beats/Hnipian.mp3 | 12.8 | unknown (lean all-rights-reserved) | license_check | `1p1YgO2uR0m9c6w6W4FSxL0NI1G166msu` |  |
+| Wisp/Honor Beats/Lyftgeswenced.mp3 | 13.9 | unknown (lean all-rights-reserved) | license_check | `1xzjhYbF2IA0dcpJhkKoM7NNpGGiTVdXB` |  |
+| Wisp/Honor Beats/Sceadugenga.mp3 | 23.5 | unknown (lean all-rights-reserved) | license_check | `1Hh0FPKZ15PlRXWlwGEW7W4_qWPkpKXWV` |  |
+| Wisp/Humpelndenbeats/Brad York.mp3 | 4.4 | unknown (lean all-rights-reserved) | license_check | `1Yc4hnSpJ2AnAwDXZ7uB_vtLkVk8ytAwK` |  |
+| Wisp/Humpelndenbeats/Bus Rides With People.mp3 | 3.6 | unknown (lean all-rights-reserved) | license_check | `1F1pN2Gb7znU_FqzvaOGEBrs4tCfNsnim` |  |
+| Wisp/Humpelndenbeats/Deco Stop.mp3 | 3.2 | unknown (lean all-rights-reserved) | license_check | `13FX6wUU20uAIjhzKHmoT66SPEXJJS4gJ` |  |
+| Wisp/Humpelndenbeats/Elf Magic!.mp3 | 3.6 | unknown (lean all-rights-reserved) | license_check | `1Z0IX7JrHXd_0h78kOETP5gYqMdbunzA9` |  |
+| Wisp/Humpelndenbeats/Gummiklischeeherstellung.mp3 | 3.2 | unknown (lean all-rights-reserved) | license_check | `15sGpEtL3jkvo_l6P6Vx9lOim3tsSy6L9` |  |
+| Wisp/Humpelndenbeats/Im A Cube In A Cube.mp3 | 3.9 | unknown (lean all-rights-reserved) | license_check | `1nlGVlryth6R5ZrSMMxRRXFWjBgufcBM5` |  |
+| Wisp/Humpelndenbeats/In Round.mp3 | 5.4 | unknown (lean all-rights-reserved) | license_check | `1vEngM7zquzHUvi4hbM99pLen011UcTyR` |  |
+| Wisp/Humpelndenbeats/Squares.mp3 | 3.0 | unknown (lean all-rights-reserved) | license_check | `1ydDyvaVSHmk5ION2-w6ADChchZRcs3nI` |  |
+| Wisp/Humpelndenbeats/The Knep (Myself).mp3 | 4.7 | unknown (lean all-rights-reserved) | license_check | `1XZSrQqHJjgm03cq69WNm_zOViYmfgUmp` |  |
+| Wisp/In A Blue Face/A Letter In The Mail.mp3 | 6.6 | unknown (lean all-rights-reserved) | license_check | `1Z9Sa1pIDWQBDXAeY-kupbrCeQB0RSVjz` |  |
+| Wisp/In A Blue Face/Bon Pont.mp3 | 4.4 | unknown (lean all-rights-reserved) | license_check | `1lUHFKv6s7cSR--IR7HuDrK0B2gwjFQI8` |  |
+| Wisp/In A Blue Face/Daffodil.mp3 | 8.8 | unknown (lean all-rights-reserved) | license_check | `1XyprRWECzs_ti4k8kTub_XSf4aNnk5Dh` |  |
+| Wisp/In A Blue Face/Laff.mp3 | 4.5 | unknown (lean all-rights-reserved) | license_check | `1CD_5xD--iWbXaHyMwQaLH_kOOrMtXxQI` |  |
+| Wisp/In A Blue Face/Library Grey.mp3 | 7.1 | unknown (lean all-rights-reserved) | license_check | `1ulMtjUf7D39pacLxnE5M8jbogVmYULx7` |  |
+| Wisp/In A Blue Face/Many Fields.mp3 | 4.9 | unknown (lean all-rights-reserved) | license_check | `1ZNRKyNjMSH4KuZv2XW0fv_zkaKaTMoh_` |  |
+| Wisp/In A Blue Face/Me.mp3 | 3.5 | unknown (lean all-rights-reserved) | license_check | `1QqTvY-BpgbxGDYRuDzZaAOHA5tqfqyQh` |  |
+| Wisp/In A Blue Face/On The Rails.mp3 | 7.8 | unknown (lean all-rights-reserved) | license_check | `1wnHm4EUc0aJcY1b0R4BahIUOFzOE-9XV` |  |
+| Wisp/In A Blue Face/Shep Shaep Sheep.mp3 | 6.6 | unknown (lean all-rights-reserved) | license_check | `1vfwlqRt--QVP3nXpmpkuT0JrmRJjad_S` |  |
+| Wisp/In A Blue Face/Turqouis Tinged Pennies.mp3 | 5.9 | unknown (lean all-rights-reserved) | license_check | `1_BT6rpRC_RO3Lxz-XsMNTQdx7fjxw7E3` |  |
+| Wisp/Katabatic/Hexenringe.mp3 | 12.5 | unknown (lean all-rights-reserved) | license_check | `1pSGoEXK5lISFiXsHFJOtOwin5SoQQbg3` |  |
+| Wisp/Katabatic/Katabatic.mp3 | 6.2 | unknown (lean all-rights-reserved) | license_check | `1NLsXGhIZNP1Mt1MJxOoocgtwUQt4RhZj` |  |
+| Wisp/Katabatic/Summoner's Hollow.mp3 | 13.0 | unknown (lean all-rights-reserved) | license_check | `1fhPwrjUGTsXK4ckj8TczGjnSOhx24N1P` |  |
+| Wisp/Let Me See Your Shapes/By Land Or By Sea.mp3 | 14.2 | unknown (lean all-rights-reserved) | license_check | `1yJPnLWs9RoReYW6fDBKo4aNRCaDpfJzT` |  |
+| Wisp/Let Me See Your Shapes/Circle.mp3 | 16.5 | unknown (lean all-rights-reserved) | license_check | `1sOfZW50Y1cbToP31cVtuTC0txdGkHKEZ` |  |
+| Wisp/Let Me See Your Shapes/My Flammies.mp3 | 11.3 | unknown (lean all-rights-reserved) | license_check | `1lv3ky5TgtRwcYCuuSNsYZpXAbPT-_6dW` |  |
+| Wisp/Let Me See Your Shapes/Plod Along.mp3 | 9.6 | unknown (lean all-rights-reserved) | license_check | `1Ykvrep8JWFltSrT-WbKtxF0r2RbqvL9g` |  |
+| Wisp/Let Me See Your Shapes/Underhill.mp3 | 16.4 | unknown (lean all-rights-reserved) | license_check | `1hwiunlWqLVnx9Mqc1ZaKxhRcy_LPH18G` |  |
+| Wisp/Let Me See Your Shapes/Upward Mobility.mp3 | 17.3 | unknown (lean all-rights-reserved) | license_check | `1UN1D00X48tFavewvKBVbRpm6yAybTH4A` |  |
+| Wisp/Let Me See Your Shapes/White Shapes (Early).mp3 | 13.3 | unknown (lean all-rights-reserved) | license_check | `1x5yZLrnDCTVXexNcquMXJf8CyQkKWE55` |  |
+| Wisp/Let Me See Your Shapes/White Shapes (Late).mp3 | 9.6 | unknown (lean all-rights-reserved) | license_check | `164PAF5LZCRwRbi95j5pybVCdn1ajqakl` |  |
+| Wisp/Lost In A Walk EP/Calypso Fun.mp3 | 8.4 | unknown (lean all-rights-reserved) | license_check | `1gwmcsl6nzGfM_R4cLGMtw_gg8573KGHs` |  |
+| Wisp/Lost In A Walk EP/Cocklebee.mp3 | 9.7 | unknown (lean all-rights-reserved) | license_check | `1TXZ5Pfufh-8sV0C5oWeA6Xwz1-q-Hf86` |  |
+| Wisp/Lost In A Walk EP/Even If You Go.mp3 | 15.0 | unknown (lean all-rights-reserved) | license_check | `11kuSnmK6wUpViiTDuUrOgT7Qad1Lw8Nb` |  |
+| Wisp/Lost In A Walk EP/Gate Circle.mp3 | 8.9 | unknown (lean all-rights-reserved) | license_check | `17hYIHRd3tO7C5w4uBsO9a49grIee5dYO` |  |
+| Wisp/Lost In A Walk EP/Me Teslove.mp3 | 8.9 | unknown (lean all-rights-reserved) | license_check | `1frquqdC8zo3tgBMS6FAAX6S6-UuRcHiR` |  |
+| Wisp/Lost In A Walk EP/Memory Ridge.mp3 | 12.1 | unknown (lean all-rights-reserved) | license_check | `17oamOWHXXpAsJ6HmZ7XGHN5HhKF12I1x` |  |
+| Wisp/Lost In A Walk EP/Northeast Acid Report.mp3 | 6.9 | unknown (lean all-rights-reserved) | license_check | `1RzKlCTslBbYoV4MZrR5Jq8v2BeW5ruUo` |  |
+| Wisp/NRTHNDR/1stop.mp3 | 5.1 | unknown (lean all-rights-reserved) | license_check | `1KQdLzj4gUnjiDUgPhJ5-VWKHbg1DSkYc` |  |
+| Wisp/NRTHNDR/All His Might.mp3 | 16.5 | unknown (lean all-rights-reserved) | license_check | `1eJ1rfL4O17xD-gU1fofAh8hlZPZylojX` |  |
+| Wisp/NRTHNDR/Closing Brydges.mp3 | 16.4 | unknown (lean all-rights-reserved) | license_check | `1s3478gCzqs8HwGTnADvUW2Gcf_5gC3uN` |  |
+| Wisp/NRTHNDR/Congratulations.mp3 | 10.3 | unknown (lean all-rights-reserved) | license_check | `18tvoRVNttikEbJBXJivME7NV7KXUkpyG` |  |
+| Wisp/NRTHNDR/Dead Streets.mp3 | 14.5 | unknown (lean all-rights-reserved) | license_check | `13n-rgaVsIYWtoJBIsvfgGJXT7oqEpJXP` |  |
+| Wisp/NRTHNDR/Loophole.mp3 | 11.5 | unknown (lean all-rights-reserved) | license_check | `1N2NUdNfo8fFx5nLP50Rde7k4IHkviFQU` |  |
+| Wisp/NRTHNDR/Negions Fail.mp3 | 14.5 | unknown (lean all-rights-reserved) | license_check | `1qCnWmY34OIDwtfwHA54fVoywdgPPtoo5` |  |
+| Wisp/NRTHNDR/North.mp3 | 8.8 | unknown (lean all-rights-reserved) | license_check | `1Mi78TaAwKIdlw7Om3z1KoNPqrcrOMFro` |  |
+| Wisp/NRTHNDR/See In Rainbows.mp3 | 11.5 | unknown (lean all-rights-reserved) | license_check | `1cTnHl35Z0DIxn8kMf6UEzUgsO5v2vCCh` |  |
+| Wisp/NRTHNDR/Steam City.mp3 | 12.6 | unknown (lean all-rights-reserved) | license_check | `1mPGF_a8wcHiQbQEWg8thxpDf4jugL0Ux` |  |
+| Wisp/NRTHNDR/Untethered.mp3 | 14.5 | unknown (lean all-rights-reserved) | license_check | `1Zp9kAQBWiIo4bFlI5YLCwMUuy_hhJGxH` |  |
+| Wisp/NRTHNDR/Witches Winds.mp3 | 4.8 | unknown (lean all-rights-reserved) | license_check | `1DK2-Ebxd3Gaez6TuIhavjVk4yH3IYJjy` |  |
+| Wisp/Pleeper EP/Flax Flew Far.mp3 | 6.3 | unknown (lean all-rights-reserved) | license_check | `1_2xng4tuqTDt-UrbqjItxL2qf7FsCGfc` |  |
+| Wisp/Pleeper EP/Glowing Fungus.mp3 | 7.3 | unknown (lean all-rights-reserved) | license_check | `153aziPJCnAbNTxS9kdclBipgj4zRwUss` |  |
+| Wisp/Pleeper EP/Lentil Soup.mp3 | 7.7 | unknown (lean all-rights-reserved) | license_check | `1Q-Tn5oQpII212iSjSqBHolkiuFYLh8DI` |  |
+| Wisp/Pleeper EP/Pleeper.mp3 | 8.7 | unknown (lean all-rights-reserved) | license_check | `14hrXmQ0fG7hcsY06RFxIFOx5VJmqiyeZ` |  |
+| Wisp/Pleeper EP/The Sea,and I..mp3 | 6.3 | unknown (lean all-rights-reserved) | license_check | `1TK9uPerwoC8ZMaHf7XikO9WHwK7AKr69` |  |
+| Wisp/Pleeper EP/The Secret Lake.mp3 | 8.7 | unknown (lean all-rights-reserved) | license_check | `1HH5J6y9kt2Pr0A0ppJOD6WABKl9AZlT2` | → vol3_backyard_night |
+| Wisp/Quest For Excalibur/Harpies15hp.mp3 | 2.9 | unknown (lean all-rights-reserved) | license_check | `1FK5E5tRLVZa6lBfH1LzXnsaarr6m06WY` |  |
+| Wisp/Quest For Excalibur/Lvl Up.mp3 | 5.7 | unknown (lean all-rights-reserved) | license_check | `1F2aKcIGah5S5Z5UORCaXJM3zHIrTlV2V` |  |
+| Wisp/Quest For Excalibur/My Heart Belongs To An Npc.mp3 | 3.4 | unknown (lean all-rights-reserved) | license_check | `1AlM6qknpu4NTvGNsI24iyfAMeuGYJFZk` |  |
+| Wisp/Quest For Excalibur/Pause All Night.mp3 | 3.6 | unknown (lean all-rights-reserved) | license_check | `1HMLDuF1sU41NOvbQkFKL-RfKkI6uuSOV` | → vol2_scumm_adlib |
+| Wisp/SAW 2 Reworked/Cliffs (1043 Mix).mp3 | 8.3 | unknown (lean all-rights-reserved) | license_check | `1ciEcz9qMjfbDs95QjmQmuWa0Snu_9KLZ` |  |
+| Wisp/SAW 2 Reworked/Lichen (1136 Mix).mp3 | 5.0 | unknown (lean all-rights-reserved) | license_check | `1G2DMNXV1jslku-8YZUPO2yBSO9BBzGAf` |  |
+| Wisp/SAW 2 Reworked/Rhubarb (1159 Mix).mp3 | 6.7 | unknown (lean all-rights-reserved) | license_check | `173cWYsT0PuDyijWVpKZLv9ssyXtFBY2M` |  |
+| Wisp/SAW 2 Reworked/Z Twig (6040 Mix).mp3 | 7.4 | unknown (lean all-rights-reserved) | license_check | `1ToiS60TiCWhbISrTraGCF1RwcT9mkZYS` |  |
+| Wisp/The Shimmering Hour/Cultus Klatawa.mp3 | 15.7 | unknown (lean all-rights-reserved) | license_check | `1jK0Ew072ILKKd2gz_jyO71P1nJPHFrXa` |  |
+| Wisp/The Shimmering Hour/Flat Rock.mp3 | 9.1 | unknown (lean all-rights-reserved) | license_check | `1iuJj-OHvLdGmo-mAxSuebLZgX5bRM81V` |  |
+| Wisp/The Shimmering Hour/Hexenringe.mp3 | 15.6 | unknown (lean all-rights-reserved) | license_check | `1DLU2shNvDRSqgHQtW6ie0O0FSYZgLs1T` |  |
+| Wisp/The Shimmering Hour/Hidebehind.mp3 | 12.1 | unknown (lean all-rights-reserved) | license_check | `1RpL4HE3nRME6eg4TBRVOgV5b73Fzteov` |  |
+| Wisp/The Shimmering Hour/Katabatic.mp3 | 8.2 | unknown (lean all-rights-reserved) | license_check | `1qOyx9jnfJCSWjuVpr5Qr1eMzaIC16rjC` |  |
+| Wisp/The Shimmering Hour/Keeper Of The Hills.mp3 | 14.4 | unknown (lean all-rights-reserved) | license_check | `18EPDnKB4n7aNr2uNV1cVoZorRLELKfZt` |  |
+| Wisp/The Shimmering Hour/Picatrix.mp3 | 13.3 | unknown (lean all-rights-reserved) | license_check | `1iZJcPJHTN2immhGRPyWfznPm9Im3PZ9D` |  |
+| Wisp/The Shimmering Hour/Seaway Trial.mp3 | 13.5 | unknown (lean all-rights-reserved) | license_check | `1OCzbHZ62zKWzbMTsWtB3iAX18oPLQ2O7` |  |
+| Wisp/The Shimmering Hour/Summoner's Hollow.mp3 | 16.9 | unknown (lean all-rights-reserved) | license_check | `1PDCFjOQBuvnjC79hiqNEasqgwQCty0v8` |  |
+| Wisp/The Shimmering Hour/Teddy Oggie.mp3 | 8.0 | unknown (lean all-rights-reserved) | license_check | `13y9V_L2A0XBa0KfLRPh_Kv6QphdjInM_` |  |
+| Wisp/The Shimmering Hour/The Fire Above.mp3 | 15.8 | unknown (lean all-rights-reserved) | license_check | `1pkLyuFIvNQw1I7cxmbSNlvnbCcKAS2XG` |  |
+| Wisp/The Shimmering Hour/The Shaper.mp3 | 8.1 | unknown (lean all-rights-reserved) | license_check | `1L-K6YFZOEmJixm2fUz8D_vd0IpA4_4GC` |  |
+| Wisp/The Shimmering Hour/Winter Of Flight.mp3 | 11.7 | unknown (lean all-rights-reserved) | license_check | `1BDwewsCT_zHBkp9LX2TTgBmk7rVcCUDj` |  |
+| Wisp/The Shimmering Hour/World Rim Walker.mp3 | 11.9 | unknown (lean all-rights-reserved) | license_check | `1IBY9WmRiPl3BytK5gKwhjvboLrAjxiCj` |  |
+| Wisp/We Miss You/Bottoms Up, Charlie Longfeet.mp3 | 9.6 | unknown (lean all-rights-reserved) | license_check | `1tXvdCQw8NXRmKH_40BF3ywoanCtdVGKs` |  |
+| Wisp/We Miss You/Fading On Tape.mp3 | 11.1 | unknown (lean all-rights-reserved) | license_check | `19OkZlyq0DdOT5slgfyKiShKHdoDkPwej` | → vol3_projector_hum |
+| Wisp/We Miss You/Four Thistles.mp3 | 13.7 | unknown (lean all-rights-reserved) | license_check | `1urnLogs2U52QkhtNH2FTd_VijBsMMIIZ` |  |
+| Wisp/We Miss You/Happy Sneakers.mp3 | 12.5 | unknown (lean all-rights-reserved) | license_check | `1XE69TGR1pXWiaFfinIn4TgoJ7MZC02tC` |  |
+| Wisp/We Miss You/In The Offing.mp3 | 11.9 | unknown (lean all-rights-reserved) | license_check | `1ICdfvRerL1VnMiZSEF2qOZNVbkxkwCJ2` |  |
+| Wisp/We Miss You/Lords & Ladies.mp3 | 12.2 | unknown (lean all-rights-reserved) | license_check | `1kgWGGMlw2PoEQNgr5N4LFlKziFgMUM5E` |  |
+| Wisp/We Miss You/Morning Myth.mp3 | 13.2 | unknown (lean all-rights-reserved) | license_check | `1KJg-ZkWWY_pdM94xRsRFCsvP2bJEDIss` |  |
+| Wisp/We Miss You/Moss On Stone.mp3 | 14.1 | unknown (lean all-rights-reserved) | license_check | `1CZUqjOBG3iDvZFzvYso2pWPtvqcnWGLT` |  |
+| Wisp/We Miss You/Myriad.mp3 | 12.5 | unknown (lean all-rights-reserved) | license_check | `1tYk9_ZMn72BJBzwv1CoGMgsiLOFLawXC` |  |
+| Wisp/We Miss You/Pogonip.mp3 | 13.1 | unknown (lean all-rights-reserved) | license_check | `1ydFrmp06vTvWXh7hv_95P3lKdEdQnzfe` |  |
+| Wisp/We Miss You/To Draw Something Beautiful.mp3 | 13.0 | unknown (lean all-rights-reserved) | license_check | `1Z1WJkXusGFrsGH4SB5FXj29r_FYNAg0B` |  |
+| Wisp/We Miss You/Trees Like Toys.mp3 | 12.0 | unknown (lean all-rights-reserved) | license_check | `1aPfDkhsPk6Bx5zWJSGA2PqSFSnPHdHl4` |  |
+| Wisp/We Miss You/Uriollach.mp3 | 17.1 | unknown (lean all-rights-reserved) | license_check | `1gE-rUxqh8mulSYMaYtFOJ6r4pDqknLkG` |  |
+| Wisp/We Miss You/We Are Like You.mp3 | 16.2 | unknown (lean all-rights-reserved) | license_check | `1FNoMQ1DHDEVFmBOs_-gad-ftgF_z9vzq` |  |
+| Wisp/Xmas 87/Candlegrove.mp3 | 7.2 | unknown (lean all-rights-reserved) | license_check | `1EY9z6j87nu0eS4bKP08eUdUhZT7VAhys` |  |
+| Wisp/Xmas 87/Greensleeves.mp3 | 3.9 | unknown (lean all-rights-reserved) | license_check | `1_wTC-5BNqKYXlE1aMc264c4TxbiEeNV3` |  |
+| Wisp/Xmas 87/Holly And Ivy.mp3 | 5.9 | unknown (lean all-rights-reserved) | license_check | `1qKCshSPF9ggpbCZ3QjDi_FFnj2J6SZCb` |  |
+| Wisp/Xmas 87/Maeshowe.mp3 | 6.9 | unknown (lean all-rights-reserved) | license_check | `1nrYkWrjx5frL9egVAJ1hpCwY97LWIlwy` |  |
+| Wisp/Xmas 87/Silent Night.mp3 | 6.2 | unknown (lean all-rights-reserved) | license_check | `1oY83KRVlKelnHuevXABTihT3JhvchHHK` |  |
+| auboutdufil-archives/049/Eteinte.mp3 | 3.3 | CC (variant unverified) | license_check | `1hLzMAcL__f12Ie75ZDEb40uj3_uRJI_-` |  |
+| auboutdufil-archives/051/Smiley-01-BigBang.mp3 | 8.2 | CC (variant unverified) | license_check | `1j2vlyAcTOfN1AiBDdNG3EDI076PTPuEW` |  |
+| auboutdufil-archives/104/myhandsyourneck.mp3 | 2.4 | CC (variant unverified) | license_check | `1SngcYpEdoihiPaI-KplaW7TZWw9x6iTk` |  |
+| auboutdufil-archives/105/holding_back_demo_011504.mp3 | 4.0 | CC (variant unverified) | license_check | `1M0u-GxETixFCxsX0r8OyMjHWYQbUhFfu` |  |
+| auboutdufil-archives/108/LeCapharnaum_youwarnedme.mp3 | 4.8 | CC (variant unverified) | license_check | `1sZodEnFe7SBuWvXokT_EzCuqN6Kg21mR` |  |
+| auboutdufil-archives/271/103sugarpopgirl.mp3 | 3.5 | CC (variant unverified) | license_check | `1Fty75Yr5Zq2HcELiphjfOtsv6HMeLWRl` |  |
+| auboutdufil-archives/439/Strobotone - Kites.mp3 | 9.8 | CC (variant unverified) | license_check | `14DbLPRq5tVInsWcs-wC0qTa_ftu_Fhb0` |  |
+| auboutdufil-archives/473/AbsconseResilience.mp3 | 13.4 | CC (variant unverified) | license_check | `1Myogzq7_RMa-Oul_7tGpa29sUDlGgbnq` |  |
+| auboutdufil-archives/474/CloudKicker-IntroToWoum.mp3 | 1.8 | CC (variant unverified) | license_check | `11o45FhzRGFJZzDGqKQ7MPBk39W-1wXXP` |  |
+| auboutdufil-archives/475/TheSpinWires-TheSpinWiresSampler-04GirlsLikeYou.mp3 | 7.1 | CC (variant unverified) | license_check | `1tYviZFv3GJnG-uSDELkw6MOuvU33szK2` |  |
+| auboutdufil-archives/476/Dexter_Britain_-_01_-_The_Time_To_Run_Finale.mp3 | 18.0 | CC-BY-NC-SA (unverified) | license_check | `1Css2p4GGo2hlYFS4LHzKGvBRrTQ_YCDA` | → vol4_cc_ambient |
+| auboutdufil-archives/477/Cudar-Cudar-02Unwanted.mp3 | 11.3 | CC (variant unverified) | license_check | `1SPAMIcEZVzROaWRoEIGfblVNEW90kW7p` |  |
+| auboutdufil-archives/478/TheGrammarClub-Bioavailable-01PlasticSubmarine.mp3 | 10.4 | CC (variant unverified) | license_check | `17YlkQV_qJuokW4a3YX0WqiNNDeBGGS20` |  |
+| auboutdufil-archives/479/Zweeback-GoodLuckPotato-01LongTimeExpected.mp3 | 5.8 | CC (variant unverified) | license_check | `195Yn2iXdmXuvAVfgoNPKz0q6OI2mpi-z` |  |
+| auboutdufil-archives/480/UniformMotion-5-01FalseStart.mp3 | 5.6 | CC (variant unverified) | license_check | `11UGhI_zUly93rxOVJqc3dLh1QcX0KuZw` | → vol4_classroom_hum |
+| auboutdufil-archives/481/BranchImmersion-Movement-02Correlation.mp3 | 5.7 | CC (variant unverified) | license_check | `1DRGOc8pQQ0BBs4YIf7_VN2p9OIG6C27b` |  |
+| auboutdufil-archives/482/OttoHalmn-OttosCreativeCommonsTracks-01AirshipThunderchild.mp3 | 3.8 | CC-BY (unverified) | license_check | `1hoavm2QFcaNFfvK_J8MswTqdSRGPpRVy` | → vol3_pulp_theme |
+| auboutdufil-archives/483/Jens_East_-_Daybreak_feat_Henk.mp3 | 11.3 | CC (variant unverified) | license_check | `1w2b8JBrLIET_AUn0oc8Cgf1XLIitPx9G` | → vol4_beach_wind |
+| auboutdufil-archives/484/KSoviet04Final.mp3 | 5.4 | CC (variant unverified) | license_check | `17pvwiiG3Hc-gGVHUstXcosVkRvo-B9Ka` |  |
+| auboutdufil-archives/485/Kubbi-Ember-04Cascade.mp3 | 8.8 | CC (variant unverified) | license_check | `1fSP8z79-4aQlLYoyTv3ge-CB1mVdaE7o` | → vol4_chiptune_loop |
+| auboutdufil-archives/486/Skayaman-ComeALongWay-01ComeALongWay.mp3 | 11.5 | CC (variant unverified) | license_check | `15qLXs-kUhz0UeGOXdHHJTfU3WNkpQ3yF` |  |
+| auboutdufil-archives/487/Rue_de_Prague_-_01_-_Ignite.mp3 | 12.2 | CC (variant unverified) | license_check | `1ZpWCICweiidfXnvHiehkgBhJhRaTBH-p` | → vol5_prelude_dinner_rush |
+| auboutdufil-archives/488/MattiasWestlund-Miscellaneum-14WintersCall.mp3 | 10.0 | CC (variant unverified) | license_check | `1TNUvTJ2YT3muj2pD_q0K0Kej1ssxj5CL` | → vol4_cabin_hum |
+| auboutdufil-archives/489/GoodbyeKumiko-MyWildArms-08HarborLightRag.mp3 | 6.8 | CC (variant unverified) | license_check | `133dXWtWxO0z05ZLi4kaKi_qEwFa0tKuR` | → vol3_radio_1945 |
+| auboutdufil-archives/490/Hungry_Lucy_-_Pulse_of_the_Earth.mp3 | 7.2 | CC (variant unverified) | license_check | `1OQ3b8FqwYsbaRmDTjN0WRdE06MFfH8sz` | → vol3_club_pulse |
+| auboutdufil-archives/491/Olivaw-Airwaves.mp3 | 7.5 | CC (variant unverified) | license_check | `16aoYSD6mQUbgybsNzV15WOoWfbc4t46X` | → vol4_radio_static |
+| auboutdufil-archives/492/Myuu-TenderRemains.mp3 | 11.9 | CC (variant unverified) | license_check | `1Ckmdz3Bk4eNbV05RMdpB0_V0H7hKf-oc` | → vol3_hospital_hum |
+| auboutdufil-archives/493/Guaz-Guaz-01Guaz.mp3 | 9.2 | CC (variant unverified) | license_check | `1vL1nYDFbotUm6cbo-Irz7SwXcR9deQj2` |  |
+| auboutdufil-archives/494/KaiEngel-TheRun-02Run.mp3 | 9.8 | CC (variant unverified) | license_check | `18o_XXpDHJPyJhzStpNykR0LhVCVIsofL` |  |
+| auboutdufil-archives/495/BrokeForFree-SummerSpliffs.mp3 | 9.3 | CC-BY (unverified) | license_check | `1GI-UK_RaErJ2XLNscfOihs-1sxSG02Df` | → vol3_texas_summer |
+| auboutdufil-archives/496/Damiano_Baldoni_-_Andante_in_re_minore.mp3 | 9.5 | CC (variant unverified) | license_check | `1VbWz4ZMc3Y8qGlFwz2_mNYR4tWf73zBZ` |  |
+| auboutdufil-archives/497/Jaunter-Reset.mp3 | 6.2 | CC (variant unverified) | license_check | `1qNILdB9dlpM1HTrNaC4yGR8iXXvH0sVU` |  |
+| auboutdufil-archives/498/InClosing-DaysPast.mp3 | 11.8 | CC (variant unverified) | license_check | `16alITm-nzNHDiWCgyPFPfCWLQBjgh17P` | → vol3_ambient_home |
+| auboutdufil-archives/499/DarrenCurtis-JourneysReflection.mp3 | 7.4 | CC-BY (unverified) | license_check | `1nqvr4KLycvwd5EL-KXO77LVLeI7xgkaS` | → vol3_signal_drone |
+| auboutdufil-archives/500/Creo-Showdown.mp3 | 8.0 | CC-BY (unverified) | license_check | `1ZnV7pHLMLdpndAjHb1AtqRG_TfEini0e` | → vol3_arcadeum_lobby |
+| auboutdufil-archives/501/Glaciaere-Hammock-02RelaxingInTheHammock.mp3 | 6.1 | CC (variant unverified) | license_check | `1HEl7BVJy3HOapnbAR23aZr1hmx08z18X` |  |
+| auboutdufil-archives/502/Cybersdf-Dolling.mp3 | 5.9 | CC (variant unverified) | license_check | `1tsLI6giZziL5mdf7_Akwzp2E3LSCbRFI` |  |
+| auboutdufil-archives/503/snowflake_-_A_Foolish_Game.mp3 | 3.1 | CC (variant unverified) | license_check | `1It7W8Gz7mfCO-EKM6_TS0K_yQZ1ZhF8Z` |  |
+| auboutdufil-archives/504/Meydn-SynthwaveVibe.mp3 | 5.4 | CC-BY (unverified) | license_check | `1tXshT3HezeWxCNk1Vl0rb4JLxrAiVtwF` | → vol3_neon_drift |
+| auboutdufil-archives/505/58-ambient-orchestral-piece.mp3 | 11.0 | unknown | license_check | `1M9Gc6HynYTxnoaH-udA10jfFOkNC-MHK` | → vol3_signal_ambient |
+| auboutdufil-archives/506/PhilippWeigl-SubdivisionOfTheMasses.mp3 | 7.5 | CC-BY (unverified) | license_check | `1hNMwx9is9ABMwqWtxk-Ll4gNC32tWHtV` | → vol4_glass_tower |
+| auboutdufil-archives/507/Ghost_k_-_Stop_One_More_Time_Remix_2011.mp3 | 8.8 | CC (variant unverified) | license_check | `1PTU9dywKzweoJ0yq5n5qk1el1E6qV4A1` |  |
+| auboutdufil-archives/508/Shearer-NoLove.mp3 | 7.5 | CC (variant unverified) | license_check | `1mfZsEP5hDuPxpj0FcjE36VDIkSWdC0Z9` |  |
+| auboutdufil-archives/509/kv-leaf-official-audio-chill-house.mp3 | 4.7 | unknown | license_check | `166s88crngzDvvIYefVeKdxS122CTeXMM` | → vol4_city_pulse |
+| auboutdufil-archives/510/Another-Happy-Ukulele-Song.mp3 | 5.5 | unknown | license_check | `1WLHdXBKDtw1V9nQfc0MrDmlquv954u2U` | → vol3_suburban_hum |
+| deftoneslikelinus1993/01 - Like (Linus) ,A.mp3 | 2.6 | all rights reserved | third_party | `18r-tzIe3F_CLw5ixwYFJbsUqahNMix8f` |  |
+| deftoneslikelinus1993/02 - Some People.mp3 | 3.9 | all rights reserved | third_party | `1d7VjdTR-GLPlvcHpjzd5POl0JGdgLydp` |  |
+| deftoneslikelinus1993/03 - Answers.mp3 | 4.2 | all rights reserved | third_party | `1cIn7jQKfPlxdCho-gP5SkOllesWipDCZ` |  |
+| deftoneslikelinus1993/04 - Hump.mp3 | 2.8 | all rights reserved | third_party | `10LwhBJC9g_D8LDKh3RnT7zjS0sXd5lSq` |  |
+| deftoneslikelinus1993/05 - Christmas.mp3 | 3.0 | all rights reserved | third_party | `1EbLNM8SEdMz8VVHVWIVgtBp5FxfJA_yK` |  |
+| deftoneslikelinus1993/06 - Plastic.mp3 | 2.5 | all rights reserved | third_party | `1J0RocA6surHjeN6_YwHWkNFPmojMnGhW` |  |
+| deftoneslikelinus1993/07 - Venision.mp3 | 2.9 | all rights reserved | third_party | `15_MegGPnMB-r-teSlENXsgx_SWVK6qIo` |  |
+| deftoneslikelinus1993/08 - Gift.mp3 | 5.0 | all rights reserved | third_party | `1Sp7krXqU0LHM1eTB9YiK2g6DC8ZnO5-F` |  |
+| deftoneslikelinus1993/09 - Like (Linus) ,B.mp3 | 2.7 | all rights reserved | third_party | `1sMxB5vndRzsiV7giKqVNsMr7zwldAzcW` |  |
+| deftoneslikelinus1993/10 - Freaks.mp3 | 2.4 | all rights reserved | third_party | `1iHb-E5HzTyuS7ifPVoDzpVTbhVzy-wzz` |  |
+| deftoneslikelinus1993/11 - Engine No.9 ,A.mp3 | 3.6 | all rights reserved | third_party | `1ktSsJLbG9UXzXIU1C3XTx9_obIcBCewC` |  |
+| deftoneslikelinus1993/12 - Roots.mp3 | 3.6 | all rights reserved | third_party | `1csGWHlSTy9N5mGHZdZ7JzkH_zsrvyJGk` |  |
+| deftoneslikelinus1993/13 - 7 Words.mp3 | 3.7 | all rights reserved | third_party | `1sWeZmMRCQ84qKFVRMYFaJ2H9OX3U8Aa_` |  |
+| deftoneslikelinus1993/14 - Engine No.9 ,B.mp3 | 3.4 | all rights reserved | third_party | `1NYLar8sYIncyLA2jzf_L156t16Ewr7EE` |  |
+| deftoneslikelinus1993/15 - Teething.mp3 | 3.4 | all rights reserved | third_party | `10h-b2QFGRU2yBvQ1eQX8cUwit9dwJ_ub` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter082.mp3 | 7.4 | unknown | license_check | `12MFuU2kkKcPSMFtDxmomyChl1VRmFLKE` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter083.mp3 | 9.5 | unknown | license_check | `1i9u_oa_sLEd9RzU9R0iRX6Q1M8m-9Hmh` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter084.mp3 | 7.8 | unknown | license_check | `1up0cQ1EdDr9rUWAYLi5FTtb_hfyOx5Ot` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter085.mp3 | 7.6 | unknown | license_check | `1-6ZEAA8mP_y--QkHr0Es1wvpdduZh7bh` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter086.mp3 | 8.9 | unknown | license_check | `1xhOxG6BObADH360KO_ZSjcXF1erJrl4N` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter087.mp3 | 8.7 | unknown | license_check | `13kb5nJgsq_SO0kaKWeMEpdxOscPTfN1G` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter088.mp3 | 7.3 | unknown | license_check | `1mWsiKL_L4-FwGsfcRiq0vYSGb_R7E6Nj` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter089.mp3 | 8.7 | unknown | license_check | `1rz4hsbRqjBBd7d9Z4p2gAKRqqf1pbxJI` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter090.mp3 | 8.0 | unknown | license_check | `1UCsmn2-cnGhWeL0vb8195706nWSdzwQD` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter091.mp3 | 7.3 | unknown | license_check | `165DvDIL-U6O5YtZi4FMQOLbichBz9rKH` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter092.mp3 | 8.6 | unknown | license_check | `1SRwkqcWI-umcbSJu_nXznWlT26ao9HP4` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter093.mp3 | 16.9 | unknown | license_check | `1m6j0uBZsBIk82w6ssZHUTMHS2NYVpQ9O` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter094.mp3 | 8.6 | unknown | license_check | `1QWWM8_TTXK-ndpdUaWmmCHBCPMO5MwSW` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter095.mp3 | 6.3 | unknown | license_check | `1gPxUZiNv9NP2BwFeJ6d5FlSmiqEYVkHe` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter096.mp3 | 7.9 | unknown | license_check | `12MrKRH7mG3Y1xk4Q7lrczN6ub_qsJ9w_` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter097.mp3 | 7.9 | unknown | license_check | `1nvXbNdcSqgJq9c-rzmfsmhLc1Y4PPei8` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter098.mp3 | 7.5 | unknown | license_check | `1OAXDinSrP4dibJ2rhSKBsp6iHle_8_PV` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter099.mp3 | 8.6 | unknown | license_check | `1ni0XNraBaZwJmqUZQqQ2K4a2n0So2vin` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter100.mp3 | 8.5 | unknown | license_check | `1qm4Az3KxwAePJksZm8r50DGUH9DdVivZ` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter101.mp3 | 8.5 | unknown | license_check | `151QxVlho_kTveHUUiCve1STJQvQgKpRQ` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter102.mp3 | 8.4 | unknown | license_check | `1hav_Cpl3GvySFatvih7u7rsO-Jdt1wRt` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter103.mp3 | 7.7 | unknown | license_check | `1dFomi6nFTmafwYEP--TLOXypWWKkhTLF` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter104.mp3 | 7.3 | unknown | license_check | `1D1cqmH7Xn3x4cGG_Ic_eTkVNiJLAnsyb` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter105.mp3 | 8.6 | unknown | license_check | `1wkIpZVQMR5c-Wd-oLFbLLTAEL7pDbPl8` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter106.mp3 | 8.7 | unknown | license_check | `1hy6b_gOpc2vZDojYdftZvFfJLqmu-UTT` | → vol4_photocopier_drone |
+| ecaclv2/ExquisiteCorpseAudioChainLetter107.mp3 | 8.7 | unknown | license_check | `1hpTnqQmnUhDn3XTs3Y-pV1iYZdTucm_m` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter108.mp3 | 8.2 | unknown | license_check | `1k6XQQ6ryy5mtQPOglD0w-K8qaQMk5Osm` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter109.mp3 | 8.8 | unknown | license_check | `1SWtTViiZ3eO4gaUrkeXgrUuu2uwqoOQQ` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter110.mp3 | 7.8 | unknown | license_check | `1ZHWerwPZPpYVY0Zuwr3GI3yrGbIA3iWb` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter111.mp3 | 7.5 | unknown | license_check | `1tnEox4a_FDCl8mAulKgACrjYN3lxiiYw` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter112.mp3 | 8.7 | unknown | license_check | `1Il1Qag5quQfGfiNlqtqR8ySg1PZL1gsO` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter113.mp3 | 7.5 | unknown | license_check | `1J_i6vFCGtTZOwD-La8TyebCZMnesnUpY` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter114.mp3 | 8.6 | unknown | license_check | `12mdYhy8uPGMGq6u2hnuwgRmiKe20TVij` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter115.mp3 | 6.7 | unknown | license_check | `1yUIUjjYOzan_r7LK_VSy3fzThSsT85dV` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter116.mp3 | 8.2 | unknown | license_check | `1SKb3_TH59f_jlggBgjCvTwmms_ztjR_t` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter117.mp3 | 8.8 | unknown | license_check | `15_l0o2pNXgUs67wE4oxqiG6kLUqK1a99` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter118.mp3 | 8.7 | unknown | license_check | `1bfeftzPt-vxQockJ3y9uOrn0guXxWLoD` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter119.mp3 | 6.7 | unknown | license_check | `1j9I1Vwjv3_MPFDClr9tnaYD5ypgcokLU` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter120.mp3 | 8.3 | unknown | license_check | `1wBS63cI-AbN9SpCRscvPq-0rQfTEgtOB` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter121.mp3 | 8.3 | unknown | license_check | `1QFWGO7OVyAINqQjxV0yzsmM1XbTAulap` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter122.mp3 | 8.7 | unknown | license_check | `1dXZL3d6oEyC-IIJxp3KdiKKMWanR7KeU` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter123.mp3 | 8.2 | unknown | license_check | `1uFqJKJysgJJ7oeNUPGqcdc0Qt8ZfHKhR` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter124.mp3 | 9.5 | unknown | license_check | `12WGCBamK403F7k4qLo6vNbCz1nrcmjuc` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter125.mp3 | 8.6 | unknown | license_check | `1ibZo9uH2iy_A0-vaGF7zvJ6PEp11HhfO` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter126.mp3 | 8.6 | unknown | license_check | `1yrnAtBZgD_XHCo2on26q6QZDZY0hGMtU` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter127.mp3 | 8.8 | unknown | license_check | `1E1phU05Tc3MCE8LkPJW_h41qAr1eVhB7` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter128.mp3 | 7.0 | unknown | license_check | `10MYWaFtI9PcQO5F_vIt-QJ7w7iaNK62W` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter129.mp3 | 8.3 | unknown | license_check | `1X25y5HL7TyogFzaQo4_3Y-CcLKqvq8xM` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter130.mp3 | 8.6 | unknown | license_check | `1j04kQnNwkxj-csXfxUZ9d_eDNNE_niiP` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter131.mp3 | 7.6 | unknown | license_check | `1DZ1WvaJe2DznyguaDEOch9AUyPCtxbz8` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter132.mp3 | 7.5 | unknown | license_check | `1wFcKoikLEaVOnOhmm5CT1_wYdExM2AUx` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter133.mp3 | 8.2 | unknown | license_check | `1PiqPo10QqY_oV3jDS-V5OfQMFc3-I-YS` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter134.mp3 | 7.7 | unknown | license_check | `1UdWCNvk8MhYrdZpfzZHWVw54ms6I1o1n` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter135.mp3 | 8.3 | unknown | license_check | `1EWObz9dOujTa5pUKKoUv4MO7bQSTzF9T` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter136.mp3 | 8.4 | unknown | license_check | `1sYaMTl0FC5bhZc-quVcmP_pX9eljonvs` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter137.mp3 | 7.9 | unknown | license_check | `1on-cNrpW9e3_i_a9s1NIYg_mBWWSfxpy` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter138.mp3 | 8.4 | unknown | license_check | `1NWWY_vWhYXnEmyJVrruNbmZuSxVt8fA6` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter139.mp3 | 8.6 | unknown | license_check | `1rQz48ltZD0DRHADrgIQYTQh64p7xAZ-h` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter140.mp3 | 6.6 | unknown | license_check | `1Okh75sKEMJs_LURVjXzMKc0J1t7TkN0o` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter141.mp3 | 9.5 | unknown | license_check | `1cj2j27L9fpkOYh_M7kE6BsJv6L3rMhT0` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter142.mp3 | 7.9 | unknown | license_check | `1b-Ly_HZUf-F9W-tjl7H1qkhldTXqubFy` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter143.mp3 | 7.0 | unknown | license_check | `1vcBpV_HiARRAVxBvEW9j6NgbGLJXzx5x` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter144.mp3 | 8.5 | unknown | license_check | `1msDv9cSdS4irvoy06ZBeqhnL4dPm6p0t` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter145.mp3 | 7.9 | unknown | license_check | `1dJSXHDAAbfYtxgoCBUDD35d67VdNuxut` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter146.mp3 | 8.2 | unknown | license_check | `17jYlNcqQvkttyfAf3ZlH2N3Igy3n3YUC` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter147.mp3 | 8.0 | unknown | license_check | `1-i6XFHNpjGnmGc1iVWy_0Dq1OsiVRFPa` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter148.mp3 | 5.7 | unknown | license_check | `1S0Gdg5WG_7PZKzva-Qhcj4vIiE_N9BGZ` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter149.mp3 | 7.6 | unknown | license_check | `16ODPMKj2r3xpVQkCGV2CSfDEecRwG9HH` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter150.mp3 | 6.5 | unknown | license_check | `1OsnEa3u7yOx7bwl2P9rWsTSEtG5lhF-E` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter151.mp3 | 7.6 | unknown | license_check | `1JEVQDXpvK7cM-A6i3LhYRy71BfmP2v-f` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter152.mp3 | 7.8 | unknown | license_check | `1wKQdM2I7L175qT0C_uRgeAfPiMn4xlIS` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter153.mp3 | 6.5 | unknown | license_check | `1PANpp5V5m4gY4KjBYY_8x2VoUADSU_A6` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter154.mp3 | 7.0 | unknown | license_check | `1CnfQ0dyLwn3OLjvyPQSAjXIRsuS7P3Nw` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter155.mp3 | 8.7 | unknown | license_check | `1QIgM_l28souA71z1ybSnmys9H-oryu1T` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter156.mp3 | 8.5 | unknown | license_check | `1Z_0TQYHD9VTTrPZ41IqYfVeEbW4MirFV` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter157.mp3 | 8.0 | unknown | license_check | `1c_sPbDAg6zroHRWUZ3ki1l5xJTozKzIW` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter158.mp3 | 7.4 | unknown | license_check | `10VkKenYtDO-8hA2h9kmca1CAo-tovcu5` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter159.mp3 | 6.7 | unknown | license_check | `17MMu45lzSdOrSFrkSXrNMqh5xvIJ9LHX` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter160.mp3 | 7.4 | unknown | license_check | `1KrnclbjNG6Px6fiab3lGR9PVnAvZstDq` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter161.mp3 | 8.4 | unknown | license_check | `1sdP6KCeibqZCkBvZsS0nvMMyGzGxaVQI` |  |
+| ecaclv2/ExquisiteCorpseAudioChainLetter162.mp3 | 8.8 | unknown | license_check | `1QBFPKiX3u-snxCePqmRnXdheq9JZfUhn` |  |
+| grave-house/01 Fury Road.mp3 | 6.1 | unknown | license_check | `1Yp1JGbn_i8gJwE8YcxPPx0eO1VTjOVcH` |  |
+| grave-house/02 Nevada.mp3 | 6.2 | unknown | license_check | `1EYiTxIxbKmh3qonkHoVo8Dm3BCy7-tus` |  |
+| grave-house/03 Interstate.mp3 | 6.3 | unknown | license_check | `1xEeEoVAF8HULueRxeF1QRGbKzZA9N20x` | → vol1_drive_day |
+| grave-house/04 New Rocks.mp3 | 8.0 | unknown | license_check | `1iu_U3KVA1_0GzVjHoc4L6MVky_phWONP` |  |
+| grave-house/05 Goat Man.mp3 | 5.4 | unknown | license_check | `15apT4iyIA0F32LVsE2dX_thsPjTiBhAF` |  |
+| grave-house/06 Orbs.mp3 | 7.0 | unknown | license_check | `1eUV-aQELn9stss38ktbc7UsJ98H677td` |  |
+| grave-house/07 Skin Mask.mp3 | 6.7 | unknown | license_check | `1LWzTkzi3tBZvBYWu3u7YCTgASpoItm9f` |  |
+| grave-house/08 Dead by Dawn.mp3 | 8.6 | unknown | license_check | `1Sq5SMWKOtxHreSBaPHbNXdgjeRX731_J` |  |
+| grave-house/09 Fury Road 2.mp3 | 8.8 | unknown | license_check | `1AjKF8JeujprD4sSIWEYBfGQfSLA1OUX1` |  |
+| grave-house/10 Ready for the House.mp3 | 9.4 | unknown | license_check | `1sJhDtpZOKRZhA2xP52WXDe-uuzcD8Aj-` |  |
+| grave-house/11 Stand Your Ground.mp3 | 5.7 | unknown | license_check | `1fh0Fu47hDoaK2xUkDhfbD4OQPCeYJ55N` |  |
+| grave-house/12 Broken Angel Hospital.mp3 | 10.4 | unknown | license_check | `1sfd2Gmb-RxZsi4JbuqrXsVYUJ4X6EQyO` |  |
+| mp3/01 - Cinematic - Intro.mp3 | 2.1 | all rights reserved (presumed) | third_party | `1zD2f_STBOEWcbSSTHRXosxGjhqGohAyW` |  |
+| mp3/02 - Title Menu.mp3 | 3.7 | all rights reserved (presumed) | third_party | `1-Lzk3HfLOxTyPXHqXV2O0BhwAsO5COyX` |  |
+| mp3/03 - Profile Select.mp3 | 3.5 | all rights reserved (presumed) | third_party | `1lo0tTnAW5ucl9jp4iF7ZzkZK_6-jsLzv` |  |
+| mp3/04 - Cinematic - A Most Curious Letter.mp3 | 4.9 | all rights reserved (presumed) | third_party | `1-7CeELVT86PKtxNbNIdGE9YIwHDgic63` |  |
+| mp3/05 - Cinematic - Suspense.mp3 | 2.9 | all rights reserved (presumed) | third_party | `1YARJsriK9zlgXZUCyBFhW5irvi_eOHyW` |  |
+| mp3/06 - Boss - Nether Kraken.mp3 | 3.1 | all rights reserved (presumed) | third_party | `1ELWM1HncvzUHTHcGWAgFqCxxx8AXXU4c` |  |
+| mp3/07 - A Sinking Feeling (Loner's Landing).mp3 | 7.4 | all rights reserved (presumed) | third_party | `1Galc6xLiTBfNqv1cEksaMyX200VnlJkt` |  |
+| mp3/08 - A Burning Feeling (Loner's Landing - Fire).mp3 | 3.9 | all rights reserved (presumed) | third_party | `1CVLv_iOn23XPFy8Eyu2B5sV9tMbND7u4` |  |
+| mp3/09 - Ribbon Cutting Ceremony.mp3 | 3.9 | all rights reserved (presumed) | third_party | `1kRTU0h-lTxa5NmR35gDhcAs9GEiW2-L-` |  |
+| mp3/10 - Boss - Thorne's Echolocation .mp3 | 2.8 | all rights reserved (presumed) | third_party | `1O9Dw5Dp2xwm2-xg6gbXaa-XrvLNm4Nz_` |  |
+| mp3/11 - Central Ossex.mp3 | 5.6 | all rights reserved (presumed) | third_party | `1hn6ULRRQNW2LZm4VN4oBk6xudSEXhPag` |  |
+| mp3/12 - State of the Art (Radiant Manor Foyer).mp3 | 5.0 | all rights reserved (presumed) | third_party | `1fPbk6sp1SMNzEb3agb8B8UKAE2yiOFn8` |  |
+| mp3/13 - Embarked East (Outskirts).mp3 | 6.7 | all rights reserved (presumed) | third_party | `1KHL-MnJ9lfiWw2cN9XUnXQhkLeFk4O1O` |  |
+| mp3/14 - Stillness (Mourner's Mile).mp3 | 6.9 | all rights reserved (presumed) | third_party | `1R7D4RAXpUF1T_gd857uEjTqfhdMOP42Z` |  |
+| mp3/15 - At Last We Rest (Old Graveyard).mp3 | 5.4 | all rights reserved (presumed) | third_party | `1yk2eyVLhjK4HlCKuGr7RPUa7fTxXZ-uX` |  |
+| mp3/16 - The Pallborne (Queensbury Crypt).mp3 | 5.7 | all rights reserved (presumed) | third_party | `19FDuaRN-O-3BhZp95VIoFXkPhiRN-4Ne` |  |
+| mp3/17 - Boss - The Duchess.mp3 | 4.1 | all rights reserved (presumed) | third_party | `1gdUc_goBHppjCSr4_diK9IslsQxE_WfE` |  |
+| mp3/18 - Boss Defeated.mp3 | 0.3 | all rights reserved (presumed) | third_party | `1ZC2UXVpXUYzEbBJjHmbdFitr3wHfKlnW` |  |
+| mp3/19 - Tower Climb.mp3 | 4.8 | all rights reserved (presumed) | third_party | `1LWVA0b1DkxYkwkpdYuTPStsVqcwv8DMt` |  |
+| mp3/20 - Cinematic - Activate Tower.mp3 | 0.5 | all rights reserved (presumed) | third_party | `1eHVttEryxR3N4DRTb4-BaHRmbP4n3hTG` |  |
+| mp3/21 - Cinematic - Tower Letters.mp3 | 1.6 | all rights reserved (presumed) | third_party | `1LyAD0QGp3kxm0Dkl927luheIHLvZ9p1C` |  |
+| mp3/22 - Boss - Miniboss A.mp3 | 3.6 | all rights reserved (presumed) | third_party | `1DvT3MIzWq3wA7KVXjF3dKx2YBUFJWgPc` |  |
+| mp3/23 - Embarked West (Outskirts).mp3 | 6.9 | all rights reserved (presumed) | third_party | `1lnpDGg8rJakBxulJhv4IAgPzs7qrgDkK` |  |
+| mp3/24 - Les Marais (Backwaters).mp3 | 6.6 | all rights reserved (presumed) | third_party | `1mvYJoSrFUVVs6xD3UCUdf_yjNruNGWjh` | → vol5_whispers_theme |
+| mp3/25 - Gator Gallop (Nox's Bayou).mp3 | 6.9 | all rights reserved (presumed) | third_party | `1KF5dbEA4xpcafu9OYKvOl8ss2xq9iVYS` |  |
+| mp3/26 - Boss - Miniboss B.mp3 | 4.8 | all rights reserved (presumed) | third_party | `1FeAmJ_-oA68iK_aikrgZJQLekWUZGt5y` |  |
+| mp3/27 - My Sunken Heart (Thick Thicket).mp3 | 7.0 | all rights reserved (presumed) | third_party | `10ejgH2BsWqH63z9YijUMlVpTD3jdalBx` |  |
+| mp3/28 - Boss - Nox's Beast.mp3 | 3.0 | all rights reserved (presumed) | third_party | `1YwRkr8F1q0URzotJZpOvMRzF1-9v45X_` |  |
+| mp3/29 - Pit of Despair (Caves).mp3 | 2.8 | all rights reserved (presumed) | third_party | `1mcZPJ7OfFfybl1YPrdq4MvUhU5AU3223` |  |
+| mp3/30 - Boss - Daring Dugin.mp3 | 2.5 | all rights reserved (presumed) | third_party | `1n5k48UNrXLY9YmD5Kh2_RQZh8Oqu0nUf` |  |
+| mp3/31 - The Quiet Frontier (Kindlewood).mp3 | 7.5 | all rights reserved (presumed) | third_party | `16g_cw1ek7NNlhnvqvT1lWaCLkGx_cZT6` |  |
+| mp3/32 - The Good Harvest (Septemburg).mp3 | 7.3 | all rights reserved (presumed) | third_party | `1_sV6XyAWZnAUTEF50taI3yKp1IMqfdIe` |  |
+| mp3/33 - Turning of Leaves (Crow Town).mp3 | 7.6 | all rights reserved (presumed) | third_party | `1YH3ThL-X3caX5_yJkPXrnOFJ1ESul9g8` |  |
+| mp3/34 - Chase Sequence.mp3 | 1.8 | all rights reserved (presumed) | third_party | `1rsFvenWruA5SqdSYFncKUdTgyxTAzTxL` |  |
+| mp3/35 - Boss - The Carving Man.mp3 | 3.6 | all rights reserved (presumed) | third_party | `1SbNLpRTJPl8O0577rQ-zGwxOqbLCJj2O` |  |
+| mp3/36 - Cinematic - Thorne on the Tower A.mp3 | 0.4 | all rights reserved (presumed) | third_party | `1Tm4PlDvCEaEoVyS6wzs1qDWwiAOWN4r1` |  |
+| mp3/37 - Cinematic - Activate Tower (Ext).mp3 | 1.1 | all rights reserved (presumed) | third_party | `1h0ZvNbzSfATkHNdlPUSV9FIjMeIrtPPE` |  |
+| mp3/38 - As One Leaves (Leaf Funeral).mp3 | 4.9 | all rights reserved (presumed) | third_party | `1Q0UlbGJn20fJx-zqqqahGgxRKApzi0Lx` |  |
+| mp3/39 - Embarked South (Outskirts).mp3 | 7.3 | all rights reserved (presumed) | third_party | `13u0xMAbJ7TZ2OytTuFBd6pD8b7gLGKJo` |  |
+| mp3/40 - Brackish (Sandfalls).mp3 | 4.6 | all rights reserved (presumed) | third_party | `1BYI3QZttzee9uHzk0R19cTsCbiLXUA73` |  |
+| mp3/41 - Boss - Major Miner.mp3 | 3.7 | all rights reserved (presumed) | third_party | `1ya8X9Acu9qksw2dirIDQhd1ojCEsppZr` |  |
+| mp3/42 - A Sickly Shore (Bone Beach).mp3 | 5.6 | all rights reserved (presumed) | third_party | `1956Wt1L7Ev2bM_uxBV8s3e0bEtbrRBS9` |  |
+| mp3/43 - Horrific Voyage (Dreadworm's Maw).mp3 | 7.3 | all rights reserved (presumed) | third_party | `1rl84bL2N1WYGBw-FTeqPdYSvsJf1OClk` |  |
+| mp3/44 - Boss - Mined Mind.mp3 | 3.1 | all rights reserved (presumed) | third_party | `1_BZY-C0wnz5ONr_r6ACPsQ1uzAFI-Y6v` |  |
+| mp3/45 - Extra Extra! (Newspaper).mp3 | 3.5 | all rights reserved (presumed) | third_party | `1L8Ak1bHVNVMPoE-pCj3HUkOSKtZTafW-` |  |
+| mp3/46 - Central Ossex - Interiors.mp3 | 5.8 | all rights reserved (presumed) | third_party | `1fDwAgk2VJ9196aSXQX-hLBoasgDUC91I` |  |
+| mp3/47 - Boss - Maxi.mp3 | 3.8 | all rights reserved (presumed) | third_party | `1Hl97tl-gutJ0qbXIRlveuSm51qixsJeB` |  |
+| mp3/48 - Town Hustle (Minigame).mp3 | 3.0 | all rights reserved (presumed) | third_party | `1f_Wh3KL2MunOe8Fzb4Q6I1vTtgP5fvC-` |  |
+| mp3/49 - Hollowers Guild.mp3 | 5.4 | all rights reserved (presumed) | third_party | `1uPEmaNdcwa7OLgCMNDipZtu2clU4TtDd` |  |
+| mp3/50 - Rhene's Garrison.mp3 | 7.2 | all rights reserved (presumed) | third_party | `1WF2aHaw0Nyw4tOiAwo7a72luN1KFaSv0` |  |
+| mp3/51 - Boss - Guest Directors.mp3 | 4.2 | all rights reserved (presumed) | third_party | `1rq0kjIDQUExeGRcAyt9UrVkeBfeDxkhl` |  |
+| mp3/52 - Cavernous Intrigue (Puzzle Caves).mp3 | 7.2 | all rights reserved (presumed) | third_party | `1IuoRxm_aIMCVQ9Dmz_PiKyx2Xr2MmbqG` |  |
+| mp3/53 - Cinematic - Beautiful Summer Evening (Dance).mp3 | 1.8 | all rights reserved (presumed) | third_party | `1VjCTJ4mq7z6oj6JHTqseIRb7vtiVpPEd` |  |
+| mp3/54 - Boss - The Jaws of Victory.mp3 | 4.5 | all rights reserved (presumed) | third_party | `1ikuiP5BVdJi1xm-_du5HhdiazXXP93GC` |  |
+| mp3/55 - Gentle Carriage (Train Cabin).mp3 | 6.1 | all rights reserved (presumed) | third_party | `1sGGqccXXFQD5iMeV0ueHraz5HXmdbb20` |  |
+| mp3/56 - Firebox (Coltrane Peak).mp3 | 6.6 | all rights reserved (presumed) | third_party | `1WSgy22pYULYETYpu-YbhJMDSibByqelj` |  |
+| mp3/57 - Rolling Steam (Spiral Summit).mp3 | 4.8 | all rights reserved (presumed) | third_party | `1cBzX_UCOYxRUbXDROmI2_gj9VPmnqMfd` |  |
+| mp3/58 - Boss - Locomotress Agnes.mp3 | 4.4 | all rights reserved (presumed) | third_party | `1AmFRByF3jLkb54EqOVxTn3EmvSl0Yn7B` |  |
+| mp3/59 - Cinematic - Thorne on the Tower B.mp3 | 2.5 | all rights reserved (presumed) | third_party | `1bjYNKkGWzwkN1pI0aqE5qaH-P7erTcmL` |  |
+| mp3/60 - Cinematic - Thorne on the Tower C.mp3 | 0.5 | all rights reserved (presumed) | third_party | `1mO8ffnJk2cR2PgOLw2TycK-VLZD36k1k` |  |
+| mp3/61 - The Great Hereunder.mp3 | 6.4 | all rights reserved (presumed) | third_party | `1-OgwLZf-MBl0UWa0li_qN_aDsX9MoWD3` |  |
+| mp3/62 - Optical Allusion (Astral Orrery Stellarium).mp3 | 6.3 | all rights reserved (presumed) | third_party | `1cjSBMNX3K54taLjLHFP_pQ5cxrBHopHP` |  |
+| mp3/63 - Theory of Everything (Mirror's End).mp3 | 5.6 | all rights reserved (presumed) | third_party | `16X1mZQdJP4kCDH99oVZB8PiwNxGs14XI` |  |
+| mp3/64 - Theory of Everything (Virt Mix).mp3 | 5.6 | all rights reserved (presumed) | third_party | `1-w-N33waEHOnA_spXtqLKzxLAd1XpzSi` |  |
+| mp3/65 - Through the Hollow (Gravity Zone).mp3 | 7.0 | all rights reserved (presumed) | third_party | `1BX9geYeE0_DdHgjN61seD2Yc5VJV5IC8` |  |
+| mp3/66 - Through the Hollow (Cube Mix).mp3 | 4.4 | all rights reserved (presumed) | third_party | `1BEPI6UM_NiTbub2wgF6TRhM3Z9TANWgt` |  |
+| mp3/67 - Boss - The Congealed.mp3 | 4.0 | all rights reserved (presumed) | third_party | `1TxSuhd9-VpVcu9HqVBoiZ-Tq0Hm_9cCO` |  |
+| mp3/68 - Boss - Thorne's Apprehension.mp3 | 3.3 | all rights reserved (presumed) | third_party | `1XMMoLKyJ3c2o8QZaSOjs2qerbKoP885c` |  |
+| mp3/69 - Cinematic - Lionel's Banquet.mp3 | 4.0 | all rights reserved (presumed) | third_party | `1l_dE_z2-T3fWCJ-5RPXzf6yE45zReZIK` |  |
+| mp3/70 - Cinematic - Window Suspense.mp3 | 1.1 | all rights reserved (presumed) | third_party | `17GKkaCMNKvD30d6L3xZ0RyAADlyVEPZN` |  |
+| mp3/71 - Cinematic - Lionel's Talk.mp3 | 0.5 | all rights reserved (presumed) | third_party | `11AI8HyHE63ttYeLqQ4h2_ytX_-laNwVy` |  |
+| mp3/72 - The Brilliant Truth (Radiant Manor).mp3 | 6.2 | all rights reserved (presumed) | third_party | `1S7EDO6yRvXfeM7s-2iVk7JY-hdM04-Qe` |  |
+| mp3/73 - Cinematic - Trouble Apaw.mp3 | 1.3 | all rights reserved (presumed) | third_party | `1KeCXnGehK28Efg1e7y3ieeY7vrU1yYeo` |  |
+| mp3/74 - Boss - Punished Furgus.mp3 | 4.0 | all rights reserved (presumed) | third_party | `1NDm2R9hzQDnOZgymZ8XdY0OhVt0i8P1u` |  |
+| mp3/75 - The Last Spark (Generator Core).mp3 | 5.5 | all rights reserved (presumed) | third_party | `120fr0kpv_L6qE2cttzxZ9rD8RBItqCRW` |  |
+| mp3/76 - Boss - Baron Lionel.mp3 | 3.7 | all rights reserved (presumed) | third_party | `1bdAsDsqnBtL-RXNk1zPEhVwCsuxyQVHQ` |  |
+| mp3/77 - Cinematic - Thorne's Gambit.mp3 | 1.0 | all rights reserved (presumed) | third_party | `18gYXAQiddZPKhXEyOeNJXYgj5bhkkzrx` |  |
+| mp3/78 - Boss - Radiant Lionel.mp3 | 3.8 | all rights reserved (presumed) | third_party | `18b4gDrFE3v50Og_ReZ3EYK0IT2bY48X0` |  |
+| mp3/79 - Cinematic - Final Boss Defeat.mp3 | 0.7 | all rights reserved (presumed) | third_party | `1lQadJJngwNLIzttndvmywbl-e-U2TZcn` |  |
+| mp3/80 - Ending - The Undying Spark.mp3 | 5.0 | all rights reserved (presumed) | third_party | `1r0hgsE3uh7K1ZJtyHZ8QOU62y68q9wT5` |  |
+| mp3/81 - Cinematic - Set Sail.mp3 | 0.5 | all rights reserved (presumed) | third_party | `1utUIKlNd8NQ8h7m5rYXXduAnVGbxHmQ4` |  |
+| mp3/82 - End Credits.mp3 | 4.1 | all rights reserved (presumed) | third_party | `16mB3nWaM5YtvCZEWDW62B1VG9D7JrDUw` |  |
+| mp3/83 - Cinematic - Post-Credits.mp3 | 0.4 | all rights reserved (presumed) | third_party | `1RDOwJ-_MoWxTUVqEIbzaOyqmQYklAKkk` |  |
+| mp3/84 - Scotty - Peanut Allergy.mp3 | 3.5 | all rights reserved (presumed) | third_party | `1yMJBlULViIMYMcz9qpid8trZ2l6pg_dW` |  |
+| mp3/85 - Scotty - Landlubber Rag.mp3 | 3.9 | all rights reserved (presumed) | third_party | `1gcw-Fn6S6cOVkHlueHTspTFygUGvtbgK` |  |
+| mp3/86 - Cliff and the Crawdads - Belle Soirée d'Été.mp3 | 5.4 | all rights reserved (presumed) | third_party | `1KsfDCOMqJz12Nuov9V-T8FsqTaLXKvuN` |  |
+| mp3/87 - Cliff and the Crawdads - Hé, Bougez!.mp3 | 5.8 | all rights reserved (presumed) | third_party | `1rEyDv4APpjwXCtOPp3GhxUAOvLzutJ76` |  |
+| mp3/88 - Cliff and the Crawdads - Ma Jolie Souris.mp3 | 5.7 | all rights reserved (presumed) | third_party | `1TMSl-Pl5CHbJIooxDt2Pquhm9u8xFeOp` |  |
+| mp3/89 - Cat Choir - A Graceful Landing.mp3 | 2.3 | all rights reserved (presumed) | third_party | `1tu2lSskqz80DRs8lzdTPM0tgtijW_j_j` |  |
+| mp3/90 - Cat Choir - A Warm Perch.mp3 | 4.3 | all rights reserved (presumed) | third_party | `1Z_IpnpLgmqDsBaa9_5V_ufku2B6ZK0ZT` |  |
+| mp3/91 - Cat Choir - A Gentle Lament.mp3 | 2.1 | all rights reserved (presumed) | third_party | `1gUgYoexP-l7AsmkAwxGngYAonqB-mM-I` |  |
+| mp3/92 - Cat Choir - A Gentle Lament (Arrange).mp3 | 4.5 | all rights reserved (presumed) | third_party | `1zFgxBchLrErCQJsO8hn8nmyLftqF8FEb` |  |
+| mp3/93 - Trailer 1 (KS Announce).mp3 | 2.5 | all rights reserved (presumed) | third_party | `1WtfgaKd-MWmSdDru7tGDAN5lkbN9kiUQ` |  |
+| mp3/94 - Trailer 2 (Demo Release).mp3 | 1.5 | all rights reserved (presumed) | third_party | `1MuS0h9H6gY28YJGHNCeAXRw2ugoedzUQ` |  |
+| mp3/95 - Trailer 3 (Preview).mp3 | 1.5 | all rights reserved (presumed) | third_party | `1QmnzcynSP3h8jXRyWShxHkPEYrF0d5-9` |  |
+| mp3/96 - Trailer 4 (Release).mp3 | 3.2 | all rights reserved (presumed) | third_party | `1cyHXXBp1I74gqB0UZLp1EBca88opMbTg` |  |
+| peterpan-bintang-di-surga/01 Ada Apa Denganmu.mp3 | 7.0 | all rights reserved | third_party | `1rBmzeljTvkHPDtJAdGaNh4X-dQ3tQXAJ` |  |
+| peterpan-bintang-di-surga/02 Mungkin Nanti.mp3 | 6.5 | all rights reserved | third_party | `1tNqX1MMxosPKq7QB72v8U1AyzgTbLGMu` |  |
+| peterpan-bintang-di-surga/03 Khayalan Tingkat Tinggi.mp3 | 5.1 | all rights reserved | third_party | `1UtH82rtWT90PRQ1r40_J66ctGxe_zGwk` |  |
+| peterpan-bintang-di-surga/04 Di Belakangku.mp3 | 7.4 | all rights reserved | third_party | `1fWNzJksHQgh6X3gq8PxqqhTpMgcl_UpL` |  |
+| peterpan-bintang-di-surga/05 Ku Katakan Dengan Indah.mp3 | 8.3 | all rights reserved | third_party | `1VFWGQ5drxMaX8cqSrl8TYonWyK3DMEwX` |  |
+| peterpan-bintang-di-surga/06 2DSD.mp3 | 5.3 | all rights reserved | third_party | `1c_2gDgw2YMKDHPBsONcvWspA4ENDSNlf` |  |
+| peterpan-bintang-di-surga/07 Diatas Normal.mp3 | 5.3 | all rights reserved | third_party | `1snnSALKe-nv1nSTZVpXTeJjqV7aaWRVb` |  |
+| peterpan-bintang-di-surga/08 Aku.mp3 | 4.4 | all rights reserved | third_party | `1ecCz1q1OccXbWy7C7XbmGx31Mo5FxuDj` |  |
+| peterpan-bintang-di-surga/09 Masa Lalu Tertinggal.mp3 | 6.0 | all rights reserved | third_party | `1IKuATAI-JZKAHK14HQhbGoJaaz4eeX9M` |  |
+| peterpan-bintang-di-surga/10 Bintang Di Surga.mp3 | 7.3 | all rights reserved | third_party | `1W5N2YHbz-rB1k2k4X0SAV7idNQrBFQIm` |  |
+
+</details>
+
+**auboutdufil-archives, per artist.** These are leans, all unverified:
+- Probably CC-BY: Broke For Free, Otto Halmén (his album is titled *Otto's Creative Commons Tracks*), Philipp Weigl, Meydän, Darren Curtis, Creo and Kai Engel.
+- Probably BY-NC-SA: Dexter Britain.
+- Everyone else: unknown variant.
+- The Monplaisir CC0 call rests on the artist's catalogue-wide CC0 practice and the album title. It is the only collection I'd mark `none`.
+
+**Draft 2 targets.**
+- Verify each placed CC track's variant on its release page, and replace `license_check` with the real licence and credit.
+- Audition the numbered Monplaisir tracks and the ecaclv2 collage before committing rows `vol4_xerox_hum`, `vol4_machine_hum` and `vol4_photocopier_drone`.
+- Decide whether the 20 Whispers episodes and Vol 2's silent run get named onto tracks; that is a catalog change.

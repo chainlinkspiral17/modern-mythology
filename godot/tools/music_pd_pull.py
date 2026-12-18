@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""music_pd_pull.py — bring the assigned public-domain / Creative Commons music into the game folder.
+
+(2026-12-18) The user: "more music in the public domain and creative commons folder on the drive. feel free to
+assign and incorporate into the visual novel." resources/music/pd_cc_placements.json says which Drive file fills
+which catalog track (`src` in music_catalog.json — no catalog or direction change: AudioMgr plays the file at the
+src's stem with its own extension, .ogg / .wav / .mp3) and carries each file's licence and credit.
+
+    python3 godot/tools/music_pd_pull.py            # pull every placement that is not in the game folder yet
+    python3 godot/tools/music_pd_pull.py --list     # show the placements, pull nothing
+    python3 godot/tools/music_pd_pull.py --force    # pull again over what is there
+
+A READ: Drive → this machine only (rclone `backend copyid` by file id, through the read-only `gdrive_ro` remote when
+it is set up, else `gdrive`). Nothing is written to Drive. Next to each file it writes <file>.credits.txt (the
+attribution the licence asks for). A placement flagged `third_party` / `license_check` (non-commercial, no-derivs,
+unknown) is a placeholder: godot/tools/music_release_check.py lists it and --strip removes it before an export.
+Afterwards `bash godot/tools/music_drive.sh push` mirrors the files into the project's Drive audio folder (guarded).
+"""
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+GODOT = os.path.normpath(os.path.join(HERE, ".."))
+PLACEMENTS = os.path.join(GODOT, "resources", "music", "pd_cc_placements.json")
+
+
+def rclone_bin():
+    for c in (shutil.which("rclone"), os.path.expanduser("~/.local/bin/rclone")):
+        if c and os.path.exists(c):
+            return c
+    return None
+
+
+def remote(rc):
+    try:
+        out = subprocess.run([rc, "listremotes"], capture_output=True, text=True, timeout=30).stdout.split()
+    except (OSError, subprocess.SubprocessError):
+        return None
+    for name in ("gdrive_ro:", "gdrive:"):
+        if name in out:
+            return name
+    return None
+
+
+def target(p):
+    stem = os.path.splitext(p["src"])[0]
+    return os.path.join(GODOT, stem + "." + p.get("ext", "mp3").lstrip("."))
+
+
+def credits_text(p):
+    lines = [p.get("credit") or "%s — %s" % (p.get("title", "?"), p.get("artist", "?")),
+             "licence: %s" % p.get("license", "unknown")]
+    if p.get("source_url"):
+        lines.append("source: %s" % p["source_url"])
+    if p.get("flag", "none") != "none":
+        lines.append("PLACEHOLDER (%s): not for a release build — music_release_check.py strips it" % p["flag"])
+    return "\n".join(lines) + "\n"
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--force", action="store_true")
+    a = ap.parse_args()
+    data = json.load(open(PLACEMENTS, encoding="utf-8"))
+    rows = data.get("placements", [])
+    if a.list:
+        for p in rows:
+            have = "have" if os.path.exists(target(p)) else "    "
+            print("%s  %-44s ← %s  [%s%s]" % (have, p["src"], p.get("drive_path", p.get("file_id")), p.get("license", "?"),
+                                             "" if p.get("flag", "none") == "none" else ", " + p["flag"]))
+        return 0
+    rc = rclone_bin()
+    rem = remote(rc) if rc else None
+    if not rem:
+        print("rclone with a gdrive_ro: or gdrive: remote is needed — run: bash godot/tools/drive_setup.sh --read")
+        return 2
+    got = skipped = failed = 0
+    for p in rows:
+        dest = target(p)
+        if os.path.exists(dest) and not a.force:
+            skipped += 1
+            continue
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        # drive-read: Drive → this machine's game folder, by file id (the destination is local)
+        cmd = [rc, "backend", "copyid", rem, p["file_id"], dest]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0 or not os.path.exists(dest):
+            failed += 1
+            print("  ✗ %s  (%s)" % (p["src"], (r.stderr or "").strip().splitlines()[-1:] or "no file"))
+            continue
+        open(dest + ".credits.txt", "w", encoding="utf-8").write(credits_text(p))
+        got += 1
+        print("  ✓ %s  ← %s  [%s]" % (os.path.relpath(dest, GODOT), p.get("title", "?"), p.get("license", "?")))
+    print("pulled %d, already here %d, failed %d — then: bash godot/tools/music_drive.sh push" % (got, skipped, failed))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -10,7 +10,8 @@ meta, its approval record (resources/music/temp_approvals.json) and the approved
     python3 godot/tools/music_release_check.py --strip    # remove those temps (.temp.ogg, .stems/, .stems.json, credits)
     python3 godot/tools/music_release_check.py --json     # the list as JSON
 
-Only temp files are ever removed — a real recording at the catalog path is never touched. The approval record
+Only temp files are ever removed — a real recording at the catalog path is never touched — and (2026-12-18) the
+flagged placeholders godot/tools/music_pd_pull.py brought from the Drive (resources/music/pd_cc_placements.json). The approval record
 stays (it is the director's file; the AUDIO DIRECTOR then shows the track as missing its temp). Back the music up
 first (godot/tools/music_drive.sh push) if you might want the sketches again.
 """
@@ -68,6 +69,19 @@ def find(godot=GODOT):
         files = temp_files(godot, base)
         if files:
             out.append({"id": tid, "base": base, "third_party": a["third_party"], "source": "approval", "files": files})
+    # 3) (2026-12-18) the Drive's public-domain / Creative Commons placements that are flagged (licence unverified,
+    # or someone's copyright, by the user's leave): the file music_pd_pull.py put at the catalog src, and its credits
+    pl = load_json(os.path.join("resources", "music", "pd_cc_placements.json"), {"placements": []})
+    for p in pl.get("placements", []):
+        if p.get("flag", "none") == "none" or not p.get("src"):
+            continue
+        rel = os.path.splitext(p["src"])[0] + "." + str(p.get("ext", "mp3")).lstrip(".")
+        files = [c for c in (rel, rel + ".credits.txt") if os.path.exists(os.path.join(godot, c))]
+        if files:
+            out.append({"id": p.get("catalog_id") or os.path.splitext(os.path.basename(p["src"]))[0],
+                        "base": os.path.splitext(p["src"])[0],
+                        "third_party": {"kind": p["flag"], "source": "%s — %s (%s)" % (p.get("title", "?"), p.get("artist", "?"), p.get("license", "?"))},
+                        "source": "pd_cc", "files": files})
     return out
 
 

@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 756: the Drive's PD / CC music in the silent scenes.**
+- The user: "more music in the public domain and creative commons folder on
+  the drive. feel free to assign and incorporate into the visual novel." The
+  folder (671 MP3s, 93 subfolders) read through the Drive connector: CC0 13
+  (Monplaisir, *Free To Use*), Creative Commons of unverified variant 45 (the
+  auboutdufil archive), unknown 279, commercial 334. No licence files.
+- `resources/music/pd_cc_placements.json`: 30 existing catalog tracks filled,
+  one file each, about 4,400 silent nodes (vol 3's signal drone ← Darren
+  Curtis, *Journey's Reflection*; vol 4's xerox hum ← Monplaisir, *Free To Use
+  13*; vol 3's Texas summer ← Broke For Free, *Summer Spliffs*; the club pulse
+  ← Hungry Lucy…). 2 cleared, 25 licence-check, 3 third-party.
+- `godot/tools/music_pd_pull.py` (drive-read by file id, credits beside each
+  file) on the Deck; `music_release_check.py` lists and strips the flagged
+  ones; the inventory's section 7 is in `lore/_MUSIC_DRIVE_INVENTORY.md`.
+  Audio capture playbook lesson.
+- DRAFT 757+ TARGETS: verify the CC variants at their sources (CC-BY needs
+  the credit on screen: a credits roll); the Whispers episodes and vol 2's run
+  still need their scene ids named in direction.json before any file can
+  reach them; the 641 unassigned files hold more for later chapters.
+
 **2026-12-18 · pass 755: THE SURFACE KIT (draft 1: the layer, no pictures yet).**
 - The Deck: "we should start getting better quality imagery for the
   backgrounds. it's all too flat and ugly. even simple public domain or stock
