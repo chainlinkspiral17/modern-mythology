@@ -166,6 +166,20 @@ that nobody needs it.
 
 ## Recent lessons
 
+### 2026-12-18 · the binary has only imported copies of pictures (pass 768)
+
+- An export ships each `.jpg` / `.png` as its imported resource, not as the
+  file. Code that checks `FileAccess.file_exists("res://….jpg")` or calls
+  `Image.load_from_file` finds nothing in the binary, and fails silently.
+  The surface kit dressed nothing on the Steam Machine for three passes
+  ("texture still very faint. sort of there.").
+- Load pictures the way HeroArt does: `ResourceLoader.exists` + `load()`
+  first; `get_image()` (and `decompress()`) when the pixels are needed; the
+  raw file only as a not-yet-imported fallback.
+- To test the binary's view without exporting: move the raw files aside,
+  keep the `.import` files and `.godot/imported`, render, and put them back
+  (tar them first: this container has no rsync).
+
 ### 2026-11-09 · a wide screen holds the composed width (it does not widen the lens)
 
 - **What happened:** the first wide frames went out Hor+ — the camera kept

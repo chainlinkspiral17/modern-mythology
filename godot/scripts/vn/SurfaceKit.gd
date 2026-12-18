@@ -271,7 +271,10 @@ static func _load() -> void:
 static func _find(cls: String, stem: String) -> String:
 	for ext: String in ["jpg", "jpeg", "png", "webp"]:
 		var p: String = KIT_DIR + cls + "/" + stem + "." + ext
-		if FileAccess.file_exists(p):
+		# an exported build has only the imported copy (ResourceLoader), the
+		# working tree the file itself (FileAccess) — the Steam Machine's binary
+		# found no picture at all before 2026-12-18
+		if ResourceLoader.exists(p) or FileAccess.file_exists(p):
 			return p
 	return ""
 
@@ -288,9 +291,22 @@ static func _plain_texture(cls: String, stem: String) -> Texture2D:
 	var path: String = _find(cls, stem)
 	if path == "":
 		return null
-	var img: Image = Image.load_from_file(ProjectSettings.globalize_path(path))
+	var img: Image = null
+	# the imported texture first (it is what an export ships), its pixels taken
+	# back so the mipmaps the triplanar tiling needs can be made here; the raw
+	# file when the editor has not imported it yet
+	if ResourceLoader.exists(path):
+		var t: Texture2D = load(path) as Texture2D
+		if t != null:
+			img = t.get_image()
+			if img != null and img.is_compressed():
+				img.decompress()
+	if (img == null or img.is_empty()) and FileAccess.file_exists(path):
+		img = Image.load_from_file(ProjectSettings.globalize_path(path))
 	if img == null or img.is_empty():
 		return null
+	if img.has_mipmaps():
+		img.clear_mipmaps()
 	if img.get_width() > 1024 or img.get_height() > 1024:
 		img.resize(1024, 1024, Image.INTERPOLATE_LANCZOS)
 	img.generate_mipmaps()

@@ -3869,6 +3869,33 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   tracks in place); the vol4 menus onto `vol4_xerox_hum`; read each
   netlabel's licence page (NC / ND decide a release); the CC0 alternates the
   proposal lists for the Felted Classics beds.
+**2026-12-18 · pass 768: the surface kit ships in the Steam Machine's binary.**
+- The user: "this is on the steam machine, ultra widescreen", after "texture
+  still very faint. sort of there." The exported binary
+  (`builds/steam_machine/ModernMythology.x86_64`, preset SteamMachine)
+  carries only Godot's IMPORTED copy of each picture. SurfaceKit looked for
+  the raw `.jpg` (`FileAccess.file_exists`) and read it with
+  `Image.load_from_file`, so in the binary every class had "no picture"
+  and nothing was dressed. Only the painter's detail-on-top (pass 762),
+  which works on any image, was left: "sort of there". (Draft 2's open
+  "export packing" target, now hit.)
+- SurfaceKit now does what HeroArt does: `_find` accepts
+  `ResourceLoader.exists` too, and `_plain_texture` loads the imported
+  texture first. It takes its image back (decompressing if VRAM-compressed),
+  rebuilds the mipmaps the triplanar tiling needs, and falls back to the raw
+  file only when the editor hasn't imported it yet.
+- Verified: every raw kit `.jpg` was moved away, leaving only the
+  imported copies as in an export. All 15 classes still loaded, the same
+  parts were dressed (cabin 770, kitchen 430), and the texture strength
+  matched (high-pass 2.92 / 2.87, 5.73 / 5.81). The files were restored.
+  build_steam_machine.sh imports before it exports, so a rebuilt binary
+  picks up new pictures. LocaleRain draws in code and was never affected.
+- Not seen: the 21:9 frame. VnLineShot renders the game's base 16:9 view
+  whatever the window size, so the ultrawide look (what the wider view shows
+  past a set's edges) is still for the Machine's own screen.
+- NEXT: a VnLineShot `--aspect` (or a Viewport size override) so 21:9
+  frames can be checked here; then the wall-crossing / world-edge audit at
+  21:9.
 
 **2026-12-18 · pass 767: the line turns the sprinklers on (`[fx:]`), and a render-read batch.**
 - `[fx:name state]`, a new line directive (GameEngine `_cue_fx`; shot_seed's
