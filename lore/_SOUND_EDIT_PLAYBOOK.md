@@ -190,7 +190,7 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 
 ## Recent lessons
 
-### 2026-12-18 — the cut lands under the card, not after it (pass 763)
+### 2026-12-18 — the cut lands under the card, not after it (pass 764)
 
 - A curtain gate that holds "the first node" holds the first BG too: the
   plate lifted onto the last scene's room and the settle beat displayed it.

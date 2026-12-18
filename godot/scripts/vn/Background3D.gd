@@ -10816,6 +10816,11 @@ func _add_painted_pass() -> void:
 	rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_painted_mat = ShaderMaterial.new()
 	_painted_mat.shader = sh
+	# (2026-12-18) how much surface grain the wash hands back (the shader's
+	# texture_keep, 0.7); MM_TEXTURE_KEEP=<0..1.5> overrides it for an A/B
+	var tk: String = OS.get_environment("MM_TEXTURE_KEEP")
+	if tk != "":
+		_painted_mat.set_shader_parameter("texture_keep", clampf(tk.to_float(), 0.0, 1.5))
 	rect.material = _painted_mat
 	layer.add_child(rect)
 	vp.add_child(layer)
