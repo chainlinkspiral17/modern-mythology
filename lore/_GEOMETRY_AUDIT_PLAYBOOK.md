@@ -158,6 +158,22 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-18 · a stub's length from a sign-flipped subtraction (pass 766)
+
+- The cabin's loft rail west of the ladder gap: centre `(X0 + 0.10 - 3.65) / 2`
+  (right) but length `3.65 - X0 - 0.10` (wrong: 7.55 m for 0.25 m). A box
+  sized from (start, end) must use `end - start` with both ends in the same
+  sign. The centre came out right, so the box grew both ways from the true
+  centre: through the wall on one side and across the room on the other.
+  The Deck saw it as "lines running all the way across a scene, or
+  through walls".
+- The check that found it is cheap and needs no Godot. From the GLB's
+  node translations and accessor min/max, list every part whose extent on
+  an axis crosses a wall plane (by more than 0.25 m on both sides), between
+  floor and plate height, skipping walls, roofs and the far backdrop.
+  It found exactly one part in the cabin. Running it over every built set is
+  a draft-6 target.
+
 ### 2026-12-11 · a builder that imports a private helper records half a set (pass 703)
 
 The audits record a builder under stubs (`record_builder` + `install_stubs`),

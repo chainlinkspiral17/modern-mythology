@@ -3835,6 +3835,67 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 766: THE SURFACE KIT, draft 5 (coverage, variants, a harder push) + rain on the windows + the loft rail through the wall.**
+- The Deck: "Keep going, more texture and life in these sterile backgrounds";
+  then, on vol7_ch1_morning:48 (Lena, "You?", the cabin at breakfast):
+  "lines and geometry running all the way across a scene, or through
+  walls", "texture still very faint. sort of there.", "there needs to be
+  some noise on the rainy windows, simulated particle effect rain running
+  down or just a shader effect."
+- **THE LOFT RAIL.** `build_cabin_interior.py`: the rail stub west of the
+  ladder gap had its length written `3.65 - X0 - 0.10` (= 7.55 m) for
+  `-3.65 - (X0 + 0.10)` (0.25 m). The centre was right, so the rail ran 3.6
+  m each way: across the loft front to mid-room and through the west wall
+  into the shop. A check of every cabin part against the room's wall
+  planes found only this one. DECK MUST REBUILD cabin_interior.
+- **COVERAGE.** A `siding` class (WoodSiding011, #2 WoodSiding013) for house
+  bodies (`HouseW_1_Body`, the Millers' neighbours `Thru_N_House_*`, gables).
+  New Auburn and the cabin model their siding as strips or boards, so their
+  `rooms` send siding to plain wood grain. Wood now also takes fences,
+  stairs, crown, casing, baseboards, chairs, stools and upper cabinets
+  ("cab" is no longer a wood veto; trucks are vetoed by name). Downspouts
+  and gutters are metal, patios concrete. Tree crowns, string lights, mats,
+  sashes and bulbs are vetoed. The words were checked against every
+  builder's part names, not just the six GLBs built here.
+  Dressed parts: kitchen 274 → 430, the road 670 → 938, bungalow 273 → 364,
+  cabin 436 → 757, Kwik Stop 234 → 312, diner 726 → 905.
+- **VARIANTS.** `surface_kit_prep.py --variant N` writes detail_N /
+  normal_N / wear_N. SurfaceKit gives each room one set per class, from a
+  hash of (room, class); `"<class>#": n` in `rooms` pins one. Second
+  pictures for brick, asphalt, concrete, gravel, grass, ground, carpet,
+  wood floor, fabric, wood, siding and plaster (CREDITS.md). Normal maps are
+  written at half size (512): 9.3 MB for 28 sets.
+- **THE PUSH.** Contrast is up about 40% in every class (plaster 0.07 →
+  0.10, wood 0.14 → 0.18, wood floor 0.16 → 0.20 …). The painter's
+  `texture_keep` goes 0.7 → 1.2 (range 0-2) and its bound ±0.12 → ±0.2.
+  High-pass energy against the bare painter (kit off, keep 0): kitchen
+  +35 %, bungalow +36 %, cabin (Tem) +25 %, cabin (Lena) +19 %, lot +6 %,
+  Kwik Stop +2 %, diner +1 %. Pass 762 managed +3 to +11 %.
+- **RAIN ON THE WINDOWS.** New `scripts/LocaleRain.gd` (Background3D, after
+  the void pass). Each window pane gets two quads on its glass: BEADS
+  (still drops, a bright cap and a dark lower rim) and RUNNERS (a faint wet
+  sheen with vertical streaks, plus 26 trails with a drop at the head,
+  scrolled down by a helper's _process). The textures are drawn in code:
+  StandardMaterial3D only, no per-mesh shader. A pane is a transparent,
+  upright glass part named window / win / pane / glass / windshield, at
+  least 0.15 m², not cabinet, case, jug, mirror or similar glass. It
+  follows the story's weather, not the sound file: a new
+  `AudioMgr.weather_asked()` (rain_light 0.55, rain 0.85, rain_heavy and
+  storm 1.0, runners faster in heavy rain, a 2 s fade). The resume replay
+  of `[air:]` carries it. MM_WINDOW_RAIN=0 turns it off, =1 forces it on.
+  The cabin: 14 panes (the windows, the gables, the truck outside). First
+  try: a 0.5 × 1 m tile made the drops 1-2 px and the painter erased them;
+  at 1.5 × 3 m they read.
+- NEXT (draft 6): (1) the Deck's eye on all of it (keep 1.2 may be too much
+  on faces: mask it to the kit's parts if so); (2) the outward side:
+  LocaleRain puts the drops on the face away from the set's origin, which
+  for the cabin's south windows is the room side (the origin is on the
+  south wall line). At 1 cm of glass that can't be seen, but a room-centre
+  reference would be right; (3) a wall-crossing audit over EVERY builder
+  (the cabin check above, run over all GLBs: it needs them built); (4)
+  rain on more weather: snow, fog-damp windows; (5) still open: export
+  packing, a shingle picture, the cabin's stale perf baseline.
+
 **2026-12-18 · pass 765: the silent scenes get beds (the Drive's PD / CC folder, round 2).**
 - The user: "More music in the folder." 41 new files: four Jamendo albums
   (Felted Classics — felt piano; Oilboy's Aftersun — funk / beat

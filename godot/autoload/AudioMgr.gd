@@ -100,6 +100,7 @@ var _weather:        AudioStreamPlayer        = null
 var _weather_lp:     AudioEffectLowPassFilter = null
 var _weather_tween:  Tween                    = null
 var _weather_id:     String = ""    # the layer now up ("" = none)
+var _weather_asked:  String = ""    # the layer the scene asked for, played or not (the rain on the windows, LocaleRain)
 var _weather_place:  String = ""    # the view it is heard from
 var _weather_force:  String = ""    # "in" / "out" from the cue, until the view changes
 var _weather_cfg:    Dictionary = {}
@@ -623,6 +624,7 @@ func set_weather(air: String, where: String = "") -> void:
 	if air != "" and not _weather_layers().has(air):
 		push_warning("AudioMgr: no weather layer '%s' in weather.json" % air)
 		return
+	_weather_asked = air
 	_weather_force = where if (where == "in" or where == "out") else ""
 	if air == _weather_id:
 		_retarget_weather(WEATHER_FADE)
@@ -653,6 +655,12 @@ func set_weather(air: String, where: String = "") -> void:
 ## The layer now up ("" = none).
 func weather() -> String:
 	return _weather_id
+
+
+## The layer the scene asked for, whether or not its bed is rendered on this
+## machine (the windows' rain follows the story, not the sound file).
+func weather_asked() -> String:
+	return _weather_asked
 
 
 ## Where the weather is heard from: "out", "in" or "cab".

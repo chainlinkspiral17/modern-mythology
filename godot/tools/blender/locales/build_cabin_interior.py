@@ -418,7 +418,11 @@ def build_loft():
     # the rails: along the front (a gap at the ladder, x -3.65..-2.95) and down the east edge
     rail_z = LOFT_Z + 0.10 + 0.46
     make_box("Loft_Rail_F_E", ((-2.95 + X1) / 2.0, Y0, rail_z), (X1 + 2.95, 0.05, 0.06), cedar_dk)
-    make_box("Loft_Rail_F_W", ((X0 + 0.10 - 3.65) / 2.0, Y0, rail_z), (3.65 - X0 - 0.10, 0.05, 0.06), cedar_dk)
+    # (2026-12-18, the Deck: "lines and geometry running all the way across a
+    # scene, or through walls") the stub west of the ladder gap, wall face
+    # (X0 + 0.10) to the gap (-3.65): its length was written 3.65 - X0 - 0.10
+    # = 7.55 m, so the rail ran from mid-room through the west wall into the shop
+    make_box("Loft_Rail_F_W", ((X0 + 0.10 - 3.65) / 2.0, Y0, rail_z), (-3.65 - (X0 + 0.10), 0.05, 0.06), cedar_dk)
     make_box("Loft_Rail_E", (X1, (Y0 + Y1) / 2.0, rail_z), (0.05, Y1 - Y0, 0.06), cedar_dk)
     bal = [(0.024, 0.0), (0.024, 0.03), (0.014, 0.06), (0.022, 0.16), (0.012, 0.28), (0.020, 0.38), (0.024, 0.43)]
     for bi, bx in enumerate([-2.80 + 0.30 * i for i in range(8)]):

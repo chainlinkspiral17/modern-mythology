@@ -35,6 +35,7 @@ const SurfaceKitScript := preload("res://scripts/vn/SurfaceKit.gd")
 ## has no global-class cache entry for it until the editor rescans
 const GlassPass := preload("res://scripts/LocaleGlass.gd")
 const VoidPass := preload("res://scripts/LocaleVoid.gd")
+const RainPass := preload("res://scripts/LocaleRain.gd")   # rain on the windows (2026-12-18)
 const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## VIEW GROUPS (pass 374). A part of a set belongs to the views its name
 ## tags (`<Name>__<view>[__<view>…]`, see _strip_other_preset_lights). A part
@@ -10817,10 +10818,10 @@ func _add_painted_pass() -> void:
 	_painted_mat = ShaderMaterial.new()
 	_painted_mat.shader = sh
 	# (2026-12-18) how much surface grain the wash hands back (the shader's
-	# texture_keep, 0.7); MM_TEXTURE_KEEP=<0..1.5> overrides it for an A/B
+	# texture_keep, 1.2); MM_TEXTURE_KEEP=<0..2> overrides it for an A/B
 	var tk: String = OS.get_environment("MM_TEXTURE_KEEP")
 	if tk != "":
-		_painted_mat.set_shader_parameter("texture_keep", clampf(tk.to_float(), 0.0, 1.5))
+		_painted_mat.set_shader_parameter("texture_keep", clampf(tk.to_float(), 0.0, 2.0))
 	rect.material = _painted_mat
 	layer.add_child(rect)
 	vp.add_child(layer)
@@ -10967,6 +10968,10 @@ func load_location(preset_id: String) -> bool:
 	# (2026-11-08) the substrate's holes are holes: Mural_Patch* / Void_*
 	# parts become unlit black with a far starfield and a shimmer at the edge
 	VoidPass.apply(_location_instance)
+	# (2026-12-18, the Deck: "there needs to be some noise on the rainy
+	# windows") beads and runners on each window pane's outside face, shown
+	# while the scene's weather is rain (AudioMgr.weather_asked())
+	RainPass.apply(_location_instance)
 	# THE SURFACE KIT (2026-12-18, the Deck: "it's all too flat and ugly. even
 	# simple public domain or stock textures might help"): brick, plaster,
 	# boards, asphalt… laid by world triplanar on the parts their names choose
