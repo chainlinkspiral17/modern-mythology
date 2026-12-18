@@ -19,7 +19,10 @@ where g makes the standard deviation of d equal the class's `contrast` in
 resources/vn/surface_kit.json (draft 2, 2026-12-18: one `strength` multiplier
 left plaster swinging ±1.8% and gravel ±42%; the post stack ate the first) — and the OpenGL normal map
 (`*_NormalGL.*`, `*nor_gl*`) becomes normal.jpg. Both at --size (default 1024).
-The credit line goes into the kit's CREDITS.md. Needs Pillow.
+Draft 3 adds wear.jpg: the same photograph low-passed (wrapping) into a
+broad mottle at the class's `wear` contrast, which SurfaceKit lays again at
+`wear_scale_x` times the tile size. The credit line goes into the kit's
+CREDITS.md. Needs Pillow.
 
 Only CC0 / public-domain / royalty-free sources the user has cleared: this is a
 download step, never a generation step (CLAUDE.md, "The user generates").
@@ -61,6 +64,31 @@ def _srgb_to_lin(c):
 def _lin_to_srgb(c):
     c = max(0.0, min(1.0, c))
     return c * 12.92 if c <= 0.0031308 else 1.055 * c ** (1 / 2.4) - 0.055
+
+
+def _wear(lum, w, h, contrast, size=256):
+    """The photograph's luminance ratio, low-passed with wrap-around (the source
+    tiles, so the mottle must too), normalised to `contrast` and stored like
+    the detail: linear d / 2 in sRGB grey. Needs numpy."""
+    import numpy as np
+    from PIL import Image
+    ratio = np.asarray(lum, dtype=np.float64).reshape(h, w)
+    ratio /= max(ratio.mean(), 1e-4)
+    small = np.asarray(Image.fromarray(ratio.astype(np.float32), "F").resize((size, size), Image.BOX), dtype=np.float64)
+    sigma = size / 16.0                              # wider than a tile course: no grid survives
+    r = int(sigma * 3)
+    k = np.exp(-0.5 * (np.arange(-r, r + 1) / sigma) ** 2)
+    k /= k.sum()
+    blur = np.zeros_like(small)
+    for i, kv in enumerate(k):                       # separable, wrapping
+        blur += kv * np.roll(small, i - r, axis=1)
+    small, blur = blur, np.zeros_like(blur)
+    for i, kv in enumerate(k):
+        blur += kv * np.roll(small, i - r, axis=0)
+    rel = blur / blur.mean() - 1.0
+    d = np.clip(1.0 + rel * (contrast / max(rel.std(), 1e-4)), 0.4, 1.6) * 0.5
+    srgb = np.where(d <= 0.0031308, d * 12.92, 1.055 * np.power(d, 1 / 2.4) - 0.055)
+    return Image.fromarray(np.round(srgb * 255).astype(np.uint8), "L")
 
 
 def main():
@@ -115,6 +143,14 @@ def main():
             os.remove(os.path.join(out_dir, stale))
     out.convert("RGB").save(os.path.join(out_dir, "detail.jpg"), quality=90)
     made = ["detail.jpg"]
+    # THE WEAR (draft 3): the same photograph low-passed into a broad mottle,
+    # laid again at `wear_scale_x` times the tile size. The VN painter keeps
+    # 0.3-1 m variation and drops 1-2 px grain; this is the part it keeps.
+    wear_c = float(spec.get("wear", kit.get("wear", {}).get("contrast", 0.10)))
+    if wear_c > 0.0:
+        out_w = _wear(lum, w, h, wear_c)
+        out_w.convert("RGB").save(os.path.join(out_dir, "wear.jpg"), quality=90)
+        made.append("wear.jpg")
     normal = None if os.path.isfile(a.src) else _pick(a.src, NORMAL_KEYS, avoid=("normaldx", "nor_dx", "normal_dx"))
     if normal:
         Image.open(normal).convert("RGB").resize((a.size, a.size), Image.LANCZOS).save(

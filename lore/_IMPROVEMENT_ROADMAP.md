@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 761: THE SURFACE KIT, draft 3 (the wear layer: the variation the painter keeps).**
+- Draft 2's finding: the VN painter keeps 0.3-1 m variation and eats the
+  1-2 px grain, so most of each photograph never reached the screen. Each
+  class now has a second, broad sample of its OWN photograph:
+  `surface_kit_prep.py` low-passes the colour map (256 px, Gaussian σ =
+  size/16, wrapping so it still tiles; numpy), normalises it to the class's
+  `wear` contrast (kit default 0.10; fabric 0.05, wood / metal 0.06, grass /
+  ground 0.14) and writes `<class>/wear.jpg` (~10 KB each). σ = size/24
+  left the tile's grout as a grid; size/16 is wider than a course.
+- SurfaceKit lays it through the material's DETAIL slot: multiply blend, UV2
+  world-triplanar at `wear.scale_x` (5) times the class's tile, offset so
+  its seams miss the grain's. Stored at half like the detail, so the
+  albedo is raised x4 instead of x2. Mean frame brightness moves
+  -1.7…+0.7 levels: the compensation is right. `MM_SURFACE_WEAR=0` turns
+  only this layer off (the A/B).
+- A/B draft 2 → draft 3 (VnLineShot, opengl3, 1280x720): mean pixel change
+  0.9 lot / 1.3 diner / 2.0 cabin / 2.6 Kwik Stop / 3.1 kitchen / 5.6
+  bungalow, the same order as draft 2's whole gain over bare. Elicia's
+  walls and the kitchen ceiling now carry broad plaster mottle; the Kwik
+  Stop's floor soft patches. perf_gate: identical counts (116 / 340 / 158 /
+  10,068 / 920 / 918), the detail slot costs no draw calls.
+- NEXT (draft 4): (1) Deck-eye tuning at 1280x800 — wear 0.10 is a
+  conservative start; floors and ceilings can likely take 0.14; (2) the
+  wear comes from each class's own photograph, so a regular source
+  (brick, roof, boards) repeats its blotches every 5 tiles: a shared,
+  aperiodic grime source (a CC0 "dirt" / "grunge" map) per room might
+  read more like age; (3) still open from draft 2: EXPORT packing of the raw
+  files, a real asphalt-shingle picture, more `rooms` remaps, the cabin's
+  stale perf baseline.
+
 **2026-12-18 · pass 760: each slot its own picture, on Hero Studio's list.**
 - Pass 759's generation list is in the roster now: 31 entries, one per slot
   that hung its set's one picture (`diner_wallphoto_2…5`,
