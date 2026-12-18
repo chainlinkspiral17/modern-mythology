@@ -242,6 +242,20 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
+
+- An effect that starts at load (sprinklers, a fan, a flicker) runs in every
+  scene that uses the set, at every hour, and before the line that tells
+  it. Give it a cue: `[fx:name on|off]` first in the line's text; the effect
+  node joins group "vn_fx" and takes `on_fx_cue(name, state)`.
+- The cue's state belongs to the SCENE (Engine meta "vn_fx_state"): an
+  effect that loads after the cue (a cut back to the set) reads it and comes
+  up already running; a resume replays it; the next scene clears it.
+- Off the VN there is no meta: keep the old behaviour there (the walkable
+  locale still has its sprinklers).
+- A preset that should never show the effect still strips the node
+  (`strip: ["SprinklerFX"]` on the night / storm / day presets).
+
 ### 2026-12-18 · particles under the painter: keep the scale, lose the rim (pass 763)
 
 - A `BILLBOARD_PARTICLES` material DROPS each particle's scale unless

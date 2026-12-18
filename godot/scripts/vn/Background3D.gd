@@ -9916,11 +9916,21 @@ const CAMERA_PRESETS := {
 		# band — the silver run receding up the beach to the vanishing
 		# point, surf frame right (draft 2: the beach runs 200 m each
 		# way now; eye 0.9 on the wet band, the run at your feet).
-		"camera_origin": Vector3(2.0, 0.9, -8.6),
-		"camera_rotation": Vector3(-0.14, deg_to_rad(78.0), 0.0),
+		# (2026-12-18, render-read c270) the cleanup is a day on the SAND: from the
+		# dry sand, eye height, down the beach to the west with the surf on the
+		# right (the tide-edge vantage is the night's grunion run)
+		"camera_origin": Vector3(2.0, 1.6, -2.4),
+		"camera_rotation": Vector3(-0.10, deg_to_rad(52.0), 0.0),
 		"fov": 60.0,
 		# (2026-10-29) the ghost scene has no fire: the bonfire is beach_bonfire's
-		"strip": ["Bonfire_", "Moon_Key", "Hidden_Moon", "Fill"],   # (pass 663) the night rig out; Sun__grunion_beach_day lights the cleanup
+		"strip": ["Bonfire_", "Moon_", "Hidden_Moon", "Fill", "Grunion_", "Cloud_", "Philip_"],   # (pass 663) the night rig out; Sun__grunion_beach_day lights the cleanup
+		# (2026-12-18, render-read c270) the set is built for its NIGHT: by day the
+		# sand read as asphalt grey, the sea near black, the night's cloud deck
+		# and moon hung in a blue sky, the grunion run (a night spawn) glittered
+		# in the wet band and Philip's camp (another night) sat up the beach
+		"recolor": {"Sand_Dry": Color(2.25, 2.10, 1.90), "Sand_Wet": Color(2.40, 2.20, 1.90),
+			"Dune": Color(2.10, 2.00, 1.80), "FarDune": Color(2.10, 2.00, 1.80), "Footprint_": Color(2.00, 1.90, 1.70),
+			"Sea_": Color(3.20, 4.60, 4.90)},
 		# (2026-10-30, draft 3) "the moon could not be seen behind the clouds":
 		# an overcast sky, so the deck reads as its darker underside and not
 		# as cut-outs on a clear night
@@ -10958,6 +10968,7 @@ func load_location(preset_id: String) -> bool:
 	# renderer's "material is null" four times a load)
 	_strip_other_preset_lights(_location_instance, preset_id)
 	_strip_prefixes(_location_instance, spec.get("strip", []))
+	_recolor_prefixes(_location_instance, spec.get("recolor", {}))
 	# Glass is glass (2026-10-02): the builders' vertex alpha becomes
 	# real transparency — before this every pane was an opaque slab.
 	GlassPass.apply(_location_instance)
@@ -11166,6 +11177,45 @@ func _strip_prefixes(root: Node, prefixes_v: Variant) -> void:
 		if is_instance_valid(n) and n.get_parent() != null:
 			n.get_parent().remove_child(n)
 			n.free()
+
+
+## (2026-12-18) A preset may RECOLOUR parts of a set built for another hour:
+## "recolor": {"<name prefix>": Color multiplier}. The grunion beach was built
+## for its night (sand a 0.34 grey, the sea near black); its DAY preset (the
+## beach cleanup, "It all started earlier in the day") lifts them to sand and
+## Pacific blue. The builders' colours are vertex colours, so the multiplier
+## goes on a copy of the part's material (albedo × it; one copy per source
+## material and colour), before the glass, hero-art and surface passes.
+func _recolor_prefixes(root: Node, rc_v: Variant) -> void:
+	if typeof(rc_v) != TYPE_DICTIONARY or (rc_v as Dictionary).is_empty():
+		return
+	var rc: Dictionary = rc_v
+	var made: Dictionary = {}
+	var hits: int = 0
+	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi == null or mi.mesh == null:
+			continue
+		var nm: String = String(mi.name)
+		for pv: Variant in rc.keys():
+			if not nm.begins_with(String(pv)):
+				continue
+			var mul: Color = rc[pv]
+			for si in mi.mesh.get_surface_count():
+				var src: StandardMaterial3D = mi.get_active_material(si) as StandardMaterial3D
+				if src == null:
+					continue
+				var key: String = "%d|%s" % [src.get_instance_id(), str(mul)]
+				var m: StandardMaterial3D = made.get(key, null) as StandardMaterial3D
+				if m == null:
+					m = src.duplicate() as StandardMaterial3D
+					m.albedo_color = Color(src.albedo_color.r * mul.r, src.albedo_color.g * mul.g,
+						src.albedo_color.b * mul.b, src.albedo_color.a)
+					made[key] = m
+				mi.set_surface_override_material(si, m)
+				hits += 1
+			break
+	print("[Background3D] recolour: %d surface(s) over %d prefix(es)" % [hits, rc.size()])
 
 
 static func _depth(n: Node) -> int:

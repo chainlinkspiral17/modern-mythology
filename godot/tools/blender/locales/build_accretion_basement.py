@@ -65,7 +65,7 @@ GLASS = (0.62, 0.70, 0.72, 0.5)
 WIRE = (0.34, 0.34, 0.36, 1.0)
 CONCRETE = (0.56, 0.56, 0.54, 1.0)
 CONCRETE_DK = (0.44, 0.44, 0.43, 1.0)
-RAIL_GREEN = (0.20, 0.44, 0.30, 1.0)
+RAIL_GREEN = (0.26, 0.58, 0.38, 1.0)   # (2026-12-18) school-handrail green that READS: at 0.44 it inked black
 GRAY_DOOR = (0.50, 0.52, 0.52, 1.0)
 STENCIL = (0.14, 0.14, 0.16, 1.0)
 BLOCK = (0.66, 0.64, 0.60, 1.0)
@@ -160,13 +160,15 @@ def build_stairwell():
         make_box(f"Stair_Step_{i}", (12.0, y_hi - 0.14, (B_FLOOR + top) / 2.0), (2.4, 0.28, top - B_FLOOR), CONCRETE if i % 2 else CONCRETE_DK)
         make_box(f"Stair_Nosing_{i}", (12.0, y_hi - 0.02, top + 0.005), (2.4, 0.04, 0.01), (0.30, 0.30, 0.30, 1.0))
     make_box("Stair_Landing", (12.0, 17.24, B_FLOOR - 0.05), (2.4, 3.28, 0.10), CONCRETE)
-    # the green handrail, stepped: posts + short rails
+    # the green handrail, stepped: posts + short rails ("The handrail was
+    # painted green" — the paragraph's subject; 2026-12-18: a 2 cm rail drew as
+    # an inked black line under the painter, so a real 1 1/4" rail, 3.4 cm)
     for i in range(0, 14, 3):
         y = 22.8 - 0.28 * i - 0.14
         top = -0.2 * (i + 1)
-        make_cyl(f"Rail_Post_{i}", (13.05, y, top + 0.45), 0.02, 0.90, RAIL_GREEN, segments=6)
-        make_cyl(f"Rail_Run_{i}", (13.05, y - 0.42, top + 0.90 + 0.02), 0.02, 0.84, RAIL_GREEN, axis="Y", segments=6)
-    make_cyl("Rail_Post_Landing", (13.05, 18.0, B_FLOOR + 0.45), 0.02, 0.90, RAIL_GREEN, segments=6)
+        make_cyl(f"Rail_Post_{i}", (13.05, y, top + 0.45), 0.026, 0.90, RAIL_GREEN, segments=8)
+        make_cyl(f"Rail_Run_{i}", (13.05, y - 0.42, top + 0.90 + 0.02), 0.034, 0.84, RAIL_GREEN, axis="Y", segments=8)
+    make_cyl("Rail_Post_Landing", (13.05, 18.0, B_FLOOR + 0.45), 0.026, 0.90, RAIL_GREEN, segments=8)
     # the door at the stair foot: NO ENTRY EXCEPT BY AUTHORIZED PERSONNEL — open inward
     make_box("Basement_Wall_N_L", (9.7, 15.5, B_FLOOR + B_H / 2.0), (1.8, WALL_T, B_H), BLOCK)
     make_box("Basement_Wall_N_L2", (11.1, 15.5, B_FLOOR + B_H / 2.0), (0.6, WALL_T, B_H), BLOCK)

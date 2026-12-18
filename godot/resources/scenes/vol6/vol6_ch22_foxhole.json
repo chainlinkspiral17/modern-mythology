@@ -1219,7 +1219,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_stairs 0.4]He goes up the stairs.",
+   "text": "[shot:insert doorway][sfx:vn_stairs 0.4]He goes up the stairs.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/223.mp3"
   },
   {

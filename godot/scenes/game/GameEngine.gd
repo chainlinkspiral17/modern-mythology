@@ -206,7 +206,7 @@ var _music:      MusicDirector = null
 # [shot:...] / [panel:...] directives lead narrate/say/think text;
 # they're stripped before display and dispatched to the director.
 var _director:   Node        = null
-var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx|air):([^\\]\\r\\n]+)\\]\\s*")
+var _direct_rx:  RegEx       = RegEx.create_from_string("^\\[(view|shot|panel|stage|mood|beat|trip|register|portrait|sfx|air|fx):([^\\]\\r\\n]+)\\]\\s*")
 
 
 func _ready() -> void:
@@ -679,6 +679,8 @@ func _open_music() -> void:
 func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	_plate_opened = false
 	_pre_bg_idx = -1
+	_fx_state = {}                  # a set's effects are the scene's: [fx:] cues them
+	Engine.set_meta("vn_fx_state", _fx_state)
 	_xf_src = ""                    # a scene's first bg opens under the veil, not a transition
 	_held_shows.clear()
 	_phone_close()
@@ -811,6 +813,7 @@ func _fast_forward_to(target: int) -> void:
 	var last_env: Dictionary = {}   # node type -> last node index
 	var last_mood: String = ""
 	var last_air: String = ""       # the weather cue in force at the resume point
+	var fx_cues: Array[String] = []  # the [fx:] cues before it, in order
 	var last_trip: String = "reset"
 	var last_register: String = "reset"
 	var last_shot: String = ""
@@ -909,6 +912,7 @@ func _fast_forward_to(target: int) -> void:
 								since_shot.clear()
 							"mood": last_mood = arg
 							"air": last_air = arg
+							"fx": fx_cues.append(arg)
 							"shot":
 								last_shot = arg
 								had_shot = true
@@ -950,6 +954,8 @@ func _fast_forward_to(target: int) -> void:
 			_director.call("apply_panel", last_panel)
 	if last_air != "":
 		_cue_air(last_air)
+	for fx: String in fx_cues:
+		_cue_fx(fx)
 	_apply_trip_cue(last_trip)
 	_apply_register_cue(last_register)
 	# Save-file flags win over replayed flag nodes.
@@ -1241,6 +1247,11 @@ func _directed(n: Dictionary) -> Dictionary:
 			_cue_air(arg)
 			stripped = stripped.substr(m.get_end(0))
 			continue
+		if m.get_string(1) == "fx":
+			# a set's own effect, the line it is told on
+			_cue_fx(arg)
+			stripped = stripped.substr(m.get_end(0))
+			continue
 		if _director != null:
 			match m.get_string(1):
 				"shot":  _director.call("apply_shot", arg)
@@ -1265,6 +1276,29 @@ func _directed(n: Dictionary) -> Dictionary:
 	var n2 := n.duplicate()
 	n2["text"] = stripped
 	return n2
+
+
+## `[fx:name state]` — a set's own effect, switched on the line that tells
+## it (2026-12-18). The sprinklers on Meadowlark Circle came on whenever the
+## set loaded — at the prelude's first frame, before "The sprinkler systems
+## on Meadowlark Circle come on at 6:12", and ran on through "At 6:28, the
+## sprinklers … finish their cycle". The effect nodes join group "vn_fx" and
+## take `on_fx_cue(name, state)`; the state is the SCENE's (like the
+## weather): kept in Engine meta "vn_fx_state", read by an effect that loads
+## later (a cut back to the set finds them already running), replayed on a
+## resume, cleared when the next scene opens.
+##   [fx:sprinklers on]    the sequence starts, lot by lot (SprinklerFX)
+##   [fx:sprinklers off]   the cycle ends; the cracked head sputters last
+var _fx_state: Dictionary = {}
+
+func _cue_fx(arg: String) -> void:
+	var parts: PackedStringArray = arg.split(" ", false)
+	if parts.is_empty():
+		return
+	var state: String = parts[1] if parts.size() > 1 else "on"
+	_fx_state[parts[0]] = state
+	Engine.set_meta("vn_fx_state", _fx_state)
+	get_tree().call_group("vn_fx", "on_fx_cue", parts[0], state)
 
 
 ## `[air:name]` — the weather from this line on (THE SOUND PASS draft 7).
@@ -3960,6 +3994,8 @@ func _record_vn_reading(scene_id: String) -> void:
 func _exit_tree() -> void:
 	AudioMgr.set_weather("")
 	AudioMgr.exit_locale_ambient()
+	if Engine.has_meta("vn_fx_state"):
+		Engine.remove_meta("vn_fx_state")     # off the VN, a set's effects run as they will
 
 
 func _end_scene() -> void:

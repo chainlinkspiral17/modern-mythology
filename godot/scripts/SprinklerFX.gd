@@ -34,6 +34,16 @@
 # it, so scale_amount never applied and every drop drew as the full
 # untextured quad. They are round soft drops now, sized in metres.
 #
+# Draft 6 (2026-12-18): THE LINE TURNS THEM ON. They ran whenever the set
+# loaded — at the prelude's first frame, before "The sprinkler systems on
+# Meadowlark Circle come on at 6:12", and on through "At 6:28, the
+# sprinklers … finish their cycle". In the VN they now wait for the scene's
+# [fx:sprinklers on] (GameEngine._cue_fx): the lots come on west to east,
+# the Miller head last; [fx:sprinklers off] ends the cycle, the cracked
+# head sputtering once before it goes still. A set loaded after the cue
+# (a cut back to the street) finds them already running. Off the VN (no
+# "vn_fx_state" meta) they run from load, as before.
+#
 # Attach to a Node3D in the locale .tscn. On _ready it walks the scene
 # for MeshInstance3Ds named Sprinkler_Head_* / Miller_Cracked_Head and
 # parents the emitters at each. CPU particles so the Compatibility
@@ -48,7 +58,7 @@ const JET_SPEED: float = 7.0           # m/s · ~3.7 m throw at 24° up
 const JET_ELEV_DEG: float = 24.0
 const ARC_SPEED: float = 4.2           # the cracked head's thin arc
 const ARC_TARGET: String = "Sidewalk_Etch_Stripe"   # where its arc lands
-const LOT_STAGGER: float = 1.4         # s between lots coming on
+const LOT_STAGGER: float = 2.0         # s between lots coming on (the line tells them in turn)
 const WATER: Color = Color(0.86, 0.92, 0.98, 0.55)
 const WATER_ARC: Color = Color(0.95, 0.98, 1.0, 0.95)
 # the sound of it: three impact heads out of phase over the spray's hiss,
@@ -71,9 +81,17 @@ class Head:
 var _heads: Array[Head] = []
 var _t: float = 0.0
 var _chug: AudioStreamPlayer = null
+var _running: bool = false
+var _seq_t0: float = 0.0               # when the cycle began
+var _arc: CPUParticles3D = null        # the Miller head's jammed arc
+var _arc_at: float = 0.0               # its turn in the sequence (after the last lot)
+var _arc_on: bool = false
+var _ready_done: bool = false
+var _pending: String = ""              # a cue that came before the heads were found
 
 
 func _ready() -> void:
+	add_to_group("vn_fx")
 	# The glb's meshes arrive with the parent; wait one frame so the
 	# instance tree is complete before walking it.
 	await get_tree().process_frame
@@ -98,7 +116,8 @@ func _ready() -> void:
 			add_child(arc)
 			arc.global_position = centre + Vector3(0.0, 0.04, 0.0)
 			_aim_at_stripe(arc, root)
-			arc.emitting = true
+			arc.emitting = false
+			_arc = arc
 			continue
 		var h: Head = Head.new()
 		var parts: PackedStringArray = nm.split("_")
@@ -142,6 +161,70 @@ func _ready() -> void:
 			if AudioServer.get_bus_index("SFX") >= 0:
 				_chug.bus = "SFX"
 			add_child(_chug)
+	# the Miller head comes on after the last lot ("Then 1428, which is the
+	# Miller house")
+	var last_at: float = 0.0
+	for h in _heads:
+		last_at = maxf(last_at, h.start_at)
+	_arc_at = last_at + LOT_STAGGER
+	_ready_done = true
+	if not Engine.has_meta("vn_fx_state"):
+		_begin(false)                     # off the VN: the cycle runs from load
+	elif _pending != "":
+		on_fx_cue("sprinklers", _pending)
+	else:
+		var st: Dictionary = Engine.get_meta("vn_fx_state", {})
+		if String(st.get("sprinklers", "")) == "on":
+			_begin(true)                  # cued before this set loaded: already running
+
+
+## GameEngine's [fx:] cue (group "vn_fx").
+func on_fx_cue(fx_name: String, state: String) -> void:
+	if fx_name != "sprinklers":
+		return
+	if not _ready_done:
+		_pending = state
+		return
+	if state == "on":
+		if not _running:
+			_begin(false)
+	elif state == "off":
+		_end_cycle()
+
+
+## Start the cycle: lot by lot from now, or (`all_now`) every head already on.
+func _begin(all_now: bool) -> void:
+	_running = true
+	_seq_t0 = _t - (1000.0 if all_now else 0.0)
+	for h in _heads:
+		h.started = false
+
+
+## 6:28: "the sprinklers … finish their cycle. The cracked head on the
+## Miller lawn sputters once and goes still, leaving a last thin arc of
+## water that catches the early light for a moment and then falls."
+## The drops in the air finish their fall; nothing new is thrown.
+func _end_cycle() -> void:
+	_running = false
+	for h in _heads:
+		h.started = false
+		h.returning = false
+		h.jet.emitting = false
+		h.mist.emitting = false
+	if _chug != null and _chug.playing:
+		var tw: Tween = create_tween()
+		tw.tween_property(_chug, "volume_db", -60.0, 1.2)
+		tw.tween_callback(_chug.stop)
+		tw.tween_callback(func() -> void: _chug.volume_db = CHUG_DB)
+	if _arc != null and _arc_on:
+		_arc_on = false
+		var arc: CPUParticles3D = _arc
+		var sp: Tween = create_tween()
+		sp.tween_callback(func() -> void: arc.emitting = false)
+		sp.tween_interval(0.35)
+		sp.tween_callback(func() -> void: arc.emitting = true)      # the sputter
+		sp.tween_interval(0.22)
+		sp.tween_callback(func() -> void: arc.emitting = false)     # still
 
 
 # The cracked head's arc lands on the stripe it has etched: find the
@@ -285,9 +368,15 @@ func _make_arm() -> MeshInstance3D:
 
 func _process(delta: float) -> void:
 	_t += delta
+	if not _running:
+		return                            # the cycle has not begun (or is over)
+	var run_t: float = _t - _seq_t0
+	if _arc != null and not _arc_on and run_t >= _arc_at:
+		_arc_on = true
+		_arc.emitting = true
 	for h in _heads:
 		if not h.started:
-			if _t < h.start_at:
+			if run_t < h.start_at:
 				continue
 			h.started = true
 			h.jet.emitting = true

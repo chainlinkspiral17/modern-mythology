@@ -308,8 +308,13 @@ func _mat_key(m: Material) -> String:
 	if sm.albedo_texture != null or sm.normal_texture != null or sm.emission_texture != null \
 			or sm.roughness_texture != null or sm.metallic_texture != null:
 		return "id%d" % m.get_instance_id()
-	return "%s|%s%s|%.3f|%.3f|%.3f|%s|%s|%.3f|%d|%d|%d|%d|%s%s%s%s" % [
-		sm.albedo_color.to_html(), sm.vertex_color_use_as_albedo, sm.vertex_color_is_srgb,
+	# the albedo by value, not to_html(): that clamps to 8 bits, so a part a
+	# preset RECOLOURED past 1.0 (Background3D "recolor": the grunion beach's
+	# day sand, x2.25) keyed as plain white, merged with the white parts, and
+	# drew in THEIR material (2026-12-18)
+	var a: Color = sm.albedo_color
+	return "%.4f,%.4f,%.4f,%.4f|%s%s|%.3f|%.3f|%.3f|%s|%s|%.3f|%d|%d|%d|%d|%s%s%s%s" % [
+		a.r, a.g, a.b, a.a, sm.vertex_color_use_as_albedo, sm.vertex_color_is_srgb,
 		sm.roughness, sm.metallic, sm.metallic_specular,
 		sm.emission_enabled, sm.emission.to_html(), sm.emission_energy_multiplier,
 		sm.cull_mode, sm.shading_mode, sm.diffuse_mode, sm.specular_mode,

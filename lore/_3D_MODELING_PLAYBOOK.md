@@ -399,6 +399,15 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-18 · StaticMerge's material key clamped the colour (pass 767)
+
+- `Color.to_html()` is 8-bit: albedo 2.25 and 1.0 both read "ffffff". Any
+  material whose albedo is raised past 1 (a preset recolour, a surface-kit
+  compensation) keyed as white and merged into the white parts' chunk, which
+  draws with ONE material — the first one's. Key materials by value.
+- A thin part (a 2 cm rail, a wire) is inked black by the VN painter whatever
+  its colour; size what the text names so it reads (a handrail is 3.4 cm).
+
 ### 2026-12-01 · join parts only where the load-time merge cannot (passes 489-492)
 
 **What happened.** The courtroom's twelve seated figures (about 25 parts

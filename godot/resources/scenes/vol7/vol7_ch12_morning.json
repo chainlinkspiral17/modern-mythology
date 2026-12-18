@@ -697,7 +697,7 @@
       "t": "say"
     },
     {
-      "text": "The crow did not respond.",
+      "text": "[shot:insert crow]The crow did not respond.",
       "t": "narrate"
     },
     {

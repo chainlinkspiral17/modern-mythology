@@ -36,7 +36,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][shot:insert lawns]The sprinkler systems on Meadowlark Circle come on at 6:12, as they do every Sunday and Thursday, in accordance with the Stage 2 Water Conservation Schedule maintained by the city of Harmony Creek and the Harmony Creek Homeowners Association jointly,",
+      "text": "[trip:1.2][shot:insert lawns][fx:sprinklers on]The sprinkler systems on Meadowlark Circle come on at 6:12, as they do every Sunday and Thursday, in accordance with the Stage 2 Water Conservation Schedule maintained by the city of Harmony Creek and the Harmony Creek Homeowners Association jointly,",
       "voice": "assets/audio/voice/vol6_ch0_prelude/006.ogg"
     },
     {
@@ -595,7 +595,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sprinklers][trip:1.2]At 6:28, the sprinklers on Meadowlark Circle finish their cycle. The cracked head on the Miller lawn sputters once and goes still, leaving a last thin arc of water that catches the early light for a moment and then falls.",
+      "text": "[shot:insert sprinklers][trip:1.2][fx:sprinklers off]At 6:28, the sprinklers on Meadowlark Circle finish their cycle. The cracked head on the Miller lawn sputters once and goes still, leaving a last thin arc of water that catches the early light for a moment and then falls.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/114.mp3"
     },
     {

@@ -3835,6 +3835,54 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 767: the line turns the sprinklers on (`[fx:]`), and a render-read batch.**
+- `[fx:name state]`, a new line directive (GameEngine `_cue_fx`; shot_seed's
+  regex knows it): a set's own effect switched on the line that tells it.
+  Effect nodes join group "vn_fx" and take `on_fx_cue(name, state)`; the
+  state is the scene's, like the weather (Engine meta "vn_fx_state", read by
+  an effect that loads later, replayed on a resume, cleared at the next
+  scene). Off the VN (no meta) an effect runs as it always did.
+- SprinklerFX draft 6: idle until `[fx:sprinklers on]` — the prelude's n6
+  ("The sprinkler systems on Meadowlark Circle come on at 6:12"): the lots
+  come on west to east 2 s apart, the Miller head last ("Then 1428, which is
+  the Miller house"); n113's cut back to the street finds them running; n114
+  `[fx:sprinklers off]` ("At 6:28 … finish their cycle. The cracked head …
+  sputters once and goes still"): the jets stop, the drops in the air fall,
+  the chug fades, the cracked arc gaps, spits once, stops. They ran at every
+  load before: on the prelude's first frame and on past 6:28. Probed
+  headless from n6 (staggered), n10 (resume: all on), n113 (off).
+- Render-read c269: vol7 ch3 n13 "She stood in front of it for forty
+  minutes" → `[shot:insert canvas]` (it held Lena's closeup on the window);
+  vol7 ch12 n149 "The crow did not respond." → `[shot:insert crow]` (it held
+  Finn's reverse under the trees); the Roberts house's floor lamp burned the
+  wall beside it white in ch21's establish (energy 1.1 → 0.7, range 3.6 →
+  3.2: the plaster reads again).
+- Render-read c270: the grunion beach's DAY (vol2 ch2 interlude two, the
+  beach cleanup) was its night set in daylight — asphalt-grey sand, a
+  near-black sea, the night's cloud deck and moon in a blue sky, the grunion
+  run (a night spawn) glittering, the vantage low on the wet band. New
+  preset key `recolor` {name prefix: Color multiplier} (Background3D
+  `_recolor_prefixes`, before glass / hero art / surface kit): the day
+  preset lifts the sand to sand (x2.25) and the sea toward Pacific blue,
+  strips Cloud_ / Moon_ / Grunion_ / Philip_, and stands on the dry sand
+  looking down the beach; n10's `[shot:closeup person_b]` (a grey void for a
+  line of narration) → `[shot:establish]`.
+- FOUND ON THE WAY — StaticMerge keyed a material's albedo by `to_html()`,
+  which clamps to 8 bits: any part whose albedo was raised past 1.0 keyed as
+  white, merged with the white parts and drew in THEIR material. The key is
+  the albedo's value now. (The recolour did nothing until this.)
+- vol7 ch11 n78 "He went down the stairs … The handrail was painted green"
+  → `[shot:insert stairs]`; the rail (2 cm, 0.44 green) inked black under
+  the painter: a real 3.4 cm rail in a green that reads (builder; Deck:
+  rebuild accretion_basement). vol6 ch22 foxhole n225 "He goes up the
+  stairs." → `[shot:insert doorway]` (the hall, from the kitchen).
+- DRAFT 768+ TARGETS: `[fx:]` for the other sets' effects that run from load
+  whatever the text says (grep the locale scripts for timers/particles);
+  timing inside a line (`[fx:x on @60%]`, as `[sfx:]` has); the grunion
+  beach by day wants its own pass (a sea that moves, the festival's town up
+  the beach, people at the cleanup); a stairs view from the TOP for "went
+  down".
+
 **2026-12-18 · pass 765: the silent scenes get beds (the Drive's PD / CC folder, round 2).**
 - The user: "More music in the folder." 41 new files: four Jamendo albums
   (Felted Classics — felt piano; Oilboy's Aftersun — funk / beat
