@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 760: each slot its own picture, on Hero Studio's list.**
+- Pass 759's generation list is in the roster now: 31 entries, one per slot
+  that hung its set's one picture (`diner_wallphoto_2…5`,
+  `missing_link_interior_photo_2…7`, `cafe_olimpico_team_photo_2…5`,
+  `cedar_tower_ephoto_2…5`, `darkroom_dryprint_2…6`,
+  `nick_house_drawings_faces_2…4`, `nick_house_drawings_machines_2…5`,
+  `lake_house_poster_rangers_ballpark_2`), each with its own subject written
+  from its set's prompt and canon (the Missing Link's stay unlabeled, square
+  and old; Rick's prints are other frames of the Thursday roll at Gallatin and
+  Fifth; details invented and said so in each note). Hero Studio lists them
+  as missing pictures for the user to generate.
+- Until one is generated, HeroArt lays its set's picture through the row's
+  `fallback_stem` / `fallback_crop` (the window pass 759 gave it); the moment
+  its own file exists it shows that instead. Probe: the diner's five frames
+  laid, the four new ones on the fallback.
+
 **2026-12-18 · pass 759: one picture in five frames; the diner's photos off the arch.**
 - The Deck: "repeats of items". Eight sets hung ONE picture in every slot:
   the diner's five framed photos (a model chapter), the seven squares over

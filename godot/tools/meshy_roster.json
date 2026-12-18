@@ -17558,7 +17558,7 @@
       "keys": [
         "cedar_tower_ephoto"
       ],
-      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it · same picture on all 5 surfaces",
+      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it",
       "prompt": "A small framed landscape photograph, front view (about 4:3). Dean at a console in 2014: a man in his late forties in a rolled-sleeve shirt, seen three-quarter from behind and to the side, leaning toward a bank of glowing monitors and a slow-stick prototyping rig in a cedar-panelled studio, a coffee mug and scribbled notes beside the keyboard, warm desk-lamp light mixing with the blue of the screens. Candid colour documentary photo, slightly grainy, colours warm and faded toward sepia-beige (0.62/0.58/0.52). Flat, evenly lit. One image reused across five frames.",
       "canon": [
         {
@@ -17567,7 +17567,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) The five east-wall frames share one image; canon gives four: Dean at a console '14, with two staff '19, at the south window over the ocean '32, thin and white-haired at a desk '41. This prompt is the '14 one; next pass should split the five. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) The five east-wall frames share one image; canon gives four: Dean at a console '14, with two staff '19, at the south window over the ocean '32, thin and white-haired at a desk '41. This prompt is the '14 one; next pass should split the five. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (cedar_tower_ephoto_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 165,
       "score_mentions": 13,
@@ -17588,7 +17588,35 @@
           "hide": [
             "EPhoto_0"
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cedar_tower_ephoto_2",
+      "kind": "art",
+      "name": "the framed photographs of Dean on the studio's east wall (2)",
+      "file": "cedar_tower_ephoto_2.png",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "cedar_tower_ephoto_2"
+      ],
+      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it · slot 2 of 5",
+      "prompt": "A small framed landscape photograph, front view (about 4:3), candid documentary: Dean, a man in his forties, at a whiteboard covered in flow diagrams in a cedar-panelled studio, a marker in hand, two young staff watching from desks. Colour faded toward sepia-beige, slightly grainy. Flat, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol7/vol7_ch22_floors.json",
+          "text": "Dean at a console in '14."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of cedar_tower_ephoto, which hung the one picture in every slot. Its own subject, written from cedar_tower_ephoto's prompt and its canon; details invented. Until it is generated HeroArt shows cedar_tower_ephoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 165,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cedar_tower",
           "label": "EPhoto",
@@ -17605,13 +17633,42 @@
           "hide": [
             "EPhoto_1"
           ],
-          "crop": [
+          "fallback_stem": "cedar_tower_ephoto",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cedar_tower_ephoto_3",
+      "kind": "art",
+      "name": "the framed photographs of Dean on the studio's east wall (3)",
+      "file": "cedar_tower_ephoto_3.png",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "cedar_tower_ephoto_3"
+      ],
+      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it · slot 3 of 5",
+      "prompt": "A small framed landscape photograph, front view (about 4:3), candid documentary: Dean, a man in his forties, with a small crew of a dozen people posed in a cedar-panelled studio lobby holding a boxed game cartridge up for the camera, a launch-day banner behind. Colour faded toward sepia-beige, grainy. Flat, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol7/vol7_ch22_floors.json",
+          "text": "Dean at a console in '14."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of cedar_tower_ephoto, which hung the one picture in every slot. Its own subject, written from cedar_tower_ephoto's prompt and its canon; details invented. Until it is generated HeroArt shows cedar_tower_ephoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 165,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cedar_tower",
           "label": "EPhoto",
@@ -17628,13 +17685,42 @@
           "hide": [
             "EPhoto_2"
           ],
-          "crop": [
+          "fallback_stem": "cedar_tower_ephoto",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cedar_tower_ephoto_4",
+      "kind": "art",
+      "name": "the framed photographs of Dean on the studio's east wall (4)",
+      "file": "cedar_tower_ephoto_4.png",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "cedar_tower_ephoto_4"
+      ],
+      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it · slot 4 of 5",
+      "prompt": "A small framed landscape photograph, front view (about 4:3), documentary: Dean, a man in his forties in a hard hat and a canvas jacket, on the raw concrete floor of a cedar tower under construction, timber framing and a coastal forest behind. Colour faded toward sepia-beige, grainy. Flat, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol7/vol7_ch22_floors.json",
+          "text": "Dean at a console in '14."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of cedar_tower_ephoto, which hung the one picture in every slot. Its own subject, written from cedar_tower_ephoto's prompt and its canon; details invented. Until it is generated HeroArt shows cedar_tower_ephoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 165,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cedar_tower",
           "label": "EPhoto",
@@ -17651,13 +17737,42 @@
           "hide": [
             "EPhoto_3"
           ],
-          "crop": [
+          "fallback_stem": "cedar_tower_ephoto",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cedar_tower_ephoto_5",
+      "kind": "art",
+      "name": "the framed photographs of Dean on the studio's east wall (5)",
+      "file": "cedar_tower_ephoto_5.png",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "cedar_tower_ephoto_5"
+      ],
+      "tag": "picture · cedar_tower · 0.17 x 0.13 m · 165 lines play here, 13 mention it · slot 5 of 5",
+      "prompt": "A small framed landscape photograph, front view (about 4:3), candid documentary: Dean, a man in his forties, asleep in an office chair at dawn beside a bank of dark monitors, a cold coffee mug and a paper plate on the desk, grey window light. Colour faded toward sepia-beige, grainy. Flat, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol7/vol7_ch22_floors.json",
+          "text": "Dean at a console in '14."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of cedar_tower_ephoto, which hung the one picture in every slot. Its own subject, written from cedar_tower_ephoto's prompt and its canon; details invented. Until it is generated HeroArt shows cedar_tower_ephoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 165,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cedar_tower",
           "label": "EPhoto",
@@ -17674,7 +17789,8 @@
           "hide": [
             "EPhoto_4"
           ],
-          "crop": [
+          "fallback_stem": "cedar_tower_ephoto",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
@@ -18806,7 +18922,7 @@
       "keys": [
         "missing_link_interior_photo"
       ],
-      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · same picture on all 7 surfaces",
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it",
       "prompt": "A square vintage photographic print in a thin black frame, slightly faded and warm-toned, the kind of unlabeled snapshot hung above a diner booth. Subject: a man in his sixties standing at the edge of a dark Pacific Northwest conifer forest, holding upright beside him an empty wooden frame the size of a doorway, nothing inside it but the trees behind; he is smiling like he has just put something down for the first time in a long while. Overcast light, soft focus at the edges, a faint fingerprint and a pale water stain in one corner. Square 1:1.",
       "canon": [
         {
@@ -18819,7 +18935,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) One image covers seven frames. Prose gives five other subjects for variants: a woman at a bar with a face-down paperback; a boy of 14-15 soldering at a workbench beside an impossible computer; a sanderling mural with a square of fresh white primer; three children on a suburban sidewalk with bicycles; (and the polaroid of a young man in a trench coat at a depot bench in rain, which is not a framed print). (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 7 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) One image covers seven frames. Prose gives five other subjects for variants: a woman at a bar with a face-down paperback; a boy of 14-15 soldering at a workbench beside an impossible computer; a sanderling mural with a square of fresh white primer; three children on a suburban sidewalk with bicycles; (and the polaroid of a young man in a trench coat at a depot bench in rain, which is not a framed print). (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 7 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (missing_link_interior_photo_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 154,
       "score_mentions": 4,
@@ -18840,7 +18956,40 @@
           "hide": [
             "Photo_2_Print"
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_2",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (2)",
+      "file": "missing_link_interior_photo_2.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_2"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 2 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, slightly faded and warm-toned, an unlabeled snapshot hung above a diner booth: a rural Pacific Northwest highway diner and bus stop in winter, snow on its roof and on a parked pickup, its enamel pole sign half lost in falling snow, early dusk. Soft focus at the edges, a faint fingerprint. Square 1:1, nothing recent in it.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18857,13 +19006,47 @@
           "hide": [
             "Photo_4_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_3",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (3)",
+      "file": "missing_link_interior_photo_3.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_3"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 3 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, slightly faded and cool-toned, an unlabeled snapshot: a loaded log truck rolling past on a two-lane road through tall Douglas firs at dusk, headlights on, motion blur on its wheels. Overcast light, a pale water stain in one corner. Square 1:1, nothing recent in it.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18880,13 +19063,47 @@
           "hide": [
             "Photo_0_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_4",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (4)",
+      "file": "missing_link_interior_photo_4.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_4"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 4 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, faded warm, an unlabeled snapshot: the inside of a small roadside diner, a waitress pouring coffee for a trucker at the counter, a pie case, chrome stools, rain on the window behind. Soft focus at the edges. Square 1:1, nothing recent in it; no names, no lettering.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18903,13 +19120,47 @@
           "hide": [
             "Photo_6_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_5",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (5)",
+      "file": "missing_link_interior_photo_5.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_5"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 5 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, faded, an unlabeled snapshot: four hikers in old canvas packs and wool shirts at a trailhead sign at the edge of a dark coniferous forest, squinting at the camera in flat grey light. A faint fingerprint. Square 1:1, nothing recent in it; the sign's lettering too small to read.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18926,13 +19177,47 @@
           "hide": [
             "Photo_3_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
             0.82
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_6",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (6)",
+      "file": "missing_link_interior_photo_6.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_6"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 6 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, faded and cool, an unlabeled snapshot: a long-distance bus pulled in at a small country depot in fog, a driver leaning in the open door, one passenger with a suitcase stepping down, the forest a grey wall behind. Square 1:1, nothing recent in it.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 6 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18949,13 +19234,47 @@
           "hide": [
             "Photo_5_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.18,
             0.0,
             0.82,
             0.64
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "missing_link_interior_photo_7",
+      "kind": "art",
+      "name": "one of the square photographs over the Missing Link's corner booth (7)",
+      "file": "missing_link_interior_photo_7.png",
+      "vol": [
+        1,
+        7
+      ],
+      "keys": [
+        "missing_link_interior_photo_7"
+      ],
+      "tag": "picture · missing_link_interior · 0.28 x 0.28 m · 154 lines play here, 4 mention it · slot 7 of 7",
+      "prompt": "A square vintage photographic print in a thin black frame, faded, an unlabeled snapshot: the edge of a Pacific Northwest forest in morning fog, a gravel pull-off, an old station wagon parked with its tailgate down, nobody in sight. Overcast light, soft focus. Square 1:1, nothing recent in it.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square."
         },
+        {
+          "src": "godot/resources/scenes/vol1/vol1_link_booth.json",
+          "text": "A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 7 of missing_link_interior_photo, which hung the one picture in every slot. Its own subject, written from missing_link_interior_photo's prompt and its canon; details invented. Until it is generated HeroArt shows missing_link_interior_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 154,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "missing_link_interior",
           "label": "Photo",
@@ -18972,7 +19291,8 @@
           "hide": [
             "Photo_1_Print"
           ],
-          "crop": [
+          "fallback_stem": "missing_link_interior_photo",
+          "fallback_crop": [
             0.0,
             0.18,
             0.64,
@@ -23918,7 +24238,7 @@
       "keys": [
         "darkroom_dryprint"
       ],
-      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · same picture on all 6 surfaces",
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it",
       "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, one of a roll shot on a Thursday at the corner of Gallatin and Fifth in a Texas planned community: new construction on a fenced lot behind chain-link with green privacy screen, a white NexCorp work van parked in front, two men in navy polo shirts and khakis beside it, and at the very edge of the frame, half cut off by the white border, the nose of a black pickup truck with a Louisiana plate. Slightly flat contrast of a first print, grain, a faint water spot. Overall mid-gray image (about RGB 0.30–0.40) on white paper border. Flat, straight-on, evenly lit.",
       "canon": [
         {
@@ -23931,7 +24251,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) subject read from vol6_ch0_prelude (the print he pins on the line); fence details from the same chapter (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 6 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) subject read from vol6_ch0_prelude (the print he pins on the line); fence details from the same chapter (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 6 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (darkroom_dryprint_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 9,
       "score_mentions": 3,
@@ -23953,7 +24273,39 @@
             "DryPrint_1",
             "DryPrint_1_Img"
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "darkroom_dryprint_2",
+      "kind": "art",
+      "name": "the prints drying on Rick Salazar's darkroom line (2)",
+      "file": "darkroom_dryprint_2.png",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "darkroom_dryprint_2"
+      ],
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · slot 2 of 6",
+      "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, another frame of the same roll shot on a Thursday at the corner of Gallatin and Fifth in a Texas planned community: the street sign on its pole at the corner, chain-link and green privacy screen behind, a white work van's rear doors at the edge. Slightly flat contrast, grain. Mid-grey image on a white paper border. Flat, straight-on, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "The NexCorp van is in the frame. Two men in navy polo shirts."
         },
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of darkroom_dryprint, which hung the one picture in every slot. Its own subject, written from darkroom_dryprint's prompt and its canon; details invented. Until it is generated HeroArt shows darkroom_dryprint through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 9,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "darkroom",
           "label": "DryPrint",
@@ -23971,13 +24323,46 @@
             "DryPrint_3",
             "DryPrint_3_Img"
           ],
-          "crop": [
+          "fallback_stem": "darkroom_dryprint",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "darkroom_dryprint_3",
+      "kind": "art",
+      "name": "the prints drying on Rick Salazar's darkroom line (3)",
+      "file": "darkroom_dryprint_3.png",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "darkroom_dryprint_3"
+      ],
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · slot 3 of 6",
+      "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, another frame of the same roll: two men in navy polo shirts and khakis talking beside a white NexCorp work van, one pointing at something off frame, new construction behind chain-link. Grain, a faint water spot. Mid-grey image on a white paper border. Flat, straight-on, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "The NexCorp van is in the frame. Two men in navy polo shirts."
         },
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of darkroom_dryprint, which hung the one picture in every slot. Its own subject, written from darkroom_dryprint's prompt and its canon; details invented. Until it is generated HeroArt shows darkroom_dryprint through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 9,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "darkroom",
           "label": "DryPrint",
@@ -23995,13 +24380,46 @@
             "DryPrint_5",
             "DryPrint_5_Img"
           ],
-          "crop": [
+          "fallback_stem": "darkroom_dryprint",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "darkroom_dryprint_4",
+      "kind": "art",
+      "name": "the prints drying on Rick Salazar's darkroom line (4)",
+      "file": "darkroom_dryprint_4.png",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "darkroom_dryprint_4"
+      ],
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · slot 4 of 6",
+      "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, another frame of the same roll: a close view through chain-link and torn green privacy screen into a raw construction lot, stacked lumber and a portable toilet. Grain. Mid-grey image on a white paper border. Flat, straight-on, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "The NexCorp van is in the frame. Two men in navy polo shirts."
         },
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of darkroom_dryprint, which hung the one picture in every slot. Its own subject, written from darkroom_dryprint's prompt and its canon; details invented. Until it is generated HeroArt shows darkroom_dryprint through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 9,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "darkroom",
           "label": "DryPrint",
@@ -24019,13 +24437,46 @@
             "DryPrint_0",
             "DryPrint_0_Img"
           ],
-          "crop": [
+          "fallback_stem": "darkroom_dryprint",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "darkroom_dryprint_5",
+      "kind": "art",
+      "name": "the prints drying on Rick Salazar's darkroom line (5)",
+      "file": "darkroom_dryprint_5.png",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "darkroom_dryprint_5"
+      ],
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · slot 5 of 6",
+      "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, another frame of the same roll: a black pickup truck parked at the curb, its Louisiana plate sharp, nobody inside, a suburban street behind. Grain, slightly flat contrast. Mid-grey image on a white paper border. Flat, straight-on, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "The NexCorp van is in the frame. Two men in navy polo shirts."
         },
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of darkroom_dryprint, which hung the one picture in every slot. Its own subject, written from darkroom_dryprint's prompt and its canon; details invented. Until it is generated HeroArt shows darkroom_dryprint through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 9,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "darkroom",
           "label": "DryPrint",
@@ -24043,13 +24494,46 @@
             "DryPrint_2",
             "DryPrint_2_Img"
           ],
-          "crop": [
+          "fallback_stem": "darkroom_dryprint",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
             0.82
           ]
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "darkroom_dryprint_6",
+      "kind": "art",
+      "name": "the prints drying on Rick Salazar's darkroom line (6)",
+      "file": "darkroom_dryprint_6.png",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "darkroom_dryprint_6"
+      ],
+      "tag": "picture · darkroom · 0.24 x 0.26 m · 9 lines play here, 3 mention it · slot 6 of 6",
+      "prompt": "A freshly made black-and-white fibre print hanging from a clip to dry, another frame of the same roll, slightly overexposed: the corner seen from across the street, the white van small in the distance, a sprinkler arcing over a new lawn in front. Grain. Light-grey image on a white paper border. Flat, straight-on, evenly lit.",
+      "canon": [
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "The NexCorp van is in the frame. Two men in navy polo shirts."
         },
+        {
+          "src": "godot/resources/scenes/vol6/vol6_ch0_prelude.json",
+          "text": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 6 of darkroom_dryprint, which hung the one picture in every slot. Its own subject, written from darkroom_dryprint's prompt and its canon; details invented. Until it is generated HeroArt shows darkroom_dryprint through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 9,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "darkroom",
           "label": "DryPrint",
@@ -24067,7 +24551,8 @@
             "DryPrint_4",
             "DryPrint_4_Img"
           ],
-          "crop": [
+          "fallback_stem": "darkroom_dryprint",
+          "fallback_crop": [
             0.18,
             0.0,
             0.82,
@@ -26188,11 +26673,11 @@
       "keys": [
         "diner_wallphoto"
       ],
-      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it · same picture on all 5 surfaces",
+      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it",
       "prompt": "A single framed vintage photograph for a diner wall, flat and straight-on: a sepia-toned 1980s print of a white, two-deck riverboat restaurant with brass railings moored at a muddy river landing, its staff lined up along the gangway on opening day — cooks in whites, a young bartender, waitresses in aprons, and a broad-shouldered proprietor in a dark suit at the centre. Bunting on the rail, cypress trees behind. Slight fading, silvering at the edges, a small handwritten caption in ink along the bottom margin. Glossy paper behind glass. One of a set of five showing the diner's history.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: five photos on the east annex partition (napkin-white stand-ins). Subject invented from canon that Sammy has poured 'since the boat had opened' ('83) and Dante owns the boat; caption invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (2026-12-18) two of the five hung in the vestibule arch: the five now sit on the wall either side of it (builder and rows together).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: five photos on the east annex partition (napkin-white stand-ins). Subject invented from canon that Sammy has poured 'since the boat had opened' ('83) and Dante owns the boat; caption invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (2026-12-18) two of the five hung in the vestibule arch: the five now sit on the wall either side of it (builder and rows together). (pass 760) the other slots are their own entries now (diner_wallphoto_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 225,
       "score_mentions": 0,
@@ -26213,7 +26698,31 @@
           "hide": [
             "WallPhoto_Image_0"
           ]
-        },
+        }
+      ],
+      "lettering": "Opening Day, '83",
+      "inspect": true
+    },
+    {
+      "slug": "diner_wallphoto_2",
+      "kind": "art",
+      "name": "the framed photos on the dining room's east wall (2)",
+      "file": "diner_wallphoto_2.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "diner_wallphoto_2"
+      ],
+      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it · slot 2 of 5",
+      "prompt": "A single framed vintage photograph for a diner wall, flat and straight-on: a sepia-toned late-1980s print of the same white two-deck riverboat restaurant's dining room at the end of a shift, the staff gathered round the long counter in their aprons and whites, chairs up on a few tables, a ceiling fan blurred, warm lamp light. Slight fading, silvering at the edges, a small handwritten caption in ink along the bottom margin. Glossy paper behind glass. One of a set of five showing the diner's history.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of diner_wallphoto, which hung the one picture in every slot. Its own subject, written from diner_wallphoto's prompt and its canon; details invented. Until it is generated HeroArt shows diner_wallphoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 225,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "diner",
           "label": "WallPhoto",
@@ -26230,13 +26739,38 @@
           "hide": [
             "WallPhoto_Image_1"
           ],
-          "crop": [
+          "fallback_stem": "diner_wallphoto",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
-        },
+        }
+      ],
+      "inspect": true,
+      "lettering": "Opening Day, '83"
+    },
+    {
+      "slug": "diner_wallphoto_3",
+      "kind": "art",
+      "name": "the framed photos on the dining room's east wall (3)",
+      "file": "diner_wallphoto_3.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "diner_wallphoto_3"
+      ],
+      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it · slot 3 of 5",
+      "prompt": "A single framed vintage photograph for a diner wall, flat and straight-on: a faded 1990s colour print of the white riverboat restaurant in a flood season, the brown river risen high round the landing, the boat lashed to its pilings, two cooks in whites stacking sandbags on the gangway under a grey sky. Slight fading, a water ripple in the emulsion, a small handwritten caption in ink along the bottom margin. Glossy paper behind glass.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of diner_wallphoto, which hung the one picture in every slot. Its own subject, written from diner_wallphoto's prompt and its canon; details invented. Until it is generated HeroArt shows diner_wallphoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 225,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "diner",
           "label": "WallPhoto",
@@ -26253,13 +26787,38 @@
           "hide": [
             "WallPhoto_Image_2"
           ],
-          "crop": [
+          "fallback_stem": "diner_wallphoto",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true,
+      "lettering": "Opening Day, '83"
+    },
+    {
+      "slug": "diner_wallphoto_4",
+      "kind": "art",
+      "name": "the framed photos on the dining room's east wall (4)",
+      "file": "diner_wallphoto_4.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "diner_wallphoto_4"
+      ],
+      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it · slot 4 of 5",
+      "prompt": "A single framed vintage photograph for a diner wall, flat and straight-on: a warm 1990s snapshot inside the riverboat restaurant, a booth of old regulars in work caps and windbreakers round a birthday cake with lit candles, a waitress leaning in laughing with a coffee pot, the brass rail and river windows behind. Slight fading, a corner crease, a small handwritten caption in ink along the bottom margin. Glossy paper behind glass.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of diner_wallphoto, which hung the one picture in every slot. Its own subject, written from diner_wallphoto's prompt and its canon; details invented. Until it is generated HeroArt shows diner_wallphoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 225,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "diner",
           "label": "WallPhoto",
@@ -26276,13 +26835,38 @@
           "hide": [
             "WallPhoto_Image_3"
           ],
-          "crop": [
+          "fallback_stem": "diner_wallphoto",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true,
+      "lettering": "Opening Day, '83"
+    },
+    {
+      "slug": "diner_wallphoto_5",
+      "kind": "art",
+      "name": "the framed photos on the dining room's east wall (5)",
+      "file": "diner_wallphoto_5.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "diner_wallphoto_5"
+      ],
+      "tag": "picture · diner · 0.46 x 0.34 m · 225 lines play here, 0 mention it · slot 5 of 5",
+      "prompt": "A single framed vintage photograph for a diner wall, flat and straight-on: a sepia-toned print of the riverboat restaurant at night from the levee, its deck lights and a neon OPEN in a window reflected long in the black river, cypress silhouettes, a few cars on the landing. Slight fading, silvering at the edges, a small handwritten caption in ink along the bottom margin. Glossy paper behind glass.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of diner_wallphoto, which hung the one picture in every slot. Its own subject, written from diner_wallphoto's prompt and its canon; details invented. Until it is generated HeroArt shows diner_wallphoto through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 225,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "diner",
           "label": "WallPhoto",
@@ -26299,7 +26883,8 @@
           "hide": [
             "WallPhoto_Image_4"
           ],
-          "crop": [
+          "fallback_stem": "diner_wallphoto",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
@@ -26307,8 +26892,8 @@
           ]
         }
       ],
-      "lettering": "Opening Day, '83",
-      "inspect": true
+      "inspect": true,
+      "lettering": "Opening Day, '83"
     },
     {
       "slug": "diner_westext_corridor_painting",
@@ -27650,11 +28235,11 @@
       "keys": [
         "cafe_olimpico_team_photo"
       ],
-      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it · same picture on all 5 surfaces",
+      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it",
       "prompt": "An old framed color photograph of an amateur neighborhood soccer team sponsored by a Montreal Italian café, faded with decades on the wall. Two rows of men — the back row standing, the front row crouched with a ball — in sky-blue jerseys and white shorts, mustaches and big hair, on a city park pitch with a chain-link fence and maples behind. Faded cyan and warm tan color cast (RGB tones around 0.58/0.62/0.66 and 0.72/0.66/0.54), soft grain, a slight sun bleach on one side. Flat, straight-on, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Five frames share this image (builder tints vary gray-blue / tan / sage); team and decade invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Five frames share this image (builder tints vary gray-blue / tan / sage); team and decade invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (cafe_olimpico_team_photo_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 163,
       "score_mentions": 0,
@@ -27675,7 +28260,30 @@
           "hide": [
             "Team_Photo_1_Pic"
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cafe_olimpico_team_photo_2",
+      "kind": "art",
+      "name": "one of the old team photographs on Café Olimpico's wall (2)",
+      "file": "cafe_olimpico_team_photo_2.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "cafe_olimpico_team_photo_2"
+      ],
+      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it · slot 2 of 5",
+      "prompt": "An old framed black-and-white photograph of an amateur neighbourhood soccer team sponsored by a Montreal Italian café, from the 1960s: two rows of young men in dark jerseys with white collars, the front row crouched with a leather ball, a city park pitch with a chain-link fence behind. Soft grain, a slight sun bleach on one side. Flat, straight-on, evenly lit.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of cafe_olimpico_team_photo, which hung the one picture in every slot. Its own subject, written from cafe_olimpico_team_photo's prompt and its canon; details invented. Until it is generated HeroArt shows cafe_olimpico_team_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 163,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cafe_olimpico",
           "label": "Team_Photo",
@@ -27692,13 +28300,37 @@
           "hide": [
             "Team_Photo_0_Pic"
           ],
-          "crop": [
+          "fallback_stem": "cafe_olimpico_team_photo",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cafe_olimpico_team_photo_3",
+      "kind": "art",
+      "name": "one of the old team photographs on Café Olimpico's wall (3)",
+      "file": "cafe_olimpico_team_photo_3.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "cafe_olimpico_team_photo_3"
+      ],
+      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it · slot 3 of 5",
+      "prompt": "An old framed colour photograph of the same café's amateur soccer team in the 1990s: two rows of men in sky-blue jerseys holding up a small tournament trophy, a sponsor's banner on the fence behind, late-afternoon light, faded warm cast. Flat, straight-on, evenly lit.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of cafe_olimpico_team_photo, which hung the one picture in every slot. Its own subject, written from cafe_olimpico_team_photo's prompt and its canon; details invented. Until it is generated HeroArt shows cafe_olimpico_team_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 163,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cafe_olimpico",
           "label": "Team_Photo",
@@ -27715,13 +28347,37 @@
           "hide": [
             "Team_Photo_3_Pic"
           ],
-          "crop": [
+          "fallback_stem": "cafe_olimpico_team_photo",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cafe_olimpico_team_photo_4",
+      "kind": "art",
+      "name": "one of the old team photographs on Café Olimpico's wall (4)",
+      "file": "cafe_olimpico_team_photo_4.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "cafe_olimpico_team_photo_4"
+      ],
+      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it · slot 4 of 5",
+      "prompt": "An old framed colour photograph of the café's youth soccer team, a dozen kids in oversized sky-blue jerseys with two coaches at either end, on a muddy city pitch in autumn, maples behind. Faded colour, soft grain. Flat, straight-on, evenly lit.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of cafe_olimpico_team_photo, which hung the one picture in every slot. Its own subject, written from cafe_olimpico_team_photo's prompt and its canon; details invented. Until it is generated HeroArt shows cafe_olimpico_team_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 163,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cafe_olimpico",
           "label": "Team_Photo",
@@ -27738,13 +28394,37 @@
           "hide": [
             "Team_Photo_4_Pic"
           ],
-          "crop": [
+          "fallback_stem": "cafe_olimpico_team_photo",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
-        },
+        }
+      ],
+      "inspect": true
+    },
+    {
+      "slug": "cafe_olimpico_team_photo_5",
+      "kind": "art",
+      "name": "one of the old team photographs on Café Olimpico's wall (5)",
+      "file": "cafe_olimpico_team_photo_5.png",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "cafe_olimpico_team_photo_5"
+      ],
+      "tag": "picture · cafe_olimpico · 0.2 x 0.26 m · 163 lines play here, 0 mention it · slot 5 of 5",
+      "prompt": "An old framed colour photograph of an old-timers' match for the same Montreal Italian café's team: grey-haired men in faded sky-blue jerseys, arms over each other's shoulders, one holding a cake, the pitch's fence and a parked car behind. Faded colour, slight sun bleach. Flat, straight-on, evenly lit.",
+      "canon": [],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of cafe_olimpico_team_photo, which hung the one picture in every slot. Its own subject, written from cafe_olimpico_team_photo's prompt and its canon; details invented. Until it is generated HeroArt shows cafe_olimpico_team_photo through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 163,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "cafe_olimpico",
           "label": "Team_Photo",
@@ -27761,7 +28441,8 @@
           "hide": [
             "Team_Photo_2_Pic"
           ],
-          "crop": [
+          "fallback_stem": "cafe_olimpico_team_photo",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
@@ -52784,7 +53465,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the builder and the scenes) Poster_3 (N wall) and Poster_5 (W wall): one picture on two walls, each seen from a different camera. The other Poster_* stand-ins stay for a later pass. Design invented. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'no readable words'; the printed caption names the early-1990s ballpark; the autographs stay loose scrawls (no real player's signature forged), with a 'To Chris —' dedication. (2026-12-18, the Deck: \"repeats of items\") the 2 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-19, written from the builder and the scenes) Poster_3 (N wall) and Poster_5 (W wall): one picture on two walls, each seen from a different camera. The other Poster_* stand-ins stay for a later pass. Design invented. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Removed 'no readable words'; the printed caption names the early-1990s ballpark; the autographs stay loose scrawls (no real player's signature forged), with a 'To Chris —' dedication. (2026-12-18, the Deck: \"repeats of items\") the 2 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (lake_house_poster_rangers_ballpark_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 108,
       "apply": [
@@ -52805,7 +53486,35 @@
             "Poster_3",
             "Poster_3_Signature"
           ]
-        },
+        }
+      ],
+      "text_body": "ARLINGTON STADIUM\nHOME OF THE TEXAS RANGERS\nArlington, Texas · night game · from the upper deck\n[silver marker, under the autographs] To Chris —"
+    },
+    {
+      "slug": "lake_house_poster_rangers_ballpark_2",
+      "kind": "art",
+      "name": "an autographed Texas Rangers ballpark poster in Chris's room (2)",
+      "file": "lake_house_poster_rangers_ballpark_2.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "lake_house_poster_rangers_ballpark_2"
+      ],
+      "tag": "picture · lake_house · 0.62 x 0.88 m · 108 lines play here · slot 2 of 2",
+      "prompt": "An autographed baseball poster, seen flat and straight-on, filling the frame edge to edge, evenly lit, early 1990s: a Texas Rangers team photo, three rows of players in home whites on the field in front of the dugout, two silver marker autographs across the sky above them, a printed caption along the bottom margin, readable. Glossy poster paper, thumbtacks in the corners.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch11_acceptable_losses_b.json",
+          "text": "He's got autographed Texas Ranger posters all over, Pudge and Nolan Ryan's 5000th strikeout stand out."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of lake_house_poster_rangers_ballpark, which hung the one picture in every slot. Its own subject, written from lake_house_poster_rangers_ballpark's prompt and its canon; details invented. Until it is generated HeroArt shows lake_house_poster_rangers_ballpark through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 108,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "lake_house",
           "label": "Poster_5",
@@ -52823,7 +53532,8 @@
             "Poster_5",
             "Poster_5_Signature"
           ],
-          "crop": [
+          "fallback_stem": "lake_house_poster_rangers_ballpark",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
@@ -52831,7 +53541,7 @@
           ]
         }
       ],
-      "text_body": "ARLINGTON STADIUM\nHOME OF THE TEXAS RANGERS\nArlington, Texas · night game · from the upper deck\n[silver marker, under the autographs] To Chris —"
+      "aspect": "2:3"
     },
     {
       "slug": "lake_house_far_shore",
@@ -54074,7 +54784,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the builder and the scenes) Builder: Drawing_Stock_* sheets on every wall of Nick's room; join_stock merges them into one mesh, so these rows hide nothing and sit 1.2 cm off the wall (the sheets carry small tilts). Four sheets on the N wall the nick_room view faces; the rest stay blank paper. The faces' subjects are invented. The candidate rows were half size and named sheets on other walls. (2026-12-18, the Deck: \"repeats of items\") the 4 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-19, written from the builder and the scenes) Builder: Drawing_Stock_* sheets on every wall of Nick's room; join_stock merges them into one mesh, so these rows hide nothing and sit 1.2 cm off the wall (the sheets carry small tilts). Four sheets on the N wall the nick_room view faces; the rest stay blank paper. The faces' subjects are invented. The candidate rows were half size and named sheets on other walls. (2026-12-18, the Deck: \"repeats of items\") the 4 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (nick_house_drawings_faces_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 69,
       "apply": [
@@ -54092,7 +54802,38 @@
           ],
           "facing": "-y",
           "hide": []
+        }
+      ]
+    },
+    {
+      "slug": "nick_house_drawings_faces_2",
+      "kind": "art",
+      "name": "Nick's pencil faces pinned to his walls (2)",
+      "file": "nick_house_drawings_faces_2.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_faces_2"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 2 of 4",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on and filling the frame: a gifted kid's graphite study of one old man's face from three angles, deep wrinkles and a broken nose, worked in soft pencil with smudged shading and construction lines. Yellowed paper, a pin hole, curling corners. Evenly lit, no lettering.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Nick, the geek, could draw anything in the world and make it look real."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of nick_house_drawings_faces, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_faces's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_faces through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_N_1",
@@ -54107,13 +54848,46 @@
           ],
           "facing": "-y",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_faces",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
+        }
+      ],
+      "aspect": "3:4"
+    },
+    {
+      "slug": "nick_house_drawings_faces_3",
+      "kind": "art",
+      "name": "Nick's pencil faces pinned to his walls (3)",
+      "file": "nick_house_drawings_faces_3.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_faces_3"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 3 of 4",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's pencil page of monster faces, a dozen small heads with horns, extra eyes, stitched mouths and a robot jaw, crowded edge to edge, eraser ghosts. Yellowed paper, a pin hole, curling corners. Evenly lit, no lettering.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Nick, the geek, could draw anything in the world and make it look real."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of nick_house_drawings_faces, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_faces's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_faces through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_N_2",
@@ -54128,13 +54902,46 @@
           ],
           "facing": "-y",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_faces",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
+        }
+      ],
+      "aspect": "3:4"
+    },
+    {
+      "slug": "nick_house_drawings_faces_4",
+      "kind": "art",
+      "name": "Nick's pencil faces pinned to his walls (4)",
+      "file": "nick_house_drawings_faces_4.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_faces_4"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 4 of 4",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's careful graphite portrait of a girl in profile with her hair blown back, half finished, the other half only construction lines. Yellowed paper, a thumb smear, a pin hole, curling corners. Evenly lit, no lettering.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Nick, the geek, could draw anything in the world and make it look real."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of nick_house_drawings_faces, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_faces's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_faces through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_N_3",
@@ -54149,14 +54956,16 @@
           ],
           "facing": "-y",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_faces",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
         }
-      ]
+      ],
+      "aspect": "3:4"
     },
     {
       "slug": "nick_house_drawings_machines",
@@ -54187,7 +54996,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the builder and the scenes) Builder: Drawing_Stock_* (one joined mesh: no hide, 1.2 cm off the wall). Two sheets on the N wall and three on the E wall by the drafting table (the nick_drafting view). The machine is Mark's flying car as the text describes it, drawn by Nick; the drawing itself is invented. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Prompt banned lettering on a technical design sheet; labelled the parts and title from the text's own description of Mark's flying car. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759).",
+      "notes": "(2026-10-19, written from the builder and the scenes) Builder: Drawing_Stock_* (one joined mesh: no hide, 1.2 cm off the wall). Two sheets on the N wall and three on the E wall by the drafting table (the nick_drafting view). The machine is Mark's flying car as the text describes it, drawn by Nick; the drawing itself is invented. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Prompt banned lettering on a technical design sheet; labelled the parts and title from the text's own description of Mark's flying car. (2026-12-18, the Deck: \"repeats of items\") the 5 slots hung the one picture: each row after the first shows its own window of it (\"crop\", HeroArt) until each slot has its own picture (the generation list in the roadmap, pass 759). (pass 760) the other slots are their own entries now (nick_house_drawings_machines_2…), each waiting for its own picture.",
       "art_cat": "PICTURE",
       "score_lines": 69,
       "apply": [
@@ -54205,7 +55014,44 @@
           ],
           "facing": "-y",
           "hide": []
+        }
+      ],
+      "lettering": "THE FLYING CAR",
+      "text_body": "not a car — ultra-light + helicopter + turbine\nMAIN ROTOR (2 blades) · TAIL ROTOR · TURBINE (slung under) · ULTRA-LIGHT WING · STRUTS · PILOT SEAT · SKIDS · FUEL\nexploded view → rotor hub · blade pitch · turbine intake\nFACE — paint on the nose when it's finished\nside view · top view · scale: 1 square = 1 ft"
+    },
+    {
+      "slug": "nick_house_drawings_machines_2",
+      "kind": "art",
+      "name": "Nick's impossible machines pinned to his walls (2)",
+      "file": "nick_house_drawings_machines_2.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_machines_2"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 2 of 5",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's detailed pencil design for an impossible walking house, a small cabin on four jointed mechanical legs, pistons and gears drawn in careful perspective with exploded parts beside it. Soft graphite, ruler lines, eraser ghosts, yellowed paper, a pin hole. Evenly lit; parts labelled in a kid's careful hand-lettered capitals, readable.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "More like an ultra-light combined with a helicopter and a turbine."
+        },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "He even had Nick draw up faces to paint on the flying car once it was finished."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 2 of nick_house_drawings_machines, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_machines's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_machines through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_N_m1",
@@ -54220,13 +55066,51 @@
           ],
           "facing": "-y",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_machines",
+          "fallback_crop": [
             0.36,
             0.0,
             1.0,
             0.64
           ]
+        }
+      ],
+      "aspect": "3:4",
+      "lettering": "THE FLYING CAR"
+    },
+    {
+      "slug": "nick_house_drawings_machines_3",
+      "kind": "art",
+      "name": "Nick's impossible machines pinned to his walls (3)",
+      "file": "nick_house_drawings_machines_3.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_machines_3"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 3 of 5",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's pencil design for a submarine car, a sedan body with a periscope, fins and a propeller, a cutaway showing a cockpit, arrows and notes. Soft graphite, ruler lines, yellowed paper, a pin hole. Evenly lit; labels in a kid's careful capitals, readable.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "More like an ultra-light combined with a helicopter and a turbine."
+        },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "He even had Nick draw up faces to paint on the flying car once it was finished."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 3 of nick_house_drawings_machines, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_machines's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_machines through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_E_m0",
@@ -54241,13 +55125,51 @@
           ],
           "facing": "-x",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_machines",
+          "fallback_crop": [
             0.0,
             0.36,
             0.64,
             1.0
           ]
+        }
+      ],
+      "aspect": "3:4",
+      "lettering": "THE FLYING CAR"
+    },
+    {
+      "slug": "nick_house_drawings_machines_4",
+      "kind": "art",
+      "name": "Nick's impossible machines pinned to his walls (4)",
+      "file": "nick_house_drawings_machines_4.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_machines_4"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 4 of 5",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's pencil design for a bicycle zeppelin, a small blimp above a tandem bicycle frame with pedal-driven propellers, rigging lines drawn with a ruler. Soft graphite, eraser ghosts, yellowed paper, a pin hole. Evenly lit; labels in a kid's careful capitals, readable.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "More like an ultra-light combined with a helicopter and a turbine."
+        },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "He even had Nick draw up faces to paint on the flying car once it was finished."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 4 of nick_house_drawings_machines, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_machines's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_machines through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_E_m1",
@@ -54262,13 +55184,51 @@
           ],
           "facing": "-x",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_machines",
+          "fallback_crop": [
             0.36,
             0.36,
             1.0,
             1.0
           ]
+        }
+      ],
+      "aspect": "3:4",
+      "lettering": "THE FLYING CAR"
+    },
+    {
+      "slug": "nick_house_drawings_machines_5",
+      "kind": "art",
+      "name": "Nick's impossible machines pinned to his walls (5)",
+      "file": "nick_house_drawings_machines_5.png",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "nick_house_drawings_machines_5"
+      ],
+      "tag": "picture · nick_house · 0.36 x 0.42 m · 69 lines play here · slot 5 of 5",
+      "prompt": "A single sheet of cheap drawing paper pinned flat, straight-on: a kid's pencil design for a robot dog built from a vacuum cleaner and a toaster, side view and a cutaway of its gears, a cartoon face on the toaster. Soft graphite, ruler lines, yellowed paper, a pin hole. Evenly lit; labels in a kid's careful capitals, readable.",
+      "canon": [
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "Pencil faces and impossible machines crowd every inch of wall, their corners curling."
         },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "More like an ultra-light combined with a helicopter and a turbine."
+        },
+        {
+          "src": "vol3/vol3_ch12_uncle_nick.json",
+          "text": "He even had Nick draw up faces to paint on the flying car once it was finished."
+        }
+      ],
+      "prompt_mode": "fallback",
+      "notes": "(2026-12-18, pass 760, the Deck: \"repeats of items\") slot 5 of nick_house_drawings_machines, which hung the one picture in every slot. Its own subject, written from nick_house_drawings_machines's prompt and its canon; details invented. Until it is generated HeroArt shows nick_house_drawings_machines through this row's fallback_crop.",
+      "art_cat": "PICTURE",
+      "score_lines": 69,
+      "score_mentions": 0,
+      "apply": [
         {
           "locale": "nick_house",
           "label": "Drawing_E_m2",
@@ -54283,7 +55243,8 @@
           ],
           "facing": "-x",
           "hide": [],
-          "crop": [
+          "fallback_stem": "nick_house_drawings_machines",
+          "fallback_crop": [
             0.18,
             0.18,
             0.82,
@@ -54291,8 +55252,8 @@
           ]
         }
       ],
-      "lettering": "THE FLYING CAR",
-      "text_body": "not a car — ultra-light + helicopter + turbine\nMAIN ROTOR (2 blades) · TAIL ROTOR · TURBINE (slung under) · ULTRA-LIGHT WING · STRUTS · PILOT SEAT · SKIDS · FUEL\nexploded view → rotor hub · blade pitch · turbine intake\nFACE — paint on the nose when it's finished\nside view · top view · scale: 1 square = 1 ft"
+      "aspect": "3:4",
+      "lettering": "THE FLYING CAR"
     },
     {
       "slug": "nick_house_ceiling_posters",

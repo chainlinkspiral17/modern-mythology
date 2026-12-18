@@ -185,10 +185,18 @@ static func apply(root: Node, locale: String, preset_id: String = "") -> int:
 		var it: Dictionary = iv
 		var slug: String = String(it["slug"])
 		var tex: Texture2D = _texture(String(it["stem"]))
+		var row: Dictionary = it["row"]
+		if tex == null and String(row.get("fallback_stem", "")) != "":
+			# (pass 760) a slot that waits for its own picture (the roster lists it
+			# for Hero Studio) shows its set's picture meanwhile, through its own
+			# window of it: the diner's second photo, the Missing Link's third…
+			tex = _texture(String(row["fallback_stem"]))
+			if tex != null:
+				row = row.duplicate()
+				row["crop"] = row.get("fallback_crop", [])
 		if tex == null:
 			last_report[slug] = _why_missing(String(it["stem"]))
 			continue
-		var row: Dictionary = it["row"]
 		# (2026-11-08) a slug that NAMES views — `…__street_rain`, `…__suite_4am`
 		# — is a picture for those views only, like a builder part named
 		# `<Name>__<preset>`. Background3D strips such parts before the
