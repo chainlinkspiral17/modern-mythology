@@ -470,7 +470,7 @@ func start(vol: int, scene_id: String = "", slot: int = -1, start_node: int = 0)
 	if start_node == 0 and String(sc.get("title", "")).strip_edges() != "":
 		_present_chapter_card(sc)
 	else:
-		_fade_veil_out(0.6)
+		_reveal_when_ready(0.6)
 
 
 func load_save(save_data: Dictionary) -> void:
@@ -488,7 +488,7 @@ func load_save(save_data: Dictionary) -> void:
 	# Mid-scene resume: no chapter card, just a quiet fade-in.
 	_set_veil(1.0)
 	_load_scene(save_data.get("scene", ""), target_idx)
-	_fade_veil_out(0.5)
+	_reveal_when_ready(0.5)
 
 
 # ── Skin ──────────────────────────────────────────────────────────────────────
@@ -678,6 +678,7 @@ func _open_music() -> void:
 
 func _load_scene(scene_id: String, start_at: int = 0) -> void:
 	_plate_opened = false
+	_pre_bg_idx = -1
 	_xf_src = ""                    # a scene's first bg opens under the veil, not a transition
 	_held_shows.clear()
 	_phone_close()
@@ -765,6 +766,13 @@ func _load_scene(scene_id: String, start_at: int = 0) -> void:
 		_fast_forward_to(start_at)
 		if _music != null:
 			_music.replay(start_at)
+	# (2026-12-18) the room the curtain opens onto is laid while it is
+	# down — the first bg used to wait behind the gate with the lines, so
+	# the plate lifted onto the PREVIOUS scene's room (see _pre_bg_idx)
+	if _producer != null and bool(_producer.call("is_held")):
+		var first_bg: int = _next_bg_index(_node_idx)
+		if first_bg >= 0:
+			_preapply_bg(first_bg)
 	# Dispatch through the producer's curtain gate: across a real
 	# transition (veil/chapter card up) the first node waits for the
 	# reveal + settle beat; mid-story jumps pass straight through.
@@ -1181,7 +1189,10 @@ func _view_then_line(n: Dictionary, view: String) -> void:
 	var bgn: Dictionary = {"t": "bg", "src": "3d:" + parts[0]}
 	if parts.size() > 1:
 		bgn["transition"] = parts[1]
-	await _bg_cut(bgn, true)
+	if _pre_bg_idx >= 0 and _pre_bg_idx == _node_idx - 1:
+		_pre_bg_idx = -1          # laid under the card that opened onto it
+	else:
+		await _bg_cut(bgn, true)
 	match _s(n, "t"):
 		"narrate":   _do_narrate(_directed_seen(n, "narrate"))
 		"say":       _do_say(_directed_seen(n, "say"))
@@ -2058,7 +2069,126 @@ var _xf_flash_rx: RegEx = null
 var _xf_walk_rx: RegEx = null
 
 
+# ── THE ROOM IS IN BEFORE IT IS SEEN (2026-12-18) ────────────────
+# The Deck: "Backgrounds from prior scenes are showing after an image of
+# the new scene closes and before the new background loads in, often.
+# Feels sloppy." A scene's first node is its bg (483 of 531 scenes), and
+# it waited behind the curtain gate with the lines: the chapter plate (or
+# the veil) lifted onto the PREVIOUS scene's room, the settle beat held
+# it, and only then did the new set begin to load. A title card or a cg
+# followed by a change of place (the prelude's house-by-house cards, 20
+# in all) closed onto the old room the same way. Now the room a card
+# opens onto is laid under the card, the reveal waits for the set to
+# load, and the bg node, when the story reaches it, is already done.
+var _pre_bg_idx: int = -1
+
+
+## The index of the change of place the story reaches next before
+## anything is shown — a bg node, or a line whose text opens with
+## [view:] — or -1 when a line, a choice, a card or a gated node comes
+## first.
+func _next_bg_index(from: int) -> int:
+	var nodes: Array = _scene_data.get("nodes", [])
+	for i in range(from, mini(from + 12, nodes.size())):
+		var nv: Variant = nodes[i]
+		if not (nv is Dictionary):
+			return -1
+		var n: Dictionary = nv
+		if n.has("when_flag") or n.has("when_not_flag"):
+			return -1
+		var t: String = _s(n, "t")
+		if t == "bg" or _inline_view(n) != "":
+			return i
+		if t in ["bgm", "music", "sfx", "flag", "retired", "gallery"]:
+			continue
+		return -1
+	return -1
+
+
+func _preapply_bg(idx: int) -> void:
+	var nodes: Array = _scene_data.get("nodes", [])
+	var n: Dictionary = nodes[idx]
+	if _s(n, "t") == "bg":
+		_do_bg(n)
+	else:
+		var parts: PackedStringArray = _inline_view(n).split(" ", false)
+		_do_bg({"t": "bg", "src": "3d:" + parts[0]})
+	_pre_bg_idx = idx
+	print("[GameEngine] BG  laid under the card (node %d)" % idx)
+	# … in the light it opens in: the first line's [mood:] goes in with the
+	# room (the line applies it again, unchanged), or the card lifted onto
+	# the room in the last scene's light and the line relit it a beat later
+	var mood: String = _opening_mood_from(idx)
+	if mood != "":
+		_mood_when_ready(mood)
+
+
+## The [mood:] the first line at or after `idx` opens with ("" if none).
+func _opening_mood_from(idx: int) -> String:
+	var nodes: Array = _scene_data.get("nodes", [])
+	for i in range(idx, mini(idx + 6, nodes.size())):
+		var nv: Variant = nodes[i]
+		if not (nv is Dictionary):
+			return ""
+		var n: Dictionary = nv
+		var t: String = _s(n, "t")
+		if t in ["interlude", "choice", "cg", "jump", "end"]:
+			return ""
+		if t != "narrate" and t != "say" and t != "think":
+			continue
+		var text: String = _s(n, "text")
+		while text.begins_with("["):
+			var m := _direct_rx.search(text)
+			if m == null:
+				break
+			if m.get_string(1) == "mood":
+				return m.get_string(2).strip_edges()
+			text = text.substr(m.get_end(0))
+		return ""
+	return ""
+
+
+func _mood_when_ready(mood: String) -> void:
+	await _xf_wait_ready()
+	if _director != null:
+		_director.call("apply_mood", mood)
+
+
+## A card (interlude, cg) about to close: if the story changes place
+## before its next line, the new room goes in under the card first.
+## `card` stays up through it (the 3D path puts the cg layer down).
+func _lay_next_room_under_card(card: CanvasItem) -> void:
+	var nxt: int = _next_bg_index(_node_idx)
+	if nxt < 0:
+		return
+	var nodes: Array = _scene_data.get("nodes", [])
+	var nd: Dictionary = nodes[nxt]
+	var src: String = resolve_bg(_s(nd, "src"), _scene_id) if _s(nd, "t") == "bg" \
+		else "3d:" + _inline_view(nd).split(" ", false)[0]
+	if src == _xf_src:
+		return                    # the same view: nothing to hide
+	_preapply_bg(nxt)
+	if card != null and is_instance_valid(card):
+		card.visible = true
+	await _xf_wait_ready()
+
+
+func _reveal_when_ready(dur: float) -> void:
+	await _xf_wait_ready()
+	_fade_veil_out(dur)
+
+
+func _drop_veil_when_ready() -> void:
+	await _xf_wait_ready()
+	if _veil != null and is_instance_valid(_veil):
+		_veil.color.a = 0.0
+
+
 func _bg_with_transition(n: Dictionary) -> void:
+	if _pre_bg_idx >= 0 and _pre_bg_idx == _node_idx - 1:
+		_pre_bg_idx = -1          # laid under the card that opened onto it
+		_run_next()
+		return
 	await _bg_cut(n)
 	_run_next()
 
@@ -2556,6 +2686,7 @@ func _do_interlude(n: Dictionary) -> void:
 		n.get("sub", ""),
 		int(n.get("duration", 0)),
 		func() -> void:
+			await _lay_next_room_under_card(_interlude)
 			_interlude.visible = false
 			_dlg.visible = true
 			_run_next()
@@ -2572,6 +2703,7 @@ func _do_cg(n: Dictionary) -> void:
 		src,
 		n.get("caption", ""),
 		func() -> void:
+			await _lay_next_room_under_card(_cg)
 			_cg.visible = false
 			_dlg.visible = true
 			_run_next()
@@ -3387,7 +3519,9 @@ func _enter_stillness() -> void:
 		return
 	_still_on = true
 	_still_restore = {}
-	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip]:
+	# (2026-12-18, the Deck: "character model over look mode, that's a
+	# no-no") the cast and the phone step out of the look with the text
+	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip, _chars, _phone]:
 		if n != null and is_instance_valid(n):
 			_still_restore[n.get_instance_id()] = n.visible
 			n.visible = false
@@ -3408,7 +3542,7 @@ func _exit_stillness() -> void:
 	_still_on = false
 	_director.call("exit_stillness")
 	AudioMgr.exit_stillness()
-	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip]:
+	for n in [_dlg, _hud, _choices, _auto_chip, _look_chip, _chars, _phone]:
 		if n != null and is_instance_valid(n) and _still_restore.has(n.get_instance_id()):
 			n.visible = bool(_still_restore[n.get_instance_id()])
 	for l in [_still_caption, _still_hint]:
@@ -3885,7 +4019,7 @@ func _change_scene(next: String) -> void:
 	if chapter_break and titled:
 		_present_chapter_card(next_scene)
 	else:
-		_fade_veil_out(0.45)
+		_reveal_when_ready(0.45)
 
 
 # ── Volume credits (2026-10-17) ─────────────────────────────────
@@ -3983,9 +4117,10 @@ func _present_chapter_card(scene: Dictionary) -> void:
 				_producer.call("reveal_begin")
 				_producer.call("curtain_up"))
 	# The card is opaque — drop the veil behind it so the world is
-	# already revealed when the card fades itself out.
-	if _veil != null and is_instance_valid(_veil):
-		_veil.color.a = 0.0
+	# already revealed when the card fades itself out; (2026-12-18) once
+	# the room under it has loaded, so a plate dismissed at once fades
+	# onto black for a beat, never onto the last scene's room
+	_drop_veil_when_ready()
 
 
 # ── The narration's subject (2026-10-19) ─────────────────────────

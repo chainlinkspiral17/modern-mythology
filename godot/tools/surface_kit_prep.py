@@ -21,6 +21,8 @@ left plaster swinging ±1.8% and gravel ±42%; the post stack ate the first) —
 (`*_NormalGL.*`, `*nor_gl*`) becomes normal.jpg. Both at --size (default 1024).
 The credit line goes into the kit's CREDITS.md. Needs Pillow.
 
+    python3 godot/tools/surface_kit_prep.py --macro    # (draft 3) the macro mottle, needs numpy
+
 Only CC0 / public-domain / royalty-free sources the user has cleared: this is a
 download step, never a generation step (CLAUDE.md, "The user generates").
 """
@@ -63,7 +65,43 @@ def _lin_to_srgb(c):
     return c * 12.92 if c <= 0.0031308 else 1.055 * c ** (1 / 2.4) - 0.055
 
 
+def make_macro(size=512, seed=1966):
+    """(draft 3) THE MACRO LAYER: a tileable low-frequency mottle, written to
+    surface_kit/_macro/detail.jpg — the same encoding as a class's detail (d
+    around 1.0, linear d / 2 in sRGB), its spread the json's macro `contrast`.
+    Noise shaped in the frequency domain (power ~ 1/f^3 above a 2-cycle floor,
+    so it tiles exactly and carries no fine grain): stains, wear, sun-fade at
+    metres across. Authored by this code, no picture behind it. Needs numpy."""
+    try:
+        import numpy as np
+        from PIL import Image
+    except ImportError:
+        print("the macro layer needs numpy and Pillow: pip install --user numpy pillow")
+        return 2
+    kit = json.load(open(KIT_JSON, encoding="utf-8"))
+    contrast = float(kit.get("macro", {}).get("contrast", 0.12))
+    rng = np.random.default_rng(seed)
+    fy = np.fft.fftfreq(size)[:, None] * size
+    fx = np.fft.fftfreq(size)[None, :] * size
+    f = np.sqrt(fx * fx + fy * fy)
+    amp = np.where(f < 1.0, 0.0, 1.0 / np.maximum(f, 2.0) ** 1.5)
+    amp[f > size / 8] = 0.0                      # no grain: the class pictures carry it
+    spec = amp * np.exp(2j * np.pi * rng.random((size, size)))
+    n = np.real(np.fft.ifft2(spec))
+    n = (n - n.mean()) / max(n.std(), 1e-9)
+    d = np.clip(1.0 + contrast * n, 0.0, 2.0) * 0.5
+    srgb = np.where(d <= 0.0031308, d * 12.92, 1.055 * np.power(d, 1 / 2.4) - 0.055)
+    out_dir = os.path.join(KIT_DIR, "_macro")
+    os.makedirs(out_dir, exist_ok=True)
+    Image.fromarray(np.clip(srgb * 255.0 + 0.5, 0, 255).astype("uint8"), "L").convert("RGB").save(
+        os.path.join(out_dir, "detail.jpg"), quality=90)
+    print("✓ _macro: detail.jpg %dx%d, contrast %.2f (seed %d)" % (size, size, contrast, seed))
+    return 0
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "--macro":
+        return make_macro()
     ap = argparse.ArgumentParser()
     ap.add_argument("cls")
     ap.add_argument("src")

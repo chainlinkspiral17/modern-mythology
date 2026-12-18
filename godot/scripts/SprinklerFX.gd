@@ -22,6 +22,18 @@
 # Miller_Cracked_Head keeps its fixed thin arc to the sidewalk (the
 # cracked housing is jammed — it does not turn).
 #
+# Draft 5 (2026-12-18, the Deck: "not all sprinklers are rotating and
+# resetting position", screenshots of square drops): every impact head
+# was stepping and swinging back (a headless probe logged all twenty),
+# but the prelude's sprinkler frame showed only the Miller head — the one
+# the text jams — and its arc flew INTO the lawn: the jet's -Z is the
+# house on the north side. The arc is now aimed at the stripe it etched
+# (Sidewalk_Etch_Stripe, "a thin surgical arc that reaches the
+# sidewalk"), launched at the angle that lands it there. The drops were
+# 5 cm squares: a particle billboard drops its scale unless told to keep
+# it, so scale_amount never applied and every drop drew as the full
+# untextured quad. They are round soft drops now, sized in metres.
+#
 # Attach to a Node3D in the locale .tscn. On _ready it walks the scene
 # for MeshInstance3Ds named Sprinkler_Head_* / Miller_Cracked_Head and
 # parents the emitters at each. CPU particles so the Compatibility
@@ -35,8 +47,10 @@ const RETURN_DEG_PER_S: float = 140.0  # the fast swing back
 const JET_SPEED: float = 7.0           # m/s · ~3.7 m throw at 24° up
 const JET_ELEV_DEG: float = 24.0
 const ARC_SPEED: float = 4.2           # the cracked head's thin arc
+const ARC_TARGET: String = "Sidewalk_Etch_Stripe"   # where its arc lands
 const LOT_STAGGER: float = 1.4         # s between lots coming on
 const WATER: Color = Color(0.86, 0.92, 0.98, 0.55)
+const WATER_ARC: Color = Color(0.95, 0.98, 1.0, 0.95)
 # the sound of it: three impact heads out of phase over the spray's hiss,
 # rendered by tools/audio/sprinkler_chug.py as a seamless 8 s loop
 const CHUG_PATH: String = "res://assets/audio/sfx/env/sprinkler_chug_loop.wav"
@@ -68,9 +82,13 @@ func _ready() -> void:
 		return
 	var found: Array[MeshInstance3D] = []
 	_collect(root, found)
-	# lots west → east for the sequence (godot x ascending)
+	# lots west → east for the sequence (godot x ascending) — by the
+	# meshes' CENTRES: the builder bakes every part at the origin, so
+	# global_position.x was 0 for all of them and the lots came on in
+	# whatever order the glb listed them (2026-12-18)
 	found.sort_custom(func(a: MeshInstance3D, b: MeshInstance3D) -> bool:
-		return a.global_position.x < b.global_position.x)
+		return (a.global_transform * a.get_aabb().get_center()).x \
+			< (b.global_transform * b.get_aabb().get_center()).x)
 	var lot_order: Dictionary = {}
 	for mi in found:
 		var centre: Vector3 = mi.global_transform * mi.get_aabb().get_center()
@@ -79,6 +97,7 @@ func _ready() -> void:
 			var arc: CPUParticles3D = _make_jet(true)
 			add_child(arc)
 			arc.global_position = centre + Vector3(0.0, 0.04, 0.0)
+			_aim_at_stripe(arc, root)
 			arc.emitting = true
 			continue
 		var h: Head = Head.new()
@@ -125,6 +144,25 @@ func _ready() -> void:
 			add_child(_chug)
 
 
+# The cracked head's arc lands on the stripe it has etched: find the
+# stripe, and launch at the (low) angle whose range is that distance.
+func _aim_at_stripe(arc: CPUParticles3D, root: Node) -> void:
+	var stripe: Node = root.find_child(ARC_TARGET, true, false)
+	if not (stripe is MeshInstance3D):
+		return
+	var smi: MeshInstance3D = stripe as MeshInstance3D
+	var land: Vector3 = smi.global_transform * smi.get_aabb().get_center()
+	var flat: Vector3 = Vector3(land.x - arc.global_position.x, 0.0, land.z - arc.global_position.z)
+	var dist: float = flat.length()
+	if dist < 0.2:
+		return
+	# range on level ground R = v^2 sin(2e) / g; the low root, clamped
+	var s2: float = clampf(dist * 9.8 / (ARC_SPEED * ARC_SPEED), 0.05, 1.0)
+	var elev: float = 0.5 * asin(s2)
+	var hdir: Vector3 = flat / dist
+	arc.direction = Vector3(hdir.x * cos(elev), sin(elev), hdir.z * cos(elev))
+
+
 func _collect(node: Node, acc: Array[MeshInstance3D]) -> void:
 	if node is MeshInstance3D:
 		var nm: String = node.name
@@ -148,6 +186,31 @@ func _aim(h: Head) -> void:
 	h.arm.rotation = Vector3(0.0, deg_to_rad(h.angle), 0.0)
 
 
+static var _drop_tex: GradientTexture2D = null
+
+
+# a round drop, soft at the rim (no square corners for the edge pass to ink)
+func _drop_texture() -> GradientTexture2D:
+	if _drop_tex != null:
+		return _drop_tex
+	var g: Gradient = Gradient.new()
+	# a long soft falloff: overlapping drops make one plume, and a plume
+	# with no hard rim gives the painted pass's ink nothing to outline
+	g.set_color(0, Color(1.0, 1.0, 1.0, 0.75))
+	g.set_color(1, Color(1.0, 1.0, 1.0, 0.0))
+	g.add_point(0.4, Color(1.0, 1.0, 1.0, 0.32))
+	var t: GradientTexture2D = GradientTexture2D.new()
+	t.gradient = g
+	t.fill = GradientTexture2D.FILL_RADIAL
+	t.fill_from = Vector2(0.5, 0.5)
+	t.fill_to = Vector2(1.0, 0.5)
+	t.width = 32
+	t.height = 32
+	_drop_tex = t
+	return t
+
+
+# size: the drop's diameter in metres at scale 1 (scale_amount varies it)
 func _water_mesh(size: float) -> QuadMesh:
 	var quad: QuadMesh = QuadMesh.new()
 	quad.size = Vector2(size, size)
@@ -155,8 +218,10 @@ func _water_mesh(size: float) -> QuadMesh:
 	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	mat.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
+	mat.billboard_keep_scale = true
 	mat.vertex_color_use_as_albedo = true
-	mat.albedo_color = Color(0.92, 0.96, 1.0, 0.6)
+	mat.albedo_color = Color(0.94, 0.97, 1.0, 0.85)
+	mat.albedo_texture = _drop_texture()
 	quad.material = mat
 	return quad
 
@@ -164,21 +229,25 @@ func _water_mesh(size: float) -> QuadMesh:
 func _make_jet(is_cracked: bool) -> CPUParticles3D:
 	var p: CPUParticles3D = CPUParticles3D.new()
 	p.name = "Spray_Arc" if is_cracked else "Spray_Jet"
-	p.amount = 90 if is_cracked else 170
-	p.lifetime = 1.4 if is_cracked else 1.25
+	# a lifetime just past the landing: the old 1.25-1.4 s spent more than
+	# half of every jet's drops falling on under the lawn, unseen
+	p.amount = 240 if is_cracked else 200
+	p.lifetime = 0.55 if is_cracked else 0.7
 	p.local_coords = false
 	p.emission_shape = CPUParticles3D.EMISSION_SHAPE_POINT
-	# the cracked head's arc goes to the sidewalk (-Z godot), thin and fast
-	p.direction = Vector3(0.0, 0.62, -0.78) if is_cracked else Vector3(1.0, 0.45, 0.0)
-	p.spread = 4.0 if is_cracked else 2.5
+	# the cracked head's arc goes to the sidewalk (+Z godot on the north
+	# lots; _aim_at_stripe puts it on the stripe when the stripe is there)
+	p.direction = Vector3(-0.4, 0.5, 0.77) if is_cracked else Vector3(1.0, 0.45, 0.0)
+	p.spread = 1.0 if is_cracked else 2.5     # the crack's arc is surgical: one line
 	var v: float = ARC_SPEED if is_cracked else JET_SPEED
 	p.initial_velocity_min = v * 0.94
 	p.initial_velocity_max = v * 1.04
 	p.gravity = Vector3(0.0, -9.8, 0.0)
-	p.scale_amount_min = 0.018
-	p.scale_amount_max = 0.034
-	p.color = WATER
-	p.mesh = _water_mesh(0.05)
+	p.scale_amount_min = 0.7
+	p.scale_amount_max = 1.3
+	# the cracked head's arc is one thin bright line "that catches the early light"
+	p.color = WATER_ARC if is_cracked else WATER
+	p.mesh = _water_mesh(0.04 if is_cracked else 0.11)
 	return p
 
 
@@ -186,7 +255,7 @@ func _make_mist() -> CPUParticles3D:
 	# the break-up at the nozzle: the impact arm knocks the jet apart
 	var p: CPUParticles3D = CPUParticles3D.new()
 	p.name = "Spray_Mist"
-	p.amount = 40
+	p.amount = 60
 	p.lifetime = 0.6
 	p.local_coords = false
 	p.emission_shape = CPUParticles3D.EMISSION_SHAPE_POINT
@@ -194,10 +263,10 @@ func _make_mist() -> CPUParticles3D:
 	p.initial_velocity_min = 1.6
 	p.initial_velocity_max = 2.8
 	p.gravity = Vector3(0.0, -9.8, 0.0)
-	p.scale_amount_min = 0.014
-	p.scale_amount_max = 0.026
+	p.scale_amount_min = 0.6
+	p.scale_amount_max = 1.2
 	p.color = WATER
-	p.mesh = _water_mesh(0.04)
+	p.mesh = _water_mesh(0.09)
 	return p
 
 

@@ -186,12 +186,14 @@ static func apply(root: Node, locale: String, preset_id: String = "") -> int:
 		var slug: String = String(it["slug"])
 		var tex: Texture2D = _texture(String(it["stem"]))
 		var row: Dictionary = it["row"]
+		var shown_stem: String = String(it["stem"])
 		if tex == null and String(row.get("fallback_stem", "")) != "":
 			# (pass 760) a slot that waits for its own picture (the roster lists it
 			# for Hero Studio) shows its set's picture meanwhile, through its own
 			# window of it: the diner's second photo, the Missing Link's third…
 			tex = _texture(String(row["fallback_stem"]))
 			if tex != null:
+				shown_stem = String(row["fallback_stem"])
 				row = row.duplicate()
 				row["crop"] = row.get("fallback_crop", [])
 		if tex == null:
@@ -229,7 +231,7 @@ static func apply(root: Node, locale: String, preset_id: String = "") -> int:
 		var hide_v: Variant = row.get("hide", [])
 		if typeof(hide_v) == TYPE_ARRAY:
 			hid = _hide(root, hide_v as Array, quad)
-		placed_art.append({"slug": slug, "name": String(row.get("_name", slug)), "inspect": bool(row.get("_inspect", false)),
+		placed_art.append({"slug": slug, "stem": shown_stem, "name": String(row.get("_name", slug)), "inspect": bool(row.get("_inspect", false)),
 			"cat": String(row.get("_cat", "")), "words": row.get("_words", PackedStringArray()),
 			"quad": quad, "size": (quad.mesh as QuadMesh).size, "lvl": lvl})
 		last_report[slug] = "placed (%dx%d px), %d stand-in piece(s) hidden" % [tex.get_width(), tex.get_height(), hid] \

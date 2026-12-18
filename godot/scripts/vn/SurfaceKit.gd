@@ -37,6 +37,13 @@ static var _classes: Dictionary = {}       # name -> {words, not, scale, tex, nr
 static var _rooms: Dictionary = {}         # locale root name -> {class: class it becomes there ("" = none)}
 static var _mat_cache: Dictionary = {}     # "<material id>|<class>" -> StandardMaterial3D
 static var last_counts: Dictionary = {}    # class -> parts dressed in the last apply
+# (draft 3, 2026-12-18) THE MACRO LAYER: one tileable low-frequency mottle laid
+# a second time at metres across (detail_albedo on UV2, world triplanar), so a
+# wall or a floor varies the way a real one does, stained, worn, sun-faded,
+# at a scale the VN painter keeps (draft 2's 1-2 px grain it smooths away)
+static var _macro_tex: Texture2D = null
+static var _macro_scale: float = 6.0
+static var _macro_skip: PackedStringArray = PackedStringArray()
 
 
 static func apply(root: Node) -> int:
@@ -162,6 +169,19 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool)
 		m.normal_enabled = true
 		m.normal_texture = c["nrm"]
 		m.normal_scale = float(c.get("nrm_scale", 0.7))
+	if _macro_tex != null and not cls in _macro_skip and OS.get_environment("MM_SURFACE_MACRO") != "0":
+		# stored at half its value like the grain: the colour twice again
+		var b2: Color = m.albedo_color.srgb_to_linear()
+		m.albedo_color = Color(b2.r * 2.0, b2.g * 2.0, b2.b * 2.0, m.albedo_color.a).linear_to_srgb()
+		m.detail_enabled = true
+		m.detail_albedo = _macro_tex
+		m.detail_blend_mode = BaseMaterial3D.BLEND_MODE_MUL
+		m.detail_uv_layer = BaseMaterial3D.DETAIL_UV_2
+		m.uv2_triplanar = true
+		m.uv2_world_triplanar = true
+		m.uv2_triplanar_sharpness = 2.0
+		var ms: float = 1.0 / maxf(float(c.get("macro_scale", _macro_scale)), 0.1)
+		m.uv2_scale = Vector3(ms, ms, ms)
 	_mat_cache[key] = m
 	return m
 
@@ -206,8 +226,14 @@ static func _load() -> void:
 		for w: Variant in (spec.get("not", []) as Array):
 			veto.append(String(w))
 		_classes[cls] = {"words": words, "not": veto, "scale": float(spec.get("scale_m", 1.0)),
-			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7))}
+			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7)),
+			"macro_scale": float(spec.get("macro_scale_m", float((data.get("macro", {}) as Dictionary).get("scale_m", 6.0))))}
 		_order.append(cls)
+	var macro: Dictionary = data.get("macro", {})
+	_macro_tex = _plain_texture("_macro", "detail")
+	_macro_scale = float(macro.get("scale_m", 6.0))
+	for w: Variant in (macro.get("skip", []) as Array):
+		_macro_skip.append(String(w))
 	var rooms: Dictionary = data.get("rooms", {})
 	for rv: Variant in rooms:
 		if String(rv).begins_with("_"):

@@ -190,6 +190,22 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
 
 ## Recent lessons
 
+### 2026-12-18 — the cut lands under the card, not after it (pass 763)
+
+- A curtain gate that holds "the first node" holds the first BG too: the
+  plate lifted onto the last scene's room and the settle beat displayed it.
+  Anything that changes what is ON SCREEN before the first line belongs
+  under the curtain, not behind the gate with the lines.
+- Lay the next room while the card is up, wait for `has_locale_loaded`,
+  then let the card go; the node, when reached, is skipped by index
+  (`_pre_bg_idx`), never re-applied (a second `_do_bg` resets the frame).
+- Carry the first line's `[mood:]` in with the room, or the card lifts onto
+  the room in the last scene's light and relights a beat later.
+- Only under a HELD curtain: a mid-story jump keeps its own transition.
+- VnAutoTrace starts at node 1 at the earliest (`--from` is clamped), so it
+  never sees a scene's first bg; probe a chapter start with a script that
+  calls `GameEngine.start(vol, scene, -1, 0)` under `--fixed-fps 60`.
+
 ### 2026-12-17 — draft 1: the trace found a bug nobody had reported
 
 - The first chapter traced (vol 5 ch1) showed line 3's 15.8 s reading

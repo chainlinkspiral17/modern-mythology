@@ -3835,6 +3835,100 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 763: the room is in before it is seen (the card no longer lifts onto the last scene).**
+- The Deck: "Backgrounds from prior scenes are showing after an image of the
+  new scene closes and before the new background loads in, often. Feels
+  sloppy."
+- Why: 483 of 531 scenes open on their bg node, and that node waited behind
+  the producer's curtain gate with the lines. The chapter plate (or the
+  veil) lifted onto the PREVIOUS scene's room, the 0.25 s settle beat held
+  it, and only then did the new set begin to load. The same for a title card
+  or a cg followed by a change of place (20 cards; the prelude's house-by-
+  house cards cut from Meadowlark to Sam's bedroom after the card was gone).
+- Now (GameEngine): while the curtain is held, `_load_scene` lays the scene's
+  opening bg (`_next_bg_index`: a bg node, or a line opening with `[view:]`,
+  before anything is shown) under the card/veil, in the first line's
+  `[mood:]`; the veil behind a chapter plate drops only once the set has
+  loaded (`_drop_veil_when_ready`), and a plain scene change reveals only
+  then (`_reveal_when_ready`). An interlude or cg about to close lays the room
+  the story moves to before its next line and waits for it
+  (`_lay_next_room_under_card`). The bg node itself, when reached, is
+  skipped (`_pre_bg_idx`). Mid-story jumps (curtain not held) keep their
+  transitions. Probed headless: vol6 ch1 lays sam_bedroom under its plate
+  (node 0, dusk), the plate clears onto it, no second load; the prelude's
+  card at n11 lays sam_bedroom (n12) under itself.
+- DRAFT 764+ TARGETS: the room tone now starts under the plate (the new place
+  heard first, as THE EDIT wants it; check the plate's hush on the Deck);
+  a scene that opens on lines BEFORE its bg (vol7 ch8 Roy, `bg_in`) still
+  plays them over whatever stage is up; the Deck's eye on heavy sets (the
+  chapter plate dismissed at once may now fade onto black for a beat while
+  a big GLB loads, which is the intended fallback).
+
+**2026-12-18 · pass 762: LOOK shows each picture once, the cast steps out, the sprinklers turn (Deck screenshots).**
+- The Deck: "still getting repeats of images in look mode, also character
+  model over look mode, that's a no-no. not all sprinklers are rotating and
+  resetting position."
+- LOOK repeats: a picture laid in several slots (one photograph in five
+  frames, a slot still showing its set's picture through `fallback_stem`)
+  was a LOOK stop per slot. HeroArt's `placed_art` now carries the stem it
+  SHOWS (the fallback's when it fell back) and `VnDirector.stillness_pieces()`
+  keeps each stem once, at its nearest copy.
+- The cast over LOOK: `_enter_stillness` hid the text, HUD, choices and
+  chips but not the portraits (`_chars`, whose Portrait3D viewports draw and
+  sway every frame) or the phone. Both step out with the text now and come
+  back as they were.
+- The sprinklers: a headless probe logged all twenty impact heads stepping
+  across their arcs and swinging back — the turning was never broken. What
+  the Deck saw: the prelude's "The sprinkler systems on Meadowlark Circle come
+  on" cut to the MILLER head, the one head the text jams ("a hairline crack
+  in the housing"), so the only sprinkler on screen never turned; and that
+  head's arc flew into the lawn (its direction was -Z, the house on the north
+  side), not "across the sidewalk". Now: a new `shot_insert_lawns` (low on
+  the walk at 1402, east down the north lawns, every lot's jets in frame) for
+  n6; the Miller insert moves to n9 ("Then 1428, which is the Miller house"),
+  re-shot from the curb square to the arc; SprinklerFX aims the cracked arc
+  at `Sidewalk_Etch_Stripe` and launches it at the angle that lands it there.
+- The drops were 5 cm SQUARES: a particle billboard drops the particle's
+  scale unless `billboard_keep_scale` is set, so `scale_amount` (0.018-0.034)
+  never applied and every drop drew as the full untextured quad. They are
+  round soft drops sized in metres now (a radial GradientTexture2D, a long
+  alpha falloff so overlapping drops make one plume and the painter's ink
+  has no hard rim to outline); the jet's lifetime ends just past its landing
+  (1.25 s spent half its drops falling on under the lawn). The cracked arc is
+  one thin bright line (spread 1°, its own colour). And the lots came on in
+  the glb's order, not west to east: the builder bakes every part at the
+  origin, so the sort by `global_position.x` sorted zeros; it sorts by the
+  meshes' centres now.
+- DRAFT 763+ TARGETS: start the lot-by-lot sequence ON the line that tells it
+  (n8, "Number 1402 goes first. Then 1408…" — the FX starts at scene load, so
+  every lot is on by the time it is said); the 6:28 shutoff (n114, "sputters
+  once and goes still") as the same hook; the painter still inks the
+  scattered break-up drops at the jet's end (a dilated ART_LAYER twin would
+  let the passes step back over the water); the Deck's eye on LOOK across the
+  rooms with many repeated slots (the diner wall, the Missing Link).
+
+**2026-12-18 · pass 761: THE SURFACE KIT, draft 3 (the macro mottle the painter keeps).**
+- Draft 2's grain was modest on screen because the VN painter smooths the
+  1-2 px detail away. Draft 3 lays a second, LOW-frequency layer on the same
+  dressed materials: one tileable mottle (`surface_kit/_macro/detail.jpg`,
+  512², noise shaped in the frequency domain, no grain, made by
+  `surface_kit_prep.py --macro`, numpy) on UV2 by world triplanar at 6 m
+  across, multiplied in through the material's detail slot (stored halved,
+  the colour doubled again, so the mean stays the builder's colour). Walls
+  and ceilings now vary the way real ones do, stained and sun-faded at
+  metres across. surface_kit.json `macro`: scale 6 m, contrast 0.11, skipped
+  for metal, tile, fabric and carpet; a class may set `macro_scale_m`.
+  `MM_SURFACE_MACRO=0` is the A/B.
+- A/B (mean of the frame / mean |difference|, 0-255): the Miller kitchen
+  135 → 135, 6.1 (walls and ceiling mottle); Elicia's bungalow 122 → 123,
+  4.8; the New Auburn lot 152 → 153, 2.3; Tem's cabin 56 → 55, 1.9. Tried at
+  contrast 0.14 first: the kitchen ceiling read cloudy, dirty; 0.11 ships.
+- DRAFT 762+ TARGETS: per-class macro strength (one texture now: a second,
+  softer one for kept-up interiors, a stronger for the road and the lot);
+  the Deck's eye on whether the kitchen reads lived-in or grubby; grime
+  gathered low on walls and in corners (needs a height or AO term, not a
+  tile).
+
 **2026-12-18 · pass 760: each slot its own picture, on Hero Studio's list.**
 - Pass 759's generation list is in the roster now: 31 entries, one per slot
   that hung its set's one picture (`diner_wallphoto_2…5`,

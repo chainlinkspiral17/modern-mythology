@@ -1433,7 +1433,20 @@ func stillness_pieces() -> Array:
 		out.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
 			return (a["quad"] as Node3D).global_position.distance_squared_to(from) \
 				< (b["quad"] as Node3D).global_position.distance_squared_to(from))
-	return out
+	# (2026-12-18, the Deck: "still getting repeats of images in look mode")
+	# a picture laid in several places — the same comic in every slot of a
+	# bin, one photo in five frames, a slot still showing its set's picture —
+	# is looked at ONCE, at its nearest copy
+	var seen: Dictionary = {}
+	var uniq: Array = []
+	for pv: Variant in out:
+		var p: Dictionary = pv
+		var stem: String = String(p.get("stem", p.get("slug", "")))
+		if seen.has(stem):
+			continue
+		seen[stem] = true
+		uniq.append(p)
+	return uniq
 
 
 func stillness_available() -> bool:

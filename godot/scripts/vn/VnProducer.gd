@@ -38,6 +38,12 @@ func hold_curtain() -> void:
 	_held = true
 
 
+## Whether a real transition holds the curtain down (GameEngine lays the
+## next room under it while it is).
+func is_held() -> bool:
+	return _held
+
+
 ## Runs `cb` immediately when the curtain is up, otherwise queues it
 ## for the settle beat after `curtain_up()`. Mid-story jumps (choice
 ## targets, gotos) never hold the curtain, so they pass straight

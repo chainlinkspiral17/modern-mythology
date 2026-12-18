@@ -374,10 +374,22 @@ script = ExtResource("14_dbgm")
 
 ; ── vn_shot · meadowlark_circle (2026-09-01) ───────────────────────
 ; insert: the Miller head, cracked, its thin surgical arc on the sidewalk
+; (2026-12-18) from the curb, square to the arc so it reads as an arc
+; (it looked down on the head from above, the arc flat on the lawn)
 [node name="shot_insert_sprinklers" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(25.100, 0.950, -3.300)
-rotation = Vector3(-0.3101, -0.3488, 0.0)
-metadata/fov = 42.0
+position = Vector3(26.900, 0.450, -3.850)
+rotation = Vector3(-0.0500, 0.9490, 0.0)
+metadata/fov = 40.0
+
+; insert: the lawns west to east, the impact heads chugging on in sequence —
+; "The sprinkler systems on Meadowlark Circle come on at 6:12" (2026-12-18:
+; that line cut to the Miller head, the one head the text jams, so the
+; sprinklers read as not turning). Low on the walk at the circle's west end,
+; looking east down the north lawns.
+[node name="shot_insert_lawns" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-45.000, 0.950, -3.900)
+rotation = Vector3(-0.0360, -1.3220, 0.0)
+metadata/fov = 55.0
 
 ; insert: the NexCorp Residential Solutions van beside the fence
 [node name="shot_insert_van" type="Marker3D" parent="." groups=["vn_shot"]]

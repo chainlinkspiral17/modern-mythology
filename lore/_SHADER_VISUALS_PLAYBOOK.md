@@ -242,6 +242,26 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · particles under the painter: keep the scale, lose the rim (pass 762)
+
+- A `BILLBOARD_PARTICLES` material DROPS each particle's scale unless
+  `billboard_keep_scale = true`. SprinklerFX set `scale_amount` 0.018-0.034
+  for months and every drop drew as the full 5 cm quad: squares. Set
+  `billboard_keep_scale` and size the QUAD in metres; let `scale_amount`
+  vary it around 1.
+- An untextured quad is a square. Give every particle a round texture (a
+  radial `GradientTexture2D` is enough: no asset, no import).
+- The VN painter inks every high-contrast rim (`edge_dark`, pencil): small
+  bright drops become dark-ringed bubbles. Water reads under it when the
+  drops are LARGER, SOFTER (alpha falling off over the whole radius) and
+  dense enough to overlap into one plume: the plume's gradient stays under
+  the rim threshold.
+- Lifetime = time to the ground plus a little. Particles that fly on under
+  the floor cost CPU and are never seen.
+- When the user says an effect "isn't working", probe it headless before
+  changing it (SprinklerFX: every head was turning; the frame showed the
+  one head the text jams).
+
 ### 2026-12-18 · a texture under the painter: contrast, not strength (pass 757)
 
 - A photograph laid as a luminance detail must be NORMALISED before it is
