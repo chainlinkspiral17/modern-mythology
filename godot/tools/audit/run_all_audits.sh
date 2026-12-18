@@ -125,6 +125,12 @@ LOUT="$(python3 light_direction_audit.py 2>/dev/null)" || {
 echo "$LOUT" | tail -1
 echo ""
 
+echo "── fog_veil_audit.py ── t+${SECONDS}s"
+FVOUT="$(python3 fog_veil_audit.py 2>/dev/null)" || {
+    echo "$FVOUT" | grep -E "^(HEIGHT|NEAR)" || true; DEFERRED="$DEFERRED fog_veil_audit"; }
+echo "$FVOUT" | tail -1
+echo ""
+
 echo "── blender_dryrun_audit.py ── t+${SECONDS}s"
 DOUT="$(python3 blender_dryrun_audit.py 2>/dev/null)" || {
     echo "$DOUT" | grep "FAIL" || true; DEFERRED="$DEFERRED blender_dryrun_audit"; }

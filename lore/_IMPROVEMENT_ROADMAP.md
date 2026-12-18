@@ -3835,6 +3835,34 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 747: the grey veil was height fog.**
+- The washed-out exteriors: seven locale environments carried Godot height
+  fog (fog_height 6-8 m, density 0.04-0.10), which veils every fragment
+  under that height by the same amount whatever its distance: 22-39 % of
+  a flat grey at eye level. Off in new_auburn_road (164 lines: the strip
+  mall by night and by early morning, the cedar route, the bypass, the
+  front lot), crumpled_barn, small_wood_cemetery, bungalow,
+  riverboat_interior, louisiana_road, parish_cemetery. The distance fog
+  stays and still dissolves the edges.
+- Measured, the darkest 5 % of the frame (0-255) before → after: the
+  bypass 80 → 44, the barn yard 50 → 28, the cedar route at dusk
+  44 → 21, Live Oak by the sodium light 39 → 7, the front lot 96 → 48
+  (21 with every fog off: its distance fog is the rest).
+  The bungalow and the riverboat barely moved (their fog was dark).
+- Found by elimination: bloom off moved the black level 96 → 93, the
+  lot's ambient 0.90 → 0.55 (pass 746) barely; all fog off took it to 21.
+- `tools/audit/fog_veil_audit.py` (in run_all_audits after
+  light_direction): fails a height veil over 5 % at 1 m or a distance veil
+  over 10 % at 3 m. It flags the old new_auburn_road. Lighting playbook
+  lesson.
+- DRAFT 748+ TARGETS: the cedar route's scrub goes black-red at dusk
+  without the veil (its shadow side has only the dusk ambient); re-read
+  the strip mall's night frames for doors that now read as holes; the
+  New Auburn exterior presets' ambient was tuned under the veil (the
+  bypass 0.70, the big-box lot 0.95): re-measure them now that it is gone;
+  the front lot's distance fog (fog_color 0.80 grey at 0.0042) still
+  greys the middle distance.
+
 **2026-12-18 · pass 746: Tem's noon in the rain; the sedan from the sun's side.**
 - vol 7 ch4_alone: "She got to the cabin at twelve-forty", coffee "at one",
   the rain through the south window. It played on the NIGHT rig

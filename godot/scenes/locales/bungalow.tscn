@@ -160,7 +160,11 @@ fog_density = 0.008
 fog_aerial_perspective = 0.0
 fog_sky_affect = 0.0
 fog_height = 6.0
-fog_height_density = 0.08
+; (pass 747) height fog off (was 0.08). Godot's height fog does not grow with distance: every
+; fragment below fog_height takes 1 - exp(-(fog_height - y) * density) of the fog colour, so a
+; car two metres from the lens wore the same veil as the horizon (the darkest 5% of a frame
+; at 96/255 under it, 48 without). The distance fog above still dissolves the far edge.
+fog_height_density = 0.0
 adjustment_enabled = true
 adjustment_brightness = 1.0
 adjustment_contrast = 1.06

@@ -151,6 +151,25 @@ Position note: lamp omnis are placed AT the lamp-head mesh position
 
 ## Recent lessons
 
+### 2026-12-18 · height fog is a veil, not a distance (pass 747)
+
+- Godot's HEIGHT fog (`fog_height`, `fog_height_density`) does not grow
+  with distance. Every fragment below `fog_height` takes
+  `1 - exp(-(fog_height - y) * density)` of the fog colour wherever it
+  stands. Seven environments had it (6-8 m, 0.04-0.10): 22-39 % of a flat
+  grey over everything at eye level, the car two metres from the lens as
+  much as the horizon. New Auburn's lot: the darkest 5 % of the frame at
+  96/255 under it, 48 without it (21 with every fog off). That was the
+  washed-out exterior.
+- Use DISTANCE fog (`fog_density`, aerial perspective) to dissolve the
+  far edge. A deliberate ground mist keeps `fog_height` below the frame's
+  floor. `tools/audit/fog_veil_audit.py` fails a veil over 5 % at 1 m, or
+  over 10 % at 3 m from distance fog.
+- How it was found: no grade, no bloom, no ambient change moved the black
+  level (bloom off: p5 96 → 93). Turning the fog off did. When a frame
+  is grey all over, measure the darkest 5 % and switch things off one at
+  a time before retuning the lights.
+
 ### 2026-12-18 · a style pack moves the lights; a mood name can hide a lighting preset (pass 744)
 
 - `[mood:X]` takes a STYLE_PACKS name first. A pack is a grade AND a
