@@ -2053,6 +2053,8 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(0.9, 1.55, -0.4),
 		"camera_rotation": Vector3(-0.083, 0.314, 0.0),
 		"fov": 60.0,
+		# (2026-12-18) one PM: the field past the doors is sunlit, not the dusk green
+		"recolor": {"Field": Color(1.55, 1.50, 1.45)},
 		"suppress_input": true,
 	},
 	"nightmare_cell": {

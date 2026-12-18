@@ -414,6 +414,14 @@ position = Vector3(12.357, -1.450, -9.670)
 rotation = Vector3(-0.0500, 0.2618, 0.0)
 metadata/fov = 45.0
 
+; (2026-12-18) insert: the green handrail, from the head of the stairs DOWN the flight — vol7 ch11_kestrel n78
+; 'He went down the stairs. The stairs were concrete. The handrail was painted green.'
+; (shot_insert_stairs below looks up from the landing: the way back up, n198)
+[node name="shot_insert_rail" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(12.000, 1.600, -24.500)
+rotation = Vector3(-0.5118, -2.9423, 0.0)
+metadata/fov = 55.0
+
 ; (pass 635) insert: from the landing up the stairwell, the green handrail, the fluorescents at the head of the stairs — vol7 ch11_kestrel n198 'He came out of the basement into the stairwell'
 [node name="shot_insert_stairs" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(12.000, -1.350, -16.700)

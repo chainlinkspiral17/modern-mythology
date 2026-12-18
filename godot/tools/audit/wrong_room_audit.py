@@ -112,6 +112,8 @@ KEPT_INSERT = {
     ("kestrel_mountain_golden", "shot_insert_bench"): _KESTREL,
     # (pass 635) ch11_kestrel n198 "He came out of the basement into the stairwell": the flight up from the basement's landing
     ("accretion_corridor", "shot_insert_stairs"): "the stairwell he comes up out of the basement by",
+    # (pass 770) ch11_kestrel n78 "He went down the stairs … The handrail was painted green": the same well, from its head
+    ("accretion_corridor", "shot_insert_rail"): "the stairwell down from the corridor's second right turn",
     ("kestrel_mountain", "shot_insert_stream"): _KESTREL, ("kestrel_mountain", "shot_insert_bench"): _KESTREL,   # (pass 594) the second and third stations, up the same path
     ("meadowlark_circle", "shot_insert_sprinklers"): "the lawns down the circle",
     ("small_wood_roadside", "shot_insert_coop"): "the coop beside the house up the road",

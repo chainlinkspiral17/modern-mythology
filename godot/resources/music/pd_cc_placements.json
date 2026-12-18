@@ -34,7 +34,13 @@
    "credit": "Free To Use 13 — Monplaisir — CC0 — Drive folder 'Monplaisir-FreeToUse'",
    "flag": "none",
    "why": "the cleanest licence (CC0) on the second-biggest gap, 'the desk after midnight, copier idling'; titles are numbered, so audition — alt: an ecaclv2 chain-letter collage",
-   "silent_nodes_filled": 510
+   "silent_nodes_filled": 510,
+   "add_chapters": [
+    "vol4_hub",
+    "vol4_stories",
+    "vol4_board_gaps"
+   ],
+   "add_chapters_why": "the desk's three menus (the hub, the stapled stories, the corkboard's gaps) are the same zine table after midnight; they played silent"
   },
   {
    "src": "assets/audio/bgm/vol3_texas_summer.mp3",

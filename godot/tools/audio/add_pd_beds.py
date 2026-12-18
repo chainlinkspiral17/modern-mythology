@@ -11,7 +11,8 @@ only ever written by tools — and music_pd_pull.py brings the file to its `src`
     python3 godot/tools/audio/add_pd_beds.py            # add / update the bed tracks in the catalog
     python3 godot/tools/audio/add_pd_beds.py --check    # report what would change, write nothing (exit 1 if any)
 
-Idempotent. An entry it wrote carries "pd_bed": true; it never touches any other entry. A scene already named by
+Idempotent. An entry it wrote carries "pd_bed": true; it never touches any other entry, except to append the scenes a
+placement on an existing track lists in `add_chapters` (the vol4 desk's menus onto the copy-shop track). A scene already named by
 another catalog track is dropped from a bed's chapters with a warning, unless the bed says `"share": true` (a SECOND
 track for a long scene: the chapter queue then alternates them). Entries are
 always-unlocked by hearing them (unlock: heard), like the volume beds. Composer is the file's artist; the credit and
@@ -92,6 +93,25 @@ def main():
             cat.append(want)
             by_id[want["id"]] = len(cat) - 1
             added += 1
+    # (2026-12-18) a placement on an EXISTING track may name more scenes for it
+    # ("add_chapters"): appended to that track's chapters, never removed
+    extra = 0
+    for p in plc.get("placements", []):
+        add = p.get("add_chapters") or []
+        if not add or p.get("catalog_new"):
+            continue
+        i = by_id.get(p.get("catalog_id"))
+        if i is None:
+            warn.append("%s: add_chapters names a track not in the catalog" % p.get("catalog_id"))
+            continue
+        chs = cat[i].setdefault("chapters", [])
+        for ch in add:
+            if ch not in chs:
+                chs.append(ch)
+                extra += 1
+    if extra:
+        updated += 1
+        print("chapters: %d scene(s) added to existing tracks" % extra)
     for w in warn:
         print("  ! " + w)
     print("beds: %d added, %d updated, %d unchanged" % (added, updated, same))

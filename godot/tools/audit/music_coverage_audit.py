@@ -41,6 +41,20 @@ def is_stub(sid, nodes):
     return sid.endswith("_stub") or nodes <= 2
 
 
+def has_audio(src):
+    """AudioMgr plays a catalog src's STEM in whatever form is there: the
+    .ogg / .wav / .mp3 at it, or the approved temp take <stem>.temp.ogg
+    (2026-12-18: the exact-extension check called a pulled .mp3 under an
+    .ogg src, and every approved temp, missing)."""
+    if not src:
+        return False
+    stem = os.path.join(GODOT, os.path.splitext(src)[0])
+    return any(os.path.exists(stem + e) for e in (".ogg", ".wav", ".mp3", ".temp.ogg"))
+
+
+SCORED_BY_NODE = set()      # scenes that play their own {"t":"bgm"} / {"t":"music"} node
+
+
 def scene_ids():
     out = {}
     for vol in sorted(os.listdir(SCENES)):
@@ -51,7 +65,16 @@ def scene_ids():
             if not fn.endswith(".json") or fn == "index.json":
                 continue
             j = json.load(open(os.path.join(vd, fn), encoding="utf-8"))
-            out[j.get("id", fn[:-5])] = len(j.get("nodes", []))
+            sid = j.get("id", fn[:-5])
+            out[sid] = len(j.get("nodes", []))
+            # (2026-12-18) a scene that names its own music in a node is
+            # scored whatever the catalog's chapters say: SILENT was a lie
+            # for the twelve that do
+            for n in j.get("nodes", []):
+                if isinstance(n, dict) and n.get("t") in ("bgm", "music") \
+                        and (n.get("src") or n.get("track")):
+                    SCORED_BY_NODE.add(sid)
+                    break
     return out
 
 
@@ -71,7 +94,7 @@ def main():
 
     # 1 · a chapter with no bed
     for sid in sorted(scenes):
-        if is_stub(sid, scenes[sid]) or sid in named:
+        if is_stub(sid, scenes[sid]) or sid in named or sid in SCORED_BY_NODE:
             continue
         problems += 1
         print("SILENT  %-34s %4d node(s) · no catalog entry names it"
@@ -85,7 +108,7 @@ def main():
         if not hits:
             continue
         src = e.get("src", "")
-        if src and os.path.exists(os.path.join(GODOT, src)):
+        if has_audio(src):
             continue
         problems += 1
         print("NOFILE  %-34s %-44s named by %d chapter(s): %s"
@@ -94,7 +117,7 @@ def main():
     # informational
     ghosts = [e for e in cat
               if not (set(e.get("chapters", [])) & set(scenes))
-              and not os.path.exists(os.path.join(GODOT, e.get("src", "")))]
+              and not has_audio(e.get("src", ""))]
     if show_all:
         for e in ghosts:
             print("ghost   %-34s %s" % (e["id"], e.get("src", "")))

@@ -128,16 +128,21 @@ shader_parameter/wobble_freq = 0.85
 shader_parameter/tint_amount = 0.18
 shader_parameter/tint_color = Color(0.7, 0.6, 0.44, 1)
 
+; (2026-12-18, render-read c273) the set's one scene is at ONE PM: "in the small
+; light of one PM in mid-August in Texas, that the equipment shed door is open"
+; (vol6 ch19 n130). It was built for dusk — a maroon sky in the doorway, a
+; violet door spill — so Coach Dale's talk read as night. Noon haze in the
+; doors, a warm-white spill off the field, the ambient a bright overcast.
 [sub_resource type="Environment" id="Env_Locale"]
 background_mode = 1
-background_color = Color(0.16, 0.10, 0.12, 1)
+background_color = Color(0.72, 0.80, 0.90, 1)
 ambient_light_source = 2
-ambient_light_color = Color(0.50, 0.42, 0.38, 1)
+ambient_light_color = Color(0.74, 0.72, 0.66, 1)
 ambient_light_energy = 1.0
 ; (2026-09-24, sheet 28: was 0.6 — dark-albedo set under the night/dusk
 ; palette moods rendered black; the shader playbook's 2026-07-12 rule: ambient 1.0-1.8)
 fog_enabled = true
-fog_light_color = Color(0.36, 0.26, 0.24, 1)
+fog_light_color = Color(0.80, 0.82, 0.84, 1)
 fog_light_energy = 0.4
 fog_density = 0.005
 adjustment_enabled = true
@@ -164,10 +169,11 @@ omni_range = 6.0
 omni_attenuation = 1.3
 shadow_enabled = false
 
+; (2026-12-18) the open doors at 1 PM: the field's glare, not dusk (the name is the old one)
 [node name="DuskDoor_Spill" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 1.5, 1.5)
-light_color = Color(0.62, 0.50, 0.70, 1)
-light_energy = 0.9
+light_color = Color(1.0, 0.95, 0.86, 1)
+light_energy = 1.5
 omni_range = 6.0
 omni_attenuation = 1.6
 shadow_enabled = false
@@ -181,8 +187,8 @@ shadow_enabled = false
 
 [node name="Fill_Dusk" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.707, -0.354, -0.612, 0, 0.866, -0.5, 0.707, -0.354, -0.612, 0, 4, 0)
-light_color = Color(0.44, 0.38, 0.42, 1)
-light_energy = 0.12
+light_color = Color(0.86, 0.88, 0.92, 1)
+light_energy = 0.25
 shadow_enabled = false
 
 [node name="Interior" parent="." instance=ExtResource("1_glb")]

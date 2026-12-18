@@ -3835,6 +3835,32 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 770: down the stairs from the top; no scene is silent; a shed at one PM; render-read c271-c274.**
+- vol7 ch11 n78 "He went down the stairs … The handrail was painted green":
+  a new `shot_insert_rail` in accretion_basement, from the head of the
+  flight looking DOWN it along the green rail (aimed by marker_reaim
+  --tight); the landing's `shot_insert_stairs` (looking up) stays for n198,
+  "He came out of the basement into the stairwell".
+- The vol 4 desk's three menus (hub, the stapled stories, the corkboard's
+  gaps) join `vol4_xerox_hum` — the same zine table after midnight —
+  through a new placements key `add_chapters` (add_pd_beds.py appends them
+  to the existing track, never removes).
+- music_coverage_audit told two lies: SILENT for twelve scenes that play
+  their own `{"t":"bgm"}` node, and NOFILE for any track whose audio sat at
+  the stem in another form (a pulled .mp3 under an .ogg src, an approved
+  `.temp.ogg`). It reads the scene's nodes and the stem now. SILENT 0
+  (was 102 this morning); 83 NOFILE remain, the beds' files that live on the
+  Deck after `music_pd_pull.py`.
+- Render-read c271-c274: one set at the wrong hour — the equipment shed
+  (vol6 ch19, Coach Dale and Ben) was built for DUSK, a maroon sky in the
+  open doors and a violet spill, and its one scene is at "one PM in
+  mid-August in Texas" (n130). Noon haze in the doorway, a warm-white spill,
+  a bright ambient, the field past the doors recoloured sunlit (`recolor`).
+  Otherwise no wrong frames (the cathedral reads black here only because
+  its GLB is not built in this environment).
+- DRAFT 771+ TARGETS: keep reading batches; the NOFILE count on the Deck
+  after a pull (should fall to the generated-temp tracks only).
+
 **2026-12-18 · pass 769: the Drive's PD / CC folder, round 3 (610 files): replacements, second tracks.**
 - The user: "lots more music in the folder for inclusion and redistribution
   as necessary." 610 new files in 33 folders (Mixgalaxy netlabel releases,
