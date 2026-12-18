@@ -310,9 +310,13 @@ metadata/fov = 35.0
 
 ; the room's one closeup frame, authored by marker_author.py --closeup (2026-09-10):
 ; every closeup of a person cued here cuts to it (the scene had no closeup marker)
+; (pass 750) a speaker at a sitter's eye (vol 6 ch22_foxhole n62: "Em on one folding chair stretching
+; her neck"), from the rack side toward the venue's steel shelving and the brown wall: a level backdrop
+; for the face CharLayer draws over it. It looked down into the NW corner from 1.6 m, the frame a
+; shelf edge and one white carton lit to a blank
 [node name="shot_closeup_person" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(0.492, 1.612, -2.132)
-rotation = Vector3(-0.2618, 0.5236, 0.0)
+position = Vector3(1.000, 1.300, -0.750)
+rotation = Vector3(-0.1000, 0.9910, 0.0)
 metadata/fov = 45.0
 
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
