@@ -311,6 +311,19 @@ APPROVE puts one where AudioMgr looks.
 
 ## Recent lessons
 
+### 2026-12-18 · a silent scene needs a TRACK that names it, not a file (pass 765)
+
+- Filling a catalog src with audio scores only the scenes that track already
+  names. 102 scenes named by NO track stayed silent through pass 756's 30
+  placements. The chapter queue reads the catalog's `chapters`; a scene
+  that is in no track's list has nothing to queue.
+- New tracks go in through a TOOL (`tools/audio/add_pd_beds.py`, from
+  `catalog_new` on a placement), never by hand: the catalog is the source of
+  truth and round-trips at indent=1.
+- The coverage audit counts only catalog chapters: a scene with its own
+  `{"t":"bgm"}` node shows as SILENT though it plays. Read the scene before
+  spending a file on it.
+
 ### 2026-10-11 — first pass: director, data file, tooling
 
 - The user asked for music direction in the VNs "like the scene

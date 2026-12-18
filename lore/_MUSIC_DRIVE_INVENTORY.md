@@ -1522,3 +1522,57 @@ These pairings are inferred from names. Confirm them against the scene text befo
 - Verify each placed CC track's variant on its release page, and replace `license_check` with the real licence and credit.
 - Audition the numbered Monplaisir tracks and the ecaclv2 collage before committing rows `vol4_xerox_hum`, `vol4_machine_hum` and `vol4_photocopier_drone`.
 - Decide whether the 20 Whispers episodes and Vol 2's silent run get named onto tracks; that is a catalog change.
+
+## 9. Round 2 (2026-12-18, pass 765): the new albums and the beds
+
+New in `public domain and creative commons tunes` (41 files + 2): `jamendo-638723` Felted Classics (10, felt
+piano), `jamendo-176235` Oilboy's Aftersun (9, funk / beat instrumentals; "A love bizarre (Instrumental)" is a
+cover — skipped), `jamendo-194093` Come Taste The Misery (5, goth rock), `jamendo-013681` (17 untitled
+"01.mp3"…"17.mp3": names needed before use), and `Disc 02/` The Bends + Like Spinning Plates (Radiohead, all
+rights reserved). Jamendo is Creative Commons, variant per release (BY / BY-SA / BY-NC / BY-NC-ND …):
+`license_check` until each release page is read.
+
+The beds (new catalog tracks for scenes no track named; `catalog_new` in `pd_cc_placements.json`, registered by
+`godot/tools/audio/add_pd_beds.py`). Chosen without listening — audition and swap:
+
+| catalog id | title | scenes | file | flag | confidence |
+|---|---|---|---|---|---|
+| `vol1_pd_crossroads_cards` | Crossroads · Bookends | 4 | Relaxing In The Hammock — Glaciaere | license_check | medium |
+| `vol1_pd_sitting_hour` | The Sitting Hour | 2 | Elf Magic! — Wisp | license_check | low |
+| `vol1_pd_wear_my_ink` | Wear My Ink | 1 | Just One More Minute of Us — Felted Classics | license_check | medium |
+| `vol1_pd_drugstore` | Kingdom of Cheap Fluorescents | 2 | Free To Use 9 — Monplaisir | none | low |
+| `vol1_pd_black_lodge` | Black Lodge | 2 | Dim The Lights — Come Taste The Misery | license_check | low |
+| `vol1_pd_proposition` | This Fine Afternoon | 2 | Put it here — Oilboy's Aftersun | license_check | low |
+| `vol1_pd_lifelines` | Lifelines | 2 | Orbs — grave-house (artist unknown) | license_check | low |
+| `vol2_pd_leaving_briar_falls` | Leaving Briar Falls | 1 | Please, Stay a Little Longer — Felted Classics | license_check | medium |
+| `vol2_pd_frank` | The Pull of the Moon | 1 | The Sea, and I. — Wisp | license_check | low |
+| `vol2_pd_drift_wood` | Drift Wood · The Strips | 1 | Free To Use 3 — Monplaisir | none | low |
+| `vol2_pd_small_mercy` | A Small Mercy | 3 | The Loneliness of an Empty Room — Felted Classics | license_check | medium |
+| `vol3_pd_southbound` | Southbound | 3 | Everything I Wanted to Say — Felted Classics | license_check | medium |
+| `vol3_pd_yellow_card` | The Catwalks | 1 | The Ghost of Your Footsteps — Felted Classics | license_check | medium |
+| `vol3_pd_dabney_afternoon` | Dabney House, Afternoon | 2 | Open Sesame — Oilboy's Aftersun | license_check | low |
+| `vol3_pd_caltech_night` | Psychophysics | 2 | Correlation — Branch Immersion | license_check | low |
+| `vol3_pd_red_dust` | Red | 1 | Fury Road — grave-house (artist unknown) | license_check | medium |
+| `vol3_pd_bay_seven` | Cycle Four Hundred and Twelve | 3 | Reset — Jaunter | license_check | low |
+| `vol4_pd_drawer_pitches` | Oneironautics Inc. | 7 | Free To Use 1 — Monplaisir | none | low |
+| `vol4_pd_drawer_stories` | Things That Never Were | 3 | Brown Books — Wisp | license_check | low |
+| `vol4_pd_verse` | Loose Pages · Verse | 9 | Free To Use 12 — Monplaisir | none | low |
+| `vol4_pd_darkroom` | Retinal Burn (Darkroom) | 3 | Arc Of Lens — Wisp | license_check | low |
+| `vol4_pd_posts` | Scraps · The Posts | 5 | Free To Use 2 — Monplaisir | none | low |
+| `vol4_pd_crackle_and_static` | Crackle and Static | 3 | Resilience — Absconse | license_check | low |
+| `vol4_pd_weep_issue_six` | Weep (For the Future!) | 1 | Exquisite Corpse Audio Chain Letter 107 — various (Exquisite Corpse Audio Chain Letter, vol. 2) | license_check | low |
+| `vol4_pd_casper_wall` | You Got a Tag? | 3 | Bonus beats part 99 — Oilboy's Aftersun | license_check | medium |
+| `vol5_pd_very_bad_idea` | A Very Bad Idea | 3 | Picatrix — Wisp | license_check | low |
+| `vol5_pd_in_flux` | In/Flux | 1 | 11 Years Old — Wisp | license_check | low |
+| `vol5_pd_iris` | Iris, 1964 | 3 | Written in Dust, Not in Ink — Felted Classics | license_check | medium |
+| `vol5_pd_backyard_dogs` | The Backyard Dogs | 1 | Bring back tha funk — Oilboy's Aftersun | license_check | low |
+| `vol5_pd_autumn_crop` | The Autumn Crop | 2 | Harvesting Sunlight — Wisp | license_check | low |
+| `vol5_pd_still_here` | Still Here | 2 | I'm Still Here, If You Care — Felted Classics | license_check | medium |
+| `vol5_pd_writ_fer_rain` | Writ Fer Rain | 2 | The Rain Behind Your Smile — Felted Classics | license_check | medium |
+| `vol5_pd_visitation` | A Place Where We Still Exist | 2 | A Place Where We Still Exist — Felted Classics | license_check | high |
+| `vol5_pd_milk_and_honey` | Land of Milk & Honey | 1 | Self Check — Oilboy's Aftersun | license_check | low |
+| `vol5_pd_one_hundred_places` | One Hundred Places | 2 | Myriad — Wisp | license_check | low |
+| `vol5_pd_sisters_wyrd` | Sisters Wyrd | 1 | Andante in re minore — Damiano Baldoni | license_check | medium |
+
+Also placed: `vol7_werner_theme` ← Felted Classics, "The Art of Letting Go Slowly" (license_check).
+

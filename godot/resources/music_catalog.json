@@ -3758,5 +3758,632 @@
   "chapters": [
    "vol5_prelude_arcana_john_shift"
   ]
+ },
+ {
+  "id": "vol1_pd_crossroads_cards",
+  "vol": 1,
+  "title": "Crossroads · Bookends",
+  "src": "assets/audio/bgm/vol1_pd_crossroads_cards.mp3",
+  "composer": "Glaciaere",
+  "desc": "Volume 1's covers: the 2010 title page ('fly not fall'), the Stranger at the empty booth over coffee, the highway humming outside while the diner's neon flickers, the three-figure curtain plate. Low and warm; it has to sit under a copyright notice and a parting line.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_title",
+   "vol1_ch1_s2",
+   "vol1_end",
+   "vol1_finale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_sitting_hour",
+  "vol": 1,
+  "title": "The Sitting Hour",
+  "src": "assets/audio/bgm/vol1_pd_sitting_hour.mp3",
+  "composer": "Wisp",
+  "desc": "Faust's apartment, day. The easel, a joint, three elementals posing and heckling ('mad real-life XP'); stoned and sunny, then briefly sacred: 'Everything is born. Everything dies. I welcome what's next.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch2_painting",
+   "vol1_ch2_painting_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_wear_my_ink",
+  "vol": 1,
+  "title": "Wear My Ink",
+  "src": "assets/audio/bgm/vol1_pd_wear_my_ink.mp3",
+  "composer": "Felted Classics",
+  "desc": "Afterwards, Faust's apartment by day: Joan dressing, her back bare, asking to be painted 'with thoughts that are warm, strong, and fierce' before tonight's battle. Close and quiet; a brush that 'is coarse and scratches'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch7_ink"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_drugstore",
+  "vol": 1,
+  "title": "Kingdom of Cheap Fluorescents",
+  "src": "assets/audio/bgm/vol1_pd_drugstore.mp3",
+  "composer": "Monplaisir",
+  "desc": "The pharmacy office and floor by day: pills down with coffee while 'the fluorescents hum like a slow apology', the mirror agreeing 'a little too readily', Faust surveying his 'kingdom of cheap fluorescents and impulse buys' and ferrying customers like Charon. Medicated, bright, faintly wrong.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch2_pharmacy",
+   "vol1_ch2_pharmacy_mirror"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_black_lodge",
+  "vol": 1,
+  "title": "Black Lodge",
+  "src": "assets/audio/bgm/vol1_pd_black_lodge.mp3",
+  "composer": "Come Taste The Misery",
+  "desc": "EXT. the bar, night. Jacob and Emily talking outside, Faust and Wagner on superpowers, skating and flight, until Faust has 'a strange one. About a black lodge. People coming and going.' The bar's music through the door.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch3_outside",
+   "vol1_ch3_outside_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_proposition",
+  "vol": 1,
+  "title": "This Fine Afternoon",
+  "src": "assets/audio/bgm/vol1_pd_proposition.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "Act Two by daylight: walking to Jacob's house ('Music lingers on the afternoon air'), Dickens Dean laying out the trap at his new club, then coffee at the office: the multiverse released to the masses, a consciousness like 'a space fetus'. An easy groove under big ideas.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch5_proposition",
+   "vol1_ch6_debrief"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_lifelines",
+  "vol": 1,
+  "title": "Lifelines",
+  "src": "assets/audio/bgm/vol1_pd_lifelines.mp3",
+  "composer": "grave-house (artist unknown)",
+  "desc": "Dickens Dean's two briefings: the dream bar where he and Joan tell Faust they are all protagonists ('What strange draughts have you concocted...?'), and his club office at night with the t-shirts, the audio communicators and the needles: 'We explore realities close to death, but not quite.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch4_interstitial",
+   "vol1_ch8_lifelines"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol2_pd_leaving_briar_falls",
+  "vol": 2,
+  "title": "Leaving Briar Falls",
+  "src": "assets/audio/bgm/vol2_pd_leaving_briar_falls.mp3",
+  "composer": "Felted Classics",
+  "desc": "The rest stop, afternoon: the family climbs back into the minivan, the dog last; the faux wood trim catches the light 'briefly'; after the curve takes the plate, the falls' mist rises in the windless air and the 707 key is still tied to the railing.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol2_bf_end"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol2_pd_frank",
+  "vol": 2,
+  "title": "The Pull of the Moon",
+  "src": "assets/audio/bgm/vol2_pd_frank.mp3",
+  "composer": "Wisp",
+  "desc": "Small Wood: reading Frank's book the night before the hearing; the pier, crab pots and fighting gulls, Frank's litany ('I hate the ocean and the pull of the moon. I hate the tides'); Becca at the car; a dark road; the hearing. Grey sea-town melancholy.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol2_ch10_frank"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol2_pd_drift_wood",
+  "vol": 2,
+  "title": "Drift Wood · The Strips",
+  "src": "assets/audio/bgm/vol2_pd_drift_wood.mp3",
+  "composer": "Monplaisir",
+  "desc": "The DRIFT WOOD strips on the scrapbook, thirteen and a masthead: the vending machine, corn or peas, the assembly, yearbook day, eleven rentals, the tape. Light and dry, a school paper's sense of humour; no narration over it.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol2_drift_wood"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol2_pd_small_mercy",
+  "vol": 2,
+  "title": "A Small Mercy",
+  "src": "assets/audio/bgm/vol2_pd_small_mercy.mp3",
+  "composer": "Felted Classics",
+  "desc": "The Small Wood cemetery: a minister who 'doesn't know your aunt at all', Jo beside you ('She left you the house'), the small wood at the cemetery's edge catching the afternoon light; 'A small mercy. A small wood. Small volumes of everything.' Then the closing plate, Small Wood Volumes by D.N. Dean.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol2_graveyard",
+   "vol2_end",
+   "vol2_finale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_southbound",
+  "vol": 3,
+  "title": "Southbound",
+  "src": "assets/audio/bgm/vol3_pd_southbound.mp3",
+  "composer": "Felted Classics",
+  "desc": "The leaving, 2003: Christine's last tender night in the Oregon apartment, Janessa's packing lists at LAX, Justin's SAAB and the hug at the airport 'that lasts too long and not nearly long enough', the window seat and the loud cabin air, Terry driving into the night toward the hospital. Grief held under the breath.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch5_christine_first",
+   "vol3_ch5_janessa_first",
+   "vol3_ch5_flight"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_yellow_card",
+  "vol": 3,
+  "title": "The Catwalks",
+  "src": "assets/audio/bgm/vol3_pd_yellow_card.mp3",
+  "composer": "Felted Classics",
+  "desc": "Houston: Janessa walked nearly a mile of air-conditioned catwalks between hospitals for a live-virus shot, magazines about September 11th in the waiting room, then back up to MD Anderson; her last memory of Dad 'isn't going to be of a dead man.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch5_yellow_card"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_dabney_afternoon",
+  "vol": 3,
+  "title": "Dabney House, Afternoon",
+  "src": "assets/audio/bgm/vol3_pd_dabney_afternoon.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "Caltech, mid-afternoon: dumplings in the Dabney courtyard, palms in the breeze, music from windows high up off a shared mp3 terminal anyone can change ('a song cuts off mid-chorus'), Janessa's frosh-prank stories; then the basement game room, black leather couches, big screens, humming refrigerators.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch6_dabney",
+   "vol3_ch6_game_room"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_caltech_night",
+  "vol": 3,
+  "title": "Psychophysics",
+  "src": "assets/audio/bgm/vol3_pd_caltech_night.mp3",
+  "composer": "Branch Immersion",
+  "desc": "Caltech at night: Korean barbecue, the lit tower entered from underground, bikes and skateboards in tunnels everyone writes on, empty eel aquariums; then the sleep lab, Jane's questionnaire ('Have you ever cried playing a video game'), the curtain glow, not getting up even to pee.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch6_tunnels",
+   "vol3_ch6_jane"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_red_dust",
+  "vol": 3,
+  "title": "Red",
+  "src": "assets/audio/bgm/vol3_pd_red_dust.mp3",
+  "composer": "grave-house (artist unknown)",
+  "desc": "A dust storm on the highway: Kathy wiping the glass with a bare hand, the kids told to stay quiet, two semis colliding, a burning pile-up in the red haze 'and all that's left its howl'; afterwards a motel, the pool, an HBO cartoon in the middle of the afternoon.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch7_red_dust"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_bay_seven",
+  "vol": 3,
+  "title": "Cycle Four Hundred and Twelve",
+  "src": "assets/audio/bgm/vol3_pd_bay_seven.mp3",
+  "composer": "Jaunter",
+  "desc": "The dome after the rain simulation ends, life support humming; ORACLE-7 on Bay Seven ('In all of them, you don't come back the same person who left'); then the end card of The Earthman Chronicles.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_the_choice",
+   "vol3_end",
+   "vol3_finale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_drawer_pitches",
+  "vol": 4,
+  "title": "Oneironautics Inc.",
+  "src": "assets/audio/bgm/vol4_pd_drawer_pitches.mp3",
+  "composer": "Monplaisir",
+  "desc": "The bottom drawer's green hanging folders, typed ONEIRONAUTICS INC.: the Small Wood prospectus, Harbinger's rules for ruining the earth, Pantheon's godship fought on guitar controllers, Creche's biodome nursery, Retinal Burn's lost silent film, Komodo Dawn's 1982 oil rig. Studio optimism under rules text and pitches.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_drawer_menu",
+   "vol4_drawer_prospectus",
+   "vol4_drawer_harbinger",
+   "vol4_drawer_pantheon",
+   "vol4_drawer_creche",
+   "vol4_drawer_retinal_burn",
+   "vol4_drawer_komodo_dawn"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_drawer_stories",
+  "vol": 4,
+  "title": "Things That Never Were",
+  "src": "assets/audio/bgm/vol4_pd_drawer_stories.mp3",
+  "composer": "Wisp",
+  "desc": "The drawer's long prose: Iris's cast of desert ghosts and Orange Kitty; a Dickens Dean story about his father John and The Timber Grande, a lived-in virtual world; Staturo's collected history of the Tamarin Ocean explorers and the empty, crumbling opalescent cities of Caen.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_drawer_iris",
+   "vol4_drawer_timber_grande",
+   "vol4_drawer_staturo"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_verse",
+  "vol": 4,
+  "title": "Loose Pages · Verse",
+  "src": "assets/audio/bgm/vol4_pd_verse.mp3",
+  "composer": "Monplaisir",
+  "desc": "The desk at night, verse a page at a time: the pinecone 'packed tight like a hand grenade' that only opens in a forest fire, the drunk by the half-mile fountain under a moon 'like a smile', the mailbox, nourishment by candlelight, the public sanctuary, the animal in the mirror. Includes the poems menu, so the bed holds between pages.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_poems",
+   "vol4_poem_inward_tableaux",
+   "vol4_poem_mailbox_second",
+   "vol4_poem_modern_drunkard",
+   "vol4_poem_nourishment",
+   "vol4_poem_public_sanctuary",
+   "vol4_poem_pinecone_first",
+   "vol4_poem_pinecone_second",
+   "vol4_poem_pinecone_third"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_darkroom",
+  "vol": 4,
+  "title": "Retinal Burn (Darkroom)",
+  "src": "assets/audio/bgm/vol4_pd_darkroom.mp3",
+  "composer": "Wisp",
+  "desc": "Three drafts of one darkroom poem: cathode rays burning through in three colours, light 'from all stars, mostly just our star', the chemical burn and the trace image, the negative reversed, amber moments in baths of poison.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_poem_retinal_burn_first",
+   "vol4_poem_retinal_burn_second",
+   "vol4_poem_retinal_burn_third"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_posts",
+  "vol": 4,
+  "title": "Scraps · The Posts",
+  "src": "assets/audio/bgm/vol4_pd_posts.mp3",
+  "composer": "Monplaisir",
+  "desc": "The 2006 blog printouts, the bright ones: class, homework, the untitled pasadena project, a shower that 'feels good and deserved', 'i am altogether smitten', the poker hand he won't put down. Late-night typing, happy and over-full.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_scraps",
+   "vol4_scrap_scraps",
+   "vol4_scrap_clean",
+   "vol4_scrap_twirlwind",
+   "vol4_scrap_service_engine_soon"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_crackle_and_static",
+  "vol": 4,
+  "title": "Crackle and Static",
+  "src": "assets/audio/bgm/vol4_pd_crackle_and_static.mp3",
+  "composer": "Absconse",
+  "desc": "The dark posts: 'crackle and static tug at my ears. i'm alone in my room'; the six-monthly collapse of stained glass ('all i need is a warm presence near me'); an all-nighter to finish weep (FOR THE FUTURE!) and the nightmare of rusted cruiseliners and a breaching sea turtle.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_scrap_careful_veneer",
+   "vol4_scrap_stained_glass",
+   "vol4_scrap_weep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_weep_issue_six",
+  "vol": 4,
+  "title": "Weep (For the Future!)",
+  "src": "assets/audio/bgm/vol4_pd_weep_issue_six.mp3",
+  "composer": "various (Exquisite Corpse Audio Chain Letter, vol. 2)",
+  "desc": "Issue six, read at the desk: 'distribute at your own peril'. A man in a decommissioned missile silo, a movement whose graffiti is read as miraculous text, endless information flowing into the skull, people 'lost in a dream of data'. 227 lines: the bed has to last and stay under the reading.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_zine"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_casper_wall",
+  "vol": 4,
+  "title": "You Got a Tag?",
+  "src": "assets/audio/bgm/vol4_pd_casper_wall.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "The wall nobody was using: Casper studying what you painted ('They're gonna buff it. Doesn't make it not mine before they do'), pulling out his own can, asking your real name; then the last page, 'here ends the book. fly not fall.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_standoff",
+   "vol4_end",
+   "vol4_finale"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_very_bad_idea",
+  "vol": 5,
+  "title": "A Very Bad Idea",
+  "src": "assets/audio/bgm/vol5_pd_very_bad_idea.mp3",
+  "composer": "Wisp",
+  "desc": "Three of the channel's strange ones: five friends very late and very drunk on 'freeing this knowledge for all'; Desmond and Samantha on making a world for yourself ('I'm not a god'); Ravensway's singer who 'moves mountains by song' after the quantum revolution and 'the return of magic'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep01_umbra",
+   "vol5_prelude_arcana_ep15_lynchs_peak",
+   "vol5_prelude_arcana_ep19_ravensway"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_in_flux",
+  "vol": 5,
+  "title": "In/Flux",
+  "src": "assets/audio/bgm/vol5_pd_in_flux.mp3",
+  "composer": "Wisp",
+  "desc": "A middle-school teacher's day: coffee before the sun is up, kids waiting at the computer lab, the seventh-grade morning crew, Bilbo's suitcase project, the meow mix song, the hall 'pulling out of the tide', a note that is nothing. 149 lines of ordinary rhythm.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep02_in_flux"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_iris",
+  "vol": 5,
+  "title": "Iris, 1964",
+  "src": "assets/audio/bgm/vol5_pd_iris.mp3",
+  "composer": "Felted Classics",
+  "desc": "Iris's three episodes: waking old to cool morning light and birds ('Thank you, Sun'), the silverstream trailer as the world ends in the evening sky, the last tin of cat food for Orange Kitty, the last joint; 'Arizona in the year 1964', thirty-three minutes left.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep04_iris_title",
+   "vol5_prelude_arcana_ep05_iris",
+   "vol5_prelude_arcana_ep06_old_woman"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_backyard_dogs",
+  "vol": 5,
+  "title": "The Backyard Dogs",
+  "src": "assets/audio/bgm/vol5_pd_backyard_dogs.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "Clinton and Breaker on a suburban porch 'on a fine enough afternoon', beer from the cooler ('Asian horse piss but I kind of like it'), circling the particulars of something neither says; then an airport hotel at night.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep07_backyard_dogs"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_autumn_crop",
+  "vol": 5,
+  "title": "The Autumn Crop",
+  "src": "assets/audio/bgm/vol5_pd_autumn_crop.mp3",
+  "composer": "Wisp",
+  "desc": "Small kindnesses and small obsessions: Beatrice and this fall's fifty 'lunchsters', Bernie's plants and quilting; Mark's city in miniature at Sigsbee's Deep, the derelict dreamer's shuffle, Lane buying things that break at the dollar store.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep08_autumn_crop",
+   "vol5_prelude_arcana_ep18_sigsbees_deep"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_still_here",
+  "vol": 5,
+  "title": "Still Here",
+  "src": "assets/audio/bgm/vol5_pd_still_here.mp3",
+  "composer": "Felted Classics",
+  "desc": "Two rooms nobody looks after: a boy almost four in a studio, father passed out on the floor, mother lost in a screen, cheerios kicked across the floor; a young man in the corner of a one-bedroom after a hard breakup, headphones on, fruit molding in the bowl.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep10_sound_of_silence",
+   "vol5_prelude_arcana_ep22_hanged_man"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_writ_fer_rain",
+  "vol": 5,
+  "title": "Writ Fer Rain",
+  "src": "assets/audio/bgm/vol5_pd_writ_fer_rain.mp3",
+  "composer": "Felted Classics",
+  "desc": "The channel's verse: rain beading on 'a face long gaunt', Excelsior Middle, the conjoined genii finishing each other's sentences; then pour 1: 'I am in love. It makes the world tremble.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep11_writ_fer_rain",
+   "vol5_prelude_arcana_ep12_pour_1"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_visitation",
+  "vol": 5,
+  "title": "A Place Where We Still Exist",
+  "src": "assets/audio/bgm/vol5_pd_visitation.mp3",
+  "composer": "Felted Classics",
+  "desc": "Other worlds met in sleep: after an accident she follows a soft glow into his world and wakes paralysed, wanting only to ask him 'who are you?'; a man wakes 'having spent the day with my family. My love and children, lost to me upon waking.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep13_paper_cuts",
+   "vol5_prelude_arcana_ep23_visitation"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_milk_and_honey",
+  "vol": 5,
+  "title": "Land of Milk & Honey",
+  "src": "assets/audio/bgm/vol5_pd_milk_and_honey.mp3",
+  "composer": "Oilboy's Aftersun",
+  "desc": "The 24-hour convenience store, 'fluorescent lit from all angles, inside and out', methane torch burning, vehicles arriving at odd hours; a radio show for company, buckets of window fluid, stray shots into the night sky.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep14_milk_and_honey"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_one_hundred_places",
+  "vol": 5,
+  "title": "One Hundred Places",
+  "src": "assets/audio/bgm/vol5_pd_one_hundred_places.mp3",
+  "composer": "Wisp",
+  "desc": "Two found documents: a numbered list of one hundred places ('1 home', '9 an empty lot where we can dream together at last'); a student's Major Arcana field guide left on a park bench, plasteek pages glowing in the rain, menus 'unspooling in an endless loop'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep17_one_hundred_places",
+   "vol5_prelude_arcana_ep21_field_guide"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_sisters_wyrd",
+  "vol": 5,
+  "title": "Sisters Wyrd",
+  "src": "assets/audio/bgm/vol5_pd_sisters_wyrd.mp3",
+  "composer": "Damiano Baldoni",
+  "desc": "A padre on a mountain trail, wind 'fast down the east hill shear', pack animals huffing, holy relics promised to churches, cathedrals and abbeys; scars that burn rainbow hues, eyes that change with what they divine.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep20_sisters_wyrd"
+  ],
+  "pd_bed": true
  }
 ]

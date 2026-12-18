@@ -483,6 +483,936 @@
    "flag": "third_party",
    "why": "'a channel page past midnight'; the arcana register is 'swampy + arcade' and this is a swamp cue in 8-bit style. Fills 16 nodes now, +682 if the 20 Whispers episodes are named onto it. Alt: Wisp 'Summoner's Hollow' (licence unknown) or the user's own Arcana_of_Decay",
    "silent_nodes_filled": 16
+  },
+  {
+   "src": "assets/audio/bgm/vol7_werner_theme.mp3",
+   "catalog_id": "vol7_werner_theme",
+   "catalog_title": "Werner",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/08-2327105-Felted Classics-The Art of Letting Go Slowly.mp3",
+   "file_id": "1IsNw_tQ2WBcsULbfHQAKdMyLsjUCRHfZ",
+   "ext": "mp3",
+   "title": "The Art of Letting Go Slowly",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "The Art of Letting Go Slowly — Felted Classics — Creative Commons (Jamendo track 2327105, variant unverified) — Drive folder 'jamendo-638723'",
+   "flag": "license_check",
+   "why": "'a slow upright piano with the una corda pedal in' — a soft felt-piano piece (the una corda IS the felted, muted piano)"
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_crossroads_cards.mp3",
+   "catalog_id": "vol1_pd_crossroads_cards",
+   "catalog_title": "Crossroads · Bookends",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/501/Glaciaere-Hammock-02RelaxingInTheHammock.mp3",
+   "file_id": "1HEl7BVJy3HOapnbAR23aZr1hmx08z18X",
+   "ext": "mp3",
+   "title": "Relaxing In The Hammock",
+   "artist": "Glaciaere",
+   "license": "CC (variant unverified)",
+   "source_url": "",
+   "credit": "Relaxing In The Hammock — Glaciaere — CC (variant unverified) — via the au bout du fil Creative Commons archive mirror (per-track CC variant is on its release page, not in the Drive)",
+   "flag": "license_check",
+   "why": "An ambient chill-out piece by its title and album ('Hammock'). The title and curtain cards carry no story, and the demo crossroads scene is two people and a coffee at night ('Outside, the highway hums. The diner's neon flickers'). The Stranger's leitmotif still queues for vol1_ch1_s2 / vol1_end.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 1,
+    "title": "Crossroads · Bookends",
+    "desc": "Volume 1's covers: the 2010 title page ('fly not fall'), the Stranger at the empty booth over coffee, the highway humming outside while the diner's neon flickers, the three-figure curtain plate. Low and warm; it has to sit under a copyright notice and a parting line.",
+    "chapters": [
+     "vol1_title",
+     "vol1_ch1_s2",
+     "vol1_end",
+     "vol1_finale"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_sitting_hour.mp3",
+   "catalog_id": "vol1_pd_sitting_hour",
+   "catalog_title": "The Sitting Hour",
+   "drive_path": "public domain and creative commons tunes/Wisp/Humpelndenbeats/Elf Magic!.mp3",
+   "file_id": "1Z0IX7JrHXd_0h78kOETP5gYqMdbunzA9",
+   "ext": "mp3",
+   "title": "Elf Magic!",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Elf Magic! — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "A cut from Wisp's beat album, titled in the scene's key: a painter who 'summoned frickin' elementals. Without a monstrous manual, no less.' Playful, not solemn. No-file alternative: vol1_painting.wav ('The Painting') is on disk, written for this scene, and names no chapters.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 1,
+    "title": "The Sitting Hour",
+    "desc": "Faust's apartment, day. The easel, a joint, three elementals posing and heckling ('mad real-life XP'); stoned and sunny, then briefly sacred: 'Everything is born. Everything dies. I welcome what's next.'",
+    "chapters": [
+     "vol1_ch2_painting",
+     "vol1_ch2_painting_b"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_wear_my_ink.mp3",
+   "catalog_id": "vol1_pd_wear_my_ink",
+   "catalog_title": "Wear My Ink",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/10-2327102-Felted Classics-Just One More Minute of Us.mp3",
+   "file_id": "1l0rZn7iQWmb2XomVKOEDkIhfdst1UccI",
+   "ext": "mp3",
+   "title": "Just One More Minute of Us",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Just One More Minute of Us — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327102); CC variant unverified",
+   "flag": "license_check",
+   "why": "Soft felt piano under an intimate two-hander; the title is the scene, the last minutes before she goes to battle.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 1,
+    "title": "Wear My Ink",
+    "desc": "Afterwards, Faust's apartment by day: Joan dressing, her back bare, asking to be painted 'with thoughts that are warm, strong, and fierce' before tonight's battle. Close and quiet; a brush that 'is coarse and scratches'.",
+    "chapters": [
+     "vol1_ch7_ink"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_drugstore.mp3",
+   "catalog_id": "vol1_pd_drugstore",
+   "catalog_title": "Kingdom of Cheap Fluorescents",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 09 Free To Use 9.mp3",
+   "file_id": "1YIPCxeNK4E-QNkonsKyigrbJ165V8nFW",
+   "ext": "mp3",
+   "title": "Free To Use 9",
+   "artist": "Monplaisir",
+   "license": "CC0",
+   "source_url": "",
+   "credit": "Free To Use 9 — Monplaisir — CC0 — album 'Free To Use' (Monplaisir publishes his catalogue as CC0; verify on the release page)",
+   "flag": "none",
+   "why": "CC0, the cleanest licence in the folder. The numbered title says nothing about its sound, so this is a placeholder to audition (swap in another Monplaisir number if it doesn't sit woozy enough). No-file alternative: vol1_pharmacy.wav ('The Pharmacy Mirror') is on disk and names no chapters.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 1,
+    "title": "Kingdom of Cheap Fluorescents",
+    "desc": "The pharmacy office and floor by day: pills down with coffee while 'the fluorescents hum like a slow apology', the mirror agreeing 'a little too readily', Faust surveying his 'kingdom of cheap fluorescents and impulse buys' and ferrying customers like Charon. Medicated, bright, faintly wrong.",
+    "chapters": [
+     "vol1_ch2_pharmacy",
+     "vol1_ch2_pharmacy_mirror"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_black_lodge.mp3",
+   "catalog_id": "vol1_pd_black_lodge",
+   "catalog_title": "Black Lodge",
+   "drive_path": "public domain and creative commons tunes/jamendo-194093/02-1765879-Come Taste The Misery-Dim The Lights.mp3",
+   "file_id": "1oFNdC2cH4eUSzBeLaRLcflNfQuNreWpp",
+   "ext": "mp3",
+   "title": "Dim The Lights",
+   "artist": "Come Taste The Misery",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Dim The Lights — Come Taste The Misery — CC (Jamendo, variant unverified) — Jamendo album download (track id 1765879); CC variant unverified",
+   "flag": "license_check",
+   "why": "The scene stands outside a bar at night, so a song can be the bar's own record through the wall; a goth / dark-rock title for a talk that drifts toward a black lodge. It probably has vocals: play it low and muffled. vol1_club_thump already scores the bar inside (vol1_ch3_bar).",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 1,
+    "title": "Black Lodge",
+    "desc": "EXT. the bar, night. Jacob and Emily talking outside, Faust and Wagner on superpowers, skating and flight, until Faust has 'a strange one. About a black lodge. People coming and going.' The bar's music through the door.",
+    "chapters": [
+     "vol1_ch3_outside",
+     "vol1_ch3_outside_b"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_proposition.mp3",
+   "catalog_id": "vol1_pd_proposition",
+   "catalog_title": "This Fine Afternoon",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/04-1540297-Oilboy_s Aftersun-Put it here.mp3",
+   "file_id": "1OPJKfksDoeucmngHTyInRBlp6R5wRb3R",
+   "ext": "mp3",
+   "title": "Put it here",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Put it here — Oilboy's Aftersun — CC (Jamendo, variant unverified) — Jamendo album download (track id 1540297); CC variant unverified",
+   "flag": "license_check",
+   "why": "ch5 itself puts music on the afternoon air; a funk / beat instrumental can be that music and also carry ch6's cool, conspiratorial office talk without vocals.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 1,
+    "title": "This Fine Afternoon",
+    "desc": "Act Two by daylight: walking to Jacob's house ('Music lingers on the afternoon air'), Dickens Dean laying out the trap at his new club, then coffee at the office: the multiverse released to the masses, a consciousness like 'a space fetus'. An easy groove under big ideas.",
+    "chapters": [
+     "vol1_ch5_proposition",
+     "vol1_ch6_debrief"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol1_pd_lifelines.mp3",
+   "catalog_id": "vol1_pd_lifelines",
+   "catalog_title": "Lifelines",
+   "drive_path": "public domain and creative commons tunes/grave-house/06 Orbs.mp3",
+   "file_id": "1eUV-aQELn9stss38ktbc7UsJ98H677td",
+   "ext": "mp3",
+   "title": "Orbs",
+   "artist": "grave-house (artist unknown)",
+   "license": "unknown",
+   "source_url": "",
+   "credit": "Orbs — grave-house (artist unknown) — unknown — archive item 'grave-house' (horror-synth titles); no artist or licence evidence in the Drive",
+   "flag": "license_check",
+   "why": "An instrumental from the horror-synth archive whose 'Interstate' already scores vol1_drive_day, so it sits in vol1's world: synth for devices that keep you 'tethered to reality', dread for the needle. For ch4 alone, vol1_dream_drone already names the dream bar.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 1,
+    "title": "Lifelines",
+    "desc": "Dickens Dean's two briefings: the dream bar where he and Joan tell Faust they are all protagonists ('What strange draughts have you concocted...?'), and his club office at night with the t-shirts, the audio communicators and the needles: 'We explore realities close to death, but not quite.'",
+    "chapters": [
+     "vol1_ch4_interstitial",
+     "vol1_ch8_lifelines"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol2_pd_leaving_briar_falls.mp3",
+   "catalog_id": "vol2_pd_leaving_briar_falls",
+   "catalog_title": "Leaving Briar Falls",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/09-2327111-Felted Classics-Please, Stay a Little Longer.mp3",
+   "file_id": "18Aj2WX5ptrEEq-mJLOMdS6kfWRVrW7sP",
+   "ext": "mp3",
+   "title": "Please, Stay a Little Longer",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Please, Stay a Little Longer — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327111); CC variant unverified",
+   "flag": "license_check",
+   "why": "Soft piano for a leave-taking watched from the lot; the title is the watcher's wish. No-file alternative: every other vol2_bf_* scene is on vol2_rest_stop_wind (on disk), and this one could simply join it.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 2,
+    "title": "Leaving Briar Falls",
+    "desc": "The rest stop, afternoon: the family climbs back into the minivan, the dog last; the faux wood trim catches the light 'briefly'; after the curve takes the plate, the falls' mist rises in the windless air and the 707 key is still tied to the railing.",
+    "chapters": [
+     "vol2_bf_end"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol2_pd_frank.mp3",
+   "catalog_id": "vol2_pd_frank",
+   "catalog_title": "The Pull of the Moon",
+   "drive_path": "public domain and creative commons tunes/Wisp/Pleeper EP/The Sea,and I..mp3",
+   "file_id": "1TK9uPerwoC8ZMaHf7XikO9WHwK7AKr69",
+   "ext": "mp3",
+   "title": "The Sea, and I.",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "The Sea, and I. — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "Its EP-mate 'The Secret Lake' already scores vol3_backyard_night, so the EP is the quiet, melodic side of Wisp; the title answers Frank's tides.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 2,
+    "title": "The Pull of the Moon",
+    "desc": "Small Wood: reading Frank's book the night before the hearing; the pier, crab pots and fighting gulls, Frank's litany ('I hate the ocean and the pull of the moon. I hate the tides'); Becca at the car; a dark road; the hearing. Grey sea-town melancholy.",
+    "chapters": [
+     "vol2_ch10_frank"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol2_pd_drift_wood.mp3",
+   "catalog_id": "vol2_pd_drift_wood",
+   "catalog_title": "Drift Wood · The Strips",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 03 Free To Use 3.mp3",
+   "file_id": "1hmQwt-avW_mH8g3DlN8Jz1KL7MO8Mvcy",
+   "ext": "mp3",
+   "title": "Free To Use 3",
+   "artist": "Monplaisir",
+   "license": "CC0",
+   "source_url": "",
+   "credit": "Free To Use 3 — Monplaisir — CC0 — album 'Free To Use' (Monplaisir publishes his catalogue as CC0; verify on the release page)",
+   "flag": "none",
+   "why": "A cg slideshow with no lines only needs a light instrumental, and CC0 keeps it release-safe. Mood unheard: audition.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 2,
+    "title": "Drift Wood · The Strips",
+    "desc": "The DRIFT WOOD strips on the scrapbook, thirteen and a masthead: the vending machine, corn or peas, the assembly, yearbook day, eleven rentals, the tape. Light and dry, a school paper's sense of humour; no narration over it.",
+    "chapters": [
+     "vol2_drift_wood"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol2_pd_small_mercy.mp3",
+   "catalog_id": "vol2_pd_small_mercy",
+   "catalog_title": "A Small Mercy",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/06-2327104-Felted Classics-The Loneliness of an Empty Room.mp3",
+   "file_id": "1qYxWZGXF9zGwOMEw2dXTlj5CiFPbWIbT",
+   "ext": "mp3",
+   "title": "The Loneliness of an Empty Room",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "The Loneliness of an Empty Room — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327104); CC variant unverified",
+   "flag": "license_check",
+   "why": "A funeral, a house left behind and the end card under soft felt piano; Jo's 'She hated empty houses' is the title. vol2_graveyard_solo ('The Graveyard', no file yet) was written for this scene: the bed could fill that id instead of a new one.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 2,
+    "title": "A Small Mercy",
+    "desc": "The Small Wood cemetery: a minister who 'doesn't know your aunt at all', Jo beside you ('She left you the house'), the small wood at the cemetery's edge catching the afternoon light; 'A small mercy. A small wood. Small volumes of everything.' Then the closing plate, Small Wood Volumes by D.N. Dean.",
+    "chapters": [
+     "vol2_graveyard",
+     "vol2_end",
+     "vol2_finale"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_southbound.mp3",
+   "catalog_id": "vol3_pd_southbound",
+   "catalog_title": "Southbound",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/02-2327108-Felted Classics-Everything I Wanted to Say.mp3",
+   "file_id": "1kuiwUt3vzkg4as6HEjPlu2Fj3jLLUqv0",
+   "ext": "mp3",
+   "title": "Everything I Wanted to Say",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Everything I Wanted to Say — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327108); CC variant unverified",
+   "flag": "license_check",
+   "why": "Soft piano under dense narration; Andy 'doesn't have the heart to tell Justin that just yet' is the title. The text's own music (U2's Elevation on the iPod, the businesswoman's CD) isn't in the folder. vol3_signal_ambient (cabin drone) already names the parent vol3_ch5_non_stop_flights and is the no-file alternative.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 3,
+    "title": "Southbound",
+    "desc": "The leaving, 2003: Christine's last tender night in the Oregon apartment, Janessa's packing lists at LAX, Justin's SAAB and the hug at the airport 'that lasts too long and not nearly long enough', the window seat and the loud cabin air, Terry driving into the night toward the hospital. Grief held under the breath.",
+    "chapters": [
+     "vol3_ch5_christine_first",
+     "vol3_ch5_janessa_first",
+     "vol3_ch5_flight"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_yellow_card.mp3",
+   "catalog_id": "vol3_pd_yellow_card",
+   "catalog_title": "The Catwalks",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/07-2327103-Felted Classics-The Ghost of Your Footsteps.mp3",
+   "file_id": "1x_g2GYjxHOscP1EZ6GnAwi1_hMlIAjc3",
+   "ext": "mp3",
+   "title": "The Ghost of Your Footsteps",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "The Ghost of Your Footsteps — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327103); CC variant unverified",
+   "flag": "license_check",
+   "why": "A walk through tunnels toward a father's last hours, scored with soft piano rather than ward hum. vol3_hospital_hum ('Houston, After Hours') is the same building if a room tone is wanted instead.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 3,
+    "title": "The Catwalks",
+    "desc": "Houston: Janessa walked nearly a mile of air-conditioned catwalks between hospitals for a live-virus shot, magazines about September 11th in the waiting room, then back up to MD Anderson; her last memory of Dad 'isn't going to be of a dead man.'",
+    "chapters": [
+     "vol3_ch5_yellow_card"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_dabney_afternoon.mp3",
+   "catalog_id": "vol3_pd_dabney_afternoon",
+   "catalog_title": "Dabney House, Afternoon",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/06-1540295-Oilboy_s Aftersun-Open Sesame.mp3",
+   "file_id": "1pEZs_6dFojhU4eoz8eXOAvVZcbcI_b1-",
+   "ext": "mp3",
+   "title": "Open Sesame",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Open Sesame — Oilboy's Aftersun — CC (Jamendo, variant unverified) — Jamendo album download (track id 1540295); CC variant unverified",
+   "flag": "license_check",
+   "why": "The courtyard's music is diegetic and anyone can change it, so a beat instrumental can be what's on; it carries on into the game room's din without vocals over some 95 lines of narration.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 3,
+    "title": "Dabney House, Afternoon",
+    "desc": "Caltech, mid-afternoon: dumplings in the Dabney courtyard, palms in the breeze, music from windows high up off a shared mp3 terminal anyone can change ('a song cuts off mid-chorus'), Janessa's frosh-prank stories; then the basement game room, black leather couches, big screens, humming refrigerators.",
+    "chapters": [
+     "vol3_ch6_dabney",
+     "vol3_ch6_game_room"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_caltech_night.mp3",
+   "catalog_id": "vol3_pd_caltech_night",
+   "catalog_title": "Psychophysics",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/481/BranchImmersion-Movement-02Correlation.mp3",
+   "file_id": "1DRGOc8pQQ0BBs4YIf7_VN2p9OIG6C27b",
+   "ext": "mp3",
+   "title": "Correlation",
+   "artist": "Branch Immersion",
+   "license": "CC (variant unverified)",
+   "source_url": "",
+   "credit": "Correlation — Branch Immersion — CC (variant unverified) — via the au bout du fil Creative Commons archive mirror (per-track CC variant is on its release page, not in the Drive)",
+   "flag": "license_check",
+   "why": "An ambient-electronic title for a night of experiments and data ('vital statistic data pertaining to nothing and everything'); quiet enough to sit under the lab bed.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 3,
+    "title": "Psychophysics",
+    "desc": "Caltech at night: Korean barbecue, the lit tower entered from underground, bikes and skateboards in tunnels everyone writes on, empty eel aquariums; then the sleep lab, Jane's questionnaire ('Have you ever cried playing a video game'), the curtain glow, not getting up even to pee.",
+    "chapters": [
+     "vol3_ch6_tunnels",
+     "vol3_ch6_jane"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_red_dust.mp3",
+   "catalog_id": "vol3_pd_red_dust",
+   "catalog_title": "Red",
+   "drive_path": "public domain and creative commons tunes/grave-house/01 Fury Road.mp3",
+   "file_id": "1Yp1JGbn_i8gJwE8YcxPPx0eO1VTjOVcH",
+   "ext": "mp3",
+   "title": "Fury Road",
+   "artist": "grave-house (artist unknown)",
+   "license": "unknown",
+   "source_url": "",
+   "credit": "Fury Road — grave-house (artist unknown) — unknown — archive item 'grave-house' (horror-synth titles); no artist or licence evidence in the Drive",
+   "flag": "license_check",
+   "why": "Horror-synth instrumental named for a desert-road catastrophe; its album-mate 'Interstate' is already in the catalog (vol1_drive_day). Probably loud: keep the stems down after the crash, for the motel half.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 3,
+    "title": "Red",
+    "desc": "A dust storm on the highway: Kathy wiping the glass with a bare hand, the kids told to stay quiet, two semis colliding, a burning pile-up in the red haze 'and all that's left its howl'; afterwards a motel, the pool, an HBO cartoon in the middle of the afternoon.",
+    "chapters": [
+     "vol3_ch7_red_dust"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol3_pd_bay_seven.mp3",
+   "catalog_id": "vol3_pd_bay_seven",
+   "catalog_title": "Cycle Four Hundred and Twelve",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/497/Jaunter-Reset.mp3",
+   "file_id": "1qNILdB9dlpM1HTrNaC4yGR8iXXvH0sVU",
+   "ext": "mp3",
+   "title": "Reset",
+   "artist": "Jaunter",
+   "license": "CC (variant unverified)",
+   "source_url": "",
+   "credit": "Reset — Jaunter — CC (variant unverified) — via the au bout du fil Creative Commons archive mirror (per-track CC variant is on its release page, not in the Drive)",
+   "flag": "license_check",
+   "why": "ORACLE-7 counts cycles that start over ('this is cycle four hundred and twelve and not five hundred'); an electronic piece called Reset for the loop and the card that closes it.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 3,
+    "title": "Cycle Four Hundred and Twelve",
+    "desc": "The dome after the rain simulation ends, life support humming; ORACLE-7 on Bay Seven ('In all of them, you don't come back the same person who left'); then the end card of The Earthman Chronicles.",
+    "chapters": [
+     "vol3_the_choice",
+     "vol3_end",
+     "vol3_finale"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_drawer_pitches.mp3",
+   "catalog_id": "vol4_pd_drawer_pitches",
+   "catalog_title": "Oneironautics Inc.",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 01 Free To Use 1.mp3",
+   "file_id": "1etMgGfUiRdptlmYR3bTsj4ZpoHpwnAcH",
+   "ext": "mp3",
+   "title": "Free To Use 1",
+   "artist": "Monplaisir",
+   "license": "CC0",
+   "source_url": "",
+   "credit": "Free To Use 1 — Monplaisir — CC0 — album 'Free To Use' (Monplaisir publishes his catalogue as CC0; verify on the release page)",
+   "flag": "none",
+   "why": "Same artist and album as vol4_xerox_hum and vol4_machine_hum (Free To Use 13 and 11), so the drawer sounds like the desk it is in; CC0. Includes the drawer menu so moving between folders doesn't re-cue. Mood unheard: audition.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Oneironautics Inc.",
+    "desc": "The bottom drawer's green hanging folders, typed ONEIRONAUTICS INC.: the Small Wood prospectus, Harbinger's rules for ruining the earth, Pantheon's godship fought on guitar controllers, Creche's biodome nursery, Retinal Burn's lost silent film, Komodo Dawn's 1982 oil rig. Studio optimism under rules text and pitches.",
+    "chapters": [
+     "vol4_drawer_menu",
+     "vol4_drawer_prospectus",
+     "vol4_drawer_harbinger",
+     "vol4_drawer_pantheon",
+     "vol4_drawer_creche",
+     "vol4_drawer_retinal_burn",
+     "vol4_drawer_komodo_dawn"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_drawer_stories.mp3",
+   "catalog_id": "vol4_pd_drawer_stories",
+   "catalog_title": "Things That Never Were",
+   "drive_path": "public domain and creative commons tunes/Wisp/About Things That Never Were/Brown Books.mp3",
+   "file_id": "1ujcRO__BDJhj-jKzBGFUYF3CSH_kBFUe",
+   "ext": "mp3",
+   "title": "Brown Books",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Brown Books — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "The album title is what's in these folders, worlds that were only ever written; 'Brown Books' for old typed pages.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Things That Never Were",
+    "desc": "The drawer's long prose: Iris's cast of desert ghosts and Orange Kitty; a Dickens Dean story about his father John and The Timber Grande, a lived-in virtual world; Staturo's collected history of the Tamarin Ocean explorers and the empty, crumbling opalescent cities of Caen.",
+    "chapters": [
+     "vol4_drawer_iris",
+     "vol4_drawer_timber_grande",
+     "vol4_drawer_staturo"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_verse.mp3",
+   "catalog_id": "vol4_pd_verse",
+   "catalog_title": "Loose Pages · Verse",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 12 Free To Use 12.mp3",
+   "file_id": "16Nbyr25WhQaK80V9Gh4cr9wQrH4-iK52",
+   "ext": "mp3",
+   "title": "Free To Use 12",
+   "artist": "Monplaisir",
+   "license": "CC0",
+   "source_url": "",
+   "credit": "Free To Use 12 — Monplaisir — CC0 — album 'Free To Use' (Monplaisir publishes his catalogue as CC0; verify on the release page)",
+   "flag": "none",
+   "why": "Short pieces read in any order want one unobtrusive bed; CC0, and Monplaisir already scores the desk (vol4_xerox_hum). Audition for something quiet.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Loose Pages · Verse",
+    "desc": "The desk at night, verse a page at a time: the pinecone 'packed tight like a hand grenade' that only opens in a forest fire, the drunk by the half-mile fountain under a moon 'like a smile', the mailbox, nourishment by candlelight, the public sanctuary, the animal in the mirror. Includes the poems menu, so the bed holds between pages.",
+    "chapters": [
+     "vol4_poems",
+     "vol4_poem_inward_tableaux",
+     "vol4_poem_mailbox_second",
+     "vol4_poem_modern_drunkard",
+     "vol4_poem_nourishment",
+     "vol4_poem_public_sanctuary",
+     "vol4_poem_pinecone_first",
+     "vol4_poem_pinecone_second",
+     "vol4_poem_pinecone_third"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_darkroom.mp3",
+   "catalog_id": "vol4_pd_darkroom",
+   "catalog_title": "Retinal Burn (Darkroom)",
+   "drive_path": "public domain and creative commons tunes/Wisp/About Things That Never Were/Arc Of Lens.mp3",
+   "file_id": "1dOEKvfJcJH9lZq8oWeWk-c1f32npBK5t",
+   "ext": "mp3",
+   "title": "Arc Of Lens",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Arc Of Lens — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "A lens title for a poem about light, exposure and the image that remains; the three drafts share one bed.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Retinal Burn (Darkroom)",
+    "desc": "Three drafts of one darkroom poem: cathode rays burning through in three colours, light 'from all stars, mostly just our star', the chemical burn and the trace image, the negative reversed, amber moments in baths of poison.",
+    "chapters": [
+     "vol4_poem_retinal_burn_first",
+     "vol4_poem_retinal_burn_second",
+     "vol4_poem_retinal_burn_third"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_posts.mp3",
+   "catalog_id": "vol4_pd_posts",
+   "catalog_title": "Scraps · The Posts",
+   "drive_path": "public domain and creative commons tunes/Monplaisir-FreeToUse/Monplaisir - Free To Use - 02 Free To Use 2.mp3",
+   "file_id": "1J4yCh4wexfLfl0wBB5ZcsrITTNX_WTea",
+   "ext": "mp3",
+   "title": "Free To Use 2",
+   "artist": "Monplaisir",
+   "license": "CC0",
+   "source_url": "",
+   "credit": "Free To Use 2 — Monplaisir — CC0 — album 'Free To Use' (Monplaisir publishes his catalogue as CC0; verify on the release page)",
+   "flag": "none",
+   "why": "Same family as the desk's own beds; CC0. The posts menu is in it so browsing doesn't re-cue. Mood unheard: audition.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Scraps · The Posts",
+    "desc": "The 2006 blog printouts, the bright ones: class, homework, the untitled pasadena project, a shower that 'feels good and deserved', 'i am altogether smitten', the poker hand he won't put down. Late-night typing, happy and over-full.",
+    "chapters": [
+     "vol4_scraps",
+     "vol4_scrap_scraps",
+     "vol4_scrap_clean",
+     "vol4_scrap_twirlwind",
+     "vol4_scrap_service_engine_soon"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_crackle_and_static.mp3",
+   "catalog_id": "vol4_pd_crackle_and_static",
+   "catalog_title": "Crackle and Static",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/473/AbsconseResilience.mp3",
+   "file_id": "1Myogzq7_RMa-Oul_7tGpa29sUDlGgbnq",
+   "ext": "mp3",
+   "title": "Resilience",
+   "artist": "Absconse",
+   "license": "CC (variant unverified)",
+   "source_url": "",
+   "credit": "Resilience — Absconse — CC (variant unverified) — via the au bout du fil Creative Commons archive mirror (per-track CC variant is on its release page, not in the Drive)",
+   "flag": "license_check",
+   "why": "Its title is the stained-glass post's subject: getting through the collapse. A CC instrumental pick, unheard; the three low posts get their own bed apart from the bright ones.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Crackle and Static",
+    "desc": "The dark posts: 'crackle and static tug at my ears. i'm alone in my room'; the six-monthly collapse of stained glass ('all i need is a warm presence near me'); an all-nighter to finish weep (FOR THE FUTURE!) and the nightmare of rusted cruiseliners and a breaching sea turtle.",
+    "chapters": [
+     "vol4_scrap_careful_veneer",
+     "vol4_scrap_stained_glass",
+     "vol4_scrap_weep"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_weep_issue_six.mp3",
+   "catalog_id": "vol4_pd_weep_issue_six",
+   "catalog_title": "Weep (For the Future!)",
+   "drive_path": "public domain and creative commons tunes/ecaclv2/ExquisiteCorpseAudioChainLetter107.mp3",
+   "file_id": "1hpTnqQmnUhDn3XTs3Y-pV1iYZdTucm_m",
+   "ext": "mp3",
+   "title": "Exquisite Corpse Audio Chain Letter 107",
+   "artist": "various (Exquisite Corpse Audio Chain Letter, vol. 2)",
+   "license": "unknown",
+   "source_url": "",
+   "credit": "Exquisite Corpse Audio Chain Letter 107 — various (Exquisite Corpse Audio Chain Letter, vol. 2) — unknown — 'Exquisite Corpse Audio Chain Letter' vol. 2, a collaborative chain-letter archive; no licence file in the Drive",
+   "flag": "license_check",
+   "why": "vol4_photocopier_drone ('Generation Loss · Copy shop, issue six') is ECACL 106. A chain letter's next link is made from the one before, so 107 should sound like issue six one copy further on. It is collage material and may be noisy: audition and keep it low.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 4,
+    "title": "Weep (For the Future!)",
+    "desc": "Issue six, read at the desk: 'distribute at your own peril'. A man in a decommissioned missile silo, a movement whose graffiti is read as miraculous text, endless information flowing into the skull, people 'lost in a dream of data'. 227 lines: the bed has to last and stay under the reading.",
+    "chapters": [
+     "vol4_zine"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol4_pd_casper_wall.mp3",
+   "catalog_id": "vol4_pd_casper_wall",
+   "catalog_title": "You Got a Tag?",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/09-1540302-Oilboy_s Aftersun-Bonus beats part 99.mp3",
+   "file_id": "1J8s167LhF4T1e_v4-6lRqJ3bLx9fXlW7",
+   "ext": "mp3",
+   "title": "Bonus beats part 99",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Bonus beats part 99 — Oilboy's Aftersun — CC (Jamendo, variant unverified) — Jamendo album download (track id 1540302); CC variant unverified",
+   "flag": "license_check",
+   "why": "A break-beat instrumental for a graffiti writer's wall, with no vocals under the dialogue. vol4_standoff_strings (wav on disk, 'at the climax of the standoff') is the existing option for vol4_standoff alone.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 4,
+    "title": "You Got a Tag?",
+    "desc": "The wall nobody was using: Casper studying what you painted ('They're gonna buff it. Doesn't make it not mine before they do'), pulling out his own can, asking your real name; then the last page, 'here ends the book. fly not fall.'",
+    "chapters": [
+     "vol4_standoff",
+     "vol4_end",
+     "vol4_finale"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_very_bad_idea.mp3",
+   "catalog_id": "vol5_pd_very_bad_idea",
+   "catalog_title": "A Very Bad Idea",
+   "drive_path": "public domain and creative commons tunes/Wisp/The Shimmering Hour/Picatrix.mp3",
+   "file_id": "1iZJcPJHTN2immhGRPyWfznPm9Im3PZ9D",
+   "ext": "mp3",
+   "title": "Picatrix",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Picatrix — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "Named for the medieval book of astral magic: forbidden knowledge, made worlds and magic returning are what these three share.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Very Bad Idea",
+    "desc": "Three of the channel's strange ones: five friends very late and very drunk on 'freeing this knowledge for all'; Desmond and Samantha on making a world for yourself ('I'm not a god'); Ravensway's singer who 'moves mountains by song' after the quantum revolution and 'the return of magic'.",
+    "chapters": [
+     "vol5_prelude_arcana_ep01_umbra",
+     "vol5_prelude_arcana_ep15_lynchs_peak",
+     "vol5_prelude_arcana_ep19_ravensway"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_in_flux.mp3",
+   "catalog_id": "vol5_pd_in_flux",
+   "catalog_title": "In/Flux",
+   "drive_path": "public domain and creative commons tunes/Wisp/A Thousand Tomorrows/11 Years Old.mp3",
+   "file_id": "1HtiJwfG-KG_rf9nyZRpVAH6T9EqI1cgg",
+   "ext": "mp3",
+   "title": "11 Years Old",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "11 Years Old — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "The kids in the room, by title. The same story's vol4 telling (vol4_story_influx_*) has its own bed, vol4_classroom_hum; this long prelude telling gets a separate one.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "In/Flux",
+    "desc": "A middle-school teacher's day: coffee before the sun is up, kids waiting at the computer lab, the seventh-grade morning crew, Bilbo's suitcase project, the meow mix song, the hall 'pulling out of the tide', a note that is nothing. 149 lines of ordinary rhythm.",
+    "chapters": [
+     "vol5_prelude_arcana_ep02_in_flux"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_iris.mp3",
+   "catalog_id": "vol5_pd_iris",
+   "catalog_title": "Iris, 1964",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/04-2327109-Felted Classics-Written in Dust, Not in Ink.mp3",
+   "file_id": "1eKaUvn-fZH_S1k20euZktuSKa1vDDaA2",
+   "ext": "mp3",
+   "title": "Written in Dust, Not in Ink",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Written in Dust, Not in Ink — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327109); CC variant unverified",
+   "flag": "license_check",
+   "why": "Soft piano for an old woman's last day in the desert; the title is her desert and her unwritten ghosts.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 5,
+    "title": "Iris, 1964",
+    "desc": "Iris's three episodes: waking old to cool morning light and birds ('Thank you, Sun'), the silverstream trailer as the world ends in the evening sky, the last tin of cat food for Orange Kitty, the last joint; 'Arizona in the year 1964', thirty-three minutes left.",
+    "chapters": [
+     "vol5_prelude_arcana_ep04_iris_title",
+     "vol5_prelude_arcana_ep05_iris",
+     "vol5_prelude_arcana_ep06_old_woman"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_backyard_dogs.mp3",
+   "catalog_id": "vol5_pd_backyard_dogs",
+   "catalog_title": "The Backyard Dogs",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/03-1540296-Oilboy_s Aftersun-Bring back tha funk.mp3",
+   "file_id": "14XM5nv031q2EViCYe4yVtaAGlymyXmvK",
+   "ext": "mp3",
+   "title": "Bring back tha funk",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Bring back tha funk — Oilboy's Aftersun — CC (Jamendo, variant unverified) — Jamendo album download (track id 1540296); CC variant unverified",
+   "flag": "license_check",
+   "why": "Two idlers' deadpan dialogue wants a lazy instrumental groove.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Backyard Dogs",
+    "desc": "Clinton and Breaker on a suburban porch 'on a fine enough afternoon', beer from the cooler ('Asian horse piss but I kind of like it'), circling the particulars of something neither says; then an airport hotel at night.",
+    "chapters": [
+     "vol5_prelude_arcana_ep07_backyard_dogs"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_autumn_crop.mp3",
+   "catalog_id": "vol5_pd_autumn_crop",
+   "catalog_title": "The Autumn Crop",
+   "drive_path": "public domain and creative commons tunes/Wisp/A Thousand Tomorrows/Harvesting Sunlight.mp3",
+   "file_id": "19fyrGlF0JtmK29XXkYTPLNyn0jlYQMCX",
+   "ext": "mp3",
+   "title": "Harvesting Sunlight",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Harvesting Sunlight — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "An autumn-harvest title, warm and slow by its name, for two gentle, odd small-town pieces.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "The Autumn Crop",
+    "desc": "Small kindnesses and small obsessions: Beatrice and this fall's fifty 'lunchsters', Bernie's plants and quilting; Mark's city in miniature at Sigsbee's Deep, the derelict dreamer's shuffle, Lane buying things that break at the dollar store.",
+    "chapters": [
+     "vol5_prelude_arcana_ep08_autumn_crop",
+     "vol5_prelude_arcana_ep18_sigsbees_deep"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_still_here.mp3",
+   "catalog_id": "vol5_pd_still_here",
+   "catalog_title": "Still Here",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/01-2327110-Felted Classics-Im Still Here, If You Care.mp3",
+   "file_id": "1GRvYfEkxNzNll5SSKvELJkH-wg_8I5r5",
+   "ext": "mp3",
+   "title": "I'm Still Here, If You Care",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "I'm Still Here, If You Care — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327110); CC variant unverified",
+   "flag": "license_check",
+   "why": "Soft piano; the title is what either of them would say if anyone asked.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 5,
+    "title": "Still Here",
+    "desc": "Two rooms nobody looks after: a boy almost four in a studio, father passed out on the floor, mother lost in a screen, cheerios kicked across the floor; a young man in the corner of a one-bedroom after a hard breakup, headphones on, fruit molding in the bowl.",
+    "chapters": [
+     "vol5_prelude_arcana_ep10_sound_of_silence",
+     "vol5_prelude_arcana_ep22_hanged_man"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_writ_fer_rain.mp3",
+   "catalog_id": "vol5_pd_writ_fer_rain",
+   "catalog_title": "Writ Fer Rain",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/05-2327107-Felted Classics-The Rain Behind Your Smile.mp3",
+   "file_id": "1OCzMHip5GJ0q9ZVcdqAlUCbRCDC2K_Ch",
+   "ext": "mp3",
+   "title": "The Rain Behind Your Smile",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "The Rain Behind Your Smile — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327107); CC variant unverified",
+   "flag": "license_check",
+   "why": "Rain and love, the two poems, in one title; soft piano under verse.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 5,
+    "title": "Writ Fer Rain",
+    "desc": "The channel's verse: rain beading on 'a face long gaunt', Excelsior Middle, the conjoined genii finishing each other's sentences; then pour 1: 'I am in love. It makes the world tremble.'",
+    "chapters": [
+     "vol5_prelude_arcana_ep11_writ_fer_rain",
+     "vol5_prelude_arcana_ep12_pour_1"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_visitation.mp3",
+   "catalog_id": "vol5_pd_visitation",
+   "catalog_title": "A Place Where We Still Exist",
+   "drive_path": "public domain and creative commons tunes/jamendo-638723/03-2327106-Felted Classics-A Place Where We Still Exist.mp3",
+   "file_id": "18xii6rWL6cpUzOF9tqtXzYZHeHyXwxTX",
+   "ext": "mp3",
+   "title": "A Place Where We Still Exist",
+   "artist": "Felted Classics",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "A Place Where We Still Exist — Felted Classics — CC (Jamendo, variant unverified) — Jamendo album download (track id 2327106); CC variant unverified",
+   "flag": "license_check",
+   "why": "The title is the place both episodes go back to; soft piano for loss that comes with waking.",
+   "confidence": "high",
+   "catalog_new": {
+    "vol": 5,
+    "title": "A Place Where We Still Exist",
+    "desc": "Other worlds met in sleep: after an accident she follows a soft glow into his world and wakes paralysed, wanting only to ask him 'who are you?'; a man wakes 'having spent the day with my family. My love and children, lost to me upon waking.'",
+    "chapters": [
+     "vol5_prelude_arcana_ep13_paper_cuts",
+     "vol5_prelude_arcana_ep23_visitation"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_milk_and_honey.mp3",
+   "catalog_id": "vol5_pd_milk_and_honey",
+   "catalog_title": "Land of Milk & Honey",
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/02-1540298-Oilboy_s Aftersun-Self Check.mp3",
+   "file_id": "1ZAH24EYubp_jXoSbIlV6wx41tECXK7Ck",
+   "ext": "mp3",
+   "title": "Self Check",
+   "artist": "Oilboy's Aftersun",
+   "license": "CC (Jamendo, variant unverified)",
+   "source_url": "",
+   "credit": "Self Check — Oilboy's Aftersun — CC (Jamendo, variant unverified) — Jamendo album download (track id 1540298); CC variant unverified",
+   "flag": "license_check",
+   "why": "The text gives the store a radio; a beat instrumental can be what it's tuned to through a long shift.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "Land of Milk & Honey",
+    "desc": "The 24-hour convenience store, 'fluorescent lit from all angles, inside and out', methane torch burning, vehicles arriving at odd hours; a radio show for company, buckets of window fluid, stray shots into the night sky.",
+    "chapters": [
+     "vol5_prelude_arcana_ep14_milk_and_honey"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_one_hundred_places.mp3",
+   "catalog_id": "vol5_pd_one_hundred_places",
+   "catalog_title": "One Hundred Places",
+   "drive_path": "public domain and creative commons tunes/Wisp/We Miss You/Myriad.mp3",
+   "file_id": "1tYk9_ZMn72BJBzwv1CoGMgsiLOFLawXC",
+   "ext": "mp3",
+   "title": "Myriad",
+   "artist": "Wisp",
+   "license": "unknown (lean all-rights-reserved)",
+   "source_url": "",
+   "credit": "Myriad — Wisp — unknown (lean all-rights-reserved) — the Wisp discography folder; no licence evidence and the artist has label releases (lean all-rights-reserved)",
+   "flag": "license_check",
+   "why": "A title for a hundred places; looping IDM for animated pages.",
+   "confidence": "low",
+   "catalog_new": {
+    "vol": 5,
+    "title": "One Hundred Places",
+    "desc": "Two found documents: a numbered list of one hundred places ('1 home', '9 an empty lot where we can dream together at last'); a student's Major Arcana field guide left on a park bench, plasteek pages glowing in the rain, menus 'unspooling in an endless loop'.",
+    "chapters": [
+     "vol5_prelude_arcana_ep17_one_hundred_places",
+     "vol5_prelude_arcana_ep21_field_guide"
+    ]
+   }
+  },
+  {
+   "src": "assets/audio/bgm/vol5_pd_sisters_wyrd.mp3",
+   "catalog_id": "vol5_pd_sisters_wyrd",
+   "catalog_title": "Sisters Wyrd",
+   "drive_path": "public domain and creative commons tunes/auboutdufil-archives/496/Damiano_Baldoni_-_Andante_in_re_minore.mp3",
+   "file_id": "1VbWz4ZMc3Y8qGlFwz2_mNYR4tWf73zBZ",
+   "ext": "mp3",
+   "title": "Andante in re minore",
+   "artist": "Damiano Baldoni",
+   "license": "CC (variant unverified)",
+   "source_url": "",
+   "credit": "Andante in re minore — Damiano Baldoni — CC (variant unverified) — via the au bout du fil Creative Commons archive mirror (per-track CC variant is on its release page, not in the Drive)",
+   "flag": "license_check",
+   "why": "Solo classical guitar in D minor for an old-world pilgrim with pack animals. Wisp's 'Witches Winds' (NRTHNDR) is the stranger alternative: wyrd sisters plus the wind.",
+   "confidence": "medium",
+   "catalog_new": {
+    "vol": 5,
+    "title": "Sisters Wyrd",
+    "desc": "A padre on a mountain trail, wind 'fast down the east hill shear', pack animals huffing, holy relics promised to churches, cathedrals and abbeys; scars that burn rainbow hues, eyes that change with what they divine.",
+    "chapters": [
+     "vol5_prelude_arcana_ep20_sisters_wyrd"
+    ]
+   }
   }
  ],
  "unassigned_targets": [
@@ -4998,6 +5928,196 @@
    "license": "all rights reserved",
    "flag": "third_party",
    "why": "third-party (all rights reserved): Peterpan's album Bintang di Surga (commercial). Spare flagged-placeholder source; no better fit than the placed files"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/05-1540300-Oilboy_s Aftersun-Feel the burn.mp3",
+   "file_id": "105YnXpQg9sjt4zPgVpDgemAtvgHJ74dm",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/07-1540301-Oilboy_s Aftersun-Drop da beat.mp3",
+   "file_id": "1VvUVXJMHya3pliOHgdf6sgDignxaapqT",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/01-1540299-Oilboy_s Aftersun-Eat the beat.mp3",
+   "file_id": "1meXVcFa2hsk0rJxvIWAoSTHNypsapuPg",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-176235/08-1540303-Oilboy_s Aftersun-A love bizarre_Instrumental_.mp3",
+   "file_id": "1IxWCM2HNp-Gd5fXH-Cst0GtirtWQJ3gv",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 176235); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-194093/04-1765881-Come Taste The Misery-Ghost Of Love.mp3",
+   "file_id": "1c2oDWnvVs0spqHvjo-dJxlleB90rGJrD",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 194093); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-194093/01-1765875-Come Taste The Misery-Stone Dead Ballerina.mp3",
+   "file_id": "10jUSmk27lBo2iMGfl8x9kIIW0TjCa_Xh",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 194093); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-194093/03-1765880-Come Taste The Misery-Love Is The Last Vampire.mp3",
+   "file_id": "1jDqN2IVPmEYFVfVI1oFZNKgVuOZxE1p1",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 194093); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-194093/05-1765882-Come Taste The Misery-Every Time I Bleed.mp3",
+   "file_id": "1ygQSqRv1IWQDI98u8U7usRScp8O_le8u",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 194093); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/07.mp3",
+   "file_id": "1rE5u71trvOXZP2LHgx4iiXn5tyfTAYzA",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/15.mp3",
+   "file_id": "15UquWRbhPuxdPkmv1Wty9XCSOmB2RWBu",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/09.mp3",
+   "file_id": "11Hb_CPCpwEDtCeWzx07QrU8gQsdnKOP9",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/10.mp3",
+   "file_id": "1suGyTDyLhzFLP7EMNPF1SYDwymmgAEZp",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/03.mp3",
+   "file_id": "1djDs2s3sRQVDVeNQfVvy4fS6pw19_pPi",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/14.mp3",
+   "file_id": "1I4mGhNRZ_k58E4vUsOFJ1RZu3LB11efD",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/11.mp3",
+   "file_id": "1i8kQq9J3lMltFAjkfjymzjn0bP7DSm2J",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/06.mp3",
+   "file_id": "1kwKfhp-_sRyM430kN2ptWp5Mp05m8wti",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/12.mp3",
+   "file_id": "1sVROLpPtmWJiegMDu_u7vX5R48pb_DXR",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/01.mp3",
+   "file_id": "1PFZxy892VDZ9Xn9wGQXp04mO9J2-fyQJ",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/04.mp3",
+   "file_id": "1A70lp_1tQ8UPVHecOh8y0UHMyIJcblUy",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/17.mp3",
+   "file_id": "11IAPNj_A77Rs9PoxIonMo0FXyBw5VbWp",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/16.mp3",
+   "file_id": "1YoOyo113Dz51NisejPqYsC36j66JvcyV",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/05.mp3",
+   "file_id": "1ZapnqSJ-fP3GKyjEbYy4IIdgsDV6ja-e",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/02.mp3",
+   "file_id": "1KKAVA64Y3SoxN7asUtoHQ0jk2nYPmHfy",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/13.mp3",
+   "file_id": "1kKlnMATROaiQlSMgU8zTGZjTVzdl5zhW",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/jamendo-013681/08.mp3",
+   "file_id": "1vvOm2HpbtPNdhvxq6OMa6z4kiwfcZMUy",
+   "license": "CC (Jamendo, variant unverified)",
+   "flag": "license_check",
+   "why": "added 2026-12-18 (Jamendo album 013681); not placed in draft 1 of the beds"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/Disc 02/07 - Like Spinning Plates.mp3",
+   "file_id": "1PwAXxwqUABdp0TtIPgM8JF-tEBacr49n",
+   "license": "all rights reserved",
+   "flag": "third_party",
+   "why": "added 2026-12-18; Radiohead (all rights reserved) — no bed needed it"
+  },
+  {
+   "drive_path": "public domain and creative commons tunes/Disc 02/01 - The Bends.mp3",
+   "file_id": "1oVy2dbXJWAl1huQTZRU3aQNjQh2MHzNo",
+   "license": "all rights reserved",
+   "flag": "third_party",
+   "why": "added 2026-12-18; Radiohead (all rights reserved) — no bed needed it"
   }
- ]
+ ],
+ "beds_note": "(2026-12-18, pass 764) Placements with `catalog_new` are BEDS: new catalog tracks for scenes no track named (music_coverage SILENT). godot/tools/audio/add_pd_beds.py writes their catalog entries; music_pd_pull.py pulls their files like any placement. Chosen from titles, folders and licence notes WITHOUT listening (`confidence`): audition them in the music player and swap any that miss."
 }

@@ -3835,6 +3835,46 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 765: the silent scenes get beds (the Drive's PD / CC folder, round 2).**
+- The user: "More music in the folder." 41 new files: four Jamendo albums
+  (Felted Classics — felt piano; Oilboy's Aftersun — funk / beat
+  instrumentals; Come Taste The Misery — goth rock; an untitled 17-track
+  album 013681) and two Radiohead tracks (third party). Listed read-only
+  through the Drive connector by `createdTime`/`modifiedTime` under the
+  folder; nothing written to the Drive.
+- Pass 756 filled the catalog tracks that had no audio. 102 scenes were
+  still SILENT: no catalog track names them, so the MusicDirector's chapter
+  queue had nothing to play. A BED is a placement that carries
+  `catalog_new` {vol, title, desc, chapters}: one file for a group of silent
+  scenes. `godot/tools/audio/add_pd_beds.py` writes (or updates) its catalog
+  entry (idempotent, marked `pd_bed`, never touches another entry, drops a
+  scene another track already names); `music_pd_pull.py` pulls it like any
+  placement; `music_release_check.py --strip` removes the flagged ones.
+- 36 beds over 87 scenes (vol 1 ch1-8 and the bookends, vol 2's Frank,
+  Drift Wood, the graveyard and the end, vol 3 ch5-7 and Bay Seven, vol 4's
+  drawer, verse, darkroom, posts, zine and standoff, vol 5's prelude
+  episodes), grouped by chapter, place and register and written from the
+  scenes' text. Plus `vol7_werner_theme` ← Felted Classics "The Art of
+  Letting Go Slowly" (the una corda IS the felted piano). Licences: 5 cleared
+  (Monplaisir CC0), 31 + Werner `license_check` (Jamendo, au bout du fil,
+  Wisp, grave-house, ECACL); no third party needed. Oilboy's "A love bizarre"
+  skipped (a cover of someone's song).
+- music_coverage 139 → 88 problems; SILENT 102 → 15. Of the 15: 12 play
+  their own `{"t":"bgm"}` node already (the audit counts only catalog
+  chapters — a false SILENT), 3 are vol4 menus (hub, stories, board gaps).
+- Chosen from titles, folders and licence notes WITHOUT listening: each
+  placement carries `confidence` (1 high, 12 medium, 23 low). Least sure:
+  `vol4_pd_weep_issue_six` (collage under 227 lines of the zine),
+  `vol1_pd_black_lodge` (goth with vocals, wants to be the bar through a
+  door), `vol3_pd_dabney_afternoon`, `vol1_pd_lifelines`, the numbered
+  Monplaisir beds.
+- DRAFT 766+ TARGETS: audition every bed in the music player on the Deck and
+  swap the misses from `unassigned` (668 files); teach music_coverage that a
+  scene's own bgm node scores it; the vol4 menus onto `vol4_xerox_hum`; the
+  untitled Jamendo 013681 album needs its track names (Jamendo's page) before
+  it can be placed; verify each Jamendo licence variant (NC / ND matter for a
+  release).
+
 **2026-12-18 · pass 764: the room is in before it is seen (the card no longer lifts onto the last scene).**
 - The Deck: "Backgrounds from prior scenes are showing after an image of the
   new scene closes and before the new background loads in, often. Feels
