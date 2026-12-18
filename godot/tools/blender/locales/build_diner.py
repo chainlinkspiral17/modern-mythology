@@ -4256,7 +4256,12 @@ def build_wall_decor():
     # Framed photos relocated to the EAST ANNEX PARTITION WALL, facing
     # west into the main dining floor (south wall is now occupied by
     # the riverboat galley line). 5 photos along the upper Y range.
-    for i, fy in enumerate([+1.5, +2.6, +3.7, +4.8, +5.5]):
+    # (2026-12-18, the Deck: pictures "not positioned right at all on the
+    # wall") the second and third hung IN the vestibule arch (y 2.1-3.9,
+    # its lintel from 2.5 m): one in the open air under the lintel, one
+    # across the arch's side. Two now on the wall south of the arch (clear
+    # of the chalkboard), three on the foyer wall north of it.
+    for i, fy in enumerate([+0.9, +1.6, +4.35, +4.95, +5.55]):
         make_box(f"WallPhoto_Frame_{i}",
                  (+4.93, fy, 2.40),
                  (0.04, 0.55, 0.42), COL_PHOTO_FRAME)

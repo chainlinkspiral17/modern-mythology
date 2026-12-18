@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 759: one picture in five frames; the diner's photos off the arch.**
+- The Deck: "repeats of items". Eight sets hung ONE picture in every slot:
+  the diner's five framed photos (a model chapter), the seven squares over
+  the Missing Link's booth, Café Olimpico's five team photos, Dean's five
+  framed photos in the studio, Rick Salazar's six prints on the darkroom
+  line, Nick's pencil faces (4) and machines (5), Chris's two Rangers
+  posters. HeroArt takes a row's `crop` ([u0, v0, u1, v1] inside the fitted
+  frame); every row after the first shows its own 64 % window of the
+  picture (31 rows). Comics in bins, pump and monitor screens, brochures in
+  a rack and a run of gig flyers keep their repeats: that is how those
+  things are.
+- The diner's wall photos: two of the five hung IN the vestibule arch (y
+  2.1-3.9, lintel from 2.5 m): one in the air under the lintel, one across
+  the arch's side. Now two south of the arch (clear of the chalkboard) and
+  three on the foyer wall north of it, builder and rows together. REBUILD
+  diner. (A sweep for other pictures with no wall behind them found only
+  hanging signs, a kiosk sign on its post and a paper bag: as built.)
+- VnArtLookProbe keeps each placement of a slug (`_2`, `_3`… files).
+- TO GENERATE (the user makes them in Hero Studio; the crops stand in until
+  then): a distinct picture for each extra slot. diner_wallphoto ×4 more
+  (old photos of the diner, its regulars, the town), missing_link_interior_photo
+  ×6 (snapshots of the Missing Link's regulars and the road), cafe_olimpico_team_photo
+  ×4 (older team photographs), cedar_tower_ephoto ×4 (Dean at other ages and
+  events), darkroom_dryprint ×5 (Rick's other prints of the same roll),
+  nick_house_drawings_faces ×3, nick_house_drawings_machines ×4,
+  lake_house_poster_rangers_ballpark ×1 (another autographed Rangers poster).
+  Draft 760: write those roster entries (prompts from each set's own prompt,
+  one subject each) so Hero Studio lists them.
+
 **2026-12-18 · pass 758: every post pass leaves the pictures be.**
 (757 is the surface kit's draft 2, running in its own session.)
 - ART CLARITY reached five more passes of the post stack: gauss_blur (the

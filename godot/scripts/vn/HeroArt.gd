@@ -419,6 +419,18 @@ static func _quad(tex: Texture2D, row: Dictionary) -> MeshInstance3D:
 		var sx: float = quad_aspect / img_aspect
 		mat.uv1_scale = Vector3(sx, 1.0, 1.0)
 		mat.uv1_offset = Vector3((1.0 - sx) * 0.5, 0.0, 0.0)
+	# (2026-12-18, the Deck: "repeats of items") a row may show a WINDOW of
+	# its picture, [u0, v0, u1, v1] inside the fitted frame: five frames on
+	# the diner's wall, seven squares over the Missing Link's booth, Rick's
+	# six prints on the line all hung the one photograph. Until each has its
+	# own picture, each shows its own part of the one there is.
+	var crop_v: Variant = row.get("crop", [])
+	if fit != "tile" and typeof(crop_v) == TYPE_ARRAY and (crop_v as Array).size() == 4:
+		var cr: Array = crop_v
+		var s0: Vector3 = mat.uv1_scale
+		var o0: Vector3 = mat.uv1_offset
+		mat.uv1_offset = Vector3(o0.x + s0.x * float(cr[0]), o0.y + s0.y * float(cr[1]), 0.0)
+		mat.uv1_scale = Vector3(s0.x * (float(cr[2]) - float(cr[0])), s0.y * (float(cr[3]) - float(cr[1])), 1.0)
 	mesh.material = mat
 	var mi := MeshInstance3D.new()
 	mi.mesh = mesh

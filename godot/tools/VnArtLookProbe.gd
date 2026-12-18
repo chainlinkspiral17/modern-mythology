@@ -119,7 +119,13 @@ func _ready() -> void:
 			print("[ArtLook] %-28s %-46s burnt %3d%% · bright end %.2f · mean %.2f · lit share %.2f"
 				% [preset, String(a.get("slug", "")), int(frac * 100.0), hi, sum / float(maxi(cnt, 1)), mat.albedo_color.srgb_to_linear().r if mat != null else 1.0])
 			if out_dir != "":
-				img.save_png("%s/%s__%s.png" % [out_dir, preset, String(a.get("slug", ""))])
+				# a slug laid in several places (one picture in five frames) keeps each
+				var shot_path: String = "%s/%s__%s.png" % [out_dir, preset, String(a.get("slug", ""))]
+				var k: int = 1
+				while FileAccess.file_exists(shot_path):
+					k += 1
+					shot_path = "%s/%s__%s_%d.png" % [out_dir, preset, String(a.get("slug", "")), k]
+				img.save_png(shot_path)
 		bg.queue_free()
 		for i in 6:
 			await get_tree().process_frame
