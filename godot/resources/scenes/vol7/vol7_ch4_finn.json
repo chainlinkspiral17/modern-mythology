@@ -34,7 +34,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:dusk][shot:closeup finn][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
+      "text": "[trip:1.2][mood:rain_interior][shot:closeup finn][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/006.mp3"
     },
@@ -283,7 +283,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/045.mp3"
     },
     {
-      "text": "[beat:chill][mood:candlelight_low][shot:insert bowl~]He got up. He lifted the small cedar bowl off the shelf and held it in both hands, and his face did not change but he stood there a long count before he set it back.",
+      "text": "[beat:chill][mood:rain_interior][shot:insert bowl~]He got up. He lifted the small cedar bowl off the shelf and held it in both hands, and his face did not change but he stood there a long count before he set it back.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/046.mp3"
     },
@@ -359,7 +359,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/057.mp3"
     },
     {
-      "text": "[mood:dusk][shot:closeup finn]He did not move. He took the answer in the way he took weather.",
+      "text": "[mood:rain_interior][shot:closeup finn]He did not move. He took the answer in the way he took weather.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/058.mp3"
     },

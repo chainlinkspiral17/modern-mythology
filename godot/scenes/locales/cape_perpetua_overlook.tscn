@@ -347,9 +347,13 @@ metadata/fov = 45.0
 
 ; the room's REVERSE closeup frame, authored by marker_author.py --closeup (2026-09-10)
 ; the far side of the same spot, so two speakers alternate sides
+; (pass 746) from the seaward side of the rail back across Finn's place at it (the boot prints), the wet
+; bench, the salal and the Sitka behind: the crow's side of the shot/reverse (n146 "She was looking at
+; the water" to the crow on the rail). It faced south-east down the spur trail before, so Finn's line
+; at the bluff edge cut to the gravel lot, the parked cars and the spruce skirts seen from under them
 [node name="shot_closeup_person_b" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-4.573, 1.612, -12.575)
-rotation = Vector3(-0.2618, -2.3562, 0.0)
+position = Vector3(-6.000, 1.750, -11.300)
+rotation = Vector3(-0.1000, -1.0940, 0.0)
 metadata/fov = 45.0
 
 ; insert: Finn's phone on the trailhead post, the GPS pin dropped (vol7 interlude II, 2026-10-10)

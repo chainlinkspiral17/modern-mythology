@@ -1736,7 +1736,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "[mood:candlelight_low][shot:closeup tem~]Cabin. In 2049. For three weeks. I would write the word forty or fifty times a day in the margins of whatever else I was writing. I did not, when the writing started, know what cabin.",
+      "text": "[mood:rain_interior][shot:closeup tem~]Cabin. In 2049. For three weeks. I would write the word forty or fifty times a day in the margins of whatever else I was writing. I did not, when the writing started, know what cabin.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_morning/252.mp3"
     },

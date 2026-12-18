@@ -73,8 +73,9 @@ const VIEW_GROUPS := {
 	# (pass 401) TEM'S CABIN TABLE by chapter: each state its own view (twins of
 	# cabin_interior_day / cabin_interior, made by tools/view_twin.py); the
 	# rigs belong to every twin of their hour
-	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away"],
-	"cab_night": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_early", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_four_perch", "cabin_interior_four_crow"],
+	"cab_day": ["cabin_interior_day", "cabin_interior_day_breakfast", "cabin_interior_day_sticks", "cabin_interior_day_arrival", "cabin_interior_day_package", "cabin_interior_day_hexagon", "cabin_interior_day_disc", "cabin_interior_day_headset", "cabin_interior_day_early", "cabin_interior_day_four", "cabin_interior_day_four_crow", "cabin_interior_day_package_open", "cabin_interior_day_package_away",
+		"cabin_interior_early"],   # (pass 746) Tem alone at 12:40 in the rain (ch4_alone n22-37): a day, not the night rig
+	"cab_night": ["cabin_interior", "cabin_interior_marit", "cabin_interior_hexagon", "cabin_interior_piece", "cabin_interior_eddvard", "cabin_interior_three", "cabin_interior_three_dawn", "cabin_interior_four", "cabin_interior_four_perch", "cabin_interior_four_crow"],
 	# (pass 404) the bowls by count (pass 402: none before ch11). Marit's and
 	# the substrate-bowl ch11-ch20; Marina's grandfather's from ch13's night;
 	# Roy's, the notebook and Roy's box ch19-20; the bell-piece ch19-22; ch21
@@ -3224,6 +3225,11 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(0.75, 1.48, 18.30),
 		"camera_rotation": Vector3(-0.092, 0.133, 0.0),
 		"fov": 70.0,
+		# (pass 746) a closed cargo bay: the station's open-air ambient (0.70 warm white) filled it
+		# edge to edge, every wall the same flat cream ("Diego closes his eyes. He sleeps.", ch6_boyd
+		# n34, read as a lit box). The day comes in at the windshield and the rear-door glass; the
+		# ambient is what is left of it in a steel box, and the dome lamp is the warm one
+		"env": {"ambient_color": Color(0.74, 0.76, 0.80, 1), "ambient_energy": 0.30},
 		"suppress_input": true,
 	},
 	"sam_bedroom": {
@@ -4949,9 +4955,12 @@ const CAMERA_PRESETS := {
 		"camera_rotation": Vector3(-0.04, -0.896, 0.0),
 		"fov": 56.0,
 		# (pass 62) ch3 Cosmic Comics' lot by day on the night sky added to the road set
+		# (pass 746) ambient 0.90 → 0.55: under the Texas sun the lot read through a grey veil,
+		# the shadow under a truck at half the lit asphalt and the sedan's shaded flank one flat
+		# grey. The sun (1.1) models now; the shade is the sky's, darker and a little blue
 		"env": {"sky_top": Color(0.40, 0.56, 0.80, 1), "sky_horizon": Color(0.84, 0.86, 0.84, 1),
 			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
-			"ambient_color": Color(0.82, 0.82, 0.80, 1), "ambient_energy": 0.90, "fog_color": Color(0.80, 0.82, 0.80, 1)},
+			"ambient_color": Color(0.76, 0.80, 0.86, 1), "ambient_energy": 0.55, "fog_color": Color(0.80, 0.82, 0.80, 1)},
 		"suppress_input": true,
 		"far": 1350.0,   # (2026-10-31) its far scenery stood past the 200 m default
 	},
@@ -6579,6 +6588,13 @@ const CAMERA_PRESETS := {
 	"cabin_interior_early": {
 		# (pass 402) the cabin at night before ch11: no carved bowl on the table.
 		# vol 7 ch4, Tem alone.
+		# (pass 746) NOT AT NIGHT: "She got to the cabin at twelve-forty" (ch4_alone
+		# n22), "She made coffee at one and drank it at the table. Through the south
+		# window the rain came down through the cedars" (n26), and Finn's truck at
+		# two-twenty (ch4_finn n6). It played on the night rig (cab_night: moon key,
+		# dark sky) under candlelight_low. Now in cab_day with ch4_finn's overcast
+		# sky (cabin_interior_day_package) under rain_interior: the stove she relights
+		# and the kerosene lamp are the room's warm light, the four windows its grey.
 		"scene": "res://scenes/locales/cabin_interior.tscn",
 		"requires_glb": "res://assets/3d/locales/cabin_interior.glb",
 		# SURVEYED 2026-07-12: old vantage sat blender y=-0.5 OUTSIDE
@@ -6592,6 +6608,10 @@ const CAMERA_PRESETS := {
 		"camera_origin": Vector3(0.3, 1.62, -0.9),
 		"camera_rotation": Vector3(-0.04, 0.35, 0.0),
 		"fov": 62.0,
+		"env": {"sky_top": Color(0.52, 0.58, 0.66, 1), "sky_horizon": Color(0.80, 0.82, 0.84, 1),
+			"ground_horizon": Color(0.42, 0.44, 0.38, 1), "ground_bottom": Color(0.18, 0.20, 0.16, 1),
+			"ambient_color": Color(0.74, 0.80, 0.88, 1), "ambient_energy": 1.60, "fog_color": Color(0.70, 0.74, 0.78, 1)},
+		"style_pack": "raw_observation",
 		"suppress_input": true,
 	},
 	"cabin_interior_piece": {

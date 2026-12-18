@@ -123,7 +123,7 @@
       "t": "bg"
     },
     {
-      "text": "[mood:candlelight_low][shot:establish][air:rain]The wood stove had been out since Thursday evening. The cabin was at fifty-eight by the thermometer above the door.",
+      "text": "[mood:rain_interior][shot:establish][air:rain]The wood stove had been out since Thursday evening. The cabin was at fifty-eight by the thermometer above the door.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_alone/024.mp3"
     },

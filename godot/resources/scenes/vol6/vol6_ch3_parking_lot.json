@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_away 0.35 @15%]Sam gets into the Corolla. She pulls out. She does not look at the sedan as she passes. In the rearview, just before she turns onto Linden, she sees the sedan pull out behind her.",
+      "text": "[shot:establish][sfx:vn_pull_away 0.35 @15%]Sam gets into the Corolla. She pulls out. She does not look at the sedan as she passes. In the rearview, just before she turns onto Linden, she sees the sedan pull out behind her.",
       "voice": "assets/audio/voice/vol6_ch3_parking_lot/008.mp3"
     },
     {

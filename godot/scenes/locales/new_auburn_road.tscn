@@ -488,9 +488,12 @@ metadata/fov = 50.0
 
 ; ── new_auburn_road presets' inserts (2026-09-03) ──
 ; insert: the white sedan in the front lot, the Chronicle lanyard on the dash
+; (pass 746) from the sun's side, off its right front: the sunlit flank, the shaded nose and the
+; tablet's glow on the windshield rake ("She is reading something on a tablet", ch3_parking_lot n6).
+; It stood 4 m off the west flank, the side away from the sun, and the frame was a flat grey door
 [node name="shot_insert_sedan" type="Marker3D" parent="." groups=["vn_shot"]]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.0, 1.6, -44.0)
-rotation = Vector3(-0.2138, -1.4049, 0.0)
+position = Vector3(31.200, 1.550, -48.000)
+rotation = Vector3(-0.1050, 2.3110, 0.0)
 metadata/fov = 42.0
 
 ; insert: the white unmarked van three cars ahead through the easing storm

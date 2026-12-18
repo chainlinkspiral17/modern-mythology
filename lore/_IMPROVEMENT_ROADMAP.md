@@ -3835,6 +3835,52 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 746: Tem's noon in the rain; the sedan from the sun's side.**
+- vol 7 ch4_alone: "She got to the cabin at twelve-forty", coffee "at one",
+  the rain through the south window. It played on the NIGHT rig
+  (`cabin_interior_early` sat in cab_night: the moon key, a dark sky) under
+  candlelight_low, a red-and-black room at noon. The view moves to cab_day
+  with ch4_finn's overcast sky; n24 → rain_interior. ch4_finn (Finn at
+  2:20, "The rain on the roof did not change", gone at 5:12) n6 / n46 / n58
+  were dusk, candlelight_low, dusk → rain_interior: one light from Tem's
+  arrival to Finn's leaving. ch1_morning n252 (Tem's "Cabin. In 2049" at
+  mid-morning, rain) candlelight_low → rain_interior.
+- Cape Perpetua: `shot_closeup_person_b` (ch12_morning n146, Finn to the crow
+  on the rail: "She was looking at the water") faced south-east down the
+  spur trail: the gravel lot, the parked cars, the spruce skirts from under.
+  Now from the seaward side of the rail back across his place, the wet
+  bench, the salal and the Sitka.
+- New Auburn front lot (vol 6 ch3_parking_lot): the sedan insert stood off
+  the west flank, the side away from the sun (a flat grey door); now off the
+  right front from the sun's side. n8 "Sam gets into the Corolla. She pulls
+  out." cuts to the lot (`[shot:establish]`): the insert had held seven
+  lines, through the drive to the Kwik Stop. The lot's ambient 0.90 → 0.55
+  (cooler): the shade under a truck read at half the lit asphalt.
+- The NexCorp van's cargo bay (ch6_boyd n29-34, ch6_fueling_station n33)
+  gets its own ambient, 0.30 cool: the station's open-air 0.70 lit the
+  closed box edge to edge.
+- ch12_morning n111 "They left at seven-twelve" → day_bright: dawn_warm,
+  cued at 4:42, held the town and the road to 8:18.
+- Read and kept (direction c254-c256): the shuttle bench, the county-line
+  station, the Roberts kitchen, Diego's dock dream, Anita's closeup held
+  through Ben's reply, the Millers' porch, the storm cab, They go inside,
+  the lake dock, Lena at the wall, Lena's studio; the pharmacy office, the
+  skatepark, the Briar Falls dog in red line, the Meadowlark kitchen, the
+  Kowalski yard, the cat on Ben's bed, Jesse leaving the Foxhole, Coach K's
+  room, the coda's papers, the Chief's phone, the package away; the club
+  street, Joanna at the post office, the Millers' doorway, Ben's alarm, the
+  storm two-lane, the cathedral at night, the Pit Stop booth, the rail
+  crow, Kai's decks.
+- DRAFT 747+ TARGETS: Finn's Toyota cab (cabin_road_truck_*) reads night at
+  7:30 in the rain whatever the mood: the roof shades the overcast key and
+  nothing fills the cab. The front lot's establish looks out onto an empty
+  plain (the storefront is behind the camera; a reverse from the lot's east
+  side holds a stucco block with one door: the Cosmic Comics face is not
+  built), and new_auburn_road's glow over a bright sky veils the far lot.
+  Cape Perpetua's Sitka read as umbrellas from eye height (make_conifer's
+  skirt). The Chief's desk lamp: its base glows orange (the omni at the
+  shade, the base inside its range).
+
 **2026-12-18 · pass 745: Diego asleep by day; a lesson on style packs.**
 - vol 6 ch17_porch n71, the Friday-morning roll call: "Diego, who had
   gotten home at eight thirty [from the night shift] and had eaten eggs
