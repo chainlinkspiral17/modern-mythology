@@ -53,12 +53,49 @@ def target(p):
 
 def credits_text(p):
     lines = [p.get("credit") or "%s — %s" % (p.get("title", "?"), p.get("artist", "?")),
-             "licence: %s" % p.get("license", "unknown")]
+             "licence: %s" % p.get("license", "unknown"),
+             "drive file: %s" % p.get("file_id", "?")]
     if p.get("source_url"):
         lines.append("source: %s" % p["source_url"])
     if p.get("flag", "none") != "none":
         lines.append("PLACEHOLDER (%s): not for a release build — music_release_check.py strips it" % p["flag"])
     return "\n".join(lines) + "\n"
+
+
+def pulled_id(dest):
+    """The Drive file id a pull wrote next to dest ("" if none recorded)."""
+    try:
+        for line in open(dest + ".credits.txt", encoding="utf-8"):
+            if line.startswith("drive file: "):
+                return line[len("drive file: "):].strip()
+    except OSError:
+        pass
+    return ""
+
+
+def current(p, dest):
+    """Is the file at dest this placement's file? (2026-12-18) A placement can be
+    REPLACED (another file for the same catalog slot): its file_id changes, and the
+    old pull must go. Pulls before that recorded no id; for those, a placement that
+    names `replaced_from` is stale, any other is current."""
+    if not os.path.exists(dest):
+        return False
+    got = pulled_id(dest)
+    if got:
+        return got == p.get("file_id")
+    return not p.get("replaced_from")
+
+
+def clear_siblings(p, dest):
+    """A replacement with another extension (.mp3 → .ogg) would leave the old file
+    at the same stem, and AudioMgr might play that one. Remove only files THIS tool
+    pulled (they have a .credits.txt) — never a recording at the catalog path."""
+    stem = os.path.splitext(dest)[0]
+    for ext in (".ogg", ".wav", ".mp3"):
+        sib = stem + ext
+        if sib != dest and os.path.exists(sib) and os.path.exists(sib + ".credits.txt"):
+            os.remove(sib)
+            os.remove(sib + ".credits.txt")
 
 
 def main():
@@ -70,7 +107,7 @@ def main():
     rows = data.get("placements", [])
     if a.list:
         for p in rows:
-            have = "have" if os.path.exists(target(p)) else "    "
+            have = "have" if current(p, target(p)) else "    "
             print("%s  %-44s ← %s  [%s%s]" % (have, p["src"], p.get("drive_path", p.get("file_id")), p.get("license", "?"),
                                              "" if p.get("flag", "none") == "none" else ", " + p["flag"]))
         return 0
@@ -82,10 +119,13 @@ def main():
     got = skipped = failed = 0
     for p in rows:
         dest = target(p)
-        if os.path.exists(dest) and not a.force:
+        if current(p, dest) and not a.force:
             skipped += 1
             continue
         os.makedirs(os.path.dirname(dest), exist_ok=True)
+        clear_siblings(p, dest)
+        if os.path.exists(dest):
+            os.remove(dest)                       # a replaced placement: the old take goes
         # drive-read: Drive → this machine's game folder, by file id (the destination is local)
         cmd = [rc, "backend", "copyid", rem, p["file_id"], dest]
         r = subprocess.run(cmd, capture_output=True, text=True)

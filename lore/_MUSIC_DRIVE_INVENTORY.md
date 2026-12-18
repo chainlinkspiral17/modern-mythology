@@ -1576,3 +1576,46 @@ The beds (new catalog tracks for scenes no track named; `catalog_new` in `pd_cc_
 
 Also placed: `vol7_werner_theme` ← Felted Classics, "The Art of Letting Go Slowly" (license_check).
 
+## 10. Round 3 (2026-12-18, pass 769): 610 files, replacements and second tracks
+
+33 new folders under `public domain and creative commons tunes` (Mixgalaxy MIXG007/010/032; Marilyn Roxie, three
+albums; Mystified; Natural Snow Buildings, *Aldebaran*; brevyn, *Short Circuits*; Monplaisir, *Un jour je saurai*
+(CC0); gt390/gt458/gt536 and siro463 netlabel releases; *The Left Hand Of Darkness*, *My Vision In The Bush Of
+Ghosts*, *A Flame Was Behind The Mountain*, O2 Label *Inner World*, rrrrrose azerty, Weakling, Grown-Ups (IA
+uploads); a 70s disco set and Ralph Towner's *Old Friends, New Friends* (commercial, third_party); a raw LP of
+standards; a punk compilation and a comedy set (excluded)). Chosen without listening — audition and swap:
+
+| kind | catalog id | file | flag | confidence |
+|---|---|---|---|---|
+| replace | `vol2_scumm_adlib` | Hidden Area — brevyn | license_check | medium |
+| replace | `vol3_projector_hum` | Snowtape — Marilyn Roxie | license_check | low |
+| replace | `vol3_backyard_night` | Out in the Moonlight — Marilyn Roxie | license_check | medium |
+| replace | `vol3_coast_radio` | Drift Along-Distortion — Marilyn Roxie | license_check | medium |
+| replace | `vol5_whispers_theme` | Into the Mist — brevyn | license_check | medium |
+| replace | `vol5_prelude_low_bar` | Low And Slow — unknown (Low And Slow LP) | license_check | low |
+| replace | `vol4_cabin_hum` | retiens mon souffle — Monplaisir | none | medium |
+| replace | `vol4_city_pulse` | Paranoia — Mystified | license_check | medium |
+| replace | `vol1_pd_sitting_hour` | Potion I — Marilyn Roxie | license_check | low |
+| replace | `vol1_pd_black_lodge` | Silent Nightmare — Sister Soleil | license_check | low |
+| replace | `vol1_pd_lifelines` | The Summer Land — Natural Snow Buildings | license_check | medium |
+| replace | `vol2_pd_frank` | Seagull Room — Marilyn Roxie | license_check | medium |
+| replace | `vol3_pd_bay_seven` | conclure n’est pas un jeu — Monplaisir | none | low |
+| replace | `vol4_pd_drawer_stories` | From Nowhere Into Where — unknown (The Left Hand Of Darkness) | license_check | low |
+| replace | `vol4_pd_darkroom` | Micrographia — unknown (The Left Hand Of Darkness) | license_check | medium |
+| replace | `vol4_pd_crackle_and_static` | Secret Tapes 4 — Mystified | license_check | medium |
+| replace | `vol5_pd_very_bad_idea` | tout ça me perdra — Monplaisir | none | low |
+| replace | `vol5_pd_one_hundred_places` | dot dot dot nothing happens dot dot dot — rrrrrose azerty | license_check | low |
+| new beds | `vol1_pd_trap_afternoon` | Chocobeat — Zipp | license_check | low |
+| new beds | `vol1_pd_joan_dressing` | perdu·e entre tes corps — Monplaisir | none | low |
+| new beds | `vol3_pd_long_goodbye` | tu étais là quand on s'est séparé·e·s; tu as vu dans le reflet de ses larmes — Monplaisir | none | medium |
+| new beds | `vol3_pd_carrier_wave` | SSB 1120 — Mystified | license_check | medium |
+| new beds | `vol3_pd_dance_band_ghosts` | Footloose — Dog On Springs feat. Paul Whiteman | license_check | low |
+| new beds | `vol3_pd_lake_house` | Aquecido — Yokandesh | license_check | low |
+| new beds | `vol3_pd_nick_echo` | un triste écho trop juste — Monplaisir | none | low |
+| new beds | `vol3_pd_earthman_drafts` | Jupiter Rising — PiXtar | license_check | low |
+| new beds | `vol4_pd_daily_dozen` | Daily Dozen — Astat | license_check | low |
+| new beds | `vol4_pd_beach_cove` | The Cove — Marilyn Roxie | license_check | medium |
+| new beds | `vol4_pd_coming_days` | The Shock Of Coming Days — Mystified | license_check | medium |
+| new beds | `vol5_pd_in_flux_hallway` | Off Into the World — brevyn | license_check | low |
+| new beds | `vol5_pd_porch_lounge` | Olive, the Lounge cat — Marilyn Roxie | license_check | low |
+| fill | `vol3_eight_track_twang` | Love Me Tender — unknown (Low And Slow LP) | license_check | low |

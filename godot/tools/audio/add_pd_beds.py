@@ -12,7 +12,8 @@ only ever written by tools — and music_pd_pull.py brings the file to its `src`
     python3 godot/tools/audio/add_pd_beds.py --check    # report what would change, write nothing (exit 1 if any)
 
 Idempotent. An entry it wrote carries "pd_bed": true; it never touches any other entry. A scene already named by
-another catalog track is dropped from a bed's chapters with a warning (one chapter queue per scene). Entries are
+another catalog track is dropped from a bed's chapters with a warning, unless the bed says `"share": true` (a SECOND
+track for a long scene: the chapter queue then alternates them). Entries are
 always-unlocked by hearing them (unlock: heard), like the volume beds. Composer is the file's artist; the credit and
 licence stay in the placements file (music_release_check.py strips flagged ones before an export).
 """
@@ -70,8 +71,9 @@ def main():
     for p in beds:
         want = entry_for(p)
         keep = []
+        share = bool(p["catalog_new"].get("share", False))
         for ch in want["chapters"]:
-            if ch in named:
+            if ch in named and not share:
                 warn.append("%s: %s is already scored by %s — left out" % (want["id"], ch, named[ch]))
             else:
                 keep.append(ch)

@@ -3783,7 +3783,7 @@
   "vol": 1,
   "title": "The Sitting Hour",
   "src": "assets/audio/bgm/vol1_pd_sitting_hour.mp3",
-  "composer": "Wisp",
+  "composer": "Marilyn Roxie",
   "desc": "Faust's apartment, day. The easel, a joint, three elementals posing and heckling ('mad real-life XP'); stoned and sunny, then briefly sacred: 'Everything is born. Everything dies. I welcome what's next.'",
   "unlock": {
    "type": "heard"
@@ -3833,7 +3833,7 @@
   "vol": 1,
   "title": "Black Lodge",
   "src": "assets/audio/bgm/vol1_pd_black_lodge.mp3",
-  "composer": "Come Taste The Misery",
+  "composer": "Sister Soleil",
   "desc": "EXT. the bar, night. Jacob and Emily talking outside, Faust and Wagner on superpowers, skating and flight, until Faust has 'a strange one. About a black lodge. People coming and going.' The bar's music through the door.",
   "unlock": {
    "type": "heard"
@@ -3867,7 +3867,7 @@
   "vol": 1,
   "title": "Lifelines",
   "src": "assets/audio/bgm/vol1_pd_lifelines.mp3",
-  "composer": "grave-house (artist unknown)",
+  "composer": "Natural Snow Buildings",
   "desc": "Dickens Dean's two briefings: the dream bar where he and Joan tell Faust they are all protagonists ('What strange draughts have you concocted...?'), and his club office at night with the t-shirts, the audio communicators and the needles: 'We explore realities close to death, but not quite.'",
   "unlock": {
    "type": "heard"
@@ -3900,7 +3900,7 @@
   "vol": 2,
   "title": "The Pull of the Moon",
   "src": "assets/audio/bgm/vol2_pd_frank.mp3",
-  "composer": "Wisp",
+  "composer": "Marilyn Roxie",
   "desc": "Small Wood: reading Frank's book the night before the hearing; the pier, crab pots and fighting gulls, Frank's litany ('I hate the ocean and the pull of the moon. I hate the tides'); Becca at the car; a dark road; the hearing. Grey sea-town melancholy.",
   "unlock": {
    "type": "heard"
@@ -4034,7 +4034,7 @@
   "vol": 3,
   "title": "Cycle Four Hundred and Twelve",
   "src": "assets/audio/bgm/vol3_pd_bay_seven.mp3",
-  "composer": "Jaunter",
+  "composer": "Monplaisir",
   "desc": "The dome after the rain simulation ends, life support humming; ORACLE-7 on Bay Seven ('In all of them, you don't come back the same person who left'); then the end card of The Earthman Chronicles.",
   "unlock": {
    "type": "heard"
@@ -4074,7 +4074,7 @@
   "vol": 4,
   "title": "Things That Never Were",
   "src": "assets/audio/bgm/vol4_pd_drawer_stories.mp3",
-  "composer": "Wisp",
+  "composer": "unknown (The Left Hand Of Darkness)",
   "desc": "The drawer's long prose: Iris's cast of desert ghosts and Orange Kitty; a Dickens Dean story about his father John and The Timber Grande, a lived-in virtual world; Staturo's collected history of the Tamarin Ocean explorers and the empty, crumbling opalescent cities of Caen.",
   "unlock": {
    "type": "heard"
@@ -4116,7 +4116,7 @@
   "vol": 4,
   "title": "Retinal Burn (Darkroom)",
   "src": "assets/audio/bgm/vol4_pd_darkroom.mp3",
-  "composer": "Wisp",
+  "composer": "unknown (The Left Hand Of Darkness)",
   "desc": "Three drafts of one darkroom poem: cathode rays burning through in three colours, light 'from all stars, mostly just our star', the chemical burn and the trace image, the negative reversed, amber moments in baths of poison.",
   "unlock": {
    "type": "heard"
@@ -4154,7 +4154,7 @@
   "vol": 4,
   "title": "Crackle and Static",
   "src": "assets/audio/bgm/vol4_pd_crackle_and_static.mp3",
-  "composer": "Absconse",
+  "composer": "Mystified",
   "desc": "The dark posts: 'crackle and static tug at my ears. i'm alone in my room'; the six-monthly collapse of stained glass ('all i need is a warm presence near me'); an all-nighter to finish weep (FOR THE FUTURE!) and the nightmare of rusted cruiseliners and a breaching sea turtle.",
   "unlock": {
    "type": "heard"
@@ -4206,7 +4206,7 @@
   "vol": 5,
   "title": "A Very Bad Idea",
   "src": "assets/audio/bgm/vol5_pd_very_bad_idea.mp3",
-  "composer": "Wisp",
+  "composer": "Monplaisir",
   "desc": "Three of the channel's strange ones: five friends very late and very drunk on 'freeing this knowledge for all'; Desmond and Samantha on making a world for yourself ('I'm not a god'); Ravensway's singer who 'moves mountains by song' after the quantum revolution and 'the return of magic'.",
   "unlock": {
    "type": "heard"
@@ -4358,7 +4358,7 @@
   "vol": 5,
   "title": "One Hundred Places",
   "src": "assets/audio/bgm/vol5_pd_one_hundred_places.mp3",
-  "composer": "Wisp",
+  "composer": "rrrrrose azerty",
   "desc": "Two found documents: a numbered list of one hundred places ('1 home', '9 an empty lot where we can dream together at last'); a student's Major Arcana field guide left on a park bench, plasteek pages glowing in the rain, menus 'unspooling in an endless loop'.",
   "unlock": {
    "type": "heard"
@@ -4383,6 +4383,219 @@
   "chars": [],
   "chapters": [
    "vol5_prelude_arcana_ep20_sisters_wyrd"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_trap_afternoon",
+  "vol": 1,
+  "title": "The Proposition · Second Reel",
+  "src": "assets/audio/bgm/vol1_pd_trap_afternoon.mp3",
+  "composer": "Zipp",
+  "desc": "Dickens Dean's proposition on the walk to Jacob's house ('Sounds positively Faustian, no offense John'), then cold coffee at the office and the space fetus.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch5_proposition",
+   "vol1_ch6_debrief"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol1_pd_joan_dressing",
+  "vol": 1,
+  "title": "Wear My Ink · Second Reel",
+  "src": "assets/audio/bgm/vol1_pd_joan_dressing.mp3",
+  "composer": "Monplaisir",
+  "desc": "Afterwards: Joan dressing, her back bare, the coarse brush, 'Goodbye John Faust', then Joan painted charging into battle.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol1_ch7_ink"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_long_goodbye",
+  "vol": 3,
+  "title": "Southbound · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_long_goodbye.mp3",
+  "composer": "Monplaisir",
+  "desc": "The airport hug 'that lasts too long and not nearly long enough', the late flight over towns strung thin along a highway, Terry at the airport: 'he's dying. He's going quickly.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch5_flight"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_carrier_wave",
+  "vol": 3,
+  "title": "The Transmission · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_carrier_wave.mp3",
+  "composer": "Mystified",
+  "desc": "Andy wakes on a cement floor under a single bulb; Ron and Jack prop open the door: 'you want to be a rocket scientist like Jack here'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch9_backward_jaunt"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_dance_band_ghosts",
+  "vol": 3,
+  "title": "Wireless, Pasadena 1945 · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_dance_band_ghosts.mp3",
+  "composer": "Dog On Springs feat. Paul Whiteman",
+  "desc": "1945 Pasadena on foot: newspapers, kites, the buses; a newspaper, a novel and a toy soldier buried by a fence; Ron on the stairs after supper, typing.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch10_notes_from_the_underground",
+   "vol3_ch19_ron_takes_notes"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_lake_house",
+  "vol": 3,
+  "title": "Last Weekend of Summer · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_lake_house.mp3",
+  "composer": "Yokandesh",
+  "desc": "A strip mall on a hot wet summer night, the Peugeot, the bleachers; the dock and the cold lake water, licorice-stick card games, 'the last game we play together this year'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch11_acceptable_losses",
+   "vol3_ch11_acceptable_losses_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_nick_echo",
+  "vol": 3,
+  "title": "Home, Now · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_nick_echo.mp3",
+  "composer": "Monplaisir",
+  "desc": "My wife's question, half the night awake; Nick's printing press in his grandmother's garage, the comic started from Mark's childhood on a sailboat; Tony across the table, 'We are way too quiet.'",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch12_uncle_nick_b"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol3_pd_earthman_drafts",
+  "vol": 3,
+  "title": "Earthman! · Second Reel",
+  "src": "assets/audio/bgm/vol3_pd_earthman_drafts.mp3",
+  "composer": "PiXtar",
+  "desc": "Ron starting The Earthman Chronicles with Betty reading over his shoulder: spider monsters, killer robots, advanced alien cultures, a hero 'a bit like Jack'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol3_ch2_second_set_of_eyes"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_daily_dozen",
+  "vol": 4,
+  "title": "In/Flux · Second Reel",
+  "src": "assets/audio/bgm/vol4_pd_daily_dozen.mp3",
+  "composer": "Astat",
+  "desc": "The teacher's day: kids waiting at the computer lab, the B.U.G. Board's insect stickers, quizzes with no names, lunch with the Royal Tenenbaums soundtrack in the CD-ROM, seventh graders back with 'too much energy'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_story_influx_a",
+   "vol4_story_influx_b",
+   "vol4_story_influx_c"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_beach_cove",
+  "vol": 4,
+  "title": "Low Tide · Second Reel",
+  "src": "assets/audio/bgm/vol4_pd_beach_cove.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "The beach just outside in the southern California heat: Grandma Tulsa, The Sea Shells and the Very Scary Storm Cloud, wet footsteps on the stairs, a jellyfish boy reading a picture book.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_story_workinp"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol4_pd_coming_days",
+  "vol": 4,
+  "title": "Weep (For the Future!) · Second Reel",
+  "src": "assets/audio/bgm/vol4_pd_coming_days.mp3",
+  "composer": "Mystified",
+  "desc": "Issue six: the man in the decommissioned silo, kids with power drills, 'Knowledge for All!' yelled from a window, 'that silly scary paranoia', a movement draining 'their godhead'.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol4_zine"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_in_flux_hallway",
+  "vol": 5,
+  "title": "In/Flux (Prelude) · Second Reel",
+  "src": "assets/audio/bgm/vol5_pd_in_flux_hallway.mp3",
+  "composer": "brevyn",
+  "desc": "The prelude telling of the teacher's day: 'Caution, brains at work', the drama kid in 'Trust me, I'm Irish', sixth graders rushing to lunch 'bouncing off the walls', a boy who never looks up from The Dead Zone.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep02_in_flux"
+  ],
+  "pd_bed": true
+ },
+ {
+  "id": "vol5_pd_porch_lounge",
+  "vol": 5,
+  "title": "The Backyard Dogs · Second Reel",
+  "src": "assets/audio/bgm/vol5_pd_porch_lounge.mp3",
+  "composer": "Marilyn Roxie",
+  "desc": "Clinton and Breaker on the porch with the cooler, circling 'that awful no good world' trying to catch up to them.",
+  "unlock": {
+   "type": "heard"
+  },
+  "chars": [],
+  "chapters": [
+   "vol5_prelude_arcana_ep07_backyard_dogs"
   ],
   "pd_bed": true
  }

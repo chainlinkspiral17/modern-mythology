@@ -3835,6 +3835,41 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 769: the Drive's PD / CC folder, round 3 (610 files): replacements, second tracks.**
+- The user: "lots more music in the folder for inclusion and redistribution
+  as necessary." 610 new files in 33 folders (Mixgalaxy netlabel releases,
+  Marilyn Roxie's three albums, Mystified, Natural Snow Buildings, brevyn,
+  Monplaisir's *Un jour je saurai* (CC0), the gt-catalogue dark-ambient
+  releases, a 70s disco set and an ECM jazz LP (commercial), …), listed
+  read-only by `createdTime`. A punk compilation of offensive titles and a
+  spoken comedy set are recorded as `excluded`.
+- REDISTRIBUTION: 18 placements REPLACED where a new file fits the scenes'
+  text better — the three third-party placeholders (Alphaville, Taproot,
+  Les Marais) and nine Wisp tracks (flagged CC but all-rights-reserved in
+  practice) gone; `vol4_city_pulse` had chill house under a beating in a
+  dumpster (now Mystified, "Paranoia"); the low-confidence beds re-chosen.
+  The replaced files go back on the unassigned list with why.
+- SECOND TRACKS: 13 new beds with `share` for the 16 long scenes (60+
+  lines) that one track scored over and over: the chapter queue now
+  alternates two (add_pd_beds.py `share`). One FILL: vol3_eight_track_twang
+  ← a raw recording of "Love Me Tender" (third_party: the song is under
+  copyright; nothing country in the folder).
+- music_pd_pull.py now records the Drive file id it pulled in the
+  .credits.txt and RE-PULLS a placement whose file changed (a replacement;
+  pulls before this that a placement marks `replaced_from` count as stale),
+  and clears an older pull at the same stem with another extension (only
+  files it pulled itself — never a recording).
+- Licences of the round's picks: 6 CC0 (Monplaisir), 23 license_check
+  (netlabels, IA uploads), 3 third_party (two standards and a cover).
+  Chosen from titles, folders and scene text WITHOUT listening; least sure:
+  `vol5_pd_one_hundred_places` (an unheard bedroom upload), the eight-track
+  fill, `vol5_prelude_low_bar` ("Low And Slow"), `vol3_projector_hum`
+  ("Snowtape"), `vol3_pd_bay_seven`.
+- DRAFT 770+ TARGETS: the user's ear (they will revisit after hearing the
+  tracks in place); the vol4 menus onto `vol4_xerox_hum`; read each
+  netlabel's licence page (NC / ND decide a release); the CC0 alternates the
+  proposal lists for the Felted Classics beds.
+
 **2026-12-18 · pass 767: the line turns the sprinklers on (`[fx:]`), and a render-read batch.**
 - `[fx:name state]`, a new line directive (GameEngine `_cue_fx`; shot_seed's
   regex knows it): a set's own effect switched on the line that tells it.
