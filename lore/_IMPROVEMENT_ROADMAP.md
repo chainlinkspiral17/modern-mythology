@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 762: THE SURFACE KIT, draft 4 (the detail goes on top of the paint) + stronger wear.**
+- The Deck, after pulling draft 3: "the visual filter may be too strong for
+  textures, may need subtle adjustment", then "Maybe bring out the detail on
+  top as an additive."
+- `painted_scene.gdshader` has a new `texture_keep` (0-1.5, default 0.7).
+  What the wash (the Kuwahara brush) flattened, the source's value minus the
+  wash's, clamped to ±0.12 and scaled by exposure, is ADDED over the
+  finished painting, after pigment, layers, paper and margins, so nothing
+  downstream flattens it again. It is zero at colour borders (the bleed's
+  `border` mask), so the brush, the rims and the pencil read as before.
+  `MM_TEXTURE_KEEP=<0..1.5>` overrides it (Background3D) for an A/B. (A first
+  try multiplied the grain back inside the wash; the pigment and paper then
+  flattened it again. On top is right.)
+- Wear default 0.10 → 0.14 (concrete 0.16, tile 0.12, grass / ground 0.18,
+  fabric 0.07, wood / metal 0.08); every wear.jpg re-made.
+- **A correction to passes 757 and 761.** Their "mean pixel change" A/B
+  numbers were mostly run-to-run variation (idle animation, timing): a keep
+  of 0.7 "changed" frames less than 0.4. Measured properly, as high-pass
+  energy (the frame minus its own 3 px blur, the top 60 % of the frame),
+  the textures were not reaching the screen at all: before / draft 2 /
+  draft 3 / stronger wear all sit within ±0.2 (e.g. kitchen 4.40 / 4.31 /
+  4.56 / 4.58). With the detail on top: kitchen 4.58 → 4.96, bungalow 2.86 →
+  3.15, cabin 2.83 → 3.14, diner 3.00 → 3.14, Kwik Stop 7.09 → 7.27, lot
+  2.63 → 2.70 (+3 to +11 %), rising with keep in every frame. The mid band
+  (3-12 px) does not move measurably in any draft: the wear mottle is
+  swamped by object edges there, so its effect is unproven.
+- NEXT (draft 5): (1) the Deck's eye on keep 0.7 (try 1.0; the ±0.12 bound is
+  the guard); (2) mask `texture_keep` to the kit's parts, so faces and hero
+  props aren't sharpened along with the walls. The ART CLARITY mask is
+  a model for that. (3) a measured test for the wear: a flat-wall crop with no
+  edges, or drop the layer if it never shows; (4) still open: export
+  packing, a shingle picture, room remaps, the cabin's stale perf baseline.
+
 **2026-12-18 · pass 761: THE SURFACE KIT, draft 3 (the wear layer: the variation the painter keeps).**
 - Draft 2's finding: the VN painter keeps 0.3-1 m variation and eats the
   1-2 px grain, so most of each photograph never reached the screen. Each

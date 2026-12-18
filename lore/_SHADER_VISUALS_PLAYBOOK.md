@@ -242,6 +242,21 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · put the detail on top of the paint, and measure it right (pass 762)
+
+- A detail that has to survive a painterly post goes in LAST, additively:
+  `col += clamp(luma(src) - luma(kuwahara), ±0.12) * keep * (1 - border)`
+  after every pigment / paper / value step. Multiplied back inside the wash,
+  the later steps flattened it again. Zero at borders keeps the brush look.
+  (The user's call, from the Deck: "bring out the detail on top as an
+  additive.")
+- Mean pixel difference between two renders is NOT a texture metric. An
+  idle animation and timing make runs differ by 1-4 levels, and a stronger
+  setting "changed" less than a weaker one. Measure high-pass energy
+  (frame minus its 3 px blur, crop away the dialogue box) on every set. It
+  showed passes 757 and 761 reached the screen at ±0.2, i.e. not at all,
+  and the additive top layer +3 to +11 %, rising with keep in every frame.
+
 ### 2026-12-18 · feed the painter what it keeps: a wear layer (pass 761)
 
 - The painter's brush keeps 0.3-1 m variation. A second sample of the same
