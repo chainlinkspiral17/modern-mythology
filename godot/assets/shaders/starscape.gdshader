@@ -22,6 +22,10 @@ shader_type canvas_item;
 // design pixels, so a cell / brush / dither keeps its size at 1440p
 global uniform float px_scale;
 
+// (2026-12-18, the Deck: "pictures not being visible") ART CLARITY: where ArtMask marks a
+// picture, the scene under this pass comes back (as in demoscene_post / neon_edge)
+global uniform sampler2D art_mask;
+global uniform float art_keep;
 uniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear;
 
 uniform float strength : hint_range(0.0, 1.0) = 0.0;
@@ -248,5 +252,8 @@ void fragment() {
     // sky_active and sky_mask gate to dark pixels only.
     float final_mask = clamp(total_mask * sky_mask * sky_active * strength, 0.0, 1.0);
     vec3 result = scene_now + paint * final_mask * 4.0;
+    if (art_keep > 0.001) {
+        result = mix(result, scene_now, texture(art_mask, SCREEN_UV).r * art_keep);
+    }
     COLOR = vec4(result, 1.0);
 }

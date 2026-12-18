@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 758: every post pass leaves the pictures be.**
+(757 is the surface kit's draft 2, running in its own session.)
+- ART CLARITY reached five more passes of the post stack: gauss_blur (the
+  `blur` of rain_interior, dream_blur…), old_film (memory_warm's sepia,
+  scratches, vignette), motion_ascii, ascii_directional and starscape (the
+  stars it adds over dark sky). Each now gives back the scene under it
+  where ArtMask marks a picture, as demoscene_post and neon_edge (pass 752)
+  do. A picture under a rain mood was blurred with the room; under a memory
+  it went sepia; the starscape sprinkled stars over dark paintings.
+- vol 7 ch22_portal n60, Tem: "He's been looking at her in this portrait, in
+  this lobby, since 2013": the speakers had sent the camera back to the
+  room, the portrait a thumbnail behind the desk. `[shot:insert photograph]`.
+- Finn's truck cab by day in the rain (cabin_road_truck_*, ch10_cabin n40,
+  ch12_morning n114-120) read as night: the cab fill 0.35 → 1.0, range 2.2 →
+  2.6. The headliner and dash read as grey daylight now; the forest through
+  the glass is still dark (the road's own overcast).
+- Read and kept (direction c265-c267): Em at the driveway, the corkboard
+  flyer panel, the Gas & Go, the strip mall at midnight, El Rancho, Maya's
+  floor, Sam's room at night, the courtroom, the Tideline pool, the bakery's
+  back door, Tem's bed, Petra's float; the editing suite, the newspaper
+  office, St. Jude's, the Henderson porch at night, the Centro lot, Mrs
+  Ramos's kitchen, Ben's cab, the Kowalski kitchen at night, the bakery
+  ovens (no rings now), the leaving crowd, the studio, ChillWave; the
+  Houston park, the bar at night, Little Switzerland, the cedar route, the
+  Foxhole check, Diego's blackout, the Pit Stop office, the Sunday cut,
+  Finn's stick, the piece by candle.
+- DRAFT 759+ TARGETS: Finn's apartment's person closeup (ch9_evening n26) is a
+  flat cream wall and a doorway at dusk; the bungalow side table stands in
+  the bathroom door's gap (move it with everything on it: tape, marker, the
+  Whispers script page, the tarot spread, and their markers).
+
 **2026-12-18 · pass 756: the Drive's PD / CC music in the silent scenes.**
 - The user: "more music in the public domain and creative commons folder on
   the drive. feel free to assign and incorporate into the visual novel." The
