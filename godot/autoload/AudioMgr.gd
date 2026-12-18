@@ -1034,6 +1034,12 @@ func voice_length() -> float:
 	return maxf(_voice.stream.get_length(), 0.0)
 
 
+## The take's speech: its length less the silence the survey measured at
+## its end (voice_levels.json). The text is paced to this (GameEngine).
+func voice_speech_length() -> float:
+	return maxf(voice_length() - _voice_tail_s, 0.0)
+
+
 func voice_position() -> float:
 	if not _voice.playing:
 		return 0.0

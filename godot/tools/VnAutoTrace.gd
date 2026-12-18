@@ -104,6 +104,9 @@ func _run() -> void:
 	_running = true
 
 
+var _was_typing: bool = false
+
+
 func _row(ev: String, detail: String, idx: int) -> void:
 	_rows.append("%.3f\t%d\t%s\t%s" % [_t, idx, ev, detail])
 
@@ -131,6 +134,16 @@ func _process(delta: float) -> void:
 		_row("v_end", "", _last_idx)
 	_was_voice = playing
 	_last_stream = stream if playing else null
+	# (2026-12-18) when the page's letters are all out: the text follows the
+	# voice (GameEngine._pace_page_to_voice), so "typed" lands near the voice's
+	# end, not a third of the way in
+	var dlg: Node = _eng.get("_dlg")
+	var typing: bool = dlg != null and dlg.visible and bool(dlg.call("is_typing"))
+	if typing and not _was_typing:
+		_row("type_start", "", idx)
+	elif _was_typing and not typing:
+		_row("typed", "", idx)
+	_was_typing = typing
 	_watch_sfx(idx)
 	if _args.has("levels"):
 		# which bus is carrying the bed: the loudest peak on each, once a second

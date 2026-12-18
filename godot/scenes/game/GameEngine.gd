@@ -3592,6 +3592,7 @@ func _play_line_voice(n: Dictionary) -> void:
 	_voice_hold_s = 0.0
 	if hold > 0.0 and _s(n, "voice") != "":
 		# a `pre` cue: the sound has the room to itself first
+		_dlg.call("hold_reveal")       # and the page's letters wait for the voice
 		_voice_pending = true
 		_line_has_voice = false
 		var serial: int = _voice_pend_serial
@@ -3624,6 +3625,7 @@ func _start_line_voice(n: Dictionary) -> void:
 		_vspan_cum = PackedFloat32Array([1.0])
 	_sfx_schedule_pending(n, _line_has_voice)
 	if src == "":
+		_pace_page_to_voice()   # a later page of a reading types at the voice's pace
 		return          # a later page of a reading, or an unvoiced line
 	var first: int = _node_idx - 1
 	_vspan_first = first
@@ -3658,6 +3660,34 @@ func _start_line_voice(n: Dictionary) -> void:
 	_vspan_cum.resize(k + 1)
 	for i in k + 1:
 		_vspan_cum[i] = cum[i] / cum[k]
+	_pace_page_to_voice()
+
+
+## THE TEXT FOLLOWS THE VOICE (2026-12-18). The page on the plate is typed
+## over the part of the take that speaks it — from where the voice is now to
+## the page's end by characters spoken (the page turns use the same shares)
+## — finishing a little ahead (REVEAL_LEAD) so the eye leads the ear. It
+## typed at the reader's setting, two to three times the speech, and a voiced
+## page sat whole on the plate while the voice was still a third in.
+const REVEAL_LEAD := 0.88
+
+
+func _pace_page_to_voice() -> void:
+	if OS.has_environment("VOICE_PACE_OFF"):
+		return              # an A/B in the auto-play trace
+	if _dlg == null or not bool(_dlg.call("is_typing")) or not AudioMgr.is_voice_playing():
+		return
+	var cur: int = _node_idx - 1
+	if cur < _vspan_first or cur > _vspan_last or cur - _vspan_first >= _vspan_cum.size():
+		return
+	var speech: float = AudioMgr.voice_speech_length()
+	if speech <= 0.0:
+		return
+	var end_t: float = speech * _vspan_cum[cur - _vspan_first]
+	var left: float = end_t - AudioMgr.voice_position()
+	if left < 0.25:
+		return              # the voice is already past this page: the setting's pace
+	_dlg.call("pace_reveal", left * REVEAL_LEAD)
 
 
 ## Characters a voice speaks: the text without its [directives] and marks.

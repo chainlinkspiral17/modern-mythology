@@ -48,6 +48,15 @@ var _char_idx:   int    = 0
 var _char_timer: float  = 0.0
 var _typing:     bool   = false
 var _cursor_t:   float  = 0.0
+# THE TEXT FOLLOWS THE VOICE (2026-12-18, the Deck: "the text jumps ahead of
+# the narration/speech very quickly and is jarring"). The type ran at the
+# reader's setting (normal 28 ms a letter, ~30 letters a second with its
+# stops) and a voice speaks 11-15: a voiced page was all on the plate by the
+# time the voice was a third into it, and the next page did it again.
+# GameEngine paces a voiced page to its share of the take (pace_reveal), and
+# holds it while a `pre` sound has the room before the voice (hold_reveal).
+var _pace_base:   float = -1.0     # seconds per letter for this page; < 0: the setting's
+var _reveal_held: bool  = false
 
 const CURSOR_CHAR := "▼"
 
@@ -346,7 +355,31 @@ func is_typing() -> bool:
 	return _typing
 
 
+## The page waits, letterless, for a voice that has not begun (a `pre` sound
+## has the room first). pace_reveal lets it go.
+func hold_reveal() -> void:
+	if _typing:
+		_reveal_held = true
+
+
+## The rest of this page is typed over `seconds` — the voice's time for it —
+## with the stops' proportions kept (a full stop still holds longest).
+func pace_reveal(seconds: float) -> void:
+	_reveal_held = false
+	if not _typing:
+		return
+	var vis: String = _visible_text(_full_text)
+	var units: float = 0.0
+	for i in range(_char_idx, vis.length()):
+		units += _pause_mult_char(vis[i])
+	if units <= 0.0 or seconds <= 0.0:
+		return
+	_pace_base = seconds / units
+	_char_timer = minf(_char_timer, _pace_base)
+
+
 func finish_typing() -> void:
+	_reveal_held = false
 	if not _typing:
 		return
 	_typing        = false
@@ -740,6 +773,8 @@ func _start_type(text: String) -> void:
 	_char_idx   = 0
 	_typing     = true
 	_char_timer = 0.0
+	_pace_base  = -1.0
+	_reveal_held = false
 	_cursor.visible = false
 	# THE REVEAL (2026-11-10): the body holds the WHOLE line from the first
 	# character and shows it a character at a time (visible_characters,
@@ -854,8 +889,12 @@ func _process(delta: float) -> void:
 		# rate's: FAST (10 ms) could not beat 16.7 ms at 60 fps, and a heavy
 		# set at 30 fps typed every speed at 33 ms.
 		var base := Settings.get_char_delay_ms() / 1000.0
+		if _pace_base > 0.0:
+			base = _pace_base          # the voice's pace (pace_reveal)
 		var total: int = _count_visible(_full_text)
 		var steps: int = 0
+		if _reveal_held:
+			total = _char_idx          # a voice not begun: nothing is typed yet
 		while _char_timer <= 0.0 and _char_idx < total:
 			steps += 1
 			_char_idx += 1
@@ -864,7 +903,9 @@ func _process(delta: float) -> void:
 			# Sentence stops hold longest, clause marks hold a little;
 			# everything scales off the user's char-delay setting.
 			_char_timer += base * _pause_mult_after(_substr_visible(_full_text, _char_idx))
-		if steps > 0:
+		if _reveal_held:
+			_char_timer = maxf(_char_timer, 0.0)
+		elif steps > 0:
 			_char_timer = maxf(_char_timer, -base)      # a hitch does not bank a burst
 			_body.visible_characters = _char_idx
 			if _char_idx >= total:
@@ -884,7 +925,10 @@ func _process(delta: float) -> void:
 func _pause_mult_after(shown: String) -> float:
 	if shown.is_empty():
 		return 1.0
-	var c: String = shown[shown.length() - 1]
+	return _pause_mult_char(shown[shown.length() - 1])
+
+
+func _pause_mult_char(c: String) -> float:
 	match c:
 		".", "!", "?":
 			return 7.0
@@ -947,6 +991,21 @@ func _substr_visible(text: String, n: int) -> String:
 		count += 1
 		i     += 1
 	return text.substr(0, i)
+
+
+## The letters a reader sees: the text without its markup.
+func _visible_text(text: String) -> String:
+	var out: String = ""
+	var i := 0
+	while i < text.length():
+		if text[i] == "[":
+			var end: int = _tag_end(text, i)
+			if end != -1:
+				i = end
+				continue
+		out += text[i]
+		i += 1
+	return out
 
 
 func _count_visible(text: String) -> int:

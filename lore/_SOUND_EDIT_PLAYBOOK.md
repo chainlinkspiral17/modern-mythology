@@ -73,6 +73,13 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
    the whole line and the typewriter is still typing, the typing is
    finished at once and the pause starts from the last word.
 
+5b. **The text follows the voice** (2026-12-18, the Deck: "the text jumps
+   ahead of the narration/speech very quickly and is jarring"). A voiced
+   page types over the part of the take that speaks it, finishing a little
+   ahead (GameEngine `_pace_page_to_voice`, `REVEAL_LEAD` 0.88); a `pre`
+   sound holds its letters until the voice begins. The trace's `typed` row
+   measures it: 0.38 of the spoken line before, 0.83 after.
+
 6. **One dismissal per card, one continue per node.** Anything that can
    be dismissed two ways (a timer and a key, a timer and auto-play) must
    disarm the other way when one fires. A second continue skips a line
