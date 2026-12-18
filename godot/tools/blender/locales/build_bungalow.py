@@ -1791,8 +1791,9 @@ def build_packing_dressing():
         make_box(f"LR_Frame_{i}", (-2.42 + i * 0.035, 2.30 + i * 0.06, 0.28),
                  (0.03, 0.42 - i * 0.06, 0.55 - i * 0.08),
                  (0.30 + i * 0.05, 0.24 + i * 0.04, 0.18, 1.0))
-    # Rolled rug leaning in the SW corner
-    make_cyl("LR_RolledRug", (-2.35, 0.32, 0.65), 0.11, 1.3,
+    # Rolled rug leaning in the SW corner (2026-12-18: into the corner and
+    # 1.1 m, clear of the first poster's lower edge at 1.18)
+    make_cyl("LR_RolledRug", (-2.36, 0.20, 0.55), 0.11, 1.1,
              (0.46, 0.34, 0.24, 1.0), segments=8)
     # Packing tape roll + marker on the side table
     make_cyl("LR_TapeRoll", (-2.25, 1.72, 0.67), 0.06, 0.04, tape, segments=8)
@@ -1804,9 +1805,9 @@ def build_packing_dressing():
     # (2026-12-18, the Deck: "pictures not being visible") at (-2.3, 0.9) it
     # stood 13 cm off the west wall square in front of Elicia's two film
     # posters (y 0.52-0.98 and 1.15-1.55): its shade and pole crossed both,
-    # in the room and in the LOOK. South of the chair now, by the front
-    # window, clear of the posters and of the rolled rug in the corner.
-    lx, ly = -2.05, 0.30
+    # in the room and in the LOOK. Behind the chair's NW corner now, half a
+    # metre off the wall, clear of the posters and short of the side table.
+    lx, ly = -1.88, 1.44
     make_lathe("LR_FloorLamp2_Base", (lx, ly, 0.0), [(0.16, 0.0), (0.16, 0.03), (0.07, 0.05), (0.022, 0.06), (0.02, 0.08)], (0.20, 0.18, 0.16, 1.0), segments=10)
     make_cyl("LR_FloorLamp2_Pole", (lx, ly, 0.76), 0.02, 1.36,
              (0.26, 0.22, 0.18, 1.0), segments=6)
@@ -1875,10 +1876,17 @@ def build_filmmaker_dressing():
     make_cyl("StringLight_Hook_0", (-2.42, 0.35, 2.32), 0.006, 0.07, (0.30, 0.30, 0.32, 1.0), segments=4, axis='X')
     make_cyl("StringLight_Hook_1", (-2.38, 2.90, 2.32), 0.006, 0.10, (0.30, 0.30, 0.32, 1.0), segments=4, axis='Y')
     # ── Two film posters on the bathroom partition (east face) ──
+    # (2026-12-18, the Deck: "those posters aren't positioned right at all
+    # on the wall") the partition (Wall_NS_Bath) runs y 0-1.5, its face clear
+    # from the south wall's 0.10; the second poster ran to 1.55, past the
+    # wall's end into the bathroom door's gap, the first hung lower than the
+    # second, and the floor lamp stood in front of both. Now both inside the
+    # face with their tops level at 1.92 m, a hand's gap between them, the
+    # lamp behind the chair and the rolled rug in the corner.
     posters = [
-        (0.75, 1.45, 0.46, 0.66, [(0.16, 0.10, 0.22, 1.0), (0.72, 0.30, 0.20, 1.0),
+        (0.52, 1.55, 0.46, 0.66, [(0.16, 0.10, 0.22, 1.0), (0.72, 0.30, 0.20, 1.0),
                                   (0.88, 0.78, 0.52, 1.0)]),
-        (1.35, 1.30, 0.40, 0.58, [(0.10, 0.16, 0.20, 1.0), (0.30, 0.55, 0.60, 1.0),
+        (1.10, 1.63, 0.40, 0.58, [(0.10, 0.16, 0.20, 1.0), (0.30, 0.55, 0.60, 1.0),
                                   (0.85, 0.85, 0.80, 1.0)]),
     ]
     for pi, (py, pz, w, h, cols) in enumerate(posters):
