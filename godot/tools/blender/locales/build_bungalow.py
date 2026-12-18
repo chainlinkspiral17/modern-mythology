@@ -1801,10 +1801,16 @@ def build_packing_dressing():
     # Floor lamp beside the chair (glow = FloorLampGlow in the tscn)
     # (draft N+1: its own names — it shared LR_FloorLamp_* with the
     # chair's lamp — and a profile)
-    make_lathe("LR_FloorLamp2_Base", (-2.3, 0.9, 0.0), [(0.16, 0.0), (0.16, 0.03), (0.07, 0.05), (0.022, 0.06), (0.02, 0.08)], (0.20, 0.18, 0.16, 1.0), segments=10)
-    make_cyl("LR_FloorLamp2_Pole", (-2.3, 0.9, 0.76), 0.02, 1.36,
+    # (2026-12-18, the Deck: "pictures not being visible") at (-2.3, 0.9) it
+    # stood 13 cm off the west wall square in front of Elicia's two film
+    # posters (y 0.52-0.98 and 1.15-1.55): its shade and pole crossed both,
+    # in the room and in the LOOK. South of the chair now, by the front
+    # window, clear of the posters and of the rolled rug in the corner.
+    lx, ly = -2.05, 0.30
+    make_lathe("LR_FloorLamp2_Base", (lx, ly, 0.0), [(0.16, 0.0), (0.16, 0.03), (0.07, 0.05), (0.022, 0.06), (0.02, 0.08)], (0.20, 0.18, 0.16, 1.0), segments=10)
+    make_cyl("LR_FloorLamp2_Pole", (lx, ly, 0.76), 0.02, 1.36,
              (0.26, 0.22, 0.18, 1.0), segments=6)
-    make_lathe("LR_FloorLamp2_Shade", (-2.3, 0.9, 1.44), [(0.10, 0.0), (0.16, 0.24), (0.0, 0.24)], (0.88, 0.76, 0.52, 1.0), segments=12)
+    make_lathe("LR_FloorLamp2_Shade", (lx, ly, 1.44), [(0.10, 0.0), (0.16, 0.24), (0.0, 0.24)], (0.88, 0.76, 0.52, 1.0), segments=12)
 
 
 

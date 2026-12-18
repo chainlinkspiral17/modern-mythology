@@ -695,7 +695,42 @@ func _start_drift(drift: bool) -> void:
 			_drift_floor = cam.fov * DRIFT_MIN_RATIO
 
 
+## THE LOOK SEES THE PICTURE (2026-12-18, the Deck: "pictures not being
+## visible"). A picture's frame is cut square to it from up to 3.2 m off, and
+## whatever stands in that air is in the shot: Elicia's floor lamp's two shades
+## and a box stood across both of her bedroom posters. While the camera holds
+## the picture, its near plane sits just short of it, so nothing between the
+## lens and the wall is drawn; any move off that pose puts the near plane back.
+var _base_near: float = -1.0
+var _art_near_eye: Vector3 = Vector3.INF
+
+
+func _art_near_on(cam: Camera3D, p: Dictionary) -> void:
+	var quad: MeshInstance3D = p.get("quad", null)
+	if cam == null or quad == null or not is_instance_valid(quad):
+		return
+	if _base_near < 0.0:
+		_base_near = cam.near
+	var size: Vector2 = p.get("size", Vector2.ONE)
+	var dist: float = cam.global_position.distance_to(quad.global_position)
+	# the picture's nearest corner, seen a little off square, and a margin for
+	# its frame, its pins and the stand-in's lip
+	var reach: float = maxf(size.x, size.y) * 0.5 * sin(absf(ART_YAW) + absf(ART_PITCH) + 0.05)
+	cam.near = maxf(_base_near, dist - reach - 0.18)
+	_art_near_eye = cam.global_position
+
+
+func _art_near_off(cam: Camera3D) -> void:
+	_art_near_eye = Vector3.INF
+	if cam != null and is_instance_valid(cam) and _base_near >= 0.0:
+		cam.near = _base_near
+
+
 func _process(delta: float) -> void:
+	if _art_near_eye != Vector3.INF:
+		var acam: Camera3D = _art_cam()
+		if acam == null or acam.global_position.distance_to(_art_near_eye) > 0.02:
+			_art_near_off(acam)        # the camera has left the picture
 	if _pending_shot != "":
 		_try_apply_shot()
 	if not _pending_ops.is_empty():
@@ -1019,6 +1054,7 @@ func _save_frame(cam: Camera3D) -> Dictionary:
 func _restore_frame(saved: Dictionary) -> void:
 	ArtMaskScript.focus_target = 0.0
 	var cam: Camera3D = _art_cam()
+	_art_near_off(cam)
 	if cam == null or saved.is_empty():
 		return
 	cam.global_transform = saved["xf"]
@@ -1036,6 +1072,7 @@ func cut_to_art(p: Dictionary, with_text: bool = false) -> bool:
 		return false
 	cam.global_transform = _art_pose(p, cam, with_text)
 	cam.fov = ART_FOV
+	_art_near_on(cam, p)
 	cam.make_current()
 	# (2026-11-09) the picture in focus: fully clear, the room steps back
 	ArtMaskScript.focus_target = 1.0
@@ -1099,6 +1136,14 @@ func consider_line(text: String, kind: String, cued: bool, speaker: String = "")
 		if _arrival_lines > ARRIVAL_WINDOW:
 			_arrival_lines = -1
 	if cued or kind != "narrate" or _art_cooldown > 0 or not _still_list.is_empty():
+		return
+	# (pass 750) A HELD INSERT IS NOT STOLEN. vol 6 ch23_sunday n100 cuts to
+	# Anita's phone on the yard table for "The picture, at four eleven, is
+	# taken by Maya"; n101 "The picture is, by Maya's framing, slightly
+	# off-center" named the porch's framed print and the camera left the
+	# phone for a picture on the wall. While the author's insert still
+	# holds, the line is about it.
+	if _insert_left > 0:
 		return
 	var words: PackedStringArray = _line_words(text)
 	if words.is_empty():

@@ -14556,7 +14556,7 @@
       "prompt": "Straight-on face of a hand-painted wooden sign over the screen door of Frog Knows Best, a small tin-roofed roadside aquarium and bait shop on stilts at the east edge of a Louisiana bayou town. A fat, smug, grinning bullfrog painted in leaf green (RGB 77,158,77) with big cream-white eyes, lounging, with folk-art brushwork, on a sun-bleached plank board; underneath in hand-lettered cream capitals FROG KNOWS BEST and smaller AQUARIUM · BAIT. Chipped paint, weathered grey wood at the edges, rusty nail heads. Landscape format, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read: builder 'Painted frog above the door (small green box with eyes)' + arcana locales doc shop name. The Frog is a canon character (vol5 ch20-21); lettering arrangement invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read: builder 'Painted frog above the door (small green box with eyes)' + arcana locales doc shop name. The Frog is a canon character (vol5 ch20-21); lettering arrangement invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck) the stand-in's two eyes (World_FrogShop_FrogEye_±1, 20 cm white blocks 5 cm proud of the board) stood as two tan squares over the painted frog: hidden with the board.",
       "art_cat": "SIGN",
       "score_lines": 460,
       "score_mentions": 2,
@@ -14575,7 +14575,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "World_FrogShop_FrogSign"
+            "World_FrogShop_FrogSign",
+            "World_FrogShop_FrogEye_"
           ]
         }
       ],
@@ -16047,7 +16048,7 @@
       "prompt": "Exterior band only, must tile seamlessly left to right with no single landmark or sign: the facade of an old two-storey commercial row across a quiet main street in a small Oregon coast town on a wet Saturday afternoon, 2050s but barely changed — weathered painted clapboard and soot-dark brick in muted brown-greys (about RGB 97,87,77), a continuous cornice line along the top, evenly spaced upper-floor sash windows with grey sky reflections, rain-darkened stain streaks below the sills, a continuous low awning edge, moss in the cracks. Overcast grey-white sky, steady drizzle sheen, no legible lettering.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: 'the shopfront across the street' facade band (window, lit window and door are separate pieces in front). Weather from Cale's 'It's supposed to pick up around six' (ch3) — dialogue, so not cited. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: 'the shopfront across the street' facade band (window, lit window and door are separate pieces in front). Weather from Cale's 'It's supposed to pick up around six' (ch3) — dialogue, so not cited. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: Across_Window_Dark, Across_Window_Lit, Across_Door, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "fit": "tile",
       "art_cat": "BACKLOT",
       "score_lines": 267,
@@ -16067,7 +16068,10 @@
           ],
           "facing": "+y",
           "hide": [
-            "Across_Facade"
+            "Across_Facade",
+            "Across_Window_Dark",
+            "Across_Window_Lit",
+            "Across_Door"
           ],
           "fit": "tile"
         }
@@ -17680,7 +17684,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read from canon (subject and credit verbatim); title placement invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Body written: the poster's small remaining type (year, studio line); title and the canon credit stay in `lettering` verbatim.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Read from canon (subject and credit verbatim); title placement invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Body written: the poster's small remaining type (year, studio line); title and the canon credit stay in `lettering` verbatim. (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: Estuary7_River, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "art_cat": "PICTURE",
       "score_lines": 165,
       "score_mentions": 6,
@@ -17699,7 +17703,8 @@
           ],
           "facing": "-x",
           "hide": [
-            "Estuary7_Poster"
+            "Estuary7_Poster",
+            "Estuary7_River"
           ]
         }
       ],
@@ -21238,7 +21243,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "faust_apartment_bike_2",
@@ -21279,7 +21286,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "faust_apartment_win_e_glass",
@@ -22471,7 +22480,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "Sign_Arrow"
+            "Sign_Arrow",
+            "Sign_Arrow_Tip"
           ]
         }
       ],
@@ -22514,7 +22524,9 @@
             "Sign_Arrow_Tip"
           ]
         }
-      ]
+      ],
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"repeats of items\") the arrow panel's picture (missing_link_exterior_sign_2) paints its own arrowhead; this second arrowhead laid beside it doubled it. Not laid; sign_2 hides the stand-in tip (Sign_Arrow_Tip)."
     },
     {
       "slug": "cliffside_circus_gate_sign",
@@ -23763,7 +23775,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) One carved relief sign split across three stand-in pieces (low panel + rock, high panel, figure + hair); read from vol2 ch1 and the builder. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-11-09) re-laid on the rebuilt sign: the upper half of Sign_Board (its old high panel is gone), over the surf relief, beside sign_1 (rock) and sign_3 (figure).",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) One carved relief sign split across three stand-in pieces (low panel + rock, high panel, figure + hair); read from vol2 ch1 and the builder. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-11-09) re-laid on the rebuilt sign: the upper half of Sign_Board (its old high panel is gone), over the surf relief, beside sign_1 (rock) and sign_3 (figure). (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: Sign_Head, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "art_cat": "SIGN",
       "score_lines": 11,
       "score_mentions": 1,
@@ -23782,7 +23794,8 @@
           ],
           "facing": "+y",
           "hide": [
-            "Sign_Surf"
+            "Sign_Surf",
+            "Sign_Head"
           ]
         }
       ],
@@ -26663,7 +26676,7 @@
       "prompt": "The wooden trophy plaque behind a mounted alligator head over the cooler in a New Orleans dive bar, straight on (wide shield-shaped board, about 2.6:1). Dark varnished cypress (warm brown wood grain) with a routed bevelled edge, the varnish crazed and darkened by decades of smoke and bar grime, and a small screwed-on brass plate at the bottom with engraved lettering, tarnished green-brown at the edges. A few Mardi Gras beads caught on the screws, a dusty top edge. The centre of the board is plain wood where the head sits. Flat, evenly lit.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: gator head on a WOOD plaque over the cooler; plate and engraving invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Body written: the brass plate's second engraved line (who took it) under the existing lettering; invented.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: gator head on a WOOD plaque over the cooler; plate and engraving invented. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-10-27, meta-text pass: \"I want a rich, detailed meta-text\") Body written: the brass plate's second engraved line (who took it) under the existing lettering; invented. (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: Gator_Eye_1, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "art_cat": "SIGN",
       "score_lines": 197,
       "score_mentions": 0,
@@ -26682,7 +26695,8 @@
           ],
           "facing": "-y",
           "hide": [
-            "Gator_Plaque"
+            "Gator_Plaque",
+            "Gator_Eye_1"
           ]
         }
       ],
@@ -29476,7 +29490,8 @@
           ],
           "facing": "up",
           "hide": [
-            "Bedroom_Dresser_Picture"
+            "Bedroom_Dresser_Picture",
+            "Bedroom_Dresser_PictureBack"
           ]
         }
       ],
@@ -29520,7 +29535,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"repeats of items\") the face-down frame's own picture (bungalow_bedroom_dresser_picture) is its back: frame, hardboard, easel, clips. This second back laid 8 mm over it put a backing inside the backing, and the LOOK showed the one frame twice. Not laid; the frame's picture hides this stand-in too."
     },
     {
       "slug": "bungalow_poster_1",
@@ -29650,7 +29667,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "nate_garage_bike_2",
@@ -29690,7 +29709,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "nate_garage_bike_3",
@@ -29730,7 +29751,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "nate_garage_bike_4",
@@ -29770,7 +29793,9 @@
           ]
         }
       ],
-      "inspect": true
+      "inspect": true,
+      "place": false,
+      "place_note": "(2026-12-18, the Deck: \"goofy shit like the bike wheels\") A wheel is a round 3D part: the square photograph laid flat over the stand-in wheel read as a card stood in front of the bicycle, its plaster corners and drawn fork beside the stand-in frame. Not laid (HeroArt skips \"place\": false); the stand-in wheels stay. A bicycle wants a model, not two pictures."
     },
     {
       "slug": "nate_garage_wedding_band_poster",
@@ -35287,7 +35312,7 @@
       "prompt": "A horizontal exterior wall elevation that must tile seamlessly left to right with no single landmark: the side of modest single-storey 1980s planned-community ranch houses on Gallatin Avenue, Harmony Creek, Texas — horizontal lap siding painted in muted beige, sage-grey and off-white (#CCBD9E, #A8B8B3, #D6D1C2), a low brick wainscot, white-trimmed double-hung windows with closed white mini-blinds reflecting a pale dawn sky, a hose bib, an AC condenser pad edge, a utility meter, low boxwood shrubs and a mulch bed along the slab. Early-June 6 AM light, soft and grey-warm; damp from sprinklers, a faint rust line from irrigation water near the ground.",
       "canon": [],
       "prompt_mode": "fallback",
-      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: six 9 x 8 m houses in three colours with gabled roofs along Gallatin; prose only mentions 'a few small houses' in the builder docstring; the 1987 incorporation date from the prelude. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug.",
+      "notes": "(2026-10-13, written from the builder, scenes and wiki) Builder: six 9 x 8 m houses in three colours with gabled roofs along Gallatin; prose only mentions 'a few small houses' in the builder docstring; the 1987 incorporation date from the prelude. (2026-10-19) size doubled: laid at half its stand-in by hero_art_candidates' half-extent bug. (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: House_2_Door, House_5_Door, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "fit": "tile",
       "art_cat": "BACKLOT",
       "score_lines": 9,
@@ -35307,7 +35332,9 @@
           ],
           "facing": "-y",
           "hide": [
-            "House_0_Facade"
+            "House_0_Facade",
+            "House_2_Door",
+            "House_5_Door"
           ],
           "fit": "tile"
         },
@@ -51704,7 +51731,7 @@
         }
       ],
       "prompt_mode": "append",
-      "notes": "(2026-10-19, written from the builder and the scenes) Club_Beyond_Wall, seen through the club office's door in club_office; the 3D neon '#' (Club_Beyond_Hash_*) and Joan's cage stay in front. Bar, speakers and lights invented.",
+      "notes": "(2026-10-19, written from the builder and the scenes) Club_Beyond_Wall, seen through the club office's door in club_office; the 3D neon '#' (Club_Beyond_Hash_*) and Joan's cage stay in front. Bar, speakers and lights invented. (2026-12-18, the Deck: \"repeats of items\") hidden with the stand-in: Club_Beyond_Hash_V_0, Club_Beyond_Hash_V_1, Club_Beyond_Hash_H_0, Club_Beyond_Hash_H_1, raised parts of it standing over the picture (hero_art_placement_audit: a raised detail wholly inside the picture).",
       "art_cat": "BACKLOT",
       "score_lines": 184,
       "apply": [
@@ -51722,7 +51749,11 @@
           ],
           "facing": "+y",
           "hide": [
-            "Club_Beyond_Wall"
+            "Club_Beyond_Wall",
+            "Club_Beyond_Hash_V_0",
+            "Club_Beyond_Hash_V_1",
+            "Club_Beyond_Hash_H_0",
+            "Club_Beyond_Hash_H_1"
           ]
         }
       ]

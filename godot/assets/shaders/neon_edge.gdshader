@@ -22,6 +22,13 @@ shader_type canvas_item;
 // (2026-11-08) window pixels per canvas unit (ScreenMgr): pixel lengths below stay in
 // design pixels, so a cell / brush / dither keeps its size at 1440p
 global uniform float px_scale;
+// (2026-12-18, the Deck: "pictures not being visible") ART CLARITY reaches the
+// line register too. Under `lithograph` (vol 2's Briar Falls: black fill, red
+// lines) the trailhead sign, a painted board, came out a solid red block:
+// every letter an edge, every field the black fill. Where ArtMask marks a
+// picture, the scene comes back through as it does in demoscene_post.
+global uniform sampler2D art_mask;
+global uniform float art_keep;
 
 uniform sampler2D SCREEN_TEXTURE : hint_screen_texture, filter_linear;
 
@@ -182,5 +189,8 @@ void fragment() {
     }
 
     vec3 result = mix(scene, blended, strength);
+    if (art_keep > 0.001) {
+        result = mix(result, scene, texture(art_mask, uv).r * art_keep);
+    }
     COLOR = vec4(result, 1.0);
 }

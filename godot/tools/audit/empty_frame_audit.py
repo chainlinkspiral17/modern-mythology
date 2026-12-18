@@ -127,8 +127,8 @@ def main():
     roster = json.load(open(HA.ROSTER, encoding="utf-8"))
     rows = collections.defaultdict(list)
     for e in roster.get("entries", []):
-        if e.get("kind") != "art":
-            continue
+        if e.get("kind") != "art" or e.get("place", True) is False:
+            continue        # "place": false is not laid (HeroArt)
         for r in e.get("apply", []) or []:
             if isinstance(r, dict) and r.get("locale") and r.get("center") and r.get("size"):
                 rows[r["locale"]].append((e.get("slug", "?"), r))

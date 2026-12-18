@@ -65,6 +65,9 @@ func _ready() -> void:
 			# --inspect 1: only the pieces the player's LOOK steps through
 			if String(args.get("inspect", "0")) == "1" and not bool(a.get("inspect", false)):
 				continue
+			# --slugs a,b: only these pictures
+			if String(args.get("slugs", "")) != "" and not (String(args.get("slugs", "")).split(",") as PackedStringArray).has(String(a.get("slug", ""))):
+				continue
 			var sz: Vector2 = a.get("size", Vector2.ONE)
 			if maxf(sz.x, sz.y) > 6.0:
 				continue
@@ -77,6 +80,9 @@ func _ready() -> void:
 			var up: Vector3 = quad.global_transform.basis.y.normalized()
 			cam.global_position = quad.global_position + n * dist
 			cam.look_at(quad.global_position, up)
+			# (2026-12-18) as the LOOK does (VnDirector._art_near_on): nothing between
+			# the lens and the picture is drawn (Elicia's lamp stood across her posters)
+			cam.near = maxf(0.05, dist - maxf(sz.x, sz.y) * 0.5 * 0.2 - 0.18)
 			for i in 26:
 				await get_tree().process_frame
 			await RenderingServer.frame_post_draw

@@ -91,6 +91,12 @@ static func _load_roster() -> void:
 		var e: Dictionary = item
 		if String(e.get("kind", "")) != "art":
 			continue
+		# (2026-12-18, the Deck: "goofy shit like the bike wheels") a picture
+		# the roster keeps but does not lay: `"place": false` (its `place_note`
+		# says why) — a wheel photographed flat over a round stand-in wheel, a
+		# second arrowhead beside the arrow panel's own
+		if not bool(e.get("place", true)):
+			continue
 		var stem: String = String(e.get("file", "")).get_basename()
 		var rows: Array = e.get("apply", [])
 		for rv: Variant in rows:

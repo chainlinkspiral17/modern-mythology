@@ -55,6 +55,9 @@ GLASSY = re.compile(r"glass|pane|window|_win\b|_win_|screen|curtain|sheer", re.I
 # real things that lie ON a picture and belong there (a pen on the letter, a brush on the canvas)
 CAMEL = re.compile(r"(?<=[a-z])(?=[A-Z])")
 REAL_ON_FACE = re.compile(r"patch|void|crayon|talker", re.I)
+# a raised part of the object that is its own hardware, not a drawing of it:
+# a screen's bezel, a banner's frame, a board's trim, a locker's lock
+HARDWARE = re.compile(r"bezel|frame|trim|lock|hinge|handle|knob|latch", re.I)
 ON_IT = re.compile(r"pen\b|_pen_|brush|tape|pin\b|_pin_|tack|clip|magnet|nail", re.I)
 WIRY = re.compile(r"wire|cable|cord|string|chain|rod\b|_rod_|grille|coil", re.I)
 SLOPED = re.compile(r"roof|rafter|plank|purlin|eave", re.I)
@@ -416,6 +419,17 @@ def check_row(slug, row, boxes, others_hidden=frozenset()):
         # dressing, put in front of the door on purpose.
         drawn = bool(wide_stem) and b[0].startswith(wide_stem) and b[2][n] * 2.0 <= 0.012 \
             and not WIRY.search(b[0]) and not ON_IT.search(b[0]) and "__" not in b[0]
+        # (2026-12-18, the Deck) … and a raised detail of the same object, up to
+        # 6 cm proud, wholly inside the picture: Frog Knows Best's two stand-in
+        # eyes (20 cm blocks 5 cm off the board) stood as two tan squares over
+        # the painted frog. A frame rail or a pole runs past the picture's edge.
+        if not drawn and bool(wide_stem) and b[0].startswith(wide_stem) and b[2][n] * 2.0 <= 0.06 \
+                and not WIRY.search(b[0]) and not ON_IT.search(b[0]) and "__" not in b[0] \
+                and not HARDWARE.search(b[0]) \
+                and row.get("_cat") != "WINDOW":
+            tol_ = 0.01
+            drawn = q0[0] - tol_ <= b[1][wa] - b[2][wa] and b[1][wa] + b[2][wa] <= q0[1] + tol_ and \
+                q1[0] - tol_ <= b[1][ha] - b[2][ha] and b[1][ha] + b[2][ha] <= q1[1] + tol_
         # (pass 740) … and a part of ANY name that lies flat on the face,
         # wholly inside the picture: the break room's corkboard hid
         # `BulletinBoard` and left Notice_0..7, eight paper squares, across
@@ -523,8 +537,8 @@ def main():
     roster = json.load(open(ROSTER, encoding="utf-8"))
     rows = collections.defaultdict(list)
     for e in roster.get("entries", []):
-        if e.get("kind") != "art":
-            continue
+        if e.get("kind") != "art" or e.get("place", True) is False:
+            continue        # (2026-12-18) "place": false — kept in the roster, not laid (HeroArt)
         for r in e.get("apply", []) or []:
             if isinstance(r, dict) and r.get("locale") and r.get("center") and r.get("size"):
                 rows[r["locale"]].append((e.get("slug", "?"), dict(r, _cat=e.get("art_cat", ""))))
