@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 749: the face at the end of the alley; the hour before sunrise.**
+- vol 7 ch16_eight n45 "The face on the wall in the back-door light was at
+  rest": the eight at the alley's entrance, the wall's foot from the
+  establish at a glancing angle, the face not in it. `[shot:insert face]`
+  (it holds n46, the hour nobody spoke, in the rain), and n47 "Wren stood
+  between Lena and Cale... They looked." cuts back to the entrance.
+- vol 6 ch11_kitchen n123, Bianca at her own chair with the French toast at
+  about six ten in mid-August (the plate after 5:58, the back yard "at seven
+  AM" at n191): morning_bright → dawn_warm. The kitchen reads lamp-lit with
+  the window coming up, not noon.
+- vol 7 ch4_alone n6, Tem driving up at noon in the rain ("The rain had
+  picked up in the last quarter hour", n20; at the cabin at 12:40): dusk →
+  rain_interior, the light pass 746 gave the cabin she arrives in.
+- Read and kept (direction c257-c259, the first batches after the fog and
+  quantizer passes): Elicia in the bungalow, the Kwik Stop's Thursday
+  afternoon, Coach Dale's shed, Diego's taqueria Spanish, the Henderson
+  garage's drums, Lena and the turned face, Aud at the Missing Link, Roy at
+  the bakery, the Salty Tome shelves; the design studio's cursor, Don's
+  early porch light, the depth-chart lot, Sam in the cab at night, Finn at
+  his table with the crow, Petra's coffee, the notebook through 2050, the
+  Daily Grind, the main-street mural, Roy at the counter; the Sentinel at
+  six fifteen, the safehouse, Kestrel's cloud, the face turned, the cabin
+  by day and by night, the vigil's crowd at the wall, Kai in Lena's
+  apartment.
+- DRAFT 750+ TARGETS: the Miller kitchen's `shot_closeup_person` (the seated
+  speaker toward the back door and its window) is a flat cream wall in every
+  chapter it plays (ch4 n43, ch11 n160): light the back wall or turn the
+  frame toward the room; Finn's apartment by day frames Kai against a bare
+  cream wall and a doorway (vol 7 ch5_cabin n58).
+
 **2026-12-18 · pass 748: the rings round every lamp.**
 - Under the painter (every VN room) MoodCycler held a mood's palette at
   24 levels with the dither off: a lamp's falloff across a plain wall
