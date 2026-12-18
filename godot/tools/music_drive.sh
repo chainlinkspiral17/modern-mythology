@@ -22,11 +22,14 @@
 # song.mid, project.json, meta), library/ (every recording / bounce in the tools' library), projects/ (the DAW's
 # projects as .daw.json + .mid) and replaced/ (audio APPROVE moved aside).
 # push / pull / sync never delete; `tidy` is the only command that removes anything (in Drive).
-# Env overrides: MM_DRIVE_REMOTE (default gdrive), MM_DRIVE_DIR.
+# (2026-12-18) Every Drive WRITE here (push, setup's mkdir, tidy's deletes, the auto timer's push) goes
+# through drive_guard.py, the one writer: it proves the destination is gdrive:ModernMythology on the owner's
+# My Drive, or refuses. The remote and folder are fixed; the old MM_DRIVE_REMOTE / MM_DRIVE_DIR overrides
+# could send a push anywhere and are gone.
 set -euo pipefail
 
-REMOTE="${MM_DRIVE_REMOTE:-gdrive}"
-DRIVE_DIR="${MM_DRIVE_DIR:-ModernMythology/godot/assets/audio}"
+REMOTE="gdrive"
+DRIVE_DIR="ModernMythology/godot/assets/audio"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 LOCAL="$(cd "$HERE/../assets" && pwd)/audio"
 # the tools' working folders travel whole; elsewhere only audio, MIDI and their sidecars
@@ -36,8 +39,11 @@ FILTERS=(--filter "+ /review/**" --filter "+ /library/**" --filter "+ /projects/
          --filter "+ *.stems.json" --filter "+ *.credits.txt" --filter "- **")
 # a progress bar on a terminal; one stats line in the background (the timer's journal)
 if [ -t 1 ]; then PROG=(--progress); else PROG=(-v --stats-one-line --stats 0); fi
+# drive-read: Drive → this machine's game folder (the destination is local)
 do_pull() { mkdir -p "$LOCAL"; "$RCLONE" copy "$REMOTE:$DRIVE_DIR" "$LOCAL" "${FILTERS[@]}" --update "${PROG[@]}"; echo "✓ pulled into $LOCAL"; }
-do_push() { "$RCLONE" copy "$LOCAL" "$REMOTE:$DRIVE_DIR" "${FILTERS[@]}" --update "${PROG[@]}"; echo "✓ pushed to $REMOTE:$DRIVE_DIR"; }
+# every write goes through the gate (drive_guard.py write …): it refuses a destination it cannot prove
+guarded() { python3 "$HERE/drive_guard.py" write "$@"; }
+do_push() { guarded copy "$LOCAL" "$REMOTE:$DRIVE_DIR" "${FILTERS[@]}" --update "${PROG[@]}" && echo "✓ pushed to $REMOTE:$DRIVE_DIR"; }
 
 find_rclone() {
   if command -v rclone >/dev/null 2>&1; then command -v rclone
@@ -72,7 +78,7 @@ case "${1:-}" in
       echo "· linking Google Drive as '$REMOTE' — a browser tab opens; sign in and allow access."
       "$RCLONE" config create "$REMOTE" drive scope=drive
     fi
-    "$RCLONE" mkdir "$REMOTE:$DRIVE_DIR"
+    guarded mkdir "$REMOTE:$DRIVE_DIR"
     echo "✓ ready: $LOCAL  ⇄  $REMOTE:$DRIVE_DIR"
     echo "  now:  $0 pull   (or push)"
     ;;
@@ -94,8 +100,6 @@ Description=Modern Mythology: push game audio + MIDI to Google Drive
 [Service]
 Type=oneshot
 Environment=PATH=$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin
-Environment=MM_DRIVE_REMOTE=$REMOTE
-Environment=MM_DRIVE_DIR=$DRIVE_DIR
 ExecStart=/bin/bash "$SCRIPT" push
 UNIT
         cat > "$UNIT_DIR/$NAME.timer" <<UNIT
@@ -159,7 +163,7 @@ UNIT
     echo "· replaced here — these would come back on the next pull and play instead of the new Ogg temps:"
     printf '    %s\n' "${gone[@]}"
     if [ -z "$yes" ]; then read -r -p "delete these ${#gone[@]} file(s) from Drive? [y/N] " a; case "$a" in y|Y|yes) ;; *) echo "nothing deleted"; exit 0 ;; esac; fi
-    for f in "${gone[@]}"; do "$RCLONE" deletefile "$REMOTE:$DRIVE_DIR/$f" && echo "  deleted $f"; done
+    for f in "${gone[@]}"; do guarded deletefile "$REMOTE:$DRIVE_DIR/$f" && echo "  deleted $f"; done
     echo "✓ tidied ${#gone[@]} file(s) from $REMOTE:$DRIVE_DIR"
     ;;
   *)

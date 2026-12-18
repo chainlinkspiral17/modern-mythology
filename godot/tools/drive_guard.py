@@ -233,6 +233,16 @@ def rclone_write(args, timeout=None, live=False):
 
 if __name__ == "__main__":
     import sys
+    # (2026-12-18) `drive_guard.py write <rclone write args…>`: a shell script's
+    # Drive write goes through the gate (music_drive.sh's push / setup / tidy and
+    # its 10-minute timer ran "$RCLONE" copy / mkdir / deletefile on their own,
+    # with MM_DRIVE_REMOTE able to point them anywhere)
+    if len(sys.argv) > 2 and sys.argv[1] == "write":
+        try:
+            sys.exit(rclone_write(sys.argv[2:], live=True))
+        except DriveRefused as ex:
+            print(f"REFUSED  {ex}", file=sys.stderr)
+            sys.exit(3)
     try:
         who = make_root() if "--mkdir" in sys.argv else verify(f"{REMOTE_NAME}:{ROOT_FOLDER}")
         print(f"OK  uploads go to {REMOTE_NAME}:{ROOT_FOLDER} on the My Drive of {who}")

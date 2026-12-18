@@ -31,7 +31,9 @@ PY_PATTERNS = [re.compile(r"\[\s*rc\s*,\s*[\"']" + VERBS + r"[\"']"),
                re.compile(r"\[\s*RC\s*\]\s*\+\s*\[\s*[\"']" + VERBS + r"[\"']"),
                re.compile(r"(?:run|_run|rclone_write)\s*\(\s*(?:rc\s*,\s*)?\[\s*[\"']" + VERBS + r"[\"']"),
                re.compile(r"^\s*\w+\s*=\s*\[\s*[\"']" + VERBS + r"[\"']\s*,")]
-SH_PATTERN = re.compile(r"(?:\brclone|\"\$RC\"|\$RC)\s+" + VERBS + r"\b")
+# (2026-12-18) any variable that holds rclone: music_drive.sh ran "$RCLONE" copy / mkdir /
+# deletefile for months past a pattern that knew only "$RC"
+SH_PATTERN = re.compile(r"(?:\brclone|\"?\$\{?[A-Za-z_]*(?:RC|rclone|RCLONE)[A-Za-z_]*\}?\"?)\s+" + VERBS + r"\b")
 API_PATTERN = re.compile(r"googleapis\.com/(upload/)?drive/v\d/files[^\"'\s]*", re.I)
 
 

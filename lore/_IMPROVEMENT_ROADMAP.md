@@ -3835,6 +3835,125 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 753: no Drive write past the gate; the Drive's music, listed.**
+- `godot/tools/music_drive.sh` wrote to Drive with rclone itself: `push`,
+  `setup`'s mkdir, `tidy`'s deletes, and the `auto on` systemd timer that
+  pushes every 10 minutes, all as `"$RCLONE" copy / mkdir / deletefile`, with
+  `MM_DRIVE_REMOTE` / `MM_DRIVE_DIR` able to point them at any remote. The
+  write audit knew `rclone` and `$RC` only and passed it. Now every write there
+  is `drive_guard.py write …` (a new CLI over `rclone_write`: the destination
+  proven `gdrive:ModernMythology` on the owner's My Drive, or REFUSED, exit 3),
+  the overrides are gone, the pull is marked `drive-read`, and the audit's
+  shell pattern takes any rclone variable (`$RCLONE`, `${RC}`…): the old file
+  fails it with 4 writes.
+- `lore/_MUSIC_DRIVE_INVENTORY.md`: every music file in My Drive (read-only,
+  through the Drive connector; the One Model Nation shared drive and that
+  project's songs skipped), its provenance (the user's own: Harmony Creek
+  Anthem ×12 takes, Arcana of Decay, Shadows of Small Wood, seven coastal songs,
+  the scumm211 loops; third-party, ~150, to be flagged), and a placeholder for
+  each of the biggest silent runs (the 20 Whispers episodes, vol 3's signal
+  drone and Texas summer, vol 4's xerox hum…).
+- DRAFT 754+ TARGETS: an import path for a third-party recording AS IS with the
+  `third_party` flag (the AUDIO DIRECTOR's COVER / REMIX always transform;
+  `field_ingest.py fill` writes as-is but unflagged, so the release check would
+  miss it); the scene ids for the Whispers episodes and vol 2's run in
+  direction.json; the nine silent scenes whose track is already on disk and
+  only needs naming (inventory section 6).
+
+**2026-12-18 · pass 752: pictures the Deck showed wrong.**
+- The bike wheels (Faust's, the four on Nate's garage wall): a "painted"
+  candidate took each round stand-in wheel for a surface and laid a square
+  photograph of a wheel over it. The roster keeps them with `"place": false`
+  (and a `place_note`); HeroArt, the placement audit and the empty-frame audit
+  skip such an entry. The stand-in wheels stay.
+- Frog Knows Best: the stand-in's two eyes (20 cm blocks 5 cm proud) stood as
+  tan squares over the painted frog: hidden with the board. The Missing Link's
+  arrow: the panel's picture paints its own arrowhead and a second arrowhead
+  picture was laid beside it; that one is `place: false`, the panel hides the
+  stand-in tip. Elicia's face-down frame carried two pictures, the frame's back
+  and a smaller back 8 mm over it: one now.
+- The audit grew the class: a raised part of the same object, up to 6 cm
+  proud, wholly inside the picture (not its bezel, frame, trim, lock or
+  handle). It found ten more and they are hidden with their stand-ins: the
+  Estuary 7 poster's river, ChillWave's and the Salty Tome's facades across the
+  street (windows and doors 6-8 cm over the photograph), the barn sign's head,
+  the club's hash marks in Dean's window, two Gallatin house doors, the gator
+  plaque's eye.
+- THE LOOK SEES THE PICTURE: Elicia's floor lamp stood 13 cm off the wall in
+  front of both film posters. The lamp moves south of the chair (builder +
+  FloorLampGlow; REBUILD bungalow), and a look's camera now puts its near plane
+  just short of the picture (VnDirector._art_near_on; reset on any move), so
+  nothing between the lens and the wall is drawn while it holds a picture.
+- Briar Falls' trailhead sign under `lithograph` (black fill, red lines) was a
+  solid red block: neon_edge now reads ArtMask (`art_mask` / `art_keep`) as
+  demoscene_post does. Rendered: the sign reads in the red register.
+- DRAFT 753+ TARGETS: the other line and ASCII shaders (ascii_edges,
+  motion_ascii, glyph_field, old_film) do not read ArtMask yet; the three
+  near-identical bearded men over the black of vol 1's DISCLAIMER (the Deck's
+  last screenshot) are the cast's own models: check the opening's `show` nodes
+  with the user before touching it.
+
+**2026-12-18 · pass 751: the text follows the voice.**
+- The Deck: "the text jumps ahead of the narration/speech very quickly and is
+  jarring." The type ran at the reader's setting (normal 28 ms a letter, about
+  30 letters a second with its stops) and a voice speaks 11-15: a voiced page
+  was all on the plate when the voice was a third in. A voiced page is now
+  typed over the part of the take that speaks it (its share by characters, as
+  the page turns already use), finishing a little ahead (REVEAL_LEAD 0.88), the
+  stops' proportions kept; a `pre` sound holds the letters until the voice
+  begins. DialogueBox.pace_reveal / hold_reveal, GameEngine._pace_page_to_voice,
+  AudioMgr.voice_speech_length (the take less its measured end silence).
+- Measured with the auto-play trace (new `type_start` / `typed` rows), vol 5
+  ch1, 20 voiced lines: the text finished at 0.38 of the spoken line before,
+  0.83 now. `VOICE_PACE_OFF=1` gives the before. A click still finishes a page
+  at once.
+- DRAFT 752+ TARGETS: the takes' LEADING silence is not in the levels table, so
+  a take that starts late lets the letters start first; a Settings choice
+  (follow the voice / the reader's speed) if the user wants one.
+
+**2026-12-18 · pass 750: a held insert is not stolen.**
+- VnDirector: the NOTICE (a narrated line names a hero picture in the room
+  and the camera glances at it) fired while the author's insert was still
+  holding. vol 6 ch23_sunday n100 cuts to Anita's phone on the yard table
+  ("The picture, at four eleven, is taken by Maya with Anita's phone");
+  n101 "The picture is, by Maya's framing, slightly off-center" matched the
+  porch's framed print and the camera left the phone for a picture on the
+  wall. While an insert holds, the line is about it: no notice. Rendered:
+  n101-102 stay on the phone.
+- vol 7 ch14_painting n100 "She painted the closed-eyed face. She painted
+  from the hair down": the brush insert (n98) had held on the milk crate
+  for three lines; `[shot:insert face]` one line before n101's.
+- foxhole_dressing_room `shot_closeup_person` (ch22_foxhole n64, Em:
+  "Anyone want to say anything."): looked down from 1.6 m into the NW
+  corner, a shelf edge and one white carton lit to a blank; now a sitter's
+  eye from the rack side toward the venue's shelving and the brown wall.
+- Tried and put back: a shadowed window key in the Miller kitchen (energy
+  0.6 → 1.0, shadows on). It lit the island top and a patch on the table and
+  left the back-wall closeup as flat as before; the window there is a
+  picture surface (the view east), so that frame waits on its art.
+- Read and kept (direction c260-c264): Faust's bedroom, Jesse's door, the
+  band in Nate's garage, the Foxhole stage, Bianca's table across town,
+  Frasier Temple's call, Ben in the Kowalski yard, the cedar on the rail,
+  Lena at the four-perch, Marina at the thinning, Finn at supper, Kai at
+  the Missing Link; Natalie, Nicola in the Subaru, Jesse leaving the lot,
+  the Henderson phone, the stockroom, Coach K's chart, the garage by day,
+  the cabin porch, Cale's tower, the cedar tower door; Jacob in the cage,
+  the weight room, the Magician over the cul-de-sac, Maya's floor, the
+  waiting room, Lena at twelve, the portal, the sweater, Jameson's
+  introductions, the jetty; the cage up, Water, the dock at sunrise, Mrs
+  Ramos's eggs, Ben's text, Ramirez at the Kwik Stop, the radio room, Boyd's
+  phone, Finn and Cale at the cabin, the epilogue's mist; Olivia, Joan in
+  line, Delores, the ruins, Sam's room, Maya's desk, Kai's cab, the patch,
+  Per, the 101, Lena's "It is."
+- DRAFT 751+ TARGETS: Kai's and Finn's truck cabs in the rain read night
+  (cabin_road_truck_kai ch10_cabin n40 as well as pass 746's hexagon cab);
+  the Miller kitchen's east-window closeup (ch3 n24, ch4 n43, ch9 n72, ch11
+  n160) is the most-played flat frame in vol 6: once the window's picture
+  is in, light the wall beside it; 135 of 170 locales carry no shadowed
+  light at all (the playbook's perf rule): a shadowed key wants a room it
+  can model (a sunbeam through a real opening), chosen and A/B'd one at a
+  time against perf_gate.
+
 **2026-12-18 · pass 749: the face at the end of the alley; the hour before sunrise.**
 - vol 7 ch16_eight n45 "The face on the wall in the back-door light was at
   rest": the eight at the alley's entrance, the wall's foot from the

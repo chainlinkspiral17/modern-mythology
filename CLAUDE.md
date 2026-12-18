@@ -344,7 +344,11 @@ code re-created the folder there). Now:
   Shortcuts are never followed.
 - **Never** call rclone with a write verb anywhere else, and never use the
   Drive connector tools (create/copy/update/trash) on the user's files.
-  Reads into the machine are tagged `drive-read`.
+  Reads into the machine are tagged `drive-read`. A shell script writes
+  through the gate's CLI: `python3 godot/tools/drive_guard.py write <rclone
+  args>` (2026-12-18: `music_drive.sh` push / setup / tidy and its 10-minute
+  timer had run `"$RCLONE" copy/mkdir/deletefile` past an audit that knew
+  only `$RC`).
 - `drive_write_audit.py` and `drive_guard_test.py` run first in every
   suite (full and scoped). They must stay at zero.
 - Hero Studio refuses SAVE when its code changed on disk since it started
