@@ -13,9 +13,11 @@ here, once, not in GDScript at load:
 
 The source is a folder (an unzipped ambientCG / Poly Haven set) or a colour
 image. From it: the colour map (`*_Color.*`, `*diff*`, `*albedo*`) becomes
-godot/assets/textures/surface_kit/<class>/detail.png —
-    d = 1 + strength · (L / mean(L) − 1),  stored as linear d / 2 in sRGB,
-`strength` from resources/vn/surface_kit.json — and the OpenGL normal map
+godot/assets/textures/surface_kit/<class>/detail.jpg (grey) —
+    d = 1 + g · (L / mean(L) − 1),  stored as linear d / 2 in sRGB,
+where g makes the standard deviation of d equal the class's `contrast` in
+resources/vn/surface_kit.json (draft 2, 2026-12-18: one `strength` multiplier
+left plaster swinging ±1.8% and gravel ±42%; the post stack ate the first) — and the OpenGL normal map
 (`*_NormalGL.*`, `*nor_gl*`) becomes normal.jpg. Both at --size (default 1024).
 The credit line goes into the kit's CREDITS.md. Needs Pillow.
 
@@ -78,10 +80,10 @@ def main():
     if spec is None:
         print("no class %r in %s (classes: %s)" % (a.cls, KIT_JSON, ", ".join(kit.get("classes", {}))))
         return 2
-    strength = float(spec.get("strength", 0.6))
+    contrast = float(spec.get("contrast", 0.12))
     out_dir = os.path.join(KIT_DIR, a.cls)
     os.makedirs(out_dir, exist_ok=True)
-    color = _pick(a.src, COLOR_KEYS, avoid=("normal", "rough", "displace", "ao", "_ao", "height", "metal", "opacity"))
+    color = _pick(a.src, COLOR_KEYS, avoid=("normal", "rough", "displace", "_ao", "ambientocclusion", "height", "metalness", "opacity"))
     if not color:
         print("no colour map in %s" % a.src)
         return 2
@@ -98,18 +100,25 @@ def main():
             lum[y * w + x] = l
             tot += l
     mean = max(tot / (w * h), 1e-4)
+    var = sum((l / mean - 1.0) ** 2 for l in lum) / (w * h)
+    gain = contrast / max(var ** 0.5, 1e-4)
     out = Image.new("L", (w, h))
     op = out.load()
     for y in range(h):
         for x in range(w):
-            d = max(0.0, min(2.0, 1.0 + strength * (lum[y * w + x] / mean - 1.0)))
+            # clamped short of black / white: a speck at 0 or 2 reads as dirt
+            d = max(0.25, min(1.9, 1.0 + gain * (lum[y * w + x] / mean - 1.0)))
             op[x, y] = int(round(_lin_to_srgb(d * 0.5) * 255))
-    out.convert("RGB").save(os.path.join(out_dir, "detail.png"), optimize=True)
-    made = ["detail.png"]
+    # grey, as RGB JPEG (an L8 texture would skip the sRGB decode on some drivers): the grain survives q90 and the kit stays a few MB
+    for stale in ("detail.png", "detail.webp", "detail.jpeg"):
+        if os.path.exists(os.path.join(out_dir, stale)):
+            os.remove(os.path.join(out_dir, stale))
+    out.convert("RGB").save(os.path.join(out_dir, "detail.jpg"), quality=90)
+    made = ["detail.jpg"]
     normal = None if os.path.isfile(a.src) else _pick(a.src, NORMAL_KEYS, avoid=("normaldx", "nor_dx", "normal_dx"))
     if normal:
         Image.open(normal).convert("RGB").resize((a.size, a.size), Image.LANCZOS).save(
-            os.path.join(out_dir, "normal.jpg"), quality=88)
+            os.path.join(out_dir, "normal.jpg"), quality=82)
         made.append("normal.jpg")
     if a.credit:
         cred = os.path.join(KIT_DIR, "CREDITS.md")
@@ -118,7 +127,8 @@ def main():
         lines = [ln for ln in lines if not ln.startswith("- `%s`" % a.cls)]
         lines.append("- `%s`: %s" % (a.cls, a.credit))
         open(cred, "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    print("✓ %s: %s from %s (strength %.2f, mean L %.3f)" % (a.cls, ", ".join(made), os.path.basename(color), strength, mean))
+    print("✓ %s: %s from %s (contrast %.2f = raw %.3f × %.2f, mean L %.3f)" % (
+        a.cls, ", ".join(made), os.path.basename(color), contrast, var ** 0.5, gain, mean))
     return 0
 
 

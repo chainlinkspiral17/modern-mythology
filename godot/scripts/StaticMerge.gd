@@ -322,8 +322,10 @@ func _opaque(m: Material) -> bool:
 		return false             # a ShaderMaterial may use VERTEX / ALPHA: leave it
 	if bm.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED:
 		return false
-	if bm.normal_enabled or bm.normal_texture != null:
-		return false             # the merged mesh carries no tangents
+	if (bm.normal_enabled or bm.normal_texture != null) and not bm.uv1_triplanar:
+		return false             # the merged mesh carries no tangents (a triplanar
+		                         # material makes its own from the normal: the
+		                         # surface kit's parts merge, 2026-12-18)
 	if bm.billboard_mode != BaseMaterial3D.BILLBOARD_DISABLED:
 		return false
 	return bm.next_pass == null

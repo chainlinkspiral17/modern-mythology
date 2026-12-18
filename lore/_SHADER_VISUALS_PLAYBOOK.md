@@ -242,6 +242,27 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-18 · a texture under the painter: contrast, not strength (pass 757)
+
+- A photograph laid as a luminance detail must be NORMALISED before it is
+  scaled: raw CC0 sets differ tenfold in spread (Plaster001 ±5 %,
+  Gravel022 ±52 %), so one `strength` made the plaster invisible and the
+  gravel loud. The surface kit's prep scales each picture to a target
+  standard deviation (`contrast`); 0.07 is the floor for anything to show
+  through the VN painter at 1280x720.
+- The painter keeps mid-frequency variation (0.3-1 m: plaster mottle, the
+  tone from board to board) and eats 1-2 px grain. Pick pictures for their
+  large-scale variation, and size `scale_m` so it lands at that scale.
+- Measure it: an A/B through VnLineShot with MM_SURFACE_KIT=0, then the mean
+  pixel difference per frame. Under 1.0 means the layer is doing nothing.
+- Anything that gives parts new materials has to keep StaticMerge working:
+  key the new materials on the source's LOOK (the glTF importer gives each
+  part its own copy), and a triplanar normal map needs no mesh tangents.
+  Check the room in perf_gate with the layer on and with it off.
+- The locale GLBs are not in the repo. A session builds them with pip `bpy`
+  4.2 in a Python 3.11 venv (`runpy.run_path(build_x.py)`; it segfaults at
+  exit after writing the file). Then `godot --headless --import`, then render.
+
 ### 2026-12-18 · no quantizer under the paint (pass 748)
 
 - Under the VN's painter, MoodCycler raised a mood's palette to 24 and

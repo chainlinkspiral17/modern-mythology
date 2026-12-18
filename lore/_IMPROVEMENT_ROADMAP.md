@@ -3895,6 +3895,62 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   the bathroom door's gap (move it with everything on it: tape, marker, the
   Whispers script page, the tarot spread, and their markers).
 
+**2026-12-18 · pass 757: THE SURFACE KIT, draft 2 (the pictures: 14 CC0 sets, seen in the renderer).**
+- The Deck: "it's all too flat and ugly. even simple public domain or stock
+  textures might help", then "pull freely from archive.org where
+  appropriate". archive.org is refused by this environment's network (403
+  at the proxy), so every picture is ambientCG, CC0 1.0, 1K:
+  brick Bricks042 · tile Tiles107 · asphalt Asphalt031 · concrete
+  Concrete034 · gravel Gravel022 · grass Grass008 · ground Ground103 ·
+  carpet Carpet016 · wood_floor WoodFloor051 · fabric Fabric030 · wood
+  Wood092 · roof RoofingTiles003 (slate, standing in: neither ambientCG nor
+  Poly Haven has US asphalt shingles) · metal Metal009 (brushed) · plaster
+  Plaster001. Credits in `godot/assets/textures/surface_kit/CREDITS.md`;
+  6.8 MB for all 14 (detail.jpg grey + normal.jpg each).
+- **`strength` became `contrast`.** One multiplier on raw photographs left
+  plaster's grain swinging ±1.8 % and gravel's ±42 %: on screen the plaster,
+  concrete, carpet and metal did NOTHING (A/B mean pixel change 0.6-0.8 in
+  the kitchen and the lot). `surface_kit_prep.py` now scales each picture so
+  the detail's standard deviation is the class's `contrast` (0.07 plaster /
+  metal … 0.22 brick / gravel / roof), clamped 0.25-1.9.
+- **`rooms` remaps.** A builder's `Floor` is vinyl in the Kwik Stop and
+  quarry tile in the Miller kitchen (seams modelled): boards there lied, so
+  `KwikStop` / `MillerKitchen` send wood_floor to concrete grain and the
+  `Diner`'s one-part-per-tile `FloorTile_*` take concrete grain, never the
+  tile picture's own grid. Word fixes: seams / scuffs / caution stripes /
+  the wet-floor sign / Tarot Deck / Bed_Deck / TowTruck_Deck are not
+  floors; wooden beams are wood, not steel; solar cells, bolts, hanger rods
+  and collar ties are not shingles; books, jars and tins on a shelf are not
+  wood; coats and hats on a coat RACK are not metal.
+- **Merging.** StaticMerge refused any normal-mapped material, and SurfaceKit
+  made one dressed copy per glTF material instance: every dressed part would
+  have stayed its own draw call. Triplanar materials now merge (the shader
+  makes its own tangents) and the kit keys its materials on the source's
+  look. perf_gate (Godot 4.6, this session): miller_kitchen 116, new_auburn
+  _road 340, bungalow 158, kwik_stop 920, diner 918, cabin_interior 10,068
+  — the SAME counts with MM_SURFACE_KIT=0 (cabin 10,096 off): the kit costs
+  no draw calls. The cabin's 8,786 baseline is stale from before this pass
+  (cap 10,103): someone should look at what grew it.
+- A/B through VnLineShot (opengl3, 1280x720), kitchen 125 / lot 8 /
+  bungalow 38 / cabin 8 / Kwik Stop 9 / diner booth 4: plaster walls and
+  ceilings now mottle, the Kwik Stop's floor, counter and ceiling grid wear,
+  wood grain shows on doors and counters. Modest: the painter eats the
+  1-2 px grain, and what survives is the mid-frequency (plaster mottle,
+  board-to-board tone).
+- NEXT (draft 3): (1) a MID-FREQUENCY layer — the painter keeps
+  0.3-1 m variation and drops grain, so give each class a second, larger
+  sample (BaseMaterial3D's detail layer on UV2 triplanar at 4-6x the scale,
+  or a grime map) and test which survives the brush; (2) Deck-verify at
+  1280x800 and tune contrast per class by eye (the kitchen's dark quarry
+  floor still reads flat); (3) EXPORT: SurfaceKit loads the raw files with
+  Image.load_from_file, which an exported build does not pack — add
+  `assets/textures/surface_kit/*` to the export presets' include_filter or
+  load the imported textures; (4) a real asphalt-shingle picture (archive.org
+  once the network allows it, or a photo the user takes); (5) more rooms
+  in `rooms` — run `SurfaceKit` counts against each model chapter's part
+  names, the way this pass read the GLBs; (6) the cabin's stale perf
+  baseline.
+
 **2026-12-18 · pass 756: the Drive's PD / CC music in the silent scenes.**
 - The user: "more music in the public domain and creative commons folder on
   the drive. feel free to assign and incorporate into the visual novel." The
