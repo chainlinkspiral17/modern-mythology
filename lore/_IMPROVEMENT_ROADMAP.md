@@ -3835,6 +3835,56 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 771: THE SURFACE KIT, draft 6 (six new classes; eleven more rooms seen).**
+- The user: "while that builds, go ahead and keep improving, finding more
+  textures and going into other scenes."
+- **Which rooms.** Counting the voiced lines spoken in each locale: cabin_interior
+  2,131 · lena_apartment 933 · salty_tome_interior 844 · miller_kitchen 803
+  · hans_bakery_back_kitchen 695 · cosmic_comics 657 · board_lords 598 ·
+  kwik_stop 527 · graustark 460 · vehicle_cab 435 … This session built eleven
+  more with bpy (lena, salty tome, hans bakery, cosmic comics, board lords,
+  graustark, vehicle cab, school field, pit stop, henderson kitchen, finn).
+  centro_grocery_aisle segfaults in bpy's export here; the Deck's
+  Blender builds it.
+- **Six new classes** (ambientCG CC0, each with a second picture):
+  leather (Leather037/026: booths, banquettes, recliners), bark
+  (Bark014/012: trunks, stumps, driftwood), foliage (ScatteredLeaves008/009
+  laid as a light-and-dark leaf pattern on canopies, hedges and named tree
+  species; ambientCG and Poly Haven have no foliage material), rock
+  (Rock030/058: cliffs, bluffs, headlands, boulders, gravestones), sand
+  (Ground097/054: beach, dune, shore), corrugated (CorrugatedSteel009/005:
+  sheds, awnings, gas canopies). Every new word was checked against all
+  22,307 part names in every builder. That caught door LEAVES, hairbrushes, cedar
+  chests, ticket and DJ booths, a food booth's grill, car trunks, a furnace
+  duct trunk, tobacco tins, canopy posts, ashtrays, and the trees and
+  ferns standing on rock and sand. "crown" stays out of foliage (it is
+  moulding indoors).
+- **Coverage words.** Building fronts seen through windows (facade, bldg,
+  storey, parapet, storefront → brick); terrain, berm, bank, verge, hill
+  (→ ground); ballast (→ gravel); cape (→ rock); a running track (→ asphalt,
+  its kerb → concrete); wainscot and paneling (→ wood). Dressed share of
+  each room's area: salty tome 57 → 71 %, board lords 74 → 84 %, graustark
+  23 → 88 %, finn 60 → 98 %, lena 89 → 94 %. What stays bare is water, murals,
+  book spines, glass and car paint, which is right.
+- **On screen** (high-pass energy, bare painter → kit): hans bakery +207 %,
+  lena +88 %, graustark +40 %, salty tome +28 %, board lords +24 %, pit stop
+  +21 %, finn +20 %, school field +17 %, substation +5 %, cosmic +3 %,
+  henderson +3 %. perf_gate: all twelve rooms under cap. Graustark (442)
+  and the salty tome (530) draw the same with the kit off, so the kit adds
+  nothing; their old baselines are stale.
+- **LocaleRain's outward side**: the room is the centre of the set's
+  floor parts, not the origin. The cabin's south windows now put the drops
+  on +z, the outside.
+- Kit size: 14 MB for 52 picture sets (a 512 normal, a 1K detail and a
+  256 wear each).
+- NEXT (draft 7): the Deck / Steam Machine eye on the new classes
+  (foliage especially: a leaf pattern on a builder's blob canopy may read as
+  speckle); a picture for water (Graustark's bayou, the river, the sea: by
+  area the biggest bare surface left, a scrolling ripple like the rain's
+  helper); centro_grocery_aisle (build on the Deck); the next tier of
+  rooms (chillwave, houston office, kowalski kitchen, foxhole bar, new
+  orleans bar).
+
 **2026-12-18 · pass 770: down the stairs from the top; no scene is silent; a shed at one PM; render-read c271-c274.**
 - vol7 ch11 n78 "He went down the stairs … The handrail was painted green":
   a new `shot_insert_rail` in accretion_basement, from the head of the
