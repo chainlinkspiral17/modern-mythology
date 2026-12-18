@@ -15,7 +15,7 @@
 # The kit is data: resources/vn/surface_kit.json names each class, the words
 # in a part's name that choose it (and words that veto it), its tile size in
 # metres and how strongly the grain shows. The pictures live in
-# res://assets/textures/surface_kit/<class>/ as detail.png (the photograph's
+# res://assets/textures/surface_kit/<class>/ as detail.jpg (the photograph's
 # luminance around 1.0) and an
 # optional normal.(jpg|png) (OpenGL convention), prepared from a CC0 download
 # by godot/tools/surface_kit_prep.py. A class with no picture on
@@ -33,7 +33,8 @@ const KIT_DIR := "res://assets/textures/surface_kit/"
 
 static var _loaded: bool = false
 static var _order: Array[String] = []
-static var _classes: Dictionary = {}       # name -> {words, not, scale, strength, tex, nrm, nrm_scale}
+static var _classes: Dictionary = {}       # name -> {words, not, scale, tex, nrm, nrm_scale}
+static var _rooms: Dictionary = {}         # locale root name -> {class: class it becomes there ("" = none)}
 static var _mat_cache: Dictionary = {}     # "<material id>|<class>" -> StandardMaterial3D
 static var last_counts: Dictionary = {}    # class -> parts dressed in the last apply
 
@@ -50,7 +51,7 @@ static func apply(root: Node) -> int:
 		var mi: MeshInstance3D = n as MeshInstance3D
 		if mi == null or mi.mesh == null or String(mi.name).begins_with("HeroArt_") or mi.is_in_group("no_surface_kit"):
 			continue
-		var cls: String = classify(String(mi.name))
+		var cls: String = classify(String(mi.name), String(root.name))
 		if cls == "":
 			continue
 		var did: bool = false
@@ -76,8 +77,21 @@ static func apply(root: Node) -> int:
 
 
 ## The class a part's name chooses: its words (split at _ and at CamelCase),
-## the classes tried in the kit's order, a class's `not` words a veto.
-static func classify(part_name: String) -> String:
+## the classes tried in the kit's order, a class's `not` words a veto; then
+## the room's remap (the kit's `rooms`: a Kwik Stop "Floor" is vinyl tile,
+## not boards). A remap to a class with no picture leaves the part alone.
+static func classify(part_name: String, room: String = "") -> String:
+	var cls: String = _classify_words(part_name)
+	if cls != "" and room != "" and _rooms.has(room):
+		var remap: Dictionary = _rooms[room]
+		if remap.has(cls):
+			cls = String(remap[cls])
+			if cls != "" and not _classes.has(cls):
+				cls = ""
+	return cls
+
+
+static func _classify_words(part_name: String) -> String:
 	_load()
 	var words: PackedStringArray = _words(part_name)
 	for cls: String in _order:
@@ -124,7 +138,10 @@ static func _words(part_name: String) -> PackedStringArray:
 
 
 static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool) -> StandardMaterial3D:
-	var key: String = "%d|%s|%s" % [src.get_instance_id() if src != null else 0, cls, has_color]
+	# keyed on what the source LOOKS like, not its id: the glTF importer gives
+	# every part its own copy of the same material, and one dressed copy per
+	# part would leave StaticMerge nothing to fold (it groups by material)
+	var key: String = "%s|%s|%s" % [_look_key(src), cls, has_color]
 	if _mat_cache.has(key):
 		return _mat_cache[key]
 	var c: Dictionary = _classes[cls]
@@ -149,6 +166,18 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool)
 	return m
 
 
+## StaticMerge._mat_key's reading of an untextured StandardMaterial3D (the
+## only kind apply() dresses): its visible settings.
+static func _look_key(sm: StandardMaterial3D) -> String:
+	if sm == null:
+		return "none"
+	return "%s|%s%s|%.3f|%.3f|%.3f|%d|%d|%d|%d|%s%s%s%s" % [
+		sm.albedo_color.to_html(), sm.vertex_color_use_as_albedo, sm.vertex_color_is_srgb,
+		sm.roughness, sm.metallic, sm.metallic_specular,
+		sm.cull_mode, sm.shading_mode, sm.diffuse_mode, sm.specular_mode,
+		sm.rim_enabled, sm.clearcoat_enabled, sm.no_depth_test, sm.disable_receive_shadows]
+
+
 static func _load() -> void:
 	if _loaded:
 		return
@@ -167,7 +196,7 @@ static func _load() -> void:
 		if not classes.has(cls):
 			continue
 		var spec: Dictionary = classes[cls]
-		var tex: Texture2D = _detail_texture(cls, float(spec.get("strength", 0.6)))
+		var tex: Texture2D = _detail_texture(cls)
 		if tex == null:
 			continue                            # no picture for this class yet
 		var words := PackedStringArray()
@@ -179,6 +208,12 @@ static func _load() -> void:
 		_classes[cls] = {"words": words, "not": veto, "scale": float(spec.get("scale_m", 1.0)),
 			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7))}
 		_order.append(cls)
+	var rooms: Dictionary = data.get("rooms", {})
+	for rv: Variant in rooms:
+		if String(rv).begins_with("_"):
+			continue
+		var remap: Dictionary = rooms[rv]
+		_rooms[String(rv)] = remap
 	if not _order.is_empty():
 		print("[SurfaceKit] %d surface(s): %s" % [_order.size(), ", ".join(_order)])
 
@@ -192,10 +227,10 @@ static func _find(cls: String, stem: String) -> String:
 
 
 ## The photograph as a LUMINANCE detail around 1.0, stored halved in sRGB
-## (d = 1 + strength · (L / mean − 1)), made OFFLINE by
-## godot/tools/surface_kit_prep.py from the CC0 colour map: per-pixel work in
-## GDScript at load would cost seconds a texture.
-static func _detail_texture(cls: String, _strength: float) -> Texture2D:
+## (d = 1 + g · (L / mean − 1), g set so d's spread is the class's
+## `contrast`), made OFFLINE by godot/tools/surface_kit_prep.py from the CC0
+## colour map: per-pixel work in GDScript at load would cost seconds a texture.
+static func _detail_texture(cls: String) -> Texture2D:
 	return _plain_texture(cls, "detail")
 
 
