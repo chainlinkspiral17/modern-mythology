@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""surface_kit_prep.py — turn a CC0 texture download into a SURFACE KIT class.
+
+THE SURFACE KIT (2026-12-18; the user: "we should start getting better quality
+imagery for the backgrounds. it's all too flat and ugly. even simple public
+domain or stock textures might help."). SurfaceKit.gd lays a tileable surface
+on locale parts by world-space triplanar projection, as a LUMINANCE detail
+around 1.0 so the builder's colour stays the colour. The per-pixel work is done
+here, once, not in GDScript at load:
+
+    python3 godot/tools/surface_kit_prep.py brick ~/Downloads/Bricks076_1K-JPG \
+        --credit "Bricks076 · ambientCG · CC0 1.0"
+
+The source is a folder (an unzipped ambientCG / Poly Haven set) or a colour
+image. From it: the colour map (`*_Color.*`, `*diff*`, `*albedo*`) becomes
+godot/assets/textures/surface_kit/<class>/detail.png —
+    d = 1 + strength · (L / mean(L) − 1),  stored as linear d / 2 in sRGB,
+`strength` from resources/vn/surface_kit.json — and the OpenGL normal map
+(`*_NormalGL.*`, `*nor_gl*`) becomes normal.jpg. Both at --size (default 1024).
+The credit line goes into the kit's CREDITS.md. Needs Pillow.
+
+Only CC0 / public-domain / royalty-free sources the user has cleared: this is a
+download step, never a generation step (CLAUDE.md, "The user generates").
+"""
+import argparse
+import glob
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+GODOT = os.path.normpath(os.path.join(HERE, ".."))
+KIT_JSON = os.path.join(GODOT, "resources", "vn", "surface_kit.json")
+KIT_DIR = os.path.join(GODOT, "assets", "textures", "surface_kit")
+
+COLOR_KEYS = ("_color", "color.", "diff", "albedo", "basecolor", "base_color")
+NORMAL_KEYS = ("normalgl", "nor_gl", "normal_gl", "normal.")
+
+
+def _pick(src, keys, avoid=()):
+    if os.path.isfile(src):
+        return src
+    best = None
+    for p in sorted(glob.glob(os.path.join(src, "**", "*"), recursive=True)):
+        low = os.path.basename(p).lower()
+        if not low.endswith((".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff")):
+            continue
+        if any(a in low for a in avoid):
+            continue
+        if any(k in low for k in keys):
+            best = best or p
+    return best
+
+
+def _srgb_to_lin(c):
+    return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
+def _lin_to_srgb(c):
+    c = max(0.0, min(1.0, c))
+    return c * 12.92 if c <= 0.0031308 else 1.055 * c ** (1 / 2.4) - 0.055
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cls")
+    ap.add_argument("src")
+    ap.add_argument("--credit", default="")
+    ap.add_argument("--size", type=int, default=1024)
+    a = ap.parse_args()
+    try:
+        from PIL import Image
+    except ImportError:
+        print("needs Pillow: pip install --user pillow")
+        return 2
+    kit = json.load(open(KIT_JSON, encoding="utf-8"))
+    spec = kit.get("classes", {}).get(a.cls)
+    if spec is None:
+        print("no class %r in %s (classes: %s)" % (a.cls, KIT_JSON, ", ".join(kit.get("classes", {}))))
+        return 2
+    strength = float(spec.get("strength", 0.6))
+    out_dir = os.path.join(KIT_DIR, a.cls)
+    os.makedirs(out_dir, exist_ok=True)
+    color = _pick(a.src, COLOR_KEYS, avoid=("normal", "rough", "displace", "ao", "_ao", "height", "metal", "opacity"))
+    if not color:
+        print("no colour map in %s" % a.src)
+        return 2
+    img = Image.open(color).convert("RGB").resize((a.size, a.size), Image.LANCZOS)
+    lut = [_srgb_to_lin(i / 255.0) for i in range(256)]
+    px = img.load()
+    w, h = img.size
+    lum = [0.0] * (w * h)
+    tot = 0.0
+    for y in range(h):
+        for x in range(w):
+            r, g, b = px[x, y]
+            l = 0.2126 * lut[r] + 0.7152 * lut[g] + 0.0722 * lut[b]
+            lum[y * w + x] = l
+            tot += l
+    mean = max(tot / (w * h), 1e-4)
+    out = Image.new("L", (w, h))
+    op = out.load()
+    for y in range(h):
+        for x in range(w):
+            d = max(0.0, min(2.0, 1.0 + strength * (lum[y * w + x] / mean - 1.0)))
+            op[x, y] = int(round(_lin_to_srgb(d * 0.5) * 255))
+    out.convert("RGB").save(os.path.join(out_dir, "detail.png"), optimize=True)
+    made = ["detail.png"]
+    normal = None if os.path.isfile(a.src) else _pick(a.src, NORMAL_KEYS, avoid=("normaldx", "nor_dx", "normal_dx"))
+    if normal:
+        Image.open(normal).convert("RGB").resize((a.size, a.size), Image.LANCZOS).save(
+            os.path.join(out_dir, "normal.jpg"), quality=88)
+        made.append("normal.jpg")
+    if a.credit:
+        cred = os.path.join(KIT_DIR, "CREDITS.md")
+        lines = open(cred, encoding="utf-8").read().splitlines() if os.path.exists(cred) else [
+            "# Surface kit credits", "", "Every picture here is CC0 / public domain unless a line says otherwise.", ""]
+        lines = [ln for ln in lines if not ln.startswith("- `%s`" % a.cls)]
+        lines.append("- `%s`: %s" % (a.cls, a.credit))
+        open(cred, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    print("✓ %s: %s from %s (strength %.2f, mean L %.3f)" % (a.cls, ", ".join(made), os.path.basename(color), strength, mean))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

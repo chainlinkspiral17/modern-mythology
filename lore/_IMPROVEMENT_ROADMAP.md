@@ -3835,6 +3835,48 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 755: THE SURFACE KIT (draft 1: the layer, no pictures yet).**
+- The Deck: "we should start getting better quality imagery for the
+  backgrounds. it's all too flat and ugly. even simple public domain or stock
+  textures might help." Every locale part is a flat vertex colour.
+  `scripts/vn/SurfaceKit.gd` (Background3D, after HeroArt and VoidPass, before
+  StaticMerge) gives a part a SURFACE: a tileable photograph laid by
+  world-space triplanar projection (the builders make no UVs), used as a
+  LUMINANCE detail around 1.0, so the builder's colour stays the colour and the
+  photograph brings grain, joints and wear; its normal map brings relief.
+  Glass, voids, glows and textured or shader materials are left alone; one
+  material per (source material, class), so StaticMerge folds as before.
+- `resources/vn/surface_kit.json`: 14 classes (brick, tile, asphalt, concrete,
+  gravel, grass, ground, carpet, wood_floor, fabric, wood, roof, metal,
+  plaster), each with the words in a part's name that choose it, the words
+  that veto it ("Floor" chooses boards, "FloorLamp" does not), its tile size
+  and its strength. Tried with a test kit (not committed): the Miller kitchen
+  dresses 307 parts, New Auburn Road 670, the bungalow 288, the cabin 656.
+- `godot/tools/surface_kit_prep.py <class> <download folder> --credit "…"`
+  turns a CC0 set (ambientCG / Poly Haven, 1K) into the class's detail.png and
+  normal.jpg in `godot/assets/textures/surface_kit/<class>/`, with its credit in
+  CREDITS.md (needs Pillow). No picture installed = no change: this commit
+  changes nothing on screen.
+- NEXT (draft 2): the pictures. This session's network refuses ambientcg.com,
+  polyhaven.com and archive.org; the `modern-mythology` environment (created
+  2026-12-18, personal) allows ambientCG and Poly Haven, so a session started
+  on it can fetch a CC0 set per class, prep them, A/B the model rooms against
+  perf_gate, and commit. archive.org's files come from numbered servers
+  (ia######.us.archive.org) an exact-host list cannot name: it needs the
+  environment's network unrestricted, or the user's uploads.
+
+**2026-12-18 · pass 754: Elicia's posters on the wall.**
+- The Deck: "those posters aren't positioned right at all on the wall." The
+  bathroom partition (Wall_NS_Bath) runs y 0-1.5; the second poster ran to
+  1.55, past the wall's end into the bathroom door's gap, it hung 15 cm lower
+  than the first, and the floor lamp stood in front of both. Both posters now
+  sit inside the face with their tops level at 1.92 m and 13 cm between them
+  (builder stand-ins and the hero-art rows together), the lamp behind the
+  chair's NW corner (FloorLampGlow with it), the rolled rug into the corner at
+  1.1 m. LOOK probe: both posters whole, on wall. REBUILD bungalow.
+- DRAFT 755+ TARGET: the living strip's side table stands in the bathroom
+  door's gap (y 1.6-2.0 across a 1.5-2.35 opening).
+
 **2026-12-18 · pass 753: no Drive write past the gate; the Drive's music, listed.**
 - `godot/tools/music_drive.sh` wrote to Drive with rclone itself: `push`,
   `setup`'s mkdir, `tidy`'s deletes, and the `auto on` systemd timer that

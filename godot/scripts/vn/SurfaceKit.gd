@@ -1,0 +1,212 @@
+# SurfaceKit.gd
+# ════════════════════════════════════════════════════════════════
+# THE SURFACE KIT (2026-12-18). The user, on the Deck: "we should start
+# getting better quality imagery for the backgrounds. it's all too flat and
+# ugly. even simple public domain or stock textures might help."
+#
+# Every locale part is a flat vertex colour (the builders' palette). This
+# gives a part a SURFACE: a tileable photograph of brick, plaster, boards,
+# concrete, asphalt, cloth… laid on it by world-space triplanar projection
+# (the builders make no UVs; triplanar needs none, and a merged chunk keeps
+# the same grain as its parts). The photograph is used as a LUMINANCE detail
+# around 1.0, so the builder's colour stays the colour and the texture brings
+# grain, joints, wear; its normal map (when there is one) brings relief.
+#
+# The kit is data: resources/vn/surface_kit.json names each class, the words
+# in a part's name that choose it (and words that veto it), its tile size in
+# metres and how strongly the grain shows. The pictures live in
+# res://assets/textures/surface_kit/<class>/ as detail.png (the photograph's
+# luminance around 1.0) and an
+# optional normal.(jpg|png) (OpenGL convention), prepared from a CC0 download
+# by godot/tools/surface_kit_prep.py. A class with no picture on
+# disk does nothing: a room without the kit renders exactly as before.
+#
+# apply(root) — Background3D, after HeroArt, before StaticMerge folds the
+# parts (it groups by material, so a class is one material per source
+# material and merges as before). MM_SURFACE_KIT=0 in the environment turns
+# it off (A/B).
+# ════════════════════════════════════════════════════════════════
+extends RefCounted
+
+const KIT_JSON := "res://resources/vn/surface_kit.json"
+const KIT_DIR := "res://assets/textures/surface_kit/"
+
+static var _loaded: bool = false
+static var _order: Array[String] = []
+static var _classes: Dictionary = {}       # name -> {words, not, scale, strength, tex, nrm, nrm_scale}
+static var _mat_cache: Dictionary = {}     # "<material id>|<class>" -> StandardMaterial3D
+static var last_counts: Dictionary = {}    # class -> parts dressed in the last apply
+
+
+static func apply(root: Node) -> int:
+	if root == null or OS.get_environment("MM_SURFACE_KIT") == "0":
+		return 0
+	_load()
+	if _order.is_empty():
+		return 0
+	last_counts.clear()
+	var dressed: int = 0
+	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi == null or mi.mesh == null or String(mi.name).begins_with("HeroArt_") or mi.is_in_group("no_surface_kit"):
+			continue
+		var cls: String = classify(String(mi.name))
+		if cls == "":
+			continue
+		var did: bool = false
+		for si in mi.mesh.get_surface_count():
+			var src: Material = mi.get_active_material(si)
+			var sm: StandardMaterial3D = src as StandardMaterial3D
+			if src != null and sm == null:
+				continue                    # a shader material is somebody's on purpose
+			if sm != null and (sm.albedo_texture != null or sm.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED
+					or sm.shading_mode == BaseMaterial3D.SHADING_MODE_UNSHADED or sm.emission_enabled):
+				continue                    # already textured, glass, a void, a glow
+			var has_color: bool = (mi.mesh.surface_get_format(si) & Mesh.ARRAY_FORMAT_COLOR) != 0
+			var dressed_mat: StandardMaterial3D = _material_for(sm, cls, has_color)
+			if dressed_mat != null:
+				mi.set_surface_override_material(si, dressed_mat)
+				did = true
+		if did:
+			dressed += 1
+			last_counts[cls] = int(last_counts.get(cls, 0)) + 1
+	if dressed > 0:
+		print("[SurfaceKit] %s: %d part(s) dressed %s" % [root.name, dressed, str(last_counts)])
+	return dressed
+
+
+## The class a part's name chooses: its words (split at _ and at CamelCase),
+## the classes tried in the kit's order, a class's `not` words a veto.
+static func classify(part_name: String) -> String:
+	_load()
+	var words: PackedStringArray = _words(part_name)
+	for cls: String in _order:
+		var c: Dictionary = _classes[cls]
+		var hit: bool = false
+		for w: String in (c["words"] as PackedStringArray):
+			if w in words:
+				hit = true
+				break
+		if not hit:
+			continue
+		var veto: bool = false
+		for w: String in (c["not"] as PackedStringArray):
+			if w in words:
+				veto = true
+				break
+		if not veto:
+			return cls
+	return ""
+
+
+static func _words(part_name: String) -> PackedStringArray:
+	var out := PackedStringArray()
+	var cur: String = ""
+	var prev_lower: bool = false
+	for i in part_name.length():
+		var ch: String = part_name[i]
+		var is_alpha: bool = (ch >= "a" and ch <= "z") or (ch >= "A" and ch <= "Z")
+		var is_upper: bool = ch >= "A" and ch <= "Z"
+		if not is_alpha:
+			if cur != "":
+				out.append(cur.to_lower())
+			cur = ""
+			prev_lower = false
+			continue
+		if is_upper and prev_lower and cur != "":
+			out.append(cur.to_lower())
+			cur = ""
+		cur += ch
+		prev_lower = not is_upper
+	if cur != "":
+		out.append(cur.to_lower())
+	return out
+
+
+static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool) -> StandardMaterial3D:
+	var key: String = "%d|%s|%s" % [src.get_instance_id() if src != null else 0, cls, has_color]
+	if _mat_cache.has(key):
+		return _mat_cache[key]
+	var c: Dictionary = _classes[cls]
+	var m: StandardMaterial3D = (src.duplicate() as StandardMaterial3D) if src != null else StandardMaterial3D.new()
+	if has_color:
+		m.vertex_color_use_as_albedo = true
+	# the detail is stored at half its value (it reaches 2.0): the colour twice
+	# in linear light brings the mean back to the builder's colour
+	var base: Color = m.albedo_color.srgb_to_linear()
+	m.albedo_color = Color(base.r * 2.0, base.g * 2.0, base.b * 2.0, m.albedo_color.a).linear_to_srgb()
+	m.albedo_texture = c["tex"]
+	m.uv1_triplanar = true
+	m.uv1_world_triplanar = true
+	m.uv1_triplanar_sharpness = 4.0
+	var s: float = 1.0 / maxf(float(c["scale"]), 0.05)
+	m.uv1_scale = Vector3(s, s, s)
+	if c.get("nrm") != null:
+		m.normal_enabled = true
+		m.normal_texture = c["nrm"]
+		m.normal_scale = float(c.get("nrm_scale", 0.7))
+	_mat_cache[key] = m
+	return m
+
+
+static func _load() -> void:
+	if _loaded:
+		return
+	_loaded = true
+	if not FileAccess.file_exists(KIT_JSON):
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(KIT_JSON))
+	if typeof(parsed) != TYPE_DICTIONARY:
+		push_warning("[SurfaceKit] surface_kit.json did not parse")
+		return
+	var data: Dictionary = parsed
+	var classes: Dictionary = data.get("classes", {})
+	var order: Array = data.get("order", classes.keys())
+	for cv: Variant in order:
+		var cls: String = String(cv)
+		if not classes.has(cls):
+			continue
+		var spec: Dictionary = classes[cls]
+		var tex: Texture2D = _detail_texture(cls, float(spec.get("strength", 0.6)))
+		if tex == null:
+			continue                            # no picture for this class yet
+		var words := PackedStringArray()
+		for w: Variant in (spec.get("words", []) as Array):
+			words.append(String(w))
+		var veto := PackedStringArray()
+		for w: Variant in (spec.get("not", []) as Array):
+			veto.append(String(w))
+		_classes[cls] = {"words": words, "not": veto, "scale": float(spec.get("scale_m", 1.0)),
+			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7))}
+		_order.append(cls)
+	if not _order.is_empty():
+		print("[SurfaceKit] %d surface(s): %s" % [_order.size(), ", ".join(_order)])
+
+
+static func _find(cls: String, stem: String) -> String:
+	for ext: String in ["jpg", "jpeg", "png", "webp"]:
+		var p: String = KIT_DIR + cls + "/" + stem + "." + ext
+		if FileAccess.file_exists(p):
+			return p
+	return ""
+
+
+## The photograph as a LUMINANCE detail around 1.0, stored halved in sRGB
+## (d = 1 + strength · (L / mean − 1)), made OFFLINE by
+## godot/tools/surface_kit_prep.py from the CC0 colour map: per-pixel work in
+## GDScript at load would cost seconds a texture.
+static func _detail_texture(cls: String, _strength: float) -> Texture2D:
+	return _plain_texture(cls, "detail")
+
+
+static func _plain_texture(cls: String, stem: String) -> Texture2D:
+	var path: String = _find(cls, stem)
+	if path == "":
+		return null
+	var img: Image = Image.load_from_file(ProjectSettings.globalize_path(path))
+	if img == null or img.is_empty():
+		return null
+	if img.get_width() > 1024 or img.get_height() > 1024:
+		img.resize(1024, 1024, Image.INTERPOLATE_LANCZOS)
+	img.generate_mipmaps()
+	return ImageTexture.create_from_image(img)

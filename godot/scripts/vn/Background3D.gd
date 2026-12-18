@@ -19,6 +19,7 @@
 extends SubViewportContainer
 
 const HeroArtScript := preload("res://scripts/vn/HeroArt.gd")
+const SurfaceKitScript := preload("res://scripts/vn/SurfaceKit.gd")
 
 # Each preset specifies:
 #   scene          : res:// path of the location to instantiate
@@ -10961,6 +10962,11 @@ func load_location(preset_id: String) -> bool:
 	# (2026-11-08) the substrate's holes are holes: Mural_Patch* / Void_*
 	# parts become unlit black with a far starfield and a shimmer at the edge
 	VoidPass.apply(_location_instance)
+	# THE SURFACE KIT (2026-12-18, the Deck: "it's all too flat and ugly. even
+	# simple public domain or stock textures might help"): brick, plaster,
+	# boards, asphalt… laid by world triplanar on the parts their names choose
+	# (resources/vn/surface_kit.json); nothing where no picture is installed
+	SurfaceKitScript.apply(_location_instance)
 	# PER-PRESET LIGHTS (2026-10-08), the markers' convention carried to
 	# lights: a Light3D named `<name>__<preset_id>` belongs to that preset's
 	# AREA of a shared set and is dropped, before it enters the tree (so the
