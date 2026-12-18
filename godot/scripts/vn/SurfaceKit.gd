@@ -71,7 +71,7 @@ static func apply(root: Node) -> int:
 					or sm.shading_mode == BaseMaterial3D.SHADING_MODE_UNSHADED or sm.emission_enabled):
 				continue                    # already textured, glass, a void, a glow
 			var has_color: bool = (mi.mesh.surface_get_format(si) & Mesh.ARRAY_FORMAT_COLOR) != 0
-			var dressed_mat: StandardMaterial3D = _material_for(sm, cls, has_color)
+			var dressed_mat: StandardMaterial3D = _material_for(sm, cls, has_color, _variant(cls, String(root.name)))
 			if dressed_mat != null:
 				mi.set_surface_override_material(si, dressed_mat)
 				did = true
@@ -144,25 +144,40 @@ static func _words(part_name: String) -> PackedStringArray:
 	return out
 
 
-static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool) -> StandardMaterial3D:
+## Which of a class's picture sets a room wears (pass 763: two plasters, two
+## floors … so one house doesn't wear the same wall as the next). Steady per
+## room and class; a room's `"<class>#": n` in the kit's `rooms` pins one.
+static func _variant(cls: String, room: String) -> int:
+	var sets: Array = (_classes[cls] as Dictionary)["sets"]
+	if sets.size() < 2:
+		return 0
+	if _rooms.has(room):
+		var remap: Dictionary = _rooms[room]
+		if remap.has(cls + "#"):
+			return clampi(int(remap[cls + "#"]) - 1, 0, sets.size() - 1)
+	return posmod((room + "|" + cls).hash(), sets.size())
+
+
+static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool, variant: int = 0) -> StandardMaterial3D:
 	# keyed on what the source LOOKS like, not its id: the glTF importer gives
 	# every part its own copy of the same material, and one dressed copy per
 	# part would leave StaticMerge nothing to fold (it groups by material)
-	var key: String = "%s|%s|%s" % [_look_key(src), cls, has_color]
+	var key: String = "%s|%s|%s|%d" % [_look_key(src), cls, has_color, variant]
 	if _mat_cache.has(key):
 		return _mat_cache[key]
 	var c: Dictionary = _classes[cls]
+	var pics: Dictionary = (c["sets"] as Array)[variant]
 	var m: StandardMaterial3D = (src.duplicate() as StandardMaterial3D) if src != null else StandardMaterial3D.new()
 	if has_color:
 		m.vertex_color_use_as_albedo = true
 	# the detail is stored at half its value (it reaches 2.0): the colour twice
 	# in linear light brings the mean back to the builder's colour; the wear
 	# layer is stored the same way and multiplies in, so twice again
-	var wear: Texture2D = c.get("wear") as Texture2D
+	var wear: Texture2D = pics.get("wear") as Texture2D
 	var gain: float = 4.0 if wear != null else 2.0
 	var base: Color = m.albedo_color.srgb_to_linear()
 	m.albedo_color = Color(base.r * gain, base.g * gain, base.b * gain, m.albedo_color.a).linear_to_srgb()
-	m.albedo_texture = c["tex"]
+	m.albedo_texture = pics["tex"]
 	m.uv1_triplanar = true
 	m.uv1_world_triplanar = true
 	m.uv1_triplanar_sharpness = 4.0
@@ -181,9 +196,9 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool)
 		var ws: float = 1.0 / maxf(float(c["scale"]) * float(c.get("wear_x", _wear_x)), 0.05)
 		m.uv2_scale = Vector3(ws, ws, ws)
 		m.uv2_offset = Vector3(0.37, 0.61, 0.19)   # its tile seams off the grain's
-	if c.get("nrm") != null:
+	if pics.get("nrm") != null:
 		m.normal_enabled = true
-		m.normal_texture = c["nrm"]
+		m.normal_texture = pics["nrm"]
 		m.normal_scale = float(c.get("nrm_scale", 0.7))
 	_mat_cache[key] = m
 	return m
@@ -230,9 +245,17 @@ static func _load() -> void:
 		var veto := PackedStringArray()
 		for w: Variant in (spec.get("not", []) as Array):
 			veto.append(String(w))
+		var no_wear: bool = OS.get_environment("MM_SURFACE_WEAR") == "0"
+		var sets: Array = [{"tex": tex, "nrm": _plain_texture(cls, "normal"),
+			"wear": null if no_wear else _plain_texture(cls, "wear")}]
+		for v in range(2, 10):             # detail_2.jpg … : the class's other pictures
+			var vt: Texture2D = _plain_texture(cls, "detail_%d" % v)
+			if vt == null:
+				break
+			sets.append({"tex": vt, "nrm": _plain_texture(cls, "normal_%d" % v),
+				"wear": null if no_wear else _plain_texture(cls, "wear_%d" % v)})
 		_classes[cls] = {"words": words, "not": veto, "scale": float(spec.get("scale_m", 1.0)),
-			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7)),
-			"wear": null if OS.get_environment("MM_SURFACE_WEAR") == "0" else _plain_texture(cls, "wear"),
+			"sets": sets, "nrm_scale": float(spec.get("normal_scale", 0.7)),
 			"wear_x": float(spec.get("wear_scale_x", _wear_x))}
 		_order.append(cls)
 	var rooms: Dictionary = data.get("rooms", {})

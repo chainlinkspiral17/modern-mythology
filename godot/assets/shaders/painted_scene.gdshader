@@ -34,7 +34,7 @@ uniform float wash_radius  : hint_range(1.0, 12.0) = 4.0;   // px: the brush's w
 // may need subtle adjustment"; then "bring out the detail on top as an
 // additive") the wash flattened the surface kit's grain away; this share of
 // it is added back over the finished painting (none at a border)
-uniform float texture_keep : hint_range(0.0, 1.5) = 0.7;
+uniform float texture_keep : hint_range(0.0, 2.0) = 1.2;
 uniform float bleed        : hint_range(0.0, 2.0) = 0.8;    // feathering where washes meet
 uniform float blotch       : hint_range(0.0, 1.0) = 0.25;   // pigment density, brush-load scale
 uniform float grain        : hint_range(0.0, 1.0) = 0.55;   // granulation, paper-tooth scale
@@ -156,7 +156,7 @@ vec4 paint_from(sampler2D TEX, vec2 uv0, vec2 px) {
     //    wash's) added back over the finished painting, so the pigment, layers
     //    and paper cannot flatten it again; none at a border, where the brush
     //    and pencil speak. Bounded: a speck must not punch a hole.
-    float detail = clamp(wc_luma(src) - wc_luma(flat_c), -0.12, 0.12);
+    float detail = clamp(wc_luma(src) - wc_luma(flat_c), -0.2, 0.2);
     col += vec3(detail * ex * texture_keep * wash * paint * (1.0 - border));
     return vec4(clamp(col, 0.0, 1.0), 1.0);
 }

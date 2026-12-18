@@ -275,6 +275,19 @@ through them in order.
 - When the user says an effect "isn't working", probe it headless before
   changing it (SprinklerFX: every head was turning; the frame showed the
   one head the text jams).
+### 2026-12-18 · size for the brush: anything under ~3 px is erased (pass 766)
+
+- The window rain's first tile put a 0.5 × 1 m of glass on 256 × 512 px:
+  drops of 4-12 mm, 1-2 screen pixels across the room. The painter erased
+  them completely, the same fate as the texture grain. At 1.5 × 3 m they read.
+  Size any added detail in SCREEN pixels at the usual camera distance, and
+  aim for 4 px or more.
+- Wet glass from across a room is a faint sheen streaked vertically, more
+  than it is drops. The film under the runners is what makes it read as rain.
+- Effects that should follow the story read the scene's cue, not the
+  playback state. AudioMgr's weather() is "" wherever the rain bed isn't
+  rendered on that machine, so the windows use weather_asked().
+
 ### 2026-12-18 · put the detail on top of the paint, and measure it right (pass 762)
 
 - A detail that has to survive a painterly post goes in LAST, additively:

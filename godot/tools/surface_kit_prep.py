@@ -19,7 +19,8 @@ where g makes the standard deviation of d equal the class's `contrast` in
 resources/vn/surface_kit.json (draft 2, 2026-12-18: one `strength` multiplier
 left plaster swinging ±1.8% and gravel ±42%; the post stack ate the first) — and the OpenGL normal map
 (`*_NormalGL.*`, `*nor_gl*`) becomes normal.jpg. Both at --size (default 1024).
-Draft 3 adds wear.jpg: the same photograph low-passed (wrapping) into a
+`--variant N` (pass 763) writes detail_N / normal_N / wear_N, another picture
+of the class that SurfaceKit hands to some rooms. Draft 3 adds wear.jpg: the same photograph low-passed (wrapping) into a
 broad mottle at the class's `wear` contrast, which SurfaceKit lays again at
 `wear_scale_x` times the tile size. The credit line goes into the kit's
 CREDITS.md. Needs Pillow.
@@ -97,6 +98,8 @@ def main():
     ap.add_argument("src")
     ap.add_argument("--credit", default="")
     ap.add_argument("--size", type=int, default=1024)
+    ap.add_argument("--variant", type=int, default=1,
+                    help="2.. writes detail_N / normal_N / wear_N: another picture of the class, chosen per room")
     a = ap.parse_args()
     try:
         from PIL import Image
@@ -138,30 +141,34 @@ def main():
             d = max(0.25, min(1.9, 1.0 + gain * (lum[y * w + x] / mean - 1.0)))
             op[x, y] = int(round(_lin_to_srgb(d * 0.5) * 255))
     # grey, as RGB JPEG (an L8 texture would skip the sRGB decode on some drivers): the grain survives q90 and the kit stays a few MB
-    for stale in ("detail.png", "detail.webp", "detail.jpeg"):
+    for stale in (("detail.png", "detail.webp", "detail.jpeg") if a.variant <= 1 else ()):
         if os.path.exists(os.path.join(out_dir, stale)):
             os.remove(os.path.join(out_dir, stale))
-    out.convert("RGB").save(os.path.join(out_dir, "detail.jpg"), quality=90)
-    made = ["detail.jpg"]
+    sfx = "" if a.variant <= 1 else "_%d" % a.variant
+    out.convert("RGB").save(os.path.join(out_dir, "detail%s.jpg" % sfx), quality=90)
+    made = ["detail%s.jpg" % sfx]
     # THE WEAR (draft 3): the same photograph low-passed into a broad mottle,
     # laid again at `wear_scale_x` times the tile size. The VN painter keeps
     # 0.3-1 m variation and drops 1-2 px grain; this is the part it keeps.
     wear_c = float(spec.get("wear", kit.get("wear", {}).get("contrast", 0.10)))
     if wear_c > 0.0:
         out_w = _wear(lum, w, h, wear_c)
-        out_w.convert("RGB").save(os.path.join(out_dir, "wear.jpg"), quality=90)
-        made.append("wear.jpg")
+        out_w.convert("RGB").save(os.path.join(out_dir, "wear%s.jpg" % sfx), quality=90)
+        made.append("wear%s.jpg" % sfx)
     normal = None if os.path.isfile(a.src) else _pick(a.src, NORMAL_KEYS, avoid=("normaldx", "nor_dx", "normal_dx"))
     if normal:
-        Image.open(normal).convert("RGB").resize((a.size, a.size), Image.LANCZOS).save(
-            os.path.join(out_dir, "normal.jpg"), quality=82)
-        made.append("normal.jpg")
+        # half size: the relief under the painter is broad, and the kit stays small (pass 763)
+        Image.open(normal).convert("RGB").resize((max(256, a.size // 2),) * 2, Image.LANCZOS).save(
+            os.path.join(out_dir, "normal%s.jpg" % sfx), quality=82)
+        made.append("normal%s.jpg" % sfx)
     if a.credit:
         cred = os.path.join(KIT_DIR, "CREDITS.md")
         lines = open(cred, encoding="utf-8").read().splitlines() if os.path.exists(cred) else [
             "# Surface kit credits", "", "Every picture here is CC0 / public domain unless a line says otherwise.", ""]
-        lines = [ln for ln in lines if not ln.startswith("- `%s`" % a.cls)]
-        lines.append("- `%s`: %s" % (a.cls, a.credit))
+        tag = "- `%s`" % a.cls + ("" if a.variant <= 1 else " #%d" % a.variant) + ":"
+        lines = [ln for ln in lines if not ln.startswith(tag)]
+        lines.append("%s %s" % (tag, a.credit))
+        lines = lines[:4] + sorted(ln for ln in lines[4:] if ln.strip())
         open(cred, "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("✓ %s: %s from %s (contrast %.2f = raw %.3f × %.2f, mean L %.3f)" % (
         a.cls, ", ".join(made), os.path.basename(color), contrast, var ** 0.5, gain, mean))
