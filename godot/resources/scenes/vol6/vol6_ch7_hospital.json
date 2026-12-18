@@ -433,7 +433,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben stays in the kitchen.",
+   "text": "[shot:closeup ben]Ben stays in the kitchen.",
    "voice": "assets/audio/voice/vol6_ch7_hospital/071.mp3"
   },
   {

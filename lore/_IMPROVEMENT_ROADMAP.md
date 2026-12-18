@@ -3835,6 +3835,31 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 744: a memory was a black frame; the safehouse porch at dusk.**
+- `memory_warm` is a style pack: the `silent_film_12` grade AND the
+  `candlelight` lighting preset (directionals x0.15, ambient 0.28 brown, a
+  black sky). Four scenes open a memory on it: vol 2 ch1's summer farm by
+  day ("This will not be a typical bit of biography"), Faust's park in
+  vol 1 ch2, vol 2's first interlude, the Polaroid in vol 5 ch6. Outdoors
+  by day the candlelight preset left the frame black (vol 2 ch1 n21 read
+  near 0.0). This was true IN THE GAME all along; the render tools hid it
+  until pass 735. The pack keeps its grade and takes `scene_default`
+  lighting: the farm, the sign, the park read, sepia.
+- The other style packs a chapter calls that move the lights (arcana_*,
+  bungalow_late/packing, convenience_night, dambrosios_brunch, smoky_bar)
+  are each tied to their rooms and were not changed.
+- vol 6 ch6 n13, Claire on the safehouse's back porch on a Friday evening:
+  the porch view's sky was ch7's afternoon. `safehouse_porch_dusk`
+  (view_twin), a dusk sky.
+- vol 6 ch7 n72 "Ben stays in the kitchen" held on the basement door after
+  Maya went down: on Ben.
+- Read and kept (direction c250-c251): the editing suite, the school paper,
+  St. Jude's lot, Centro at dawn, Graciela's kitchen, the Pit Stop office,
+  the truck onto Prairie View, the Henderson porch, Hans's ovens, the
+  studio wall, ChillWave; the park, the bar front, the farm's living room,
+  the cedar route, the Foxhole check, Diego's blackout, the Sunday bakery,
+  Finn's stick, the cabin, the tower lobby.
+
 **2026-12-17 · pass 743: the night re-read is done; a bed, a Subaru.**
 - The night list is read to the end: 135 (view, night mood) pairs on the
   39 sets with day/night lights, the first line of each rendered as the

@@ -589,6 +589,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
       "gain": 0.8
     },
+    "safehouse_porch_dusk": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
+    },
     "elicia_apartment": {
       "bed": "assets/audio/bgm/vol5_domestic_roomtone.wav",
       "gain": 0.88

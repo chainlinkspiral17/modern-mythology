@@ -330,6 +330,7 @@ HUMS = {
         "kwik_stop_lot_night": "vol6_new_auburn_night",
         "new_auburn_strip_mall": "vol6_new_auburn_night",             # the Foxhole's lot, night and midnight
         "safehouse_porch": "vol6_new_auburn_night",                   # dusk in ch6 (ch7's hour is not given)
+        "safehouse_porch_dusk": "vol6_new_auburn_night",   # (view_twin) safehouse_porch's bed
         # by day
         "miller_back_porch_morning": "vol6_new_auburn_day",
         "kowalski_front_yard": "vol6_new_auburn_day",

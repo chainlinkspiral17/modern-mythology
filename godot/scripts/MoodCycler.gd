@@ -1312,7 +1312,12 @@ const STYLE_PACKS: Array = [
 	"blend_mode": -1, "blend_amt": -1},
 	{"name": "rainy_window",       "mood": "dream_blur",        "lighting": "storm_front",
 	"blend_mode": -1, "blend_amt": -1},
-	{"name": "memory_warm", "trip_scale": 1.10,        "mood": "silent_film_12",    "lighting": "candlelight",
+	# (pass 744) "lighting": "candlelight" took every directional to 0.15 and
+	# the sky to black: the four scenes that open a memory on it are a summer
+	# farm by day (vol2 ch1), Faust's park (vol1 ch2), vol2's interlude and a
+	# Polaroid (vol5 ch6), and the farm played black. A memory keeps its
+	# room's own light; the grade (silent_film_12) is the memory.
+	{"name": "memory_warm", "trip_scale": 1.10,        "mood": "silent_film_12",    "lighting": "scene_default",
 	"blend_mode": -1, "blend_amt": -1},
 	{"name": "fluorescent_panic",  "mood": "anime_motion",      "lighting": "kitchen_overhead",
 	"blend_mode": -1, "blend_amt": -1},
