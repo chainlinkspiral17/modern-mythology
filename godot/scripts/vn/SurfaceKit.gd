@@ -24,7 +24,13 @@
 # apply(root) — Background3D, after HeroArt, before StaticMerge folds the
 # parts (it groups by material, so a class is one material per source
 # material and merges as before). MM_SURFACE_KIT=0 in the environment turns
-# it off (A/B).
+# it off (A/B); MM_SURFACE_WEAR=0 only the draft-3 wear layer (a broad
+# mottle from the same photograph, wear.jpg, through the detail slot).
+#
+# NEXT (draft 4): tune `contrast` / `wear` by eye on the Deck (1280x800);
+# try a shared aperiodic grime source instead of each class's own photograph
+# (a regular source repeats its blotches every 5 tiles); pack the raw files
+# into the export (Image.load_from_file reads files an export doesn't ship).
 # ════════════════════════════════════════════════════════════════
 extends RefCounted
 
@@ -34,16 +40,10 @@ const KIT_DIR := "res://assets/textures/surface_kit/"
 static var _loaded: bool = false
 static var _order: Array[String] = []
 static var _classes: Dictionary = {}       # name -> {words, not, scale, tex, nrm, nrm_scale}
+static var _wear_x: float = 5.0           # the wear layer's tile, as a multiple of the class's
 static var _rooms: Dictionary = {}         # locale root name -> {class: class it becomes there ("" = none)}
 static var _mat_cache: Dictionary = {}     # "<material id>|<class>" -> StandardMaterial3D
 static var last_counts: Dictionary = {}    # class -> parts dressed in the last apply
-# (draft 3, 2026-12-18) THE MACRO LAYER: one tileable low-frequency mottle laid
-# a second time at metres across (detail_albedo on UV2, world triplanar), so a
-# wall or a floor varies the way a real one does, stained, worn, sun-faded,
-# at a scale the VN painter keeps (draft 2's 1-2 px grain it smooths away)
-static var _macro_tex: Texture2D = null
-static var _macro_scale: float = 6.0
-static var _macro_skip: PackedStringArray = PackedStringArray()
 
 
 static func apply(root: Node) -> int:
@@ -156,32 +156,35 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool)
 	if has_color:
 		m.vertex_color_use_as_albedo = true
 	# the detail is stored at half its value (it reaches 2.0): the colour twice
-	# in linear light brings the mean back to the builder's colour
+	# in linear light brings the mean back to the builder's colour; the wear
+	# layer is stored the same way and multiplies in, so twice again
+	var wear: Texture2D = c.get("wear") as Texture2D
+	var gain: float = 4.0 if wear != null else 2.0
 	var base: Color = m.albedo_color.srgb_to_linear()
-	m.albedo_color = Color(base.r * 2.0, base.g * 2.0, base.b * 2.0, m.albedo_color.a).linear_to_srgb()
+	m.albedo_color = Color(base.r * gain, base.g * gain, base.b * gain, m.albedo_color.a).linear_to_srgb()
 	m.albedo_texture = c["tex"]
 	m.uv1_triplanar = true
 	m.uv1_world_triplanar = true
 	m.uv1_triplanar_sharpness = 4.0
 	var s: float = 1.0 / maxf(float(c["scale"]), 0.05)
 	m.uv1_scale = Vector3(s, s, s)
-	if c.get("nrm") != null:
-		m.normal_enabled = true
-		m.normal_texture = c["nrm"]
-		m.normal_scale = float(c.get("nrm_scale", 0.7))
-	if _macro_tex != null and not cls in _macro_skip and OS.get_environment("MM_SURFACE_MACRO") != "0":
-		# stored at half its value like the grain: the colour twice again
-		var b2: Color = m.albedo_color.srgb_to_linear()
-		m.albedo_color = Color(b2.r * 2.0, b2.g * 2.0, b2.b * 2.0, m.albedo_color.a).linear_to_srgb()
+	if wear != null:
+		# THE WEAR (draft 3): the photograph's broad mottle, multiplied in at
+		# wear_scale_x times the tile, on its own world-triplanar projection
 		m.detail_enabled = true
-		m.detail_albedo = _macro_tex
+		m.detail_albedo = wear
 		m.detail_blend_mode = BaseMaterial3D.BLEND_MODE_MUL
 		m.detail_uv_layer = BaseMaterial3D.DETAIL_UV_2
 		m.uv2_triplanar = true
 		m.uv2_world_triplanar = true
 		m.uv2_triplanar_sharpness = 2.0
-		var ms: float = 1.0 / maxf(float(c.get("macro_scale", _macro_scale)), 0.1)
-		m.uv2_scale = Vector3(ms, ms, ms)
+		var ws: float = 1.0 / maxf(float(c["scale"]) * float(c.get("wear_x", _wear_x)), 0.05)
+		m.uv2_scale = Vector3(ws, ws, ws)
+		m.uv2_offset = Vector3(0.37, 0.61, 0.19)   # its tile seams off the grain's
+	if c.get("nrm") != null:
+		m.normal_enabled = true
+		m.normal_texture = c["nrm"]
+		m.normal_scale = float(c.get("nrm_scale", 0.7))
 	_mat_cache[key] = m
 	return m
 
@@ -210,6 +213,8 @@ static func _load() -> void:
 		return
 	var data: Dictionary = parsed
 	var classes: Dictionary = data.get("classes", {})
+	var wear_spec: Dictionary = data.get("wear", {})
+	_wear_x = float(wear_spec.get("scale_x", 5.0))
 	var order: Array = data.get("order", classes.keys())
 	for cv: Variant in order:
 		var cls: String = String(cv)
@@ -227,13 +232,9 @@ static func _load() -> void:
 			veto.append(String(w))
 		_classes[cls] = {"words": words, "not": veto, "scale": float(spec.get("scale_m", 1.0)),
 			"tex": tex, "nrm": _plain_texture(cls, "normal"), "nrm_scale": float(spec.get("normal_scale", 0.7)),
-			"macro_scale": float(spec.get("macro_scale_m", float((data.get("macro", {}) as Dictionary).get("scale_m", 6.0))))}
+			"wear": null if OS.get_environment("MM_SURFACE_WEAR") == "0" else _plain_texture(cls, "wear"),
+			"wear_x": float(spec.get("wear_scale_x", _wear_x))}
 		_order.append(cls)
-	var macro: Dictionary = data.get("macro", {})
-	_macro_tex = _plain_texture("_macro", "detail")
-	_macro_scale = float(macro.get("scale_m", 6.0))
-	for w: Variant in (macro.get("skip", []) as Array):
-		_macro_skip.append(String(w))
 	var rooms: Dictionary = data.get("rooms", {})
 	for rv: Variant in rooms:
 		if String(rv).begins_with("_"):

@@ -3907,27 +3907,35 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   let the passes step back over the water); the Deck's eye on LOOK across the
   rooms with many repeated slots (the diner wall, the Missing Link).
 
-**2026-12-18 · pass 761: THE SURFACE KIT, draft 3 (the macro mottle the painter keeps).**
-- Draft 2's grain was modest on screen because the VN painter smooths the
-  1-2 px detail away. Draft 3 lays a second, LOW-frequency layer on the same
-  dressed materials: one tileable mottle (`surface_kit/_macro/detail.jpg`,
-  512², noise shaped in the frequency domain, no grain, made by
-  `surface_kit_prep.py --macro`, numpy) on UV2 by world triplanar at 6 m
-  across, multiplied in through the material's detail slot (stored halved,
-  the colour doubled again, so the mean stays the builder's colour). Walls
-  and ceilings now vary the way real ones do, stained and sun-faded at
-  metres across. surface_kit.json `macro`: scale 6 m, contrast 0.11, skipped
-  for metal, tile, fabric and carpet; a class may set `macro_scale_m`.
-  `MM_SURFACE_MACRO=0` is the A/B.
-- A/B (mean of the frame / mean |difference|, 0-255): the Miller kitchen
-  135 → 135, 6.1 (walls and ceiling mottle); Elicia's bungalow 122 → 123,
-  4.8; the New Auburn lot 152 → 153, 2.3; Tem's cabin 56 → 55, 1.9. Tried at
-  contrast 0.14 first: the kitchen ceiling read cloudy, dirty; 0.11 ships.
-- DRAFT 762+ TARGETS: per-class macro strength (one texture now: a second,
-  softer one for kept-up interiors, a stronger for the road and the lot);
-  the Deck's eye on whether the kitchen reads lived-in or grubby; grime
-  gathered low on walls and in corners (needs a height or AO term, not a
-  tile).
+**2026-12-18 · pass 761: THE SURFACE KIT, draft 3 (the wear layer: the variation the painter keeps).**
+- Draft 2's finding: the VN painter keeps 0.3-1 m variation and eats the
+  1-2 px grain, so most of each photograph never reached the screen. Each
+  class now has a second, broad sample of its OWN photograph:
+  `surface_kit_prep.py` low-passes the colour map (256 px, Gaussian σ =
+  size/16, wrapping so it still tiles; numpy), normalises it to the class's
+  `wear` contrast (kit default 0.10; fabric 0.05, wood / metal 0.06, grass /
+  ground 0.14) and writes `<class>/wear.jpg` (~10 KB each). σ = size/24
+  left the tile's grout as a grid; size/16 is wider than a course.
+- SurfaceKit lays it through the material's DETAIL slot: multiply blend, UV2
+  world-triplanar at `wear.scale_x` (5) times the class's tile, offset so
+  its seams miss the grain's. Stored at half like the detail, so the
+  albedo is raised x4 instead of x2. Mean frame brightness moves
+  -1.7…+0.7 levels: the compensation is right. `MM_SURFACE_WEAR=0` turns
+  only this layer off (the A/B).
+- A/B draft 2 → draft 3 (VnLineShot, opengl3, 1280x720): mean pixel change
+  0.9 lot / 1.3 diner / 2.0 cabin / 2.6 Kwik Stop / 3.1 kitchen / 5.6
+  bungalow, the same order as draft 2's whole gain over bare. Elicia's
+  walls and the kitchen ceiling now carry broad plaster mottle; the Kwik
+  Stop's floor soft patches. perf_gate: identical counts (116 / 340 / 158 /
+  10,068 / 920 / 918), the detail slot costs no draw calls.
+- NEXT (draft 4): (1) Deck-eye tuning at 1280x800 — wear 0.10 is a
+  conservative start; floors and ceilings can likely take 0.14; (2) the
+  wear comes from each class's own photograph, so a regular source
+  (brick, roof, boards) repeats its blotches every 5 tiles: a shared,
+  aperiodic grime source (a CC0 "dirt" / "grunge" map) per room might
+  read more like age; (3) still open from draft 2: EXPORT packing of the raw
+  files, a real asphalt-shingle picture, more `rooms` remaps, the cabin's
+  stale perf baseline.
 
 **2026-12-18 · pass 760: each slot its own picture, on Hero Studio's list.**
 - Pass 759's generation list is in the roster now: 31 entries, one per slot

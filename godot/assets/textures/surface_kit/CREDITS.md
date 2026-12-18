@@ -16,5 +16,3 @@ Every picture here is CC0 / public domain unless a line says otherwise.
 - `roof`: RoofingTiles003 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=RoofingTiles003
 - `metal`: Metal009 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Metal009
 - `plaster`: Plaster001 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Plaster001
-
-- `_macro/detail.jpg` — not a photograph: a 512² tileable mottle made by `tools/surface_kit_prep.py --macro` (numpy noise shaped in the frequency domain, seed 1966). Ours; no licence to carry.

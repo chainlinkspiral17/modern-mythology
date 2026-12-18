@@ -261,6 +261,20 @@ through them in order.
 - When the user says an effect "isn't working", probe it headless before
   changing it (SprinklerFX: every head was turning; the frame showed the
   one head the text jams).
+### 2026-12-18 · feed the painter what it keeps: a wear layer (pass 761)
+
+- The painter's brush keeps 0.3-1 m variation. A second sample of the same
+  photograph, low-passed and laid 5x larger through StandardMaterial3D's
+  detail slot (MUL, UV2 world-triplanar), roughly doubled what reached the
+  screen, at no draw-call cost.
+- Low-pass a tiling source WITH WRAP (roll-based separable blur, numpy), or
+  the mottle gets a seam at every tile. Pillow's GaussianBlur refuses
+  float images, and quantising to 8-bit first throws a quiet picture away.
+- Make the blur wider than the source's period. At σ = size/24 the tile's
+  grout came through as a grid; at size/16 it doesn't.
+- A multiply layer stored at half (to reach 2.0) needs its x2 on the albedo
+  as well: x4 in all with the detail. Check the frame's mean brightness
+  against the layer-off render. Here it moved under 2 levels.
 
 ### 2026-12-18 · a texture under the painter: contrast, not strength (pass 757)
 
