@@ -47,7 +47,9 @@ PATH_RX = re.compile(
 # The catalog is allowed to register a track ahead of its audio: those
 # entries are what music_coverage_audit measures, and AudioMgr's
 # rotation already skips file-less srcs. Everything else must resolve.
-SKIP_FILES = ("music_catalog.json",)
+# (2026-12-18) pd_cc_placements.json names where music_pd_pull.py WILL put each Drive file on the Deck (the
+# catalog's srcs again, with the file's own extension): a plan, not a reference the game makes
+SKIP_FILES = ("music_catalog.json", "pd_cc_placements.json")
 
 ALLOW = {
     # path: why it is deliberately absent
