@@ -5,8 +5,21 @@ extends Control
 ## Skinnable: SKINS holds N palette+font definitions. Each skin has an
 ## `unlock` clause (key/heard/none). The active skin is read from
 ## Settings.music_skin at open(); a `[SKIN ▾]` dropdown in the header
-## lets the user switch among unlocked skins. Visualizer plug-in slot
-## is reserved next to the transport row but not yet populated.
+## lets the user switch among unlocked skins.
+##
+## THE LINER NOTES (draft 1 · 2026-12-19). The user: "we can probably
+## expand the music player, show the track info, the artist, original
+## title as well. drop some lore and visual art to go with each one."
+## The card is two columns now: the light synth (MusicVisualizer, FULL
+## puts it on the whole screen), a sleeve, and the notes on the left —
+## the game's title, the recording's ORIGINAL title and artist, its
+## licence status, the scene note it was placed by, one line of the
+## text from a scene it plays in, and where it plays — and the track
+## list on the right, each row with its artist. Hover or focus a row to
+## read its notes; the playing track's come back when you leave the
+## list. The notes are generated (tools/music_liner_notes.py →
+## resources/music/liner_notes.json); the sleeve is the first picture of
+## the notes' `art` list that is on this machine, or one drawn here.
 
 signal closed
 
@@ -134,6 +147,63 @@ var _viz:           Control = null
 var _catalog:       Array  = []
 var _built:         bool   = false
 
+# the liner notes
+const NOTES_PATH := "res://resources/music/liner_notes.json"
+const SLEEVE_PX := 168
+const PLAYS_SHOWN := 5
+var _notes:         Dictionary = {}
+var _notes_loaded:  bool = false
+var _preview_src:   String = ""
+var _art_cache:     Dictionary = {}     # res path → Texture2D (or null when missing)
+var _kicker_lbl:    Label = null
+var _title_lbl:     Label = null
+var _credit_lbl:    Label = null
+var _status_lbl:    Label = null
+var _lore_lbl:      Label = null
+var _quote_lbl:     Label = null
+var _plays_lbl:     Label = null
+var _time_lbl:      Label = null
+var _progress:      ColorRect = null
+var _progress_fill: ColorRect = null
+var _sleeve_tex:    TextureRect = null
+var _sleeve_draw:   SleeveArt = null
+var _full_btn:      Button = null
+var _full_layer:    Control = null
+var _full_title:    Label = null
+var _left_col:      VBoxContainer = null
+
+
+## The sleeve drawn here when no picture of the track is on the machine:
+## a rose of light in the track's own hue, its title's first letter.
+class SleeveArt extends Control:
+	var hue: float = 0.5
+	var sat: float = 0.85
+	var spread: float = 1.0       # 1 = the rings walk the wheel; small = one mood
+	var title: String = ""
+	var font: Font = null
+	var ink: Color = Color(0.9, 0.9, 0.9)
+
+	func _draw() -> void:
+		var s: Vector2 = size
+		draw_rect(Rect2(Vector2.ZERO, s), Color.from_hsv(hue, minf(0.55, sat), 0.08))
+		var c: Vector2 = s * 0.5
+		for ring in range(5):
+			var k: float = 3.0 + float(ring)
+			var r0: float = minf(s.x, s.y) * (0.44 - float(ring) * 0.07)
+			var pts := PackedVector2Array()
+			for i in range(181):
+				var th: float = TAU * float(i) / 180.0
+				var r: float = r0 * (0.55 + 0.45 * cos(k * th))
+				pts.append(c + Vector2(cos(th), sin(th)) * r)
+			var rh: float = hue + (float(ring) * 0.13 if spread > 0.5 else spread * sin(float(ring) * 1.3))
+			draw_polyline(pts, Color.from_hsv(fposmod(rh, 1.0), sat, 0.55 + 0.4 * minf(spread, 1.0), 0.75), 1.5, true)
+		if font != null and title != "":
+			var letter: String = title.substr(0, 1).to_upper()
+			var fs: int = int(minf(s.x, s.y) * 0.34)
+			var w: float = font.get_string_size(letter, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+			draw_string(font, Vector2(c.x - w * 0.5, c.y + float(fs) * 0.36), letter,
+				HORIZONTAL_ALIGNMENT_LEFT, -1, fs, ink)
+
 
 const _VizScene  := preload("res://scenes/menu/MusicVisualizer.gd")
 const _SynthScene := preload("res://scenes/menu/DinerPulseSynth.gd")
@@ -173,6 +243,9 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.is_action_pressed("ui_cancel") or event.is_action_pressed("menu_back"):
 		get_viewport().set_input_as_handled()
+		if _full_layer != null and _full_layer.visible:
+			_set_full(false)
+			return
 		visible = false
 		closed.emit()
 
@@ -185,6 +258,9 @@ func open() -> void:
 		ch.queue_free()
 	_track_buttons.clear()
 	_built = false
+	_full_layer = null
+	_viz = null          # the old one is queued for free with the old card
+	_preview_src = ""
 	_skin = _resolve_active_skin()
 	_build()
 	_built = true
@@ -226,10 +302,10 @@ func _build() -> void:
 
 	var card := Panel.new()
 	card.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-	card.offset_left   = -500
-	card.offset_right  = 500
-	card.offset_top    = -300
-	card.offset_bottom = 300
+	card.offset_left   = -610
+	card.offset_right  = 610
+	card.offset_top    = -342
+	card.offset_bottom = 342
 	var st := StyleBoxFlat.new()
 	st.bg_color     = _skin["bg"]
 	st.border_color = _skin["border"]
@@ -239,10 +315,10 @@ func _build() -> void:
 
 	var outer := VBoxContainer.new()
 	outer.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	outer.offset_left   = 28
-	outer.offset_right  = -28
-	outer.offset_top    = 20
-	outer.offset_bottom = -20
+	outer.offset_left   = 24
+	outer.offset_right  = -24
+	outer.offset_top    = 16
+	outer.offset_bottom = -16
 	outer.add_theme_constant_override("separation", 10)
 	card.add_child(outer)
 
@@ -259,7 +335,7 @@ func _build() -> void:
 	_skin_menu_btn = MenuButton.new()
 	_skin_menu_btn.text = "SKIN ▾"
 	_skin_menu_btn.custom_minimum_size = Vector2(80, 32)
-	_apply_font_btn(_skin_menu_btn, _skin["label_font"], _skin["label_size"], _skin["accent"])
+	_apply_font_btn(_skin_menu_btn, _skin["label_font"], maxi(12, int(_skin["label_size"])), _skin["accent"])
 	_style_menu_btn(_skin_menu_btn)
 	_style_popup_menu(_skin_menu_btn.get_popup())
 	_populate_skin_menu()
@@ -269,7 +345,7 @@ func _build() -> void:
 	_viz_menu_btn = MenuButton.new()
 	_viz_menu_btn.text = "VIZ ▾"
 	_viz_menu_btn.custom_minimum_size = Vector2(72, 32)
-	_apply_font_btn(_viz_menu_btn, _skin["label_font"], _skin["label_size"], _skin["accent"])
+	_apply_font_btn(_viz_menu_btn, _skin["label_font"], maxi(12, int(_skin["label_size"])), _skin["accent"])
 	_style_menu_btn(_viz_menu_btn)
 	_style_popup_menu(_viz_menu_btn.get_popup())
 	_populate_viz_menu()
@@ -283,35 +359,133 @@ func _build() -> void:
 
 	outer.add_child(_rule())
 
-	# Visualizer host (above NOW PLAYING) — instantiate the visualizer
-	# Control inline, drive its mode via Settings.music_viz (filtered
-	# to unlocked viz modes).
-	_viz_host = Control.new()
-	_viz_host.custom_minimum_size = Vector2(0, 64)
-	_viz_host.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	outer.add_child(_viz_host)
-	_mount_viz(_resolve_active_viz_id())
+	# Two columns: the light synth, the sleeve and the notes | the list.
+	var cols := HBoxContainer.new()
+	cols.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	cols.add_theme_constant_override("separation", 18)
+	outer.add_child(cols)
 
-	# Now Playing row
+	_left_col = VBoxContainer.new()
+	_left_col.custom_minimum_size.x = 610
+	_left_col.add_theme_constant_override("separation", 8)
+	cols.add_child(_left_col)
+
+	# The light synth (MusicVisualizer) — Settings.music_viz picks the mode.
+	_viz_host = Control.new()
+	_viz_host.custom_minimum_size = Vector2(0, 204)
+	_viz_host.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_viz_host.clip_contents = true
+	_left_col.add_child(_viz_host)
+	_mount_viz(_resolve_active_viz_id())
+	_full_btn = Button.new()
+	_full_btn.text = "FULL"
+	_full_btn.tooltip_text = "The light synth on the whole screen (Esc returns)."
+	_full_btn.custom_minimum_size = Vector2(56, 26)
+	_apply_font_btn(_full_btn, _skin["label_font"], 12, _skin["accent"])
+	_style_menu_btn(_full_btn)
+	_full_btn.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	_full_btn.offset_left = -62
+	_full_btn.offset_right = -6
+	_full_btn.offset_top = 6
+	_full_btn.offset_bottom = 32
+	_full_btn.pressed.connect(func() -> void: _set_full(true))
+	_viz_host.add_child(_full_btn)
+
+	# The sleeve and the notes beside it.
+	var notes_row := HBoxContainer.new()
+	notes_row.add_theme_constant_override("separation", 14)
+	_left_col.add_child(notes_row)
+	var sleeve := Panel.new()
+	sleeve.custom_minimum_size = Vector2(SLEEVE_PX, SLEEVE_PX)
+	sleeve.clip_contents = true
+	var sst := StyleBoxFlat.new()
+	sst.bg_color = Color(0, 0, 0, 1)
+	sst.border_color = Color(_skin["accent"].r, _skin["accent"].g, _skin["accent"].b, 0.55)
+	sst.set_border_width_all(1)
+	sleeve.add_theme_stylebox_override("panel", sst)
+	notes_row.add_child(sleeve)
+	_sleeve_draw = SleeveArt.new()
+	_sleeve_draw.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_sleeve_draw.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	if ResourceLoader.exists(String(_skin["title_font"])):
+		_sleeve_draw.font = load(String(_skin["title_font"])) as Font
+	_sleeve_draw.ink = _skin["txt"]
+	sleeve.add_child(_sleeve_draw)
+	_sleeve_tex = TextureRect.new()
+	_sleeve_tex.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_sleeve_tex.offset_left = 1
+	_sleeve_tex.offset_top = 1
+	_sleeve_tex.offset_right = -1
+	_sleeve_tex.offset_bottom = -1
+	_sleeve_tex.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_sleeve_tex.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	_sleeve_tex.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	sleeve.add_child(_sleeve_tex)
+
+	var info := VBoxContainer.new()
+	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	info.add_theme_constant_override("separation", 3)
+	notes_row.add_child(info)
+	_kicker_lbl = _note_label(_skin["label_font"], 12, _skin["dim"], false)
+	info.add_child(_kicker_lbl)
+	_title_lbl = _note_label(_skin["track_font"], 22, _skin["accent"], false)
+	_title_lbl.clip_text = true
+	_title_lbl.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	info.add_child(_title_lbl)
+	_credit_lbl = _note_label(_skin["track_font"], 15, _skin["txt"], true)
+	info.add_child(_credit_lbl)
+	_status_lbl = _note_label(_skin["label_font"], 12, Color(_skin["accent"].r, _skin["accent"].g, _skin["accent"].b, 0.75), true)
+	info.add_child(_status_lbl)
+	_lore_lbl = _note_label(_skin["track_font"], 13, _skin["txt"], true)
+	_lore_lbl.max_lines_visible = 4
+	info.add_child(_lore_lbl)
+
+	_quote_lbl = _note_label(_skin["track_font"], 14, Color(_skin["txt"].r, _skin["txt"].g, _skin["txt"].b, 0.92), true)
+	_quote_lbl.max_lines_visible = 3
+	_left_col.add_child(_quote_lbl)
+	_plays_lbl = _note_label(_skin["label_font"], 12, _skin["dim"], true)
+	_plays_lbl.max_lines_visible = 3
+	_left_col.add_child(_plays_lbl)
+
+	var spacer := Control.new()
+	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	_left_col.add_child(spacer)
+
+	# The playhead: a hairline and the time.
+	var prog_row := HBoxContainer.new()
+	prog_row.add_theme_constant_override("separation", 10)
+	_left_col.add_child(prog_row)
+	_progress = ColorRect.new()
+	_progress.color = Color(_skin["dim"].r, _skin["dim"].g, _skin["dim"].b, 0.35)
+	_progress.custom_minimum_size = Vector2(0, 3)
+	_progress.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_progress.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	prog_row.add_child(_progress)
+	_progress_fill = ColorRect.new()
+	_progress_fill.color = _skin["accent"]
+	_progress_fill.position = Vector2.ZERO
+	_progress_fill.size = Vector2(0, 3)
+	_progress.add_child(_progress_fill)
+	_time_lbl = _note_label(_skin["label_font"], 12, _skin["dim"], false)
+	_time_lbl.custom_minimum_size.x = 96
+	_time_lbl.size_flags_horizontal = Control.SIZE_SHRINK_END
+	_time_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	prog_row.add_child(_time_lbl)
+
+	# Now Playing row (kept for the old readers of _now_lbl; it names the track)
 	var np_row := HBoxContainer.new()
 	np_row.add_theme_constant_override("separation", 6)
-	outer.add_child(np_row)
-	var np_lbl := Label.new()
-	np_lbl.text = "NOW PLAYING"
-	_apply_font(np_lbl, _skin["label_font"], _skin["label_size"], _skin["dim"])
-	np_row.add_child(np_lbl)
+	np_row.visible = false
+	_left_col.add_child(np_row)
 	_now_lbl = Label.new()
 	_now_lbl.text = "—"
-	_apply_font(_now_lbl, _skin["track_font"], 14, _skin["txt"])
-	_now_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	_now_lbl.clip_text = true
 	np_row.add_child(_now_lbl)
 
 	# Transport controls
 	var ctrl_row := HBoxContainer.new()
 	ctrl_row.add_theme_constant_override("separation", 8)
 	ctrl_row.alignment = BoxContainer.ALIGNMENT_CENTER
-	outer.add_child(ctrl_row)
+	_left_col.add_child(ctrl_row)
 
 	var prev_btn := _ctrl_btn("◀◀")
 	prev_btn.pressed.connect(func() -> void: AudioMgr.play_prev(); _refresh())
@@ -341,17 +515,26 @@ func _build() -> void:
 	)
 	ctrl_row.add_child(_juke_btn)
 
-	outer.add_child(_rule())
+	var rule_v := ColorRect.new()
+	rule_v.color = _skin["border"]
+	rule_v.custom_minimum_size.x = 1
+	cols.add_child(rule_v)
 
 	# Track list
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	outer.add_child(scroll)
+	scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.follow_focus = true      # a pad walking the list keeps its row on screen
+	cols.add_child(scroll)
 
 	var track_vbox := VBoxContainer.new()
 	track_vbox.add_theme_constant_override("separation", 2)
 	track_vbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(track_vbox)
+
+	_build_full_layer()
+	_load_notes()
 
 	_catalog = SceneDataDB.get_music_catalog()
 	print("[MusicPlayer] catalog size: ", _catalog.size(),
@@ -359,7 +542,21 @@ func _build() -> void:
 		" · skin=", _skin["id"])
 	var cur_group := ""
 	var _added := 0
-	for entry: Dictionary in _catalog:
+	# One heading per group: the Drive beds were appended to the catalog
+	# after the slowstick banks, so VOL. 1 came round twice. Group in
+	# first-seen order, catalog order inside a group.
+	var group_order: Array[String] = []
+	var grouped: Dictionary = {}
+	for e0: Dictionary in _catalog:
+		var g0: String = _group_of(e0)
+		if not grouped.has(g0):
+			grouped[g0] = []
+			group_order.append(g0)
+		(grouped[g0] as Array).append(e0)
+	var ordered: Array = []
+	for g1 in group_order:
+		ordered.append_array(grouped[g1] as Array)
+	for entry: Dictionary in ordered:
 		var unlock: Dictionary = entry.get("unlock", {})
 		var unlock_type: String = String(unlock.get("type", ""))
 		var src_for_gate: String = String(entry.get("src", ""))
@@ -373,16 +570,13 @@ func _build() -> void:
 
 		# Group label: entries may carry a `section` string (slowstick
 		# banks); otherwise fall back to the volume number.
-		var group: String = String(entry.get("section", ""))
-		if group == "":
-			var vol: int = int(entry.get("vol", 0))
-			group = "MENU" if vol == 0 else "VOL. %d" % vol
+		var group: String = _group_of(entry)
 		if group != cur_group:
 			cur_group = group
 			var vol_lbl := Label.new()
 			vol_lbl.text = "  " + group
 			var dimmed_accent: Color = Color(_skin["accent"].r, _skin["accent"].g, _skin["accent"].b, 0.55)
-			_apply_font(vol_lbl, _skin["label_font"], _skin["label_size"], dimmed_accent)
+			_apply_font(vol_lbl, _skin["label_font"], maxi(12, int(_skin["label_size"])), dimmed_accent)
 			vol_lbl.custom_minimum_size.y = 22
 			track_vbox.add_child(vol_lbl)
 
@@ -419,15 +613,36 @@ func _build() -> void:
 		_apply_font(name_lbl, _skin["track_font"], _skin["track_size"], _skin["txt"])
 		name_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		name_lbl.clip_text = true
+		name_lbl.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 		t_hbox.add_child(name_lbl)
 
+		var artist_lbl := Label.new()
+		artist_lbl.text = _artist_of(entry)
+		_apply_font(artist_lbl, _skin["label_font"], 12, _skin["dim"])
+		artist_lbl.custom_minimum_size.x = 150
+		artist_lbl.clip_text = true
+		artist_lbl.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+		artist_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		t_hbox.add_child(artist_lbl)
+
+		t_btn.mouse_entered.connect(func() -> void: _preview(s))
+		t_btn.focus_entered.connect(func() -> void: _preview(s))
+		t_btn.mouse_exited.connect(func() -> void: _unpreview(s))
+		t_btn.focus_exited.connect(func() -> void: _unpreview(s))
+
 		t_btn.add_child(t_hbox)
+		# a Button does not lay out its children: without anchors the row
+		# shrank to its minimum and the clipped title took no width at all
+		t_hbox.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		t_hbox.offset_left = 8
+		t_hbox.offset_right = -8
 		track_vbox.add_child(t_btn)
 		_track_buttons[src] = {"btn": t_btn, "dot": dot_lbl, "name": name_lbl}
 		_added += 1
 	print("[MusicPlayer] added ", _added, " track buttons")
 
-	AudioMgr.track_changed.connect(_on_track_changed)
+	if not AudioMgr.track_changed.is_connected(_on_track_changed):
+		AudioMgr.track_changed.connect(_on_track_changed)
 
 
 # ── Skin dropdown ────────────────────────────────────────────────────
@@ -610,6 +825,16 @@ func _mount_viz(id: String) -> void:
 	else:
 		_viz.set_colors(_skin["accent"], _skin["dim"], _skin["txt"])
 		_viz.set_mode(id)
+		_apply_mood(AudioMgr.get_current_track(), true)
+
+
+## The light synth takes the PLAYING track's mood (never a hovered row's);
+## `instant` on a fresh mount, so the card does not open in another mood.
+func _apply_mood(src: String, instant: bool = false) -> void:
+	if _viz == null or not is_instance_valid(_viz) or not _viz.has_method("set_mood"):
+		return
+	var mood: Variant = _note_for(src).get("mood", {})
+	_viz.call("set_mood", mood if mood is Dictionary else {}, instant)
 
 
 # Unified unlock check that handles both MusicVisualizer.VIZ entries
@@ -632,7 +857,9 @@ func _refresh() -> void:
 	var cur: String = AudioMgr.get_current_track()
 	var entry := SceneDataDB.get_music_entry(cur)
 	_now_lbl.text = entry.get("title", cur) if cur != "" else "—"
-	_play_btn.text = "⏸" if AudioMgr.is_playing() else "▶"
+	_show_notes(_preview_src if _preview_src != "" else cur, _preview_src != "" and _preview_src != cur)
+	_apply_mood(cur)
+	_play_btn.text = "II" if AudioMgr.is_playing() else "▶"
 	if _juke_btn != null:
 		_juke_btn.text = "JUKEBOX · ALL TRACKS" if AudioMgr.jukebox_on else "SCENE MUSIC"
 	for src in _track_buttons:
@@ -644,6 +871,253 @@ func _refresh() -> void:
 			_skin["accent"] if is_current else (Color(_skin["accent"].r, _skin["accent"].g, _skin["accent"].b, 0.6) if AudioMgr.is_heard(src) else _skin["dim"]))
 		(d["name"] as Label).add_theme_color_override("font_color",
 			_skin["accent"] if is_current else _skin["txt"])
+
+
+# ── The liner notes ──────────────────────────────────────────────────
+func _load_notes() -> void:
+	if _notes_loaded:
+		return
+	_notes_loaded = true
+	if not FileAccess.file_exists(NOTES_PATH):
+		return
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(NOTES_PATH))
+	if parsed is Dictionary:
+		var tracks: Variant = (parsed as Dictionary).get("tracks", {})
+		if tracks is Dictionary:
+			_notes = tracks
+
+
+func _note_for(src: String) -> Dictionary:
+	var entry := SceneDataDB.get_music_entry(src)
+	var id: String = String(entry.get("id", ""))
+	var n: Variant = _notes.get(id, {})
+	return n if n is Dictionary else {}
+
+
+func _artist_of(entry: Dictionary) -> String:
+	var n: Variant = _notes.get(String(entry.get("id", "")), {})
+	if n is Dictionary and String((n as Dictionary).get("artist", "")) != "":
+		return String((n as Dictionary)["artist"])
+	var comp: String = String(entry.get("composer", ""))
+	return "" if comp == "—" else comp
+
+
+func _group_of(entry: Dictionary) -> String:
+	var group: String = String(entry.get("section", ""))
+	if group == "":
+		var vol: int = int(entry.get("vol", 0))
+		group = "MENU" if vol == 0 else "VOL. %d" % vol
+	return group
+
+
+func _note_label(font_path: String, fsize: int, col: Color, wrap: bool) -> Label:
+	var l := Label.new()
+	_apply_font(l, font_path, fsize, col)
+	if wrap:
+		l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	return l
+
+
+func _preview(src: String) -> void:
+	if _preview_src == src:
+		return
+	_preview_src = src
+	_refresh_notes_only()
+
+
+func _unpreview(src: String) -> void:
+	if _preview_src != src:
+		return
+	_preview_src = ""
+	_refresh_notes_only()
+
+
+func _refresh_notes_only() -> void:
+	var cur: String = AudioMgr.get_current_track()
+	_show_notes(_preview_src if _preview_src != "" else cur, _preview_src != "" and _preview_src != cur)
+
+
+func _show_notes(src: String, is_preview: bool) -> void:
+	if _title_lbl == null:
+		return
+	var entry := SceneDataDB.get_music_entry(src)
+	var n: Dictionary = _note_for(src)
+	if src == "" or entry.is_empty():
+		_kicker_lbl.text = "NOTHING PLAYING"
+		_title_lbl.text = "—"
+		_credit_lbl.text = "Pick a track from the list."
+		_status_lbl.text = ""
+		_lore_lbl.text = ""
+		_quote_lbl.text = ""
+		_plays_lbl.text = ""
+		_set_sleeve([], 0.6, "", 0.2, 0.05)
+		return
+	var title: String = String(n.get("title", entry.get("title", src)))
+	_kicker_lbl.text = "IN THE LIST" if is_preview else ("NOW PLAYING" if AudioMgr.is_playing() else "LOADED")
+	_title_lbl.text = title
+	var artist: String = String(n.get("artist", ""))
+	var orig: String = String(n.get("original_title", ""))
+	var credit: String = ""
+	if orig != "" and artist != "":
+		credit = "“%s” — %s" % [orig, artist]
+	elif artist != "":
+		credit = artist
+	elif orig != "":
+		credit = "“%s”" % orig
+	else:
+		credit = "Modern Mythology · original score"
+	var theme: Array = n.get("theme_of", [])
+	if not theme.is_empty():
+		var names: PackedStringArray = PackedStringArray()
+		for c in theme:
+			names.append(String(c).replace("_", " ").capitalize())
+		credit += "   ·   theme of " + ", ".join(names)
+	_credit_lbl.text = credit
+	var status: String = String(n.get("status", ""))
+	var lic: String = String(n.get("licence", ""))
+	if lic != "" and status.find(lic) == -1:
+		status += "  (" + lic + ")"
+	_status_lbl.text = status.to_upper()
+	_lore_lbl.text = String(n.get("lore", entry.get("desc", "")))
+	var q: Variant = n.get("quote", null)
+	if q is Dictionary:
+		var qd: Dictionary = q
+		var who: String = String(qd.get("who", ""))
+		var where: String = String(qd.get("scene_title", ""))
+		var tail: String = ""
+		if who != "":
+			tail = "  — " + who.replace("_", " ").capitalize()
+			if where != "":
+				tail += ", " + where
+		elif where != "":
+			tail = "  — " + where
+		_quote_lbl.text = "“" + String(qd.get("text", "")) + "”" + tail
+	else:
+		_quote_lbl.text = ""
+	var plays: Array = n.get("plays_in", [])
+	if plays.is_empty():
+		var heard: String = String(n.get("heard_in", ""))
+		_plays_lbl.text = ("HEARD IN   " + heard) if heard != "" else ""
+	else:
+		var seen: PackedStringArray = PackedStringArray()
+		var shown: int = 0
+		for pv in plays:
+			if not (pv is Dictionary):
+				continue
+			var pd: Dictionary = pv
+			var label: String = "Vol %d · %s" % [int(pd.get("vol", 0)), String(pd.get("title", ""))]
+			if not seen.has(label):
+				if seen.size() >= PLAYS_SHOWN:
+					shown += 1
+					continue
+				seen.append(label)
+		var more: int = int(n.get("plays_in_more", 0)) + shown
+		_plays_lbl.text = "PLAYS IN   " + "  ·  ".join(seen) + ("  ·  and %d more" % more if more > 0 else "")
+	var mood_v: Variant = n.get("mood", {})
+	var pal_name: String = String((mood_v as Dictionary).get("palette", "")) if mood_v is Dictionary else ""
+	var pal: Dictionary = _VizScene.PALETTES.get(pal_name, {})
+	_set_sleeve(n.get("art", []), float(pal.get("hue", n.get("hue", 0.5))), title,
+		float(pal.get("sat", 0.85)), float(pal.get("spread", 1.0)))
+	if _full_title != null:
+		_full_title.text = title + ("   ·   " + credit if credit != "" else "")
+
+
+func _set_sleeve(art: Array, hue: float, title: String, sat: float = 0.85, spread: float = 1.0) -> void:
+	var tex: Texture2D = null
+	for pv in art:
+		tex = _art_texture(String(pv))
+		if tex != null:
+			break
+	_sleeve_tex.texture = tex
+	_sleeve_tex.visible = tex != null
+	_sleeve_draw.hue = hue
+	_sleeve_draw.sat = sat
+	_sleeve_draw.spread = spread
+	_sleeve_draw.title = title
+	_sleeve_draw.visible = tex == null
+	_sleeve_draw.queue_redraw()
+
+
+## A picture the export carries as its import (ResourceLoader), or — the
+## user's freshly pulled hero art, not imported yet — as the file itself.
+func _art_texture(path: String) -> Texture2D:
+	if path == "":
+		return null
+	if _art_cache.has(path):
+		return _art_cache[path] as Texture2D
+	var tex: Texture2D = null
+	if ResourceLoader.exists(path):
+		tex = load(path) as Texture2D
+	elif FileAccess.file_exists(path):
+		var img := Image.load_from_file(ProjectSettings.globalize_path(path))
+		if img != null and not img.is_empty():
+			tex = ImageTexture.create_from_image(img)
+	_art_cache[path] = tex
+	return tex
+
+
+func _process(_dt: float) -> void:
+	if not visible or _progress == null:
+		return
+	var pos: float = AudioMgr.get_playback_position()
+	var length: float = AudioMgr.get_stream_length()
+	var f: float = clampf(pos / length, 0.0, 1.0) if length > 0.5 else 0.0
+	_progress_fill.size = Vector2(_progress.size.x * f, _progress.size.y)
+	_time_lbl.text = ("%s / %s" % [_clock(pos), _clock(length)]) if length > 0.5 else ""
+
+
+func _clock(t: float) -> String:
+	var secs: int = int(t)
+	return "%d:%02d" % [int(floorf(float(secs) / 60.0)), secs % 60]
+
+
+# ── The light synth on the whole screen ──────────────────────────────
+func _build_full_layer() -> void:
+	_full_layer = Control.new()
+	_full_layer.name = "LightSynthFull"
+	_full_layer.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_full_layer.mouse_filter = Control.MOUSE_FILTER_STOP
+	_full_layer.focus_mode = Control.FOCUS_ALL
+	_full_layer.visible = false
+	var black := ColorRect.new()
+	black.color = Color(0, 0, 0, 1)
+	black.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	black.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_full_layer.add_child(black)
+	_full_title = Label.new()
+	_apply_font(_full_title, _skin["track_font"], 18, Color(1, 1, 1, 0.8))
+	_full_title.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
+	_full_title.add_theme_constant_override("outline_size", 4)
+	_full_title.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
+	_full_title.offset_left = 28
+	_full_title.offset_right = -28
+	_full_title.offset_top = -56
+	_full_title.offset_bottom = -24
+	_full_title.z_index = 2
+	_full_title.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_full_layer.add_child(_full_title)
+	_full_layer.gui_input.connect(func(ev: InputEvent) -> void:
+		if ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed:
+			_set_full(false)
+	)
+	add_child(_full_layer)
+
+
+func _set_full(on: bool) -> void:
+	if _full_layer == null or _viz == null or not is_instance_valid(_viz):
+		return
+	_full_layer.visible = on
+	var host: Control = _full_layer if on else _viz_host
+	if _viz.get_parent() != host:
+		_viz.reparent(host, false)
+	_viz.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	if on:
+		host.move_child(_viz, 1)    # over the black, under the title
+		_full_layer.grab_focus()
+	elif _full_btn != null:
+		_viz_host.move_child(_full_btn, _viz_host.get_child_count() - 1)
+		_full_btn.grab_focus()
 
 
 func _on_play_pause() -> void:
@@ -711,7 +1185,7 @@ func _apply_font_btn(node: Button, path: String, size: int, col: Color) -> void:
 
 # Match the SKIN / VIZ MenuButton chrome to the player card so the
 # dropdowns don't render as bare OS-grey buttons.
-func _style_menu_btn(btn: MenuButton) -> void:
+func _style_menu_btn(btn: Button) -> void:
 	var accent: Color = _skin["accent"]
 	var bg: Color = _skin["bg"]
 	var st := StyleBoxFlat.new()

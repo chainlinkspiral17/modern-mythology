@@ -365,6 +365,35 @@ free enough on the Deck in the biggest locale walks (graustark).
 
 ## Recent lessons
 
+### 2026-12-19 · the music player's light synth: feedback inside a panel (pass 779)
+
+- The user: "the visualizers are fine and simple but need to be more of the
+  psychedelic jeff minter variety." Simple vector gauges in the skin's accent
+  read as a hi-fi, not a light synth. What made them Minter: a FEEDBACK
+  buffer under every mode (the last frame grown, spun, hue-stepped and
+  decayed, the new light drawn over it), full-rainbow colour cycling, bilateral
+  / radial symmetry, and beat-lit bursts.
+- **Draw the walls, trail the glow.** The first tunnel drew a small polygon
+  every frame and let a fast zoom fly it out: bilinear resampling smeared the
+  rings into fog in a second. Rings drawn crisp each frame at an
+  exponentially growing radius (spawned every 0.16 s and on the beat), with a
+  short, slow trail behind them, read as a tunnel. A feedback zoom faster than
+  ~0.5 / s erases line work; use it for glow, not for geometry.
+- Pen with MIX, not ADD, into the buffer: the trail only resamples, so an
+  additive pen piles a static stroke up to white; MIX keeps the newest stroke
+  its own colour and lets the bloom pass add the light.
+- The motion rule still holds inside a panel: the trail's zoom and spin are
+  constant per-second rates; the beat spawns light.
+- **Then: "A bit too bright and colorful for the mood of most the volumes."**
+  The rainbow is the SLOWSTICK register (this bible's table); the volumes
+  are realism-but-trippy. The light synth now takes a MOOD per track (a
+  narrow hue band at low saturation, read off the track's own words), the
+  trail GREYS as it ages instead of turning hue, and the beat's flashes are
+  held back in a mood. Haunting reads from slowness and absence: long,
+  greying trails, one thin line, one point of warm light in cold fog, a
+  moon with a shadow on it. Check a new visual against the volume it plays
+  in, not against the slowstick shelf.
+
 ### 2026-09-12 · the dials multiply — a push on a cool mood is a fight
 
 - **The three levels multiply, so they can disagree.** The 190-

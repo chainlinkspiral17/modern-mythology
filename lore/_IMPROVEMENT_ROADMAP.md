@@ -3835,6 +3835,84 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 779: THE LINER NOTES (music player draft 2) + THE LIGHT SYNTH (visualizers drafts 2 and 3).**
+- The user: "we can probably expand the music player, show the track info,
+  the artist, original title as well. drop some lore and visual art to go
+  with each one." And: "the visualizers are fine and simple but need to be
+  more of the psychedelic jeff minter variety."
+- **The card** (`scenes/menu/MusicPlayerOverlay.gd`) is 1220 x 684 and two
+  columns. Left: the visualizer (FULL puts it on the whole screen; Esc / B
+  returns), a 168 px SLEEVE, and the notes — the game's title, the
+  recording's ORIGINAL title and its artist, the licence status
+  ("PLACEHOLDER · LICENCE TO CONFIRM (CC-BY (UNVERIFIED))", "ORIGINAL
+  SCORE"…), whose theme it is, the scene note it was placed by, one line OF
+  THE TEXT from a scene it plays in (verbatim, speaker and scene named),
+  and PLAYS IN (or HEARD IN for gauntlet beds, slowstick banks, unlocks);
+  a playhead with the time. Right: the list, one heading per group (the
+  Drive beds had made VOL. 1 come round twice), each row with its artist;
+  hover or focus a row to read its notes; the list follows pad focus. Track
+  rows had no names (a Button does not lay out its children: the clipped
+  title took zero width): fixed.
+- **The notes are generated**: `tools/music_liner_notes.py` →
+  `resources/music/liner_notes.json` (`--check` for CI). It reads the
+  catalog, the Drive placements (original title, artist, licence, credit),
+  the music director's `simulate` (so PLAYS IN is where the game really
+  plays it), the scenes (the quote) and the Hero Studio roster (pictures
+  whose canon lines come from those scenes; signs and screens last). 310
+  tracks; 153 with a quote; every track has a sleeve list.
+- **The sleeve** is the first picture on the machine from: a sleeve made for
+  the track (`assets/art/sleeves/<catalog id>.png`, none yet: the user's to
+  make), the scenes' hero art, their 2D backgrounds / CGs, the chapter
+  plate, a theme's gallery face, a gauntlet track's arcana card. With none,
+  the card draws one (a rose of light in the track's hue, its initial). In
+  this container 187 / 310 have a picture; the Deck has more hero art.
+- **The visualizer** (`scenes/menu/MusicVisualizer.gd`) runs every mode
+  through a FEEDBACK buffer (two SubViewports ping-pong;
+  `assets/shaders/minter_feedback.gdshader` re-projects, spins, hue-steps
+  and decays the last frame; `minter_show.gdshader` blooms it). Nine modes,
+  old ids kept for saved settings: NEON ROSE (rose curve, petals from the
+  mids), NIGHT SIGNAL (Lissajous oscilloscope, ratio steps every 8 beats),
+  HIGHWAY TUNNEL (polygon rings fly out of the vanishing point, sides change
+  every 4 beats), BUTTERFLY BEAMS (was Peak Meter: band beams mirrored),
+  PEACOCK FAN (was VU Needle), SPECTRUM SUN, CASSETTE REELS, CATHEDRAL
+  EMBERS, STEAMBOAT WHEEL. Beats come from TripSync's clock and make LIGHT
+  (rings, spark bursts, brighter strokes); the trail's zoom / spin are
+  constant rates (bible rule 0). With no music it breathes (slow sines, no
+  beats) instead of going dark.
+- **Draft 3, same pass.** The user, on the draft 2 pictures: "A bit too
+  bright and colorful for the mood of most the volumes. More visualizers
+  that evoke the mood of the music. Ethereal, haunting, interesting." Every
+  track now has a MOOD in its notes (`mood: {palette, viz}`, read off its
+  title and note words, else its volume): MOONLIGHT 71 · NEON 69 (the
+  slowstick banks only: the bible keeps the Minter rainbow on the shelf) ·
+  EMBER 45 · FOG 38 · TIDE 27 · BONE 23 · VIOLET 19 · SODIUM 18. A palette
+  is a narrow hue band at low saturation; the trail greys as it ages
+  (`desat` in the feedback shader) and turns no hue, so the wake is a ghost,
+  not a rainbow; beat flashes and sparks are held back in a mood. Five new
+  modes for that register: FOG LANTERN (soft banks drifting, a lantern
+  carried through them, its flame fed by the bass), GHOST WIRE (one thin
+  waveform; the trail lifts and greys each old line like breath), MOON ON
+  THE WATER (a pale moon in shadow, its broken reflection shivering with the
+  highs, rings on the water with the beat), MURMURATION (170 birds, each with
+  a seat in a cloud that folds and turns, the bass drawing it in), THE VEIL
+  (aurora curtains lit band by band). FOLLOW THE MUSIC (the old Peak Meter
+  id, so old saves land on it) is first in VIZ ▾ and draws the playing
+  track's mode in its palette, easing between tracks; the drawn sleeve takes
+  the mood's palette too.
+- `tools/MusicPlayerShot.tscn`: pictures of the player for a reader who
+  cannot hear it (each mode, FULL, previews of any tracks).
+- Draft N+1: SLEEVES TO MAKE (the user generates; 123 tracks have no
+  picture here: the slowstick banks first — Estuary 1/2/3, Pirate Summer,
+  Sisters Wyrd, Hane no Niwa, then the vol 5 demon room tones and finale
+  stingers); regenerate the notes from `add_pd_beds.py` and `music_direction
+  suggest` so they cannot go stale; a skin per visualizer palette (the
+  register's hue, not just the rainbow — done in draft 3); per-track mood
+  overrides by hand where the word read is wrong (a `mood` key in the
+  catalog that the tool respects); Deck-verify FULL at 60 fps (two
+  640 x 360 buffers) and pad flow (A on a row plays, B leaves FULL); a
+  lyric-free "liner card" page per track (long notes, all scenes, the
+  credit's provenance line) behind a button.
+
 **2026-12-19 · pass 777: the Steam Machine build had no 3D sets and no voices.**
 - The user, of the first exported build: "assets still missing. backgrounds
   and voices."
