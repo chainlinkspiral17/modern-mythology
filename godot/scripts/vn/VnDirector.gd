@@ -1157,6 +1157,14 @@ func consider_line(text: String, kind: String, cued: bool, speaker: String = "")
 	_hold_line(kind, speaker, cued)
 	if kind == "say" and not cued and speaker != "":
 		_speaker_turn(speaker)
+	elif kind == "narrate" and not cued:
+		# (pass 790) a narration line that OPENS on a figure — "Nicola went very
+		# still.", "Bill looks up." — is that figure's beat: from one face, the
+		# camera turns to theirs (the same rules as a reply: their frame in
+		# this room, or the face the author gave them here; never from a wide)
+		var subj: String = _narration_subject(text)
+		if subj != "":
+			_speaker_turn(subj)
 	if _insert_left > 0 and not cued:
 		_hold_or_leave_insert(text, kind)
 	if not _art_return.is_empty():
@@ -1297,6 +1305,25 @@ func _line_blocked(quad: MeshInstance3D, eye: Vector3, c: Vector3) -> bool:
 # (a reaction shot is still a shot). A voice on the phone, a text or a
 # letter (GameEngine passes no speaker for "via" lines) is not in the room
 # and never turns the camera.
+var _subject_rx: RegEx = null
+
+
+## The figure a narration line opens on: its first word, capitalised, with a
+## possessive dropped ("Nicola's hand …" → nicola). "" for anything else; the
+## caller's face-frame lookup turns away every word that is not a figure here.
+func _narration_subject(text: String) -> String:
+	if _subject_rx == null:
+		_subject_rx = RegEx.create_from_string("^[^A-Za-z]*([A-Z][a-z]+)(?:'s)?\\b")
+	var plain: String = text.strip_edges()
+	while plain.begins_with("["):
+		var close: int = plain.find("]")
+		if close < 0:
+			break
+		plain = plain.substr(close + 1).strip_edges()
+	var m: RegExMatch = _subject_rx.search(plain)
+	return m.get_string(1).to_lower() if m != null else ""
+
+
 func _speaker_turn(speaker: String) -> void:
 	if _last_shot_type != "closeup" or _featured == "" or _pending_shot != "" or insert_showing():
 		return
@@ -1477,6 +1504,11 @@ func _hold_or_leave_insert(text: String, kind: String = "narrate") -> void:
 			if w in _insert_words:
 				named = true
 				break
+	if not named and kind == "narrate" and _reads_the_page(text):
+		# (pass 792) the line IS the thing's text — the next item of a list,
+		# a line of a letter in italics — so the page stays on screen: Sam's
+		# eight-item list (vol 6 ch4) went back to the room after two items
+		named = true
 	if named:
 		_insert_left = INSERT_HOLD
 		return
@@ -1494,6 +1526,21 @@ func _hold_or_leave_insert(text: String, kind: String = "narrate") -> void:
 	if _insert_left <= 0:
 		apply_shot("establish")
 		print("[VnDirector] the insert has had its look → the room")
+
+
+var _page_rx: RegEx = null
+
+
+## A narration line that is the WRITING on the thing an insert shows: a list
+## item ("3. Do not contact Maya…", "b) …") or a line in italics (*…*, a
+## letter being read).
+func _reads_the_page(text: String) -> bool:
+	if _page_rx == null:
+		_page_rx = RegEx.create_from_string("^(\\d{1,2}|[a-h])[.)] ")
+	var t: String = text.strip_edges()
+	if t.begins_with("*") and t.ends_with("*") and t.length() > 2:
+		return true
+	return _page_rx.search(t) != null
 
 
 ## The room's close-up pieces, nearest the current camera first.

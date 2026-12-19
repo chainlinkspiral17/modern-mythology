@@ -3879,6 +3879,66 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   Houston's tower bands stay bare (lifting the "band" veto would paint
   Graustark's red-and-white tower stripes and the big-box brand band).
 
+**2026-12-19 · pass 793: render-read c301-c302 — Faust emerges onto the floor on the line that says so.**
+- vol1_ch2_pharmacy_mirror n8 "Faust exits the office, emerges into the
+  drugstore proper, looks out at the slow medicated trickle of society"
+  played in the office; the floor came one node later with his next line.
+  The line carries `[view:pharmacy_floor]` now (inline_view clean). A scan
+  for the class (an uncued "goes into / emerges into / enters" line right
+  before a room change) found only two more, neither a clear case.
+- Checked and left: vol6_ch8 n12 "They have not, since pulling out of the
+  driveway, spoken." holds n11's insert on the switched-off radio — the
+  silence on the dead radio is the beat.
+- c301-c302: the other 29 frames clean.
+
+**2026-12-19 · pass 792: a page being read keeps its insert.**
+- Pass 791 re-cued Sam's list by hand; the class is the director's: an
+  insert holds INSERT_HOLD lines unless the lines keep NAMING the thing,
+  and a list's items and a letter's lines never name it — they ARE it.
+- `VnDirector._reads_the_page`: a narration line that opens like a list
+  item ("1. …", "b) …") or stands in italics (`*…*`, the letter's text)
+  renews the hold exactly as naming the thing does. Three chapters read
+  pages this way (vol6 ch3 Ben's case list, ch4 Sam's list, ch18 Diego's
+  letter — whose author cut wide mid-letter, which still wins).
+- Traced (vol6 ch3, Ben at the Pit Stop desk): the list insert now holds
+  from "The list, at 15:48, reads —" through all seven items and his notes
+  between them to "Ben sets down the pen"; before, the room came back
+  after the second item.
+
+**2026-12-19 · pass 791: render-read c299-c300 — Quentin Paul leaves the church; Sam's list stays on the page.**
+- vol5_ch5_hierophant n18 "Then he walked out of the church, and even the
+  cicadas seemed to hush": the line held n16's insert on the church ladies
+  (four stand-in figures a metre from the lens). It cuts back to the
+  church steps (`[shot:establish]`) for the entrance; n19's closeup of
+  Mr. Quentin Paul follows.
+- vol6_ch4_sam_list n8-15: Sam writes an eight-item list; the insert on it
+  (n7) held two items and the room came back for the rest. Re-cued every
+  second item (n10, n12, n14) so the list stays on screen while it is
+  read.
+- Checked and left: vol6_ch13_home n10 "Bill is at the kitchen table" — the
+  closeup frames his chair at the table across its top; the living room
+  behind it reads only because this container has no figure in the chair.
+- c299-c300: the other 28 frames clean.
+
+**2026-12-19 · pass 790: the narration's subject turns the camera too.**
+- The turn of pass 782 answered a REPLY; a narration line that opens on a
+  figure is that figure's beat as well — "Nicola went very still.", "Bill
+  looks up.", "Eileen smiles.", "Natalie exhaled, slowly." A read: 88 such
+  lines play while the camera holds someone ELSE's named closeup.
+- `VnDirector.consider_line`: an uncued `narrate` hands its opening word
+  (capitalised, possessive dropped — `_narration_subject`) to the same
+  `_speaker_turn`: only from a closeup (a wide or an insert is never
+  broken by it), only to a face frame this room has for that figure (its
+  own, or the face the author already gave it here). Any other first word
+  ("The", "She", a place) finds no frame and holds.
+- Traced (VnAutoTrace, vol6 ch11 Eileen at Bianca's kitchen table): the
+  exchange now alternates Bianca / Eileen through both their lines and
+  the narration's looks and nods; no script errors.
+- c297-c298 read clean (30 frames).
+- N+1: Deck-read a long two-hander for cutting fatigue (a one-word reply
+  or a nod may want to hold the face it is aimed at); the same turn for
+  `think` lines (the thinker's face) once the Deck has seen this.
+
 **2026-12-19 · pass 789: THE COVERAGE VIEW (surface kit draft 7).**
 - The user: "Continue". Draft 6's NEXT was a before/after where the change
   is in frame; three passes of renders had come back flat because the parts
