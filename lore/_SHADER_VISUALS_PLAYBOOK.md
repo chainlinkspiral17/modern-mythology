@@ -242,6 +242,24 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-19 · classify by name: diff EVERY node, and drop the variant tag (pass 778)
+
+- A part's name after `__` is the scene it belongs to (`__cab_tpc`,
+  `__philip_beach`, `__school_field_evening`), not what it is made of. Any
+  name-word classifier (SurfaceKit, LocaleWater, LocaleRain) reads only the
+  part before `__`. Ignoring that put wood on a Buick and sand on a campfire.
+- Some words are false friends: "field" (poster face, door panel, rug
+  field), "bar" (push bar, light bar, bar counter), "back", "gallery",
+  "tower" (water tower, beer tap, comics display), "base". Before adding a
+  word, list every node in every GLB that carries it.
+- Judge a vocabulary change by classifying every node of every built GLB
+  before and after and reading the whole diff (normalise digits so a row
+  is a part kind). Sampling a room or two missed thirty grass posters for
+  months; the diff showed them in one read.
+- Each veto added to fix one room can break another: `floor` vetoed in
+  concrete took every `Floor_Slab` to wood, and `drive` took
+  `Drive_Gas_apron`. Re-run the diff after each veto.
+
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 
 - An effect that starts at load (sprinklers, a fan, a flicker) runs in every
