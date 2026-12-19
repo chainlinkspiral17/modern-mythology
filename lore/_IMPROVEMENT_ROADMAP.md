@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-18 · pass 772: the bungalow side table leaves the bathroom doorway; render-read c275-c276.**
+- A standing draft target since pass 754: the living strip's side table
+  (Elicia's Whispers script page, the red scribble, the fanned tarot, the
+  teacup on its saucer) stood at (-2.2, 1.8), square in the bathroom door's
+  0.8 m gap (y 1.6-2.4) — the door opened onto a table. It stands at the
+  reading chair's west arm now, against the partition (-2.22, 0.80, 0.40 m
+  square so it fits between the wall and the arm), everything on it moved
+  with it, the `shot_insert_script_page` camera a metre south with it; the
+  bungalow_interior page insert (ch2_b n4, "She set the page down. The
+  teacup …") re-aimed at the table from the chair's south side, and the
+  scripts insert (n33, "The void she had flirted with in her scripts") onto
+  the open box of scripts among the packing boxes.
+  prop_overlap, doorway, walkway and furniture-grammar audits clean on the
+  rebuilt set. Deck: rebuild bungalow.
+- Render-read c275 / c276: no wrong frames.
+- DRAFT 773+ TARGETS: keep reading; Finn's apartment's person closeup (ch9
+  evening, behind Kai's portrait) is still a flat cream wall.
+
 **2026-12-18 · pass 770: down the stairs from the top; no scene is silent; a shed at one PM; render-read c271-c274.**
 - vol7 ch11 n78 "He went down the stairs … The handrail was painted green":
   a new `shot_insert_rail` in accretion_basement, from the head of the

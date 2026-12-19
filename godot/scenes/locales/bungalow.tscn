@@ -487,8 +487,9 @@ position = Vector3(0.600, 1.900, -2.100)
 rotation = Vector3(-0.4273, -1.4365, 0.0)
 metadata/fov = 30.0
 
+; (2026-12-18) the side table moved out of the bathroom door's gap, a metre south: the camera with it
 [node name="shot_insert_script_page" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-2.2, 1.2, -1.35)
+position = Vector3(-2.2, 1.2, -0.35)
 rotation = Vector3(-0.8579, -0.0000, 0.0)
 metadata/fov = 32.0
 
@@ -555,12 +556,12 @@ metadata/fov = 32.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_page__bungalow_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.549, 1.049, -1.551)
-rotation = Vector3(-0.5236, 1.1590, 0.0)
+position = Vector3(-1.750, 1.150, -0.250)
+rotation = Vector3(-0.5978, 0.6768, 0.0)
 metadata/fov = 35.0
 
 ; authored by text_focus_pass.py (2026-10-27): the line names it, the camera goes to it
 [node name="shot_insert_scripts__bungalow_interior" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-1.549, 1.049, -1.551)
-rotation = Vector3(-0.5236, 1.1590, 0.0)
+position = Vector3(-0.850, 1.700, -1.950)
+rotation = Vector3(-1.2662, 0.1107, 0.0)
 metadata/fov = 35.0

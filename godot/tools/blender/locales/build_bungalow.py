@@ -572,9 +572,12 @@ def build_living_room():
 
     # ── Side table next to the (south, facing the window) seating —
     # with the Whispers script page on it
-    table_x, table_y = -2.2, +1.8
+    # (2026-12-18) at the chair's west arm, against the partition: it stood at
+    # (-2.2, 1.8), square in the bathroom door's gap (y 1.6-2.4), so the door
+    # opened onto a table; everything on it moved with it (one metre south)
+    table_x, table_y = -2.22, +0.80
     # (draft N+1: the kit table — turned legs, an apron; same top height)
-    make_table("LR_SideTable", table_x, table_y, w=0.50, d=0.40, h=0.635, wood=(0.36, 0.24, 0.16, 1.0), top_col=(0.46, 0.32, 0.22, 1.0))
+    make_table("LR_SideTable", table_x, table_y, w=0.40, d=0.40, h=0.635, wood=(0.36, 0.24, 0.16, 1.0), top_col=(0.46, 0.32, 0.22, 1.0))
     # The Whispers script page — single sheet on top
     make_box("LR_ScriptPage",
              (table_x + 0.04, table_y + 0.05, 0.638),
@@ -1796,8 +1799,9 @@ def build_packing_dressing():
     make_cyl("LR_RolledRug", (-2.36, 0.20, 0.55), 0.11, 1.1,
              (0.46, 0.34, 0.24, 1.0), segments=8)
     # Packing tape roll + marker on the side table
-    make_cyl("LR_TapeRoll", (-2.25, 1.72, 0.67), 0.06, 0.04, tape, segments=8)
-    make_box("LR_Marker", (-2.05, 1.85, 0.655), (0.12, 0.03, 0.025),
+    # (2026-12-18) with the side table, a metre south (out of the bathroom door's gap)
+    make_cyl("LR_TapeRoll", (-2.27, 0.72, 0.67), 0.06, 0.04, tape, segments=8)
+    make_box("LR_Marker", (-2.07, 0.85, 0.655), (0.12, 0.03, 0.025),
              (0.12, 0.12, 0.14, 1.0))
     # Floor lamp beside the chair (glow = FloorLampGlow in the tscn)
     # (draft N+1: its own names — it shared LR_FloorLamp_* with the
@@ -1924,17 +1928,17 @@ def build_desk_tech_and_tea():
     # Fanned tarot spread on the side table
     for i in range(5):
         make_box(f"SideTable_Tarot_{i}",
-                 (-2.32 + i * 0.055, 1.78 + 0.02 * (i % 3), 0.652 + i * 0.0015),
+                 (-2.34 + i * 0.055, 0.78 + 0.02 * (i % 3), 0.652 + i * 0.0015),
                  (0.075, 0.115, 0.002),
                  (0.80, 0.74, 0.58, 1.0) if i % 2 else (0.36, 0.22, 0.40, 1.0))
     # The teacup + saucer
-    make_cyl("SideTable_Saucer", (-2.05, 1.68, 0.648), 0.055, 0.008,
+    make_cyl("SideTable_Saucer", (-2.10, 0.68, 0.648), 0.055, 0.008,
              (0.90, 0.88, 0.82, 1.0), segments=10)
-    make_cyl("SideTable_Teacup", (-2.05, 1.68, 0.678), 0.035, 0.05,
+    make_cyl("SideTable_Teacup", (-2.10, 0.68, 0.678), 0.035, 0.05,
              (0.92, 0.90, 0.86, 1.0), segments=8)
-    make_box("SideTable_Teacup_Handle", (-2.005, 1.68, 0.678),
+    make_box("SideTable_Teacup_Handle", (-2.055, 0.68, 0.678),
              (0.014, 0.018, 0.035), (0.92, 0.90, 0.86, 1.0))
-    make_cyl("SideTable_Tea", (-2.05, 1.68, 0.7066), 0.028, 0.006,
+    make_cyl("SideTable_Tea", (-2.10, 0.68, 0.7066), 0.028, 0.006,
              (0.36, 0.24, 0.14, 1.0), segments=8)
 
 
