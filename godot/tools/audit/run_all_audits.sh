@@ -287,7 +287,7 @@ MUOUT="$(python3 music_coverage_audit.py 2>/dev/null)" || {
 echo "$MUOUT" | tail -1
 echo ""
 
-# ── The liner notes stay in step (2026-12-19, pass 780) ──────────
+# ── The liner notes stay in step (2026-12-19, pass 781) ──────────
 # The music player's notes (resources/music/liner_notes.json) are generated
 # from the catalog, the Drive placements, the director and the scenes. A
 # change to any of them without re-running the tool leaves the player

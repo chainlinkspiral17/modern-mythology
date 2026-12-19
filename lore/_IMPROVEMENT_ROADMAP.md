@@ -3835,6 +3835,29 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 781: render-read c283-c285 — the crow on the bandstand, the fourth patch, Finn in the cab; the liner notes gated.**
+- The user: "Continue" (after the music player).
+- **vol5_ch5_hierophant n109** "The crow on the bandstand watched him go":
+  the park wide had the crow as a speck. New `shot_insert_crow__graustark_
+  armory_park` (244.2, 4.45, 327.6), 30°, from the lawn east of the
+  bandstand to the crow on the rail (aim and obstruction audits clean);
+  the line cuts to it.
+- **vol1_ch3_outside n11, n13**: the choice's two answers are Faust's, but
+  the camera stayed on Wagner's closeup from the question; both now cut to
+  `closeup person_b` (Faust, as n15 already does).
+- **vol7_ch8_monday n13-15** "The patch … The fourth one": the insert put
+  the fourth patch under the dialogue box. `shot_insert_patch` re-aimed
+  (marker_reaim --tight, then 6° lower) and tightened 40 → 34°.
+- **vol7_ch5_cabin n113**: Finn answers in the truck while the camera held
+  Kai's closeup; cuts to `closeup finn` (the driver's side, from Kai's seat).
+- Tried and dropped: vol7_ch1_finn n33 "Finn came up the porch steps" on
+  `insert door` — the piece preset's door is shut although Tem opened it
+  (n30); the interior establishing stays. N+1: an open-door variant.
+- **Gate**: `run_all_audits.sh` now runs `music_liner_notes.py --check`
+  after the music coverage (deferred, like it): a catalog, placement,
+  direction or scene-text change without re-running the tool fails the
+  suite with the command that fixes it.
+
 **2026-12-19 · pass 780: the surface kit's vocabulary, swept and pinned.**
 - The user: "Continue". Surface kit draft 6.
 - **THE GATE.** `godot/tools/audit/surface_kit_names_audit.py` (in
