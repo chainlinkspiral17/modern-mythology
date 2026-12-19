@@ -3835,6 +3835,14 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 775: render-read c279-c280: Sam's unread texts.**
+- vol6 prelude n21 "She had texted him at 11:30 … The messages show as
+  delivered. They do not show as read." → `[shot:insert phone]` (the phone
+  on Sam's nightstand; it held the window from n19).
+- c279 / c280 otherwise read right (Per "in the Buick" is his closeup over
+  the porch, as authored).
+- DRAFT 776+ TARGETS: keep reading.
+
 **2026-12-19 · pass 774: render-read c277-c278: the noon news, Greta at the van.**
 - vol6 ch19 n69 "He watches, with the sound off, the noon news" →
   `[shot:insert tv]` (it held Daisy on the couch from n68).
