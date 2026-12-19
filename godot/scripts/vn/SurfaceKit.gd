@@ -105,19 +105,32 @@ static func _classify_words(part_name: String) -> String:
 		var c: Dictionary = _classes[cls]
 		var hit: bool = false
 		for w: String in (c["words"] as PackedStringArray):
-			if w in words:
+			if _has_all(words, w):
 				hit = true
 				break
 		if not hit:
 			continue
 		var veto: bool = false
 		for w: String in (c["not"] as PackedStringArray):
-			if w in words:
+			if _has_all(words, w):
 				veto = true
 				break
 		if not veto:
 			return cls
 	return ""
+
+
+# A `words` or `not` entry may join words with "+": it counts only when the
+# name has all of them. "bar+top" is a bar counter, not a push bar; the veto
+# "hemlock+house" keeps a house on Hemlock Street from being a tree while a
+# hemlock's canopy still is one. Pass 780.
+static func _has_all(words: PackedStringArray, entry: String) -> bool:
+	if not entry.contains("+"):
+		return entry in words
+	for part: String in entry.split("+"):
+		if not (part in words):
+			return false
+	return true
 
 
 static func _words(part_name_full: String) -> PackedStringArray:
