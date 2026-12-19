@@ -10948,7 +10948,11 @@ func load_location(preset_id: String) -> bool:
 	# will hit a parse-error cascade if we let the .tscn load. The
 	# explicit check turns it into a single actionable warning.
 	var req_glb: String = spec.get("requires_glb", "")
-	if req_glb != "" and not FileAccess.file_exists(req_glb):
+	# (2026-12-19, the Steam Machine: "assets still missing. backgrounds") an
+	# EXPORT ships each .glb as its imported scene only — FileAccess finds no
+	# .glb there, so every set read as "not built" in the binary. The import
+	# counts (ResourceLoader.exists); the raw file still counts in the editor.
+	if req_glb != "" and not (ResourceLoader.exists(req_glb) or FileAccess.file_exists(req_glb)):
 		push_warning("[Background3D] GLB missing: %s — build it with `cd godot/tools/blender && ./run_cathedral.sh build_<name>.py`. Falling back to 2D bg." % req_glb)
 		last_load_error = "GLB missing: %s" % req_glb
 		_unload_for_missing(preset_id, req_glb)
@@ -11539,7 +11543,7 @@ func stage_character(char_id: String, spot: String) -> bool:
 		node = _location_instance.find_child(hero_name, true, false) as Node3D
 	if node == null:
 		var path := CAST_GLB_ROOT + glb_file
-		if not FileAccess.file_exists(path):
+		if not (ResourceLoader.exists(path) or FileAccess.file_exists(path)):   # an export has only the import
 			push_warning("[Background3D] cast model missing: %s" % path)
 			return false
 		var ps := load(path) as PackedScene

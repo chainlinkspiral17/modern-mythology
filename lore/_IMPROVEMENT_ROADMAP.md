@@ -3877,6 +3877,28 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   classifier unit list in the audit (part name → expected class) so a new
   word can't silently regress posters to grass again; a puddle line in the rain.
 
+**2026-12-19 · pass 777: the Steam Machine build had no 3D sets and no voices.**
+- The user, of the first exported build: "assets still missing. backgrounds
+  and voices."
+- **Backgrounds.** `Background3D.load_location` and `GameEngine._apply_bg_3d`
+  refused a preset whose `requires_glb` failed `FileAccess.file_exists`. An
+  export carries each `.glb` as its imported scene only, so in the binary
+  EVERY set read "GLB missing" and the VN fell back to flat colour. Both now
+  accept `ResourceLoader.exists` (the import) or the raw file (the editor,
+  before an import). The cast-model path (`CAST_GLB_ROOT`) had the same
+  check; fixed with it.
+- **Voices.** The SteamMachine preset's `exclude_filter` ended in
+  `assets/audio/voice/*` (added 2026-07-19 to keep a "voice junk" folder out
+  of a test build). Removed: the voice takes are imported `.mp3`, and
+  AudioMgr loads them through ResourceLoader first, so the export plays them
+  once they are packed. The binary grows by the size of the voice folder.
+- Deck: pull, then `./godot/tools/build_steam_machine.sh` again.
+- Draft N+1: a gate that greps runtime code for `FileAccess.file_exists` on
+  an imported extension (`.glb .png .jpg .ogg .mp3 .wav`) without a
+  `ResourceLoader.exists` beside it; an export smoke test (export, run one
+  scene headless, read the log for "GLB missing").
+
+
 **2026-12-19 · pass 776: rain rings on the water; the detail layer was flattening every normal map.**
 - The user: "keep going" (after the water pass). Draft 2 of LocaleWater.
 - **THE FIND.** StandardMaterial3D's detail layer, when enabled, mixes the

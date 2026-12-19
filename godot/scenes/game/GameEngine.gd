@@ -2533,7 +2533,8 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	var presets: Dictionary = _bg_3d_node.CAMERA_PRESETS
 	var spec: Dictionary = presets.get(preset_id, {})
 	var req_glb: String = spec.get("requires_glb", "")
-	if req_glb != "" and not FileAccess.file_exists(req_glb):
+	# an export ships the .glb's import only (Background3D.load_location)
+	if req_glb != "" and not (ResourceLoader.exists(req_glb) or FileAccess.file_exists(req_glb)):
 		push_warning("[GameEngine] 3D bg '%s' needs %s — build it with `cd godot/tools/blender && ./run_cathedral.sh build_<name>.py`." % [preset_id, req_glb])
 		_bg_3d_node.visible = false
 		return false
