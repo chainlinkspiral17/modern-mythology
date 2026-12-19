@@ -3835,6 +3835,51 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 780: the surface kit's vocabulary, swept and pinned.**
+- The user: "Continue". Surface kit draft 6.
+- **THE GATE.** `godot/tools/audit/surface_kit_names_audit.py` (in
+  run_all_audits.sh, ceiling 0) classifies 100 real part names exactly as
+  SurfaceKit does and fails on any change, and checks every class has its
+  picture. A pass that changes the vocabulary on purpose edits the
+  expected row in the same commit. It caught two errors at once (a
+  statue's cape was ROCK, "cape" being a headland).
+- **THE SWEEP.** For every class, the words that ride along with its
+  trigger word across all 35 GLBs (a co-occurrence table), then examples
+  of each odd pair. False friends found and vetoed:
+  - "shoulder" (gravel): 123 bottle shoulders and every Graustark
+    townsperson's shoulders.
+  - "road"/"lot"/"street" (asphalt): the trees by the road, the dumpster,
+    the diner's lot letters, the sun's road on the water, a carpet lane.
+  - "patio"/"apron"/"pad" (concrete): Graustark's patio chairs and BBQs,
+    EVERY table and desk apron in the game (now wood), window aprons, lily
+    pads, kitchen apron hooks.
+  - "house" (siding): every Graustark house's hedge, mulch, bikes, trash
+    and recycling bins, basketball hoop and pool (the pool water was siding).
+  - "yard"/"lawn" (grass): lawn chairs (now wood), the wicker chair, herb
+    and tomato beds, the bird bath, the gate, the rain barrel, the dog.
+  - "bed" (fabric): every pickup's truck bed and step; a dog asleep on the
+    couch; "deck" (wood floor): the cloud deck (67 clouds), a deck of cards.
+  - "roof": the crow on the roof, a car roof; "rack" (metal): the books,
+    loaves, papers and helmets ON the racks; "levee" (ground): the levee's
+    power poles and mailboxes; Graustark's chimney smoke was brick.
+  - Wear decals (`Wear_*`) are skipped by every class (they were getting
+    dirt, wood and fabric: a dirt texture on the bakery's flour path).
+- **TWO-WORD ENTRIES.** A `words` or `not` entry may join words with "+"
+  (all must be in the name): `bar+top`, `bar+front`, `bar+panel`,
+  `bar+bullnose` are bar counters (wood) while push bars and LED bars stay
+  bare; `bar+foot` the brass foot rail; `cottage+gallery/shutter/post`
+  the New Orleans galleries; the veto `hemlock+house` keeps a house on
+  Hemlock Street from becoming a tree while hemlock canopies stay leaves.
+  SurfaceKit `_has_all`, the audit and the scratch mirror share the rule.
+- Net against pass 778: 511 part kinds lose a wrong texture, 40 gain one,
+  102 switch to the right one. Every loss was read.
+- Left bare on purpose: the foxhole's `*_Back` vestibule walls ("a lens
+  will not reach"), Wagon_Bar_Back.
+- NEXT: a rendered A/B on a line where the change is in frame (bar tops,
+  table aprons); the classifier's remaining big classes by co-occurrence
+  once more after the next builder wave; wear decals may want their own
+  darker grain instead of none.
+
 **2026-12-19 · pass 779: THE LINER NOTES (music player draft 2) + THE LIGHT SYNTH (visualizers drafts 2 and 3).**
 - The user: "we can probably expand the music player, show the track info,
   the artist, original title as well. drop some lore and visual art to go

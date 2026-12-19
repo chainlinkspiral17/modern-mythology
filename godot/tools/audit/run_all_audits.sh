@@ -763,6 +763,13 @@ python3 prop_budget_audit.py || { echo "REGRESSION  prop_budget_audit (ceiling 0
 
 # (pass 602) a named vehicle is one vehicle in every set: Finn's Toyota was
 # grey-green, red and beige across five sets; Tem's wagon a green sedan in one
+# (pass 780) the surface kit's vocabulary, pinned: a fixed list of real part
+# names and the surface each must get. One new word put grass on every poster
+# ("field") and wood on a car (a scene tag read as a material) unseen.
+echo "── surface_kit_names_audit.py ── t+${SECONDS}s"
+python3 surface_kit_names_audit.py || { echo "REGRESSION  surface_kit_names_audit (ceiling 0)"; DEFERRED="$DEFERRED surface_kit_names_audit"; }
+echo ""
+
 echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
 python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""

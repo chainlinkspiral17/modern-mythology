@@ -259,6 +259,16 @@ through them in order.
 - Each veto added to fix one room can break another: `floor` vetoed in
   concrete took every `Floor_Slab` to wood, and `drive` took
   `Drive_Gas_apron`. Re-run the diff after each veto.
+- (pass 780) Find false friends with a CO-OCCURRENCE table: for each class,
+  the other words in the names it caught, most common first. "bottle"
+  beside gravel, "crow" beside roof, "pool" beside siding jump out in one
+  read. Then pin the findings in `surface_kit_names_audit.py`.
+- A group prefix (`House_*`, `Yard_*`, `Lot_*`, `Patio_*`) names WHERE a
+  thing is, like the scene tag: every object in the yard takes the yard's
+  class unless its own word vetoes it. Expect it whenever a builder
+  prefixes parts by place.
+- When one word means two things, pair it: `bar+top` (a counter) vs a
+  push bar; a veto `hemlock+house` vs a hemlock's canopy.
 
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 
