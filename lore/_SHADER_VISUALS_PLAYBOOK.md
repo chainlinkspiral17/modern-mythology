@@ -275,6 +275,21 @@ through them in order.
 - When the user says an effect "isn't working", probe it headless before
   changing it (SprinklerFX: every head was turning; the frame showed the
   one head the text jams).
+### 2026-12-19 · water reads through its reflection, not its colour (pass 773)
+
+- On water the sky's reflection outshines the albedo, so a light-and-dark
+  swell in the albedo and gentle normal slopes barely show: the lake
+  changed tone and stayed smooth. Vary the ROUGHNESS with the waves
+  (glossy crests, matte troughs) and the reflection breaks into bands
+  that move. That is what reads as water.
+- Size a pattern to its surface: one 4 m ripple tile vanished on a 480 m
+  sea seen from a jetty. A tenth of the body's long side (2-32 m) keeps
+  the waves a few pixels tall at the range each is seen from.
+- Before tuning an effect that "doesn't show", check whether the pixels
+  can change at all: force a material to an extreme and measure the
+  region. The jetty's sea measured the fog colour whatever the material
+  was, so tuning the water there would have been wasted.
+
 ### 2026-12-18 · check new words against every builder, not the rooms you built (pass 771)
 
 - A class chosen by part-name words dresses all 160-odd sets, and this

@@ -3835,6 +3835,52 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 773: THE WATER MOVES (LocaleWater, draft 1).**
+- The user: "keep going, add the water ripple next." After the surface kit's
+  draft 6, water was the biggest bare surface by area: Graustark's bayou,
+  canal and ditches; rivers and creeks; the sea at the coast; ponds, tide
+  pools, puddles, swimming and kiddie pools, tubs.
+- `scripts/LocaleWater.gd` (Background3D, after the glass, void and rain
+  passes, before the surface kit; water parts join `no_surface_kit`). Each
+  water part keeps the builder's colour and transparency and gains three
+  layers from ONE tileable wave field drawn in code (seven wave trains with
+  whole-number wave vectors, so a tile repeats without a seam):
+  ripple NORMALS (uv1 world triplanar), a ROUGHNESS map (glossy crests,
+  matte troughs) and a SWELL luminance (×0.32, through the detail slot on
+  uv2, 2.3× larger). StandardMaterial3D only; a helper's _process drifts
+  uv1 and uv2 in different directions so the interference moves, faster
+  and choppier while the scene's weather is rain (AudioMgr.weather_asked()).
+  MM_WATER=0 turns it off, MM_WATER_DEBUG=1 lists the dressed parts.
+- **The tile is sized to the body:** a tenth of its long side, a power of two
+  from 2 m (a puddle) to 32 m (the sea). At a fixed 4 m the sea's waves fell
+  under a pixel at range and the painter erased them.
+- **The reflection carries the ripple.** With normals and swell alone, the
+  lake at sunrise changed TONE (it reflected the sky) but showed no waves: a
+  smooth sky off gentle slopes stays smooth, and the albedo swell is
+  outshone by the reflection. The roughness map breaks the reflection into
+  bands; then it read as water, and the bands moved between frames two
+  seconds apart.
+- **Matching** (checked against every builder's names, 217 → 101 after the vetoes):
+  "bay" caught garage bays, bay doors and window bays (dropped: the bayou says
+  water); "river" caught River Road, a river window, a skiff, cattails;
+  "pond" a pond's bench, duck, path and reeds; "water" a glass of water by
+  the bed, a dispenser, a dog's bowl, a mill wheel, a painting of water, a
+  water main. A material per (look, tile): Grunion's 172 surf strips are 2
+  materials, not 172.
+- **Seen:** the lake dock at sunrise (vol3 ch11:27) goes from a brown slab
+  to a rippled sunrise with a sun path behind the fisherman; the
+  riverfront at night picks up the lights; Grunion's surf strips sheen.
+  The Smolvud jetty's sea is all fog at that line (density 0.016: every
+  visible sea pixel measured the fog colour with the water on, off, or
+  near-black), so it shows nothing there. That is the coast morning, not a bug.
+  perf_gate: lake_house 100, riverfront 161, grunion 66, smolvud 52,
+  graustark 414, board lords 152, new auburn road 312, all under cap and
+  the same with MM_WATER=0.
+- NEXT (draft 2): the Deck's eye (the sunrise sun path is close to blowing
+  out; the sea at night); rain rings on puddles and ponds (a third layer of
+  expanding circles while it rains); shore foam that pulses; the far sea's
+  waves through fog (fog-aware swell?).
+
 **2026-12-18 · pass 772: the bungalow side table leaves the bathroom doorway; render-read c275-c276.**
 - A standing draft target since pass 754: the living strip's side table
   (Elicia's Whispers script page, the red scribble, the fanned tarot, the
