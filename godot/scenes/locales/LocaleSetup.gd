@@ -102,7 +102,7 @@ func _ready() -> void:
 		# pane whose vertex alpha is below 0.98 its own transparent material,
 		# and one opaque override over every mesh painted it back to a slab
 		# (the diner's pie case hid its pies; every pane in these sets did).
-		if not _keeps_glass(mi):
+		if not _keeps_own(mi):
 			mi.material_override = mat
 		applied += 1
 		if add_colliders and _should_have_collider(mi.name):
@@ -641,6 +641,42 @@ func _make_material() -> Material:
 	m.roughness = 1.0
 	m.metallic = 0.0
 	return m
+
+
+# (2026-12-19, pass 794) an earlier pass's material is kept. In the VN,
+# Background3D dresses the set BEFORE it enters the tree: the surface kit's
+# textures, the water's ripples, the window rain, the void, hero art. One
+# material_override over every mesh beat them all, so in the diner, the
+# riverfront and the Harmony sets none of it ever drew. A part that already
+# carries its own surface material keeps it, with this set's brightness
+# carried over (one copy per source material, so StaticMerge still folds
+# them). The palette-shader path keeps the old rule (only glass is spared).
+var _own_tinted: Dictionary = {}           # source material id -> brightened copy
+
+
+func _keeps_own(mi: MeshInstance3D) -> bool:
+	if use_palette_shader:
+		return _keeps_glass(mi)
+	if mi.mesh == null:
+		return false
+	var any: bool = false
+	for si in range(mi.mesh.get_surface_count()):
+		var own: Material = mi.get_surface_override_material(si)
+		if own == null:
+			continue
+		any = true                          # a shader material (the void) is kept as is
+		var bm: BaseMaterial3D = own as BaseMaterial3D
+		if bm == null or bm.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED \
+				or bm.has_meta("water_tile") or is_equal_approx(albedo_brightness, 1.0):
+			continue                        # glass; the water's helper animates its own instance
+		var id: int = bm.get_instance_id()
+		if not _own_tinted.has(id):
+			var copy: BaseMaterial3D = bm.duplicate() as BaseMaterial3D
+			var c: Color = bm.albedo_color
+			copy.albedo_color = Color(c.r * albedo_brightness, c.g * albedo_brightness, c.b * albedo_brightness, c.a)
+			_own_tinted[id] = copy
+		mi.set_surface_override_material(si, _own_tinted[id] as BaseMaterial3D)
+	return any
 
 
 func _keeps_glass(mi: MeshInstance3D) -> bool:
