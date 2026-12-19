@@ -269,6 +269,12 @@ through them in order.
   prefixes parts by place.
 - When one word means two things, pair it: `bar+top` (a counter) vs a
   push bar; a veto `hemlock+house` vs a hemlock's canopy.
+- (pass 789) When an A/B of a subtle layer comes back flat, stop comparing
+  pictures and RENDER THE DECISION: a debug view that paints what each part
+  was classified as (`MM_SURFACE_DEBUG=1`). Every car interior being wood
+  was invisible in the finished frame and obvious in the coverage view.
+  Have the view also print the biggest misses by area, so a gap is a name,
+  not a guess.
 
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 
