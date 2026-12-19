@@ -3835,6 +3835,48 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 778: the surface kit read the scene tag as the material; tier-3 coverage; rings seen in a scene's own rain.**
+- The user: "keep going". Surface kit draft 5 + water draft 3.
+- **THE FIND: the variant tag was being read as a material.** A prop that
+  belongs to one scene carries the scene in its name after `__`
+  (`Old_Buick_Body__cab_tpc`, `Ball__school_field_evening`,
+  `Philip_Fire_Log__philip_beach`, `..._Seg__hans_bakery_back_door`). The
+  classifier split the whole name, so "cab" made the cabin's Buick, coffee
+  pot, lantern flame and notebook WOOD; "beach" put SAND on Philip's
+  fire, sleeping bags and smoke; "field" put GRASS on the football,
+  Ben's phone and Eileen's chair; "back_door" made 58 bakery props wood.
+  160 part kinds in 9 rooms. SurfaceKit, LocaleWater and LocaleRain now
+  read only the name before `__`.
+- **"field" was the other false friend.** It means the face of a poster,
+  a flyer, a door panel, a backsplash, a rug, as often as a field of grass:
+  thirty-odd poster/flyer faces across the shops wore the grass picture.
+  It is out of grass (the school field's surface is `Turf_*`); `cane` is in
+  (Graustark's cane fields), with soil and ditches vetoed so they stay ground.
+- **Tier-3 coverage** (the 13 rooms built this pass; dressed share of
+  surface by area): Caldwell's back lawns (grass), its driveways
+  (concrete, they had been SIDING through "house") and the cul-de-sac bulb
+  (asphalt); Houston's towers and freeway (concrete; the freeway deck had
+  been wood floor); New Orleans's cottages (siding); Graustark's levee
+  cottages (ground → siding, door, roof, deck); ditch floors (wood
+  floor → ground); Henderson's driveway. Window frames, muntins and sill
+  aprons no longer take the wall's siding or concrete (`win` veto). Every
+  `NPC` part is skipped (Graustark's townsfolk had gravel shoulders and
+  asphalt coats). Checked by classifying every node of all 35 GLBs before
+  and after and reading the full diff (302 rows), not by sampling.
+- **Rain rings in a scene's own rain** (nothing forced): the creek on
+  cabin_road (vol7_ch10_cabin:79) goes silvery and rain-pocked; BoardLords
+  and the Salty Tome switch rings on with their weather.
+- **Lake glare:** the roughness map's crest goes 0.07 → 0.14 (the lake at
+  sunrise was close to blowing out by the dock).
+- Measured: the before/after renders are within the noise floor (0.2-2 %
+  of pixels change). These are correctness fixes; wrong pictures were
+  small parts.
+- NEXT: Out_Block/Tower bands, *_Back walls, Bar_Front/Top, the
+  gallery rails and shutters on the New Orleans cottages (all bare, no
+  safe word yet: "bar", "back", "gallery" are each three things); a
+  classifier unit list in the audit (part name → expected class) so a new
+  word can't silently regress posters to grass again; a puddle line in the rain.
+
 **2026-12-19 · pass 776: rain rings on the water; the detail layer was flattening every normal map.**
 - The user: "keep going" (after the water pass). Draft 2 of LocaleWater.
 - **THE FIND.** StandardMaterial3D's detail layer, when enabled, mixes the

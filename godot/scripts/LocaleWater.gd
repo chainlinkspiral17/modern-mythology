@@ -127,7 +127,14 @@ static func _debug_later(mi: MeshInstance3D) -> void:
 			not mi.is_visible_in_tree()]))
 
 
-static func _words(nm: String) -> PackedStringArray:
+static func _words(nm_full: String) -> PackedStringArray:
+	# A variant tag ("Ball__school_field_evening", "Old_Buick_Body__cab_tpc")
+	# names the scene the prop belongs to, not what it is made of: read
+	# only the part before "__" (pass 778: "cab" made a Buick wood).
+	var nm: String = nm_full
+	var cut: int = nm_full.find("__")
+	if cut > 0:
+		nm = nm_full.substr(0, cut)
 	var out := PackedStringArray()
 	var cur: String = ""
 	var prev_lower: bool = false
@@ -295,7 +302,7 @@ static func _make_textures() -> void:
 			var d: float = clampf(1.0 + 0.32 * t, 0.4, 1.6) * 0.5
 			var srgb: float = d * 12.92 if d <= 0.0031308 else 1.055 * pow(d, 1.0 / 2.4) - 0.055
 			simg.set_pixel(x, y, Color(srgb, srgb, srgb))
-			var r: float = lerpf(0.12, 1.0, smoothstep(-0.6, 0.7, -t))   # x 0.55: 0.07 crest .. 0.55 trough
+			var r: float = lerpf(0.25, 1.0, smoothstep(-0.6, 0.7, -t))   # x 0.55: 0.14 crest .. 0.55 trough (0.07 blew a low sun out to white)
 			rimg.set_pixel(x, y, Color(r, r, r))
 	nimg.generate_mipmaps()
 	simg.generate_mipmaps()

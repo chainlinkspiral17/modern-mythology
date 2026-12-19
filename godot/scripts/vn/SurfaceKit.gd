@@ -120,7 +120,14 @@ static func _classify_words(part_name: String) -> String:
 	return ""
 
 
-static func _words(part_name: String) -> PackedStringArray:
+static func _words(part_name_full: String) -> PackedStringArray:
+	# A variant tag ("Ball__school_field_evening", "Old_Buick_Body__cab_tpc")
+	# names the scene the prop belongs to, not what it is made of: read
+	# only the part before "__" (pass 778: "cab" made a Buick wood).
+	var part_name: String = part_name_full
+	var cut: int = part_name_full.find("__")
+	if cut > 0:
+		part_name = part_name_full.substr(0, cut)
 	var out := PackedStringArray()
 	var cur: String = ""
 	var prev_lower: bool = false
