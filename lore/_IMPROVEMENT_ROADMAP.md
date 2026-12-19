@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 785: render-read c289 — Rumpus.**
+- vol5_ch17_star n19 "The one-eyed dog — Rumpus — emitting a low anxious
+  thrum": the line held the chalk wall; the dog lies inside the
+  haberdashery's ruin by Joanna's block (Rumpus_Wall, built 2026-10-05) and
+  no frame had ever shown him. New `shot_insert_rumpus__graustark_chalk_
+  wall_star` (40.7, 0.95, 377.2), 42°, from inside the ruin's south doorway
+  over the floor tiles to the dog, the calico behind him (named `rumpus`,
+  not `dog`: the aim audit's `dog` found the shotgun house's dog bed 10 m
+  off; a first pose stood in Haberdash_Wall_S_2 — the obstruction audit
+  caught it).
+- The far-insert list's remaining glass reads (the drugstore dock, the
+  farm's picture window, the Cypress motel, the substation, the Tome's
+  window) frame what they name.
+- c289's other fourteen frames: clean (the riverboat knock's empty box is
+  the `[sfx:… pre]` knock playing before its line, as built).
+
 **2026-12-19 · pass 784: inserts that looked at the lot through the store — the Peugeot's whole morning; Don's porch light through a pane, not the mullion.**
 - After pass 783's hood shot, a sweep for the class: every insert whose
   subject sits more than 7 m off, with the glass and window parts along its
