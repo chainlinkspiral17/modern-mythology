@@ -3835,6 +3835,18 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 793: render-read c301-c302 — Faust emerges onto the floor on the line that says so.**
+- vol1_ch2_pharmacy_mirror n8 "Faust exits the office, emerges into the
+  drugstore proper, looks out at the slow medicated trickle of society"
+  played in the office; the floor came one node later with his next line.
+  The line carries `[view:pharmacy_floor]` now (inline_view clean). A scan
+  for the class (an uncued "goes into / emerges into / enters" line right
+  before a room change) found only two more, neither a clear case.
+- Checked and left: vol6_ch8 n12 "They have not, since pulling out of the
+  driveway, spoken." holds n11's insert on the switched-off radio — the
+  silence on the dead radio is the beat.
+- c301-c302: the other 29 frames clean.
+
 **2026-12-19 · pass 792: a page being read keeps its insert.**
 - Pass 791 re-cued Sam's list by hand; the class is the director's: an
   insert holds INSERT_HOLD lines unless the lines keep NAMING the thing,
