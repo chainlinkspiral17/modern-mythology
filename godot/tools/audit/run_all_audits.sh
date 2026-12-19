@@ -287,6 +287,15 @@ MUOUT="$(python3 music_coverage_audit.py 2>/dev/null)" || {
 echo "$MUOUT" | tail -1
 echo ""
 
+# ── The liner notes stay in step (2026-12-19, pass 780) ──────────
+# The music player's notes (resources/music/liner_notes.json) are generated
+# from the catalog, the Drive placements, the director and the scenes. A
+# change to any of them without re-running the tool leaves the player
+# quoting the old picture of the music. Fix: python3 godot/tools/music_liner_notes.py
+echo "── music_liner_notes.py --check ── t+${SECONDS}s"
+python3 ../music_liner_notes.py --check || DEFERRED="$DEFERRED liner_notes"
+echo ""
+
 # ── Audio-reference gate (2026-09-11) ─────────────────────────
 # Everything the catalog does NOT cover: every assets/audio path in a
 # .gd/.json/.tscn/.tres, and every SFXBank preset a *_BANK_KEYS table

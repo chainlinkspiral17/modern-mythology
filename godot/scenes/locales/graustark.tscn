@@ -820,6 +820,11 @@ metadata/fov = 42.0
 
 
 
+[node name="shot_insert_crow__graustark_armory_park" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(244.200, 4.450, 327.600)
+rotation = Vector3(0.0459, 1.1241, 0.0)
+metadata/fov = 30.0
+
 [node name="shot_insert_notebook__graustark_armory_park" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(229.150, 4.250, 343.600)
 rotation = Vector3(-0.5526, 2.8879, 0.0)
