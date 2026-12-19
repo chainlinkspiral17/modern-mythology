@@ -463,7 +463,7 @@
       "t": "narrate"
     },
     {
-      "text": "The wagon stopped beside Cale's F-150. The door opened.",
+      "text": "[shot:insert wagon]The wagon stopped beside Cale's F-150. The door opened.",
       "t": "narrate"
     },
     {
@@ -731,7 +731,7 @@
       "t": "narrate"
     },
     {
-      "text": "The bowl was the third bowl.",
+      "text": "[shot:insert bowl]The bowl was the third bowl.",
       "t": "narrate"
     },
     {
@@ -869,7 +869,7 @@
       "t": "narrate"
     },
     {
-      "text": "On Marit's bowl the crow on the fencepost had its head turned a little further to the right than the position the carver would have given it in 2006.",
+      "text": "[shot:insert bowl]On Marit's bowl the crow on the fencepost had its head turned a little further to the right than the position the carver would have given it in 2006.",
       "t": "narrate"
     },
     {

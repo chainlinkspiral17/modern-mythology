@@ -51,11 +51,11 @@
    "t": "narrate"
   },
   {
-   "text": "The bowls were warm — Per registered the warmth as he sat, the air around the bowls at maybe sixty-seven against the cabin's sixty-three, the warmth coming off the cedar and not from anything else in the room.",
+   "text": "[shot:insert bowl]The bowls were warm — Per registered the warmth as he sat, the air around the bowls at maybe sixty-seven against the cabin's sixty-three, the warmth coming off the cedar and not from anything else in the room.",
    "t": "narrate"
   },
   {
-   "text": "[sfx:vn_pour 0.35]Tem poured him coffee. She sat across from him. For a count they did not speak.",
+   "text": "[shot:insert coffee][sfx:vn_pour 0.35]Tem poured him coffee. She sat across from him. For a count they did not speak.",
    "t": "narrate"
   },
   {
@@ -363,7 +363,7 @@
    "t": "narrate"
   },
   {
-   "text": "Tem, at the table, did not say anything.",
+   "text": "[shot:insert table]Tem, at the table, did not say anything.",
    "t": "narrate"
   },
   {

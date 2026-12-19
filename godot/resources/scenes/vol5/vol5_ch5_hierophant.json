@@ -561,7 +561,7 @@
     },
     {
       "t": "narrate",
-      "text": "The crow on the bandstand watched him go. The crow had been watching all afternoon. The crow would remember.",
+      "text": "[shot:insert crow]The crow on the bandstand watched him go. The crow had been watching all afternoon. The crow would remember.",
       "voice": "assets/audio/voice/vol5_ch5_hierophant/109.mp3"
     },
     {

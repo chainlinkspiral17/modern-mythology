@@ -29,7 +29,7 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:dawn_warm][sfx:vn_pull_in 0.4 @47%]The truck is in the lot when Ben pulls in at five fifty-three.",
+   "text": "[shot:insert truck][trip:1.2][mood:dawn_warm][sfx:vn_pull_in 0.4 @47%]The truck is in the lot when Ben pulls in at five fifty-three.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/005.mp3"
   },
   {
@@ -469,7 +469,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben re-racks the bar.",
+   "text": "[shot:insert rack]Ben re-racks the bar.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/088.mp3"
   },
   {
@@ -535,7 +535,7 @@
   },
   {
    "t": "narrate",
-   "text": "He moves to bench.",
+   "text": "[shot:insert bench]He moves to bench.",
    "voice": "assets/audio/voice/vol6_ch13_two_a_days/100.mp3"
   },
   {

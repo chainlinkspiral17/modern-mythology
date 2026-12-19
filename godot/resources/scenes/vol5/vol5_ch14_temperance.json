@@ -109,7 +109,7 @@
     },
     {
       "t": "narrate",
-      "text": "The narwhal had a single horn and a small benevolent smile and was holding, between its flippers, what appeared to be a tiny accordion. The mug was, by any aesthetic measure, ridiculous.",
+      "text": "[shot:insert narwhal]The narwhal had a single horn and a small benevolent smile and was holding, between its flippers, what appeared to be a tiny accordion. The mug was, by any aesthetic measure, ridiculous.",
       "voice": "assets/audio/voice/vol5_ch14_temperance/021.ogg"
     },
     {
@@ -403,7 +403,7 @@
     },
     {
       "t": "narrate",
-      "text": "He set the phone down.",
+      "text": "[shot:insert phone]He set the phone down.",
       "voice": "assets/audio/voice/vol5_ch14_temperance/080.mp3"
     },
     {

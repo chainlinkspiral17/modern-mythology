@@ -531,7 +531,7 @@
   },
   {
    "t": "narrate",
-   "text": "The crepe myrtle has begun to do its work, which is to say a small breeze has moved through it for the first time this morning and the dropped blossoms on the patio bricks have shifted a quarter inch east.",
+   "text": "[shot:insert myrtle]The crepe myrtle has begun to do its work, which is to say a small breeze has moved through it for the first time this morning and the dropped blossoms on the patio bricks have shifted a quarter inch east.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/089.mp3"
   },
   {
@@ -1075,7 +1075,7 @@
   },
   {
    "t": "narrate",
-   "text": "The Friday table has come, by Eileen's specific Saturday choice to walk her bakery overage around the cul-de-sac, into Saturday.",
+   "text": "[shot:insert table]The Friday table has come, by Eileen's specific Saturday choice to walk her bakery overage around the cul-de-sac, into Saturday.",
    "voice": "assets/audio/voice/vol6_ch22_bianca/180.mp3"
   },
   {

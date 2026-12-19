@@ -128,7 +128,7 @@
       "t": "narrate"
     },
     {
-      "text": "The coffee was now made the way Petra wanted it made, and Petra still complained about it on Monday mornings, and the complaining was the small ritual of Lena's Monday.",
+      "text": "[shot:insert coffee]The coffee was now made the way Petra wanted it made, and Petra still complained about it on Monday mornings, and the complaining was the small ritual of Lena's Monday.",
       "t": "narrate"
     },
     {
@@ -148,7 +148,7 @@
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pour 0.35 @17%]Lena finished the coffee. She poured Petra's into the small clay mug Petra had bought at Margit's in 2009. She set it on the desk outside the office door.",
+      "text": "[shot:insert coffee][sfx:vn_pour 0.35 @17%]Lena finished the coffee. She poured Petra's into the small clay mug Petra had bought at Margit's in 2009. She set it on the desk outside the office door.",
       "t": "narrate"
     },
     {

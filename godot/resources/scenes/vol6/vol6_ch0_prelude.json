@@ -46,7 +46,7 @@
     },
     {
       "t": "narrate",
-      "text": "The sprinklers activate in sequence, lot by lot, traveling east down the block. Number 1402 goes first. Then 1408. Then 1414. Then 1420.",
+      "text": "[shot:insert sprinklers]The sprinklers activate in sequence, lot by lot, traveling east down the block. Number 1402 goes first. Then 1408. Then 1414. Then 1420.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/008.ogg"
     },
     {
@@ -260,7 +260,7 @@
     },
     {
       "t": "narrate",
-      "text": "The photographs he is developing are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He does not know yet what is on them. That is the thing about film. You have to wait.",
+      "text": "[shot:insert photograph]The photographs he is developing are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He does not know yet what is on them. That is the thing about film. You have to wait.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/050.mp3"
     },
     {

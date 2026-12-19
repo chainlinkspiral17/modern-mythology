@@ -147,7 +147,7 @@
       "t": "narrate"
     },
     {
-      "text": "Finn closed the notebook. Put it back in the pocket of the wax canvas coat. He stood up from the first pool.",
+      "text": "[shot:insert notebook]Finn closed the notebook. Put it back in the pocket of the wax canvas coat. He stood up from the first pool.",
       "t": "narrate"
     },
     {
@@ -171,7 +171,7 @@
       "t": "bg"
     },
     {
-      "text": "The second pool. Bigger than the first. The size of a dining table. Clear water. No creatures he could read at the angle. At the edge: an old man. In waders to the waist. Kneeling at the edge. White hair under a wool cap. Looking at the water.",
+      "text": "[shot:insert pool]The second pool. Bigger than the first. The size of a dining table. Clear water. No creatures he could read at the angle. At the edge: an old man. In waders to the waist. Kneeling at the edge. White hair under a wool cap. Looking at the water.",
       "t": "narrate"
     },
     {
@@ -362,7 +362,7 @@
       "t": "narrate"
     },
     {
-      "text": "Finn registered: the cedar was the same cedar as the eighth piece in his duffel at the apartment. The hand was Olaf's. The figure on this piece was — by Finn's read at the angle of the water — the figure of a hand.",
+      "text": "[shot:insert cedar]Finn registered: the cedar was the same cedar as the eighth piece in his duffel at the apartment. The hand was Olaf's. The figure on this piece was — by Finn's read at the angle of the water — the figure of a hand.",
       "t": "narrate"
     },
     {
@@ -506,7 +506,7 @@
       "t": "narrate"
     },
     {
-      "text": "He put the cedar in the inside pocket of the wax canvas coat.",
+      "text": "[shot:insert cedar]He put the cedar in the inside pocket of the wax canvas coat.",
       "t": "narrate"
     },
     {
@@ -635,7 +635,7 @@
       "t": "narrate"
     },
     {
-      "text": "He put the cedar back in the pocket. He sat down at the first pool to wait.",
+      "text": "[shot:insert cedar]He put the cedar back in the pocket. He sat down at the first pool to wait.",
       "t": "narrate"
     },
     {

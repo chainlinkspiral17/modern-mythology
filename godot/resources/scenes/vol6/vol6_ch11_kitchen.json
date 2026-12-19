@@ -384,7 +384,7 @@
     },
     {
       "t": "narrate",
-      "text": "She slices the challah, two slices thick, the way Mike had always cut his French toast and the way she had, for sixteen years, found slightly excessive but had not, in those sixteen years, ever overruled.",
+      "text": "[shot:insert slice]She slices the challah, two slices thick, the way Mike had always cut his French toast and the way she had, for sixteen years, found slightly excessive but had not, in those sixteen years, ever overruled.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/076.ogg"
     },
     {
@@ -1069,7 +1069,7 @@
     },
     {
       "t": "narrate",
-      "text": "She drinks her coffee.",
+      "text": "[shot:insert coffee]She drinks her coffee.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/192.mp3"
     },
     {

@@ -494,23 +494,28 @@ metadata/fov = 44.0
 ; its decal layers (ch15: "Sam, at the counter, looks up because the car comes
 ; in slowly and stops in the lot's far corner instead of pulling up to a pump")
 [node name="shot_insert_lot" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(5.450, 1.620, -2.600)
-rotation = Vector3(-0.0377, 2.4130, 0.0)
-metadata/fov = 24.0
+position = Vector3(0.600, 1.650, 1.200)
+rotation = Vector3(-0.0483, 2.5509, 0.0)
+metadata/fov = 46.0
 
 ; insert (tow): the rollback backed up to the Peugeot's nose, wider (ch15, 11:08);
 ; the clerk aisle's south end, so truck and car both clear the door pier and
 ; the ATM's overhead sign
+[node name="shot_insert_lot__kwik_stop_hood" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.600, 1.700, 7.200)
+rotation = Vector3(-0.1034, 2.5500, 0.0)
+metadata/fov = 36.0
+
 [node name="shot_insert_lot__kwik_stop_tow" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(5.750, 1.620, -1.200)
-rotation = Vector3(-0.0460, 2.2408, 0.0)
-metadata/fov = 30.0
+position = Vector3(2.000, 1.800, 10.000)
+rotation = Vector3(-0.0812, 1.8049, 0.0)
+metadata/fov = 55.0
 
 ; insert (towed): "By eleven twenty-eight the Peugeot is on the truck"
 [node name="shot_insert_lot__kwik_stop_towed" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(5.750, 1.620, -1.200)
-rotation = Vector3(-0.0403, 2.3096, 0.0)
-metadata/fov = 28.0
+position = Vector3(1.000, 1.800, 6.000)
+rotation = Vector3(-0.0358, 1.7963, 0.0)
+metadata/fov = 42.0
 
 ; insert (hood): from the window tables, seated, under the lottery decal — the car
 ; out in its corner with its hood up (ch15 "Lucy goes to the table by the window")
@@ -520,9 +525,9 @@ metadata/fov = 28.0
 ; from the second table's window chair, seated, close to the glass: below the decals (the lottery's, the
 ; cigarettes') and left of the propane cage on the walk outside, which a first try from the aisle looked into
 [node name="shot_insert_steam__kwik_stop_hood" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-3.500, 1.200, -0.620)
-rotation = Vector3(0.0341, 2.6937, 0.0)
-metadata/fov = 22.0
+position = Vector3(-8.600, 1.550, 9.000)
+rotation = Vector3(0.0381, 2.8225, 0.0)
+metadata/fov = 34.0
 
 ; HERO PROPS (2026-10-27): the red Peugeot's morning, one per state (each node's
 ; suffix drops it, with its stand-in group, in every other preset): the car on the
@@ -710,15 +715,15 @@ metadata/fov = 40.0
 
 ; (pass 624) vol6 ch15 n38-41 the red Peugeot in the lot's far corner, through the front glass past the counter's gumball machines
 [node name="shot_insert_car__kwik_stop_peugeot" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(3.450, 1.250, -0.360)
-rotation = Vector3(-0.0200, 2.4113, 0.0)
-metadata/fov = 22.0
+position = Vector3(1.000, 1.700, 8.000)
+rotation = Vector3(-0.0705, 2.1153, 0.0)
+metadata/fov = 34.0
 
 ; (pass 668) the towed view's lot frame in the after view: vol6 ch15 n275 'Mark and Lucy stand in the lot ... watch the Peugeot disappear up Gallatin' — the Peugeot's empty corner through the front glass
 [node name="shot_insert_lot__kwik_stop_after" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(5.750, 1.620, -1.200)
-rotation = Vector3(-0.0403, 2.3096, 0.0)
-metadata/fov = 28.0
+position = Vector3(2.000, 1.700, 9.000)
+rotation = Vector3(-0.0927, 1.9686, 0.0)
+metadata/fov = 40.0
 
 ; (pass 701) THE LOT AT NIGHT (kwik_stop_lot_night only): the canopy downlights (the Canopy_Downlight_*
 ; panels in the deck) and the sodium lot lamp on the west edge (Streetlamp_Head); the store's own tubes

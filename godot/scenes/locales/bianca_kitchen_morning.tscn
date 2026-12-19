@@ -420,9 +420,9 @@ metadata/fov = 42.0
 
 ; insert: Don Geller's porch light across the cul-de-sac, through the sink window
 [node name="shot_insert_porch_light" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-0.300, 1.600, -5.900)
-rotation = Vector3(0.0207, -0.1264, 0.0)
-metadata/fov = 35.0
+position = Vector3(-0.731, 1.788, -5.960)
+rotation = Vector3(0.0129, -0.1442, 0.0)
+metadata/fov = 30.0
 
 ; insert: the cordless on the table
 [node name="shot_insert_cordless" type="Marker3D" parent="." groups=["vn_shot"]]

@@ -77,7 +77,7 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "To be myself — only better.",
+   "text": "[shot:closeup person_b]To be myself — only better.",
    "voice": "assets/audio/voice/vol1_ch3_outside/011.mp3"
   },
   {
@@ -88,7 +88,7 @@
    "t": "say",
    "char": "Faust",
    "expr": "neutral",
-   "text": "Flight. The earthbound thing tires me out — and I'm starting to notice it.",
+   "text": "[shot:closeup person_b]Flight. The earthbound thing tires me out — and I'm starting to notice it.",
    "voice": "assets/audio/voice/vol1_ch3_outside/013.mp3"
   },
   {

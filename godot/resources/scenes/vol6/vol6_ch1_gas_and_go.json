@@ -105,7 +105,7 @@
     },
     {
       "t": "narrate",
-      "text": "The pickup stays.",
+      "text": "[shot:insert pickup]The pickup stays.",
       "voice": "assets/audio/voice/vol6_ch1_gas_and_go/018.mp3"
     },
     {

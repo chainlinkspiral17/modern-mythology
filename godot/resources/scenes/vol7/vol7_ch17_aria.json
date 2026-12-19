@@ -163,7 +163,7 @@
       "t": "narrate"
     },
     {
-      "text": "The substrate-bowl's young woman walked past the stenciled doorway and continued, off the cedar's curve, in the direction of the next bowl.",
+      "text": "[shot:insert bowl]The substrate-bowl's young woman walked past the stenciled doorway and continued, off the cedar's curve, in the direction of the next bowl.",
       "t": "narrate"
     },
     {
@@ -536,7 +536,7 @@
       "t": "say"
     },
     {
-      "text": "The table looked at him.",
+      "text": "[shot:insert table]The table looked at him.",
       "t": "narrate"
     },
     {
@@ -611,7 +611,7 @@
       "t": "narrate"
     },
     {
-      "text": "the bell-pull was the bell-pull",
+      "text": "[shot:insert bell]the bell-pull was the bell-pull",
       "t": "narrate"
     },
     {

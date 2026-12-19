@@ -153,7 +153,7 @@
     },
     {
       "t": "narrate",
-      "text": "She puts the phone down. She starts the Corolla. She drives home.",
+      "text": "[shot:insert phone]She puts the phone down. She starts the Corolla. She drives home.",
       "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/025.mp3"
     },
     {

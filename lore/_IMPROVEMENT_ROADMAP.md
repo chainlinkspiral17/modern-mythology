@@ -3866,6 +3866,193 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   Cornice, Hier_Armory_Body, Wheel_Casino_Cornice: large and bare, named by
   landmark, no material word); Houston's tower bands (spandrels).
 
+**2026-12-19 · pass 788: SLEEVES TO MAKE — the music player's missing pictures are in Hero Studio.**
+- The user asked for "visual art to go with each one" (pass 779); the rule
+  is that the user generates and Claude lists. 123 tracks had no picture of
+  their scenes on this machine. They are now **68 Hero Studio entries**
+  (`kind: scene2d`, `role: sleeve`, `style: sleeve`, 1:1): **54 tracks of the
+  volumes** (`sleeve_<catalog id>` → `assets/cg/sleeve_<id>.jpg`; the
+  vol 5 gauntlet beds, finale stingers and demon room tones the most of
+  them) and **one per slowstick bank** (14, `sleeve_stick_<stick>`, shared
+  by all its tracks: the eight Estuary 1 stem mixes are one piece of music).
+- Each entry's prompt is the track's own note (where it plays, what it
+  sounds like) and its mood's light ("violet dusk, dim and still";
+  "pale paper-and-bone whites, quiet and sparse"…); the liner notes' line
+  of the text rides as its `canon` quote. New roster styles: `sleeve` /
+  `sleeve_short` (a square record-sleeve painting, modern painted realism,
+  NOTHING written on it) and `scene2d_sleeve` (not a story still; no one
+  looking out). The roster round-trips; `load_roster` passes.
+- `music_liner_notes.py`: a track's own sleeve is the player's first
+  picture, then its stick's shared sleeve, then its scenes' pictures.
+- c294-c296 read clean (45 frames; pass 786's rack, notebook, Daisy,
+  challah and lyrics inserts among them).
+- N+1: the 186 tracks that already show a scene's picture may still want
+  a sleeve of their own (the user's call); a "SLEEVES" filter in Hero
+  Studio's list.
+
+**2026-12-19 · pass 787: render-read c290-c293; two of pass 786's cues come back.**
+- Read 60 frames (four batches, pass 786's cues among them): the diner
+  clock at 3:47, the equipment shed's tees, the depth-chart sheet, the
+  black patch on the sanderling, the third bowl — clean.
+- **Reverted: the two `insert hand` cues** (vol7_ch11_stick n104 "She put
+  her hand on his hand briefly", vol7_ch20_door n31 "her hand on the
+  doorknob"): the cabin's `hand` frame is Olaf's carved hand on a piece,
+  not a person's hand; a line about people's hands is the room's, or a
+  face's. (Lesson for the scan: a body-part word names the cast, not a
+  prop, even when a prop shares the word.)
+- Checked and left: 544 of the game's 2,764 insert cues never name their
+  subject in their line or the next two — almost all are vol 3-4's
+  reading coverage (the desk's lamp / screen alternating under a long
+  essay, the arcade's register), the shot_seed grammar, not a misaim.
+- text_focus_pass (the marker-AUTHORING pass) dry-run on vol 7: 11 cues,
+  several on clothes or figures of speech; not applied — pass 786 took the
+  honest ones.
+
+**2026-12-19 · pass 786: THE LINE'S SUBJECT GETS ITS INSERT — 119 narration lines cut to the thing they open on.**
+- Rumpus (pass 785) was one of a class: a narration line whose opening
+  words name a thing this room already has an insert frame for, played on
+  whatever frame was up. A read of every scene (`missed_inserts.py`,
+  scratch): **387** uncued narration lines whose first six words name an
+  `shot_insert_<x>` the line's preset owns, the camera not already on it.
+- Filtered to the honest ones: the name among the first four words; not a
+  heading; not an absent / future / hypothetical thing ("the crow … over
+  Lafayette", "the letter will be", "she heard the truck before she saw
+  it"); not a pocket or a bag ("in his back pocket"); not a figure of
+  speech ("the hand was rendered in a register", "the contract was a
+  kindness"); not a place-word insert (dock, porch, office, wall, door).
+  A run of lines on one thing cues only its first (the insert holds while
+  the lines keep naming it). **124 cues on 72 chapters**, prefix-only; the suite sent back four whose frame stands in another area of the set (the crow on the Subaru roof, the storm-night sprinklers, the interstate sedan, the Tome coffee) and one placed before a line's `[view:]` (moved after it): **119 stay**.
+- Read on a random fifteen: the phone buzzing on the desk, the sprinklers
+  running, his father's truck in the driveway, the empty lot at four, the
+  corkboard, the depth-chart sheet, the bell over the door, the cap, the
+  wagon, the bowls on the table, the crow on the chair, the stick in the
+  reader, the coffee, Petra's clay mug — fourteen frame what the line
+  names. One reverted: Briar Falls' `insert falls` is a tangle of red edge
+  light at that range (vol2's register); the overlook's wide stays.
+- c290 read clean (the cathedral is black here only because its GLB is
+  not built in this container).
+- N+1: lines whose subject is a thing with NO insert yet (the same scan,
+  against geometry names rather than markers — Rumpus's case); the reverse
+  check: an insert cue on a line that never names its subject.
+
+**2026-12-19 · pass 785: render-read c289 — Rumpus.**
+- vol5_ch17_star n19 "The one-eyed dog — Rumpus — emitting a low anxious
+  thrum": the line held the chalk wall; the dog lies inside the
+  haberdashery's ruin by Joanna's block (Rumpus_Wall, built 2026-10-05) and
+  no frame had ever shown him. New `shot_insert_rumpus__graustark_chalk_
+  wall_star` (40.7, 0.95, 377.2), 42°, from inside the ruin's south doorway
+  over the floor tiles to the dog, the calico behind him (named `rumpus`,
+  not `dog`: the aim audit's `dog` found the shotgun house's dog bed 10 m
+  off; a first pose stood in Haberdash_Wall_S_2 — the obstruction audit
+  caught it).
+- The far-insert list's remaining glass reads (the drugstore dock, the
+  farm's picture window, the Cypress motel, the substation, the Tome's
+  window) frame what they name.
+- c289's other fourteen frames: clean (the riverboat knock's empty box is
+  the `[sfx:… pre]` knock playing before its line, as built).
+
+**2026-12-19 · pass 784: inserts that looked at the lot through the store — the Peugeot's whole morning; Don's porch light through a pane, not the mullion.**
+- After pass 783's hood shot, a sweep for the class: every insert whose
+  subject sits more than 7 m off, with the glass and window parts along its
+  line counted (`far_inserts.py`, scratch). 81 inserts; the ones through
+  glass were rendered.
+- **kwik_stop — five more, all from inside the store at a grazing angle
+  through the storefront**, so the red door pier, the gumball machine or a
+  flat green filled the frame and the lot's events were never seen: the
+  red car pulling in (n38 `car__kwik_stop_peugeot`), the rollback backing up
+  to it (n269 `lot__kwik_stop_tow`), the Peugeot on the deck (n272
+  `lot__kwik_stop_towed`), the empty corner after (n275
+  `lot__kwik_stop_after`), and the plain `lot` (ch1 n23, ch2 n48). All five
+  now stand in the lot east of the pump island looking west at the far
+  corner (fov 34-55; the plain and tow frames re-aimed --tight); the pump
+  and the canopy posts frame the foreground. Aim + obstruction clean.
+- **bianca_kitchen_morning `insert porch_light`** (vol6 ch11 n42, ch17 n6,
+  ch22 n27, ch23 n204): the ray to Don's porch light crossed the sink
+  window exactly at its mullion cross, which filled the frame. The camera
+  moves so the ray passes the upper middle pane's centre (-0.73, 1.79,
+  -5.96), fov 35 → 30 (24 opened 3 % void in the wide bands): Don's house, his door and the light, the muntins at
+  the edges.
+- c288 read clean (15 frames).
+- N+1: the rest of the far list read the same way (elicia skyline, the
+  farmhouse picture window, the writers' desk dawn car — six glass parts
+  each); an audit that renders each far insert's centre pixel block and
+  flags a frame with no edges (the flat-green class).
+
+**2026-12-19 · pass 783: the speaker turns, draft 2 (faces the author already gave); the Peugeot's hood; render-read c286-c287.**
+- Draft 1's turn needed the speaker's NAMED frame. Most two-handers have
+  none: their cues use the generic pair (`closeup person` / `person_b`), or
+  a named cue that BORROWS a face of the pair when the room has no frame for
+  that name. The director now remembers who the author cut each face to in
+  this room (`_face_owner`, learned from the cues as they play; cleared on a
+  new room) and turns an uncued reply to the face that speaker was given
+  (`_face_side` for a borrowed face, `_face_owner` for the pair). A speaker
+  the scene has not faced yet still holds — never a guess.
+- **Found on the way, older than the turns:** a borrowed face was assigned
+  by first-come order and could be the SAME frame the author's generic cue
+  gave the other speaker — vol6 ch10's "closeup graciela" (at the window,
+  n6) and Diego's own `person` (n12) were one picture, so their exchange
+  was one frame. A borrowed face now yields to the pair's owner (moves to the
+  other face) and never takes an owned one. Traced with VnAutoTrace: Diego ↔
+  Graciela now alternate person / person_b.
+- **vol6_ch15_kwik_stop n44, n48** (the red Peugeot): "He pops the hood"
+  framed a gumball machine through the counter glass, and "a small steady
+  plume of steam" a flat green-grey nothing. New `shot_insert_lot__kwik_
+  stop_hood` from the lot (-5.6, 1.7, 7.2), 36°, the car with its hood up;
+  `shot_insert_steam__kwik_stop_hood` moved out of the store's west window
+  to 3.6 m off the nose (-8.6, 1.55, 9.0), 34°, re-aimed --tight on the
+  steam (aim + obstruction clean).
+- c286 read clean (12 frames); c287: the hood above, the rest clean.
+- N+1: VnLineShot jumps to a line, so it never sees the cues that taught
+  the director the faces — pictures of a turn need VnAutoTrace (headless:
+  the log, not the frame); a `--play-from` mode for VnLineShot that plays
+  the scene's lines up to the shot would let the batches read turns.
+
+**2026-12-19 · pass 782: THE SPEAKER TURNS — the camera follows a reply to the face that says it.**
+- Found in pass 781's frames twice (Wagner's face through Faust's answers;
+  Kai's through Finn's): a cue is written for the line it sits on and the
+  reply rarely carries one. A read of every scene: **927 uncued `say` lines
+  spoken while the camera holds SOMEONE ELSE's named closeup** (vol6 408 ·
+  vol7 406 · vol5 88 · vol1 25).
+- `VnDirector._speaker_turn` (from `consider_line`): on such a line, if this
+  room has the speaker's own face frame (`find_cast_closeup` — the same
+  lookup the generic face pair uses, so a preset in a second area of a set
+  only finds its own), the camera turns to it. No frame for the speaker →
+  hold (a reaction shot is still a shot). GameEngine passes no speaker for
+  `"via"` lines (a call, a text, a letter: 228 lines) so a voice on the
+  phone never turns the camera.
+- Read on nine sampled lines (vols 6-7): six turned (Rick → Maya, Hans → Tem,
+  Marit → Roy, Sam → Jesse, Ben → Jesse, Kai → Tem), a text message did not,
+  two speakers with no frame of their own held. vol5 ch12's phone call
+  (untagged) turns to Nicola exactly where its own cues already cut to her.
+- N+1: the generic pair (`person` ↔ `person_b`) for two-handers with no
+  named frames (vol1's bar and club: 25 lines) — only where exactly two
+  figures speak in the run; tag the remaining untagged phone calls `"via":
+  "call"`; Deck-read a long two-hander for ping-pong fatigue (a one-word
+  reply may want to hold).
+
+**2026-12-19 · pass 781: render-read c283-c285 — the crow on the bandstand, the fourth patch, Finn in the cab; the liner notes gated.**
+- The user: "Continue" (after the music player).
+- **vol5_ch5_hierophant n109** "The crow on the bandstand watched him go":
+  the park wide had the crow as a speck. New `shot_insert_crow__graustark_
+  armory_park` (244.2, 4.45, 327.6), 30°, from the lawn east of the
+  bandstand to the crow on the rail (aim and obstruction audits clean);
+  the line cuts to it.
+- **vol1_ch3_outside n11, n13**: the choice's two answers are Faust's, but
+  the camera stayed on Wagner's closeup from the question; both now cut to
+  `closeup person_b` (Faust, as n15 already does).
+- **vol7_ch8_monday n13-15** "The patch … The fourth one": the insert put
+  the fourth patch under the dialogue box. `shot_insert_patch` re-aimed
+  (marker_reaim --tight, then 6° lower) and tightened 40 → 34°.
+- **vol7_ch5_cabin n113**: Finn answers in the truck while the camera held
+  Kai's closeup; cuts to `closeup finn` (the driver's side, from Kai's seat).
+- Tried and dropped: vol7_ch1_finn n33 "Finn came up the porch steps" on
+  `insert door` — the piece preset's door is shut although Tem opened it
+  (n30); the interior establishing stays. N+1: an open-door variant.
+- **Gate**: `run_all_audits.sh` now runs `music_liner_notes.py --check`
+  after the music coverage (deferred, like it): a catalog, placement,
+  direction or scene-text change without re-running the tool fails the
+  suite with the command that fixes it.
+
 **2026-12-19 · pass 780: the surface kit's vocabulary, swept and pinned.**
 - The user: "Continue". Surface kit draft 6.
 - **THE GATE.** `godot/tools/audit/surface_kit_names_audit.py` (in
@@ -3937,7 +4124,7 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   whose canon lines come from those scenes; signs and screens last). 310
   tracks; 153 with a quote; every track has a sleeve list.
 - **The sleeve** is the first picture on the machine from: a sleeve made for
-  the track (`assets/art/sleeves/<catalog id>.png`, none yet: the user's to
+  the track (`assets/cg/sleeve_<catalog id>.jpg`, the roster's `sleeve_<id>` entries since pass 788; the user's to
   make), the scenes' hero art, their 2D backgrounds / CGs, the chapter
   plate, a theme's gallery face, a gauntlet track's arcana card. With none,
   the card draws one (a rose of light in the track's hue, its initial). In

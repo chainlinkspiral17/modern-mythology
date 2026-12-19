@@ -75,6 +75,9 @@ var _bg3d: Node = null              # Background3D (SubViewportContainer)
 # speakers on the same frame half the time; first-seen order gives them a
 # side each and keeps it, which is the film rule, not a coin toss.
 var _face_side: Dictionary = {}
+# (pass 783) who the generic face pair was cut to in this room, by the
+# author's own cues: {"person": speaker key, "person_b": speaker key}
+var _face_owner: Dictionary = {}
 var _bar_top: ColorRect = null
 var _bar_bottom: ColorRect = null
 var _panel_card: Control = null
@@ -165,6 +168,7 @@ func on_locale_changed() -> void:
 	_last_shot_type = ""
 	_kill_move()
 	_face_side.clear()
+	_face_owner.clear()
 	_set_letterbox(false)
 	_dismiss_panel()
 	_panel_words = PackedStringArray()
@@ -320,7 +324,11 @@ func _rotation_marker() -> Node3D:
 
 
 func set_line_speaker(char_id: String) -> void:
-	# "Mr. Henderson" → mr_henderson, "chief miller" → chief_miller
+	_line_speaker = _speaker_key(char_id)
+
+
+# "Mr. Henderson" → mr_henderson, "chief miller" → chief_miller
+static func _speaker_key(char_id: String) -> String:
 	var raw: String = char_id.strip_edges().to_lower()
 	var out: String = ""
 	for i in raw.length():
@@ -329,7 +337,7 @@ func set_line_speaker(char_id: String) -> void:
 			out += c
 		elif out != "" and not out.ends_with("_"):
 			out += "_"
-	_line_speaker = out.trim_suffix("_")
+	return out.trim_suffix("_")
 
 
 func apply_shot(spec: String) -> void:
@@ -443,6 +451,19 @@ func _try_apply_shot() -> void:
 	_sync_panel_to_shot()
 
 	var marker: Node3D = null
+	if shot_type == "closeup" and (shot_id == "person" or shot_id == "person_b") and _pending_speaker != "":
+		_face_owner[shot_id] = _pending_speaker
+		# a named cue that borrowed this face before the author gave it to
+		# someone else moves to the other one (vol 6 ch10: "closeup graciela"
+		# at the window came before Diego's own `person`)
+		var mine: int = 0 if shot_id == "person" else 1
+		var other_id: String = "person_b" if shot_id == "person" else "person"
+		for k_v in _face_side.keys():
+			var k: String = String(k_v)
+			if k != _pending_speaker and int(_face_side[k]) == mine:
+				var o: String = String(_face_owner.get(other_id, ""))
+				if o == "" or o == k:
+					_face_side[k] = 1 - mine
 	# The generic face pair on a line someone says: the speaker's own frame
 	# first, when this room has one in this preset's area.
 	if shot_type == "closeup" and (shot_id == "person" or shot_id == "person_b") \
@@ -516,7 +537,19 @@ func _try_apply_shot() -> void:
 				if not faces.is_empty():
 					faces.sort_custom(_by_name)
 					if not _face_side.has(shot_id):
-						_face_side[shot_id] = _face_side.size() % faces.size()
+						# (pass 783) a face of the pair the author already gave
+						# someone else here is theirs: vol 6 ch10's "closeup
+						# graciela" borrowed Diego's own `person` frame, so the
+						# two of them turned to one picture
+						var idx: int = _face_side.size() % faces.size()
+						for k in faces.size():
+							var cand: int = (idx + k) % faces.size()
+							var fid: String = String(faces[cand].name).trim_prefix("shot_closeup_").get_slice("__", 0)
+							var owner: String = String(_face_owner.get(fid, ""))
+							if owner == "" or owner == shot_id:
+								idx = cand
+								break
+						_face_side[shot_id] = idx
 					pick = faces[int(_face_side[shot_id])]
 			if pick == null:
 				pick = subs[abs(shot_id.hash()) % subs.size()] as Node3D
@@ -1122,6 +1155,8 @@ func insert_showing() -> bool:
 ## line carried its own [shot:] (the author's frame wins).
 func consider_line(text: String, kind: String, cued: bool, speaker: String = "") -> void:
 	_hold_line(kind, speaker, cued)
+	if kind == "say" and not cued and speaker != "":
+		_speaker_turn(speaker)
 	if _insert_left > 0 and not cued:
 		_hold_or_leave_insert(text, kind)
 	if not _art_return.is_empty():
@@ -1248,6 +1283,47 @@ func _line_blocked(quad: MeshInstance3D, eye: Vector3, c: Vector3) -> bool:
 		if box.intersects_segment(eye, to):
 			return true
 	return false
+
+
+# ── THE SPEAKER TURNS (2026-12-19, pass 782) ──────────────────────
+# A cue is written for the line it sits on; the reply rarely carries one.
+# The camera held Wagner's face through Faust's answers (vol 1 ch3), Kai's
+# through Finn's in the truck (vol 7 ch5): a read of the scenes found 927
+# uncued lines spoken while the camera held SOMEONE ELSE's named closeup.
+# When the camera is on a closeup of a named figure and another figure
+# speaks a line with no [shot:] of its own, the camera turns to the
+# speaker IF this room has that speaker's own face frame (the same lookup
+# as the generic face pair, find_cast_closeup). No frame for them → hold
+# (a reaction shot is still a shot). A voice on the phone, a text or a
+# letter (GameEngine passes no speaker for "via" lines) is not in the room
+# and never turns the camera.
+func _speaker_turn(speaker: String) -> void:
+	if _last_shot_type != "closeup" or _featured == "" or _pending_shot != "" or insert_showing():
+		return
+	var key: String = _speaker_key(speaker)
+	if key == "" or key == _featured or key.begins_with(_featured + "_") or _featured.begins_with(key + "_"):
+		return
+	if _bg3d == null or not is_instance_valid(_bg3d) or not _bg3d.has_method("find_cast_closeup"):
+		return
+	var m: Node3D = _bg3d.call("find_cast_closeup", key) as Node3D
+	if m != null:
+		print("[VnDirector] TURN → closeup %s (the camera held %s)" % [key, _featured])
+		apply_shot("closeup " + key)
+		return
+	# (pass 783) no frame of their own in this room: the face of the pair the
+	# author already cut them to here — a named cue that borrowed a face
+	# (_face_side), or the generic person / person_b a cue on their line used.
+	# Never a guess: a speaker the scene has not yet faced holds.
+	if _face_side.has(key):
+		print("[VnDirector] TURN → closeup %s (their borrowed face; the camera held %s)" % [key, _featured])
+		apply_shot("closeup " + key)
+		return
+	for gid: String in ["person", "person_b"]:
+		if String(_face_owner.get(gid, "")) == key:
+			print("[VnDirector] TURN → closeup %s (%s's face here; the camera held %s)" % [gid, key, _featured])
+			set_line_speaker(speaker)
+			apply_shot("closeup " + gid)
+			return
 
 
 # ── THE LONG HOLD (2026-11-06, pass 300) ─────────────────────────

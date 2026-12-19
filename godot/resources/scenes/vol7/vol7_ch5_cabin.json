@@ -611,7 +611,7 @@
     },
     {
       "char": "finn",
-      "text": "That's a guess. It's a good guess.",
+      "text": "[shot:closeup finn]That's a guess. It's a good guess.",
       "expr": "neutral",
       "t": "say"
     },

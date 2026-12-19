@@ -127,11 +127,11 @@
       "t": "narrate"
     },
     {
-      "text": "The bowls and the cedar and the notebook were at the milk crate at the foot of the wall.",
+      "text": "[shot:insert bowls]The bowls and the cedar and the notebook were at the milk crate at the foot of the wall.",
       "t": "narrate"
     },
     {
-      "text": "The face on the wall above them was — by Tem's read at the wall — looking down at the milk crate.",
+      "text": "[shot:insert face]The face on the wall above them was — by Tem's read at the wall — looking down at the milk crate.",
       "t": "narrate"
     },
     {
@@ -416,7 +416,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face returned to the closed-eyed face Lena had painted.",
+      "text": "[shot:insert face]The face returned to the closed-eyed face Lena had painted.",
       "t": "narrate"
     },
     {

@@ -647,7 +647,7 @@
     },
     {
       "t": "narrate",
-      "text": "She finishes her coffee.",
+      "text": "[shot:insert coffee]She finishes her coffee.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/119.mp3"
     },
     {
