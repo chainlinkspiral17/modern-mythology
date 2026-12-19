@@ -53,6 +53,8 @@ static func apply(root: Node) -> int:
 	if _order.is_empty():
 		return 0
 	last_counts.clear()
+	if OS.get_environment("MM_SURFACE_DEBUG") == "1":
+		return _paint_classes(root)
 	var dressed: int = 0
 	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
 		var mi: MeshInstance3D = n as MeshInstance3D
@@ -81,6 +83,81 @@ static func apply(root: Node) -> int:
 	if dressed > 0:
 		print("[SurfaceKit] %s: %d part(s) dressed %s" % [root.name, dressed, str(last_counts)])
 	return dressed
+
+
+## MM_SURFACE_DEBUG=1 (pass 789): the COVERAGE VIEW. Every part is painted
+## one flat, unlit colour for the class its name chooses (the legend is
+## CLASS_COLORS; bare parts mid grey, parts the kit skips on purpose — glass,
+## glows, textured — near black). A before/after render can't show a wrong
+## class on a small or far part; this frame shows every one at a glance.
+const CLASS_COLORS: Dictionary = {
+	"brick": Color(0.80, 0.25, 0.15), "tile": Color(0.55, 0.85, 0.95),
+	"asphalt": Color(0.20, 0.20, 0.45), "concrete": Color(0.85, 0.85, 0.70),
+	"rock": Color(0.50, 0.35, 0.60), "gravel": Color(0.95, 0.60, 0.80),
+	"grass": Color(0.20, 0.85, 0.20), "sand": Color(0.98, 0.90, 0.40),
+	"ground": Color(0.55, 0.40, 0.20), "carpet": Color(0.95, 0.20, 0.60),
+	"wood_floor": Color(0.95, 0.55, 0.10), "leather": Color(0.45, 0.10, 0.10),
+	"fabric": Color(0.65, 0.45, 0.95), "bark": Color(0.35, 0.22, 0.10),
+	"foliage": Color(0.05, 0.45, 0.15), "wood": Color(0.90, 0.75, 0.35),
+	"corrugated": Color(0.30, 0.70, 0.70), "roof": Color(0.60, 0.10, 0.35),
+	"metal": Color(0.20, 0.55, 0.95), "siding": Color(0.95, 0.95, 0.20),
+	"plaster": Color(1.0, 1.0, 1.0),
+}
+const BARE_COLOR := Color(0.45, 0.45, 0.45)
+const SKIP_COLOR := Color(0.08, 0.08, 0.08)
+
+
+static func _flat(c: Color) -> StandardMaterial3D:
+	var m := StandardMaterial3D.new()
+	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	m.albedo_color = c
+	return m
+
+
+static func _paint_classes(root: Node) -> int:
+	var mats: Dictionary = {}
+	var painted: int = 0
+	var bare: Dictionary = {}                  # bare part name -> its largest face, m2 (summed)
+	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = n as MeshInstance3D
+		if mi == null or mi.mesh == null:
+			continue
+		var cls: String = ""
+		if not (String(mi.name).begins_with("HeroArt_") or mi.is_in_group("no_surface_kit")):
+			cls = classify(String(mi.name), String(root.name))
+		for si in mi.mesh.get_surface_count():
+			var src: Material = mi.get_active_material(si)
+			var sm: StandardMaterial3D = src as StandardMaterial3D
+			var key: String = cls if cls != "" else "_bare"
+			if (src != null and sm == null) or (sm != null and (sm.albedo_texture != null
+					or sm.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED
+					or sm.shading_mode == BaseMaterial3D.SHADING_MODE_UNSHADED or sm.emission_enabled)):
+				key = "_skip"
+			if not mats.has(key):
+				var col: Color = BARE_COLOR
+				if key == "_skip":
+					col = SKIP_COLOR
+				elif CLASS_COLORS.has(key):
+					col = CLASS_COLORS[key]
+				mats[key] = _flat(col)
+			mi.set_surface_override_material(si, mats[key] as StandardMaterial3D)
+		painted += 1
+		if cls != "":
+			last_counts[cls] = int(last_counts.get(cls, 0)) + 1
+		elif not String(mi.name).begins_with("HeroArt_"):
+			var sz: Vector3 = (mi.global_transform.basis * mi.mesh.get_aabb().size).abs()
+			var dims: Array[float] = [sz.x, sz.y, sz.z]
+			dims.sort()
+			var stem: String = String(mi.name).split("__")[0].rstrip("0123456789_.+-")
+			bare[stem] = float(bare.get(stem, 0.0)) + dims[1] * dims[2]
+	print("[SurfaceKit] COVERAGE VIEW %s: %d part(s) %s" % [root.name, painted, str(last_counts)])
+	var names: Array = bare.keys()
+	names.sort_custom(func(a: Variant, b: Variant) -> bool: return float(bare[a]) > float(bare[b]))
+	var top: PackedStringArray = PackedStringArray()
+	for i in mini(15, names.size()):
+		top.append("%s %.0f" % [String(names[i]), float(bare[names[i]])])
+	print("[SurfaceKit] COVERAGE VIEW %s bare (largest, m2): %s" % [root.name, ", ".join(top)])
+	return painted
 
 
 ## The class a part's name chooses: its words (split at _ and at CamelCase),

@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 789: THE COVERAGE VIEW (surface kit draft 7).**
+- The user: "Continue". Draft 6's NEXT was a before/after where the change
+  is in frame; three passes of renders had come back flat because the parts
+  that change are small or far. So: a view that shows the CLASS instead.
+- **`MM_SURFACE_DEBUG=1`** (SurfaceKit `_paint_classes`): every part is one
+  flat unlit colour for the class its name picks (legend `CLASS_COLORS`;
+  bare mid grey, parts the kit skips on purpose near black), and the log
+  prints each room's fifteen largest BARE parts by face area. Render with
+  `MM_NO_POST=1` too. A contact sheet of 19 lines read in one look showed what
+  no A/B had:
+  - **Every car interior was WOOD.** "cab" (meant: kitchen cabinet) caught
+    `Altima_Cab_Headliner`, `Civic_Cab_Door_Card`, the ambulance, the U-Haul,
+    the cranes, every Graustark/riverfront truck cab and the bass amp
+    cabinets. "cab" is now only `kitchen/upper/lower/base/sauce/sink/wall/
+    island/med/back+cab`; the car set `VehicleCab` remaps wood and roof to
+    bare (its doors are "door").
+  - Partitions (`Part_W`, `Bedroom_Part_E`: Pit Stop, Chillwave, Lena's) and
+    the Pit Stop kitchen's FRP panels → plaster; Chillwave's sticks and tabs
+    hung on the partition, and its posts, stay bare.
+  - New Auburn's big-box lot (32,000 m2 → asphalt), the store, its vestibule,
+    the strip mall and the substation (concrete); Houston's block across the
+    street (concrete); the Gellers' house at Miller's porch (siding); the
+    buildings across the street at BoardLords and the Pit Stop (brick).
+  - Hemlock Street's lit windows were leaves.
+- Gate: 123 pinned names (was 100). `godot/tools/surface_coverage_sheet.py`
+  sheets the renders with the legend (read from CLASS_COLORS).
+- NEXT: run the view over every locale's preset vantages, not just VN lines;
+  Graustark's landmarks (Magician_Cath_Body/Band, Justice_Court_Belt/
+  Cornice, Hier_Armory_Body, Wheel_Casino_Cornice: large and bare, named by
+  landmark, no material word); Houston's tower bands (spandrels).
+
 **2026-12-19 · pass 780: the surface kit's vocabulary, swept and pinned.**
 - The user: "Continue". Surface kit draft 6.
 - **THE GATE.** `godot/tools/audit/surface_kit_names_audit.py` (in
