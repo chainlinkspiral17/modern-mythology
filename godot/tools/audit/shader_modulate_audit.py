@@ -48,6 +48,7 @@ SCREEN_PASS = {
     "painted_scene.gdshader": "Background3D's painted pass over its own viewport; `paint` is a uniform",
     "starscape.gdshader": "locale PostProcess pass",
     "trip_feedback.gdshader": "TripSync's feedback buffer (a SubViewport's own rect)",
+    "minter_feedback.gdshader": "the music player's light-synth trail buffer (a SubViewport's own rect)",
     "trip_feedback_show.gdshader": "TripSync's full-screen show pass; strength is a uniform",
     "vn_transition.gdshader": "GameEngine's scene transition: `progress` is a uniform, the rect is shown and hidden",
 }

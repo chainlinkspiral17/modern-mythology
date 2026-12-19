@@ -311,6 +311,19 @@ APPROVE puts one where AudioMgr looks.
 
 ## Recent lessons
 
+### 2026-12-19 · the liner notes read the director, not the catalog (pass 779)
+
+- `tools/music_liner_notes.py` writes what the music player says about each
+  track. Its PLAYS IN comes from `music_direction.simulate` over every scene
+  plus the catalog's chapter queue — the catalog's `chapters` alone missed
+  every scene a track reaches by locale, cue sheet or leitmotif. Tracks no VN
+  scene plays (gauntlet beds, slowstick banks, unlock stingers) say where they
+  ARE heard (`heard_in`), read off their section or note.
+- The quote is a verbatim line of the text from a scene the track plays in
+  (directives stripped; a theme quotes its own character first). Re-run the
+  tool after the catalog, the placements, the direction or the scenes change
+  (`--check` says when it is stale).
+
 ### 2026-12-18 · a silent scene needs a TRACK that names it, not a file (pass 765)
 
 - Filling a catalog src with audio scores only the scenes that track already
