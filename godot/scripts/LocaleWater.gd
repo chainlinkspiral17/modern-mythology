@@ -24,7 +24,10 @@
 ## alone barely show, and the swell's albedo is outshone by that reflection. A
 ## roughness map from the same waves (glossy crests, matte troughs) breaks the
 ## reflection into moving bands; that is what reads as water.
-## MM_WATER=0 turns it off (A/B); MM_WATER_DEBUG=1 prints each dressed part.
+## While it rains, puddles, pools, ponds and creeks (tiles up to 8 m) show rain
+## RINGS: eight baked normal frames (godot/tools/water_rings_bake.py) cycled in
+## the detail slot. MM_WATER=0 turns it off (A/B); MM_WATER_DEBUG=1 prints each
+## dressed part; MM_WATER_RAIN=1 forces the rain state.
 class_name LocaleWater
 extends RefCounted
 
@@ -48,11 +51,15 @@ const NOT: Array[String] = ["glass", "bottle", "jug", "cooler", "heater", "tower
 	"streak", "canvas", "glow", "moon", "moonpath", "sky", "husk", "sink", "fall", "piling", "rv",
 	"cypress", "farcypress", "crown", "pine", "cedar", "oak", "palm", "willow", "sitka"]
 const TILE_M := 4.0             # the default ripple tile; _tile_for sizes it to each body (2-32 m)
-const SWELL_X := 2.3            # the swell layer's tile, as a multiple of the ripples'
+const SWELL_X := 1.0            # the swell layer's tile, as a multiple of the ripples'
 
 static var _normal_tex: ImageTexture = null
 static var _swell_tex: ImageTexture = null
 static var _rough_tex: ImageTexture = null    # glossy crests, matte troughs: the ripple in the reflection
+static var _ring_frames: Array[Texture2D] = []   # rain rings (godot/tools/water_rings_bake.py), loaded on first rain
+const RINGS_DIR := "res://assets/textures/water/"
+const RING_FPS := 12.0
+const RING_TILE_MAX := 8.0      # rings on puddles, pools, ponds, creeks; the sea and the bayou keep their waves
 
 
 static func apply(root: Node) -> int:
@@ -195,7 +202,7 @@ static func _water_material(src: StandardMaterial3D, has_color: bool, tile: floa
 	m.metallic_specular = maxf(m.metallic_specular, 0.6)
 	m.normal_enabled = true
 	m.normal_texture = _normal_tex
-	m.normal_scale = 1.1
+	m.normal_scale = 0.25  # the detail slot's normals are the ones drawn: 1.1 made a sunrise lake an ocean swell, 0.6 a windy chop
 	m.uv1_triplanar = true
 	m.uv1_world_triplanar = true
 	m.uv1_triplanar_sharpness = 6.0
@@ -203,6 +210,10 @@ static func _water_material(src: StandardMaterial3D, has_color: bool, tile: floa
 	m.uv1_scale = Vector3(s, s, s)
 	m.detail_enabled = true
 	m.detail_albedo = _swell_tex
+	# the detail layer replaces the normal map with its own (an empty slot is
+	# flat): the waves go in it too, at the swell's scale; rain swaps in rings
+	if OS.get_environment("MM_DETAIL_NRM") != "0":
+		m.detail_normal = _normal_tex
 	m.detail_blend_mode = BaseMaterial3D.BLEND_MODE_MUL
 	m.detail_uv_layer = BaseMaterial3D.DETAIL_UV_2
 	m.uv2_triplanar = true
@@ -210,7 +221,40 @@ static func _water_material(src: StandardMaterial3D, has_color: bool, tile: floa
 	m.uv2_triplanar_sharpness = 6.0
 	var s2: float = 1.0 / (tile * SWELL_X)
 	m.uv2_scale = Vector3(s2, s2, s2)
+	m.set_meta("water_tile", tile)
+	m.set_meta("water_uv2", m.uv2_scale)
 	return m
+
+
+## The waves' normal map (the detail slot's, when the rain stops).
+static func wave_normal() -> Texture2D:
+	return _normal_tex
+
+
+## The rain-ring frames: the imported copies first (what an export ships), the
+## raw PNGs when the editor has not imported them yet (pass 768's lesson).
+static func ring_frames() -> Array[Texture2D]:
+	if not _ring_frames.is_empty():
+		return _ring_frames
+	for i in 8:
+		var path: String = RINGS_DIR + "rain_rings_%d.png" % i
+		var img: Image = null
+		if ResourceLoader.exists(path):
+			var t: Texture2D = load(path) as Texture2D
+			if t != null:
+				img = t.get_image()
+				if img != null and img.is_compressed():
+					img.decompress()
+		if (img == null or img.is_empty()) and FileAccess.file_exists(path):
+			img = Image.load_from_file(ProjectSettings.globalize_path(path))
+		if img == null or img.is_empty():
+			_ring_frames.clear()
+			return _ring_frames            # no rings installed: the rain just roughens the waves
+		if img.has_mipmaps():
+			img.clear_mipmaps()
+		img.generate_mipmaps()
+		_ring_frames.append(ImageTexture.create_from_image(img))
+	return _ring_frames
 
 
 ## One tileable wave field (whole-number wave vectors on the tile), drawn once:
@@ -268,6 +312,9 @@ class WaterHelper extends Node:
 	var _rain: float = 0.0           # 0 dry .. 1 raining, eased
 	var _rain_target: float = 0.0
 	var _base_scale: Array[float] = []
+	var _clock: float = 0.0
+	var _ringing: bool = false
+	const _SELF := preload("res://scripts/LocaleWater.gd")
 
 	func setup(mats: Array[StandardMaterial3D]) -> void:
 		_mats = mats
@@ -281,8 +328,12 @@ class WaterHelper extends Node:
 			var am: Node = get_node_or_null("/root/AudioMgr")
 			var air: String = String(am.call("weather_asked")) if am != null and am.has_method("weather_asked") else ""
 			_rain_target = 1.0 if air != "" else 0.0
+			if OS.get_environment("MM_WATER_RAIN") == "1":
+				_rain_target = 1.0
 		_rain = move_toward(_rain, _rain_target, delta * 0.4)
 		var speed: float = 1.0 + 0.8 * _rain
+		_clock += delta
+		_rings(_rain > 0.35)
 		for i in _mats.size():
 			var m: StandardMaterial3D = _mats[i]
 			m.uv1_offset = Vector3(fposmod(m.uv1_offset.x + 0.020 * speed * delta, 1.0),
@@ -292,3 +343,25 @@ class WaterHelper extends Node:
 				fposmod(m.uv2_offset.y + 0.005 * speed * delta, 1.0),
 				fposmod(m.uv2_offset.z + 0.011 * speed * delta, 1.0))
 			m.normal_scale = _base_scale[i] * (1.0 + 0.5 * _rain)
+
+	## RAIN RINGS: while it rains, the small water's detail normal (the one drawn)
+	## cycles the ring frames on a 1 m tile; when it stops, the waves come back.
+	func _rings(on: bool) -> void:
+		if not on and not _ringing:
+			return
+		var frames: Array[Texture2D] = _SELF.ring_frames()
+		if frames.is_empty():
+			return
+		var f: int = int(_clock * RING_FPS) % frames.size()
+		for m: StandardMaterial3D in _mats:
+			if float(m.get_meta("water_tile", 99.0)) > RING_TILE_MAX and OS.get_environment("MM_RINGS_ALL") != "1":
+				continue
+			if on:
+				m.detail_normal = frames[f]
+				m.uv2_scale = Vector3.ONE
+			else:
+				m.detail_normal = _SELF.wave_normal()
+				m.uv2_scale = m.get_meta("water_uv2", Vector3.ONE)
+		if on != _ringing and OS.get_environment("MM_WATER_DEBUG") == "1":
+			print("[LocaleWater] rain rings %s (%d frame(s))" % ["on" if on else "off", frames.size()])
+		_ringing = on

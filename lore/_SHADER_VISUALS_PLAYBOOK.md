@@ -275,6 +275,24 @@ through them in order.
 - When the user says an effect "isn't working", probe it headless before
   changing it (SprinklerFX: every head was turning; the frame showed the
   one head the text jams).
+### 2026-12-19 · an enabled DETAIL layer replaces the normal map (pass 776)
+
+- In StandardMaterial3D, an enabled detail layer mixes the surface's normal
+  map toward the DETAIL NORMAL by the detail picture's alpha. An opaque detail
+  albedo and an empty detail-normal slot (which reads FLAT) mean the main
+  normal map is never drawn. Every surface-kit material has drawn flat since
+  the wear layer (draft 3), and the water's wave normals did too; only its
+  roughness map showed. Any material with a detail layer and a normal map
+  needs a real `detail_normal`. The kit now puts the class's own normal map
+  there (at the wear's scale), the water its waves.
+- Finding it: the water debug renders, where forced normals changed
+  nothing. "It doesn't show" needs a check of what the shader actually
+  mixes, not only a stronger value.
+- With real normals, the water needed far less (0.25, down from 1.1): at
+  1.1 the sunrise lake was an ocean swell, at 0.6 a windy chop.
+- An animated normal (rain rings) is a flipbook in the same slot: eight
+  baked frames cycled by a helper. No shader needed, nothing per pixel at load.
+
 ### 2026-12-19 · water reads through its reflection, not its colour (pass 773)
 
 - On water the sky's reflection outshines the albedo, so a light-and-dark

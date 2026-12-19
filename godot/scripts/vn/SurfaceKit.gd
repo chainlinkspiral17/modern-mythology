@@ -200,6 +200,13 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool,
 		m.normal_enabled = true
 		m.normal_texture = pics["nrm"]
 		m.normal_scale = float(c.get("nrm_scale", 0.7))
+		# (2026-12-19) an enabled detail layer REPLACES the normal map with the
+		# detail normal, by the detail picture's alpha (opaque here), and an empty
+		# detail normal reads flat: since the wear layer (draft 3) every kit
+		# surface drew flat. The class's relief goes in the detail slot too (at
+		# the wear's larger scale).
+		if m.detail_enabled and OS.get_environment("MM_DETAIL_NRM") != "0":
+			m.detail_normal = pics["nrm"]
 	_mat_cache[key] = m
 	return m
 

@@ -3835,6 +3835,41 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 776: rain rings on the water; the detail layer was flattening every normal map.**
+- The user: "keep going" (after the water pass). Draft 2 of LocaleWater.
+- **THE FIND.** StandardMaterial3D's detail layer, when enabled, mixes the
+  surface's normal map toward the DETAIL NORMAL by the detail picture's
+  alpha. Our detail pictures are opaque and the detail-normal slot was
+  empty (it reads flat), so the main normal map never drew: every surface-kit
+  material since the wear layer (draft 3, pass 761) and the water's waves
+  (pass 773, where only the roughness map showed). Fixed: SurfaceKit puts
+  the class's own normal map in the detail slot (it then shows at the
+  wear's 5× scale), LocaleWater its waves. `MM_DETAIL_NRM=0` restores the
+  old behaviour for A/B. Measured (high-pass, kit/water on, flat vs
+  restored): lake +7 %, kitchen +2 %, bakery -1 % (noise). On the lake the
+  change is obvious; elsewhere, relief matters little under soft light
+  and the painter.
+- **Water normals retuned** for being drawn at last: 1.1 made the sunrise lake an
+  ocean swell, 0.6 a windy chop; 0.25 keeps the calm bands and adds
+  definition (rain raises it by half). The swell shares the ripples' tile
+  (SWELL_X 1.0).
+- **RAIN RINGS.** `godot/tools/water_rings_bake.py` (numpy, fixed seed)
+  bakes eight tileable 1 m normal frames: 46 drops a square metre, each
+  ring growing to ~0.2 m and fading, each at its own phase, wrapping at the
+  edges (`godot/assets/textures/water/rain_rings_0..7.png`, 632 KB). While
+  the scene asks for rain, LocaleWater's helper cycles them at 12 fps in
+  the detail-normal slot on a 1 m tile, on water whose tile is 8 m or less
+  (puddles, pools, ponds, creeks); the sea and the bayou keep their
+  waves. When the rain stops, the waves return. The frames load the import-safe way
+  (pass 768). `MM_WATER_RAIN=1` forces rain, `MM_RINGS_ALL=1` puts rings
+  on every water (a test), and `MM_WATER_DEBUG=1` prints when rings switch.
+  Seen on the lake (forced): the surface goes rain-pocked with small rings
+  near the dock. New Auburn's six puddles are dressed, but none is in the
+  frame of the line checked.
+- NEXT: a puddle line in the rain, checked on screen (find a rainy
+  scene with a puddle in view); the sunrise sun path near the dock
+  (close to blowing out); shore foam that pulses; the far sea through fog.
+
 **2026-12-19 · pass 775: render-read c279-c280: Sam's unread texts.**
 - vol6 prelude n21 "She had texted him at 11:30 … The messages show as
   delivered. They do not show as read." → `[shot:insert phone]` (the phone
