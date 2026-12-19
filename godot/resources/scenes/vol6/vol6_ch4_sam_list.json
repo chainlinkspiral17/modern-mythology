@@ -53,7 +53,7 @@
     },
     {
       "t": "narrate",
-      "text": "3. Do not contact Maya during her shift unless she contacts me first.",
+      "text": "[shot:insert list]3. Do not contact Maya during her shift unless she contacts me first.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/010.mp3"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "t": "narrate",
-      "text": "5. Eat lunch. Do not skip it.",
+      "text": "[shot:insert list]5. Eat lunch. Do not skip it.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/012.mp3"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "t": "narrate",
-      "text": "7. Remember that whatever F.T. is, I am, right now, being watched by someone who wants to help. It is okay to let myself be watched.",
+      "text": "[shot:insert list]7. Remember that whatever F.T. is, I am, right now, being watched by someone who wants to help. It is okay to let myself be watched.",
       "voice": "assets/audio/voice/vol6_ch4_sam_list/014.mp3"
     },
     {

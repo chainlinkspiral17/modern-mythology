@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 791: render-read c299-c300 — Quentin Paul leaves the church; Sam's list stays on the page.**
+- vol5_ch5_hierophant n18 "Then he walked out of the church, and even the
+  cicadas seemed to hush": the line held n16's insert on the church ladies
+  (four stand-in figures a metre from the lens). It cuts back to the
+  church steps (`[shot:establish]`) for the entrance; n19's closeup of
+  Mr. Quentin Paul follows.
+- vol6_ch4_sam_list n8-15: Sam writes an eight-item list; the insert on it
+  (n7) held two items and the room came back for the rest. Re-cued every
+  second item (n10, n12, n14) so the list stays on screen while it is
+  read.
+- Checked and left: vol6_ch13_home n10 "Bill is at the kitchen table" — the
+  closeup frames his chair at the table across its top; the living room
+  behind it reads only because this container has no figure in the chair.
+- c299-c300: the other 28 frames clean.
+
 **2026-12-19 · pass 790: the narration's subject turns the camera too.**
 - The turn of pass 782 answered a REPLY; a narration line that opens on a
   figure is that figure's beat as well — "Nicola went very still.", "Bill
