@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 787: render-read c290-c293; two of pass 786's cues come back.**
+- Read 60 frames (four batches, pass 786's cues among them): the diner
+  clock at 3:47, the equipment shed's tees, the depth-chart sheet, the
+  black patch on the sanderling, the third bowl — clean.
+- **Reverted: the two `insert hand` cues** (vol7_ch11_stick n104 "She put
+  her hand on his hand briefly", vol7_ch20_door n31 "her hand on the
+  doorknob"): the cabin's `hand` frame is Olaf's carved hand on a piece,
+  not a person's hand; a line about people's hands is the room's, or a
+  face's. (Lesson for the scan: a body-part word names the cast, not a
+  prop, even when a prop shares the word.)
+- Checked and left: 544 of the game's 2,764 insert cues never name their
+  subject in their line or the next two — almost all are vol 3-4's
+  reading coverage (the desk's lamp / screen alternating under a long
+  essay, the arcade's register), the shot_seed grammar, not a misaim.
+- text_focus_pass (the marker-AUTHORING pass) dry-run on vol 7: 11 cues,
+  several on clothes or figures of speech; not applied — pass 786 took the
+  honest ones.
+
 **2026-12-19 · pass 786: THE LINE'S SUBJECT GETS ITS INSERT — 119 narration lines cut to the thing they open on.**
 - Rumpus (pass 785) was one of a class: a narration line whose opening
   words name a thing this room already has an insert frame for, played on
