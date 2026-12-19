@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 783: the speaker turns, draft 2 (faces the author already gave); the Peugeot's hood; render-read c286-c287.**
+- Draft 1's turn needed the speaker's NAMED frame. Most two-handers have
+  none: their cues use the generic pair (`closeup person` / `person_b`), or
+  a named cue that BORROWS a face of the pair when the room has no frame for
+  that name. The director now remembers who the author cut each face to in
+  this room (`_face_owner`, learned from the cues as they play; cleared on a
+  new room) and turns an uncued reply to the face that speaker was given
+  (`_face_side` for a borrowed face, `_face_owner` for the pair). A speaker
+  the scene has not faced yet still holds — never a guess.
+- **Found on the way, older than the turns:** a borrowed face was assigned
+  by first-come order and could be the SAME frame the author's generic cue
+  gave the other speaker — vol6 ch10's "closeup graciela" (at the window,
+  n6) and Diego's own `person` (n12) were one picture, so their exchange
+  was one frame. A borrowed face now yields to the pair's owner (moves to the
+  other face) and never takes an owned one. Traced with VnAutoTrace: Diego ↔
+  Graciela now alternate person / person_b.
+- **vol6_ch15_kwik_stop n44, n48** (the red Peugeot): "He pops the hood"
+  framed a gumball machine through the counter glass, and "a small steady
+  plume of steam" a flat green-grey nothing. New `shot_insert_lot__kwik_
+  stop_hood` from the lot (-5.6, 1.7, 7.2), 36°, the car with its hood up;
+  `shot_insert_steam__kwik_stop_hood` moved out of the store's west window
+  to 3.6 m off the nose (-8.6, 1.55, 9.0), 34°, re-aimed --tight on the
+  steam (aim + obstruction clean).
+- c286 read clean (12 frames); c287: the hood above, the rest clean.
+- N+1: VnLineShot jumps to a line, so it never sees the cues that taught
+  the director the faces — pictures of a turn need VnAutoTrace (headless:
+  the log, not the frame); a `--play-from` mode for VnLineShot that plays
+  the scene's lines up to the shot would let the batches read turns.
+
 **2026-12-19 · pass 782: THE SPEAKER TURNS — the camera follows a reply to the face that says it.**
 - Found in pass 781's frames twice (Wagner's face through Faust's answers;
   Kai's through Finn's): a cue is written for the line it sits on and the

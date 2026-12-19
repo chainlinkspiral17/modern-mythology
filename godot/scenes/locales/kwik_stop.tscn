@@ -501,6 +501,11 @@ metadata/fov = 24.0
 ; insert (tow): the rollback backed up to the Peugeot's nose, wider (ch15, 11:08);
 ; the clerk aisle's south end, so truck and car both clear the door pier and
 ; the ATM's overhead sign
+[node name="shot_insert_lot__kwik_stop_hood" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.600, 1.700, 7.200)
+rotation = Vector3(-0.1034, 2.5500, 0.0)
+metadata/fov = 36.0
+
 [node name="shot_insert_lot__kwik_stop_tow" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(5.750, 1.620, -1.200)
 rotation = Vector3(-0.0460, 2.2408, 0.0)
@@ -520,9 +525,9 @@ metadata/fov = 28.0
 ; from the second table's window chair, seated, close to the glass: below the decals (the lottery's, the
 ; cigarettes') and left of the propane cage on the walk outside, which a first try from the aisle looked into
 [node name="shot_insert_steam__kwik_stop_hood" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-3.500, 1.200, -0.620)
-rotation = Vector3(0.0341, 2.6937, 0.0)
-metadata/fov = 22.0
+position = Vector3(-8.600, 1.550, 9.000)
+rotation = Vector3(0.0381, 2.8225, 0.0)
+metadata/fov = 34.0
 
 ; HERO PROPS (2026-10-27): the red Peugeot's morning, one per state (each node's
 ; suffix drops it, with its stand-in group, in every other preset): the car on the

@@ -75,6 +75,9 @@ var _bg3d: Node = null              # Background3D (SubViewportContainer)
 # speakers on the same frame half the time; first-seen order gives them a
 # side each and keeps it, which is the film rule, not a coin toss.
 var _face_side: Dictionary = {}
+# (pass 783) who the generic face pair was cut to in this room, by the
+# author's own cues: {"person": speaker key, "person_b": speaker key}
+var _face_owner: Dictionary = {}
 var _bar_top: ColorRect = null
 var _bar_bottom: ColorRect = null
 var _panel_card: Control = null
@@ -165,6 +168,7 @@ func on_locale_changed() -> void:
 	_last_shot_type = ""
 	_kill_move()
 	_face_side.clear()
+	_face_owner.clear()
 	_set_letterbox(false)
 	_dismiss_panel()
 	_panel_words = PackedStringArray()
@@ -447,6 +451,19 @@ func _try_apply_shot() -> void:
 	_sync_panel_to_shot()
 
 	var marker: Node3D = null
+	if shot_type == "closeup" and (shot_id == "person" or shot_id == "person_b") and _pending_speaker != "":
+		_face_owner[shot_id] = _pending_speaker
+		# a named cue that borrowed this face before the author gave it to
+		# someone else moves to the other one (vol 6 ch10: "closeup graciela"
+		# at the window came before Diego's own `person`)
+		var mine: int = 0 if shot_id == "person" else 1
+		var other_id: String = "person_b" if shot_id == "person" else "person"
+		for k_v in _face_side.keys():
+			var k: String = String(k_v)
+			if k != _pending_speaker and int(_face_side[k]) == mine:
+				var o: String = String(_face_owner.get(other_id, ""))
+				if o == "" or o == k:
+					_face_side[k] = 1 - mine
 	# The generic face pair on a line someone says: the speaker's own frame
 	# first, when this room has one in this preset's area.
 	if shot_type == "closeup" and (shot_id == "person" or shot_id == "person_b") \
@@ -520,7 +537,19 @@ func _try_apply_shot() -> void:
 				if not faces.is_empty():
 					faces.sort_custom(_by_name)
 					if not _face_side.has(shot_id):
-						_face_side[shot_id] = _face_side.size() % faces.size()
+						# (pass 783) a face of the pair the author already gave
+						# someone else here is theirs: vol 6 ch10's "closeup
+						# graciela" borrowed Diego's own `person` frame, so the
+						# two of them turned to one picture
+						var idx: int = _face_side.size() % faces.size()
+						for k in faces.size():
+							var cand: int = (idx + k) % faces.size()
+							var fid: String = String(faces[cand].name).trim_prefix("shot_closeup_").get_slice("__", 0)
+							var owner: String = String(_face_owner.get(fid, ""))
+							if owner == "" or owner == shot_id:
+								idx = cand
+								break
+						_face_side[shot_id] = idx
 					pick = faces[int(_face_side[shot_id])]
 			if pick == null:
 				pick = subs[abs(shot_id.hash()) % subs.size()] as Node3D
@@ -1277,10 +1306,24 @@ func _speaker_turn(speaker: String) -> void:
 	if _bg3d == null or not is_instance_valid(_bg3d) or not _bg3d.has_method("find_cast_closeup"):
 		return
 	var m: Node3D = _bg3d.call("find_cast_closeup", key) as Node3D
-	if m == null:
+	if m != null:
+		print("[VnDirector] TURN → closeup %s (the camera held %s)" % [key, _featured])
+		apply_shot("closeup " + key)
 		return
-	print("[VnDirector] TURN → closeup %s (the camera held %s)" % [key, _featured])
-	apply_shot("closeup " + key)
+	# (pass 783) no frame of their own in this room: the face of the pair the
+	# author already cut them to here — a named cue that borrowed a face
+	# (_face_side), or the generic person / person_b a cue on their line used.
+	# Never a guess: a speaker the scene has not yet faced holds.
+	if _face_side.has(key):
+		print("[VnDirector] TURN → closeup %s (their borrowed face; the camera held %s)" % [key, _featured])
+		apply_shot("closeup " + key)
+		return
+	for gid: String in ["person", "person_b"]:
+		if String(_face_owner.get(gid, "")) == key:
+			print("[VnDirector] TURN → closeup %s (%s's face here; the camera held %s)" % [gid, key, _featured])
+			set_line_speaker(speaker)
+			apply_shot("closeup " + gid)
+			return
 
 
 # ── THE LONG HOLD (2026-11-06, pass 300) ─────────────────────────
