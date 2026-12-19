@@ -320,7 +320,11 @@ func _rotation_marker() -> Node3D:
 
 
 func set_line_speaker(char_id: String) -> void:
-	# "Mr. Henderson" → mr_henderson, "chief miller" → chief_miller
+	_line_speaker = _speaker_key(char_id)
+
+
+# "Mr. Henderson" → mr_henderson, "chief miller" → chief_miller
+static func _speaker_key(char_id: String) -> String:
 	var raw: String = char_id.strip_edges().to_lower()
 	var out: String = ""
 	for i in raw.length():
@@ -329,7 +333,7 @@ func set_line_speaker(char_id: String) -> void:
 			out += c
 		elif out != "" and not out.ends_with("_"):
 			out += "_"
-	_line_speaker = out.trim_suffix("_")
+	return out.trim_suffix("_")
 
 
 func apply_shot(spec: String) -> void:
@@ -1122,6 +1126,8 @@ func insert_showing() -> bool:
 ## line carried its own [shot:] (the author's frame wins).
 func consider_line(text: String, kind: String, cued: bool, speaker: String = "") -> void:
 	_hold_line(kind, speaker, cued)
+	if kind == "say" and not cued and speaker != "":
+		_speaker_turn(speaker)
 	if _insert_left > 0 and not cued:
 		_hold_or_leave_insert(text, kind)
 	if not _art_return.is_empty():
@@ -1248,6 +1254,33 @@ func _line_blocked(quad: MeshInstance3D, eye: Vector3, c: Vector3) -> bool:
 		if box.intersects_segment(eye, to):
 			return true
 	return false
+
+
+# ── THE SPEAKER TURNS (2026-12-19, pass 782) ──────────────────────
+# A cue is written for the line it sits on; the reply rarely carries one.
+# The camera held Wagner's face through Faust's answers (vol 1 ch3), Kai's
+# through Finn's in the truck (vol 7 ch5): a read of the scenes found 927
+# uncued lines spoken while the camera held SOMEONE ELSE's named closeup.
+# When the camera is on a closeup of a named figure and another figure
+# speaks a line with no [shot:] of its own, the camera turns to the
+# speaker IF this room has that speaker's own face frame (the same lookup
+# as the generic face pair, find_cast_closeup). No frame for them → hold
+# (a reaction shot is still a shot). A voice on the phone, a text or a
+# letter (GameEngine passes no speaker for "via" lines) is not in the room
+# and never turns the camera.
+func _speaker_turn(speaker: String) -> void:
+	if _last_shot_type != "closeup" or _featured == "" or _pending_shot != "" or insert_showing():
+		return
+	var key: String = _speaker_key(speaker)
+	if key == "" or key == _featured or key.begins_with(_featured + "_") or _featured.begins_with(key + "_"):
+		return
+	if _bg3d == null or not is_instance_valid(_bg3d) or not _bg3d.has_method("find_cast_closeup"):
+		return
+	var m: Node3D = _bg3d.call("find_cast_closeup", key) as Node3D
+	if m == null:
+		return
+	print("[VnDirector] TURN → closeup %s (the camera held %s)" % [key, _featured])
+	apply_shot("closeup " + key)
 
 
 # ── THE LONG HOLD (2026-11-06, pass 300) ─────────────────────────

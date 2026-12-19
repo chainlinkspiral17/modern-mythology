@@ -3835,6 +3835,29 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 782: THE SPEAKER TURNS — the camera follows a reply to the face that says it.**
+- Found in pass 781's frames twice (Wagner's face through Faust's answers;
+  Kai's through Finn's): a cue is written for the line it sits on and the
+  reply rarely carries one. A read of every scene: **927 uncued `say` lines
+  spoken while the camera holds SOMEONE ELSE's named closeup** (vol6 408 ·
+  vol7 406 · vol5 88 · vol1 25).
+- `VnDirector._speaker_turn` (from `consider_line`): on such a line, if this
+  room has the speaker's own face frame (`find_cast_closeup` — the same
+  lookup the generic face pair uses, so a preset in a second area of a set
+  only finds its own), the camera turns to it. No frame for the speaker →
+  hold (a reaction shot is still a shot). GameEngine passes no speaker for
+  `"via"` lines (a call, a text, a letter: 228 lines) so a voice on the
+  phone never turns the camera.
+- Read on nine sampled lines (vols 6-7): six turned (Rick → Maya, Hans → Tem,
+  Marit → Roy, Sam → Jesse, Ben → Jesse, Kai → Tem), a text message did not,
+  two speakers with no frame of their own held. vol5 ch12's phone call
+  (untagged) turns to Nicola exactly where its own cues already cut to her.
+- N+1: the generic pair (`person` ↔ `person_b`) for two-handers with no
+  named frames (vol1's bar and club: 25 lines) — only where exactly two
+  figures speak in the run; tag the remaining untagged phone calls `"via":
+  "call"`; Deck-read a long two-hander for ping-pong fatigue (a one-word
+  reply may want to hold).
+
 **2026-12-19 · pass 781: render-read c283-c285 — the crow on the bandstand, the fourth patch, Finn in the cab; the liner notes gated.**
 - The user: "Continue" (after the music player).
 - **vol5_ch5_hierophant n109** "The crow on the bandstand watched him go":

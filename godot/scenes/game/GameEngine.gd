@@ -1457,8 +1457,10 @@ func _directed_seen(n: Dictionary, kind: String) -> Dictionary:
 	var cued: bool = raw.begins_with("[") and raw.find("[shot:") != -1
 	var d: Dictionary = _directed(n)
 	if _director != null:
+		# a voice on the phone / in a text / a letter is not in the room:
+		# it never turns the camera (VnDirector._speaker_turn)
 		_director.call("consider_line", _s(d, "text"), kind, cued,
-			_s(n, "char") if kind == "say" else "")
+			_s(n, "char") if kind == "say" and _s(n, "via") == "" else "")
 	_frame_line(kind, _s(n, "char") if kind == "say" else "", cued)
 	_cast_line_tick(kind, n, _s(d, "text"))
 	return d
