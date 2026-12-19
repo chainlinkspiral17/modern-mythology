@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 795: render-read c303-c304 — Jesse at the workbench; the cedar leaves the pool.**
+- vol6_ch5_garage n19 "Jesse sits on the workbench and drinks his
+  Mountain Dew and listens to the rain": held n17's insert on the closed
+  garage door; cuts to `insert workbench` (the garage_closed view's own).
+- vol7_ch18_pool n111, n138 "He put the cedar in the inside pocket…", "He
+  put the cedar back in the pocket": pass 786 cued `insert cedar`, whose
+  frame is the cedar lying IN the second pool — after he has taken it
+  out. Both cues removed (n81, the cedar still in the water, keeps its).
+- Noted, not fixed: vol5_ch11_justice n142-147 (Mr. D. Dean in the lobby
+  of the high-rise three blocks back, smoking, watching Erica cross the
+  plaza) play on her empty studio; no downtown plaza / lobby set exists.
+  N+1: a Houston high-rise lobby + plaza view (vol5 ch11's coda, six lines).
+- c303-c304: the other 28 frames clean.
+
 **2026-12-19 · pass 793: render-read c301-c302 — Faust emerges onto the floor on the line that says so.**
 - vol1_ch2_pharmacy_mirror n8 "Faust exits the office, emerges into the
   drugstore proper, looks out at the slow medicated trickle of society"
