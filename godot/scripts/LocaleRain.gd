@@ -20,7 +20,7 @@
 ## A pane: a MeshInstance3D whose name has window / win / pane / glass /
 ## windshield in it (split at _ and CamelCase) and none of the interior
 ## glass's words, transparent after LocaleGlass, standing upright, at least
-## 0.15 m². The face toward the set's origin is the room's side.
+## 0.15 m². The face toward the room's floor centre is the room's side.
 class_name LocaleRain
 extends RefCounted
 
@@ -50,10 +50,11 @@ static func apply(root: Node) -> int:
 	if panes.is_empty():
 		return 0
 	_make_textures()
+	var inside: Vector3 = _room_centre(root)
 	var made: int = 0
 	var quads: Array[MeshInstance3D] = []
 	for mi: MeshInstance3D in panes:
-		quads.append_array(_dress(root, mi))
+		quads.append_array(_dress(root, mi, inside))
 		made += 1
 	if quads.is_empty():
 		return 0
@@ -143,7 +144,26 @@ static func _xform_to_root(root: Node, mi: Node3D) -> Transform3D:
 
 
 ## Two quads on the pane's outside face: beads (still) and runners (moving).
-static func _dress(root: Node, mi: MeshInstance3D) -> Array[MeshInstance3D]:
+## Where the room is: the middle of the set's floor parts (a set's origin can
+## sit on a wall line: the cabin's is on its south wall, so "away from the
+## origin" put the south windows' rain on the room side). The origin when a
+## set has no floor part.
+static func _room_centre(root: Node) -> Vector3:
+	var sum := Vector3.ZERO
+	var n: int = 0
+	for c: Node in root.find_children("*", "MeshInstance3D", true, false):
+		var mi: MeshInstance3D = c as MeshInstance3D
+		if mi == null or mi.mesh == null:
+			continue
+		var w: PackedStringArray = _words(String(mi.name))
+		if not ("floor" in w) or ("far" in w) or ("porch" in w) or ("loft" in w):
+			continue
+		sum += _xform_to_root(root, mi) * mi.mesh.get_aabb().get_center()
+		n += 1
+	return sum / float(n) if n > 0 else Vector3.ZERO
+
+
+static func _dress(root: Node, mi: MeshInstance3D, inside: Vector3 = Vector3.ZERO) -> Array[MeshInstance3D]:
 	var out: Array[MeshInstance3D] = []
 	var aabb: AABB = mi.mesh.get_aabb()
 	var sz: Vector3 = aabb.size
@@ -161,8 +181,8 @@ static func _dress(root: Node, mi: MeshInstance3D) -> Array[MeshInstance3D]:
 	var centre: Vector3 = aabb.get_center()
 	var normal: Vector3 = Vector3.ZERO
 	normal[ax] = 1.0
-	# the room's side faces the set origin: the rain goes on the other face
-	var origin_local: Vector3 = _xform_to_root(root, mi).affine_inverse() * Vector3.ZERO
+	# the room's side faces the room's centre: the rain goes on the other face
+	var origin_local: Vector3 = _xform_to_root(root, mi).affine_inverse() * inside
 	if (origin_local - centre)[ax] > 0.0:
 		normal[ax] = -1.0       # outward is away from the origin
 	var x := Vector3.ZERO

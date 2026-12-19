@@ -275,6 +275,19 @@ through them in order.
 - When the user says an effect "isn't working", probe it headless before
   changing it (SprinklerFX: every head was turning; the frame showed the
   one head the text jams).
+### 2026-12-18 · check new words against every builder, not the rooms you built (pass 771)
+
+- A class chosen by part-name words dresses all 160-odd sets, and this
+  session can build only a dozen. Scan every `make_*("Name"…)` literal
+  in every builder (22,307 calls) through the same classifier and read
+  what each new class catches. "leaf" caught door leaves, "booth" ticket
+  booths and a food booth's grill, "trunk" car trunks, "tin" tobacco tins,
+  "canopy" a ceiling fan's. None of these could be seen in the rooms
+  that were built.
+- Weigh bare surface by AREA from the GLB (node scale × accessor extents),
+  skipping the far backdrop. Counting builder calls ranks lamps and
+  handles first; counting area ranks building fronts, terrain and water.
+
 ### 2026-12-18 · size for the brush: anything under ~3 px is erased (pass 766)
 
 - The window rain's first tile put a 0.5 × 1 m of glass on 256 × 512 px:
