@@ -166,6 +166,17 @@ that nobody needs it.
 
 ## Recent lessons
 
+### 2026-12-19 · the same for models, and the preset that left the voices out (pass 777)
+
+- The pictures lesson below holds for `.glb` too: the binary has the imported
+  scene, not the file. A `requires_glb` check written with
+  `FileAccess.file_exists` turned every 3D set off on the Steam Machine
+  ("assets still missing. backgrounds and voices."). Test an asset's presence
+  with `ResourceLoader.exists(p) or FileAccess.file_exists(p)`.
+- Read the export preset's `exclude_filter` before blaming the loader: the
+  SteamMachine preset had excluded `assets/audio/voice/*` since a July test
+  build. A filter written for one test outlives it.
+
 ### 2026-12-18 · the binary has only imported copies of pictures (pass 768)
 
 - An export ships each `.jpg` / `.png` as its imported resource, not as the
