@@ -3835,6 +3835,33 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 784: inserts that looked at the lot through the store — the Peugeot's whole morning; Don's porch light through a pane, not the mullion.**
+- After pass 783's hood shot, a sweep for the class: every insert whose
+  subject sits more than 7 m off, with the glass and window parts along its
+  line counted (`far_inserts.py`, scratch). 81 inserts; the ones through
+  glass were rendered.
+- **kwik_stop — five more, all from inside the store at a grazing angle
+  through the storefront**, so the red door pier, the gumball machine or a
+  flat green filled the frame and the lot's events were never seen: the
+  red car pulling in (n38 `car__kwik_stop_peugeot`), the rollback backing up
+  to it (n269 `lot__kwik_stop_tow`), the Peugeot on the deck (n272
+  `lot__kwik_stop_towed`), the empty corner after (n275
+  `lot__kwik_stop_after`), and the plain `lot` (ch1 n23, ch2 n48). All five
+  now stand in the lot east of the pump island looking west at the far
+  corner (fov 34-55; the plain and tow frames re-aimed --tight); the pump
+  and the canopy posts frame the foreground. Aim + obstruction clean.
+- **bianca_kitchen_morning `insert porch_light`** (vol6 ch11 n42, ch17 n6,
+  ch22 n27, ch23 n204): the ray to Don's porch light crossed the sink
+  window exactly at its mullion cross, which filled the frame. The camera
+  moves so the ray passes the upper middle pane's centre (-0.73, 1.79,
+  -5.96), fov 35 → 30 (24 opened 3 % void in the wide bands): Don's house, his door and the light, the muntins at
+  the edges.
+- c288 read clean (15 frames).
+- N+1: the rest of the far list read the same way (elicia skyline, the
+  farmhouse picture window, the writers' desk dawn car — six glass parts
+  each); an audit that renders each far insert's centre pixel block and
+  flags a frame with no edges (the flat-green class).
+
 **2026-12-19 · pass 783: the speaker turns, draft 2 (faces the author already gave); the Peugeot's hood; render-read c286-c287.**
 - Draft 1's turn needed the speaker's NAMED frame. Most two-handers have
   none: their cues use the generic pair (`closeup person` / `person_b`), or
