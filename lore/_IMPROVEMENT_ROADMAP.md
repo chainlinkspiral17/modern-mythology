@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 790: the narration's subject turns the camera too.**
+- The turn of pass 782 answered a REPLY; a narration line that opens on a
+  figure is that figure's beat as well — "Nicola went very still.", "Bill
+  looks up.", "Eileen smiles.", "Natalie exhaled, slowly." A read: 88 such
+  lines play while the camera holds someone ELSE's named closeup.
+- `VnDirector.consider_line`: an uncued `narrate` hands its opening word
+  (capitalised, possessive dropped — `_narration_subject`) to the same
+  `_speaker_turn`: only from a closeup (a wide or an insert is never
+  broken by it), only to a face frame this room has for that figure (its
+  own, or the face the author already gave it here). Any other first word
+  ("The", "She", a place) finds no frame and holds.
+- Traced (VnAutoTrace, vol6 ch11 Eileen at Bianca's kitchen table): the
+  exchange now alternates Bianca / Eileen through both their lines and
+  the narration's looks and nods; no script errors.
+- c297-c298 read clean (30 frames).
+- N+1: Deck-read a long two-hander for cutting fatigue (a one-word reply
+  or a nod may want to hold the face it is aimed at); the same turn for
+  `think` lines (the thinker's face) once the Deck has seen this.
+
 **2026-12-19 · pass 788: SLEEVES TO MAKE — the music player's missing pictures are in Hero Studio.**
 - The user asked for "visual art to go with each one" (pass 779); the rule
   is that the user generates and Claude lists. 123 tracks had no picture of

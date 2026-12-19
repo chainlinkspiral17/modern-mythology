@@ -1157,6 +1157,14 @@ func consider_line(text: String, kind: String, cued: bool, speaker: String = "")
 	_hold_line(kind, speaker, cued)
 	if kind == "say" and not cued and speaker != "":
 		_speaker_turn(speaker)
+	elif kind == "narrate" and not cued:
+		# (pass 790) a narration line that OPENS on a figure — "Nicola went very
+		# still.", "Bill looks up." — is that figure's beat: from one face, the
+		# camera turns to theirs (the same rules as a reply: their frame in
+		# this room, or the face the author gave them here; never from a wide)
+		var subj: String = _narration_subject(text)
+		if subj != "":
+			_speaker_turn(subj)
 	if _insert_left > 0 and not cued:
 		_hold_or_leave_insert(text, kind)
 	if not _art_return.is_empty():
@@ -1297,6 +1305,25 @@ func _line_blocked(quad: MeshInstance3D, eye: Vector3, c: Vector3) -> bool:
 # (a reaction shot is still a shot). A voice on the phone, a text or a
 # letter (GameEngine passes no speaker for "via" lines) is not in the room
 # and never turns the camera.
+var _subject_rx: RegEx = null
+
+
+## The figure a narration line opens on: its first word, capitalised, with a
+## possessive dropped ("Nicola's hand …" → nicola). "" for anything else; the
+## caller's face-frame lookup turns away every word that is not a figure here.
+func _narration_subject(text: String) -> String:
+	if _subject_rx == null:
+		_subject_rx = RegEx.create_from_string("^[^A-Za-z]*([A-Z][a-z]+)(?:'s)?\\b")
+	var plain: String = text.strip_edges()
+	while plain.begins_with("["):
+		var close: int = plain.find("]")
+		if close < 0:
+			break
+		plain = plain.substr(close + 1).strip_edges()
+	var m: RegExMatch = _subject_rx.search(plain)
+	return m.get_string(1).to_lower() if m != null else ""
+
+
 func _speaker_turn(speaker: String) -> void:
 	if _last_shot_type != "closeup" or _featured == "" or _pending_shot != "" or insert_showing():
 		return
