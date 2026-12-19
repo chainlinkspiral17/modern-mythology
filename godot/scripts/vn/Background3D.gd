@@ -36,6 +36,7 @@ const SurfaceKitScript := preload("res://scripts/vn/SurfaceKit.gd")
 const GlassPass := preload("res://scripts/LocaleGlass.gd")
 const VoidPass := preload("res://scripts/LocaleVoid.gd")
 const RainPass := preload("res://scripts/LocaleRain.gd")   # rain on the windows (2026-12-18)
+const WaterPass := preload("res://scripts/LocaleWater.gd")   # the water moves (2026-12-19)
 const ArtMaskScript := preload("res://scripts/vn/ArtMask.gd")
 ## VIEW GROUPS (pass 374). A part of a set belongs to the views its name
 ## tags (`<Name>__<view>[__<view>…]`, see _strip_other_preset_lights). A part
@@ -10985,6 +10986,9 @@ func load_location(preset_id: String) -> bool:
 	# windows") beads and runners on each window pane's outside face, shown
 	# while the scene's weather is rain (AudioMgr.weather_asked())
 	RainPass.apply(_location_instance)
+	# (2026-12-19, "add the water ripple next") rivers, the bayou, the sea,
+	# ponds and puddles: a drifting ripple normal and swell, glinting
+	WaterPass.apply(_location_instance)
 	# THE SURFACE KIT (2026-12-18, the Deck: "it's all too flat and ugly. even
 	# simple public domain or stock textures might help"): brick, plaster,
 	# boards, asphalt… laid by world triplanar on the parts their names choose
