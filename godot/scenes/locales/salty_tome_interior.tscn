@@ -933,6 +933,13 @@ rotation = Vector3(-1.0400, 2.3710, 0.0)
 metadata/fov = 42.0
 
 ; "a basket of brioche Hans had baked yesterday and a basket of the morning's rye": the baskets, Petra's thermos and mugs
+; (2026-12-19) 11:30, the alley thinned: "Greta was at the van's open back door arranging the
+; empty brioche baskets in stacks" (vol7 ch21_leaving n112) — from the sidewalk behind the van
+[node name="shot_insert_basket__salty_tome_twelve" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-8.900, 1.600, 2.200)
+rotation = Vector3(-0.2904, 0.2290, 0.0)
+metadata/fov = 45.0
+
 [node name="shot_insert_basket__salty_tome_vigil" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(0.350, 1.000, -10.150)
 rotation = Vector3(-0.7899, -1.2278, 0.0)

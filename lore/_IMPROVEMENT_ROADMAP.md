@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 774: render-read c277-c278: the noon news, Greta at the van.**
+- vol6 ch19 n69 "He watches, with the sound off, the noon news" →
+  `[shot:insert tv]` (it held Daisy on the couch from n68).
+- vol7 ch21_leaving n112 "Greta was at the van's open back door arranging
+  the empty brioche baskets in stacks" → `[shot:insert basket]`, a new
+  `shot_insert_basket__salty_tome_twelve` from the sidewalk behind Hans's
+  van (the open back, the baskets, the rye tray and Greta are already in the
+  11:30 view); it held Lena's closeup at the wall.
+- Otherwise c277 / c278 read right (Natalie's crow, line n87, plays over
+  her portrait at the establish: no crow model on the landing — noted).
+- DRAFT 775+ TARGETS: keep reading; a crow on Miriam's shoulder at
+  Natalie's landing (vol5 ch18 n85-87) would let "the crow had a small
+  specific chip in the left wing" cut to it.
+
 **2026-12-18 · pass 772: the bungalow side table leaves the bathroom doorway; render-read c275-c276.**
 - A standing draft target since pass 754: the living strip's side table
   (Elicia's Whispers script page, the red scribble, the fanned tarot, the
