@@ -3849,6 +3849,50 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   N+1: a Houston high-rise lobby + plaza view (vol5 ch11's coda, six lines).
 - c303-c304: the other 28 frames clean.
 
+**2026-12-19 · pass 794: the diner and the riverfront never wore the kit (surface kit draft 8).**
+- The user: "Continue". The coverage view over every set's preset
+  vantage (PresetShot, 38 frames: one per built GLB + three Graustark).
+- **THE FIND.** Two frames came back in their normal colours: the diner
+  and the riverfront, two model chapters. Their scenes still carry the
+  old `scenes/locales/LocaleSetup.gd` (also the three Harmony sets), whose
+  `_ready` put ONE `material_override` on every mesh (vertex colour ×
+  1.10-1.20). An override beats every surface material, so the surface
+  kit (passes 757-789), the water's ripples (773/776), the window rain
+  (771) and anything else Background3D laid on before the set entered
+  the tree never drew there. Fixed: LocaleSetup keeps a part that already
+  carries its own surface material (shader materials too), and carries
+  the set's brightness onto a copy of it (one copy per source material, so
+  StaticMerge still folds; the water's instances are left alone, its helper
+  animates them). The palette-shader path keeps the old glass-only rule.
+  The walkable locales, which run no kit, are unchanged.
+- **Board floors.** `make_floor` names every pad `<prefix>_Slab`; a board
+  floor leaves its seams as `<prefix>_Stock`, a vinyl/tile grid floor as
+  `SeamX/Y`. SurfaceKit now gives a slab with a `_Stock` sibling
+  wood_floor (Natalie's, Finn's, the Salty Tome, the cabin, the Wing);
+  grid slabs keep concrete. (Not in the names audit: it's sibling-based.)
+- **Room rules with exceptions.** A `rooms` value may be
+  `{"to": class, "unless": [words]}`: the diner's floors (one vertex-colour
+  checker mesh named `Floor`) take concrete's plain grain, not boards,
+  unless deck/plank/porch/boiler/hurricane. The riverfront's walls are the
+  riverboat's and the shack's: plaster → siding; the quay wall concrete.
+- **Graustark's landmarks** by the builder's own colour constants: the
+  cathedral warehouse, armory, courthouse, hospital and ruin shells brick
+  (`COL_BRICK_RED`); the courthouse/hospital belts and cornices, the casino,
+  the church base, the strip mall, the ice company, Daigle's, the tombs,
+  the highway and bridge piers, the sidewalks (`SW_SR`) concrete; the
+  church nave and the French Quarter / Montreal rows plaster (stucco); the
+  mansards roof; the big top fabric; the sinkhole's rings ground; the
+  off-ramp and bridge approaches asphalt; the power pylons metal (the
+  school field's foam end-zone pylons stay bare).
+- Also: the cabin road's `Forest_Floor` was boards (now ground); the
+  coverage view logs how many parts sit behind a material_override (the
+  next LocaleSetup shows up as a number, not a mystery).
+- Gate: 140 pinned names.
+- NEXT: the Harmony sets (LocaleSetup, not built here) — check them in the
+  view on the Deck; the Kwik Stop's gondola shelving is bare (no word);
+  Houston's tower bands stay bare (lifting the "band" veto would paint
+  Graustark's red-and-white tower stripes and the big-box brand band).
+
 **2026-12-19 · pass 793: render-read c301-c302 — Faust emerges onto the floor on the line that says so.**
 - vol1_ch2_pharmacy_mirror n8 "Faust exits the office, emerges into the
   drugstore proper, looks out at the slow medicated trickle of society"

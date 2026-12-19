@@ -275,6 +275,13 @@ through them in order.
   was invisible in the finished frame and obvious in the coverage view.
   Have the view also print the biggest misses by area, so a gap is a name,
   not a guess.
+- (pass 794) Run a debug view over EVERY set, not the ones you're working
+  on. The two frames that ignored it (the diner, the riverfront) were the
+  bug: an old scene script put a `material_override` on every mesh in
+  `_ready`, which beats every surface material Background3D had laid on.
+  Any pass that dresses parts by `set_surface_override_material` is
+  silently void wherever a `material_override` lands later. Grep for
+  `material_override =` when a layer "doesn't show" in one room.
 
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 

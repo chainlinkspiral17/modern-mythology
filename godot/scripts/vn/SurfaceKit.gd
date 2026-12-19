@@ -56,11 +56,12 @@ static func apply(root: Node) -> int:
 	if OS.get_environment("MM_SURFACE_DEBUG") == "1":
 		return _paint_classes(root)
 	var dressed: int = 0
+	var boards: Dictionary = _board_slabs(root)
 	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
 		var mi: MeshInstance3D = n as MeshInstance3D
 		if mi == null or mi.mesh == null or String(mi.name).begins_with("HeroArt_") or mi.is_in_group("no_surface_kit"):
 			continue
-		var cls: String = classify(String(mi.name), String(root.name))
+		var cls: String = _class_of(mi, root, boards)
 		if cls == "":
 			continue
 		var did: bool = false
@@ -115,16 +116,18 @@ static func _flat(c: Color) -> StandardMaterial3D:
 
 
 static func _paint_classes(root: Node) -> int:
+	var boards: Dictionary = _board_slabs(root)
 	var mats: Dictionary = {}
 	var painted: int = 0
 	var bare: Dictionary = {}                  # bare part name -> its largest face, m2 (summed)
+	var overridden: int = 0
 	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
 		var mi: MeshInstance3D = n as MeshInstance3D
 		if mi == null or mi.mesh == null:
 			continue
 		var cls: String = ""
 		if not (String(mi.name).begins_with("HeroArt_") or mi.is_in_group("no_surface_kit")):
-			cls = classify(String(mi.name), String(root.name))
+			cls = _class_of(mi, root, boards)
 		for si in mi.mesh.get_surface_count():
 			var src: Material = mi.get_active_material(si)
 			var sm: StandardMaterial3D = src as StandardMaterial3D
@@ -141,16 +144,24 @@ static func _paint_classes(root: Node) -> int:
 					col = CLASS_COLORS[key]
 				mats[key] = _flat(col)
 			mi.set_surface_override_material(si, mats[key] as StandardMaterial3D)
+		if mi.material_override != null:
+			# a whole-mesh override beats every surface material: the kit
+			# never reaches this part, so the view shows it as skipped
+			if not mats.has("_skip"):
+				mats["_skip"] = _flat(SKIP_COLOR)
+			mi.material_override = mats["_skip"] as StandardMaterial3D
+			overridden += 1
 		painted += 1
 		if cls != "":
 			last_counts[cls] = int(last_counts.get(cls, 0)) + 1
 		elif not String(mi.name).begins_with("HeroArt_"):
-			var sz: Vector3 = (mi.global_transform.basis * mi.mesh.get_aabb().size).abs()
+			var basis: Basis = mi.global_transform.basis if mi.is_inside_tree() else mi.transform.basis
+			var sz: Vector3 = (basis * mi.mesh.get_aabb().size).abs()
 			var dims: Array[float] = [sz.x, sz.y, sz.z]
 			dims.sort()
 			var stem: String = String(mi.name).split("__")[0].rstrip("0123456789_.+-")
 			bare[stem] = float(bare.get(stem, 0.0)) + dims[1] * dims[2]
-	print("[SurfaceKit] COVERAGE VIEW %s: %d part(s) %s" % [root.name, painted, str(last_counts)])
+	print("[SurfaceKit] COVERAGE VIEW %s: %d part(s), %d behind a material_override %s" % [root.name, painted, overridden, str(last_counts)])
 	var names: Array = bare.keys()
 	names.sort_custom(func(a: Variant, b: Variant) -> bool: return float(bare[a]) > float(bare[b]))
 	var top: PackedStringArray = PackedStringArray()
@@ -158,6 +169,29 @@ static func _paint_classes(root: Node) -> int:
 		top.append("%s %.0f" % [String(names[i]), float(bare[names[i]])])
 	print("[SurfaceKit] COVERAGE VIEW %s bare (largest, m2): %s" % [root.name, ", ".join(top)])
 	return painted
+
+
+## (pass 794) make_floor names every floor pad "<prefix>_Slab"; a BOARD floor
+## also leaves its seams joined as "<prefix>_Stock", a vinyl/tile grid floor
+## "<prefix>_SeamX/Y" instead. So a slab with a _Stock sibling is boards
+## (wood_floor); without one it keeps what its name picks (concrete).
+static func _board_slabs(root: Node) -> Dictionary:
+	var names: Dictionary = {}
+	for n: Node in root.find_children("*_Stock", "MeshInstance3D", true, false):
+		var nm: String = String(n.name)
+		names[nm.substr(0, nm.length() - 6) + "_Slab"] = true
+	return names
+
+
+static func _class_of(mi: MeshInstance3D, root: Node, boards: Dictionary) -> String:
+	var nm: String = String(mi.name)
+	if boards.has(nm):
+		var cls: String = "wood_floor"
+		var remap: Dictionary = _rooms.get(String(root.name), {}) as Dictionary
+		if remap.has(cls):
+			cls = _remapped(cls, remap[cls], _words(nm))
+		return cls if _classes.has(cls) else ""
+	return classify(nm, String(root.name))
 
 
 ## The class a part's name chooses: its words (split at _ and at CamelCase),
@@ -169,10 +203,26 @@ static func classify(part_name: String, room: String = "") -> String:
 	if cls != "" and room != "" and _rooms.has(room):
 		var remap: Dictionary = _rooms[room]
 		if remap.has(cls):
-			cls = String(remap[cls])
-			if cls != "" and not _classes.has(cls):
-				cls = ""
+			cls = _remapped(cls, remap[cls], _words(part_name))
 	return cls
+
+
+## A room's remap value: a class name, or (pass 794) {"to": class, "unless":
+## [words]} — the remap passes over a part with any of those words (the
+## diner's floors are checker vinyl, its porch decks and planks are boards).
+static func _remapped(cls: String, rule: Variant, words: PackedStringArray) -> String:
+	var to: String = ""
+	if rule is Dictionary:
+		var d: Dictionary = rule as Dictionary
+		for w: Variant in (d.get("unless", []) as Array):
+			if _has_all(words, String(w)):
+				return cls
+		to = String(d.get("to", ""))
+	else:
+		to = String(rule)
+	if to != "" and not _classes.has(to):
+		return ""
+	return to
 
 
 static func _classify_words(part_name: String) -> String:

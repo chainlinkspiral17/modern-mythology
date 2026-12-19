@@ -98,6 +98,23 @@ CASES = [
     ("Part_Doorframe_E", "wood"),
     ("Kitchen_FRP_N_E", "plaster"),
     ("Strip_Across", "brick"),
+    ("Floor", "concrete", "Diner"),
+    ("Galley_Floor_W", "concrete", "Diner"),
+    ("Porch_Deck_N", "wood_floor", "Diner"),
+    ("BoilerDeck_Plank_0", "wood_floor", "Diner"),
+    ("DR_Walls_E", "siding", "Riverfront"),
+    ("River_QuayWall", "concrete", "Riverfront"),
+    ("Forest_Floor", "ground"),
+    ("Magician_Cath_Body", "brick"),
+    ("Wheel_Casino_Cornice_0", "concrete"),
+    ("Graustark_Montreal_Row_0_Mansard", "roof"),
+    ("Pylon_0_seg_0", "metal"),
+    ("Pylon_0_insulator_0", ""),
+    ("Pylon_+10_0", ""),
+    ("StripMall_Car_0_body", ""),
+    ("Graustark_TombFlowers_00", ""),
+    ("Sinkhole_Band_0", "ground"),
+    ("Strength_BigTop_Body", "fabric"),
     ("BigBox_Ground", "asphalt"),
     ("BigBox_Store", "concrete"),
     ("Out_Block_0", "concrete"),
@@ -191,7 +208,12 @@ def classify(kit, name, room=""):
             break
     remap = kit.get("rooms", {}).get(room, {}) if room else {}
     if cls and isinstance(remap, dict) and cls in remap:
-        cls = remap[cls] if remap[cls] in kit["classes"] else ""
+        rule = remap[cls]
+        if isinstance(rule, dict):
+            if any(all(y in w for y in u.split("+")) for u in rule.get("unless", [])):
+                return cls
+            rule = rule.get("to", "")
+        cls = rule if rule in kit["classes"] else ""
     return cls
 
 
@@ -207,6 +229,8 @@ def main():
         if room.startswith("_"):
             continue
         for src, dst in remap.items():
+            if isinstance(dst, dict):
+                dst = dst.get("to", "")
             if src not in kit["classes"] or (dst and dst not in kit["classes"]):
                 bad.append(f"rooms.{room}: {src!r} -> {dst!r} names no class")
     for row in CASES:
