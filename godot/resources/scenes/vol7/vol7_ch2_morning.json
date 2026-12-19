@@ -696,7 +696,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/121.mp3"
     },
     {
-      "text": "The sanderling now had a flat black square in the center of its body about three feet on a side.",
+      "text": "[shot:insert sanderling]The sanderling now had a flat black square in the center of its body about three feet on a side.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/122.mp3"
     },
@@ -721,7 +721,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/126.mp3"
     },
     {
-      "text": "The patch had, at its edges, a small shimmer that Kai registered as something he had felt with his hands when he had first put a SCUMM stick into a reader as a sixteen-year-old.",
+      "text": "[shot:insert patch]The patch had, at its edges, a small shimmer that Kai registered as something he had felt with his hands when he had first put a SCUMM stick into a reader as a sixteen-year-old.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/127.mp3"
     },

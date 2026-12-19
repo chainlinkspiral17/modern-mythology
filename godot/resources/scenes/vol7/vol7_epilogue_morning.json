@@ -63,7 +63,7 @@
    "t": "narrate"
   },
   {
-   "text": "[sfx:vn_pour 0.35]Kai poured coffee. They drank. They did not, for a count, talk.",
+   "text": "[shot:insert coffee][sfx:vn_pour 0.35]Kai poured coffee. They drank. They did not, for a count, talk.",
    "t": "narrate"
   },
   {

@@ -71,7 +71,7 @@
       "t": "say"
     },
     {
-      "text": "The crow tilted its head.",
+      "text": "[shot:insert crow]The crow tilted its head.",
       "t": "narrate"
     },
     {
@@ -93,7 +93,7 @@
       "t": "narrate"
     },
     {
-      "text": "The crow came into the kitchen behind him. The crow flew low through the doorway and landed on the back of the chair by the table. The crow shifted its weight from one foot to the other and looked at the duffel in the corner.",
+      "text": "[shot:insert crow]The crow came into the kitchen behind him. The crow flew low through the doorway and landed on the back of the chair by the table. The crow shifted its weight from one foot to the other and looked at the duffel in the corner.",
       "t": "narrate"
     },
     {
@@ -177,7 +177,7 @@
       "t": "narrate"
     },
     {
-      "text": "He made the coffee at five-oh-three. He stood at the counter and worked the cone and the kettle. He brought the coffee to the table. He sat down across from the wood.",
+      "text": "[shot:insert coffee]He made the coffee at five-oh-three. He stood at the counter and worked the cone and the kettle. He brought the coffee to the table. He sat down across from the wood.",
       "t": "narrate"
     },
     {
@@ -203,7 +203,7 @@
       "t": "say"
     },
     {
-      "text": "The crow tapped the back of the chair once with its beak.",
+      "text": "[shot:insert crow]The crow tapped the back of the chair once with its beak.",
       "t": "narrate"
     },
     {
@@ -245,7 +245,7 @@
       "t": "say"
     },
     {
-      "text": "[sfx:vn_cup_down 0.35 @12%]Finn set the coffee down. He looked at the crow. The crow looked at him. The crow said again, in the same quiet voice that was the voice of a crow that had only just figured out how to make the sound:",
+      "text": "[shot:insert coffee][sfx:vn_cup_down 0.35 @12%]Finn set the coffee down. He looked at the crow. The crow looked at him. The crow said again, in the same quiet voice that was the voice of a crow that had only just figured out how to make the sound:",
       "t": "narrate"
     },
     {
@@ -283,7 +283,7 @@
       "t": "say"
     },
     {
-      "text": "The crow tapped the back of the chair with its beak. The tap was not the request-tap from earlier. The tap was the tap of a crow trying to communicate a piece of information about a thing the crow was still working out how to say.",
+      "text": "[shot:insert crow]The crow tapped the back of the chair with its beak. The tap was not the request-tap from earlier. The tap was the tap of a crow trying to communicate a piece of information about a thing the crow was still working out how to say.",
       "t": "narrate"
     },
     {

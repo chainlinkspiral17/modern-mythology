@@ -465,7 +465,7 @@
     },
     {
       "t": "narrate",
-      "text": "The crow, who had not, ever, been instructed before in her presence, cocked its head.",
+      "text": "[shot:insert crow]The crow, who had not, ever, been instructed before in her presence, cocked its head.",
       "voice": "assets/audio/voice/vol5_ch17_star/092.mp3"
     },
     {
@@ -566,7 +566,7 @@
     },
     {
       "t": "narrate",
-      "text": "The moon-shard moved a few minutes further west. The dog's whine had stopped. The cat had resumed cleaning its paw.",
+      "text": "[shot:insert moon]The moon-shard moved a few minutes further west. The dog's whine had stopped. The cat had resumed cleaning its paw.",
       "voice": "assets/audio/voice/vol5_ch17_star/112.mp3"
     },
     {

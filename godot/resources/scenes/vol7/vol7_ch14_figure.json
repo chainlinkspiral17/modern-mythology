@@ -177,11 +177,11 @@
       "t": "say"
     },
     {
-      "text": "She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag. She walked to the entrance of the alley. She stood beside Cale.",
+      "text": "[shot:insert brush]She put the brush in the jar of medium. She picked up the cedar from the milk crate. She put the cedar back in the canvas bag with the brush. She picked up the bag. She walked to the entrance of the alley. She stood beside Cale.",
       "t": "narrate"
     },
     {
-      "text": "[view:salty_tome_alley_after]The face on the wall at the distance of the alley's full length was — Lena registered as she looked — visible from the entrance in a way it would not have been visible from the entrance an hour ago.",
+      "text": "[view:salty_tome_alley_after][shot:insert face]The face on the wall at the distance of the alley's full length was — Lena registered as she looked — visible from the entrance in a way it would not have been visible from the entrance an hour ago.",
       "t": "narrate"
     },
     {
@@ -695,7 +695,7 @@
       "t": "narrate"
     },
     {
-      "text": "The face on the wall in the eight-twenty-six light had a quality of being lit from inside. The bone black had not — by anything Lena had known about bone black in the years she had been grinding it — produced a luminance before.",
+      "text": "[shot:insert face]The face on the wall in the eight-twenty-six light had a quality of being lit from inside. The bone black had not — by anything Lena had known about bone black in the years she had been grinding it — produced a luminance before.",
       "t": "narrate"
     },
     {

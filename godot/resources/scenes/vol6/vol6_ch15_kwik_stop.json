@@ -2111,7 +2111,7 @@
     },
     {
       "t": "narrate",
-      "text": "The lot, in the four-PM heat, is empty of customers. The asphalt is doing its shimmer. The thermometer reads ninety-seven.",
+      "text": "[shot:insert lot]The lot, in the four-PM heat, is empty of customers. The asphalt is doing its shimmer. The thermometer reads ninety-seven.",
       "voice": "assets/audio/voice/vol6_ch15_kwik_stop/365.ogg"
     },
     {

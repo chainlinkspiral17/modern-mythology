@@ -144,7 +144,7 @@
       "t": "say"
     },
     {
-      "text": "There was a chair. She sat. He unplugged the soldering iron from the strip on the wall, moved a few small parts off the bench into a tray, pulled a second chair over from the corner, and sat.",
+      "text": "[shot:insert chair]There was a chair. She sat. He unplugged the soldering iron from the strip on the wall, moved a few small parts off the bench into a tray, pulled a second chair over from the corner, and sat.",
       "t": "narrate"
     },
     {

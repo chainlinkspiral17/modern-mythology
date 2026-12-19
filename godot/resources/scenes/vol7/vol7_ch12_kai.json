@@ -453,7 +453,7 @@
    "t": "narrate"
   },
   {
-   "text": "The crow flew off the dashboard into the apartment ahead of him and went to the back of the chair in the bedroom.",
+   "text": "[shot:insert crow]The crow flew off the dashboard into the apartment ahead of him and went to the back of the chair in the bedroom.",
    "t": "narrate"
   },
   {
@@ -479,7 +479,7 @@
    "t": "say"
   },
   {
-   "text": "[sfx:vn_crow_click 0.4]The crow made a single click in the throat.",
+   "text": "[shot:insert crow][sfx:vn_crow_click 0.4]The crow made a single click in the throat.",
    "t": "narrate"
   },
   {

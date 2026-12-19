@@ -817,7 +817,7 @@
     },
     {
       "t": "narrate",
-      "text": "The device pulses.",
+      "text": "[shot:insert device]The device pulses.",
       "voice": "assets/audio/voice/vol6_ch9_room/149.mp3"
     },
     {

@@ -200,7 +200,7 @@
       "t": "narrate"
     },
     {
-      "text": "But the bowls were not the same.",
+      "text": "[shot:insert bowl]But the bowls were not the same.",
       "t": "narrate"
     },
     {
@@ -500,7 +500,7 @@
       "t": "narrate"
     },
     {
-      "text": "The two bowls were on the table.",
+      "text": "[shot:insert bowls]The two bowls were on the table.",
       "t": "narrate"
     },
     {

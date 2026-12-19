@@ -330,7 +330,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_phone_buzz]His phone, on the desk, buzzed. He did not need to look. He knew, with the small clean certainty that had become, in the past six years, the deepest thing in him: the text is from the Texas number.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]His phone, on the desk, buzzed. He did not need to look. He knew, with the small clean certainty that had become, in the past six years, the deepest thing in him: the text is from the Texas number.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/061.ogg"
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "t": "narrate",
-      "text": "He put the phone down. He looked at his calendar. He looked at the plane ticket aggregator open in a tab he had not, until this moment, remembered opening. He looked at the narwhal mug.",
+      "text": "[shot:insert phone]He put the phone down. He looked at his calendar. He looked at the plane ticket aggregator open in a tab he had not, until this moment, remembered opening. He looked at the narwhal mug.",
       "voice": "assets/audio/voice/vol5_ch20_judgement/067.ogg"
     },
     {

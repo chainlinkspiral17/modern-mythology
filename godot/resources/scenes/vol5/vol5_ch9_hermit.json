@@ -115,7 +115,7 @@
     },
     {
       "t": "narrate",
-      "text": "And the crow. The crow had no name. The crow refused all names, in the way crows do, by simply continuing to be a crow regardless of what you called it. The crow had begun, two months ago, to leave Joanna gifts.",
+      "text": "[shot:insert crow]And the crow. The crow had no name. The crow refused all names, in the way crows do, by simply continuing to be a crow regardless of what you called it. The crow had begun, two months ago, to leave Joanna gifts.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/022.ogg"
     },
     {
@@ -200,7 +200,7 @@
     },
     {
       "t": "narrate",
-      "text": "The crow, on the I-beam, observed.",
+      "text": "[shot:insert crow]The crow, on the I-beam, observed.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/039.ogg"
     },
     {
@@ -379,7 +379,7 @@
     },
     {
       "t": "narrate",
-      "text": "The crow, satisfied, flew back up to the I-beam.",
+      "text": "[shot:insert crow]The crow, satisfied, flew back up to the I-beam.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/075.mp3"
     },
     {
@@ -549,7 +549,7 @@
     },
     {
       "t": "narrate",
-      "text": "The crow circled overhead in the wide patient orbit of a bird who had decided, this evening, to escort.",
+      "text": "[shot:insert crow]The crow circled overhead in the wide patient orbit of a bird who had decided, this evening, to escort.",
       "voice": "assets/audio/voice/vol5_ch9_hermit/107.ogg"
     },
     {

@@ -3835,6 +3835,33 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 786: THE LINE'S SUBJECT GETS ITS INSERT — 119 narration lines cut to the thing they open on.**
+- Rumpus (pass 785) was one of a class: a narration line whose opening
+  words name a thing this room already has an insert frame for, played on
+  whatever frame was up. A read of every scene (`missed_inserts.py`,
+  scratch): **387** uncued narration lines whose first six words name an
+  `shot_insert_<x>` the line's preset owns, the camera not already on it.
+- Filtered to the honest ones: the name among the first four words; not a
+  heading; not an absent / future / hypothetical thing ("the crow … over
+  Lafayette", "the letter will be", "she heard the truck before she saw
+  it"); not a pocket or a bag ("in his back pocket"); not a figure of
+  speech ("the hand was rendered in a register", "the contract was a
+  kindness"); not a place-word insert (dock, porch, office, wall, door).
+  A run of lines on one thing cues only its first (the insert holds while
+  the lines keep naming it). **124 cues on 72 chapters**, prefix-only; the suite sent back four whose frame stands in another area of the set (the crow on the Subaru roof, the storm-night sprinklers, the interstate sedan, the Tome coffee) and one placed before a line's `[view:]` (moved after it): **119 stay**.
+- Read on a random fifteen: the phone buzzing on the desk, the sprinklers
+  running, his father's truck in the driveway, the empty lot at four, the
+  corkboard, the depth-chart sheet, the bell over the door, the cap, the
+  wagon, the bowls on the table, the crow on the chair, the stick in the
+  reader, the coffee, Petra's clay mug — fourteen frame what the line
+  names. One reverted: Briar Falls' `insert falls` is a tangle of red edge
+  light at that range (vol2's register); the overlook's wide stays.
+- c290 read clean (the cathedral is black here only because its GLB is
+  not built in this container).
+- N+1: lines whose subject is a thing with NO insert yet (the same scan,
+  against geometry names rather than markers — Rumpus's case); the reverse
+  check: an insert cue on a line that never names its subject.
+
 **2026-12-19 · pass 785: render-read c289 — Rumpus.**
 - vol5_ch17_star n19 "The one-eyed dog — Rumpus — emitting a low anxious
   thrum": the line held the chalk wall; the dog lies inside the

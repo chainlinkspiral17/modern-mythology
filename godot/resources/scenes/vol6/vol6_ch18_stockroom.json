@@ -639,7 +639,7 @@
     },
     {
       "t": "narrate",
-      "text": "Diego drinks his coffee.",
+      "text": "[shot:insert coffee]Diego drinks his coffee.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/114.mp3"
     },
     {
@@ -723,7 +723,7 @@
     },
     {
       "t": "narrate",
-      "text": "He lifts the bale's lid. He sets the cardboard inside. He drops the lid.",
+      "text": "[shot:insert bale]He lifts the bale's lid. He sets the cardboard inside. He drops the lid.",
       "voice": "assets/audio/voice/vol6_ch18_stockroom/131.mp3"
     },
     {
