@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 792: a page being read keeps its insert.**
+- Pass 791 re-cued Sam's list by hand; the class is the director's: an
+  insert holds INSERT_HOLD lines unless the lines keep NAMING the thing,
+  and a list's items and a letter's lines never name it — they ARE it.
+- `VnDirector._reads_the_page`: a narration line that opens like a list
+  item ("1. …", "b) …") or stands in italics (`*…*`, the letter's text)
+  renews the hold exactly as naming the thing does. Three chapters read
+  pages this way (vol6 ch3 Ben's case list, ch4 Sam's list, ch18 Diego's
+  letter — whose author cut wide mid-letter, which still wins).
+- Traced (vol6 ch3, Ben at the Pit Stop desk): the list insert now holds
+  from "The list, at 15:48, reads —" through all seven items and his notes
+  between them to "Ben sets down the pen"; before, the room came back
+  after the second item.
+
 **2026-12-19 · pass 791: render-read c299-c300 — Quentin Paul leaves the church; Sam's list stays on the page.**
 - vol5_ch5_hierophant n18 "Then he walked out of the church, and even the
   cicadas seemed to hush": the line held n16's insert on the church ladies

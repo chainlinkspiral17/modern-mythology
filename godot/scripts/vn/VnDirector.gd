@@ -1504,6 +1504,11 @@ func _hold_or_leave_insert(text: String, kind: String = "narrate") -> void:
 			if w in _insert_words:
 				named = true
 				break
+	if not named and kind == "narrate" and _reads_the_page(text):
+		# (pass 792) the line IS the thing's text — the next item of a list,
+		# a line of a letter in italics — so the page stays on screen: Sam's
+		# eight-item list (vol 6 ch4) went back to the room after two items
+		named = true
 	if named:
 		_insert_left = INSERT_HOLD
 		return
@@ -1521,6 +1526,21 @@ func _hold_or_leave_insert(text: String, kind: String = "narrate") -> void:
 	if _insert_left <= 0:
 		apply_shot("establish")
 		print("[VnDirector] the insert has had its look → the room")
+
+
+var _page_rx: RegEx = null
+
+
+## A narration line that is the WRITING on the thing an insert shows: a list
+## item ("3. Do not contact Maya…", "b) …") or a line in italics (*…*, a
+## letter being read).
+func _reads_the_page(text: String) -> bool:
+	if _page_rx == null:
+		_page_rx = RegEx.create_from_string("^(\\d{1,2}|[a-h])[.)] ")
+	var t: String = text.strip_edges()
+	if t.begins_with("*") and t.ends_with("*") and t.length() > 2:
+		return true
+	return _page_rx.search(t) != null
 
 
 ## The room's close-up pieces, nearest the current camera first.
