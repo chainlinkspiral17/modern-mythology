@@ -14,7 +14,7 @@
    "plays_in_more": 0,
    "heard_in": "the title menu",
    "art": [
-    "res://assets/art/sleeves/credits_theme.png"
+    "res://assets/cg/sleeve_credits_theme.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -35,7 +35,7 @@
    "plays_in_more": 0,
    "heard_in": "the title menu",
    "art": [
-    "res://assets/art/sleeves/title_theme.png"
+    "res://assets/cg/sleeve_title_theme.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -116,7 +116,7 @@
     "scene_title": "Act Three — 4:00 AM"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_ambient.png",
+    "res://assets/cg/sleeve_vol1_ambient.jpg",
     "res://assets/cg/vol4_meld_facet_tower.jpg",
     "res://assets/cg/vol1_joan_dagger.jpg",
     "res://assets/art/hero/club_street_dawn_sky__club_street_dawn.png",
@@ -199,7 +199,7 @@
     "scene_title": "Act Three — The Deep End"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_club_thump.png",
+    "res://assets/cg/sleeve_vol1_club_thump.jpg",
     "res://assets/backgrounds/vol1_deep_end_pool.jpg",
     "res://assets/cg/vol4_cc_glitter_mask.jpg",
     "res://assets/cg/vol4_cc_hair_storm.jpg",
@@ -282,7 +282,7 @@
     "scene_title": "The Missing Link — the jukebox"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_diner_ambient.png",
+    "res://assets/cg/sleeve_vol1_diner_ambient.jpg",
     "res://assets/cg/vol4_meld_facet_suite_coffee.jpg",
     "res://assets/art/hero/missing_link_interior_photo.png",
     "res://assets/art/hero/missing_link_interior_photo_2.png",
@@ -365,7 +365,7 @@
     "scene_title": "Act One — Kindred Souls"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_dream_drone.png",
+    "res://assets/cg/sleeve_vol1_dream_drone.jpg",
     "res://assets/cg/vol2_meld_monitors_tideflats.jpg",
     "res://assets/backgrounds/vol1_above_the_record.jpg",
     "res://assets/backgrounds/vol1_hall_of_ratifications.jpg",
@@ -413,7 +413,7 @@
     "scene_title": "Act One — Judgement Day"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_drive_night.png",
+    "res://assets/cg/sleeve_vol1_drive_night.jpg",
     "res://assets/backgrounds/vol1_jd_river.jpg",
     "res://assets/backgrounds/vol1_river_turn.jpg",
     "res://assets/vn/plates/chapter_v1_ch03.jpg",
@@ -498,7 +498,7 @@
     "scene_title": "Act One — The Sitting Hour"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_faust_theme.png",
+    "res://assets/cg/sleeve_vol1_faust_theme.jpg",
     "res://assets/art/hero/faust_apartment_canvas_1.png",
     "res://assets/art/hero/faust_apartment_canvas_2.png",
     "res://assets/art/hero/faust_apartment_canvas_3.png",
@@ -524,7 +524,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol1_milestone_choice.png"
+    "res://assets/cg/sleeve_vol1_milestone_choice.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -545,7 +545,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol1_painting.png"
+    "res://assets/cg/sleeve_vol1_painting.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -566,7 +566,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol1_pharmacy.png"
+    "res://assets/cg/sleeve_vol1_pharmacy.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -589,7 +589,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Sharp",
    "art": [
-    "res://assets/art/sleeves/vol1_sharp_theme.png",
+    "res://assets/cg/sleeve_vol1_sharp_theme.jpg",
     "res://assets/gallery/sharp.png"
    ],
    "mood": {
@@ -655,7 +655,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol1_stranger_theme.png",
+    "res://assets/cg/sleeve_vol1_stranger_theme.jpg",
     "res://assets/vn/plates/chapter_v1_ch01.jpg",
     "res://assets/gallery/stranger_face.png"
    ],
@@ -678,7 +678,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol1_title.png"
+    "res://assets/cg/sleeve_vol1_title.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -758,7 +758,7 @@
     "scene_title": "x. The Spawning Grounds — Salmon"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_ambient.png",
+    "res://assets/cg/sleeve_vol2_ambient.jpg",
     "res://assets/cg/vol4_meld_facet_derby_zero.jpg",
     "res://assets/cg/vol2_meld_monitors_tideflats.jpg",
     "res://assets/backgrounds/vol2_model_workbench.jpg",
@@ -784,7 +784,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol2_briar_falls_night.png"
+    "res://assets/cg/sleeve_vol2_briar_falls_night.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -805,7 +805,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol2_graveyard_solo.png"
+    "res://assets/cg/sleeve_vol2_graveyard_solo.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -885,7 +885,7 @@
     "scene_title": "Smolvud, Friday"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_lena_theme.png",
+    "res://assets/cg/sleeve_vol2_lena_theme.jpg",
     "res://assets/cg/panel_vol7_bus_schedule.jpg",
     "res://assets/art/hero/board_lords_interior_across_facade.png",
     "res://assets/art/hero/board_lords_interior_mural.png",
@@ -911,7 +911,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol2_milestone_seagash.png"
+    "res://assets/cg/sleeve_vol2_milestone_seagash.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -989,7 +989,7 @@
     "scene_title": "Briar Falls — the building"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_rest_stop_wind.png",
+    "res://assets/cg/sleeve_vol2_rest_stop_wind.jpg",
     "res://assets/art/hero/briar_falls_alcove_flyer.png",
     "res://assets/art/hero/briar_falls_brochure_covered_bridges.png",
     "res://assets/art/hero/briar_falls_brochure_missing_link.png",
@@ -1072,7 +1072,7 @@
     "scene_title": "x. The Spawning Grounds — Salmon"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_seagash_drone.png",
+    "res://assets/cg/sleeve_vol2_seagash_drone.jpg",
     "res://assets/cg/vol4_meld_facet_derby_zero.jpg",
     "res://assets/cg/vol2_home_game_lights.jpg",
     "res://assets/backgrounds/vol2_bed_breakfast_christmas.jpg",
@@ -1106,7 +1106,7 @@
     "scene_title": "vii. backward jaunt"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_ambient.png",
+    "res://assets/cg/sleeve_vol3_ambient.jpg",
     "res://assets/gallery/andy.png",
     "res://assets/cg/vol3_ron_typewriter_page.jpg"
    ],
@@ -1153,7 +1153,7 @@
     "scene_title": "The Hierophant"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_antonio_theme.png",
+    "res://assets/cg/sleeve_vol3_antonio_theme.jpg",
     "res://assets/cg/panel_vol5_q_paul.jpg",
     "res://assets/art/hero/new_orleans_apartment_window_1.png",
     "res://assets/art/hero/new_orleans_apartment_window_2.png",
@@ -1181,7 +1181,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Antonio",
    "art": [
-    "res://assets/art/sleeves/vol3_call_drop.png",
+    "res://assets/cg/sleeve_vol3_call_drop.jpg",
     "res://assets/gallery/antonio.png"
    ],
    "mood": {
@@ -1203,7 +1203,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol3_milestone_choice.png"
+    "res://assets/cg/sleeve_vol3_milestone_choice.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -1226,7 +1226,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Tobor",
    "art": [
-    "res://assets/art/sleeves/vol3_tobor_theme.png",
+    "res://assets/cg/sleeve_vol3_tobor_theme.jpg",
     "res://assets/gallery/tobor.png"
    ],
    "mood": {
@@ -1250,7 +1250,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of  Narrator",
    "art": [
-    "res://assets/art/sleeves/vol4_ambient.png",
+    "res://assets/cg/sleeve_vol4_ambient.jpg",
     "res://assets/gallery/_narrator.png"
    ],
    "mood": {
@@ -1286,7 +1286,7 @@
     "scene_title": "The Emperor"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_dante_theme.png",
+    "res://assets/cg/sleeve_vol4_dante_theme.jpg",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
     "res://assets/vn/plates/chapter_v5_ch04.jpg",
     "res://assets/gallery/dante.png"
@@ -1310,7 +1310,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol4_milestone_standoff.png"
+    "res://assets/cg/sleeve_vol4_milestone_standoff.jpg"
    ],
    "mood": {
     "palette": "bone",
@@ -1345,7 +1345,7 @@
     "scene_title": "The Hanged Man"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_nicola_theme.png",
+    "res://assets/cg/sleeve_vol4_nicola_theme.jpg",
     "res://assets/art/hero/natalie_apartment_window.png",
     "res://assets/vn/plates/chapter_v5_ch12.jpg",
     "res://assets/gallery/nicola.png",
@@ -1373,7 +1373,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Nicola, Dante",
    "art": [
-    "res://assets/art/sleeves/vol4_standoff_strings.png",
+    "res://assets/cg/sleeve_vol4_standoff_strings.jpg",
     "res://assets/gallery/nicola.png",
     "res://assets/gallery/nicola_face.png",
     "res://assets/gallery/dante.png"
@@ -1411,7 +1411,7 @@
     "scene_title": "Wheel of Fortune"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_alberto_theme.png",
+    "res://assets/cg/sleeve_vol5_alberto_theme.jpg",
     "res://assets/vn/plates/chapter_v5_ch10.jpg",
     "res://assets/art/hero/houston_office_erica_monitor.png",
     "res://assets/gallery/alberto.png"
@@ -1480,7 +1480,7 @@
     "scene_title": "Ch 0 — Model City"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_ambient.png",
+    "res://assets/cg/sleeve_vol5_ambient.jpg",
     "res://assets/cg/panel_vol5_folded_napkin.jpg",
     "res://assets/art/hero/diner_john_notebook.png",
     "res://assets/art/hero/diner_rv_distant_1.png",
@@ -1508,7 +1508,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Anya Recording",
    "art": [
-    "res://assets/art/sleeves/vol5_anya_theme.png",
+    "res://assets/cg/sleeve_vol5_anya_theme.jpg",
     "res://assets/gallery/anya_recording.png"
    ],
    "mood": {
@@ -1532,7 +1532,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Bbs Caller",
    "art": [
-    "res://assets/art/sleeves/vol5_bbs_caller_theme.png",
+    "res://assets/cg/sleeve_vol5_bbs_caller_theme.jpg",
     "res://assets/gallery/bbs_caller.png"
    ],
    "mood": {
@@ -1556,7 +1556,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Bus Kid",
    "art": [
-    "res://assets/art/sleeves/vol5_bus_kid_theme.png",
+    "res://assets/cg/sleeve_vol5_bus_kid_theme.jpg",
     "res://assets/gallery/bus_kid.png"
    ],
    "mood": {
@@ -1627,7 +1627,7 @@
     "scene_title": "Judgement"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cicadas_dusk.png",
+    "res://assets/cg/sleeve_vol5_cicadas_dusk.jpg",
     "res://assets/cg/panel_vol5_packing_boxes.jpg",
     "res://assets/backgrounds/vol5_prelude_minstrals_green_hull.jpg",
     "res://assets/backgrounds/vol5_prelude_river_shallows.jpg",
@@ -1677,7 +1677,7 @@
     "scene_title": "The Sun"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_elicia_theme_solo.png",
+    "res://assets/cg/sleeve_vol5_elicia_theme_solo.jpg",
     "res://assets/art/hero/elicia_apartment_skyline.png",
     "res://assets/art/hero/cafe_olimpico_out_facade.png",
     "res://assets/vn/plates/chapter_v5_ch16.jpg",
@@ -1727,7 +1727,7 @@
     "scene_title": "Ch 0 — Model City"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_frasier_theme_solo.png",
+    "res://assets/cg/sleeve_vol5_frasier_theme_solo.jpg",
     "res://assets/art/hero/diner_john_notebook.png",
     "res://assets/vn/plates/chapter_v5_ch00.jpg",
     "res://assets/vn/plates/chapter_v6_ch06.jpg",
@@ -1753,7 +1753,7 @@
    "plays_in_more": 0,
    "heard_in": "Released the first time you lose any Tarot Gauntlet scenario",
    "art": [
-    "res://assets/art/sleeves/vol5_gauntlet_loss.png"
+    "res://assets/cg/sleeve_vol5_gauntlet_loss.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -1774,7 +1774,7 @@
    "plays_in_more": 0,
    "heard_in": "Released the first time you win any Tarot Gauntlet scenario",
    "art": [
-    "res://assets/art/sleeves/vol5_gauntlet_win.png"
+    "res://assets/cg/sleeve_vol5_gauntlet_win.jpg"
    ],
    "mood": {
     "palette": "violet",
@@ -1814,7 +1814,7 @@
     "scene_title": "A Fool Between Acts"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_john_theme.png",
+    "res://assets/cg/sleeve_vol5_john_theme.jpg",
     "res://assets/cg/panel_vol5_folded_napkin.jpg",
     "res://assets/art/hero/diner_john_notebook.png",
     "res://assets/art/hero/diner_rv_distant_1.png",
@@ -1842,7 +1842,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Line Cook",
    "art": [
-    "res://assets/art/sleeves/vol5_line_cook_theme.png",
+    "res://assets/cg/sleeve_vol5_line_cook_theme.jpg",
     "res://assets/gallery/line_cook.png"
    ],
    "mood": {
@@ -1878,7 +1878,7 @@
     "scene_title": "The Lovers"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_mackenzie_theme.png",
+    "res://assets/cg/sleeve_vol5_mackenzie_theme.jpg",
     "res://assets/art/hero/roberts_kitchen_polaroid.png",
     "res://assets/art/hero/roberts_kitchen_window_view.png",
     "res://assets/vn/plates/chapter_v5_ch06.jpg",
@@ -1905,7 +1905,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Maya Kid",
    "art": [
-    "res://assets/art/sleeves/vol5_maya_theme.png",
+    "res://assets/cg/sleeve_vol5_maya_theme.jpg",
     "res://assets/gallery/maya_kid.png"
    ],
    "mood": {
@@ -1927,7 +1927,7 @@
    "plays_in_more": 0,
    "heard_in": "Released the first time you successfully assemble the Bindle in THE LEAP",
    "art": [
-    "res://assets/art/sleeves/vol5_milestone_bindle.png"
+    "res://assets/cg/sleeve_vol5_milestone_bindle.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -1948,7 +1948,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Lunch Service jukebox B-side",
    "art": [
-    "res://assets/art/sleeves/vol5_noon_room_room.png"
+    "res://assets/cg/sleeve_vol5_noon_room_room.jpg"
    ],
    "mood": {
     "palette": "sodium",
@@ -1994,7 +1994,7 @@
     "scene_title": "The Empress"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_riverboat_drone.png",
+    "res://assets/cg/sleeve_vol5_riverboat_drone.jpg",
     "res://assets/art/hero/graustark_post_office_window.png",
     "res://assets/art/hero/diner_folded_note.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
@@ -2028,7 +2028,7 @@
     "scene_title": "The Magician"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_the_demon_theme.png",
+    "res://assets/cg/sleeve_vol5_the_demon_theme.jpg",
     "res://assets/gallery/the_demon.png",
     "res://assets/cg/panel_vol5_model_city.jpg"
    ],
@@ -2066,7 +2066,7 @@
     "scene_title": "The Magician"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_warehouse_drone.png",
+    "res://assets/cg/sleeve_vol5_warehouse_drone.jpg",
     "res://assets/cg/panel_vol5_model_city.jpg",
     "res://assets/vn/plates/chapter_v5_ch01.jpg",
     "res://assets/gallery/frasier_face.png",
@@ -2104,7 +2104,7 @@
     "scene_title": "Strength"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_where_the_bar_used_to_be.png",
+    "res://assets/cg/sleeve_vol5_where_the_bar_used_to_be.jpg",
     "res://assets/art/hero/new_orleans_room_window.png",
     "res://assets/vn/plates/chapter_v5_ch08.jpg",
     "res://assets/art/hero/new_orleans_bar_bar_tv_1.png",
@@ -2132,7 +2132,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The Birdwatcher",
    "art": [
-    "res://assets/art/sleeves/vol5_birdwatcher_theme.png",
+    "res://assets/cg/sleeve_vol5_birdwatcher_theme.jpg",
     "res://assets/gallery/the_birdwatcher.png"
    ],
    "mood": {
@@ -2154,7 +2154,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician · hard-mode B-side",
    "art": [
-    "res://assets/art/sleeves/vol5_blow_out_the_candles.png",
+    "res://assets/cg/sleeve_vol5_blow_out_the_candles.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2178,7 +2178,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The College Friend",
    "art": [
-    "res://assets/art/sleeves/vol5_college_friend_theme.png",
+    "res://assets/cg/sleeve_vol5_college_friend_theme.jpg",
     "res://assets/gallery/the_college_friend.png"
    ],
    "mood": {
@@ -2202,7 +2202,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The Critic",
    "art": [
-    "res://assets/art/sleeves/vol5_critic_theme.png",
+    "res://assets/cg/sleeve_vol5_critic_theme.jpg",
     "res://assets/gallery/the_critic.png"
    ],
    "mood": {
@@ -2224,7 +2224,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_filly.png"
+    "res://assets/cg/sleeve_vol5_demon_filly.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -2245,7 +2245,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_husk.png"
+    "res://assets/cg/sleeve_vol5_demon_husk.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -2266,7 +2266,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_moth.png"
+    "res://assets/cg/sleeve_vol5_demon_moth.jpg"
    ],
    "mood": {
     "palette": "bone",
@@ -2287,7 +2287,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_starling.png"
+    "res://assets/cg/sleeve_vol5_demon_starling.jpg"
    ],
    "mood": {
     "palette": "bone",
@@ -2308,7 +2308,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_steamboat.png"
+    "res://assets/cg/sleeve_vol5_demon_steamboat.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -2329,7 +2329,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_vagrant.png"
+    "res://assets/cg/sleeve_vol5_demon_vagrant.jpg"
    ],
    "mood": {
     "palette": "moonlight",
@@ -2350,7 +2350,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_demon_weir.png"
+    "res://assets/cg/sleeve_vol5_demon_weir.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -2373,7 +2373,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The Drifter",
    "art": [
-    "res://assets/art/sleeves/vol5_drifter_theme.png",
+    "res://assets/cg/sleeve_vol5_drifter_theme.jpg",
     "res://assets/gallery/the_drifter.png"
    ],
    "mood": {
@@ -2397,7 +2397,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Drunk Uncle",
    "art": [
-    "res://assets/art/sleeves/vol5_drunk_uncle_theme.png",
+    "res://assets/cg/sleeve_vol5_drunk_uncle_theme.jpg",
     "res://assets/gallery/drunk_uncle.png"
    ],
    "mood": {
@@ -2419,7 +2419,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_inertia_fallback.png",
+    "res://assets/cg/sleeve_vol5_finale_inertia_fallback.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2441,7 +2441,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_maker_breaks.png",
+    "res://assets/cg/sleeve_vol5_finale_maker_breaks.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2463,7 +2463,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_maker_forgets.png",
+    "res://assets/cg/sleeve_vol5_finale_maker_forgets.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2485,7 +2485,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_river_takes_bank.png",
+    "res://assets/cg/sleeve_vol5_finale_river_takes_bank.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2507,7 +2507,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_room_walked_out.png",
+    "res://assets/cg/sleeve_vol5_finale_room_walked_out.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2529,7 +2529,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_shift_ends.png",
+    "res://assets/cg/sleeve_vol5_finale_shift_ends.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2551,7 +2551,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_finale_steamboat_sails.png",
+    "res://assets/cg/sleeve_vol5_finale_steamboat_sails.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2573,7 +2573,7 @@
    "plays_in_more": 0,
    "heard_in": "Released the first time you light the candles at the workbench in BLOW OUT THE CANDLES",
    "art": [
-    "res://assets/art/sleeves/vol5_milestone_candles_lit.png"
+    "res://assets/cg/sleeve_vol5_milestone_candles_lit.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -2594,7 +2594,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician · easy-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_sinking_feeling.png",
+    "res://assets/cg/sleeve_vol5_sinking_feeling.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2616,7 +2616,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_steamboat_motif.png"
+    "res://assets/cg/sleeve_vol5_steamboat_motif.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -2639,7 +2639,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The Superfan",
    "art": [
-    "res://assets/art/sleeves/vol5_superfan_theme.png",
+    "res://assets/cg/sleeve_vol5_superfan_theme.jpg",
     "res://assets/gallery/the_superfan.png"
    ],
    "mood": {
@@ -2663,7 +2663,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of The Twins",
    "art": [
-    "res://assets/art/sleeves/vol5_twins_theme.png",
+    "res://assets/cg/sleeve_vol5_twins_theme.jpg",
     "res://assets/gallery/the_twins.png"
    ],
    "mood": {
@@ -2685,7 +2685,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Magician · medium-mode B-side",
    "art": [
-    "res://assets/art/sleeves/vol5_watch_party.png",
+    "res://assets/cg/sleeve_vol5_watch_party.jpg",
     "res://assets/gallery/magician.png"
    ],
    "mood": {
@@ -2707,7 +2707,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess · easy-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_cicada_session.png",
+    "res://assets/cg/sleeve_vol5_cicada_session.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2729,7 +2729,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess · medium-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_long_quiet.png",
+    "res://assets/cg/sleeve_vol5_long_quiet.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2751,7 +2751,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess · hard-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_tape_witness.png",
+    "res://assets/cg/sleeve_vol5_tape_witness.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2773,7 +2773,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_reel_ran_out.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_reel_ran_out.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2795,7 +2795,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_listener_breaks.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_listener_breaks.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2817,7 +2817,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_session_empty.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_session_empty.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2839,7 +2839,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_walked_out.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_walked_out.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2861,7 +2861,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_cicadas_stopped.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_cicadas_stopped.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2883,7 +2883,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Priestess finale stinger",
    "art": [
-    "res://assets/art/sleeves/vol5_priestess_finale_shift_ends.png",
+    "res://assets/cg/sleeve_vol5_priestess_finale_shift_ends.jpg",
     "res://assets/gallery/high_priestess.png"
    ],
    "mood": {
@@ -2905,7 +2905,7 @@
    "plays_in_more": 0,
    "heard_in": "Released the first time Elicia uses THE LONG QUIET in a session",
    "art": [
-    "res://assets/art/sleeves/vol5_milestone_long_quiet.png"
+    "res://assets/cg/sleeve_vol5_milestone_long_quiet.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -2926,7 +2926,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Empress · easy-mode B-side",
    "art": [
-    "res://assets/art/sleeves/vol5_static_bloom.png",
+    "res://assets/cg/sleeve_vol5_static_bloom.jpg",
     "res://assets/gallery/empress.png"
    ],
    "mood": {
@@ -2948,7 +2948,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Empress · medium-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_harvest_dinner.png",
+    "res://assets/cg/sleeve_vol5_harvest_dinner.jpg",
     "res://assets/gallery/empress.png"
    ],
    "mood": {
@@ -2970,7 +2970,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Empress · hard-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_ice_in_the_river.png",
+    "res://assets/cg/sleeve_vol5_ice_in_the_river.jpg",
     "res://assets/gallery/empress.png"
    ],
    "mood": {
@@ -2992,7 +2992,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Emperor · easy-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_docket.png",
+    "res://assets/cg/sleeve_vol5_docket.jpg",
     "res://assets/gallery/emperor.png"
    ],
    "mood": {
@@ -3014,7 +3014,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Emperor · medium-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_first_session.png",
+    "res://assets/cg/sleeve_vol5_first_session.jpg",
     "res://assets/gallery/emperor.png"
    ],
    "mood": {
@@ -3036,7 +3036,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Emperor · hard-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_appeal.png",
+    "res://assets/cg/sleeve_vol5_appeal.jpg",
     "res://assets/gallery/emperor.png"
    ],
    "mood": {
@@ -3058,7 +3058,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Hierophant · easy-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_green_phosphor.png",
+    "res://assets/cg/sleeve_vol5_green_phosphor.jpg",
     "res://assets/gallery/hierophant.png"
    ],
    "mood": {
@@ -3080,7 +3080,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Hierophant · medium-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_long_signal.png",
+    "res://assets/cg/sleeve_vol5_long_signal.jpg",
     "res://assets/gallery/hierophant.png"
    ],
    "mood": {
@@ -3102,7 +3102,7 @@
    "plays_in_more": 0,
    "heard_in": "Tarot Gauntlet · Hierophant · hard-mode bed",
    "art": [
-    "res://assets/art/sleeves/vol5_broadcast_night.png",
+    "res://assets/cg/sleeve_vol5_broadcast_night.jpg",
     "res://assets/gallery/hierophant.png"
    ],
    "mood": {
@@ -3183,7 +3183,7 @@
     "scene_title": "Ch 1 — I Am Going to Find Diego"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_sam_theme.png",
+    "res://assets/cg/sleeve_vol6_sam_theme.jpg",
     "res://assets/art/hero/sam_bedroom_window.png",
     "res://assets/art/hero/sam_bedroom_window_view.png",
     "res://assets/vn/plates/chapter_v6_ch01.jpg",
@@ -3262,7 +3262,7 @@
     "scene_title": "Ch 9 — Diego's Nightmare"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_diego_theme.png",
+    "res://assets/cg/sleeve_vol6_diego_theme.jpg",
     "res://assets/art/hero/nightmare_cell_may_calendar.png",
     "res://assets/art/hero/miller_kitchen_diego_notebook.png",
     "res://assets/art/hero/safehouse_bedroom_kwik_stop_notebook.png",
@@ -3347,7 +3347,7 @@
     "scene_title": "Ch 2 — Maya's Bedroom"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_maya_theme.png",
+    "res://assets/cg/sleeve_vol6_maya_theme.jpg",
     "res://assets/art/hero/bindery_plain_envelope.png",
     "res://assets/art/hero/cosmic_comics_interior_ft_map.png",
     "res://assets/art/hero/caldwell_porch_night_framed_print.png",
@@ -3387,7 +3387,7 @@
     "scene_title": "Ch 4 — Triumvirate"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_rick_theme.png",
+    "res://assets/cg/sleeve_vol6_rick_theme.jpg",
     "res://assets/cg/panel_vol6_speak_and_spell.jpg",
     "res://assets/vn/plates/chapter_v6_ch04.jpg",
     "res://assets/gallery/rick.png"
@@ -3413,7 +3413,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Skip",
    "art": [
-    "res://assets/art/sleeves/vol6_skip_theme.png",
+    "res://assets/cg/sleeve_vol6_skip_theme.jpg",
     "res://assets/gallery/skip.png"
    ],
    "mood": {
@@ -3437,7 +3437,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Tanya",
    "art": [
-    "res://assets/art/sleeves/vol6_tanya_theme.png",
+    "res://assets/cg/sleeve_vol6_tanya_theme.jpg",
     "res://assets/gallery/tanya.png"
    ],
    "mood": {
@@ -3467,7 +3467,7 @@
     "scene_title": "Ch 14 — Substation Nine"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_carl_theme.png",
+    "res://assets/cg/sleeve_vol6_carl_theme.jpg",
     "res://assets/gallery/carl.png",
     "res://assets/art/hero/jesse_bedroom_bridge_page.png"
    ],
@@ -3492,7 +3492,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Lena",
    "art": [
-    "res://assets/art/sleeves/vol6_lena_theme.png",
+    "res://assets/cg/sleeve_vol6_lena_theme.jpg",
     "res://assets/gallery/lena.png"
    ],
    "mood": {
@@ -3571,7 +3571,7 @@
     "scene_title": "Ch 10 — Centro"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_kwik_stop_interior.png",
+    "res://assets/cg/sleeve_vol6_kwik_stop_interior.jpg",
     "res://assets/cg/panel_vol6_first_print.jpg",
     "res://assets/cg/panel_vol6_water_tower.jpg",
     "res://assets/art/hero/calendar_diego.png",
@@ -3639,7 +3639,7 @@
     "scene_title": "Ch 2 — The Bindery"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_cosmic_comics_interior.png",
+    "res://assets/cg/sleeve_vol6_cosmic_comics_interior.jpg",
     "res://assets/cg/panel_vol6_rick_notebook.jpg",
     "res://assets/cg/panel_vol6_speak_and_spell.jpg",
     "res://assets/art/hero/cosmic_comics_interior_rick_notebook.png",
@@ -3702,7 +3702,7 @@
     "scene_title": "Ch 1 — NexCorp Gas & Go"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_gas_and_go_interior.png",
+    "res://assets/cg/sleeve_vol6_gas_and_go_interior.jpg",
     "res://assets/art/hero/nexcorp_gas_go_manila_envelope.png",
     "res://assets/vn/plates/chapter_v6_ch01.jpg",
     "res://assets/vn/plates/chapter_v6_ch02.jpg",
@@ -3739,7 +3739,7 @@
     "scene_title": "Ch 16 — Taqueria El Rancho"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_el_rancho_interior.png",
+    "res://assets/cg/sleeve_vol6_el_rancho_interior.jpg",
     "res://assets/vn/plates/chapter_v6_ch16.jpg",
     "res://assets/art/hero/centro_grocery_aisle_office_monitor.png",
     "res://assets/art/hero/el_rancho_taqueria_sign.png",
@@ -3791,7 +3791,7 @@
     "scene_title": "Ch 14 — Live Oak"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_live_oak_field.png",
+    "res://assets/cg/sleeve_vol6_live_oak_field.jpg",
     "res://assets/cg/panel_vol6_corkboard_sheet.jpg",
     "res://assets/art/hero/jesse_bedroom_bridge_page.png",
     "res://assets/art/hero/new_auburn_road_unit_1.png",
@@ -3844,7 +3844,7 @@
     "scene_title": "Ch 20 — Substation Nine"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_substation_nine.png",
+    "res://assets/cg/sleeve_vol6_substation_nine.jpg",
     "res://assets/cg/panel_vol6_foxhole_flyer.jpg",
     "res://assets/cg/panel_vol6_jesse_map.jpg",
     "res://assets/art/hero/foxhole_bar_flyer_aug22.png",
@@ -3872,7 +3872,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Alma",
    "art": [
-    "res://assets/art/sleeves/vol6_alma_theme.png",
+    "res://assets/cg/sleeve_vol6_alma_theme.jpg",
     "res://assets/gallery/alma.png"
    ],
    "mood": {
@@ -3946,7 +3946,7 @@
     "scene_title": "Ch 8 — Room 318"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_ambient.png",
+    "res://assets/cg/sleeve_vol6_ambient.jpg",
     "res://assets/cg/panel_vol6_first_print.jpg",
     "res://assets/cg/panel_vol6_water_tower.jpg",
     "res://assets/art/hero/calendar_diego.png",
@@ -3989,7 +3989,7 @@
     "scene_title": "Ch 9 — Diego's Nightmare"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_corporate_hum.png",
+    "res://assets/cg/sleeve_vol6_corporate_hum.jpg",
     "res://assets/art/hero/nightmare_cell_may_calendar.png",
     "res://assets/vn/plates/chapter_v6_ch02.jpg",
     "res://assets/vn/plates/chapter_v6_ch09.jpg"
@@ -4013,7 +4013,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol6_milestone_phc.png"
+    "res://assets/cg/sleeve_vol6_milestone_phc.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -4034,7 +4034,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol6_planning_office.png"
+    "res://assets/cg/sleeve_vol6_planning_office.jpg"
    ],
    "mood": {
     "palette": "fog",
@@ -4112,7 +4112,7 @@
     "scene_title": "Smolvud, Friday Afternoon"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_ambient.png",
+    "res://assets/cg/sleeve_vol7_ambient.jpg",
     "res://assets/cg/panel_vol7_estuary7_label.jpg",
     "res://assets/art/hero/cape_perpetua_overlook_bluff.png",
     "res://assets/art/hero/cape_perpetua_overlook_canvas.png",
@@ -4197,7 +4197,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_apartment_rain.png",
+    "res://assets/cg/sleeve_vol7_apartment_rain.jpg",
     "res://assets/cg/panel_vol7_bus_schedule.jpg",
     "res://assets/art/hero/daily_grind_interior_hill.png",
     "res://assets/art/hero/lena_apartment_nebula_1.png",
@@ -4225,7 +4225,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Aria",
    "art": [
-    "res://assets/art/sleeves/vol7_aria_theme.png",
+    "res://assets/cg/sleeve_vol7_aria_theme.jpg",
     "res://assets/gallery/aria.png"
    ],
    "mood": {
@@ -4279,7 +4279,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_bread_table.png",
+    "res://assets/cg/sleeve_vol7_bread_table.jpg",
     "res://assets/art/hero/hans_bakery_side_window.png",
     "res://assets/vn/plates/chapter_v7_ch15.jpg",
     "res://assets/vn/plates/chapter_v7_ch17.jpg"
@@ -4325,7 +4325,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_hymn_fragment.png",
+    "res://assets/cg/sleeve_vol7_hymn_fragment.jpg",
     "res://assets/art/hero/hans_bakery_side_window.png",
     "res://assets/art/hero/chillwave_front_window_w.png",
     "res://assets/art/hero/salty_tome_front_window.png",
@@ -4359,7 +4359,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_marit_theme.png",
+    "res://assets/cg/sleeve_vol7_marit_theme.jpg",
     "res://assets/gallery/marit.png",
     "res://assets/art/hero/hans_bakery_side_window.png"
    ],
@@ -4394,7 +4394,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_milestone_bell.png",
+    "res://assets/cg/sleeve_vol7_milestone_bell.jpg",
     "res://assets/cg/vol7_four_bowls_cedar.png",
     "res://assets/vn/plates/chapter_v7_ch17.jpg"
    ],
@@ -4444,7 +4444,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_rain_on_roof.png",
+    "res://assets/cg/sleeve_vol7_rain_on_roof.jpg",
     "res://assets/art/hero/hans_bakery_side_window.png",
     "res://assets/art/hero/chillwave_front_window_w.png",
     "res://assets/art/hero/salty_tome_front_window.png",
@@ -4478,7 +4478,7 @@
     "scene_title": "Smolvud, Friday"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_wren_theme.png",
+    "res://assets/cg/sleeve_vol7_wren_theme.jpg",
     "res://assets/gallery/wren.png",
     "res://assets/art/hero/board_lords_interior_mural.png",
     "res://assets/art/hero/board_lords_interior_sanderling_mural_1.png",
@@ -4563,7 +4563,7 @@
     "scene_title": "The Cabin, Morning"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_tem_theme.png",
+    "res://assets/cg/sleeve_vol7_tem_theme.jpg",
     "res://assets/cg/panel_vol7_tower_patch_note.jpg",
     "res://assets/art/hero/cabin_interior_south_window_w.png",
     "res://assets/art/hero/cabin_interior_ebed_win_glass.png",
@@ -4603,7 +4603,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_petra_theme.png",
+    "res://assets/cg/sleeve_vol7_petra_theme.jpg",
     "res://assets/vn/plates/chapter_v7_ch14.jpg",
     "res://assets/gallery/petra.png"
    ],
@@ -4680,7 +4680,7 @@
     "scene_title": "Ch 7 — Roy"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_kai_theme.png",
+    "res://assets/cg/sleeve_vol7_kai_theme.jpg",
     "res://assets/art/hero/kai_apartment_north_window.png",
     "res://assets/art/hero/lena_apartment_front_window_night.png",
     "res://assets/art/hero/lena_apartment_nebula_1.png",
@@ -4735,7 +4735,7 @@
     "scene_title": "The Cabin, Afternoon"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_per_theme.png",
+    "res://assets/cg/sleeve_vol7_per_theme.jpg",
     "res://assets/art/hero/cabin_interior_marit_bowl_face.png",
     "res://assets/art/hero/cedar_tower_bowls_book.png",
     "res://assets/art/hero/lena_apartment_study_octopus.png",
@@ -4763,7 +4763,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Sal",
    "art": [
-    "res://assets/art/sleeves/vol7_sal_theme.png",
+    "res://assets/cg/sleeve_vol7_sal_theme.jpg",
     "res://assets/gallery/sal.png"
    ],
    "mood": {
@@ -4829,7 +4829,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_finn_theme.png",
+    "res://assets/cg/sleeve_vol7_finn_theme.jpg",
     "res://assets/cg/panel_vol7_freq_log.jpg",
     "res://assets/cg/panel_vol7_daughter_photo.jpg",
     "res://assets/cg/panel_vol7_three_instructions.jpg",
@@ -4857,7 +4857,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Gable",
    "art": [
-    "res://assets/art/sleeves/vol7_gable_theme.png",
+    "res://assets/cg/sleeve_vol7_gable_theme.jpg",
     "res://assets/gallery/gable.png"
    ],
    "mood": {
@@ -4936,7 +4936,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_cabin_woodstove.png",
+    "res://assets/cg/sleeve_vol7_cabin_woodstove.jpg",
     "res://assets/cg/panel_vol7_three_instructions.jpg",
     "res://assets/art/hero/lena_apartment_front_window_night.png",
     "res://assets/art/hero/lena_apartment_nebula_1.png",
@@ -4979,7 +4979,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_kestrel_circle.png",
+    "res://assets/cg/sleeve_vol7_kestrel_circle.jpg",
     "res://assets/art/hero/kestrel_mountain_mountain.png",
     "res://assets/art/hero/cabin_interior_brandon_notebook.png",
     "res://assets/art/hero/finn_apartment_brandon_notebook.png",
@@ -5017,7 +5017,7 @@
     "scene_title": ""
    },
    "art": [
-    "res://assets/art/sleeves/vol7_marina_morning.png",
+    "res://assets/cg/sleeve_vol7_marina_morning.jpg",
     "res://assets/art/hero/cabin_interior_gable_e_night.png",
     "res://assets/art/hero/cabin_interior_gable_w_night.png",
     "res://assets/art/hero/cabin_interior_kitchen_window_night.png",
@@ -5080,7 +5080,7 @@
     "scene_title": "Friday"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_painting_room.png",
+    "res://assets/cg/sleeve_vol7_painting_room.jpg",
     "res://assets/art/hero/aria_alley_face.png",
     "res://assets/art/hero/cabin_interior_loft_window.png",
     "res://assets/art/hero/salty_tome_interior_nebula_1.png",
@@ -5118,7 +5118,7 @@
     "scene_title": "Saturday"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_loft_dust.png",
+    "res://assets/cg/sleeve_vol7_loft_dust.jpg",
     "res://assets/art/hero/hans_bakery_wedding_photo.png",
     "res://assets/vn/plates/chapter_v7_ch15.jpg"
    ],
@@ -5183,7 +5183,7 @@
     "scene_title": "Wednesday — The Shop"
    },
    "art": [
-    "res://assets/art/sleeves/vol7_shop_signal_bell.png",
+    "res://assets/cg/sleeve_vol7_shop_signal_bell.jpg",
     "res://assets/art/hero/board_lords_interior_mural.png",
     "res://assets/art/hero/finn_apartment_south_window.png",
     "res://assets/art/hero/finn_apartment_south_window_night.png",
@@ -5211,7 +5211,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Werner",
    "art": [
-    "res://assets/art/sleeves/vol7_werner_theme.png",
+    "res://assets/cg/sleeve_vol7_werner_theme.jpg",
     "res://assets/gallery/werner.png"
    ],
    "mood": {
@@ -5233,7 +5233,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · The Cabin Shelf",
    "art": [
-    "res://assets/art/sleeves/slow_shelf_cabin_ambient.png"
+    "res://assets/cg/sleeve_slow_shelf_cabin_ambient.jpg",
+    "res://assets/cg/sleeve_stick_the_cabin_shelf.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5254,7 +5255,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_d.png"
+    "res://assets/cg/sleeve_slow_e1_mix_d.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5275,7 +5277,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_df.png"
+    "res://assets/cg/sleeve_slow_e1_mix_df.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5296,7 +5299,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_dfh.png"
+    "res://assets/cg/sleeve_slow_e1_mix_dfh.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5317,7 +5321,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_dfs.png"
+    "res://assets/cg/sleeve_slow_e1_mix_dfs.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5338,7 +5343,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_dfsh.png"
+    "res://assets/cg/sleeve_slow_e1_mix_dfsh.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5359,7 +5365,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_dh.png"
+    "res://assets/cg/sleeve_slow_e1_mix_dh.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5380,7 +5387,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_ds.png"
+    "res://assets/cg/sleeve_slow_e1_mix_ds.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5401,7 +5409,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 1",
    "art": [
-    "res://assets/art/sleeves/slow_e1_mix_dsh.png"
+    "res://assets/cg/sleeve_slow_e1_mix_dsh.jpg",
+    "res://assets/cg/sleeve_stick_estuary_1.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5422,7 +5431,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_01.png"
+    "res://assets/cg/sleeve_slow_e2_walk_01.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5443,7 +5453,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_02.png"
+    "res://assets/cg/sleeve_slow_e2_walk_02.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5464,7 +5475,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_03.png"
+    "res://assets/cg/sleeve_slow_e2_walk_03.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5485,7 +5497,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_04.png"
+    "res://assets/cg/sleeve_slow_e2_walk_04.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5506,7 +5519,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_05.png"
+    "res://assets/cg/sleeve_slow_e2_walk_05.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5527,7 +5541,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_06.png"
+    "res://assets/cg/sleeve_slow_e2_walk_06.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5548,7 +5563,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_07.png"
+    "res://assets/cg/sleeve_slow_e2_walk_07.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5569,7 +5585,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_08.png"
+    "res://assets/cg/sleeve_slow_e2_walk_08.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5590,7 +5607,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_09.png"
+    "res://assets/cg/sleeve_slow_e2_walk_09.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5611,7 +5629,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_10.png"
+    "res://assets/cg/sleeve_slow_e2_walk_10.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5632,7 +5651,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_11.png"
+    "res://assets/cg/sleeve_slow_e2_walk_11.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5653,7 +5673,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 2",
    "art": [
-    "res://assets/art/sleeves/slow_e2_walk_12.png"
+    "res://assets/cg/sleeve_slow_e2_walk_12.jpg",
+    "res://assets/cg/sleeve_stick_estuary_2.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5674,7 +5695,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act1_kwik_stop_hum.png"
+    "res://assets/cg/sleeve_slow_e3_act1_kwik_stop_hum.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5695,7 +5717,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act1_night_12_still.png"
+    "res://assets/cg/sleeve_slow_e3_act1_night_12_still.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5716,7 +5739,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act2_fall.png"
+    "res://assets/cg/sleeve_slow_e3_act2_fall.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5737,7 +5761,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act2_second_spring.png"
+    "res://assets/cg/sleeve_slow_e3_act2_second_spring.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5758,7 +5783,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act2_spring.png"
+    "res://assets/cg/sleeve_slow_e3_act2_spring.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5779,7 +5805,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act2_summer.png"
+    "res://assets/cg/sleeve_slow_e3_act2_summer.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5800,7 +5827,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act2_winter.png"
+    "res://assets/cg/sleeve_slow_e3_act2_winter.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5821,7 +5849,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act3_town_dusk.png"
+    "res://assets/cg/sleeve_slow_e3_act3_town_dusk.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5842,7 +5871,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act3_town_morning.png"
+    "res://assets/cg/sleeve_slow_e3_act3_town_morning.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5863,7 +5893,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_act4_beach_loop.png"
+    "res://assets/cg/sleeve_slow_e3_act4_beach_loop.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5884,7 +5915,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Estuary 3",
    "art": [
-    "res://assets/art/sleeves/slow_e3_ending_quiet.png"
+    "res://assets/cg/sleeve_slow_e3_ending_quiet.jpg",
+    "res://assets/cg/sleeve_stick_estuary_3.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5905,7 +5937,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sam'S Summer Shifts",
    "art": [
-    "res://assets/art/sleeves/slow_sss_hiway_30.png"
+    "res://assets/cg/sleeve_slow_sss_hiway_30.jpg",
+    "res://assets/cg/sleeve_stick_sam_s_summer_shifts.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5926,7 +5959,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Kwik Stop Manager",
    "art": [
-    "res://assets/art/sleeves/slow_ksm_highway_summer.png"
+    "res://assets/cg/sleeve_slow_ksm_highway_summer.jpg",
+    "res://assets/cg/sleeve_stick_kwik_stop_manager.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5947,7 +5981,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Kwik Stop Manager",
    "art": [
-    "res://assets/art/sleeves/slow_ksm_reopening.png"
+    "res://assets/cg/sleeve_slow_ksm_reopening.jpg",
+    "res://assets/cg/sleeve_stick_kwik_stop_manager.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5968,7 +6003,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Kwik Stop Manager",
    "art": [
-    "res://assets/art/sleeves/slow_ksm_week_after.png"
+    "res://assets/cg/sleeve_slow_ksm_week_after.jpg",
+    "res://assets/cg/sleeve_stick_kwik_stop_manager.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -5989,7 +6025,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Northwind Harbor",
    "art": [
-    "res://assets/art/sleeves/slow_nh_concertina_cards.png"
+    "res://assets/cg/sleeve_slow_nh_concertina_cards.jpg",
+    "res://assets/cg/sleeve_stick_northwind_harbor.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6010,7 +6047,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Northwind Harbor",
    "art": [
-    "res://assets/art/sleeves/slow_nh_harbor_quiet.png"
+    "res://assets/cg/sleeve_slow_nh_harbor_quiet.jpg",
+    "res://assets/cg/sleeve_stick_northwind_harbor.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6031,7 +6069,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Northwind Harbor",
    "art": [
-    "res://assets/art/sleeves/slow_nh_title_pad.png"
+    "res://assets/cg/sleeve_slow_nh_title_pad.jpg",
+    "res://assets/cg/sleeve_stick_northwind_harbor.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6052,7 +6091,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_alder_pond_water.png"
+    "res://assets/cg/sleeve_slow_ps_alder_pond_water.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6073,7 +6113,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_bus_stop.png"
+    "res://assets/cg/sleeve_slow_ps_bus_stop.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6094,7 +6135,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_cabin_warmth.png"
+    "res://assets/cg/sleeve_slow_ps_cabin_warmth.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6115,7 +6157,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_camp_daytime.png"
+    "res://assets/cg/sleeve_slow_ps_camp_daytime.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6136,7 +6179,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_campfire_evening.png"
+    "res://assets/cg/sleeve_slow_ps_campfire_evening.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6157,7 +6201,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_caves_echo.png"
+    "res://assets/cg/sleeve_slow_ps_caves_echo.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6178,7 +6223,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Pirate Summer",
    "art": [
-    "res://assets/art/sleeves/slow_ps_ghost_ship_forever.png"
+    "res://assets/cg/sleeve_slow_ps_ghost_ship_forever.jpg",
+    "res://assets/cg/sleeve_stick_pirate_summer.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6199,7 +6245,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sweetgum",
    "art": [
-    "res://assets/art/sleeves/slow_sg_four_notes.png"
+    "res://assets/cg/sleeve_slow_sg_four_notes.jpg",
+    "res://assets/cg/sleeve_stick_sweetgum.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6220,7 +6267,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sweetgum",
    "art": [
-    "res://assets/art/sleeves/slow_sg_room_crickets.png"
+    "res://assets/cg/sleeve_slow_sg_room_crickets.jpg",
+    "res://assets/cg/sleeve_stick_sweetgum.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6241,7 +6289,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sweetgum",
    "art": [
-    "res://assets/art/sleeves/slow_sg_room_tone.png"
+    "res://assets/cg/sleeve_slow_sg_room_tone.jpg",
+    "res://assets/cg/sleeve_stick_sweetgum.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6262,7 +6311,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Patient Mister Glass",
    "art": [
-    "res://assets/art/sleeves/slow_pmg_drive_home.png"
+    "res://assets/cg/sleeve_slow_pmg_drive_home.jpg",
+    "res://assets/cg/sleeve_stick_patient_mister_glass.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6283,7 +6333,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Patient Mister Glass",
    "art": [
-    "res://assets/art/sleeves/slow_pmg_drive_home_resolved.png"
+    "res://assets/cg/sleeve_slow_pmg_drive_home_resolved.jpg",
+    "res://assets/cg/sleeve_stick_patient_mister_glass.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6304,7 +6355,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Patient Mister Glass",
    "art": [
-    "res://assets/art/sleeves/slow_pmg_rain_bed.png"
+    "res://assets/cg/sleeve_slow_pmg_rain_bed.jpg",
+    "res://assets/cg/sleeve_stick_patient_mister_glass.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6325,7 +6377,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Hane No Niwa",
    "art": [
-    "res://assets/art/sleeves/slow_hnn_autumn.png"
+    "res://assets/cg/sleeve_slow_hnn_autumn.jpg",
+    "res://assets/cg/sleeve_stick_hane_no_niwa.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6346,7 +6399,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Hane No Niwa",
    "art": [
-    "res://assets/art/sleeves/slow_hnn_one_melody.png"
+    "res://assets/cg/sleeve_slow_hnn_one_melody.jpg",
+    "res://assets/cg/sleeve_stick_hane_no_niwa.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6367,7 +6421,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Hane No Niwa",
    "art": [
-    "res://assets/art/sleeves/slow_hnn_spring.png"
+    "res://assets/cg/sleeve_slow_hnn_spring.jpg",
+    "res://assets/cg/sleeve_stick_hane_no_niwa.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6388,7 +6443,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Hane No Niwa",
    "art": [
-    "res://assets/art/sleeves/slow_hnn_summer.png"
+    "res://assets/cg/sleeve_slow_hnn_summer.jpg",
+    "res://assets/cg/sleeve_stick_hane_no_niwa.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6409,7 +6465,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Hane No Niwa",
    "art": [
-    "res://assets/art/sleeves/slow_hnn_winter.png"
+    "res://assets/cg/sleeve_slow_hnn_winter.jpg",
+    "res://assets/cg/sleeve_stick_hane_no_niwa.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6430,7 +6487,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Earthman Chronicles",
    "art": [
-    "res://assets/art/sleeves/slow_em_parsa_dunes.png"
+    "res://assets/cg/sleeve_slow_em_parsa_dunes.jpg",
+    "res://assets/cg/sleeve_stick_earthman_chronicles.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6451,7 +6509,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Earthman Chronicles",
    "art": [
-    "res://assets/art/sleeves/slow_em_pasadena_ritual.png"
+    "res://assets/cg/sleeve_slow_em_pasadena_ritual.jpg",
+    "res://assets/cg/sleeve_stick_earthman_chronicles.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6472,7 +6531,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Earthman Chronicles",
    "art": [
-    "res://assets/art/sleeves/slow_em_talikan_silver.png"
+    "res://assets/cg/sleeve_slow_em_talikan_silver.jpg",
+    "res://assets/cg/sleeve_stick_earthman_chronicles.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6493,7 +6553,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Fey Faire",
    "art": [
-    "res://assets/art/sleeves/slow_ff_big_top_overture.png"
+    "res://assets/cg/sleeve_slow_ff_big_top_overture.jpg",
+    "res://assets/cg/sleeve_stick_fey_faire.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6514,7 +6575,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Fey Faire",
    "art": [
-    "res://assets/art/sleeves/slow_ff_midway_waltz.png"
+    "res://assets/cg/sleeve_slow_ff_midway_waltz.jpg",
+    "res://assets/cg/sleeve_stick_fey_faire.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6535,7 +6597,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Fey Faire",
    "art": [
-    "res://assets/art/sleeves/slow_ff_trailer_hearth.png"
+    "res://assets/cg/sleeve_slow_ff_trailer_hearth.jpg",
+    "res://assets/cg/sleeve_stick_fey_faire.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6556,7 +6619,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_loom.png"
+    "res://assets/cg/sleeve_slow_sw_loom.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6577,7 +6641,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_sister_east.png"
+    "res://assets/cg/sleeve_slow_sw_sister_east.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6598,7 +6663,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_sister_north.png"
+    "res://assets/cg/sleeve_slow_sw_sister_north.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6619,7 +6685,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_sister_south.png"
+    "res://assets/cg/sleeve_slow_sw_sister_south.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6640,7 +6707,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_sister_west.png"
+    "res://assets/cg/sleeve_slow_sw_sister_west.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6661,7 +6729,8 @@
    "plays_in_more": 0,
    "heard_in": "SLOWSTICK · Sisters Wyrd",
    "art": [
-    "res://assets/art/sleeves/slow_sw_territory.png"
+    "res://assets/cg/sleeve_slow_sw_territory.jpg",
+    "res://assets/cg/sleeve_stick_sisters_wyrd.jpg"
    ],
    "mood": {
     "palette": "neon",
@@ -6682,7 +6751,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_diner_roomtone.png"
+    "res://assets/cg/sleeve_vol5_diner_roomtone.jpg"
    ],
    "mood": {
     "palette": "ember",
@@ -6745,7 +6814,7 @@
     "scene_title": "Death"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_domestic_roomtone.png",
+    "res://assets/cg/sleeve_vol5_domestic_roomtone.jpg",
     "res://assets/cg/panel_vol5_q_paul.jpg",
     "res://assets/cg/panel_vol5_record_player.jpg",
     "res://assets/art/hero/natalie_apartment_window.png",
@@ -6771,7 +6840,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol5_store_ambient.png"
+    "res://assets/cg/sleeve_vol5_store_ambient.jpg"
    ],
    "mood": {
     "palette": "tide",
@@ -6809,7 +6878,7 @@
     "scene_title": "The Sun"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cafe_ambient.png",
+    "res://assets/cg/sleeve_vol5_cafe_ambient.jpg",
     "res://assets/art/hero/montreal_apartment_john_notebook.png",
     "res://assets/art/hero/montreal_apartment_poster_1.png",
     "res://assets/art/hero/montreal_apartment_poster_2.png",
@@ -6847,7 +6916,7 @@
     "scene_title": "Strength"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_venue_ambient.png",
+    "res://assets/cg/sleeve_vol5_venue_ambient.jpg",
     "res://assets/art/hero/new_orleans_room_window.png",
     "res://assets/vn/plates/chapter_v5_ch08.jpg",
     "res://assets/art/hero/new_orleans_bar_bar_tv_1.png",
@@ -6885,7 +6954,7 @@
     "scene_title": "Frequency Interlude II"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cathedral_drone.png",
+    "res://assets/cg/sleeve_vol5_cathedral_drone.jpg",
     "res://assets/cg/vol7_freq_interlude_ii.png",
     "res://assets/vn/plates/chapter_v7_ch00.jpg"
    ],
@@ -6965,7 +7034,7 @@
     "scene_title": "Ch 11 — Tomorrow, Five AM"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_new_auburn_kitchen.png",
+    "res://assets/cg/sleeve_vol6_new_auburn_kitchen.jpg",
     "res://assets/art/hero/kowalski_kitchen_window_view.png",
     "res://assets/vn/plates/chapter_v6_ch10.jpg",
     "res://assets/vn/plates/chapter_v6_ch11.jpg",
@@ -7028,7 +7097,7 @@
     "scene_title": "Ch 8 — Two Vehicles"
    },
    "art": [
-    "res://assets/art/sleeves/vol6_two_lane.png",
+    "res://assets/cg/sleeve_vol6_two_lane.jpg",
     "res://assets/art/hero/new_auburn_road_substation_3.png",
     "res://assets/vn/plates/chapter_v6_ch03.jpg",
     "res://assets/vn/plates/chapter_v6_ch04.jpg",
@@ -7066,7 +7135,7 @@
     "scene_title": "Act Two — Top Three"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_drive_day.png",
+    "res://assets/cg/sleeve_vol1_drive_day.jpg",
     "res://assets/backgrounds/vol1_jd_driving_day.jpg",
     "res://assets/vn/plates/chapter_v1_ch06.jpg"
    ],
@@ -7126,7 +7195,7 @@
     "scene_title": "vii. SCUMM — The Middle"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_scumm_adlib.png",
+    "res://assets/cg/sleeve_vol2_scumm_adlib.jpg",
     "res://assets/backgrounds/vol2_scumm_hemlock_vga.jpg",
     "res://assets/backgrounds/vol2_scumm_theater_vga.jpg",
     "res://assets/backgrounds/vol2_scumm_tideflats_crab_vga.jpg",
@@ -7181,7 +7250,7 @@
     "scene_title": "ii. dreams in the key of godhead — the starship melody"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_radio_1945.png",
+    "res://assets/cg/sleeve_vol3_radio_1945.jpg",
     "res://assets/backgrounds/vol3_meld_time_pod_interior.jpg",
     "res://assets/cg/vol3_meld_eyestalk_beam.jpg",
     "res://assets/cg/vol3_meld_feather_pod_floor.jpg",
@@ -7222,7 +7291,7 @@
     "scene_title": "arcadeum"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_arcadeum_lobby.png",
+    "res://assets/cg/sleeve_vol3_arcadeum_lobby.jpg",
     "res://assets/cg/vol3_what_lies_beyond_box.jpg",
     "res://assets/art/hero/honolulu_final_cut_box.png",
     "res://assets/art/hero/honolulu_what_lies_beyond_box.png",
@@ -7305,7 +7374,7 @@
     "scene_title": "the time between times"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_signal_drone.png",
+    "res://assets/cg/sleeve_vol3_signal_drone.jpg",
     "res://assets/backgrounds/vol3_meld_time_pod_interior.jpg",
     "res://assets/cg/vol3_meld_eyestalk_beam.jpg",
     "res://assets/cg/vol3_meld_feather_pod_floor.jpg",
@@ -7348,7 +7417,7 @@
     "scene_title": "the time between times"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_projector_hum.png",
+    "res://assets/cg/sleeve_vol3_projector_hum.jpg",
     "res://assets/backgrounds/vol3_meld_time_pod_interior.jpg",
     "res://assets/cg/vol3_meld_eyestalk_beam.jpg",
     "res://assets/cg/vol3_meld_feather_pod_floor.jpg",
@@ -7396,7 +7465,7 @@
     "scene_title": "ix. acceptable losses"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_texas_summer.png",
+    "res://assets/cg/sleeve_vol3_texas_summer.jpg",
     "res://assets/cg/vol3_home_plate_collision.jpg",
     "res://assets/art/hero/vol3_rooms_pizza_steamed_window.png",
     "res://assets/art/hero/lake_house_far_shore.png",
@@ -7449,7 +7518,7 @@
     "scene_title": "ix. acceptable losses"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_club_pulse.png",
+    "res://assets/cg/sleeve_vol3_club_pulse.jpg",
     "res://assets/backgrounds/vol3_crt_monitor_newsgroup.jpg",
     "res://assets/cg/vol3_home_plate_collision.jpg",
     "res://assets/cg/vol3_earth_man.jpg",
@@ -7512,7 +7581,7 @@
     "scene_title": "v. non-stop flights"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_hospital_hum.png",
+    "res://assets/cg/sleeve_vol3_hospital_hum.jpg",
     "res://assets/backgrounds/vol3_pulp_ward_rows.jpg",
     "res://assets/cg/vol3_pulp_ward_sleepers.jpg",
     "res://assets/cg/vol3_pulp_duck_window.jpg",
@@ -7555,7 +7624,7 @@
     "scene_title": "x. uncle nick"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_ambient_home.png",
+    "res://assets/cg/sleeve_vol3_ambient_home.jpg",
     "res://assets/backgrounds/vol3_brick_wall_halloween_night.jpg",
     "res://assets/art/hero/link_house_magazine_cover.png",
     "res://assets/art/hero/nick_house_ceiling_posters.png",
@@ -7611,7 +7680,7 @@
     "scene_title": "ii. dreams in the key of godhead — a second set of eyes"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pulp_theme.png",
+    "res://assets/cg/sleeve_vol3_pulp_theme.jpg",
     "res://assets/backgrounds/vol3_pink_light_void.jpg",
     "res://assets/cg/vol3_pasadena_street_dawn.jpg",
     "res://assets/cg/vol3_tall_stranger.jpg",
@@ -7652,7 +7721,7 @@
     "scene_title": "iii. safari"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_backyard_night.png",
+    "res://assets/cg/sleeve_vol3_backyard_night.jpg",
     "res://assets/cg/vol3_play_fort_night.jpg",
     "res://assets/cg/vol3_safari_slide.jpg",
     "res://assets/art/hero/tulsa_house_far_hills_night.png",
@@ -7690,7 +7759,7 @@
     "scene_title": "iv. names in neon — four screens"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_eight_track_twang.png",
+    "res://assets/cg/sleeve_vol3_eight_track_twang.jpg",
     "res://assets/cg/vol3_desert_van.jpg",
     "res://assets/cg/vol3_four_screens.jpg",
     "res://assets/backgrounds/vol3_four_screen_room.jpg",
@@ -7745,7 +7814,7 @@
     "scene_title": "iv. names in neon — four screens"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_neon_drift.png",
+    "res://assets/cg/sleeve_vol3_neon_drift.jpg",
     "res://assets/cg/vol3_desert_van.jpg",
     "res://assets/cg/vol3_four_screens.jpg",
     "res://assets/cg/vol3_pigeon_plaza.jpg",
@@ -7783,7 +7852,7 @@
     "scene_title": "iv. names in neon — the coast"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_coast_radio.png",
+    "res://assets/cg/sleeve_vol3_coast_radio.jpg",
     "res://assets/cg/vol3_coast_road.jpg",
     "res://assets/art/hero/vol3_rooms_coast_sea_sky.png",
     "res://assets/backgrounds/vol3_andy_room_day.jpg",
@@ -7831,7 +7900,7 @@
     "scene_title": "vi. stacks — the couch"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_signal_ambient.png",
+    "res://assets/cg/sleeve_vol3_signal_ambient.jpg",
     "res://assets/cg/vol3_couch_carving.jpg",
     "res://assets/art/hero/caltech_dabney_sprite_murals.png",
     "res://assets/art/hero/airport_cabin_andy_notebook__plane_day.png",
@@ -7874,7 +7943,7 @@
     "scene_title": "vi. passengers"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_suburban_hum.png",
+    "res://assets/cg/sleeve_vol3_suburban_hum.jpg",
     "res://assets/backgrounds/vol3_crt_monitor_newsgroup.jpg",
     "res://assets/cg/vol3_gurney_driveway.jpg",
     "res://assets/art/hero/chau_house_steven_window_sideyard.png",
@@ -7932,7 +8001,7 @@
     "scene_title": "chimes"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_radio_static.png",
+    "res://assets/cg/sleeve_vol4_radio_static.jpg",
     "res://assets/backgrounds/vol4_meld_lens_mandala.jpg",
     "res://assets/backgrounds/vol4_xerox_sky.jpg",
     "res://assets/cg/vol4_meld_kaleidoscope_tube.jpg",
@@ -8005,7 +8074,7 @@
     "scene_title": "letters to myself"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_photocopier_drone.png",
+    "res://assets/cg/sleeve_vol4_photocopier_drone.jpg",
     "res://assets/cg/vol4_meld_copier_pink_bar.jpg",
     "res://assets/cg/vol4_meld_drawer_relics.jpg",
     "res://assets/backgrounds/vol4_cold_water.jpg",
@@ -8048,7 +8117,7 @@
     "scene_title": "the kaleidoscope — generation loss"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_city_pulse.png",
+    "res://assets/cg/sleeve_vol4_city_pulse.jpg",
     "res://assets/cg/vol4_meld_facet_xerox_pulp.jpg",
     "res://assets/backgrounds/vol4_alley_dumpster.jpg",
     "res://assets/backgrounds/vol4_fast_food_riot.jpg",
@@ -8091,7 +8160,7 @@
     "scene_title": "the kaleidoscope — the porthole"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_cabin_hum.png",
+    "res://assets/cg/sleeve_vol4_cabin_hum.jpg",
     "res://assets/backgrounds/vol3_meld_time_pod_interior.jpg",
     "res://assets/cg/vol4_meld_facet_porthole.jpg",
     "res://assets/cg/vol4_meld_kaleidoscope_tube.jpg",
@@ -8134,7 +8203,7 @@
     "scene_title": "workinp"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_beach_wind.png",
+    "res://assets/cg/sleeve_vol4_beach_wind.jpg",
     "res://assets/backgrounds/vol4_beach_daycare.jpg",
     "res://assets/backgrounds/vol4_beach_daycare_kitchen.jpg",
     "res://assets/backgrounds/vol4_beach_daycare_red.jpg",
@@ -8217,7 +8286,7 @@
     "scene_title": "index cards"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_xerox_hum.png",
+    "res://assets/cg/sleeve_vol4_xerox_hum.jpg",
     "res://assets/cg/vol4_meld_copier_pink_bar.jpg",
     "res://assets/cg/vol4_meld_drawer_relics.jpg",
     "res://assets/backgrounds/vol4_sister_carrie_notes.jpg",
@@ -8255,7 +8324,7 @@
     "scene_title": "the corkboard"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_por_puesto_night.png",
+    "res://assets/cg/sleeve_vol4_por_puesto_night.jpg",
     "res://assets/cg/vol4_board_string.jpg",
     "res://assets/cg/vol4_route_card.jpg",
     "res://assets/art/hero/writers_desk_clipping_all_over_town.png",
@@ -8311,7 +8380,7 @@
     "scene_title": "Charlie & Caroline — The Bus"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_cc_ambient.png",
+    "res://assets/cg/sleeve_vol4_cc_ambient.jpg",
     "res://assets/backgrounds/vol4_various_locales.jpg",
     "res://assets/cg/vol4_cc_hair_storm.jpg",
     "res://assets/backgrounds/vol4_bus_station_day.jpg",
@@ -8366,7 +8435,7 @@
     "scene_title": "vii. daddy"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_glass_tower.png",
+    "res://assets/cg/sleeve_vol4_glass_tower.jpg",
     "res://assets/backgrounds/vol4_esther_neighborhood.jpg",
     "res://assets/backgrounds/vol4_aria_childhood.jpg",
     "res://assets/art/hero/vol4_story_rooms_shanghai_city_night.png",
@@ -8419,7 +8488,7 @@
     "scene_title": "i. paper cuts and the star key"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_machine_hum.png",
+    "res://assets/cg/sleeve_vol4_machine_hum.jpg",
     "res://assets/backgrounds/vol4_graffiti_alley.jpg",
     "res://assets/backgrounds/vol4_ivy_wall_door.jpg",
     "res://assets/backgrounds/vol4_vacant_lot_dusk.jpg",
@@ -8467,7 +8536,7 @@
     "scene_title": "caltech"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_chiptune_loop.png",
+    "res://assets/cg/sleeve_vol4_chiptune_loop.jpg",
     "res://assets/backgrounds/vol4_crt_adventure.jpg",
     "res://assets/backgrounds/vol4_arcade_cabinet.jpg",
     "res://assets/backgrounds/vol4_caltech_basement.jpg",
@@ -8504,7 +8573,7 @@
     "scene_title": "hit a wall"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_fridge_hum.png",
+    "res://assets/cg/sleeve_vol4_fridge_hum.jpg",
     "res://assets/backgrounds/vol4_retirement_kitchen.jpg",
     "res://assets/vn/plates/chapter_v4_ch06.jpg"
    ],
@@ -8549,7 +8618,7 @@
     "scene_title": "in/flux"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_classroom_hum.png",
+    "res://assets/cg/sleeve_vol4_classroom_hum.jpg",
     "res://assets/art/hero/small_wood_high_class_clock.png",
     "res://assets/backgrounds/vol4_apartment_dawn.jpg",
     "res://assets/backgrounds/vol4_computer_lab.jpg",
@@ -8593,7 +8662,7 @@
     "scene_title": "The Chariot"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_ember_ash_drone.png",
+    "res://assets/cg/sleeve_vol5_ember_ash_drone.jpg",
     "res://assets/vn/plates/chapter_v5_ch07.jpg",
     "res://assets/gallery/antonio.png",
     "res://assets/gallery/jimmy.png",
@@ -8627,7 +8696,7 @@
     "scene_title": "The Empress"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_water_glass_left_full.png",
+    "res://assets/cg/sleeve_vol5_cameo_water_glass_left_full.jpg",
     "res://assets/gallery/dean.png",
     "res://assets/art/hero/diner_folded_note.png"
    ],
@@ -8652,7 +8721,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of Quentin Paul",
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_bandstand_ringback.png",
+    "res://assets/cg/sleeve_vol5_cameo_bandstand_ringback.jpg",
     "res://assets/gallery/quentin_paul.png"
    ],
    "mood": {
@@ -8682,7 +8751,7 @@
     "scene_title": "The Emperor"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_well_runs.png",
+    "res://assets/cg/sleeve_vol5_cameo_well_runs.jpg",
     "res://assets/gallery/sammy.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png"
    ],
@@ -8714,7 +8783,7 @@
     "scene_title": "The Hierophant"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_iron_stair_landing.png",
+    "res://assets/cg/sleeve_vol5_cameo_iron_stair_landing.jpg",
     "res://assets/gallery/antonio.png",
     "res://assets/gallery/dante.png",
     "res://assets/art/hero/new_orleans_apartment_window_1.png",
@@ -8749,7 +8818,7 @@
     "scene_title": "The Emperor"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_circuit_tuesday.png",
+    "res://assets/cg/sleeve_vol5_cameo_circuit_tuesday.jpg",
     "res://assets/gallery/dante.png",
     "res://assets/gallery/father_amato.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
@@ -8783,7 +8852,7 @@
     "scene_title": "The Hierophant"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_pauls_flinch.png",
+    "res://assets/cg/sleeve_vol5_cameo_pauls_flinch.jpg",
     "res://assets/gallery/antonio.png",
     "res://assets/gallery/quentin_paul.png",
     "res://assets/art/hero/new_orleans_apartment_window_1.png",
@@ -8818,7 +8887,7 @@
     "scene_title": "The Sun"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_anya_on_mackenzie_tv.png",
+    "res://assets/cg/sleeve_vol5_cameo_anya_on_mackenzie_tv.jpg",
     "res://assets/gallery/elicia.png",
     "res://assets/gallery/elicia_face.png",
     "res://assets/gallery/mackenzie.png",
@@ -8846,7 +8915,7 @@
    "plays_in_more": 0,
    "heard_in": "the theme of John Frank, Mackenzie",
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_polaroid_morning.png",
+    "res://assets/cg/sleeve_vol5_cameo_polaroid_morning.jpg",
     "res://assets/gallery/johnfrank_face.png",
     "res://assets/gallery/mackenzie.png"
    ],
@@ -8877,7 +8946,7 @@
     "scene_title": "Ch 0 — Model City"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_mailbox_post.png",
+    "res://assets/cg/sleeve_vol5_cameo_mailbox_post.jpg",
     "res://assets/gallery/frasier_face.png",
     "res://assets/gallery/frasiertemple.png",
     "res://assets/art/hero/diner_john_notebook.png"
@@ -8910,7 +8979,7 @@
     "scene_title": "The Emperor"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_dont_say_what_youre_thinking.png",
+    "res://assets/cg/sleeve_vol5_cameo_dont_say_what_youre_thinking.jpg",
     "res://assets/gallery/dante.png",
     "res://assets/gallery/antonio.png",
     "res://assets/art/hero/riverboat_interior_helm_wifephoto.png",
@@ -8944,7 +9013,7 @@
     "scene_title": "Ch 0 — Model City"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_cypress_beam_choice.png",
+    "res://assets/cg/sleeve_vol5_cameo_cypress_beam_choice.jpg",
     "res://assets/gallery/frasier_face.png",
     "res://assets/gallery/frasiertemple.png",
     "res://assets/gallery/antonio.png",
@@ -8978,7 +9047,7 @@
     "scene_title": "The Hierophant"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_cameo_warehouse_phone.png",
+    "res://assets/cg/sleeve_vol5_cameo_warehouse_phone.jpg",
     "res://assets/gallery/antonio.png",
     "res://assets/gallery/johnfrank_face.png",
     "res://assets/art/hero/new_orleans_apartment_window_1.png",
@@ -9021,7 +9090,7 @@
     "scene_title": "Whispers from the Liminal"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_whispers_theme.png",
+    "res://assets/cg/sleeve_vol5_whispers_theme.jpg",
     "res://assets/backgrounds/vol5_prelude_whispers_channel.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -9056,7 +9125,7 @@
     "scene_title": "John. — after work"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_prelude_low_bar.png",
+    "res://assets/cg/sleeve_vol5_prelude_low_bar.jpg",
     "res://assets/backgrounds/vol5_prelude_low_bar.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -9091,7 +9160,7 @@
     "scene_title": "John. — the dinner rush"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_prelude_dinner_rush.png",
+    "res://assets/cg/sleeve_vol5_prelude_dinner_rush.jpg",
     "res://assets/backgrounds/vol5_prelude_restaurant_floor.jpg",
     "res://assets/backgrounds/vol5_prelude_waiter_pen.jpg",
     "res://assets/backgrounds/vol5_prelude_steamship_gallery.jpg",
@@ -9133,7 +9202,7 @@
     "scene_title": "Title Page"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_crossroads_cards.png",
+    "res://assets/cg/sleeve_vol1_pd_crossroads_cards.jpg",
     "res://assets/cg/vol1_plate_three_figures.jpg",
     "res://assets/vn/plates/chapter_v1_ch00.jpg",
     "res://assets/vn/plates/chapter_v1_ch18.jpg"
@@ -9174,7 +9243,7 @@
     "scene_title": "Act One — The Sitting Hour"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_sitting_hour.png",
+    "res://assets/cg/sleeve_vol1_pd_sitting_hour.jpg",
     "res://assets/art/hero/faust_apartment_canvas_1.png",
     "res://assets/art/hero/faust_apartment_canvas_2.png",
     "res://assets/art/hero/faust_apartment_canvas_3.png",
@@ -9212,7 +9281,7 @@
     "scene_title": "Act Two — Wear My Ink"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_wear_my_ink.png",
+    "res://assets/cg/sleeve_vol1_pd_wear_my_ink.jpg",
     "res://assets/cg/vol1_joan_painted_back.jpg",
     "res://assets/backgrounds/vol1_faust_apartment_day.jpg",
     "res://assets/vn/plates/chapter_v1_ch07.jpg"
@@ -9253,7 +9322,7 @@
     "scene_title": "Act One — The Drugstore"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_drugstore.png",
+    "res://assets/cg/sleeve_vol1_pd_drugstore.jpg",
     "res://assets/vn/plates/chapter_v1_ch02.jpg"
    ],
    "mood": {
@@ -9292,7 +9361,7 @@
     "scene_title": "Act One — Black Lodge"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_black_lodge.png",
+    "res://assets/cg/sleeve_vol1_pd_black_lodge.jpg",
     "res://assets/vn/plates/chapter_v1_ch03.jpg"
    ],
    "mood": {
@@ -9331,7 +9400,7 @@
     "scene_title": "Act Two — The Proposition"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_proposition.png",
+    "res://assets/cg/sleeve_vol1_pd_proposition.jpg",
     "res://assets/backgrounds/vol1_jacob_house_ext_day.jpg",
     "res://assets/backgrounds/vol1_wagner_house_ext_day.jpg",
     "res://assets/backgrounds/vol1_office_day.jpg",
@@ -9374,7 +9443,7 @@
     "scene_title": "Act Two — Lifelines"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_lifelines.png",
+    "res://assets/cg/sleeve_vol1_pd_lifelines.jpg",
     "res://assets/backgrounds/vol1_dream_bar.jpg",
     "res://assets/backgrounds/vol1_club_office_night.jpg",
     "res://assets/vn/plates/chapter_v1_ch04.jpg",
@@ -9411,7 +9480,7 @@
     "scene_title": "Briar Falls — leaving"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_pd_leaving_briar_falls.png",
+    "res://assets/cg/sleeve_vol2_pd_leaving_briar_falls.jpg",
     "res://assets/vn/plates/chapter_v2_ch01.jpg"
    ],
    "mood": {
@@ -9445,7 +9514,7 @@
     "scene_title": "x. The Spawning Grounds — Frank"
    },
    "art": [
-    "res://assets/art/sleeves/vol2_pd_frank.png",
+    "res://assets/cg/sleeve_vol2_pd_frank.jpg",
     "res://assets/backgrounds/vol2_reading_lamp_night.jpg",
     "res://assets/backgrounds/vol2_pier_crabbing.jpg",
     "res://assets/backgrounds/vol2_country_road_night.jpg",
@@ -9477,7 +9546,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol2_pd_drift_wood.png",
+    "res://assets/cg/sleeve_vol2_pd_drift_wood.jpg",
     "res://assets/backgrounds/vol2_small_wood_scrapbook.jpg",
     "res://assets/cg/vol2_driftwood_00_masthead.jpg",
     "res://assets/cg/vol2_driftwood_01_the_vending_machine.jpg",
@@ -9509,7 +9578,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol2_pd_small_mercy.png",
+    "res://assets/cg/sleeve_vol2_pd_small_mercy.jpg",
     "res://assets/cg/vol2_plate_small_wood.jpg",
     "res://assets/vn/plates/chapter_v2_ch13.jpg"
    ],
@@ -9554,7 +9623,7 @@
     "scene_title": "v. non-stop flights"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_southbound.png",
+    "res://assets/cg/sleeve_vol3_pd_southbound.jpg",
     "res://assets/art/hero/airport_cabin_night_window__plane_night.png",
     "res://assets/backgrounds/vol3_oregon_apartment_night.jpg",
     "res://assets/backgrounds/vol3_lax_terminal_night.jpg",
@@ -9592,7 +9661,7 @@
     "scene_title": "v. non-stop flights"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_yellow_card.png",
+    "res://assets/cg/sleeve_vol3_pd_yellow_card.jpg",
     "res://assets/backgrounds/vol3_hospital_catwalk_night.jpg",
     "res://assets/backgrounds/vol3_clinic_waiting_room.jpg",
     "res://assets/backgrounds/vol3_hospital_room_window_night.jpg",
@@ -9635,7 +9704,7 @@
     "scene_title": "vi. stacks"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_dabney_afternoon.png",
+    "res://assets/cg/sleeve_vol3_pd_dabney_afternoon.jpg",
     "res://assets/art/hero/caltech_dabney_birth_of_god_mural__dabney_courtyard__dabney_side_yard.png",
     "res://assets/art/hero/caltech_dabney_contra_sketch.png",
     "res://assets/art/hero/caltech_dabney_spencer_photo_two_girls.png",
@@ -9678,7 +9747,7 @@
     "scene_title": "vi. stacks"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_caltech_night.png",
+    "res://assets/cg/sleeve_vol3_pd_caltech_night.jpg",
     "res://assets/art/hero/caltech_dabney_tunnel_graffiti__caltech_tunnels.png",
     "res://assets/art/hero/sleep_lab_poster_altered_states.png",
     "res://assets/art/hero/sleep_lab_poster_lost_highway.png",
@@ -9716,7 +9785,7 @@
     "scene_title": "v. emulsion"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_red_dust.png",
+    "res://assets/cg/sleeve_vol3_pd_red_dust.jpg",
     "res://assets/backgrounds/vol3_dust_storm_highway.jpg",
     "res://assets/backgrounds/vol3_desert_motel_dusk.jpg",
     "res://assets/backgrounds/vol3_motel_pool_dusk.jpg",
@@ -9748,7 +9817,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol3_pd_bay_seven.png",
+    "res://assets/cg/sleeve_vol3_pd_bay_seven.jpg",
     "res://assets/vn/plates/chapter_v3_ch20.jpg"
    ],
    "mood": {
@@ -9812,7 +9881,7 @@
     "scene_title": "retinal burn"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_drawer_pitches.png",
+    "res://assets/cg/sleeve_vol4_pd_drawer_pitches.jpg",
     "res://assets/cg/vol4_oneironautics_prospectus.jpg",
     "res://assets/cg/vol4_komodo_dawn_slate.jpg",
     "res://assets/backgrounds/vol4_drawer_open.jpg",
@@ -9859,7 +9928,7 @@
     "scene_title": "Iris"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_drawer_stories.png",
+    "res://assets/cg/sleeve_vol4_pd_drawer_stories.jpg",
     "res://assets/backgrounds/vol4_drawer_open.jpg",
     "res://assets/vn/plates/chapter_v4_ch01.jpg"
    ],
@@ -9934,7 +10003,7 @@
     "scene_title": "Modern Drunkard"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_verse.png",
+    "res://assets/cg/sleeve_vol4_pd_verse.jpg",
     "res://assets/backgrounds/vol4_desk_night.jpg",
     "res://assets/vn/plates/chapter_v4_ch03.jpg"
    ],
@@ -9979,7 +10048,7 @@
     "scene_title": "Retinal Burn (darkroom) (first)"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_darkroom.png",
+    "res://assets/cg/sleeve_vol4_pd_darkroom.jpg",
     "res://assets/backgrounds/vol4_desk_night.jpg",
     "res://assets/vn/plates/chapter_v4_ch03.jpg"
    ],
@@ -10034,7 +10103,7 @@
     "scene_title": "scraps"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_posts.png",
+    "res://assets/cg/sleeve_vol4_pd_posts.jpg",
     "res://assets/backgrounds/vol4_desk_night.jpg",
     "res://assets/vn/plates/chapter_v4_ch02.jpg"
    ],
@@ -10079,7 +10148,7 @@
     "scene_title": "stained glass"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_crackle_and_static.png",
+    "res://assets/cg/sleeve_vol4_pd_crackle_and_static.jpg",
     "res://assets/art/hero/writers_desk_clipping_turned_in.png",
     "res://assets/art/hero/writers_desk_clipping_weep_post.png",
     "res://assets/backgrounds/vol4_desk_night.jpg",
@@ -10116,7 +10185,7 @@
     "scene_title": "weep (FOR THE FUTURE!)"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_weep_issue_six.png",
+    "res://assets/cg/sleeve_vol4_pd_weep_issue_six.jpg",
     "res://assets/art/hero/writers_desk_clipping_zine_page.png",
     "res://assets/backgrounds/vol4_desk_night.jpg",
     "res://assets/cg/vol4_zine_weep_p309.jpg",
@@ -10148,7 +10217,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "art": [
-    "res://assets/art/sleeves/vol4_pd_casper_wall.png",
+    "res://assets/cg/sleeve_vol4_pd_casper_wall.jpg",
     "res://assets/vn/plates/chapter_v4_ch11.jpg"
    ],
    "mood": {
@@ -10192,7 +10261,7 @@
     "scene_title": "Whispers from the Liminal — ep. 16 · ravensway"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_very_bad_idea.png",
+    "res://assets/cg/sleeve_vol5_pd_very_bad_idea.jpg",
     "res://assets/backgrounds/vol5_prelude_ep01_umbra.jpg",
     "res://assets/backgrounds/vol5_prelude_ep15_lynchs_peak.jpg",
     "res://assets/backgrounds/vol5_prelude_ep19_ravensway.jpg",
@@ -10229,7 +10298,7 @@
     "scene_title": "Whispers from the Liminal — ep. 2 · In/Flux"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_in_flux.png",
+    "res://assets/cg/sleeve_vol5_pd_in_flux.jpg",
     "res://assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -10274,7 +10343,7 @@
     "scene_title": "Whispers from the Liminal — ep. 3 · Iris · title screen"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_iris.png",
+    "res://assets/cg/sleeve_vol5_pd_iris.jpg",
     "res://assets/backgrounds/vol5_prelude_ep04_iris_title.jpg",
     "res://assets/backgrounds/vol5_prelude_ep05_iris.jpg",
     "res://assets/backgrounds/vol5_prelude_ep06_old_woman.jpg",
@@ -10311,7 +10380,7 @@
     "scene_title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_backyard_dogs.png",
+    "res://assets/cg/sleeve_vol5_pd_backyard_dogs.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10352,7 +10421,7 @@
     "scene_title": "Whispers from the Liminal — ep. 7 · The Autumn Crop"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_autumn_crop.png",
+    "res://assets/cg/sleeve_vol5_pd_autumn_crop.jpg",
     "res://assets/backgrounds/vol5_prelude_ep08_autumn_crop.jpg",
     "res://assets/backgrounds/vol5_prelude_ep18_sigsbees_deep.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10393,7 +10462,7 @@
     "scene_title": "Whispers from the Liminal — ep. 8 · the sound of the silence of"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_still_here.png",
+    "res://assets/cg/sleeve_vol5_pd_still_here.jpg",
     "res://assets/backgrounds/vol5_prelude_ep10_sound_of_silence.jpg",
     "res://assets/backgrounds/vol5_prelude_ep22_hanged_man.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10434,7 +10503,7 @@
     "scene_title": "Whispers from the Liminal — ep. 9 · writ fer rain"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_writ_fer_rain.png",
+    "res://assets/cg/sleeve_vol5_pd_writ_fer_rain.jpg",
     "res://assets/backgrounds/vol5_prelude_ep11_writ_fer_rain.jpg",
     "res://assets/backgrounds/vol5_prelude_ep12_pour_1.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10475,7 +10544,7 @@
     "scene_title": "Whispers from the Liminal — ep. 11 · paper cuts & the star key"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_visitation.png",
+    "res://assets/cg/sleeve_vol5_pd_visitation.jpg",
     "res://assets/backgrounds/vol5_prelude_ep13_paper_cuts.jpg",
     "res://assets/backgrounds/vol5_prelude_ep23_waking.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10511,7 +10580,7 @@
     "scene_title": "Whispers from the Liminal — ep. 12 · Land of Milk & Honey"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_milk_and_honey.png",
+    "res://assets/cg/sleeve_vol5_pd_milk_and_honey.jpg",
     "res://assets/backgrounds/vol5_prelude_ep14_milk_and_honey.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -10551,7 +10620,7 @@
     "scene_title": "Whispers from the Liminal — ep. 18 · a field guide, left on a park bench"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_one_hundred_places.png",
+    "res://assets/cg/sleeve_vol5_pd_one_hundred_places.jpg",
     "res://assets/backgrounds/vol5_prelude_ep17_one_hundred_places.jpg",
     "res://assets/backgrounds/vol5_prelude_ep21_field_guide.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
@@ -10587,7 +10656,7 @@
     "scene_title": "Whispers from the Liminal — ep. 17 · Sisters Wyrd"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_sisters_wyrd.png",
+    "res://assets/cg/sleeve_vol5_pd_sisters_wyrd.jpg",
     "res://assets/backgrounds/vol5_prelude_ep20_sisters_wyrd.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -10627,7 +10696,7 @@
     "scene_title": "Act Two — The Proposition"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_trap_afternoon.png",
+    "res://assets/cg/sleeve_vol1_pd_trap_afternoon.jpg",
     "res://assets/backgrounds/vol1_jacob_house_ext_day.jpg",
     "res://assets/backgrounds/vol1_wagner_house_ext_day.jpg",
     "res://assets/backgrounds/vol1_office_day.jpg",
@@ -10665,7 +10734,7 @@
     "scene_title": "Act Two — Wear My Ink"
    },
    "art": [
-    "res://assets/art/sleeves/vol1_pd_joan_dressing.png",
+    "res://assets/cg/sleeve_vol1_pd_joan_dressing.jpg",
     "res://assets/cg/vol1_joan_painted_back.jpg",
     "res://assets/backgrounds/vol1_faust_apartment_day.jpg",
     "res://assets/vn/plates/chapter_v1_ch07.jpg"
@@ -10701,7 +10770,7 @@
     "scene_title": "v. non-stop flights"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_long_goodbye.png",
+    "res://assets/cg/sleeve_vol3_pd_long_goodbye.jpg",
     "res://assets/art/hero/airport_cabin_night_window__plane_night.png",
     "res://assets/backgrounds/vol3_saab_highway_dusk.jpg",
     "res://assets/backgrounds/vol3_plane_cabin_night.jpg",
@@ -10739,7 +10808,7 @@
     "scene_title": "vii. backward jaunt"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_carrier_wave.png",
+    "res://assets/cg/sleeve_vol3_pd_carrier_wave.jpg",
     "res://assets/backgrounds/vol3_caltech_bare_room.jpg",
     "res://assets/backgrounds/vol3_caltech_hallway_1945.jpg",
     "res://assets/backgrounds/vol3_clinic_1945.jpg",
@@ -10781,7 +10850,7 @@
     "scene_title": "viii. notes from the underground"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_dance_band_ghosts.png",
+    "res://assets/cg/sleeve_vol3_pd_dance_band_ghosts.jpg",
     "res://assets/backgrounds/vol3_mojave_desert_1945.jpg",
     "res://assets/cg/vol3_ron_typewriter_page.jpg",
     "res://assets/art/hero/pasadena_1945_hollywood_far_n.png",
@@ -10824,7 +10893,7 @@
     "scene_title": "ix. acceptable losses"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_lake_house.png",
+    "res://assets/cg/sleeve_vol3_pd_lake_house.jpg",
     "res://assets/art/hero/vol3_rooms_pizza_steamed_window.png",
     "res://assets/art/hero/lake_house_far_shore.png",
     "res://assets/art/hero/lake_house_poster_pudge.png",
@@ -10862,7 +10931,7 @@
     "scene_title": "x. uncle nick"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_nick_echo.png",
+    "res://assets/cg/sleeve_vol3_pd_nick_echo.jpg",
     "res://assets/art/hero/link_house_magazine_cover.png",
     "res://assets/art/hero/nick_house_comic_first_page__nick_print_shop.png",
     "res://assets/art/hero/nick_house_comic_last_page__nick_print_shop.png",
@@ -10900,7 +10969,7 @@
     "scene_title": "ii. dreams in the key of godhead — a second set of eyes"
    },
    "art": [
-    "res://assets/art/sleeves/vol3_pd_earthman_drafts.png",
+    "res://assets/cg/sleeve_vol3_pd_earthman_drafts.jpg",
     "res://assets/backgrounds/vol3_parsonage_ron_room_day.jpg",
     "res://assets/vn/plates/chapter_v3_ch02.jpg"
    ],
@@ -10945,7 +11014,7 @@
     "scene_title": "in/flux"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_daily_dozen.png",
+    "res://assets/cg/sleeve_vol4_pd_daily_dozen.jpg",
     "res://assets/art/hero/small_wood_high_class_clock.png",
     "res://assets/backgrounds/vol4_apartment_dawn.jpg",
     "res://assets/backgrounds/vol4_computer_lab.jpg",
@@ -10983,7 +11052,7 @@
     "scene_title": "workinp"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_beach_cove.png",
+    "res://assets/cg/sleeve_vol4_pd_beach_cove.jpg",
     "res://assets/backgrounds/vol4_beach_daycare.jpg",
     "res://assets/backgrounds/vol4_beach_daycare_kitchen.jpg",
     "res://assets/backgrounds/vol4_beach_daycare_red.jpg",
@@ -11021,7 +11090,7 @@
     "scene_title": "weep (FOR THE FUTURE!)"
    },
    "art": [
-    "res://assets/art/sleeves/vol4_pd_coming_days.png",
+    "res://assets/cg/sleeve_vol4_pd_coming_days.jpg",
     "res://assets/art/hero/writers_desk_clipping_zine_page.png",
     "res://assets/backgrounds/vol4_desk_night.jpg",
     "res://assets/cg/vol4_zine_weep_p309.jpg",
@@ -11059,7 +11128,7 @@
     "scene_title": "Whispers from the Liminal — ep. 2 · In/Flux"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_in_flux_hallway.png",
+    "res://assets/cg/sleeve_vol5_pd_in_flux_hallway.jpg",
     "res://assets/backgrounds/vol5_prelude_ep02_in_flux.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"
    ],
@@ -11094,7 +11163,7 @@
     "scene_title": "Whispers from the Liminal — ep. 6 · the backyard dogs"
    },
    "art": [
-    "res://assets/art/sleeves/vol5_pd_porch_lounge.png",
+    "res://assets/cg/sleeve_vol5_pd_porch_lounge.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_airport_hotel.jpg",
     "res://assets/backgrounds/vol5_prelude_ep07_backyard_dogs.jpg",
     "res://assets/vn/plates/chapter_v5_ch_prologue.jpg"

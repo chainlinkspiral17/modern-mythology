@@ -16,7 +16,8 @@ Everything here is READ from files that already hold it; nothing is invented:
     each track, so "PLAYS IN" is the game's truth, not a wish list;
   - the scenes (resources/scenes/vol*/): one line OF THE TEXT from a scene the track
     plays in — verbatim, cleaned of directives (CANON = THE TEXT);
-  - a sleeve made for the track (assets/art/sleeves/<catalog id>.png) if there is one;
+  - a sleeve made for the track (assets/cg/sleeve_<catalog id>.jpg, the roster's
+    `sleeve_<id>` entries) if there is one;
     then the Hero Studio roster (tools/meshy_roster.json): pictures whose canon lines
     come from those scenes (signs and screens last), then the scenes' own 2D
     backgrounds / CGs, then the chapter plate, then a theme's face or a gauntlet
@@ -357,9 +358,14 @@ def build():
         def add(path):
             if path and path not in art and len(art) < ART_MAX:
                 art.append(path)
-        # a sleeve made FOR the track wins (assets/art/sleeves/<id>.png — the
-        # user's to make; none exist yet), then the pictures of its scenes
-        add("res://assets/art/sleeves/%s.png" % tid)
+        # a sleeve made FOR the track wins (assets/cg/sleeve_<id>.jpg: the Hero
+        # Studio roster's `sleeve_<id>` entries — the user's to generate),
+        # then the pictures of its scenes
+        add("res://assets/cg/sleeve_%s.jpg" % tid)
+        if str(t.get("section", "")).upper().startswith("SLOWSTICK"):
+            # one sleeve for a slowstick's whole bank (roster `sleeve_stick_<stick>`)
+            stick = re.sub(r"[^a-z0-9]+", "_", str(t["section"]).lower().replace("slowstick · ", "")).strip("_")
+            add("res://assets/cg/sleeve_stick_%s.jpg" % stick)
         ranked = []
         for i, sid in enumerate(sids[:PLAYS_IN_MAX]):
             for rank, path in art_idx.get(sid, []):

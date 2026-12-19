@@ -141,7 +141,10 @@
     "scene2d_cg": "This is a CG — one held moment of the story, framed like a film still on the subject the description names; figures appear only as the description gives them.",
     "plate": "The illustrated TITLE PAGE of one chapter of a literary visual novel set in {setting}: {name}. A single 16:9 picture, straight on, edge to edge: the chapter's lettering set large and clean in the middle third, in a typeface that suits the volume, and around and behind it a painted scene made from the imagery the description quotes, composed as one picture so the words stay readable. Painted realism at full modern resolution, real light and materials, the volume's palette; never a retro or pixel-art look, no scanlines, no CRT curve.",
     "plate_short": "Illustrated 16:9 chapter title page: {name}. The lettering large and clean in the middle; the chapter's imagery painted around it; modern painted realism.",
-    "subject_places": "This picture shows the PLACE and its OBJECTS only: no people anywhere in it — no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there."
+    "subject_places": "This picture shows the PLACE and its OBJECTS only: no people anywhere in it — no figures, faces, hands, bodies or silhouettes, near or far. The story's people are drawn elsewhere and must not appear here; let the things they left (a mug on a rail, a coat on a hook, a door standing open) say who was there.",
+    "sleeve": "A square 1:1 RECORD SLEEVE painting for {name}, a piece of music from a literary visual novel set in {setting}. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.",
+    "sleeve_short": "Square 1:1 record-sleeve painting for {name}: the music's mood from its place and things; modern painted realism; no lettering, title or logos anywhere.",
+    "scene2d_sleeve": "This is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there."
   },
   "entries": [
     {
@@ -65939,6 +65942,1570 @@
           "glow": 0.7
         }
       ]
+    },
+    {
+      "slug": "sleeve_credits_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Credits — Modern Mythology",
+      "file": "cg/sleeve_credits_theme.jpg",
+      "vol": [
+        0
+      ],
+      "keys": [
+        "sleeve_credits_theme"
+      ],
+      "tag": "music sleeve · Credits — Modern Mythology · the title menu",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "End-of-volume credits theme. The first pad of title_theme returning slower, lower, resolved. Heard: the title menu. Light and colour: violet dusk, dim and still.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_credits_theme.jpg, which the player shows first.",
+      "prompt_name": "“Credits — Modern Mythology”"
+    },
+    {
+      "slug": "sleeve_title_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Modern Mythology",
+      "file": "cg/sleeve_title_theme.jpg",
+      "vol": [
+        0
+      ],
+      "keys": [
+        "sleeve_title_theme"
+      ],
+      "tag": "music sleeve · Modern Mythology · the title menu",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The theme that plays at the beginning of everything. Heard: the title menu. Light and colour: violet dusk, dim and still.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_title_theme.jpg, which the player shows first.",
+      "prompt_name": "“Modern Mythology”"
+    },
+    {
+      "slug": "sleeve_vol1_milestone_choice",
+      "kind": "scene2d",
+      "name": "Sleeve · The Choice (resolved)",
+      "file": "cg/sleeve_vol1_milestone_choice.jpg",
+      "vol": [
+        1
+      ],
+      "keys": [
+        "sleeve_vol1_milestone_choice"
+      ],
+      "tag": "music sleeve · The Choice (resolved)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released when Vol 1's central choice is committed. A held breath finally let out. Light and colour: sodium-orange streetlight at night.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol1_milestone_choice.jpg, which the player shows first.",
+      "prompt_name": "“The Choice (resolved)”"
+    },
+    {
+      "slug": "sleeve_vol1_painting",
+      "kind": "scene2d",
+      "name": "Sleeve · The Painting",
+      "file": "cg/sleeve_vol1_painting.jpg",
+      "vol": [
+        1
+      ],
+      "keys": [
+        "sleeve_vol1_painting"
+      ],
+      "tag": "music sleeve · The Painting",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A slow oil-tone pad. The painting that knows you saw it. Light and colour: sodium-orange streetlight at night.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol1_painting.jpg, which the player shows first.",
+      "prompt_name": "“The Painting”"
+    },
+    {
+      "slug": "sleeve_vol1_pharmacy",
+      "kind": "scene2d",
+      "name": "Sleeve · The Pharmacy Mirror",
+      "file": "cg/sleeve_vol1_pharmacy.jpg",
+      "vol": [
+        1
+      ],
+      "keys": [
+        "sleeve_vol1_pharmacy"
+      ],
+      "tag": "music sleeve · The Pharmacy Mirror",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Pharmacy fluorescent buzz. The mirror that doesn't quite reflect right. Light and colour: sodium-orange streetlight at night.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol1_pharmacy.jpg, which the player shows first.",
+      "prompt_name": "“The Pharmacy Mirror”"
+    },
+    {
+      "slug": "sleeve_vol1_sharp_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Sharp",
+      "file": "cg/sleeve_vol1_sharp_theme.jpg",
+      "vol": [
+        1
+      ],
+      "keys": [
+        "sleeve_vol1_sharp_theme"
+      ],
+      "tag": "music sleeve · Sharp · the theme of Sharp",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Low bass swell, basement amp buzz. Sharp's signature, played whenever Sharp shows up. Heard: the theme of Sharp. Light and colour: sodium-orange streetlight at night.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol1_sharp_theme.jpg, which the player shows first.",
+      "prompt_name": "“Sharp”"
+    },
+    {
+      "slug": "sleeve_vol1_title",
+      "kind": "scene2d",
+      "name": "Sleeve · Crossroads · Title",
+      "file": "cg/sleeve_vol1_title.jpg",
+      "vol": [
+        1
+      ],
+      "keys": [
+        "sleeve_vol1_title"
+      ],
+      "tag": "music sleeve · Crossroads · Title",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Volume 1 title card. Warm pad + radio hush. The full deck has not yet been dealt. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol1_title.jpg, which the player shows first.",
+      "prompt_name": "“Crossroads · Title”"
+    },
+    {
+      "slug": "sleeve_vol2_briar_falls_night",
+      "kind": "scene2d",
+      "name": "Sleeve · Briar Falls · After Dark",
+      "file": "cg/sleeve_vol2_briar_falls_night.jpg",
+      "vol": [
+        2
+      ],
+      "keys": [
+        "sleeve_vol2_briar_falls_night"
+      ],
+      "tag": "music sleeve · Briar Falls · After Dark",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Pine-wind drone, owl on a far ridge. Late at Briar Falls. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol2_briar_falls_night.jpg, which the player shows first.",
+      "prompt_name": "“Briar Falls · After Dark”"
+    },
+    {
+      "slug": "sleeve_vol2_graveyard_solo",
+      "kind": "scene2d",
+      "name": "Sleeve · The Graveyard",
+      "file": "cg/sleeve_vol2_graveyard_solo.jpg",
+      "vol": [
+        2
+      ],
+      "keys": [
+        "sleeve_vol2_graveyard_solo"
+      ],
+      "tag": "music sleeve · The Graveyard",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A single low pad, no field-recording layer. The quietest track in Vol 2. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol2_graveyard_solo.jpg, which the player shows first.",
+      "prompt_name": "“The Graveyard”"
+    },
+    {
+      "slug": "sleeve_vol2_milestone_seagash",
+      "kind": "scene2d",
+      "name": "Sleeve · Seagash, Closed",
+      "file": "cg/sleeve_vol2_milestone_seagash.jpg",
+      "vol": [
+        2
+      ],
+      "keys": [
+        "sleeve_vol2_milestone_seagash"
+      ],
+      "tag": "music sleeve · Seagash, Closed",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released when the Seagash mystery's last interlude resolves. Light and colour: violet dusk, dim and still.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol2_milestone_seagash.jpg, which the player shows first.",
+      "prompt_name": "“Seagash, Closed”"
+    },
+    {
+      "slug": "sleeve_vol3_call_drop",
+      "kind": "scene2d",
+      "name": "Sleeve · The Call Drops",
+      "file": "cg/sleeve_vol3_call_drop.jpg",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "sleeve_vol3_call_drop"
+      ],
+      "tag": "music sleeve · The Call Drops · the theme of Antonio",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Antonio mid-sentence, the line going hollow. A single note holding for too long. Heard: the theme of Antonio. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol3_call_drop.jpg, which the player shows first.",
+      "prompt_name": "“The Call Drops”"
+    },
+    {
+      "slug": "sleeve_vol3_milestone_choice",
+      "kind": "scene2d",
+      "name": "Sleeve · Decompression",
+      "file": "cg/sleeve_vol3_milestone_choice.jpg",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "sleeve_vol3_milestone_choice"
+      ],
+      "tag": "music sleeve · Decompression",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released when Vol 3's choice resolves. The pressure equalizes. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol3_milestone_choice.jpg, which the player shows first.",
+      "prompt_name": "“Decompression”"
+    },
+    {
+      "slug": "sleeve_vol3_tobor_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Tobor",
+      "file": "cg/sleeve_vol3_tobor_theme.jpg",
+      "vol": [
+        3
+      ],
+      "keys": [
+        "sleeve_vol3_tobor_theme"
+      ],
+      "tag": "music sleeve · Tobor · the theme of Tobor",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Metallic resonator + held vacuum hum. The robot's signature. Heard: the theme of Tobor. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol3_tobor_theme.jpg, which the player shows first.",
+      "prompt_name": "“Tobor”"
+    },
+    {
+      "slug": "sleeve_vol4_ambient",
+      "kind": "scene2d",
+      "name": "Sleeve · Five AM at the Desk",
+      "file": "cg/sleeve_vol4_ambient.jpg",
+      "vol": [
+        4
+      ],
+      "keys": [
+        "sleeve_vol4_ambient"
+      ],
+      "tag": "music sleeve · Five AM at the Desk · the theme of  Narrator",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Vol 4 bed · the back-matter desk at dawn. Copier cooling, red string on cork, the city not up yet. Heard: the theme of  Narrator. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol4_ambient.jpg, which the player shows first.",
+      "prompt_name": "“Five AM at the Desk”"
+    },
+    {
+      "slug": "sleeve_vol4_milestone_standoff",
+      "kind": "scene2d",
+      "name": "Sleeve · The Standoff (resolved)",
+      "file": "cg/sleeve_vol4_milestone_standoff.jpg",
+      "vol": [
+        4
+      ],
+      "keys": [
+        "sleeve_vol4_milestone_standoff"
+      ],
+      "tag": "music sleeve · The Standoff (resolved)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released when the Vol 4 standoff resolves. The room finally lets you sit down. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol4_milestone_standoff.jpg, which the player shows first.",
+      "prompt_name": "“The Standoff (resolved)”"
+    },
+    {
+      "slug": "sleeve_vol5_anya_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Anya · The Recording",
+      "file": "cg/sleeve_vol5_anya_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_anya_theme"
+      ],
+      "tag": "music sleeve · Anya · The Recording · the theme of Anya Recording",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Found-tape hiss + an almost-melody just under the noise floor. Anya's signature. Heard: the theme of Anya Recording. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_anya_theme.jpg, which the player shows first.",
+      "prompt_name": "“Anya · The Recording”"
+    },
+    {
+      "slug": "sleeve_vol5_bbs_caller_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Sysop · ember.ash.rest.bbs",
+      "file": "cg/sleeve_vol5_bbs_caller_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_bbs_caller_theme"
+      ],
+      "tag": "music sleeve · Sysop · ember.ash.rest.bbs · the theme of Bbs Caller",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Modem handshake + low fluorescent buzz. Heard: the theme of Bbs Caller. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_bbs_caller_theme.jpg, which the player shows first.",
+      "prompt_name": "“Sysop · ember.ash.rest.bbs”"
+    },
+    {
+      "slug": "sleeve_vol5_bus_kid_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Bus Kid",
+      "file": "cg/sleeve_vol5_bus_kid_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_bus_kid_theme"
+      ],
+      "tag": "music sleeve · The Bus Kid · the theme of Bus Kid",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A bright wood-block tap + a smile of brass. The helper's signature. Heard: the theme of Bus Kid. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_bus_kid_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Bus Kid”"
+    },
+    {
+      "slug": "sleeve_vol5_gauntlet_loss",
+      "kind": "scene2d",
+      "name": "Sleeve · Twenty-Four Hours (reversed)",
+      "file": "cg/sleeve_vol5_gauntlet_loss.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_gauntlet_loss"
+      ],
+      "tag": "music sleeve · Twenty-Four Hours (reversed) · Released the first time you lose any Tarot Gauntlet scenario",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released the first time you lose any Tarot Gauntlet scenario. Heard: Released the first time you lose any Tarot Gauntlet scenario. Light and colour: violet dusk, dim and still.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_gauntlet_loss.jpg, which the player shows first.",
+      "prompt_name": "“Twenty-Four Hours (reversed)”"
+    },
+    {
+      "slug": "sleeve_vol5_gauntlet_win",
+      "kind": "scene2d",
+      "name": "Sleeve · The Leap (won)",
+      "file": "cg/sleeve_vol5_gauntlet_win.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_gauntlet_win"
+      ],
+      "tag": "music sleeve · The Leap (won) · Released the first time you win any Tarot Gauntlet scenario",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released the first time you win any Tarot Gauntlet scenario. Heard: Released the first time you win any Tarot Gauntlet scenario. Light and colour: violet dusk, dim and still.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_gauntlet_win.jpg, which the player shows first.",
+      "prompt_name": "“The Leap (won)”"
+    },
+    {
+      "slug": "sleeve_vol5_line_cook_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Line Cook",
+      "file": "cg/sleeve_vol5_line_cook_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_line_cook_theme"
+      ],
+      "tag": "music sleeve · The Line Cook · the theme of Line Cook",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Heat-vent hum + a single brass bell strike at the start. The cook's signature. Heard: the theme of Line Cook. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_line_cook_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Line Cook”"
+    },
+    {
+      "slug": "sleeve_vol5_maya_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Maya · The Trick",
+      "file": "cg/sleeve_vol5_maya_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_maya_theme"
+      ],
+      "tag": "music sleeve · Maya · The Trick · the theme of Maya Kid",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Music-box loop, ten seconds long, slightly varied each pass. Heard: the theme of Maya Kid. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_maya_theme.jpg, which the player shows first.",
+      "prompt_name": "“Maya · The Trick”"
+    },
+    {
+      "slug": "sleeve_vol5_milestone_bindle",
+      "kind": "scene2d",
+      "name": "Sleeve · The Bindle",
+      "file": "cg/sleeve_vol5_milestone_bindle.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_milestone_bindle"
+      ],
+      "tag": "music sleeve · The Bindle · Released the first time you successfully assemble the Bindle in THE LEAP",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released the first time you successfully assemble the Bindle in THE LEAP. Heard: Released the first time you successfully assemble the Bindle in THE LEAP. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_milestone_bindle.jpg, which the player shows first.",
+      "prompt_name": "“The Bindle”"
+    },
+    {
+      "slug": "sleeve_vol5_noon_room_room",
+      "kind": "scene2d",
+      "name": "Sleeve · Noon Room Room",
+      "file": "cg/sleeve_vol5_noon_room_room.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_noon_room_room"
+      ],
+      "tag": "music sleeve · Noon Room Room · Tarot Gauntlet · Lunch Service jukebox B-side",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Tarot Gauntlet · Lunch Service jukebox B-side. Lake Charles accordion, brass-mic'd dance-floor sound. Heard: Tarot Gauntlet · Lunch Service jukebox B-side. Light and colour: sodium-orange streetlight at night.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_noon_room_room.jpg, which the player shows first.",
+      "prompt_name": "“Noon Room Room”"
+    },
+    {
+      "slug": "sleeve_vol5_birdwatcher_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Bird-Watcher",
+      "file": "cg/sleeve_vol5_birdwatcher_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_birdwatcher_theme"
+      ],
+      "tag": "music sleeve · The Bird-Watcher · the theme of The Birdwatcher",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Chair creak + binocular-strap rustle + a slow patient exhale. The watcher's signature. Heard: the theme of The Birdwatcher. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_birdwatcher_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Bird-Watcher”"
+    },
+    {
+      "slug": "sleeve_vol5_college_friend_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The College Friend",
+      "file": "cg/sleeve_vol5_college_friend_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_college_friend_theme"
+      ],
+      "tag": "music sleeve · The College Friend · the theme of The College Friend",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "An old laugh, far in the back of the cathedral. The kind that remembers the year you stopped speaking. Heard: the theme of The College Friend. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_college_friend_theme.jpg, which the player shows first.",
+      "prompt_name": "“The College Friend”"
+    },
+    {
+      "slug": "sleeve_vol5_critic_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Critic",
+      "file": "cg/sleeve_vol5_critic_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_critic_theme"
+      ],
+      "tag": "music sleeve · The Critic · the theme of The Critic",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Pen-on-notebook scratch + a single sharp inhale through the nose. No music underneath. Heard: the theme of The Critic. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_critic_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Critic”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_filly",
+      "kind": "scene2d",
+      "name": "Sleeve · Filly (demon)",
+      "file": "cg/sleeve_vol5_demon_filly.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_filly"
+      ],
+      "tag": "music sleeve · Filly (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A young horse's exhale. A hoof on wood, once. Then waiting. The Filly demon's room-tone. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_filly.jpg, which the player shows first.",
+      "prompt_name": "“Filly (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_husk",
+      "kind": "scene2d",
+      "name": "Sleeve · Husk (demon)",
+      "file": "cg/sleeve_vol5_demon_husk.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_husk"
+      ],
+      "tag": "music sleeve · Husk (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Hollow corn rasp. Dry rustle. The sound of nothing left inside the case. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_husk.jpg, which the player shows first.",
+      "prompt_name": "“Husk (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_moth",
+      "kind": "scene2d",
+      "name": "Sleeve · Moth (demon)",
+      "file": "cg/sleeve_vol5_demon_moth.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_moth"
+      ],
+      "tag": "music sleeve · Moth (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Paper-against-bulb flutter. A glass tap. One high whistling overtone that doesn't resolve. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_moth.jpg, which the player shows first.",
+      "prompt_name": "“Moth (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_starling",
+      "kind": "scene2d",
+      "name": "Sleeve · Starling (demon)",
+      "file": "cg/sleeve_vol5_demon_starling.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_starling"
+      ],
+      "tag": "music sleeve · Starling (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Many small wings. No melody. The whole flock turning the same instant. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_starling.jpg, which the player shows first.",
+      "prompt_name": "“Starling (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_steamboat",
+      "kind": "scene2d",
+      "name": "Sleeve · Steamboat (demon)",
+      "file": "cg/sleeve_vol5_demon_steamboat.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_steamboat"
+      ],
+      "tag": "music sleeve · Steamboat (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A small paddle-wheel micro-loop in the room — not the river version. This is the one Frasier is building on the workbench, and the texture is wrong. Light and colour: grey-green water light, wet and quiet.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_steamboat.jpg, which the player shows first.",
+      "prompt_name": "“Steamboat (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_vagrant",
+      "kind": "scene2d",
+      "name": "Sleeve · Vagrant (demon)",
+      "file": "cg/sleeve_vol5_demon_vagrant.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_vagrant"
+      ],
+      "tag": "music sleeve · Vagrant (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Low rumble + slow shuffle of bags + distant radio static. The Vagrant demon's drift through the room. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_vagrant.jpg, which the player shows first.",
+      "prompt_name": "“Vagrant (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_demon_weir",
+      "kind": "scene2d",
+      "name": "Sleeve · Weir (demon)",
+      "file": "cg/sleeve_vol5_demon_weir.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_demon_weir"
+      ],
+      "tag": "music sleeve · Weir (demon)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Water under boards. Pressure building behind a thing about to spill. Light and colour: grey-green water light, wet and quiet.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_demon_weir.jpg, which the player shows first.",
+      "prompt_name": "“Weir (demon)”"
+    },
+    {
+      "slug": "sleeve_vol5_drifter_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Drifter",
+      "file": "cg/sleeve_vol5_drifter_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_drifter_theme"
+      ],
+      "tag": "music sleeve · The Drifter · the theme of The Drifter",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Gravel under boot. A far-away match-strike. The drifter doesn't stay long enough to leave a melody. Heard: the theme of The Drifter. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_drifter_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Drifter”"
+    },
+    {
+      "slug": "sleeve_vol5_drunk_uncle_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Drunk Uncle",
+      "file": "cg/sleeve_vol5_drunk_uncle_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_drunk_uncle_theme"
+      ],
+      "tag": "music sleeve · Drunk Uncle · the theme of Drunk Uncle",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A baseline-room thump that refuses to sync to anything else playing. A glass on wood. The uncle who arrived and will not be greeted. Heard: the theme of Drunk Uncle. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_drunk_uncle_theme.jpg, which the player shows first.",
+      "prompt_name": "“Drunk Uncle”"
+    },
+    {
+      "slug": "sleeve_vol5_milestone_candles_lit",
+      "kind": "scene2d",
+      "name": "Sleeve · The Candles Are Lit",
+      "file": "cg/sleeve_vol5_milestone_candles_lit.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_milestone_candles_lit"
+      ],
+      "tag": "music sleeve · The Candles Are Lit · Released the first time you light the candles at the workbench in BLOW OUT THE CANDLES",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released the first time you light the candles at the workbench in BLOW OUT THE CANDLES. A single sustained match-strike + held flame-hiss + a low pad. The cake is on the workbench. Heard: Released the first time you light the candles at the workbench in BLOW OUT THE CANDLES. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_milestone_candles_lit.jpg, which the player shows first.",
+      "prompt_name": "“The Candles Are Lit”"
+    },
+    {
+      "slug": "sleeve_vol5_steamboat_motif",
+      "kind": "scene2d",
+      "name": "Sleeve · The Paddle Wheel Builds Itself",
+      "file": "cg/sleeve_vol5_steamboat_motif.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_steamboat_motif"
+      ],
+      "tag": "music sleeve · The Paddle Wheel Builds Itself",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Magician's doom-clock. A slow paddle-wheel and far steam-whistle that thickens layer by layer across the run, one new element at each steamboat-ladder tier (0 → 6). Frasier hears it building whether he's working on it or not. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_steamboat_motif.jpg, which the player shows first.",
+      "prompt_name": "“The Paddle Wheel Builds Itself”"
+    },
+    {
+      "slug": "sleeve_vol5_superfan_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Superfan",
+      "file": "cg/sleeve_vol5_superfan_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_superfan_theme"
+      ],
+      "tag": "music sleeve · The Superfan · the theme of The Superfan",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Too-fast breath. Paper bag. Plastic-cup tap. A loyalty that hasn't read the room. Heard: the theme of The Superfan. Light and colour: pale paper-and-bone whites, quiet and sparse.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_superfan_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Superfan”"
+    },
+    {
+      "slug": "sleeve_vol5_twins_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · The Twins",
+      "file": "cg/sleeve_vol5_twins_theme.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_twins_theme"
+      ],
+      "tag": "music sleeve · The Twins · the theme of The Twins",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Two of the same tone, played milliseconds apart, panned hard left and hard right. Stereo phase. They share patience, they share a theme. Heard: the theme of The Twins. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_twins_theme.jpg, which the player shows first.",
+      "prompt_name": "“The Twins”"
+    },
+    {
+      "slug": "sleeve_vol5_milestone_long_quiet",
+      "kind": "scene2d",
+      "name": "Sleeve · The Long Quiet (Elicia's Ability)",
+      "file": "cg/sleeve_vol5_milestone_long_quiet.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_milestone_long_quiet"
+      ],
+      "tag": "music sleeve · The Long Quiet (Elicia's Ability) · Released the first time Elicia uses THE LONG QUIET in a session",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released the first time Elicia uses THE LONG QUIET in a session. A single sustained note holding a silence that wasn't supposed to be there. Heard: Released the first time Elicia uses THE LONG QUIET in a session. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_milestone_long_quiet.jpg, which the player shows first.",
+      "prompt_name": "“The Long Quiet (Elicia's Ability)”"
+    },
+    {
+      "slug": "sleeve_vol6_skip_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Skip · Pump Four",
+      "file": "cg/sleeve_vol6_skip_theme.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_skip_theme"
+      ],
+      "tag": "music sleeve · Skip · Pump Four · the theme of Skip",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Pump-bell ding + a fluorescent ballast click + the canopy fans. Skip Donnelly's signature. Heard: the theme of Skip. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_skip_theme.jpg, which the player shows first.",
+      "prompt_name": "“Skip · Pump Four”"
+    },
+    {
+      "slug": "sleeve_vol6_tanya_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Tanya · The HCE Take",
+      "file": "cg/sleeve_vol6_tanya_theme.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_tanya_theme"
+      ],
+      "tag": "music sleeve · Tanya · The HCE Take · the theme of Tanya",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Talk-radio bleed under a wood-panel dash + the click of a long-press lighter. Tanya Horne's signature. Heard: the theme of Tanya. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_tanya_theme.jpg, which the player shows first.",
+      "prompt_name": "“Tanya · The HCE Take”"
+    },
+    {
+      "slug": "sleeve_vol6_lena_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Lena · Apartment Window",
+      "file": "cg/sleeve_vol6_lena_theme.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_lena_theme"
+      ],
+      "tag": "music sleeve · Lena · Apartment Window · the theme of Lena",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A single Spanish-guitar string left open + window-glass condensation drip. Lena's vol6 signature (carries to vol7). Heard: the theme of Lena. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_lena_theme.jpg, which the player shows first.",
+      "prompt_name": "“Lena · Apartment Window”"
+    },
+    {
+      "slug": "sleeve_vol6_alma_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Alma · Pleasant Beige",
+      "file": "cg/sleeve_vol6_alma_theme.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_alma_theme"
+      ],
+      "tag": "music sleeve · Alma · Pleasant Beige · the theme of Alma",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Saccharine corporate-jingle-adjacent two-note motif. Alma's signature. Heard: the theme of Alma. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_alma_theme.jpg, which the player shows first.",
+      "prompt_name": "“Alma · Pleasant Beige”"
+    },
+    {
+      "slug": "sleeve_vol6_milestone_phc",
+      "kind": "scene2d",
+      "name": "Sleeve · The Community (acknowledged)",
+      "file": "cg/sleeve_vol6_milestone_phc.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_milestone_phc"
+      ],
+      "tag": "music sleeve · The Community (acknowledged)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Released at the Vol 6 turning point. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_milestone_phc.jpg, which the player shows first.",
+      "prompt_name": "“The Community (acknowledged)”"
+    },
+    {
+      "slug": "sleeve_vol6_planning_office",
+      "kind": "scene2d",
+      "name": "Sleeve · The Planning Office",
+      "file": "cg/sleeve_vol6_planning_office.jpg",
+      "vol": [
+        6
+      ],
+      "keys": [
+        "sleeve_vol6_planning_office"
+      ],
+      "tag": "music sleeve · The Planning Office",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Office-air recirc + a single fluorescent buzz, no human movement. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol6_planning_office.jpg, which the player shows first.",
+      "prompt_name": "“The Planning Office”"
+    },
+    {
+      "slug": "sleeve_vol7_aria_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Aria",
+      "file": "cg/sleeve_vol7_aria_theme.jpg",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "sleeve_vol7_aria_theme"
+      ],
+      "tag": "music sleeve · Aria · the theme of Aria",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A single hand-bell strike, then a held silence of three seconds, then again. Aria's signature. Heard: the theme of Aria. Light and colour: fog in the dark with one small warm light far off.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol7_aria_theme.jpg, which the player shows first.",
+      "prompt_name": "“Aria”"
+    },
+    {
+      "slug": "sleeve_vol7_sal_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Sal Carratura",
+      "file": "cg/sleeve_vol7_sal_theme.jpg",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "sleeve_vol7_sal_theme"
+      ],
+      "tag": "music sleeve · Sal Carratura · the theme of Sal",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Espresso-machine steam wand + a tin sign tap + half a Sicilian phrase under the breath. Sal's signature. Heard: the theme of Sal. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol7_sal_theme.jpg, which the player shows first.",
+      "prompt_name": "“Sal Carratura”"
+    },
+    {
+      "slug": "sleeve_vol7_gable_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Mrs Gable",
+      "file": "cg/sleeve_vol7_gable_theme.jpg",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "sleeve_vol7_gable_theme"
+      ],
+      "tag": "music sleeve · Mrs Gable · the theme of Gable",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Tea-cup against saucer + the long-case clock at the end of the hall. Marian Gable's signature. Heard: the theme of Gable. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol7_gable_theme.jpg, which the player shows first.",
+      "prompt_name": "“Mrs Gable”"
+    },
+    {
+      "slug": "sleeve_vol7_werner_theme",
+      "kind": "scene2d",
+      "name": "Sleeve · Werner",
+      "file": "cg/sleeve_vol7_werner_theme.jpg",
+      "vol": [
+        7
+      ],
+      "keys": [
+        "sleeve_vol7_werner_theme"
+      ],
+      "tag": "music sleeve · Werner · the theme of Werner",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "A slow upright piano with the una corda pedal in. The bread-maker's signature. Heard: the theme of Werner. Light and colour: silver-blue moonlight, low and cold, mostly dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol7_werner_theme.jpg, which the player shows first.",
+      "prompt_name": "“Werner”"
+    },
+    {
+      "slug": "sleeve_vol5_diner_roomtone",
+      "kind": "scene2d",
+      "name": "Sleeve · D'Ambrosio's · Room Tone",
+      "file": "cg/sleeve_vol5_diner_roomtone.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_diner_roomtone"
+      ],
+      "tag": "music sleeve · D'Ambrosio's · Room Tone",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The dining room with no one talking: booth vinyl, the pass-through fan, the register drawer somewhere behind you. Light and colour: ember and lamp glow in a warm dark.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_diner_roomtone.jpg, which the player shows first.",
+      "prompt_name": "“D'Ambrosio's · Room Tone”"
+    },
+    {
+      "slug": "sleeve_vol5_store_ambient",
+      "kind": "scene2d",
+      "name": "Sleeve · The Store",
+      "file": "cg/sleeve_vol5_store_ambient.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_store_ambient"
+      ],
+      "tag": "music sleeve · The Store",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Aisle fluorescents and a cooler compressor. The grocery, the pharmacy, the ice company front office. Light and colour: grey-green water light, wet and quiet.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_store_ambient.jpg, which the player shows first.",
+      "prompt_name": "“The Store”"
+    },
+    {
+      "slug": "sleeve_vol5_cameo_bandstand_ringback",
+      "kind": "scene2d",
+      "name": "Sleeve · The Bandstand Calls Back",
+      "file": "cg/sleeve_vol5_cameo_bandstand_ringback.jpg",
+      "vol": [
+        5
+      ],
+      "keys": [
+        "sleeve_vol5_cameo_bandstand_ringback"
+      ],
+      "tag": "music sleeve · The Bandstand Calls Back · the theme of Quentin Paul",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "Empress cameo · Quentin at Table 17 mid-run cue. The bandstand payphone callback arriving on the boat's bar extension. A single distant ringing tone over the dining-room ambient + the slow muffled pickup. 30s. Heard: the theme of Quentin Paul. Light and colour: grey-green water light, wet and quiet.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "notes": "SLEEVE (2026-12-19): the music player's picture for this track (resources/music/liner_notes.json). No picture of its scenes is on the machine, so the player draws one; install puts the chosen image at assets/cg/sleeve_vol5_cameo_bandstand_ringback.jpg, which the player shows first.",
+      "prompt_name": "“The Bandstand Calls Back”"
+    },
+    {
+      "slug": "sleeve_stick_the_cabin_shelf",
+      "kind": "scene2d",
+      "name": "Sleeve · The Cabin Shelf (the shelf)",
+      "file": "cg/sleeve_stick_the_cabin_shelf.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_the_cabin_shelf"
+      ],
+      "tag": "music sleeve · SLOWSTICK · THE CABIN SHELF · 1 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of The Cabin Shelf, a fictional console game (a 'slowstick') in the story: the tracks Cabin Ambient. The Cabin Shelf — Cabin Ambient. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of The Cabin Shelf",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_the_cabin_shelf.jpg."
+    },
+    {
+      "slug": "sleeve_stick_estuary_1",
+      "kind": "scene2d",
+      "name": "Sleeve · Estuary 1 (the shelf)",
+      "file": "cg/sleeve_stick_estuary_1.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_estuary_1"
+      ],
+      "tag": "music sleeve · SLOWSTICK · ESTUARY 1 · 8 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Estuary 1, a fictional console game (a 'slowstick') in the story: the tracks Mix D, Mix Df, Mix Dfh, Mix Dfs, Mix Dfsh, Mix Dh, Mix Ds, Mix Dsh. Estuary 1 — Mix D. Estuary 1 — Mix Df. Estuary 1 — Mix Dfh. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Estuary 1",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_estuary_1.jpg."
+    },
+    {
+      "slug": "sleeve_stick_estuary_2",
+      "kind": "scene2d",
+      "name": "Sleeve · Estuary 2 (the shelf)",
+      "file": "cg/sleeve_stick_estuary_2.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_estuary_2"
+      ],
+      "tag": "music sleeve · SLOWSTICK · ESTUARY 2 · 12 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Estuary 2, a fictional console game (a 'slowstick') in the story: the tracks Walk 01, Walk 02, Walk 03, Walk 04, Walk 05, Walk 06, Walk 07, Walk 08. Estuary 2 — Walk 01. Estuary 2 — Walk 02. Estuary 2 — Walk 03. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Estuary 2",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_estuary_2.jpg."
+    },
+    {
+      "slug": "sleeve_stick_estuary_3",
+      "kind": "scene2d",
+      "name": "Sleeve · Estuary 3 (the shelf)",
+      "file": "cg/sleeve_stick_estuary_3.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_estuary_3"
+      ],
+      "tag": "music sleeve · SLOWSTICK · ESTUARY 3 · 11 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Estuary 3, a fictional console game (a 'slowstick') in the story: the tracks Act 1 Kwik Stop Hum, Act 1 Night 12 Still, Act 2 Fall, Act 2 Second Spring, Act 2 Spring, Act 2 Summer, Act 2 Winter, Act 3 Town Dusk. Estuary 3 — Act 1 Kwik Stop Hum. Estuary 3 — Act 1 Night 12 Still. Estuary 3 — Act 2 Fall. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Estuary 3",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_estuary_3.jpg."
+    },
+    {
+      "slug": "sleeve_stick_sam_s_summer_shifts",
+      "kind": "scene2d",
+      "name": "Sleeve · Sam'S Summer Shifts (the shelf)",
+      "file": "cg/sleeve_stick_sam_s_summer_shifts.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_sam_s_summer_shifts"
+      ],
+      "tag": "music sleeve · SLOWSTICK · SAM'S SUMMER SHIFTS · 1 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Sam'S Summer Shifts, a fictional console game (a 'slowstick') in the story: the tracks Hiway 30. Sam'S Summer Shifts — Hiway 30. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Sam'S Summer Shifts",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_sam_s_summer_shifts.jpg."
+    },
+    {
+      "slug": "sleeve_stick_kwik_stop_manager",
+      "kind": "scene2d",
+      "name": "Sleeve · Kwik Stop Manager (the shelf)",
+      "file": "cg/sleeve_stick_kwik_stop_manager.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_kwik_stop_manager"
+      ],
+      "tag": "music sleeve · SLOWSTICK · KWIK STOP MANAGER · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Kwik Stop Manager, a fictional console game (a 'slowstick') in the story: the tracks Highway Summer, Reopening, Week After. Kwik Stop Manager — Highway Summer. Kwik Stop Manager — Reopening. Kwik Stop Manager — Week After. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Kwik Stop Manager",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_kwik_stop_manager.jpg."
+    },
+    {
+      "slug": "sleeve_stick_northwind_harbor",
+      "kind": "scene2d",
+      "name": "Sleeve · Northwind Harbor (the shelf)",
+      "file": "cg/sleeve_stick_northwind_harbor.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_northwind_harbor"
+      ],
+      "tag": "music sleeve · SLOWSTICK · NORTHWIND HARBOR · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Northwind Harbor, a fictional console game (a 'slowstick') in the story: the tracks Concertina Cards, Harbor Quiet, Title Pad. Northwind Harbor — Concertina Cards. Northwind Harbor — Harbor Quiet. Northwind Harbor — Title Pad. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Northwind Harbor",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_northwind_harbor.jpg."
+    },
+    {
+      "slug": "sleeve_stick_pirate_summer",
+      "kind": "scene2d",
+      "name": "Sleeve · Pirate Summer (the shelf)",
+      "file": "cg/sleeve_stick_pirate_summer.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_pirate_summer"
+      ],
+      "tag": "music sleeve · SLOWSTICK · PIRATE SUMMER · 7 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Pirate Summer, a fictional console game (a 'slowstick') in the story: the tracks Alder Pond Water, Bus Stop, Cabin Warmth, Camp Daytime, Campfire Evening, Caves Echo, Ghost Ship Forever. Pirate Summer — Alder Pond Water. Pirate Summer — Bus Stop. Pirate Summer — Cabin Warmth. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Pirate Summer",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_pirate_summer.jpg."
+    },
+    {
+      "slug": "sleeve_stick_sweetgum",
+      "kind": "scene2d",
+      "name": "Sleeve · Sweetgum (the shelf)",
+      "file": "cg/sleeve_stick_sweetgum.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_sweetgum"
+      ],
+      "tag": "music sleeve · SLOWSTICK · SWEETGUM · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Sweetgum, a fictional console game (a 'slowstick') in the story: the tracks Four Notes, Room Crickets, Room Tone. Sweetgum — Four Notes. Sweetgum — Room Crickets. Sweetgum — Room Tone. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Sweetgum",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_sweetgum.jpg."
+    },
+    {
+      "slug": "sleeve_stick_patient_mister_glass",
+      "kind": "scene2d",
+      "name": "Sleeve · Patient Mister Glass (the shelf)",
+      "file": "cg/sleeve_stick_patient_mister_glass.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_patient_mister_glass"
+      ],
+      "tag": "music sleeve · SLOWSTICK · PATIENT MISTER GLASS · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Patient Mister Glass, a fictional console game (a 'slowstick') in the story: the tracks Drive Home, Drive Home Resolved, Rain Bed. Patient Mister Glass — Drive Home. Patient Mister Glass — Drive Home Resolved. Patient Mister Glass — Rain Bed. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Patient Mister Glass",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_patient_mister_glass.jpg."
+    },
+    {
+      "slug": "sleeve_stick_hane_no_niwa",
+      "kind": "scene2d",
+      "name": "Sleeve · Hane No Niwa (the shelf)",
+      "file": "cg/sleeve_stick_hane_no_niwa.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_hane_no_niwa"
+      ],
+      "tag": "music sleeve · SLOWSTICK · HANE NO NIWA · 5 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Hane No Niwa, a fictional console game (a 'slowstick') in the story: the tracks Autumn, One Melody, Spring, Summer, Winter. Hane No Niwa — Autumn. Hane No Niwa — One Melody. Hane No Niwa — Spring. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Hane No Niwa",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_hane_no_niwa.jpg."
+    },
+    {
+      "slug": "sleeve_stick_earthman_chronicles",
+      "kind": "scene2d",
+      "name": "Sleeve · Earthman Chronicles (the shelf)",
+      "file": "cg/sleeve_stick_earthman_chronicles.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_earthman_chronicles"
+      ],
+      "tag": "music sleeve · SLOWSTICK · EARTHMAN CHRONICLES · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Earthman Chronicles, a fictional console game (a 'slowstick') in the story: the tracks Parsa Dunes, Pasadena Ritual, Talikan Silver. Earthman Chronicles — Parsa Dunes. Earthman Chronicles — Pasadena Ritual. Earthman Chronicles — Talikan Silver. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Earthman Chronicles",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_earthman_chronicles.jpg."
+    },
+    {
+      "slug": "sleeve_stick_fey_faire",
+      "kind": "scene2d",
+      "name": "Sleeve · Fey Faire (the shelf)",
+      "file": "cg/sleeve_stick_fey_faire.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_fey_faire"
+      ],
+      "tag": "music sleeve · SLOWSTICK · FEY FAIRE · 3 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Fey Faire, a fictional console game (a 'slowstick') in the story: the tracks Big Top Overture, Midway Waltz, Trailer Hearth. Fey Faire — Big Top Overture. Fey Faire — Midway Waltz. Fey Faire — Trailer Hearth. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Fey Faire",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_fey_faire.jpg."
+    },
+    {
+      "slug": "sleeve_stick_sisters_wyrd",
+      "kind": "scene2d",
+      "name": "Sleeve · Sisters Wyrd (the shelf)",
+      "file": "cg/sleeve_stick_sisters_wyrd.jpg",
+      "vol": [
+        99
+      ],
+      "keys": [
+        "sleeve_stick_sisters_wyrd"
+      ],
+      "tag": "music sleeve · SLOWSTICK · SISTERS WYRD · 6 track(s)",
+      "aspect": "1:1",
+      "pose": null,
+      "role": "sleeve",
+      "style": "sleeve",
+      "scenes": [],
+      "prompt": "The music of Sisters Wyrd, a fictional console game (a 'slowstick') in the story: the tracks Loom, Sister East, Sister North, Sister South, Sister West, Territory. Sisters Wyrd — Loom. Sisters Wyrd — Sister East. Sisters Wyrd — Sister North. Paint the world the game shows — its place, its weather, its light — not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.",
+      "prompt_mode": "fallback",
+      "canon": [],
+      "prompt_name": "the music of Sisters Wyrd",
+      "notes": "SLEEVE (2026-12-19): one picture for every track of this slowstick's bank in the music player (resources/music/liner_notes.json); install puts it at assets/cg/sleeve_stick_sisters_wyrd.jpg."
     }
   ]
 }

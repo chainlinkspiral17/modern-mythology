@@ -3835,6 +3835,30 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-19 · pass 788: SLEEVES TO MAKE — the music player's missing pictures are in Hero Studio.**
+- The user asked for "visual art to go with each one" (pass 779); the rule
+  is that the user generates and Claude lists. 123 tracks had no picture of
+  their scenes on this machine. They are now **68 Hero Studio entries**
+  (`kind: scene2d`, `role: sleeve`, `style: sleeve`, 1:1): **54 tracks of the
+  volumes** (`sleeve_<catalog id>` → `assets/cg/sleeve_<id>.jpg`; the
+  vol 5 gauntlet beds, finale stingers and demon room tones the most of
+  them) and **one per slowstick bank** (14, `sleeve_stick_<stick>`, shared
+  by all its tracks: the eight Estuary 1 stem mixes are one piece of music).
+- Each entry's prompt is the track's own note (where it plays, what it
+  sounds like) and its mood's light ("violet dusk, dim and still";
+  "pale paper-and-bone whites, quiet and sparse"…); the liner notes' line
+  of the text rides as its `canon` quote. New roster styles: `sleeve` /
+  `sleeve_short` (a square record-sleeve painting, modern painted realism,
+  NOTHING written on it) and `scene2d_sleeve` (not a story still; no one
+  looking out). The roster round-trips; `load_roster` passes.
+- `music_liner_notes.py`: a track's own sleeve is the player's first
+  picture, then its stick's shared sleeve, then its scenes' pictures.
+- c294-c296 read clean (45 frames; pass 786's rack, notebook, Daisy,
+  challah and lyrics inserts among them).
+- N+1: the 186 tracks that already show a scene's picture may still want
+  a sleeve of their own (the user's call); a "SLEEVES" filter in Hero
+  Studio's list.
+
 **2026-12-19 · pass 787: render-read c290-c293; two of pass 786's cues come back.**
 - Read 60 frames (four batches, pass 786's cues among them): the diner
   clock at 3:47, the equipment shed's tees, the depth-chart sheet, the
@@ -4069,7 +4093,7 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   whose canon lines come from those scenes; signs and screens last). 310
   tracks; 153 with a quote; every track has a sleeve list.
 - **The sleeve** is the first picture on the machine from: a sleeve made for
-  the track (`assets/art/sleeves/<catalog id>.png`, none yet: the user's to
+  the track (`assets/cg/sleeve_<catalog id>.jpg`, the roster's `sleeve_<id>` entries since pass 788; the user's to
   make), the scenes' hero art, their 2D backgrounds / CGs, the chapter
   plate, a theme's gallery face, a gauntlet track's arcana card. With none,
   the card draws one (a rose of light in the track's hue, its initial). In
