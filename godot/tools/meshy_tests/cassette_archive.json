@@ -1,0 +1,81 @@
+{
+ "at": "2026-12-20T21:57:02+00:00",
+ "slug": "cassette_archive",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29574-7111-70bc-bc68-d174e4d50098",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 4000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29574-7111-70bc-bc68-d174e4d50098",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "brown corrugated cardboard, clear scratched plastic cases, white labels with black handwriting, brown magnetic tape",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797803771271,
+  "progress": 100,
+  "started_at": 1797803771282,
+  "finished_at": 1797803816257,
+  "expires_at": 1798063016257,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29574-7111-70bc-bc68-d174e4d50098/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29574-7111-70bc-bc68-d174e4d50098/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29574-7111-70bc-bc68-d174e4d50098/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29574-7111-70bc-bc68-d174e4d50098/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 2817.1,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.771,
+   1.9018,
+   0.3102
+  ]
+ },
+ "installed": {
+  "size_kb": 267.7,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.771,
+   1.9018,
+   0.3102
+  ],
+  "path": "godot/assets/3d/props/cassette_archive.glb"
+ }
+}

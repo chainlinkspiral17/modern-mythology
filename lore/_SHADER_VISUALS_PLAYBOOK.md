@@ -306,6 +306,11 @@ through them in order.
   to put a rug in "roof". `contrast` in the kit is not what survives: wood
   at 0.18 and siding at 0.20 measured gain ~1.0 (invisible) while brick at
   0.26 measured 2.3.
+- (pass 813) A screen-space pass that READS hint_screen_texture and writes the
+  colour back erases every transparent object: the copy is the opaque pass.
+  For a darkening effect (AO, vignette, grime) draw black/colour at an ALPHA
+  with blend_mix instead — no copy, transparents survive, cheaper. Depth in
+  the Compatibility renderer: `ndc = vec3(SCREEN_UV, depth) * 2.0 - 1.0`.
 - Never chain a render that swaps tracked files behind an `&&` that can
   fail: a failing gate skipped the variable that held the scratch path and
   the rest of the line ran with it empty. Use `set -e` and test the path.

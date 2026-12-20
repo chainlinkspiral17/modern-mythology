@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:30:08+00:00",
+ "slug": "star_gal",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29524-3d7f-75b3-89e6-afd96e3c269d",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29524-3d7f-75b3-89e6-afd96e3c269d",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "colourful patterned long dress, silver bangles, dark curly hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797798515434,
+  "progress": 100,
+  "started_at": 1797798515442,
+  "finished_at": 1797798603386,
+  "expires_at": 1798057803386,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29524-3d7f-75b3-89e6-afd96e3c269d/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 114525.7,
+  "tris": 2773090,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6867,
+   1.9025,
+   0.4509
+  ]
+ },
+ "installed": {
+  "size_kb": 19122.4,
+  "tris": 426992,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6872,
+   1.9034,
+   0.451
+  ],
+  "path": "godot/assets/3d/characters/heroes/star_gal.glb"
+ }
+}

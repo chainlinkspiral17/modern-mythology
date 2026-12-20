@@ -10705,6 +10705,7 @@ const TRIP_PAINT_UNDER: float = 0.85
 func _ready() -> void:
 	custom_minimum_size = Vector2(BG_W, BG_H)
 	_add_painted_pass()
+	_add_contact_shadows()
 	_add_art_mask()
 	# (2026-11-08) THE SET AT THE SCREEN'S OWN RESOLUTION. A SubViewport
 	# sized in canvas units renders 1280x720 and the window stretches it —
@@ -10884,6 +10885,37 @@ func _flicker_flames() -> void:
 		var e: float = float(f["base"]) * (1.0 + float(f["amp"]) * wob)
 		l.light_energy = e
 		f["last"] = e
+
+
+## (2026-12-20, pass 813, the user: "shadows and bevels") CONTACT SHADOWS:
+## screen-space ambient occlusion (assets/shaders/contact_shadows.gdshader) on
+## a full-screen quad under the VN camera — corners, floor joins and the feet
+## of furniture darken before the painter brushes the frame. MM_CONTACT_AO=0
+## turns it off; MM_CONTACT_AO=<0..1> sets its strength (an A/B).
+func _add_contact_shadows() -> void:
+	var env_ao: String = OS.get_environment("MM_CONTACT_AO")
+	if env_ao == "0" or _camera == null:
+		return
+	var sh: Shader = load("res://assets/shaders/contact_shadows.gdshader") as Shader
+	if sh == null:
+		return
+	var quad := QuadMesh.new()
+	quad.size = Vector2(2.0, 2.0)
+	var mi := MeshInstance3D.new()
+	mi.name = "ContactShadows"
+	mi.mesh = quad
+	mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	mi.extra_cull_margin = 16384.0          # never frustum-culled: it IS the screen
+	mi.add_to_group("no_surface_kit")
+	var mat := ShaderMaterial.new()
+	mat.shader = sh
+	if env_ao != "":
+		mat.set_shader_parameter("strength", clampf(env_ao.to_float(), 0.0, 1.0))
+	if OS.get_environment("MM_CONTACT_AO_DEBUG") == "1":
+		mat.set_shader_parameter("debug_view", true)
+	mat.render_priority = 100               # after every other transparent pass
+	mi.material_override = mat
+	_camera.add_child(mi)
 
 
 func _add_painted_pass() -> void:

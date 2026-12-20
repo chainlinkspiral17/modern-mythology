@@ -1,0 +1,81 @@
+{
+ "at": "2026-12-20T21:57:49+00:00",
+ "slug": "bourbon_bottle",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29575-5327-76dc-b9f0-ea95476cf678",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 4000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29575-5327-76dc-b9f0-ea95476cf678",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "clear glass, amber bourbon, cream paper label, cork and wood stopper",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797803829190,
+  "progress": 100,
+  "started_at": 1797803829199,
+  "finished_at": 1797803859912,
+  "expires_at": 1798063059912,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29575-5327-76dc-b9f0-ea95476cf678/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29575-5327-76dc-b9f0-ea95476cf678/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29575-5327-76dc-b9f0-ea95476cf678/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29575-5327-76dc-b9f0-ea95476cf678/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 3302.2,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   0.7699,
+   1.903,
+   0.4994
+  ]
+ },
+ "installed": {
+  "size_kb": 267.8,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   0.7699,
+   1.903,
+   0.4994
+  ],
+  "path": "godot/assets/3d/props/bourbon_bottle.glb"
+ }
+}

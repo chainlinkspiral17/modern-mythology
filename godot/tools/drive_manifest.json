@@ -100,10 +100,20 @@
    "md5": "8e4871d528072c64a68e1cdaf77c41d6",
    "size": 33103540
   },
+  "godot/assets/3d/characters/heroes/_full/alex_daycare.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "43ca75bda01f73a47acafbfa7328845a",
+   "size": 68389216
+  },
   "godot/assets/3d/characters/heroes/_full/alice_newsom.glb": {
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "df1ad2b82f5589c2246c6d742415d5d1",
    "size": 45206716
+  },
+  "godot/assets/3d/characters/heroes/_full/all_smiles.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "1f1991cb091477b24c7b7e2232bd4158",
+   "size": 78339156
   },
   "godot/assets/3d/characters/heroes/_full/andy.glb": {
    "at": "2026-12-15T18:12:55+00:00",
@@ -229,6 +239,11 @@
    "at": "2026-10-19T14:52:39+00:00",
    "md5": "17f575ca403a7a71a29e34d7b0cfe37c",
    "size": 53502052
+  },
+  "godot/assets/3d/characters/heroes/_full/brother_in_law.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "7198cfb7716f09b2f2f45dc219637d79",
+   "size": 63596688
   },
   "godot/assets/3d/characters/heroes/_full/bt.glb": {
    "at": "2026-10-27T02:34:51+00:00",
@@ -540,6 +555,16 @@
    "md5": "9874035df9b501497942e7f0b7791b9e",
    "size": 63990344
   },
+  "godot/assets/3d/characters/heroes/_full/imaginary_friend.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "38d9f86fbf6297dde205cf27d7b9b11e",
+   "size": 83399248
+  },
+  "godot/assets/3d/characters/heroes/_full/inoculation_nurse.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "2fdfa30753bccd709715acd21884cdb6",
+   "size": 66928200
+  },
   "godot/assets/3d/characters/heroes/_full/jack_parsons.glb": {
    "at": "2026-12-15T18:12:55+00:00",
    "md5": "6d56335f509c99a24656b12273bd9d43",
@@ -645,6 +670,11 @@
    "md5": "b0e2b0a4ab40824648a42ecbab04d588",
    "size": 52141800
   },
+  "godot/assets/3d/characters/heroes/_full/jules.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "1d90187ee3e2f010bbea98d1126be008",
+   "size": 73793172
+  },
   "godot/assets/3d/characters/heroes/_full/june_okimoto.glb": {
    "at": "2026-12-15T18:12:55+00:00",
    "md5": "6d9e02a05a71459173148588f188d1b1",
@@ -735,6 +765,11 @@
    "md5": "8042abee9e767f191ead06ffe9ccb2d2",
    "size": 86234016
   },
+  "godot/assets/3d/characters/heroes/_full/melody.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "ee8060d4f1baebed8f1bdc0e1623c17d",
+   "size": 92550844
+  },
   "godot/assets/3d/characters/heroes/_full/miriam.glb": {
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "6acfaa9347113e8f11a4a7fe3b210846",
@@ -794,6 +829,11 @@
    "at": "2026-12-15T18:12:55+00:00",
    "md5": "731babbf35a22995eb1500a9b173e9be",
    "size": 56311324
+  },
+  "godot/assets/3d/characters/heroes/_full/out_of_towner.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "1e5a0fdf92dd1070bf09752199c9ac7c",
+   "size": 77327440
   },
   "godot/assets/3d/characters/heroes/_full/pastor_tim.glb": {
    "at": "2026-12-15T18:12:55+00:00",
@@ -880,6 +920,11 @@
    "md5": "97723f15bd0da9b86c2296e34fac9a2a",
    "size": 71835256
   },
+  "godot/assets/3d/characters/heroes/_full/star_gal.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "1f0e28c60497c4f1664578b12ea83624",
+   "size": 117274348
+  },
   "godot/assets/3d/characters/heroes/_full/steven_chau.glb": {
    "at": "2026-12-20T20:23:38+00:00",
    "md5": "55668cb9916325bb1a4a913457ac4592",
@@ -909,6 +954,11 @@
    "at": "2026-12-20T20:23:38+00:00",
    "md5": "a67919dd1aa3601a32770361332faddd",
    "size": 85563204
+  },
+  "godot/assets/3d/characters/heroes/_full/the_core.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "f3526e06c482a296a12701f09f138d0a",
+   "size": 119299164
   },
   "godot/assets/3d/characters/heroes/_full/the_critic.glb": {
    "at": "2026-12-15T18:12:55+00:00",
@@ -965,6 +1015,11 @@
    "md5": "d3c5a9a52f2f38cc2d669979db6a6a6c",
    "size": 48973280
   },
+  "godot/assets/3d/characters/heroes/_full/tourista.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "24b9e226929388c449fc3a6da309e685",
+   "size": 74909120
+  },
   "godot/assets/3d/characters/heroes/_full/tucker.glb": {
    "at": "2026-10-19T14:52:39+00:00",
    "md5": "1b4f4e8192098a12154a072169296412",
@@ -974,6 +1029,11 @@
    "at": "2026-12-20T20:23:38+00:00",
    "md5": "abc00e5153849c3ff46a1ada2b445084",
    "size": 81615208
+  },
+  "godot/assets/3d/characters/heroes/_full/verse.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "932a23132b054994af48b123be1253e0",
+   "size": 107499504
   },
   "godot/assets/3d/characters/heroes/_full/vince_kane.glb": {
    "at": "2026-10-27T02:34:51+00:00",
@@ -995,6 +1055,11 @@
    "md5": "32fb9c28242dc75e2f27e26835a3019b",
    "size": 83937648
   },
+  "godot/assets/3d/characters/heroes/_full/workshop_girl.glb": {
+   "at": "2026-12-20T21:57:16+00:00",
+   "md5": "51ff03441c3b1a4d5e74372e85619424",
+   "size": 69558572
+  },
   "godot/assets/3d/characters/heroes/_full/wren.glb": {
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "65b8e490eb07dfde3f983f011d444e5b",
@@ -1009,6 +1074,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "4dfdda1aa1c0c80e256e8c183e045bb0",
    "size": 6244800
+  },
+  "godot/assets/3d/characters/heroes/aaron_cauther_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ec22c0e8bb3ed6d8bb238f19f73c6776",
+   "size": 71403
+  },
+  "godot/assets/3d/characters/heroes/aaron_cauther_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5c85f6a74941df99d2fdc1dd26a55ac1",
+   "size": 254575
   },
   "godot/assets/3d/characters/heroes/air_elemental.glb": {
    "at": "2026-10-27T04:00:26+00:00",
@@ -1100,6 +1175,21 @@
    "md5": "7b870fe727bb32861f312e1f10357b30",
    "size": 17027
   },
+  "godot/assets/3d/characters/heroes/alex_daycare.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "bd6bcb457465d2ac54f0df1faf640186",
+   "size": 8505328
+  },
+  "godot/assets/3d/characters/heroes/alex_daycare_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8c6790bdd91bc2f2fca04c4ede8477a6",
+   "size": 71093
+  },
+  "godot/assets/3d/characters/heroes/alex_daycare_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "676c3bf13ecd8a1e579e4ad44904ceee",
+   "size": 229094
+  },
   "godot/assets/3d/characters/heroes/alice_newsom.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "69958b8f29cfea1e8f2242f434132f27",
@@ -1144,6 +1234,21 @@
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "332620fdfa80e852f894b0d66b275968",
    "size": 17027
+  },
+  "godot/assets/3d/characters/heroes/all_smiles.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "670476b3c09519c395888f3d19be3f58",
+   "size": 12461156
+  },
+  "godot/assets/3d/characters/heroes/all_smiles_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a37e1e957560bd24ac353549d3f05f4b",
+   "size": 98434
+  },
+  "godot/assets/3d/characters/heroes/all_smiles_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "4c9c793e5f614a33c7db8fe4c5e1ff8b",
+   "size": 279104
   },
   "godot/assets/3d/characters/heroes/andy.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1370,10 +1475,30 @@
    "md5": "2aa8a6caefd26b3461b4740c4feb94b1",
    "size": 20098708
   },
+  "godot/assets/3d/characters/heroes/april_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ade30f903f1dc77eafbcceb83667a8ae",
+   "size": 79171
+  },
+  "godot/assets/3d/characters/heroes/april_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c5867380f73bb63343b46408c7ec28b0",
+   "size": 292759
+  },
   "godot/assets/3d/characters/heroes/arcadeum_shopkeeper.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "7d34ecc44c6ad70accc519ba7626c660",
    "size": 5997576
+  },
+  "godot/assets/3d/characters/heroes/arcadeum_shopkeeper_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "873e8261ce6559e92129e7f4f2e8d159",
+   "size": 67806
+  },
+  "godot/assets/3d/characters/heroes/arcadeum_shopkeeper_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "1b94f5f27fac63c7763f2362fb43e07d",
+   "size": 253211
   },
   "godot/assets/3d/characters/heroes/aria_dean_sighting.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1549,6 +1674,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "1d307c0a20e717471906476bad6aeacb",
    "size": 9528996
+  },
+  "godot/assets/3d/characters/heroes/aunt_grace_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "f8c4ea03972affc058a0b8df3954e248",
+   "size": 70351
+  },
+  "godot/assets/3d/characters/heroes/aunt_grace_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "17683e3bc96eb577d0a36447e7164499",
+   "size": 238503
   },
   "godot/assets/3d/characters/heroes/aunt_terry.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1775,6 +1910,16 @@
    "md5": "31a4cef198636e362ef16539923d38ed",
    "size": 9256220
   },
+  "godot/assets/3d/characters/heroes/bingo_dj_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "263c0dd682458059ee949d857d63ac1f",
+   "size": 89019
+  },
+  "godot/assets/3d/characters/heroes/bingo_dj_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0720de229267706bc47e81fc9d23b184",
+   "size": 218594
+  },
   "godot/assets/3d/characters/heroes/boyd.glb": {
    "at": "2026-10-19T01:46:15+00:00",
    "md5": "77413d628deb0098919a71e294c0fbc7",
@@ -1825,6 +1970,21 @@
    "md5": "ed81177fcc3ce4d74c2cf63323cb2775",
    "size": 17150
   },
+  "godot/assets/3d/characters/heroes/brother_in_law.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "4baa531b6b6b8f67ae534ae77806e1d1",
+   "size": 5852560
+  },
+  "godot/assets/3d/characters/heroes/brother_in_law_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e49f22121a9e7260a26ecb85cb4a4714",
+   "size": 71310
+  },
+  "godot/assets/3d/characters/heroes/brother_in_law_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d68c3e6868bee51a2781a81b8a2cc8f4",
+   "size": 238059
+  },
   "godot/assets/3d/characters/heroes/bt.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "b73e59e97a8d876e7dddb32ee2858468",
@@ -1874,6 +2034,16 @@
    "at": "2026-12-20T20:28:50+00:00",
    "md5": "82b63d4e91e83b8f753ebd1287a8a73a",
    "size": 26671556
+  },
+  "godot/assets/3d/characters/heroes/bump_woman_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d24809b2d2d1fea50bca9976b5a03f2c",
+   "size": 101763
+  },
+  "godot/assets/3d/characters/heroes/bump_woman_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d72e0c83ef8582e692f2da709d8af0d3",
+   "size": 305708
   },
   "godot/assets/3d/characters/heroes/cale.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -2040,10 +2210,30 @@
    "md5": "d4fc12b170527ee4185e9af4f12d46b5",
    "size": 10412476
   },
+  "godot/assets/3d/characters/heroes/caroline_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ed6ded6f4e8de9ccc6fb1ebeaf09c614",
+   "size": 72939
+  },
+  "godot/assets/3d/characters/heroes/caroline_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c14089fdace3ccc8c507424d65241bf9",
+   "size": 292712
+  },
   "godot/assets/3d/characters/heroes/carolines_sister.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "4a73f57b84b51c5d3d6154a02a5cc068",
    "size": 13999200
+  },
+  "godot/assets/3d/characters/heroes/carolines_sister_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a4d7b9c492010d449ca4647ecbf19601",
+   "size": 100624
+  },
+  "godot/assets/3d/characters/heroes/carolines_sister_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7453e37126fde9ae6593fe77c7ee8c9e",
+   "size": 272404
   },
   "godot/assets/3d/characters/heroes/charles.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -2069,6 +2259,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "45b9e956d52f5d0e834a8084ea722e6d",
    "size": 8149892
+  },
+  "godot/assets/3d/characters/heroes/charlie_drouet_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8d0e2bb5bb7bc916850383c8c154e7a2",
+   "size": 64810
+  },
+  "godot/assets/3d/characters/heroes/charlie_drouet_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5611948aeea784972be88b596bb24dc1",
+   "size": 249430
   },
   "godot/assets/3d/characters/heroes/chess.glb": {
    "at": "2026-10-19T14:52:24+00:00",
@@ -2189,6 +2389,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "af2ed5ff3d28d8a9973f5e4de2d7975b",
    "size": 6308620
+  },
+  "godot/assets/3d/characters/heroes/chris_little_league_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "dc07beeb19249fd4a49ef315b394a465",
+   "size": 81208
+  },
+  "godot/assets/3d/characters/heroes/chris_little_league_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "3bae1a610b99f9bac098f8b1d3521a6d",
+   "size": 267333
   },
   "godot/assets/3d/characters/heroes/claire_moyer.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -2575,6 +2785,16 @@
    "md5": "17875d74dc5e6be573409114ae9c341c",
    "size": 6330240
   },
+  "godot/assets/3d/characters/heroes/deborah_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "edcf7b12b503b5f921fbaf6d81972764",
+   "size": 67165
+  },
+  "godot/assets/3d/characters/heroes/deborah_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "138d7e578269514952e8013bbcf6d52c",
+   "size": 177491
+  },
   "godot/assets/3d/characters/heroes/delores_wiebe.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "6f285adad2d063ff1b1f4de509d0711c",
@@ -2825,6 +3045,16 @@
    "md5": "e1d9f86beb748a384a4cfe4c09e19dc1",
    "size": 21733928
   },
+  "godot/assets/3d/characters/heroes/dreamgirl_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d69e778dac74559989d764a6fbc8cc1b",
+   "size": 75963
+  },
+  "godot/assets/3d/characters/heroes/dreamgirl_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0a3b896b912db17fef052449913c0bea",
+   "size": 285116
+  },
   "godot/assets/3d/characters/heroes/drunk_uncle.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "1ec4286458237d439db4b8dc36d4e8f6",
@@ -3030,10 +3260,30 @@
    "md5": "7ce0b47590b69a5899ce7c6951513040",
    "size": 7688232
   },
+  "godot/assets/3d/characters/heroes/emily_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "34efe3e225cb952fd646cb7b8507deac",
+   "size": 75532
+  },
+  "godot/assets/3d/characters/heroes/emily_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d2fd3a30b3a4df19b94e3ca99b4f8adb",
+   "size": 270665
+  },
   "godot/assets/3d/characters/heroes/eric.glb": {
    "at": "2026-12-20T19:51:20+00:00",
    "md5": "b3049a3d4a31987d4c1a52d0c7796963",
    "size": 7012376
+  },
+  "godot/assets/3d/characters/heroes/eric_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ba9e730ba33bdc6250b1f177b05a0b3f",
+   "size": 69543
+  },
+  "godot/assets/3d/characters/heroes/eric_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "3012425fcb006dfea3a9aab6fa18357f",
+   "size": 202006
   },
   "godot/assets/3d/characters/heroes/erica_campbell.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3085,10 +3335,30 @@
    "md5": "305783d9354f423d488b461bc76a28e1",
    "size": 11173672
   },
+  "godot/assets/3d/characters/heroes/esther_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "2469d2169a778147e0c5f0c94414e4d2",
+   "size": 87161
+  },
+  "godot/assets/3d/characters/heroes/esther_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7fdc4e89e7107c7c984839c65a44d092",
+   "size": 206158
+  },
   "godot/assets/3d/characters/heroes/faceless_clerk.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "ae1d0900cae174ce19b302f93eb7db4b",
    "size": 5436308
+  },
+  "godot/assets/3d/characters/heroes/faceless_clerk_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "943263a41d2494d6269735b217c0e23e",
+   "size": 67311
+  },
+  "godot/assets/3d/characters/heroes/faceless_clerk_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ab0fc8bc512ed0fc644f99cd112f5cff",
+   "size": 179478
   },
   "godot/assets/3d/characters/heroes/father_amato.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3485,6 +3755,16 @@
    "md5": "d6acd6b9dd9bf279c4a92f8bd3e9dbf8",
    "size": 9254256
   },
+  "godot/assets/3d/characters/heroes/guitar_gal_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d3fca86d9c4ea151e39705cf2092555d",
+   "size": 92832
+  },
+  "godot/assets/3d/characters/heroes/guitar_gal_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "1cbd806236d05703ff50b8677d4ea2c0",
+   "size": 322663
+  },
   "godot/assets/3d/characters/heroes/hal.glb": {
    "at": "2026-10-19T16:13:07+00:00",
    "md5": "16eb7b656bb044838d7af3ff259055a2",
@@ -3514,6 +3794,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "257d4db6da92db586951b1f2ee9906e7",
    "size": 6559700
+  },
+  "godot/assets/3d/characters/heroes/hannes_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "bed3c6d16c62fa2a3d4c0aa453f70f36",
+   "size": 87323
+  },
+  "godot/assets/3d/characters/heroes/hannes_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "16434d221a495ce1932425d58c42541e",
+   "size": 268980
   },
   "godot/assets/3d/characters/heroes/hans.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3674,6 +3964,46 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "f1ec75b50992b305d9ae3b11b1eb0dc6",
    "size": 6455944
+  },
+  "godot/assets/3d/characters/heroes/hurstwood_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "9f13a3464965adeb61a68118e216e971",
+   "size": 66128
+  },
+  "godot/assets/3d/characters/heroes/hurstwood_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "23fbb707d978d0454ab21cbee035686b",
+   "size": 198844
+  },
+  "godot/assets/3d/characters/heroes/imaginary_friend.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "ae2748373cc526be2e52aea319154622",
+   "size": 11318584
+  },
+  "godot/assets/3d/characters/heroes/imaginary_friend_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8f79cdd53dd27a4894e3a48ffb07364f",
+   "size": 91282
+  },
+  "godot/assets/3d/characters/heroes/imaginary_friend_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e1d977566634afaf83bd1e4fe4e8c6ab",
+   "size": 373021
+  },
+  "godot/assets/3d/characters/heroes/inoculation_nurse.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "8fd41994b674c762cb569f32328dd19e",
+   "size": 6926952
+  },
+  "godot/assets/3d/characters/heroes/inoculation_nurse_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b52f8da704d9d54b4c8fdb5cf9b8d9b6",
+   "size": 67070
+  },
+  "godot/assets/3d/characters/heroes/inoculation_nurse_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e6d0f164837d58b960653740fed33cd1",
+   "size": 192393
   },
   "godot/assets/3d/characters/heroes/jack_parsons.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -4100,6 +4430,16 @@
    "md5": "ee5c661d183369e87c19c0136d488b7f",
    "size": 15799316
   },
+  "godot/assets/3d/characters/heroes/jo_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "74ac50d1c91398b3c1c49874891030a0",
+   "size": 87802
+  },
+  "godot/assets/3d/characters/heroes/jo_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c03d73c180cbe906ad806ecc29f66ac3",
+   "size": 255248
+  },
   "godot/assets/3d/characters/heroes/joan.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "fe5fcbbcf06ce05bba5e6b296bb7c624",
@@ -4325,6 +4665,21 @@
    "md5": "a25da1603367327b47fe07c958d864dc",
    "size": 17097
   },
+  "godot/assets/3d/characters/heroes/jules.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "22dba751e3c950bf3f5f2f83af33ab77",
+   "size": 10990712
+  },
+  "godot/assets/3d/characters/heroes/jules_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "956de8084d5aaa2e3c8575f96e8b9066",
+   "size": 134364
+  },
+  "godot/assets/3d/characters/heroes/jules_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "97d0e9d656fb9c5b6cc4796f4ce568d8",
+   "size": 366660
+  },
   "godot/assets/3d/characters/heroes/june_okimoto.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "94ae346676c14053d80e98389fc7100d",
@@ -4394,6 +4749,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "e4eac34df4fb44eb7c6648c3526e77c1",
    "size": 5684596
+  },
+  "godot/assets/3d/characters/heroes/kathy_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "532b93b093544deaacce3774d0f54199",
+   "size": 71192
+  },
+  "godot/assets/3d/characters/heroes/kathy_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a53a58196a03795dde89ddb4701a13b2",
+   "size": 164764
   },
   "godot/assets/3d/characters/heroes/katrina.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -4579,6 +4944,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "66e263d1a576d10af88c4a9ef8d2d6d7",
    "size": 5370116
+  },
+  "godot/assets/3d/characters/heroes/marcus_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "9004cf3e4ea3b3f4de042a57f7aa4174",
+   "size": 51277
+  },
+  "godot/assets/3d/characters/heroes/marcus_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ccd371a3a711ca0038eaefb3f666791a",
+   "size": 184083
   },
   "godot/assets/3d/characters/heroes/margaret_coop.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -4920,6 +5295,21 @@
    "md5": "1ea8307c988ba93c23427e7b14cec9c4",
    "size": 17036
   },
+  "godot/assets/3d/characters/heroes/melody.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "4f4b75ef3d593b7da398a8147c48cf0d",
+   "size": 18457616
+  },
+  "godot/assets/3d/characters/heroes/melody_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "121da3f397ef8386fe131541daf8c0f9",
+   "size": 99534
+  },
+  "godot/assets/3d/characters/heroes/melody_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "29078bf30c2e308f645dc124904e6da5",
+   "size": 169605
+  },
   "godot/assets/3d/characters/heroes/miriam.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "8158c2da5d811f76f4c29557ae556412",
@@ -5210,10 +5600,30 @@
    "md5": "f5e7e9aba202118e5084e6b0e766cb63",
    "size": 7051652
   },
+  "godot/assets/3d/characters/heroes/not_chuck_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fb2a17f4701aa525c4bbce95a8f2815e",
+   "size": 62803
+  },
+  "godot/assets/3d/characters/heroes/not_chuck_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7336ce3f307d7b3c7d879dd8a2d151ed",
+   "size": 206956
+  },
   "godot/assets/3d/characters/heroes/old_man_kestrel.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "db93885539753c23d0ce32eeb6d6a08f",
    "size": 8298436
+  },
+  "godot/assets/3d/characters/heroes/old_man_kestrel_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "feeb24adb5d07995df4369f07a91bae4",
+   "size": 75843
+  },
+  "godot/assets/3d/characters/heroes/old_man_kestrel_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "6ff089c97d0466dc669f9f2be8b5f73b",
+   "size": 214028
   },
   "godot/assets/3d/characters/heroes/old_woman_pharmacy.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -5254,6 +5664,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "483208976b04fcf5cc882936b89891ee",
    "size": 210302
+  },
+  "godot/assets/3d/characters/heroes/out_of_towner.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "f309c0b3e5979963612c902ae4daab64",
+   "size": 9623436
+  },
+  "godot/assets/3d/characters/heroes/out_of_towner_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "65033b111ef87f55f05cc444c4323dc0",
+   "size": 67477
+  },
+  "godot/assets/3d/characters/heroes/out_of_towner_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0108c442e6e18003991436cbc7323498",
+   "size": 183951
   },
   "godot/assets/3d/characters/heroes/pastor_tim.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -5930,10 +6355,35 @@
    "md5": "92a3000284a8a7a4dde69d2b00da9bdc",
    "size": 17033
   },
+  "godot/assets/3d/characters/heroes/star_gal.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "4990bf47170564ae81c4221fd46aa832",
+   "size": 19581292
+  },
+  "godot/assets/3d/characters/heroes/star_gal_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0a7f88308c668a5de7a570df075053cb",
+   "size": 97347
+  },
+  "godot/assets/3d/characters/heroes/star_gal_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5ac54036992667b22f0002fc3eae39c1",
+   "size": 316400
+  },
   "godot/assets/3d/characters/heroes/steven_chau.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "c9b6d097a4307d9fff67b7266e5be342",
    "size": 9171256
+  },
+  "godot/assets/3d/characters/heroes/steven_chau_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "23a3148d3c52b8633c55ee151f4e2896",
+   "size": 69169
+  },
+  "godot/assets/3d/characters/heroes/steven_chau_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c8eed783f9180191741ffb28d83c4e24",
+   "size": 228279
   },
   "godot/assets/3d/characters/heroes/tanya_horne.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -6075,6 +6525,31 @@
    "md5": "50318f6cd132b1b38eeeb02f96e02ad8",
    "size": 14359120
   },
+  "godot/assets/3d/characters/heroes/the_businesswoman_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e3d01c25976f85810ffc3611a543e453",
+   "size": 92763
+  },
+  "godot/assets/3d/characters/heroes/the_businesswoman_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "6e2f1c46cde9a011276de4a8f3910c23",
+   "size": 174362
+  },
+  "godot/assets/3d/characters/heroes/the_core.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "819f5ddc2a312a26a245f3764695f509",
+   "size": 14241928
+  },
+  "godot/assets/3d/characters/heroes/the_core_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "4c21c3ea1796120d2376d32ce24397b0",
+   "size": 114648
+  },
+  "godot/assets/3d/characters/heroes/the_core_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b77b89ea866102f94939ffa9c4addacd",
+   "size": 214452
+  },
   "godot/assets/3d/characters/heroes/the_critic.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "7057355d18e296272e2d45c85903b8a3",
@@ -6124,6 +6599,16 @@
    "at": "2026-12-20T19:51:20+00:00",
    "md5": "4c2fc9113525e747049685804622f573",
    "size": 9500188
+  },
+  "godot/assets/3d/characters/heroes/the_drifter_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a9186c209cd4cfb3e57bd84f6e80999e",
+   "size": 85932
+  },
+  "godot/assets/3d/characters/heroes/the_drifter_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "bb62dee341d0442503b4b2934264f508",
+   "size": 191668
   },
   "godot/assets/3d/characters/heroes/the_fool.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -6375,6 +6860,21 @@
    "md5": "75c1030c9f01521d8a40aeff505bc0ac",
    "size": 17025
   },
+  "godot/assets/3d/characters/heroes/tourista.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "cff2dc48442e19309eb9ab531f567809",
+   "size": 9035132
+  },
+  "godot/assets/3d/characters/heroes/tourista_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fff478562811e226d59fce8b63e6594b",
+   "size": 83889
+  },
+  "godot/assets/3d/characters/heroes/tourista_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b5adf43452f2a72e9432b88bf5acf44a",
+   "size": 244988
+  },
   "godot/assets/3d/characters/heroes/tucker.glb": {
    "at": "2026-10-19T14:52:24+00:00",
    "md5": "b147d69e9d21a5b51e9e4b669cbd4dca",
@@ -6404,6 +6904,31 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "b446472e5f81d348fc6ff8b5afd73f72",
    "size": 11182552
+  },
+  "godot/assets/3d/characters/heroes/uncle_nick_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "453f7367bf0095bb8bdc79449edc0218",
+   "size": 65938
+  },
+  "godot/assets/3d/characters/heroes/uncle_nick_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d46789bd56509748f7247da4b0a83282",
+   "size": 132585
+  },
+  "godot/assets/3d/characters/heroes/verse.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "5cf9c6f078ab30c9ccac4b6fb230cf1e",
+   "size": 17529832
+  },
+  "godot/assets/3d/characters/heroes/verse_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e4fc81c0ceb7177d2d52252464eebbfa",
+   "size": 152573
+  },
+  "godot/assets/3d/characters/heroes/verse_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e202886fe534d41a38acdcbeb4682f89",
+   "size": 322355
   },
   "godot/assets/3d/characters/heroes/vince_kane.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -6545,6 +7070,21 @@
    "md5": "75c1030c9f01521d8a40aeff505bc0ac",
    "size": 17025
   },
+  "godot/assets/3d/characters/heroes/workshop_girl.glb": {
+   "at": "2026-12-20T21:56:53+00:00",
+   "md5": "d3aade8191473bcf9b8e21b64ddf2a25",
+   "size": 8104940
+  },
+  "godot/assets/3d/characters/heroes/workshop_girl_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "205ac22146c31c5cf50b6ee8ccbadbf3",
+   "size": 71553
+  },
+  "godot/assets/3d/characters/heroes/workshop_girl_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fbab58a9444b0160c80a13a251e70a7b",
+   "size": 268156
+  },
   "godot/assets/3d/characters/heroes/wren.glb": {
    "at": "2026-10-27T04:00:26+00:00",
    "md5": "dca2b04205b61efa35d20d074ae78359",
@@ -6635,6 +7175,11 @@
    "md5": "7f3f72bfb597bd48429447397f72a8d0",
    "size": 17059
   },
+  "godot/assets/3d/props/_full/bakelite_microphone.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "9b743753a21e8e9917606a79aad17bcf",
+   "size": 3999032
+  },
   "godot/assets/3d/props/_full/bbs_terminal.glb": {
    "at": "2026-12-20T19:51:41+00:00",
    "md5": "c050d21295924d046634a734f932ba7f",
@@ -6644,6 +7189,16 @@
    "at": "2026-10-27T05:43:23+00:00",
    "md5": "0990665c208f0fe836029d8aab0ed3aa",
    "size": 13354312
+  },
+  "godot/assets/3d/props/_full/bourbon_bottle.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "31cd5310ecdfc6ad86109d789e681fb2",
+   "size": 3381480
+  },
+  "godot/assets/3d/props/_full/cassette_archive.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "ee8990cb80e9411083556ebdc4dc9676",
+   "size": 2884708
   },
   "godot/assets/3d/props/_full/comic_figure_1.glb": {
    "at": "2026-10-27T05:48:07+00:00",
@@ -6690,6 +7245,11 @@
    "md5": "46fe161256ef14c6c950e5cfdaaad475",
    "size": 3303736
   },
+  "godot/assets/3d/props/_full/mirror_shard.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "1c2bc5dcf04b0848fb8dd200d5dff691",
+   "size": 3186608
+  },
   "godot/assets/3d/props/_full/peugeot_505.glb": {
    "at": "2026-10-27T02:35:29+00:00",
    "md5": "dd1df0a649155ae9cde66592660af121",
@@ -6714,6 +7274,16 @@
    "at": "2026-10-27T14:18:56+00:00",
    "md5": "a72bcf6200bd56170042ef219294999a",
    "size": 2366016
+  },
+  "godot/assets/3d/props/_full/tarot_deck_wine_stained.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "ec912d04200c6dd3be904a8c53996f48",
+   "size": 4029728
+  },
+  "godot/assets/3d/props/bakelite_microphone.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "fa359e7079fdd4ec853376de3636771c",
+   "size": 421796
   },
   "godot/assets/3d/props/bbs_terminal.glb": {
    "at": "2026-12-20T19:51:36+00:00",
@@ -6744,6 +7314,16 @@
    "at": "2026-10-27T05:43:18+00:00",
    "md5": "0e079fa132efc4a28458163cf5daf42f",
    "size": 214832
+  },
+  "godot/assets/3d/props/bourbon_bottle.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "00b1b1e5e1daa2a3500573bd5837a50e",
+   "size": 274204
+  },
+  "godot/assets/3d/props/cassette_archive.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "4f724413ef75cdb9befcefa010ff1988",
+   "size": 274100
   },
   "godot/assets/3d/props/comic_figure_1.glb": {
    "at": "2026-10-27T05:48:02+00:00",
@@ -6834,6 +7414,11 @@
    "at": "2026-12-20T19:20:49+00:00",
    "md5": "8d75f18c47b0414d234ae7cab16c7d61",
    "size": 152846
+  },
+  "godot/assets/3d/props/mirror_shard.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "9f14d0d578bdf788a209c3495f1a27d3",
+   "size": 262724
   },
   "godot/assets/3d/props/peugeot_505.glb": {
    "at": "2026-10-27T04:00:30+00:00",
@@ -6934,6 +7519,11 @@
    "at": "2026-10-27T14:18:51+00:00",
    "md5": "039dde94022d71b134a6e14b788b16cb",
    "size": 86220
+  },
+  "godot/assets/3d/props/tarot_deck_wine_stained.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "5ec329aef6726af4e88b9009576db578",
+   "size": 359868
   },
   "godot/assets/3d/props/workbench_props.glb": {
    "at": "2026-12-20T19:20:49+00:00",
@@ -7235,6 +7825,11 @@
    "md5": "0c1591f1675066ce6195ff369d2d5dfd",
    "size": 2604480
   },
+  "godot/assets/art/hero/cabin_interior_marit_bowl_face.png": {
+   "at": "2026-12-20T21:57:21+00:00",
+   "md5": "8f2b62ae39ffef0044adca8bcca10d6a",
+   "size": 2155769
+  },
   "godot/assets/art/hero/cabin_interior_north_window.png": {
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "f174404219896797b1122cae11bba9f1",
@@ -7444,6 +8039,21 @@
    "at": "2026-10-27T15:18:39+00:00",
    "md5": "81f26dbd4f402fa86478002c4c819b2c",
    "size": 1610103
+  },
+  "godot/assets/art/hero/caltech_dabney_spencer_photo_two_girls.png": {
+   "at": "2026-12-20T21:57:21+00:00",
+   "md5": "b0fe7924ba38e29cb7430ee4b4312c8a",
+   "size": 2002763
+  },
+  "godot/assets/art/hero/caltech_dabney_spencer_sprite_sheet.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "b81259af425c0be2668d3e46cdf0651d",
+   "size": 2515385
+  },
+  "godot/assets/art/hero/caltech_dabney_spencer_world_map.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "eea88500fe0de6620c317cda856fb658",
+   "size": 2999717
   },
   "godot/assets/art/hero/caltech_dabney_sprite_murals.png": {
    "at": "2026-10-27T15:18:39+00:00",
@@ -8445,6 +9055,21 @@
    "md5": "b2e658c6229d38203295c5b23ded30ee",
    "size": 2484200
   },
+  "godot/assets/art/hero/foxhole_bar_flyer_aug22.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "d1cb27db1096e7878208dd107c381d5e",
+   "size": 3908566
+  },
+  "godot/assets/art/hero/foxhole_bar_flyer_dj_saturdays.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "415ce77157bd464d1ccb7d3a3bdea7ff",
+   "size": 4120607
+  },
+  "godot/assets/art/hero/foxhole_bar_flyer_open_mic.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "1b671493f957f4b9c66e8af68d658354",
+   "size": 3891655
+  },
   "godot/assets/art/hero/foxhole_dressing_room_dr_sign.png": {
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "15bdb5d58676198e3832fc144fc31841",
@@ -9325,6 +9950,41 @@
    "md5": "ff0e9cfbd257c5c3012b5c757a6441d0",
    "size": 3089205
   },
+  "godot/assets/art/hero/miller_kitchen_hall_photo_chief.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "25a11df291f76cb4376d334604c1f83b",
+   "size": 1885143
+  },
+  "godot/assets/art/hero/miller_kitchen_hall_photo_family.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "c49aa3ef23ba9fd9dc1d1f1e81290705",
+   "size": 2199503
+  },
+  "godot/assets/art/hero/miller_kitchen_hall_photo_sam_school.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "a8351c34713a3ae8c7f0ab6328295dd0",
+   "size": 2034088
+  },
+  "godot/assets/art/hero/miller_kitchen_photo_sam_fourteen.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "4261bb4bc5d837897c3632758a2f2877",
+   "size": 2592947
+  },
+  "godot/assets/art/hero/miller_kitchen_photo_sam_one.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "c3db835c099a60b4f0dd7cb9980b095c",
+   "size": 2687394
+  },
+  "godot/assets/art/hero/miller_kitchen_photo_sam_six.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "70af958a78b5c7739b7d4aec42dadbb2",
+   "size": 3323489
+  },
+  "godot/assets/art/hero/miller_kitchen_photo_sam_ten.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "7c75b0bd0e673e0704282158eb74a453",
+   "size": 2464176
+  },
   "godot/assets/art/hero/miller_office_bianca_laptop_display.png": {
    "at": "2026-10-14T02:24:58+00:00",
    "md5": "1504d7015996db47be8393638e26501d",
@@ -9930,10 +10590,45 @@
    "md5": "74ffa4324ed83411bf98b0c60da75837",
    "size": 2816714
   },
+  "godot/assets/art/hero/nick_house_drawings_faces_2.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "a05f2b20d600d13eca381c7d64b01350",
+   "size": 2890943
+  },
+  "godot/assets/art/hero/nick_house_drawings_faces_3.png": {
+   "at": "2026-12-20T21:57:21+00:00",
+   "md5": "ef96b650af60227244a23be8c1aa1dfb",
+   "size": 2897912
+  },
+  "godot/assets/art/hero/nick_house_drawings_faces_4.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "d865dc1d216d124bb936fd1aeaf20dc2",
+   "size": 3106325
+  },
   "godot/assets/art/hero/nick_house_drawings_machines.png": {
    "at": "2026-10-27T15:18:39+00:00",
    "md5": "9bbe294d41bcf616a089cb9a34cdb7d2",
    "size": 2717248
+  },
+  "godot/assets/art/hero/nick_house_drawings_machines_2.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "0426f3cae3ccb6728624f7c41d8d8200",
+   "size": 2739482
+  },
+  "godot/assets/art/hero/nick_house_drawings_machines_3.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "d633b4fc4052c261d4e096104d37026b",
+   "size": 2691914
+  },
+  "godot/assets/art/hero/nick_house_drawings_machines_4.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "1fb846ff2bdab23f18dd6d4face0c91c",
+   "size": 2786480
+  },
+  "godot/assets/art/hero/nick_house_drawings_machines_5.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "d0f523d90862133953fba3edc6b34491",
+   "size": 2774593
   },
   "godot/assets/art/hero/nick_house_far_houses.png": {
    "at": "2026-10-27T15:18:39+00:00",
@@ -10114,6 +10809,91 @@
    "at": "2026-11-02T03:44:37+00:00",
    "md5": "34cf3af2b9a5a320752896c3f7fcf029",
    "size": 1504251
+  },
+  "godot/assets/art/hero/ramos_kitchen_guadalupe.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "0c2c16ee2bde0ef2a065b23848451f81",
+   "size": 3451847
+  },
+  "godot/assets/art/hero/ramos_kitchen_hall_photo_beach.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "fd669e6a00c120609f571c286cdc4b19",
+   "size": 2610126
+  },
+  "godot/assets/art/hero/ramos_kitchen_hall_photo_communion.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "4057e67737607d30e8fc1aea3199697d",
+   "size": 2477230
+  },
+  "godot/assets/art/hero/ramos_kitchen_hall_photo_drumline.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "f08587b770e4109ea3bec2dea7014c29",
+   "size": 2816945
+  },
+  "godot/assets/art/hero/ramos_kitchen_hutch_photo.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "f749a777c1d7c7c1e298109668d0c20a",
+   "size": 1861344
+  },
+  "godot/assets/art/hero/ramos_kitchen_sacred_heart.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
+   "size": 3364219
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_00.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "952f777cd789db8b823fb4ca30c5b9e4",
+   "size": 2614224
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_01.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "54369a05cbacc2d1915de32191de0dfc",
+   "size": 2528059
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_02.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "4af9e02c29133e7839ad529c0bcc57d5",
+   "size": 3173060
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_03.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "3a81af52bca9229a77af566892272213",
+   "size": 2840534
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_04.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "dbb3169e82c85ad2302c1a779ad13b11",
+   "size": 2841321
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_05.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "145449d3efd11aee6285d69cfb7837ab",
+   "size": 2862890
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_06.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "068badb8e943e631381d0d2c5528161b",
+   "size": 2838980
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_08.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
+   "size": 2768321
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_09.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "5b82cddfe06b74e969eb76dcf25b2ac2",
+   "size": 2878622
+  },
+  "godot/assets/art/hero/ramos_kitchen_school_photo_10.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "096b6d3af963261ed5f2e2004c2c7f65",
+   "size": 2840368
+  },
+  "godot/assets/art/hero/ramos_kitchen_wedding_photo.png": {
+   "at": "2026-12-20T22:36:52+00:00",
+   "md5": "990905b8d53c16c5fa9f60b138dab869",
+   "size": 2724026
   },
   "godot/assets/art/hero/riverboat_interior_bc_bulletin.png": {
    "at": "2026-10-14T02:24:58+00:00",
@@ -10534,6 +11314,11 @@
    "at": "2026-10-27T15:18:39+00:00",
    "md5": "6d8ca6ee150ceba7d521bc407c5cc3ef",
    "size": 2471476
+  },
+  "godot/assets/art/hero/small_wood_high_class_clock.png": {
+   "at": "2026-12-20T21:57:21+00:00",
+   "md5": "8c08b915ff267feeaa467c1022a1ea40",
+   "size": 1649396
   },
   "godot/assets/art/hero/small_wood_high_hearing_banner.png": {
    "at": "2026-10-27T15:18:39+00:00",
@@ -86415,6 +87200,11 @@
    "md5": "f93769697adfe752934fe6cff74b448a",
    "size": 2023166
   },
+  "godot/assets/concept/meshy/alex_daycare/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:27+00:00",
+   "md5": "afc40073f5ecbc1d424b504bd196e2a1",
+   "size": 138665
+  },
   "godot/assets/concept/meshy/alex_daycare/side.png": {
    "at": "2026-12-15T19:03:33+00:00",
    "md5": "4acc85b02e985a20c0c947d6ea8f3539",
@@ -86454,6 +87244,11 @@
    "at": "2026-12-15T19:03:41+00:00",
    "md5": "e396847db9156ca17ae61056be1b3b74",
    "size": 2121144
+  },
+  "godot/assets/concept/meshy/all_smiles/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:31+00:00",
+   "md5": "e865ee195b7fd41e11646b9887b6d6e0",
+   "size": 135614
   },
   "godot/assets/concept/meshy/all_smiles/side.png": {
    "at": "2026-12-15T19:03:41+00:00",
@@ -87090,6 +87885,11 @@
    "md5": "20236f237f80aaf618080d26972c4fe8",
    "size": 1170152
   },
+  "godot/assets/concept/meshy/bakelite_microphone/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:03+00:00",
+   "md5": "e89b314896e5f5218b56421ece0a4a61",
+   "size": 177318
+  },
   "godot/assets/concept/meshy/bakelite_microphone/side.png": {
    "at": "2026-10-18T17:11:47+00:00",
    "md5": "315008b3717a445088e6912c5367c7f4",
@@ -87134,6 +87934,11 @@
    "at": "2026-12-20T19:51:46+00:00",
    "md5": "ca7ff5e8dab6e66fa3f478b94ec6b60a",
    "size": 6632808
+  },
+  "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_lowpoly_0.png": {
+   "at": "2026-12-20T22:11:42+00:00",
+   "md5": "29c3d6e95d7edaa23dcbb4bde089317c",
+   "size": 4840445
   },
   "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_side_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T17:11:57+00:00",
@@ -87725,6 +88530,11 @@
    "md5": "504aa3fe7fead26f261ccf7e0f30ce6f",
    "size": 1156925
   },
+  "godot/assets/concept/meshy/bourbon_bottle/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:08+00:00",
+   "md5": "41d747daf75a245ed2d55e84467b188c",
+   "size": 166438
+  },
   "godot/assets/concept/meshy/bourbon_bottle/side.png": {
    "at": "2026-10-18T17:12:27+00:00",
    "md5": "4dfedd14792fe3e64d99c9b0ea6fbc75",
@@ -87989,6 +88799,11 @@
    "at": "2026-10-28T03:03:44+00:00",
    "md5": "71ae214758c5bf7d805f735bd631acf1",
    "size": 2092860
+  },
+  "godot/assets/concept/meshy/brother_in_law/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:36+00:00",
+   "md5": "99560068029a2b84b3d7b4f68c466739",
+   "size": 138451
   },
   "godot/assets/concept/meshy/brother_in_law/side.png": {
    "at": "2026-10-28T03:03:44+00:00",
@@ -89069,6 +89884,11 @@
    "at": "2026-10-18T17:12:42+00:00",
    "md5": "bf13f9d525fae240a2ead4842717dbe6",
    "size": 1503311
+  },
+  "godot/assets/concept/meshy/cassette_archive/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:13+00:00",
+   "md5": "ecfecd20ee65a707c1cb052e034c46ce",
+   "size": 330932
   },
   "godot/assets/concept/meshy/cassette_archive/side.png": {
    "at": "2026-10-18T17:12:42+00:00",
@@ -92955,6 +93775,41 @@
    "md5": "b2e658c6229d38203295c5b23ded30ee",
    "size": 2484200
   },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/foxhole_bar_flyer_aug22_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:11:48+00:00",
+   "md5": "d1cb27db1096e7878208dd107c381d5e",
+   "size": 3908566
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/front.png": {
+   "at": "2026-12-20T22:11:48+00:00",
+   "md5": "d1cb27db1096e7878208dd107c381d5e",
+   "size": 3908566
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/foxhole_bar_flyer_dj_saturdays_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:11:54+00:00",
+   "md5": "415ce77157bd464d1ccb7d3a3bdea7ff",
+   "size": 4120607
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/front.png": {
+   "at": "2026-12-20T22:11:54+00:00",
+   "md5": "415ce77157bd464d1ccb7d3a3bdea7ff",
+   "size": 4120607
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "1b671493f957f4b9c66e8af68d658354",
+   "size": 3891655
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "dfc3b2cd8d5502de35af5437fad6cd6c",
+   "size": 4099364
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/front.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "1b671493f957f4b9c66e8af68d658354",
+   "size": 3891655
+  },
   "godot/assets/concept/meshy/foxhole_dressing_room_dr_sign/foxhole_dressing_room_dr_sign_front_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-14T02:50:03+00:00",
    "md5": "15bdb5d58676198e3832fc144fc31841",
@@ -94490,6 +95345,11 @@
    "md5": "2903d92c337754e8f171932b7851c572",
    "size": 1953019
   },
+  "godot/assets/concept/meshy/imaginary_friend/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:42+00:00",
+   "md5": "1e412794beff0c117632f4539dfade26",
+   "size": 150849
+  },
   "godot/assets/concept/meshy/imaginary_friend/side.png": {
    "at": "2026-12-15T19:06:01+00:00",
    "md5": "2903d92c337754e8f171932b7851c572",
@@ -94519,6 +95379,11 @@
    "at": "2026-10-28T03:10:00+00:00",
    "md5": "ed568173b2764207344b98bfc6770da0",
    "size": 1884406
+  },
+  "godot/assets/concept/meshy/inoculation_nurse/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:46+00:00",
+   "md5": "8b787a761e9596e80f04836d76a4886b",
+   "size": 127449
   },
   "godot/assets/concept/meshy/inoculation_nurse/side.png": {
    "at": "2026-10-28T03:10:00+00:00",
@@ -95324,6 +96189,11 @@
    "at": "2026-10-28T03:11:25+00:00",
    "md5": "d3b3e5770a0df534d307493e7f4ec1f7",
    "size": 1916620
+  },
+  "godot/assets/concept/meshy/jules/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:51+00:00",
+   "md5": "fc6788ef9ca21f867ab2be985f032f55",
+   "size": 124680
   },
   "godot/assets/concept/meshy/jules/side.png": {
    "at": "2026-10-28T03:11:25+00:00",
@@ -97190,6 +98060,11 @@
    "md5": "93abb77a8139f9b270d3ecf85a0d35cc",
    "size": 1861006
   },
+  "godot/assets/concept/meshy/melody/meshy_thumb.png": {
+   "at": "2026-12-20T21:57:56+00:00",
+   "md5": "5c73f7ac50a0778f662b5771572eca88",
+   "size": 120628
+  },
   "godot/assets/concept/meshy/melody/side.png": {
    "at": "2026-10-28T03:13:40+00:00",
    "md5": "93abb77a8139f9b270d3ecf85a0d35cc",
@@ -97235,6 +98110,46 @@
    "md5": "ff0e9cfbd257c5c3012b5c757a6441d0",
    "size": 3089205
   },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/front.png": {
+   "at": "2026-12-20T22:06:27+00:00",
+   "md5": "25a11df291f76cb4376d334604c1f83b",
+   "size": 1885143
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/miller_kitchen_hall_photo_chief_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:27+00:00",
+   "md5": "25a11df291f76cb4376d334604c1f83b",
+   "size": 1885143
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/front.png": {
+   "at": "2026-12-20T22:06:33+00:00",
+   "md5": "c49aa3ef23ba9fd9dc1d1f1e81290705",
+   "size": 2199503
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/miller_kitchen_hall_photo_family_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:33+00:00",
+   "md5": "c49aa3ef23ba9fd9dc1d1f1e81290705",
+   "size": 2199503
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/front.png": {
+   "at": "2026-12-20T22:06:40+00:00",
+   "md5": "a8351c34713a3ae8c7f0ab6328295dd0",
+   "size": 2034088
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/miller_kitchen_hall_photo_sam_school_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:40+00:00",
+   "md5": "a8351c34713a3ae8c7f0ab6328295dd0",
+   "size": 2034088
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/front.png": {
+   "at": "2026-12-20T22:06:47+00:00",
+   "md5": "4261bb4bc5d837897c3632758a2f2877",
+   "size": 2592947
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/miller_kitchen_photo_sam_fourteen_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:47+00:00",
+   "md5": "4261bb4bc5d837897c3632758a2f2877",
+   "size": 2592947
+  },
   "godot/assets/concept/meshy/miller_kitchen_photo_sam_one/front.png": {
    "at": "2026-12-15T19:08:02+00:00",
    "md5": "c3db835c099a60b4f0dd7cb9980b095c",
@@ -97244,6 +98159,26 @@
    "at": "2026-12-15T19:08:02+00:00",
    "md5": "c3db835c099a60b4f0dd7cb9980b095c",
    "size": 2687394
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/front.png": {
+   "at": "2026-12-20T22:06:53+00:00",
+   "md5": "70af958a78b5c7739b7d4aec42dadbb2",
+   "size": 3323489
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/miller_kitchen_photo_sam_six_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:53+00:00",
+   "md5": "70af958a78b5c7739b7d4aec42dadbb2",
+   "size": 3323489
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/front.png": {
+   "at": "2026-12-20T22:06:59+00:00",
+   "md5": "7c75b0bd0e673e0704282158eb74a453",
+   "size": 2464176
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/miller_kitchen_photo_sam_ten_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:59+00:00",
+   "md5": "7c75b0bd0e673e0704282158eb74a453",
+   "size": 2464176
   },
   "godot/assets/concept/meshy/miller_office_bianca_laptop_display/front.png": {
    "at": "2026-10-14T03:07:48+00:00",
@@ -97339,6 +98274,11 @@
    "at": "2026-10-27T16:43:36+00:00",
    "md5": "7f2be0f191b6abf6733069a302e3a71f",
    "size": 1290458
+  },
+  "godot/assets/concept/meshy/mirror_shard/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:18+00:00",
+   "md5": "57d2604ce320c3874ec90e7e7b7c4f03",
+   "size": 161128
   },
   "godot/assets/concept/meshy/mirror_shard/mirror_shard_back_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-27T16:43:36+00:00",
@@ -99094,6 +100034,11 @@
    "at": "2026-10-28T03:14:49+00:00",
    "md5": "e65d2f9d05d59e08593e719bc232c504",
    "size": 1944582
+  },
+  "godot/assets/concept/meshy/out_of_towner/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:01+00:00",
+   "md5": "6c55fc8856124bf286d1e06e56e23fc8",
+   "size": 161118
   },
   "godot/assets/concept/meshy/out_of_towner/out_of_towner_back_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-28T03:14:49+00:00",
@@ -101495,6 +102440,196 @@
    "md5": "f338fb43e764b9bab14e5433e8f0a38a",
    "size": 74359
   },
+  "godot/assets/concept/meshy/ramos_kitchen_guadalupe/front.png": {
+   "at": "2026-12-20T22:07:06+00:00",
+   "md5": "0c2c16ee2bde0ef2a065b23848451f81",
+   "size": 3451847
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_guadalupe/ramos_kitchen_guadalupe_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:06+00:00",
+   "md5": "0c2c16ee2bde0ef2a065b23848451f81",
+   "size": 3451847
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/front.png": {
+   "at": "2026-12-20T22:07:12+00:00",
+   "md5": "fd669e6a00c120609f571c286cdc4b19",
+   "size": 2610126
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/ramos_kitchen_hall_photo_beach_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:12+00:00",
+   "md5": "fd669e6a00c120609f571c286cdc4b19",
+   "size": 2610126
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/front.png": {
+   "at": "2026-12-20T22:07:18+00:00",
+   "md5": "4057e67737607d30e8fc1aea3199697d",
+   "size": 2477230
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/ramos_kitchen_hall_photo_communion_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:18+00:00",
+   "md5": "4057e67737607d30e8fc1aea3199697d",
+   "size": 2477230
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/front.png": {
+   "at": "2026-12-20T22:07:24+00:00",
+   "md5": "f08587b770e4109ea3bec2dea7014c29",
+   "size": 2816945
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/ramos_kitchen_hall_photo_drumline_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:24+00:00",
+   "md5": "f08587b770e4109ea3bec2dea7014c29",
+   "size": 2816945
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/front.png": {
+   "at": "2026-12-20T22:07:30+00:00",
+   "md5": "f749a777c1d7c7c1e298109668d0c20a",
+   "size": 1861344
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/ramos_kitchen_hutch_photo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:30+00:00",
+   "md5": "f749a777c1d7c7c1e298109668d0c20a",
+   "size": 1861344
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/front.png": {
+   "at": "2026-12-20T22:07:37+00:00",
+   "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
+   "size": 3364219
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/ramos_kitchen_sacred_heart_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:37+00:00",
+   "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
+   "size": 3364219
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_00/front.png": {
+   "at": "2026-12-20T22:12:06+00:00",
+   "md5": "952f777cd789db8b823fb4ca30c5b9e4",
+   "size": 2614224
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_00/ramos_kitchen_school_photo_00_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:06+00:00",
+   "md5": "952f777cd789db8b823fb4ca30c5b9e4",
+   "size": 2614224
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_01/front.png": {
+   "at": "2026-12-20T22:12:12+00:00",
+   "md5": "54369a05cbacc2d1915de32191de0dfc",
+   "size": 2528059
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_01/ramos_kitchen_school_photo_01_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:12+00:00",
+   "md5": "54369a05cbacc2d1915de32191de0dfc",
+   "size": 2528059
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_02/front.png": {
+   "at": "2026-12-20T22:12:18+00:00",
+   "md5": "4af9e02c29133e7839ad529c0bcc57d5",
+   "size": 3173060
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_02/ramos_kitchen_school_photo_02_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:18+00:00",
+   "md5": "4af9e02c29133e7839ad529c0bcc57d5",
+   "size": 3173060
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/front.png": {
+   "at": "2026-12-20T22:12:24+00:00",
+   "md5": "3a81af52bca9229a77af566892272213",
+   "size": 2840534
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/ramos_kitchen_school_photo_03_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:24+00:00",
+   "md5": "3a81af52bca9229a77af566892272213",
+   "size": 2840534
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/front.png": {
+   "at": "2026-12-20T22:12:30+00:00",
+   "md5": "dbb3169e82c85ad2302c1a779ad13b11",
+   "size": 2841321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/ramos_kitchen_school_photo_04_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:30+00:00",
+   "md5": "dbb3169e82c85ad2302c1a779ad13b11",
+   "size": 2841321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/front.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "145449d3efd11aee6285d69cfb7837ab",
+   "size": 2862890
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "145449d3efd11aee6285d69cfb7837ab",
+   "size": 2862890
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "f7d89a102accc0469fbfa64a132365ca",
+   "size": 2846121
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/front.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "068badb8e943e631381d0d2c5528161b",
+   "size": 2838980
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "068badb8e943e631381d0d2c5528161b",
+   "size": 2838980
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "20f30c0221f88e790cff82484e0dec58",
+   "size": 2888354
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_07/front.png": {
+   "at": "2026-12-20T22:36:58+00:00",
+   "md5": "b5d8b1ca6c467968c9e02d1485294a9f",
+   "size": 2818297
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_07/ramos_kitchen_school_photo_07_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:36:58+00:00",
+   "md5": "b5d8b1ca6c467968c9e02d1485294a9f",
+   "size": 2818297
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/front.png": {
+   "at": "2026-12-20T22:12:48+00:00",
+   "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
+   "size": 2768321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/ramos_kitchen_school_photo_08_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:48+00:00",
+   "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
+   "size": 2768321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/front.png": {
+   "at": "2026-12-20T22:12:54+00:00",
+   "md5": "5b82cddfe06b74e969eb76dcf25b2ac2",
+   "size": 2878622
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/ramos_kitchen_school_photo_09_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:54+00:00",
+   "md5": "5b82cddfe06b74e969eb76dcf25b2ac2",
+   "size": 2878622
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/front.png": {
+   "at": "2026-12-20T22:13:00+00:00",
+   "md5": "096b6d3af963261ed5f2e2004c2c7f65",
+   "size": 2840368
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/ramos_kitchen_school_photo_10_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:00+00:00",
+   "md5": "096b6d3af963261ed5f2e2004c2c7f65",
+   "size": 2840368
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/front.png": {
+   "at": "2026-12-20T22:07:42+00:00",
+   "md5": "990905b8d53c16c5fa9f60b138dab869",
+   "size": 2724026
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/ramos_kitchen_wedding_photo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:42+00:00",
+   "md5": "990905b8d53c16c5fa9f60b138dab869",
+   "size": 2724026
+  },
   "godot/assets/concept/meshy/recovered/01a0da46-760e-7279-a331-8092fcddcdca_0.jpg": {
    "at": "2026-10-01T01:23:48+00:00",
    "md5": "a2a2d129d5d7bc5433617c1adbe789cf",
@@ -103265,15 +104400,30 @@
    "md5": "c149f48b73e853956153dcbd7437ee1f",
    "size": 2525534
   },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_back_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "e5124f8271895af3950e9f77c20f91db",
+   "size": 2456511
+  },
   "godot/assets/concept/meshy/scumm_machine/scumm_machine_front_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T18:28:07+00:00",
    "md5": "e46986ef6d01fcc4c9ac47285c730c38",
    "size": 2357384
   },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "e852404fc89b1a0a4080d20ed124180d",
+   "size": 2488365
+  },
   "godot/assets/concept/meshy/scumm_machine/scumm_machine_side_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T18:28:07+00:00",
    "md5": "2929a4dc7282f583c7ef10bca4a1ee56",
    "size": 2234800
+  },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_side_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "3613f58feae147e8b7e4ae2bf66634c7",
+   "size": 2417665
   },
   "godot/assets/concept/meshy/scumm_machine/side.png": {
    "at": "2026-10-18T18:28:07+00:00",
@@ -103514,6 +104664,676 @@
    "at": "2026-10-27T15:30:24+00:00",
    "md5": "78194daca6b11ec03a37fa79139d6983",
    "size": 1987916
+  },
+  "godot/assets/concept/meshy/sleeve_credits_theme/front.png": {
+   "at": "2026-12-20T22:13:06+00:00",
+   "md5": "019592781569b0b054fb90261b9009c8",
+   "size": 1402388
+  },
+  "godot/assets/concept/meshy/sleeve_credits_theme/sleeve_credits_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:06+00:00",
+   "md5": "019592781569b0b054fb90261b9009c8",
+   "size": 1402388
+  },
+  "godot/assets/concept/meshy/sleeve_stick_earthman_chronicles/front.png": {
+   "at": "2026-12-20T22:37:04+00:00",
+   "md5": "49c78c5c7ad9c3db098acd2b9008f2ba",
+   "size": 2130432
+  },
+  "godot/assets/concept/meshy/sleeve_stick_earthman_chronicles/sleeve_stick_earthman_chronicles_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:04+00:00",
+   "md5": "49c78c5c7ad9c3db098acd2b9008f2ba",
+   "size": 2130432
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_1/front.png": {
+   "at": "2026-12-20T22:37:10+00:00",
+   "md5": "bc2e16b53cebcdf12fa32e2aa10ee166",
+   "size": 2108648
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_1/sleeve_stick_estuary_1_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:10+00:00",
+   "md5": "bc2e16b53cebcdf12fa32e2aa10ee166",
+   "size": 2108648
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_2/front.png": {
+   "at": "2026-12-20T22:37:16+00:00",
+   "md5": "b159cc0dd0d91d6124ac8151ba0920ea",
+   "size": 2109832
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_2/sleeve_stick_estuary_2_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:16+00:00",
+   "md5": "b159cc0dd0d91d6124ac8151ba0920ea",
+   "size": 2109832
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_3/front.png": {
+   "at": "2026-12-20T22:37:22+00:00",
+   "md5": "36b53e2717a6aeb40ff25670c0534780",
+   "size": 2254280
+  },
+  "godot/assets/concept/meshy/sleeve_stick_estuary_3/sleeve_stick_estuary_3_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:22+00:00",
+   "md5": "36b53e2717a6aeb40ff25670c0534780",
+   "size": 2254280
+  },
+  "godot/assets/concept/meshy/sleeve_stick_fey_faire/front.png": {
+   "at": "2026-12-20T22:37:28+00:00",
+   "md5": "f15448b209ddb64d695a3bca21f191e4",
+   "size": 2073611
+  },
+  "godot/assets/concept/meshy/sleeve_stick_fey_faire/sleeve_stick_fey_faire_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:28+00:00",
+   "md5": "f15448b209ddb64d695a3bca21f191e4",
+   "size": 2073611
+  },
+  "godot/assets/concept/meshy/sleeve_stick_hane_no_niwa/front.png": {
+   "at": "2026-12-20T22:37:34+00:00",
+   "md5": "b1c5d40bbdae4b5f85607f52cd347fee",
+   "size": 2276269
+  },
+  "godot/assets/concept/meshy/sleeve_stick_hane_no_niwa/sleeve_stick_hane_no_niwa_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:34+00:00",
+   "md5": "b1c5d40bbdae4b5f85607f52cd347fee",
+   "size": 2276269
+  },
+  "godot/assets/concept/meshy/sleeve_stick_kwik_stop_manager/front.png": {
+   "at": "2026-12-20T22:37:40+00:00",
+   "md5": "51c29d82ab8540b8b4fa51d4fefa594a",
+   "size": 1772676
+  },
+  "godot/assets/concept/meshy/sleeve_stick_kwik_stop_manager/sleeve_stick_kwik_stop_manager_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:40+00:00",
+   "md5": "51c29d82ab8540b8b4fa51d4fefa594a",
+   "size": 1772676
+  },
+  "godot/assets/concept/meshy/sleeve_stick_northwind_harbor/front.png": {
+   "at": "2026-12-20T22:37:46+00:00",
+   "md5": "e52f55e9f4fb41f5ac240a2192495af7",
+   "size": 2054231
+  },
+  "godot/assets/concept/meshy/sleeve_stick_northwind_harbor/sleeve_stick_northwind_harbor_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:46+00:00",
+   "md5": "e52f55e9f4fb41f5ac240a2192495af7",
+   "size": 2054231
+  },
+  "godot/assets/concept/meshy/sleeve_stick_patient_mister_glass/front.png": {
+   "at": "2026-12-20T22:37:51+00:00",
+   "md5": "8aa96b8154cef46c9a5101107b6476ce",
+   "size": 1907359
+  },
+  "godot/assets/concept/meshy/sleeve_stick_patient_mister_glass/sleeve_stick_patient_mister_glass_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:51+00:00",
+   "md5": "8aa96b8154cef46c9a5101107b6476ce",
+   "size": 1907359
+  },
+  "godot/assets/concept/meshy/sleeve_stick_pirate_summer/front.png": {
+   "at": "2026-12-20T22:37:57+00:00",
+   "md5": "9d100d3bdfb23b2c679ff7eeddcb56bb",
+   "size": 2086953
+  },
+  "godot/assets/concept/meshy/sleeve_stick_pirate_summer/sleeve_stick_pirate_summer_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:37:57+00:00",
+   "md5": "9d100d3bdfb23b2c679ff7eeddcb56bb",
+   "size": 2086953
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sam_s_summer_shifts/front.png": {
+   "at": "2026-12-20T22:38:03+00:00",
+   "md5": "995e20770fe1f297f91ab687c2058e41",
+   "size": 2038562
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sam_s_summer_shifts/sleeve_stick_sam_s_summer_shifts_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:03+00:00",
+   "md5": "995e20770fe1f297f91ab687c2058e41",
+   "size": 2038562
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sisters_wyrd/front.png": {
+   "at": "2026-12-20T22:38:09+00:00",
+   "md5": "23762bd7d1aa5b46e40f137ffa05633a",
+   "size": 2116849
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sisters_wyrd/sleeve_stick_sisters_wyrd_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:09+00:00",
+   "md5": "23762bd7d1aa5b46e40f137ffa05633a",
+   "size": 2116849
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sweetgum/front.png": {
+   "at": "2026-12-20T22:38:15+00:00",
+   "md5": "39179491d19f2383e86078c38188fe83",
+   "size": 2313395
+  },
+  "godot/assets/concept/meshy/sleeve_stick_sweetgum/sleeve_stick_sweetgum_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:15+00:00",
+   "md5": "39179491d19f2383e86078c38188fe83",
+   "size": 2313395
+  },
+  "godot/assets/concept/meshy/sleeve_stick_the_cabin_shelf/front.png": {
+   "at": "2026-12-20T22:38:21+00:00",
+   "md5": "de4cec09a3f7023749afb8d42ced0074",
+   "size": 2215602
+  },
+  "godot/assets/concept/meshy/sleeve_stick_the_cabin_shelf/sleeve_stick_the_cabin_shelf_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:21+00:00",
+   "md5": "de4cec09a3f7023749afb8d42ced0074",
+   "size": 2215602
+  },
+  "godot/assets/concept/meshy/sleeve_title_theme/front.png": {
+   "at": "2026-12-20T22:13:12+00:00",
+   "md5": "f66c9723b248299940f0e0508d87a949",
+   "size": 1421719
+  },
+  "godot/assets/concept/meshy/sleeve_title_theme/sleeve_title_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:12+00:00",
+   "md5": "f66c9723b248299940f0e0508d87a949",
+   "size": 1421719
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/front.png": {
+   "at": "2026-12-20T22:13:17+00:00",
+   "md5": "299a55e1a0233216930356eda60bfe79",
+   "size": 1734748
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/sleeve_vol1_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:17+00:00",
+   "md5": "299a55e1a0233216930356eda60bfe79",
+   "size": 1734748
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_painting/front.png": {
+   "at": "2026-12-20T22:19:21+00:00",
+   "md5": "4f0874fdf872c1423ccc4eb7dae53b6c",
+   "size": 1809560
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_painting/sleeve_vol1_painting_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:21+00:00",
+   "md5": "4f0874fdf872c1423ccc4eb7dae53b6c",
+   "size": 1809560
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_pharmacy/front.png": {
+   "at": "2026-12-20T22:19:27+00:00",
+   "md5": "60cb2ac74deff8370e09abe98f573bff",
+   "size": 1453969
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_pharmacy/sleeve_vol1_pharmacy_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:27+00:00",
+   "md5": "60cb2ac74deff8370e09abe98f573bff",
+   "size": 1453969
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/front.png": {
+   "at": "2026-12-20T22:19:34+00:00",
+   "md5": "fff6660d99ea4894619e6483279613a2",
+   "size": 1533507
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/sleeve_vol1_sharp_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:34+00:00",
+   "md5": "fff6660d99ea4894619e6483279613a2",
+   "size": 1533507
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_title/front.png": {
+   "at": "2026-12-20T22:19:40+00:00",
+   "md5": "205c2cd021e94b2fbeae5fcc20fe2689",
+   "size": 1851967
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_title/sleeve_vol1_title_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:40+00:00",
+   "md5": "205c2cd021e94b2fbeae5fcc20fe2689",
+   "size": 1851967
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/front.png": {
+   "at": "2026-12-20T22:19:46+00:00",
+   "md5": "8fba3a8f16a3c07b742f19e585d876ff",
+   "size": 1627109
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/sleeve_vol2_briar_falls_night_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:46+00:00",
+   "md5": "8fba3a8f16a3c07b742f19e585d876ff",
+   "size": 1627109
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/front.png": {
+   "at": "2026-12-20T22:19:52+00:00",
+   "md5": "747c75d747a9c14b7f3c196a6210ec6f",
+   "size": 1532353
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/sleeve_vol2_graveyard_solo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:52+00:00",
+   "md5": "747c75d747a9c14b7f3c196a6210ec6f",
+   "size": 1532353
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/front.png": {
+   "at": "2026-12-20T22:19:59+00:00",
+   "md5": "64123ba1fcbe077166fb7c390b66241a",
+   "size": 1702560
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/sleeve_vol2_milestone_seagash_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:59+00:00",
+   "md5": "64123ba1fcbe077166fb7c390b66241a",
+   "size": 1702560
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_call_drop/front.png": {
+   "at": "2026-12-20T22:20:04+00:00",
+   "md5": "486d6a9ba8b4d739dcc1209109152601",
+   "size": 1499480
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_call_drop/sleeve_vol3_call_drop_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:04+00:00",
+   "md5": "486d6a9ba8b4d739dcc1209109152601",
+   "size": 1499480
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/front.png": {
+   "at": "2026-12-20T22:20:10+00:00",
+   "md5": "9988071fcbbf185477d33225b3eef770",
+   "size": 1720720
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/sleeve_vol3_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:10+00:00",
+   "md5": "9988071fcbbf185477d33225b3eef770",
+   "size": 1720720
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/front.png": {
+   "at": "2026-12-20T22:20:16+00:00",
+   "md5": "1beb357222b6b36b667218e78b9a70fb",
+   "size": 1763796
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/sleeve_vol3_tobor_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:16+00:00",
+   "md5": "1beb357222b6b36b667218e78b9a70fb",
+   "size": 1763796
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_ambient/front.png": {
+   "at": "2026-12-20T22:20:23+00:00",
+   "md5": "a473c9fe134c5741046ff8ab003e80ee",
+   "size": 1326556
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_ambient/sleeve_vol4_ambient_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:23+00:00",
+   "md5": "a473c9fe134c5741046ff8ab003e80ee",
+   "size": 1326556
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/front.png": {
+   "at": "2026-12-20T22:20:28+00:00",
+   "md5": "d7e63061bf1b6b8563b06edc72a6a546",
+   "size": 1492163
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/sleeve_vol4_milestone_standoff_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:28+00:00",
+   "md5": "d7e63061bf1b6b8563b06edc72a6a546",
+   "size": 1492163
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_anya_theme/front.png": {
+   "at": "2026-12-20T22:20:34+00:00",
+   "md5": "42c985a264af6eb1aae71f4d1841eecb",
+   "size": 1606605
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_anya_theme/sleeve_vol5_anya_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:34+00:00",
+   "md5": "42c985a264af6eb1aae71f4d1841eecb",
+   "size": 1606605
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/front.png": {
+   "at": "2026-12-20T22:20:40+00:00",
+   "md5": "f0d3a91c42c0e6934c51033a6cead7e2",
+   "size": 1476897
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/sleeve_vol5_bbs_caller_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:40+00:00",
+   "md5": "f0d3a91c42c0e6934c51033a6cead7e2",
+   "size": 1476897
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/front.png": {
+   "at": "2026-12-20T22:20:46+00:00",
+   "md5": "9b5c8a01a58479c42242586a79c07d1a",
+   "size": 1831460
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/sleeve_vol5_birdwatcher_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:46+00:00",
+   "md5": "9b5c8a01a58479c42242586a79c07d1a",
+   "size": 1831460
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/front.png": {
+   "at": "2026-12-20T22:20:52+00:00",
+   "md5": "db7da83a183b0fcfcb0ad37281d87abd",
+   "size": 1612700
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/sleeve_vol5_bus_kid_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:52+00:00",
+   "md5": "db7da83a183b0fcfcb0ad37281d87abd",
+   "size": 1612700
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_cameo_bandstand_ringback/front.png": {
+   "at": "2026-12-20T22:38:27+00:00",
+   "md5": "22e9f07fbd046efe56f03abc87a3eacf",
+   "size": 1764265
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_cameo_bandstand_ringback/sleeve_vol5_cameo_bandstand_ringback_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:27+00:00",
+   "md5": "22e9f07fbd046efe56f03abc87a3eacf",
+   "size": 1764265
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_critic_theme/front.png": {
+   "at": "2026-12-20T22:20:58+00:00",
+   "md5": "4661de57b5fda470ad3eefdcaa6dc7a6",
+   "size": 1476401
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_critic_theme/sleeve_vol5_critic_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:58+00:00",
+   "md5": "4661de57b5fda470ad3eefdcaa6dc7a6",
+   "size": 1476401
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_filly/front.png": {
+   "at": "2026-12-20T22:21:04+00:00",
+   "md5": "40bc7a5434388476e6cdb83f5f1453b5",
+   "size": 1364086
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_filly/sleeve_vol5_demon_filly_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:04+00:00",
+   "md5": "40bc7a5434388476e6cdb83f5f1453b5",
+   "size": 1364086
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_husk/front.png": {
+   "at": "2026-12-20T22:21:10+00:00",
+   "md5": "b0a548bc6da28c2c9f277f7d686970af",
+   "size": 1538056
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_husk/sleeve_vol5_demon_husk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:10+00:00",
+   "md5": "b0a548bc6da28c2c9f277f7d686970af",
+   "size": 1538056
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_moth/front.png": {
+   "at": "2026-12-20T22:21:16+00:00",
+   "md5": "99c7e43212e9ad2a30cd647e1dc27db4",
+   "size": 1722526
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_moth/sleeve_vol5_demon_moth_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:16+00:00",
+   "md5": "99c7e43212e9ad2a30cd647e1dc27db4",
+   "size": 1722526
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_starling/front.png": {
+   "at": "2026-12-20T22:21:21+00:00",
+   "md5": "172615666076213361edd7671379ec67",
+   "size": 1884103
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_starling/sleeve_vol5_demon_starling_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:21+00:00",
+   "md5": "172615666076213361edd7671379ec67",
+   "size": 1884103
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/front.png": {
+   "at": "2026-12-20T22:21:27+00:00",
+   "md5": "8ded05b0a460b77c361ff20876e14505",
+   "size": 1557047
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/sleeve_vol5_demon_steamboat_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:27+00:00",
+   "md5": "8ded05b0a460b77c361ff20876e14505",
+   "size": 1557047
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/front.png": {
+   "at": "2026-12-20T22:21:33+00:00",
+   "md5": "4b4a128d81baccd3b3d0e53b1a95fe53",
+   "size": 1618794
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/sleeve_vol5_demon_vagrant_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:33+00:00",
+   "md5": "4b4a128d81baccd3b3d0e53b1a95fe53",
+   "size": 1618794
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_weir/front.png": {
+   "at": "2026-12-20T22:38:33+00:00",
+   "md5": "02c1939f3b2d6bda08e1167002243724",
+   "size": 1786255
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_weir/sleeve_vol5_demon_weir_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:33+00:00",
+   "md5": "02c1939f3b2d6bda08e1167002243724",
+   "size": 1786255
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_diner_roomtone/front.png": {
+   "at": "2026-12-20T22:38:39+00:00",
+   "md5": "5bcc23b33f79b01edf14023ec9de084a",
+   "size": 1393621
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_diner_roomtone/sleeve_vol5_diner_roomtone_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:39+00:00",
+   "md5": "5bcc23b33f79b01edf14023ec9de084a",
+   "size": 1393621
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_drifter_theme/front.png": {
+   "at": "2026-12-20T22:38:45+00:00",
+   "md5": "33c0a13aef176dcd4f0b58a67f7a2d9d",
+   "size": 1741539
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_drifter_theme/sleeve_vol5_drifter_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:45+00:00",
+   "md5": "33c0a13aef176dcd4f0b58a67f7a2d9d",
+   "size": 1741539
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_drunk_uncle_theme/front.png": {
+   "at": "2026-12-20T22:38:50+00:00",
+   "md5": "07d661dc314f53f25d1e4df9c219e72d",
+   "size": 1391462
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_drunk_uncle_theme/sleeve_vol5_drunk_uncle_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:50+00:00",
+   "md5": "07d661dc314f53f25d1e4df9c219e72d",
+   "size": 1391462
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/front.png": {
+   "at": "2026-12-20T22:21:39+00:00",
+   "md5": "71fa38c73091cfdd3d9cc2710587c11e",
+   "size": 1738484
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/sleeve_vol5_gauntlet_loss_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:39+00:00",
+   "md5": "71fa38c73091cfdd3d9cc2710587c11e",
+   "size": 1738484
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/front.png": {
+   "at": "2026-12-20T22:21:45+00:00",
+   "md5": "9a308b9417f014e6f551dc02ebbc54c1",
+   "size": 1605744
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/sleeve_vol5_gauntlet_win_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:45+00:00",
+   "md5": "9a308b9417f014e6f551dc02ebbc54c1",
+   "size": 1605744
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/front.png": {
+   "at": "2026-12-20T22:21:51+00:00",
+   "md5": "83dfbc7aa341fbe02cad08bd3c96b997",
+   "size": 1599287
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/sleeve_vol5_line_cook_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:51+00:00",
+   "md5": "83dfbc7aa341fbe02cad08bd3c96b997",
+   "size": 1599287
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_maya_theme/front.png": {
+   "at": "2026-12-20T22:21:56+00:00",
+   "md5": "50b28887f87d75c623bdb9cce7f73044",
+   "size": 1636782
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_maya_theme/sleeve_vol5_maya_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:56+00:00",
+   "md5": "50b28887f87d75c623bdb9cce7f73044",
+   "size": 1636782
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/front.png": {
+   "at": "2026-12-20T22:22:02+00:00",
+   "md5": "146ced7fe897ed96c1f6041809ceb058",
+   "size": 1614583
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/sleeve_vol5_milestone_bindle_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:22:02+00:00",
+   "md5": "146ced7fe897ed96c1f6041809ceb058",
+   "size": 1614583
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_candles_lit/front.png": {
+   "at": "2026-12-20T22:38:56+00:00",
+   "md5": "166c9018a2a7d96b3d9fa3dc75d5725b",
+   "size": 1425874
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_candles_lit/sleeve_vol5_milestone_candles_lit_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:38:56+00:00",
+   "md5": "166c9018a2a7d96b3d9fa3dc75d5725b",
+   "size": 1425874
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_long_quiet/front.png": {
+   "at": "2026-12-20T22:39:02+00:00",
+   "md5": "1725eab034a589accb2a9f3c291514a8",
+   "size": 1397255
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_long_quiet/sleeve_vol5_milestone_long_quiet_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:02+00:00",
+   "md5": "1725eab034a589accb2a9f3c291514a8",
+   "size": 1397255
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/front.png": {
+   "at": "2026-12-20T22:22:08+00:00",
+   "md5": "044ac4d6c1d53633687bf09cdd7ff4a7",
+   "size": 1612812
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/sleeve_vol5_noon_room_room_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:22:08+00:00",
+   "md5": "044ac4d6c1d53633687bf09cdd7ff4a7",
+   "size": 1612812
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_steamboat_motif/front.png": {
+   "at": "2026-12-20T22:39:08+00:00",
+   "md5": "68f1e3944bb60fee57478863b406f3b8",
+   "size": 1520692
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_steamboat_motif/sleeve_vol5_steamboat_motif_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:08+00:00",
+   "md5": "68f1e3944bb60fee57478863b406f3b8",
+   "size": 1520692
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_store_ambient/front.png": {
+   "at": "2026-12-20T22:39:13+00:00",
+   "md5": "a1aab532f98d73db5f32659ce3aa596d",
+   "size": 1807422
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_store_ambient/sleeve_vol5_store_ambient_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:13+00:00",
+   "md5": "a1aab532f98d73db5f32659ce3aa596d",
+   "size": 1807422
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_superfan_theme/front.png": {
+   "at": "2026-12-20T22:39:19+00:00",
+   "md5": "c72b12031530a4abe366f70349ef8ace",
+   "size": 1431073
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_superfan_theme/sleeve_vol5_superfan_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:19+00:00",
+   "md5": "c72b12031530a4abe366f70349ef8ace",
+   "size": 1431073
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_twins_theme/front.png": {
+   "at": "2026-12-20T22:39:25+00:00",
+   "md5": "23bc4fdf898eda4ed1dacfe7670ec1e6",
+   "size": 1391646
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_twins_theme/sleeve_vol5_twins_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:25+00:00",
+   "md5": "23bc4fdf898eda4ed1dacfe7670ec1e6",
+   "size": 1391646
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_alma_theme/front.png": {
+   "at": "2026-12-20T22:39:31+00:00",
+   "md5": "453472f2d56ce57f91dd402456cd912b",
+   "size": 1413889
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_alma_theme/sleeve_vol6_alma_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:31+00:00",
+   "md5": "453472f2d56ce57f91dd402456cd912b",
+   "size": 1413889
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_lena_theme/front.png": {
+   "at": "2026-12-20T22:39:36+00:00",
+   "md5": "53a9d1b9d01511cf6ae622fe25afa7cb",
+   "size": 1639990
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_lena_theme/sleeve_vol6_lena_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:36+00:00",
+   "md5": "53a9d1b9d01511cf6ae622fe25afa7cb",
+   "size": 1639990
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_milestone_phc/front.png": {
+   "at": "2026-12-20T22:39:42+00:00",
+   "md5": "2f9c8f9363237e739da29c8bba401ecb",
+   "size": 1483873
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_milestone_phc/sleeve_vol6_milestone_phc_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:42+00:00",
+   "md5": "2f9c8f9363237e739da29c8bba401ecb",
+   "size": 1483873
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_planning_office/front.png": {
+   "at": "2026-12-20T22:39:49+00:00",
+   "md5": "e8a50bb8391b38819516b9e856d567c8",
+   "size": 1413990
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_planning_office/sleeve_vol6_planning_office_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:49+00:00",
+   "md5": "e8a50bb8391b38819516b9e856d567c8",
+   "size": 1413990
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_skip_theme/front.png": {
+   "at": "2026-12-20T22:39:54+00:00",
+   "md5": "ef04103d9fd65c7377e56165f8ea5ed3",
+   "size": 1531373
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_skip_theme/sleeve_vol6_skip_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:39:54+00:00",
+   "md5": "ef04103d9fd65c7377e56165f8ea5ed3",
+   "size": 1531373
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_tanya_theme/front.png": {
+   "at": "2026-12-20T22:40:00+00:00",
+   "md5": "ffc3ef4458240f38580955e3c3733865",
+   "size": 1318826
+  },
+  "godot/assets/concept/meshy/sleeve_vol6_tanya_theme/sleeve_vol6_tanya_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:40:00+00:00",
+   "md5": "ffc3ef4458240f38580955e3c3733865",
+   "size": 1318826
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_aria_theme/front.png": {
+   "at": "2026-12-20T22:40:05+00:00",
+   "md5": "e0065a63e7cfaabae96751b0d006c871",
+   "size": 1455785
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_aria_theme/sleeve_vol7_aria_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:40:05+00:00",
+   "md5": "e0065a63e7cfaabae96751b0d006c871",
+   "size": 1455785
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_gable_theme/front.png": {
+   "at": "2026-12-20T22:40:11+00:00",
+   "md5": "0657c23af61eb1c96119e08c346add0a",
+   "size": 1366720
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_gable_theme/sleeve_vol7_gable_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:40:11+00:00",
+   "md5": "0657c23af61eb1c96119e08c346add0a",
+   "size": 1366720
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_sal_theme/front.png": {
+   "at": "2026-12-20T22:40:17+00:00",
+   "md5": "2e752c82e9d38873ed63057ea03cb1a1",
+   "size": 1534186
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_sal_theme/sleeve_vol7_sal_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:40:17+00:00",
+   "md5": "2e752c82e9d38873ed63057ea03cb1a1",
+   "size": 1534186
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_werner_theme/front.png": {
+   "at": "2026-12-20T22:40:23+00:00",
+   "md5": "ef8f4dd50fc28cbf9c2a3ba4f4aea5d9",
+   "size": 1470393
+  },
+  "godot/assets/concept/meshy/sleeve_vol7_werner_theme/sleeve_vol7_werner_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:40:23+00:00",
+   "md5": "ef8f4dd50fc28cbf9c2a3ba4f4aea5d9",
+   "size": 1470393
   },
   "godot/assets/concept/meshy/small_wood_farmhouse_far_ridges/front.png": {
    "at": "2026-10-27T14:27:24+00:00",
@@ -103975,6 +105795,11 @@
    "md5": "207ab38ab94afaed606c44e9968cc0f6",
    "size": 2253562
   },
+  "godot/assets/concept/meshy/star_gal/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:06+00:00",
+   "md5": "56ee892eb22118dd981658d092059c9f",
+   "size": 155757
+  },
   "godot/assets/concept/meshy/star_gal/side.png": {
    "at": "2026-10-28T03:16:21+00:00",
    "md5": "6781e7b98486f6430924a7f3e3c29e20",
@@ -104210,6 +106035,11 @@
    "md5": "7ce284c9d96c959499277755d421ce0c",
    "size": 1515988
   },
+  "godot/assets/concept/meshy/tarot_deck_wine_stained/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:28+00:00",
+   "md5": "5755d4f060274d5ed3f920a66fd9ee27",
+   "size": 174824
+  },
   "godot/assets/concept/meshy/tarot_deck_wine_stained/side.png": {
    "at": "2026-10-27T19:00:50+00:00",
    "md5": "16a790f2a3691b1454c67a058e176716",
@@ -104424,6 +106254,11 @@
    "at": "2026-10-28T03:17:03+00:00",
    "md5": "2b858dd21eb828e3245016dd5586c812",
    "size": 2536146
+  },
+  "godot/assets/concept/meshy/the_core/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:10+00:00",
+   "md5": "23ca0b246d6d34bdfb8f7b8afbdb7de5",
+   "size": 259447
   },
   "godot/assets/concept/meshy/the_core/side.png": {
    "at": "2026-10-28T03:17:03+00:00",
@@ -104890,6 +106725,11 @@
    "md5": "d41b45e1907f504bc077a7386a449e4f",
    "size": 2028384
   },
+  "godot/assets/concept/meshy/tourista/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:15+00:00",
+   "md5": "5b28ced100b3a5330141561bc1633bf5",
+   "size": 148064
+  },
   "godot/assets/concept/meshy/tourista/side.png": {
    "at": "2026-10-28T03:17:37+00:00",
    "md5": "48b40bfd0264a3f4d67da2e899390c2b",
@@ -105079,6 +106919,11 @@
    "at": "2026-10-28T03:18:09+00:00",
    "md5": "4e15abca45c82e4e1a586ef991b3f859",
    "size": 2308670
+  },
+  "godot/assets/concept/meshy/verse/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:20+00:00",
+   "md5": "28d897150b96e54cbfebc6e9e0d93a19",
+   "size": 178222
   },
   "godot/assets/concept/meshy/verse/side.png": {
    "at": "2026-10-28T03:18:09+00:00",
@@ -106929,6 +108774,11 @@
    "at": "2026-10-28T03:18:23+00:00",
    "md5": "3d582dd7a1ed704aab7ea9774cd2d920",
    "size": 2119647
+  },
+  "godot/assets/concept/meshy/workshop_girl/meshy_thumb.png": {
+   "at": "2026-12-20T21:58:25+00:00",
+   "md5": "71b5d08dc552e892dee07e4cf93b1078",
+   "size": 131888
   },
   "godot/assets/concept/meshy/workshop_girl/side.png": {
    "at": "2026-10-28T03:18:23+00:00",

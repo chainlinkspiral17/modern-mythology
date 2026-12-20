@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:46:50+00:00",
+ "slug": "imaginary_friend",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29534-009f-7757-928a-0623e4b7449f",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29534-009f-7757-928a-0623e4b7449f",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "glowing neon outline, translucent body of drifting colourful particles",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797799548235,
+  "progress": 100,
+  "started_at": 1797799548241,
+  "finished_at": 1797799603670,
+  "expires_at": 1798058803670,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29534-009f-7757-928a-0623e4b7449f/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 81444.6,
+  "tris": 1385868,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.631,
+   1.8992,
+   0.3493
+  ]
+ },
+ "installed": {
+  "size_kb": 11053.3,
+  "tris": 230370,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6308,
+   1.9033,
+   0.3491
+  ],
+  "path": "godot/assets/3d/characters/heroes/imaginary_friend.glb"
+ }
+}

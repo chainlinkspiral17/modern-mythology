@@ -1,0 +1,81 @@
+{
+ "at": "2026-12-20T21:59:25+00:00",
+ "slug": "tarot_deck_wine_stained",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29576-c52d-7073-abdc-46e4cdfc7f4b",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 4000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29576-c52d-7073-abdc-46e4cdfc7f4b",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "worn matte cardstock with a painted back pattern, deep red wine stain, midnight blue silk",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797803924096,
+  "progress": 100,
+  "started_at": 1797803924102,
+  "finished_at": 1797803961359,
+  "expires_at": 1798063161359,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-c52d-7073-abdc-46e4cdfc7f4b/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-c52d-7073-abdc-46e4cdfc7f4b/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-c52d-7073-abdc-46e4cdfc7f4b/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-c52d-7073-abdc-46e4cdfc7f4b/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 3935.3,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.8988,
+   0.4888,
+   1.3806
+  ]
+ },
+ "installed": {
+  "size_kb": 351.4,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.8988,
+   0.4888,
+   1.3806
+  ],
+  "path": "godot/assets/3d/props/tarot_deck_wine_stained.glb"
+ }
+}
