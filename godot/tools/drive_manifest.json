@@ -104510,6 +104510,296 @@
    "md5": "299a55e1a0233216930356eda60bfe79",
    "size": 1734748
   },
+  "godot/assets/concept/meshy/sleeve_vol1_painting/front.png": {
+   "at": "2026-12-20T22:19:21+00:00",
+   "md5": "4f0874fdf872c1423ccc4eb7dae53b6c",
+   "size": 1809560
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_painting/sleeve_vol1_painting_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:21+00:00",
+   "md5": "4f0874fdf872c1423ccc4eb7dae53b6c",
+   "size": 1809560
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_pharmacy/front.png": {
+   "at": "2026-12-20T22:19:27+00:00",
+   "md5": "60cb2ac74deff8370e09abe98f573bff",
+   "size": 1453969
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_pharmacy/sleeve_vol1_pharmacy_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:27+00:00",
+   "md5": "60cb2ac74deff8370e09abe98f573bff",
+   "size": 1453969
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/front.png": {
+   "at": "2026-12-20T22:19:34+00:00",
+   "md5": "fff6660d99ea4894619e6483279613a2",
+   "size": 1533507
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/sleeve_vol1_sharp_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:34+00:00",
+   "md5": "fff6660d99ea4894619e6483279613a2",
+   "size": 1533507
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_title/front.png": {
+   "at": "2026-12-20T22:19:40+00:00",
+   "md5": "205c2cd021e94b2fbeae5fcc20fe2689",
+   "size": 1851967
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_title/sleeve_vol1_title_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:40+00:00",
+   "md5": "205c2cd021e94b2fbeae5fcc20fe2689",
+   "size": 1851967
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/front.png": {
+   "at": "2026-12-20T22:19:46+00:00",
+   "md5": "8fba3a8f16a3c07b742f19e585d876ff",
+   "size": 1627109
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/sleeve_vol2_briar_falls_night_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:46+00:00",
+   "md5": "8fba3a8f16a3c07b742f19e585d876ff",
+   "size": 1627109
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/front.png": {
+   "at": "2026-12-20T22:19:52+00:00",
+   "md5": "747c75d747a9c14b7f3c196a6210ec6f",
+   "size": 1532353
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/sleeve_vol2_graveyard_solo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:52+00:00",
+   "md5": "747c75d747a9c14b7f3c196a6210ec6f",
+   "size": 1532353
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/front.png": {
+   "at": "2026-12-20T22:19:59+00:00",
+   "md5": "64123ba1fcbe077166fb7c390b66241a",
+   "size": 1702560
+  },
+  "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/sleeve_vol2_milestone_seagash_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:19:59+00:00",
+   "md5": "64123ba1fcbe077166fb7c390b66241a",
+   "size": 1702560
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_call_drop/front.png": {
+   "at": "2026-12-20T22:20:04+00:00",
+   "md5": "486d6a9ba8b4d739dcc1209109152601",
+   "size": 1499480
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_call_drop/sleeve_vol3_call_drop_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:04+00:00",
+   "md5": "486d6a9ba8b4d739dcc1209109152601",
+   "size": 1499480
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/front.png": {
+   "at": "2026-12-20T22:20:10+00:00",
+   "md5": "9988071fcbbf185477d33225b3eef770",
+   "size": 1720720
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/sleeve_vol3_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:10+00:00",
+   "md5": "9988071fcbbf185477d33225b3eef770",
+   "size": 1720720
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/front.png": {
+   "at": "2026-12-20T22:20:16+00:00",
+   "md5": "1beb357222b6b36b667218e78b9a70fb",
+   "size": 1763796
+  },
+  "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/sleeve_vol3_tobor_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:16+00:00",
+   "md5": "1beb357222b6b36b667218e78b9a70fb",
+   "size": 1763796
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_ambient/front.png": {
+   "at": "2026-12-20T22:20:23+00:00",
+   "md5": "a473c9fe134c5741046ff8ab003e80ee",
+   "size": 1326556
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_ambient/sleeve_vol4_ambient_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:23+00:00",
+   "md5": "a473c9fe134c5741046ff8ab003e80ee",
+   "size": 1326556
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/front.png": {
+   "at": "2026-12-20T22:20:28+00:00",
+   "md5": "d7e63061bf1b6b8563b06edc72a6a546",
+   "size": 1492163
+  },
+  "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/sleeve_vol4_milestone_standoff_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:28+00:00",
+   "md5": "d7e63061bf1b6b8563b06edc72a6a546",
+   "size": 1492163
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_anya_theme/front.png": {
+   "at": "2026-12-20T22:20:34+00:00",
+   "md5": "42c985a264af6eb1aae71f4d1841eecb",
+   "size": 1606605
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_anya_theme/sleeve_vol5_anya_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:34+00:00",
+   "md5": "42c985a264af6eb1aae71f4d1841eecb",
+   "size": 1606605
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/front.png": {
+   "at": "2026-12-20T22:20:40+00:00",
+   "md5": "f0d3a91c42c0e6934c51033a6cead7e2",
+   "size": 1476897
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/sleeve_vol5_bbs_caller_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:40+00:00",
+   "md5": "f0d3a91c42c0e6934c51033a6cead7e2",
+   "size": 1476897
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/front.png": {
+   "at": "2026-12-20T22:20:46+00:00",
+   "md5": "9b5c8a01a58479c42242586a79c07d1a",
+   "size": 1831460
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/sleeve_vol5_birdwatcher_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:46+00:00",
+   "md5": "9b5c8a01a58479c42242586a79c07d1a",
+   "size": 1831460
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/front.png": {
+   "at": "2026-12-20T22:20:52+00:00",
+   "md5": "db7da83a183b0fcfcb0ad37281d87abd",
+   "size": 1612700
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/sleeve_vol5_bus_kid_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:52+00:00",
+   "md5": "db7da83a183b0fcfcb0ad37281d87abd",
+   "size": 1612700
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_critic_theme/front.png": {
+   "at": "2026-12-20T22:20:58+00:00",
+   "md5": "4661de57b5fda470ad3eefdcaa6dc7a6",
+   "size": 1476401
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_critic_theme/sleeve_vol5_critic_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:20:58+00:00",
+   "md5": "4661de57b5fda470ad3eefdcaa6dc7a6",
+   "size": 1476401
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_filly/front.png": {
+   "at": "2026-12-20T22:21:04+00:00",
+   "md5": "40bc7a5434388476e6cdb83f5f1453b5",
+   "size": 1364086
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_filly/sleeve_vol5_demon_filly_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:04+00:00",
+   "md5": "40bc7a5434388476e6cdb83f5f1453b5",
+   "size": 1364086
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_husk/front.png": {
+   "at": "2026-12-20T22:21:10+00:00",
+   "md5": "b0a548bc6da28c2c9f277f7d686970af",
+   "size": 1538056
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_husk/sleeve_vol5_demon_husk_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:10+00:00",
+   "md5": "b0a548bc6da28c2c9f277f7d686970af",
+   "size": 1538056
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_moth/front.png": {
+   "at": "2026-12-20T22:21:16+00:00",
+   "md5": "99c7e43212e9ad2a30cd647e1dc27db4",
+   "size": 1722526
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_moth/sleeve_vol5_demon_moth_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:16+00:00",
+   "md5": "99c7e43212e9ad2a30cd647e1dc27db4",
+   "size": 1722526
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_starling/front.png": {
+   "at": "2026-12-20T22:21:21+00:00",
+   "md5": "172615666076213361edd7671379ec67",
+   "size": 1884103
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_starling/sleeve_vol5_demon_starling_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:21+00:00",
+   "md5": "172615666076213361edd7671379ec67",
+   "size": 1884103
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/front.png": {
+   "at": "2026-12-20T22:21:27+00:00",
+   "md5": "8ded05b0a460b77c361ff20876e14505",
+   "size": 1557047
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/sleeve_vol5_demon_steamboat_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:27+00:00",
+   "md5": "8ded05b0a460b77c361ff20876e14505",
+   "size": 1557047
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/front.png": {
+   "at": "2026-12-20T22:21:33+00:00",
+   "md5": "4b4a128d81baccd3b3d0e53b1a95fe53",
+   "size": 1618794
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/sleeve_vol5_demon_vagrant_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:33+00:00",
+   "md5": "4b4a128d81baccd3b3d0e53b1a95fe53",
+   "size": 1618794
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/front.png": {
+   "at": "2026-12-20T22:21:39+00:00",
+   "md5": "71fa38c73091cfdd3d9cc2710587c11e",
+   "size": 1738484
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/sleeve_vol5_gauntlet_loss_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:39+00:00",
+   "md5": "71fa38c73091cfdd3d9cc2710587c11e",
+   "size": 1738484
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/front.png": {
+   "at": "2026-12-20T22:21:45+00:00",
+   "md5": "9a308b9417f014e6f551dc02ebbc54c1",
+   "size": 1605744
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/sleeve_vol5_gauntlet_win_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:45+00:00",
+   "md5": "9a308b9417f014e6f551dc02ebbc54c1",
+   "size": 1605744
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/front.png": {
+   "at": "2026-12-20T22:21:51+00:00",
+   "md5": "83dfbc7aa341fbe02cad08bd3c96b997",
+   "size": 1599287
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/sleeve_vol5_line_cook_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:51+00:00",
+   "md5": "83dfbc7aa341fbe02cad08bd3c96b997",
+   "size": 1599287
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_maya_theme/front.png": {
+   "at": "2026-12-20T22:21:56+00:00",
+   "md5": "50b28887f87d75c623bdb9cce7f73044",
+   "size": 1636782
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_maya_theme/sleeve_vol5_maya_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:21:56+00:00",
+   "md5": "50b28887f87d75c623bdb9cce7f73044",
+   "size": 1636782
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/front.png": {
+   "at": "2026-12-20T22:22:02+00:00",
+   "md5": "146ced7fe897ed96c1f6041809ceb058",
+   "size": 1614583
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/sleeve_vol5_milestone_bindle_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:22:02+00:00",
+   "md5": "146ced7fe897ed96c1f6041809ceb058",
+   "size": 1614583
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/front.png": {
+   "at": "2026-12-20T22:22:08+00:00",
+   "md5": "044ac4d6c1d53633687bf09cdd7ff4a7",
+   "size": 1612812
+  },
+  "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/sleeve_vol5_noon_room_room_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:22:08+00:00",
+   "md5": "044ac4d6c1d53633687bf09cdd7ff4a7",
+   "size": 1612812
+  },
   "godot/assets/concept/meshy/small_wood_farmhouse_far_ridges/front.png": {
    "at": "2026-10-27T14:27:24+00:00",
    "md5": "8f5b6491a0e8efc6802ea8220aebb2d1",
