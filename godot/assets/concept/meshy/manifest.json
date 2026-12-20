@@ -42414,5 +42414,173 @@
     "kind": "scene2d",
     "input": "godot/assets/concept/meshy/sleeve_stick_sisters_wyrd/front.png",
     "output": "godot/assets/cg/sleeve_stick_sisters_wyrd.jpg"
+  },
+  {
+    "at": "2026-12-20T22:46:12+00:00",
+    "stage": "image",
+    "slug": "the_stranger",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes The Stranger like this: A man John did not recognize entered, sat at booth six, ordered coffee without looking up from a paperback whose title was peeling off the spine. The man left two dollars on the table and stood up and folded the paperback into his coat pocket and, on the way out, paused at the door and said, without turning around: The stranger does not lift their eyes. Smudged. The stranger's hand.\nFull-body concept render of The Stranger, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/the_stranger/the_stranger_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_stranger/the_stranger_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/the_stranger/the_stranger_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:47:13+00:00",
+    "stage": "image",
+    "slug": "frasier_temple",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Frasier Temple like this: Leather bomber jacket stained with substances that might have been solder flux, might have been hot sauce, might have been transmission fluid, certainly were not, at this point, identifiable. Frasier moved through it \u2014 lanky silhouette against the gloom. His bomber jacket draped over a t-shirt bearing the faded logo of some defunct tech collective the rest of the world had forgotten. Young Black man (late 20s/early 30s, not \"middle-aged creaky\" \u2014 that quote from `_VOL6_WIKI.md` is about vol6-era Frasier; vol5 Frasier is young) Locs / dreadlocks \u2014 twisted strands going up + back. NOT an afro. Olive bomber jacket worn OPEN \u2014 two side panels visible, dark t-shirt visible in the chest gap \"GEARING CORP\" tee \u2014 dark t-shirt with a cream/grey gear logo on the chest centerline (the printed band-tee / dev-shop vibe) Pose canon: at his workbench in the Cathedral, holding a soldering iron in one hand, working on a circuit board with the other. Lean-forward posture, focused face. He tapped the cover of his notebook. Diagrams adorned it that looked suspiciously like circuit boards woven into mandalas. Hair a chaotic sculpture defying gravity and three of the laws of thermodynamics. Notebook tucked under his arm like a holy text or a bomb schematic, and possibly both.\nFull-body concept render of Frasier Temple, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/frasier_temple/frasier_temple_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/frasier_temple/frasier_temple_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/frasier_temple/frasier_temple_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:48:09+00:00",
+    "stage": "image",
+    "slug": "faust",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Faust like this: Faust looks in the mirror at his early-morning haggard. Cut back. Faust puts on his medical blue uniform and white jacket and heads to work. Faust bicycles to work. Reminder \u2014 he's just a kid. And look at how he's looking at me. Faust takes a hit off the joint he has and leans back. Faust gets up out of his chair \u2014 drunk and staggering. We three shall be the Handsome Triumvirate \u2014 but aren't we already? I mean, look at us. I feel old just coming out here.\nFull-body concept render of Faust, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/faust/faust_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/faust/faust_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/faust/faust_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:48:47+00:00",
+    "stage": "image",
+    "slug": "wagner",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Wagner like this: WAGNER follows \u2014 glasses, jacket too warm for the room, looking around with the small embarrassed delight of someone who has wandered into a room that is funnier than the room knows. They are in their mid-twenties.\nFull-body concept render of Wagner, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/wagner/wagner_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/wagner/wagner_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/wagner/wagner_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:49:24+00:00",
+    "stage": "image",
+    "slug": "jacob",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Jacob like this: Faust is jogging with his friend, Jacob. INT. JACOB'S APARTMENT \u2014 DAY. Jacob and Faust playing video games. Working on cool video games. Smorking. Getting laid regular. Playing some bass. Top Gear torrented for later this evening. Jacob also flies. But in planes, though. Jacob shrugs, half-respectful. He has known you long enough to read a silence. Faust is with his friends Wagner and Jacob, waiting to push off into the pool. We three shall be the Handsome Triumvirate \u2014 but aren't we already? I mean, look at us.\nFull-body concept render of Jacob, a character from a literary visual novel set in America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/jacob/jacob_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/jacob/jacob_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/jacob/jacob_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:50:20+00:00",
+    "stage": "image",
+    "slug": "elicia_temple",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Elicia Temple like this: The glow illuminated her face \u2014 sharp cheekbones and shadowed eyes. The polished mask she had built for the camera and then forgotten how to take off in private. Her eyes \u2014 the pale, intelligent, evaluative eyes that had served her well in two industries and one unfortunate marriage \u2014 moved across the room in the practiced sweep of someone who could no longer enter a space without first checking the framing. ELICIA \u2014 mid-thirties, dark hair tied back, no makeup \u2014 sits in a wooden chair, her hands folded in her lap. wearing a denim jacket that had been repaired at the cuff and a scarf He missed deciphering the coded warnings in Elicia Duchane's icy gaze across the D'Ambrosio's floor. Even if her hands, lately, were starting to shake. Her hair is down. Her face is bare. Pale evaluative eyes. Two industries and one unfortunate marriage. a scarf that had, she had told him, belonged to her mother\nFull-body concept render of Elicia Temple, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:50:58+00:00",
+    "stage": "image",
+    "slug": "elicia_temple",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Elicia Temple like this: The glow illuminated her face \u2014 sharp cheekbones and shadowed eyes. The polished mask she had built for the camera and then forgotten how to take off in private. Her eyes \u2014 the pale, intelligent, evaluative eyes that had served her well in two industries and one unfortunate marriage \u2014 moved across the room in the practiced sweep of someone who could no longer enter a space without first checking the framing. ELICIA \u2014 mid-thirties, dark hair tied back, no makeup \u2014 sits in a wooden chair, her hands folded in her lap. wearing a denim jacket that had been repaired at the cuff and a scarf He missed deciphering the coded warnings in Elicia Duchane's icy gaze across the D'Ambrosio's floor. Even if her hands, lately, were starting to shake. Her hair is down. Her face is bare. Pale evaluative eyes. Two industries and one unfortunate marriage. a scarf that had, she had told him, belonged to her mother\nFull-body concept render of Elicia Temple, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_side_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/elicia_temple/elicia_temple_back_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:51:37+00:00",
+    "stage": "image",
+    "slug": "nicola",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nicola Greer like this: She was chaos wrapped in a too-tight hostess uniform \u2014 untamed energy buzzing just beneath alabaster skin stretched taut over sharp cheekbones. Nineteen, going on ancient. Nicola navigated the plush burgundy carpet \u2014 burgundy swamp, probably hiding generations of spilled secrets \u2014 with a practiced grace that was pure muscle memory. Nicola Greer stood on the small landing, pale and exhausted, a duffel bag at her feet, her left hand pressed flat against her stomach in the gesture of a woman who had been making the gesture for some weeks without quite recognizing what the gesture was telling her. Nicola Greer at the hostess stand, moving with that infuriating, oblivious grace, probably unaware she was carrying the next damn complication right there under her apron. Back at the hostess stand, Nicola smoothed her uniform. The fabric suddenly felt alien, restrictive \u2014 a costume designed by a wardrobe department that had not consulted her and would not have listened if she'd asked. He thought of Nicola Greer down on the floor, smiling the smile that did not reach her eyes. The pocket of the apron Dante had embroidered with the boat's monogram in '23. Holds: pens, a folded reservation card, the small notebook you write checks in. Nicola Greer. 19, going on ancient. Hostess at D'Ambrosio's riverboat. Friday night dinner. Pregnant \u2014 she felt the first kick this week.\nFull-body concept render of Nicola Greer, a character from a literary visual novel set in the Gulf Coast of Texas and Louisiana. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/nicola/nicola_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/nicola/nicola_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/nicola/nicola_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
