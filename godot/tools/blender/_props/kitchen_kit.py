@@ -28,8 +28,8 @@ from . import pack_props as _PK
 # Col) when the packs are present. A locale can pick another model or opt
 # out before it builds: K.PACK_RANGE = None, or a dict like these.
 USE_PACKS = _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "HouseAppliances"))
-PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (1.0, 1.0, 1.02)}
-PACK_FRIDGE = {"src": "HouseAppliances/Prefabs/fridge_01_B.tscn", "desat": 1.0, "tint": (1.7, 1.72, 1.76), "stretch": True}
+PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (1.0, 1.0, 1.02), "stretch": "box"}
+PACK_FRIDGE = {"src": "HouseAppliances/Prefabs/fridge_01_B.tscn", "desat": 1.0, "tint": (1.7, 1.72, 1.76), "stretch": "box"}
 
 
 def _pack_swap(prefix, spec, parts):

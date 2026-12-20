@@ -172,6 +172,7 @@ def _bbox(objs):
 
 
 _ATLAS = {}
+PLACED = []                  # names placed this build (for the fit audit)
 
 
 def _atlas(pack):
@@ -225,7 +226,7 @@ def _bake_col(ob, pack, tint, desat):
 
 def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", align="center",
               yaw=0.0, tint=None, desat=0.0, stretch=False, scale=1.0, offset=(0.0, 0.0, 0.0),
-              close_doors=True):
+              close_doors=True, extend_to_top=False):
     """Place pack model `src` (relative to PACK_ROOT) as one vertex-coloured mesh `name`.
 
     replace   object-name prefixes the builder made: they are deleted and the
@@ -234,7 +235,10 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
     fit       'height' | 'width' | 'box' — which dimension of the old box rules
     align     'center' | 'back' (the face behind the pack's front, after `yaw`, kept on
               the old box's face: a fixture against its wall) | 'front'
-    stretch   fill the old width and height exactly (depth follows width)
+    stretch   True: fill the old width and height exactly (depth follows width);
+              "box": fill the old width, depth and height (an appliance in its slot)
+    extend_to_top  carry the model's top section (a hood's chimney) straight up to the
+              old box's top — a hood whose duct ran to the ceiling keeps reaching it
     tint      multiply on the baked colour (r, g, b); values over 1 brighten
     desat     0..1 — grey the palette first (stainless out of a green fridge)
     Returns the object, or None if `replace` matched nothing."""
@@ -248,18 +252,32 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
             print(f"[pack_props] {name}: nothing matched {replace}; skipped")
             return None
         lo, hi = _bbox(victims)
+        # stand on the main part's base: a door slab a builder sank below the floor
+        # must not pull the new model down with it
+        main = max(victims, key=lambda o: (lambda a, b: (b - a).x * (b - a).y * (b - a).z)(*_bbox([o])))
+        lo.z = max(lo.z, min(_bbox([main])[0].z, 0.0))
         for o in victims:
             bpy.data.objects.remove(o, do_unlink=True)
     ob = _import(src, close_doors=close_doors)
     ob.name = name
     ob.data.name = name + "_mesh"
+    ob.rotation_mode = 'XYZ'                 # the glTF importer leaves objects in quaternion mode
     ob.rotation_euler = (0.0, 0.0, math.radians(yaw))
     bpy.context.view_layer.update()
     plo, phi = _bbox([ob])
     psz = phi - plo
     if replace:
         size = hi - lo
-        if stretch:
+        if stretch == "box":
+            # the yawed model's footprint against the old box, axis by axis
+            ob.scale = (1.0, 1.0, 1.0)
+            bpy.context.view_layer.update()
+            plo, phi = _bbox([ob]); psz = phi - plo
+            sx, sy, sz = size.x / psz.x, size.y / psz.y, size.z / psz.z
+            if abs(math.sin(math.radians(yaw))) > 0.7:     # turned 90: local X runs along world Y
+                sx, sy = sy, sx
+            ob.scale = (sx, sy, sz)
+        elif stretch:
             sx, sz = size.x / psz.x, size.z / psz.z
             ob.scale = (sx, sx, sz) if size.x >= size.y else (size.y / psz.y, size.y / psz.y, sz)
         else:
@@ -299,4 +317,47 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
     bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
     ob.select_set(False)
     _bake_col(ob, pack, tint, desat)
+    if extend_to_top and replace:
+        _extend_up(ob, hi.z)
+    PLACED.append(ob.name)
     return ob
+
+
+def _extend_up(ob, top_z):
+    """Carry the model's top section straight up to top_z: a box over the
+    footprint of its topmost 8 %, coloured like those faces."""
+    mw = ob.matrix_world
+    vs = [mw @ v.co for v in ob.data.vertices]
+    zmax = max(v.z for v in vs)
+    if top_z - zmax < 0.01:
+        return
+    zmin = min(v.z for v in vs)
+    cut = zmax - 0.08 * (zmax - zmin)
+    top = [v for v in vs if v.z >= cut]
+    x0, x1 = min(v.x for v in top), max(v.x for v in top)
+    y0, y1 = min(v.y for v in top), max(v.y for v in top)
+    # the duct takes the colour of the model's own duct: the brightest of the sizeable
+    # side faces in its top third (inner faces and trims are often dark cells)
+    col = ob.data.color_attributes.get("Col")
+    side_cut = zmax - 0.33 * (zmax - zmin)
+    sides = [p for p in ob.data.polygons
+             if (mw @ p.center).z >= side_cut and abs((mw.to_3x3() @ p.normal).z) < 0.3]
+    c = (0.7, 0.7, 0.72, 1.0)
+    if sides:
+        big = max(p.area for p in sides)
+        lum = lambda cc: 0.299 * cc[0] + 0.587 * cc[1] + 0.114 * cc[2]
+        cands = [col.data[p.loop_indices[0]].color for p in sides if p.area >= 0.25 * big]
+        cc = max(cands, key=lum)
+        # make_box's colours are display (sRGB) values, the attribute's .color is linear
+        s = lambda v: 12.92 * v if v <= 0.0031308 else 1.055 * v ** (1 / 2.4) - 0.055
+        c = (s(cc[0]), s(cc[1]), s(cc[2]), 1.0)
+    from .geometry import make_box
+    ext = make_box(ob.name + "_Extension", ((x0 + x1) / 2.0, (y0 + y1) / 2.0, (zmax - 0.005 + top_z) / 2.0),
+                   (x1 - x0, y1 - y0, top_z - zmax + 0.005), c, chamfer=0.0)
+    if ext is None:
+        return
+    bpy.ops.object.select_all(action='DESELECT')
+    ob.select_set(True); ext.select_set(True)
+    bpy.context.view_layer.objects.active = ob
+    bpy.ops.object.join()
+    ob.select_set(False)

@@ -42,7 +42,7 @@ from _props.structure import make_floor, make_wall, make_ceiling, make_crown_mol
 from _props.views import make_view
 from _props import kitchen_kit as K
 # (2026-12-20) the Hendersons' range: the pack model in white enamel, not the kit's stainless
-K.PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (2.4, 2.38, 2.3)}
+K.PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (2.4, 2.38, 2.3), "stretch": "box"}
 from _props.geometry import make_lathe, make_tube
 from _props.store_fixtures import make_counter, make_counter_bullnose, make_register
 from _props.shelving import make_snack_aisle, make_endcap
@@ -669,7 +669,7 @@ def main():
     # (2026-12-20) the POLY pack props (_props/pack_props.py): one mesh each, palette baked into Col
     from _props.pack_props import pack_prop, PACK_ROOT
     if os.path.isdir(os.path.join(PACK_ROOT, "HouseAppliances")):
-        pack_prop("Fridge", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=["Fridge_Body", "Fridge_Door", "Fridge_Handle"], yaw=-90, align="back", stretch=True, desat=1.0, tint=(2.0, 1.97, 1.9))
+        pack_prop("Fridge", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=["Fridge_Body", "Fridge_Door", "Fridge_Handle"], yaw=-90, align="back", stretch="box", desat=1.0, tint=(2.0, 1.97, 1.9))
         pack_prop("Microwave", "HouseAppliances/Prefabs/microwave_01_E.tscn", replace=["Microwave"], fit="width", align="back")
         pack_prop("Kettle", "HouseAppliances/Prefabs/kettle_01_A.tscn", replace=["Kettle"], fit="height", desat=1.0, tint=(0.7, 1.45, 1.35))
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
