@@ -40548,5 +40548,362 @@
     "outputs": [
       "godot/assets/concept/meshy/sleeve_vol3_call_drop/sleeve_vol3_call_drop_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:13:23+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol3_milestone_choice",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released when Vol 3's choice resolves. The pressure equalizes. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cDecompression\u201d, a piece of music from a literary visual novel set in Texas and Southern California. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/sleeve_vol3_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:13:41+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol3_tobor_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Metallic resonator + held vacuum hum. The robot's signature. Heard: the theme of Tobor. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cTobor\u201d, a piece of music from a literary visual novel set in Texas and Southern California. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/sleeve_vol3_tobor_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:13:59+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol4_ambient",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Vol 4 bed \u00b7 the back-matter desk at dawn. Copier cooling, red string on cork, the city not up yet. Heard: the theme of  Narrator. Light and colour: pale paper-and-bone whites, quiet and sparse.\nA square 1:1 RECORD SLEEVE painting for \u201cFive AM at the Desk\u201d, a piece of music from a literary visual novel set in small-town America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol4_ambient/sleeve_vol4_ambient_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:14:15+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol4_milestone_standoff",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released when the Vol 4 standoff resolves. The room finally lets you sit down. Light and colour: pale paper-and-bone whites, quiet and sparse.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Standoff (resolved)\u201d, a piece of music from a literary visual novel set in small-town America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/sleeve_vol4_milestone_standoff_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:14:31+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_anya_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Found-tape hiss + an almost-melody just under the noise floor. Anya's signature. Heard: the theme of Anya Recording. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cAnya \u00b7 The Recording\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_anya_theme/sleeve_vol5_anya_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:14:48+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_bbs_caller_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Modem handshake + low fluorescent buzz. Heard: the theme of Bbs Caller. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cSysop \u00b7 ember.ash.rest.bbs\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/sleeve_vol5_bbs_caller_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:15:06+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_bus_kid_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A bright wood-block tap + a smile of brass. The helper's signature. Heard: the theme of Bus Kid. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Bus Kid\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/sleeve_vol5_bus_kid_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:15:21+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_gauntlet_loss",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released the first time you lose any Tarot Gauntlet scenario. Heard: Released the first time you lose any Tarot Gauntlet scenario. Light and colour: violet dusk, dim and still.\nA square 1:1 RECORD SLEEVE painting for \u201cTwenty-Four Hours (reversed)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/sleeve_vol5_gauntlet_loss_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:15:37+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_gauntlet_win",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released the first time you win any Tarot Gauntlet scenario. Heard: Released the first time you win any Tarot Gauntlet scenario. Light and colour: violet dusk, dim and still.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Leap (won)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/sleeve_vol5_gauntlet_win_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:15:53+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_line_cook_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Heat-vent hum + a single brass bell strike at the start. The cook's signature. Heard: the theme of Line Cook. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Line Cook\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/sleeve_vol5_line_cook_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:16:13+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_maya_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Music-box loop, ten seconds long, slightly varied each pass. Heard: the theme of Maya Kid. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cMaya \u00b7 The Trick\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_maya_theme/sleeve_vol5_maya_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:16:30+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_milestone_bindle",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released the first time you successfully assemble the Bindle in THE LEAP. Heard: Released the first time you successfully assemble the Bindle in THE LEAP. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Bindle\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/sleeve_vol5_milestone_bindle_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:16:48+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_noon_room_room",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Tarot Gauntlet \u00b7 Lunch Service jukebox B-side. Lake Charles accordion, brass-mic'd dance-floor sound. Heard: Tarot Gauntlet \u00b7 Lunch Service jukebox B-side. Light and colour: sodium-orange streetlight at night.\nA square 1:1 RECORD SLEEVE painting for \u201cNoon Room Room\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/sleeve_vol5_noon_room_room_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:17:04+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_birdwatcher_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Chair creak + binocular-strap rustle + a slow patient exhale. The watcher's signature. Heard: the theme of The Birdwatcher. Light and colour: pale paper-and-bone whites, quiet and sparse.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Bird-Watcher\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/sleeve_vol5_birdwatcher_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:17:21+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_critic_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Pen-on-notebook scratch + a single sharp inhale through the nose. No music underneath. Heard: the theme of The Critic. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Critic\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_critic_theme/sleeve_vol5_critic_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:17:36+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_filly",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A young horse's exhale. A hoof on wood, once. Then waiting. The Filly demon's room-tone. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cFilly (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_filly/sleeve_vol5_demon_filly_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:17:54+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_husk",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Hollow corn rasp. Dry rustle. The sound of nothing left inside the case. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cHusk (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_husk/sleeve_vol5_demon_husk_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:18:09+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_moth",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Paper-against-bulb flutter. A glass tap. One high whistling overtone that doesn't resolve. Light and colour: pale paper-and-bone whites, quiet and sparse.\nA square 1:1 RECORD SLEEVE painting for \u201cMoth (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_moth/sleeve_vol5_demon_moth_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:18:25+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_starling",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Many small wings. No melody. The whole flock turning the same instant. Light and colour: pale paper-and-bone whites, quiet and sparse.\nA square 1:1 RECORD SLEEVE painting for \u201cStarling (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_starling/sleeve_vol5_demon_starling_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:18:43+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_steamboat",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A small paddle-wheel micro-loop in the room \u2014 not the river version. This is the one Frasier is building on the workbench, and the texture is wrong. Light and colour: grey-green water light, wet and quiet.\nA square 1:1 RECORD SLEEVE painting for \u201cSteamboat (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/sleeve_vol5_demon_steamboat_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:19:02+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_demon_vagrant",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Low rumble + slow shuffle of bags + distant radio static. The Vagrant demon's drift through the room. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cVagrant (demon)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/sleeve_vol5_demon_vagrant_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
