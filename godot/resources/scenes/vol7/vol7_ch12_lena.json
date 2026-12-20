@@ -5,7 +5,7 @@
  "type": "scene",
  "nodes": [
   {
-   "src": "3d:lena_apartment_hexagon",
+   "src": "3d:main_street",
    "t": "bg"
   },
   {
@@ -43,7 +43,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert hexagon]He drove to Lena's apartment first. The hexagon was complete. The crow was speaking. The figure had been on the stack. The leak was — by his read of it on the drive back — no longer leaking only into bodies and counts and dreams.",
+   "text": "He drove to Lena's apartment first. The hexagon was complete. The crow was speaking. The figure had been on the stack. The leak was — by his read of it on the drive back — no longer leaking only into bodies and counts and dreams.",
    "t": "narrate"
   },
   {
@@ -51,11 +51,11 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert door][sfx:vn_stairs 0.4 @81%]He parked in front of The Salty Tome. He took the canvas bag with him. He left the crow on the dashboard with the window cracked. He went up the stairs. He knocked.",
+   "text": "[sfx:vn_stairs 0.4 @81%]He parked in front of The Salty Tome. He took the canvas bag with him. He left the crow on the dashboard with the window cracked. He went up the stairs. He knocked.",
    "t": "narrate"
   },
   {
-   "text": "[shot:closeup lena]Lena opened. She was in the work clothes from the Daily Grind morning shift. The boots were by the door, the apron was over the back of the kitchen chair, the kettle was on the stove. She was, by what he could read of her face, glad to see him.",
+   "text": "[view:lena_apartment][shot:closeup lena]Lena opened. She was in the work clothes from the Daily Grind morning shift. The boots were by the door, the apron was over the back of the kitchen chair, the kettle was on the stove. She was, by what he could read of her face, glad to see him.",
    "t": "narrate"
   },
   {
@@ -99,7 +99,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:insert hexagon]He came in. He set the bag on the table. He took out the cloth. He unwrapped the hexagon. He laid the eight pieces on her kitchen table in the configuration he had assembled them in: six in the ring, the cedar face in the center, the AR I A piece beside.",
+   "text": "[view:lena_apartment_hexagon][shot:insert hexagon]He came in. He set the bag on the table. He took out the cloth. He unwrapped the hexagon. He laid the eight pieces on her kitchen table in the configuration he had assembled them in: six in the ring, the cedar face in the center, the AR I A piece beside.",
    "t": "narrate"
   },
   {

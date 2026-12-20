@@ -38,11 +38,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert patch]The walk over from the apartment took eight minutes in the rain. The patch on the laundromat wall across Main from his front window was, he registered as he approached, bigger than it had been Monday morning. He did not stop.",
+      "text": "[view:main_street][shot:insert patch]The walk over from the apartment took eight minutes in the rain. The patch on the laundromat wall across Main from his front window was, he registered as he approached, bigger than it had been Monday morning. He did not stop.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door][sfx:vn_lock 0.45][sfx:vn_light_switch 0.5 @23%]He unlocked the front door, went in, flipped the CLOSED to OPEN, turned on the back light over the repair bench, pulled the kettle out from under the counter where he kept it, and put it on the small electric burner he had been using since the gas to the building got cut in 2049.",
+      "text": "[view:board_lords_interior][shot:insert door][sfx:vn_lock 0.45][sfx:vn_light_switch 0.5 @23%]He unlocked the front door, went in, flipped the CLOSED to OPEN, turned on the back light over the repair bench, pulled the kettle out from under the counter where he kept it, and put it on the small electric burner he had been using since the gas to the building got cut in 2049.",
       "t": "narrate"
     },
     {

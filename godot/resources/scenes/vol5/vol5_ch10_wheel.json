@@ -425,7 +425,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone rang.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]The phone rang.",
       "voice": "assets/audio/voice/vol5_ch10_wheel/084.mp3"
     },
     {

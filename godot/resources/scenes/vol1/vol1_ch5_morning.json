@@ -154,7 +154,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish_b]There is a knocking at his door and he goes to get it. It is Dickens Dean.",
+      "text": "[shot:establish_b][sfx:vn_knock pre]There is a knocking at his door and he goes to get it. It is Dickens Dean.",
       "voice": "assets/audio/voice/vol1_ch5_morning/028.mp3"
     },
     {

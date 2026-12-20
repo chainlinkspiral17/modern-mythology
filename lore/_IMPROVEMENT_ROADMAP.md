@@ -3908,6 +3908,44 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 814: rain the text names, sounds the text names, arrivals outside (scans + c317-c318).**
+- RAIN WITHOUT ITS WEATHER (a scan of the played scenes for rain in the
+  narration and no `[air:]` in the scene): vol 3 ch11 "acceptable losses" —
+  the pizza parlor's "hot wet summer night" and "the chill of the rain on the
+  pane" (`[air:rain]` n6), dry for the bathroom memory (`[air:clear]` n21),
+  "the streams of rain running down the windshield" on the drive to the lake
+  (`[air:rain]` n40), dry at the August dugout (n50); vol 2 ch8 "stories" —
+  the rain-on-the-windshield picture he tells the night over (`[air:rain]`
+  n34). (vol 7 ch6_sunday and ch7_night also read dry, but the index plays
+  their split versions, which already carry the rain.)
+- SOUNDS THE TEXT NAMES (knocks, rings, thunder in narration with no
+  `[sfx:]`): vol 1 ch5_morning n28 "There is a knocking at his door"
+  (`vn_knock pre`); vol 5 ch10_wheel n84 "The phone rang." and ch12_hanged
+  n70 "The phone rang four times" (`vn_phone_buzz`, a phone on a desk / a
+  counter); ch20_judgement n221 "Her phone rang." mid-line (`@36%`);
+  ch0_closing n22 "something that was not exactly thunder rolled once"
+  (`vn_thunder_far 0.4`).
+- ARRIVALS SEEN FROM OUTSIDE (a scan for "pulls into / parked / drove up"
+  under an interior view, and three older N+1s): vol 7 ch12_lena opens on
+  Main (`3d:main_street`, "He pulled into Smolvud at nine forty"), cuts to
+  Lena's apartment WITHOUT the hexagon when she opens the door (n11), and to
+  the hexagon view only when "He laid the eight pieces on her kitchen table"
+  (n19) — the table had shown the pieces before he arrived; ch9_tuesday n7
+  "The walk over ... in the rain" on Main, inside at the unlock (n8); ch4_finn
+  n6 "Finn pulled into the clearing" from the porch's turnaround, inside on
+  Tem's first line (n10); vol 6 ch20_prints and ch22_foxhole: "He pulls into
+  his parents' driveway ... The kitchen light is on" on the Henderson front
+  (a twin, `henderson_porch_front_late`, without Ben's pickup at the curb —
+  Jesse comes home alone), the kitchen at the kettle / the lyric sheet.
+- c317-c318 read: no wrong frame beyond the known empty closeups (cast
+  staging off) and the cloud's PLACEHOLDER cards.
+Draft N+1 targets: ch20's driveway holds "His mother's car ... His father's
+truck is also in the driveway" — the set has the Civic in the drive and the
+truck on the street (ch7's text); a driveway-truck twin needs a rebuild. vol 5
+ch18_moon n189 "The bus pulled into Simons" still opens in Natalie's apartment
+(no Simons street set). Jim's portrait shows at ch22_foxhole n212, before
+Jesse is in the house (a voiced chapter: the show node cannot move).
+
 **2026-12-20 · pass 812: the user's call — keep the asset pipeline as it is, low cost.**
 The user: "Let's keep the pipeline as or close to for low cost assets." So:
 no paid A/B tests; the one-character test proposed in pass 811 is NOT run.

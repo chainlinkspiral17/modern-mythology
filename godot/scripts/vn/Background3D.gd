@@ -2082,6 +2082,26 @@ const CAMERA_PRESETS := {
 		"fov": 55.0,
 		"suppress_input": true,
 	},
+	"henderson_porch_front_late": {
+		# (pass 814) the late arrivals: ch20 22:38 and ch22 00:31 — Jesse home alone, no Ben's truck at the curb (BenTruck stripped)
+		"scene": "res://scenes/locales/henderson_porch_front.tscn",
+		"requires_glb": "res://assets/3d/locales/henderson_porch_front.glb",
+		# The Henderson front porch + driveway at night (vol6 ch7 the
+		# boys on the steps · ch14/ch19 Jesse's 10:48 arrivals). The
+		# ONE LIT WINDOW — the kitchen light his mother leaves on — is
+		# the emotional center; everything else is dark siding, the
+		# parked sedan, the live oak over the curb, one streetlamp.
+		# Camera at the curb looking at the house across the lawn.
+		# RE-VANTAGED 2026-09-03 by vantage_obstruction_audit --propose
+		# (user: "another establishing shot that is 90 percent wall").
+		"camera_origin": Vector3(-1.25, 1.60, -7.10),
+		"camera_rotation": Vector3(-0.013, 3.403, 0.0),
+		"fov": 55.0,
+		# Ben's pickup is at the curb for ch7 (the boys on the steps); on
+		# these nights Jesse comes home alone
+		"strip": ["BenTruck"],
+		"suppress_input": true,
+	},
 	"gym_weight_room": {
 		"scene": "res://scenes/locales/gym_weight_room.tscn",
 		"requires_glb": "res://assets/3d/locales/gym_weight_room.glb",

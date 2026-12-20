@@ -168,6 +168,7 @@ PLACES = {
         "henderson_kitchen_night": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen's bed
         "henderson_kitchen_night_late": "vol6_new_auburn_kitchen",   # (view_twin) henderson_kitchen_night's bed
         "henderson_porch_front": "vol6_new_auburn_kitchen",
+        "henderson_porch_front_late": "vol6_new_auburn_kitchen",   # (view_twin) henderson_porch_front's bed
         "kowalski_kitchen": "vol6_new_auburn_kitchen",
         "kowalski_kitchen_sunday": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
         "kowalski_kitchen_stickers": "vol6_new_auburn_kitchen",   # (view_twin) kowalski_kitchen's bed
@@ -321,6 +322,7 @@ HUMS = {
         "caldwell_porch_night_car": "vol6_new_auburn_night",
         "miller_back_porch": "vol6_new_auburn_night",
         "henderson_porch_front": "vol6_new_auburn_night",
+        "henderson_porch_front_late": "vol6_new_auburn_night",   # (view_twin) henderson_porch_front's bed
         "kowalski_front_yard_night": "vol6_new_auburn_night",
         "kowalski_front_yard_dark": "vol6_new_auburn_night",
         "meadowlark_circle_night": "vol6_new_auburn_night",

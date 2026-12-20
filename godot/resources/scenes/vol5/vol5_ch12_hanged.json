@@ -355,7 +355,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]The phone rang four times. The phone went to voicemail. The phone did not, however, stop. The phone rang again, immediately, the way phones rang when somebody was calling without thinking, the way phones rang when somebody was upset.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]The phone rang four times. The phone went to voicemail. The phone did not, however, stop. The phone rang again, immediately, the way phones rang when somebody was calling without thinking, the way phones rang when somebody was upset.",
       "voice": "assets/audio/voice/vol5_ch12_hanged/070.mp3"
     },
     {

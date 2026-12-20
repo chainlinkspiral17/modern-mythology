@@ -7,7 +7,7 @@
   "nodes": [
     {
       "t": "bg",
-      "src": "3d:henderson_kitchen_prints"
+      "src": "3d:henderson_porch_front_late"
     },
     {
       "t": "hide",
@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:kitchen_practical]He does not, on the drive home, take the back road past the strip mall again. He takes the front road, which is faster. The strip mall is not, this evening, in his route.",
+      "text": "[mood:night]He does not, on the drive home, take the back road past the strip mall again. He takes the front road, which is faster. The strip mall is not, this evening, in his route.",
       "voice": "assets/audio/voice/vol6_ch20_prints/005.mp3"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
      "t": "narrate",
-     "text": "[shot:insert kettle]On the stove, the kettle his mother uses and his father does not. Cold.",
+     "text": "[view:henderson_kitchen_prints][mood:kitchen_practical][shot:insert kettle]On the stove, the kettle his mother uses and his father does not. Cold.",
      "voice": "assets/audio/voice/vol6_ch20_prints/007.mp3"
     },
 {

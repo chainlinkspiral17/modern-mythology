@@ -34,7 +34,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:rain_interior][shot:closeup finn][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
+      "text": "[view:cabin_porch_day][trip:1.2][mood:rain_interior][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/006.mp3"
     },
@@ -56,7 +56,7 @@
     },
     {
       "char": "tem",
-      "text": "You walked up like you were carrying something.",
+      "text": "[view:cabin_interior_day_package]You walked up like you were carrying something.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch4_finn/010.mp3"

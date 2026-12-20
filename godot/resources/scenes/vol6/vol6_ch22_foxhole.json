@@ -1140,7 +1140,7 @@
   },
   {
    "t": "bg",
-   "src": "3d:henderson_kitchen_lyrics"
+   "src": "3d:henderson_porch_front_late"
   },
   {
    "t": "show",
@@ -1155,7 +1155,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert lyric_sheet]His father is at the kitchen table. Jim has, on the table in front of him, a sheet of paper. Jesse, at the kitchen doorway, recognizes the sheet of paper.",
+   "text": "[view:henderson_kitchen_lyrics][shot:insert lyric_sheet]His father is at the kitchen table. Jim has, on the table in front of him, a sheet of paper. Jesse, at the kitchen doorway, recognizes the sheet of paper.",
    "voice": "assets/audio/voice/vol6_ch22_foxhole/212.mp3"
   },
   {

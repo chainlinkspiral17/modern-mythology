@@ -134,7 +134,7 @@
     },
     {
       "t": "narrate",
-      "text": "Outside, somewhere across the river, something that was not exactly thunder rolled once across the flat Louisiana sky, and then was quiet, and then resumed being something that was not exactly thunder.",
+      "text": "[sfx:vn_thunder_far 0.4]Outside, somewhere across the river, something that was not exactly thunder rolled once across the flat Louisiana sky, and then was quiet, and then resumed being something that was not exactly thunder.",
       "voice": "assets/audio/voice/vol5_ch0_closing/013.mp3"
     },
     {

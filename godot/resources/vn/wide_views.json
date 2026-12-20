@@ -402,6 +402,7 @@
   "henderson_garage_closed": "the frame: void 0%→15%, sky 12%→62%",
   "henderson_garage_day": "the frame: void 0%→15%, sky 12%→62%",
   "henderson_porch_front": "the frame: void 0%→9%, sky 25%→75%",
+  "henderson_porch_front_late": "the frame: void 0%→9%, sky 25%→75%",
   "highway9_drive": "shot_wide_hwy_shoulder: void 100%→100%, sky 60%→78%",
   "highway9_long": "shot_wide_hwy_shoulder: void 100%→100%, sky 60%→78%",
   "highway9_overpass": "shot_wide_hwy_shoulder: void 100%→100%, sky 60%→78%",

@@ -1125,6 +1125,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
       "gain": 0.8
     },
+    "henderson_porch_front_late": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
+    },
     "gym_weight_room": {
       "bed": "assets/audio/bgm/vol6_live_oak_field.wav",
       "gain": 0.7
