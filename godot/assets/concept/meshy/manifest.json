@@ -38280,5 +38280,117 @@
     },
     "output": "godot/assets/3d/characters/heroes/jo.glb",
     "file_size_kb": 95799.9
+  },
+  {
+    "at": "2026-12-20T19:46:51+00:00",
+    "stage": "mesh",
+    "slug": "the_drifter",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a294fc-acd1-7223-918c-b88664ea514f",
+    "inputs": [
+      "godot/assets/concept/meshy/the_drifter/front.png",
+      "godot/assets/concept/meshy/the_drifter/side.png",
+      "godot/assets/concept/meshy/the_drifter/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_drifter.glb",
+    "file_size_kb": 80110.3
+  },
+  {
+    "at": "2026-12-20T19:48:10+00:00",
+    "stage": "mesh",
+    "slug": "emily",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a294fe-1cba-7193-8e10-39506d214aa2",
+    "inputs": [
+      "godot/assets/concept/meshy/emily/front.png",
+      "godot/assets/concept/meshy/emily/side.png",
+      "godot/assets/concept/meshy/emily/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/emily.glb",
+    "file_size_kb": 66693.3
+  },
+  {
+    "at": "2026-12-20T19:49:18+00:00",
+    "stage": "mesh",
+    "slug": "deborah",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a294ff-51e8-7797-8bfd-91beb6d78d09",
+    "inputs": [
+      "godot/assets/concept/meshy/deborah/front.png",
+      "godot/assets/concept/meshy/deborah/side.png",
+      "godot/assets/concept/meshy/deborah/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/deborah.glb",
+    "file_size_kb": 60487.9
+  },
+  {
+    "at": "2026-12-20T19:50:38+00:00",
+    "stage": "mesh",
+    "slug": "eric",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29500-5dd0-764c-aefa-51b936187aa7",
+    "inputs": [
+      "godot/assets/concept/meshy/eric/front.png",
+      "godot/assets/concept/meshy/eric/side.png",
+      "godot/assets/concept/meshy/eric/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/eric.glb",
+    "file_size_kb": 68518.8
   }
 ]
