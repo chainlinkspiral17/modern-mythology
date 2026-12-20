@@ -39240,5 +39240,61 @@
     },
     "output": "godot/assets/3d/characters/heroes/bingo_dj.glb",
     "file_size_kb": 69749.1
+  },
+  {
+    "at": "2026-12-20T20:26:44+00:00",
+    "stage": "mesh",
+    "slug": "bump_woman",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29520-001c-738f-add8-24473fa887e7",
+    "inputs": [
+      "godot/assets/concept/meshy/bump_woman/front.png",
+      "godot/assets/concept/meshy/bump_woman/side.png",
+      "godot/assets/concept/meshy/bump_woman/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/bump_woman.glb",
+    "file_size_kb": 137415.3
+  },
+  {
+    "at": "2026-12-20T20:28:29+00:00",
+    "stage": "mesh",
+    "slug": "guitar_gal",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29522-a3ac-7113-9b4c-bb269014dae4",
+    "inputs": [
+      "godot/assets/concept/meshy/guitar_gal/front.png",
+      "godot/assets/concept/meshy/guitar_gal/side.png",
+      "godot/assets/concept/meshy/guitar_gal/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/guitar_gal.glb",
+    "file_size_kb": 78346.2
   }
 ]
