@@ -304,3 +304,22 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
                 continue
             make_cyl(f"{prefix}_Lamp_Post_{k}", F.p(du, 2.2, 2.6), 0.08, 5.2, (0.30, 0.30, 0.32, 1.0), segments=6)
             _box(F, f"{prefix}_Lamp_Post_{k}_Head", du, 2.2, 5.25, 0.40, 0.40, 0.20, (0.30, 0.30, 0.32, 1.0))
+    # (pack props draft 5, 2026-12-20) THE NEXT STREET past the view: a row of
+    # POLY yard trees behind whatever closes it (the houses across, the
+    # neighbours past the fence, the side neighbour's roof), so the window
+    # shows crowns over the rooflines instead of the sky meeting the roofs.
+    # 310 triangles a tree, one every 8 m of the view's run.
+    if USE_PACKS and kind in ("front", "back", "side"):
+        _next_street(F, prefix, kind, span, seed)
+
+
+_NEXT_V = {"front": 34.0, "back": 21.5, "side": 17.0}
+
+
+def _next_street(F, prefix, kind, span, seed):
+    from .midground import make_midground
+    v = _NEXT_V[kind]
+    a, b = F.p(-span / 2.0, v, 0.0), F.p(span / 2.0, v, 0.0)
+    make_midground(f"{prefix}_Next", (a[0], a[1]), (b[0], b[1]), face=0.0, kind="yards", step=8.0,
+                   seed=seed + 5, z=a[2] - 0.03, depth=0.0, trees_per=1, tree_h=(7.5, 10.5),
+                   green=(0.26, 0.38, 0.22))
