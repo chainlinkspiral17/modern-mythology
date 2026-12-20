@@ -40157,5 +40157,243 @@
     "outputs": [
       "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/ramos_kitchen_school_photo_03_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:07:49+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_04",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, fourth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2016, seen flat and straight-on, filling the frame edge to edge: a 9-year-old boy with black curls, a closed-mouth smile, a button-down a size too big, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, fourth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/ramos_kitchen_school_photo_04_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:08:01+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_05",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, fifth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2017, seen flat and straight-on, filling the frame edge to edge: a 10-year-old boy with black curls, braces just on, a guarded smile, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, fifth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:08:13+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_05",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, fifth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2017, seen flat and straight-on, filling the frame edge to edge: a 10-year-old boy with black curls, braces just on, a guarded smile, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, fifth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:08:27+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_06",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, sixth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2018, seen flat and straight-on, filling the frame edge to edge: a 11-year-old boy with black curls, hair grown out, a hooded sweatshirt, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, sixth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:08:39+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_06",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, sixth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2018, seen flat and straight-on, filling the frame edge to edge: a 11-year-old boy with black curls, hair grown out, a hooded sweatshirt, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, sixth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:08:51+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_08",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, eighth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2020, seen flat and straight-on, filling the frame edge to edge: a 13-year-old boy with black curls, a face mask pulled down under his chin, tired eyes, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, eighth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/ramos_kitchen_school_photo_08_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:09:03+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_09",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, ninth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2021, seen flat and straight-on, filling the frame edge to edge: a 14-year-old boy with black curls, a thin first moustache, a band T-shirt under an open flannel, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, ninth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/ramos_kitchen_school_photo_09_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:09:14+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_10",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, tenth grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2022, seen flat and straight-on, filling the frame edge to edge: a 15-year-old boy with black curls, a real smile, a denim jacket, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, tenth grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/ramos_kitchen_school_photo_10_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:09:28+00:00",
+    "stage": "image",
+    "slug": "foxhole_bar_flyer_aug22",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Saturday 8/22 flyer on the Foxhole's walls like this: The flyer is the kind of flyer The Foxhole has been making since the venue opened in 2019. Half-letter, photocopied, two colors \u2014 black ink on a paper that is, today, a faded mustard yellow. The top of the flyer has the venue name in the typeface The Foxhole has been using since the beginning: a hand-drawn block lettering that the original owner's girlfriend had done in 2019 and that nobody, in seven years, has updated. Beneath the title: SATURDAY 8/22 \u2014 DOORS 8 PM // 21+ // CASH BAR \u2014 9 PM: SUBURBAN BLIGHT (NEW AUBURN'S OWN) \u2014 11 PM: DJ CHESS (SAN ANTONIO). Additional direction: A photocopied gig flyer blown up to poster size and taped to a bar wall, seen flat and straight-on, filling the frame edge to edge: two colours only \u2014 black ink on faded mustard-yellow paper \u2014 the photocopier's grain and a streak down one side, tape at the corners, one corner curled. Across the top the venue name THE FOXHOLE in chunky hand-drawn block lettering, slightly uneven, clearly drawn with a marker by one person years ago. Beneath it, in the same hand and in typewriter text, exactly: SATURDAY 8/22 \u2014 DOORS 8 PM // 21+ // CASH BAR \u2014 9 PM: SUBURBAN BLIGHT (NEW AUBURN'S OWN) \u2014 11 PM: DJ CHESS (SAN ANTONIO). A crude photocopied drawing of a fox's head in the lower corner.\nSIZE: the real object is 60 cm wide by 80 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Saturday 8/22 flyer on the Foxhole's walls, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe rest of the writing on it, in full, readable, spelled exactly: THE FOXHOLE\nSATURDAY 8/22\nDOORS 8 PM // 21+ // CASH BAR\n9 PM: SUBURBAN BLIGHT (NEW AUBURN'S OWN)\n11 PM: DJ CHESS (SAN ANTONIO) No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/foxhole_bar_flyer_aug22_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:09:43+00:00",
+    "stage": "image",
+    "slug": "foxhole_bar_flyer_open_mic",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the open-mic flyer on the Foxhole's walls like this: The flyer is the kind of flyer The Foxhole has been making since the venue opened in 2019. Half-letter, photocopied, two colors \u2014 black ink on a paper that is, today, a faded mustard yellow. The top of the flyer has the venue name in the typeface The Foxhole has been using since the beginning: a hand-drawn block lettering that the original owner's girlfriend had done in 2019 and that nobody, in seven years, has updated. Additional direction: A photocopied gig flyer blown up to poster size and taped to a bar wall, seen flat and straight-on, filling the frame edge to edge: two colours only \u2014 black ink on faded salmon-pink paper \u2014 the photocopier's grain and a streak down one side, tape at the corners, one corner curled. Across the top the venue name THE FOXHOLE in chunky hand-drawn block lettering, slightly uneven, clearly drawn with a marker by one person years ago. Beneath it: OPEN MIC \u2014 EVERY THURSDAY \u2014 SIGN-UP 7 PM \u2014 MUSIC 8 PM \u2014 THREE SONGS OR TEN MINUTES \u2014 NO COVER // 21+ // CASH BAR. A photocopied drawing of a microphone on a stand.\nSIZE: the real object is 60 cm wide by 80 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the open-mic flyer on the Foxhole's walls, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe rest of the writing on it, in full, readable, spelled exactly: THE FOXHOLE\nOPEN MIC \u2014 EVERY THURSDAY\nSIGN-UP 7 PM \u2014 MUSIC 8 PM\nTHREE SONGS OR TEN MINUTES\nNO COVER // 21+ // CASH BAR No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:09:58+00:00",
+    "stage": "image",
+    "slug": "foxhole_bar_flyer_open_mic",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the open-mic flyer on the Foxhole's walls like this: The flyer is the kind of flyer The Foxhole has been making since the venue opened in 2019. Half-letter, photocopied, two colors \u2014 black ink on a paper that is, today, a faded mustard yellow. The top of the flyer has the venue name in the typeface The Foxhole has been using since the beginning: a hand-drawn block lettering that the original owner's girlfriend had done in 2019 and that nobody, in seven years, has updated. Additional direction: A photocopied gig flyer blown up to poster size and taped to a bar wall, seen flat and straight-on, filling the frame edge to edge: two colours only \u2014 black ink on faded salmon-pink paper \u2014 the photocopier's grain and a streak down one side, tape at the corners, one corner curled. Across the top the venue name THE FOXHOLE in chunky hand-drawn block lettering, slightly uneven, clearly drawn with a marker by one person years ago. Beneath it: OPEN MIC \u2014 EVERY THURSDAY \u2014 SIGN-UP 7 PM \u2014 MUSIC 8 PM \u2014 THREE SONGS OR TEN MINUTES \u2014 NO COVER // 21+ // CASH BAR. A photocopied drawing of a microphone on a stand.\nSIZE: the real object is 60 cm wide by 80 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the open-mic flyer on the Foxhole's walls, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe rest of the writing on it, in full, readable, spelled exactly: THE FOXHOLE\nOPEN MIC \u2014 EVERY THURSDAY\nSIGN-UP 7 PM \u2014 MUSIC 8 PM\nTHREE SONGS OR TEN MINUTES\nNO COVER // 21+ // CASH BAR No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:10:14+00:00",
+    "stage": "image",
+    "slug": "foxhole_bar_flyer_dj_saturdays",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Saturday DJ-slot flyer on the Foxhole's walls like this: The flyer is the kind of flyer The Foxhole has been making since the venue opened in 2019. Half-letter, photocopied, two colors \u2014 black ink on a paper that is, today, a faded mustard yellow. The top of the flyer has the venue name in the typeface The Foxhole has been using since the beginning: a hand-drawn block lettering that the original owner's girlfriend had done in 2019 and that nobody, in seven years, has updated. in the small overlapping booking patterns that small venues in this part of Texas use when they have, for the season, chosen to start running a regular DJ slot. Jesse has not, before this afternoon, paid attention. Additional direction: A photocopied gig flyer blown up to poster size and taped to a bar wall, seen flat and straight-on, filling the frame edge to edge: two colours only \u2014 black ink on faded mint-green paper \u2014 the photocopier's grain and a streak down one side, tape at the corners, one corner curled. Across the top the venue name THE FOXHOLE in chunky hand-drawn block lettering, slightly uneven, clearly drawn with a marker by one person years ago. Beneath it: SATURDAYS ALL SUMMER \u2014 LIVE BAND 9 PM \u2014 DJ 11 PM 'TIL CLOSE \u2014 DOORS 8 PM // 21+ // CASH BAR. A photocopied drawing of a turntable.\nSIZE: the real object is 60 cm wide by 80 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Saturday DJ-slot flyer on the Foxhole's walls, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe rest of the writing on it, in full, readable, spelled exactly: THE FOXHOLE\nSATURDAYS ALL SUMMER\nLIVE BAND 9 PM \u2014 DJ 11 PM 'TIL CLOSE\nDOORS 8 PM // 21+ // CASH BAR No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/foxhole_bar_flyer_dj_saturdays_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:10:29+00:00",
+    "stage": "image",
+    "slug": "sleeve_credits_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "End-of-volume credits theme. The first pad of title_theme returning slower, lower, resolved. Heard: the title menu. Light and colour: violet dusk, dim and still.\nA square 1:1 RECORD SLEEVE painting for \u201cCredits \u2014 Modern Mythology\u201d, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_credits_theme/sleeve_credits_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:10:46+00:00",
+    "stage": "image",
+    "slug": "sleeve_title_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The theme that plays at the beginning of everything. Heard: the title menu. Light and colour: violet dusk, dim and still.\nA square 1:1 RECORD SLEEVE painting for \u201cModern Mythology\u201d, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_title_theme/sleeve_title_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
