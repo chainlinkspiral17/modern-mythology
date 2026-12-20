@@ -339,6 +339,25 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-20 · a voice on the line is marked on the line (pass 802)
+
+**What happened.** 37 lines of Carlos calling from Houston, five of Tem's
+from the cabin, five of Marina's from Eugene and four of a dispatcher's
+played as if the caller stood in the room. Nothing marked them `"via"`.
+That meant no phone futz, a speaker turn toward someone not there, and a
+generic closeup booked to the caller's name. One remote line carried the
+face frame of a person in the cabin.
+
+**The rules.**
+- Every line spoken from somewhere else carries `"via": "call"` (or
+  `"text"`, `"letter"`). The scan: a say line by a character the scene
+  never shows, within a few lines of "phone / called / picked up / rang /
+  answered / hung up". Read each one. The caller who later walks in
+  (vol 5 ch 7 Jimmy, vol 7 ch 8 Tem) drops `via` at the door.
+- A closeup cue on a `via` line frames the LISTENER. GameEngine no longer
+  books the generic face to the caller. Never cue a face frame of someone
+  else in the room for a remote voice.
+
 ### 2026-12-19 · a line that leaves the building needs a set, and a thought does not turn the camera (pass 797)
 
 **What happened.** Vol 5 ch 11 ends on six lines in "the lobby of the

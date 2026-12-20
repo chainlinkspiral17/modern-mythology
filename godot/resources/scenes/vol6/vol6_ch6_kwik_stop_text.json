@@ -39,6 +39,7 @@
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/006.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Mom",
       "text": "He went in. They're in the room together. Lawyer's there. I'm going to be okay. Eat lunch. Dad sends his love.",
@@ -51,6 +52,7 @@
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/008.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Sam",
       "text": "I love him too. Tell him.",
@@ -58,6 +60,7 @@
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_text/009.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Mom",
       "text": "I will, baby. Ramirez says he'll have him home by 5. We're having dinner together tonight. All three of us. He wants to.",

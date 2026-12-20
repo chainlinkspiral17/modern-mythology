@@ -3835,6 +3835,53 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 802: voices on the line; Tem's drive down; render-read c309-c310.**
+- A scan for speakers on the phone without `"via"`. Such a line turns the
+  camera to the caller as if they were in the room, plays without the
+  phone futz, and books a generic closeup on the CALLER's name.
+  - vol6_ch22_bianca: Carlos, in Houston, all 37 of his lines on the
+    Millers' back porch → `"via": "call"`.
+  - vol7_ch6_tem_call: Tem's five lines to Lena on Main (she is at the
+    cabin: "I can't get up there") → call.
+  - vol7_ch20_calls: Marina's five, from Eugene → call. Her "I felt it.
+    I'm awake" had `[shot:closeup person_b]`, the face frame of someone in
+    the cabin, and lost it.
+  - vol6_ch12_cosmic: Delia the dispatcher's four on the desk phone →
+    call.
+  - vol5_ch20_judgement n210-211: Jimmy's call that Mackenzie picks up →
+    call.
+  - vol6_ch6_kwik_stop_text n7, n9, n10 (Mom's texts and Sam's reply) and
+    vol6_ch6_pit_stop n9 (Hal's "He's safe ... — H.") → `"via": "text"`.
+  - Checked and kept: the callers who arrive in person later in the scene
+    (vol5 ch7 Jimmy, vol7 ch8 Tem) switch off `via` at the door, as they
+    should.
+- GameEngine: a call / text / letter line no longer names its speaker for
+  the generic closeup (`set_line_speaker("")`). A `[shot:closeup person]`
+  on Carlos's line is Bianca's face, never a frame booked to Carlos.
+- vol7_ch2_afternoon n5-8, "Tem drove down at three ... down through the
+  rain. The Sitka stand. The alders. The cedars. The switchbacks", played
+  inside the Daily Grind an hour before she arrives. Now
+  `[view:cabin_road]` at n5 and `[view:daily_grind_interior_table]` at n9
+  "She arrived at the Daily Grind". The interlude card lays the road under
+  itself.
+- c309-c310 render-read:
+  - vol7_ch22_portal n94-99, the chapter's coda ("The substrate at the
+    tower forty-three miles north was running in the portal room ...
+    Dean was on the seventh floor ... He would go on waiting"), played in
+    the cabin where they sleep. Now `[view:cedar_tower_portal]` at n94:
+    the landing, the unmarked cedar door, the lit window. No seventh-floor
+    set exists, so Dean stays upstairs, unseen.
+  - vol7_ch13_cale n12 "Per's old Buick at an angle on the porch side.
+    Cale parked behind Tem's wagon" held n11's crow through Finn's
+    windshield. Now `insert wagon`.
+  - Rendered: Carlos's lines now show the call card (his name, the timer)
+    over the porch.
+  - The other frames read clean, or are cast-absent (Nicola's seat in the
+    Subaru, Diego at the Millers' table).
+- Checked and kept (pass 797 scan, vehicles): "He drives." departures that
+  close a scene; vol7 ch18's drive home stays on the alley it passes (no
+  day view of Main shows the bird gone after ch16).
+
 **2026-12-20 · pass 800: every lot's stalls, and a gate that keeps them; render-read c307-c308.**
 - The user (pass 798): "Parking spaces too tight." A scan over every set's
   recorded boxes found the same tight row in other lots. Each pair below

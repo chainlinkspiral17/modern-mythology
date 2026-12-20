@@ -374,6 +374,7 @@
       "voice": "assets/audio/voice/vol6_ch12_cosmic/072.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Delia",
       "text": "Honey, just a heads-up. Driver's running behind. Could be Tuesday very late, could be Wednesday morning. Sign-out window's nine to five, you know the drill?",
@@ -388,6 +389,7 @@
       "voice": "assets/audio/voice/vol6_ch12_cosmic/074.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Delia",
       "text": "You're new. Are you the new — ",
@@ -402,6 +404,7 @@
       "voice": "assets/audio/voice/vol6_ch12_cosmic/076.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Delia",
       "text": "Rick at the con?",
@@ -416,6 +419,7 @@
       "voice": "assets/audio/voice/vol6_ch12_cosmic/078.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "char": "Delia",
       "text": "You tell him Delia says hi. Tell him I said the boxes are heavier this month. He's gonna want to send the strong one out to the truck.",

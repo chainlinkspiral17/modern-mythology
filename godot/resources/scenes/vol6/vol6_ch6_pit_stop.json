@@ -49,6 +49,7 @@
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/008.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Hal",
       "text": "He's safe. Maya knows. Tell Sam at lunch. Don't text her. Walk over. — H.",
