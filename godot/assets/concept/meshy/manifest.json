@@ -39707,5 +39707,61 @@
     "kind": "art",
     "input": "godot/assets/concept/meshy/caltech_dabney_spencer_photo_two_girls/front.png",
     "output": "godot/assets/art/hero/caltech_dabney_spencer_photo_two_girls.png"
+  },
+  {
+    "at": "2026-12-20T21:57:03+00:00",
+    "stage": "mesh",
+    "slug": "cassette_archive",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29574-7111-70bc-bc68-d174e4d50098",
+    "inputs": [
+      "godot/assets/concept/meshy/cassette_archive/front.png",
+      "godot/assets/concept/meshy/cassette_archive/side.png",
+      "godot/assets/concept/meshy/cassette_archive/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/cassette_archive.glb",
+    "file_size_kb": 2817.1
+  },
+  {
+    "at": "2026-12-20T21:57:51+00:00",
+    "stage": "mesh",
+    "slug": "bourbon_bottle",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29575-5327-76dc-b9f0-ea95476cf678",
+    "inputs": [
+      "godot/assets/concept/meshy/bourbon_bottle/front.png",
+      "godot/assets/concept/meshy/bourbon_bottle/side.png",
+      "godot/assets/concept/meshy/bourbon_bottle/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 4000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/bourbon_bottle.glb",
+    "file_size_kb": 3302.2
   }
 ]
