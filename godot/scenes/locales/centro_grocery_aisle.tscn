@@ -156,7 +156,7 @@ environment = SubResource("Env_Locale")
 
 ; (pass 730) the lot at eight in the morning: a low sun out of the east, warm,
 ; for the one outdoor view (no shadow: a tagged light is live in every view's count)
-[node name="Morning_Sun__centro_lot_morning" type="DirectionalLight3D" parent="."]
+[node name="Morning_Sun__centro_lot_morning__centro_lot_seven" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0, 0.5736, -0.8192, 0, 0.8192, 0.5736, 1, 0, 0, 0, 8, 0)
 light_color = Color(1.0, 0.93, 0.82, 1)
 light_energy = 1.35
@@ -567,14 +567,38 @@ position = Vector3(-6.200, 1.550, 8.800)
 rotation = Vector3(-0.0500, 0.7090, 0.0)
 metadata/fov = 45.0
 
+; (view_twin) centro_lot_morning's frame in centro_lot_seven
+[node name="shot_closeup_bt__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-6.200, 1.550, 8.800)
+rotation = Vector3(-0.0500, 0.7090, 0.0)
+metadata/fov = 45.0
+
 ; (pass 730) the lot's face frame: at the Altima
 [node name="shot_closeup_person__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-6.200, 1.550, 8.800)
 rotation = Vector3(-0.0500, 0.7090, 0.0)
 metadata/fov = 45.0
 
+; (pass 797) seven oh-six, ch10: Diego in the lane behind his red pickup, from beside Doug ("Pallet was heavy.")
+[node name="shot_closeup_person__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-5.000, 1.600, 9.600)
+rotation = Vector3(-0.0294, -1.5708, 0.0)
+metadata/fov = 45.0
+
 ; (pass 730) the lot's reverse: Diego by his red pickup
 [node name="shot_closeup_person_b__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-4.000, 1.500, 7.400)
 rotation = Vector3(-0.0500, -1.0850, 0.0)
+metadata/fov = 45.0
+
+; (pass 797) seven oh-six, ch10: Doug at his pickup ("Doug is at his pickup, putting his thermos in the cab"), from beside Diego
+[node name="shot_closeup_person_b__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.200, 1.600, 10.000)
+rotation = Vector3(-0.1562, 1.1142, 0.0)
+metadata/fov = 45.0
+
+; (pass 797) seven oh-six, ch10: Doug at his pickup ("Doug is at his pickup, putting his thermos in the cab"), from beside Diego
+[node name="shot_closeup_doug__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(-1.200, 1.600, 10.000)
+rotation = Vector3(-0.1562, 1.1142, 0.0)
 metadata/fov = 45.0

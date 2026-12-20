@@ -1023,6 +1023,30 @@ const CAMERA_PRESETS := {
 		"fov": 60.0,
 		"suppress_input": true,
 	},
+	# (pass 797) the high-rise itself, "three blocks back" (vol 5 ch 11 n142-147):
+	# its plaza, glass front and lobby, a Saturday at ten
+	# (build_houston_tower_plaza.py). The chapter's last six lines — Dean
+	# smoking outside the no smoking sign, the desk clerk, the elevator to
+	# nine-fifteen — played on Anna's desk nine floors up.
+	"houston_tower_plaza": {
+		"scene": "res://scenes/locales/houston_tower_plaza.tscn",
+		"requires_glb": "res://assets/3d/locales/houston_tower_plaza.glb",
+		"camera_origin": Vector3(-6.0, 1.7, 16.0),
+		"camera_rotation": Vector3(0.1137, -0.5713, 0.0),
+		"fov": 58.0,
+		"suppress_input": true,
+	},
+	"houston_tower_lobby": {
+		# from beside the desk, out through the glass front to the plaza:
+		# "In the lobby of the high-rise ... watched a young Houston designer
+		# cross the plaza" (ch11 n142)
+		"scene": "res://scenes/locales/houston_tower_plaza.tscn",
+		"requires_glb": "res://assets/3d/locales/houston_tower_plaza.glb",
+		"camera_origin": Vector3(-5.0, 1.65, -12.0),
+		"camera_rotation": Vector3(-0.0100, -2.8578, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	# ── VOL 5 — Cameos — Montreal + Olimpico ─────────────────────
 	"montreal_apartment": {
 		"scene": "res://scenes/locales/montreal_apartment.tscn",
@@ -1419,6 +1443,35 @@ const CAMERA_PRESETS := {
 		"suppress_input": true,
 	},
 	"centro_lot_morning": {
+		# vol6 ch16_dawn n87-119: "Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is ... still in the lot." — thirty lines at the two vehicles (the El Diablito packet, the paper towels, BT pulling out, Diego sitting in his truck) played in the grocery aisle. The lot at eight in the morning, from the lane behind the team's row: the beige Altima left, the red pickup right, the storefront behind them.
+		"scene": "res://scenes/locales/centro_grocery_aisle.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_grocery_aisle.glb",
+		# (pass 482, draft 7) TWELVE AISLES: 48 m wide now (godot x -25.4..22.8);
+		# Aisles 1-4 west and 10-12 east of the old floor, the produce side
+		# 10.4 m west, the deli/bakery/frozen/service desk/office 7.8 m east,
+		# the produce walk-in through the north wall behind produce. This lens
+		# and Aisles 5-9 did not move.
+		# Centro Foods' sales floor at supermarket scale (2026-10-07: was a
+		# 10 x 8 m box). 30 x 22 m under a 5.4 m structure: checkouts and the
+		# service desk at the front, produce and its wet wall west, six
+		# front-to-back gondolas (Aisles 5-9, Seven in the middle), dairy,
+		# receiving and the meat counter along the back, deli, bakery and the
+		# frozen bank east. From behind the checkouts by the service desk,
+		# looking NW across the action alley to the aisle mouths and produce.
+		"camera_origin": Vector3(-5.4, 1.65, 12.5),
+		"camera_rotation": Vector3(-0.13, 0.0, 0.0),   # tilted to the asphalt and the cars: level, a wide screen was 60% sky (wide_frame_audit)
+		"fov": 64.0,
+		# outside: the store's three "fluorescent" directionals off, a low
+		# eastern sun (Morning_Sun__centro_lot_morning) and a morning sky
+		"strip": ["Key_Fluor1", "Fill_Fluor2", "Back_Cool"],
+		"env": {"sky_top": Color(0.36, 0.52, 0.80, 1), "sky_horizon": Color(0.86, 0.84, 0.80, 1),
+			"ground_horizon": Color(0.52, 0.50, 0.48, 1), "ground_bottom": Color(0.22, 0.22, 0.23, 1),
+			"ambient_color": Color(0.74, 0.76, 0.84, 1), "ambient_energy": 0.80, "fog_color": Color(0.80, 0.80, 0.82, 1)},
+		"far": 400.0,
+		"suppress_input": true,
+	},
+	"centro_lot_seven": {
+		# (pass 797) vol6 ch10 n253-290, seven oh-six: the night team's row as the line names it (Doug's pickup, Marisol's minivan, Russell's Chevy: NIGHT_TEAM_GROUPS), Doug and Diego in the lane behind the tailgates
 		# vol6 ch16_dawn n87-119: "Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is ... still in the lot." — thirty lines at the two vehicles (the El Diablito packet, the paper towels, BT pulling out, Diego sitting in his truck) played in the grocery aisle. The lot at eight in the morning, from the lane behind the team's row: the beige Altima left, the red pickup right, the storefront behind them.
 		"scene": "res://scenes/locales/centro_grocery_aisle.tscn",
 		"requires_glb": "res://assets/3d/locales/centro_grocery_aisle.glb",
