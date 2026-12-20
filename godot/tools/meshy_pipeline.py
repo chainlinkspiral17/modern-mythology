@@ -491,7 +491,12 @@ _git_lock = threading.Lock()
 
 def _git(*args, timeout=60):
     import subprocess
-    r = subprocess.run(["git", "-C", str(REPO.parent), *args], capture_output=True, text=True, timeout=timeout)
+    # (2026-12-20) never let git wait on a password prompt in the Studio's
+    # terminal: on a machine git has not signed in on, a push fails at once
+    # and SAVE says how to sign in (it used to sit out the 5-minute timeout)
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+    r = subprocess.run(["git", "-C", str(REPO.parent), *args], capture_output=True, text=True, timeout=timeout,
+                       env=env)
     return r.returncode, (r.stdout or "").strip(), (r.stderr or "").strip()
 
 
@@ -564,7 +569,15 @@ def _commit_push(message, steps):
         msg = message or f"Hero Studio: {n} file{'s' if n != 1 else ''} saved from the tool ({datetime.now().strftime('%Y-%m-%d %H:%M')})"
         code, out, err = _git("commit", "-q", "-m", msg)
         if code:
-            steps.append(f"git commit failed: {err or out}")
+            text = err or out
+            if "Author identity unknown" in text or "unable to auto-detect email" in text:
+                # (2026-12-20) a NEW machine (the Steam Machine) has no git name
+                # and email yet; the files are staged and wait for the next SAVE
+                steps.append("git commit failed: this machine has no git name and email yet. Run once in a "
+                             "terminal: git config --global user.name \"YOUR NAME\" && git config --global "
+                             "user.email \"YOUR EMAIL\" (the same ones the Deck's commits carry), then press SAVE again")
+            else:
+                steps.append(f"git commit failed: {text}")
             return False, git_status()
         steps.append(f"committed {n} file{'s' if n != 1 else ''}: {msg}")
     else:
@@ -588,6 +601,13 @@ def _commit_push(message, steps):
                 return False, git_status()
             steps.append("rebased; pushing again")
             continue
+        if ("could not read Username" in text or "Authentication failed" in text
+                or "terminal prompts disabled" in text):
+            # (2026-12-20) a new machine: git has never signed in to GitHub here
+            steps.append("push failed: git is not signed in to GitHub on this machine. Run once in a terminal: "
+                         "git config --global credential.helper store && git push — sign in with your GitHub "
+                         "name and a personal access token as the password; then press SAVE again")
+            return False, git_status()
         steps.append(f"push failed: {text[-400:]}")
         return False, git_status()
     return False, git_status()
@@ -2785,8 +2805,21 @@ def meshy_submit(images, opts, api_key, log=print):
         body["texture_resolution"] = opts.get("texture_resolution") or "4k"
         if opts.get("texture_prompt"):
             body["texture_prompt"] = opts["texture_prompt"][:600]
-    resp = with_retries(lambda: http_json("POST", f"{MESHY_BASE}/{resource}", body, headers),
-                        log, "meshy submit")
+    try:
+        resp = with_retries(lambda: http_json("POST", f"{MESHY_BASE}/{resource}", body, headers),
+                            log, "meshy submit")
+    except RuntimeError as e:
+        # (2026-12-20) the roster pins meshy-7.5. If Meshy refuses the pin with
+        # this request's options (a mode 7.5 does not take), send it once more
+        # on the server's own latest model rather than lose the job — and say so.
+        msg = str(e)
+        if not body.get("ai_model") or not ("HTTP 400" in msg or "HTTP 422" in msg):
+            raise
+        log(f"    meshy refused ai_model {body['ai_model']} for this request ({msg[:160]}) — "
+            f"sending it again on Meshy's latest model")
+        body.pop("ai_model", None)
+        resp = with_retries(lambda: http_json("POST", f"{MESHY_BASE}/{resource}", body, headers),
+                            log, "meshy submit")
     task_id = resp.get("result") or resp.get("id")
     if not task_id:
         raise RuntimeError(f"Meshy submit response missing result id: {resp}")
@@ -3901,7 +3934,7 @@ def add_mesh_opts(ap):
     ap.add_argument("--polycount", type=int, help="smart-topology target triangles (100-15000)")
     ap.add_argument("--ultra", action="store_true", help="standard mode: extra detail pass (costs more)")
     ap.add_argument("--pose", choices=sorted(MESHY_POSES), help="override roster pose")
-    ap.add_argument("--ai-model", help="explicit Meshy ai_model (normally omitted → server latest)")
+    ap.add_argument("--ai-model", help="explicit Meshy ai_model (default: the roster's meshy_ai_model, meshy-7.5)")
     ap.add_argument("--image", help="explicit concept image path (single entry only)")
 
 

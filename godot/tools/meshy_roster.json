@@ -37,6 +37,7 @@
     "texture_resolution": "4k",
     "model_type": "standard",
     "polycount": 10000,
+    "meshy_ai_model": "meshy-7.5",
     "prompt_mode": "fallback",
     "setting": "America",
     "setting_by_vol": {
