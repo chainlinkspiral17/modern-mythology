@@ -561,21 +561,21 @@ position = Vector3(1.200, 1.600, 2.000)
 rotation = Vector3(-0.1520, 2.5500, 0.0)
 metadata/fov = 40.0
 
-; (pass 730) BT at the Altima's open driver's door (ch16 n91, n96, n106)
+; (pass 730) BT at the Altima's open driver's door (ch16 n91, n96, n106) — (pass 798) 0.9 m west with the Altima, the stalls 3.0 m
 [node name="shot_closeup_bt__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-6.200, 1.550, 8.800)
+position = Vector3(-7.100, 1.550, 8.800)
 rotation = Vector3(-0.0500, 0.7090, 0.0)
 metadata/fov = 45.0
 
 ; (view_twin) centro_lot_morning's frame in centro_lot_seven
 [node name="shot_closeup_bt__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-6.200, 1.550, 8.800)
+position = Vector3(-7.100, 1.550, 8.800)
 rotation = Vector3(-0.0500, 0.7090, 0.0)
 metadata/fov = 45.0
 
 ; (pass 730) the lot's face frame: at the Altima
 [node name="shot_closeup_person__centro_lot_morning" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(-6.200, 1.550, 8.800)
+position = Vector3(-7.100, 1.550, 8.800)
 rotation = Vector3(-0.0500, 0.7090, 0.0)
 metadata/fov = 45.0
 
@@ -594,11 +594,11 @@ metadata/fov = 45.0
 ; (pass 797) seven oh-six, ch10: Doug at his pickup ("Doug is at his pickup, putting his thermos in the cab"), from beside Diego
 [node name="shot_closeup_person_b__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.200, 1.600, 10.000)
-rotation = Vector3(-0.1562, 1.1142, 0.0)
+rotation = Vector3(-0.1440, 1.1526, 0.0)
 metadata/fov = 45.0
 
 ; (pass 797) seven oh-six, ch10: Doug at his pickup ("Doug is at his pickup, putting his thermos in the cab"), from beside Diego
 [node name="shot_closeup_doug__centro_lot_seven" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(-1.200, 1.600, 10.000)
-rotation = Vector3(-0.1562, 1.1142, 0.0)
+rotation = Vector3(-0.1440, 1.1526, 0.0)
 metadata/fov = 45.0

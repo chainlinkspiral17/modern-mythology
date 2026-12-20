@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 798: the user on the first renders — the stalls are 3.0 m; the canopy hangs off stone, not glass.**
+- The user: "Parking spaces too tight. The awning supports don't look
+  connected/can't be structurally attached to glass."
+- **The Centro lot** (`build_centro_grocery_aisle.py`): the stalls are
+  3.0 m on centre (were 2.7, 0.9 m between cars). A `stall(k)` helper is
+  centred on Diego's red pickup, which stays put. The others move with
+  their stalls:
+  - the Altima "three spots over" at stall -3;
+  - the grey car at -2, Doug's pickup at -1, Marisol's minivan at +1,
+    Russell's Chevy at -4;
+  - the cart corral fills stall +2 (its CART RETURN picture slot moved with
+    it in the roster: hero_art_placement MISFIT);
+  - the far car is at +4.
+  BT's face frame and the lot's `closeup person` move 0.9 m west with the
+  Altima. Doug's frames in `centro_lot_seven` re-aim at his tailgate.
+- **The Houston tower's entry** (`build_houston_tower_plaza.py`) is now a
+  limestone PORTAL:
+  - two piers from the sill to the head, and a lintel between them over
+    the doors;
+  - a transom, a clerestory strip and three tall panes in the bay;
+  - the canopy blade (4 m out, as wide as the portal) bolted along the
+    lintel's face on a steel angle;
+  - its two tie rods running from clevises at the outer edge to anchor
+    plates on the piers' faces at 6.9 m.
+  The glass front's transom stops at the piers.
+- Gates on both sets at zero (overlap, support, aim, obstruction).
+- Deck must REBUILD centro_grocery_aisle and houston_tower_plaza.
+- N+1, every other lot's stalls to 3.0 m: briar_falls 2.4, vol4_apartments
+  2.8, vol4_story_rooms' garage bays 2.5, kwik_stop 2.8 (its frames on the
+  cars move with them).
+
 **2026-12-19 · pass 797: the high-rise three blocks back (new set houston_tower_plaza, draft 1); the stream runs over stones; the Centro lot at seven; render-read c305-c306.**
 - The user: "Continue". Pass 795 noted that vol5_ch11_justice n142-147 played
   on Anna's empty studio. (Correction to that note: the text has Dean watch

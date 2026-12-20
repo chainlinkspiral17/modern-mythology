@@ -185,28 +185,50 @@ def build_lobby():
 # ── the glass front, the revolving door, the canopy, the no smoking sign ──
 def build_front():
     """The double-height glass front on y 0: mullions every 2 m, a transom,
-    the revolving door in the middle and a swing door either side of it,
-    limestone piers framing the entry, the steel canopy over it."""
+    and in the middle a limestone ENTRY PORTAL: two full-height piers and a
+    lintel between them, the revolving door and a swing door either side
+    under it, glass above it. The steel canopy hangs off the portal.
+
+    (pass 798) The user: "The awning supports don't look connected/can't be
+    structurally attached to glass." Draft 1's piers stopped at the transom,
+    the blade's back edge met the glass, and its two raking rods ran up
+    into glazing at seven metres. The canopy now bolts to the lintel's
+    face, and its tie rods run to steel anchor plates on the piers."""
+    PIER_X0, PIER_X1 = 3.25, 3.95          # each pier's inner and outer face (x, mirrored)
+    LINTEL_Z0, LINTEL_Z1 = 4.0, 4.9
+    FACE_Y = -0.40                          # the portal's street face
     for k in range(15):
         x = LW0 + k * 2.0
-        if abs(x) < 3.5:
-            # over the doors the mullions start at the transom
-            make_box(f"Front_Mullion_Stock_{k}", (x, 0.0, (3.4 + LH) / 2.0), (0.08, 0.20, LH - 3.4), MULLION)
-            continue
+        if abs(x) < PIER_X1:
+            continue                        # the portal's bay has its own frame
         make_box(f"Front_Mullion_Stock_{k}", (x, 0.0, LH / 2.0), (0.08, 0.20, LH), MULLION)
-    make_box("Front_Transom", (0.0, 0.0, 3.40), (LW1 - LW0, 0.20, 0.10), MULLION)
+    for side, sx in (("W", -1), ("E", 1)):
+        xa, xb = PIER_X1, -LW0
+        make_box(f"Front_Transom_{side}", (sx * (xa + xb) / 2.0, 0.0, 3.40), (xb - xa, 0.20, 0.10), MULLION)
     make_box("Front_Head", (0.0, 0.0, LH - 0.08), (LW1 - LW0, 0.26, 0.16), MULLION)
     make_box("Front_Sill", (0.0, 0.0, 0.04), (LW1 - LW0, 0.26, 0.08), STEEL_DK)
     for k in range(14):
         x = LW0 + 1.0 + k * 2.0
-        if abs(x) < 3.5:
-            # the entry bay: glass only above the transom
-            make_box(f"Front_Glass_Upper_{k}", (x, 0.0, (3.45 + LH - 0.16) / 2.0), (1.9, 0.02, LH - 3.61), GLASS)
+        if abs(x) < PIER_X1:
             continue
         make_box(f"Front_Glass_{k}", (x, 0.0, LH / 2.0), (1.9, 0.02, LH - 0.2), GLASS)
-    # the limestone piers that frame the entry
+    # THE PORTAL: limestone piers from the sill to the head, the lintel between
+    # them over the doors
     for s in (-1, 1):
-        make_box(f"Entry_Pier_{s:+d}", (s * 3.6, -0.15, 1.65), (0.70, 0.50, 3.30), LIMESTONE)   # (under the transom)
+        make_box(f"Entry_Pier_{s:+d}", (s * (PIER_X0 + PIER_X1) / 2.0, -0.15, (LH - 0.16) / 2.0),
+                 (PIER_X1 - PIER_X0, 0.50, LH - 0.16), LIMESTONE)
+    make_box("Entry_Lintel", (0.0, -0.15, (LINTEL_Z0 + LINTEL_Z1) / 2.0), (2.0 * PIER_X0, 0.50, LINTEL_Z1 - LINTEL_Z0), LIMESTONE)
+    # in the bay: the transom over the doors, a clerestory strip under the
+    # lintel, and three tall panes over it between two mullions
+    make_box("Entry_Transom", (0.0, 0.0, 3.40), (2.0 * PIER_X0, 0.20, 0.10), MULLION)
+    make_box("Entry_Clerestory_Glass", (0.0, 0.0, (3.45 + LINTEL_Z0) / 2.0), (2.0 * PIER_X0, 0.02, LINTEL_Z0 - 3.45), GLASS)
+    pane_w = (2.0 * PIER_X0 - 2 * 0.08) / 3.0
+    for i in range(3):
+        cx = -PIER_X0 + pane_w / 2.0 + i * (pane_w + 0.08)
+        make_box(f"Entry_Upper_Glass_{i}", (cx, 0.0, (LINTEL_Z1 + LH - 0.16) / 2.0), (pane_w, 0.02, LH - 0.16 - LINTEL_Z1), GLASS)
+        if i < 2:
+            mx = cx + pane_w / 2.0 + 0.04
+            make_box(f"Entry_Mullion_{i}", (mx, 0.0, (LINTEL_Z1 + LH - 0.16) / 2.0), (0.08, 0.20, LH - 0.16 - LINTEL_Z1), MULLION)
     # the revolving door: a glass drum, four wings, a steel crown
     make_cyl("Revolving_Door_Drum_Glass", (0.0, 0.0, 1.20), 1.40, 2.40, GLASS, segments=24)
     make_cyl("Revolving_Door_Crown", (0.0, 0.0, 2.55), 1.46, 0.30, STEEL, segments=24)
@@ -225,14 +247,26 @@ def build_front():
         make_box(f"Swing_Door_{s:+d}_Stile", (s * 1.70, 0.0, 1.70), (0.06, 0.12, 3.40), MULLION)
         make_box(f"Side_Lite_{s:+d}", (s * 1.55, 0.0, 1.70), (0.28, 0.02, 3.35), GLASS)
         make_box(f"Swing_Door_{s:+d}_Over_Glass", (s * 2.475, 0.0, 3.05), (1.53, 0.02, 0.66), GLASS)
-    # the canopy: a steel blade 4 m out over the entry on two raking rods
-    make_box("Canopy_Blade", (0.0, -2.2, 4.20), (9.0, 4.4, 0.18), STEEL)
-    make_box("Canopy_Soffit", (0.0, -2.2, 4.105), (8.8, 4.2, 0.01), (0.86, 0.86, 0.84, 1.0))
+    # THE CANOPY: a steel blade 4 m out, its back edge bolted along the
+    # lintel's face (a steel angle the length of it), its outer edge hung on
+    # two tie rods from anchor plates on the piers' faces.
+    blade_z = (LINTEL_Z0 + LINTEL_Z1) / 2.0         # mid-lintel
+    reach = 4.0
+    make_box("Canopy_Blade", (0.0, FACE_Y - reach / 2.0, blade_z), (2.0 * PIER_X1, reach, 0.18), STEEL)
+    make_box("Canopy_Soffit", (0.0, FACE_Y - reach / 2.0, blade_z - 0.095), (2.0 * PIER_X1 - 0.1, reach - 0.1, 0.01), (0.86, 0.86, 0.84, 1.0))
+    make_box("Canopy_Wall_Angle", (0.0, FACE_Y - 0.04, blade_z + 0.13), (2.0 * PIER_X1, 0.08, 0.08), STEEL_DK)
+    edge_y, edge_z = FACE_Y - reach + 0.05, blade_z + 0.09
+    anchor_z = 6.9
+    run, rise = FACE_Y - edge_y, anchor_z - edge_z
+    ang, length = math.atan2(rise, run), math.hypot(run, rise)
     for s in (-1, 1):
-        # from the blade's outer edge up to the facade: roll turns +y up toward +z
-        make_rot_box(f"Canopy_Rod_{s:+d}", (s * 3.6, -2.2, 5.75), (0.05, 5.4, 0.05), STEEL_DK, roll=0.61)
+        rx = s * (PIER_X0 + PIER_X1) / 2.0
+        # roll turns the rod's +y end (the pier end) up toward +z
+        make_rot_box(f"Canopy_Rod_{s:+d}", (rx, (edge_y + FACE_Y) / 2.0, (edge_z + anchor_z) / 2.0), (0.05, length, 0.05), STEEL_DK, roll=ang)
+        make_box(f"Canopy_Rod_{s:+d}_Anchor_Plate", (rx, FACE_Y - 0.015, anchor_z), (0.24, 0.03, 0.32), STEEL_DK)
+        make_box(f"Canopy_Rod_{s:+d}_Clevis", (rx, edge_y, edge_z + 0.03), (0.10, 0.10, 0.06), STEEL_DK)
     for k in range(3):
-        make_cyl(f"Canopy_Downlight_{k}", (-3.0 + k * 3.0, -2.6, 4.10), 0.10, 0.01, (1.0, 0.95, 0.84, 1.0), segments=10)
+        make_cyl(f"Canopy_Downlight_{k}", (-2.6 + k * 2.6, FACE_Y - 2.4, blade_z - 0.105), 0.10, 0.01, (1.0, 0.95, 0.84, 1.0), segments=10)
     # THE NO SMOKING SIGN (n142): a plaque on the east pier's face, at eye height.
     # A white plate, the red ring, the cigarette, the red bar across it, and
     # two lines of small print under it (no lettering: bars).
