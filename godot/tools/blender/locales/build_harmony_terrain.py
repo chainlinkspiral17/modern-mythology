@@ -4613,7 +4613,10 @@ def _build_parking_lot(name_prefix, lot_cx, lot_cy, lot_w, lot_d,
                     COL_ASPHALT)
 
     # Stall + aisle parameters
-    stall_w = 2.7
+    # (pass 800) 3.0 m, ten feet: at 2.7 a row of cars stood 0.9 m apart,
+    # door to door (the user on the Centro lot, 2026-12-20: "Parking spaces
+    # too tight"). A lot of the same width holds fewer stalls.
+    stall_w = 3.0
     stall_d = 5.5
     drive_aisle_w = 6.0
     n_stalls_per_row = int((lot_w - 1.0) / stall_w)  # 1 m margin

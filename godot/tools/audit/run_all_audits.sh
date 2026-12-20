@@ -677,6 +677,14 @@ SUOUT="$(python3 support_audit.py 2>/dev/null)" || {
 echo "$SUOUT" | tail -2
 echo ""
 
+# (pass 800) parked cars a door's swing apart: "Parking spaces too tight"
+echo "── stall_gap_audit.py ── t+${SECONDS}s"
+SGOUT="$(python3 stall_gap_audit.py 2>/dev/null)" || {
+    echo "$SGOUT" | grep "^TIGHT" | head -20
+    echo "REGRESSION  stall_gap_audit found parked cars under 1.1 m apart (ceiling 0)"; DEFERRED="$DEFERRED stall_gap_audit"; }
+echo "$SGOUT" | tail -1
+echo ""
+
 echo "── vn_target_audit.py ── t+${SECONDS}s"
 TGOUT="$(python3 vn_target_audit.py 2>/dev/null)" || {
     echo "$TGOUT" | grep -vE "^\s*$" | head -20

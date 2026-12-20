@@ -135,12 +135,15 @@ def build_garage():
     make_cyl("Garage_Sprinkler_Main_N", (20.0, 18.0, H - 0.50), 0.05, 40.0, (0.66, 0.16, 0.14, 1.0), axis='X', segments=8)
     make_cyl("Garage_Conduit", (20.0, 11.6, H - 0.46), 0.02, 40.0, (0.66, 0.66, 0.68, 1.0), axis='X', segments=6)
     # the bay stripes, the drive lane's arrows, wheel stops, oil and tyre marks
-    for k in range(16):
-        make_box(f"Bay_Stripe_Stock_S_{k}", (1.5 + k * 2.5, 2.8, 0.003), (0.10, 5.0, 0.006), (0.90, 0.90, 0.86, 1.0))
-        make_box(f"Bay_Stripe_Stock_N_{k}", (1.5 + k * 2.5, 21.2, 0.003), (0.10, 5.0, 0.006), (0.90, 0.90, 0.86, 1.0))
-        if k < 15:
-            make_box(f"Wheel_Stop_Stock_S_{k}", (2.75 + k * 2.5, 0.75, 0.06), (1.6, 0.18, 0.12), (0.62, 0.62, 0.58, 1.0))
-            make_box(f"Wheel_Stop_Stock_N_{k}", (2.75 + k * 2.5, 23.25, 0.06), (1.6, 0.18, 0.12), (0.62, 0.62, 0.58, 1.0))
+    # (pass 800) bays 3.0 m on centre (were 2.5: neighbours stood 0.7 m apart;
+    # the user on another lot, 2026-12-20: "Parking spaces too tight")
+    BAY = 3.0
+    for k in range(13):
+        make_box(f"Bay_Stripe_Stock_S_{k}", (1.5 + k * BAY, 2.8, 0.003), (0.10, 5.0, 0.006), (0.90, 0.90, 0.86, 1.0))
+        make_box(f"Bay_Stripe_Stock_N_{k}", (1.5 + k * BAY, 21.2, 0.003), (0.10, 5.0, 0.006), (0.90, 0.90, 0.86, 1.0))
+        if k < 12:
+            make_box(f"Wheel_Stop_Stock_S_{k}", (3.0 + k * BAY, 0.75, 0.06), (1.6, 0.18, 0.12), (0.62, 0.62, 0.58, 1.0))
+            make_box(f"Wheel_Stop_Stock_N_{k}", (3.0 + k * BAY, 23.25, 0.06), (1.6, 0.18, 0.12), (0.62, 0.62, 0.58, 1.0))
     for k in range(4):
         ax_ = 6.0 + k * 9.0
         make_box(f"Lane_Arrow_Stock_Shaft_{k}", (ax_, 12.0, 0.003), (2.0, 0.22, 0.006), (0.90, 0.90, 0.86, 1.0))
@@ -149,7 +152,7 @@ def build_garage():
     import random
     rnd = random.Random(4)
     for k in range(14):
-        make_blob(f"Oil_Stain_Stock_{k}", (2.75 + rnd.randrange(15) * 2.5, rnd.choice((2.6, 21.4)), 0.004), rnd.uniform(0.3, 0.6),
+        make_blob(f"Oil_Stain_Stock_{k}", (3.0 + rnd.randrange(12) * BAY, rnd.choice((2.6, 21.4)), 0.004), rnd.uniform(0.3, 0.6),
                   (0.34, 0.36, 0.32, 1.0), noise=0.4, seed=k, squash=0.02)
     for k in range(3):
         make_rot_box(f"Tyre_Mark_Stock_{k}", (12.0 + k * 8.0, 11.0 + 0.6 * k, 0.003), (6.0, 0.22, 0.004), (0.40, 0.42, 0.38, 1.0), yaw=0.08 * (k - 1))
@@ -157,10 +160,10 @@ def build_garage():
     from _props.vehicles import make_car
     cols = ((0.40, 0.42, 0.46, 1.0), (0.60, 0.20, 0.18, 1.0), (0.82, 0.82, 0.80, 1.0), (0.20, 0.24, 0.30, 1.0), (0.30, 0.30, 0.30, 1.0),
             (0.64, 0.58, 0.44, 1.0), (0.16, 0.30, 0.22, 1.0))
-    taken = ((0, "S"), (3, "S"), (4, "S"), (7, "S"), (11, "S"), (12, "S"), (1, "N"), (5, "N"), (6, "N"), (9, "N"), (13, "N"))
+    taken = ((0, "S"), (3, "S"), (4, "S"), (7, "S"), (10, "S"), (11, "S"), (1, "N"), (5, "N"), (6, "N"), (9, "N"), (11, "N"))
     for n, (k, side) in enumerate(taken):
         y = 2.7 if side == "S" else 21.3
-        make_car(f"Parked_Car_{n}", 2.75 + k * 2.5, y, 4.4, cols[n % len(cols)], along="Y")
+        make_car(f"Parked_Car_{n}", 3.0 + k * BAY, y, 4.4, cols[n % len(cols)], along="Y")
     # the down-ramp from above, in along the E side (x 40..46, y 10..18)
     make_rot_box("Ramp_Down_Slab", (44.0, 14.0, H / 2.0 - 0.1), (6.0, 8.6, 0.30), CONC, roll=math.atan2(H, 8.0))
     make_box("Ramp_Wall_E", (47.0, 14.0, H / 2.0 + 0.6), (0.30, 9.0, H + 1.2), HD)

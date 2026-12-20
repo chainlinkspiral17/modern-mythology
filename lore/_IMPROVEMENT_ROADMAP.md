@@ -3835,6 +3835,45 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 800: every lot's stalls, and a gate that keeps them; render-read c307-c308.**
+- The user (pass 798): "Parking spaces too tight." A scan over every set's
+  recorded boxes found the same tight row in other lots. Each pair below
+  was under 1.1 m apart, side to side:
+  - **harmony_terrain**, `_build_parking_lot`, the one helper behind nine
+    town lots (Kwik Shop, NexCorp Gas & Go, the diner, Cosmic Comics, the
+    Old Town park, the taqueria, the church, the Harmony plaza, the police
+    station): `stall_w` 2.7 → 3.0. A lot of the same width holds fewer
+    stalls.
+  - **new_auburn_road**, the big box lot: 2.8 → 3.0 (43 stalls a row, each
+    car in the middle of its own).
+  - **pit_stop_interior**: the stripes ran UNDER the three cars, short
+    marks across their noses. Now dividers along the cars, 3.0 m apart,
+    with the cars between them (the Louisiana pickup keeps its place).
+  - **cape_perpetua_overlook**: the foundation truck and the old Subaru
+    stood 0.8 m either side of Finn's truck. Now 3.1 m on centre (the
+    Vestergaard plaque's picture slot moved with the tailgate).
+  - **vol4_story_rooms**, the garage: bays 2.5 → 3.0, twelve a side
+    within the 40 m deck.
+  - **vol4_apartments**, the complex lot out the window: 2.8 → 3.2.
+  - **briar_falls**: 2.4 → 3.0, centred on the minivan's stall.
+- **`stall_gap_audit.py`**, in run_all_audits after support_audit: two
+  parked cars, parallel and side by side, under 1.1 m apart fail the suite
+  (0 across 170 sets now). The Kwik Stop's 2.8 m stalls hold single cars
+  with empty stalls between, so they pass and stay.
+- c307-c308 render-read: vol6_ch14_substation_nine n93 "Carl, behind the
+  kit, hears it the way drummers hear a bandmate's improvement" held Jesse's
+  face frame (a doorway, no cast). It now cuts to `insert drum_kit`, the
+  frame the garage chapters already use for the kit. The other 29 frames
+  are clean, or wait on art the user generates (window views, the mural
+  panels).
+- vol7_ch12_morning n123 "He pulled into the lot at Cape Perpetua ... Two
+  other vehicles — a foundation maintenance truck with a Vestergaard plaque
+  on its tailgate, and an older Subaru" was on the overlook's wide (sea and
+  pines, no vehicles). It now cuts to `insert truck`: the white truck's
+  tailgate and plaque, his pickup, the Subaru, rendered.
+- Deck must REBUILD harmony_terrain, new_auburn_road, pit_stop_interior,
+  cape_perpetua_overlook, vol4_story_rooms, vol4_apartments, briar_falls.
+
 **2026-12-20 · pass 798: the user on the first renders — the stalls are 3.0 m; the canopy hangs off stone, not glass.**
 - The user: "Parking spaces too tight. The awning supports don't look
   connected/can't be structurally attached to glass."

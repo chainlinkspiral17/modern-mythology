@@ -763,19 +763,21 @@ def build_bigbox_lot_2026_10():
     # the lot: asphalt, bays in rows running E-W, drive aisles between
     make_box("BigBox_Lot", (-400.0, 0.0, 0.01), (90.0, 140.0, 0.03), (0.24, 0.24, 0.25, 1.0))
     rows = (-430.0, -414.0, -398.0, -382.0)
+    STALL = 3.0     # (pass 800) ten feet, each car in the middle of its own (was 2.8)
+    NSTALL = 43
     for r, rx in enumerate(rows):
-        for k in range(46):
-            y = -62.0 + k * 2.8
+        for k in range(NSTALL):
+            y = -62.0 + k * STALL
             make_box(f"BigBox_Stripe_Stock_{r}_{k}", (rx, y, 0.03), (10.0, 0.10, 0.01), (0.90, 0.90, 0.86, 1.0))
         # islands with a tree at the row ends
         for e, ey in enumerate((-66.0, 66.0)):
             make_box(f"BigBox_Island_{r}_{e}", (rx, ey, 0.10), (10.0, 4.0, 0.20), (0.62, 0.62, 0.58, 1.0))
             make_broadleaf(f"BigBox_Island_Tree_{r}_{e}", rx, ey, 5.0, (0.26, 0.38, 0.20, 1.0), (0.30, 0.24, 0.18, 1.0))
         # the cars, nose in, both sides of each row's centreline
-        for k in range(46):
+        for k in range(NSTALL - 1):
             for side in (-1, 1):
-                if rnd.random() < (0.42 if abs(-62.0 + k * 2.8) < 26 else 0.10):
-                    cy = -62.0 + k * 2.8 + 1.4
+                if rnd.random() < (0.42 if abs(-62.0 + k * STALL) < 26 else 0.10):
+                    cy = -62.0 + k * STALL + STALL / 2.0
                     col = ((0.80, 0.80, 0.80, 1.0), (0.20, 0.20, 0.22, 1.0), (0.56, 0.16, 0.14, 1.0), (0.30, 0.36, 0.46, 1.0),
                            (0.62, 0.60, 0.56, 1.0), (0.90, 0.90, 0.88, 1.0), (0.24, 0.30, 0.24, 1.0))[rnd.randrange(7)]
                     make_car(f"BigBox_Car_Stock_{r}_{k}_{side:+d}", rx + side * 2.5, cy, 4.5, col, pickup=rnd.random() < 0.25,
