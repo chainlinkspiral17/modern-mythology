@@ -399,6 +399,18 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-20 · read the vendor's new output before adopting it (pass 811)
+
+- Meshy 7.5's "game-ready low-poly copy" came back, for a prop, at 3.6x the
+  triangles of the budget remesh and with no colour map. The marketing line
+  ("2 % of the faces") is relative to its own multi-million-face full model,
+  not to a game budget. The test report (`meshy_tests/<slug>.json`: faces,
+  texture slots, bounds of every version) settled it in one read.
+- A denser generator breaks the downstream cut: 7.5's 1-3M-triangle
+  characters are mostly UV-seam vertices, and the seam-locked cut keeps 17 of
+  23 over the hero budget. Budget at generation (remesh) instead of hoping
+  the cut copes.
+
 ### 2026-12-20 · pin the generator's model; do not trust "latest" (pass 808)
 
 - The Meshy calls sent no `ai_model`, so every model came from whatever the

@@ -3908,6 +3908,45 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 811: the Meshy 7.5 test, read (27 models on the Steam Machine).**
+The user: "should be done." The user made 26 characters and the BBS terminal
+on 7.5 (the low-poly copy was tried on `bbs_terminal`, not speak_and_spell);
+every job's report is in `godot/tools/meshy_tests/`. Read:
+- **7.5 took every request.** Each task record says meshy-7.5; the fallback
+  never fired — multi-image with a remesh to the budget (bbs_terminal) and
+  multi-image standard (the characters) both run on it. 30 credits a textured
+  character; 40 for the terminal with the low-poly copy.
+- **The low-poly copy loses to the budget remesh for a prop.** bbs_terminal's
+  main model came back remeshed to its 10,000-triangle budget WITH its colour
+  map; the "more faces" low-poly copy was 36,184 triangles carrying ONLY a
+  normal map (no colour) — 3.6x the budget and untextured. Verdict: 7.5 stays
+  the default, the copy stays off (the page now says so); props keep the
+  remesh.
+- **7.5 characters are dense, and 17 of 23 do not cut to the hero budget.**
+  The full models are 0.86–2.95 million triangles (52–119 MB); the seam-locked
+  cut brings 6 to ~120k and leaves 17 "kept whole" at 143k–483k (dreamgirl 483k,
+  april 442k, jo 343k, the_businesswoman 315k, carolines_sister 301k,
+  uncle_nick 250k, esther 240k, caroline 216k, the_drifter 201k, aunt_grace
+  200k, bingo_dj 195k, steven_chau 192k, old_man_kestrel 173k, charlie_drouet
+  166k, emily 155k, eric 143k, not_chuck 143k) — 185 MB installed for those 17.
+  Not urgent while cast staging is off (Background3D.CAST_ENABLED), a Deck
+  problem the day the cast is staged.
+- Every model comes back at Meshy's own size: the people all 1.90 m tall
+  (children and adults alike), the terminal 1.90 m wide. Whatever places a
+  model must size it (heights from the age ledger; a prop's real size).
+- The picture list (`lore/_HERO_ART_PRIORITY.md`, re-run): 40 → 34 not made;
+  the list now says INSTALL for a picture already made and picked but not
+  installed (6: cabin_interior_marit_bowl_face, miller_kitchen_photo_sam_one,
+  small_wood_high_class_clock, caltech_dabney_spencer ×3).
+Draft N+1 targets: (1) the heavy characters — test ONE on 7.5 with a remesh
+at generation (should_remesh + target_polycount ~100k, as props do) against
+the low-poly copy ("fewer faces") with colour baked onto Meshy's UVs from the
+full model (slim_model's bake, minus our own cut and unwrap, which is what the
+user disliked in the rebuild); whichever looks like the original at budget
+becomes the hero class. (2) A size pass before the cast is staged: a height per
+character from the text. (3) The stale demons/the_drifter.glb (458 KB, Oct 1)
+beside the new heroes/the_drifter.glb.
+
 **2026-12-20 · pass 809: the Meshy 7.5 test, set up (speak_and_spell).**
 The user: "Test speak_and_spell." The user makes it in Hero Studio; we read it.
 Hero Studio gains a "Meshy 7.5 low-poly copy" control (none / more faces /
