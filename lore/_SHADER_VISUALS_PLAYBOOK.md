@@ -282,6 +282,15 @@ through them in order.
   Any pass that dresses parts by `set_surface_override_material` is
   silently void wherever a `material_override` lands later. Grep for
   `material_override =` when a layer "doesn't show" in one room.
+- (pass 796) A gap is often a VETO, not a missing word: the cabin road's
+  forest stands were bare because foliage vetoed "stand", the lake trees
+  because it vetoed "lot". When a part carries an obvious class word and is
+  still bare, read the class's `not` list first, then narrow the veto to a
+  pair (`house+facade`) rather than deleting it. Check a lift against the
+  builders' name strings too: most sets aren't built in the container.
+- Never chain a render that swaps tracked files behind an `&&` that can
+  fail: a failing gate skipped the variable that held the scratch path and
+  the rest of the line ran with it empty. Use `set -e` and test the path.
 
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 

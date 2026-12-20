@@ -3930,6 +3930,37 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   - The card and the directory legible at insert scale.
   - The stream's run on down the drop ("went on down to where the path
     could not see").
+**2026-12-19 · pass 796: the forest stands, the riverbanks, the chimneys (surface kit draft 9).**
+- The user: "Continue". Draft 8's NEXT list, worked from the coverage
+  view's own "largest bare" logs over the 38 preset frames.
+- **Was anything else hiding the kit the way LocaleSetup did?** Every
+  `material_override =` in the game's scripts read: CathedralSetup.gd does
+  the same (a Gouraud bake over every mesh) but no scene uses it; the
+  rest are previz, slowstick dioramas, or one quad of their own. Clear.
+- **Three vetoes were the gaps, not missing words.** foliage's "stand" and
+  "lot" kept the cabin road's forest stands (13,000 + 9,500 + 7,900 m2 of
+  `Stand_Tree/Young/Salal`) and the lake house's `Lot_Tree_*_L` bare;
+  ground's "river" kept both `River_Bank_Starboard`s bare; brick's "house"
+  kept every chimney bare (now the narrower veto `house+facade`, so
+  Caldwell's facades stay siding). Each lift checked against every built
+  GLB AND every name string in the builders (sets not built here).
+- New: the Gas & Go store and columns, New Auburn's gas store, payday-loan
+  block, parking islands and driveways, the JD shop (concrete; the gas
+  station's frames and mullions and the island trees vetoed back); the
+  truss bridge web, the off-ramp guardrails, the rail-yard track, the
+  cabin's solar rails, the Kwik Stop's gondola spines and bases (metal);
+  Finn's alley (asphalt; its bin and puddle not); the jetty's dock floats
+  (wood floor); the riverfront warehouses (corrugated); St Jude's — the
+  Hierophant church's — steeple and buttresses (stucco: plaster) and spires
+  (tin: metal). "GasGo" splits as gas+go: a pair must use the split words.
+- Gate: 160 pinned names.
+- The drainage canal is water ("canal" is in LocaleWater's words): bare in
+  the kit on purpose. The cabin road / lake / St Jude A/Bs move <1 %: the
+  new classes are mostly off those three vantages (the coverage frames
+  show them).
+- NEXT: the gas station pump islands (`Island_±N`, a word a kitchen island
+  shares); Houston's tower bands; the Harmony sets on the Deck; a coverage
+  pass over a second vantage per set (the preset is one angle of many).
 
 **2026-12-19 · pass 795: render-read c303-c304 — Jesse at the workbench; the cedar leaves the pool.**
 - vol6_ch5_garage n19 "Jesse sits on the workbench and drinks his
