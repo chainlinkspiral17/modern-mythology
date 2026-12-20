@@ -324,11 +324,13 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "marina",
       "text": "Tem.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "marina",
       "text": "She came.",
       "t": "say"
@@ -339,11 +341,13 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "marina",
-      "text": "[shot:closeup person_b]I felt it. I'm awake. I've been awake since three. I felt the sound. The crow. I don't have a clean account. I'll explain when I get there. I'm leaving now. I'll be at the cabin by ten if I drive hard.",
+      "text": "I felt it. I'm awake. I've been awake since three. I felt the sound. The crow. I don't have a clean account. I'll explain when I get there. I'm leaving now. I'll be at the cabin by ten if I drive hard.",
       "t": "say"
     },
     {
+      "via": "call",
       "char": "marina",
       "text": "I'll be at the wall by the time you set up. Tell Lena I'm coming.",
       "t": "say"
@@ -354,6 +358,7 @@
       "t": "say"
     },
     {
+      "via": "call",
       "char": "marina",
       "text": "I will.",
       "t": "say"

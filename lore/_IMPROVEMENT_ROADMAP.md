@@ -3875,6 +3875,163 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 806: correction — the list of pictures to generate is 40, not 786.**
+- Pass 805's `hero_art_priority.py` ranked every picture this cloud
+  checkout shows as a placeholder. `art_placeholders.py` stands a
+  PLACEHOLDER card in for every roster picture not on THIS disk, generated
+  or not, and the generated ones live on the Drive and the Deck. 747 of
+  the 786 are on the Drive (`tools/drive_manifest.json`, as of 12-15). The
+  cabin's forest bands, its windows, the murals and the facades at the top
+  of 805's list were made in October.
+- The tool now leaves out every picture the Drive manifest has. The list
+  in `lore/_HERO_ART_PRIORITY.md` is the 40 not yet made, 35 of them in
+  played views:
+  - the Millers' hall and kitchen photographs (the family, the Chief, Sam
+    at one, six, ten, fourteen, seventeen);
+  - Marit's bowl face;
+  - three Foxhole flyers;
+  - the Ramos kitchen's Guadalupe, Sacred Heart, wedding and hall photos,
+    and Diego's eleven school pictures;
+  - the Kowalski kitchen's night window;
+  - the Channel Islands brochure;
+  - the Briar Falls rest-stop brochures and the missing-person flyer.
+  Not on the list (another roster kind): the 68 music-player sleeves of
+  pass 788, none of them on the Drive yet.
+- Lesson: a cloud render's PLACEHOLDER card is not a missing picture.
+  Check the Drive manifest before calling art missing.
+- `run_changed_audits.sh` LIGHT gains `hero_art_priority.py` (read-only, no
+  gate reads it).
+
+**2026-12-20 · pass 805: the dimensions hold; which pictures to generate first; render-read c315-c316.**
+- After the stalls (pass 800) and the beds (804), a scan of every set's
+  recorded boxes for the rest of the body's measures, each read against
+  the floor under it:
+  - ceilings under 2.35 m;
+  - dining / kitchen tables off 0.68-0.80;
+  - counters off 0.85-1.10;
+  - desks off 0.68-0.80;
+  - chair seats off 0.38-0.52;
+  - doors under 0.72 x 1.92.
+  Every outlier was deliberate: the basement and the bus at 2.2-2.3, the
+  pharmacist's office on its raised platform, judges' benches, bar
+  counters, standing writing tables, sheds and shacks, the Kestrel hut's
+  "low door", freezer doors.
+- **`godot/tools/hero_art_priority.py` → `lore/_HERO_ART_PRIORITY.md`.**
+  The 786 placeholder pictures, ranked by how many VN lines play in the
+  views each is laid in (each view counted once), weighted by the square
+  root of its size. It is a list for the user, who generates every
+  picture; it generates nothing. The top of it is what the render-reads
+  keep meeting:
+  - the cabin's forest bands and all its windows;
+  - the Starfish Nebula mural and the alley's wall;
+  - the Hemlock and Main Street facades and the sanderling mural;
+  - the bakery and Salty Tome front windows;
+  - the Kwik Stop windows;
+  - Graustark's signs and far hills.
+- c315-c316 render-read:
+  - vol7_ch9_evening n67, the chapter's last line ("They went up the
+    stairs"), sat on Main Street at the mural's placeholder board. Now
+    `[view:lena_apartment_night_ch10]`, the room ch10 opens in.
+  - Briar Falls' red line art is the authored `lithograph` mood ("concept
+    art match: pure black + warm red") on all eight bf chapters, and is
+    kept.
+
+**2026-12-20 · pass 804: full-length beds; render-read c313-c314.**
+- The bed lengths, the stall check's next cousin (real dimensions for the
+  things people use). A scan of every set's mattresses:
+  - maya_bedroom: Maya's bed had a 1.72 m mattress, a child's. Now the
+    twin's 1.90 (frame 2.04), the head where it was against the N wall
+    and the throw pillows with it.
+  - new_orleans_room: the platform bed had 1.66 m. Now 1.86 (frame 2.0),
+    head and foot boards with it.
+  - Gates at zero: overlap, support, aim, obstruction; the frames under
+    Maya's bed still see their floorboard and envelope.
+  - The rest of the scan sits at 1.76-1.82 m and stays.
+- c313-c314 render-read: 30 frames, nothing set wrong. One swap was tried
+  and taken back: vol7_ch3_studio n12 "She stood in front of the canvas"
+  (`closeup lena~` framing the far wall). The cast is staged off
+  (Background3D.CAST_ENABLED false), so every character closeup frames the
+  place the person will stand. A scan finds 181 narration closeups whose
+  line also names an object with an insert. The closeup cues are the
+  direction for when the cast arrives, so they stay; swapping them for
+  inserts would bake the empty set into the text.
+
+**2026-12-20 · pass 803: the stream goes on down the mountain; Maya's replies are texts; render-read c311-c312.**
+- kestrel_mountain (vol7 ch11 n43 "crossed the path and went on down to
+  where the path could not see, joining itself somewhere below the
+  cloud-line"): past the path's east edge the stream goes under a lip of
+  rock and comes out on the drop as a ribbon of water. Four rocks with
+  white water below them and moss on the wet side run 12 m down the
+  slope.
+  - The drop wedges are named `Drop_Grass_*` and the crossing's stones
+    `Bed_Rock_*`, so the overlap gate reads rocks on a grass slope as
+    seated, not clipping. Gates at zero.
+- c311-c312 render-read: vol6_ch23_sunday's `insert cake` (n99, n103,
+  n104, "Eileen's cinnamon coffee cake ... gets cut in half") showed pink
+  bars floating on white. The white sheet cake sat on a white board on a
+  white folding-table top. caldwell_porch_night now has:
+  - the folding table's top no longer white (the surface kit grains it as
+    laminate);
+  - the bakery's gold-foil board;
+  - pink shell borders top and bottom on all four sides, and rosettes at
+    the corners;
+  - the piped GRACIE — STICKER QUEEN as before.
+  Rendered: the cake reads, on its gold board.
+- vol7_ch18_pool n36 "The headland in the substrate was rendered with the
+  careful attention Hj. Ulrich had been able to give it in 2018": n35's
+  notebook insert held over three lines about the headland. That showed
+  the notebook lying on the rock after "Put it back in the pocket". Now
+  `[shot:establish]`: the headland, the pool, the sea.
+- vol6_ch6_maya_bedroom n13, n19: Maya's typed replies to F.T. ("She
+  types:") → `"via": "text"`, like his messages and Sam's replies in
+  ch6_kwik_stop_text.
+
+**2026-12-20 · pass 802: voices on the line; Tem's drive down; render-read c309-c310.**
+- A scan for speakers on the phone without `"via"`. Such a line turns the
+  camera to the caller as if they were in the room, plays without the
+  phone futz, and books a generic closeup on the CALLER's name.
+  - vol6_ch22_bianca: Carlos, in Houston, all 37 of his lines on the
+    Millers' back porch → `"via": "call"`.
+  - vol7_ch6_tem_call: Tem's five lines to Lena on Main (she is at the
+    cabin: "I can't get up there") → call.
+  - vol7_ch20_calls: Marina's five, from Eugene → call. Her "I felt it.
+    I'm awake" had `[shot:closeup person_b]`, the face frame of someone in
+    the cabin, and lost it.
+  - vol6_ch12_cosmic: Delia the dispatcher's four on the desk phone →
+    call.
+  - vol5_ch20_judgement n210-211: Jimmy's call that Mackenzie picks up →
+    call.
+  - vol6_ch6_kwik_stop_text n7, n9, n10 (Mom's texts and Sam's reply) and
+    vol6_ch6_pit_stop n9 (Hal's "He's safe ... — H.") → `"via": "text"`.
+  - Checked and kept: the callers who arrive in person later in the scene
+    (vol5 ch7 Jimmy, vol7 ch8 Tem) switch off `via` at the door, as they
+    should.
+- GameEngine: a call / text / letter line no longer names its speaker for
+  the generic closeup (`set_line_speaker("")`). A `[shot:closeup person]`
+  on Carlos's line is Bianca's face, never a frame booked to Carlos.
+- vol7_ch2_afternoon n5-8, "Tem drove down at three ... down through the
+  rain. The Sitka stand. The alders. The cedars. The switchbacks", played
+  inside the Daily Grind an hour before she arrives. Now
+  `[view:cabin_road]` at n5 and `[view:daily_grind_interior_table]` at n9
+  "She arrived at the Daily Grind". The interlude card lays the road under
+  itself.
+- c309-c310 render-read:
+  - vol7_ch22_portal n94-99, the chapter's coda ("The substrate at the
+    tower forty-three miles north was running in the portal room ...
+    Dean was on the seventh floor ... He would go on waiting"), played in
+    the cabin where they sleep. Now `[view:cedar_tower_portal]` at n94:
+    the landing, the unmarked cedar door, the lit window. No seventh-floor
+    set exists, so Dean stays upstairs, unseen.
+  - vol7_ch13_cale n12 "Per's old Buick at an angle on the porch side.
+    Cale parked behind Tem's wagon" held n11's crow through Finn's
+    windshield. Now `insert wagon`.
+  - Rendered: Carlos's lines now show the call card (his name, the timer)
+    over the porch.
+  - The other frames read clean, or are cast-absent (Nicola's seat in the
+    Subaru, Diego at the Millers' table).
+- Checked and kept (pass 797 scan, vehicles): "He drives." departures that
+  close a scene; vol7 ch18's drive home stays on the alley it passes (no
+  day view of Main shows the bird gone after ch16).
 **2026-12-20 · pass 801: the coverage tail (surface kit draft 11).**
 - The user: "Continue". Draft 10's NEXT.
 - `surface_gaps.py` now runs in run_all_audits.sh as a REPORT (top 15,

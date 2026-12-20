@@ -1218,8 +1218,12 @@ func _directed(n: Dictionary) -> Dictionary:
 	if text == "" or not text.begins_with("["):
 		return n
 	if _director != null:
-		# the speaker's own face frame for a generic closeup (VnDirector)
-		_director.call("set_line_speaker", _s(n, "char") if _s(n, "t") == "say" else "")
+		# the speaker's own face frame for a generic closeup (VnDirector).
+		# (pass 802) A voice on the phone has no face here: a generic
+		# closeup on a call / text / letter line is the listener's, never
+		# the caller's own frame (vol 6 ch22: Carlos, in Houston, on the
+		# Millers' porch; vol 7 ch20: Marina, in Eugene, at the cabin)
+		_director.call("set_line_speaker", _s(n, "char") if _s(n, "t") == "say" and _s(n, "via") == "" else "")
 	var stripped := text
 	while true:
 		var m := _direct_rx.search(stripped)

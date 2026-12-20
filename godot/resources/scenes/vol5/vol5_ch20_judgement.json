@@ -1087,6 +1087,7 @@
       "voice": "assets/audio/voice/vol5_ch20_judgement/195.mp3"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "jimmy",
       "text": "Mrs. Roberts. My name is Jimmy Daigle. You don't know me. My daughter is in Harmony Creek Estates. Her name is Maya. I need someone to drive up and get her and bring her to your house until I can come.",
@@ -1094,6 +1095,7 @@
       "voice": "assets/audio/voice/vol5_ch20_judgement/196.ogg"
     },
     {
+      "via": "call",
       "t": "say",
       "c": "jimmy",
       "text": "I'll pay for gas, for your time, for whatever you need. Philip Roberts was recommended to me by a mutual friend. May I please speak to him.",

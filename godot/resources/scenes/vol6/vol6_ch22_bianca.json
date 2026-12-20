@@ -214,6 +214,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/040.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca. The radio's going out today. I wanted you to know.",
@@ -228,6 +229,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/042.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "FedEx ground. They pick up Houston on Saturday between eight and noon. I'm in the window. The truck'll be at my house in about an hour. The radio'll be at yours Wednesday.",
@@ -247,6 +249,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/045.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "I been meaning to ship it since Monday. I told you Monday I was shipping it Tuesday. I told you Tuesday I was shipping it Wednesday. I told myself Wednesday I was shipping it Thursday. I shipped it this morning at eight-thirty.",
@@ -254,6 +257,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/046.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person]I wanted you to know it actually moved.",
@@ -268,6 +272,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/048.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person_b]Yeah.",
@@ -282,6 +287,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/050.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah, Bianca. Of course.",
@@ -294,6 +300,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/052.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "How are you.",
@@ -323,6 +330,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/057.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -337,6 +345,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/059.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca.",
@@ -358,6 +367,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/062.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "That's good, Bianca.",
@@ -386,6 +396,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/066.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "And Sammy.",
@@ -414,6 +425,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/070.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person_b]She's going to get in.",
@@ -428,6 +440,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/072.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "And Mike.",
@@ -454,6 +467,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/076.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca.",
@@ -468,6 +482,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/078.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person]I'm sorry I haven't called more.",
@@ -482,6 +497,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/080.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -494,6 +510,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/082.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca.",
@@ -513,6 +530,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/085.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person_b]I think about Rosa.",
@@ -577,6 +595,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/097.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person_b]I know.",
@@ -591,6 +610,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/099.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca. I know. I know I didn't go. I know I told myself I couldn't. I — I want to say it. I told myself work. I told myself Lupe was sick. Lupe wasn't sick.",
@@ -598,6 +618,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/100.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Lupe was tired and we had been fighting that month about my mother and I told myself I couldn't leave her and go to Phoenix. The leaving was the issue. I could have left. I chose not to.",
@@ -612,6 +633,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/102.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "You flew alone.",
@@ -626,6 +648,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/104.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Mike wanted to go.",
@@ -640,6 +663,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/106.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "You — Bianca. You should not have flown alone.",
@@ -659,6 +683,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/109.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Okay.",
@@ -673,6 +698,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/111.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -687,6 +713,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/113.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person_b]Yeah.",
@@ -711,6 +738,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/117.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:insert cordless]Bianca.",
@@ -725,6 +753,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/119.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Okay.",
@@ -765,6 +794,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/125.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Bianca.",
@@ -777,6 +807,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/127.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[beat:still]I think about her on Saturdays too.",
@@ -811,6 +842,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/133.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -825,6 +857,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/135.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -844,6 +877,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/138.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "Yeah.",
@@ -858,6 +892,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/140.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "[shot:closeup person]Yeah, Bianca.",
@@ -872,6 +907,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/142.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "I should have said it eight years ago.",
@@ -891,6 +927,7 @@
    "voice": "assets/audio/voice/vol6_ch22_bianca/145.mp3"
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Carlos",
    "text": "I love you.",
