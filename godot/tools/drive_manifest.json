@@ -6765,6 +6765,11 @@
    "md5": "7f3f72bfb597bd48429447397f72a8d0",
    "size": 17059
   },
+  "godot/assets/3d/props/_full/bakelite_microphone.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "9b743753a21e8e9917606a79aad17bcf",
+   "size": 3999032
+  },
   "godot/assets/3d/props/_full/bbs_terminal.glb": {
    "at": "2026-12-20T19:51:41+00:00",
    "md5": "c050d21295924d046634a734f932ba7f",
@@ -6774,6 +6779,16 @@
    "at": "2026-10-27T05:43:23+00:00",
    "md5": "0990665c208f0fe836029d8aab0ed3aa",
    "size": 13354312
+  },
+  "godot/assets/3d/props/_full/bourbon_bottle.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "31cd5310ecdfc6ad86109d789e681fb2",
+   "size": 3381480
+  },
+  "godot/assets/3d/props/_full/cassette_archive.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "ee8990cb80e9411083556ebdc4dc9676",
+   "size": 2884708
   },
   "godot/assets/3d/props/_full/comic_figure_1.glb": {
    "at": "2026-10-27T05:48:07+00:00",
@@ -6820,6 +6835,11 @@
    "md5": "46fe161256ef14c6c950e5cfdaaad475",
    "size": 3303736
   },
+  "godot/assets/3d/props/_full/mirror_shard.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "1c2bc5dcf04b0848fb8dd200d5dff691",
+   "size": 3186608
+  },
   "godot/assets/3d/props/_full/peugeot_505.glb": {
    "at": "2026-10-27T02:35:29+00:00",
    "md5": "dd1df0a649155ae9cde66592660af121",
@@ -6844,6 +6864,16 @@
    "at": "2026-10-27T14:18:56+00:00",
    "md5": "a72bcf6200bd56170042ef219294999a",
    "size": 2366016
+  },
+  "godot/assets/3d/props/_full/tarot_deck_wine_stained.glb": {
+   "at": "2026-12-20T22:02:58+00:00",
+   "md5": "ec912d04200c6dd3be904a8c53996f48",
+   "size": 4029728
+  },
+  "godot/assets/3d/props/bakelite_microphone.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "fa359e7079fdd4ec853376de3636771c",
+   "size": 421796
   },
   "godot/assets/3d/props/bbs_terminal.glb": {
    "at": "2026-12-20T19:51:36+00:00",
@@ -6874,6 +6904,16 @@
    "at": "2026-10-27T05:43:18+00:00",
    "md5": "0e079fa132efc4a28458163cf5daf42f",
    "size": 214832
+  },
+  "godot/assets/3d/props/bourbon_bottle.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "00b1b1e5e1daa2a3500573bd5837a50e",
+   "size": 274204
+  },
+  "godot/assets/3d/props/cassette_archive.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "4f724413ef75cdb9befcefa010ff1988",
+   "size": 274100
   },
   "godot/assets/3d/props/comic_figure_1.glb": {
    "at": "2026-10-27T05:48:02+00:00",
@@ -6964,6 +7004,11 @@
    "at": "2026-12-20T19:20:49+00:00",
    "md5": "8d75f18c47b0414d234ae7cab16c7d61",
    "size": 152846
+  },
+  "godot/assets/3d/props/mirror_shard.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "9f14d0d578bdf788a209c3495f1a27d3",
+   "size": 262724
   },
   "godot/assets/3d/props/peugeot_505.glb": {
    "at": "2026-10-27T04:00:30+00:00",
@@ -7064,6 +7109,11 @@
    "at": "2026-10-27T14:18:51+00:00",
    "md5": "039dde94022d71b134a6e14b788b16cb",
    "size": 86220
+  },
+  "godot/assets/3d/props/tarot_deck_wine_stained.glb": {
+   "at": "2026-12-20T22:02:53+00:00",
+   "md5": "5ec329aef6726af4e88b9009576db578",
+   "size": 359868
   },
   "godot/assets/3d/props/workbench_props.glb": {
    "at": "2026-12-20T19:20:49+00:00",
@@ -87250,6 +87300,11 @@
    "md5": "20236f237f80aaf618080d26972c4fe8",
    "size": 1170152
   },
+  "godot/assets/concept/meshy/bakelite_microphone/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:03+00:00",
+   "md5": "e89b314896e5f5218b56421ece0a4a61",
+   "size": 177318
+  },
   "godot/assets/concept/meshy/bakelite_microphone/side.png": {
    "at": "2026-10-18T17:11:47+00:00",
    "md5": "315008b3717a445088e6912c5367c7f4",
@@ -87884,6 +87939,11 @@
    "at": "2026-10-18T17:12:27+00:00",
    "md5": "504aa3fe7fead26f261ccf7e0f30ce6f",
    "size": 1156925
+  },
+  "godot/assets/concept/meshy/bourbon_bottle/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:08+00:00",
+   "md5": "41d747daf75a245ed2d55e84467b188c",
+   "size": 166438
   },
   "godot/assets/concept/meshy/bourbon_bottle/side.png": {
    "at": "2026-10-18T17:12:27+00:00",
@@ -89234,6 +89294,11 @@
    "at": "2026-10-18T17:12:42+00:00",
    "md5": "bf13f9d525fae240a2ead4842717dbe6",
    "size": 1503311
+  },
+  "godot/assets/concept/meshy/cassette_archive/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:13+00:00",
+   "md5": "ecfecd20ee65a707c1cb052e034c46ce",
+   "size": 330932
   },
   "godot/assets/concept/meshy/cassette_archive/side.png": {
    "at": "2026-10-18T17:12:42+00:00",
@@ -97525,6 +97590,11 @@
    "md5": "7f2be0f191b6abf6733069a302e3a71f",
    "size": 1290458
   },
+  "godot/assets/concept/meshy/mirror_shard/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:18+00:00",
+   "md5": "57d2604ce320c3874ec90e7e7b7c4f03",
+   "size": 161128
+  },
   "godot/assets/concept/meshy/mirror_shard/mirror_shard_back_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-27T16:43:36+00:00",
    "md5": "ff3c4eee46d0a95d098bcb99f76c90fa",
@@ -103455,15 +103525,30 @@
    "md5": "c149f48b73e853956153dcbd7437ee1f",
    "size": 2525534
   },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_back_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "e5124f8271895af3950e9f77c20f91db",
+   "size": 2456511
+  },
   "godot/assets/concept/meshy/scumm_machine/scumm_machine_front_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T18:28:07+00:00",
    "md5": "e46986ef6d01fcc4c9ac47285c730c38",
    "size": 2357384
   },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "e852404fc89b1a0a4080d20ed124180d",
+   "size": 2488365
+  },
   "godot/assets/concept/meshy/scumm_machine/scumm_machine_side_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T18:28:07+00:00",
    "md5": "2929a4dc7282f583c7ef10bca4a1ee56",
    "size": 2234800
+  },
+  "godot/assets/concept/meshy/scumm_machine/scumm_machine_side_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:03:23+00:00",
+   "md5": "3613f58feae147e8b7e4ae2bf66634c7",
+   "size": 2417665
   },
   "godot/assets/concept/meshy/scumm_machine/side.png": {
    "at": "2026-10-18T18:28:07+00:00",
@@ -104404,6 +104489,11 @@
    "at": "2026-10-27T19:00:50+00:00",
    "md5": "7ce284c9d96c959499277755d421ce0c",
    "size": 1515988
+  },
+  "godot/assets/concept/meshy/tarot_deck_wine_stained/meshy_thumb.png": {
+   "at": "2026-12-20T22:03:28+00:00",
+   "md5": "5755d4f060274d5ed3f920a66fd9ee27",
+   "size": 174824
   },
   "godot/assets/concept/meshy/tarot_deck_wine_stained/side.png": {
    "at": "2026-10-27T19:00:50+00:00",
