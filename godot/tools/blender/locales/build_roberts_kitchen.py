@@ -1048,6 +1048,12 @@ def main():
         build_house_rooms_2026_10()
     ROOM_W, ROOM_D = ROOM_W_NEW, ROOM_D_NEW
     print(f"\n[build_roberts_kitchen] exporting to {out_path}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "HouseAppliances")):
+        PK.pack_prop("Fridge_Pack", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=['Fridge_Body', 'Fridge_Door_'],
+                     also_remove=['Fridge_Handle_'], face=["Fridge_Handle"],
+                     stretch="box", desat=1.0, match_colour=True, inset=0.012)
     export_glb(out_path)
 
 

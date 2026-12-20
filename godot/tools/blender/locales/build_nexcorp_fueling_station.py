@@ -394,6 +394,10 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/nexcorp_fueling_station.glb"))
     print(f"\n[build_nexcorp_fueling_station] exporting to {out}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):
+        PK.pack_cooler_pairs([f"Cooler_{i}" for i in range(8)])
     export_glb(out)
 
 

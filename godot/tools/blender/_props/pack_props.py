@@ -121,7 +121,7 @@ def _res_to_file(pack, res):
     return os.path.join(PACK_ROOT, pack, *tail)
 
 
-def _import(src, close_doors=True):
+def _import(src, close_doors=True, drop_glass=False):
     path = os.path.join(PACK_ROOT, src)
     pack = _pack_of(src)
     if path.endswith(".tscn"):
@@ -162,6 +162,18 @@ def _import(src, close_doors=True):
         bpy.ops.object.join()
     ob = bpy.context.view_layer.objects.active
     bpy.ops.object.select_all(action='DESELECT')
+    if drop_glass:
+        # a locale draws one opaque vertex-colour material, so a pack's glass surface
+        # would read as a solid slab (draft 2, 2026-12-20): cut it, and what the
+        # builder put behind it (a cooler's stock) shows through the pack frame
+        import bmesh
+        gl = {i for i, m in enumerate(ob.data.materials) if m and "glass" in m.name.lower()}
+        if gl:
+            bm = bmesh.new()
+            bm.from_mesh(ob.data)
+            bmesh.ops.delete(bm, geom=[f for f in bm.faces if f.material_index in gl], context='FACES')
+            bm.to_mesh(ob.data)
+            bm.free()
     return ob
 
 
@@ -187,6 +199,16 @@ def _atlas(pack):
 
 def _lin(c):
     return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+
+def _mean_col(ob):
+    """Average linear colour of a mesh's Col attribute, or None."""
+    me = ob.data if ob.type == 'MESH' else None
+    att = me.color_attributes.get("Col") if me is not None and hasattr(me, "color_attributes") else None
+    if att is None or not len(att.data):
+        return None
+    n = len(att.data)
+    return [sum(d.color[i] for d in att.data) / n for i in range(3)]
 
 
 def _bake_col(ob, pack, tint, desat):
@@ -226,7 +248,8 @@ def _bake_col(ob, pack, tint, desat):
 
 def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", align="center",
               yaw=0.0, tint=None, desat=0.0, stretch=False, scale=1.0, offset=(0.0, 0.0, 0.0),
-              close_doors=True, extend_to_top=False):
+              close_doors=True, extend_to_top=False, drop_glass=False, face=None,
+              also_remove=None, match_colour=False, inset=0.0):
     """Place pack model `src` (relative to PACK_ROOT) as one vertex-coloured mesh `name`.
 
     replace   object-name prefixes the builder made: they are deleted and the
@@ -239,26 +262,67 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
               "box": fill the old width, depth and height (an appliance in its slot)
     extend_to_top  carry the model's top section (a hood's chimney) straight up to the
               old box's top — a hood whose duct ran to the ceiling keeps reaching it
+    drop_glass cut the pack's glass faces (a cooler's doors) so the builder's stock shows
+    face      object-name prefixes on the old prop's FRONT (a handle): turns the pack model
+              to face that way and stands it back against the far side (overrides `yaw`)
+    replace   a prefix ending in '$' matches that exact name only ("Fridge$" spares Fridge_Magnet)
+    also_remove  prefixes deleted with the old prop but left out of its box (handles that
+              stand proud of a door: the pack's front then lands on the door, under the magnets)
+    inset     with `face`: step the model back this far from the old front (metres), so the
+              magnets and notes a builder left on the old door stay in front of the new one
+    match_colour  scale the baked colour so its average matches the old prop's main part
+              (a white or almond fridge the text names stays that colour)
     tint      multiply on the baked colour (r, g, b); values over 1 brighten
     desat     0..1 — grey the palette first (stainless out of a green fridge)
     Returns the object, or None if `replace` matched nothing."""
     if bpy is None:
         return None
     pack = _pack_of(src)
+    # a builder that moved things by location (plan.zoned, plan.shifted) leaves their
+    # world matrices stale until the next update: read the boxes where they stand now
+    bpy.context.view_layer.update()
     victims = []
     if replace:
-        victims = [o for o in bpy.data.objects if any(o.name.startswith(p) for p in replace)]
+        victims = [o for o in bpy.data.objects
+                   if any((o.name == p[:-1]) if p.endswith("$") else o.name.startswith(p) for p in replace)]
         if not victims:
             print(f"[pack_props] {name}: nothing matched {replace}; skipped")
             return None
         lo, hi = _bbox(victims)
+        if face:
+            fronts = [o for o in bpy.data.objects if any(o.name.startswith(p) for p in face)]
+            if fronts:
+                flo, fhi = _bbox(fronts)
+                dv = (flo + fhi) / 2.0 - (lo + hi) / 2.0
+                half = (hi - lo) / 2.0
+                # a handle sits near a door's side edge too: compare how far out it sits
+                # on each axis as a share of the box, so the face it stands proud of wins
+                if abs(dv.x) / max(half.x, 1e-3) > abs(dv.y) / max(half.y, 1e-3):
+                    yaw = 90.0 if dv.x > 0 else -90.0
+                    if inset:
+                        if dv.x > 0:
+                            hi.x -= inset
+                        else:
+                            lo.x += inset
+                else:
+                    yaw = 0.0 if dv.y < 0 else 180.0
+                    if inset:
+                        if dv.y > 0:
+                            hi.y -= inset
+                        else:
+                            lo.y += inset
+                align = "back"
         # stand on the main part's base: a door slab a builder sank below the floor
         # must not pull the new model down with it
         main = max(victims, key=lambda o: (lambda a, b: (b - a).x * (b - a).y * (b - a).z)(*_bbox([o])))
         lo.z = max(lo.z, min(_bbox([main])[0].z, 0.0))
+        target = _mean_col(main) if match_colour else None
+        if also_remove:
+            victims += [o for o in bpy.data.objects
+                        if o not in victims and any(o.name.startswith(p) for p in also_remove)]
         for o in victims:
             bpy.data.objects.remove(o, do_unlink=True)
-    ob = _import(src, close_doors=close_doors)
+    ob = _import(src, close_doors=close_doors, drop_glass=drop_glass)
     ob.name = name
     ob.data.name = name + "_mesh"
     ob.rotation_mode = 'XYZ'                 # the glTF importer leaves objects in quaternion mode
@@ -317,6 +381,14 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
     bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
     ob.select_set(False)
     _bake_col(ob, pack, tint, desat)
+    if replace and match_colour and target:
+        have = _mean_col(ob)
+        if have:
+            k = [min(12.0, max(0.1, t / max(h, 1e-4))) for t, h in zip(target, have)]
+            att = ob.data.color_attributes.get("Col")
+            for d in att.data:
+                c = d.color
+                d.color = (min(1.0, c[0] * k[0]), min(1.0, c[1] * k[1]), min(1.0, c[2] * k[2]), c[3])
     if extend_to_top and replace:
         _extend_up(ob, hi.z)
     PLACED.append(ob.name)
@@ -361,3 +433,26 @@ def _extend_up(ob, top_z):
     bpy.context.view_layer.objects.active = ob
     bpy.ops.object.join()
     ob.select_set(False)
+
+
+# ── shared swaps (draft 2, 2026-12-20) ──────────────────────────────────────
+PACK_COOLER = "TownCity/Prefabs/ShopFridge_02_A.tscn"     # a double-door drinks cooler
+COOLER_FRAME_PARTS = ("Frame", "Gasket", "Glint", "Grab", "Handle", "Plinth", "Interior")
+
+
+def pack_cooler_pairs(prefixes, src=PACK_COOLER, **kw):
+    """Put a pack double-door cooler over each PAIR of make_cooler_door bays (or a
+    builder cooler built the same way): only the frame, door and box parts go, so the
+    builder's shelves, mirror and stock stay and show through the cut glass. An odd
+    last bay keeps its builder door. Returns the placed objects."""
+    out = []
+    if bpy is None or not os.path.isdir(os.path.join(PACK_ROOT, _pack_of(src))):
+        return out
+    for j in range(0, len(prefixes) - 1, 2):
+        pair = prefixes[j:j + 2]
+        ob = pack_prop(f"{pair[0]}_Pack", src,
+                       replace=[f"{p}_{part}" for p in pair for part in COOLER_FRAME_PARTS],
+                       face=[f"{p}_Handle" for p in pair], stretch="box", drop_glass=True, **kw)
+        if ob is not None:
+            out.append(ob)
+    return out

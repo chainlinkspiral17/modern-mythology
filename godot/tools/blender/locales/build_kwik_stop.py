@@ -3384,6 +3384,10 @@ def main():
     build_red_peugeot()
     build_reporter_sedan()
     build_window_table_2026_11()
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):
+        PK.pack_cooler_pairs([f"Cooler_{i}" for i in range(4)])
     export_glb()
 
 
