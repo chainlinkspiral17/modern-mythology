@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T19:55:03+00:00",
+ "slug": "old_man_kestrel",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29504-6fe3-72b2-bc7f-e153fbf0bee6",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29504-6fe3-72b2-bc7f-e153fbf0bee6",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "dark olive rubber waders, grey wool shirt, charcoal wool cap, white hair, weathered tan skin",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797796431745,
+  "progress": 100,
+  "started_at": 1797796431752,
+  "finished_at": 1797796496348,
+  "expires_at": 1798055696348,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29504-6fe3-72b2-bc7f-e153fbf0bee6/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 72222.6,
+  "tris": 1457802,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7677,
+   1.9023,
+   0.3724
+  ]
+ },
+ "installed": {
+  "size_kb": 8103.9,
+  "tris": 173988,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7679,
+   1.9051,
+   0.3726
+  ],
+  "path": "godot/assets/3d/characters/heroes/old_man_kestrel.glb"
+ }
+}

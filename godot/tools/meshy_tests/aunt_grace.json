@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T19:56:27+00:00",
+ "slug": "aunt_grace",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29505-de10-75c9-991a-053e2b03eca0",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29505-de10-75c9-991a-053e2b03eca0",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "indigo linen smock, black trousers, turquoise and silver necklace, tan leather sandals, silver hair, sable brush",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797796525179,
+  "progress": 100,
+  "started_at": 1797796525185,
+  "finished_at": 1797796581952,
+  "expires_at": 1798055781952,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29505-de10-75c9-991a-053e2b03eca0/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 73476.4,
+  "tris": 1511948,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6391,
+   1.9018,
+   0.4647
+  ]
+ },
+ "installed": {
+  "size_kb": 9305.7,
+  "tris": 200970,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6383,
+   1.9017,
+   0.4647
+  ],
+  "path": "godot/assets/3d/characters/heroes/aunt_grace.glb"
+ }
+}

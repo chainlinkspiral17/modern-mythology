@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:16:19+00:00",
+ "slug": "carolines_sister",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29517-bf20-7268-a028-76ee1b867381",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29517-bf20-7268-a028-76ee1b867381",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "faded maroon cotton tee, grey cotton sweatpants, black plastic slides, blue store vest without logo, white plastic laundry basket, bleached hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797696903,
+  "progress": 100,
+  "started_at": 1797797696914,
+  "finished_at": 1797797777026,
+  "expires_at": 1798056977026,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29517-bf20-7268-a028-76ee1b867381/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 95462.0,
+  "tris": 2167222,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   1.0416,
+   1.9004,
+   0.5387
+  ]
+ },
+ "installed": {
+  "size_kb": 13671.1,
+  "tris": 301968,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   1.0418,
+   1.9026,
+   0.5381
+  ],
+  "path": "godot/assets/3d/characters/heroes/carolines_sister.glb"
+ }
+}

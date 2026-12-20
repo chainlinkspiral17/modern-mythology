@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:00:19+00:00",
+ "slug": "aaron_cauther",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29509-67b9-7097-a656-36e73fc96c3c",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29509-67b9-7097-a656-36e73fc96c3c",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "white cotton tee, faded blue denim, grey running shoes, wire glasses, short brown hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797796757733,
+  "progress": 100,
+  "started_at": 1797796757741,
+  "finished_at": 1797796809469,
+  "expires_at": 1798056009469,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29509-67b9-7097-a656-36e73fc96c3c/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 66557.3,
+  "tris": 1103132,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6306,
+   1.9006,
+   0.3439
+  ]
+ },
+ "installed": {
+  "size_kb": 6098.4,
+  "tris": 121896,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6302,
+   1.9051,
+   0.3448
+  ],
+  "path": "godot/assets/3d/characters/heroes/aaron_cauther.glb"
+ }
+}

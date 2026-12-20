@@ -38420,5 +38420,797 @@
     },
     "output": "godot/assets/3d/characters/heroes/marcus.glb",
     "file_size_kb": 52403.3
+  },
+  {
+    "at": "2026-12-20T19:53:45+00:00",
+    "stage": "mesh",
+    "slug": "hannes",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29502-ea6b-74d3-97e7-65b753d86d44",
+    "inputs": [
+      "godot/assets/concept/meshy/hannes/front.png",
+      "godot/assets/concept/meshy/hannes/side.png",
+      "godot/assets/concept/meshy/hannes/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/hannes.glb",
+    "file_size_kb": 70093.7
+  },
+  {
+    "at": "2026-12-20T19:55:17+00:00",
+    "stage": "mesh",
+    "slug": "old_man_kestrel",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29504-6fe3-72b2-bc7f-e153fbf0bee6",
+    "inputs": [
+      "godot/assets/concept/meshy/old_man_kestrel/front.png",
+      "godot/assets/concept/meshy/old_man_kestrel/side.png",
+      "godot/assets/concept/meshy/old_man_kestrel/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/old_man_kestrel.glb",
+    "file_size_kb": 72222.6
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "scene2d",
+    "slug": "vehicle_cab_map",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/vehicle_cab_map/front.png",
+    "output": "godot/assets/cg/panel_vol6_jesse_map.jpg"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "kowalski_kitchen_window_night",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/kowalski_kitchen_window_night/front.png",
+    "output": "godot/assets/art/hero/kowalski_kitchen_window_night.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "cedar_tower_ephoto_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cedar_tower_ephoto_2/front.png",
+    "output": "godot/assets/art/hero/cedar_tower_ephoto_2.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "cedar_tower_ephoto_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cedar_tower_ephoto_3/front.png",
+    "output": "godot/assets/art/hero/cedar_tower_ephoto_3.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "cedar_tower_ephoto_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cedar_tower_ephoto_4/front.png",
+    "output": "godot/assets/art/hero/cedar_tower_ephoto_4.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "cedar_tower_ephoto_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cedar_tower_ephoto_5/front.png",
+    "output": "godot/assets/art/hero/cedar_tower_ephoto_5.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_2/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_2.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_3/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_3.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_4/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_4.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_5/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_5.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_6",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_6/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_6.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "missing_link_interior_photo_7",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/missing_link_interior_photo_7/front.png",
+    "output": "godot/assets/art/hero/missing_link_interior_photo_7.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "darkroom_dryprint_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/darkroom_dryprint_2/front.png",
+    "output": "godot/assets/art/hero/darkroom_dryprint_2.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "darkroom_dryprint_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/darkroom_dryprint_3/front.png",
+    "output": "godot/assets/art/hero/darkroom_dryprint_3.png"
+  },
+  {
+    "at": "2026-12-20T19:55:18+00:00",
+    "stage": "art",
+    "slug": "darkroom_dryprint_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/darkroom_dryprint_4/front.png",
+    "output": "godot/assets/art/hero/darkroom_dryprint_4.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "darkroom_dryprint_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/darkroom_dryprint_5/front.png",
+    "output": "godot/assets/art/hero/darkroom_dryprint_5.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "darkroom_dryprint_6",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/darkroom_dryprint_6/front.png",
+    "output": "godot/assets/art/hero/darkroom_dryprint_6.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "kwik_stop_brochure_channel_islands",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/kwik_stop_brochure_channel_islands/front.png",
+    "output": "godot/assets/art/hero/kwik_stop_brochure_channel_islands.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "diner_wallphoto_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/diner_wallphoto_2/front.png",
+    "output": "godot/assets/art/hero/diner_wallphoto_2.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "diner_wallphoto_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/diner_wallphoto_3/front.png",
+    "output": "godot/assets/art/hero/diner_wallphoto_3.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "diner_wallphoto_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/diner_wallphoto_4/front.png",
+    "output": "godot/assets/art/hero/diner_wallphoto_4.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "diner_wallphoto_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/diner_wallphoto_5/front.png",
+    "output": "godot/assets/art/hero/diner_wallphoto_5.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "cafe_olimpico_team_photo_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cafe_olimpico_team_photo_2/front.png",
+    "output": "godot/assets/art/hero/cafe_olimpico_team_photo_2.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "cafe_olimpico_team_photo_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cafe_olimpico_team_photo_3/front.png",
+    "output": "godot/assets/art/hero/cafe_olimpico_team_photo_3.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "cafe_olimpico_team_photo_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cafe_olimpico_team_photo_4/front.png",
+    "output": "godot/assets/art/hero/cafe_olimpico_team_photo_4.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "cafe_olimpico_team_photo_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cafe_olimpico_team_photo_5/front.png",
+    "output": "godot/assets/art/hero/cafe_olimpico_team_photo_5.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "briar_falls_brochure_covered_bridges",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/briar_falls_brochure_covered_bridges/front.png",
+    "output": "godot/assets/art/hero/briar_falls_brochure_covered_bridges.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "briar_falls_brochure_smolvud",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/briar_falls_brochure_smolvud/front.png",
+    "output": "godot/assets/art/hero/briar_falls_brochure_smolvud.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "briar_falls_brochure_missing_link",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/briar_falls_brochure_missing_link/front.png",
+    "output": "godot/assets/art/hero/briar_falls_brochure_missing_link.png"
+  },
+  {
+    "at": "2026-12-20T19:55:19+00:00",
+    "stage": "art",
+    "slug": "briar_falls_alcove_flyer",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/briar_falls_alcove_flyer/front.png",
+    "output": "godot/assets/art/hero/briar_falls_alcove_flyer.png"
+  },
+  {
+    "at": "2026-12-20T19:56:41+00:00",
+    "stage": "mesh",
+    "slug": "aunt_grace",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29505-de10-75c9-991a-053e2b03eca0",
+    "inputs": [
+      "godot/assets/concept/meshy/aunt_grace/front.png",
+      "godot/assets/concept/meshy/aunt_grace/side.png",
+      "godot/assets/concept/meshy/aunt_grace/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aunt_grace.glb",
+    "file_size_kb": 73476.4
+  },
+  {
+    "at": "2026-12-20T19:57:49+00:00",
+    "stage": "mesh",
+    "slug": "kathy",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29507-2061-7671-bd15-73a50f059cb0",
+    "inputs": [
+      "godot/assets/concept/meshy/kathy/front.png",
+      "godot/assets/concept/meshy/kathy/side.png",
+      "godot/assets/concept/meshy/kathy/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/kathy.glb",
+    "file_size_kb": 57219.4
+  },
+  {
+    "at": "2026-12-20T19:59:11+00:00",
+    "stage": "mesh",
+    "slug": "steven_chau",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29508-27d9-746c-97b5-74ff5c9ecb95",
+    "inputs": [
+      "godot/assets/concept/meshy/steven_chau/front.png",
+      "godot/assets/concept/meshy/steven_chau/side.png",
+      "godot/assets/concept/meshy/steven_chau/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/steven_chau.glb",
+    "file_size_kb": 72396.4
+  },
+  {
+    "at": "2026-12-20T20:00:30+00:00",
+    "stage": "mesh",
+    "slug": "aaron_cauther",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29509-67b9-7097-a656-36e73fc96c3c",
+    "inputs": [
+      "godot/assets/concept/meshy/aaron_cauther/front.png",
+      "godot/assets/concept/meshy/aaron_cauther/side.png",
+      "godot/assets/concept/meshy/aaron_cauther/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/aaron_cauther.glb",
+    "file_size_kb": 66557.3
+  },
+  {
+    "at": "2026-12-20T20:02:08+00:00",
+    "stage": "mesh",
+    "slug": "chris_little_league",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2950a-9d4a-7012-b807-fcc1759c9bf0",
+    "inputs": [
+      "godot/assets/concept/meshy/chris_little_league/front.png",
+      "godot/assets/concept/meshy/chris_little_league/side.png",
+      "godot/assets/concept/meshy/chris_little_league/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/chris_little_league.glb",
+    "file_size_kb": 63911.6
+  },
+  {
+    "at": "2026-12-20T20:04:06+00:00",
+    "stage": "mesh",
+    "slug": "uncle_nick",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2950c-1ad8-74b4-be2b-8d35d45467b0",
+    "inputs": [
+      "godot/assets/concept/meshy/uncle_nick/front.png",
+      "godot/assets/concept/meshy/uncle_nick/side.png",
+      "godot/assets/concept/meshy/uncle_nick/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/uncle_nick.glb",
+    "file_size_kb": 79702.4
+  },
+  {
+    "at": "2026-12-20T20:05:44+00:00",
+    "stage": "mesh",
+    "slug": "arcadeum_shopkeeper",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2950d-e887-717e-84ba-23fea570683f",
+    "inputs": [
+      "godot/assets/concept/meshy/arcadeum_shopkeeper/front.png",
+      "godot/assets/concept/meshy/arcadeum_shopkeeper/side.png",
+      "godot/assets/concept/meshy/arcadeum_shopkeeper/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/arcadeum_shopkeeper.glb",
+    "file_size_kb": 63062.5
+  },
+  {
+    "at": "2026-12-20T20:07:20+00:00",
+    "stage": "mesh",
+    "slug": "the_businesswoman",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2950f-689d-7397-83e9-d26371dbd1aa",
+    "inputs": [
+      "godot/assets/concept/meshy/the_businesswoman/front.png",
+      "godot/assets/concept/meshy/the_businesswoman/side.png",
+      "godot/assets/concept/meshy/the_businesswoman/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_businesswoman.glb",
+    "file_size_kb": 83557.8
+  },
+  {
+    "at": "2026-12-20T20:09:16+00:00",
+    "stage": "mesh",
+    "slug": "april",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29510-df45-7096-8cda-ac4184d95eee",
+    "inputs": [
+      "godot/assets/concept/meshy/april/front.png",
+      "godot/assets/concept/meshy/april/side.png",
+      "godot/assets/concept/meshy/april/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/april.glb",
+    "file_size_kb": 118711.9
+  },
+  {
+    "at": "2026-12-20T20:10:36+00:00",
+    "stage": "mesh",
+    "slug": "charlie_drouet",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29512-a33c-73ba-bb16-97fd3cd776dc",
+    "inputs": [
+      "godot/assets/concept/meshy/charlie_drouet/front.png",
+      "godot/assets/concept/meshy/charlie_drouet/side.png",
+      "godot/assets/concept/meshy/charlie_drouet/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/charlie_drouet.glb",
+    "file_size_kb": 73454.5
+  },
+  {
+    "at": "2026-12-20T20:12:09+00:00",
+    "stage": "mesh",
+    "slug": "caroline",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29513-dd36-703b-86ea-29a7211251ed",
+    "inputs": [
+      "godot/assets/concept/meshy/caroline/front.png",
+      "godot/assets/concept/meshy/caroline/side.png",
+      "godot/assets/concept/meshy/caroline/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/caroline.glb",
+    "file_size_kb": 81043.2
+  },
+  {
+    "at": "2026-12-20T20:13:32+00:00",
+    "stage": "mesh",
+    "slug": "esther",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29515-47d7-73c5-86fb-9c74a3da5a1a",
+    "inputs": [
+      "godot/assets/concept/meshy/esther/front.png",
+      "godot/assets/concept/meshy/esther/side.png",
+      "godot/assets/concept/meshy/esther/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/esther.glb",
+    "file_size_kb": 79615.4
+  },
+  {
+    "at": "2026-12-20T20:14:51+00:00",
+    "stage": "mesh",
+    "slug": "hurstwood",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29516-8d2a-73f7-b652-664313ce6796",
+    "inputs": [
+      "godot/assets/concept/meshy/hurstwood/front.png",
+      "godot/assets/concept/meshy/hurstwood/side.png",
+      "godot/assets/concept/meshy/hurstwood/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/hurstwood.glb",
+    "file_size_kb": 62490.6
+  },
+  {
+    "at": "2026-12-20T20:16:39+00:00",
+    "stage": "mesh",
+    "slug": "carolines_sister",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29517-bf20-7268-a028-76ee1b867381",
+    "inputs": [
+      "godot/assets/concept/meshy/carolines_sister/front.png",
+      "godot/assets/concept/meshy/carolines_sister/side.png",
+      "godot/assets/concept/meshy/carolines_sister/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/carolines_sister.glb",
+    "file_size_kb": 95462.0
+  },
+  {
+    "at": "2026-12-20T20:17:17+00:00",
+    "stage": "image",
+    "slug": "norm_todd",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Norman 'Norm' Todd like this: That nose of yours is something. Looks like a spoiled fruit. The kid wasn't looking up, just holding his head in his hands in his lap. His bottom lip pursed but he said nothing. Additional direction: Norman 'Norm' Todd, about 17, the runaway Chess picks up after a bad night \u2014 wiped out, mumbling, odd humour, keeps turned away. Skinny, pale, greasy dark hair, a swollen bruised nose like a spoiled fruit, a pursed bottom lip, eyes down. A grimy black hooded sweatshirt, torn jeans, sneakers with no laces; a plastic tumbler of red drink in one hand.\nFull-body concept render of Norman 'Norm' Todd, a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/norm_todd/norm_todd_front_openai_gpt-image-2.5-sunburst_02.png",
+      "godot/assets/concept/meshy/norm_todd/norm_todd_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/norm_todd/norm_todd_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T20:19:23+00:00",
+    "stage": "mesh",
+    "slug": "dreamgirl",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29519-fbce-7704-9b1a-cb99dcf77d56",
+    "inputs": [
+      "godot/assets/concept/meshy/dreamgirl/front.png",
+      "godot/assets/concept/meshy/dreamgirl/side.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/dreamgirl.glb",
+    "file_size_kb": 110449.7
+  },
+  {
+    "at": "2026-12-20T20:21:00+00:00",
+    "stage": "mesh",
+    "slug": "faceless_clerk",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2951b-e634-7213-8a35-d6d8212e0532",
+    "inputs": [
+      "godot/assets/concept/meshy/faceless_clerk/front.png",
+      "godot/assets/concept/meshy/faceless_clerk/side.png",
+      "godot/assets/concept/meshy/faceless_clerk/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/faceless_clerk.glb",
+    "file_size_kb": 53983.6
+  },
+  {
+    "at": "2026-12-20T20:22:30+00:00",
+    "stage": "mesh",
+    "slug": "not_chuck",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2951d-633f-758e-aec9-242c5d692e30",
+    "inputs": [
+      "godot/assets/concept/meshy/not_chuck/front.png",
+      "godot/assets/concept/meshy/not_chuck/side.png",
+      "godot/assets/concept/meshy/not_chuck/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/not_chuck.glb",
+    "file_size_kb": 68860.3
   }
 ]
