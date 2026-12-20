@@ -41058,5 +41058,800 @@
     "outputs": [
       "godot/assets/concept/meshy/sleeve_vol6_skip_theme/sleeve_vol6_skip_theme_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:22:12+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol6_tanya_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Talk-radio bleed under a wood-panel dash + the click of a long-press lighter. Tanya Horne's signature. Heard: the theme of Tanya. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cTanya \u00b7 The HCE Take\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol6_tanya_theme/sleeve_vol6_tanya_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:22:29+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol6_lena_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A single Spanish-guitar string left open + window-glass condensation drip. Lena's vol6 signature (carries to vol7). Heard: the theme of Lena. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cLena \u00b7 Apartment Window\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol6_lena_theme/sleeve_vol6_lena_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:22:44+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol6_alma_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Saccharine corporate-jingle-adjacent two-note motif. Alma's signature. Heard: the theme of Alma. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cAlma \u00b7 Pleasant Beige\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol6_alma_theme/sleeve_vol6_alma_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:22:58+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol6_milestone_phc",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released at the Vol 6 turning point. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Community (acknowledged)\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol6_milestone_phc/sleeve_vol6_milestone_phc_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:23:14+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol6_planning_office",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Office-air recirc + a single fluorescent buzz, no human movement. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Planning Office\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol6_planning_office/sleeve_vol6_planning_office_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:23:29+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol7_aria_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A single hand-bell strike, then a held silence of three seconds, then again. Aria's signature. Heard: the theme of Aria. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cAria\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol7_aria_theme/sleeve_vol7_aria_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:23:46+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol7_sal_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Espresso-machine steam wand + a tin sign tap + half a Sicilian phrase under the breath. Sal's signature. Heard: the theme of Sal. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cSal Carratura\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol7_sal_theme/sleeve_vol7_sal_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:24:01+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol7_gable_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Tea-cup against saucer + the long-case clock at the end of the hall. Marian Gable's signature. Heard: the theme of Gable. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cMrs Gable\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol7_gable_theme/sleeve_vol7_gable_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:24:15+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol7_werner_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A slow upright piano with the una corda pedal in. The bread-maker's signature. Heard: the theme of Werner. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cWerner\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol7_werner_theme/sleeve_vol7_werner_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:24:31+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_diner_roomtone",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The dining room with no one talking: booth vinyl, the pass-through fan, the register drawer somewhere behind you. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cD'Ambrosio's \u00b7 Room Tone\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_diner_roomtone/sleeve_vol5_diner_roomtone_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:24:48+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_store_ambient",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Aisle fluorescents and a cooler compressor. The grocery, the pharmacy, the ice company front office. Light and colour: grey-green water light, wet and quiet.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Store\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_store_ambient/sleeve_vol5_store_ambient_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:25:04+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_cameo_bandstand_ringback",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Empress cameo \u00b7 Quentin at Table 17 mid-run cue. The bandstand payphone callback arriving on the boat's bar extension. A single distant ringing tone over the dining-room ambient + the slow muffled pickup. 30s. Heard: the theme of Quentin Paul. Light and colour: grey-green water light, wet and quiet.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Bandstand Calls Back\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_cameo_bandstand_ringback/sleeve_vol5_cameo_bandstand_ringback_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:25:18+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_the_cabin_shelf",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of The Cabin Shelf, a fictional console game (a 'slowstick') in the story: the tracks Cabin Ambient. The Cabin Shelf \u2014 Cabin Ambient. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of The Cabin Shelf, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_the_cabin_shelf/sleeve_stick_the_cabin_shelf_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:25:34+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_estuary_1",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Estuary 1, a fictional console game (a 'slowstick') in the story: the tracks Mix D, Mix Df, Mix Dfh, Mix Dfs, Mix Dfsh, Mix Dh, Mix Ds, Mix Dsh. Estuary 1 \u2014 Mix D. Estuary 1 \u2014 Mix Df. Estuary 1 \u2014 Mix Dfh. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Estuary 1, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_estuary_1/sleeve_stick_estuary_1_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:25:50+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_estuary_2",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Estuary 2, a fictional console game (a 'slowstick') in the story: the tracks Walk 01, Walk 02, Walk 03, Walk 04, Walk 05, Walk 06, Walk 07, Walk 08. Estuary 2 \u2014 Walk 01. Estuary 2 \u2014 Walk 02. Estuary 2 \u2014 Walk 03. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Estuary 2, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_estuary_2/sleeve_stick_estuary_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:26:08+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_estuary_3",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Estuary 3, a fictional console game (a 'slowstick') in the story: the tracks Act 1 Kwik Stop Hum, Act 1 Night 12 Still, Act 2 Fall, Act 2 Second Spring, Act 2 Spring, Act 2 Summer, Act 2 Winter, Act 3 Town Dusk. Estuary 3 \u2014 Act 1 Kwik Stop Hum. Estuary 3 \u2014 Act 1 Night 12 Still. Estuary 3 \u2014 Act 2 Fall. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Estuary 3, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_estuary_3/sleeve_stick_estuary_3_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:26:23+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_sam_s_summer_shifts",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Sam'S Summer Shifts, a fictional console game (a 'slowstick') in the story: the tracks Hiway 30. Sam'S Summer Shifts \u2014 Hiway 30. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Sam'S Summer Shifts, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_sam_s_summer_shifts/sleeve_stick_sam_s_summer_shifts_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:26:39+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_kwik_stop_manager",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Kwik Stop Manager, a fictional console game (a 'slowstick') in the story: the tracks Highway Summer, Reopening, Week After. Kwik Stop Manager \u2014 Highway Summer. Kwik Stop Manager \u2014 Reopening. Kwik Stop Manager \u2014 Week After. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Kwik Stop Manager, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_kwik_stop_manager/sleeve_stick_kwik_stop_manager_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:26:55+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_northwind_harbor",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Northwind Harbor, a fictional console game (a 'slowstick') in the story: the tracks Concertina Cards, Harbor Quiet, Title Pad. Northwind Harbor \u2014 Concertina Cards. Northwind Harbor \u2014 Harbor Quiet. Northwind Harbor \u2014 Title Pad. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Northwind Harbor, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_northwind_harbor/sleeve_stick_northwind_harbor_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:27:09+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_pirate_summer",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Pirate Summer, a fictional console game (a 'slowstick') in the story: the tracks Alder Pond Water, Bus Stop, Cabin Warmth, Camp Daytime, Campfire Evening, Caves Echo, Ghost Ship Forever. Pirate Summer \u2014 Alder Pond Water. Pirate Summer \u2014 Bus Stop. Pirate Summer \u2014 Cabin Warmth. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Pirate Summer, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_pirate_summer/sleeve_stick_pirate_summer_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:27:25+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_sweetgum",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Sweetgum, a fictional console game (a 'slowstick') in the story: the tracks Four Notes, Room Crickets, Room Tone. Sweetgum \u2014 Four Notes. Sweetgum \u2014 Room Crickets. Sweetgum \u2014 Room Tone. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Sweetgum, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_sweetgum/sleeve_stick_sweetgum_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:27:41+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_patient_mister_glass",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Patient Mister Glass, a fictional console game (a 'slowstick') in the story: the tracks Drive Home, Drive Home Resolved, Rain Bed. Patient Mister Glass \u2014 Drive Home. Patient Mister Glass \u2014 Drive Home Resolved. Patient Mister Glass \u2014 Rain Bed. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Patient Mister Glass, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_patient_mister_glass/sleeve_stick_patient_mister_glass_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:27:58+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_hane_no_niwa",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Hane No Niwa, a fictional console game (a 'slowstick') in the story: the tracks Autumn, One Melody, Spring, Summer, Winter. Hane No Niwa \u2014 Autumn. Hane No Niwa \u2014 One Melody. Hane No Niwa \u2014 Spring. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Hane No Niwa, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_hane_no_niwa/sleeve_stick_hane_no_niwa_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:28:15+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_earthman_chronicles",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Earthman Chronicles, a fictional console game (a 'slowstick') in the story: the tracks Parsa Dunes, Pasadena Ritual, Talikan Silver. Earthman Chronicles \u2014 Parsa Dunes. Earthman Chronicles \u2014 Pasadena Ritual. Earthman Chronicles \u2014 Talikan Silver. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Earthman Chronicles, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_earthman_chronicles/sleeve_stick_earthman_chronicles_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:28:30+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_fey_faire",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Fey Faire, a fictional console game (a 'slowstick') in the story: the tracks Big Top Overture, Midway Waltz, Trailer Hearth. Fey Faire \u2014 Big Top Overture. Fey Faire \u2014 Midway Waltz. Fey Faire \u2014 Trailer Hearth. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Fey Faire, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_fey_faire/sleeve_stick_fey_faire_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:28:50+00:00",
+    "stage": "image",
+    "slug": "sleeve_stick_sisters_wyrd",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The music of Sisters Wyrd, a fictional console game (a 'slowstick') in the story: the tracks Loom, Sister East, Sister North, Sister South, Sister West, Territory. Sisters Wyrd \u2014 Loom. Sisters Wyrd \u2014 Sister East. Sisters Wyrd \u2014 Sister North. Paint the world the game shows \u2014 its place, its weather, its light \u2014 not a screen, a cartridge or a box. Light and colour: bright saturated light, playful and bold.\nA square 1:1 RECORD SLEEVE painting for the music of Sisters Wyrd, a piece of music from a literary visual novel set in America. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_stick_sisters_wyrd/sleeve_stick_sisters_wyrd_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_faces_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_faces_2/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_faces_2.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_faces_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_faces_4/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_faces_4.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_2/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_2.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_3/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_3.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_4/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_4.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_5/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_5.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_photo_sam_one",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_photo_sam_one/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_photo_sam_one.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_photo_sam_six",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_photo_sam_six.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_photo_sam_ten",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_photo_sam_ten.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_photo_sam_fourteen",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_photo_sam_fourteen.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_hall_photo_family",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_hall_photo_family.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_hall_photo_chief",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_hall_photo_chief.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "miller_kitchen_hall_photo_sam_school",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/front.png",
+    "output": "godot/assets/art/hero/miller_kitchen_hall_photo_sam_school.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_guadalupe",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_guadalupe/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_guadalupe.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_sacred_heart",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_sacred_heart.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_wedding_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_wedding_photo.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_hutch_photo",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_hutch_photo.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_hall_photo_communion",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_hall_photo_communion.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_hall_photo_beach",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_hall_photo_beach.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_hall_photo_drumline",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_hall_photo_drumline.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_00",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_00/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_00.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_01",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_01/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_01.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_02",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_02/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_02.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_03",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_03.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_04",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_04.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_05",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_05.png"
+  },
+  {
+    "at": "2026-12-20T22:28:51+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_06",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_06.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_school_photo_07",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Diego's school picture, seventh grade, like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A wallet-size school picture from 2019, seen flat and straight-on, filling the frame edge to edge: a 12-year-old boy with black curls, a half-smile, eyes off to one side, head and shoulders against a mottled blue school-photo backdrop. Flat school-portrait flash, the glossy look of a picture-day print.\nSIZE: the real object is 10 cm wide by 13 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Diego's school picture, seventh grade, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_school_photo_07/ramos_kitchen_school_photo_07_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_08",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_08.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_09",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_09.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "ramos_kitchen_school_photo_10",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/front.png",
+    "output": "godot/assets/art/hero/ramos_kitchen_school_photo_10.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "foxhole_bar_flyer_aug22",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/front.png",
+    "output": "godot/assets/art/hero/foxhole_bar_flyer_aug22.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "foxhole_bar_flyer_open_mic",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/front.png",
+    "output": "godot/assets/art/hero/foxhole_bar_flyer_open_mic.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "foxhole_bar_flyer_dj_saturdays",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/front.png",
+    "output": "godot/assets/art/hero/foxhole_bar_flyer_dj_saturdays.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "caltech_dabney_spencer_sprite_sheet",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/caltech_dabney_spencer_sprite_sheet/front.png",
+    "output": "godot/assets/art/hero/caltech_dabney_spencer_sprite_sheet.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "caltech_dabney_spencer_world_map",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/caltech_dabney_spencer_world_map/front.png",
+    "output": "godot/assets/art/hero/caltech_dabney_spencer_world_map.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_faces_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_faces_2/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_faces_2.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_faces_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_faces_4/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_faces_4.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_2/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_2.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_2",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_2/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_2.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_3/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_3.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_4",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_4/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_4.png"
+  },
+  {
+    "at": "2026-12-20T22:29:02+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_machines_5",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_machines_5/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_machines_5.png"
   }
 ]
