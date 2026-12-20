@@ -339,6 +339,36 @@ stillness is the player's own camera.
 
 ## Recent lessons
 
+### 2026-12-19 · a line that leaves the building needs a set, and a thought does not turn the camera (pass 797)
+
+**What happened.** Vol 5 ch 11 ends on six lines in "the lobby of the
+high-rise three blocks back": Dean smoking outside the no smoking sign,
+the desk clerk, the elevator to nine-fifteen. They played on Anna's
+studio upstairs because no such set existed. A scan for narration that
+opens on a place ("In the parking lot, ...", "In the Civic ...") with no
+cut found two more: vol 6 ch 10's 38 lines in the Centro lot at 7 AM ran
+on the dock apron before dawn, and vol 6 ch 13's "In the Civic he sits"
+ran in the kitchen he had just left.
+
+**The rules.**
+- A line that names where it is ("In the X, ...", "Outside, on the
+  porch rail", "In the Civic") is a cut. Find the view (`grep` the presets
+  for the place) and cue `[view:]` on that line. When the place has no set,
+  build one. A missing set is the defect, not the cue.
+- A new set that serves two areas (the plaza and the lobby) names the
+  second area's wide `shot_establish__<preset>`, not `shot_establish_b`.
+  A plain `_b` joins the first area's establishing rotation
+  (`VnDirector._rotation_marker`), and ch 11's "[shot:establish]" on the
+  plaza view rotated to the lobby's wide.
+- Run `wrong_room_audit.py` after a `[view:]`. It flagged the elevator
+  insert under the plaza preset (32 m off, in the lobby's area). The fix
+  was a `[view:houston_tower_lobby]` on that line.
+- A thought is a point of view. Turning to the thinker on `think`
+  lines was tried and reverted. In vol 6 ch 3 n25, Sam's log of her
+  father's first sip ("his first sip of coffee. He makes a small grunt")
+  holds on HIM, and turning to her face would lose what she is watching.
+  Spoken lines turn the camera. Thoughts hold it on what the thinker sees.
+
 ### 2026-12-07 · a scene's mood carries across its cuts — and renders are resumes (pass 611)
 
 **What happened.** Every set has its own MoodCycler. A cut to another set

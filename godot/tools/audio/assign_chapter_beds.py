@@ -338,6 +338,7 @@ HUMS = {
         "pit_stop_back_lot": "vol6_new_auburn_day",
         "bindery_lot": "vol6_new_auburn_day",
         "centro_lot_morning": "vol6_new_auburn_day",
+        "centro_lot_seven": "vol6_new_auburn_day",   # (view_twin) centro_lot_morning's bed
         "meadowlark_circle_day": "vol6_new_auburn_day",
     },
     7: {

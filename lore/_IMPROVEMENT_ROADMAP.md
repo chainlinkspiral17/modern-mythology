@@ -3872,6 +3872,132 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   islands; Philip's swells at Grunion (water? LocaleWater's words don't have
   "swell"); the Judgement mausoleum, the frog shop, the JD overpass piers.
 
+**2026-12-20 · pass 798: the user on the first renders — the stalls are 3.0 m; the canopy hangs off stone, not glass.**
+- The user: "Parking spaces too tight. The awning supports don't look
+  connected/can't be structurally attached to glass."
+- **The Centro lot** (`build_centro_grocery_aisle.py`): the stalls are
+  3.0 m on centre (were 2.7, 0.9 m between cars). A `stall(k)` helper is
+  centred on Diego's red pickup, which stays put. The others move with
+  their stalls:
+  - the Altima "three spots over" at stall -3;
+  - the grey car at -2, Doug's pickup at -1, Marisol's minivan at +1,
+    Russell's Chevy at -4;
+  - the cart corral fills stall +2 (its CART RETURN picture slot moved with
+    it in the roster: hero_art_placement MISFIT);
+  - the far car is at +4.
+  BT's face frame and the lot's `closeup person` move 0.9 m west with the
+  Altima. Doug's frames in `centro_lot_seven` re-aim at his tailgate.
+- **The Houston tower's entry** (`build_houston_tower_plaza.py`) is now a
+  limestone PORTAL:
+  - two piers from the sill to the head, and a lintel between them over
+    the doors;
+  - a transom, a clerestory strip and three tall panes in the bay;
+  - the canopy blade (4 m out, as wide as the portal) bolted along the
+    lintel's face on a steel angle;
+  - its two tie rods running from clevises at the outer edge to anchor
+    plates on the piers' faces at 6.9 m.
+  The glass front's transom stops at the piers.
+- Gates on both sets at zero (overlap, support, aim, obstruction).
+- Deck must REBUILD centro_grocery_aisle and houston_tower_plaza.
+- N+1, every other lot's stalls to 3.0 m: briar_falls 2.4, vol4_apartments
+  2.8, vol4_story_rooms' garage bays 2.5, kwik_stop 2.8 (its frames on the
+  cars move with them).
+
+**2026-12-19 · pass 797: the high-rise three blocks back (new set houston_tower_plaza, draft 1); the stream runs over stones; the Centro lot at seven; render-read c305-c306.**
+- The user: "Continue". Pass 795 noted that vol5_ch11_justice n142-147 played
+  on Anna's empty studio. (Correction to that note: the text has Dean watch
+  "a young Houston designer cross the plaza", which is Anna, not Erica.)
+- **New set houston_tower_plaza** (`build_houston_tower_plaza.py`,
+  `_props/make_houston_tower_plaza_tscn_2026_12_19.py`), built big:
+  - The plaza: 62 x 26 m of granite, four limestone planters with live
+    oaks and benches, steel bollards on the street edge, the address plinth.
+  - The front: a double-height glass front with a revolving door, swing
+    doors, limestone piers and a steel canopy. THE NO SMOKING SIGN is a
+    plaque on the east pier, and an ash urn stands out on the plaza.
+  - The lobby: 28 x 18 m and 8 m high, travertine underfoot. The desk has
+    the card Dean "left with the desk" (n55). There are turnstiles, six
+    elevators with lit indicators, and the building directory (n88).
+  - The surroundings: a 130 m tower over the lobby, towers across a
+    three-lane street and on both flanks, more downtown behind.
+  - Presets `houston_tower_plaza` and `houston_tower_lobby`. Markers:
+    `shot_establish` (the plaza), `shot_establish__houston_tower_lobby`
+    (from beside the desk, out through the glass to the plaza), and the
+    inserts urn and elevator. Uncued sign / card / directory frames were
+    dropped (orphan_marker ceiling).
+  - The floor numbers are a knot the text leaves open, recorded in the
+    builder: "twelve stories" (ch 10), "three floors down" (ch 11 n88),
+    "nine-fifteen" (n147), "nineteen flights" (ch 20 n179).
+- Cues:
+  - ch11 n142 `[view:houston_tower_lobby][shot:establish]`. inside_out_audit
+    held the text to "In the lobby ... watched a young Houston designer
+    cross the plaza": the frame looks out through the glass.
+  - n146 "He stubbed the cigarette out" `[view:houston_tower_plaza][shot:insert urn]`.
+  - n147 `[view:houston_tower_lobby][shot:insert elevator]` (was
+    `establish~`, back to her studio).
+  - ch20 n180 `[view:houston_tower_plaza]`, the line after Anna "walked
+    out into the Houston morning".
+- **The kestrel stream** (vol7 ch11 n44 "It moved over stones ... flecks
+  of mica ... moss showing green in the wet places at the edges"). The
+  insert read a flat glowing box with two white foam cards. Now:
+  - six stones break the surface, with mica on their dry crowns;
+  - ragged white water on each stone's downstream side;
+  - moss on both cut banks and the wet corners;
+  - the source is a seated rock pile against the cliff with a short fall
+    (it was a crate-shaped block bridging the gap).
+- The gates on the new set:
+  - The elevator leaves were named as doors, and the doorway gate read
+    them as blocked.
+  - The desk is a `Reception_Desk`: free-standing on purpose, with a
+    placement DELIBERATE entry.
+  - Clips and floats were fixed: piers under the transom, door pulls on
+    the glass, storefronts and canopies on their faces, street trees clear
+    of the canopies.
+  - The stream's stones sit 3 cm into a `Stream_Floor` (a bed is not a
+    support word). The insert re-aimed 0.35 m higher and 0.4 m closer at
+    the far bank's white water. The water slab starts where the rock
+    pile's foot leaves it.
+  - Both new views play vol 5's Houston bed (locale_ambient).
+- vol7_ch21_leaving n86 "Cale took the notebook from his coat pocket":
+  `insert notebook` cut to the milk crate, which the notebook left on
+  Sunday. Now `closeup person` (Cale's, as n80).
+- vol6_ch13_home n60 "In the Civic he sits for a count with both hands on
+  the wheel" played in the kitchen he had left: `[view:vehicle_cab_civic]`.
+- vol6_ch10_night_shift n253-290 played on the dock apron before dawn. That
+  is 38 lines in the Centro lot at 7:06: Doug at his pickup, their talk,
+  Doug pulling out, Diego in his truck. Now `[view:centro_lot_seven]` at
+  n253, a twin of ch16's `centro_lot_morning` made with `view_twin.py`. It
+  has the night-team row the line names: Doug's pickup the stall west of
+  Diego's truck, Marisol's minivan the stall east (the row's last),
+  Russell's Chevy at the far end past the Altima.
+  - The row hangs under `NightTeamRow__centro_lot_seven` (the builder's
+    NIGHT_TEAM_GROUPS) and exists only in this view. Ch16's reverse frame
+    stands in the stall that is Doug's on ch10's morning, so ch16 keeps it
+    empty.
+  - The twin has its own faces: Diego (person) and Doug (person_b, `doug`)
+    in the lane behind the tailgates, each over the other's shoulder.
+- vol6_ch5_meadowlark n5 "In the kitchen at 1428 Meadowlark, Sam comes home to
+  a house ... completely dark except for the small under-cabinet light ...
+  Sam goes up." played in her bedroom. It now opens in `[view:miller_kitchen_night]`
+  (its under-cabinet practical), and n6 "Her bedroom door is open. Her
+  mother is sitting on her bed" cuts to `[view:sam_bedroom_night]`.
+- Tried and reverted: turning the camera to the thinker on `think` lines.
+  A thought is a point of view. vol6_ch3_circle_k n25, Sam's log of her
+  father's first sip, holds on HIM (VN direction playbook lesson).
+- Noted, not fixed (cast absent, not a wrong set):
+  - vol5_ch18_moon's closeups of Nicola in the Subaru frame her empty
+    seat. Her model is a portrait, not seated in the car.
+  - vol6_ch7_ben_room: Maya lying in the grass, and closeup person_b
+    frames the fence and the sky.
+- c305-c306: the other 26 frames clean.
+- Deck must REBUILD kestrel_mountain, houston_tower_plaza (new) and
+  centro_grocery_aisle.
+- Draft 2 targets for the plaza:
+  - Deck-verify both wides.
+  - People on a Saturday plaza.
+  - The Wheel chapter's dusk on the same tower.
+  - The card and the directory legible at insert scale.
+  - The stream's run on down the drop ("went on down to where the path
+    could not see").
 **2026-12-19 · pass 796: the forest stands, the riverbanks, the chimneys (surface kit draft 9).**
 - The user: "Continue". Draft 8's NEXT list, worked from the coverage
   view's own "largest bare" logs over the 38 preset frames.

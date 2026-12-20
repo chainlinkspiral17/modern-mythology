@@ -29,12 +29,12 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:candlelight_low]In the kitchen at 1428 Meadowlark, Sam comes home to a house that is, for the first time in some years, completely dark except for the small under-cabinet light her mother leaves on when her mother is awake upstairs. Sam goes up.",
+      "text": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]In the kitchen at 1428 Meadowlark, Sam comes home to a house that is, for the first time in some years, completely dark except for the small under-cabinet light her mother leaves on when her mother is awake upstairs. Sam goes up.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/005.ogg"
     },
     {
       "t": "narrate",
-      "text": "Her bedroom door is open. Her mother is sitting on her bed.",
+      "text": "[view:sam_bedroom_night]Her bedroom door is open. Her mother is sitting on her bed.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/006.ogg"
     },
     {

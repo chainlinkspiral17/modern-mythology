@@ -49,6 +49,7 @@ DELIBERATE = {
     ("nexcorp_gas_go", "Locker_Bench"): "a locker-room bench between the rows",
     ("honolulu_highrise", "Security_Desk"): "the tower lobby's security desk, an island facing the street doors",
     ("houston_office", "Office_PartN"): "the manager office's L — meets Office_PartE",
+    ("houston_tower_plaza", "Reception_Desk"): "the high-rise lobby's desk, an island facing the doors: \"The desk clerk waved him to the elevator\" (vol5 ch11 n146)",
     ("houston_office", "Office_PartE"): "the manager office's L — meets Office_PartN",
     ("school_newspaper", "Radiator"): "under the E windows, its back on the 1.0 m spandrel (a wall the wall rule is too short to see)",
 }

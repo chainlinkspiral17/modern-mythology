@@ -84,6 +84,35 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-20 · real dimensions for the things people use; nothing hangs off glass (pass 798)
+
+**What happened.** The user, on the first renders of two pass-797 sets:
+"Parking spaces too tight. The awning supports don't look
+connected/can't be structurally attached to glass."
+- The Centro lot's stalls were 2.7 m on centre, so the cars stood 0.9 m
+  apart, door to door.
+- The Houston tower's canopy had its back edge against the lobby glass,
+  and its tie rods ran up into glazing seven metres up.
+The geometry gates passed both: nothing clipped and nothing floated.
+
+**The rules.**
+- A parking stall is 3.0 m wide (ten feet; built BIG over the 2.6-2.75 m
+  code minimum) and 5.5 m deep. Each car stands in the MIDDLE of its stall.
+  Write the stall pitch as a named constant with a `stall(k)` helper, so
+  moving the row moves every car and every stripe together.
+- Anything cantilevered (a canopy, an awning, a sign arm, a balcony)
+  attaches to structure: a pier, a lintel, a slab edge, a column. Never a
+  pane or a mullion line. If a glass front needs a canopy, build the
+  structure it hangs from (pass 798: a limestone entry portal, full-height
+  piers and a lintel, the blade bolted along the lintel's face, the tie rods
+  to anchor plates on the piers).
+- When a set's cars or furniture move, move the frames that look at them
+  in the same pass. The Altima's face frame shifted 0.9 m west with the
+  Altima. The gates re-checked the aim.
+- Still tight, for a later pass: briar_falls' lot (2.4 m), vol4_apartments'
+  lot (2.8 m), vol4_story_rooms' garage bays (2.5 m) and the Kwik Stop's
+  nose-in stalls (2.8 m, many frames on its cars).
+
 ### 2026-12-17 · names do not find every leftover; place does (pass 740)
 
 - Stems (pass 734) find a stand-in's drawn details when they share its

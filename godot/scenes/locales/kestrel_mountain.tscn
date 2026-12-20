@@ -418,8 +418,8 @@ metadata/fov = 60.0
 
 ; (pass 594) insert: the second station — the stream out of the rocks, across the path, the plank over it (n43)
 [node name="shot_insert_stream" type="Marker3D" parent="." groups=["vn_shot"]]
-position = Vector3(1.200, 5.100, -23.600)
-rotation = Vector3(-0.5150, 0.5590, 0.0)
+position = Vector3(1.200, 5.450, -24.000)
+rotation = Vector3(-0.7675, 0.3719, 0.0)
 metadata/fov = 45.0
 
 ; (pass 594) insert: the third station — the stone bench at the turn (n63)

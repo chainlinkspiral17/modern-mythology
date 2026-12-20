@@ -744,7 +744,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]In the lobby of the high-rise three blocks back, an older man in a charcoal suit, smoking carefully outside the no smoking sign, watched a young Houston designer cross the plaza without recognizing him, and made a small note in his head.",
+      "text": "[view:houston_tower_lobby][shot:establish]In the lobby of the high-rise three blocks back, an older man in a charcoal suit, smoking carefully outside the no smoking sign, watched a young Houston designer cross the plaza without recognizing him, and made a small note in his head.",
       "voice": "assets/audio/voice/vol5_ch11_justice/142.mp3"
     },
     {
@@ -764,12 +764,12 @@
     },
     {
       "t": "narrate",
-      "text": "He stubbed the cigarette out. He went inside. The desk clerk waved him to the elevator.",
+      "text": "[view:houston_tower_plaza][shot:insert urn]He stubbed the cigarette out. He went inside. The desk clerk waved him to the elevator.",
       "voice": "assets/audio/voice/vol5_ch11_justice/146.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish~]Mr. D. Dean rode up to nine-fifteen.",
+      "text": "[view:houston_tower_lobby][shot:insert elevator]Mr. D. Dean rode up to nine-fifteen.",
       "voice": "assets/audio/voice/vol5_ch11_justice/147.mp3"
     },
     {
