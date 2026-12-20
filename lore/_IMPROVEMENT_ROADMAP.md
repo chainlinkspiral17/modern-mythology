@@ -3835,6 +3835,40 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 805: the dimensions hold; which pictures to generate first; render-read c315-c316.**
+- After the stalls (pass 800) and the beds (804), a scan of every set's
+  recorded boxes for the rest of the body's measures, each read against
+  the floor under it:
+  - ceilings under 2.35 m;
+  - dining / kitchen tables off 0.68-0.80;
+  - counters off 0.85-1.10;
+  - desks off 0.68-0.80;
+  - chair seats off 0.38-0.52;
+  - doors under 0.72 x 1.92.
+  Every outlier was deliberate: the basement and the bus at 2.2-2.3, the
+  pharmacist's office on its raised platform, judges' benches, bar
+  counters, standing writing tables, sheds and shacks, the Kestrel hut's
+  "low door", freezer doors.
+- **`godot/tools/hero_art_priority.py` → `lore/_HERO_ART_PRIORITY.md`.**
+  The 786 placeholder pictures, ranked by how many VN lines play in the
+  views each is laid in (each view counted once), weighted by the square
+  root of its size. It is a list for the user, who generates every
+  picture; it generates nothing. The top of it is what the render-reads
+  keep meeting:
+  - the cabin's forest bands and all its windows;
+  - the Starfish Nebula mural and the alley's wall;
+  - the Hemlock and Main Street facades and the sanderling mural;
+  - the bakery and Salty Tome front windows;
+  - the Kwik Stop windows;
+  - Graustark's signs and far hills.
+- c315-c316 render-read:
+  - vol7_ch9_evening n67, the chapter's last line ("They went up the
+    stairs"), sat on Main Street at the mural's placeholder board. Now
+    `[view:lena_apartment_night_ch10]`, the room ch10 opens in.
+  - Briar Falls' red line art is the authored `lithograph` mood ("concept
+    art match: pure black + warm red") on all eight bf chapters, and is
+    kept.
+
 **2026-12-20 · pass 804: full-length beds; render-read c313-c314.**
 - The bed lengths, the stall check's next cousin (real dimensions for the
   things people use). A scan of every set's mattresses:

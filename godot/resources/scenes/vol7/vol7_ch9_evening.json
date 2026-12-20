@@ -360,7 +360,7 @@
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_stairs 0.4]They went up the stairs.",
+      "text": "[view:lena_apartment_night_ch10][sfx:vn_stairs 0.4]They went up the stairs.",
       "t": "narrate"
     },
     {
