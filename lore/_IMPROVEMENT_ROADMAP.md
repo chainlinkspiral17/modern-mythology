@@ -3835,6 +3835,43 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 799: Houston's towers, the port, the landmarks (surface kit draft 10).**
+- The user: "Continue". Instead of a second render per set (an hour), a
+  GAP LIST: every built GLB's bare parts by face area, skipping sky,
+  water, glass, vehicles, signage, people and far bands
+  (`godot/tools/surface_gaps.py`). Ranked across all 35 sets.
+- **THE BIGGEST GAP was Houston's tower bands** (6,600 m2: the spandrel
+  bands of every tower and block outside the office glass). Bare because
+  concrete vetoes "band" — which also keeps Graustark's red-and-white tower
+  stripes and the big-box brand bands bare. New grammar: a term `!w` in an
+  entry means the word is ABSENT. The veto is now `band+!out`: painted
+  bands stay bare, the `Out_*` buildings' bands take concrete. Same tool:
+  `cap+!tomb` lets the Judgement tombs' caps be stone. SurfaceKit
+  `_has_all`, the audit's `_has` and the mirror share it.
+- By the builders' own colours: the riverfront armory and Graustark's
+  cathedral buttresses and office (brick); the old church, North church,
+  Lovers' chapel, bridge abutments (concrete); the rectory, the chariot
+  garage, the Death ward (plaster); Temperance's lounge (brick); the port's
+  tanks, crane legs and booms, the bridge top chords, the highway rails,
+  the chainlink fences, the bleachers (metal); the containers (corrugated);
+  the paddlewheel blades and power poles (wood); the sinkhole lip (ground).
+- Overreach caught by the diff and pulled back: a `roof` veto on brick
+  took the bungalow's chimney and parapets (now `office+roof`); a pole
+  transformer became wood. Checked against 407 builder name strings too.
+- Gate: 172 pinned names.
+- Promoted: `godot/tools/surface_gaps.py [top] [room]` (classifies through
+  the audit's own `classify`, so the two can't drift). Its second round:
+  Graustark's kudzu (foliage), the refinery stacks (metal), the school's
+  "SFence" mesh (CamelCase "SFence" is ONE word: `fence+mesh` missed it),
+  the parking islands' leaves (foliage's "box" veto → `box+!island`), the
+  planter strips (ground), the diner's distant warehouse (corrugated).
+  177 names pinned.
+- Houston's A/B moves 2-3 % of pixels: the bands sit behind tinted glass at
+  dusk; the grain reads, quietly.
+- NEXT: run surface_gaps in the suite as a report (not a gate); the pump
+  islands; Philip's swells at Grunion (water? LocaleWater's words don't have
+  "swell"); the Judgement mausoleum, the frog shop, the JD overpass piers.
+
 **2026-12-19 · pass 796: the forest stands, the riverbanks, the chimneys (surface kit draft 9).**
 - The user: "Continue". Draft 8's NEXT list, worked from the coverage
   view's own "largest bare" logs over the 38 preset frames.
