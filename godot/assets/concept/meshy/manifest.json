@@ -40395,5 +40395,124 @@
     "outputs": [
       "godot/assets/concept/meshy/sleeve_title_theme/sleeve_title_theme_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:11:02+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol1_milestone_choice",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released when Vol 1's central choice is committed. A held breath finally let out. Light and colour: sodium-orange streetlight at night.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Choice (resolved)\u201d, a piece of music from a literary visual novel set in an American city. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/sleeve_vol1_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:11:18+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol1_painting",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A slow oil-tone pad. The painting that knows you saw it. Light and colour: sodium-orange streetlight at night.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Painting\u201d, a piece of music from a literary visual novel set in an American city. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol1_painting/sleeve_vol1_painting_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:11:36+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol1_pharmacy",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Pharmacy fluorescent buzz. The mirror that doesn't quite reflect right. Light and colour: sodium-orange streetlight at night.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Pharmacy Mirror\u201d, a piece of music from a literary visual novel set in an American city. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol1_pharmacy/sleeve_vol1_pharmacy_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:11:52+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol1_sharp_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Low bass swell, basement amp buzz. Sharp's signature, played whenever Sharp shows up. Heard: the theme of Sharp. Light and colour: sodium-orange streetlight at night.\nA square 1:1 RECORD SLEEVE painting for \u201cSharp\u201d, a piece of music from a literary visual novel set in an American city. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/sleeve_vol1_sharp_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:12:07+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol1_title",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Volume 1 title card. Warm pad + radio hush. The full deck has not yet been dealt. Light and colour: silver-blue moonlight, low and cold, mostly dark.\nA square 1:1 RECORD SLEEVE painting for \u201cCrossroads \u00b7 Title\u201d, a piece of music from a literary visual novel set in an American city. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol1_title/sleeve_vol1_title_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:12:24+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol2_briar_falls_night",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Pine-wind drone, owl on a far ridge. Late at Briar Falls. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cBriar Falls \u00b7 After Dark\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/sleeve_vol2_briar_falls_night_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:12:39+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol2_graveyard_solo",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A single low pad, no field-recording layer. The quietest track in Vol 2. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Graveyard\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/sleeve_vol2_graveyard_solo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]

@@ -1075,6 +1075,16 @@
    "md5": "4dfdda1aa1c0c80e256e8c183e045bb0",
    "size": 6244800
   },
+  "godot/assets/3d/characters/heroes/aaron_cauther_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ec22c0e8bb3ed6d8bb238f19f73c6776",
+   "size": 71403
+  },
+  "godot/assets/3d/characters/heroes/aaron_cauther_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5c85f6a74941df99d2fdc1dd26a55ac1",
+   "size": 254575
+  },
   "godot/assets/3d/characters/heroes/air_elemental.glb": {
    "at": "2026-10-27T04:00:26+00:00",
    "md5": "6abf07ca05037b8384f1e194105dbdb0",
@@ -1170,6 +1180,16 @@
    "md5": "bd6bcb457465d2ac54f0df1faf640186",
    "size": 8505328
   },
+  "godot/assets/3d/characters/heroes/alex_daycare_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8c6790bdd91bc2f2fca04c4ede8477a6",
+   "size": 71093
+  },
+  "godot/assets/3d/characters/heroes/alex_daycare_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "676c3bf13ecd8a1e579e4ad44904ceee",
+   "size": 229094
+  },
   "godot/assets/3d/characters/heroes/alice_newsom.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "69958b8f29cfea1e8f2242f434132f27",
@@ -1219,6 +1239,16 @@
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "670476b3c09519c395888f3d19be3f58",
    "size": 12461156
+  },
+  "godot/assets/3d/characters/heroes/all_smiles_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a37e1e957560bd24ac353549d3f05f4b",
+   "size": 98434
+  },
+  "godot/assets/3d/characters/heroes/all_smiles_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "4c9c793e5f614a33c7db8fe4c5e1ff8b",
+   "size": 279104
   },
   "godot/assets/3d/characters/heroes/andy.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1445,10 +1475,30 @@
    "md5": "2aa8a6caefd26b3461b4740c4feb94b1",
    "size": 20098708
   },
+  "godot/assets/3d/characters/heroes/april_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ade30f903f1dc77eafbcceb83667a8ae",
+   "size": 79171
+  },
+  "godot/assets/3d/characters/heroes/april_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c5867380f73bb63343b46408c7ec28b0",
+   "size": 292759
+  },
   "godot/assets/3d/characters/heroes/arcadeum_shopkeeper.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "7d34ecc44c6ad70accc519ba7626c660",
    "size": 5997576
+  },
+  "godot/assets/3d/characters/heroes/arcadeum_shopkeeper_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "873e8261ce6559e92129e7f4f2e8d159",
+   "size": 67806
+  },
+  "godot/assets/3d/characters/heroes/arcadeum_shopkeeper_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "1b94f5f27fac63c7763f2362fb43e07d",
+   "size": 253211
   },
   "godot/assets/3d/characters/heroes/aria_dean_sighting.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1624,6 +1674,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "1d307c0a20e717471906476bad6aeacb",
    "size": 9528996
+  },
+  "godot/assets/3d/characters/heroes/aunt_grace_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "f8c4ea03972affc058a0b8df3954e248",
+   "size": 70351
+  },
+  "godot/assets/3d/characters/heroes/aunt_grace_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "17683e3bc96eb577d0a36447e7164499",
+   "size": 238503
   },
   "godot/assets/3d/characters/heroes/aunt_terry.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -1850,6 +1910,16 @@
    "md5": "31a4cef198636e362ef16539923d38ed",
    "size": 9256220
   },
+  "godot/assets/3d/characters/heroes/bingo_dj_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "263c0dd682458059ee949d857d63ac1f",
+   "size": 89019
+  },
+  "godot/assets/3d/characters/heroes/bingo_dj_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0720de229267706bc47e81fc9d23b184",
+   "size": 218594
+  },
   "godot/assets/3d/characters/heroes/boyd.glb": {
    "at": "2026-10-19T01:46:15+00:00",
    "md5": "77413d628deb0098919a71e294c0fbc7",
@@ -1905,6 +1975,16 @@
    "md5": "4baa531b6b6b8f67ae534ae77806e1d1",
    "size": 5852560
   },
+  "godot/assets/3d/characters/heroes/brother_in_law_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e49f22121a9e7260a26ecb85cb4a4714",
+   "size": 71310
+  },
+  "godot/assets/3d/characters/heroes/brother_in_law_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d68c3e6868bee51a2781a81b8a2cc8f4",
+   "size": 238059
+  },
   "godot/assets/3d/characters/heroes/bt.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "b73e59e97a8d876e7dddb32ee2858468",
@@ -1954,6 +2034,16 @@
    "at": "2026-12-20T20:28:50+00:00",
    "md5": "82b63d4e91e83b8f753ebd1287a8a73a",
    "size": 26671556
+  },
+  "godot/assets/3d/characters/heroes/bump_woman_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d24809b2d2d1fea50bca9976b5a03f2c",
+   "size": 101763
+  },
+  "godot/assets/3d/characters/heroes/bump_woman_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d72e0c83ef8582e692f2da709d8af0d3",
+   "size": 305708
   },
   "godot/assets/3d/characters/heroes/cale.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -2120,10 +2210,30 @@
    "md5": "d4fc12b170527ee4185e9af4f12d46b5",
    "size": 10412476
   },
+  "godot/assets/3d/characters/heroes/caroline_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ed6ded6f4e8de9ccc6fb1ebeaf09c614",
+   "size": 72939
+  },
+  "godot/assets/3d/characters/heroes/caroline_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c14089fdace3ccc8c507424d65241bf9",
+   "size": 292712
+  },
   "godot/assets/3d/characters/heroes/carolines_sister.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "4a73f57b84b51c5d3d6154a02a5cc068",
    "size": 13999200
+  },
+  "godot/assets/3d/characters/heroes/carolines_sister_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a4d7b9c492010d449ca4647ecbf19601",
+   "size": 100624
+  },
+  "godot/assets/3d/characters/heroes/carolines_sister_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7453e37126fde9ae6593fe77c7ee8c9e",
+   "size": 272404
   },
   "godot/assets/3d/characters/heroes/charles.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -2149,6 +2259,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "45b9e956d52f5d0e834a8084ea722e6d",
    "size": 8149892
+  },
+  "godot/assets/3d/characters/heroes/charlie_drouet_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8d0e2bb5bb7bc916850383c8c154e7a2",
+   "size": 64810
+  },
+  "godot/assets/3d/characters/heroes/charlie_drouet_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5611948aeea784972be88b596bb24dc1",
+   "size": 249430
   },
   "godot/assets/3d/characters/heroes/chess.glb": {
    "at": "2026-10-19T14:52:24+00:00",
@@ -2269,6 +2389,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "af2ed5ff3d28d8a9973f5e4de2d7975b",
    "size": 6308620
+  },
+  "godot/assets/3d/characters/heroes/chris_little_league_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "dc07beeb19249fd4a49ef315b394a465",
+   "size": 81208
+  },
+  "godot/assets/3d/characters/heroes/chris_little_league_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "3bae1a610b99f9bac098f8b1d3521a6d",
+   "size": 267333
   },
   "godot/assets/3d/characters/heroes/claire_moyer.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -2655,6 +2785,16 @@
    "md5": "17875d74dc5e6be573409114ae9c341c",
    "size": 6330240
   },
+  "godot/assets/3d/characters/heroes/deborah_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "edcf7b12b503b5f921fbaf6d81972764",
+   "size": 67165
+  },
+  "godot/assets/3d/characters/heroes/deborah_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "138d7e578269514952e8013bbcf6d52c",
+   "size": 177491
+  },
   "godot/assets/3d/characters/heroes/delores_wiebe.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "6f285adad2d063ff1b1f4de509d0711c",
@@ -2905,6 +3045,16 @@
    "md5": "e1d9f86beb748a384a4cfe4c09e19dc1",
    "size": 21733928
   },
+  "godot/assets/3d/characters/heroes/dreamgirl_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d69e778dac74559989d764a6fbc8cc1b",
+   "size": 75963
+  },
+  "godot/assets/3d/characters/heroes/dreamgirl_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0a3b896b912db17fef052449913c0bea",
+   "size": 285116
+  },
   "godot/assets/3d/characters/heroes/drunk_uncle.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "1ec4286458237d439db4b8dc36d4e8f6",
@@ -3110,10 +3260,30 @@
    "md5": "7ce0b47590b69a5899ce7c6951513040",
    "size": 7688232
   },
+  "godot/assets/3d/characters/heroes/emily_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "34efe3e225cb952fd646cb7b8507deac",
+   "size": 75532
+  },
+  "godot/assets/3d/characters/heroes/emily_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d2fd3a30b3a4df19b94e3ca99b4f8adb",
+   "size": 270665
+  },
   "godot/assets/3d/characters/heroes/eric.glb": {
    "at": "2026-12-20T19:51:20+00:00",
    "md5": "b3049a3d4a31987d4c1a52d0c7796963",
    "size": 7012376
+  },
+  "godot/assets/3d/characters/heroes/eric_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ba9e730ba33bdc6250b1f177b05a0b3f",
+   "size": 69543
+  },
+  "godot/assets/3d/characters/heroes/eric_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "3012425fcb006dfea3a9aab6fa18357f",
+   "size": 202006
   },
   "godot/assets/3d/characters/heroes/erica_campbell.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3165,10 +3335,30 @@
    "md5": "305783d9354f423d488b461bc76a28e1",
    "size": 11173672
   },
+  "godot/assets/3d/characters/heroes/esther_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "2469d2169a778147e0c5f0c94414e4d2",
+   "size": 87161
+  },
+  "godot/assets/3d/characters/heroes/esther_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7fdc4e89e7107c7c984839c65a44d092",
+   "size": 206158
+  },
   "godot/assets/3d/characters/heroes/faceless_clerk.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "ae1d0900cae174ce19b302f93eb7db4b",
    "size": 5436308
+  },
+  "godot/assets/3d/characters/heroes/faceless_clerk_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "943263a41d2494d6269735b217c0e23e",
+   "size": 67311
+  },
+  "godot/assets/3d/characters/heroes/faceless_clerk_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ab0fc8bc512ed0fc644f99cd112f5cff",
+   "size": 179478
   },
   "godot/assets/3d/characters/heroes/father_amato.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3565,6 +3755,16 @@
    "md5": "d6acd6b9dd9bf279c4a92f8bd3e9dbf8",
    "size": 9254256
   },
+  "godot/assets/3d/characters/heroes/guitar_gal_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d3fca86d9c4ea151e39705cf2092555d",
+   "size": 92832
+  },
+  "godot/assets/3d/characters/heroes/guitar_gal_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "1cbd806236d05703ff50b8677d4ea2c0",
+   "size": 322663
+  },
   "godot/assets/3d/characters/heroes/hal.glb": {
    "at": "2026-10-19T16:13:07+00:00",
    "md5": "16eb7b656bb044838d7af3ff259055a2",
@@ -3594,6 +3794,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "257d4db6da92db586951b1f2ee9906e7",
    "size": 6559700
+  },
+  "godot/assets/3d/characters/heroes/hannes_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "bed3c6d16c62fa2a3d4c0aa453f70f36",
+   "size": 87323
+  },
+  "godot/assets/3d/characters/heroes/hannes_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "16434d221a495ce1932425d58c42541e",
+   "size": 268980
   },
   "godot/assets/3d/characters/heroes/hans.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3755,15 +3965,45 @@
    "md5": "f1ec75b50992b305d9ae3b11b1eb0dc6",
    "size": 6455944
   },
+  "godot/assets/3d/characters/heroes/hurstwood_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "9f13a3464965adeb61a68118e216e971",
+   "size": 66128
+  },
+  "godot/assets/3d/characters/heroes/hurstwood_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "23fbb707d978d0454ab21cbee035686b",
+   "size": 198844
+  },
   "godot/assets/3d/characters/heroes/imaginary_friend.glb": {
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "ae2748373cc526be2e52aea319154622",
    "size": 11318584
   },
+  "godot/assets/3d/characters/heroes/imaginary_friend_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "8f79cdd53dd27a4894e3a48ffb07364f",
+   "size": 91282
+  },
+  "godot/assets/3d/characters/heroes/imaginary_friend_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e1d977566634afaf83bd1e4fe4e8c6ab",
+   "size": 373021
+  },
   "godot/assets/3d/characters/heroes/inoculation_nurse.glb": {
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "8fd41994b674c762cb569f32328dd19e",
    "size": 6926952
+  },
+  "godot/assets/3d/characters/heroes/inoculation_nurse_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b52f8da704d9d54b4c8fdb5cf9b8d9b6",
+   "size": 67070
+  },
+  "godot/assets/3d/characters/heroes/inoculation_nurse_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e6d0f164837d58b960653740fed33cd1",
+   "size": 192393
   },
   "godot/assets/3d/characters/heroes/jack_parsons.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -4190,6 +4430,16 @@
    "md5": "ee5c661d183369e87c19c0136d488b7f",
    "size": 15799316
   },
+  "godot/assets/3d/characters/heroes/jo_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "74ac50d1c91398b3c1c49874891030a0",
+   "size": 87802
+  },
+  "godot/assets/3d/characters/heroes/jo_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c03d73c180cbe906ad806ecc29f66ac3",
+   "size": 255248
+  },
   "godot/assets/3d/characters/heroes/joan.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "fe5fcbbcf06ce05bba5e6b296bb7c624",
@@ -4420,6 +4670,16 @@
    "md5": "22dba751e3c950bf3f5f2f83af33ab77",
    "size": 10990712
   },
+  "godot/assets/3d/characters/heroes/jules_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "956de8084d5aaa2e3c8575f96e8b9066",
+   "size": 134364
+  },
+  "godot/assets/3d/characters/heroes/jules_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "97d0e9d656fb9c5b6cc4796f4ce568d8",
+   "size": 366660
+  },
   "godot/assets/3d/characters/heroes/june_okimoto.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "94ae346676c14053d80e98389fc7100d",
@@ -4489,6 +4749,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "e4eac34df4fb44eb7c6648c3526e77c1",
    "size": 5684596
+  },
+  "godot/assets/3d/characters/heroes/kathy_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "532b93b093544deaacce3774d0f54199",
+   "size": 71192
+  },
+  "godot/assets/3d/characters/heroes/kathy_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a53a58196a03795dde89ddb4701a13b2",
+   "size": 164764
   },
   "godot/assets/3d/characters/heroes/katrina.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -4674,6 +4944,16 @@
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "66e263d1a576d10af88c4a9ef8d2d6d7",
    "size": 5370116
+  },
+  "godot/assets/3d/characters/heroes/marcus_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "9004cf3e4ea3b3f4de042a57f7aa4174",
+   "size": 51277
+  },
+  "godot/assets/3d/characters/heroes/marcus_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "ccd371a3a711ca0038eaefb3f666791a",
+   "size": 184083
   },
   "godot/assets/3d/characters/heroes/margaret_coop.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -5020,6 +5300,16 @@
    "md5": "4f4b75ef3d593b7da398a8147c48cf0d",
    "size": 18457616
   },
+  "godot/assets/3d/characters/heroes/melody_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "121da3f397ef8386fe131541daf8c0f9",
+   "size": 99534
+  },
+  "godot/assets/3d/characters/heroes/melody_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "29078bf30c2e308f645dc124904e6da5",
+   "size": 169605
+  },
   "godot/assets/3d/characters/heroes/miriam.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "8158c2da5d811f76f4c29557ae556412",
@@ -5310,10 +5600,30 @@
    "md5": "f5e7e9aba202118e5084e6b0e766cb63",
    "size": 7051652
   },
+  "godot/assets/3d/characters/heroes/not_chuck_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fb2a17f4701aa525c4bbce95a8f2815e",
+   "size": 62803
+  },
+  "godot/assets/3d/characters/heroes/not_chuck_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "7336ce3f307d7b3c7d879dd8a2d151ed",
+   "size": 206956
+  },
   "godot/assets/3d/characters/heroes/old_man_kestrel.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "db93885539753c23d0ce32eeb6d6a08f",
    "size": 8298436
+  },
+  "godot/assets/3d/characters/heroes/old_man_kestrel_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "feeb24adb5d07995df4369f07a91bae4",
+   "size": 75843
+  },
+  "godot/assets/3d/characters/heroes/old_man_kestrel_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "6ff089c97d0466dc669f9f2be8b5f73b",
+   "size": 214028
   },
   "godot/assets/3d/characters/heroes/old_woman_pharmacy.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -5359,6 +5669,16 @@
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "f309c0b3e5979963612c902ae4daab64",
    "size": 9623436
+  },
+  "godot/assets/3d/characters/heroes/out_of_towner_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "65033b111ef87f55f05cc444c4323dc0",
+   "size": 67477
+  },
+  "godot/assets/3d/characters/heroes/out_of_towner_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0108c442e6e18003991436cbc7323498",
+   "size": 183951
   },
   "godot/assets/3d/characters/heroes/pastor_tim.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -6040,10 +6360,30 @@
    "md5": "4990bf47170564ae81c4221fd46aa832",
    "size": 19581292
   },
+  "godot/assets/3d/characters/heroes/star_gal_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "0a7f88308c668a5de7a570df075053cb",
+   "size": 97347
+  },
+  "godot/assets/3d/characters/heroes/star_gal_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "5ac54036992667b22f0002fc3eae39c1",
+   "size": 316400
+  },
   "godot/assets/3d/characters/heroes/steven_chau.glb": {
    "at": "2026-12-20T20:23:09+00:00",
    "md5": "c9b6d097a4307d9fff67b7266e5be342",
    "size": 9171256
+  },
+  "godot/assets/3d/characters/heroes/steven_chau_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "23a3148d3c52b8633c55ee151f4e2896",
+   "size": 69169
+  },
+  "godot/assets/3d/characters/heroes/steven_chau_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "c8eed783f9180191741ffb28d83c4e24",
+   "size": 228279
   },
   "godot/assets/3d/characters/heroes/tanya_horne.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -6185,10 +6525,30 @@
    "md5": "50318f6cd132b1b38eeeb02f96e02ad8",
    "size": 14359120
   },
+  "godot/assets/3d/characters/heroes/the_businesswoman_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e3d01c25976f85810ffc3611a543e453",
+   "size": 92763
+  },
+  "godot/assets/3d/characters/heroes/the_businesswoman_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "6e2f1c46cde9a011276de4a8f3910c23",
+   "size": 174362
+  },
   "godot/assets/3d/characters/heroes/the_core.glb": {
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "819f5ddc2a312a26a245f3764695f509",
    "size": 14241928
+  },
+  "godot/assets/3d/characters/heroes/the_core_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "4c21c3ea1796120d2376d32ce24397b0",
+   "size": 114648
+  },
+  "godot/assets/3d/characters/heroes/the_core_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b77b89ea866102f94939ffa9c4addacd",
+   "size": 214452
   },
   "godot/assets/3d/characters/heroes/the_critic.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -6239,6 +6599,16 @@
    "at": "2026-12-20T19:51:20+00:00",
    "md5": "4c2fc9113525e747049685804622f573",
    "size": 9500188
+  },
+  "godot/assets/3d/characters/heroes/the_drifter_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "a9186c209cd4cfb3e57bd84f6e80999e",
+   "size": 85932
+  },
+  "godot/assets/3d/characters/heroes/the_drifter_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "bb62dee341d0442503b4b2934264f508",
+   "size": 191668
   },
   "godot/assets/3d/characters/heroes/the_fool.glb": {
    "at": "2026-12-15T18:12:04+00:00",
@@ -6495,6 +6865,16 @@
    "md5": "cff2dc48442e19309eb9ab531f567809",
    "size": 9035132
   },
+  "godot/assets/3d/characters/heroes/tourista_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fff478562811e226d59fce8b63e6594b",
+   "size": 83889
+  },
+  "godot/assets/3d/characters/heroes/tourista_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "b5adf43452f2a72e9432b88bf5acf44a",
+   "size": 244988
+  },
   "godot/assets/3d/characters/heroes/tucker.glb": {
    "at": "2026-10-19T14:52:24+00:00",
    "md5": "b147d69e9d21a5b51e9e4b669cbd4dca",
@@ -6525,10 +6905,30 @@
    "md5": "b446472e5f81d348fc6ff8b5afd73f72",
    "size": 11182552
   },
+  "godot/assets/3d/characters/heroes/uncle_nick_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "453f7367bf0095bb8bdc79449edc0218",
+   "size": 65938
+  },
+  "godot/assets/3d/characters/heroes/uncle_nick_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "d46789bd56509748f7247da4b0a83282",
+   "size": 132585
+  },
   "godot/assets/3d/characters/heroes/verse.glb": {
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "5cf9c6f078ab30c9ccac4b6fb230cf1e",
    "size": 17529832
+  },
+  "godot/assets/3d/characters/heroes/verse_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e4fc81c0ceb7177d2d52252464eebbfa",
+   "size": 152573
+  },
+  "godot/assets/3d/characters/heroes/verse_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "e202886fe534d41a38acdcbeb4682f89",
+   "size": 322355
   },
   "godot/assets/3d/characters/heroes/vince_kane.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -6674,6 +7074,16 @@
    "at": "2026-12-20T21:56:53+00:00",
    "md5": "d3aade8191473bcf9b8e21b64ddf2a25",
    "size": 8104940
+  },
+  "godot/assets/3d/characters/heroes/workshop_girl_Image_1.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "205ac22146c31c5cf50b6ee8ccbadbf3",
+   "size": 71553
+  },
+  "godot/assets/3d/characters/heroes/workshop_girl_Image_2.jpg": {
+   "at": "2026-12-20T22:11:37+00:00",
+   "md5": "fbab58a9444b0160c80a13a251e70a7b",
+   "size": 268156
   },
   "godot/assets/3d/characters/heroes/wren.glb": {
    "at": "2026-10-27T04:00:26+00:00",
@@ -87350,6 +87760,11 @@
    "md5": "ca7ff5e8dab6e66fa3f478b94ec6b60a",
    "size": 6632808
   },
+  "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_lowpoly_0.png": {
+   "at": "2026-12-20T22:11:42+00:00",
+   "md5": "29c3d6e95d7edaa23dcbb4bde089317c",
+   "size": 4840445
+  },
   "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_side_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T17:11:57+00:00",
    "md5": "0febe512578085d2975fa9dc942c9666",
@@ -93184,6 +93599,41 @@
    "at": "2026-10-14T02:49:56+00:00",
    "md5": "b2e658c6229d38203295c5b23ded30ee",
    "size": 2484200
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/foxhole_bar_flyer_aug22_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:11:48+00:00",
+   "md5": "d1cb27db1096e7878208dd107c381d5e",
+   "size": 3908566
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_aug22/front.png": {
+   "at": "2026-12-20T22:11:48+00:00",
+   "md5": "d1cb27db1096e7878208dd107c381d5e",
+   "size": 3908566
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/foxhole_bar_flyer_dj_saturdays_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:11:54+00:00",
+   "md5": "415ce77157bd464d1ccb7d3a3bdea7ff",
+   "size": 4120607
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_dj_saturdays/front.png": {
+   "at": "2026-12-20T22:11:54+00:00",
+   "md5": "415ce77157bd464d1ccb7d3a3bdea7ff",
+   "size": 4120607
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "1b671493f957f4b9c66e8af68d658354",
+   "size": 3891655
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/foxhole_bar_flyer_open_mic_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "dfc3b2cd8d5502de35af5437fad6cd6c",
+   "size": 4099364
+  },
+  "godot/assets/concept/meshy/foxhole_bar_flyer_open_mic/front.png": {
+   "at": "2026-12-20T22:12:00+00:00",
+   "md5": "1b671493f957f4b9c66e8af68d658354",
+   "size": 3891655
   },
   "godot/assets/concept/meshy/foxhole_dressing_room_dr_sign/foxhole_dressing_room_dr_sign_front_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-14T02:50:03+00:00",
@@ -101874,6 +102324,96 @@
    "at": "2026-12-20T22:07:37+00:00",
    "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
    "size": 3364219
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_00/front.png": {
+   "at": "2026-12-20T22:12:06+00:00",
+   "md5": "952f777cd789db8b823fb4ca30c5b9e4",
+   "size": 2614224
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_00/ramos_kitchen_school_photo_00_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:06+00:00",
+   "md5": "952f777cd789db8b823fb4ca30c5b9e4",
+   "size": 2614224
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_01/front.png": {
+   "at": "2026-12-20T22:12:12+00:00",
+   "md5": "54369a05cbacc2d1915de32191de0dfc",
+   "size": 2528059
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_01/ramos_kitchen_school_photo_01_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:12+00:00",
+   "md5": "54369a05cbacc2d1915de32191de0dfc",
+   "size": 2528059
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_02/front.png": {
+   "at": "2026-12-20T22:12:18+00:00",
+   "md5": "4af9e02c29133e7839ad529c0bcc57d5",
+   "size": 3173060
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_02/ramos_kitchen_school_photo_02_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:18+00:00",
+   "md5": "4af9e02c29133e7839ad529c0bcc57d5",
+   "size": 3173060
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/front.png": {
+   "at": "2026-12-20T22:12:24+00:00",
+   "md5": "3a81af52bca9229a77af566892272213",
+   "size": 2840534
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_03/ramos_kitchen_school_photo_03_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:24+00:00",
+   "md5": "3a81af52bca9229a77af566892272213",
+   "size": 2840534
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/front.png": {
+   "at": "2026-12-20T22:12:30+00:00",
+   "md5": "dbb3169e82c85ad2302c1a779ad13b11",
+   "size": 2841321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_04/ramos_kitchen_school_photo_04_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:30+00:00",
+   "md5": "dbb3169e82c85ad2302c1a779ad13b11",
+   "size": 2841321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/front.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "145449d3efd11aee6285d69cfb7837ab",
+   "size": 2862890
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "145449d3efd11aee6285d69cfb7837ab",
+   "size": 2862890
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_05/ramos_kitchen_school_photo_05_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:37+00:00",
+   "md5": "f7d89a102accc0469fbfa64a132365ca",
+   "size": 2846121
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/front.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "068badb8e943e631381d0d2c5528161b",
+   "size": 2838980
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "068badb8e943e631381d0d2c5528161b",
+   "size": 2838980
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_06/ramos_kitchen_school_photo_06_front_openai_gpt-image-2.5-sunburst_02.png": {
+   "at": "2026-12-20T22:12:42+00:00",
+   "md5": "20f30c0221f88e790cff82484e0dec58",
+   "size": 2888354
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/front.png": {
+   "at": "2026-12-20T22:12:48+00:00",
+   "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
+   "size": 2768321
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_08/ramos_kitchen_school_photo_08_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:48+00:00",
+   "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
+   "size": 2768321
   },
   "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/front.png": {
    "at": "2026-12-20T22:07:42+00:00",
