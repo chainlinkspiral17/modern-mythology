@@ -39868,5 +39868,226 @@
       "godot/assets/concept/meshy/scumm_machine/scumm_machine_side_openai_gpt-image-2.5-sunburst_02.png",
       "godot/assets/concept/meshy/scumm_machine/scumm_machine_back_openai_gpt-image-2.5-sunburst_02.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:03:34+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_photo_sam_six",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the family-room photo: Sam at six like this: The photographs are of Sam, at various ages, from one through fourteen. Her hair is on one side of her head in the way it always is when she wakes \u2014 the small tilt that has been the same since she was three. Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed family snapshot, seen flat and straight-on, filling the frame edge to edge, the print itself and nothing around it: a six-year-old girl with brown hair to her chin, tilted to one side as if she slept on it, grinning with a front tooth missing, on a suburban driveway beside a small bicycle with training wheels, squinting into morning sun. A 2014 phone photo, a ranch house and a lawn sprinkler behind her.\nSIZE: the real object is 28 cm wide by 20 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the family-room photo: Sam at six, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/miller_kitchen_photo_sam_six_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:03:47+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_photo_sam_ten",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the family-room photo: Sam at ten like this: The photographs are of Sam, at various ages, from one through fourteen. Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed family snapshot, seen flat and straight-on, filling the frame edge to edge, the print itself and nothing around it: a ten-year-old girl with brown hair in a ponytail holding up a small sunfish on a line at the end of a wooden dock, a wide Texas lake behind her in flat summer light, an adult's arm in a plaid sleeve just in frame steadying the rod. Mid-2010s phone photo, slightly overexposed water.\nSIZE: the real object is 28 cm wide by 20 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the family-room photo: Sam at ten, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/miller_kitchen_photo_sam_ten_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:04:01+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_photo_sam_fourteen",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the family-room photo: Sam at fourteen like this: The photographs are of Sam, at various ages, from one through fourteen. Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed family snapshot, seen flat and straight-on, filling the frame edge to edge, the print itself and nothing around it: a fourteen-year-old girl with brown hair to her shoulders in a white dress and a paper mortarboard, holding a rolled middle-school promotion certificate in a school gymnasium, half-smiling, embarrassed, folding chairs and a banner out of focus behind her. Phone photo from 2022, indoor light.\nSIZE: the real object is 28 cm wide by 20 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the family-room photo: Sam at fourteen, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/miller_kitchen_photo_sam_fourteen_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:04:14+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_hall_photo_family",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: the three of them like this: Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Chief Dale Miller \u2014 Police Chief of Harmony Creek, thirteen years in the role, former marine, father of one Additional direction: A framed studio family portrait from about 2016, seen flat and straight-on, filling the frame edge to edge: a mottled blue studio backdrop, a barrel-chested man in his early forties with close-cropped hair in a pressed plaid shirt, a woman in her thirties with brown hair in a clip and a cardigan, and between them their eight-year-old daughter with brown hair to her shoulders, all three in the stiff smile of a department-store sitting. Soft even studio light, the matte finish of a store print.\nSIZE: the real object is 28 cm wide by 34 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: the three of them, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/miller_kitchen_hall_photo_family_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:04:27+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_hall_photo_chief",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: the Chief's department portrait like this: Chief Dale Miller \u2014 Police Chief of Harmony Creek, thirteen years in the role, former marine, father of one Additional direction: A framed official police department portrait, seen flat and straight-on, filling the frame edge to edge: a barrel-chested man in his late thirties with close-cropped hair in a dark navy dress uniform with a chief's badge and collar stars, shoulders square, unsmiling, in front of a United States flag and a Texas flag. Flat official portrait lighting, the look of a municipal photo taken the year he was sworn in.\nSIZE: the real object is 28 cm wide by 34 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: the Chief's department portrait, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/miller_kitchen_hall_photo_chief_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:04:38+00:00",
+    "stage": "image",
+    "slug": "miller_kitchen_hall_photo_sam_school",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: Sam's school portrait like this: Eighteen. Brown hair to her shoulders. The Kwik Stop pinks-and-blues uniform polo, untucked. Her name tag, plastic, reads SAM in marker because the corporate label-maker has been broken since 2019. Additional direction: A framed high-school yearbook portrait, seen flat and straight-on, filling the frame edge to edge: a seventeen-year-old girl with brown hair to her shoulders in a plain dark top, head tilted slightly, a guarded half-smile, against a grey-blue mottled school-photo backdrop. Flat school-portrait lighting, the faint sheen of a lab print.\nSIZE: the real object is 28 cm wide by 34 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: Sam's school portrait, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/miller_kitchen_hall_photo_sam_school_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:04:52+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_guadalupe",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "2:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Our Lady of Guadalupe in Graciela's kitchen like this: Down the hall, Graciela Ramos \u2014 Diego's grandmother, seventy-one years old, a person who has survived four hurricanes and two husbands and a son who made choices she still has not found words for \u2014 is sitting on the edge of her bed in the dark, holding a rosary she is not praying with. Additional direction: A devotional print of Our Lady of Guadalupe in the traditional composition, seen flat and straight-on, filling the frame edge to edge: the Virgin standing in a rose-pink gown and a blue-green mantle scattered with gold stars, hands joined, head bowed to her right, a golden mandorla of rays around her, a dark crescent moon under her feet held up by a small angel, roses at the border. A mid-century offset lithograph, colours softened and a little yellowed, a water mark at one corner.\nSIZE: the real object is 38 cm wide by 54 cm tall \u2014 a portrait picture, aspect 2:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Our Lady of Guadalupe in Graciela's kitchen, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_guadalupe/ramos_kitchen_guadalupe_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:05:04+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_sacred_heart",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Sacred Heart in Graciela's kitchen like this: Down the hall, Graciela Ramos \u2014 Diego's grandmother, seventy-one years old, a person who has survived four hurricanes and two husbands and a son who made choices she still has not found words for \u2014 is sitting on the edge of her bed in the dark, holding a rosary she is not praying with. Additional direction: A devotional print of the Sacred Heart of Jesus in the traditional composition, seen flat and straight-on, filling the frame edge to edge: Christ half-length in a white tunic and red mantle, one hand raised in blessing, the other pointing to a burning heart ringed with thorns on his chest, a soft halo, a plain warm-brown ground. An old chromolithograph, faded toward ochre, fine cracks in the varnish.\nSIZE: the real object is 29 cm wide by 39 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Sacred Heart in Graciela's kitchen, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/ramos_kitchen_sacred_heart_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:05:18+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_wedding_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the wedding photograph in Graciela's kitchen like this: Down the hall, Graciela Ramos \u2014 Diego's grandmother, seventy-one years old, a person who has survived four hurricanes and two husbands and a son who made choices she still has not found words for \u2014 is sitting on the edge of her bed in the dark, holding a rosary she is not praying with. Additional direction: A studio wedding portrait from the mid-1970s, seen flat and straight-on, filling the frame edge to edge, printed in warm sepia: a small upright young bride of about twenty in a high-necked lace dress and a long veil, a bouquet of white roses, beside a young groom in a dark suit with wide lapels and a carnation, both looking just past the camera, a painted studio backdrop of a balustrade. Soft studio light, the oval vignette of a Gulf Coast portrait studio of the time.\nSIZE: the real object is 27 cm wide by 35 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the wedding photograph in Graciela's kitchen, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/ramos_kitchen_wedding_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:05:31+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_hutch_photo",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the photo on top of the hutch in Graciela's kitchen like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A small framed baby portrait from 2007, seen flat and straight-on, filling the frame edge to edge: a baby boy of a few months with a head of black curls propped on a white blanket in a department-store photo studio, wide dark eyes, a soft blue backdrop. A lab print, slightly faded.\nSIZE: the real object is 15 cm wide by 19 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the photo on top of the hutch in Graciela's kitchen, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/ramos_kitchen_hutch_photo_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:05:43+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_hall_photo_communion",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: a first communion like this: Down the hall, Graciela Ramos \u2014 Diego's grandmother, seventy-one years old, a person who has survived four hurricanes and two husbands and a son who made choices she still has not found words for \u2014 is sitting on the edge of her bed in the dark, holding a rosary she is not praying with. Additional direction: A framed first-communion portrait from the early 1980s, seen flat and straight-on, filling the frame edge to edge: a solemn seven-year-old boy with combed black hair in a white shirt and a white ribbon armband, holding a candle and a small missal, in front of a parish-hall curtain. A colour studio print gone slightly magenta with age.\nSIZE: the real object is 24 cm wide by 32 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: a first communion, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/ramos_kitchen_hall_photo_communion_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:05:57+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_hall_photo_beach",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: the beach like this: Down the hall, Graciela Ramos \u2014 Diego's grandmother, seventy-one years old, a person who has survived four hurricanes and two husbands and a son who made choices she still has not found words for \u2014 is sitting on the edge of her bed in the dark, holding a rosary she is not praying with. Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A framed family snapshot from about 2010, seen flat and straight-on, filling the frame edge to edge: a small upright woman in her fifties in a sun hat and a flowered blouse standing in the shallows of a flat brown Gulf beach, holding the hand of a three-year-old boy with black curls in swim trunks, both squinting, a pier far behind them. A drugstore print, the colours a little washed out.\nSIZE: the real object is 24 cm wide by 32 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: the beach, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/ramos_kitchen_hall_photo_beach_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:06:11+00:00",
+    "stage": "image",
+    "slug": "ramos_kitchen_hall_photo_drumline",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the hall photo: Diego in his band uniform like this: Nineteen. Black curls. A small scar on his left forearm from a snare-rim catch. Additional direction: A framed high-school marching band portrait from about 2023, seen flat and straight-on, filling the frame edge to edge: a sixteen-year-old boy with black curls in a navy-and-gold band uniform with the shako under one arm and a pair of drumsticks in his other hand, a snare drum on its carrier at his feet, standing on a football field's sideline, trying not to smile. A school photographer's outdoor portrait, afternoon light.\nSIZE: the real object is 24 cm wide by 32 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the hall photo: Diego in his band uniform, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/ramos_kitchen_hall_photo_drumline_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
