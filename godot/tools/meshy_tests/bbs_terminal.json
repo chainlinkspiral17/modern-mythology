@@ -1,0 +1,106 @@
+{
+ "at": "2026-12-20T19:43:32+00:00",
+ "slug": "bbs_terminal",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a294fa-391c-77f8-a9db-4f485d1318c8",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": "high",
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a294fa-391c-77f8-a9db-4f485d1318c8",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "yellowed beige plastic, dark glass CRT with glowing green text, grey coiled cable, red LED",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797795761310,
+  "progress": 100,
+  "started_at": 1797795761322,
+  "finished_at": 1797795804505,
+  "expires_at": 1798055004505,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a294fa-391c-77f8-a9db-4f485d1318c8/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a294fa-391c-77f8-a9db-4f485d1318c8/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a294fa-391c-77f8-a9db-4f485d1318c8/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a294fa-391c-77f8-a9db-4f485d1318c8/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 40,
+  "low_poly": {
+   "id": "b34a0e5b-10f0-5a74-907d-2b5840f1ad1b",
+   "status": "SUCCEEDED",
+   "model_urls": {
+    "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/b34a0e5b-10f0-5a74-907d-2b5840f1ad1b/output/model.glb"
+   },
+   "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/b34a0e5b-10f0-5a74-907d-2b5840f1ad1b/output/preview.png",
+   "task_error": null
+  }
+ },
+ "new_raw": {
+  "size_kb": 4456.5,
+  "tris": 10000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.9022,
+   1.1675,
+   1.3457
+  ]
+ },
+ "installed": {
+  "size_kb": 636.9,
+  "tris": 10000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.9022,
+   1.1675,
+   1.3457
+  ],
+  "path": "godot/assets/3d/props/bbs_terminal.glb"
+ },
+ "low_poly": {
+  "size_kb": 6477.4,
+  "tris": 36184,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "normalTexture"
+  ],
+  "bounds_m": [
+   1.9028,
+   1.1652,
+   1.345
+  ],
+  "path": "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_lowpoly.glb"
+ }
+}

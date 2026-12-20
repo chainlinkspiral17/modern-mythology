@@ -38224,5 +38224,61 @@
     "outputs": [
       "godot/assets/concept/meshy/nick_house_drawings_machines_5/nick_house_drawings_machines_5_front_openai_gpt-image-2.5-sunburst_02.png"
     ]
+  },
+  {
+    "at": "2026-12-20T19:43:34+00:00",
+    "stage": "mesh",
+    "slug": "bbs_terminal",
+    "kind": "prop",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a294fa-391c-77f8-a9db-4f485d1318c8",
+    "inputs": [
+      "godot/assets/concept/meshy/bbs_terminal/front.png",
+      "godot/assets/concept/meshy/bbs_terminal/side.png",
+      "godot/assets/concept/meshy/bbs_terminal/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": false,
+      "texture_resolution": "2k",
+      "model_type": "smart-topology",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": null,
+      "ai_model": "meshy-7.5",
+      "low_poly": "high",
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/props/bbs_terminal.glb",
+    "file_size_kb": 4456.5
+  },
+  {
+    "at": "2026-12-20T19:45:16+00:00",
+    "stage": "mesh",
+    "slug": "jo",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a294fb-2cd2-7643-823e-6ceace75adfe",
+    "inputs": [
+      "godot/assets/concept/meshy/jo/front.png",
+      "godot/assets/concept/meshy/jo/side.png",
+      "godot/assets/concept/meshy/jo/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jo.glb",
+    "file_size_kb": 95799.9
   }
 ]
