@@ -8,6 +8,8 @@ Every picture here is CC0 / public domain unless a line says otherwise.
 - `bark`: Bark014 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Bark014
 - `brick` #2: Bricks097 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Bricks097
 - `brick`: Bricks042 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Bricks042
+- `cardboard` #2: Cardboard001 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Cardboard001
+- `cardboard`: Cardboard003 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Cardboard003
 - `carpet` #2: Carpet001 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Carpet001
 - `carpet`: Carpet016 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Carpet016
 - `concrete` #2: Concrete046 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Concrete046
@@ -38,7 +40,10 @@ Every picture here is CC0 / public domain unless a line says otherwise.
 - `sand`: Ground097 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Ground097
 - `siding` #2: WoodSiding013 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=WoodSiding013
 - `siding`: WoodSiding011 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=WoodSiding011
+- `stone` #2: Tiles143 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Tiles143
+- `stone`: Tiles139 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Tiles139
 - `tile`: Tiles107 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Tiles107
+- `vinyl`: Terrazzo005 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Terrazzo005
 - `wood_floor` #2: WoodFloor007 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=WoodFloor007
 - `wood_floor`: WoodFloor051 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=WoodFloor051
 - `wood` #2: Wood066 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Wood066

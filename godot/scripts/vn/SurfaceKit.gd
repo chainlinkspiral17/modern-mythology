@@ -104,6 +104,8 @@ const CLASS_COLORS: Dictionary = {
 	"corrugated": Color(0.30, 0.70, 0.70), "roof": Color(0.60, 0.10, 0.35),
 	"metal": Color(0.20, 0.55, 0.95), "siding": Color(0.95, 0.95, 0.20),
 	"plaster": Color(1.0, 1.0, 1.0),
+	"stone": Color(0.75, 0.60, 0.45), "vinyl": Color(0.45, 0.95, 0.75),
+	"cardboard": Color(0.15, 0.55, 0.55),
 }
 const BARE_COLOR := Color(0.45, 0.45, 0.45)
 const SKIP_COLOR := Color(0.08, 0.08, 0.08)
@@ -196,18 +198,23 @@ static func _paint_classes(root: Node, bit: int = -1) -> int:
 ## also leaves its seams joined as "<prefix>_Stock", a vinyl/tile grid floor
 ## "<prefix>_SeamX/Y" instead. So a slab with a _Stock sibling is boards
 ## (wood_floor); without one it keeps what its name picks (concrete).
+## (pass 810) and a GRID floor (vinyl, VCT: seams "<prefix>_SeamX_*") is vinyl.
+## Returns slab name -> the class its seams say.
 static func _board_slabs(root: Node) -> Dictionary:
 	var names: Dictionary = {}
+	for n: Node in root.find_children("*_SeamX*", "MeshInstance3D", true, false):
+		var nm: String = String(n.name)
+		names[nm.substr(0, nm.find("_SeamX")) + "_Slab"] = "vinyl"
 	for n: Node in root.find_children("*_Stock", "MeshInstance3D", true, false):
 		var nm: String = String(n.name)
-		names[nm.substr(0, nm.length() - 6) + "_Slab"] = true
+		names[nm.substr(0, nm.length() - 6) + "_Slab"] = "wood_floor"
 	return names
 
 
 static func _class_of(mi: MeshInstance3D, root: Node, boards: Dictionary) -> String:
 	var nm: String = String(mi.name)
 	if boards.has(nm):
-		var cls: String = "wood_floor"
+		var cls: String = String(boards[nm])
 		var remap: Dictionary = _rooms.get(String(root.name), {}) as Dictionary
 		if remap.has(cls):
 			cls = _remapped(cls, remap[cls], _words(nm))

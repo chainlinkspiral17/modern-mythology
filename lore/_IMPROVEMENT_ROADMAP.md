@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 810: three new surfaces — stone, vinyl, cardboard (surface kit draft 13).**
+- The user: "Hold here, keep expanding the surface textures. Or suggest other
+  visual improvements." Strengths held at pass 807's.
+- **stone** (cut limestone: Tiles139, Tiles143 — ashlar blocks): the parts
+  the builders colour COL_LIMESTONE that pass 799 had put under concrete —
+  the courthouse belts, cornices and bases, the hospital belts, the casino,
+  the church base, the North and old churches, Lovers' chapel, the
+  mausoleum, the Judgement tombs and their crosses. Ordered before concrete.
+- **vinyl** (VCT: Terrazzo005, a fine speckle at contrast 0.08): every
+  make_floor GRID slab (a `<prefix>_SeamX_*` sibling — the board rule's
+  twin), and the room remaps that had forced the Kwik Stop's, the Miller
+  kitchen's and the diner's floors to concrete. The Kwik Stop A/B: a quiet
+  speckle where a concrete grain was.
+- **cardboard** (Cardboard003 plain, Cardboard001 corrugated): an EXPLICIT
+  list, not "box" — the word box first caught box fans, news boxes, a fire
+  safe, neon boxes, score boxes and the lens, drives and scripts INSIDE the
+  bungalow's moving boxes. Now: cereal, egg cartons, the shelf / stockroom /
+  closet / spare / moving / U-Haul / bankers / donut / cake / taffy boxes,
+  the comic long boxes; contents vetoed. 37 part kinds across 17 sets.
+- `SurfaceKit._board_slabs` returns slab → class (board or grid). 195 names
+  pinned. CLASS_COLORS has the three (cardboard deep teal: an orange one
+  read as wood_floor in the coverage sheet).
+- OTHER VISUAL IMPROVEMENTS, offered to the user (bigger levers than more
+  textures now): (1) baked contact AO in the builders' vertex colours —
+  corners, joins and furniture feet have no darkening, the main source of
+  "flat"; (2) bevels on make_box, so edges catch a highlight the painter
+  turns into a stroke; (3) CC0 HDRI skies (Poly Haven) per mood instead of
+  gradients + block clouds; (4) painted/photo horizon strips for the Far_*
+  bands; (5) card trees with CC0 leaf atlases for the lollipop trees.
+  (1)+(2) together are the recommended next program.
+- NEXT for the kit: re-measure visibility with the three new classes;
+  a third photograph for ground / asphalt / foliage / concrete.
+
 **2026-12-20 · pass 807: what survives the painter, per class (surface kit draft 12).**
 - The user: "Continue". Draft 12 turns from coverage to LOOK. Without the
   Deck's eyes, measure it: how much grain each class adds to the FINISHED
