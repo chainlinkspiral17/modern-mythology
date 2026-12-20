@@ -28,7 +28,7 @@
       "t": "interlude"
     },
     {
-      "text": "[mood:day_bright]Tem drove down at three.",
+      "text": "[view:cabin_road][mood:day_bright]Tem drove down at three.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/005.mp3"
     },
@@ -48,7 +48,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/008.mp3"
     },
     {
-      "text": "She arrived at the Daily Grind at four-eighteen.",
+      "text": "[view:daily_grind_interior_table]She arrived at the Daily Grind at four-eighteen.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/009.mp3"
     },

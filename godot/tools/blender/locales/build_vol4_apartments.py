@@ -80,9 +80,11 @@ def build_influx():
     make_box("Influx_Bathroom_Door_Ajar", (6.0, 5.3, 1.02), (0.84, 0.04, 2.04), (0.80, 0.78, 0.72, 1.0))
     # outside the window: the lot under sodium lamps, the gate, the next building
     make_box("Complex_Lot", (3.0, 18.0, -2.8), (30.0, 22.0, 0.04), (0.20, 0.20, 0.22, 1.0))
+    # (pass 800) stalls 3.2 m on centre, each car in the middle of its own
+    # (were 2.8 with two cars 1.0 m apart)
     for k in range(6):
-        make_box(f"Complex_Lot_Stripe_{k}", (-4.0 + k * 2.8, 12.0, -2.77), (0.10, 4.6, 0.01), (0.86, 0.86, 0.82, 1.0))
-    for k, (cx, col) in enumerate(((-2.0, (0.50, 0.50, 0.54, 1.0)), (3.6, (0.24, 0.30, 0.44, 1.0)), (6.4, (0.66, 0.62, 0.56, 1.0)))):
+        make_box(f"Complex_Lot_Stripe_{k}", (-4.0 + k * 3.2, 12.0, -2.77), (0.10, 4.6, 0.01), (0.86, 0.86, 0.82, 1.0))
+    for k, (cx, col) in enumerate(((-2.4, (0.50, 0.50, 0.54, 1.0)), (4.0, (0.24, 0.30, 0.44, 1.0)), (7.2, (0.66, 0.62, 0.56, 1.0)))):
         make_box(f"Complex_Car_{k}", (cx, 12.0, -2.2), (1.8, 4.4, 1.1), col)
     for k in range(3):
         make_cyl(f"Complex_Lamp_{k}_Pole", (-6.0 + k * 9.0, 16.0, 0.6), 0.08, 6.8, (0.30, 0.30, 0.30, 1.0), segments=8)

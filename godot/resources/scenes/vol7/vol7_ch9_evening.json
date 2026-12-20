@@ -356,11 +356,11 @@
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pull_in 0.35 @22%]Lena's window was lit when they pulled up. Kai texted: \"We're outside.\" Tem replied: \"Come up.\" The crow stayed in the truck.",
+      "text": "[shot:insert window][sfx:vn_pull_in 0.35 @22%]Lena's window was lit when they pulled up. Kai texted: \"We're outside.\" Tem replied: \"Come up.\" The crow stayed in the truck.",
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_stairs 0.4]They went up the stairs.",
+      "text": "[view:lena_apartment_night_ch10][sfx:vn_stairs 0.4]They went up the stairs.",
       "t": "narrate"
     },
     {

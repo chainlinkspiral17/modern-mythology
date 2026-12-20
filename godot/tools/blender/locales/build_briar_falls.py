@@ -78,8 +78,10 @@ def build_ground():
               (2.6, 4.9, 1.8, 1.0), (-2.4, 0.6, 1.2, 0.7)]
     for i, (mx, my, mw, md) in enumerate(mosses):
         make_box(f"Lot_Moss_{i}", (mx, my, 0.055), (mw, md, 0.008), COL_MOSS)
-    for i in range(5):
-        make_box(f"Stripe_{i}", (-7.0 + i * 2.4, 5.1, 0.055), (0.10, 1.8, 0.012), COL_STRIPE)
+    # (pass 800) stalls 3.0 m, centred on the minivan's (x -3.2; were 2.4 and
+    # the van filled its stall line to line)
+    for i in range(4):
+        make_box(f"Stripe_{i}", (-7.7 + i * 3.0, 5.1, 0.055), (0.10, 1.8, 0.012), COL_STRIPE)
     make_box("Curb_N", (-2.0, 6.05, 0.08), (12.0, 0.22, 0.16), COL_CURB)
     # Dirt path: trailhead climbing NE in three bends
     make_box("Path_0", (6.5, 9.8, 0.03), (1.1, 2.6, 0.05), COL_PATH)

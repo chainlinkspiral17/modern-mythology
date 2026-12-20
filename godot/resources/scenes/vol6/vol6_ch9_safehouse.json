@@ -511,7 +511,7 @@
     },
     {
       "t": "narrate",
-      "text": "The notebook stays on the shelf.",
+      "text": "[shot:insert notebook]The notebook stays on the shelf.",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/086.mp3"
     },
     {
@@ -667,7 +667,7 @@
     },
     {
       "t": "narrate",
-      "text": "He closes the notebook.",
+      "text": "[shot:insert notebook]He closes the notebook.",
       "voice": "assets/audio/voice/vol6_ch9_safehouse/117.mp3"
     },
     {

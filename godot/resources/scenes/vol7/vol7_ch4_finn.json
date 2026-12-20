@@ -192,7 +192,7 @@
       "voice": "assets/audio/voice/vol7_ch4_finn/030.mp3"
     },
     {
-      "text": "He turned the cup half a turn in his hands.",
+      "text": "[shot:insert cup]He turned the cup half a turn in his hands.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/031.mp3"
     },
@@ -771,7 +771,7 @@
       "t": "hide"
     },
     {
-      "text": "[sfx:vn_car_door 0.45 @82%]The crow flew off the dashboard as he opened the truck door, made one slow circle of the clearing, and landed on his right shoulder. He got into the truck. The crow stayed on his shoulder.",
+      "text": "[shot:insert crow][sfx:vn_car_door 0.45 @82%]The crow flew off the dashboard as he opened the truck door, made one slow circle of the clearing, and landed on his right shoulder. He got into the truck. The crow stayed on his shoulder.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch4_finn/126.mp3"
     },

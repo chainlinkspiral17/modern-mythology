@@ -60,7 +60,7 @@
   },
   {
    "t": "narrate",
-   "text": "Faust exits the office, emerges into the drugstore proper, looks out at the slow medicated trickle of society.",
+   "text": "[view:pharmacy_floor]Faust exits the office, emerges into the drugstore proper, looks out at the slow medicated trickle of society.",
    "voice": "assets/audio/voice/vol1_ch2_pharmacy_mirror/007.mp3"
   },
   {

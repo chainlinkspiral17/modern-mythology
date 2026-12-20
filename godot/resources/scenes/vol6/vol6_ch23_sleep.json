@@ -316,7 +316,7 @@
     },
     {
       "t": "narrate",
-      "text": "He gets in bed.",
+      "text": "[shot:insert bed]He gets in bed.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/052.mp3"
     },
     {

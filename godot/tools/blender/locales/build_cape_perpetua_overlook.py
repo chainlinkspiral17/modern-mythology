@@ -122,16 +122,19 @@ def build_headland_trees_2026_10():
 def build_lot():
     make_box("Lot_Gravel", (0.0, -6.0, -0.01), (12.0, 8.0, 0.04), GRAVEL)
     # the foundation maintenance truck, Vestergaard plaque on the tailgate
-    make_box("Foundation_Truck_Body", (-2.6, -6.0, 0.62), (1.9, 4.6, 0.65), (0.88, 0.88, 0.86, 1.0))
-    make_box("Foundation_Truck_Cab", (-2.6, -4.9, 1.22), (1.75, 1.6, 0.55), (0.82, 0.82, 0.80, 1.0))
-    make_box("Foundation_Truck_Tailgate", (-2.6, -8.33, 0.83), (1.80, 0.06, 0.55), (0.86, 0.86, 0.84, 1.0))
-    make_box("Vestergaard_Plaque", (-2.6, -8.367, 0.83), (0.42, 0.008, 0.16), (0.62, 0.52, 0.30, 1.0))
-    for wi, (wx, wy) in enumerate(((-3.575, -7.4), (-1.625, -7.4), (-3.575, -4.6), (-1.625, -4.6))):
+    # (pass 800) the three stand 3.1 m on centre (were 2.6: 0.8 m between
+    # them, door to door — the user, 2026-12-20: "Parking spaces too tight")
+    TX, SX = -3.1, 3.1
+    make_box("Foundation_Truck_Body", (TX, -6.0, 0.62), (1.9, 4.6, 0.65), (0.88, 0.88, 0.86, 1.0))
+    make_box("Foundation_Truck_Cab", (TX, -4.9, 1.22), (1.75, 1.6, 0.55), (0.82, 0.82, 0.80, 1.0))
+    make_box("Foundation_Truck_Tailgate", (TX, -8.33, 0.83), (1.80, 0.06, 0.55), (0.86, 0.86, 0.84, 1.0))
+    make_box("Vestergaard_Plaque", (TX, -8.367, 0.83), (0.42, 0.008, 0.16), (0.62, 0.52, 0.30, 1.0))
+    for wi, (wx, wy) in enumerate(((TX - 0.975, -7.4), (TX + 0.975, -7.4), (TX - 0.975, -4.6), (TX + 0.975, -4.6))):
         make_cyl(f"Foundation_Truck_Wheel_{wi}", (wx, wy, 0.33), 0.33, 0.25, (0.14, 0.14, 0.15, 1.0), axis="X", segments=10)
     # the older Subaru he did not recognize
-    make_box("Old_Subaru_Body", (2.6, -6.0, 0.62), (1.8, 4.4, 0.62), (0.48, 0.50, 0.46, 1.0))
-    make_box("Old_Subaru_Cabin", (2.6, -5.9, 1.18), (1.7, 2.6, 0.50), (0.42, 0.44, 0.40, 1.0))   # on the body (2026-09-24: 2 cm over it)
-    for wi, (wx, wy) in enumerate(((1.675, -7.3), (3.525, -7.3), (1.675, -4.7), (3.525, -4.7))):
+    make_box("Old_Subaru_Body", (SX, -6.0, 0.62), (1.8, 4.4, 0.62), (0.48, 0.50, 0.46, 1.0))
+    make_box("Old_Subaru_Cabin", (SX, -5.9, 1.18), (1.7, 2.6, 0.50), (0.42, 0.44, 0.40, 1.0))   # on the body (2026-09-24: 2 cm over it)
+    for wi, (wx, wy) in enumerate(((SX - 0.925, -7.3), (SX + 0.925, -7.3), (SX - 0.925, -4.7), (SX + 0.925, -4.7))):
         make_cyl(f"Old_Subaru_Wheel_{wi}", (wx, wy, 0.32), 0.32, 0.25, (0.14, 0.14, 0.15, 1.0), axis="X", segments=10)
     # (pass 472) HIS OWN TRUCK. "He pulled into the lot at Cape Perpetua at
     # eight-eighteen. Two other vehicles — a foundation maintenance truck ...

@@ -599,10 +599,17 @@ def build_lot():
     make_box("Lot_Asphalt", (XC, -9.0, -0.06), (80.0, 17.0, 0.10), (0.26, 0.26, 0.27, 1.0))
     make_box("Lot_Walk", (XC, -1.2, -0.03), (X1 - X0 + 4.0, 2.2, 0.06), (0.62, 0.60, 0.56, 1.0))
     make_box("Lot_Curb", (XC, -2.35, -0.05), (X1 - X0 + 4.0, 0.12, 0.14), (0.55, 0.53, 0.50, 1.0))
-    for si in range(20):
-        make_box(f"Lot_Stripe_{si}", (-27.0 + si * 2.7, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
-    make_car("Lot_Car", -6.4, -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01)
-    make_car("Lot_Car_2", 9.8, -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01)
+    # (pass 798) THE STALLS ARE 3.0 m (the user: "Parking spaces too tight"):
+    # they were 2.7 m on centre, so neighbours stood 0.9 m apart, door to door.
+    # Ten feet a stall, centred on Diego's (x -1.35, west of the walk's door);
+    # every car sits in the middle of its own.
+    STALL = 3.0
+    def stall(k):
+        return -1.35 + k * STALL
+    for si in range(18):
+        make_box(f"Lot_Stripe_{si}", (stall(-8) - STALL / 2.0 + si * STALL, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
+    make_car("Lot_Car", stall(-2), -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01)
+    make_car("Lot_Car_2", stall(4), -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01)
     # (pass 549) DIEGO'S TRUCK — "his truck, his red pickup" (vol6 ch9); "He
     # goes to his truck. He gets the paper towels — the half-roll he keeps in
     # the cab" (ch16 n98); "The Altima is in the team's parking row, three
@@ -612,11 +619,24 @@ def build_lot():
     # "The Altima is in the team's parking row, three spots over from Diego's
     # truck" — three stalls west of the pickup. Named without "bt" (the
     # closeup bt frame reads cue words in part names).
-    make_car("Beige_Altima", -9.45, -5.8, 4.85, (0.72, 0.64, 0.52, 1.0), along="Y", z0=-0.01)   # (pass 602) vehicle_cab.BEIGE: BT's Altima in one beige
-    make_car("Red_Pickup_Truck", -1.35, -5.8, 5.3, (0.62, 0.14, 0.12, 1.0), pickup=True, along="Y", z0=-0.01)
-    for ci, cx2 in enumerate((4.2, 6.4)):
+    make_car("Beige_Altima", stall(-3), -5.8, 4.85, (0.72, 0.64, 0.52, 1.0), along="Y", z0=-0.01)   # (pass 602) vehicle_cab.BEIGE: BT's Altima in one beige
+    make_car("Red_Pickup_Truck", stall(0), -5.8, 5.3, (0.62, 0.14, 0.12, 1.0), pickup=True, along="Y", z0=-0.01)
+    # (pass 797) THE NIGHT-TEAM ROW at 7:06 (vol6 ch10 n253): "his truck is the
+    # second-to-last vehicle in the night-team row. Doug's pickup is on his
+    # left. Marisol's minivan is on his right. Russell's Chevy is at the end."
+    # Facing the row from the lane: Doug's pickup the stall west, Marisol's
+    # minivan the stall east (the row's last), Russell's Chevy at the other end
+    # past the Altima. Only in ch10's view, centro_lot_seven (NIGHT_TEAM_GROUPS):
+    # ch16's eight o'clock lot keeps the empty stall its reverse frame stands in.
+    # (Named without the owners — the closeup frames read cue words in part
+    # names — but for Doug's: "Doug is at his pickup" is what `closeup doug`
+    # frames in this view, so the pickup carries his name and is its subject.)
+    make_car("Dougs_Pickup_Truck", stall(-1), -5.8, 5.4, (0.70, 0.66, 0.56, 1.0), pickup=True, along="Y", z0=-0.01)
+    make_car("Silver_Minivan", stall(1), -5.7, 5.1, (0.58, 0.61, 0.66, 1.0), wagon=True, along="Y", z0=-0.01)
+    make_car("Green_Chevy_Sedan", stall(-4), -5.8, 4.8, (0.20, 0.30, 0.25, 1.0), along="Y", z0=-0.01)
+    for ci, cx2 in enumerate((stall(2) - 1.1, stall(2) + 1.1)):   # the cart corral fills a stall
         make_tube(f"Corral_Rail_{ci}", [(cx2, -4.0, 0.02), (cx2, -4.0, 0.95), (cx2, -7.0, 0.95), (cx2, -7.0, 0.02)], 0.02, STEEL, segments=6)
-    make_box("Corral_Sign", (5.3, -7.05, 1.12), (2.24, 0.04, 0.30), COL_ACCENT)
+    make_box("Corral_Sign", (stall(2), -7.05, 1.12), (2.24, 0.04, 0.30), COL_ACCENT)
     for k, lx in enumerate((-18.0, 14.0)):
         make_lathe(f"Lot_Lamp_Post_{k}", (lx, -9.0, 0.0), [(0.16, 0.0), (0.10, 0.10), (0.07, 7.8), (0.08, 8.0), (0.0, 8.0)],
                    (0.30, 0.30, 0.32, 1.0), segments=8)
@@ -856,6 +876,29 @@ def build_dougs_cart_2026_12():
     make_rot_box("Dougs_Paperback_Penguin", (bx, by - 0.006, bz - 0.070), (0.024, 0.004, 0.024), (0.94, 0.56, 0.18, 1.0), roll=lean)
 
 
+# (pass 797) parts that belong to one view: hung under an empty named
+# `<Group>__<view>`; Background3D drops the empty (and the group) in every
+# other view, and tools/audit/view_tags.py reads this table for the gates.
+NIGHT_TEAM_GROUPS = (
+    ("NightTeamRow__centro_lot_seven", ("Dougs_Pickup_Truck", "Silver_Minivan", "Green_Chevy_Sedan")),
+)
+
+
+def _group_tagged(groups):
+    """Parent each group's parts under its tagged empty (Blender only; the
+    audits' recorder has no scene, and records the parts as they are)."""
+    try:
+        import bpy
+    except ImportError:
+        return
+    for empty_name, prefixes in groups:
+        empty = bpy.data.objects.new(empty_name, None)
+        bpy.context.scene.collection.objects.link(empty)
+        for obj in list(bpy.data.objects):
+            if obj is not empty and obj.parent is None and obj.name.startswith(prefixes):
+                obj.parent = empty
+
+
 def main():
     clear_scene()
     build_shell()
@@ -868,6 +911,7 @@ def main():
     build_office()
     build_produce_cooler_2026_11()
     build_dougs_cart_2026_12()
+    _group_tagged(NIGHT_TEAM_GROUPS)
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/centro_grocery_aisle.glb"))
     print(f"\n[build_centro_grocery_aisle] exporting to {out}")

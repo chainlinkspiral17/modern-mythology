@@ -820,6 +820,11 @@ metadata/fov = 42.0
 
 
 
+[node name="shot_insert_crow__graustark_armory_park" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(244.200, 4.450, 327.600)
+rotation = Vector3(0.0459, 1.1241, 0.0)
+metadata/fov = 30.0
+
 [node name="shot_insert_notebook__graustark_armory_park" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(229.150, 4.250, 343.600)
 rotation = Vector3(-0.5526, 2.8879, 0.0)
@@ -950,6 +955,11 @@ rotation = Vector3(-0.1120, 2.1016, 0.0)
 metadata/fov = 44.0
 
 ; (pass 625) vol5 ch17 n21/n89 'The crow was on the I-beam' at night: the plain crow frame at 18 deg (34 read as a dark shape)
+[node name="shot_insert_rumpus__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
+position = Vector3(40.700, 0.950, 377.200)
+rotation = Vector3(-0.3723, -1.1696, 0.0)
+metadata/fov = 42.0
+
 [node name="shot_insert_crow__graustark_chalk_wall_star" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(41.600, 3.050, 372.600)
 rotation = Vector3(-0.0248, 0.3970, 0.0)

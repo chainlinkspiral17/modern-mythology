@@ -375,7 +375,7 @@
   },
   {
    "t": "narrate",
-   "text": "Daisy gets up. Daisy walks to Maya. Daisy lies down beside her.",
+   "text": "[shot:insert daisy]Daisy gets up. Daisy walks to Maya. Daisy lies down beside her.",
    "voice": "assets/audio/voice/vol6_ch7_ben_room/059.mp3"
   },
   {

@@ -287,6 +287,15 @@ MUOUT="$(python3 music_coverage_audit.py 2>/dev/null)" || {
 echo "$MUOUT" | tail -1
 echo ""
 
+# ── The liner notes stay in step (2026-12-19, pass 781) ──────────
+# The music player's notes (resources/music/liner_notes.json) are generated
+# from the catalog, the Drive placements, the director and the scenes. A
+# change to any of them without re-running the tool leaves the player
+# quoting the old picture of the music. Fix: python3 godot/tools/music_liner_notes.py
+echo "── music_liner_notes.py --check ── t+${SECONDS}s"
+python3 ../music_liner_notes.py --check || DEFERRED="$DEFERRED liner_notes"
+echo ""
+
 # ── Audio-reference gate (2026-09-11) ─────────────────────────
 # Everything the catalog does NOT cover: every assets/audio path in a
 # .gd/.json/.tscn/.tres, and every SFXBank preset a *_BANK_KEYS table
@@ -668,6 +677,14 @@ SUOUT="$(python3 support_audit.py 2>/dev/null)" || {
 echo "$SUOUT" | tail -2
 echo ""
 
+# (pass 800) parked cars a door's swing apart: "Parking spaces too tight"
+echo "── stall_gap_audit.py ── t+${SECONDS}s"
+SGOUT="$(python3 stall_gap_audit.py 2>/dev/null)" || {
+    echo "$SGOUT" | grep "^TIGHT" | head -20
+    echo "REGRESSION  stall_gap_audit found parked cars under 1.1 m apart (ceiling 0)"; DEFERRED="$DEFERRED stall_gap_audit"; }
+echo "$SGOUT" | tail -1
+echo ""
+
 echo "── vn_target_audit.py ── t+${SECONDS}s"
 TGOUT="$(python3 vn_target_audit.py 2>/dev/null)" || {
     echo "$TGOUT" | grep -vE "^\s*$" | head -20
@@ -754,6 +771,19 @@ python3 prop_budget_audit.py || { echo "REGRESSION  prop_budget_audit (ceiling 0
 
 # (pass 602) a named vehicle is one vehicle in every set: Finn's Toyota was
 # grey-green, red and beige across five sets; Tem's wagon a green sedan in one
+# (pass 780) the surface kit's vocabulary, pinned: a fixed list of real part
+# names and the surface each must get. One new word put grass on every poster
+# ("field") and wood on a car (a scene tag read as a material) unseen.
+echo "── surface_kit_names_audit.py ── t+${SECONDS}s"
+python3 surface_kit_names_audit.py || { echo "REGRESSION  surface_kit_names_audit (ceiling 0)"; DEFERRED="$DEFERRED surface_kit_names_audit"; }
+echo ""
+
+# (pass 801) the surface kit's biggest bare parts by area — a REPORT, never
+# a failure: the kit's next draft starts from the top of this list.
+echo "── surface_gaps.py (report) ── t+${SECONDS}s"
+python3 ../surface_gaps.py 15 || true
+echo ""
+
 echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
 python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""

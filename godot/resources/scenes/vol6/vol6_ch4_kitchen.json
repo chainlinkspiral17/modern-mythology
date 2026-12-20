@@ -517,7 +517,7 @@
     },
     {
       "t": "narrate",
-      "text": "In the sedan's backseat, unseen by any observer, a black cat — small, unregistered, the one from Gallatin Avenue, which had walked north toward the cedar scrub on Sunday and had continued west — is asleep.",
+      "text": "[shot:insert sedan]In the sedan's backseat, unseen by any observer, a black cat — small, unregistered, the one from Gallatin Avenue, which had walked north toward the cedar scrub on Sunday and had continued west — is asleep.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/094.ogg"
     },
     {
@@ -537,7 +537,7 @@
     },
     {
       "t": "narrate",
-      "text": "Diego, in the van, is alive. He is also, in the specific harder meaning of the word, not okay. But he is, as of eleven-fifty-eight PM on Wednesday, being driven toward the only intercept point the network has managed to establish.",
+      "text": "[shot:insert van]Diego, in the van, is alive. He is also, in the specific harder meaning of the word, not okay. But he is, as of eleven-fifty-eight PM on Wednesday, being driven toward the only intercept point the network has managed to establish.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/098.mp3"
     },
     {

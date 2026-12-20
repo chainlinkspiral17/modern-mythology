@@ -569,7 +569,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_shop_bell @52%]Tom Bell leaves. The bell chimes.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell @52%]Tom Bell leaves. The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/101.mp3"
     },
     {
@@ -608,7 +608,7 @@
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_shop_bell]The bell chimes.",
+      "text": "[shot:insert bell][sfx:vn_shop_bell]The bell chimes.",
       "voice": "assets/audio/voice/vol6_ch21_cosmic/109.mp3"
     },
     {

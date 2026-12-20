@@ -40,8 +40,18 @@ red berries at the bend, the cloud over the top, the square with its
 paving, the three-basin fountain with twenty-two rim figures, the
 alpine buildings around the square, lamp posts, far ridges.
 Draft 2 (pass 157): the cloud's cap is blobs, not a translucent box.
-Draft 3 targets: switchbacks instead of a straight climb, scree and
-rubble on the path edges, the corridor behind the hedge as its own
+Pass 797 (2026-12-19): the stream from its prose (ch11 n44 "It moved over
+stones ... flecks of mica ... moss showing green in the wet places at the
+edges"): six stones breaking the surface with mica on their dry crowns,
+ragged white water on each one's downstream side, moss on both cut banks
+and the wet corners, and the source a pile of rocks against the cliff
+foot (it was a crate-shaped block bridging the gap) with a short fall
+out of them. The two white foam cards are gone.
+Pass 803: the stream goes on down the drop: under a lip of rock at the
+path's east edge, then a ribbon of water between rocks, white water and
+moss down the slope toward the valley.
+Draft 3 targets: switchbacks instead of a straight climb, scree and rubble on the path
+edges, the corridor behind the hedge as its own
 locale (nodes 41-128, the basement and the boy at the desk), the
 Major Arcana figures as distinct silhouettes.
 """
@@ -114,9 +124,10 @@ def build_path_and_mountain():
         make_box(f"Cliff_{i}", (-1.5 - ledge - (18.5 - ledge) / 2.0, ym, cliff_h / 2.0), (18.5 - ledge, SEG, cliff_h), BASALT if i % 2 else BASALT_WARM)
         if ledge:
             make_box(f"Ledge_{i}", (-1.5 - ledge / 2.0, ym, z1 / 2.0), (ledge, SEG, z1), DIRT)
-        # the drop east of the path, down to the valley terrace
+        # the drop east of the path, down to the valley terrace (pass 803: named
+    # Drop_Grass, the slope the brook's rocks and moss lie on)
         top = z1
-        make_wedge(f"Drop_{i}", (1.5 + 38.5 / 2.0, ym, (VALLEY_Z + top) / 2.0), (38.5, SEG, top - VALLEY_Z), GRASS if i % 3 else (0.38, 0.40, 0.30, 1.0), high_end="-X")
+        make_wedge(f"Drop_Grass_{i}", (1.5 + 38.5 / 2.0, ym, (VALLEY_Z + top) / 2.0), (38.5, SEG, top - VALLEY_Z), GRASS if i % 3 else (0.38, 0.40, 0.30, 1.0), high_end="-X")
         # rock texture: a few boulders on the cliff face's foot and the drop's shoulder
         make_blob(f"Cliff_Rock_{i}", (-1.5 - ledge - 0.9, y0 + 2.0 + (i % 3), cliff_h + 0.42), 0.55, BASALT_DK, noise=0.28, seed=60 + i, squash=0.8)   # seated on the cliff top
     return levels
@@ -147,12 +158,78 @@ def build_stations(levels):
     # ── second station: the stream across the path, the plank, the bowl on the plank
     z = levels[4][1]
     gy = Y0 + 4 * SEG + 4.0
-    make_box("Stream_Bed", (0.0, gy, (z - 0.4) / 2.0), (3.0, 1.0, z - 0.4), BASALT_DK)
-    make_box("Stream_Water", (0.0, gy, z - 0.35), (3.0, 1.0, 0.10), WATER)
-    make_box("Stream_Foam_0", (-1.1, gy, z - 0.298), (0.30, 0.20, 0.004), (0.86, 0.90, 0.90, 1.0))
-    make_box("Stream_Foam_1", (0.9, gy + 0.2, z - 0.298), (0.24, 0.16, 0.004), (0.86, 0.90, 0.90, 1.0))
-    make_box("Stream_Source_Rock", (-1.0, gy, z + 0.5), (1.0, 1.4, 1.0), BASALT_DK)
-    make_box("Stream_Source_Fall", (-0.4, gy, z + 0.35), (0.30, 0.50, 1.30), WATER)
+    make_box("Stream_Floor", (0.0, gy, (z - 0.4) / 2.0), (3.0, 1.0, z - 0.4), BASALT_DK)   # (pass 797: the bed is the stones' floor)
+    # (pass 797) the water starts where the source rocks' foot leaves it (x -0.6):
+    # under the rock pile it was a hidden slab the gates read as covered stream
+    make_box("Stream_Water", (0.45, gy, z - 0.35), (2.1, 1.0, 0.10), WATER)
+    # (pass 797) "The stream was clear. It moved over stones the substrate had rendered
+    # with attention — flecks of mica catching what little light there was, moss showing
+    # green in the wet places at the edges" (vol7 ch11_kestrel n44). The insert stream
+    # frame read a flat blue box with two white foam cards in it. Now: stones on the bed
+    # whose crowns break the surface, mica on the dry crowns, the white water low and
+    # ragged on each stone's downstream side (the stream runs west -> east, out of the
+    # rocks and across the path), moss on the wet banks and round the source rocks.
+    wl = z - 0.30                       # the water line
+    MOSS = (0.26, 0.40, 0.18, 1.0)
+    MOSS_DK = (0.20, 0.31, 0.15, 1.0)
+    MICA = (0.86, 0.84, 0.76, 1.0)
+    FOAM = (0.74, 0.80, 0.80, 1.0)
+    for si, (sx, sdy, sr, sq, col) in enumerate(((-0.10, -0.22, 0.15, 0.62, BASALT),
+                                                  (-0.04, 0.24, 0.12, 0.66, BASALT_WARM),
+                                                  (0.64, 0.20, 0.14, 0.60, STONE_DK),
+                                                  (0.88, -0.18, 0.18, 0.58, BASALT),
+                                                  (1.13, 0.18, 0.15, 0.66, BASALT_WARM),
+                                                  (1.36, -0.22, 0.13, 0.62, STONE_DK))):
+        # seated: each stone's foot 3 cm down in the bed, its crown out of the water
+        bed_top = z - 0.40
+        top = bed_top - 0.03 + 2.0 * sr * sq
+        make_blob(f"Bed_Rock_{si}", (sx, gy + sdy, bed_top - 0.03 + sr * sq), sr, col, noise=0.20, seed=300 + si, squash=sq)
+        # the mica: three flecks on the dry crown
+        for fi in range(3):
+            a = 0.9 + fi * 2.1 + si * 0.7
+            make_box(f"Bed_Rock_{si}_Mica_{fi}", (sx + 0.06 * math.cos(a), gy + sdy + 0.06 * math.sin(a), top - 0.012),
+                     (0.022, 0.014, 0.004), MICA)
+        # the water breaking white on the downstream (east) side, low on the surface
+        # (the one nearest the lens on the far bank keeps "Stream" in its name: the
+        # gates' insert-stream subject is the stream part nearest the lens)
+        make_blob(f"Stream_Foam_{si}" if si == 2 else f"Bed_Rock_{si}_Foam", (sx + sr * 0.95, gy + sdy, wl + 0.004), sr * 0.75, FOAM, noise=0.30, seed=320 + si, squash=0.06)
+    # the wet banks: moss on both cut faces of the path where they go down to the water,
+    # and in the corners where bank meets water
+    for side, sgn in (("S", -1), ("N", 1)):
+        bank_y = gy + sgn * 0.5 - sgn * 0.006
+        for mi, (mx, mw, mh) in enumerate(((-0.30, 0.34, 0.16), (0.00, 0.20, 0.10), (0.85, 0.50, 0.14), (1.30, 0.30, 0.08))):
+            mx2 = mx + (0.12 if side == "N" else 0.0)
+            make_box(f"Bank_Moss_{side}_{mi}", (mx2, bank_y, wl + mh / 2.0), (mw, 0.012, mh), MOSS if mi % 2 else MOSS_DK)
+            make_blob(f"Edge_Moss_{side}_{mi}", (mx2 + 0.1, gy + sgn * 0.44, wl + 0.012), 0.10, MOSS, noise=0.30, seed=340 + mi + (10 if side == "N" else 0), squash=0.22)
+    # the rocks the stream comes out of: a pile against the cliff foot, not a crate-
+    # shaped block, the fall coming out between them; moss on their wet feet
+    # (seated: the big rock's foot is down in the bed and its flanks rest on both path
+    # halves; the high rock sits on it against the cliff face; the flank rocks sit on the path)
+    make_blob("Source_Rock", (-1.05, gy - 0.05, z - 0.05), 0.62, BASALT_DK, noise=0.24, seed=361, squash=0.72)
+    make_blob("Source_Rock_Hi", (-1.38, gy + 0.05, z + 0.55), 0.46, BASALT, noise=0.26, seed=365, squash=0.70)
+    make_blob("Source_Rock_S", (-1.15, gy - 0.62, z + 0.20), 0.40, BASALT, noise=0.26, seed=362, squash=0.55)
+    make_blob("Source_Rock_N", (-1.10, gy + 0.60, z + 0.24), 0.44, BASALT_WARM, noise=0.26, seed=363, squash=0.55)
+    make_box("Source_Fall", (-0.46, gy, z + 0.02), (0.20, 0.38, 0.64), WATER)
+    make_blob("Source_Splash", (-0.42, gy + 0.02, wl + 0.006), 0.16, FOAM, noise=0.32, seed=364, squash=0.08)
+    for mi, (mdy, mr) in enumerate(((-0.40, 0.16), (0.36, 0.14), (0.05, 0.12))):
+        make_blob(f"Source_Moss_{mi}", (-0.62, gy + mdy, wl + 0.03), mr, MOSS_DK if mi else MOSS, noise=0.30, seed=370 + mi, squash=0.30)
+    # (pass 803) "crossed the path and went on down to where the path could not
+    # see, joining itself somewhere below the cloud-line" (ch11 n43): past the
+    # path's east edge the stream goes under a lip of rock and comes out on the
+    # drop as a ribbon of white water between stones, down the slope toward
+    # the valley. (Named Brook_: the insert-stream frame's subject stays the
+    # crossing's own water.)
+    slope = math.atan2(z - VALLEY_Z, 38.5)          # the drop wedge's fall
+    def drop_z(x):
+        return z - (x - 1.5) * math.tan(slope)
+    make_blob("Brook_Lip_Rock", (1.92, gy, z - 0.10), 0.40, BASALT_DK, noise=0.26, seed=380, squash=0.62)
+    x0, x1 = 2.0, 14.0
+    xm = (x0 + x1) / 2.0
+    make_rot_box("Brook_Water_Run", (xm, gy, drop_z(xm) + 0.025), ((x1 - x0) / math.cos(slope), 0.62, 0.04), WATER, pitch=slope)
+    for bi, (bx, bdy, br) in enumerate(((3.2, 0.22, 0.26), (5.6, -0.24, 0.30), (8.4, 0.20, 0.24), (11.3, -0.18, 0.28))):
+        make_blob(f"Brook_Rock_{bi}", (bx, gy + bdy, drop_z(bx) + br * 0.25), br, BASALT if bi % 2 else BASALT_WARM, noise=0.24, seed=384 + bi, squash=0.55)
+        make_blob(f"Brook_Foam_{bi}", (bx + br * 1.1, gy + bdy * 0.6, drop_z(bx + br * 1.1) + 0.05), br * 0.8, FOAM, noise=0.32, seed=390 + bi, squash=0.12)
+        make_blob(f"Brook_Moss_{bi}", (bx - 0.2, gy - bdy * 1.6, drop_z(bx - 0.2) + 0.02), 0.22, MOSS_DK, noise=0.3, seed=396 + bi, squash=0.25)
     make_box("Plank", (0.3, gy, z + 0.03), (0.40, 1.60, 0.06), WOOD)
     # (pass 603) THE bowl, not a drum: "The bowl on the plank was the size of his palm ...
     # The spiral on the outside ran from the rim down to the base in a single continuous

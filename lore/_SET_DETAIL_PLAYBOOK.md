@@ -84,6 +84,42 @@ henderson) got there by accumulating exactly these layers.
 
 ## Recent lessons
 
+### 2026-12-20 · real dimensions for the things people use; nothing hangs off glass (pass 798)
+
+**What happened.** The user, on the first renders of two pass-797 sets:
+"Parking spaces too tight. The awning supports don't look
+connected/can't be structurally attached to glass."
+- The Centro lot's stalls were 2.7 m on centre, so the cars stood 0.9 m
+  apart, door to door.
+- The Houston tower's canopy had its back edge against the lobby glass,
+  and its tie rods ran up into glazing seven metres up.
+The geometry gates passed both: nothing clipped and nothing floated.
+
+**The rules.**
+- A parking stall is 3.0 m wide (ten feet; built BIG over the 2.6-2.75 m
+  code minimum) and 5.5 m deep. Each car stands in the MIDDLE of its stall.
+  Write the stall pitch as a named constant with a `stall(k)` helper, so
+  moving the row moves every car and every stripe together.
+- Anything cantilevered (a canopy, an awning, a sign arm, a balcony)
+  attaches to structure: a pier, a lintel, a slab edge, a column. Never a
+  pane or a mullion line. If a glass front needs a canopy, build the
+  structure it hangs from (pass 798: a limestone entry portal, full-height
+  piers and a lintel, the blade bolted along the lintel's face, the tie rods
+  to anchor plates on the piers).
+- When a set's cars or furniture move, move what is pinned to them in the
+  same pass: the frames that look at them (the Altima's face frame shifted
+  0.9 m west with the Altima, and the gates re-checked the aim) and the
+  roster's picture slots, `apply[].center` in meshy_roster.json
+  (hero_art_placement MISFIT caught the corral sign, then the Vestergaard
+  plaque on the moved truck's tailgate).
+- (pass 800) `stall_gap_audit.py` gates it now: two parked cars, parallel
+  and side by side, under 1.1 m apart fail the suite. Its first run found
+  the same row in harmony_terrain's shared lot helper (nine town lots), the
+  big box lot, the Pit Stop (its stripes ran UNDER the cars), the Cape
+  Perpetua pullout and the vol 4 garage, all now 3.0 m or more. The Kwik
+  Stop's 2.8 m stalls hold single cars with empty stalls between, so they
+  stay.
+
 ### 2026-12-17 · names do not find every leftover; place does (pass 740)
 
 - Stems (pass 734) find a stand-in's drawn details when they share its

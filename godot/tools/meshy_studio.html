@@ -76,7 +76,7 @@
 
     <div class="row">
       <div><label>ai_model (T2 model id)</label>
-        <input type="text" id="ai_model" value="meshy-5"></div>
+        <input type="text" id="ai_model" value="meshy-7.5"></div>
       <div><label>target_polycount</label>
         <input type="number" id="poly" value="8000" min="100" step="500"></div>
     </div>
@@ -160,7 +160,7 @@ function clearForm(){
   editIdx = -1; pendingDataUri = '';
   $('editorTitle').textContent = 'New job';
   $('addBtn').textContent = 'Add job';
-  ['slug','image','ai_model'].forEach(id=>$(id).value = id==='ai_model'?'meshy-5':'');
+  ['slug','image','ai_model'].forEach(id=>$(id).value = id==='ai_model'?'meshy-7.5':'');
   $('tag').value='hero'; $('poly').value=8000; $('topology').value='triangle';
   $('symmetry').value='auto'; $('should_texture').checked=false;
   $('file').value=''; $('thumb').style.display='none';

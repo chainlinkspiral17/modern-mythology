@@ -1218,8 +1218,12 @@ func _directed(n: Dictionary) -> Dictionary:
 	if text == "" or not text.begins_with("["):
 		return n
 	if _director != null:
-		# the speaker's own face frame for a generic closeup (VnDirector)
-		_director.call("set_line_speaker", _s(n, "char") if _s(n, "t") == "say" else "")
+		# the speaker's own face frame for a generic closeup (VnDirector).
+		# (pass 802) A voice on the phone has no face here: a generic
+		# closeup on a call / text / letter line is the listener's, never
+		# the caller's own frame (vol 6 ch22: Carlos, in Houston, on the
+		# Millers' porch; vol 7 ch20: Marina, in Eugene, at the cabin)
+		_director.call("set_line_speaker", _s(n, "char") if _s(n, "t") == "say" and _s(n, "via") == "" else "")
 	var stripped := text
 	while true:
 		var m := _direct_rx.search(stripped)
@@ -1457,8 +1461,10 @@ func _directed_seen(n: Dictionary, kind: String) -> Dictionary:
 	var cued: bool = raw.begins_with("[") and raw.find("[shot:") != -1
 	var d: Dictionary = _directed(n)
 	if _director != null:
+		# a voice on the phone / in a text / a letter is not in the room:
+		# it never turns the camera (VnDirector._speaker_turn)
 		_director.call("consider_line", _s(d, "text"), kind, cued,
-			_s(n, "char") if kind == "say" else "")
+			_s(n, "char") if kind == "say" and _s(n, "via") == "" else "")
 	_frame_line(kind, _s(n, "char") if kind == "say" else "", cued)
 	_cast_line_tick(kind, n, _s(d, "text"))
 	return d
@@ -2533,7 +2539,8 @@ func _apply_bg_3d(preset_id: String) -> bool:
 	var presets: Dictionary = _bg_3d_node.CAMERA_PRESETS
 	var spec: Dictionary = presets.get(preset_id, {})
 	var req_glb: String = spec.get("requires_glb", "")
-	if req_glb != "" and not FileAccess.file_exists(req_glb):
+	# an export ships the .glb's import only (Background3D.load_location)
+	if req_glb != "" and not (ResourceLoader.exists(req_glb) or FileAccess.file_exists(req_glb)):
 		push_warning("[GameEngine] 3D bg '%s' needs %s — build it with `cd godot/tools/blender && ./run_cathedral.sh build_<name>.py`." % [preset_id, req_glb])
 		_bg_3d_node.visible = false
 		return false

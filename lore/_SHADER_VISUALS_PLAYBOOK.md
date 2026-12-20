@@ -242,6 +242,74 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-19 · classify by name: diff EVERY node, and drop the variant tag (pass 778)
+
+- A part's name after `__` is the scene it belongs to (`__cab_tpc`,
+  `__philip_beach`, `__school_field_evening`), not what it is made of. Any
+  name-word classifier (SurfaceKit, LocaleWater, LocaleRain) reads only the
+  part before `__`. Ignoring that put wood on a Buick and sand on a campfire.
+- Some words are false friends: "field" (poster face, door panel, rug
+  field), "bar" (push bar, light bar, bar counter), "back", "gallery",
+  "tower" (water tower, beer tap, comics display), "base". Before adding a
+  word, list every node in every GLB that carries it.
+- Judge a vocabulary change by classifying every node of every built GLB
+  before and after and reading the whole diff (normalise digits so a row
+  is a part kind). Sampling a room or two missed thirty grass posters for
+  months; the diff showed them in one read.
+- Each veto added to fix one room can break another: `floor` vetoed in
+  concrete took every `Floor_Slab` to wood, and `drive` took
+  `Drive_Gas_apron`. Re-run the diff after each veto.
+- (pass 780) Find false friends with a CO-OCCURRENCE table: for each class,
+  the other words in the names it caught, most common first. "bottle"
+  beside gravel, "crow" beside roof, "pool" beside siding jump out in one
+  read. Then pin the findings in `surface_kit_names_audit.py`.
+- A group prefix (`House_*`, `Yard_*`, `Lot_*`, `Patio_*`) names WHERE a
+  thing is, like the scene tag: every object in the yard takes the yard's
+  class unless its own word vetoes it. Expect it whenever a builder
+  prefixes parts by place.
+- When one word means two things, pair it: `bar+top` (a counter) vs a
+  push bar; a veto `hemlock+house` vs a hemlock's canopy.
+- (pass 789) When an A/B of a subtle layer comes back flat, stop comparing
+  pictures and RENDER THE DECISION: a debug view that paints what each part
+  was classified as (`MM_SURFACE_DEBUG=1`). Every car interior being wood
+  was invisible in the finished frame and obvious in the coverage view.
+  Have the view also print the biggest misses by area, so a gap is a name,
+  not a guess.
+- (pass 794) Run a debug view over EVERY set, not the ones you're working
+  on. The two frames that ignored it (the diner, the riverfront) were the
+  bug: an old scene script put a `material_override` on every mesh in
+  `_ready`, which beats every surface material Background3D had laid on.
+  Any pass that dresses parts by `set_surface_override_material` is
+  silently void wherever a `material_override` lands later. Grep for
+  `material_override =` when a layer "doesn't show" in one room.
+- (pass 796) A gap is often a VETO, not a missing word: the cabin road's
+  forest stands were bare because foliage vetoed "stand", the lake trees
+  because it vetoed "lot". When a part carries an obvious class word and is
+  still bare, read the class's `not` list first, then narrow the veto to a
+  pair (`house+facade`) rather than deleting it. Check a lift against the
+  builders' name strings too: most sets aren't built in the container.
+- (pass 799) When a veto has to protect most uses of a word but not one
+  family, give the veto a NEGATIVE term rather than adding exceptions
+  elsewhere: `band+!out` (painted bands stay bare, the Out_ buildings'
+  bands don't). Rank gaps by AREA across all sets before choosing work:
+  the biggest one (6,600 m2) was a single veto.
+- (pass 807) NEVER key a material cache on `Color.to_html()`: it clamps to
+  8 bits, so a preset's recolour past 1.0 keys like plain white and the part
+  draws in white's cached material. StaticMerge learned it 2026-12-18;
+  SurfaceKit and LocaleWater copied the old pattern and turned Grunion's day
+  sand grey (the kit's measured "gain" for sand was BELOW 1 — the clue).
+  Key colours by value (`"%.4f" % c.r`, ...).
+- Measure what the PLAYER sees, per class: ON vs OFF fine-detail energy over
+  each class's pixels (`surface_visibility.py`), with the class mask from
+  black/white BIT PLANES (`MM_SURFACE_DEBUG=bit:K`), never from colour-
+  matching a debug render — the painter and the grade move colours enough
+  to put a rug in "roof". `contrast` in the kit is not what survives: wood
+  at 0.18 and siding at 0.20 measured gain ~1.0 (invisible) while brick at
+  0.26 measured 2.3.
+- Never chain a render that swaps tracked files behind an `&&` that can
+  fail: a failing gate skipped the variable that held the scratch path and
+  the rest of the line ran with it empty. Use `set -e` and test the path.
+
 ### 2026-12-18 · a set's effect runs when the TEXT says so: `[fx:]` (pass 767)
 
 - An effect that starts at load (sprinklers, a fan, a flicker) runs in every

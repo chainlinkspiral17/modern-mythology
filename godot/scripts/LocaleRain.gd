@@ -66,7 +66,14 @@ static func apply(root: Node) -> int:
 	return made
 
 
-static func _words(nm: String) -> PackedStringArray:
+static func _words(nm_full: String) -> PackedStringArray:
+	# A variant tag ("Ball__school_field_evening", "Old_Buick_Body__cab_tpc")
+	# names the scene the prop belongs to, not what it is made of: read
+	# only the part before "__" (pass 778: "cab" made a Buick wood).
+	var nm: String = nm_full
+	var cut: int = nm_full.find("__")
+	if cut > 0:
+		nm = nm_full.substr(0, cut)
 	var out := PackedStringArray()
 	var cur: String = ""
 	var prev_lower: bool = false

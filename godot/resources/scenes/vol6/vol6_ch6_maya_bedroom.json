@@ -75,6 +75,7 @@
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/012.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "I asked because I wanted to. If you ever decide you want to figure out what help looks like, I'm here. I'm sixteen. I'm not going anywhere for a while. I have a bike and a grandmother and a chat window. We can take our time.",
@@ -116,6 +117,7 @@
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/018.mp3"
     },
     {
+      "via": "text",
       "t": "say",
       "char": "Maya",
       "text": "Okay. I will.",

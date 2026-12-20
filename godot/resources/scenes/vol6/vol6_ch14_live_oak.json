@@ -268,7 +268,7 @@
     },
     {
       "t": "narrate",
-      "text": "He puts the phone down. He watches the door for two more minutes.",
+      "text": "[shot:insert phone]He puts the phone down. He watches the door for two more minutes.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/045.mp3"
     },
     {
@@ -371,7 +371,7 @@
     },
     {
       "t": "narrate",
-      "text": "His father's truck is in the driveway. His father, by the hour, is in bed.",
+      "text": "[shot:insert truck]His father's truck is in the driveway. His father, by the hour, is in bed.",
       "voice": "assets/audio/voice/vol6_ch14_live_oak/063.ogg"
     },
     {

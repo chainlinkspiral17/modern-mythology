@@ -16,6 +16,7 @@
    "text": "[mood:dusk][shot:establish][air:rain_light]\"I can't get up there. The bus doesn't run.\""
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Tem",
    "expr": "cold",
@@ -28,6 +29,7 @@
    "text": "[panel:vol7_bus_schedule]\"Should I call Cale. He has a truck.\""
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Tem",
    "expr": "cold",
@@ -40,6 +42,7 @@
    "text": "[beat:still][shot:closeup lena]\"What happened.\""
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Tem",
    "expr": "cold",
@@ -60,6 +63,7 @@
    "text": "\"All right,\" she said. \"I'll be at the apartment at six. Anything you need from me until then?\""
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Tem",
    "expr": "cold",
@@ -72,6 +76,7 @@
    "text": "\"It's that bad.\""
   },
   {
+   "via": "call",
    "t": "say",
    "char": "Tem",
    "expr": "cold",

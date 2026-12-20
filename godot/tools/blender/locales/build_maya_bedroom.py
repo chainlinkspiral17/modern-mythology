@@ -75,17 +75,21 @@ def build_bed():
     # against the N wall — frees the W wall for the vanity and reads
     # distinct from the shared -ROOM_W/4 side-wall twin. Keeps her
     # violet/teal duvet + throw pillows.
-    bx, by = 0.0, ROOM_D - 1.15
+    # (pass 804) a full-length bed: d 1.86 gave a 1.72 m mattress, a child's.
+    # 2.04 gives the twin's 1.90; the head stays where it was against the N wall
+    BED_D = 2.04
+    bx, by = 0.0, ROOM_D - 1.15 + 0.93 - BED_D / 2.0
     # the shared bed, violet duvet made (2026-09-07); the headboard stays
     from _props.furniture import make_bed
     # "frame" (open underneath): the loose floorboard, the envelope and
     # the photograph hide UNDER this bed and their inserts look under it
-    make_bed("Bed", bx, by, head="+Y", w=1.24, d=1.86, style="frame",
+    make_bed("Bed", bx, by, head="+Y", w=1.24, d=BED_D, style="frame",
              frame_col=(0.52, 0.40, 0.50, 1.0), mattress_col=(0.92, 0.86, 0.84, 1.0),
              blanket_col=COL_DUVET, pillow_col=P.PAPER, pillows=2, made=True, headboard=True)
     # Throw pillows in front of the sleeping pillow
-    make_chamfer_box("Bed_ThrowPillow_A", (bx-0.30, by+0.12, 0.67), (0.34, 0.34, 0.16), COL_PILLOW)
-    make_chamfer_box("Bed_ThrowPillow_B", (bx+0.30, by+0.12, 0.67), (0.34, 0.34, 0.16), COL_ACCENT)
+    hy = by + BED_D / 2.0                     # the head end
+    make_chamfer_box("Bed_ThrowPillow_A", (bx-0.30, hy - 0.81, 0.67), (0.34, 0.34, 0.16), COL_PILLOW)
+    make_chamfer_box("Bed_ThrowPillow_B", (bx+0.30, hy - 0.81, 0.67), (0.34, 0.34, 0.16), COL_ACCENT)
 
 def build_desk_lamp():
     # end against the E wall face at 1.90 (2026-09-23: 6 cm into it)
@@ -167,7 +171,10 @@ def build_dressing():
     warm string lights along the north wall, a bulletin board of photos &
     concert tickets, a bookshelf of paperbacks, a record player on a
     crate, a hamper, and a floor plant."""
-    bx, by = 0.0, ROOM_D - 1.15
+    # (pass 804) a full-length bed: d 1.86 gave a 1.72 m mattress, a child's.
+    # 2.04 gives the twin's 1.90; the head stays where it was against the N wall
+    BED_D = 2.04
+    bx, by = 0.0, ROOM_D - 1.15 + 0.93 - BED_D / 2.0
     # Nightstand + alarm clock beside the bed
     nsx = bx + 0.95
     make_chamfer_box("Nightstand", (nsx, by+0.7, 0.28), (0.40, 0.40, 0.56), COL_WOOD)
@@ -359,7 +366,10 @@ def build_draft4_2026_09():
     """
     from _props.detail import make_traffic_wear, make_floor_stain, make_scuff_band, make_light_switch, make_wall_outlet, make_cord_run, make_backyard_view
     floor_dk = (0.58, 0.49, 0.40, 1.0)
-    bx, by = 0.0, ROOM_D - 1.15
+    # (pass 804) a full-length bed: d 1.86 gave a 1.72 m mattress, a child's.
+    # 2.04 gives the twin's 1.90; the head stays where it was against the N wall
+    BED_D = 2.04
+    bx, by = 0.0, ROOM_D - 1.15 + 0.93 - BED_D / 2.0
     dx, dy = ROOM_W/2.0 - 0.54, 1.5
     # ── her door in the south opening, with knob and frame ──
     make_box("Bedroom_Door", (0.0, 0.06, 1.02), (0.90, 0.05, 2.04), (0.90, 0.88, 0.86, 1.0))

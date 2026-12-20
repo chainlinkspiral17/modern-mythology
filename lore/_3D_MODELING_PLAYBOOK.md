@@ -399,6 +399,17 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-20 · pin the generator's model; do not trust "latest" (pass 808)
+
+- The Meshy calls sent no `ai_model`, so every model came from whatever the
+  server called `latest` that week — and Meshy's own pages disagreed on what
+  that was. A pipeline pins the model it means (`defaults.meshy_ai_model` in
+  the roster, now `meshy-7.5`) and falls back to the server's choice only when
+  the pin is refused, saying so in the log.
+- A vendor's new output (7.5's one-pass low-poly copy: UVs + baked normal map,
+  no colour texture) gets ONE test model read in Godot before it becomes a
+  default. The user makes the test; we read the GLB.
+
 ### 2026-12-18 · StaticMerge's material key clamped the colour (pass 767)
 
 - `Color.to_html()` is 8-bit: albedo 2.25 and 1.0 both read "ffffff". Any

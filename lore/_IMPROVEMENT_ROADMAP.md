@@ -3835,6 +3835,1041 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 807: what survives the painter, per class (surface kit draft 12).**
+- The user: "Continue". Draft 12 turns from coverage to LOOK. Without the
+  Deck's eyes, measure it: how much grain each class adds to the FINISHED
+  frame (after lighting, grade and the VN painter), class by class.
+- **Bit planes, not colours.** The coverage view's colours drift under the
+  painter and the grade (the Houston rug read as "roof", the ceiling barely
+  as plaster), so a colour-matched mask was unreliable. New:
+  `MM_SURFACE_DEBUG=bit:K` paints each part pure white when bit K of its
+  class code is set (kit order + 1; bare 30, skipped 31), black otherwise,
+  unshaded and unfogged. Five renders give every pixel its class exactly;
+  portraits and text (mid-tones in some plane) drop out on their own.
+- `godot/tools/surface_visibility.py BITS ON OFF`: per class, fine-detail
+  energy (frame − 2 px blur) with the kit ON vs OFF over that class's
+  pixels, 3 px off every class edge. gain 1.0 = the player sees nothing.
+- **Measured over 14 lines (pass 801 kit):** brick 2.27, ground 2.26,
+  metal 1.86, concrete 1.53 read; plaster 1.25 (the most pixels on screen
+  by far), asphalt / wood_floor 1.14, wood 1.10 (the second most), foliage
+  / bark / fabric ~1.10 barely; siding 1.02 and grass 1.00 not at all; sand
+  0.72 — the kit REMOVED detail.
+- **THE SAND BUG.** Grunion's day preset recolours the night-built sand
+  x2.25 (Background3D "recolor"); SurfaceKit's material cache keyed the
+  source colour through `to_html()`, which clamps to 8 bits, so the warm
+  sand keyed as plain white and drew white sand's cached material: flat
+  grey. StaticMerge had the identical bug fixed on 2026-12-18. Fixed in
+  SurfaceKit and in LocaleWater (the same preset recolours its sea x3-5).
+  Found by bisecting: wear off (still grey), normals flat (still grey),
+  skip-the-recoloured (tan back), then the key.
+- **TUNING (re-prepared from the downloads):** plaster contrast 0.10→0.15;
+  wood 0.18→0.24, tile 1.0→1.4 m; siding 0.20→0.28; grass 0.20→0.26, tile
+  2→3 m; asphalt and wood_floor 0.20→0.24; fabric 0.12→0.16, 0.6→0.8 m;
+  foliage tile 1.2→2.0 m. After: plaster 1.42, wood_floor 1.25, wood 1.18,
+  asphalt 1.16, siding 1.14, sand 1.11, grass 1.08, foliage 1.10, fabric
+  1.05 (its larger tile didn't help). A kitchen A/B: the walls carry a
+  plaster mottle that reads and doesn't go noisy.
+- NEXT: the Deck's eyes on the new strengths (the measurement says plaster
+  and wood can go further: wood 0.30, plaster 0.20 next if the Deck agrees);
+  fabric back to 0.6 m at 0.18; foliage reads through its silhouettes, not
+  its grain — leave it; re-measure after each change (14 lines ON = 15 min;
+  the bit planes and OFF only change when classification does).
+
+**2026-12-20 · pass 809: the Meshy 7.5 test, set up (speak_and_spell).**
+The user: "Test speak_and_spell." The user makes it in Hero Studio; we read it.
+Hero Studio gains a "Meshy 7.5 low-poly copy" control (none / more faces /
+fewer faces; off on every entry, never remembered — it costs more), and
+`--low-poly low|high` on the command line: `add_low_poly` + `low_poly_detail`,
+only on meshy-7.5. The copy is saved beside the concept picture
+(`concept/meshy/<slug>/<slug>_lowpoly.glb`, Drive) for a look, never
+installed. An overwrite now keeps the model it replaces
+(`concept/meshy/<slug>/replaced/`). Every Meshy job writes a small report SAVE
+commits — `godot/tools/meshy_tests/<slug>.json`: what was asked, the task
+record without signed-URL tokens, and for the raw download, the installed
+(slimmed) model, the replaced one and the low-poly copy: triangles, meshes,
+materials, texture slots (a normal map?), image count, bounds in metres — so a
+cloud session can judge a test without the Drive-only GLBs. The roster's
+speak_and_spell prompt now follows the text (a 1978 original, battered, a
+small crack in the lower-left corner of the red housing, the red speaker
+grille) — it had said "1980s" and "cracked and taped"; no tape is in the text.
+The page's commands say `~/Downloads/modern-mythology` (they said /home/deck).
+Draft N+1 targets: read `meshy_tests/speak_and_spell.json` after the user's
+SAVE — compare 7.5's low-poly copy against our Blender slim of the full model
+and the 7.1 model it replaced (faces, texture slots, bounds); if the copy has
+no colour texture, decide whether to bake colour onto it or keep slimming; if
+it wins, offer it as the budget-class default for props.
+
+**2026-12-20 · pass 808: Meshy 7.5 pinned as the default 3D model; SAVE on a new machine.**
+The user: "meshy 7.5 looks to be perfect for game asset creation, look into that
+to see if you would also make that the default." Meshy's API changelog adds
+Meshy 7.5 to Image to 3D, Multi-Image to 3D and Text to 3D; `meshy-7` retires
+as a 3D model on 2026-12-31. The pipeline sent NO `ai_model` (the server's
+`latest`), and Meshy's own pages disagree on what `latest` means (7.1 on one,
+7.5 on another), so the roster now pins `defaults.meshy_ai_model: "meshy-7.5"`
+(meshy_studio.html's field too, which still said meshy-5). If Meshy refuses the
+pin for a request's options (a 400/422 — e.g. a mode 7.5 does not take), the
+submit goes once more on the server's latest and the log says so; nothing is
+lost. NOT turned on: 7.5's `add_low_poly` (a second, game-ready mesh in
+`low_poly`, `low_poly_detail` high|low) — Meshy documents it as UVs + a baked
+normal map with NO colour texture, at extra credits; our low-poly classes keep
+`smart-topology` / remesh to the budget until a test model shows how the
+low-poly copy and its normal map arrive in Godot.
+SAVE on the Steam Machine failed "Author identity unknown" (a new machine has
+no git name / email); the Drive half worked (48 files). `_commit_push` now names
+the fix in plain words, a push git cannot sign in for says how to sign in, and
+git never waits on a password prompt in the Studio's terminal
+(`GIT_TERMINAL_PROMPT=0`). Draft N+1 targets: the user makes ONE test model on
+7.5 (a prop with a budget class) and we read the GLB (faces, UVs, the normal
+map, scale) before the add-on is offered as a toggle in Hero Studio; read the
+API reference directly (docs.meshy.ai is not reachable from the cloud session)
+to confirm smart-topology / ultra_mode / pose_mode on 7.5.
+
+**2026-12-20 · pass 806: correction — the list of pictures to generate is 40, not 786.**
+- Pass 805's `hero_art_priority.py` ranked every picture this cloud
+  checkout shows as a placeholder. `art_placeholders.py` stands a
+  PLACEHOLDER card in for every roster picture not on THIS disk, generated
+  or not, and the generated ones live on the Drive and the Deck. 747 of
+  the 786 are on the Drive (`tools/drive_manifest.json`, as of 12-15). The
+  cabin's forest bands, its windows, the murals and the facades at the top
+  of 805's list were made in October.
+- The tool now leaves out every picture the Drive manifest has. The list
+  in `lore/_HERO_ART_PRIORITY.md` is the 40 not yet made, 35 of them in
+  played views:
+  - the Millers' hall and kitchen photographs (the family, the Chief, Sam
+    at one, six, ten, fourteen, seventeen);
+  - Marit's bowl face;
+  - three Foxhole flyers;
+  - the Ramos kitchen's Guadalupe, Sacred Heart, wedding and hall photos,
+    and Diego's eleven school pictures;
+  - the Kowalski kitchen's night window;
+  - the Channel Islands brochure;
+  - the Briar Falls rest-stop brochures and the missing-person flyer.
+  Not on the list (another roster kind): the 68 music-player sleeves of
+  pass 788, none of them on the Drive yet.
+- Lesson: a cloud render's PLACEHOLDER card is not a missing picture.
+  Check the Drive manifest before calling art missing.
+- `run_changed_audits.sh` LIGHT gains `hero_art_priority.py` (read-only, no
+  gate reads it).
+
+**2026-12-20 · pass 805: the dimensions hold; which pictures to generate first; render-read c315-c316.**
+- After the stalls (pass 800) and the beds (804), a scan of every set's
+  recorded boxes for the rest of the body's measures, each read against
+  the floor under it:
+  - ceilings under 2.35 m;
+  - dining / kitchen tables off 0.68-0.80;
+  - counters off 0.85-1.10;
+  - desks off 0.68-0.80;
+  - chair seats off 0.38-0.52;
+  - doors under 0.72 x 1.92.
+  Every outlier was deliberate: the basement and the bus at 2.2-2.3, the
+  pharmacist's office on its raised platform, judges' benches, bar
+  counters, standing writing tables, sheds and shacks, the Kestrel hut's
+  "low door", freezer doors.
+- **`godot/tools/hero_art_priority.py` → `lore/_HERO_ART_PRIORITY.md`.**
+  The 786 placeholder pictures, ranked by how many VN lines play in the
+  views each is laid in (each view counted once), weighted by the square
+  root of its size. It is a list for the user, who generates every
+  picture; it generates nothing. The top of it is what the render-reads
+  keep meeting:
+  - the cabin's forest bands and all its windows;
+  - the Starfish Nebula mural and the alley's wall;
+  - the Hemlock and Main Street facades and the sanderling mural;
+  - the bakery and Salty Tome front windows;
+  - the Kwik Stop windows;
+  - Graustark's signs and far hills.
+- c315-c316 render-read:
+  - vol7_ch9_evening n67, the chapter's last line ("They went up the
+    stairs"), sat on Main Street at the mural's placeholder board. Now
+    `[view:lena_apartment_night_ch10]`, the room ch10 opens in.
+  - Briar Falls' red line art is the authored `lithograph` mood ("concept
+    art match: pure black + warm red") on all eight bf chapters, and is
+    kept.
+
+**2026-12-20 · pass 804: full-length beds; render-read c313-c314.**
+- The bed lengths, the stall check's next cousin (real dimensions for the
+  things people use). A scan of every set's mattresses:
+  - maya_bedroom: Maya's bed had a 1.72 m mattress, a child's. Now the
+    twin's 1.90 (frame 2.04), the head where it was against the N wall
+    and the throw pillows with it.
+  - new_orleans_room: the platform bed had 1.66 m. Now 1.86 (frame 2.0),
+    head and foot boards with it.
+  - Gates at zero: overlap, support, aim, obstruction; the frames under
+    Maya's bed still see their floorboard and envelope.
+  - The rest of the scan sits at 1.76-1.82 m and stays.
+- c313-c314 render-read: 30 frames, nothing set wrong. One swap was tried
+  and taken back: vol7_ch3_studio n12 "She stood in front of the canvas"
+  (`closeup lena~` framing the far wall). The cast is staged off
+  (Background3D.CAST_ENABLED false), so every character closeup frames the
+  place the person will stand. A scan finds 181 narration closeups whose
+  line also names an object with an insert. The closeup cues are the
+  direction for when the cast arrives, so they stay; swapping them for
+  inserts would bake the empty set into the text.
+
+**2026-12-20 · pass 803: the stream goes on down the mountain; Maya's replies are texts; render-read c311-c312.**
+- kestrel_mountain (vol7 ch11 n43 "crossed the path and went on down to
+  where the path could not see, joining itself somewhere below the
+  cloud-line"): past the path's east edge the stream goes under a lip of
+  rock and comes out on the drop as a ribbon of water. Four rocks with
+  white water below them and moss on the wet side run 12 m down the
+  slope.
+  - The drop wedges are named `Drop_Grass_*` and the crossing's stones
+    `Bed_Rock_*`, so the overlap gate reads rocks on a grass slope as
+    seated, not clipping. Gates at zero.
+- c311-c312 render-read: vol6_ch23_sunday's `insert cake` (n99, n103,
+  n104, "Eileen's cinnamon coffee cake ... gets cut in half") showed pink
+  bars floating on white. The white sheet cake sat on a white board on a
+  white folding-table top. caldwell_porch_night now has:
+  - the folding table's top no longer white (the surface kit grains it as
+    laminate);
+  - the bakery's gold-foil board;
+  - pink shell borders top and bottom on all four sides, and rosettes at
+    the corners;
+  - the piped GRACIE — STICKER QUEEN as before.
+  Rendered: the cake reads, on its gold board.
+- vol7_ch18_pool n36 "The headland in the substrate was rendered with the
+  careful attention Hj. Ulrich had been able to give it in 2018": n35's
+  notebook insert held over three lines about the headland. That showed
+  the notebook lying on the rock after "Put it back in the pocket". Now
+  `[shot:establish]`: the headland, the pool, the sea.
+- vol6_ch6_maya_bedroom n13, n19: Maya's typed replies to F.T. ("She
+  types:") → `"via": "text"`, like his messages and Sam's replies in
+  ch6_kwik_stop_text.
+
+**2026-12-20 · pass 802: voices on the line; Tem's drive down; render-read c309-c310.**
+- A scan for speakers on the phone without `"via"`. Such a line turns the
+  camera to the caller as if they were in the room, plays without the
+  phone futz, and books a generic closeup on the CALLER's name.
+  - vol6_ch22_bianca: Carlos, in Houston, all 37 of his lines on the
+    Millers' back porch → `"via": "call"`.
+  - vol7_ch6_tem_call: Tem's five lines to Lena on Main (she is at the
+    cabin: "I can't get up there") → call.
+  - vol7_ch20_calls: Marina's five, from Eugene → call. Her "I felt it.
+    I'm awake" had `[shot:closeup person_b]`, the face frame of someone in
+    the cabin, and lost it.
+  - vol6_ch12_cosmic: Delia the dispatcher's four on the desk phone →
+    call.
+  - vol5_ch20_judgement n210-211: Jimmy's call that Mackenzie picks up →
+    call.
+  - vol6_ch6_kwik_stop_text n7, n9, n10 (Mom's texts and Sam's reply) and
+    vol6_ch6_pit_stop n9 (Hal's "He's safe ... — H.") → `"via": "text"`.
+  - Checked and kept: the callers who arrive in person later in the scene
+    (vol5 ch7 Jimmy, vol7 ch8 Tem) switch off `via` at the door, as they
+    should.
+- GameEngine: a call / text / letter line no longer names its speaker for
+  the generic closeup (`set_line_speaker("")`). A `[shot:closeup person]`
+  on Carlos's line is Bianca's face, never a frame booked to Carlos.
+- vol7_ch2_afternoon n5-8, "Tem drove down at three ... down through the
+  rain. The Sitka stand. The alders. The cedars. The switchbacks", played
+  inside the Daily Grind an hour before she arrives. Now
+  `[view:cabin_road]` at n5 and `[view:daily_grind_interior_table]` at n9
+  "She arrived at the Daily Grind". The interlude card lays the road under
+  itself.
+- c309-c310 render-read:
+  - vol7_ch22_portal n94-99, the chapter's coda ("The substrate at the
+    tower forty-three miles north was running in the portal room ...
+    Dean was on the seventh floor ... He would go on waiting"), played in
+    the cabin where they sleep. Now `[view:cedar_tower_portal]` at n94:
+    the landing, the unmarked cedar door, the lit window. No seventh-floor
+    set exists, so Dean stays upstairs, unseen.
+  - vol7_ch13_cale n12 "Per's old Buick at an angle on the porch side.
+    Cale parked behind Tem's wagon" held n11's crow through Finn's
+    windshield. Now `insert wagon`.
+  - Rendered: Carlos's lines now show the call card (his name, the timer)
+    over the porch.
+  - The other frames read clean, or are cast-absent (Nicola's seat in the
+    Subaru, Diego at the Millers' table).
+- Checked and kept (pass 797 scan, vehicles): "He drives." departures that
+  close a scene; vol7 ch18's drive home stays on the alley it passes (no
+  day view of Main shows the bird gone after ch16).
+**2026-12-20 · pass 801: the coverage tail (surface kit draft 11).**
+- The user: "Continue". Draft 10's NEXT.
+- `surface_gaps.py` now runs in run_all_audits.sh as a REPORT (top 15,
+  never fails). Its skip list gains Surge, Veh, Fx_ (vehicles, the
+  foxhole's band, the surf's foam).
+- Closed: the Judgement mausoleum, the JD overpass piers (concrete); the
+  frog shop (plaster, green paint); the bridge diagonals (metal); JD's oak
+  trunks (bark: its "jd" veto, meant for the JD truck, is now `jd+!oak`);
+  the porch overhangs (roof). 184 names pinned.
+- Left bare on purpose: the big-box base band and Graustark's tower
+  stripes (paint); Philip's swells and surge foam at Grunion (foam, not
+  ground — and not "water" either: no ripple belongs on a breaking crest);
+  the pump islands (`Island_±N` is also the grocery's produce islands).
+- **THE TAIL.** The largest bare part kind in any built set is now 130 m2
+  (it was 6,600 two passes ago, 33,000 before that). Coverage is no longer
+  the kit's bottleneck.
+- **Second photographs for roof and metal** (each the only single-photo
+  class with real area: roof 17,700 m2 over 25 sets; metal grown by pass
+  799). Area per class vs photos counted first. roof #2 RoofingTiles014A
+  (rows of tabs: shingle courses in luminance), metal #2 Metal028 (a quiet
+  dark grain; prep normalises it to the same mean, 0.735, and the class's
+  0.09 contrast). Rejected on sight: RoofingTiles006 (a terracotta square
+  grid), PaintedMetal014/006/016 (rust and hazard stripes — too loud for
+  racks and rails). Downloaded from ambientcg.com's own download link (its
+  thumbnail CDN is not reachable here). Which set gets which photo is the
+  room|class hash, as for every class; pin one with `"<class>#": N`.
+- NEXT (draft 12, a turn from coverage to LOOK): the classes by eye on the
+  Deck at 1280x800 and on the Steam Machine at 21:9 — per-class contrast
+  and scale (brick and siding read from across a street; plaster barely
+  reads indoors); a third photograph for ground, asphalt, foliage and
+  concrete (they cover the most area, two photos each); tile's second
+  (one photo, small area); the remaining-gap report's top 15 each pass.
+
+**2026-12-20 · pass 800: every lot's stalls, and a gate that keeps them; render-read c307-c308.**
+- The user (pass 798): "Parking spaces too tight." A scan over every set's
+  recorded boxes found the same tight row in other lots. Each pair below
+  was under 1.1 m apart, side to side:
+  - **harmony_terrain**, `_build_parking_lot`, the one helper behind nine
+    town lots (Kwik Shop, NexCorp Gas & Go, the diner, Cosmic Comics, the
+    Old Town park, the taqueria, the church, the Harmony plaza, the police
+    station): `stall_w` 2.7 → 3.0. A lot of the same width holds fewer
+    stalls.
+  - **new_auburn_road**, the big box lot: 2.8 → 3.0 (43 stalls a row, each
+    car in the middle of its own).
+  - **pit_stop_interior**: the stripes ran UNDER the three cars, short
+    marks across their noses. Now dividers along the cars, 3.0 m apart,
+    with the cars between them (the Louisiana pickup keeps its place).
+  - **cape_perpetua_overlook**: the foundation truck and the old Subaru
+    stood 0.8 m either side of Finn's truck. Now 3.1 m on centre (the
+    Vestergaard plaque's picture slot moved with the tailgate).
+  - **vol4_story_rooms**, the garage: bays 2.5 → 3.0, twelve a side
+    within the 40 m deck.
+  - **vol4_apartments**, the complex lot out the window: 2.8 → 3.2.
+  - **briar_falls**: 2.4 → 3.0, centred on the minivan's stall.
+- **`stall_gap_audit.py`**, in run_all_audits after support_audit: two
+  parked cars, parallel and side by side, under 1.1 m apart fail the suite
+  (0 across 170 sets now). The Kwik Stop's 2.8 m stalls hold single cars
+  with empty stalls between, so they pass and stay.
+- c307-c308 render-read: vol6_ch14_substation_nine n93 "Carl, behind the
+  kit, hears it the way drummers hear a bandmate's improvement" held Jesse's
+  face frame (a doorway, no cast). It now cuts to `insert drum_kit`, the
+  frame the garage chapters already use for the kit. The other 29 frames
+  are clean, or wait on art the user generates (window views, the mural
+  panels).
+- vol7_ch12_morning n123 "He pulled into the lot at Cape Perpetua ... Two
+  other vehicles — a foundation maintenance truck with a Vestergaard plaque
+  on its tailgate, and an older Subaru" was on the overlook's wide (sea and
+  pines, no vehicles). It now cuts to `insert truck`: the white truck's
+  tailgate and plaque, his pickup, the Subaru, rendered.
+- Deck must REBUILD harmony_terrain, new_auburn_road, pit_stop_interior,
+  cape_perpetua_overlook, vol4_story_rooms, vol4_apartments, briar_falls.
+**2026-12-20 · pass 799: Houston's towers, the port, the landmarks (surface kit draft 10).**
+- The user: "Continue". Instead of a second render per set (an hour), a
+  GAP LIST: every built GLB's bare parts by face area, skipping sky,
+  water, glass, vehicles, signage, people and far bands
+  (`godot/tools/surface_gaps.py`). Ranked across all 35 sets.
+- **THE BIGGEST GAP was Houston's tower bands** (6,600 m2: the spandrel
+  bands of every tower and block outside the office glass). Bare because
+  concrete vetoes "band" — which also keeps Graustark's red-and-white tower
+  stripes and the big-box brand bands bare. New grammar: a term `!w` in an
+  entry means the word is ABSENT. The veto is now `band+!out`: painted
+  bands stay bare, the `Out_*` buildings' bands take concrete. Same tool:
+  `cap+!tomb` lets the Judgement tombs' caps be stone. SurfaceKit
+  `_has_all`, the audit's `_has` and the mirror share it.
+- By the builders' own colours: the riverfront armory and Graustark's
+  cathedral buttresses and office (brick); the old church, North church,
+  Lovers' chapel, bridge abutments (concrete); the rectory, the chariot
+  garage, the Death ward (plaster); Temperance's lounge (brick); the port's
+  tanks, crane legs and booms, the bridge top chords, the highway rails,
+  the chainlink fences, the bleachers (metal); the containers (corrugated);
+  the paddlewheel blades and power poles (wood); the sinkhole lip (ground).
+- Overreach caught by the diff and pulled back: a `roof` veto on brick
+  took the bungalow's chimney and parapets (now `office+roof`); a pole
+  transformer became wood. Checked against 407 builder name strings too.
+- Gate: 172 pinned names.
+- Promoted: `godot/tools/surface_gaps.py [top] [room]` (classifies through
+  the audit's own `classify`, so the two can't drift). Its second round:
+  Graustark's kudzu (foliage), the refinery stacks (metal), the school's
+  "SFence" mesh (CamelCase "SFence" is ONE word: `fence+mesh` missed it),
+  the parking islands' leaves (foliage's "box" veto → `box+!island`), the
+  planter strips (ground), the diner's distant warehouse (corrugated).
+  177 names pinned.
+- Houston's A/B moves 2-3 % of pixels: the bands sit behind tinted glass at
+  dusk; the grain reads, quietly.
+- NEXT: run surface_gaps in the suite as a report (not a gate); the pump
+  islands; Philip's swells at Grunion (water? LocaleWater's words don't have
+  "swell"); the Judgement mausoleum, the frog shop, the JD overpass piers.
+
+**2026-12-20 · pass 798: the user on the first renders — the stalls are 3.0 m; the canopy hangs off stone, not glass.**
+- The user: "Parking spaces too tight. The awning supports don't look
+  connected/can't be structurally attached to glass."
+- **The Centro lot** (`build_centro_grocery_aisle.py`): the stalls are
+  3.0 m on centre (were 2.7, 0.9 m between cars). A `stall(k)` helper is
+  centred on Diego's red pickup, which stays put. The others move with
+  their stalls:
+  - the Altima "three spots over" at stall -3;
+  - the grey car at -2, Doug's pickup at -1, Marisol's minivan at +1,
+    Russell's Chevy at -4;
+  - the cart corral fills stall +2 (its CART RETURN picture slot moved with
+    it in the roster: hero_art_placement MISFIT);
+  - the far car is at +4.
+  BT's face frame and the lot's `closeup person` move 0.9 m west with the
+  Altima. Doug's frames in `centro_lot_seven` re-aim at his tailgate.
+- **The Houston tower's entry** (`build_houston_tower_plaza.py`) is now a
+  limestone PORTAL:
+  - two piers from the sill to the head, and a lintel between them over
+    the doors;
+  - a transom, a clerestory strip and three tall panes in the bay;
+  - the canopy blade (4 m out, as wide as the portal) bolted along the
+    lintel's face on a steel angle;
+  - its two tie rods running from clevises at the outer edge to anchor
+    plates on the piers' faces at 6.9 m.
+  The glass front's transom stops at the piers.
+- Gates on both sets at zero (overlap, support, aim, obstruction).
+- Deck must REBUILD centro_grocery_aisle and houston_tower_plaza.
+- N+1, every other lot's stalls to 3.0 m: briar_falls 2.4, vol4_apartments
+  2.8, vol4_story_rooms' garage bays 2.5, kwik_stop 2.8 (its frames on the
+  cars move with them).
+
+**2026-12-19 · pass 797: the high-rise three blocks back (new set houston_tower_plaza, draft 1); the stream runs over stones; the Centro lot at seven; render-read c305-c306.**
+- The user: "Continue". Pass 795 noted that vol5_ch11_justice n142-147 played
+  on Anna's empty studio. (Correction to that note: the text has Dean watch
+  "a young Houston designer cross the plaza", which is Anna, not Erica.)
+- **New set houston_tower_plaza** (`build_houston_tower_plaza.py`,
+  `_props/make_houston_tower_plaza_tscn_2026_12_19.py`), built big:
+  - The plaza: 62 x 26 m of granite, four limestone planters with live
+    oaks and benches, steel bollards on the street edge, the address plinth.
+  - The front: a double-height glass front with a revolving door, swing
+    doors, limestone piers and a steel canopy. THE NO SMOKING SIGN is a
+    plaque on the east pier, and an ash urn stands out on the plaza.
+  - The lobby: 28 x 18 m and 8 m high, travertine underfoot. The desk has
+    the card Dean "left with the desk" (n55). There are turnstiles, six
+    elevators with lit indicators, and the building directory (n88).
+  - The surroundings: a 130 m tower over the lobby, towers across a
+    three-lane street and on both flanks, more downtown behind.
+  - Presets `houston_tower_plaza` and `houston_tower_lobby`. Markers:
+    `shot_establish` (the plaza), `shot_establish__houston_tower_lobby`
+    (from beside the desk, out through the glass to the plaza), and the
+    inserts urn and elevator. Uncued sign / card / directory frames were
+    dropped (orphan_marker ceiling).
+  - The floor numbers are a knot the text leaves open, recorded in the
+    builder: "twelve stories" (ch 10), "three floors down" (ch 11 n88),
+    "nine-fifteen" (n147), "nineteen flights" (ch 20 n179).
+- Cues:
+  - ch11 n142 `[view:houston_tower_lobby][shot:establish]`. inside_out_audit
+    held the text to "In the lobby ... watched a young Houston designer
+    cross the plaza": the frame looks out through the glass.
+  - n146 "He stubbed the cigarette out" `[view:houston_tower_plaza][shot:insert urn]`.
+  - n147 `[view:houston_tower_lobby][shot:insert elevator]` (was
+    `establish~`, back to her studio).
+  - ch20 n180 `[view:houston_tower_plaza]`, the line after Anna "walked
+    out into the Houston morning".
+- **The kestrel stream** (vol7 ch11 n44 "It moved over stones ... flecks
+  of mica ... moss showing green in the wet places at the edges"). The
+  insert read a flat glowing box with two white foam cards. Now:
+  - six stones break the surface, with mica on their dry crowns;
+  - ragged white water on each stone's downstream side;
+  - moss on both cut banks and the wet corners;
+  - the source is a seated rock pile against the cliff with a short fall
+    (it was a crate-shaped block bridging the gap).
+- The gates on the new set:
+  - The elevator leaves were named as doors, and the doorway gate read
+    them as blocked.
+  - The desk is a `Reception_Desk`: free-standing on purpose, with a
+    placement DELIBERATE entry.
+  - Clips and floats were fixed: piers under the transom, door pulls on
+    the glass, storefronts and canopies on their faces, street trees clear
+    of the canopies.
+  - The stream's stones sit 3 cm into a `Stream_Floor` (a bed is not a
+    support word). The insert re-aimed 0.35 m higher and 0.4 m closer at
+    the far bank's white water. The water slab starts where the rock
+    pile's foot leaves it.
+  - Both new views play vol 5's Houston bed (locale_ambient).
+- vol7_ch21_leaving n86 "Cale took the notebook from his coat pocket":
+  `insert notebook` cut to the milk crate, which the notebook left on
+  Sunday. Now `closeup person` (Cale's, as n80).
+- vol6_ch13_home n60 "In the Civic he sits for a count with both hands on
+  the wheel" played in the kitchen he had left: `[view:vehicle_cab_civic]`.
+- vol6_ch10_night_shift n253-290 played on the dock apron before dawn. That
+  is 38 lines in the Centro lot at 7:06: Doug at his pickup, their talk,
+  Doug pulling out, Diego in his truck. Now `[view:centro_lot_seven]` at
+  n253, a twin of ch16's `centro_lot_morning` made with `view_twin.py`. It
+  has the night-team row the line names: Doug's pickup the stall west of
+  Diego's truck, Marisol's minivan the stall east (the row's last),
+  Russell's Chevy at the far end past the Altima.
+  - The row hangs under `NightTeamRow__centro_lot_seven` (the builder's
+    NIGHT_TEAM_GROUPS) and exists only in this view. Ch16's reverse frame
+    stands in the stall that is Doug's on ch10's morning, so ch16 keeps it
+    empty.
+  - The twin has its own faces: Diego (person) and Doug (person_b, `doug`)
+    in the lane behind the tailgates, each over the other's shoulder.
+- vol6_ch5_meadowlark n5 "In the kitchen at 1428 Meadowlark, Sam comes home to
+  a house ... completely dark except for the small under-cabinet light ...
+  Sam goes up." played in her bedroom. It now opens in `[view:miller_kitchen_night]`
+  (its under-cabinet practical), and n6 "Her bedroom door is open. Her
+  mother is sitting on her bed" cuts to `[view:sam_bedroom_night]`.
+- Tried and reverted: turning the camera to the thinker on `think` lines.
+  A thought is a point of view. vol6_ch3_circle_k n25, Sam's log of her
+  father's first sip, holds on HIM (VN direction playbook lesson).
+- Noted, not fixed (cast absent, not a wrong set):
+  - vol5_ch18_moon's closeups of Nicola in the Subaru frame her empty
+    seat. Her model is a portrait, not seated in the car.
+  - vol6_ch7_ben_room: Maya lying in the grass, and closeup person_b
+    frames the fence and the sky.
+- c305-c306: the other 26 frames clean.
+- Deck must REBUILD kestrel_mountain, houston_tower_plaza (new) and
+  centro_grocery_aisle.
+- Draft 2 targets for the plaza:
+  - Deck-verify both wides.
+  - People on a Saturday plaza.
+  - The Wheel chapter's dusk on the same tower.
+  - The card and the directory legible at insert scale.
+  - The stream's run on down the drop ("went on down to where the path
+    could not see").
+**2026-12-19 · pass 796: the forest stands, the riverbanks, the chimneys (surface kit draft 9).**
+- The user: "Continue". Draft 8's NEXT list, worked from the coverage
+  view's own "largest bare" logs over the 38 preset frames.
+- **Was anything else hiding the kit the way LocaleSetup did?** Every
+  `material_override =` in the game's scripts read: CathedralSetup.gd does
+  the same (a Gouraud bake over every mesh) but no scene uses it; the
+  rest are previz, slowstick dioramas, or one quad of their own. Clear.
+- **Three vetoes were the gaps, not missing words.** foliage's "stand" and
+  "lot" kept the cabin road's forest stands (13,000 + 9,500 + 7,900 m2 of
+  `Stand_Tree/Young/Salal`) and the lake house's `Lot_Tree_*_L` bare;
+  ground's "river" kept both `River_Bank_Starboard`s bare; brick's "house"
+  kept every chimney bare (now the narrower veto `house+facade`, so
+  Caldwell's facades stay siding). Each lift checked against every built
+  GLB AND every name string in the builders (sets not built here).
+- New: the Gas & Go store and columns, New Auburn's gas store, payday-loan
+  block, parking islands and driveways, the JD shop (concrete; the gas
+  station's frames and mullions and the island trees vetoed back); the
+  truss bridge web, the off-ramp guardrails, the rail-yard track, the
+  cabin's solar rails, the Kwik Stop's gondola spines and bases (metal);
+  Finn's alley (asphalt; its bin and puddle not); the jetty's dock floats
+  (wood floor); the riverfront warehouses (corrugated); St Jude's — the
+  Hierophant church's — steeple and buttresses (stucco: plaster) and spires
+  (tin: metal). "GasGo" splits as gas+go: a pair must use the split words.
+- Gate: 160 pinned names.
+- The drainage canal is water ("canal" is in LocaleWater's words): bare in
+  the kit on purpose. The cabin road / lake / St Jude A/Bs move <1 %: the
+  new classes are mostly off those three vantages (the coverage frames
+  show them).
+- NEXT: the gas station pump islands (`Island_±N`, a word a kitchen island
+  shares); Houston's tower bands; the Harmony sets on the Deck; a coverage
+  pass over a second vantage per set (the preset is one angle of many).
+
+**2026-12-19 · pass 795: render-read c303-c304 — Jesse at the workbench; the cedar leaves the pool.**
+- vol6_ch5_garage n19 "Jesse sits on the workbench and drinks his
+  Mountain Dew and listens to the rain": held n17's insert on the closed
+  garage door; cuts to `insert workbench` (the garage_closed view's own).
+- vol7_ch18_pool n111, n138 "He put the cedar in the inside pocket…", "He
+  put the cedar back in the pocket": pass 786 cued `insert cedar`, whose
+  frame is the cedar lying IN the second pool — after he has taken it
+  out. Both cues removed (n81, the cedar still in the water, keeps its).
+- Noted, not fixed: vol5_ch11_justice n142-147 (Mr. D. Dean in the lobby
+  of the high-rise three blocks back, smoking, watching Erica cross the
+  plaza) play on her empty studio; no downtown plaza / lobby set exists.
+  N+1: a Houston high-rise lobby + plaza view (vol5 ch11's coda, six lines).
+- c303-c304: the other 28 frames clean.
+
+**2026-12-19 · pass 794: the diner and the riverfront never wore the kit (surface kit draft 8).**
+- The user: "Continue". The coverage view over every set's preset
+  vantage (PresetShot, 38 frames: one per built GLB + three Graustark).
+- **THE FIND.** Two frames came back in their normal colours: the diner
+  and the riverfront, two model chapters. Their scenes still carry the
+  old `scenes/locales/LocaleSetup.gd` (also the three Harmony sets), whose
+  `_ready` put ONE `material_override` on every mesh (vertex colour ×
+  1.10-1.20). An override beats every surface material, so the surface
+  kit (passes 757-789), the water's ripples (773/776), the window rain
+  (771) and anything else Background3D laid on before the set entered
+  the tree never drew there. Fixed: LocaleSetup keeps a part that already
+  carries its own surface material (shader materials too), and carries
+  the set's brightness onto a copy of it (one copy per source material, so
+  StaticMerge still folds; the water's instances are left alone, its helper
+  animates them). The palette-shader path keeps the old glass-only rule.
+  The walkable locales, which run no kit, are unchanged.
+- **Board floors.** `make_floor` names every pad `<prefix>_Slab`; a board
+  floor leaves its seams as `<prefix>_Stock`, a vinyl/tile grid floor as
+  `SeamX/Y`. SurfaceKit now gives a slab with a `_Stock` sibling
+  wood_floor (Natalie's, Finn's, the Salty Tome, the cabin, the Wing);
+  grid slabs keep concrete. (Not in the names audit: it's sibling-based.)
+- **Room rules with exceptions.** A `rooms` value may be
+  `{"to": class, "unless": [words]}`: the diner's floors (one vertex-colour
+  checker mesh named `Floor`) take concrete's plain grain, not boards,
+  unless deck/plank/porch/boiler/hurricane. The riverfront's walls are the
+  riverboat's and the shack's: plaster → siding; the quay wall concrete.
+- **Graustark's landmarks** by the builder's own colour constants: the
+  cathedral warehouse, armory, courthouse, hospital and ruin shells brick
+  (`COL_BRICK_RED`); the courthouse/hospital belts and cornices, the casino,
+  the church base, the strip mall, the ice company, Daigle's, the tombs,
+  the highway and bridge piers, the sidewalks (`SW_SR`) concrete; the
+  church nave and the French Quarter / Montreal rows plaster (stucco); the
+  mansards roof; the big top fabric; the sinkhole's rings ground; the
+  off-ramp and bridge approaches asphalt; the power pylons metal (the
+  school field's foam end-zone pylons stay bare).
+- Also: the cabin road's `Forest_Floor` was boards (now ground); the
+  coverage view logs how many parts sit behind a material_override (the
+  next LocaleSetup shows up as a number, not a mystery).
+- Gate: 140 pinned names.
+- NEXT: the Harmony sets (LocaleSetup, not built here) — check them in the
+  view on the Deck; the Kwik Stop's gondola shelving is bare (no word);
+  Houston's tower bands stay bare (lifting the "band" veto would paint
+  Graustark's red-and-white tower stripes and the big-box brand band).
+
+**2026-12-19 · pass 793: render-read c301-c302 — Faust emerges onto the floor on the line that says so.**
+- vol1_ch2_pharmacy_mirror n8 "Faust exits the office, emerges into the
+  drugstore proper, looks out at the slow medicated trickle of society"
+  played in the office; the floor came one node later with his next line.
+  The line carries `[view:pharmacy_floor]` now (inline_view clean). A scan
+  for the class (an uncued "goes into / emerges into / enters" line right
+  before a room change) found only two more, neither a clear case.
+- Checked and left: vol6_ch8 n12 "They have not, since pulling out of the
+  driveway, spoken." holds n11's insert on the switched-off radio — the
+  silence on the dead radio is the beat.
+- c301-c302: the other 29 frames clean.
+
+**2026-12-19 · pass 792: a page being read keeps its insert.**
+- Pass 791 re-cued Sam's list by hand; the class is the director's: an
+  insert holds INSERT_HOLD lines unless the lines keep NAMING the thing,
+  and a list's items and a letter's lines never name it — they ARE it.
+- `VnDirector._reads_the_page`: a narration line that opens like a list
+  item ("1. …", "b) …") or stands in italics (`*…*`, the letter's text)
+  renews the hold exactly as naming the thing does. Three chapters read
+  pages this way (vol6 ch3 Ben's case list, ch4 Sam's list, ch18 Diego's
+  letter — whose author cut wide mid-letter, which still wins).
+- Traced (vol6 ch3, Ben at the Pit Stop desk): the list insert now holds
+  from "The list, at 15:48, reads —" through all seven items and his notes
+  between them to "Ben sets down the pen"; before, the room came back
+  after the second item.
+
+**2026-12-19 · pass 791: render-read c299-c300 — Quentin Paul leaves the church; Sam's list stays on the page.**
+- vol5_ch5_hierophant n18 "Then he walked out of the church, and even the
+  cicadas seemed to hush": the line held n16's insert on the church ladies
+  (four stand-in figures a metre from the lens). It cuts back to the
+  church steps (`[shot:establish]`) for the entrance; n19's closeup of
+  Mr. Quentin Paul follows.
+- vol6_ch4_sam_list n8-15: Sam writes an eight-item list; the insert on it
+  (n7) held two items and the room came back for the rest. Re-cued every
+  second item (n10, n12, n14) so the list stays on screen while it is
+  read.
+- Checked and left: vol6_ch13_home n10 "Bill is at the kitchen table" — the
+  closeup frames his chair at the table across its top; the living room
+  behind it reads only because this container has no figure in the chair.
+- c299-c300: the other 28 frames clean.
+
+**2026-12-19 · pass 790: the narration's subject turns the camera too.**
+- The turn of pass 782 answered a REPLY; a narration line that opens on a
+  figure is that figure's beat as well — "Nicola went very still.", "Bill
+  looks up.", "Eileen smiles.", "Natalie exhaled, slowly." A read: 88 such
+  lines play while the camera holds someone ELSE's named closeup.
+- `VnDirector.consider_line`: an uncued `narrate` hands its opening word
+  (capitalised, possessive dropped — `_narration_subject`) to the same
+  `_speaker_turn`: only from a closeup (a wide or an insert is never
+  broken by it), only to a face frame this room has for that figure (its
+  own, or the face the author already gave it here). Any other first word
+  ("The", "She", a place) finds no frame and holds.
+- Traced (VnAutoTrace, vol6 ch11 Eileen at Bianca's kitchen table): the
+  exchange now alternates Bianca / Eileen through both their lines and
+  the narration's looks and nods; no script errors.
+- c297-c298 read clean (30 frames).
+- N+1: Deck-read a long two-hander for cutting fatigue (a one-word reply
+  or a nod may want to hold the face it is aimed at); the same turn for
+  `think` lines (the thinker's face) once the Deck has seen this.
+
+**2026-12-19 · pass 789: THE COVERAGE VIEW (surface kit draft 7).**
+- The user: "Continue". Draft 6's NEXT was a before/after where the change
+  is in frame; three passes of renders had come back flat because the parts
+  that change are small or far. So: a view that shows the CLASS instead.
+- **`MM_SURFACE_DEBUG=1`** (SurfaceKit `_paint_classes`): every part is one
+  flat unlit colour for the class its name picks (legend `CLASS_COLORS`;
+  bare mid grey, parts the kit skips on purpose near black), and the log
+  prints each room's fifteen largest BARE parts by face area. Render with
+  `MM_NO_POST=1` too. A contact sheet of 19 lines read in one look showed what
+  no A/B had:
+  - **Every car interior was WOOD.** "cab" (meant: kitchen cabinet) caught
+    `Altima_Cab_Headliner`, `Civic_Cab_Door_Card`, the ambulance, the U-Haul,
+    the cranes, every Graustark/riverfront truck cab and the bass amp
+    cabinets. "cab" is now only `kitchen/upper/lower/base/sauce/sink/wall/
+    island/med/back+cab`; the car set `VehicleCab` remaps wood and roof to
+    bare (its doors are "door").
+  - Partitions (`Part_W`, `Bedroom_Part_E`: Pit Stop, Chillwave, Lena's) and
+    the Pit Stop kitchen's FRP panels → plaster; Chillwave's sticks and tabs
+    hung on the partition, and its posts, stay bare.
+  - New Auburn's big-box lot (32,000 m2 → asphalt), the store, its vestibule,
+    the strip mall and the substation (concrete); Houston's block across the
+    street (concrete); the Gellers' house at Miller's porch (siding); the
+    buildings across the street at BoardLords and the Pit Stop (brick).
+  - Hemlock Street's lit windows were leaves.
+- Gate: 123 pinned names (was 100). `godot/tools/surface_coverage_sheet.py`
+  sheets the renders with the legend (read from CLASS_COLORS).
+- NEXT: run the view over every locale's preset vantages, not just VN lines;
+  Graustark's landmarks (Magician_Cath_Body/Band, Justice_Court_Belt/
+  Cornice, Hier_Armory_Body, Wheel_Casino_Cornice: large and bare, named by
+  landmark, no material word); Houston's tower bands (spandrels).
+
+**2026-12-19 · pass 788: SLEEVES TO MAKE — the music player's missing pictures are in Hero Studio.**
+- The user asked for "visual art to go with each one" (pass 779); the rule
+  is that the user generates and Claude lists. 123 tracks had no picture of
+  their scenes on this machine. They are now **68 Hero Studio entries**
+  (`kind: scene2d`, `role: sleeve`, `style: sleeve`, 1:1): **54 tracks of the
+  volumes** (`sleeve_<catalog id>` → `assets/cg/sleeve_<id>.jpg`; the
+  vol 5 gauntlet beds, finale stingers and demon room tones the most of
+  them) and **one per slowstick bank** (14, `sleeve_stick_<stick>`, shared
+  by all its tracks: the eight Estuary 1 stem mixes are one piece of music).
+- Each entry's prompt is the track's own note (where it plays, what it
+  sounds like) and its mood's light ("violet dusk, dim and still";
+  "pale paper-and-bone whites, quiet and sparse"…); the liner notes' line
+  of the text rides as its `canon` quote. New roster styles: `sleeve` /
+  `sleeve_short` (a square record-sleeve painting, modern painted realism,
+  NOTHING written on it) and `scene2d_sleeve` (not a story still; no one
+  looking out). The roster round-trips; `load_roster` passes.
+- `music_liner_notes.py`: a track's own sleeve is the player's first
+  picture, then its stick's shared sleeve, then its scenes' pictures.
+- c294-c296 read clean (45 frames; pass 786's rack, notebook, Daisy,
+  challah and lyrics inserts among them).
+- N+1: the 186 tracks that already show a scene's picture may still want
+  a sleeve of their own (the user's call); a "SLEEVES" filter in Hero
+  Studio's list.
+
+**2026-12-19 · pass 787: render-read c290-c293; two of pass 786's cues come back.**
+- Read 60 frames (four batches, pass 786's cues among them): the diner
+  clock at 3:47, the equipment shed's tees, the depth-chart sheet, the
+  black patch on the sanderling, the third bowl — clean.
+- **Reverted: the two `insert hand` cues** (vol7_ch11_stick n104 "She put
+  her hand on his hand briefly", vol7_ch20_door n31 "her hand on the
+  doorknob"): the cabin's `hand` frame is Olaf's carved hand on a piece,
+  not a person's hand; a line about people's hands is the room's, or a
+  face's. (Lesson for the scan: a body-part word names the cast, not a
+  prop, even when a prop shares the word.)
+- Checked and left: 544 of the game's 2,764 insert cues never name their
+  subject in their line or the next two — almost all are vol 3-4's
+  reading coverage (the desk's lamp / screen alternating under a long
+  essay, the arcade's register), the shot_seed grammar, not a misaim.
+- text_focus_pass (the marker-AUTHORING pass) dry-run on vol 7: 11 cues,
+  several on clothes or figures of speech; not applied — pass 786 took the
+  honest ones.
+
+**2026-12-19 · pass 786: THE LINE'S SUBJECT GETS ITS INSERT — 119 narration lines cut to the thing they open on.**
+- Rumpus (pass 785) was one of a class: a narration line whose opening
+  words name a thing this room already has an insert frame for, played on
+  whatever frame was up. A read of every scene (`missed_inserts.py`,
+  scratch): **387** uncued narration lines whose first six words name an
+  `shot_insert_<x>` the line's preset owns, the camera not already on it.
+- Filtered to the honest ones: the name among the first four words; not a
+  heading; not an absent / future / hypothetical thing ("the crow … over
+  Lafayette", "the letter will be", "she heard the truck before she saw
+  it"); not a pocket or a bag ("in his back pocket"); not a figure of
+  speech ("the hand was rendered in a register", "the contract was a
+  kindness"); not a place-word insert (dock, porch, office, wall, door).
+  A run of lines on one thing cues only its first (the insert holds while
+  the lines keep naming it). **124 cues on 72 chapters**, prefix-only; the suite sent back four whose frame stands in another area of the set (the crow on the Subaru roof, the storm-night sprinklers, the interstate sedan, the Tome coffee) and one placed before a line's `[view:]` (moved after it): **119 stay**.
+- Read on a random fifteen: the phone buzzing on the desk, the sprinklers
+  running, his father's truck in the driveway, the empty lot at four, the
+  corkboard, the depth-chart sheet, the bell over the door, the cap, the
+  wagon, the bowls on the table, the crow on the chair, the stick in the
+  reader, the coffee, Petra's clay mug — fourteen frame what the line
+  names. One reverted: Briar Falls' `insert falls` is a tangle of red edge
+  light at that range (vol2's register); the overlook's wide stays.
+- c290 read clean (the cathedral is black here only because its GLB is
+  not built in this container).
+- N+1: lines whose subject is a thing with NO insert yet (the same scan,
+  against geometry names rather than markers — Rumpus's case); the reverse
+  check: an insert cue on a line that never names its subject.
+
+**2026-12-19 · pass 785: render-read c289 — Rumpus.**
+- vol5_ch17_star n19 "The one-eyed dog — Rumpus — emitting a low anxious
+  thrum": the line held the chalk wall; the dog lies inside the
+  haberdashery's ruin by Joanna's block (Rumpus_Wall, built 2026-10-05) and
+  no frame had ever shown him. New `shot_insert_rumpus__graustark_chalk_
+  wall_star` (40.7, 0.95, 377.2), 42°, from inside the ruin's south doorway
+  over the floor tiles to the dog, the calico behind him (named `rumpus`,
+  not `dog`: the aim audit's `dog` found the shotgun house's dog bed 10 m
+  off; a first pose stood in Haberdash_Wall_S_2 — the obstruction audit
+  caught it).
+- The far-insert list's remaining glass reads (the drugstore dock, the
+  farm's picture window, the Cypress motel, the substation, the Tome's
+  window) frame what they name.
+- c289's other fourteen frames: clean (the riverboat knock's empty box is
+  the `[sfx:… pre]` knock playing before its line, as built).
+
+**2026-12-19 · pass 784: inserts that looked at the lot through the store — the Peugeot's whole morning; Don's porch light through a pane, not the mullion.**
+- After pass 783's hood shot, a sweep for the class: every insert whose
+  subject sits more than 7 m off, with the glass and window parts along its
+  line counted (`far_inserts.py`, scratch). 81 inserts; the ones through
+  glass were rendered.
+- **kwik_stop — five more, all from inside the store at a grazing angle
+  through the storefront**, so the red door pier, the gumball machine or a
+  flat green filled the frame and the lot's events were never seen: the
+  red car pulling in (n38 `car__kwik_stop_peugeot`), the rollback backing up
+  to it (n269 `lot__kwik_stop_tow`), the Peugeot on the deck (n272
+  `lot__kwik_stop_towed`), the empty corner after (n275
+  `lot__kwik_stop_after`), and the plain `lot` (ch1 n23, ch2 n48). All five
+  now stand in the lot east of the pump island looking west at the far
+  corner (fov 34-55; the plain and tow frames re-aimed --tight); the pump
+  and the canopy posts frame the foreground. Aim + obstruction clean.
+- **bianca_kitchen_morning `insert porch_light`** (vol6 ch11 n42, ch17 n6,
+  ch22 n27, ch23 n204): the ray to Don's porch light crossed the sink
+  window exactly at its mullion cross, which filled the frame. The camera
+  moves so the ray passes the upper middle pane's centre (-0.73, 1.79,
+  -5.96), fov 35 → 30 (24 opened 3 % void in the wide bands): Don's house, his door and the light, the muntins at
+  the edges.
+- c288 read clean (15 frames).
+- N+1: the rest of the far list read the same way (elicia skyline, the
+  farmhouse picture window, the writers' desk dawn car — six glass parts
+  each); an audit that renders each far insert's centre pixel block and
+  flags a frame with no edges (the flat-green class).
+
+**2026-12-19 · pass 783: the speaker turns, draft 2 (faces the author already gave); the Peugeot's hood; render-read c286-c287.**
+- Draft 1's turn needed the speaker's NAMED frame. Most two-handers have
+  none: their cues use the generic pair (`closeup person` / `person_b`), or
+  a named cue that BORROWS a face of the pair when the room has no frame for
+  that name. The director now remembers who the author cut each face to in
+  this room (`_face_owner`, learned from the cues as they play; cleared on a
+  new room) and turns an uncued reply to the face that speaker was given
+  (`_face_side` for a borrowed face, `_face_owner` for the pair). A speaker
+  the scene has not faced yet still holds — never a guess.
+- **Found on the way, older than the turns:** a borrowed face was assigned
+  by first-come order and could be the SAME frame the author's generic cue
+  gave the other speaker — vol6 ch10's "closeup graciela" (at the window,
+  n6) and Diego's own `person` (n12) were one picture, so their exchange
+  was one frame. A borrowed face now yields to the pair's owner (moves to the
+  other face) and never takes an owned one. Traced with VnAutoTrace: Diego ↔
+  Graciela now alternate person / person_b.
+- **vol6_ch15_kwik_stop n44, n48** (the red Peugeot): "He pops the hood"
+  framed a gumball machine through the counter glass, and "a small steady
+  plume of steam" a flat green-grey nothing. New `shot_insert_lot__kwik_
+  stop_hood` from the lot (-5.6, 1.7, 7.2), 36°, the car with its hood up;
+  `shot_insert_steam__kwik_stop_hood` moved out of the store's west window
+  to 3.6 m off the nose (-8.6, 1.55, 9.0), 34°, re-aimed --tight on the
+  steam (aim + obstruction clean).
+- c286 read clean (12 frames); c287: the hood above, the rest clean.
+- N+1: VnLineShot jumps to a line, so it never sees the cues that taught
+  the director the faces — pictures of a turn need VnAutoTrace (headless:
+  the log, not the frame); a `--play-from` mode for VnLineShot that plays
+  the scene's lines up to the shot would let the batches read turns.
+
+**2026-12-19 · pass 782: THE SPEAKER TURNS — the camera follows a reply to the face that says it.**
+- Found in pass 781's frames twice (Wagner's face through Faust's answers;
+  Kai's through Finn's): a cue is written for the line it sits on and the
+  reply rarely carries one. A read of every scene: **927 uncued `say` lines
+  spoken while the camera holds SOMEONE ELSE's named closeup** (vol6 408 ·
+  vol7 406 · vol5 88 · vol1 25).
+- `VnDirector._speaker_turn` (from `consider_line`): on such a line, if this
+  room has the speaker's own face frame (`find_cast_closeup` — the same
+  lookup the generic face pair uses, so a preset in a second area of a set
+  only finds its own), the camera turns to it. No frame for the speaker →
+  hold (a reaction shot is still a shot). GameEngine passes no speaker for
+  `"via"` lines (a call, a text, a letter: 228 lines) so a voice on the
+  phone never turns the camera.
+- Read on nine sampled lines (vols 6-7): six turned (Rick → Maya, Hans → Tem,
+  Marit → Roy, Sam → Jesse, Ben → Jesse, Kai → Tem), a text message did not,
+  two speakers with no frame of their own held. vol5 ch12's phone call
+  (untagged) turns to Nicola exactly where its own cues already cut to her.
+- N+1: the generic pair (`person` ↔ `person_b`) for two-handers with no
+  named frames (vol1's bar and club: 25 lines) — only where exactly two
+  figures speak in the run; tag the remaining untagged phone calls `"via":
+  "call"`; Deck-read a long two-hander for ping-pong fatigue (a one-word
+  reply may want to hold).
+
+**2026-12-19 · pass 781: render-read c283-c285 — the crow on the bandstand, the fourth patch, Finn in the cab; the liner notes gated.**
+- The user: "Continue" (after the music player).
+- **vol5_ch5_hierophant n109** "The crow on the bandstand watched him go":
+  the park wide had the crow as a speck. New `shot_insert_crow__graustark_
+  armory_park` (244.2, 4.45, 327.6), 30°, from the lawn east of the
+  bandstand to the crow on the rail (aim and obstruction audits clean);
+  the line cuts to it.
+- **vol1_ch3_outside n11, n13**: the choice's two answers are Faust's, but
+  the camera stayed on Wagner's closeup from the question; both now cut to
+  `closeup person_b` (Faust, as n15 already does).
+- **vol7_ch8_monday n13-15** "The patch … The fourth one": the insert put
+  the fourth patch under the dialogue box. `shot_insert_patch` re-aimed
+  (marker_reaim --tight, then 6° lower) and tightened 40 → 34°.
+- **vol7_ch5_cabin n113**: Finn answers in the truck while the camera held
+  Kai's closeup; cuts to `closeup finn` (the driver's side, from Kai's seat).
+- Tried and dropped: vol7_ch1_finn n33 "Finn came up the porch steps" on
+  `insert door` — the piece preset's door is shut although Tem opened it
+  (n30); the interior establishing stays. N+1: an open-door variant.
+- **Gate**: `run_all_audits.sh` now runs `music_liner_notes.py --check`
+  after the music coverage (deferred, like it): a catalog, placement,
+  direction or scene-text change without re-running the tool fails the
+  suite with the command that fixes it.
+
+**2026-12-19 · pass 780: the surface kit's vocabulary, swept and pinned.**
+- The user: "Continue". Surface kit draft 6.
+- **THE GATE.** `godot/tools/audit/surface_kit_names_audit.py` (in
+  run_all_audits.sh, ceiling 0) classifies 100 real part names exactly as
+  SurfaceKit does and fails on any change, and checks every class has its
+  picture. A pass that changes the vocabulary on purpose edits the
+  expected row in the same commit. It caught two errors at once (a
+  statue's cape was ROCK, "cape" being a headland).
+- **THE SWEEP.** For every class, the words that ride along with its
+  trigger word across all 35 GLBs (a co-occurrence table), then examples
+  of each odd pair. False friends found and vetoed:
+  - "shoulder" (gravel): 123 bottle shoulders and every Graustark
+    townsperson's shoulders.
+  - "road"/"lot"/"street" (asphalt): the trees by the road, the dumpster,
+    the diner's lot letters, the sun's road on the water, a carpet lane.
+  - "patio"/"apron"/"pad" (concrete): Graustark's patio chairs and BBQs,
+    EVERY table and desk apron in the game (now wood), window aprons, lily
+    pads, kitchen apron hooks.
+  - "house" (siding): every Graustark house's hedge, mulch, bikes, trash
+    and recycling bins, basketball hoop and pool (the pool water was siding).
+  - "yard"/"lawn" (grass): lawn chairs (now wood), the wicker chair, herb
+    and tomato beds, the bird bath, the gate, the rain barrel, the dog.
+  - "bed" (fabric): every pickup's truck bed and step; a dog asleep on the
+    couch; "deck" (wood floor): the cloud deck (67 clouds), a deck of cards.
+  - "roof": the crow on the roof, a car roof; "rack" (metal): the books,
+    loaves, papers and helmets ON the racks; "levee" (ground): the levee's
+    power poles and mailboxes; Graustark's chimney smoke was brick.
+  - Wear decals (`Wear_*`) are skipped by every class (they were getting
+    dirt, wood and fabric: a dirt texture on the bakery's flour path).
+- **TWO-WORD ENTRIES.** A `words` or `not` entry may join words with "+"
+  (all must be in the name): `bar+top`, `bar+front`, `bar+panel`,
+  `bar+bullnose` are bar counters (wood) while push bars and LED bars stay
+  bare; `bar+foot` the brass foot rail; `cottage+gallery/shutter/post`
+  the New Orleans galleries; the veto `hemlock+house` keeps a house on
+  Hemlock Street from becoming a tree while hemlock canopies stay leaves.
+  SurfaceKit `_has_all`, the audit and the scratch mirror share the rule.
+- Net against pass 778: 511 part kinds lose a wrong texture, 40 gain one,
+  102 switch to the right one. Every loss was read.
+- Left bare on purpose: the foxhole's `*_Back` vestibule walls ("a lens
+  will not reach"), Wagon_Bar_Back.
+- NEXT: a rendered A/B on a line where the change is in frame (bar tops,
+  table aprons); the classifier's remaining big classes by co-occurrence
+  once more after the next builder wave; wear decals may want their own
+  darker grain instead of none.
+
+**2026-12-19 · pass 779: THE LINER NOTES (music player draft 2) + THE LIGHT SYNTH (visualizers drafts 2 and 3).**
+- The user: "we can probably expand the music player, show the track info,
+  the artist, original title as well. drop some lore and visual art to go
+  with each one." And: "the visualizers are fine and simple but need to be
+  more of the psychedelic jeff minter variety."
+- **The card** (`scenes/menu/MusicPlayerOverlay.gd`) is 1220 x 684 and two
+  columns. Left: the visualizer (FULL puts it on the whole screen; Esc / B
+  returns), a 168 px SLEEVE, and the notes — the game's title, the
+  recording's ORIGINAL title and its artist, the licence status
+  ("PLACEHOLDER · LICENCE TO CONFIRM (CC-BY (UNVERIFIED))", "ORIGINAL
+  SCORE"…), whose theme it is, the scene note it was placed by, one line OF
+  THE TEXT from a scene it plays in (verbatim, speaker and scene named),
+  and PLAYS IN (or HEARD IN for gauntlet beds, slowstick banks, unlocks);
+  a playhead with the time. Right: the list, one heading per group (the
+  Drive beds had made VOL. 1 come round twice), each row with its artist;
+  hover or focus a row to read its notes; the list follows pad focus. Track
+  rows had no names (a Button does not lay out its children: the clipped
+  title took zero width): fixed.
+- **The notes are generated**: `tools/music_liner_notes.py` →
+  `resources/music/liner_notes.json` (`--check` for CI). It reads the
+  catalog, the Drive placements (original title, artist, licence, credit),
+  the music director's `simulate` (so PLAYS IN is where the game really
+  plays it), the scenes (the quote) and the Hero Studio roster (pictures
+  whose canon lines come from those scenes; signs and screens last). 310
+  tracks; 153 with a quote; every track has a sleeve list.
+- **The sleeve** is the first picture on the machine from: a sleeve made for
+  the track (`assets/cg/sleeve_<catalog id>.jpg`, the roster's `sleeve_<id>` entries since pass 788; the user's to
+  make), the scenes' hero art, their 2D backgrounds / CGs, the chapter
+  plate, a theme's gallery face, a gauntlet track's arcana card. With none,
+  the card draws one (a rose of light in the track's hue, its initial). In
+  this container 187 / 310 have a picture; the Deck has more hero art.
+- **The visualizer** (`scenes/menu/MusicVisualizer.gd`) runs every mode
+  through a FEEDBACK buffer (two SubViewports ping-pong;
+  `assets/shaders/minter_feedback.gdshader` re-projects, spins, hue-steps
+  and decays the last frame; `minter_show.gdshader` blooms it). Nine modes,
+  old ids kept for saved settings: NEON ROSE (rose curve, petals from the
+  mids), NIGHT SIGNAL (Lissajous oscilloscope, ratio steps every 8 beats),
+  HIGHWAY TUNNEL (polygon rings fly out of the vanishing point, sides change
+  every 4 beats), BUTTERFLY BEAMS (was Peak Meter: band beams mirrored),
+  PEACOCK FAN (was VU Needle), SPECTRUM SUN, CASSETTE REELS, CATHEDRAL
+  EMBERS, STEAMBOAT WHEEL. Beats come from TripSync's clock and make LIGHT
+  (rings, spark bursts, brighter strokes); the trail's zoom / spin are
+  constant rates (bible rule 0). With no music it breathes (slow sines, no
+  beats) instead of going dark.
+- **Draft 3, same pass.** The user, on the draft 2 pictures: "A bit too
+  bright and colorful for the mood of most the volumes. More visualizers
+  that evoke the mood of the music. Ethereal, haunting, interesting." Every
+  track now has a MOOD in its notes (`mood: {palette, viz}`, read off its
+  title and note words, else its volume): MOONLIGHT 71 · NEON 69 (the
+  slowstick banks only: the bible keeps the Minter rainbow on the shelf) ·
+  EMBER 45 · FOG 38 · TIDE 27 · BONE 23 · VIOLET 19 · SODIUM 18. A palette
+  is a narrow hue band at low saturation; the trail greys as it ages
+  (`desat` in the feedback shader) and turns no hue, so the wake is a ghost,
+  not a rainbow; beat flashes and sparks are held back in a mood. Five new
+  modes for that register: FOG LANTERN (soft banks drifting, a lantern
+  carried through them, its flame fed by the bass), GHOST WIRE (one thin
+  waveform; the trail lifts and greys each old line like breath), MOON ON
+  THE WATER (a pale moon in shadow, its broken reflection shivering with the
+  highs, rings on the water with the beat), MURMURATION (170 birds, each with
+  a seat in a cloud that folds and turns, the bass drawing it in), THE VEIL
+  (aurora curtains lit band by band). FOLLOW THE MUSIC (the old Peak Meter
+  id, so old saves land on it) is first in VIZ ▾ and draws the playing
+  track's mode in its palette, easing between tracks; the drawn sleeve takes
+  the mood's palette too.
+- `tools/MusicPlayerShot.tscn`: pictures of the player for a reader who
+  cannot hear it (each mode, FULL, previews of any tracks).
+- Draft N+1: SLEEVES TO MAKE (the user generates; 123 tracks have no
+  picture here: the slowstick banks first — Estuary 1/2/3, Pirate Summer,
+  Sisters Wyrd, Hane no Niwa, then the vol 5 demon room tones and finale
+  stingers); regenerate the notes from `add_pd_beds.py` and `music_direction
+  suggest` so they cannot go stale; a skin per visualizer palette (the
+  register's hue, not just the rainbow — done in draft 3); per-track mood
+  overrides by hand where the word read is wrong (a `mood` key in the
+  catalog that the tool respects); Deck-verify FULL at 60 fps (two
+  640 x 360 buffers) and pad flow (A on a row plays, B leaves FULL); a
+  lyric-free "liner card" page per track (long notes, all scenes, the
+  credit's provenance line) behind a button.
+
+**2026-12-19 · pass 778: the surface kit read the scene tag as the material; tier-3 coverage; rings seen in a scene's own rain.**
+- The user: "keep going". Surface kit draft 5 + water draft 3.
+- **THE FIND: the variant tag was being read as a material.** A prop that
+  belongs to one scene carries the scene in its name after `__`
+  (`Old_Buick_Body__cab_tpc`, `Ball__school_field_evening`,
+  `Philip_Fire_Log__philip_beach`, `..._Seg__hans_bakery_back_door`). The
+  classifier split the whole name, so "cab" made the cabin's Buick, coffee
+  pot, lantern flame and notebook WOOD; "beach" put SAND on Philip's
+  fire, sleeping bags and smoke; "field" put GRASS on the football,
+  Ben's phone and Eileen's chair; "back_door" made 58 bakery props wood.
+  160 part kinds in 9 rooms. SurfaceKit, LocaleWater and LocaleRain now
+  read only the name before `__`.
+- **"field" was the other false friend.** It means the face of a poster,
+  a flyer, a door panel, a backsplash, a rug, as often as a field of grass:
+  thirty-odd poster/flyer faces across the shops wore the grass picture.
+  It is out of grass (the school field's surface is `Turf_*`); `cane` is in
+  (Graustark's cane fields), with soil and ditches vetoed so they stay ground.
+- **Tier-3 coverage** (the 13 rooms built this pass; dressed share of
+  surface by area): Caldwell's back lawns (grass), its driveways
+  (concrete, they had been SIDING through "house") and the cul-de-sac bulb
+  (asphalt); Houston's towers and freeway (concrete; the freeway deck had
+  been wood floor); New Orleans's cottages (siding); Graustark's levee
+  cottages (ground → siding, door, roof, deck); ditch floors (wood
+  floor → ground); Henderson's driveway. Window frames, muntins and sill
+  aprons no longer take the wall's siding or concrete (`win` veto). Every
+  `NPC` part is skipped (Graustark's townsfolk had gravel shoulders and
+  asphalt coats). Checked by classifying every node of all 35 GLBs before
+  and after and reading the full diff (302 rows), not by sampling.
+- **Rain rings in a scene's own rain** (nothing forced): the creek on
+  cabin_road (vol7_ch10_cabin:79) goes silvery and rain-pocked; BoardLords
+  and the Salty Tome switch rings on with their weather.
+- **Lake glare:** the roughness map's crest goes 0.07 → 0.14 (the lake at
+  sunrise was close to blowing out by the dock).
+- Measured: the before/after renders are within the noise floor (0.2-2 %
+  of pixels change). These are correctness fixes; wrong pictures were
+  small parts.
+- NEXT: Out_Block/Tower bands, *_Back walls, Bar_Front/Top, the
+  gallery rails and shutters on the New Orleans cottages (all bare, no
+  safe word yet: "bar", "back", "gallery" are each three things); a
+  classifier unit list in the audit (part name → expected class) so a new
+  word can't silently regress posters to grass again; a puddle line in the rain.
+
+**2026-12-19 · pass 777: the Steam Machine build had no 3D sets and no voices.**
+- The user, of the first exported build: "assets still missing. backgrounds
+  and voices."
+- **Backgrounds.** `Background3D.load_location` and `GameEngine._apply_bg_3d`
+  refused a preset whose `requires_glb` failed `FileAccess.file_exists`. An
+  export carries each `.glb` as its imported scene only, so in the binary
+  EVERY set read "GLB missing" and the VN fell back to flat colour. Both now
+  accept `ResourceLoader.exists` (the import) or the raw file (the editor,
+  before an import). The cast-model path (`CAST_GLB_ROOT`) had the same
+  check; fixed with it.
+- **Voices.** The SteamMachine preset's `exclude_filter` ended in
+  `assets/audio/voice/*` (added 2026-07-19 to keep a "voice junk" folder out
+  of a test build). Removed: the voice takes are imported `.mp3`, and
+  AudioMgr loads them through ResourceLoader first, so the export plays them
+  once they are packed. The binary grows by the size of the voice folder.
+- Deck: pull, then `./godot/tools/build_steam_machine.sh` again.
+- Draft N+1: a gate that greps runtime code for `FileAccess.file_exists` on
+  an imported extension (`.glb .png .jpg .ogg .mp3 .wav`) without a
+  `ResourceLoader.exists` beside it; an export smoke test (export, run one
+  scene headless, read the log for "GLB missing").
+
+
 **2026-12-19 · pass 776: rain rings on the water; the detail layer was flattening every normal map.**
 - The user: "keep going" (after the water pass). Draft 2 of LocaleWater.
 - **THE FIND.** StandardMaterial3D's detail layer, when enabled, mixes the
