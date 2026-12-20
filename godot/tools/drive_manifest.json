@@ -97485,6 +97485,46 @@
    "md5": "ff0e9cfbd257c5c3012b5c757a6441d0",
    "size": 3089205
   },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/front.png": {
+   "at": "2026-12-20T22:06:27+00:00",
+   "md5": "25a11df291f76cb4376d334604c1f83b",
+   "size": 1885143
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_chief/miller_kitchen_hall_photo_chief_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:27+00:00",
+   "md5": "25a11df291f76cb4376d334604c1f83b",
+   "size": 1885143
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/front.png": {
+   "at": "2026-12-20T22:06:33+00:00",
+   "md5": "c49aa3ef23ba9fd9dc1d1f1e81290705",
+   "size": 2199503
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_family/miller_kitchen_hall_photo_family_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:33+00:00",
+   "md5": "c49aa3ef23ba9fd9dc1d1f1e81290705",
+   "size": 2199503
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/front.png": {
+   "at": "2026-12-20T22:06:40+00:00",
+   "md5": "a8351c34713a3ae8c7f0ab6328295dd0",
+   "size": 2034088
+  },
+  "godot/assets/concept/meshy/miller_kitchen_hall_photo_sam_school/miller_kitchen_hall_photo_sam_school_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:40+00:00",
+   "md5": "a8351c34713a3ae8c7f0ab6328295dd0",
+   "size": 2034088
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/front.png": {
+   "at": "2026-12-20T22:06:47+00:00",
+   "md5": "4261bb4bc5d837897c3632758a2f2877",
+   "size": 2592947
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_fourteen/miller_kitchen_photo_sam_fourteen_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:47+00:00",
+   "md5": "4261bb4bc5d837897c3632758a2f2877",
+   "size": 2592947
+  },
   "godot/assets/concept/meshy/miller_kitchen_photo_sam_one/front.png": {
    "at": "2026-12-15T19:08:02+00:00",
    "md5": "c3db835c099a60b4f0dd7cb9980b095c",
@@ -97494,6 +97534,26 @@
    "at": "2026-12-15T19:08:02+00:00",
    "md5": "c3db835c099a60b4f0dd7cb9980b095c",
    "size": 2687394
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/front.png": {
+   "at": "2026-12-20T22:06:53+00:00",
+   "md5": "70af958a78b5c7739b7d4aec42dadbb2",
+   "size": 3323489
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_six/miller_kitchen_photo_sam_six_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:53+00:00",
+   "md5": "70af958a78b5c7739b7d4aec42dadbb2",
+   "size": 3323489
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/front.png": {
+   "at": "2026-12-20T22:06:59+00:00",
+   "md5": "7c75b0bd0e673e0704282158eb74a453",
+   "size": 2464176
+  },
+  "godot/assets/concept/meshy/miller_kitchen_photo_sam_ten/miller_kitchen_photo_sam_ten_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:06:59+00:00",
+   "md5": "7c75b0bd0e673e0704282158eb74a453",
+   "size": 2464176
   },
   "godot/assets/concept/meshy/miller_office_bianca_laptop_display/front.png": {
    "at": "2026-10-14T03:07:48+00:00",
@@ -101754,6 +101814,76 @@
    "at": "2026-10-01T01:23:48+00:00",
    "md5": "f338fb43e764b9bab14e5433e8f0a38a",
    "size": 74359
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_guadalupe/front.png": {
+   "at": "2026-12-20T22:07:06+00:00",
+   "md5": "0c2c16ee2bde0ef2a065b23848451f81",
+   "size": 3451847
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_guadalupe/ramos_kitchen_guadalupe_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:06+00:00",
+   "md5": "0c2c16ee2bde0ef2a065b23848451f81",
+   "size": 3451847
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/front.png": {
+   "at": "2026-12-20T22:07:12+00:00",
+   "md5": "fd669e6a00c120609f571c286cdc4b19",
+   "size": 2610126
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_beach/ramos_kitchen_hall_photo_beach_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:12+00:00",
+   "md5": "fd669e6a00c120609f571c286cdc4b19",
+   "size": 2610126
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/front.png": {
+   "at": "2026-12-20T22:07:18+00:00",
+   "md5": "4057e67737607d30e8fc1aea3199697d",
+   "size": 2477230
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_communion/ramos_kitchen_hall_photo_communion_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:18+00:00",
+   "md5": "4057e67737607d30e8fc1aea3199697d",
+   "size": 2477230
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/front.png": {
+   "at": "2026-12-20T22:07:24+00:00",
+   "md5": "f08587b770e4109ea3bec2dea7014c29",
+   "size": 2816945
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hall_photo_drumline/ramos_kitchen_hall_photo_drumline_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:24+00:00",
+   "md5": "f08587b770e4109ea3bec2dea7014c29",
+   "size": 2816945
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/front.png": {
+   "at": "2026-12-20T22:07:30+00:00",
+   "md5": "f749a777c1d7c7c1e298109668d0c20a",
+   "size": 1861344
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_hutch_photo/ramos_kitchen_hutch_photo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:30+00:00",
+   "md5": "f749a777c1d7c7c1e298109668d0c20a",
+   "size": 1861344
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/front.png": {
+   "at": "2026-12-20T22:07:37+00:00",
+   "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
+   "size": 3364219
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_sacred_heart/ramos_kitchen_sacred_heart_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:37+00:00",
+   "md5": "c8189ce2bcb9672c1eb1f947d06394ea",
+   "size": 3364219
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/front.png": {
+   "at": "2026-12-20T22:07:42+00:00",
+   "md5": "990905b8d53c16c5fa9f60b138dab869",
+   "size": 2724026
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/ramos_kitchen_wedding_photo_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:07:42+00:00",
+   "md5": "990905b8d53c16c5fa9f60b138dab869",
+   "size": 2724026
   },
   "godot/assets/concept/meshy/recovered/01a0da46-760e-7279-a331-8092fcddcdca_0.jpg": {
    "at": "2026-10-01T01:23:48+00:00",
