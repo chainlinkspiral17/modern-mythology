@@ -3948,6 +3948,40 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 816: THE SLIM DEFORMED THE CAST — a cut that stops before it crushes.**
+The user, with the GLB viewer working again: "lots of models are getting
+deformed" (Roy's face in flat crumpled planes, Sam's shirt and cheek creased,
+Jesse's earrings drawn into spikes). The cause was ours, not Meshy's: the
+slim's seam-locked cut. A Meshy character's hair and clothes are thousands of
+tiny UV islands, nearly every vertex a seam; locked, they cannot be cut, so a
+cut asked for the 120k budget took every triangle it needed from the few big
+islands — the FACE — until it hit the lock's floor. A stand-in head (200k
+triangles, a hair cap of tiny islands) cut that way sat 1.6-2 cm off the
+original at the nose. And the cut threw away the original's smooth normals,
+so every island border showed as a crease (836 creases on the stand-in).
+- `slim_model.py` now takes the DEEPEST locked cut whose surface stays within
+  0.06 % (p99) / 0.25 % (max) of the model's size of the original, measured
+  both ways, found by bisection from the budget (the budget first; then
+  between the lock's floor and the whole model, 3-5 cuts). A model whose
+  islands hold it above its budget stops there, over budget and intact. The
+  stand-in: 74,636 triangles, 0.07 mm off at worst, texture coordinates
+  exact, 8 creases.
+- The original's normals are copied back onto the cut (a Data Transfer of
+  custom normals, nearest face): no crease at the island borders.
+- Tried and rejected: welding the islands and cutting freely reaches any
+  budget with a perfect shape but smears the textures across island borders
+  (16 % of points more than 1 % of the atlas off).
+- `godot/tools/blender/slim_model_test.py`: the stand-in, slimmed, checked for
+  shape, texture and creases (the old cut fails it on creases).
+- Every slimmed model on a machine re-cuts from its `_full/` original (fetched
+  from the Drive when the machine lacks it) with `meshy_pipeline.py slim
+  --force` — no Meshy, no credits. The 17 heavy 7.5 characters will mostly
+  stop above 120k (they did before, but crushed).
+Draft N+1 targets: the user's eye on the re-cut cast in the GLB viewer; the
+hero budget itself once the cast is staged (the Deck's draw and memory with
+the over-budget figures); a faster search on 3M-triangle models (each cut is
+a minute or two in Blender).
+
 **2026-12-20 · pass 814: rain the text names, sounds the text names, arrivals outside (scans + c317-c318).**
 - RAIN WITHOUT ITS WEATHER (a scan of the played scenes for rain in the
   narration and no `[air:]` in the scene): vol 3 ch11 "acceptable losses" —

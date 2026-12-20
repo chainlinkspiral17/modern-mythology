@@ -15,6 +15,20 @@ heroes/_full/). Steps:
   2. every mesh over its share of --tris gets a COLLAPSE decimate with its
      texture seams LOCKED (UVs and the normal map carry the surface detail;
      the silhouette keeps its shape at ~120k for a full figure);
+  2a. THE CUT STOPS BEFORE IT CRUSHES (2026-12-20). The user, of the slimmed
+     cast in the GLB viewer: "lots of models are getting deformed" — Roy's
+     face in flat crumpled planes, creases across Sam's shirt and cheek. With
+     the seams locked, hair and clothes (thousands of tiny islands, nearly
+     all seam) cannot be cut, so a cut asked for the budget took every
+     triangle it needed from the few big islands — the FACE — until it hit
+     the lock's floor (a test head: 1.6 cm off the original at the nose). Now
+     the cut is the deepest one whose surface stays within ERR_P99 / ERR_MAX
+     of the original (both ways: the cut against the original, the original
+     against the cut), found by bisection from the budget; a model whose
+     islands hold it above its budget stops there, over budget and intact.
+     And the cut lost the original's smooth normals: every island border
+     showed as a crease. They are copied back from the original afterwards
+     (a Data Transfer of custom normals, nearest face).
   2b. A MODEL THAT WILL NOT CUT KEEPS ITS SHAPE (2026-11-10). When the
      locked cut misses the budget the model stays as the locked cut left
      it — whole, heavier than its class — and "over_budget" says so. From
@@ -436,6 +450,151 @@ def _rebuild(meshes, o):
     return low, notes
 
 
+# how far the cut may move the surface, as a share of the model's largest
+# dimension (a 1.9 m figure: 99 % of points within 1.1 mm, none past 4.8 mm)
+ERR_P99 = 0.0006
+ERR_MAX = 0.0025
+SEARCH_STEPS = 5
+
+
+def _ref_objects(meshes, originals):
+    """Hidden objects holding each mesh's untouched original, same transform."""
+    refs = {}
+    for ob in meshes:
+        r = bpy.data.objects.new(ob.name + "_SlimRef", originals[ob.name].copy())
+        bpy.context.scene.collection.objects.link(r)
+        r.matrix_world = ob.matrix_world.copy()
+        refs[ob.name] = r
+    return refs
+
+
+def _locked_cut(meshes, originals, ratio):
+    """Every mesh cut from its original at `ratio`, texture seams locked.
+    Returns the triangles left."""
+    dg = bpy.context.evaluated_depsgraph_get()
+    for ob in meshes:
+        old = ob.data
+        ob.data = originals[ob.name].copy()
+        if old.users == 0:
+            bpy.data.meshes.remove(old)
+        for vg in list(ob.vertex_groups):
+            ob.vertex_groups.remove(vg)
+        if ratio >= 0.999:
+            continue
+        n_seam = _seam_group(ob)
+        mod = ob.modifiers.new("Slim", "DECIMATE")
+        mod.decimate_type = "COLLAPSE"
+        mod.ratio = ratio
+        mod.use_collapse_triangulate = True
+        if n_seam:
+            mod.vertex_group = "SlimSeams"
+            mod.invert_vertex_group = True
+            mod.vertex_group_factor = 1000.0
+        dg.update()
+        new = bpy.data.meshes.new_from_object(ob.evaluated_get(dg))
+        old = ob.data
+        ob.modifiers.clear()
+        ob.data = new
+        if old.users == 0:
+            bpy.data.meshes.remove(old)
+    return sum(_tris(ob) for ob in meshes)
+
+
+def _cut_error(meshes, refs, cache, samples=20000):
+    """(p99, max) distance between each cut and its original, both ways, as a
+    share of the model's size: the cut's face centres against the original,
+    a sample of the original's vertices against the cut."""
+    import random
+    from mathutils.bvhtree import BVHTree
+    dg = bpy.context.evaluated_depsgraph_get()
+    dim = max(max(max(ob.dimensions) for ob in meshes), 1e-6)
+    dists = []
+    rnd = random.Random(7)
+    for ob in meshes:
+        ref = refs[ob.name]
+        if ob.name not in cache:          # the original's tree: built once
+            cache[ob.name] = BVHTree.FromObject(ref, dg)
+        b_ref = cache[ob.name]
+        b_cut = BVHTree.FromObject(ob, dg)
+        mw, rw = ob.matrix_world, ref.matrix_world
+        mwi, rwi = mw.inverted(), rw.inverted()
+        polys = ob.data.polygons
+        step = max(1, len(polys) // samples)
+        for i in range(0, len(polys), step):
+            hit = b_ref.find_nearest(rwi @ (mw @ polys[i].center))
+            if hit[0] is not None:
+                dists.append((rw @ hit[0] - mw @ polys[i].center).length)
+        verts = ref.data.vertices
+        for i in rnd.sample(range(len(verts)), min(samples, len(verts))):
+            p = rw @ verts[i].co
+            hit = b_cut.find_nearest(mwi @ p)
+            if hit[0] is not None:
+                dists.append((mw @ hit[0] - p).length)
+    if not dists:
+        return 0.0, 0.0
+    dists.sort()
+    return dists[int(len(dists) * 0.99)] / dim, dists[-1] / dim
+
+
+def _bounded_cut(meshes, originals, refs, budget, tris_in, passes):
+    """The deepest locked cut within the error bound (see 2a). Leaves the
+    meshes at it; returns its triangles. The first try is the budget; when
+    the lock holds the cut above it (its floor), the search runs between the
+    floor and the whole model — a cut at the floor is the crushed one."""
+    cache = {}
+
+    def attempt(r):
+        got = _locked_cut(meshes, originals, r)
+        p99, mx = _cut_error(meshes, refs, cache)
+        ok = p99 <= ERR_P99 and mx <= ERR_MAX
+        passes.append([round(r, 4), got, round(p99 * 1000, 3), round(mx * 1000, 3), ok])
+        return got, ok
+
+    r0 = budget / float(tris_in)
+    got, ok = attempt(r0)
+    if ok:
+        return got
+    lo, hi, best = max(r0, got / float(tris_in)), 1.0, None
+    r = min(1.0, max(lo * 1.15, r0 * 4.0))
+    for _ in range(SEARCH_STEPS - 1):
+        got, ok = attempt(r)
+        if ok:
+            best, hi = r, r
+        else:
+            lo = r
+        if r >= 1.0 or hi / lo < 1.12:
+            break
+        r = (lo * hi) ** 0.5 if best is not None else min(1.0, r * 2.0)
+    return _locked_cut(meshes, originals, best if best is not None else 1.0)
+
+
+def _copy_normals(meshes, refs):
+    """The original's smooth normals onto the cut (nearest face, interpolated):
+    the cut's own, computed island by island, crease at every seam."""
+    dg = bpy.context.evaluated_depsgraph_get()
+    for ob in meshes:
+        me = ob.data
+        for p in me.polygons:
+            p.use_smooth = True
+        if hasattr(me, "use_auto_smooth"):        # Blender < 4.1
+            me.use_auto_smooth = True
+        mod = ob.modifiers.new("SlimNormals", "DATA_TRANSFER")
+        mod.object = refs[ob.name]
+        mod.use_loop_data = True
+        mod.data_types_loops = {"CUSTOM_NORMAL"}
+        mod.loop_mapping = "POLYINTERP_NEAREST"
+        dg.update()
+        try:
+            new = bpy.data.meshes.new_from_object(ob.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
+        except TypeError:
+            new = bpy.data.meshes.new_from_object(ob.evaluated_get(dg))
+        old = ob.data
+        ob.modifiers.clear()
+        ob.data = new
+        if old.users == 0:
+            bpy.data.meshes.remove(old)
+
+
 def main():
     src, dst, o = _args()
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -457,38 +616,13 @@ def main():
         # fallback used to be the same collapse with the seams free; it
         # always landed on the target and tore fragment-atlas models apart.)
         originals = {ob.name: ob.data.copy() for ob in meshes}
-        dg = bpy.context.evaluated_depsgraph_get()
+        refs = _ref_objects(meshes, originals)
         # --lock 0 (`meshy_pipeline.py slim --rebuild`): straight to the
         # rebuild — for a model the locked cut distorted
-        for factor in ((1000.0,) if o["lock"] else ()):
-            ratio = o["tris"] / float(tris_in)
-            for ob in meshes:
-                old = ob.data
-                ob.data = originals[ob.name].copy()
-                if old.users == 0:
-                    bpy.data.meshes.remove(old)
-                for vg in list(ob.vertex_groups):
-                    ob.vertex_groups.remove(vg)
-                n_seam = _seam_group(ob) if factor > 0 else 0
-                mod = ob.modifiers.new("Slim", "DECIMATE")
-                mod.decimate_type = "COLLAPSE"
-                mod.ratio = ratio
-                mod.use_collapse_triangulate = True
-                if n_seam:
-                    mod.vertex_group = "SlimSeams"
-                    mod.invert_vertex_group = True
-                    mod.vertex_group_factor = factor
-                dg.update()
-                ev = ob.evaluated_get(dg)
-                new = bpy.data.meshes.new_from_object(ev)
-                old = ob.data
-                ob.modifiers.clear()
-                ob.data = new
-                if old.users == 0:
-                    bpy.data.meshes.remove(old)
-            got = sum(_tris(ob) for ob in meshes)
-            passes.append([factor, got])
-        in_budget = bool(passes) and passes[-1][1] <= o["tris"] * 1.10
+        if o["lock"]:
+            _bounded_cut(meshes, originals, refs, o["tris"], tris_in, passes)
+        got_tris = sum(_tris(ob) for ob in meshes) if passes else tris_in
+        in_budget = bool(passes) and got_tris <= o["tris"] * 1.10
         shards = bool(passes) and _shattered(meshes)
         if passes and not in_budget and not shards:
             # it keeps its shape; a fragment atlas shrunk to a prop's map
@@ -514,6 +648,13 @@ def main():
         for ob in meshes:
             for vg in list(ob.vertex_groups):
                 ob.vertex_groups.remove(vg)
+        if rebuilt is None and passes:
+            _copy_normals(meshes, refs)
+        for r in refs.values():          # the originals are not exported
+            rm = r.data
+            bpy.data.objects.remove(r)
+            if rm.users == 0:
+                bpy.data.meshes.remove(rm)
         for me in originals.values():
             if me.users == 0:
                 bpy.data.meshes.remove(me)
