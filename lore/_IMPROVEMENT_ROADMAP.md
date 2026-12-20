@@ -3908,6 +3908,55 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 809: the Meshy 7.5 test, set up (speak_and_spell).**
+The user: "Test speak_and_spell." The user makes it in Hero Studio; we read it.
+Hero Studio gains a "Meshy 7.5 low-poly copy" control (none / more faces /
+fewer faces; off on every entry, never remembered — it costs more), and
+`--low-poly low|high` on the command line: `add_low_poly` + `low_poly_detail`,
+only on meshy-7.5. The copy is saved beside the concept picture
+(`concept/meshy/<slug>/<slug>_lowpoly.glb`, Drive) for a look, never
+installed. An overwrite now keeps the model it replaces
+(`concept/meshy/<slug>/replaced/`). Every Meshy job writes a small report SAVE
+commits — `godot/tools/meshy_tests/<slug>.json`: what was asked, the task
+record without signed-URL tokens, and for the raw download, the installed
+(slimmed) model, the replaced one and the low-poly copy: triangles, meshes,
+materials, texture slots (a normal map?), image count, bounds in metres — so a
+cloud session can judge a test without the Drive-only GLBs. The roster's
+speak_and_spell prompt now follows the text (a 1978 original, battered, a
+small crack in the lower-left corner of the red housing, the red speaker
+grille) — it had said "1980s" and "cracked and taped"; no tape is in the text.
+The page's commands say `~/Downloads/modern-mythology` (they said /home/deck).
+Draft N+1 targets: read `meshy_tests/speak_and_spell.json` after the user's
+SAVE — compare 7.5's low-poly copy against our Blender slim of the full model
+and the 7.1 model it replaced (faces, texture slots, bounds); if the copy has
+no colour texture, decide whether to bake colour onto it or keep slimming; if
+it wins, offer it as the budget-class default for props.
+
+**2026-12-20 · pass 808: Meshy 7.5 pinned as the default 3D model; SAVE on a new machine.**
+The user: "meshy 7.5 looks to be perfect for game asset creation, look into that
+to see if you would also make that the default." Meshy's API changelog adds
+Meshy 7.5 to Image to 3D, Multi-Image to 3D and Text to 3D; `meshy-7` retires
+as a 3D model on 2026-12-31. The pipeline sent NO `ai_model` (the server's
+`latest`), and Meshy's own pages disagree on what `latest` means (7.1 on one,
+7.5 on another), so the roster now pins `defaults.meshy_ai_model: "meshy-7.5"`
+(meshy_studio.html's field too, which still said meshy-5). If Meshy refuses the
+pin for a request's options (a 400/422 — e.g. a mode 7.5 does not take), the
+submit goes once more on the server's latest and the log says so; nothing is
+lost. NOT turned on: 7.5's `add_low_poly` (a second, game-ready mesh in
+`low_poly`, `low_poly_detail` high|low) — Meshy documents it as UVs + a baked
+normal map with NO colour texture, at extra credits; our low-poly classes keep
+`smart-topology` / remesh to the budget until a test model shows how the
+low-poly copy and its normal map arrive in Godot.
+SAVE on the Steam Machine failed "Author identity unknown" (a new machine has
+no git name / email); the Drive half worked (48 files). `_commit_push` now names
+the fix in plain words, a push git cannot sign in for says how to sign in, and
+git never waits on a password prompt in the Studio's terminal
+(`GIT_TERMINAL_PROMPT=0`). Draft N+1 targets: the user makes ONE test model on
+7.5 (a prop with a budget class) and we read the GLB (faces, UVs, the normal
+map, scale) before the add-on is offered as a toggle in Hero Studio; read the
+API reference directly (docs.meshy.ai is not reachable from the cloud session)
+to confirm smart-topology / ultra_mode / pose_mode on 7.5.
+
 **2026-12-20 · pass 806: correction — the list of pictures to generate is 40, not 786.**
 - Pass 805's `hero_art_priority.py` ranked every picture this cloud
   checkout shows as a placeholder. `art_placeholders.py` stands a
