@@ -3835,6 +3835,39 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 801: the coverage tail (surface kit draft 11).**
+- The user: "Continue". Draft 10's NEXT.
+- `surface_gaps.py` now runs in run_all_audits.sh as a REPORT (top 15,
+  never fails). Its skip list gains Surge, Veh, Fx_ (vehicles, the
+  foxhole's band, the surf's foam).
+- Closed: the Judgement mausoleum, the JD overpass piers (concrete); the
+  frog shop (plaster, green paint); the bridge diagonals (metal); JD's oak
+  trunks (bark: its "jd" veto, meant for the JD truck, is now `jd+!oak`);
+  the porch overhangs (roof). 184 names pinned.
+- Left bare on purpose: the big-box base band and Graustark's tower
+  stripes (paint); Philip's swells and surge foam at Grunion (foam, not
+  ground — and not "water" either: no ripple belongs on a breaking crest);
+  the pump islands (`Island_±N` is also the grocery's produce islands).
+- **THE TAIL.** The largest bare part kind in any built set is now 130 m2
+  (it was 6,600 two passes ago, 33,000 before that). Coverage is no longer
+  the kit's bottleneck.
+- **Second photographs for roof and metal** (each the only single-photo
+  class with real area: roof 17,700 m2 over 25 sets; metal grown by pass
+  799). Area per class vs photos counted first. roof #2 RoofingTiles014A
+  (rows of tabs: shingle courses in luminance), metal #2 Metal028 (a quiet
+  dark grain; prep normalises it to the same mean, 0.735, and the class's
+  0.09 contrast). Rejected on sight: RoofingTiles006 (a terracotta square
+  grid), PaintedMetal014/006/016 (rust and hazard stripes — too loud for
+  racks and rails). Downloaded from ambientcg.com's own download link (its
+  thumbnail CDN is not reachable here). Which set gets which photo is the
+  room|class hash, as for every class; pin one with `"<class>#": N`.
+- NEXT (draft 12, a turn from coverage to LOOK): the classes by eye on the
+  Deck at 1280x800 and on the Steam Machine at 21:9 — per-class contrast
+  and scale (brick and siding read from across a street; plaster barely
+  reads indoors); a third photograph for ground, asphalt, foliage and
+  concrete (they cover the most area, two photos each); tile's second
+  (one photo, small area); the remaining-gap report's top 15 each pass.
+
 **2026-12-20 · pass 799: Houston's towers, the port, the landmarks (surface kit draft 10).**
 - The user: "Continue". Instead of a second render per set (an hour), a
   GAP LIST: every built GLB's bare parts by face area, skipping sky,

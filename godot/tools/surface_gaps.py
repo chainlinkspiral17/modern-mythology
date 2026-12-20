@@ -33,7 +33,7 @@ SKIP = re.compile(
     r"Neon|Tide|Moon|Fog|Haze|Mist|Stock|Stripe|Puddle|Rain|Seam|Screen|Gleam|Sun|Star|"
     r"Shadow|Stain|NPC|Figure|Person|Wire|Cable|Line|Canal|Bayou|Backdrop|Poster|Flyer|"
     r"Label|Text|Photo|Art|Picture|Frame|Mirror|Dash|Hull|Boat|Sail|Wake|Smoke|Steam|"
-    r"Flame|Fire|Ember|Void|Hero|Forest_Band|Swell|Ripple|Sheen", re.I)
+    r"Flame|Fire|Ember|Void|Hero|Forest_Band|Swell|Ripple|Sheen|Surge|Veh|Fx_", re.I)
 
 
 def _glb_json(path):

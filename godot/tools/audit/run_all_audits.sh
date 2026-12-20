@@ -770,6 +770,12 @@ echo "── surface_kit_names_audit.py ── t+${SECONDS}s"
 python3 surface_kit_names_audit.py || { echo "REGRESSION  surface_kit_names_audit (ceiling 0)"; DEFERRED="$DEFERRED surface_kit_names_audit"; }
 echo ""
 
+# (pass 801) the surface kit's biggest bare parts by area — a REPORT, never
+# a failure: the kit's next draft starts from the top of this list.
+echo "── surface_gaps.py (report) ── t+${SECONDS}s"
+python3 ../surface_gaps.py 15 || true
+echo ""
+
 echo "── vehicle_paint_audit.py ── t+${SECONDS}s"
 python3 vehicle_paint_audit.py || { echo "REGRESSION  vehicle_paint_audit (ceiling 0)"; DEFERRED="$DEFERRED vehicle_paint_audit"; }
 echo ""

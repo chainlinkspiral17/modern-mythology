@@ -26,11 +26,13 @@ Every picture here is CC0 / public domain unless a line says otherwise.
 - `ground`: Ground103 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Ground103
 - `leather` #2: Leather026 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Leather026
 - `leather`: Leather037 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Leather037
+- `metal` #2: Metal028 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Metal028
 - `metal`: Metal009 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Metal009
 - `plaster` #2: PaintedPlaster017 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=PaintedPlaster017
 - `plaster`: Plaster001 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Plaster001
 - `rock` #2: Rock058 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Rock058
 - `rock`: Rock030 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Rock030
+- `roof` #2: RoofingTiles014A · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=RoofingTiles014A
 - `roof`: RoofingTiles003 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=RoofingTiles003
 - `sand` #2: Ground054 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Ground054
 - `sand`: Ground097 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Ground097
