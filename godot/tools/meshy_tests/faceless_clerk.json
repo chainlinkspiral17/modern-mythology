@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:20:51+00:00",
+ "slug": "faceless_clerk",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a2951b-e634-7213-8a35-d6d8212e0532",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a2951b-e634-7213-8a35-d6d8212e0532",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "white cotton shirt, black sleeve garters, green celluloid eyeshade, grey wool trousers, blank smooth face",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797970144,
+  "progress": 100,
+  "started_at": 1797797970155,
+  "finished_at": 1797798045276,
+  "expires_at": 1798057245276,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951b-e634-7213-8a35-d6d8212e0532/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 53983.6,
+  "tris": 866754,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6176,
+   1.902,
+   0.3336
+  ]
+ },
+ "installed": {
+  "size_kb": 5308.9,
+  "tris": 120000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6182,
+   1.9021,
+   0.334
+  ],
+  "path": "godot/assets/3d/characters/heroes/faceless_clerk.glb"
+ }
+}

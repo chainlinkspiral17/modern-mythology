@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:13:17+00:00",
+ "slug": "esther",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29515-47d7-73c5-86fb-9c74a3da5a1a",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29515-47d7-73c5-86fb-9c74a3da5a1a",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "olive cotton field jacket, navy and white striped top, dark denim, white leather sneakers, matte white bicycle helmet, dark curly hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797535262,
+  "progress": 100,
+  "started_at": 1797797535268,
+  "finished_at": 1797797589037,
+  "expires_at": 1798056789037,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29515-47d7-73c5-86fb-9c74a3da5a1a/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 79615.4,
+  "tris": 1639082,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7575,
+   1.8994,
+   0.4067
+  ]
+ },
+ "installed": {
+  "size_kb": 10911.8,
+  "tris": 240150,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7578,
+   1.8991,
+   0.4082
+  ],
+  "path": "godot/assets/3d/characters/heroes/esther.glb"
+ }
+}

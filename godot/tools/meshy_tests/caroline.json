@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:11:54+00:00",
+ "slug": "caroline",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29513-dd36-703b-86ea-29a7211251ed",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29513-dd36-703b-86ea-29a7211251ed",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "light-wash denim jacket, thin grey cotton hoodie, flared blue jeans, scuffed white canvas sneakers, navy duffel bag, light-brown hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797442869,
+  "progress": 100,
+  "started_at": 1797797442878,
+  "finished_at": 1797797509756,
+  "expires_at": 1798056709756,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29513-dd36-703b-86ea-29a7211251ed/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 81043.2,
+  "tris": 1523846,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.8098,
+   1.9016,
+   0.4823
+  ]
+ },
+ "installed": {
+  "size_kb": 10168.4,
+  "tris": 216774,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.8098,
+   1.9023,
+   0.4822
+  ],
+  "path": "godot/assets/3d/characters/heroes/caroline.glb"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:08:49+00:00",
+ "slug": "april",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29510-df45-7096-8cda-ac4184d95eee",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29510-df45-7096-8cda-ac4184d95eee",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "orange corduroy jacket, hand-printed cotton tee, patchwork cotton skirt, black leggings, black combat boots, multicoloured dreadlocks",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797246596,
+  "progress": 100,
+  "started_at": 1797797246603,
+  "finished_at": 1797797319939,
+  "expires_at": 1798056519939,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29510-df45-7096-8cda-ac4184d95eee/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 118711.9,
+  "tris": 2888516,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7087,
+   1.9019,
+   0.487
+  ]
+ },
+ "installed": {
+  "size_kb": 19627.6,
+  "tris": 442952,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.7089,
+   1.9062,
+   0.4874
+  ],
+  "path": "godot/assets/3d/characters/heroes/april.glb"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:10:23+00:00",
+ "slug": "charlie_drouet",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29512-a33c-73ba-bb16-97fd3cd776dc",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29512-a33c-73ba-bb16-97fd3cd776dc",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "heather grey cotton tee, blue denim, brown leather sneakers, olive canvas messenger bag, folded newspaper, brown hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797361989,
+  "progress": 100,
+  "started_at": 1797797361996,
+  "finished_at": 1797797418992,
+  "expires_at": 1798056618992,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29512-a33c-73ba-bb16-97fd3cd776dc/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 73454.5,
+  "tris": 1323064,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6542,
+   1.903,
+   0.592
+  ]
+ },
+ "installed": {
+  "size_kb": 7958.9,
+  "tris": 166388,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6537,
+   1.9076,
+   0.5924
+  ],
+  "path": "godot/assets/3d/characters/heroes/charlie_drouet.glb"
+ }
+}

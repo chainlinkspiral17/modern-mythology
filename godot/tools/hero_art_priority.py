@@ -98,6 +98,13 @@ def rank():
     man = json.load(open(os.path.join(HERE, "drive_manifest.json"), encoding="utf-8")).get("files", {})
     on_drive = set(k.rsplit("/", 1)[-1] for k in man if k.startswith("godot/assets/art/hero/"))
     placeholders = placeholders - on_drive
+    # (2026-12-20) a picture made and PICKED (its front.png is on the Drive)
+    # but not yet installed into art/hero/ is one button from done, not a
+    # generation: the list says "install" for it
+    global PICKED, MISSING
+    MISSING = set(placeholders)
+    PICKED = set(k.split("/")[-2] for k in man
+                 if k.startswith("godot/assets/concept/meshy/") and k.endswith("/front.png"))
     rows = []
     for e in roster_entries():
         slug = e["slug"]
@@ -125,6 +132,10 @@ def rank():
     return rows, len(placeholders)
 
 
+PICKED = set()
+MISSING = set()
+
+
 def main():
     top = 40
     if "--top" in sys.argv:
@@ -140,13 +151,21 @@ def main():
            "%d roster pictures are not generated yet (not on the Drive, by" % n_ph,
            "tools/drive_manifest.json); %d of them are laid in views the VN plays." % len(rows),
            "The cloud renders show a PLACEHOLDER card for every picture, made or not:",
-           "only this list is the work left. The top %d:" % min(top, len(rows)),
+           "only this list is the work left. \"next\": GENERATE, or INSTALL when a",
+           "picture is already made and picked (its front.png is on the Drive) and only",
+           "Hero Studio's install button is left. The top %d:" % min(top, len(rows)),
            "",
-           "| # | slug | size m2 | lines | what it is |",
-           "|---|------|---------|-------|------------|"]
+           "| # | slug | next | size m2 | lines | what it is |",
+           "|---|------|------|---------|-------|------------|"]
     for i, (w, total, area, slug, views, prompt) in enumerate(rows[:top], 1):
         what = re.sub(r"\s+", " ", prompt)[:110].replace("|", "/")
-        out.append("| %d | `%s` | %.2f | %d | %s… |" % (i, slug, area, total, what))
+        nxt = "INSTALL" if slug in PICKED else "generate"
+        out.append("| %d | `%s` | %s | %.2f | %d | %s… |" % (i, slug, nxt, area, total, what))
+    played = set(r[3] for r in rows)
+    waiting = sorted(sl[:-4] for sl in MISSING if sl[:-4] in PICKED)
+    if waiting:
+        out += ["", "Made and picked, not installed yet (%d; press install in Hero Studio):" % len(waiting), ""]
+        out += ["- `%s`%s" % (sl, "" if sl in played else " (not in a played view yet)") for sl in waiting]
     out.append("")
     open(OUT, "w", encoding="utf-8").write("\n".join(out) + "\n")
     print("hero_art_priority · %d placeholder(s) · %d laid in played views · top %d written to %s"

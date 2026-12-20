@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:07:02+00:00",
+ "slug": "the_businesswoman",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a2950f-689d-7397-83e9-d26371dbd1aa",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a2950f-689d-7397-83e9-d26371dbd1aa",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "red wool skirt suit, cream silk blouse, red leather pumps, gold hoop earrings, silver portable CD player, curly dark hair",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797797150601,
+  "progress": 100,
+  "started_at": 1797797150610,
+  "finished_at": 1797797220379,
+  "expires_at": 1798056420379,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2950f-689d-7397-83e9-d26371dbd1aa/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 83557.8,
+  "tris": 1891462,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6015,
+   1.9013,
+   0.4324
+  ]
+ },
+ "installed": {
+  "size_kb": 14022.6,
+  "tris": 315898,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.5993,
+   1.9037,
+   0.4327
+  ],
+  "path": "godot/assets/3d/characters/heroes/the_businesswoman.glb"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:22:18+00:00",
+ "slug": "not_chuck",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a2951d-633f-758e-aec9-242c5d692e30",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a2951d-633f-758e-aec9-242c5d692e30",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "red and grey flannel shirt, grey t-shirt, blue jeans, brown work boots, black knit beanie, headlamp",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797798066527,
+  "progress": 100,
+  "started_at": 1797798066535,
+  "finished_at": 1797798128826,
+  "expires_at": 1798057328826,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a2951d-633f-758e-aec9-242c5d692e30/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 68860.3,
+  "tris": 1233006,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6948,
+   1.902,
+   0.3622
+  ]
+ },
+ "installed": {
+  "size_kb": 6886.4,
+  "tris": 143322,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6942,
+   1.904,
+   0.3615
+  ],
+  "path": "godot/assets/3d/characters/heroes/not_chuck.glb"
+ }
+}
