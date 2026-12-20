@@ -106,12 +106,19 @@ The geometry gates passed both: nothing clipped and nothing floated.
   structure it hangs from (pass 798: a limestone entry portal, full-height
   piers and a lintel, the blade bolted along the lintel's face, the tie rods
   to anchor plates on the piers).
-- When a set's cars or furniture move, move the frames that look at them
-  in the same pass. The Altima's face frame shifted 0.9 m west with the
-  Altima. The gates re-checked the aim.
-- Still tight, for a later pass: briar_falls' lot (2.4 m), vol4_apartments'
-  lot (2.8 m), vol4_story_rooms' garage bays (2.5 m) and the Kwik Stop's
-  nose-in stalls (2.8 m, many frames on its cars).
+- When a set's cars or furniture move, move what is pinned to them in the
+  same pass: the frames that look at them (the Altima's face frame shifted
+  0.9 m west with the Altima, and the gates re-checked the aim) and the
+  roster's picture slots, `apply[].center` in meshy_roster.json
+  (hero_art_placement MISFIT caught the corral sign, then the Vestergaard
+  plaque on the moved truck's tailgate).
+- (pass 800) `stall_gap_audit.py` gates it now: two parked cars, parallel
+  and side by side, under 1.1 m apart fail the suite. Its first run found
+  the same row in harmony_terrain's shared lot helper (nine town lots), the
+  big box lot, the Pit Stop (its stripes ran UNDER the cars), the Cape
+  Perpetua pullout and the vol 4 garage, all now 3.0 m or more. The Kwik
+  Stop's 2.8 m stalls hold single cars with empty stalls between, so they
+  stay.
 
 ### 2026-12-17 · names do not find every leftover; place does (pass 740)
 

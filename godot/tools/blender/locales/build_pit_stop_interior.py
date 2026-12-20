@@ -563,16 +563,20 @@ def build_beyond_glass_2026_08():
     Cheap silhouette band geometry; fog and glass do the rest."""
     # ── The lot, west of the building (out the booth windows) ──
     make_box("Lot_Asphalt_W", (-9.5, 8.05, -0.02), (7.6, 18.1, 0.04), (0.30, 0.30, 0.32, 1.0))
-    for si, sy in enumerate([2.0, 4.4, 6.8]):
-        make_box(f"Lot_Stripe_W_{si}", (-7.2, sy, 0.005), (0.10, 1.8, 0.01), (0.86, 0.84, 0.78, 1.0))
+    # (pass 800) stalls 3.0 m on centre with the cars IN them: the stripes ran
+    # under the cars (2.0 / 4.4 / 6.8 against cars at 1.9 / 4.35 / 6.6) and
+    # the three stood 0.5-0.7 m apart
+    for si, sy in enumerate([-0.1, 2.9, 5.9, 8.9]):
+        # (dividers run with the cars, nose-in toward the building: along x)
+        make_box(f"Lot_Stripe_W_{si}", (-8.2, sy, 0.005), (5.0, 0.10, 0.01), (0.86, 0.84, 0.78, 1.0))
     # Two parked cars + THE LOUISIANA PICKUP (nose-in, engine cold,
     # driver never enters) framed by the W_Mid booth window.
     # (pass 71, 2026-10-11) the two cars and THE LOUISIANA PICKUP ("a black pickup with
     # Louisiana plates", vol6_ch2 — the driver never enters) as vehicles, nose-in to
     # the building, where the booth windows look at them (they were box silhouettes)
-    make_car("Lot_Car_A", -7.95, 1.9, 4.2, (0.32, 0.34, 0.40, 1.0), along="X")
-    make_car("Lot_Car_B", -7.95, 6.6, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True)
-    make_car("Lot_LA_Pickup", -8.3, 4.35, 4.8, (0.10, 0.10, 0.11, 1.0), pickup=True, along="X")
+    make_car("Lot_Car_A", -7.95, 1.4, 4.2, (0.32, 0.34, 0.40, 1.0), along="X")
+    make_car("Lot_Car_B", -7.95, 7.4, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True)
+    make_car("Lot_LA_Pickup", -8.3, 4.4, 4.8, (0.10, 0.10, 0.11, 1.0), pickup=True, along="X")
     # Lot light pole + far treeline wall (edge-of-set).
     make_cyl("Lot_Pole", (-11.5, 4.5, 3.0), 0.09, 6.0, (0.40, 0.40, 0.42, 1.0), segments=8)
     make_box("Lot_Pole_Head", (-11.2, 4.5, 6.0), (0.7, 0.25, 0.18), (0.30, 0.30, 0.32, 1.0))
