@@ -39296,5 +39296,416 @@
     },
     "output": "godot/assets/3d/characters/heroes/guitar_gal.glb",
     "file_size_kb": 78346.2
+  },
+  {
+    "at": "2026-12-20T20:30:35+00:00",
+    "stage": "mesh",
+    "slug": "star_gal",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29524-3d7f-75b3-89e6-afd96e3c269d",
+    "inputs": [
+      "godot/assets/concept/meshy/star_gal/front.png",
+      "godot/assets/concept/meshy/star_gal/side.png",
+      "godot/assets/concept/meshy/star_gal/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/star_gal.glb",
+    "file_size_kb": 114525.7
+  },
+  {
+    "at": "2026-12-20T20:32:09+00:00",
+    "stage": "mesh",
+    "slug": "out_of_towner",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29526-27c9-7723-a386-c62c8a186c86",
+    "inputs": [
+      "godot/assets/concept/meshy/out_of_towner/front.png",
+      "godot/assets/concept/meshy/out_of_towner/side.png",
+      "godot/assets/concept/meshy/out_of_towner/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/out_of_towner.glb",
+    "file_size_kb": 75515.1
+  },
+  {
+    "at": "2026-12-20T20:33:41+00:00",
+    "stage": "mesh",
+    "slug": "tourista",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29527-985a-7594-aa0e-20a00c6f72c3",
+    "inputs": [
+      "godot/assets/concept/meshy/tourista/front.png",
+      "godot/assets/concept/meshy/tourista/side.png",
+      "godot/assets/concept/meshy/tourista/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/tourista.glb",
+    "file_size_kb": 73153.4
+  },
+  {
+    "at": "2026-12-20T20:35:20+00:00",
+    "stage": "mesh",
+    "slug": "melody",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29528-ff05-774c-8591-8c2a41465025",
+    "inputs": [
+      "godot/assets/concept/meshy/melody/front.png",
+      "godot/assets/concept/meshy/melody/side.png",
+      "godot/assets/concept/meshy/melody/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/melody.glb",
+    "file_size_kb": 90381.7
+  },
+  {
+    "at": "2026-12-20T20:36:41+00:00",
+    "stage": "mesh",
+    "slug": "jules",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2952a-806d-7712-bd73-0e2977d466f9",
+    "inputs": [
+      "godot/assets/concept/meshy/jules/front.png",
+      "godot/assets/concept/meshy/jules/side.png",
+      "godot/assets/concept/meshy/jules/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/jules.glb",
+    "file_size_kb": 72063.6
+  },
+  {
+    "at": "2026-12-20T20:38:30+00:00",
+    "stage": "mesh",
+    "slug": "verse",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2952b-be64-752a-a1da-90c2f1c96e48",
+    "inputs": [
+      "godot/assets/concept/meshy/verse/front.png",
+      "godot/assets/concept/meshy/verse/side.png",
+      "godot/assets/concept/meshy/verse/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/verse.glb",
+    "file_size_kb": 104980.0
+  },
+  {
+    "at": "2026-12-20T20:40:26+00:00",
+    "stage": "mesh",
+    "slug": "the_core",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2952d-67e0-70d9-ba54-16eefc5a94ae",
+    "inputs": [
+      "godot/assets/concept/meshy/the_core/front.png",
+      "godot/assets/concept/meshy/the_core/side.png",
+      "godot/assets/concept/meshy/the_core/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/the_core.glb",
+    "file_size_kb": 116503.1
+  },
+  {
+    "at": "2026-12-20T20:41:56+00:00",
+    "stage": "mesh",
+    "slug": "inoculation_nurse",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a2952f-2d0a-7386-bbf3-2289afb526ce",
+    "inputs": [
+      "godot/assets/concept/meshy/inoculation_nurse/front.png",
+      "godot/assets/concept/meshy/inoculation_nurse/side.png",
+      "godot/assets/concept/meshy/inoculation_nurse/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/inoculation_nurse.glb",
+    "file_size_kb": 65359.6
+  },
+  {
+    "at": "2026-12-20T20:43:13+00:00",
+    "stage": "mesh",
+    "slug": "brother_in_law",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29530-8b6a-70e1-b608-cb43df193c16",
+    "inputs": [
+      "godot/assets/concept/meshy/brother_in_law/front.png",
+      "godot/assets/concept/meshy/brother_in_law/side.png",
+      "godot/assets/concept/meshy/brother_in_law/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/brother_in_law.glb",
+    "file_size_kb": 62106.1
+  },
+  {
+    "at": "2026-12-20T20:44:21+00:00",
+    "stage": "mesh",
+    "slug": "workshop_girl",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29531-b961-770a-8577-dd2ab76546f6",
+    "inputs": [
+      "godot/assets/concept/meshy/workshop_girl/front.png",
+      "godot/assets/concept/meshy/workshop_girl/side.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/workshop_girl.glb",
+    "file_size_kb": 67928.3
+  },
+  {
+    "at": "2026-12-20T20:45:42+00:00",
+    "stage": "mesh",
+    "slug": "all_smiles",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29532-c169-7408-a334-531e98a3dd77",
+    "inputs": [
+      "godot/assets/concept/meshy/all_smiles/front.png",
+      "godot/assets/concept/meshy/all_smiles/side.png",
+      "godot/assets/concept/meshy/all_smiles/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/all_smiles.glb",
+    "file_size_kb": 76503.1
+  },
+  {
+    "at": "2026-12-20T20:47:03+00:00",
+    "stage": "mesh",
+    "slug": "imaginary_friend",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29534-009f-7757-928a-0623e4b7449f",
+    "inputs": [
+      "godot/assets/concept/meshy/imaginary_friend/front.png",
+      "godot/assets/concept/meshy/imaginary_friend/side.png",
+      "godot/assets/concept/meshy/imaginary_friend/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/imaginary_friend.glb",
+    "file_size_kb": 81444.6
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "mesh",
+    "slug": "alex_daycare",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29535-3b2c-7138-ad75-91585c13e29f",
+    "inputs": [
+      "godot/assets/concept/meshy/alex_daycare/front.png",
+      "godot/assets/concept/meshy/alex_daycare/side.png",
+      "godot/assets/concept/meshy/alex_daycare/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/alex_daycare.glb",
+    "file_size_kb": 66786.3
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "cabin_interior_marit_bowl_face",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/cabin_interior_marit_bowl_face/front.png",
+    "output": "godot/assets/art/hero/cabin_interior_marit_bowl_face.png"
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "small_wood_high_class_clock",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/small_wood_high_class_clock/front.png",
+    "output": "godot/assets/art/hero/small_wood_high_class_clock.png"
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "caltech_dabney_spencer_photo_two_girls",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/caltech_dabney_spencer_photo_two_girls/front.png",
+    "output": "godot/assets/art/hero/caltech_dabney_spencer_photo_two_girls.png"
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "nick_house_drawings_faces_3",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/nick_house_drawings_faces_3/front.png",
+    "output": "godot/assets/art/hero/nick_house_drawings_faces_3.png"
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "small_wood_high_class_clock",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/small_wood_high_class_clock/front.png",
+    "output": "godot/assets/art/hero/small_wood_high_class_clock.png"
+  },
+  {
+    "at": "2026-12-20T20:48:12+00:00",
+    "stage": "art",
+    "slug": "caltech_dabney_spencer_photo_two_girls",
+    "kind": "art",
+    "input": "godot/assets/concept/meshy/caltech_dabney_spencer_photo_two_girls/front.png",
+    "output": "godot/assets/art/hero/caltech_dabney_spencer_photo_two_girls.png"
   }
 ]

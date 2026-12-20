@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:45:29+00:00",
+ "slug": "all_smiles",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29532-c169-7408-a334-531e98a3dd77",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29532-c169-7408-a334-531e98a3dd77",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "silver sequined party dress, paper cut-out face mask with glitter",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797799467185,
+  "progress": 100,
+  "started_at": 1797799467189,
+  "finished_at": 1797799521651,
+  "expires_at": 1798058721651,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29532-c169-7408-a334-531e98a3dd77/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 76503.1,
+  "tris": 1458730,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6524,
+   1.9031,
+   0.3313
+  ]
+ },
+ "installed": {
+  "size_kb": 12169.1,
+  "tris": 264914,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.6512,
+   1.9084,
+   0.3313
+  ],
+  "path": "godot/assets/3d/characters/heroes/all_smiles.glb"
+ }
+}

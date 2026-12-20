@@ -1,0 +1,90 @@
+{
+ "at": "2026-12-20T20:44:10+00:00",
+ "slug": "workshop_girl",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29531-b961-770a-8577-dd2ab76546f6",
+ "asked": {
+  "texture": true,
+  "pbr": true,
+  "texture_resolution": "4k",
+  "model_type": "standard",
+  "polycount": 10000,
+  "ultra": false,
+  "pose": "a-pose",
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29531-b961-770a-8577-dd2ab76546f6",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "fitted cream sweater, navy pleated skirt, paperback book",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797799398490,
+  "progress": 100,
+  "started_at": 1797799398499,
+  "finished_at": 1797799446644,
+  "expires_at": 1798058646644,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/texture_0.png",
+    "metallic": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/texture_0_metallic.png",
+    "roughness": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/texture_0_roughness.png",
+    "normal": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29531-b961-770a-8577-dd2ab76546f6/output/texture_0_normal.png"
+   }
+  ],
+  "hd_texture": true,
+  "texture_resolution": "4k",
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 67928.3,
+  "tris": 1159538,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.5721,
+   1.9015,
+   0.4208
+  ]
+ },
+ "installed": {
+  "size_kb": 7915.0,
+  "tris": 165606,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "texture_slots": [
+   "baseColorTexture",
+   "metallicRoughnessTexture",
+   "normalTexture"
+  ],
+  "bounds_m": [
+   0.5729,
+   1.9012,
+   0.4217
+  ],
+  "path": "godot/assets/3d/characters/heroes/workshop_girl.glb"
+ }
+}
