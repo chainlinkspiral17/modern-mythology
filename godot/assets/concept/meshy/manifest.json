@@ -42214,5 +42214,205 @@
     "kind": "scene2d",
     "input": "godot/assets/concept/meshy/sleeve_vol6_tanya_theme/front.png",
     "output": "godot/assets/cg/sleeve_vol6_tanya_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:28+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_lena_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_lena_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_lena_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:33+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_alma_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_alma_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_alma_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:38+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_milestone_phc",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_milestone_phc/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_milestone_phc.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:43+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_planning_office",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_planning_office/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_planning_office.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:48+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol7_aria_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol7_aria_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol7_aria_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:52+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol7_sal_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol7_sal_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol7_sal_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:56+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol7_gable_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol7_gable_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol7_gable_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:00+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol7_werner_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol7_werner_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol7_werner_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:07+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_diner_roomtone",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_diner_roomtone/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_diner_roomtone.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:11+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_store_ambient",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_store_ambient/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_store_ambient.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:15+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_cameo_bandstand_ringback",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_cameo_bandstand_ringback/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_cameo_bandstand_ringback.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:19+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_the_cabin_shelf",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_the_cabin_shelf/front.png",
+    "output": "godot/assets/cg/sleeve_stick_the_cabin_shelf.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:24+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_estuary_1",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_estuary_1/front.png",
+    "output": "godot/assets/cg/sleeve_stick_estuary_1.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:27+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_estuary_2",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_estuary_2/front.png",
+    "output": "godot/assets/cg/sleeve_stick_estuary_2.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:31+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_estuary_3",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_estuary_3/front.png",
+    "output": "godot/assets/cg/sleeve_stick_estuary_3.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:35+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_sam_s_summer_shifts",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_sam_s_summer_shifts/front.png",
+    "output": "godot/assets/cg/sleeve_stick_sam_s_summer_shifts.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:40+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_kwik_stop_manager",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_kwik_stop_manager/front.png",
+    "output": "godot/assets/cg/sleeve_stick_kwik_stop_manager.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:44+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_northwind_harbor",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_northwind_harbor/front.png",
+    "output": "godot/assets/cg/sleeve_stick_northwind_harbor.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:49+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_pirate_summer",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_pirate_summer/front.png",
+    "output": "godot/assets/cg/sleeve_stick_pirate_summer.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:53+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_sweetgum",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_sweetgum/front.png",
+    "output": "godot/assets/cg/sleeve_stick_sweetgum.jpg"
+  },
+  {
+    "at": "2026-12-20T22:41:58+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_patient_mister_glass",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_patient_mister_glass/front.png",
+    "output": "godot/assets/cg/sleeve_stick_patient_mister_glass.jpg"
+  },
+  {
+    "at": "2026-12-20T22:42:03+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_hane_no_niwa",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_hane_no_niwa/front.png",
+    "output": "godot/assets/cg/sleeve_stick_hane_no_niwa.jpg"
+  },
+  {
+    "at": "2026-12-20T22:42:08+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_earthman_chronicles",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_earthman_chronicles/front.png",
+    "output": "godot/assets/cg/sleeve_stick_earthman_chronicles.jpg"
+  },
+  {
+    "at": "2026-12-20T22:42:12+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_fey_faire",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_fey_faire/front.png",
+    "output": "godot/assets/cg/sleeve_stick_fey_faire.jpg"
+  },
+  {
+    "at": "2026-12-20T22:42:17+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_stick_sisters_wyrd",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_stick_sisters_wyrd/front.png",
+    "output": "godot/assets/cg/sleeve_stick_sisters_wyrd.jpg"
   }
 ]
