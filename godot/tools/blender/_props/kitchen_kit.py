@@ -20,6 +20,24 @@
 # y_back is the wall's ROOM face; everything is built toward -Y.
 # ════════════════════════════════════════════════════════════════
 from .geometry import make_box, make_cyl, make_tube
+import os as _os
+from . import pack_props as _PK
+
+# (2026-12-20) PACK APPLIANCES: range_ and fridge build as before, then the
+# POLY HouseAppliances model takes their place (one mesh, palette baked into
+# Col) when the packs are present. A locale can pick another model or opt
+# out before it builds: K.PACK_RANGE = None, or a dict like these.
+USE_PACKS = _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "HouseAppliances"))
+PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (1.0, 1.0, 1.02)}
+PACK_FRIDGE = {"src": "HouseAppliances/Prefabs/fridge_01_B.tscn", "desat": 1.0, "tint": (1.7, 1.72, 1.76), "stretch": True}
+
+
+def _pack_swap(prefix, spec, parts):
+    if not (USE_PACKS and spec):
+        return None
+    kw = {k: v for k, v in spec.items() if k != "src"}
+    kw.setdefault("align", "back")
+    return _PK.pack_prop(prefix, spec["src"], replace=[f"{prefix}_{p}" for p in parts], **kw)
 
 WHITE_SHAKER = (0.92, 0.91, 0.87, 1.0)
 WHITE_SHAKER_DK = (0.84, 0.83, 0.79, 1.0)
@@ -124,6 +142,7 @@ def range_(prefix, cx, y_back, top_z, *, width=0.76, depth=0.66):
         make_cyl(f"{prefix}_Knob_{k}", (cx - width / 2.0 + 0.10 + k * (width - 0.20) / 4.0, y0 - 0.02, top_z - 0.10), 0.02, 0.025,
                  STAINLESS_DK, axis='Y', segments=8)
     make_box(f"{prefix}_Drawer", (cx, y0 - 0.012, 0.08), (width - 0.02, 0.024, 0.12), STAINLESS)
+    _pack_swap(prefix, PACK_RANGE, ("Body", "Cooktop", "Burner", "Oven", "Knob", "Drawer"))
 
 
 def fridge(prefix, cx, y_back, *, width=0.86, depth=0.74, height=1.78):
@@ -140,6 +159,7 @@ def fridge(prefix, cx, y_back, *, width=0.86, depth=0.74, height=1.78):
     for e in (-1, 1):
         make_box(f"{prefix}_Freezer_Handle_Post_{e:+d}", (cx + e * (width / 2.0 - 0.12), y0 - 0.045, 0.55), (0.02, 0.05, 0.02), NICKEL)
     make_box(f"{prefix}_Dispenser", (cx - width / 4.0, y0 - 0.041, 1.30), (0.18, 0.002, 0.28), (0.24, 0.24, 0.26, 1.0))
+    _pack_swap(prefix, PACK_FRIDGE, ("Body", "Door", "Handle", "Freezer", "Dispenser"))
 
 
 def dishwasher(prefix, cx, y_front, top_z, *, width=0.60):
