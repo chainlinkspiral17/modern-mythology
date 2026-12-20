@@ -249,7 +249,7 @@ def _bake_col(ob, pack, tint, desat):
 def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", align="center",
               yaw=0.0, tint=None, desat=0.0, stretch=False, scale=1.0, offset=(0.0, 0.0, 0.0),
               close_doors=True, extend_to_top=False, drop_glass=False, face=None,
-              also_remove=None, match_colour=False, inset=0.0):
+              also_remove=None, match_colour=False, inset=0.0, target_col=None, size=None):
     """Place pack model `src` (relative to PACK_ROOT) as one vertex-coloured mesh `name`.
 
     replace   object-name prefixes the builder made: they are deleted and the
@@ -270,6 +270,10 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
               stand proud of a door: the pack's front then lands on the door, under the magnets)
     inset     with `face`: step the model back this far from the old front (metres), so the
               magnets and notes a builder left on the old door stay in front of the new one
+    size      with `at`: (width, length, height) of the model before `yaw`, axis by axis
+              (the POLY cars run short and tall for a scene's 4.5 m cars)
+    target_col  (linear r, g, b) the baked colour's average is scaled to (a background
+              car painted the builder's colour)
     match_colour  scale the baked colour so its average matches the old prop's main part
               (a white or almond fridge the text names stays that colour)
     tint      multiply on the baked colour (r, g, b); values over 1 brighten
@@ -278,6 +282,7 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
     if bpy is None:
         return None
     pack = _pack_of(src)
+    target = None
     # a builder that moved things by location (plan.zoned, plan.shifted) leaves their
     # world matrices stale until the next update: read the boxes where they stand now
     bpy.context.view_layer.update()
@@ -366,6 +371,18 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
             else:
                 d.y = (hi.y - phi.y) if w.y > 0 else (lo.y - plo.y)
         ob.location += d
+    elif size:
+        rz = ob.rotation_euler.z
+        ob.rotation_euler.z = 0.0
+        bpy.context.view_layer.update()
+        plo, phi = _bbox([ob])
+        psz = phi - plo
+        ob.scale = (size[0] / psz.x, size[1] / psz.y, size[2] / psz.z)
+        ob.rotation_euler.z = rz
+        bpy.context.view_layer.update()
+        plo, phi = _bbox([ob])
+        pc, t = (plo + phi) / 2.0, Vector(at)
+        ob.location += Vector((t.x - pc.x, t.y - pc.y, t.z - plo.z))
     else:
         s = (height / psz.z if height else 1.0) * scale
         ob.scale = (s, s, s)
@@ -381,7 +398,11 @@ def pack_prop(name, src, *, replace=None, at=None, height=None, fit="height", al
     bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
     ob.select_set(False)
     _bake_col(ob, pack, tint, desat)
-    if replace and match_colour and target:
+    if target_col is not None:
+        target = list(target_col)
+    elif not (replace and match_colour):
+        target = None
+    if target:
         have = _mean_col(ob)
         if have:
             k = [min(12.0, max(0.1, t / max(h, 1e-4))) for t, h in zip(target, have)]

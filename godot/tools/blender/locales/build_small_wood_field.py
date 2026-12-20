@@ -410,7 +410,7 @@ def build_lot_and_street():
             (3.0, -36.0, (0.40, 0.42, 0.30, 1.0), {"hatch": True}), (21.0, -36.0, (0.70, 0.70, 0.72, 1.0), {}),
             (39.0, -36.0, (0.30, 0.18, 0.12, 1.0), {"pickup": True}))
     for i, (x, y, col, kw) in enumerate(cars):
-        make_car(f"LotCar_{i}", x, y + SOUTH, 4.7 if not kw.get("pickup") else 5.3, col, along="Y", **kw)
+        make_car(f"LotCar_{i}", x, y + SOUTH, 4.7 if not kw.get("pickup") else 5.3, col, along="Y", **kw, background=True)
     make_box("Street", (0.0, -50.0 + SOUTH, -0.03), (300.0, 9.0, 0.03), ASPHALT)
     make_box("Street_Line", (0.0, -50.0 + SOUTH, -0.012), (300.0, 0.12, 0.01), (0.86, 0.74, 0.30, 1.0))
     for i in range(-6, 7):

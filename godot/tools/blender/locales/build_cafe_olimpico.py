@@ -241,7 +241,7 @@ def build_front_and_street_2026_10():
     make_cyl("Lamp_Post_Arm", (-3.2, -4.5, 3.9), 0.03, 0.8, (0.20, 0.22, 0.24, 1.0), segments=6, axis='Y')
     make_box("Lamp_Post_Head", (-3.2, -4.9, 3.85), (0.30, 0.50, 0.14), (0.92, 0.88, 0.70, 1.0))
     from _props.vehicles import make_car
-    make_car("Parked_Car", 3.0, -5.55, 4.4, (0.30, 0.34, 0.46, 1.0), along="X", z0=-0.11)   # (pass 486) at the curb: the street is 8.9 m now, and at -6.2 it stood in the travel lane
+    make_car("Parked_Car", 3.0, -5.55, 4.4, (0.30, 0.34, 0.46, 1.0), along="X", z0=-0.11, background=True)   # (pass 486) at the curb: the street is 8.9 m now, and at -6.2 it stood in the travel lane
     from _props.trees import make_broadleaf
     make_broadleaf("Street_Tree", 5.5, -2.6, 6.0, (0.36, 0.48, 0.26, 1.0), (0.36, 0.28, 0.20, 1.0))
     make_box("Tree_Grate", (5.5, -2.6, 0.001), (1.2, 1.2, 0.004), (0.26, 0.26, 0.28, 1.0))
@@ -378,7 +378,7 @@ def build_saint_viateur_trees_2026_12(SV_W):
     cars = [("Far", -31.0, (0.62, 0.60, 0.58, 1.0)), ("Far", -19.5, (0.30, 0.18, 0.16, 1.0)), ("Far", 18.5, (0.20, 0.30, 0.36, 1.0)),
             ("Far", 33.0, (0.80, 0.78, 0.72, 1.0)), ("Near", -15.5, (0.16, 0.16, 0.18, 1.0)), ("Near", 21.0, (0.52, 0.12, 0.10, 1.0))]
     for ci, (side, x, col) in enumerate(cars):
-        make_car(f"SV_Car_{ci}", x, -12.55 if side == "Far" else -5.55, 4.4, col, along="X", z0=-0.11)
+        make_car(f"SV_Car_{ci}", x, -12.55 if side == "Far" else -5.55, 4.4, col, along="X", z0=-0.11, background=True)
 
 
 def build_olimpico_2026_10():

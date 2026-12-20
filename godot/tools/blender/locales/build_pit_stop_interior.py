@@ -574,8 +574,8 @@ def build_beyond_glass_2026_08():
     # (pass 71, 2026-10-11) the two cars and THE LOUISIANA PICKUP ("a black pickup with
     # Louisiana plates", vol6_ch2 — the driver never enters) as vehicles, nose-in to
     # the building, where the booth windows look at them (they were box silhouettes)
-    make_car("Lot_Car_A", -7.95, 1.4, 4.2, (0.32, 0.34, 0.40, 1.0), along="X")
-    make_car("Lot_Car_B", -7.95, 7.4, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True)
+    make_car("Lot_Car_A", -7.95, 1.4, 4.2, (0.32, 0.34, 0.40, 1.0), along="X", background=True)
+    make_car("Lot_Car_B", -7.95, 7.4, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True, background=True)
     make_car("Lot_LA_Pickup", -8.3, 4.4, 4.8, (0.10, 0.10, 0.11, 1.0), pickup=True, along="X")
     # Lot light pole + far treeline wall (edge-of-set).
     make_cyl("Lot_Pole", (-11.5, 4.5, 3.0), 0.09, 6.0, (0.40, 0.40, 0.42, 1.0), segments=8)

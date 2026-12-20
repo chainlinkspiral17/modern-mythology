@@ -163,7 +163,7 @@ def build_garage():
     taken = ((0, "S"), (3, "S"), (4, "S"), (7, "S"), (10, "S"), (11, "S"), (1, "N"), (5, "N"), (6, "N"), (9, "N"), (11, "N"))
     for n, (k, side) in enumerate(taken):
         y = 2.7 if side == "S" else 21.3
-        make_car(f"Parked_Car_{n}", 3.0 + k * BAY, y, 4.4, cols[n % len(cols)], along="Y")
+        make_car(f"Parked_Car_{n}", 3.0 + k * BAY, y, 4.4, cols[n % len(cols)], along="Y", background=True)
     # the down-ramp from above, in along the E side (x 40..46, y 10..18)
     make_rot_box("Ramp_Down_Slab", (44.0, 14.0, H / 2.0 - 0.1), (6.0, 8.6, 0.30), CONC, roll=math.atan2(H, 8.0))
     make_box("Ramp_Wall_E", (47.0, 14.0, H / 2.0 + 0.6), (0.30, 9.0, H + 1.2), HD)

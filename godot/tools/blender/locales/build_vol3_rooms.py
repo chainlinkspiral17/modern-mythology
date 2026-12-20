@@ -268,7 +268,7 @@ def build_oregon_bedroom_2026_10(x0):
     make_box("Oregon_Street_Lamp_Head", (x0 + 4.4, 12.6, 5.85), (0.30, 0.50, 0.14), (1.0, 0.76, 0.44, 1.0))
     from _props.trees import make_broadleaf
     make_broadleaf("Oregon_Maple", x0 + 8.8, 10.0, 7.0, (0.18, 0.24, 0.16, 1.0), (0.24, 0.20, 0.16, 1.0))
-    make_car("Oregon_Parked_Car", x0 + 3.0, 12.9, 4.4, (0.30, 0.34, 0.40, 1.0), along="X")
+    make_car("Oregon_Parked_Car", x0 + 3.0, 12.9, 4.4, (0.30, 0.34, 0.40, 1.0), along="X", background=True)
     # over the bed (E wall, face x 307.92): prints and a photo strip
     ex = x0 + 8.0 - 0.08
     for i, (py, pz, w, h, col) in enumerate(((2.9, 1.55, 0.50, 0.70, (0.30, 0.42, 0.50)), (3.75, 1.65, 0.40, 0.50, (0.66, 0.40, 0.30)))):
@@ -669,7 +669,7 @@ def build_pizza():
     make_box("Lot_Wet_Asphalt", (x0 + 6.0, -10.0, -0.02), (40.0, 20.0, 0.04), (0.16, 0.16, 0.18, 1.0))
     for k in range(5):
         make_box(f"Lot_Puddle_Water_{k}", (x0 + 1.0 + k * 2.4, -4.0 - (k % 2) * 2.0, 0.003), (1.6, 0.9, 0.006), (0.30, 0.32, 0.36, 1.0))
-    make_car("Lot_Car", x0 + 3.4, -5.0, 4.6, (0.30, 0.30, 0.34, 1.0), along="Y")
+    make_car("Lot_Car", x0 + 3.4, -5.0, 4.6, (0.30, 0.30, 0.34, 1.0), along="Y", background=True)
     make_box("Strip_Mall_Facade_Next", (x0 + 18.0, 0.0, 2.4), (12.0, 0.30, 4.8), (0.66, 0.60, 0.50, 1.0))
     make_box("Strip_Mall_Sign_Glow", (x0 + 18.0, -0.2, 3.6), (8.0, 0.06, 0.8), (0.96, 0.80, 0.40, 1.0))
     make_box("Lot_Light_Pole", (x0 + 9.0, -12.0, 3.5), (0.12, 0.12, 7.0), (0.36, 0.36, 0.38, 1.0))

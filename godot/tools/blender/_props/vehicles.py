@@ -128,7 +128,22 @@ def _audit_body(prefix, P, S, nose, tail, hw, z0, cab_u0, cab_u1, roof, deck, op
 
 
 def make_car(prefix, cx, cy, length, col, pickup=False, hatch=False, light_bar=False, along="X", z0=0.0, glass_col=None,
-             open_cab=False, wagon=False):
+             open_cab=False, wagon=False, background=False):
+    # (pack props draft 2, 2026-12-20) background=True: a car no scene names, parked or
+    # passing, may be a POLY Houses car when the packs are on disk, painted this car's
+    # colour. Story cars never pass it; pickups, light bars and open cabs keep this build.
+    if background and not (pickup or light_bar or open_cab):
+        import os as _os
+        from . import pack_props as _PK
+        if _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "Houses")):
+            lin = [(c / 12.92) if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in col[:3]]
+            yaw = {"Y": 180.0, "-Y": 0.0, "X": 90.0, "-X": -90.0}.get(along, 180.0)
+            n = 1 + sum(map(ord, prefix)) % 5
+            ob = _PK.pack_prop(prefix, f"Houses/Prefabs/Vehicles/SM_car_0{n}.tscn", at=(cx, cy, z0),
+                               size=(1.78, length, 1.45 if not hatch else 1.5), yaw=yaw, desat=1.0,
+                               target_col=[v * 0.55 for v in lin])
+            if ob is not None:
+                return
     glass = glass_col or GLASS_DK
     P, S, side_axis, wheel_axis = _frame(cx, cy, along)
     L = length

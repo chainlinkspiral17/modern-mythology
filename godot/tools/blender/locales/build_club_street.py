@@ -138,7 +138,7 @@ def build_street():
     _shirt_on_glass("Judgement_Day_Rearview", 5.15, -4.0)
     # other cars parked along the far curb
     for k, (y, col) in enumerate(((-20.0, (0.30, 0.32, 0.36, 1.0)), (14.0, (0.70, 0.70, 0.68, 1.0)), (36.0, (0.20, 0.26, 0.34, 1.0)))):
-        make_car(f"Parked_Far_{k}", 12.85, y, 4.6, col, along="Y")
+        make_car(f"Parked_Far_{k}", 12.85, y, 4.6, col, along="Y", background=True)
     # the bus in the far lane, a blank ad on its side
     bx, by = 11.0, 22.0
     make_chamfer_box("Bus_Body" + NIGHT_ONLY, (bx, by, 1.75), (2.5, 12.0, 2.9), (0.86, 0.86, 0.82, 1.0), chamfer=0.15)
