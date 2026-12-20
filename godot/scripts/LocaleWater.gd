@@ -178,7 +178,10 @@ static func _is_water(nm: String) -> bool:
 static func _look_key(sm: StandardMaterial3D) -> String:
 	if sm == null:
 		return "none"
-	return "%s|%s%s|%.3f|%.3f|%d|%d|%d" % [sm.albedo_color.to_html(), sm.vertex_color_use_as_albedo,
+	# (pass 807) the albedo by value: to_html() clamps to 8 bits, and a preset's
+	# recolour past 1.0 (the beach's day sea, x3.2-4.9) keyed as the night sea
+	var a: Color = sm.albedo_color
+	return "%.4f,%.4f,%.4f,%.4f|%s%s|%.3f|%.3f|%d|%d|%d" % [a.r, a.g, a.b, a.a, sm.vertex_color_use_as_albedo,
 		sm.vertex_color_is_srgb, sm.roughness, sm.metallic, sm.transparency, sm.cull_mode, sm.blend_mode]
 
 
