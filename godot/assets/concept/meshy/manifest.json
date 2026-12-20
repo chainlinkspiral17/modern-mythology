@@ -37366,5 +37366,489 @@
       "godot/assets/concept/meshy/marty/marty_side_openai_gpt-image-2.5-sunburst_04.png",
       "godot/assets/concept/meshy/marty/marty_back_openai_gpt-image-2.5-sunburst_04.png"
     ]
+  },
+  {
+    "at": "2026-12-20T19:25:17+00:00",
+    "stage": "image",
+    "slug": "briar_falls_brochure_smolvud",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the SMOLVUD: THE TOWN AT THE EDGE OF THE WOOD brochure in the Briar Falls rack like this: SMOLVUD: THE TOWN AT THE EDGE OF THE WOOD \u2014 green ink on cream stock, illustrated with a hand-drawn sanderling. The address on the back has been corrected in pen. Below those: a small careful sanderling, the same shorebird the Smolvud brochure has on its cover. Whoever drew it loved the bird. Additional direction: Front cover of a small-town tourist brochure, tall narrow portrait (3:4), printed in one colour only: dark green ink on uncoated cream card stock. Title in green capitals: SMOLVUD, and under it, smaller, THE TOWN AT THE EDGE OF THE WOOD. Below the title a hand-drawn pen illustration of a single sanderling, a small plump shorebird with a short straight bill, standing on wet sand, drawn small and carefully by someone who loved the bird. A thin green rule for a border and nothing else. Soft corners, the stock a little yellowed. Flat, straight-on, evenly lit, the cover only, no rack and no hands.\nSIZE: the real object is 22 cm wide by 30 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the SMOLVUD: THE TOWN AT THE EDGE OF THE WOOD brochure in the Briar Falls rack, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: SMOLVUD \u00b7 THE TOWN AT THE EDGE OF THE WOOD. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/briar_falls_brochure_smolvud/briar_falls_brochure_smolvud_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:25:29+00:00",
+    "stage": "image",
+    "slug": "briar_falls_brochure_missing_link",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes THE MISSING LINK brochure in the Briar Falls rack like this: THE MISSING LINK \u2014 eat, drink, wait. A diner you have not been to. The hand-printed map on the back shows a bus depot apron and a single dotted line that does not end. Underneath, in different ink: Shillelagh stops daily. Hours of operation: Yes. She is folding the Missing Link brochure into a small careful square, the way you fold something you are going to put in a sock drawer and find seven years later and not throw out. Additional direction: Front cover of a roadside diner's own brochure, tall narrow portrait (3:4), cheaply printed on cream paper (about RGB 0.88/0.84/0.72) in brick red and black. Across the top in hand-lettered sign-painter capitals: THE MISSING LINK. Under it, small and in lower case: eat, drink, wait. The rest of the cover is almost empty: the diner's mark, a hand-painted brown silhouette of a Sasquatch \u2014 a creature halfway between a man and an ape \u2014 walking left mid-stride with one arm swinging, the same figure as on the diner's enamel sign, small, and a great deal of cream paper. No address, no telephone number, no hours, no map. A slightly crooked print, soft corners. Flat, straight-on, evenly lit, the cover only, no rack and no hands.\nSIZE: the real object is 22 cm wide by 30 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of THE MISSING LINK brochure in the Briar Falls rack, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE MISSING LINK \u00b7 eat, drink, wait.. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/briar_falls_brochure_missing_link/briar_falls_brochure_missing_link_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:25:45+00:00",
+    "stage": "image",
+    "slug": "briar_falls_alcove_flyer",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the HAVE YOU SEEN THIS MAN flyer taped inside the Briar Falls alcove like this: A flyer, taped to the inside of the alcove, no border, just a photocopied face: HAVE YOU SEEN THIS MAN. Underneath, a young man in a trench coat at what appears to be a bus depot bench. The flyer says CONTACT NATE D. and a phone number. The flyer says LAST SEEN: rain. The date is illegible. Additional direction: A missing-person flyer photocopied on plain letter paper, portrait (about 3:4), with no border. At the top in heavy black capitals: HAVE YOU SEEN THIS MAN. Under it a high-contrast photocopy of a snapshot: a young man in a trench coat sitting on a bench at what looks like a bus depot, the copier having blown his face out to little more than a pale shape. Under the photograph, typewritten: LAST SEEN: rain. and CONTACT NATE D. followed by a telephone number the copier has half eaten, and a date smeared past reading. Copier streaks, toner speckle, a damp ripple in the paper, a strip of yellowed tape across each top corner. Flat, straight-on, evenly lit.\nSIZE: the real object is 22 cm wide by 28 cm tall \u2014 a portrait picture, aspect 3:4. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the HAVE YOU SEEN THIS MAN flyer taped inside the Briar Falls alcove, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: HAVE YOU SEEN THIS MAN \u00b7 LAST SEEN: rain \u00b7 CONTACT NATE D.. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/briar_falls_alcove_flyer/briar_falls_alcove_flyer_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:26:31+00:00",
+    "stage": "image",
+    "slug": "carolines_sister",
+    "kind": "hero",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "3:4",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Caroline's sister like this: My sister got knocked up the first time when she was fifteen. Wal-Mart is always hiring. Additional direction: Caroline's older sister, late 20s, pregnant the first time at fifteen, now two kids, a husband and a cramped low-rent two-bedroom; blunt, foul-mouthed, practical, works at the big-box store. Heavy-set and tired, bleached-blonde hair scraped into a claw clip with dark roots, a no-nonsense face. An oversized faded t-shirt, grey sweatpants, plastic slides; a store uniform vest over one arm and a laundry basket on her hip.\nFull-body concept render of Caroline's sister, a character from a literary visual novel set in small-town America. Standing in a relaxed A-pose (arms slightly away from the body, palms turned in), facing the camera straight on, feet flat and fully visible, whole body in frame with margin above the head and below the feet. Plain flat light-grey seamless studio background, even soft frontal lighting, no cast shadow on the background, nothing on the floor, one subject only. Grounded semi-realistic painterly style, natural proportions, clean readable silhouette, clothing colours clearly separated from skin and hair.\nNo text, no captions, no labels, no watermark, no border.",
+    "outputs": [
+      "godot/assets/concept/meshy/carolines_sister/carolines_sister_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/carolines_sister/carolines_sister_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/carolines_sister/carolines_sister_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:26:44+00:00",
+    "stage": "image",
+    "slug": "cabin_interior_marit_bowl_face",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the face inside Marit's bowl, carved in the cedar, like this: What was on the inside was, by what Kai could see at the angle Per held it: a single face. A young woman's face. The face filled the bowl's interior in the way a face fills a coin. The hair on the face was carved as if curling. The bowl was cedar, the wood the warm red-brown that western red cedar goes when it has been carried by hand for fifty years and oiled with the small oil a person uses on a thing he intends to keep. The eyes were closed. The mouth was closed. Additional direction: Seen from directly above, looking straight down into a small hand-carved bowl of western red cedar, the round interior filling the frame and touching all four edges: carved in low relief across the whole inside of the bowl, a single young woman's face, the way a face fills a coin \u2014 eyes closed, mouth closed, the hair carved as if curling around the face out to the rim. The wood is warm red-brown, hand-oiled, worn smooth by fifty years of hands, with the fine straight grain of the cedar running through the carving. Soft even light from above, the deepest cuts a little darker. In the four corners, beyond the round interior, the inner wall of the bowl curving up in the same cedar. No paint, no colour but the wood's own.\nSIZE: the real object is 15 cm wide by 15 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the face inside Marit's bowl, carved in the cedar, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/cabin_interior_marit_bowl_face/cabin_interior_marit_bowl_face_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:26:58+00:00",
+    "stage": "image",
+    "slug": "small_wood_high_class_clock",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the Curious George clock in the classroom like this: The Curious George clock ticktocks unnoticed. Additional direction: The face of a children's classroom wall clock, seen flat and straight-on, filling the frame edge to edge, evenly lit: a round white plastic clock whose dial is a smiling cartoon monkey (Curious George) with the numbers 1 to 12 around the rim and two black hands, a thin red second hand. Early-2000s, the plastic a little yellowed, a scuff on the rim, a faint film of dust.\nSIZE: the real object is 30 cm wide by 30 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the Curious George clock in the classroom, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/small_wood_high_class_clock/small_wood_high_class_clock_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:27:11+00:00",
+    "stage": "image",
+    "slug": "caltech_dabney_spencer_photo_two_girls",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the framed snapshot of the two girls in Spencer's room like this: He sees a picture of a pretty Asian girl posed with Janessa and both are wearing an uncomfortable very little, Jessie with hair not so pink as neon explicit plugged in exploded, both the girls covered or not so covered in strategic locations with black vinyl paint-on. Additional direction: A framed 4x6 party snapshot from 2003, seen flat and straight-on, filling the frame edge to edge: two young women posed together for a friend's point-and-shoot at a college house party, harsh on-camera flash, a dark room behind them with Christmas lights and a poster. One is Asian with straight black hair; the other has dyed hair, a pink gone almost neon. Both in costume for a theme night \u2014 glossy black vinyl outfits, club-kid, bare shoulders and midriffs, nothing explicit \u2014 arms round each other, mugging at the lens, a little red-eye. Slightly soft focus, a date stamp in orange in the corner, the print a little curled under the glass.\nSIZE: the real object is 30 cm wide by 38 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed snapshot of the two girls in Spencer's room, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/caltech_dabney_spencer_photo_two_girls/caltech_dabney_spencer_photo_two_girls_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:27:30+00:00",
+    "stage": "image",
+    "slug": "caltech_dabney_spencer_sprite_sheet",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A framed sheet of hand-drawn video game sprite studies, seen flat and straight-on, filling the frame edge to edge, evenly lit: pale blue grid paper, a small running soldier figure drawn square by square in coloured pencil in eight animation poses across the top, below it a jump, a prone pose, an enemy turret and an explosion in three frames, each cell numbered in pencil, colour swatches down one margin with handwritten Japanese notes beside them. Yellowed paper, pin holes at the corners, one coffee ring.\nSIZE: the real object is 30 cm wide by 38 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed sheet of sprite studies in Spencer's room, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/caltech_dabney_spencer_sprite_sheet/caltech_dabney_spencer_sprite_sheet_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:27:46+00:00",
+    "stage": "image",
+    "slug": "caltech_dabney_spencer_sprite_sheet",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A framed sheet of hand-drawn video game sprite studies, seen flat and straight-on, filling the frame edge to edge, evenly lit: pale blue grid paper, a small running soldier figure drawn square by square in coloured pencil in eight animation poses across the top, below it a jump, a prone pose, an enemy turret and an explosion in three frames, each cell numbered in pencil, colour swatches down one margin with handwritten Japanese notes beside them. Yellowed paper, pin holes at the corners, one coffee ring.\nSIZE: the real object is 30 cm wide by 38 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed sheet of sprite studies in Spencer's room, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/caltech_dabney_spencer_sprite_sheet/caltech_dabney_spencer_sprite_sheet_front_openai_gpt-image-2.5-sunburst_02.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:28:02+00:00",
+    "stage": "image",
+    "slug": "caltech_dabney_spencer_world_map",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "A framed hand-inked overworld map for an imaginary 1980s console adventure game, seen flat and straight-on, filling the frame edge to edge, evenly lit: graph paper, a coastline, a forest of tiny repeated tree tiles, a desert, a mountain range with a castle, a town of four houses, dotted paths between numbered locations, a legend box in one corner and a compass rose, all drawn in fine black pen with a few areas washed in watercolour. Handwritten Japanese labels. Foxed edges, a fold down the middle.\nSIZE: the real object is 30 cm wide by 38 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed hand-inked game map in Spencer's room, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/caltech_dabney_spencer_world_map/caltech_dabney_spencer_world_map_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:28:17+00:00",
+    "stage": "image",
+    "slug": "lake_house_poster_rangers_ballpark_2",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "2:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes an autographed Texas Rangers ballpark poster in Chris's room (2) like this: He's got autographed Texas Ranger posters all over, Pudge and Nolan Ryan's 5000th strikeout stand out.\nSIZE: the real object is 62 cm wide by 88 cm tall \u2014 a portrait picture, aspect 2:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of an autographed Texas Rangers ballpark poster in Chris's room (2), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/lake_house_poster_rangers_ballpark_2/lake_house_poster_rangers_ballpark_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:28:51+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_faces_2",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's pencil faces pinned to his walls (2) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. Nick, the geek, could draw anything in the world and make it look real.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's pencil faces pinned to his walls (2), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_faces_2/nick_house_drawings_faces_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:29:08+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_faces_3",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's pencil faces pinned to his walls (3) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. Nick, the geek, could draw anything in the world and make it look real.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's pencil faces pinned to his walls (3), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_faces_3/nick_house_drawings_faces_3_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:29:26+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_faces_4",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's pencil faces pinned to his walls (4) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. Nick, the geek, could draw anything in the world and make it look real.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's pencil faces pinned to his walls (4), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_faces_4/nick_house_drawings_faces_4_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:29:44+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_machines_2",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's impossible machines pinned to his walls (2) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. More like an ultra-light combined with a helicopter and a turbine. He even had Nick draw up faces to paint on the flying car once it was finished.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's impossible machines pinned to his walls (2), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE FLYING CAR. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_machines_2/nick_house_drawings_machines_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:30:05+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_machines_3",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's impossible machines pinned to his walls (3) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. More like an ultra-light combined with a helicopter and a turbine. He even had Nick draw up faces to paint on the flying car once it was finished.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's impossible machines pinned to his walls (3), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE FLYING CAR. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_machines_3/nick_house_drawings_machines_3_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:30:26+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_machines_4",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's impossible machines pinned to his walls (4) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. More like an ultra-light combined with a helicopter and a turbine. He even had Nick draw up faces to paint on the flying car once it was finished.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's impossible machines pinned to his walls (4), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE FLYING CAR. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_machines_4/nick_house_drawings_machines_4_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:30:45+00:00",
+    "stage": "image",
+    "slug": "nick_house_drawings_machines_5",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:5",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes Nick's impossible machines pinned to his walls (5) like this: Pencil faces and impossible machines crowd every inch of wall, their corners curling. More like an ultra-light combined with a helicopter and a turbine. He even had Nick draw up faces to paint on the flying car once it was finished.\nSIZE: the real object is 36 cm wide by 42 cm tall \u2014 a portrait picture, aspect 4:5. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of Nick's impossible machines pinned to his walls (5), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nThe main lettering reads exactly: THE FLYING CAR. Spell it exactly so. Around it, everything a real one carries is written too \u2014 fine print, dates, prices, addresses, notes, page furniture \u2014 in real, readable English that fits it. No captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/nick_house_drawings_machines_5/nick_house_drawings_machines_5_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:31:28+00:00",
+    "stage": "image",
+    "slug": "petras_cat",
+    "kind": "prop",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front",
+      "side",
+      "back"
+    ],
+    "count": 1,
+    "prompt": "The story describes Petra's old cat, curled on her wool pillow, like this: In the kitchenette at the back of the bookstore the cat \u2014 Petra's cat, who was old enough that her name had stopped being used \u2014 was on her wool pillow on the chair beside the radiator. The cat opened one eye when the four of them came in. Additional direction: An old house cat lying curled in a loaf on a small wool pillow, eyes closed, paws tucked, a little thin with age.\nSingle-object concept render of Petra's old cat, curled on her wool pillow, a story-critical prop from a literary visual novel. The object alone, centered, three-quarter view from slightly above, whole object in frame with margin, on a plain flat light-grey seamless background with nothing under it, even soft studio lighting, no cast shadow on the background, no hands, no people, no other objects. Semi-realistic painterly style with a clear material read (worn wood, tarnished brass, creased paper, scuffed plastic).\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/petras_cat/petras_cat_front_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/petras_cat/petras_cat_side_openai_gpt-image-2.5-sunburst_01.png",
+      "godot/assets/concept/meshy/petras_cat/petras_cat_back_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:31:40+00:00",
+    "stage": "image",
+    "slug": "kowalski_kitchen_window_night",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the view east out of the Kowalskis' kitchen window, late on a Saturday night, like this: The Kowalski house, when they arrive, is dark except for the kitchen light. Outside, the Texas night does its small late-Saturday work.\nSIZE: the real object is 1.50 m wide by 1.40 m tall \u2014 a landscape picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the view east out of the Kowalskis' kitchen window, late on a Saturday night, an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/kowalski_kitchen_window_night/kowalski_kitchen_window_night_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:31:53+00:00",
+    "stage": "image",
+    "slug": "cedar_tower_ephoto_2",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the framed photographs of Dean on the studio's east wall (2) like this: Dean at a console in '14.\nSIZE: the real object is 34 cm wide by 26 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed photographs of Dean on the studio's east wall (2), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/cedar_tower_ephoto_2/cedar_tower_ephoto_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:32:07+00:00",
+    "stage": "image",
+    "slug": "cedar_tower_ephoto_3",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the framed photographs of Dean on the studio's east wall (3) like this: Dean at a console in '14.\nSIZE: the real object is 34 cm wide by 26 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed photographs of Dean on the studio's east wall (3), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/cedar_tower_ephoto_3/cedar_tower_ephoto_3_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:32:21+00:00",
+    "stage": "image",
+    "slug": "cedar_tower_ephoto_4",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the framed photographs of Dean on the studio's east wall (4) like this: Dean at a console in '14.\nSIZE: the real object is 34 cm wide by 26 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed photographs of Dean on the studio's east wall (4), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/cedar_tower_ephoto_4/cedar_tower_ephoto_4_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:32:35+00:00",
+    "stage": "image",
+    "slug": "cedar_tower_ephoto_5",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "4:3",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes the framed photographs of Dean on the studio's east wall (5) like this: Dean at a console in '14.\nSIZE: the real object is 34 cm wide by 26 cm tall \u2014 a landscape picture, aspect 4:3. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of the framed photographs of Dean on the studio's east wall (5), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/cedar_tower_ephoto_5/cedar_tower_ephoto_5_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:32:50+00:00",
+    "stage": "image",
+    "slug": "missing_link_interior_photo_2",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes one of the square photographs over the Missing Link's corner booth (2) like this: The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square. A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway.\nSIZE: the real object is 26 cm wide by 26 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of one of the square photographs over the Missing Link's corner booth (2), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/missing_link_interior_photo_2/missing_link_interior_photo_2_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:33:05+00:00",
+    "stage": "image",
+    "slug": "missing_link_interior_photo_3",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes one of the square photographs over the Missing Link's corner booth (3) like this: The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square. A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway.\nSIZE: the real object is 24 cm wide by 24 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of one of the square photographs over the Missing Link's corner booth (3), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/missing_link_interior_photo_3/missing_link_interior_photo_3_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:33:20+00:00",
+    "stage": "image",
+    "slug": "missing_link_interior_photo_4",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes one of the square photographs over the Missing Link's corner booth (4) like this: The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square. A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway.\nSIZE: the real object is 24 cm wide by 24 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of one of the square photographs over the Missing Link's corner booth (4), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/missing_link_interior_photo_4/missing_link_interior_photo_4_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T19:33:35+00:00",
+    "stage": "image",
+    "slug": "missing_link_interior_photo_5",
+    "kind": "art",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "The story describes one of the square photographs over the Missing Link's corner booth (5) like this: The booth in the corner has a wall of framed photographs above it. None of them are labeled. None of them are recent. All of them are square. A man in his sixties at the edge of a forest, holding a wooden frame the size of a doorway.\nSIZE: the real object is 22 cm wide by 22 cm tall \u2014 a square picture, aspect 1:1. Compose for exactly this shape and scale (detail readable at that size); the image's edges are the object's edges.\nA single flat image of one of the square photographs over the Missing Link's corner booth (5), an artwork that exists inside a literary visual novel. The image IS the artwork's surface, seen straight on and filling the whole frame edge to edge: no wall around it, no frame, no room, no perspective, no hands, no photographer, no shadows falling across it. Painterly realism, real materials (paint on brick, a photo print, ink on paper), true to the medium named in the description.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/missing_link_interior_photo_5/missing_link_interior_photo_5_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]

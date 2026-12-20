@@ -20,6 +20,21 @@
    "md5": "3a0e5b491b5e02a686a7f4b601419ad0",
    "size": 13435812
   },
+  "godot/assets/3d/characters/demons/mackenzie_remote_Image_0.jpg": {
+   "at": "2026-12-20T19:20:31+00:00",
+   "md5": "a4db05c9e6f7b467ab21cde45ac5b67c",
+   "size": 633932
+  },
+  "godot/assets/3d/characters/demons/mackenzie_remote_Image_1.jpg": {
+   "at": "2026-12-20T19:20:31+00:00",
+   "md5": "e2f74055f6c3e28403388a25b8e1ec96",
+   "size": 89833
+  },
+  "godot/assets/3d/characters/demons/mackenzie_remote_Image_2.jpg": {
+   "at": "2026-12-20T19:20:31+00:00",
+   "md5": "7859d1a50f4c5b38c022feb80d8a74bb",
+   "size": 232442
+  },
   "godot/assets/3d/characters/demons/the_demon.glb": {
    "at": "2026-10-27T02:27:48+00:00",
    "md5": "9ac803662dbde9062462dc8fa222933a",
@@ -1210,10 +1225,40 @@
    "md5": "9a0df428352d7993948fb842d3bd080f",
    "size": 17038324
   },
+  "godot/assets/3d/characters/heroes/aria_dean_sighting_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "1ecb9e0f1758d7d8fa3baa937a413246",
+   "size": 705714
+  },
+  "godot/assets/3d/characters/heroes/aria_dean_sighting_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "c15d022a5b9cf19684208d35543eaca6",
+   "size": 99020
+  },
+  "godot/assets/3d/characters/heroes/aria_dean_sighting_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "4566908838cdf59ea6854ec79be32aed",
+   "size": 255907
+  },
   "godot/assets/3d/characters/heroes/aria_dean_teen.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "b865114e1976b8506678b5bc251f8668",
    "size": 19786664
+  },
+  "godot/assets/3d/characters/heroes/aria_dean_teen_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "8200ef24d235a7991851f30cc8b710d8",
+   "size": 725733
+  },
+  "godot/assets/3d/characters/heroes/aria_dean_teen_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "a6c46a03c12c118f7cb8afed2207537f",
+   "size": 60581
+  },
+  "godot/assets/3d/characters/heroes/aria_dean_teen_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "4746004714367e4cdf924a647f5901c1",
+   "size": 279322
   },
   "godot/assets/3d/characters/heroes/aria_third.glb": {
    "at": "2026-10-27T04:00:26+00:00",
@@ -1299,6 +1344,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "5cea2902a86543319f131a36adc9a1fe",
    "size": 7080132
+  },
+  "godot/assets/3d/characters/heroes/aud_1994_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "6b0c2d0c2c8ca7faac4a80717588c913",
+   "size": 682158
+  },
+  "godot/assets/3d/characters/heroes/aud_1994_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "034c1b866ae39ea26f29d693a6a1f181",
+   "size": 66686
+  },
+  "godot/assets/3d/characters/heroes/aud_1994_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "809c1c2036dbc613ff4676022b95810a",
+   "size": 247566
   },
   "godot/assets/3d/characters/heroes/aud_2.jpg": {
    "at": "2026-10-12T14:25:47+00:00",
@@ -1925,6 +1985,21 @@
    "md5": "421f84257059943ff82733d14605d23c",
    "size": 5909480
   },
+  "godot/assets/3d/characters/heroes/chief_miller_offduty_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "79f57d01cfa7c86c6367a3cce1f90be4",
+   "size": 774174
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_offduty_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "0f2e5f671d7f93d3b3fa98b808eb729e",
+   "size": 68461
+  },
+  "godot/assets/3d/characters/heroes/chief_miller_offduty_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "8f96f000caa7c8bb291bf562c5094e4e",
+   "size": 277275
+  },
   "godot/assets/3d/characters/heroes/claire_moyer.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "103bded907422a2587f42e17b1ef6639",
@@ -2375,6 +2450,21 @@
    "md5": "9f2b8015c7bd83fffbe903b09e98a3d8",
    "size": 7055084
   },
+  "godot/assets/3d/characters/heroes/dickens_dean_daddy_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "ed8284ed070f3d96fd4c506afb31d1b9",
+   "size": 493664
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_daddy_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "7af2b4e3ba644a6dd6a15ba1102d9884",
+   "size": 84472
+  },
+  "godot/assets/3d/characters/heroes/dickens_dean_daddy_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "3f47205463754c05da3735b547706976",
+   "size": 180933
+  },
   "godot/assets/3d/characters/heroes/diego_ramos.glb": {
    "at": "2026-10-18T18:26:23+00:00",
    "md5": "f583b81cf4e77a79d6e467403bf89c2f",
@@ -2540,6 +2630,21 @@
    "md5": "1ec4286458237d439db4b8dc36d4e8f6",
    "size": 7974032
   },
+  "godot/assets/3d/characters/heroes/drunk_uncle_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "84dc9db7d377e723f891a61338eed0b3",
+   "size": 729586
+  },
+  "godot/assets/3d/characters/heroes/drunk_uncle_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "4c3d6a69246ba9edef50032acc23666a",
+   "size": 73461
+  },
+  "godot/assets/3d/characters/heroes/drunk_uncle_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "ba75e081d0f500ae3f1aad13cfdd5ebc",
+   "size": 272088
+  },
   "godot/assets/3d/characters/heroes/eileen_henderson.glb": {
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "2bcd9557115886e5baba7bc423765d29",
@@ -2659,6 +2764,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "da89a47d283b7215a765eca8292929db",
    "size": 12657100
+  },
+  "godot/assets/3d/characters/heroes/elicia_temple_montreal_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "a6a44c8aa500619931192a1524fb6c65",
+   "size": 715548
+  },
+  "godot/assets/3d/characters/heroes/elicia_temple_montreal_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "97a1a647fbe04f251e959f10b171220c",
+   "size": 70288
+  },
+  "godot/assets/3d/characters/heroes/elicia_temple_montreal_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "50b7bb2752cb801a4345e0be03986f85",
+   "size": 258205
   },
   "godot/assets/3d/characters/heroes/em_keys.glb": {
    "at": "2026-10-27T04:00:26+00:00",
@@ -3185,6 +3305,21 @@
    "md5": "64758d792dd63e4a5fec508fc8734fa5",
    "size": 6513356
   },
+  "godot/assets/3d/characters/heroes/hans_1994_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "b1ec3a427ef0ef5ef01126edc1100cd1",
+   "size": 565492
+  },
+  "godot/assets/3d/characters/heroes/hans_1994_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "73de0148dd8a36cae10c6b41d05d59a8",
+   "size": 56109
+  },
+  "godot/assets/3d/characters/heroes/hans_1994_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "fea1f2a3cc80adc1f01a04a32aed7ed4",
+   "size": 200497
+  },
   "godot/assets/3d/characters/heroes/hans_2.jpg": {
    "at": "2026-10-12T14:25:47+00:00",
    "md5": "b90906cd8e3023ba2f7ef4d46aaa0a5c",
@@ -3619,6 +3754,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "feb97a133c913f31e6659b3220207d23",
    "size": 6965400
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_dinner_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "b32dd258da9955e8ea88662a2301bd06",
+   "size": 587758
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_dinner_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "bf659d33b5eb28e4477c19032266ec80",
+   "size": 64266
+  },
+  "godot/assets/3d/characters/heroes/jesse_henderson_dinner_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "82434ac08d5322acab1673e256000245",
+   "size": 216848
   },
   "godot/assets/3d/characters/heroes/jim_henderson.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -4545,6 +4695,21 @@
    "md5": "7e3dd96e785fe327c50237c8f40f528e",
    "size": 5909768
   },
+  "godot/assets/3d/characters/heroes/miriam_2025_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "7828961006688766b88b7d9189f5bc73",
+   "size": 570730
+  },
+  "godot/assets/3d/characters/heroes/miriam_2025_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "28c3bf872c2b1900809762552b193013",
+   "size": 61773
+  },
+  "godot/assets/3d/characters/heroes/miriam_2025_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "a41f473095c146ce6d81fc00939cb233",
+   "size": 226702
+  },
   "godot/assets/3d/characters/heroes/miriam_3.jpg": {
    "at": "2026-10-01T01:23:48+00:00",
    "md5": "dda0b75377d03d8d7709a773dcf2011d",
@@ -4709,6 +4874,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "db4b727923f981577d55036fb1cd7888",
    "size": 7727636
+  },
+  "godot/assets/3d/characters/heroes/nate_kestrel_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "3020f7e0de2dfba00a9e7b002e80db0a",
+   "size": 697334
+  },
+  "godot/assets/3d/characters/heroes/nate_kestrel_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "5fd65adab5af9125ba0615cc16515e5f",
+   "size": 68199
+  },
+  "godot/assets/3d/characters/heroes/nate_kestrel_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "12c1aa66cb2e7b3956947f09eb838228",
+   "size": 252816
   },
   "godot/assets/3d/characters/heroes/nicola.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -5610,10 +5790,40 @@
    "md5": "97ddfcea4d9e18f7fe9f079950e75a35",
    "size": 8812520
   },
+  "godot/assets/3d/characters/heroes/the_birdwatcher_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "1c3e9814f77da3953e0bb8d69e6cf092",
+   "size": 565316
+  },
+  "godot/assets/3d/characters/heroes/the_birdwatcher_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "f5a54ed861f868fe7bd0c37f70eabc8f",
+   "size": 70999
+  },
+  "godot/assets/3d/characters/heroes/the_birdwatcher_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "5cbf88eca203548f4a28fb519f685048",
+   "size": 194655
+  },
   "godot/assets/3d/characters/heroes/the_critic.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "7057355d18e296272e2d45c85903b8a3",
    "size": 6948144
+  },
+  "godot/assets/3d/characters/heroes/the_critic_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "209c1c9ee9fbc0553e5e8bcc7996a0e9",
+   "size": 251986
+  },
+  "godot/assets/3d/characters/heroes/the_critic_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "2918e144d8532a0f65e07ff9b1b6c290",
+   "size": 53113
+  },
+  "godot/assets/3d/characters/heroes/the_critic_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "4c0e7694b831efa6ce67403c2dbf693a",
+   "size": 108165
   },
   "godot/assets/3d/characters/heroes/the_director.glb": {
    "at": "2026-10-19T17:11:30+00:00",
@@ -5779,6 +5989,21 @@
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "63c6b6118b65094e073397407340d7b2",
    "size": 12084240
+  },
+  "godot/assets/3d/characters/heroes/the_superfan_Image_0.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "a62ec6ef78b7eee31cc03c55efb13aab",
+   "size": 663216
+  },
+  "godot/assets/3d/characters/heroes/the_superfan_Image_1.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "21f93595267e13a6015ee98342e7c53d",
+   "size": 85829
+  },
+  "godot/assets/3d/characters/heroes/the_superfan_Image_2.jpg": {
+   "at": "2026-12-20T19:20:46+00:00",
+   "md5": "b53a13a4182285d3ba46aaa273146dc5",
+   "size": 257845
   },
   "godot/assets/3d/characters/heroes/the_writer.glb": {
    "at": "2026-10-19T17:04:04+00:00",
@@ -6305,10 +6530,20 @@
    "md5": "4d5d98ad705a6230092aa8ace846f96c",
    "size": 343200
   },
+  "godot/assets/3d/props/fool_bindle_Image_0.jpg": {
+   "at": "2026-12-20T19:20:49+00:00",
+   "md5": "a015df8f0819b5ec933280a8183b5de4",
+   "size": 195929
+  },
   "godot/assets/3d/props/magician_iron.glb": {
    "at": "2026-12-15T18:13:02+00:00",
    "md5": "b0eee51f8bfad2733331e705d6fc6821",
    "size": 304980
+  },
+  "godot/assets/3d/props/magician_iron_Image_0.jpg": {
+   "at": "2026-12-20T19:20:49+00:00",
+   "md5": "8d75f18c47b0414d234ae7cab16c7d61",
+   "size": 152846
   },
   "godot/assets/3d/props/peugeot_505.glb": {
    "at": "2026-10-27T04:00:30+00:00",
@@ -6411,8 +6646,8 @@
    "size": 86220
   },
   "godot/assets/3d/props/workbench_props.glb": {
-   "at": "2026-10-11T16:25:59+00:00",
-   "md5": "3e07eb206545df7fec52537b7969e078",
+   "at": "2026-12-20T19:20:49+00:00",
+   "md5": "2db30026141e740f25958aa633affdc2",
    "size": 60412
   },
   "godot/assets/art/hero/accretion_basement_bulletin_1.png": {
