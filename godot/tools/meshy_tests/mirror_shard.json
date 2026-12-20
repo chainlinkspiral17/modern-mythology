@@ -1,0 +1,81 @@
+{
+ "at": "2026-12-20T22:00:12+00:00",
+ "slug": "mirror_shard",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29577-809a-7675-9b7a-395bc88cd610",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 4000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29577-809a-7675-9b7a-395bc88cd610",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "reflective silvered glass, black electrical tape, flaking grey backing",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797803972155,
+  "progress": 100,
+  "started_at": 1797803972162,
+  "finished_at": 1797804003590,
+  "expires_at": 1798063203590,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29577-809a-7675-9b7a-395bc88cd610/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29577-809a-7675-9b7a-395bc88cd610/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29577-809a-7675-9b7a-395bc88cd610/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29577-809a-7675-9b7a-395bc88cd610/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 3111.9,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.2847,
+   1.9037,
+   0.1489
+  ]
+ },
+ "installed": {
+  "size_kb": 256.6,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   1.2847,
+   1.9037,
+   0.1489
+  ],
+  "path": "godot/assets/3d/props/mirror_shard.glb"
+ }
+}

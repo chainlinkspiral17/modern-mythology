@@ -1,0 +1,81 @@
+{
+ "at": "2026-12-20T21:58:37+00:00",
+ "slug": "bakelite_microphone",
+ "resource": "multi-image-to-3d",
+ "task_id": "01a29576-0d33-70cc-bcf6-34891beaa54e",
+ "asked": {
+  "texture": true,
+  "pbr": false,
+  "texture_resolution": "2k",
+  "model_type": "smart-topology",
+  "polycount": 4000,
+  "ultra": false,
+  "pose": null,
+  "ai_model": "meshy-7.5",
+  "low_poly": null,
+  "remove_lighting": true,
+  "image_enhancement": true
+ },
+ "meshy_task": {
+  "id": "01a29576-0d33-70cc-bcf6-34891beaa54e",
+  "type": "multi-image-to-3d",
+  "name": "",
+  "art_style": "",
+  "object_prompt": "",
+  "style_prompt": "",
+  "negative_prompt": "",
+  "texture_prompt": "dark brown Bakelite, chrome grille, brass plate, black cloth cable",
+  "texture_image_url": "",
+  "text_style_prompt": "",
+  "image_style_url": "",
+  "status": "SUCCEEDED",
+  "created_at": 1797803876401,
+  "progress": 100,
+  "started_at": 1797803876409,
+  "finished_at": 1797803909730,
+  "expires_at": 1798063109730,
+  "task_error": null,
+  "model_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-0d33-70cc-bcf6-34891beaa54e/output/model.glb",
+  "model_urls": {
+   "glb": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-0d33-70cc-bcf6-34891beaa54e/output/model.glb"
+  },
+  "thumbnail_url": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-0d33-70cc-bcf6-34891beaa54e/output/preview.png",
+  "texture_urls": [
+   {
+    "base_color": "https://assets.meshy.ai/d435f49a-c493-4d1d-950a-a6fbcb3956df/tasks/01a29576-0d33-70cc-bcf6-34891beaa54e/output/texture_0.png"
+   }
+  ],
+  "consumed_credits": 30
+ },
+ "new_raw": {
+  "size_kb": 3905.3,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   0.8619,
+   1.8999,
+   0.869
+  ]
+ },
+ "installed": {
+  "size_kb": 411.9,
+  "tris": 4000,
+  "meshes": 1,
+  "materials": 1,
+  "images": 1,
+  "texture_slots": [
+   "baseColorTexture"
+  ],
+  "bounds_m": [
+   0.8619,
+   1.8999,
+   0.869
+  ],
+  "path": "godot/assets/3d/props/bakelite_microphone.glb"
+ }
+}
