@@ -25,6 +25,7 @@
 #            room: about -2.9)
 # ════════════════════════════════════════════════════════════════
 from .geometry import make_box, make_cyl, make_blob, make_taper_cyl, make_gable, make_wedge
+import math
 import os as _os
 from . import pack_props as _PK
 
@@ -135,13 +136,33 @@ def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room
         make_cyl(f"{pre}_Porch_Light", F.p(u + 1.05, v - 0.07, 2.13), 0.06, 0.12, (0.98, 0.86, 0.56, 1.0), segments=8)
 
 
+def _pack_light(F, name, u, v, h, desat=0.6, tint=(0.9, 0.9, 0.92)):
+    """A TownCity road light, its pole at (u, v) and its arm out over the street (+v).
+    Draft 2 (2026-12-20): 596 triangles where the Houses street light was 2,212.
+    The model's arm runs toward its -Y and its box centre sits 0.315 of its height
+    out along the arm from the pole, so `at` is moved out by that much."""
+    if not _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "TownCity")):
+        _PK.pack_prop(name, "Houses/Models/Street/SM_street_light.gltf", at=F.p(u, v, 0.0),
+                      height=h, desat=desat, tint=tint)
+        return
+    ox, oy, _ = F.p(u, v, 0.0)
+    dx, dy, _ = F.p(u, v + 1.0, 0.0)
+    dx, dy = dx - ox, dy - oy
+    yaw = math.degrees(math.atan2(dx, -dy))
+    k = 0.315 * h
+    _PK.pack_prop(name, "TownCity/Prefabs/RoadLight_01_A.tscn", at=(ox + dx * k, oy + dy * k, F.gz),
+                  height=h, yaw=yaw, desat=desat, tint=tint)
+
+
 def _tree(F, pre, u, v, h=4.5, r=1.6, col=(0.30, 0.44, 0.24, 1.0), seed=0):
     if USE_PACKS:
-        # the pack's low-poly tree, its leaves pulled toward this view's green
+        # the pack's low-poly tree, its leaves pulled toward this view's green, sized to
+        # the canopy it stands in for (draft 2: at full height its crown ran into the
+        # cars in the drives beside it)
         # (greyed first so an autumn variant comes out green too)
         g = (col[0] / 0.30, col[1] / 0.44, col[2] / 0.24)
         _PK.pack_prop(f"{pre}_Pack", f"Houses/Models/Street/SM_Tree_01_{_PACK_TREES[seed % 4]}.gltf",
-                      at=F.p(u, v, 0.0), height=h * 1.1, yaw=(seed * 67) % 360,
+                      at=F.p(u, v, 0.0), size=(2.2 * r, 2.2 * r, h * 1.1), yaw=(seed * 67) % 360,
                       tint=(0.62 * g[0], 1.05 * g[1], 0.50 * g[2]), desat=0.7)
         return
     make_taper_cyl(f"{pre}_Trunk", F.p(u, v, h * 0.35 - 0.06), 0.16, 0.10, h * 0.7 + 0.12, (0.40, 0.32, 0.24, 1.0), segments=8)
@@ -223,8 +244,7 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
             make_cyl(f"{prefix}_Sprinkler_{k}", F.p(du, 3.0, 0.03), 0.03, 0.07, (0.30, 0.32, 0.30, 1.0), segments=6)
         for k, du in enumerate((-7.0, 7.0)):
             if USE_PACKS:
-                _PK.pack_prop(f"{prefix}_Street_Light_{k}", "Houses/Models/Street/SM_street_light.gltf",
-                              at=F.p(du, 9.9, 0.0), height=6.0, desat=0.6, tint=(0.9, 0.9, 0.92))
+                _pack_light(F, f"{prefix}_Street_Light_{k}", du, 9.9, 6.0, desat=0.6, tint=(0.9, 0.9, 0.92))
                 continue
             make_cyl(f"{prefix}_Street_Light_{k}_Pole", F.p(du, 9.9, 3.0), 0.08, 6.0, (0.50, 0.50, 0.52, 1.0), segments=6)
             _box(F, f"{prefix}_Street_Light_{k}_Head", du, 10.4, 5.95, 0.30, 1.0, 0.14, (0.40, 0.40, 0.42, 1.0))
@@ -280,8 +300,7 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
                          axis=('Y' if F.side in ('N', 'S') else 'X'), segments=10)
         for k, du in enumerate((-6.0, 6.0)):
             if USE_PACKS:
-                _PK.pack_prop(f"{prefix}_Lamp_Post_{k}", "Houses/Models/Street/SM_street_light.gltf",
-                              at=F.p(du, 2.2, 0.0), height=5.4, desat=0.6, tint=(0.55, 0.55, 0.58))
+                _pack_light(F, f"{prefix}_Lamp_Post_{k}", du, 2.2, 5.4, desat=0.6, tint=(0.55, 0.55, 0.58))
                 continue
             make_cyl(f"{prefix}_Lamp_Post_{k}", F.p(du, 2.2, 2.6), 0.08, 5.2, (0.30, 0.30, 0.32, 1.0), segments=6)
             _box(F, f"{prefix}_Lamp_Post_{k}_Head", du, 2.2, 5.25, 0.40, 0.40, 0.20, (0.30, 0.30, 0.32, 1.0))
