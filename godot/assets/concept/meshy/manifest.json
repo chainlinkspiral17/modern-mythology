@@ -38392,5 +38392,33 @@
     },
     "output": "godot/assets/3d/characters/heroes/eric.glb",
     "file_size_kb": 68518.8
+  },
+  {
+    "at": "2026-12-20T19:52:05+00:00",
+    "stage": "mesh",
+    "slug": "marcus",
+    "kind": "hero",
+    "resource": "multi-image-to-3d",
+    "task_id": "01a29501-96d8-764e-9ef4-d8169ddaa287",
+    "inputs": [
+      "godot/assets/concept/meshy/marcus/front.png",
+      "godot/assets/concept/meshy/marcus/side.png",
+      "godot/assets/concept/meshy/marcus/back.png"
+    ],
+    "options": {
+      "texture": true,
+      "pbr": true,
+      "texture_resolution": "4k",
+      "model_type": "standard",
+      "polycount": 10000,
+      "ultra": false,
+      "pose": "a-pose",
+      "ai_model": "meshy-7.5",
+      "low_poly": null,
+      "remove_lighting": true,
+      "image_enhancement": true
+    },
+    "output": "godot/assets/3d/characters/heroes/marcus.glb",
+    "file_size_kb": 52403.3
   }
 ]

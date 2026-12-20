@@ -300,6 +300,11 @@
    "md5": "69bef50a29a6dbff5aa9aeecda336d32",
    "size": 41765048
   },
+  "godot/assets/3d/characters/heroes/_full/deborah.glb": {
+   "at": "2026-12-20T19:51:32+00:00",
+   "md5": "06bb929cc6273b738eea6214eca335be",
+   "size": 61939628
+  },
   "godot/assets/3d/characters/heroes/_full/delores_wiebe.glb": {
    "at": "2026-12-15T18:12:55+00:00",
    "md5": "944c591d7540bafb8d90c744a9ac00f2",
@@ -364,6 +369,16 @@
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "14f82824cdfb1c5355a15b65d0427af5",
    "size": 106243392
+  },
+  "godot/assets/3d/characters/heroes/_full/emily.glb": {
+   "at": "2026-12-20T19:51:32+00:00",
+   "md5": "f6daf77779490eb2c3af49ba3bfb9f2a",
+   "size": 68293940
+  },
+  "godot/assets/3d/characters/heroes/_full/eric.glb": {
+   "at": "2026-12-20T19:51:32+00:00",
+   "md5": "cd03480b3c2a8d425f1c25c4e6b6c6dd",
+   "size": 70163264
   },
   "godot/assets/3d/characters/heroes/_full/erica_campbell.glb": {
    "at": "2026-10-27T02:34:51+00:00",
@@ -509,6 +524,11 @@
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "20c10e962249347860a6e2e0e438c987",
    "size": 50785116
+  },
+  "godot/assets/3d/characters/heroes/_full/jo.glb": {
+   "at": "2026-12-20T19:51:32+00:00",
+   "md5": "41088ed859080cc79f3f877698b6ddaf",
+   "size": 98099108
   },
   "godot/assets/3d/characters/heroes/_full/joan.glb": {
    "at": "2026-10-27T02:34:51+00:00",
@@ -789,6 +809,11 @@
    "at": "2026-10-19T17:11:40+00:00",
    "md5": "312e5b2ce793e1f4b5249b991c1a8706",
    "size": 47775628
+  },
+  "godot/assets/3d/characters/heroes/_full/the_drifter.glb": {
+   "at": "2026-12-20T19:51:32+00:00",
+   "md5": "9a8d9acfbccf54e4ea75d464926a352c",
+   "size": 82032956
   },
   "godot/assets/3d/characters/heroes/_full/the_fool.glb": {
    "at": "2026-12-15T18:12:55+00:00",
@@ -2380,6 +2405,11 @@
    "md5": "75c1030c9f01521d8a40aeff505bc0ac",
    "size": 17025
   },
+  "godot/assets/3d/characters/heroes/deborah.glb": {
+   "at": "2026-12-20T19:51:20+00:00",
+   "md5": "17875d74dc5e6be573409114ae9c341c",
+   "size": 6330240
+  },
   "godot/assets/3d/characters/heroes/delores_wiebe.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "6f285adad2d063ff1b1f4de509d0711c",
@@ -2824,6 +2854,16 @@
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "5ce1b6feef62c4dd45125e1fe71c3e63",
    "size": 17028
+  },
+  "godot/assets/3d/characters/heroes/emily.glb": {
+   "at": "2026-12-20T19:51:20+00:00",
+   "md5": "7ce0b47590b69a5899ce7c6951513040",
+   "size": 7688232
+  },
+  "godot/assets/3d/characters/heroes/eric.glb": {
+   "at": "2026-12-20T19:51:20+00:00",
+   "md5": "b3049a3d4a31987d4c1a52d0c7796963",
+   "size": 7012376
   },
   "godot/assets/3d/characters/heroes/erica_campbell.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3859,6 +3899,11 @@
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "da73aedac40ef8f1ed5a6bf4428b32c9",
    "size": 17300
+  },
+  "godot/assets/3d/characters/heroes/jo.glb": {
+   "at": "2026-12-20T19:51:20+00:00",
+   "md5": "ee5c661d183369e87c19c0136d488b7f",
+   "size": 15799316
   },
   "godot/assets/3d/characters/heroes/joan.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -5850,6 +5895,11 @@
    "md5": "3eeb9b2f2637358803e1adb562e60f11",
    "size": 17031
   },
+  "godot/assets/3d/characters/heroes/the_drifter.glb": {
+   "at": "2026-12-20T19:51:20+00:00",
+   "md5": "4c2fc9113525e747049685804622f573",
+   "size": 9500188
+  },
   "godot/assets/3d/characters/heroes/the_fool.glb": {
    "at": "2026-12-15T18:12:04+00:00",
    "md5": "6d60fd62fd3c988feb414025841c4d9f",
@@ -6355,6 +6405,11 @@
    "md5": "7f3f72bfb597bd48429447397f72a8d0",
    "size": 17059
   },
+  "godot/assets/3d/props/_full/bbs_terminal.glb": {
+   "at": "2026-12-20T19:51:41+00:00",
+   "md5": "c050d21295924d046634a734f932ba7f",
+   "size": 4563452
+  },
   "godot/assets/3d/props/_full/bobbys_tow_truck.glb": {
    "at": "2026-10-27T05:43:23+00:00",
    "md5": "0990665c208f0fe836029d8aab0ed3aa",
@@ -6429,6 +6484,11 @@
    "at": "2026-10-27T14:18:56+00:00",
    "md5": "a72bcf6200bd56170042ef219294999a",
    "size": 2366016
+  },
+  "godot/assets/3d/props/bbs_terminal.glb": {
+   "at": "2026-12-20T19:51:36+00:00",
+   "md5": "37d778ebc686855b094a0919600eaf48",
+   "size": 652136
   },
   "godot/assets/3d/props/bobbys_tow_truck.glb": {
    "at": "2026-10-27T05:43:18+00:00",
@@ -86675,6 +86735,11 @@
    "md5": "66ac4bcf238a5ca29aaa502a6e72859a",
    "size": 1553924
   },
+  "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_lowpoly.glb": {
+   "at": "2026-12-20T19:51:46+00:00",
+   "md5": "ca7ff5e8dab6e66fa3f478b94ec6b60a",
+   "size": 6632808
+  },
   "godot/assets/concept/meshy/bbs_terminal/bbs_terminal_side_openai_gpt-image-2.5-sunburst_01.png": {
    "at": "2026-10-18T17:11:57+00:00",
    "md5": "0febe512578085d2975fa9dc942c9666",
@@ -86684,6 +86749,11 @@
    "at": "2026-10-18T17:11:57+00:00",
    "md5": "66ac4bcf238a5ca29aaa502a6e72859a",
    "size": 1553924
+  },
+  "godot/assets/concept/meshy/bbs_terminal/meshy_thumb.png": {
+   "at": "2026-12-20T19:51:46+00:00",
+   "md5": "a744f699bec04eac2a8c4b5844d960d3",
+   "size": 266511
   },
   "godot/assets/concept/meshy/bbs_terminal/side.png": {
    "at": "2026-10-18T17:11:57+00:00",
@@ -90825,6 +90895,11 @@
    "md5": "e6f08a60a9bb8c5ae19d97de1e19cdf5",
    "size": 2008842
   },
+  "godot/assets/concept/meshy/deborah/meshy_thumb.png": {
+   "at": "2026-12-20T19:51:52+00:00",
+   "md5": "c4222a0ba084802b7fcc09fafc06c1f5",
+   "size": 132665
+  },
   "godot/assets/concept/meshy/deborah/side.png": {
    "at": "2026-10-27T20:45:02+00:00",
    "md5": "e463765f943009291a3b55979fff1ac0",
@@ -91830,6 +91905,11 @@
    "md5": "6474b7dd1ac9c0eb19e9be7e3b2c28da",
    "size": 2002684
   },
+  "godot/assets/concept/meshy/emily/meshy_thumb.png": {
+   "at": "2026-12-20T19:51:57+00:00",
+   "md5": "73e03facabda058d6ac4cf69f8838bb7",
+   "size": 137844
+  },
   "godot/assets/concept/meshy/emily/side.png": {
    "at": "2026-10-27T20:45:20+00:00",
    "md5": "f6ce37ae59bd84c3437505ff2a651314",
@@ -91859,6 +91939,11 @@
    "at": "2026-10-28T03:08:07+00:00",
    "md5": "498da2de4a83919c7fa95df5624bacc7",
    "size": 2229666
+  },
+  "godot/assets/concept/meshy/eric/meshy_thumb.png": {
+   "at": "2026-12-20T19:52:02+00:00",
+   "md5": "1d810bce33687837273e6649ff8ce845",
+   "size": 142557
   },
   "godot/assets/concept/meshy/eric/side.png": {
    "at": "2026-10-28T03:08:07+00:00",
@@ -94544,6 +94629,11 @@
    "at": "2026-10-27T16:42:21+00:00",
    "md5": "1ec3afceadeabe1582a44fcd9400c67e",
    "size": 1982039
+  },
+  "godot/assets/concept/meshy/jo/meshy_thumb.png": {
+   "at": "2026-12-20T19:52:06+00:00",
+   "md5": "f35dcf8cb47f04ac12b922b851429a4f",
+   "size": 143065
   },
   "godot/assets/concept/meshy/jo/side.png": {
    "at": "2026-10-27T16:42:21+00:00",
@@ -103934,6 +104024,11 @@
    "at": "2026-12-15T19:09:19+00:00",
    "md5": "6e6fa5748fe9d1125015e29faed6e637",
    "size": 2187069
+  },
+  "godot/assets/concept/meshy/the_drifter/meshy_thumb.png": {
+   "at": "2026-12-20T19:52:11+00:00",
+   "md5": "3fd45d320a80f1674c110962bac71388",
+   "size": 165433
   },
   "godot/assets/concept/meshy/the_drifter/side.png": {
    "at": "2026-12-15T19:09:19+00:00",
