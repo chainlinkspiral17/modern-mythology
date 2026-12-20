@@ -53,8 +53,9 @@ static func apply(root: Node) -> int:
 	if _order.is_empty():
 		return 0
 	last_counts.clear()
-	if OS.get_environment("MM_SURFACE_DEBUG") == "1":
-		return _paint_classes(root)
+	var dbg: String = OS.get_environment("MM_SURFACE_DEBUG")
+	if dbg == "1" or dbg.begins_with("bit:"):
+		return _paint_classes(root, int(dbg.substr(4)) if dbg.begins_with("bit:") else -1)
 	var dressed: int = 0
 	var boards: Dictionary = _board_slabs(root)
 	for n: Node in root.find_children("*", "MeshInstance3D", true, false):
@@ -111,11 +112,26 @@ const SKIP_COLOR := Color(0.08, 0.08, 0.08)
 static func _flat(c: Color) -> StandardMaterial3D:
 	var m := StandardMaterial3D.new()
 	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	m.disable_fog = true
 	m.albedo_color = c
 	return m
 
 
-static func _paint_classes(root: Node) -> int:
+## MM_SURFACE_DEBUG=bit:K (pass 807): a BIT PLANE of the coverage view, for
+## measuring. Each class has a code (its place in the kit's `order` + 1;
+## bare 30, skipped 31); a part is pure white when bit K of its code is set,
+## black otherwise, unshaded and unfogged. Five renders (K = 0..4) give every
+## pixel its class exactly, whatever the painter and the grade do to colour
+## (godot/tools/surface_visibility.py reads them).
+static func _code_of(key: String) -> int:
+	if key == "_bare":
+		return 30
+	if key == "_skip":
+		return 31
+	return _order.find(key) + 1
+
+
+static func _paint_classes(root: Node, bit: int = -1) -> int:
 	var boards: Dictionary = _board_slabs(root)
 	var mats: Dictionary = {}
 	var painted: int = 0
@@ -138,7 +154,9 @@ static func _paint_classes(root: Node) -> int:
 				key = "_skip"
 			if not mats.has(key):
 				var col: Color = BARE_COLOR
-				if key == "_skip":
+				if bit >= 0:
+					col = Color.WHITE if (_code_of(key) >> bit) & 1 == 1 else Color.BLACK
+				elif key == "_skip":
 					col = SKIP_COLOR
 				elif CLASS_COLORS.has(key):
 					col = CLASS_COLORS[key]
@@ -148,7 +166,10 @@ static func _paint_classes(root: Node) -> int:
 			# a whole-mesh override beats every surface material: the kit
 			# never reaches this part, so the view shows it as skipped
 			if not mats.has("_skip"):
-				mats["_skip"] = _flat(SKIP_COLOR)
+				var sc: Color = SKIP_COLOR
+				if bit >= 0:
+					sc = Color.WHITE if (31 >> bit) & 1 == 1 else Color.BLACK
+				mats["_skip"] = _flat(sc)
 			mi.material_override = mats["_skip"] as StandardMaterial3D
 			overridden += 1
 		painted += 1
@@ -368,8 +389,13 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool,
 static func _look_key(sm: StandardMaterial3D) -> String:
 	if sm == null:
 		return "none"
-	return "%s|%s%s|%.3f|%.3f|%.3f|%d|%d|%d|%d|%s%s%s%s" % [
-		sm.albedo_color.to_html(), sm.vertex_color_use_as_albedo, sm.vertex_color_is_srgb,
+	# (pass 807) the albedo BY VALUE: to_html() clamps to 8 bits, so a part a
+	# preset recoloured past 1.0 (the grunion beach's day sand, x2.25) keyed as
+	# plain white and took white sand's cached material — grey sand. StaticMerge
+	# hit the same bug on 2026-12-18 (its _mat_key comment).
+	var a: Color = sm.albedo_color
+	return "%.4f,%.4f,%.4f,%.4f|%s%s|%.3f|%.3f|%.3f|%d|%d|%d|%d|%s%s%s%s" % [
+		a.r, a.g, a.b, a.a, sm.vertex_color_use_as_albedo, sm.vertex_color_is_srgb,
 		sm.roughness, sm.metallic, sm.metallic_specular,
 		sm.cull_mode, sm.shading_mode, sm.diffuse_mode, sm.specular_mode,
 		sm.rim_enabled, sm.clearcoat_enabled, sm.no_depth_test, sm.disable_receive_shadows]

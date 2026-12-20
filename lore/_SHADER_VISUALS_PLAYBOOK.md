@@ -293,6 +293,19 @@ through them in order.
   elsewhere: `band+!out` (painted bands stay bare, the Out_ buildings'
   bands don't). Rank gaps by AREA across all sets before choosing work:
   the biggest one (6,600 m2) was a single veto.
+- (pass 807) NEVER key a material cache on `Color.to_html()`: it clamps to
+  8 bits, so a preset's recolour past 1.0 keys like plain white and the part
+  draws in white's cached material. StaticMerge learned it 2026-12-18;
+  SurfaceKit and LocaleWater copied the old pattern and turned Grunion's day
+  sand grey (the kit's measured "gain" for sand was BELOW 1 — the clue).
+  Key colours by value (`"%.4f" % c.r`, ...).
+- Measure what the PLAYER sees, per class: ON vs OFF fine-detail energy over
+  each class's pixels (`surface_visibility.py`), with the class mask from
+  black/white BIT PLANES (`MM_SURFACE_DEBUG=bit:K`), never from colour-
+  matching a debug render — the painter and the grade move colours enough
+  to put a rug in "roof". `contrast` in the kit is not what survives: wood
+  at 0.18 and siding at 0.20 measured gain ~1.0 (invisible) while brick at
+  0.26 measured 2.3.
 - Never chain a render that swaps tracked files behind an `&&` that can
   fail: a failing gate skipped the variable that held the scratch path and
   the rest of the line ran with it empty. Use `set -e` and test the path.

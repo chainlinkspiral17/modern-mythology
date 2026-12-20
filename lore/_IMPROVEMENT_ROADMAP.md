@@ -3835,6 +3835,46 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 807: what survives the painter, per class (surface kit draft 12).**
+- The user: "Continue". Draft 12 turns from coverage to LOOK. Without the
+  Deck's eyes, measure it: how much grain each class adds to the FINISHED
+  frame (after lighting, grade and the VN painter), class by class.
+- **Bit planes, not colours.** The coverage view's colours drift under the
+  painter and the grade (the Houston rug read as "roof", the ceiling barely
+  as plaster), so a colour-matched mask was unreliable. New:
+  `MM_SURFACE_DEBUG=bit:K` paints each part pure white when bit K of its
+  class code is set (kit order + 1; bare 30, skipped 31), black otherwise,
+  unshaded and unfogged. Five renders give every pixel its class exactly;
+  portraits and text (mid-tones in some plane) drop out on their own.
+- `godot/tools/surface_visibility.py BITS ON OFF`: per class, fine-detail
+  energy (frame − 2 px blur) with the kit ON vs OFF over that class's
+  pixels, 3 px off every class edge. gain 1.0 = the player sees nothing.
+- **Measured over 14 lines (pass 801 kit):** brick 2.27, ground 2.26,
+  metal 1.86, concrete 1.53 read; plaster 1.25 (the most pixels on screen
+  by far), asphalt / wood_floor 1.14, wood 1.10 (the second most), foliage
+  / bark / fabric ~1.10 barely; siding 1.02 and grass 1.00 not at all; sand
+  0.72 — the kit REMOVED detail.
+- **THE SAND BUG.** Grunion's day preset recolours the night-built sand
+  x2.25 (Background3D "recolor"); SurfaceKit's material cache keyed the
+  source colour through `to_html()`, which clamps to 8 bits, so the warm
+  sand keyed as plain white and drew white sand's cached material: flat
+  grey. StaticMerge had the identical bug fixed on 2026-12-18. Fixed in
+  SurfaceKit and in LocaleWater (the same preset recolours its sea x3-5).
+  Found by bisecting: wear off (still grey), normals flat (still grey),
+  skip-the-recoloured (tan back), then the key.
+- **TUNING (re-prepared from the downloads):** plaster contrast 0.10→0.15;
+  wood 0.18→0.24, tile 1.0→1.4 m; siding 0.20→0.28; grass 0.20→0.26, tile
+  2→3 m; asphalt and wood_floor 0.20→0.24; fabric 0.12→0.16, 0.6→0.8 m;
+  foliage tile 1.2→2.0 m. After: plaster 1.42, wood_floor 1.25, wood 1.18,
+  asphalt 1.16, siding 1.14, sand 1.11, grass 1.08, foliage 1.10, fabric
+  1.05 (its larger tile didn't help). A kitchen A/B: the walls carry a
+  plaster mottle that reads and doesn't go noisy.
+- NEXT: the Deck's eyes on the new strengths (the measurement says plaster
+  and wood can go further: wood 0.30, plaster 0.20 next if the Deck agrees);
+  fabric back to 0.6 m at 0.18; foliage reads through its silhouettes, not
+  its grain — leave it; re-measure after each change (14 lines ON = 15 min;
+  the bit planes and OFF only change when classification does).
+
 **2026-12-20 · pass 801: the coverage tail (surface kit draft 11).**
 - The user: "Continue". Draft 10's NEXT.
 - `surface_gaps.py` now runs in run_all_audits.sh as a REPORT (top 15,
