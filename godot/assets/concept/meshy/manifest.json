@@ -41853,5 +41853,366 @@
     "kind": "art",
     "input": "godot/assets/concept/meshy/nick_house_drawings_machines_5/front.png",
     "output": "godot/assets/art/hero/nick_house_drawings_machines_5.png"
+  },
+  {
+    "at": "2026-12-20T22:36:46+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_credits_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_credits_theme/front.png",
+    "output": "godot/assets/cg/sleeve_credits_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:36:50+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_title_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_title_theme/front.png",
+    "output": "godot/assets/cg/sleeve_title_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:36:54+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol1_milestone_choice",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/front.png",
+    "output": "godot/assets/cg/sleeve_vol1_milestone_choice.jpg"
+  },
+  {
+    "at": "2026-12-20T22:36:59+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol1_painting",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol1_painting/front.png",
+    "output": "godot/assets/cg/sleeve_vol1_painting.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:02+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol1_pharmacy",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol1_pharmacy/front.png",
+    "output": "godot/assets/cg/sleeve_vol1_pharmacy.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:08+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol1_sharp_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol1_sharp_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol1_sharp_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:13+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol1_title",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol1_title/front.png",
+    "output": "godot/assets/cg/sleeve_vol1_title.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:17+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol2_briar_falls_night",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol2_briar_falls_night/front.png",
+    "output": "godot/assets/cg/sleeve_vol2_briar_falls_night.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:20+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol2_graveyard_solo",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/front.png",
+    "output": "godot/assets/cg/sleeve_vol2_graveyard_solo.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:25+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol2_milestone_seagash",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/front.png",
+    "output": "godot/assets/cg/sleeve_vol2_milestone_seagash.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:29+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol3_call_drop",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol3_call_drop/front.png",
+    "output": "godot/assets/cg/sleeve_vol3_call_drop.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:34+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol3_milestone_choice",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol3_milestone_choice/front.png",
+    "output": "godot/assets/cg/sleeve_vol3_milestone_choice.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:38+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol3_tobor_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol3_tobor_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol3_tobor_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:44+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol4_ambient",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol4_ambient/front.png",
+    "output": "godot/assets/cg/sleeve_vol4_ambient.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:48+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol4_milestone_standoff",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol4_milestone_standoff/front.png",
+    "output": "godot/assets/cg/sleeve_vol4_milestone_standoff.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:53+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_anya_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_anya_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_anya_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:37:57+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_bbs_caller_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_bbs_caller_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_bbs_caller_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:02+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_bus_kid_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_bus_kid_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_bus_kid_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:06+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_gauntlet_loss",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_gauntlet_loss/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_gauntlet_loss.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:10+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_gauntlet_win",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_gauntlet_win/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_gauntlet_win.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:16+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_line_cook_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_line_cook_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_line_cook_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:22+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_maya_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_maya_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_maya_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:27+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_milestone_bindle",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_milestone_bindle/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_milestone_bindle.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:30+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_noon_room_room",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_noon_room_room/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_noon_room_room.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:34+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_birdwatcher_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_birdwatcher_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_birdwatcher_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:38:55+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol5_college_friend_theme",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "An old laugh, far in the back of the cathedral. The kind that remembers the year you stopped speaking. Heard: the theme of The College Friend. Light and colour: ember and lamp glow in a warm dark.\nA square 1:1 RECORD SLEEVE painting for \u201cThe College Friend\u201d, a piece of music from a literary visual novel set in the Gulf Coast of Texas and Louisiana. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol5_college_friend_theme/sleeve_vol5_college_friend_theme_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:38:56+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_critic_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_critic_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_critic_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:03+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_college_friend_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_college_friend_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_college_friend_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:16+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_filly",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_filly/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_filly.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:20+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_husk",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_husk/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_husk.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:24+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_moth",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_moth/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_moth.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:29+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_starling",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_starling/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_starling.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:33+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_steamboat",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_steamboat/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_steamboat.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:37+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_vagrant",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_vagrant/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_vagrant.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:41+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_demon_weir",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_demon_weir/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_demon_weir.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:45+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_drifter_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_drifter_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_drifter_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:49+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_drunk_uncle_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_drunk_uncle_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_drunk_uncle_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:54+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_milestone_candles_lit",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_milestone_candles_lit/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_milestone_candles_lit.jpg"
+  },
+  {
+    "at": "2026-12-20T22:39:58+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_steamboat_motif",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_steamboat_motif/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_steamboat_motif.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:03+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_superfan_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_superfan_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_superfan_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:06+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_twins_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_twins_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_twins_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:11+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol5_milestone_long_quiet",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol5_milestone_long_quiet/front.png",
+    "output": "godot/assets/cg/sleeve_vol5_milestone_long_quiet.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:15+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_skip_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_skip_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_skip_theme.jpg"
+  },
+  {
+    "at": "2026-12-20T22:40:20+00:00",
+    "stage": "scene2d",
+    "slug": "sleeve_vol6_tanya_theme",
+    "kind": "scene2d",
+    "input": "godot/assets/concept/meshy/sleeve_vol6_tanya_theme/front.png",
+    "output": "godot/assets/cg/sleeve_vol6_tanya_theme.jpg"
   }
 ]
