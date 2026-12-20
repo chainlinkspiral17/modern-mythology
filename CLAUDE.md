@@ -499,7 +499,11 @@ forward."
   never committed, never pasted into chat): `drive_setup.sh --fresh
   --client`, `drive_doctor.py`, `meshy_pipeline.py keys`, then
   `meshy_pipeline.py drive-pull` and `music_drive.sh pull` for the files
-  git does not hold.
+  git does not hold. Git itself needs `git config --global user.name /
+  user.email` (SAVE fails "Author identity unknown" without them) and
+  `git config --global pull.rebase false` (a pull over the user's own
+  commit fails "divergent branches" without it — 2026-12-20, both hit on
+  the Machine's first day).
 
 ## Build commands
 

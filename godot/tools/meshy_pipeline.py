@@ -456,6 +456,7 @@ GIT_SAVE_PATHS = [
     "godot/assets/concept/meshy",
     "godot/assets/concept/scenes",
     "godot/tools/meshy_roster.json",
+    "godot/tools/meshy_tests",           # what each Meshy job asked for and got (2026-12-20)
     "godot/tools/drive_manifest.json",
     # the voice importer + the AUDIO page (2026-10-01): their audio is on
     # the Drive; git keeps the scene "voice" keys, the music catalog
@@ -2805,6 +2806,17 @@ def meshy_submit(images, opts, api_key, log=print):
         body["texture_resolution"] = opts.get("texture_resolution") or "4k"
         if opts.get("texture_prompt"):
             body["texture_prompt"] = opts["texture_prompt"][:600]
+    # (2026-12-20) Meshy 7.5's one-pass low-poly copy: a second, game-ready
+    # mesh (UVs + a normal map baked from the full one) in the task's
+    # `low_poly`. Asked for only by name (the page's test control / --low-poly)
+    # and only on 7.5, which alone takes it.
+    if opts.get("low_poly") in ("low", "high"):
+        if body.get("ai_model") == "meshy-7.5":
+            body["add_low_poly"] = True
+            body["low_poly_detail"] = opts["low_poly"]
+        else:
+            log(f"    (low-poly copy skipped: it needs ai_model meshy-7.5, this job asks for "
+                f"{body.get('ai_model') or 'the server default'})")
     try:
         resp = with_retries(lambda: http_json("POST", f"{MESHY_BASE}/{resource}", body, headers),
                             log, "meshy submit")
@@ -2818,6 +2830,9 @@ def meshy_submit(images, opts, api_key, log=print):
         log(f"    meshy refused ai_model {body['ai_model']} for this request ({msg[:160]}) — "
             f"sending it again on Meshy's latest model")
         body.pop("ai_model", None)
+        if body.pop("add_low_poly", None):
+            body.pop("low_poly_detail", None)
+            log("    (the low-poly copy is dropped with it: only meshy-7.5 makes one)")
         resp = with_retries(lambda: http_json("POST", f"{MESHY_BASE}/{resource}", body, headers),
                             log, "meshy submit")
     task_id = resp.get("result") or resp.get("id")
@@ -3032,6 +3047,7 @@ def stage_mesh(roster, entry, opts, log=print):
         "ultra": bool(opts.get("ultra", False)),
         "pose": opts.get("pose") or entry.get("pose"),
         "ai_model": opts.get("ai_model") or roster["defaults"].get("meshy_ai_model"),
+        "low_poly": opts.get("low_poly") if opts.get("low_poly") in ("low", "high") else None,
         "remove_lighting": opts.get("remove_lighting", True),
         "image_enhancement": opts.get("image_enhancement", True),
     }
@@ -3067,10 +3083,35 @@ def stage_mesh(roster, entry, opts, log=print):
     tmp = out_path.with_suffix(".glb.part")
     http_download(glb_url, tmp)
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    report = {"at": now_iso(), "slug": entry["slug"], "resource": resource, "task_id": task_id,
+              "asked": {k: v for k, v in mopts.items() if k != "texture_prompt"},
+              "meshy_task": _sanitized(result), "new_raw": glb_stats(tmp)}
+    if out_path.exists():
+        # (2026-12-20) an overwrite keeps the model it replaces, for an A/B
+        # (Drive-backed with the concept pictures, never in git)
+        keep = entry_dir(entry) / "replaced" / f"{entry['slug']}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.glb"
+        keep.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(out_path, keep)
+        report["replaced"] = dict(glb_stats(keep), kept_at=rel(keep))
+        log(f"    kept the model it replaces: {rel(keep)}")
     os.replace(tmp, out_path)
     size_kb = out_path.stat().st_size / 1024
     log(f"    installed {rel(out_path)}  ({size_kb:.0f} KB)")
     slim_glb(out_path, budget_class(entry), log=log, fresh=True)
+    report["installed"] = dict(glb_stats(out_path), path=rel(out_path))
+    lp_url = _low_poly_glb_url(result)
+    if mopts.get("low_poly"):
+        if lp_url:
+            lp = entry_dir(entry) / f"{entry['slug']}_lowpoly.glb"
+            lp.parent.mkdir(parents=True, exist_ok=True)
+            http_download(lp_url, lp)
+            report["low_poly"] = dict(glb_stats(lp), path=rel(lp))
+            log(f"    low-poly copy saved for a look (not installed): {rel(lp)} · "
+                f"{report['low_poly'].get('tris')} tris")
+        else:
+            report["low_poly"] = {"missing": "the task carried no low-poly GLB url"}
+            log("    (no low-poly GLB came back — the task record is in the report)")
+    write_mesh_report(entry["slug"], report, log=log)
     thumb = result.get("thumbnail_url")
     if thumb:
         try:
@@ -3084,6 +3125,106 @@ def stage_mesh(roster, entry, opts, log=print):
         "output": rel(out_path), "file_size_kb": round(size_kb, 1),
     })
     return out_path
+
+
+# ── MESH REPORTS (2026-12-20) ─────────────────────────────────────────
+# What each Meshy job asked for and what came back, as small JSON beside the
+# roster (godot/tools/meshy_tests/<slug>.json, committed by SAVE): the
+# model's real faces, materials, textures and size, before and after the
+# slim, the model it replaced, and the 7.5 low-poly copy — so a cloud session
+# can read a test the user made without the GLBs (Drive-only).
+MESH_REPORT_DIR = TOOLS / "meshy_tests"
+
+
+def _sanitized(v, depth=0):
+    """The task record without signed-URL tokens (query strings) or bulk."""
+    if depth > 6:
+        return "…"
+    if isinstance(v, dict):
+        return {str(k): _sanitized(x, depth + 1) for k, x in list(v.items())[:80]}
+    if isinstance(v, list):
+        return [_sanitized(x, depth + 1) for x in v[:20]]
+    if isinstance(v, str):
+        if v.startswith(("http://", "https://")):
+            return v.split("?", 1)[0]
+        if v.startswith("data:"):
+            return v[:40] + "…"
+        return v[:400]
+    return v
+
+
+def _low_poly_glb_url(task):
+    """The 7.5 low-poly GLB url, wherever this API version puts it."""
+    lp = task.get("low_poly")
+    if isinstance(lp, dict):
+        mu = lp.get("model_urls") or {}
+        if isinstance(mu, dict) and mu.get("glb"):
+            return mu["glb"]
+        if isinstance(lp.get("glb"), str):
+            return lp["glb"]
+    for k in ("low_poly_model_urls", "lowpoly_model_urls"):
+        mu = task.get(k)
+        if isinstance(mu, dict) and mu.get("glb"):
+            return mu["glb"]
+    mu = task.get("model_urls") or {}
+    for k in ("low_poly_glb", "lowpoly_glb", "low_poly"):
+        if isinstance(mu.get(k), str):
+            return mu[k]
+    return None
+
+
+def glb_stats(path):
+    """A GLB's shape from its JSON header: triangles, meshes, materials, which
+    texture slots are used (a normal map?), image count and the bounds."""
+    import struct
+    out = {"size_kb": None}
+    try:
+        out["size_kb"] = round(Path(path).stat().st_size / 1024, 1)
+        with open(path, "rb") as f:
+            head = f.read(20)
+            ln = struct.unpack_from("<I", head, 12)[0]
+            j = json.loads(f.read(ln))
+    except (OSError, ValueError, struct.error) as e:
+        out["error"] = str(e)[:200]
+        return out
+    acc = j.get("accessors", [])
+    out["tris"] = glb_header_tris(path)
+    out["meshes"] = len(j.get("meshes", []))
+    out["materials"] = len(j.get("materials", []))
+    out["images"] = len(j.get("images", []))
+    slots = set()
+    for m in j.get("materials", []):
+        pbr = m.get("pbrMetallicRoughness", {})
+        for k in ("baseColorTexture", "metallicRoughnessTexture"):
+            if k in pbr:
+                slots.add(k)
+        for k in ("normalTexture", "occlusionTexture", "emissiveTexture"):
+            if k in m:
+                slots.add(k)
+    out["texture_slots"] = sorted(slots)
+    lo, hi = [None] * 3, [None] * 3
+    for mesh in j.get("meshes", []):
+        for pr in mesh.get("primitives", []):
+            a = pr.get("attributes", {}).get("POSITION")
+            if a is None or a >= len(acc):
+                continue
+            mn, mx = acc[a].get("min"), acc[a].get("max")
+            if mn and mx:
+                lo = [x if l is None else min(l, x) for l, x in zip(lo, mn)]
+                hi = [x if h is None else max(h, x) for h, x in zip(hi, mx)]
+    if None not in lo:
+        out["bounds_m"] = [round(h - l, 4) for l, h in zip(lo, hi)]
+    return out
+
+
+def write_mesh_report(slug, report, log=print):
+    try:
+        MESH_REPORT_DIR.mkdir(parents=True, exist_ok=True)
+        p = MESH_REPORT_DIR / f"{slug}.json"
+        p.write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        log(f"    report: {rel(p)}")
+    except OSError as e:
+        log(f"    (mesh report not written: {e})")
 
 
 def estimate_cost(entries, opts, stages):
@@ -3933,6 +4074,8 @@ def add_mesh_opts(ap):
     ap.add_argument("--model-type", choices=sorted(MESHY_MODEL_TYPES))
     ap.add_argument("--polycount", type=int, help="smart-topology target triangles (100-15000)")
     ap.add_argument("--ultra", action="store_true", help="standard mode: extra detail pass (costs more)")
+    ap.add_argument("--low-poly", choices=("low", "high"),
+                    help="meshy-7.5 only: also make the one-pass low-poly copy (saved for a look, not installed; costs more)")
     ap.add_argument("--pose", choices=sorted(MESHY_POSES), help="override roster pose")
     ap.add_argument("--ai-model", help="explicit Meshy ai_model (default: the roster's meshy_ai_model, meshy-7.5)")
     ap.add_argument("--image", help="explicit concept image path (single entry only)")

@@ -3875,6 +3875,30 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 809: the Meshy 7.5 test, set up (speak_and_spell).**
+The user: "Test speak_and_spell." The user makes it in Hero Studio; we read it.
+Hero Studio gains a "Meshy 7.5 low-poly copy" control (none / more faces /
+fewer faces; off on every entry, never remembered — it costs more), and
+`--low-poly low|high` on the command line: `add_low_poly` + `low_poly_detail`,
+only on meshy-7.5. The copy is saved beside the concept picture
+(`concept/meshy/<slug>/<slug>_lowpoly.glb`, Drive) for a look, never
+installed. An overwrite now keeps the model it replaces
+(`concept/meshy/<slug>/replaced/`). Every Meshy job writes a small report SAVE
+commits — `godot/tools/meshy_tests/<slug>.json`: what was asked, the task
+record without signed-URL tokens, and for the raw download, the installed
+(slimmed) model, the replaced one and the low-poly copy: triangles, meshes,
+materials, texture slots (a normal map?), image count, bounds in metres — so a
+cloud session can judge a test without the Drive-only GLBs. The roster's
+speak_and_spell prompt now follows the text (a 1978 original, battered, a
+small crack in the lower-left corner of the red housing, the red speaker
+grille) — it had said "1980s" and "cracked and taped"; no tape is in the text.
+The page's commands say `~/Downloads/modern-mythology` (they said /home/deck).
+Draft N+1 targets: read `meshy_tests/speak_and_spell.json` after the user's
+SAVE — compare 7.5's low-poly copy against our Blender slim of the full model
+and the 7.1 model it replaced (faces, texture slots, bounds); if the copy has
+no colour texture, decide whether to bake colour onto it or keep slimming; if
+it wins, offer it as the budget-class default for props.
+
 **2026-12-20 · pass 808: Meshy 7.5 pinned as the default 3D model; SAVE on a new machine.**
 The user: "meshy 7.5 looks to be perfect for game asset creation, look into that
 to see if you would also make that the default." Meshy's API changelog adds

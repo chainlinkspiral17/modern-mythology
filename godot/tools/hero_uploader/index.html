@@ -224,7 +224,7 @@
 
 <div id="banner-offline" class="banner" style="display:none">
   <strong>Offline mode.</strong> Generation needs the local runner. On the Deck:
-  <pre id="serve-cmd">cd /home/deck/Downloads/modern-mythology && python3 godot/tools/meshy_pipeline.py serve</pre>
+  <pre id="serve-cmd">cd ~/Downloads/modern-mythology && bash godot/tools/hero_studio.sh</pre>
   then open <code>http://127.0.0.1:8765/hero_uploader/</code>. Until then this page only installs GLBs you already have
   (drag a <code>.glb</code> onto the drop zone). Roster: <span id="roster-src">loading…</span>
   <input id="roster-file" type="file" accept=".json" style="display:none">
@@ -334,7 +334,10 @@
         <div class="row tight">
           <label class="check"><input id="o-mesh-multiview" type="checkbox"> use side + back when present</label>
           <label class="check"><input id="o-ultra" type="checkbox"> ultra detail pass (costs more)</label>
-          <label class="check"><input id="o-overwrite-glb" type="checkbox"> overwrite installed GLB</label>
+          <label class="check"><input id="o-overwrite-glb" type="checkbox"> overwrite installed GLB (the old one is kept in replaced/)</label>
+        </div>
+        <div class="row tight">
+          <div><label>Meshy 7.5 low-poly copy (test · costs more)</label><select id="o-lowpoly"><option value="">none</option><option value="high">yes · more faces (closer to the full model)</option><option value="low">yes · fewer faces (background props)</option></select></div>
         </div>
         <div id="mesh-budget" class="budget-line"></div>
         <div class="actions">
@@ -375,7 +378,7 @@
 // ════════════════════════════════════════════════════════════════
 // State
 // ════════════════════════════════════════════════════════════════
-const REPO_DECK = '/home/deck/Downloads/modern-mythology';
+const REPO_DECK = '~/Downloads/modern-mythology';   // (2026-12-20) the Steam Machine or the Deck
 const state = {
   connected: false,
   roster: null,          // {entries, style, defaults, providers, aspects, keys}
@@ -692,6 +695,7 @@ function select(slug) {
   restore('o-count', 1);
   restore('o-multiview', false);
   restore('o-ultra', false);
+  $('o-lowpoly').value = '';   // a paid test option: off on every entry
   // until you set it yourself: on when this entry has side/back views
   restore('o-mesh-multiview', !!(e.status.chosen?.side || e.status.chosen?.back));
   $('drop-dest').textContent = e.file;
@@ -1074,6 +1078,9 @@ function meshOpts() {
     overwrite: $('o-overwrite-glb').checked, ...promptOverrides(),
   };
   if ($('o-pose').value) o.pose = $('o-pose').value;
+  // (2026-12-20) 7.5's second, game-ready mesh — saved beside the concept
+  // picture for a look, never installed; this page does not remember it
+  if ($('o-lowpoly').value) o.low_poly = $('o-lowpoly').value;
   return o;
 }
 

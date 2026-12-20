@@ -5017,8 +5017,8 @@
       "tag": "vol6 · Cosmic Comics · Frasier's voice",
       "aspect": "1:1",
       "pose": null,
-      "prompt": "A 1980s Speak & Spell electronic toy: red plastic body with a carrying handle, a green vacuum-fluorescent display with glowing letters, a grid of square yellow-orange keys, a speaker grille, one corner cracked and taped.",
-      "texture_prompt": "red ABS plastic, green VFD display glow, orange keys, clear tape",
+      "prompt": "A 1978 Speak & Spell electronic toy, battered: red plastic body with a carrying handle, a green vacuum-fluorescent display, a grid of square yellow-orange keys, a red speaker grille, and a small crack in the lower-left corner of the red plastic housing.",
+      "texture_prompt": "worn red ABS plastic, green VFD display, yellow-orange keys, red speaker grille, a small crack at the lower-left corner",
       "canon": [
         {
           "src": "vol6/vol6_ch4_speak_spell.json",
