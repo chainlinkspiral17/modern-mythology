@@ -102415,6 +102415,26 @@
    "md5": "e42af64fcc2b4218dda7cb9c04d03d3f",
    "size": 2768321
   },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/front.png": {
+   "at": "2026-12-20T22:12:54+00:00",
+   "md5": "5b82cddfe06b74e969eb76dcf25b2ac2",
+   "size": 2878622
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_09/ramos_kitchen_school_photo_09_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:12:54+00:00",
+   "md5": "5b82cddfe06b74e969eb76dcf25b2ac2",
+   "size": 2878622
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/front.png": {
+   "at": "2026-12-20T22:13:00+00:00",
+   "md5": "096b6d3af963261ed5f2e2004c2c7f65",
+   "size": 2840368
+  },
+  "godot/assets/concept/meshy/ramos_kitchen_school_photo_10/ramos_kitchen_school_photo_10_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:00+00:00",
+   "md5": "096b6d3af963261ed5f2e2004c2c7f65",
+   "size": 2840368
+  },
   "godot/assets/concept/meshy/ramos_kitchen_wedding_photo/front.png": {
    "at": "2026-12-20T22:07:42+00:00",
    "md5": "990905b8d53c16c5fa9f60b138dab869",
@@ -104459,6 +104479,36 @@
    "at": "2026-10-27T15:30:24+00:00",
    "md5": "78194daca6b11ec03a37fa79139d6983",
    "size": 1987916
+  },
+  "godot/assets/concept/meshy/sleeve_credits_theme/front.png": {
+   "at": "2026-12-20T22:13:06+00:00",
+   "md5": "019592781569b0b054fb90261b9009c8",
+   "size": 1402388
+  },
+  "godot/assets/concept/meshy/sleeve_credits_theme/sleeve_credits_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:06+00:00",
+   "md5": "019592781569b0b054fb90261b9009c8",
+   "size": 1402388
+  },
+  "godot/assets/concept/meshy/sleeve_title_theme/front.png": {
+   "at": "2026-12-20T22:13:12+00:00",
+   "md5": "f66c9723b248299940f0e0508d87a949",
+   "size": 1421719
+  },
+  "godot/assets/concept/meshy/sleeve_title_theme/sleeve_title_theme_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:12+00:00",
+   "md5": "f66c9723b248299940f0e0508d87a949",
+   "size": 1421719
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/front.png": {
+   "at": "2026-12-20T22:13:17+00:00",
+   "md5": "299a55e1a0233216930356eda60bfe79",
+   "size": 1734748
+  },
+  "godot/assets/concept/meshy/sleeve_vol1_milestone_choice/sleeve_vol1_milestone_choice_front_openai_gpt-image-2.5-sunburst_01.png": {
+   "at": "2026-12-20T22:13:17+00:00",
+   "md5": "299a55e1a0233216930356eda60bfe79",
+   "size": 1734748
   },
   "godot/assets/concept/meshy/small_wood_farmhouse_far_ridges/front.png": {
    "at": "2026-10-27T14:27:24+00:00",

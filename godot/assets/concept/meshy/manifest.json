@@ -40514,5 +40514,39 @@
     "outputs": [
       "godot/assets/concept/meshy/sleeve_vol2_graveyard_solo/sleeve_vol2_graveyard_solo_front_openai_gpt-image-2.5-sunburst_01.png"
     ]
+  },
+  {
+    "at": "2026-12-20T22:12:53+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol2_milestone_seagash",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Released when the Seagash mystery's last interlude resolves. Light and colour: violet dusk, dim and still.\nA square 1:1 RECORD SLEEVE painting for \u201cSeagash, Closed\u201d, a piece of music from a literary visual novel set in a small town on the Oregon coast. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol2_milestone_seagash/sleeve_vol2_milestone_seagash_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
+  },
+  {
+    "at": "2026-12-20T22:13:07+00:00",
+    "stage": "image",
+    "slug": "sleeve_vol3_call_drop",
+    "kind": "scene2d",
+    "provider": "openai",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect": "1:1",
+    "views": [
+      "front"
+    ],
+    "count": 1,
+    "prompt": "Antonio mid-sentence, the line going hollow. A single note holding for too long. Heard: the theme of Antonio. Light and colour: fog in the dark with one small warm light far off.\nA square 1:1 RECORD SLEEVE painting for \u201cThe Call Drops\u201d, a piece of music from a literary visual novel set in Texas and Southern California. One image that holds the music's mood, made from the place and the things the description gives, composed square with room to breathe. Painted realism at full modern resolution, real light and materials; never a retro or pixel-art look, no scanlines, no CRT curve. NOTHING is written on it: no title, no band name, no lettering, no logos, no numbers anywhere in the picture.\nThis is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.\nNo captions or labels about the picture, no watermark, no border. Words that belong in the world \u2014 signs, papers, pages, screens, spines, labels, packaging \u2014 are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page.",
+    "outputs": [
+      "godot/assets/concept/meshy/sleeve_vol3_call_drop/sleeve_vol3_call_drop_front_openai_gpt-image-2.5-sunburst_01.png"
+    ]
   }
 ]
