@@ -46,16 +46,18 @@ def build_shell():
         make_box(f"Peel_{pi}", (ROOM_W/2.0-0.06 - 0.0431, py, 1.50 + (pi%2)*0.20), (0.005, 0.36, 0.50), COL_WALLPAPER_PEEL)
 
 def build_bed():
-    bx, by = -0.1, 3.85         # head to the N wall, clear of the desk at x 0.6..1.6 (2026-09-10)
+    # (pass 804) d 1.80 gave a 1.66 m mattress; 2.0 is a twin's length, the head where it was
+    BED_D = 2.0
+    bx, by = -0.1, 3.85 + 0.90 - BED_D / 2.0   # head to the N wall, clear of the desk at x 0.6..1.6 (2026-09-10)
     # the shared bed, sheet rumpled in a heap (2026-09-07); boards stay
     from _props.furniture import make_bed
-    make_bed("Bed", bx, by, head="+Y", w=1.20, d=1.80, style="platform",
+    make_bed("Bed", bx, by, head="+Y", w=1.20, d=BED_D, style="platform",
              frame_col=COL_BED_FRAME, mattress_col=COL_LINEN, sheet_col=COL_LINEN,
              blanket_col=COL_LINEN, pillow_col=P.PAPER, pillows=1, made=False, headboard=False)
     # Head/foot board
     # to the floor (2026-09-23: it hung 2 cm over the platform)
-    make_box("Bed_HeadBoard", (bx, by+0.92, 0.55), (1.20, 0.04, 1.10), COL_BED_FRAME)
-    make_box("Bed_FootBoard", (bx, by-0.92, 0.46), (1.20, 0.04, 0.50), COL_BED_FRAME)
+    make_box("Bed_HeadBoard", (bx, by + BED_D / 2.0 + 0.02, 0.55), (1.20, 0.04, 1.10), COL_BED_FRAME)
+    make_box("Bed_FootBoard", (bx, by - BED_D / 2.0 - 0.02, 0.46), (1.20, 0.04, 0.50), COL_BED_FRAME)
     # Nightstand
     make_box("Nightstand", (-0.95, 4.35, 0.40), (0.40, 0.40, 0.80), COL_BED_FRAME)   # at the bed's west side by the head (2026-09-10)
     # Glass of water on nightstand

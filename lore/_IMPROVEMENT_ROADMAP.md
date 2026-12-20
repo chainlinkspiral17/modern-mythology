@@ -3835,6 +3835,26 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 804: full-length beds; render-read c313-c314.**
+- The bed lengths, the stall check's next cousin (real dimensions for the
+  things people use). A scan of every set's mattresses:
+  - maya_bedroom: Maya's bed had a 1.72 m mattress, a child's. Now the
+    twin's 1.90 (frame 2.04), the head where it was against the N wall
+    and the throw pillows with it.
+  - new_orleans_room: the platform bed had 1.66 m. Now 1.86 (frame 2.0),
+    head and foot boards with it.
+  - Gates at zero: overlap, support, aim, obstruction; the frames under
+    Maya's bed still see their floorboard and envelope.
+  - The rest of the scan sits at 1.76-1.82 m and stays.
+- c313-c314 render-read: 30 frames, nothing set wrong. One swap was tried
+  and taken back: vol7_ch3_studio n12 "She stood in front of the canvas"
+  (`closeup lena~` framing the far wall). The cast is staged off
+  (Background3D.CAST_ENABLED false), so every character closeup frames the
+  place the person will stand. A scan finds 181 narration closeups whose
+  line also names an object with an insert. The closeup cues are the
+  direction for when the cast arrives, so they stay; swapping them for
+  inserts would bake the empty set into the text.
+
 **2026-12-20 · pass 803: the stream goes on down the mountain; Maya's replies are texts; render-read c311-c312.**
 - kestrel_mountain (vol7 ch11 n43 "crossed the path and went on down to
   where the path could not see, joining itself somewhere below the
