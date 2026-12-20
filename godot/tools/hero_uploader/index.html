@@ -336,9 +336,7 @@
           <label class="check"><input id="o-ultra" type="checkbox"> ultra detail pass (costs more)</label>
           <label class="check"><input id="o-overwrite-glb" type="checkbox"> overwrite installed GLB (the old one is kept in replaced/)</label>
         </div>
-        <div class="row tight">
-          <div><label>Meshy 7.5 low-poly copy (test · +10 credits · for a prop the budget remesh beats it)</label><select id="o-lowpoly"><option value="">none</option><option value="high">yes · more faces (closer to the full model)</option><option value="low">yes · fewer faces (background props)</option></select></div>
-        </div>
+
         <div id="mesh-budget" class="budget-line"></div>
         <div class="actions">
           <button id="btn-mesh">Make 3D</button>
@@ -695,7 +693,6 @@ function select(slug) {
   restore('o-count', 1);
   restore('o-multiview', false);
   restore('o-ultra', false);
-  $('o-lowpoly').value = '';   // a paid test option: off on every entry
   // until you set it yourself: on when this entry has side/back views
   restore('o-mesh-multiview', !!(e.status.chosen?.side || e.status.chosen?.back));
   $('drop-dest').textContent = e.file;
@@ -1078,9 +1075,7 @@ function meshOpts() {
     overwrite: $('o-overwrite-glb').checked, ...promptOverrides(),
   };
   if ($('o-pose').value) o.pose = $('o-pose').value;
-  // (2026-12-20) 7.5's second, game-ready mesh — saved beside the concept
-  // picture for a look, never installed; this page does not remember it
-  if ($('o-lowpoly').value) o.low_poly = $('o-lowpoly').value;
+
   return o;
 }
 

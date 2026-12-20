@@ -4075,7 +4075,7 @@ def add_mesh_opts(ap):
     ap.add_argument("--polycount", type=int, help="smart-topology target triangles (100-15000)")
     ap.add_argument("--ultra", action="store_true", help="standard mode: extra detail pass (costs more)")
     ap.add_argument("--low-poly", choices=("low", "high"),
-                    help="meshy-7.5 only: also make the one-pass low-poly copy (saved for a look, not installed; costs more)")
+                    help="meshy-7.5 only, a TEST: also make the low-poly copy (+10 credits; it lost to the budget remesh on 2026-12-20, saved for a look, never installed)")
     ap.add_argument("--pose", choices=sorted(MESHY_POSES), help="override roster pose")
     ap.add_argument("--ai-model", help="explicit Meshy ai_model (default: the roster's meshy_ai_model, meshy-7.5)")
     ap.add_argument("--image", help="explicit concept image path (single entry only)")

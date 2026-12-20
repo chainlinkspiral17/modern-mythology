@@ -3908,6 +3908,18 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-20 · pass 812: the user's call — keep the asset pipeline as it is, low cost.**
+The user: "Let's keep the pipeline as or close to for low cost assets." So:
+no paid A/B tests; the one-character test proposed in pass 811 is NOT run.
+The pipeline stays: meshy-7.5 pinned (30 credits a textured character,
+recorded per job in `meshy_tests/`), props remeshed to their budget at
+generation, characters at full detail and cut by our own slim. Hero Studio's
+low-poly-copy control is taken off the page (it costs +10 credits and lost);
+`--low-poly` stays on the command line as a test only. The free additions stay
+(the per-job report, the kept replaced model). The 17 heavy characters stay as
+the slim left them; any fix for them must cost no credits (our own Blender
+cut) and waits until the cast is staged in the VN again.
+
 **2026-12-20 · pass 811: the Meshy 7.5 test, read (27 models on the Steam Machine).**
 The user: "should be done." The user made 26 characters and the BBS terminal
 on 7.5 (the low-poly copy was tried on `bbs_terminal`, not speak_and_spell);
@@ -3938,7 +3950,8 @@ every job's report is in `godot/tools/meshy_tests/`. Read:
   the list now says INSTALL for a picture already made and picked but not
   installed (6: cabin_interior_marit_bowl_face, miller_kitchen_photo_sam_one,
   small_wood_high_class_clock, caltech_dabney_spencer ×3).
-Draft N+1 targets: (1) the heavy characters — test ONE on 7.5 with a remesh
+Draft N+1 targets (pass 812: the user keeps the pipeline low-cost — (1) is
+NOT to be run as a paid test): (1) the heavy characters — test ONE on 7.5 with a remesh
 at generation (should_remesh + target_polycount ~100k, as props do) against
 the low-poly copy ("fewer faces") with colour baked onto Meshy's UVs from the
 full model (slim_model's bake, minus our own cut and unwrap, which is what the
