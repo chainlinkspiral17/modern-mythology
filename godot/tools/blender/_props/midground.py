@@ -33,10 +33,12 @@ def make_midground(prefix, start, end, *, face, kind="suburb", step=16.0, seed=0
     face   the yaw (degrees, pack convention: 0 = front toward -Y) every house is
            turned to; a row behind a street's back fences shows its backs.
     kind   "suburb": a ranch house per slot with `trees_per` yard trees set
-           `depth` metres behind it; "forest": trees only, two per slot.
+           `depth` metres behind it; "yards": the yard trees alone (crowns over the
+           roofs a set already has, 310 triangles each); "forest": pack conifers,
+           two per slot.
     green  the set's foliage colour (display values); the trees are toned to it.
     Returns the names placed (empty without the packs)."""
-    need = "Houses" if kind == "suburb" else "ForestVillage"
+    need = "ForestVillage" if kind == "forest" else "Houses"
     if not os.path.isdir(os.path.join(PK.PACK_ROOT, need)):
         return []
     sx, sy = start
@@ -54,10 +56,10 @@ def make_midground(prefix, start, end, *, face, kind="suburb", step=16.0, seed=0
         k = i * 7 + seed
         jit = ((k * 37) % 7 - 3) * 0.35
         px, py = sx + ux * (i * step + jit), sy + uy * (i * step + jit)
-        if kind == "suburb":
+        if kind in ("suburb", "yards"):
             h = house_h[0] + (k % 3) / 2.0 * (house_h[1] - house_h[0])
             nm = f"{prefix}_House_{i}"
-            if PK.pack_prop(nm, f"Houses/Models/Houses/SM_house_{RANCH[k % 4]}.gltf", at=(px, py, z),
+            if kind == "suburb" and PK.pack_prop(nm, f"Houses/Models/Houses/SM_house_{RANCH[k % 4]}.gltf", at=(px, py, z),
                             height=h, yaw=face, desat=0.65, tint=house_tint) is not None:
                 placed.append(nm)
             for t in range(trees_per):

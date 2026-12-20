@@ -1288,7 +1288,7 @@ def build_wet_floor_cone():
              (0.30, 0.30, 0.04), COL_RUBBER_MAT)
 
 
-def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light_bar=False):
+def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light_bar=False, background=False):
     """The shared kit car (_props.vehicles.make_car), nose toward +axis.
     Under the audits' recorder the kit import resolves the same way
     make_box's does."""
@@ -1298,7 +1298,7 @@ def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light
         if _os.path.isdir(_os.path.join(_c, "_props")) and _c not in _sys.path:
             _sys.path.insert(0, _c)
     from _props.vehicles import make_car
-    make_car(prefix, cx, cy, length, col, pickup=pickup, along=along, z0=z0, light_bar=light_bar)
+    make_car(prefix, cx, cy, length, col, pickup=pickup, along=along, z0=z0, light_bar=light_bar, background=background)
 
 
 def build_exterior_through_windows():
@@ -1383,7 +1383,7 @@ def build_exterior_through_windows():
                      (px - 0.15 + d_i * 0.15, canopy_y + 0.265 + 0.0081, z0 + 1.40),   # on the display's face
                      (0.10, 0.005, 0.14), (0.94, 0.18, 0.08, 1.0))
     # ── A sedan at the east pump (the kit car, real size) ────────
-    _kit_car("Car", 5.25, canopy_y, 4.70, COL_CAR_BODY)
+    _kit_car("Car", 5.25, canopy_y, 4.70, COL_CAR_BODY, background=True)   # no scene names it: a pack car with the packs on disk
     # ── Lot light on the west edge ──────────────────────────────
     lp_x, lp_y = -12.60, -7.00
     make_box("Streetlamp_Base", (lp_x, lp_y, 0.30),

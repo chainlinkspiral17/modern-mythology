@@ -190,7 +190,7 @@ PLACED = []                  # names placed this build (for the fit audit)
 def _atlas(pack):
     if pack not in _ATLAS:
         tex_dir = os.path.join(PACK_ROOT, pack, "Textures")
-        pngs = sorted(f for f in os.listdir(tex_dir) if f.lower().endswith(".png"))
+        pngs = sorted(f for f in os.listdir(tex_dir) if f.lower().endswith((".png", ".jpg", ".jpeg")))   # SurvivalSubway ships a .jpg palette
         im = bpy.data.images.load(os.path.join(tex_dir, pngs[0]), check_existing=True)
         w, h = im.size
         _ATLAS[pack] = (list(im.pixels[:]), w, h)
