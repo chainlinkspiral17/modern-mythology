@@ -68,6 +68,14 @@ AUTO_CHAMFER = True
 AUTO_CHAMFER_MIN = 0.05
 AUTO_CHAMFER_MAX = 3.0
 AUTO_CHAMFER_PLATE = 0.025
+# (2026-12-20, pass 813, the user: "shadows and bevels") the auto chamfer
+# x2.5: at 2% + 2 mm a 60 cm cabinet's cut was 1.4 cm, under three pixels at a
+# VN's distance, and the painter erased it; at x2.5 (3.5 cm there, 7.5 cm the
+# most) corners round off and catch the light (the Henderson kitchen A/B).
+# make_chamfer_box still caps a cut at 45% of each half-side; walls, floors
+# and plates stay sharp as before. MM_CHAMFER_SCALE=<x> overrides (an A/B).
+import os as _os
+_CHAMFER_SCALE = float(_os.environ.get("MM_CHAMFER_SCALE", "2.5") or 2.5)
 
 
 def make_box(name, center, size, base_color, open_faces=None, chamfer=None):
@@ -80,7 +88,7 @@ def make_box(name, center, size, base_color, open_faces=None, chamfer=None):
         sx_, sy_, sz_ = (abs(float(v)) for v in size)
         lo, hi = min(sx_, sy_, sz_), max(sx_, sy_, sz_)
         if chamfer is not None or (AUTO_CHAMFER and lo >= AUTO_CHAMFER_PLATE and hi <= AUTO_CHAMFER_MAX and lo >= AUTO_CHAMFER_MIN * 0.5):
-            c = chamfer if chamfer is not None else max(0.004, min(0.03, lo * 0.02 + 0.002))
+            c = chamfer if chamfer is not None else max(0.004, min(0.03, lo * 0.02 + 0.002)) * _CHAMFER_SCALE
             return make_chamfer_box(name, center, size, base_color, chamfer=c)
     cx, cy, cz = center
     sx, sy, sz = size
