@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 803: the stream goes on down the mountain; Maya's replies are texts; render-read c311-c312.**
+- kestrel_mountain (vol7 ch11 n43 "crossed the path and went on down to
+  where the path could not see, joining itself somewhere below the
+  cloud-line"): past the path's east edge the stream goes under a lip of
+  rock and comes out on the drop as a ribbon of water. Four rocks with
+  white water below them and moss on the wet side run 12 m down the
+  slope.
+  - The drop wedges are named `Drop_Grass_*` and the crossing's stones
+    `Bed_Rock_*`, so the overlap gate reads rocks on a grass slope as
+    seated, not clipping. Gates at zero.
+- c311-c312 render-read: vol6_ch23_sunday's `insert cake` (n99, n103,
+  n104, "Eileen's cinnamon coffee cake ... gets cut in half") showed pink
+  bars floating on white. The white sheet cake sat on a white board on a
+  white folding-table top. caldwell_porch_night now has:
+  - the folding table's top no longer white (the surface kit grains it as
+    laminate);
+  - the bakery's gold-foil board;
+  - pink shell borders top and bottom on all four sides, and rosettes at
+    the corners;
+  - the piped GRACIE — STICKER QUEEN as before.
+  Rendered: the cake reads, on its gold board.
+- vol7_ch18_pool n36 "The headland in the substrate was rendered with the
+  careful attention Hj. Ulrich had been able to give it in 2018": n35's
+  notebook insert held over three lines about the headland. That showed
+  the notebook lying on the rock after "Put it back in the pocket". Now
+  `[shot:establish]`: the headland, the pool, the sea.
+- vol6_ch6_maya_bedroom n13, n19: Maya's typed replies to F.T. ("She
+  types:") → `"via": "text"`, like his messages and Sam's replies in
+  ch6_kwik_stop_text.
+
 **2026-12-20 · pass 802: voices on the line; Tem's drive down; render-read c309-c310.**
 - A scan for speakers on the phone without `"via"`. Such a line turns the
   camera to the caller as if they were in the room, plays without the

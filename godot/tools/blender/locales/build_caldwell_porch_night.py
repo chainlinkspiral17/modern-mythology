@@ -398,15 +398,28 @@ def build_yard_party_2026_10():
         make_rot_box(f"Pecan_Limb_{k}", (px + dx * 0.9, py + dy * 0.9, 3.6), (0.20, 0.20, 2.2), (0.36, 0.28, 0.22, 1.0), pitch=a, roll=0.3 * dy)
     # the folding table under it, and what is on it
     tx, ty, th = 10.4, 0.6, 0.74
-    make_box("Folding_Table_Top", (tx, ty, th - 0.02), (1.83, 0.76, 0.04), (0.92, 0.92, 0.90, 1.0))
+    # (pass 803) the garage's folding table is the usual putty-grey plastic: the
+    # white sheet cake on a white top read as pink bars floating on nothing
+    # (render-read, ch23 n104 "insert cake")
+    make_box("Folding_Table_Top", (tx, ty, th - 0.02), (1.83, 0.76, 0.04), (0.70, 0.68, 0.62, 1.0))
     for e in (-1, 1):
         make_rot_box(f"Folding_Table_Leg_{e:+d}", (tx + e * 0.80, ty, (th - 0.04) / 2.0), (0.04, 0.66, 0.70), (0.40, 0.40, 0.42, 1.0))
     t = th
-    make_box("Cake_Board", (tx - 0.20, ty, t + 0.005), (0.52, 0.38, 0.01), (0.94, 0.92, 0.86, 1.0))
-    make_box("Cake", (tx - 0.20, ty, t + 0.06), (0.46, 0.32, 0.10), (0.98, 0.97, 0.94, 1.0))
-    make_box("Cake_Piping_Gracie", (tx - 0.26, ty + 0.03, t + 0.111), (0.26, 0.05, 0.003), (0.94, 0.56, 0.70, 1.0))
-    make_box("Cake_Piping_Sticker_Queen", (tx - 0.20, ty - 0.06, t + 0.111), (0.36, 0.04, 0.003), (0.94, 0.56, 0.70, 1.0))
-    make_box("Cake_Border", (tx - 0.20, ty - 0.165, t + 0.10), (0.46, 0.012, 0.02), (0.94, 0.56, 0.70, 1.0))
+    # the bakery's gold-foil board, the white sheet cake, pink shell borders top
+    # and bottom on all four sides, rosettes at the corners, the piped words
+    PINK = (0.94, 0.56, 0.70, 1.0)
+    cx_, cy_ = tx - 0.20, ty
+    make_box("Cake_Board", (cx_, cy_, t + 0.005), (0.52, 0.38, 0.01), (0.86, 0.72, 0.36, 1.0))
+    make_box("Cake", (cx_, cy_, t + 0.06), (0.46, 0.32, 0.10), (0.98, 0.97, 0.94, 1.0))
+    for zb, nm in ((t + 0.018, "Bottom"), (t + 0.104, "Top")):
+        for sgn in (-1, 1):
+            make_box(f"Cake_Border_{nm}_Y{sgn:+d}", (cx_, cy_ + sgn * 0.163, zb), (0.47, 0.014, 0.018), PINK)
+            make_box(f"Cake_Border_{nm}_X{sgn:+d}", (cx_ + sgn * 0.233, cy_, zb), (0.014, 0.33, 0.018), PINK)
+    for kx in (-1, 1):
+        for ky in (-1, 1):
+            make_cyl(f"Cake_Rosette_{kx:+d}{ky:+d}", (cx_ + kx * 0.20, cy_ + ky * 0.13, t + 0.122), 0.022, 0.026, PINK, segments=10)
+    make_box("Cake_Piping_Gracie", (tx - 0.26, ty + 0.03, t + 0.111), (0.26, 0.05, 0.003), PINK)
+    make_box("Cake_Piping_Sticker_Queen", (tx - 0.20, ty - 0.06, t + 0.111), (0.36, 0.04, 0.003), PINK)
     make_box("Sticker_Book_Cloth", (tx + 0.30, ty + 0.05, t + 0.004), (0.34, 0.28, 0.008), (0.86, 0.78, 0.94, 1.0))
     make_box("Sticker_Book", (tx + 0.30, ty + 0.05, t + 0.016), (0.22, 0.28, 0.016), (0.96, 0.62, 0.16, 1.0))
     make_box("Sticker_Book_Stars", (tx + 0.30, ty + 0.05, t + 0.0245), (0.14, 0.18, 0.001), (0.30, 0.56, 0.86, 1.0))
