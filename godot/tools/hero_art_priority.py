@@ -5,7 +5,9 @@ The user generates the pictures; Claude lists them (CLAUDE.md, 2026-10-27).
 786 roster pictures are still placeholders, and the render-reads keep
 meeting the same ones: the cabin's windows reading "PLACEHOLDER", the
 Starfish Nebula mural, the sanderling, the comics in Cosmic Comics' bins.
-This ranks every placeholder by how much of the story looks at it:
+Only pictures NOT on the Drive count (tools/drive_manifest.json): a cloud
+checkout shows a placeholder for every picture, made or not. This ranks
+the ones not yet made by how much of the story looks at them:
 
     lines  = the VN lines (narrate / say / think) played in any view the
              picture is laid in (its roster `apply` entries: the locale's
@@ -89,6 +91,13 @@ def rank():
     glbs = view_glbs()
     lines = lines_per_view()
     placeholders = set(json.load(open(os.path.join(GODOT, "assets", "art", "hero", ".placeholders.json"))))
+    # (correction, same pass) a cloud checkout has NO generated pictures:
+    # art_placeholders.py stands one in for every picture not on this disk,
+    # generated or not. What the user has made is on the Drive: a picture in
+    # tools/drive_manifest.json exists, and is not on this list.
+    man = json.load(open(os.path.join(HERE, "drive_manifest.json"), encoding="utf-8")).get("files", {})
+    on_drive = set(k.rsplit("/", 1)[-1] for k in man if k.startswith("godot/assets/art/hero/"))
+    placeholders = placeholders - on_drive
     rows = []
     for e in roster_entries():
         slug = e["slug"]
@@ -128,8 +137,10 @@ def main():
            "much of the story looks at each one (VN lines played in the views it is",
            "laid in, weighted by the square root of its size, capped at 4 m2).",
            "",
-           "%d roster pictures are placeholders; %d of them are laid in views the" % (n_ph, len(rows)),
-           "VN plays. The top %d:" % min(top, len(rows)),
+           "%d roster pictures are not generated yet (not on the Drive, by" % n_ph,
+           "tools/drive_manifest.json); %d of them are laid in views the VN plays." % len(rows),
+           "The cloud renders show a PLACEHOLDER card for every picture, made or not:",
+           "only this list is the work left. The top %d:" % min(top, len(rows)),
            "",
            "| # | slug | size m2 | lines | what it is |",
            "|---|------|---------|-------|------------|"]

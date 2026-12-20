@@ -3835,6 +3835,33 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 806: correction — the list of pictures to generate is 40, not 786.**
+- Pass 805's `hero_art_priority.py` ranked every picture this cloud
+  checkout shows as a placeholder. `art_placeholders.py` stands a
+  PLACEHOLDER card in for every roster picture not on THIS disk, generated
+  or not, and the generated ones live on the Drive and the Deck. 747 of
+  the 786 are on the Drive (`tools/drive_manifest.json`, as of 12-15). The
+  cabin's forest bands, its windows, the murals and the facades at the top
+  of 805's list were made in October.
+- The tool now leaves out every picture the Drive manifest has. The list
+  in `lore/_HERO_ART_PRIORITY.md` is the 40 not yet made, 35 of them in
+  played views:
+  - the Millers' hall and kitchen photographs (the family, the Chief, Sam
+    at one, six, ten, fourteen, seventeen);
+  - Marit's bowl face;
+  - three Foxhole flyers;
+  - the Ramos kitchen's Guadalupe, Sacred Heart, wedding and hall photos,
+    and Diego's eleven school pictures;
+  - the Kowalski kitchen's night window;
+  - the Channel Islands brochure;
+  - the Briar Falls rest-stop brochures and the missing-person flyer.
+  Not on the list (another roster kind): the 68 music-player sleeves of
+  pass 788, none of them on the Drive yet.
+- Lesson: a cloud render's PLACEHOLDER card is not a missing picture.
+  Check the Drive manifest before calling art missing.
+- `run_changed_audits.sh` LIGHT gains `hero_art_priority.py` (read-only, no
+  gate reads it).
+
 **2026-12-20 · pass 805: the dimensions hold; which pictures to generate first; render-read c315-c316.**
 - After the stalls (pass 800) and the beds (804), a scan of every set's
   recorded boxes for the rest of the body's measures, each read against
