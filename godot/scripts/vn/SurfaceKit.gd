@@ -250,12 +250,17 @@ static func _classify_words(part_name: String) -> String:
 # A `words` or `not` entry may join words with "+": it counts only when the
 # name has all of them. "bar+top" is a bar counter, not a push bar; the veto
 # "hemlock+house" keeps a house on Hemlock Street from being a tree while a
-# hemlock's canopy still is one. Pass 780.
+# hemlock's canopy still is one. Pass 780. A term "!w" (pass 799) means the
+# word is ABSENT: the veto "band+!out" keeps painted bands bare but lets the
+# Houston towers' "Out_Tower_*_Band" through.
 static func _has_all(words: PackedStringArray, entry: String) -> bool:
 	if not entry.contains("+"):
 		return entry in words
 	for part: String in entry.split("+"):
-		if not (part in words):
+		if part.begins_with("!"):
+			if part.substr(1) in words:
+				return false
+		elif not (part in words):
 			return false
 	return true
 

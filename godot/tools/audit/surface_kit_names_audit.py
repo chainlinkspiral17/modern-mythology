@@ -112,6 +112,23 @@ CASES = [
     ("HwyOffRamp_Rail_N", "metal"),
     ("Harbor_Dock_Float_Main", "wood_floor"),
     ("Aisle0_Shelving_Spine", "metal"),
+    ("Out_Tower_B0_Band00", "concrete"),
+    ("Out_Block0_Band0", "concrete"),
+    ("Tower_Band0", ""),
+    ("BigBox_Vestibule_Band_0", ""),
+    ("Judgement_TombCap00", "concrete"),
+    ("Roof_Chimney_Body", "brick"),
+    ("Magician_Cath_Office_Roof", "roof"),
+    ("Armory_Mass", "brick"),
+    ("FenceE_Mesh", "metal"),
+    ("Power_Pole_0_Pole", "wood"),
+    ("Graustark_PowerPole_Levee_0_Insulator_0", ""),
+    ("South_Container_0", "corrugated"),
+    ("Cath_Kudzu_0", "foliage"),
+    ("BigBox_Island_Tree00_L0", "foliage"),
+    ("SFence_Mesh_W", "metal"),
+    ("South_RefStack_0", "metal"),
+    ("PlantStrip_0", "ground"),
     ("GasGo_Col_0", "concrete"),
     ("GasGo_Canopy_Band", ""),
     ("House_0_Chimney", "brick"),
@@ -218,19 +235,24 @@ def words(name):
     return out
 
 
+def _has(w, entry):
+    """all terms present; a term "!x" means x is absent (pass 799)"""
+    return all((t[1:] not in w) if t.startswith("!") else (t in w) for t in entry.split("+"))
+
+
 def classify(kit, name, room=""):
     w = words(name)
     cls = ""
     for c in kit["order"]:
         s = kit["classes"][c]
-        if any(all(y in w for y in x.split("+")) for x in s["words"]) and not any(all(y in w for y in x.split("+")) for x in s["not"]):
+        if any(_has(w, x) for x in s["words"]) and not any(_has(w, x) for x in s["not"]):
             cls = c
             break
     remap = kit.get("rooms", {}).get(room, {}) if room else {}
     if cls and isinstance(remap, dict) and cls in remap:
         rule = remap[cls]
         if isinstance(rule, dict):
-            if any(all(y in w for y in u.split("+")) for u in rule.get("unless", [])):
+            if any(_has(w, u) for u in rule.get("unless", [])):
                 return cls
             rule = rule.get("to", "")
         cls = rule if rule in kit["classes"] else ""

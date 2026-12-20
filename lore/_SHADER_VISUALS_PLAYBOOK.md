@@ -288,6 +288,11 @@ through them in order.
   still bare, read the class's `not` list first, then narrow the veto to a
   pair (`house+facade`) rather than deleting it. Check a lift against the
   builders' name strings too: most sets aren't built in the container.
+- (pass 799) When a veto has to protect most uses of a word but not one
+  family, give the veto a NEGATIVE term rather than adding exceptions
+  elsewhere: `band+!out` (painted bands stay bare, the Out_ buildings'
+  bands don't). Rank gaps by AREA across all sets before choosing work:
+  the biggest one (6,600 m2) was a single veto.
 - Never chain a render that swaps tracked files behind an `&&` that can
   fail: a failing gate skipped the variable that held the scratch path and
   the rest of the line ran with it empty. Use `set -e` and test the path.
