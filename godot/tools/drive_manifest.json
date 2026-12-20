@@ -215,6 +215,11 @@
    "md5": "ed9bcec5905b1152f43cb58d656d849c",
    "size": 37026636
   },
+  "godot/assets/3d/characters/heroes/_full/bingo_dj.glb": {
+   "at": "2026-12-20T20:29:01+00:00",
+   "md5": "23d12b15b48cfae0f148442957af6f6d",
+   "size": 71423036
+  },
   "godot/assets/3d/characters/heroes/_full/boyd.glb": {
    "at": "2026-10-19T01:46:30+00:00",
    "md5": "91d4a7de5eb68511281169c124f1f0a7",
@@ -229,6 +234,11 @@
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "5b8fffe3e5997af772ec22d9cd3fd00a",
    "size": 41066152
+  },
+  "godot/assets/3d/characters/heroes/_full/bump_woman.glb": {
+   "at": "2026-12-20T20:29:01+00:00",
+   "md5": "ebc2ff449e5e99a10eb4318dd411cc52",
+   "size": 140713248
   },
   "godot/assets/3d/characters/heroes/_full/cale.glb": {
    "at": "2026-10-27T02:34:51+00:00",
@@ -484,6 +494,11 @@
    "at": "2026-10-27T02:34:51+00:00",
    "md5": "4bf0ae991e5ec0befc1af4156ed3cb61",
    "size": 51304820
+  },
+  "godot/assets/3d/characters/heroes/_full/guitar_gal.glb": {
+   "at": "2026-12-20T20:29:01+00:00",
+   "md5": "e856c5ba81d5826c48ca28d4345eb7c1",
+   "size": 80226508
   },
   "godot/assets/3d/characters/heroes/_full/hal.glb": {
    "at": "2026-10-19T16:13:16+00:00",
@@ -1755,6 +1770,11 @@
    "md5": "75c1030c9f01521d8a40aeff505bc0ac",
    "size": 17025
   },
+  "godot/assets/3d/characters/heroes/bingo_dj.glb": {
+   "at": "2026-12-20T20:28:50+00:00",
+   "md5": "31a4cef198636e362ef16539923d38ed",
+   "size": 9256220
+  },
   "godot/assets/3d/characters/heroes/boyd.glb": {
    "at": "2026-10-19T01:46:15+00:00",
    "md5": "77413d628deb0098919a71e294c0fbc7",
@@ -1849,6 +1869,11 @@
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "2de932b242a495e27c509a25053e2d6c",
    "size": 17124
+  },
+  "godot/assets/3d/characters/heroes/bump_woman.glb": {
+   "at": "2026-12-20T20:28:50+00:00",
+   "md5": "82b63d4e91e83b8f753ebd1287a8a73a",
+   "size": 26671556
   },
   "godot/assets/3d/characters/heroes/cale.glb": {
    "at": "2026-10-27T02:33:21+00:00",
@@ -3454,6 +3479,11 @@
    "at": "2026-10-27T02:33:21+00:00",
    "md5": "3572704b2628587fe9010f62f95710ff",
    "size": 17139
+  },
+  "godot/assets/3d/characters/heroes/guitar_gal.glb": {
+   "at": "2026-12-20T20:28:50+00:00",
+   "md5": "d6acd6b9dd9bf279c4a92f8bd3e9dbf8",
+   "size": 9254256
   },
   "godot/assets/3d/characters/heroes/hal.glb": {
    "at": "2026-10-19T16:13:07+00:00",
@@ -87465,6 +87495,11 @@
    "md5": "eadcd45bdd7eb5728b7435975fc619cc",
    "size": 2048728
   },
+  "godot/assets/concept/meshy/bingo_dj/meshy_thumb.png": {
+   "at": "2026-12-20T20:29:06+00:00",
+   "md5": "c82cd7d55f49ee8ce7304d8d02827645",
+   "size": 148243
+  },
   "godot/assets/concept/meshy/bingo_dj/side.png": {
    "at": "2026-10-28T03:03:32+00:00",
    "md5": "3fa9b04ac1180f259d4617369ded6126",
@@ -88034,6 +88069,11 @@
    "at": "2026-10-28T03:03:55+00:00",
    "md5": "038363663be53c4176acfb94f7e39e75",
    "size": 2154980
+  },
+  "godot/assets/concept/meshy/bump_woman/meshy_thumb.png": {
+   "at": "2026-12-20T20:29:11+00:00",
+   "md5": "22c59b17f5199bd6086452e2b3099c63",
+   "size": 154896
   },
   "godot/assets/concept/meshy/bump_woman/side.png": {
    "at": "2026-10-28T03:03:55+00:00",
@@ -93674,6 +93714,11 @@
    "at": "2026-10-28T03:09:00+00:00",
    "md5": "a4b573b0e4d2b180f385e139cc8e6638",
    "size": 1995559
+  },
+  "godot/assets/concept/meshy/guitar_gal/meshy_thumb.png": {
+   "at": "2026-12-20T20:29:16+00:00",
+   "md5": "49b9d6ca8947d177f219a2ac3362b1f7",
+   "size": 150960
   },
   "godot/assets/concept/meshy/guitar_gal/side.png": {
    "at": "2026-10-28T03:09:00+00:00",
