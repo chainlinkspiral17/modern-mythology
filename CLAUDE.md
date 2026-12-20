@@ -464,10 +464,11 @@ playbook for it.
   line (locales, slowsticks, Hero Studio, controller work) merged
   with the game-fiction line (master timeline, 2026 sweep, enemy
   arc, staged-effort fix). All work lands here until promotion.
-  The standard Deck pull is:
+  The standard pull (Steam Machine or Deck — both keep the checkout at
+  `~/Downloads/modern-mythology`) is:
 
   ```bash
-  cd /home/deck/Downloads/modern-mythology && git checkout -- godot/project.godot && git fetch origin claude/mythology-game-fiction-ji1t2g && git checkout claude/mythology-game-fiction-ji1t2g && git pull origin claude/mythology-game-fiction-ji1t2g
+  cd ~/Downloads/modern-mythology && git checkout -- godot/project.godot && git fetch origin claude/mythology-game-fiction-ji1t2g && git checkout claude/mythology-game-fiction-ji1t2g && git pull origin claude/mythology-game-fiction-ji1t2g
   ```
 
 - `main` — the promoted mainline (July 2026): 3D locale pipeline,
@@ -478,12 +479,34 @@ playbook for it.
   `claude/3d-locales` / `claude/3d-locales-clean` lines are
   historical.
 
+## The user's machines (2026-12-20)
+
+The user: "I am in the steam machine and will be for the foreseeable
+future. I will check the deck and it should be the baseline
+requirement of the game, but my own dev is on the machine going
+forward."
+
+- **The Steam Machine is the dev machine**: Hero Studio, the Voice
+  Studio and the other tools, Blender builds, Godot, the Drive. Every
+  command for the user targets it, and uses `~/Downloads/modern-mythology`
+  (never a hard-coded `/home/deck/...`).
+- **The Steam Deck is the baseline the game must meet**: performance
+  (`perf_gate.py`), the 1280x800 framing, the pad. "Deck-verified" still
+  means verified on the Deck. Never tune the game to the Machine's
+  headroom.
+- A new machine needs its own setup once (the clone, the Drive sign-in
+  through the same Google client id, the API key files — all gitignored,
+  never committed, never pasted into chat): `drive_setup.sh --fresh
+  --client`, `drive_doctor.py`, `meshy_pipeline.py keys`, then
+  `meshy_pipeline.py drive-pull` and `music_drive.sh pull` for the files
+  git does not hold.
+
 ## Build commands
 
-On the user's Steam Deck (Blender locale builds only):
+On the user's Steam Machine (Blender locale builds):
 
 ```bash
-cd /home/deck/Downloads/modern-mythology
+cd ~/Downloads/modern-mythology
 git pull origin claude/mythology-game-fiction-ji1t2g
 cd godot/tools/blender
 ./run_cathedral.sh build_riverfront.py     # or any build_*.py script
@@ -499,7 +522,8 @@ git, restart Godot, etc.), provide the **exact command in a fenced
 code block** they can paste in one go. Never describe the steps in
 prose and make them assemble the command themselves. Multi-step
 flows go in a single chained `&&` line when possible — the user runs
-on a Steam Deck terminal and every extra paste is friction.
+on a Steam Machine terminal (a Steam Deck before 2026-12-20) and every
+extra paste is friction.
 
 Example — wrong:
 > First, cd into the repo. Then pull the latest. Then go to the
@@ -508,7 +532,7 @@ Example — wrong:
 Example — right:
 
 ```bash
-cd /home/deck/Downloads/modern-mythology && git checkout -- godot/project.godot && git pull origin claude/mythology-game-fiction-ji1t2g && cd godot/tools/blender && ./run_cathedral.sh build_riverfront.py
+cd ~/Downloads/modern-mythology && git checkout -- godot/project.godot && git pull origin claude/mythology-game-fiction-ji1t2g && cd godot/tools/blender && ./run_cathedral.sh build_riverfront.py
 ```
 
 ## Honest constraints
