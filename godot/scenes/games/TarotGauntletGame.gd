@@ -196,6 +196,19 @@ var _bindle_assembled: bool = false
 var _bell_tones_rung: int = 0
 var _counter_haunted: bool = false
 var _flags: Dictionary = {}
+# Named counters and values the scenario data keeps (`increment_meta`,
+# `set_meta`, `if_meta_at_least`, `meta_at_least`) · sit_in_sun_count,
+# tanks_fed_count, juke_dedication_active and the like. Before
+# 2026-12-20 only call_faith_count was stored; every other key was
+# dropped on the floor, so the counters 14 arcana are built on never
+# counted.
+var _meta: Dictionary = {}
+# Every flag / meta key this run's cards and Gravity deck can set. A
+# NAMED win or loss condition (require_tab_settled, sat_on_the_stool)
+# is only enforced when its key is in here; one that nothing can set
+# would make the scenario unwinnable, so it stays advisory until a
+# card is authored for it (see lore/_GAUNTLET_DESIGN_PLAYBOOK.md).
+var _settable_keys: Dictionary = {}
 var _played_this_turn: Array = []
 var _connections_made: Array = []
 # Per-run achievement tracking — populated as the run progresses,
@@ -506,10 +519,14 @@ func _ready() -> void:
 		_log_line("")
 		_log_line("[color=#6e6258][i]%s[/i][/color]" % hint)
 	_log_line("")
-	_log_line("[color=#7c8398]Hand: %s[/color]" % str(_hand_cards))
+	var hand_titles: PackedStringArray = []
+	for hc: String in _hand_cards:
+		hand_titles.append(String((_action_cards.get(hc, {}) as Dictionary).get("title", hc.to_upper())))
+	_log_line("[color=#7c8398]In hand: %s[/color]" % " · ".join(hand_titles))
 	# Arcana bookend title card over the opening log — click to begin.
 	call_deferred("_show_arcana_title_card")
-	_log_line("[color=#7c8398]Phase: %s — click cards to play, then Advance →[/color]" %
+	call_deferred("_coach_start_if_due")
+	_log_line("[color=#7c8398]Phase: %s — click cards to play, then End Action →[/color]" %
 		Phase.keys()[_phase])
 	_log_line("")
 	_render()
@@ -520,7 +537,37 @@ func _ready() -> void:
 	# modal they never saw. See _show_arcana_title_card.
 
 
+func _dismiss_title_card() -> bool:
+	if _title_overlay == null or not is_instance_valid(_title_overlay):
+		return false
+	SFXBank.play("card_place", 0.7)
+	_title_overlay.queue_free()
+	_title_overlay = null
+	_coach_start_if_due()
+	return true
+
+
+# The A button on a pad. The title card said "click to begin" and only
+# a mouse click closed it, so a pad player sat at the card until the
+# virtual cursor found it (CONTROLLER playbook, W2 deferral).
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventJoypadButton and event.is_action_pressed("menu_select"):
+		if _dismiss_title_card():
+			get_viewport().set_input_as_handled()
+
+
 func _unhandled_key_input(event: InputEvent) -> void:
+	# Enter / Space / Esc begin from the title card (Esc is the pad's B).
+	if event is InputEventKey and (event as InputEventKey).pressed and not (event as InputEventKey).echo:
+		var kc: int = (event as InputEventKey).keycode
+		if kc in [KEY_ENTER, KEY_KP_ENTER, KEY_SPACE, KEY_ESCAPE] and _dismiss_title_card():
+			get_viewport().set_input_as_handled()
+			return
+		# J is the pad's Y (GamepadMgr synth): next tutorial tip.
+		if kc == KEY_J and _coach != null and is_instance_valid(_coach) and _coach.visible:
+			_coach.next_tip()
+			get_viewport().set_input_as_handled()
+			return
 	# Esc closes the topmost modal layer:
 	#   1) drawn-card popup (gravity / item / etc.)
 	#   2) pane modal (inventory / log / visitor card / etc.)
@@ -733,6 +780,9 @@ func _tween_node_to(node: Control, target: Vector2, dur: float = 0.30) -> void:
 # Brief overlay toast near the top of the screen — fades in then out.
 # Used for milestone awards (BUNDLE in hand, LEAP unlocked, visitor
 # connected, lore token gained, item picked up).
+var _toast_live: int = 0
+
+
 func _show_toast(text: String, accent_hex: String = "#c8a268") -> void:
 	var view: Vector2 = get_viewport_rect().size
 	var pop := PanelContainer.new()
@@ -743,12 +793,28 @@ func _show_toast(text: String, accent_hex: String = "#c8a268") -> void:
 	var rt := RichTextLabel.new()
 	rt.bbcode_enabled = true
 	rt.fit_content = true
+	# No wrapping: inside a PanelContainer nobody sized, a wrapping
+	# RichTextLabel collapsed to zero width and every toast in the game
+	# drew as a one-letter-wide column down the middle of the screen
+	# (the stray vertical line in the 2026-12-20 play-test shots).
+	rt.autowrap_mode = TextServer.AUTOWRAP_OFF
+	rt.scroll_active = false
 	rt.add_theme_color_override("default_color", Color(0.92, 0.88, 0.78))
 	rt.add_theme_font_size_override("normal_font_size", 14)
 	rt.text = "[color=%s]✦[/color]  %s" % [accent_hex, text]
 	pop.add_child(rt)
+	# Toasts that land together stack downward instead of drawing over
+	# each other, and sit below the tutorial tip when it's up.
+	var slot: int = _toast_live
+	_toast_live += 1
+	pop.tree_exiting.connect(func() -> void: _toast_live = maxi(0, _toast_live - 1))
 	await get_tree().process_frame
-	pop.position = Vector2((view.x - pop.size.x) * 0.5, 80.0)
+	if not is_instance_valid(pop):
+		return
+	var top_y: float = 80.0
+	if _coach != null and is_instance_valid(_coach) and _coach.visible:
+		top_y = _coach.position.y + _coach.size.y + 8.0
+	pop.position = Vector2((view.x - pop.size.x) * 0.5, top_y + float(slot % 4) * (pop.size.y + 6.0))
 	pop.modulate = Color(1, 1, 1, 0)
 	var t := create_tween()
 	t.tween_property(pop, "modulate:a", 1.0, 0.18).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
@@ -1142,12 +1208,66 @@ func _load_data() -> void:
 		for sp: Dictionary in extra_spaces:
 			loc_spaces.append(sp)
 		_location["spaces"] = loc_spaces
-	var extra_adj: Array = _setup.get("scenario_adjacency_additions", [])
-	if not extra_adj.is_empty():
-		var loc_adj: Array = (_location.get("adjacency", []) as Array).duplicate()
-		for pair: Array in extra_adj:
-			loc_adj.append(pair)
+	# Every location stores adjacency as {space: [neighbours]}; the old
+	# code cast it `as Array` (null) and stopped _load_data with an error
+	# whenever a scenario added an edge. Additions are [a, b] pairs, or
+	# a {space: [neighbours]} dict; both directions are added.
+	var extra_adj: Variant = _setup.get("scenario_adjacency_additions", [])
+	var adj_pairs: Array = []
+	if extra_adj is Array:
+		for pair in (extra_adj as Array):
+			if pair is Array and (pair as Array).size() >= 2:
+				adj_pairs.append([String(pair[0]), String(pair[1])])
+	elif extra_adj is Dictionary:
+		for a in (extra_adj as Dictionary):
+			for b in ((extra_adj as Dictionary)[a] as Array):
+				adj_pairs.append([String(a), String(b)])
+	if not adj_pairs.is_empty():
+		var loc_adj: Dictionary = (_location.get("adjacency", {}) as Dictionary).duplicate(true)
+		for pr: Array in adj_pairs:
+			for dir in [[pr[0], pr[1]], [pr[1], pr[0]]]:
+				var lst: Array = loc_adj.get(dir[0], [])
+				if not (dir[1] in lst):
+					lst.append(dir[1])
+				loc_adj[dir[0]] = lst
 		_location["adjacency"] = loc_adj
+	# A space a scenario adds with no edge to anything (the 2026-07-02
+	# pass retro-fitted 46 of them at pos_xy [0,0] as placeholders) was
+	# an island: a visitor arriving there could never be reached, and
+	# six scenarios STARTED the player on one, unable to take a step.
+	# Until each gets its real edges, tie it to the room's start space
+	# so every scenario is playable; tools/audit_gauntlet_rules.py lists
+	# them under orphan_space.
+	var adj_now: Dictionary = (_location.get("adjacency", {}) as Dictionary).duplicate(true)
+	var hub: String = ""
+	for sp_h: Dictionary in (_location.get("spaces", []) as Array):
+		if bool(sp_h.get("is_start", false)):
+			hub = String(sp_h.get("id", ""))
+			break
+	if hub == "":
+		# Rooms without an is_start space: the first space the room itself
+		# defines (never one of the scenario's own additions).
+		var base_spaces: Array = _location.get("spaces", [])
+		if base_spaces.size() > extra_spaces.size():
+			hub = String((base_spaces[0] as Dictionary).get("id", ""))
+	var linked: PackedStringArray = []
+	for sp_o: Dictionary in extra_spaces:
+		var oid: String = String(sp_o.get("id", ""))
+		var has_edge: bool = not (adj_now.get(oid, []) as Array).is_empty()
+		if not has_edge:
+			for k in adj_now:
+				if oid in (adj_now[k] as Array):
+					has_edge = true
+					break
+		if not has_edge and hub != "" and oid != hub:
+			adj_now[oid] = [hub]
+			var hl: Array = adj_now.get(hub, [])
+			hl.append(oid)
+			adj_now[hub] = hl
+			linked.append(oid)
+	if not linked.is_empty():
+		_location["adjacency"] = adj_now
+		push_warning("Gauntlet: %s spaces with no edges linked to %s: %s" % [_scenario_id, hub, ", ".join(linked)])
 	# Diagnostic summary — surfaces in Godot's Output console.
 	print("[Gauntlet] loaded:")
 	print("    setup: %s starting_hand=%s" % [
@@ -1162,6 +1282,11 @@ func _load_data() -> void:
 	print("    location spaces: %d" % (_location.get("spaces", []) as Array).size())
 	print("    hand: %s" % _hand.get("name", "MISSING"))
 	print("    die faces: %d" % ((_die.get("die", {}) as Dictionary).get("faces", []) as Array).size())
+	_settable_keys.clear()
+	for sk_c: String in _action_cards:
+		_collect_settable_keys((_action_cards[sk_c] as Dictionary).get("effects", []))
+	for sk_g in (_gravity_deck_def.get("cards", []) as Array):
+		_collect_settable_keys((sk_g as Dictionary).get("effects", []))
 
 
 # ── Run initialization ──────────────────────────────────────────────
@@ -1177,7 +1302,7 @@ func _apply_player_visitor_swap() -> void:
 	var swap_target_vid: String = ""
 	for vid in _visitors_def:
 		var v: Dictionary = _visitors_def[vid]
-		if String(v.get("swap_target_for_hand", "")) == _hand_id:
+		if str(v.get("swap_target_for_hand", "")) == _hand_id:
 			swap_target_vid = vid
 			break
 	if swap_target_vid == "":
@@ -1186,7 +1311,10 @@ func _apply_player_visitor_swap() -> void:
 	var to_swap: Dictionary = {}
 	for vid in _visitors_def:
 		var v: Dictionary = _visitors_def[vid]
-		if String(v.get("as_hand_id", "")) == _hand_id:
+		# str(), not String(): the data writes "as_hand_id": null for
+		# visitors no hand plays, and String(null) is a script error that
+		# stopped this swap before it rewrote a single visitor.
+		if str(v.get("as_hand_id", "")) == _hand_id:
 			to_swap[vid] = swap_target_vid
 	if to_swap.is_empty():
 		return
@@ -1350,7 +1478,15 @@ func _init_run() -> void:
 			_active_demons[did] = dur
 	# Honor starting_steamboat_progress for the hard scenario.
 	_steamboat_progress = int(_setup.get("starting_steamboat_progress", _steamboat_progress))
-	_hand_cards = (start.get("starting_hand", []) as Array).duplicate()
+	_hand_cards = []
+	for shc in (start.get("starting_hand", []) as Array):
+		# A starting card that didn't load here (its
+		# available_in_locations leaves this room out) would sit in the
+		# hand as a blank, unplayable tile. Leave it out and say so.
+		if _action_cards.has(String(shc)):
+			_hand_cards.append(String(shc))
+		else:
+			push_warning("Gauntlet: starting_hand card '%s' isn't available at %s" % [shc, _location_id])
 	# THE SPREAD · apply carryover from the previous card of a
 	# three-card spread (design: _GAUNTLET_DESIGN_PLAYBOOK.md "THE
 	# SPREAD"). Sanity carries only DOWN from this setup's start
@@ -1712,10 +1848,12 @@ func _build_ui() -> void:
 	# the setup's honored win keys vs live state.
 	_goal_label = RichTextLabel.new()
 	_goal_label.bbcode_enabled = true
-	_goal_label.fit_content = false
+	# Wraps onto a second line rather than clipping: the checklist is
+	# the one thing on the board that says what a win needs.
+	_goal_label.fit_content = true
 	_goal_label.scroll_active = false
-	_goal_label.clip_contents = true
-	_goal_label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	_goal_label.clip_contents = false
+	_goal_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_goal_label.custom_minimum_size = Vector2(0, 18)
 	_goal_label.add_theme_color_override("default_color", C_TEXT)
 	_goal_label.add_theme_font_size_override("normal_font_size", 12)
@@ -1945,9 +2083,29 @@ func _open_pane_modal_by_key(key: String) -> void:
 func _close_pane_modal(dim: ColorRect) -> void:
 	if dim == null or not is_instance_valid(dim):
 		return
+	# A modal that has been answered is finished: it fades for 0.14s,
+	# but nothing in it may resolve a second time while it does. Before
+	# this, a second click (or a second A press) during the fade took a
+	# second item from SEARCH, ran a CHOOSE option twice, and so on — the
+	# play-test bot took 60 items with one SEARCH. Rename it too, so the
+	# next modal's get_node_or_null("pane_modal_dim") never finds the
+	# dying one.
+	dim.name = "pane_modal_closing"
+	dim.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_disable_buttons_in(dim)
 	var t := create_tween()
 	t.tween_property(dim, "modulate:a", 0.0, 0.14).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN)
 	t.tween_callback(dim.queue_free)
+
+
+func _disable_buttons_in(n: Node) -> void:
+	for c in n.get_children():
+		if c is BaseButton:
+			(c as BaseButton).disabled = true
+			(c as Control).mouse_filter = Control.MOUSE_FILTER_IGNORE
+		if c is Control:
+			(c as Control).mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_disable_buttons_in(c)
 
 
 func _open_pane_modal(title: String, body_builder: Callable) -> void:
@@ -4735,6 +4893,11 @@ func _why_blocked_play(card: Dictionary) -> String:
 			return "(LEAP needs every win condition met — see the GOAL line)"
 		if wb_cid == "bundle":
 			return "(BUNDLE needs stick + cloth + a contents item)"
+		# Name the first gate that's shut, in words, instead of
+		# "requirements not met" (2026-12-20 play-test).
+		for wb_req: Dictionary in card.get("requires", []):
+			if not _check_requirement(wb_req):
+				return "(needs %s)" % _describe_requirement(wb_req)
 		return "(requirements not met — see effect summary)"
 	return ""
 
@@ -4938,6 +5101,23 @@ func _describe_requirement(r: Dictionary) -> String:
 		"inventory_has_contents": return "carry any CONTENTS"
 		"item_at_pos":     return "an item is here"
 		"win_conditions_met": return "win conditions met"
+		"visitor_at_my_pos": return "someone on your space"
+		"visitor_at_my_pos_progress_at_least":
+			var vpn: int = int(r.get("n", 1))
+			return "someone here you've already %s" % ["met", "GREETed", "LISTENed to", "DELIVERed to"][clampi(vpn, 0, 3)]
+		"inventory_has_order_for_visitor_at_my_pos": return "their order in hand (ORDER WINDOW)"
+		"at_or_adjacent_to_pos": return "you at or next to %s" % String(_space_def(String(r.get("pos", ""))).get("label", String(r.get("pos", "?")).to_upper()))
+		"at_any_pos":
+			var aps: PackedStringArray = []
+			for ap in (r.get("any_of", []) as Array):
+				aps.append(String(_space_def(String(ap)).get("label", String(ap).to_upper())))
+			return "you at " + " / ".join(aps)
+		"visitor_connected": return "%s connected" % String(_visitors_def.get(String(r.get("visitor", "")), {}).get("name", r.get("visitor", "?")))
+		"flag_set": return String(r.get("key", "?")).replace("_", " ")
+		"has_item": return "carry %s" % String(r.get("item", "?")).replace("_", " ").to_upper()
+		"partner_at_my_pos": return "your partner on your space"
+	if String(r.get("kind", "")).begins_with("has_") and String(r.get("kind", "")).ends_with("_at_least"):
+		return "%d %s" % [int(r.get("n", 1)), String(r.get("kind", "")).trim_prefix("has_").trim_suffix("_at_least").replace("_", " ")]
 	return String(r.get("kind", "?"))
 
 
@@ -5244,7 +5424,18 @@ func _render_visitors() -> void:
 			var remaining: int = int(_setup.get("claim_turns_to_consume", 2)) - (_turn - int(st["claimed_turn"]))
 			status = " [color=#ff8060]✕ claimed (%d turns left)[/color]" % remaining
 		elif arrived:
-			status = " [color=#c8a268]· at %s[/color]" % st.get("pos", "?")
+			var at_lbl: String = String(_space_def(String(st.get("pos", ""))).get("label", String(st.get("pos", "?"))))
+			status = " [color=#c8a268]· at %s[/color]" % at_lbl
+			# Where this person stands with you, and what's next: the
+			# four beats as pips, or a note that they connect another way.
+			var vcv: Variant = v.get("connect_via", null)
+			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()):
+				status += "  [color=#ffd07a]· their own way (click)[/color]"
+			elif not v.get("helper", false):
+				var vp: int = clampi(int(st.get("progress", 0)), 0, 4)
+				var pips: String = "●".repeat(vp) + "○".repeat(4 - vp)
+				var nxt_v: String = _STEP_VERBS[vp] if vp < 4 else ""
+				status += "  [color=#7cffb0]%s[/color]%s" % [pips, ("  next [b]%s[/b]" % nxt_v) if nxt_v != "" else ""]
 		elif st.has("scheduled_turn"):
 			var diff: int = int(st["scheduled_turn"]) - _turn
 			# Escalating hint: index by proximity to arrival (last hint = arriving now)
@@ -5342,8 +5533,18 @@ func _build_phase_help_modal_body() -> Control:
 	intro.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	intro.add_theme_color_override("default_color", C_TEXT)
 	intro.add_theme_font_size_override("normal_font_size", 13)
-	intro.text = "[i]Each turn cycles through five phases. The phase label at the top of the screen tells you which one you're in. Click [b]Advance →[/b] to leave the current phase.[/i]"
+	intro.text = "[i]Each turn cycles through five phases. The phase label at the top of the screen tells you which one you're in. Click the [b]End … →[/b] button above your hand to leave the current phase. The GOAL line under VISITORS ticks off what a win still needs.[/i]"
 	vb.add_child(intro)
+	if not _coach_steps().is_empty():
+		var tips_btn := Button.new()
+		tips_btn.text = "Show the tutorial tips"
+		tips_btn.add_theme_font_size_override("font_size", 13)
+		tips_btn.pressed.connect(func() -> void:
+			var dim_h: Node = get_node_or_null("pane_modal_dim")
+			if dim_h != null:
+				_close_pane_modal(dim_h as ColorRect)
+			_coach_start_if_due(true))
+		vb.add_child(tips_btn)
 
 	var phases: Array = [
 		{
@@ -5794,7 +5995,7 @@ func _render() -> void:
 	# hovers and gets the room's mood at that pressure level.
 	_inertia_label.tooltip_text = _inertia_mood(_inertia)
 	_sanity_label.tooltip_text = _sanity_mood(_sanity)
-	_time_label.tooltip_text = "Time is your action budget for the turn. Unspent Time carries over into the next turn (Final Girl style)."
+	_time_label.tooltip_text = "Time is your action budget for the turn: cards and steps spend it. It refills in PLANNING; what you don't spend is lost."
 	_turn_label.tooltip_text = "Each turn cycles ACTION → PLANNING → SHADOW → DRIFT → UPKEEP."
 	# Flash labels on change — green for gain, red for loss
 	# (Inertia inverted: rising is bad, falling is good)
@@ -5833,7 +6034,7 @@ func _render() -> void:
 	_last_rendered_stagnation = _stagnation
 	_last_rendered_doubt = _doubt
 	_last_rendered_arcana_stat = arcana_stat
-	_player_pos_label.text = "at: " + _player_pos
+	_player_pos_label.text = "at: " + String(_space_def(_player_pos).get("label", _player_pos.replace("_", " ").to_upper()))
 	# Bindle chrome is Fool-only.
 	_bindle_label.visible = (_arcana_id == "fool")
 	if _bindle_label.visible:
@@ -5850,26 +6051,67 @@ func _render() -> void:
 	_render_visitors()
 	_render_inventory()
 	_update_advance_label()
+	if _coach != null and is_instance_valid(_coach):
+		_coach.refresh()
 
 
 # One-line "GOAL · connect n/m · inertia < k" readout built from the
 # honored win keys vs live state. Fool tracks Inertia; the majors
 # track Doubt / Stagnation ceilings instead.
 func _goal_line_text() -> String:
-	var wc: Dictionary = _setup.get("win_conditions", {})
 	var parts: PackedStringArray = []
-	var need_connect: int = int(wc.get("require_visitors_connected_min", 3))
-	parts.append("connect %d/%d" % [_connections_made.size(), need_connect])
-	if wc.has("require_orders_delivered_min"):
-		parts.append("orders %d/%d" % [int(_flags.get("orders_delivered", 0)), int(wc.get("require_orders_delivered_min", 0))])
+	for it: Dictionary in _goal_items():
+		var done: bool = bool(it.get("done", false))
+		parts.append("[color=%s]%s %s[/color]" % ["#7cffb0" if done else "#e8d8b0", "✓" if done else "○", String(it.get("label", ""))])
+	return "  [color=#c8a268][b]GOAL[/b][/color]  " + "  ".join(parts)
+
+
+# The win as a checklist the player can read at a glance: each part
+# the engine actually checks, ticked when it holds right now. Built
+# from the same keys _win_conditions_met / _force_end_of_shift_check
+# read, so it can't promise a win the engine won't give.
+func _goal_items() -> Array:
+	var wc: Dictionary = _setup.get("win_conditions", {})
+	var out: Array = []
 	if _arcana_id == "fool":
-		parts.append("inertia %d < %d" % [_inertia, int(wc.get("require_inertia_below", 7))])
+		out.append({"label": "bundle", "done": _bindle_assembled})
+	var need_connect: int = int(wc.get("require_visitors_connected_min", 3))
+	out.append({"label": "connect %d/%d" % [_connections_made.size(), need_connect],
+		"done": _connections_made.size() >= need_connect})
+	if wc.has("require_orders_delivered_min"):
+		var od: int = int(_flags.get("orders_delivered", 0))
+		var on: int = int(wc.get("require_orders_delivered_min", 0))
+		out.append({"label": "orders %d/%d" % [od, on], "done": od >= on})
+	if wc.has("require_doubt_below"):
+		out.append({"label": "doubt < %d" % int(wc.get("require_doubt_below", 99)), "done": _doubt < int(wc.get("require_doubt_below", 99))})
+	if wc.has("require_stagnation_below"):
+		out.append({"label": "stagnation < %d" % int(wc.get("require_stagnation_below", 99)), "done": _stagnation < int(wc.get("require_stagnation_below", 99))})
+	var is_fool_schema: bool = _arcana_id == "fool"
+	var majors: Array = ["magician", "chariot", "lovers", "hierophant", "emperor", "empress", "priestess"]
+	if is_fool_schema or not (_arcana_id in majors):
+		var ib: int = int(wc.get("require_inertia_below", 7 if is_fool_schema else 99))
+		if ib < 99:
+			out.append({"label": "inertia < %d" % ib, "done": _inertia < ib})
+	for k in wc:
+		var nc: Array = _named_condition(String(k), wc[k])
+		if nc.is_empty():
+			continue
+		var lbl: String = String(nc[0]).replace("_", " ")
+		var ok: bool = (_flag_or_meta_true(nc[0]) == bool(nc[1])) if nc[1] is bool else _meta_value(nc[0]) >= int(nc[1])
+		if nc[1] is bool and not bool(nc[1]):
+			lbl = "not " + lbl
+		out.append({"label": lbl, "done": ok})
+	if is_fool_schema:
+		var fs: Dictionary = _visitors_state.get("faith", {})
+		out.append({"label": "Faith with you", "done": fs.get("arrived", false) and String(fs.get("pos", "")) == _player_pos})
+		out.append({"label": "at a door, then LEAP", "done": _is_threshold(_player_pos)})
+	elif _arcana_id in majors:
+		if bool(wc.get("require_threshold_space", true)):
+			out.append({"label": "at a door", "done": _is_threshold(_player_pos)})
 	else:
-		if wc.has("require_doubt_below"):
-			parts.append("doubt %d < %d" % [_doubt, int(wc.get("require_doubt_below", 99))])
-		if wc.has("require_stagnation_below"):
-			parts.append("stagnation %d < %d" % [_stagnation, int(wc.get("require_stagnation_below", 99))])
-	return "  [color=#c8a268]GOAL[/color] · " + " · ".join(parts)
+		var mt: int = int(_setup.get("max_turns", 14))
+		out.append({"label": "hold out to turn %d" % mt, "done": _turn > mt})
+	return out
 
 
 func _bindle_display() -> String:
@@ -5960,6 +6202,34 @@ func _can_play_card(card: Dictionary) -> bool:
 
 func _check_requirement(req: Dictionary) -> bool:
 	match req.get("kind", ""):
+		# ── Kinds the data used that fell through to `return true`, so
+		# their cards were playable anywhere, any time (2026-12-20
+		# play-test: 174 gates across 59 scenarios).
+		"at_or_adjacent_to_pos":
+			var aap: String = String(req.get("pos", ""))
+			return _player_pos == aap or aap in ((_location.get("adjacency", {}) as Dictionary).get(_player_pos, []) as Array)
+		"at_any_pos":
+			return _player_pos in (req.get("any_of", req.get("positions", [])) as Array)
+		"visitor_connected":
+			return bool((_visitors_state.get(String(req.get("visitor", "")), {}) as Dictionary).get("connected", false))
+		"visitor_at_pos":
+			var vap: Dictionary = _visitors_state.get(String(req.get("visitor", "")), {})
+			return vap.get("arrived", false) and String(vap.get("pos", "")) == String(req.get("pos", _player_pos))
+		"flag_set":
+			return _flag_or_meta_true(String(req.get("key", "")))
+		"flag_not_set":
+			return not _flag_or_meta_true(String(req.get("key", "")))
+		"any_flag_set":
+			for afk in (req.get("keys", []) as Array):
+				if _flag_or_meta_true(String(afk)):
+					return true
+			return false
+		"meta_at_least":
+			return _meta_value(String(req.get("key", ""))) >= int(req.get("value", req.get("n", 1)))
+		"has_item":
+			return _inventory.has(String(req.get("item", "")))
+		"inventory_count_at_least":
+			return _inventory.count(String(req.get("item", ""))) >= int(req.get("n", req.get("value", 1)))
 		"at_pos":
 			return _player_pos == req.get("pos", "")
 		"inventory_has":
@@ -6062,6 +6332,61 @@ func _check_requirement(req: Dictionary) -> bool:
 	return true
 
 
+func _meta_value(key: String) -> int:
+	if key == "call_faith_count":
+		return _call_faith_count
+	var v: Variant = _meta.get(key, _flags.get(key, 0))
+	if v is bool:
+		return 1 if v else 0
+	return int(v) if (v is int or v is float) else 0
+
+
+func _flag_or_meta_true(key: String) -> bool:
+	if key == "":
+		return false
+	var v: Variant = _flags.get(key, _meta.get(key, false))
+	if v is bool:
+		return v
+	if v is int or v is float:
+		return float(v) != 0.0
+	return v != null and String(v) != ""
+
+
+const _STEP_VERBS := ["GREET", "LISTEN", "DELIVER", "SIT WITH"]
+
+
+# Say what a GREET / LISTEN / DELIVER / SIT WITH just did. A play that
+# didn't move anyone forward used to log the visitor's flavor line and
+# nothing else, so it read as progress: the 2026-12-20 play-test bot
+# greeted the Booth-Six Stranger six times running (she connects
+# through the cloth and the card wall, never through talk).
+func _visitor_step_feedback(vid: String, step_idx: int, cur_prog: int, advanced: bool) -> void:
+	var vdef: Dictionary = _visitors_def.get(vid, {})
+	var nm: String = String(vdef.get("name", vid))
+	var cv: Variant = vdef.get("connect_via", null)
+	# Checked first: the beats still count up for these visitors, but
+	# no amount of talk connects them, and the toast must not say so.
+	if cv is Dictionary and String((cv as Dictionary).get("kind", "")) not in ["", "steps", "sit_with"]:
+		if not bool(_flags.get("told_other_way:" + vid, false)):
+			_flags["told_other_way:" + vid] = true
+			var how: String = String(vdef.get("tutorial_note", "")).strip_edges()
+			_log_line("[color=#ffd07a][i]%s doesn't connect through talk. %s[/i][/color]" % [nm, how])
+		_show_toast("%s connects another way · see VISITORS" % nm, "#ffd07a")
+		return
+	if advanced:
+		var nxt: String = _STEP_VERBS[step_idx] if step_idx < _STEP_VERBS.size() else ""
+		_show_toast("%s · %d/4%s" % [nm, step_idx, (" · next: [b]%s[/b]" % nxt) if nxt != "" else ""], "#7cffb0")
+		return
+	if cur_prog >= step_idx:
+		var nx: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else "SIT WITH"
+		_log_line("[color=#ffd07a][i]already done with %s · next is %s[/i][/color]" % [nm, nx])
+		_show_toast("Already done · next with %s: [b]%s[/b]" % [nm, nx], "#ffd07a")
+	else:
+		var need: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else ""
+		_log_line("[color=#ffd07a][i]%s isn't ready for that yet · %s first[/i][/color]" % [nm, need])
+		_show_toast("Not yet · %s first with %s" % [need, nm], "#ffd07a")
+
+
 func _step_index(step: String) -> int:
 	# Progress encoding: greet=1, listen=2, deliver=3, sit_with=4
 	match step:
@@ -6124,6 +6449,10 @@ func _pile_at_pos(pos: String) -> String:
 
 
 func _is_threshold(pos: String) -> bool:
+	# close_threshold (a Gravity card shutting the river window for N
+	# turns) holds a threshold shut until its turn comes round.
+	if int(_meta.get("closed:" + pos, 0)) > _turn:
+		return false
 	for s: Dictionary in _location.get("spaces", []):
 		if s.get("id", "") == pos and s.get("kind", "") == "threshold":
 			return true
@@ -6444,6 +6773,8 @@ func _on_play_card(cid: String) -> void:
 	if _inertia >= 11:
 		cost += 1
 		_log_line("[color=#ff8060][i]the counter knows: +1 Time on %s[/i][/color]" % card.get("title", cid))
+	# A Gravity card's this_turn_card_cost_plus on this one card.
+	cost += int(_meta.get("cost_plus:" + cid, 0))
 	if _time < cost:
 		_log_line("[i]not enough Time to play %s (need %d, have %d)[/i]" % [card.get("title", cid), cost, _time])
 		_show_toast("Not enough Time for [b]%s[/b] (need %d, have %d)" % [String(card.get("title", cid)), cost, _time], "#ff8060")
@@ -6617,9 +6948,13 @@ func _resolve_effect(e: Dictionary) -> void:
 			var key: String = e.get("key", "")
 			if key == "call_faith_count":
 				_call_faith_count += 1
+			elif key != "":
+				_meta[key] = int(_meta.get(key, 0)) + int(e.get("by", e.get("amount", 1)))
 		"if_meta_at_least":
-			if e.get("key", "") == "call_faith_count" and _call_faith_count >= int(e.get("value", 0)):
+			if _meta_value(String(e.get("key", ""))) >= int(e.get("value", e.get("n", 0))):
 				_resolve_effects(e.get("then", []))
+			else:
+				_resolve_effects(e.get("else", []))
 		"end_action_phase":
 			_phase = Phase.PLANNING
 			_log_line("[i]action phase ends.[/i]")
@@ -6840,6 +7175,7 @@ func _resolve_effect(e: Dictionary) -> void:
 			_log_visitor_step_line(target_vid, step_name)
 			if advanced:
 				_inertia = max(0, _inertia - 1)
+			_visitor_step_feedback(target_vid, step_idx, cur_prog, advanced)
 
 		# ── Magician-arcana effects ──────────────────────────────
 		"gain_stagnation":
@@ -7024,6 +7360,15 @@ func _resolve_effect(e: Dictionary) -> void:
 				for did_k in _active_demons.keys():
 					_active_demons[did_k] = int(_active_demons[did_k]) + add
 				_log_line("[color=#c8a268]✦ the moon rises · %d demons gain %d turns each.[/color]" % [_active_demons.size(), add])
+		"all_active_demons_lose_duration":
+			# The mirror of the above (POWER FLICKER): every active demon
+			# loses N turns of stay; one that reaches 0 leaves.
+			var sub: int = int(e.get("amount", 1))
+			for did_l in _active_demons.keys():
+				_active_demons[did_l] = int(_active_demons[did_l]) - sub
+				if int(_active_demons[did_l]) <= 0:
+					_active_demons.erase(did_l)
+			_log_line("[color=#7cffb0]✦ the power flickers · demons lose %d turns each.[/color]" % sub)
 
 		"lock_threshold_open":
 			# Locks a named threshold open for N turns. Tracked in
@@ -7315,6 +7660,82 @@ func _resolve_effect(e: Dictionary) -> void:
 				if SaveSystem.mark_unlocked("milestone:candles_lit"):
 					_log_line("[color=#a99060][i]a new track is in the music player.[/i][/color]")
 
+		# ── Kinds the scenario data used that had no handler (2026-12-20
+		# play-test: 210 card and gravity effects across 61 scenarios
+		# logged "(unhandled effect)" and did nothing).
+		"drain_sanity":
+			# Wave-2 spelling of lose_sanity; a negative amount restores.
+			var ds: int = int(e.get("amount", 1))
+			if ds < 0:
+				_resolve_effect({"kind": "recover_sanity", "amount": -ds})
+			else:
+				_resolve_effect({"kind": "lose_sanity", "amount": ds})
+		"spend_time":
+			_resolve_effect({"kind": "lose_time", "amount": int(e.get("amount", 1))})
+		"if_at_pos":
+			_resolve_effect({"kind": "if_at", "pos": e.get("pos", ""),
+				"then": e.get("then", []), "else": e.get("else", [])})
+		"if_flag_set":
+			if _flag_or_meta_true(String(e.get("key", ""))):
+				_resolve_effects(e.get("then", []))
+			else:
+				_resolve_effects(e.get("else", []))
+		"set_meta":
+			_meta[String(e.get("key", ""))] = e.get("value", true)
+		"if_visitor_unconnected":
+			if not (_visitors_state.get(e.get("visitor", ""), {}).get("connected", false)):
+				_resolve_effects(e.get("then", []))
+			else:
+				_resolve_effects(e.get("else", []))
+		"if_visitor_at_pos":
+			var ivp_pos: String = String(e.get("pos", _player_pos))
+			var ivp_hit: bool = false
+			for ivp_vid in _visitors_state:
+				if not bool(e.get("visitor_any", false)) and String(ivp_vid) != String(e.get("visitor", "")):
+					continue
+				var ivp_st: Dictionary = _visitors_state[ivp_vid]
+				if ivp_st.get("arrived", false) and String(ivp_st.get("pos", "")) == ivp_pos:
+					ivp_hit = true
+					break
+			_resolve_effects(e.get("then", []) if ivp_hit else e.get("else", []))
+		"move_to_threshold":
+			var mtt: String = String(e.get("threshold", ""))
+			if mtt != "" and _space_def(mtt).size() > 0:
+				var mtt_prev: String = _player_pos
+				_player_pos = mtt
+				_places_visited[_player_pos] = true
+				_faith_follow(mtt_prev)
+				_log_line("→ stepped to [b]%s[/b]" % mtt)
+				_check_composite_connections()
+		"advance_visitor_drift":
+			# Push a visitor (or the next drifting one) a step along its
+			# drift path now, instead of waiting for the DRIFT phase.
+			var avd: String = String(e.get("target", ""))
+			for _avd_i in int(e.get("by", 1)):
+				_drift_one_visitor(avd)
+		"claim_closest_unconnected_visitor":
+			_place_claim_marker(false)
+		"this_turn_card_cost_plus":
+			var tcc: String = String(e.get("card", ""))
+			_meta["cost_plus:" + tcc] = int(_meta.get("cost_plus:" + tcc, 0)) + int(e.get("amount", 1))
+			_log_line("[color=#ff8060][i]%s costs +%d Time this turn.[/i][/color]" % [tcc.replace("_", " ").to_upper(), int(e.get("amount", 1))])
+		"add_to_pile_top":
+			var atp: String = String(e.get("pile", ""))
+			if atp != "":
+				var atp_arr: Array = _pile_state.get(atp, [])
+				atp_arr.push_front(String(e.get("item", "")))
+				_pile_state[atp] = atp_arr
+		"spawn_visitor_if_not_present", "spawn_visitor_at_bundle":
+			# _at_bundle: the cassette spine brings Anya's Recording to
+			# wherever you're standing with it (fool/items.json).
+			var svp: String = String(e.get("visitor", ""))
+			if _visitors_state.has(svp) and not _visitors_state[svp].get("arrived", false):
+				_visitors_state[svp]["arrived"] = true
+				_visitors_state[svp]["pos"] = String(e.get("at", _player_pos if kind == "spawn_visitor_at_bundle" else _visitors_state[svp].get("pos", _player_pos)))
+				_log_line("→ %s arrives at %s" % [_visitors_def.get(svp, {}).get("name", svp), _visitors_state[svp]["pos"]])
+		"close_threshold":
+			_meta["closed:" + String(e.get("threshold", ""))] = _turn + int(e.get("turns", 1))
+			_log_line("[color=#ff8060][i]%s closes for now.[/i][/color]" % String(e.get("threshold", "")).replace("_", " ").to_upper())
 		_:
 			_log_line("[i](unhandled effect: %s)[/i]" % kind)
 
@@ -8428,6 +8849,9 @@ func _phase_action() -> void:
 	# Reset per-turn Gravity modifiers + framework-card buffs
 	_this_turn_cost_bump_min = 99
 	_this_turn_cost_bump_amt = 0
+	for cpk in _meta.keys():
+		if String(cpk).begins_with("cost_plus:"):
+			_meta.erase(cpk)
 	_next_roll_bonus_dice = 0
 	_next_roll_close_call = ""
 	_last_played_cid = ""
@@ -8809,6 +9233,32 @@ func _run_drift() -> void:
 		_render()
 
 
+# One visitor, one hop toward the room's drift attractors, now
+# (advance_visitor_drift). `vid` empty = the first visitor who would
+# drift this phase.
+func _drift_one_visitor(vid: String) -> void:
+	var attractors_def: Dictionary = _location.get("drift_attractors", {})
+	var pri: PackedStringArray = []
+	for key in ["primary", "secondary", "tertiary"]:
+		if String(attractors_def.get(key, "")) != "":
+			pri.append(String(attractors_def.get(key, "")))
+	if pri.is_empty():
+		return
+	for v in _visitors_state:
+		if vid != "" and String(v) != vid:
+			continue
+		var st: Dictionary = _visitors_state[v]
+		if v == "faith" or not st.get("arrived", false) or st.get("connected", false):
+			continue
+		var cur: String = String(st.get("pos", ""))
+		var hop: String = _bfs_next_hop(cur, pri, _location.get("adjacency", {}))
+		if hop == "" or hop == cur:
+			continue
+		st["pos"] = hop
+		_log_line("[color=#7c8398][i]· %s drifts toward %s.[/i][/color]" % [_visitors_def.get(v, {}).get("name", v), hop.replace("_", " ")])
+		return
+
+
 # BFS from `start`, return the first hop along the shortest path
 # toward ANY of the target ids. Empty string if no path or already
 # at a target.
@@ -9011,7 +9461,8 @@ func _force_end_of_shift_check() -> void:
 	var max_inertia: int = int(wc.get("require_inertia_below", 99))
 	var meets: bool = (connected_count >= need_connected
 		and orders_served >= need_orders
-		and _inertia < max_inertia)
+		and _inertia < max_inertia
+		and _named_win_conditions_met())
 	if meets:
 		_log_line("[color=#7cffb0][b]· you made it to closing. The shift holds.[/b][/color]")
 		_trigger_win("shift_end")
@@ -9020,12 +9471,80 @@ func _force_end_of_shift_check() -> void:
 		_trigger_loss("shift_over")
 
 
+func _collect_settable_keys(effects: Array) -> void:
+	for e in effects:
+		if not (e is Dictionary):
+			continue
+		var ed: Dictionary = e
+		var kk: String = String(ed.get("kind", ""))
+		if kk in ["set_flag", "set_meta", "increment_meta"] and String(ed.get("key", "")) != "":
+			_settable_keys[String(ed.get("key", ""))] = true
+		for sub in ["then", "else", "effects"]:
+			if ed.get(sub, null) is Array:
+				_collect_settable_keys(ed[sub])
+		for opt in (ed.get("options", []) as Array):
+			if opt is Dictionary:
+				_collect_settable_keys((opt as Dictionary).get("effects", []))
+
+
+# A named condition key → [flag key, wants]. require_tab_settled →
+# ["tab_settled", true]; require_not_sat_on_stool → ["sat_on_stool",
+# false]; require_X_at_least: 3 → ["X", 3]. Empty when no card in this
+# run can set the key (the condition stays advisory).
+func _named_condition(key: String, value: Variant) -> Array:
+	var n: String = key.trim_prefix("require_")
+	var want: Variant = value
+	if n.begins_with("not_") and value is bool:
+		n = n.substr(4)
+		want = not bool(value)
+	for suf in ["_at_least", "_min"]:
+		if n.ends_with(suf) and not (value is bool):
+			n = n.trim_suffix(suf)
+	if not _settable_keys.has(n):
+		return []
+	return [n, want]
+
+
+func _named_win_conditions_met() -> bool:
+	var wc: Dictionary = _setup.get("win_conditions", {})
+	for k in wc:
+		var nc: Array = _named_condition(String(k), wc[k])
+		if nc.is_empty():
+			continue
+		if nc[1] is bool:
+			if _flag_or_meta_true(nc[0]) != bool(nc[1]):
+				return false
+		elif _meta_value(nc[0]) < int(nc[1]):
+			return false
+	return true
+
+
+# Named losses fire the moment their flag is set: the scenario TEACHES
+# through them (playbook: "Loss conditions should be specific and
+# named"). The reason is the key itself, so the finale lookup and the
+# end screen can name it.
+func _check_named_losses() -> bool:
+	var lc: Dictionary = _setup.get("loss_conditions", {})
+	for k in lc:
+		if not (lc[k] is bool) or not bool(lc[k]):
+			continue
+		var nc: Array = _named_condition(String(k), true)
+		if nc.is_empty():
+			continue
+		if _flag_or_meta_true(nc[0]):
+			_trigger_loss(String(k))
+			return true
+	return false
+
+
 func _check_game_end() -> void:
 	if _game_over:
 		return
 	# Honor the setup's authored loss_conditions instead of hardcoded
 	# Fool defaults (12 inertia / 3 claimed). Reversed mode already
 	# tightens visitors_claimed_max in _setup at init time.
+	if _check_named_losses():
+		return
 	var lc: Dictionary = _setup.get("loss_conditions", {})
 	# Inertia ceiling
 	var inertia_max: int = int(lc.get("inertia_max", 12))
@@ -9420,6 +9939,7 @@ func _trigger_loss(reason: String) -> void:
 		"scenario": _scenario_id,
 		"finale_id": finale_id,
 		"finale_title": finale_title,
+		"reason": reason,
 		"lore_tokens": _lore_tokens_collected,
 		"final_sanity": _sanity,
 		"final_inertia": _inertia,
@@ -9452,6 +9972,36 @@ func _loss_cg_path(finale_id: String) -> String:
 # finale CG hasn't been generated.
 var _arcana_card_cache: ImageTexture = null
 var _title_overlay: Control = null
+# THE COACH · the first-night tutorial (GauntletCoach.gd), built from
+# the setup's "tutorial" block. Shown automatically the first time a
+# scenario with tips is played; "Show the tutorial tips" in How to Play
+# brings it back.
+const GauntletCoachScript := preload("res://scenes/games/GauntletCoach.gd")
+var _coach: Control = null
+
+
+func _coach_steps() -> Array:
+	return ((_setup.get("tutorial", {}) as Dictionary).get("steps", []) as Array)
+
+
+func _coach_record_key() -> String:
+	return "gauntlet_tutorial:%s:%s" % [_arcana_id, _scenario_id]
+
+
+func _coach_start_if_due(force: bool = false) -> void:
+	if _game_over or _coach_steps().is_empty():
+		return
+	if _title_overlay != null and is_instance_valid(_title_overlay):
+		return   # starts when the title card is dismissed
+	if _coach != null and is_instance_valid(_coach):
+		return
+	if not force and bool(SaveSystem.get_record(_coach_record_key()).get("seen", false)):
+		return
+	_coach = GauntletCoachScript.new()
+	_coach.setup(self, _coach_steps())
+	_coach.finished.connect(func() -> void:
+		SaveSystem.set_record(_coach_record_key(), {"seen": true}))
+	add_child(_coach)
 
 
 func _arcana_card_tex() -> ImageTexture:
@@ -9560,7 +10110,7 @@ func _show_arcana_title_card() -> void:
 		losses.add_theme_color_override("font_color", C_BAD)
 		vb.add_child(losses)
 	var hint := Label.new()
-	hint.text = "— click to begin —"
+	hint.text = "— click, Enter or A to begin —"
 	hint.custom_minimum_size.x = 460.0
 	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	hint.add_theme_font_size_override("font_size", 12)
@@ -9568,10 +10118,7 @@ func _show_arcana_title_card() -> void:
 	vb.add_child(hint)
 	dim.gui_input.connect(func(ev: InputEvent) -> void:
 		if ev is InputEventMouseButton and (ev as InputEventMouseButton).pressed:
-			if _title_overlay != null and is_instance_valid(_title_overlay):
-				SFXBank.play("card_place", 0.7)
-				_title_overlay.queue_free()
-				_title_overlay = null)
+			_dismiss_title_card())
 				# Dismissing the card lands you on the BOARD. The
 				# opening narration is already in the side log and on
 				# the card itself; it no longer opens a second modal.
@@ -9833,7 +10380,31 @@ func _collect_run_state() -> Dictionary:
 		# doubt penalty already applied.
 		"ledger_pending":     _ledger_pending_tokens,
 		"draft_used":         _draft_used_this_run,
+		# v3 (2026-12-20) · what a resumed run used to lose: every
+		# connection (the win count read 0 after a resume), the
+		# assembled bindle, the flags and counters, what's left in each
+		# pile, and the per-arcana currencies.
+		"extra":              _save_extra(),
 	}
+
+
+const _SAVE_EXTRA_VARS := [
+	"_flags", "_meta", "_connections_made", "_bindle_assembled", "_pile_state",
+	"_call_faith_count", "_stagnation_per_turn", "_doubt_max", "_inspiration",
+	"_piece_progress", "_pieces_completed", "_wip_progress", "_steamboat_progress",
+	"_master_reel", "_insight", "_episode_states", "_episodes_advanced_this_run",
+	"_cast_crew_sit_with_count", "_bloom", "_harvest", "_authority", "_ledger",
+	"_doctrine", "_signal", "_sync", "_verb", "_lovers_partner_id", "_miles", "_fuel",
+	"_order_pending", "_played_this_turn",
+]
+
+
+func _save_extra() -> Dictionary:
+	var out: Dictionary = {}
+	for k: String in _SAVE_EXTRA_VARS:
+		if k in self:
+			out[k] = get(k)
+	return out
 
 
 func _apply_run_state(d: Dictionary) -> void:
@@ -9863,6 +10434,16 @@ func _apply_run_state(d: Dictionary) -> void:
 	_lore_tokens_collected = d.get("lore_tokens", [])
 	_ledger_pending_tokens = d.get("ledger_pending", [])
 	_draft_used_this_run   = bool(d.get("draft_used", false))
+	var ex: Dictionary = d.get("extra", {})
+	for k in ex:
+		if String(k) in _SAVE_EXTRA_VARS:
+			var cur: Variant = get(String(k))
+			var val: Variant = ex[k]
+			if cur is int:
+				val = int(val)
+			elif cur is bool:
+				val = bool(val)
+			set(String(k), val)
 
 
 func _write_gauntlet_save() -> void:

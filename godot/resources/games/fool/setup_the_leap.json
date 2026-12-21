@@ -143,5 +143,112 @@
  ],
  "max_turns": 14,
  "notes": "Spec source: lore/_TAROT_GAUNTLET.md §IV.2-IV.6. max_turns 14 — 3:47 AM has a long off-shift before dawn.",
- "difficulty": "medium"
+ "difficulty": "medium",
+ "tutorial": {
+  "notes": "First-night tips (GauntletCoach.gd). Shown the first time THE LEAP is played; How to Play > Show the tutorial tips brings them back. Each tip closes itself when its done_when holds. Instructional copy, not scene prose: rewrite freely.",
+  "steps": [
+   {
+    "id": "goal",
+    "title": "Tonight's goal",
+    "text": "Tie a bundle together, connect with three people, keep Inertia under 7, then LEAP out through a door with Faith beside you. The GOAL line under VISITORS ticks off each part as you get it.",
+    "done_when": {
+     "dismiss": true
+    },
+    "point_at": "goal"
+   },
+   {
+    "id": "move",
+    "title": "Walk",
+    "text": "Click a space next to you on the map to walk there for 1 Time, or press Move. Try BOOTH 6, where the stranger sits.",
+    "done_when": {
+     "moved": true
+    }
+   },
+   {
+    "id": "search",
+    "title": "Search",
+    "text": "Play SEARCH on a space where things are lying around. You need a stick (KITCHEN ALCOVE), a cloth (BOOTH 6), and one small thing to carry.",
+    "done_when": {
+     "inventory_any": true
+    },
+    "point_at": "hand"
+   },
+   {
+    "id": "people",
+    "title": "Meet people",
+    "text": "When you share a space with someone, play GREET, then LISTEN: they order. Once the bell rings, pick the order up at the ORDER WINDOW, bring it back and DELIVER it, then SIT WITH to connect. SIT WITH ends your action phase, so play it last. The dots under VISITORS show who's next for what.",
+    "done_when": {
+     "visitor_progress_any": true
+    }
+   },
+   {
+    "id": "end_action",
+    "title": "End your turn",
+    "text": "When you're out of Time or moves, press End Action. Time fills up again, and the room takes its turn: a Gravity card, people drift, Inertia rises.",
+    "done_when": {
+     "phase": "planning"
+    },
+    "point_at": "advance"
+   },
+   {
+    "id": "buy",
+    "title": "Buy cards",
+    "text": "This is PLANNING. Click a card in the TABLEAU to buy it with this turn's Time. SIT WITH and CALL FAITH are the ones you'll want tonight.",
+    "show_when": {
+     "phase": "planning"
+    },
+    "done_when": {
+     "bought_any": true
+    }
+   },
+   {
+    "id": "inertia",
+    "title": "Watch Inertia",
+    "text": "Inertia climbs every turn. At 7 you can't LEAP, and at 12 the night is over. SHORT REST, connecting with people and picking up bundle pieces bring it down.",
+    "show_when": {
+     "phase": "action",
+     "turn_at_least": 2
+    },
+    "done_when": {
+     "dismiss": true
+    },
+    "point_at": "inertia"
+   },
+   {
+    "id": "faith",
+    "title": "Faith",
+    "text": "Faith goes with you, or no one goes. Buy CALL FAITH in PLANNING and play it twice, and she'll follow you from then on. Talking to her does nothing: she's a dog.",
+    "show_when": {
+     "phase": "action"
+    },
+    "done_when": {
+     "faith_connected": true
+    }
+   },
+   {
+    "id": "bundle",
+    "title": "Bundle",
+    "text": "You have all three pieces. Play BUNDLE to tie them together.",
+    "show_when": {
+     "card_in_hand": "bundle"
+    },
+    "done_when": {
+     "bindle_assembled": true
+    },
+    "point_at": "hand"
+   },
+   {
+    "id": "leap",
+    "title": "Leap",
+    "text": "Walk to the PARKING LOT or the RIVER WINDOW with Faith beside you and play LEAP. If LEAP won't play, the GOAL line shows what's still missing.",
+    "show_when": {
+     "bindle_assembled": true
+    },
+    "done_when": {
+     "game_over": true
+    },
+    "point_at": "goal"
+   }
+  ]
+ }
 }
