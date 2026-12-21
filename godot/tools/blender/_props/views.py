@@ -306,14 +306,15 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
             _box(F, f"{prefix}_Lamp_Post_{k}_Head", du, 2.2, 5.25, 0.40, 0.40, 0.20, (0.30, 0.30, 0.32, 1.0))
     # (pack props draft 5, 2026-12-20) THE NEXT STREET past the view: a row of
     # POLY yard trees behind whatever closes it (the houses across, the
-    # neighbours past the fence, the side neighbour's roof), so the window
-    # shows crowns over the rooflines instead of the sky meeting the roofs.
+    # neighbours past the fence, the side neighbour's roof, and (draft 6) the
+    # shop facades across a street), so the window shows crowns over the
+    # rooflines instead of the sky meeting the roofs.
     # 310 triangles a tree, one every 8 m of the view's run.
-    if USE_PACKS and kind in ("front", "back", "side"):
+    if USE_PACKS and kind in ("front", "back", "side", "street"):
         _next_street(F, prefix, kind, span, seed)
 
 
-_NEXT_V = {"front": 34.0, "back": 21.5, "side": 17.0}
+_NEXT_V = {"front": 34.0, "back": 21.5, "side": 17.0, "street": 25.0}
 
 
 def _next_street(F, prefix, kind, span, seed):
