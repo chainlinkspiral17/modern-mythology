@@ -287,7 +287,7 @@ def build_street_2026_11():
     for k, cx_ in enumerate((-24.0, 0.0, 24.0)):
         make_view(f"View_N_{k}", "N", 12.5, cx_, kind="front", ground_z=0.0, seed=5 + k * 3)
     for k, (cxp, col) in enumerate(((-13.5, (0.62, 0.60, 0.54, 1.0)), (7.0, (0.26, 0.30, 0.38, 1.0)))):
-        make_car(f"Street_Parked_Car_{k}", cxp, 12.5 + 10.85, 4.6, col, along="X")
+        make_car(f"Street_Parked_Car_{k}", cxp, 12.5 + 10.85, 4.6, col, along="X", background=True)
     # the E fence run, from the park's S edge to the N fence's E end
     for i in range(6):
         fy = -2.5 + i * 3.0

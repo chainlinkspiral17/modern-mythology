@@ -3835,6 +3835,84 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 817: hung coats beyond the cabin.**
+The slab coats that read as dark windows in the cabin (pass 815) were all
+over: ~20 builders carry a coat, robe or jacket as a box. Six that hang on a
+wall or door hook are `make_hanging_coat` now — Natalie's coat by her door,
+the robe on the Caldwell hall door, the Henderson hall's two (one hooded),
+the Cedar Tower landing's one coat, Carrie's living-room coat, the Montreal
+hall coat (hooded); their loose collar/belt boards are gone (the garment has
+its own). Support and overlap gates clean on all six.
+Draft 2 targets: the rest — Faust's white coat (lapel + pen to re-seat on
+the new front), Cedar Tower's lobby coat on a pole rack (needs a rack
+variant: normal from the pole), Bayou lighthouse's coats, Roberts kitchen's
+rail coats, Lena apartment's 3-part coats, Centro's jackets, Riverboat's
+BC_Coat; and draped jackets (chair, sofa, cab seat) want a `make_draped_*`.
+
+**2026-12-21 · pass 816: ring windows get a finish — stool, casing, apron.**
+Following the user's *"Window sills or bottom of frame don't look complete"*:
+the cabin's five ring windows (bed, Window_E, west, the second north, the
+loft) were a 6 cm frame ring with, at best, a loose sill board and end
+blocks below it — Window_E had no sill at all. `structure.make_frame_ring`
+takes `trim={"room_dir", "face" | "face_off", "stool_out", "color"}` now: a
+stool at the glass's foot proud of the frame with horns past the casing,
+casing legs on the wall standing on the stool and running into the head, an
+apron under; ring + trim are joined to one mesh. Use `face_off` inside a
+builder's coordinate shift (an absolute face put the bed window's trim 1 m
+into the room — the support gate caught it). The old sills and end blocks are
+gone; the clay dish and rosemary moved up onto the bed window's stool. Cabin
+worst view 10,006 draw calls (was 10,084).
+Draft 2 targets: the other 20-odd make_frame_ring windows in other builders
+(each needs its wall face); the gable windows (high, casing only); give the
+joined frames a surface-kit class (wood) — `X_Frame` names read bare.
+
+**2026-12-20 · pass 815: the cabin from the Machine — the line, the rectangles, the dry windows, one cloth.**
+The user, with seven screenshots of vol7_ch1_morning: *"not sure what the line
+running across the center of the screen is. windows still aren't using the rain
+effect in spots. weird errors and shadow like rectangles that suggest a window
+through a wall, shelves running across undressed windows looks weird"*; then
+*"different fabrics, materials have the same identical pattern, suggest
+unreality"* and *"the 2D background images need to be somewhere between that
+level of clarity and matching the style of the 3D background scene."*
+- CONTACT SHADOWS draft 2: a fixed 4x4 spin banded into a line, and a 1 m
+  reach blocked whole panels dark. Now per-pixel interleaved-gradient jitter of
+  spin and reach, a squared range falloff, radius 0.6 m, strength 0.4.
+- RAIN: the kitchen window had NO glass (built see_through before LocaleGlass
+  existed) and the bed window's glass was alpha 1.0 (an opaque green slab).
+  Both are panes now; 17 cabin panes rain (was 14), the bed window too, on
+  the very line "The window above the bed gave her the gray-green of cedars".
+- THE RECTANGLES: the coats on the pegs were 0.44 x 0.86 chamfer slabs flat on
+  the wall, which read as dark panes. New `_props/decor.make_hanging_coat`: a
+  lofted body pinched at the peg, shoulders, sleeves, collar or hood, placket,
+  hanging out from the wall and back at the hem. Three cabin coats use it.
+- THE SHELF: the stove shelf ran across North_Window_E; it now sits on the
+  wall at x 0.42-1.32 at 1.45 m, between the cedar shelf (the overlap gate
+  caught Eddvard's bowl in a tin at the first spot) and the window; its goods
+  joined into two meshes (`geometry.join_named`).
+- CORNERS (the user, mid-pass: *"Window sills or bottom of frame don't look
+  complete. Gaps at corner connections"*): `structure.make_window`'s head and
+  bottom rails stopped 4 cm short of the stiles' outer edge — a notch at every
+  corner of every make_window window in the game; they run to it now. The
+  casing legs hung 4 cm below the stool beside the apron; they stand on it now.
+  Every set with a make_window is stale: rebuild with `--stale`.
+- GATES: `geometry.make_mesh` (recorded by the geometry audits as the box
+  round its vertices) for hand-built meshes; the coats' body was invisible to
+  the support gate through `_finalize_mesh`. Coats join to `<prefix>_Garment`
+  ("garment" = fabric). Cabin worst view 10,084 draw calls (cap 10,103; HEAD
+  was 9,976): the cabin is ~5x the Deck budget other rooms keep.
+- ONE CLOTH: SurfaceKit picks a variant per THING (room|class|the class word
+  last in the name), not per room, with a per-variant scale (0.7-1.3); fabric
+  has 6 photos now (wool knit, linen, canvas, twill added, ambientCG CC0).
+- PAINTINGS: ArtMask KEEP 0.78 -> 0.45: the hero art keeps less of its own
+  photo clarity and takes more of the painter's hand.
+Draft 3 targets: make_frame_ring windows (the bed window, Window_E) have a
+flush bar for a sill — give them a stool and apron like make_window's; bring
+the cabin's draw calls down (join more prop groups); pick a part's name at a pixel (a probe tool) so "weird
+placement" reports map to parts; the other locales' coats/robes/towels as
+slabs (grep make_chamfer_box.*Coat); rain on the skylight (a horizontal pane:
+beads, no runners); more wood photos for per-thing variety; check KEEP 0.45
+on the Machine with the real hero art (none in this container).
+
 **2026-12-20 · pass 813: CONTACT SHADOWS and bigger bevels.**
 - The user picked (1)+(2) of pass 810's list: "Shadows and bevels".
 - **CONTACT SHADOWS** (`assets/shaders/contact_shadows.gdshader`, added by
@@ -26288,6 +26366,16 @@ Current ledger (draft counts are honest, not aspirational):
 
 | Area | Draft | Next-pass targets |
 |---|---|---|
+| POLY pack props in the locale builds (2026-12-20) | 1 (DRAFT 1: `_props/pack_props.py` — pack_prop() imports an Animpic POLY .gltf/.tscn, joins it into one mesh, fits it into the box props it replaces and BAKES the palette atlas into Col (LocaleSetup's vertex-colour override would draw a textured pack mesh white); `_props/views.py` trees, street lights, parked cars, lamp posts; `_props/kitchen_kit.py` range_ + fridge; explicit swaps in henderson_kitchen, centro_break_room, miller_kitchen (hood, microwave, toaster, the cul-de-sac through the sink window). No-op without the packs (packs/ or MM_PACK_ROOT). Meshes down in every locale measured, triangles +5-40%) | draft 2: the appliance atlases read grey, not white enamel (recolour the cells once, or per-locale tint); fix the pack dishwasher's open door and kitchenstove_01_C; confirm a parked pack car in a street-kind view (Lena's); check the pack licence before committing packs/; Deck: one upgraded locale through BgBench + the sink-window reads |
+| POLY pack props, draft 2 part 1: the cheap wins (2026-12-20) | 2 (DRAFT 2, part 1 of the audit plan "3D locale audit: where the POLY packs can help": pack_prop() gains drop_glass (cut a pack's glass faces: one opaque vertex-colour material drew them as solid slabs), face (turn to the side the old handle stands on), also_remove, match_colour (keep the colour the builder gave), inset, and an exact-name replace ("Fridge$"); it updates the view layer first, so props a plan.zoned room moved are read where they stand. pack_cooler_pairs() puts a TownCity double-door cooler frame over each pair of make_cooler_door bays and keeps the builder's stock: kwik_stop (4 bays), centro_grocery_aisle (12), nexcorp_fueling_station (8). HouseAppliances fridge_01_B in natalie_apartment, roberts_kitchen, faust_apartment, finn_apartment, lena_apartment, magnets and notes kept on the door. Fit check clean in all 14 swapped locales) | draft 2 part 2: make_car background flag (story cars stay; skip vol 7 and 1945); make_midground (suburb, town, forest rings) without SM_house_40. Part 3: SM_RoadLight_01_A for the 2,200-triangle street light; a palm and a pickup in TownCity. Garages wait on SurvivalTools models (the HouseAppliances water heater is a wall-mount tank, wrong for a US garage); pharmacy's five mixed coolers stay builder-made |
+| POLY pack props, draft 2 parts 2 and 3: background cars, the next streets, the road light (2026-12-20) | 2 (DRAFT 2, parts 2-3 of the audit plan: make_car(background=True) puts a POLY Houses car (one mesh, about 2,300 triangles, sized 1.78 x length x 1.45, painted the builder's colour) where a builder's car is unnamed: 37 calls in 20 vol 1-6 locales (lots, motels, parked streets; no story car, pickup, light bar, vol 7 or 1945 set). pack_prop gains size= and target_col=. `_props/midground.py` make_midground() (suburb: ranch SM_house_36-39 plus yard trees; forest: ForestVillage Tree_03/04), first used past Meadowlark's bulb (44k to 70k triangles; the prototype with SM_house_40 was 166k). views.py: street lights and lamp posts are TownCity SM_RoadLight_01_A (596 triangles, was 2,212), pole on the walk and arm over the street; the pack front-yard tree is sized to the canopy it replaces (at full height it ran into the drives' cars). Fit check clean in all 20 car locales) | draft 3: make_midground on the Kowalski yard and an Oregon road; kwik_stop's own car wrapper and its forecourt cars; a TownCity or Megapolis pickup for the background trucks (Megapolis SM_truck to check); no palm in the inventoried packs (Caltech keeps its palms); Deck: Meadowlark and one car lot through BgBench |
+| POLY pack props, draft 3: street trees, yard ring, the pump car (2026-12-20) | 3 (DRAFT 3 of the audit plan: make_broadleaf now places a POLY Houses SM_Tree_01 oak (about 310 triangles, one mesh, painted the builder's foliage) for every dark-trunk broadleaf, so street and yard trees in about 20 locales change at once; birch stays builder-made. Houston plaza goes 488 to 336 meshes (23.7k to 26.1k triangles), Cafe Olimpico 1,607 to 1,184 meshes (41.6k to 49.3k). make_midground gains kind="yards" (trees only) and Caldwell's porch view gets a ring of yard crowns over the roofs to the south (21.8k to 24.6k). kwik_stop's pump car is a pack car. pack_props reads .jpg atlases. Fit check clean apart from crowns over planter walls and the far bands, which is intended) | draft 4: the Kowalski yard ring waits on a camera that looks out back; garage kits stay builder-made (SurvivalTools benches 6.8k to 10.6k triangles, the SurvivalSubway bench brings its own clutter); a pack pickup (Megapolis SM_truck to check); lake_house berths and a buoy from ForestVillage; kitchen extras (Kowalski coffee maker, Miller dishwasher); Deck: Houston plaza and Cafe Olimpico through BgBench |
+| POLY pack props, draft 4: Lake Palestine boats, Nick's back-yard trees (2026-12-20) | 4 (DRAFT 4 of the audit plan: Lake Palestine's two bass boats are a MegapolisCity open boat (SM_boat_01, 716 triangles, one mesh) stretched over each builder hull and console, the builder's outboard kept (16.0k to 17.3k triangles); Nick's house front gets a row of POLY yard trees in the back yards, 9 to 12.5 m, dark crowns over grandma's roofline against the night (24.3k to 27.1k). Fit check clean. Checked and left as built: the only pack truck is a dump truck (MegapolisCity SM_truck), so the background pickups stay builder-made; ForestVillage berths are rough-hewn and the lake-house dock is "polished wood"; the packs' boats are a skiff and a tug, not the sailboats and speedboats the lake house needs; the HouseAppliances coffee maker is an espresso machine (Kowalski's is a drip pot) and its dishwasher is 1.3 m tall, so Miller's flush panel stays) | draft 5: next-street rings through windows (diner, Natalie's apartment, Miller office, hospital room, safehouse bedroom); office extras (copy shop, Miller office, Houston office); Grunion beach offshore boats if the text has any; Deck: Nick front and Lake Palestine through BgBench |
+| POLY pack props, draft 5: the next street through the windows (2026-12-20) | 5 (DRAFT 5 of the audit plan: `_props/views.py` make_view now ends every front, back and side view with a row of POLY yard trees past whatever closes it (34 m out past the houses across, 21.5 m past the back neighbours, 17 m past the side neighbour), one tree every 8 m, 7.5 to 10.5 m tall, so the window shows crowns over the rooflines; 23 locales at once, about 1,200 to 2,500 triangles a room (Jesse's bedroom 15.8k to 18.3k, Miller office 18.4k to 20.9k). Fit check clean against the views' houses and chimneys; the trees overlap only each other where two views share a wall (Miller office) and Wagner's far band. Street views (shop fronts) are unchanged) | draft 6: the diner and the safehouse bedroom (their own far bands, no make_view); office extras (copy shop, Miller office, Houston office); Grunion beach offshore boats if the text has any; Deck: Jesse's bedroom and Miller office through BgBench |
+| Fit pass: curtains and props over edges (2026-12-20, the user: "Curtains at bottom go through window frame. Objects hang over edges, overlap.") | - (make_curtains hung its folds 7.5 to 15.5 cm off the wall and 20 cm past the sill, straight through the 15 cm stool, in all 10 rooms that use it: the rod stands out on longer brackets now and every fold clears the stool's front; new reach=(-, +) lets a corner window keep its panel and rod out of the side wall (Lena's bedroom), and Link house's second bedroom stops its curtains above the headboard and lamp. A new audit (overhang and overlap of small props) ran over all 170 builders: 30 real cases fixed in 27 builders, among them the bungalow toilet inside the tub, the Harmony Kwik Stop's slushie, coffee station and roller grill built into one another and its gum machines in the ice freezer, the Dabney TVs off their stands, the sleep lab keyboard off the desk, Pit Stop's booths 1.35 m apart for 1.54 m booths, the Miller garage bike in the shelving with its wheels crosswise, the Montreal dish rack inside a stack of notebooks, a sandwich buried in a solid drive-in mini fridge (now hollow) and two porch lights in one spot on Don Geller's house) | next pass: run the audit on every new builder before it lands; the audit skips figures, books and soft goods (a seated figure's thighs past a chair seat, a blanket over a cushion), which need their own check |
+| POLY pack props, draft 6: trees past the shop streets and the diner (2026-12-20) | 6 (DRAFT 6 of the audit plan: make_view's next-street row now closes the shop-street views too (25 m out, past the facades across): 11 locales, 1,200 to 1,900 triangles a room (hospital room 26.1k to 28.0k, its third-floor window now shows a crown past the street); the diner's streetscape gets a row of dark yard trees 12 m behind the River Road storefronts (83.2k to 85.1k). Fit check clean but for two diner crowns touching. Checked and left as built: the safehouse bedroom is a country house over a yard, post oaks and a field, so no next street; the only office prop in the packs is TownCity's SM_Monitor_01_A, a 76-triangle flat panel, simpler than the builders' monitors and the wrong era for the copy shop's CRTs; Grunion beach's text has no boats on its night sea) | draft 7: the audit's skipped classes (seated figures past their seats, soft goods); Deck: the hospital room and the diner porch through BgBench |
+| Fit pass 2: people and soft goods (2026-12-21) | - (the fit audit (now in godot/tools/blender/fit_audit/) extended to people and soft goods and run over all 170 builders; fixed: the Judgement Day cab's two boys sat 16 cm under the cab floor with their thighs in the bench base (feet now on the floor; the cab leaves 0.79 m from cushion to headliner, so they are scaled to 1.42 and 1.39 m to keep their heads under the roof), the dawn man's arm in the writers' room wall, Marina's leg through the canvas bag and three villagers standing in the cedar bowls in the Salty Tome alley, May through two bleacher benches at Small Wood field, the BBQ booth diners' shoulders inside each other and their hands in the table; clothes heaps through the Dabney walls, the June and Oregon beds' headboards and pillows in their walls (the beds ran along X with a half-width offset), Natalie's sofa pillow on the cat, laundry, blankets and sheets inside sofa arms and frames in Montreal, Carrie's city, the Salty Tome office, the cabin, the Chau house and the Small Wood backyard) | next pass: the Judgement Day cab is 17 cm too low for full-size seated figures (raise JD's roof or lower its bench, then give the boys back 1.80 and 1.76 m); cedar_tower's bunk frames are solid boxes with the mattresses and the folded clothes inside them (rebuild as posts and rails); run fit_audit on every new builder |
+| Fit pass 3: the Judgement Day cab and the cedar bunks (2026-12-21, the user said yes to raising the truck's roof) | - (Faust's sedan: the front bench lowered to a sedan's height (cushion 34 cm over the floor, was 47) and the JD copy of the cab's roof, headliner, mirror, visors and the shirt on the mirror raised 10 cm with the pillars and glass stretched to meet it (_raise_jd_roof; the pickup's own cab is unchanged), so Faust and the third boy are their full 1.80 and 1.76 m again, hair 1 to 4 cm under the headliner; the cat hair on the bench now lies on the cushion, not inside it. Cedar tower quarters: each bunk's solid 1.1 x 2.0 x 1.7 m block is now four posts, a deck and side rails under each mattress, head and foot boards and a guard rail on the upper bunk, so the mattresses, blankets and Q's folded clothes show (82.6k to 84.5k triangles). Fit audit clean on both) | Deck: the Judgement Day cab and the quarters through BgBench |
 | Tail-wave locales (~40, 2026-08-03) | 2-3 (22 interiors D2-seeded; the SIX ARCANA SETS ran D4 use-states deep 2026-08-09 — mid-vigil hospice, Natalie's 2am reading, Jimmy's stalled week, the Tower's half-packed boxes, the case files out in Houston, Temperance's drying dishes — plus room-layout fixes: the Devil's bed was inside the kitchenette, armoire inside the sofa, Natalie's stove inside her counter) | per-locale wear PERSONALITY (whose feet, whose spills — the generic pass is scaffolding); D5 through-windows; lighting; reframe |
 | Vols 1–2 migration locales | 1–2 | same as tail wave |
 | Pit Stop diner / ChillWave (re-themes) | 4 (D2-D6 + strata) | Deck reframe loops (strata retuned to the model diner's vocabulary: lunch/kitchen_practical/dawn_warm) |

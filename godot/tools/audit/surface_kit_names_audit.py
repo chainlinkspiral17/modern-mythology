@@ -170,6 +170,9 @@ CASES = [
     ("Graustark_TombFlowers_00", ""),
     ("Sinkhole_Band_0", "ground"),
     ("Strength_BigTop_Body", "fabric"),
+    ("Coat_Wool_Garment", "fabric"),       # 2026-12-20 make_hanging_coat: a hung coat is cloth
+    ("Coat_Rain_Jacket_Garment", "fabric"),
+    ("Coat_Peg_Rail", ""),                 # …its peg rail is not
     ("BigBox_Ground", "asphalt"),
     ("BigBox_Store", "concrete"),
     ("Out_Block_0", "concrete"),

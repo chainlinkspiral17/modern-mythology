@@ -242,6 +242,42 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-21 · a window reads finished by its stool and casing, not its frame (pass 816)
+
+- A frame ring alone (four 6 cm bars) reads as a hole with a border. What
+  makes a window read built is the trim round it: a stool proud of the wall
+  with horns, casing legs that stand on it, an apron under. make_frame_ring
+  trim= does all three.
+- When a gate reports NOTHING for a builder you just edited, run
+  blender_dryrun_audit before believing it: an import pasted inside a
+  multi-line `from … import (` made carrie_city a syntax error, and the
+  support and overlap gates printed no findings for it, not a failure.
+- A kit helper that takes an ABSOLUTE coordinate breaks inside a builder's
+  coordinate shift (the cabin's _shift wraps the builder's make_* names, not
+  numbers in a dict): take offsets from a shifted argument instead.
+
+### 2026-12-20 · screen-space AO: jitter it, and a flat dark slab reads as a window (pass 815)
+
+- A depth-only AO with a FIXED sample pattern bands: on the Machine it drew a
+  line across the screen and blocked whole panels dark. Jitter spin AND reach
+  per pixel (interleaved gradient noise), fall the occlusion off with range
+  squared, and keep the reach under ~0.6 m in a room. Check with
+  MM_CONTACT_AO_DEBUG=1: only creases and contacts may go dark.
+- A dark, flat, upright rectangle on a wall reads as a WINDOW, whatever its
+  name. Coats, towels, robes built as slabs did that; a hung thing needs an
+  outline that is not square (make_hanging_coat). When the user reports
+  "rectangles", look for slabs before blaming a shader.
+- A window built `see_through` before LocaleGlass has no glass part, and an
+  alpha-1.0 "glass" is opaque: LocaleRain can rain on neither. List each room's
+  glass parts against the panes MM_RAIN_DEBUG=1 logs.
+- A frame built from boxes must OVERLAP at its corners: rails run to the
+  stiles' OUTER edge, legs stand on the sill. A 4 cm shortfall in the shared
+  make_window read on the Machine as "gaps at corner connections" everywhere.
+- A kit function that builds a mesh by hand must go through make_mesh, not
+  _finalize_mesh, or the geometry gates cannot see it.
+- One photo per class per room makes every cloth in a room the same cloth.
+  Pick the variant per THING and scale each variant differently.
+
 ### 2026-12-19 · classify by name: diff EVERY node, and drop the variant tag (pass 778)
 
 - A part's name after `__` is the scene it belongs to (`__cab_tpc`,

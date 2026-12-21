@@ -81,6 +81,7 @@ if _BLENDER_TOOLS not in sys.path:
     sys.path.insert(0, _BLENDER_TOOLS)
 
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.objects import make_smartphone
 from _props.geometry import clear_scene, make_box, make_cyl, make_chamfer_box, make_lathe, make_tube, make_blob, make_rot_box, make_soft_box, export_glb
 from _props.furniture import make_table, make_chair, make_lamp
@@ -244,7 +245,10 @@ def build_living_room():
         make_box(f"Sofa_Arm_{cs:+d}", F(cs * 0.94, 0.0, 0.3575), FS(0.16, 0.80, 0.715), COL_BED_FRAME)
         make_box(f"Futon_Arm_Cap_{cs:+d}", F(cs * 0.94, 0.0, 0.725), FS(0.18, 0.84, 0.02), COL_WOOD_TRIM)
     # Throw pillows (rose accent), leaning on the back
-    for pi, px in enumerate([-0.50, +0.30, +0.70]):
+    # (2026-12-21, fit: pillow 1 sat 11 cm into the hall cat's loaf at the
+    # spot Nicola slept (natalie_apartment_cat); pillows 1 and 2 slide toward
+    # the +u arm, +0.30->+0.45 and +0.70->+0.73)
+    for pi, px in enumerate([-0.50, +0.45, +0.73]):
         make_soft_box(f"Sofa_Pillow_{pi}", F(px, 0.10, 0.53), (0.30, 0.20, 0.18), COL_ACCENT_ROSE,
                       yaw=math.pi / 2.0 + (-0.12, 0.08, -0.05)[pi], round=0.55, puff=0.25)   # on the cushions
     # (draft 5: no coffee table — the low reading table stands in front of
@@ -296,7 +300,7 @@ def build_kitchenette():
         make_cyl(f"Stove_Burner_{bi}", (bx, by, 0.96),
                  0.08, 0.02, P.METAL_STEEL)
     # Coffee pots on the counter
-    make_coffee_pots("Coffee", (-2.35, 5.20, top_z), pots=1)   # (draft 3: west, off the phone)
+    make_coffee_pots("Coffee", (-2.35, 5.30, top_z), pots=1)   # (draft 3: west, off the phone) (2026-12-20, fit: y 5.20 -> 5.30, the burner hung 5 cm, and the brewer's front post 12 cm, off the counter top's front edge at 4.65)
     # Fridge — east end of counter run
     # (draft 5: on the N wall east of the stove, in the kitchen run — it
     # stood in the SW corner by the front door, where the record player goes)
@@ -638,8 +642,8 @@ def build_draft4_2026_10():
     make_box("Coat_Hook_Rail", (-1.60, 0.115, 1.70), (0.50, 0.03, 0.08), COL_WOOD_TRIM)
     for hi, hx in enumerate((-1.75, -1.45)):
         make_cyl(f"Coat_Hook_{hi}", (hx, 0.16, 1.70), 0.012, 0.06, P.METAL_BLACK, axis='Y', segments=6)
-    make_chamfer_box("Her_Coat", (-1.75, 0.20, 1.24), (0.44, 0.08, 0.90), (0.30, 0.28, 0.34, 1.0), chamfer=0.03)
-    make_box("Her_Coat_Collar", (-1.75, 0.20, 1.68), (0.20, 0.08, 0.06), (0.26, 0.24, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Her_Coat", (-1.75, 0.16, 1.70), (0.0, 1.0), (0.30, 0.28, 0.34, 1.0), length=0.90, width=0.44, seed=4)
     # her work shoes under it, and the soft dance shoes kicked off in the aisle
     for si, (sx_, sy_) in enumerate(((-1.85, 0.30), (-1.66, 0.32))):
         make_chamfer_box(f"Work_Shoe_{si}", (sx_, sy_, 0.04), (0.10, 0.26, 0.08), P.METAL_BLACK, chamfer=0.02)
@@ -863,6 +867,12 @@ def main():
     build_borges_2026_12()
     build_cat_2026_12()
     build_gale_2026_12()
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "HouseAppliances")):
+        PK.pack_prop("Fridge_Pack", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=['Fridge_Body', 'Fridge_Door_Seam', 'Fridge_Kick', 'Fridge_Badge'],
+                     also_remove=['Fridge_Handle'], face=["Fridge_Handle"],
+                     stretch="box", desat=1.0, match_colour=True, inset=0.012)
     export_glb(out_path)
 
 

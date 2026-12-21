@@ -302,10 +302,18 @@ def build_moon_wave2_props():
     # Mini-fridge with the sandwich (Natalie's turkey-and-provolone)
     fridge_x = -0.90
     fridge_y = +0.28   # its back on the S wall's face (2026-09-23: at -0.20 it stood in the south wall; 2026-09-25: at 0.45 it stood 17 cm off it)
-    make_box("MiniFridge_Body",
-             (fridge_x, fridge_y, 0.36),
-             (0.36, 0.36, 0.72),
-             (0.86, 0.86, 0.88, 1.0))
+    # (2026-12-20, fit: the body was one solid 0.36 box and the sandwich sat
+    # buried in it 0.06 deep — "visible through the open door" could never be
+    # seen. The same 0.36 x 0.36 x 0.72 outline, now a shell open on the door's
+    # (E) side: back, two sides, top, a compressor plinth, and a wire shelf at
+    # z 0.39 under the sandwich)
+    fcol = (0.86, 0.86, 0.88, 1.0)
+    make_box("MiniFridge_Body_Back", (fridge_x - 0.165, fridge_y, 0.36), (0.03, 0.36, 0.72), fcol)
+    for nm, sgn in (("S", -1), ("N", 1)):
+        make_box(f"MiniFridge_Body_Side_{nm}", (fridge_x + 0.015, fridge_y + sgn * 0.165, 0.36), (0.33, 0.03, 0.72), fcol)
+    make_box("MiniFridge_Body_Top", (fridge_x + 0.015, fridge_y, 0.705), (0.33, 0.30, 0.03), fcol)
+    make_box("MiniFridge_Body_Plinth", (fridge_x + 0.015, fridge_y, 0.03), (0.33, 0.30, 0.06), fcol)
+    make_box("MiniFridge_Body_Shelf", (fridge_x + 0.005, fridge_y, 0.3825), (0.31, 0.30, 0.015), (0.70, 0.70, 0.72, 1.0))
     # Fridge door (slightly ajar · off-axis)
     make_box("MiniFridge_Door",
              (fridge_x + 0.20, fridge_y - 0.16, 0.36),

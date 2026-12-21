@@ -280,8 +280,8 @@ def build_store():
     make_box("Counter_Card_Reader", (cx + 0.32, 2.9, 1.06), (0.10, 0.16, 0.12), COL_DARK)
     make_cyl("Counter_Diet_Coke", (cx + 0.30, 2.30, 1.06), 0.033, 0.12, (0.80, 0.80, 0.82, 1.0), segments=8)
     make_box("Counter_Pretzels", (cx + 0.28, 2.05, 1.10), (0.16, 0.06, 0.20), (0.20, 0.36, 0.66, 1.0))
-    for k in range(4):
-        make_box(f"Counter_Impulse_{k}", (cx + 0.15, 4.2 + k * 0.30, 1.06), (0.24, 0.24, 0.12), ((0.80, 0.18, 0.14, 1.0), (0.94, 0.74, 0.16, 1.0))[k % 2])
+    for k in range(4):   # (2026-12-20, fit: the row started at y 4.2 and its last box ran 12 cm into the lottery display; now starts at 4.06, clear of it)
+        make_box(f"Counter_Impulse_{k}", (cx + 0.15, 4.06 + k * 0.30, 1.06), (0.24, 0.24, 0.12), ((0.80, 0.18, 0.14, 1.0), (0.94, 0.74, 0.16, 1.0))[k % 2])
     # behind the counter: the cigarette rack and the lottery
     make_box("Cigarette_Rack", (SX0 + 0.10 + 0.18, 3.6, 1.65), (0.36, 3.0, 1.40), (0.24, 0.24, 0.26, 1.0))
     for r in range(4):
@@ -394,6 +394,10 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/nexcorp_fueling_station.glb"))
     print(f"\n[build_nexcorp_fueling_station] exporting to {out}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):
+        PK.pack_cooler_pairs([f"Cooler_{i}" for i in range(8)])
     export_glb(out)
 
 

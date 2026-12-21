@@ -329,7 +329,7 @@ def build_far_side_2026_11():
     make_cyl("Lot_Light_Pole", (16.4, FY - 8.0, 4.0), 0.10, 8.0, COL_POLE, segments=8)
     make_box("Lot_Light_Head", (16.0, FY - 8.0, 7.95), (0.9, 0.35, 0.18), COL_FRAME)
     make_box("Lot_Light_Lens", (16.0, FY - 8.0, 7.85), (0.75, 0.28, 0.03), COL_LAMP)
-    make_car("Lot_Car", 12.8, FY - 13.9, 4.4, (0.40, 0.36, 0.30, 1.0), along="Y")
+    make_car("Lot_Car", 12.8, FY - 13.9, 4.4, (0.40, 0.36, 0.30, 1.0), along="Y", background=True)
     # x 17..30: flats over a two-bay garage
     make_box("Garage_Flats", (23.5, FY - 3.0, 3.4), (13.0, 6.0, 6.8), (0.33, 0.28, 0.23, 1.0))
     for k, gx in enumerate((20.0, 24.0)):
@@ -347,7 +347,7 @@ def build_far_side_2026_11():
     _streetlamp("Lamp_FE", 15.0, -9.55, +1)
     # two cars at the far curb
     make_car("Far_Pickup", 5.2, -7.95, 5.2, (0.46, 0.18, 0.14, 1.0), pickup=True, along="X")
-    make_car("Far_Hatch", -9.5, -7.95, 4.0, (0.30, 0.34, 0.30, 1.0), hatch=True, along="X")
+    make_car("Far_Hatch", -9.5, -7.95, 4.0, (0.30, 0.34, 0.30, 1.0), hatch=True, along="X", background=True)
 
 
 if __name__ == "__main__":

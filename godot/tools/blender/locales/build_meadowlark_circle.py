@@ -350,6 +350,12 @@ def build_horizon():
                    [(90.0, 120.0, 6.0, 0.90), (170.0, 180.0, 8.0, 0.72),
                     (300.0, 280.0, 10.0, 0.55), (500.0, 420.0, 12.0, 0.42)],
                    cx=0.0, cy=0.0, profile="roofline")
+    # pack props draft 2 (2026-12-20): the next streets past the bulb, so the view
+    # down the circle ends on roofs and crowns before the far band (no-op without packs)
+    from _props.midground import make_midground
+    for r, xr in enumerate((BULB_X + 34.0, BULB_X + 52.0)):
+        make_midground(f"Mid_E{r}", (xr, -44.0 + r * 6.0), (xr, 44.0 + r * 6.0), face=-90.0,
+                       step=14.0, seed=r, trees_per=1, green=(0.24, 0.36, 0.20))
 
 
 def build_henderson_2026_09():
@@ -463,8 +469,8 @@ def build_home_cars_2026_11():
     gx_s = lambda tag: south[tag] - 3.1
     make_car("Home_Corolla", gx_n("Miller"), 10.60, 4.3, (0.60, 0.64, 0.68, 1.0), along="Y", z0=DRIVE_TOP)
     make_car("Home_Jim_Truck", gx_n("Lot1414"), 10.30, 5.6, (0.20, 0.24, 0.32, 1.0), pickup=True, along="Y", z0=DRIVE_TOP)
-    make_car("Home_1408_Car", gx_n("Lot1408"), 10.50, 4.5, (0.46, 0.16, 0.14, 1.0), along="Y", z0=DRIVE_TOP)
-    make_car("Home_1420_Car", gx_n("Lot1420"), 10.70, 4.1, (0.30, 0.42, 0.52, 1.0), hatch=True, along="Y", z0=DRIVE_TOP)
+    make_car("Home_1408_Car", gx_n("Lot1408"), 10.50, 4.5, (0.46, 0.16, 0.14, 1.0), along="Y", z0=DRIVE_TOP, background=True)
+    make_car("Home_1420_Car", gx_n("Lot1420"), 10.70, 4.1, (0.30, 0.42, 0.52, 1.0), hatch=True, along="Y", z0=DRIVE_TOP, background=True)
     make_car("Home_Ben_Truck", gx_s("Kowalski"), -10.30, 5.6, (0.22, 0.34, 0.24, 1.0), pickup=True, along="-Y", z0=DRIVE_TOP)
 
 

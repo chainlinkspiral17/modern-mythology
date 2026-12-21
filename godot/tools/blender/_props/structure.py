@@ -102,7 +102,7 @@ def make_wall(prefix, anchor, *, length, height=3.0, thickness=0.20,
                      (length, 0.012, 0.16), base_col)
 
 
-def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10):
+def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10, trim=None):
     """A window frame as a RING — head, sill and two jambs — from the
     (center, size) of the solid slab a builder used to lay (2026-10-07).
     Twenty windows' "frames" were one thin board the size of the
@@ -126,6 +126,61 @@ def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10):
             make_box(f"{prefix}_{nm}", (cx, cy + off, cz), (sx, bar, sz - 2 * bar), color)
         else:
             make_box(f"{prefix}_{nm}", (cx + off, cy, cz), (bar, sy, sz - 2 * bar), color)
+    if trim:
+        _frame_ring_trim(prefix, (cx, cy, cz), along, sz, thin_x, sx if thin_x else sy, bar, trim, color)
+        # ring + trim as ONE mesh: nine boards a window would be nine draw calls
+        # per light (the cabin sits at its perf cap)
+        from .geometry import join_prefix
+        join_prefix(prefix)
+
+
+def _frame_ring_trim(prefix, c, along, tall, thin_x, deep, bar, trim, color):
+    """(2026-12-20) The finish a ring window lacked: a STOOL (the inside sill
+    ledge) at the glass's foot, proud of the frame, with horns past the
+    casing; CASING boards flat on the wall round the ring, the legs standing
+    on the stool and running into the head; an APRON under the stool. The
+    Machine, of the cabin: "Window sills or bottom of frame don't look
+    complete." `trim` = {"room_dir": +1/-1 along the wall's thickness axis,
+    "face": the wall's room face on that axis (or "face_off", the same from
+    the ring's centre), "color": optional,
+    "stool_out": how far the stool runs past the ring, default 0.05}."""
+    cx, cy, cz = c
+    rd = 1 if trim.get("room_dir", 1) > 0 else -1
+    # "face_off": the face relative to the ring's centre — use it inside a
+    # builder's coordinate shift (the cabin's _shift moves the ring's centre,
+    # not a number in a dict: an absolute face put the bed window's casing 1 m
+    # into the room)
+    if "face_off" in trim:
+        face = (cx if thin_x else cy) + float(trim["face_off"])
+    else:
+        face = float(trim["face"])
+    col = trim.get("color", color)
+    cw, ct = 0.085, 0.022
+    ring_room = (cx if thin_x else cy) + rd * deep / 2.0     # the ring's room-side face
+    bot = cz - tall / 2.0
+    stool_top = bot + bar
+    half = along / 2.0
+
+    def at(a_off, t, z):        # a_off along the wall, t on the thickness axis
+        return (t, cy + a_off, z) if thin_x else (cx + a_off, t, z)
+
+    def sz(a, t, z):
+        return (t, a, z) if thin_x else (a, t, z)
+
+    # the stool: 3.2 cm board, from 2 cm inside the wall face to 5 cm past the ring
+    t0, t1 = face - rd * 0.02, ring_room + rd * float(trim.get("stool_out", 0.05))
+    make_box(f"{prefix}_Stool", at(0.0, (t0 + t1) / 2.0, stool_top - 0.016),
+             sz(along + 2.0 * cw + 0.08, abs(t1 - t0), 0.032), col)
+    # casing legs on the wall face, from the stool up into the head
+    leg_lo, leg_hi = stool_top, cz + tall / 2.0 + cw
+    for sgn in (-1, 1):
+        make_box(f"{prefix}_Casing_{'A' if sgn < 0 else 'B'}", at(sgn * (half + cw / 2.0), face + rd * ct / 2.0, (leg_lo + leg_hi) / 2.0),
+                 sz(cw, ct, leg_hi - leg_lo), col)
+    make_box(f"{prefix}_Casing_Head", at(0.0, face + rd * (ct + 0.006) / 2.0, cz + tall / 2.0 + (cw + 0.03) / 2.0 - 0.005),
+             sz(along + 2.0 * cw + 0.04, ct + 0.006, cw + 0.03), col)
+    # the apron under the stool, as wide as the casing
+    make_box(f"{prefix}_Apron", at(0.0, face + rd * ct / 2.0, stool_top - 0.032 - 0.045),
+             sz(along + 2.0 * cw, ct, 0.09), col)
 
 
 def make_wall_with_openings(prefix, anchor, *, length, openings, height=3.0, thickness=0.20,
@@ -238,7 +293,7 @@ def make_crown_molding(prefix, *, wall_x, wall_y, length, axis,
 
 def make_window(prefix, anchor, *, width=2.60, height=1.50,
                 cross_mullion=True, palette=None, axis='X', room_dir=-1,
-                see_through=False, trim=True):
+                see_through=False, trim=True, warm_pane=True):
     """Mullioned multi-pane glass window.
 
     axis='X' (default): the window lies in a NORTH or SOUTH wall and
@@ -304,13 +359,18 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
         # Glass behind a slight warm tint (sun-through-window canon)
         make_box(f"{prefix}_Glass", _at(0.0, 0.02, 0.0),
                  _sz(width, 0.005, height), glass)
-        make_box(f"{prefix}_Warm", _at(0.0, 0.01, 0.0),
-                 _sz(width * 0.96, 0.001, height * 0.96), warm)
+        if warm_pane:   # (2026-12-20) warm_pane=False: a north window gets no sun, and a
+            # second transparent sheet is a second unmerged draw per light
+            make_box(f"{prefix}_Warm", _at(0.0, 0.01, 0.0),
+                     _sz(width * 0.96, 0.001, height * 0.96), warm)
     # Frame — top + bottom + sides
+    # (2026-12-20) head and bottom rail run OVER the side stiles to their outer
+    # edge (w/2 + 0.09): at width + 0.10 they stopped 4 cm short and every
+    # window had a notch at each corner. The Machine: "Gaps at corner connections".
     make_box(f"{prefix}_FrameT", _at(0.0, 0.04, height / 2.0),
-             _sz(width + 0.10, 0.08, 0.10), frame)
+             _sz(width + 0.18, 0.08, 0.10), frame)
     make_box(f"{prefix}_FrameB", _at(0.0, 0.04, -height / 2.0),
-             _sz(width + 0.10, 0.08, 0.10), frame)
+             _sz(width + 0.18, 0.08, 0.10), frame)
     for sgn in (-1, +1):
         make_box(f"{prefix}_FrameSide_{sgn:+d}",
                  _at(sgn * (width / 2.0 + 0.04), 0.04, 0.0),
@@ -326,9 +386,13 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
         casing = palette.get("casing", (0.84, 0.82, 0.76, 1.0))
         cw, ct = 0.085, 0.022                          # casing board width, thickness
         edge = width / 2.0 + 0.09                      # the frame's outer edge
+        # (2026-12-20) the legs stand ON the stool and run up INTO the head:
+        # they hung 4 cm below the stool's top beside the apron (a stub at each
+        # bottom corner) — the Machine: "sills or bottom of frame don't look complete"
+        leg_lo, leg_hi = -height / 2.0 - 0.05, height / 2.0 + 0.05 + cw
         for sgn in (-1, +1):
-            make_box(f"{prefix}_Casing_{sgn:+d}", _at(sgn * (edge + cw / 2.0), ct / 2.0, 0.0 + 0.0),
-                     _sz(cw, ct, height + 0.10 + cw), casing)
+            make_box(f"{prefix}_Casing_{sgn:+d}", _at(sgn * (edge + cw / 2.0), ct / 2.0, (leg_lo + leg_hi) / 2.0),
+                     _sz(cw, ct, leg_hi - leg_lo), casing)
         make_box(f"{prefix}_Casing_Head", _at(0.0, ct / 2.0 + 0.003, height / 2.0 + 0.05 + cw / 2.0 + 0.01),
                  _sz(2.0 * (edge + cw) + 0.04, ct + 0.006, cw + 0.03), casing)
         stool_z = -height / 2.0 - 0.05 - 0.016
@@ -339,14 +403,18 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
 
 
 def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
-                  color=(0.62, 0.54, 0.42, 1.0), open_frac=0.30, drop=0.20, rod_col=(0.30, 0.26, 0.20, 1.0)):
+                  color=(0.62, 0.54, 0.42, 1.0), open_frac=0.30, drop=0.20, rod_col=(0.30, 0.26, 0.20, 1.0),
+                  reach=(0.20, 0.20)):
     """Curtains drawn back to both sides of a window (2026-10-20, the Deck:
     "too boxy"). Same anchor convention as make_window: the window's
     centre on the wall face, `room_dir` the room's side. A rod with
     finials over the casing, and two panels gathered into folds — a run of
     soft vertical bulges alternately proud and tucked — each panel covering
     `open_frac` of the opening's width, hanging `drop` below the sill;
-    tie-backs gather them at two-thirds of the way down."""
+    tie-backs gather them at two-thirds of the way down.
+    reach    how far each panel runs past the opening on the (-, +) side;
+             a window by a corner passes less on that side, and the rod
+             then stops short of the side wall too (2026-12-20)."""
     from .geometry import make_cyl, make_soft_box
     cx, cy, cz = anchor
     along_y = str(axis).upper() == 'Y'
@@ -360,12 +428,23 @@ def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
         return (thick, span, tall) if along_y else (span, thick, tall)
 
     rod_z = height / 2.0 + 0.20
-    rod_len = width + 0.70
-    make_cyl(f"{prefix}_Rod", at(0.0, 0.10, rod_z), 0.014, rod_len, rod_col, axis=('Y' if along_y else 'X'), segments=8)
+    # the rod runs 15 cm past each panel; on a side with short reach it stops 6 cm short of the panel's edge
+    ext = [(r + 0.15) if r >= 0.20 else (r - 0.06) for r in reach]
+    rod_len = width + ext[0] + ext[1]
+    rod_c = (ext[1] - ext[0]) / 2.0
+    # (2026-12-20, Andy: "curtains at bottom go through window frame") the
+    # panels hung 7.5 to 15.5 cm off the wall and ran 20 cm past the sill,
+    # straight through the stool, which stands 15 cm into the room. The rod
+    # stands out on longer brackets now and every fold hangs clear of the
+    # stool's front edge (STOOL_D + 1.5 cm).
+    STOOL_D = 0.15
+    rod_in = STOOL_D + 0.07
+    make_cyl(f"{prefix}_Rod", at(rod_c, rod_in, rod_z), 0.014, rod_len, rod_col, axis=('Y' if along_y else 'X'), segments=8)
     for sgn in (-1, +1):
-        make_cyl(f"{prefix}_Finial_{sgn:+d}", at(sgn * (rod_len / 2.0 + 0.02), 0.10, rod_z), 0.03, 0.05, rod_col,
+        end = rod_c + sgn * rod_len / 2.0
+        make_cyl(f"{prefix}_Finial_{sgn:+d}", at(end + sgn * 0.02, rod_in, rod_z), 0.03, 0.05, rod_col,
                  axis=('Y' if along_y else 'X'), segments=8)
-        make_box(f"{prefix}_Bracket_{sgn:+d}", at(sgn * (rod_len / 2.0 - 0.08), 0.05, rod_z), sz(0.02, 0.10, 0.03), rod_col)
+        make_box(f"{prefix}_Bracket_{sgn:+d}", at(end - sgn * 0.08, rod_in / 2.0, rod_z), sz(0.02, rod_in, 0.03), rod_col)
     panel_w = max(0.28, width * open_frac)
     top, bot = rod_z - 0.02, -height / 2.0 - drop
     tall = top - bot
@@ -373,13 +452,14 @@ def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
     fw = panel_w / n
     shade = (color[0] * 0.80, color[1] * 0.80, color[2] * 0.80, 1.0)
     for sgn in (-1, +1):
-        inner = width / 2.0 + 0.20 - panel_w        # the panel's inner edge, from the centre
+        r = reach[0] if sgn < 0 else reach[1]
+        inner = width / 2.0 + r - panel_w           # the panel's inner edge, from the centre
         for k in range(n):
             off = sgn * (inner + fw * (k + 0.5))
-            proud = 0.13 if k % 2 == 0 else 0.10
+            proud = STOOL_D + (0.07 if k % 2 == 0 else 0.04)   # fold back face 1.5 cm clear of the stool
             make_soft_box(f"{prefix}_Panel_{sgn:+d}_Fold_{k}", at(off, proud, (top + bot) / 2.0),
                           sz(fw * 1.15, 0.05, tall), color if k % 2 == 0 else shade, round=0.5)
-        make_cyl(f"{prefix}_TieBack_{sgn:+d}", at(sgn * (inner + panel_w / 2.0), 0.155, bot + tall * 0.34), 0.012,
+        make_cyl(f"{prefix}_TieBack_{sgn:+d}", at(sgn * (inner + panel_w / 2.0), STOOL_D + 0.105, bot + tall * 0.34), 0.012,
                  panel_w * 0.9, (color[0] * 0.6, color[1] * 0.6, color[2] * 0.6, 1.0), axis=('Y' if along_y else 'X'), segments=6)
 
 

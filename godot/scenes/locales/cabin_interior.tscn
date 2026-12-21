@@ -573,8 +573,9 @@ metadata/fov = 50.0
 ; [shot:insert window] — the kitchen window over the basin (north)
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
 ; (draft 11: it stood on the mezzanine's east beam — under it now, from the table's side)
-position = Vector3(-0.300, 1.700, -6.600)
-rotation = Vector3(-0.0749, 1.0400, 0.0)
+; (2026-12-20, pass 815: the kitchen window has glass again; from 1.45 m, square on it and a touch down — at 1.70 the loft deck's edge was half the frame)
+position = Vector3(-0.300, 1.450, -6.600)
+rotation = Vector3(-0.0570, 1.0560, 0.0)
 
 [node name="HUD" type="CanvasLayer" parent="." groups=["ui"]]
 layer = 100

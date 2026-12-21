@@ -17,6 +17,10 @@ Every picture here is CC0 / public domain unless a line says otherwise.
 - `corrugated` #2: CorrugatedSteel005 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=CorrugatedSteel005
 - `corrugated`: CorrugatedSteel009 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=CorrugatedSteel009
 - `fabric` #2: Fabric061 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric061
+- `fabric` #3: Fabric085 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric085
+- `fabric` #4: Fabric066 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric066
+- `fabric` #5: Fabric045 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric045
+- `fabric` #6: Fabric026 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric026
 - `fabric`: Fabric030 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=Fabric030
 - `foliage` #2: ScatteredLeaves009 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=ScatteredLeaves009
 - `foliage`: ScatteredLeaves008 · ambientCG · CC0 1.0 · https://ambientcg.com/view?id=ScatteredLeaves008

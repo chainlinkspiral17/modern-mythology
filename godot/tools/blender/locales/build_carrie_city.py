@@ -36,6 +36,7 @@ _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.geometry import (clear_scene, make_box, make_cyl, make_chamfer_box, make_rot_box, make_blob, make_lathe, make_gable,
                              join_stock, export_glb)
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.structure import make_floor, make_wall, make_wall_with_openings
 from _props.furniture import make_bed, make_chair, make_table, make_lamp, make_sofa
 from _props.decor import make_floor_plant
@@ -86,7 +87,9 @@ def build_flat():
     make_bed("Charlie_Bed", 1.6, 7.92 - 1.0, head="+Y", w=1.4, d=2.0, made=False, blanket_col=(0.40, 0.42, 0.36, 1.0))
     make_box("Nightstand", (0.08 + 0.26, 7.3, 0.30), (0.44, 0.40, 0.60), (0.44, 0.34, 0.24, 1.0))
     make_lamp("Reading_Lamp", 0.34, 7.3, base_z=0.60, h=0.50)
-    make_box("Book_On_Nightstand", (0.40, 7.15, 0.62), (0.16, 0.22, 0.04), (0.50, 0.20, 0.18, 1.0))
+    # (2026-12-20, fit: a paperback now, 0.16 x 0.22 -> 0.12 x 0.18, at (0.40, 7.15) -> (0.50, 7.20): the
+    # book hung 6 cm off the nightstand's front edge, and the lamp's base fills the back west of x 0.43)
+    make_box("Book_On_Nightstand", (0.50, 7.20, 0.62), (0.12, 0.18, 0.04), (0.50, 0.20, 0.18, 1.0))
     make_box("Dresser", (3.92 - 0.06 - 0.25, 2.0, 0.48), (0.50, 1.10, 0.96), (0.44, 0.34, 0.24, 1.0))
     make_box("Dresser_Clothes_Pile", (3.92 - 0.06 - 0.25, 1.8, 1.00), (0.40, 0.40, 0.08), (0.26, 0.30, 0.40, 1.0))
     # (2026-10-30, the "getting dressed and ready for the day" insert framed a
@@ -196,8 +199,8 @@ def build_flat():
         make_box(f"Living_Sketch_{k}_Line", (BW + 0.0045, sy - w * 0.1, sz + h * 0.05), (0.001, w * 0.55, 0.012), (0.24, 0.20, 0.18, 1.0))
         make_cyl(f"Living_Sketch_{k}_Pin", (BW + 0.007, sy, sz + h / 2.0 - 0.03), 0.008, 0.006, (0.80, 0.20, 0.18, 1.0), axis='X', segments=6)
     make_box("Living_Coat_Hook", (BW + 0.03, 4.85, 1.78), (0.06, 0.03, 0.03), (0.30, 0.26, 0.22, 1.0))
-    make_box("Living_Coat", (BW + 0.10, 4.85, 1.30), (0.14, 0.46, 0.92), (0.30, 0.28, 0.26, 1.0))
-    make_box("Living_Coat_Collar", (BW + 0.10, 4.85, 1.79), (0.12, 0.20, 0.06), (0.24, 0.22, 0.20, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Living_Coat", (BW + 0.06, 4.85, 1.78), (1.0, 0.0), (0.30, 0.28, 0.26, 1.0), length=0.92, width=0.46, seed=9)
     make_lamp("Living_Floor_Lamp", 9.5, 7.5, base_z=0.0, h=1.50)
     make_box("Living_Shelf", (5.0, 7.92 - 0.20, 0.90), (1.6, 0.30, 1.80), (0.44, 0.34, 0.24, 1.0))
     for k in range(10):
@@ -484,7 +487,9 @@ def build_sister_house():
     # (pass 167: both sat inside the wall's thickness — on its room face now)
     make_box("Sister_Frame", (85.6, hy1 - T / 2.0 - 0.026, z0 + 1.60), (0.44, 0.02, 0.34), (0.24, 0.20, 0.16, 1.0))
     make_box("Sister_Frame_Photo", (85.6, hy1 - T / 2.0 - 0.038, z0 + 1.60), (0.36, 0.004, 0.26), (0.72, 0.66, 0.56, 1.0))
-    make_box("Sister_Laundry_Fold", (84.9, 7.8, z0 + 0.52), (0.30, 0.26, 0.14), (0.86, 0.84, 0.80, 1.0))
+    # (2026-12-21, fit: it straddled the +1 arm, 13 cm into it; now on the seat
+    # cushion at that arm end, clear of the arm and the back cushion, (84.9, 7.8)->(84.62, 7.74))
+    make_box("Sister_Laundry_Fold", (84.62, 7.74, z0 + 0.52), (0.30, 0.26, 0.14), (0.86, 0.84, 0.80, 1.0))
     make_box("Sister_Remote", (83.6, 5.6, z0 + 0.012), (0.05, 0.16, 0.02), (0.14, 0.14, 0.16, 1.0))
     make_box("Sister_TV_Stand", (82.5, 4.4, z0 + 0.30), (0.50, 0.90, 0.60), (0.40, 0.32, 0.24, 1.0))
     make_chamfer_box("Sister_TV", (82.5, 4.4, z0 + 0.82), (0.42, 0.50, 0.44), (0.16, 0.16, 0.16, 1.0), chamfer=0.03)
@@ -561,7 +566,8 @@ def build_sister_2026_10():
     make_cyl("Box_Fan_Grille", (82.53, 3.0, z0 + 0.26), 0.22, 0.01, (0.40, 0.40, 0.42, 1.0), axis='X', segments=14)
     # clothes on the floor and on the couch, the lone sock
     for k, (x, y, r, col) in enumerate(((83.2, 6.6, 0.22, (0.30, 0.34, 0.50, 1.0)), (85.6, 7.3, 0.18, (0.80, 0.76, 0.70, 1.0)),
-                                        (83.6, 7.75, 0.20, (0.60, 0.20, 0.20, 1.0)), (87.2, 7.9, 0.24, (0.40, 0.46, 0.36, 1.0)))):
+                                        (83.6, 7.69, 0.20, (0.60, 0.20, 0.20, 1.0)), (87.2, 7.9, 0.24, (0.40, 0.46, 0.36, 1.0)))):
+        # (2026-12-21, fit: the heap on the couch, k 2, came forward y 7.75->7.69, off the back cushion it sat 7 cm into)
         z = z0 + 0.47 if k == 2 else z0
         make_blob(f"Sister_Clothes_{k}", (x, y, z + r * 0.27), r, col, noise=0.35, seed=20 + k, squash=0.3)
     make_rot_box("Sister_Lone_Sock", (86.2, 4.6, z0 + 0.012), (0.08, 0.24, 0.02), (0.92, 0.92, 0.90, 1.0), yaw=0.7)

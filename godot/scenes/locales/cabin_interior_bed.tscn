@@ -325,7 +325,8 @@ metadata/fov = 52.0
 ; kitchen's (copied with the scene) and framed the dining table.
 [node name="shot_insert_window" type="Marker3D" parent="." groups=["vn_shot"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.600, 1.550, -1.750)
-rotation = Vector3(0.1543, -1.8063, 0.0)
+; (pass 816: square on the glass — it looked 9° up, over the new stool and its dish)
+rotation = Vector3(0.0076, -1.8049, 0.0)
 metadata/fov = 42.0
 
 [node name="HUD" type="CanvasLayer" parent="." groups=["ui"]]

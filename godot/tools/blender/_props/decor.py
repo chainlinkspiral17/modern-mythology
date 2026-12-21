@@ -299,3 +299,84 @@ def make_floor_plant(prefix, anchor, *, palette=None, kind=None):
                                             (px + math.cos(ang) * r * 0.5, py + math.sin(ang) * r * 0.5, lz - 0.05),
                                             (lx, ly, lz)], 0.008, (0.30, 0.48, 0.28, 1.0), segments=5)
             make_rot_box(f"{prefix}_Leaf_{b}", (lx, ly, lz), (0.24, 0.20, 0.012), leaf, yaw=ang, pitch=0.0, roll=0.0)
+
+
+def make_hanging_coat(prefix, peg, normal, base_color, *, length=0.86, width=0.46,
+                      depth=0.14, sleeves=True, hood=False, seed=0):
+    """A coat hanging off one peg (2026-12-20). The Machine, the cabin: "shadow
+    like rectangles that suggest a window through a wall" — the coats were
+    chamfer slabs 0.44 x 0.86 x 0.09 flat on the wall, which at a VN's distance
+    read as dark panes. A coat on a peg is not a slab: it is pinched at the
+    peg, the shoulders fall away from it, the body hangs out from the wall at
+    the top and swings back toward it at the hem, the sleeves hang down its
+    sides, and its outline is never square. The parts are joined into ONE mesh,
+    <prefix>_Garment (a coat must cost one draw call, as the slab did — the
+    perf gate counted +284 for three unjoined coats in the cabin).
+
+    `peg` is the peg tip (x, y, z); `normal` the wall's room-ward direction in
+    XY ((0, 1) for a north wall's south face). Parts: <prefix>_Body (the loft),
+    <prefix>_Sleeve_L/R, <prefix>_Collar (or _Hood), <prefix>_Placket, joined
+    as <prefix>_Garment — the surface kit reads "garment" as fabric."""
+    from .geometry import make_mesh, make_tube, join_prefix
+    prefix = f"{prefix}_Garment"
+    nx, ny = normal
+    nl = math.hypot(nx, ny) or 1.0
+    nx, ny = nx / nl, ny / nl
+    ax, ay = -ny, nx                     # across the wall
+    px, py, pz = peg
+    # wall plane: the peg stands ~6 cm proud of it
+    wx, wy = px - nx * 0.06, py - ny * 0.06
+    rnd = (seed * 2654435761) % 1000 / 1000.0
+    # sections from the peg down: (drop, half-width, depth, out from the wall)
+    secs = [(0.00, 0.05, 0.05, 0.075),
+            (0.06, 0.15, depth * 0.85, 0.085),
+            (0.12, width * 0.46, depth, 0.080),
+            (0.30, width * 0.47, depth * 0.95, 0.070),
+            (length * 0.62, width * 0.48, depth * 0.80, 0.055),
+            (length, width * (0.52 + 0.04 * rnd), depth * 0.55, 0.040)]
+    ring_n = 12
+    verts, rings = [], []
+    for drop, hw, dp, out in secs:
+        ring = []
+        cxw = wx + nx * out
+        cyw = wy + ny * out
+        for s in range(ring_n):
+            th = 2.0 * math.pi * s / ring_n
+            c, sn = math.cos(th), math.sin(th)
+            # a rounded rectangle (superellipse, n=4): cloth over a body
+            ua = math.copysign(abs(c) ** 0.5, c) * hw
+            un = math.copysign(abs(sn) ** 0.5, sn) * dp * 0.5
+            ring.append(len(verts))
+            verts.append((cxw + ax * ua + nx * un, cyw + ay * ua + ny * un, pz - 0.02 - drop))
+        rings.append(ring)
+    faces = []
+    for a, b in zip(rings, rings[1:]):
+        for s in range(ring_n):
+            t = (s + 1) % ring_n
+            faces.append([a[s], a[t], b[t], b[s]])
+    faces.append(list(rings[0]))
+    faces.append(list(reversed(rings[-1])))
+    mid = (wx + nx * 0.07, wy + ny * 0.07, pz - 0.02 - length * 0.5)
+    make_mesh(f"{prefix}_Body", verts, faces, base_color, center=mid)
+    dark = (base_color[0] * 0.78, base_color[1] * 0.78, base_color[2] * 0.78, 1.0)
+    if sleeves:
+        for side, nm in ((-1, "L"), (1, "R")):
+            sh = width * 0.44
+            path = [(wx + nx * 0.09 + ax * side * sh, wy + ny * 0.09 + ay * side * sh, pz - 0.15),
+                    (wx + nx * 0.11 + ax * side * (sh + 0.03), wy + ny * 0.11 + ay * side * (sh + 0.03), pz - 0.40),
+                    (wx + nx * 0.10 + ax * side * (sh + 0.01), wy + ny * 0.10 + ay * side * (sh + 0.01), pz - 0.68)]
+            make_tube(f"{prefix}_Sleeve_{nm}", path, 0.055, dark, segments=8)
+    # the collar where the peg pinches it, or a hood fallen behind
+    if hood:
+        path = [(wx + nx * 0.10 + ax * -0.10, wy + ny * 0.10 + ay * -0.10, pz - 0.10),
+                (wx + nx * 0.13, wy + ny * 0.13, pz - 0.20),
+                (wx + nx * 0.10 + ax * 0.10, wy + ny * 0.10 + ay * 0.10, pz - 0.10)]
+        make_tube(f"{prefix}_Hood", path, 0.06, dark, segments=8)
+    else:
+        make_rot_box(f"{prefix}_Collar", (wx + nx * 0.11, wy + ny * 0.11, pz - 0.08),
+                     (0.24, 0.05, 0.07), dark, yaw=math.atan2(ay, ax))
+    # the placket: the closed front's seam, a dark line down the middle
+    make_rot_box(f"{prefix}_Placket", (wx + nx * (0.075 + depth * 0.48), wy + ny * (0.075 + depth * 0.48),
+                                       pz - 0.02 - (0.12 + length) / 2.0),
+                 (0.025, 0.012, length - 0.16), dark, yaw=math.atan2(ay, ax))
+    join_prefix(prefix)

@@ -32,6 +32,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, export_glb
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.structure import make_wall_with_openings, make_window, make_curtains
 
 CEDAR = (0.58, 0.42, 0.28, 1.0)          # polished cedar
@@ -211,11 +212,30 @@ def build_quarters():
     _room("Quarters", z0, W, D, C, openings={"N": QUARTERS_WIN_N})
     _windows("Quarters_Win_N", z0, "N", D - 0.10, QUARTERS_WIN_N, curtains=(0.56, 0.50, 0.40, 1.0))
     # Bunks along the W wall — three doubles
+    # (2026-12-21, draft 8) each bunk was one solid 1.1 x 2.0 x 1.7 m cedar block
+    # with both mattresses, both blankets and the folded clothes buried inside
+    # it: now four corner posts, a plank deck under each mattress, head and
+    # foot boards, a guard rail along the upper bunk's room side (the ladder
+    # is build_draft2_density_2026_08's), so the beds read as beds and what lies on them shows
+    bx, bw, bl, bh = -5.1, 1.1, 2.0, 1.70
     for bi, by in enumerate((1.6, 3.8, 6.0)):
-        make_box(f"Bunk_{bi}_Frame", (-5.1, by, z0 + 0.85), (1.1, 2.0, 1.70), CEDAR_DK)
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                make_box(f"Bunk_{bi}_Post_{sx:+d}{sy:+d}", (bx + sx * (bw / 2.0 - 0.035), by + sy * (bl / 2.0 - 0.035), z0 + bh / 2.0),
+                         (0.07, 0.07, bh), CEDAR_DK)
         for lvl, lz in enumerate((0.42, 1.30)):
-            make_box(f"Bunk_{bi}_Mattress_{lvl}", (-5.1, by, z0 + lz), (1.0, 1.9, 0.14), (0.86, 0.82, 0.74, 1.0))
-            make_box(f"Bunk_{bi}_Blanket_{lvl}", (-5.1, by - 0.35, z0 + lz + 0.09), (0.96, 1.0, 0.06), (0.42, 0.46, 0.55, 1.0))
+            deck_z = lz - 0.07 - 0.02                  # under the mattress (its bottom at lz - 0.07)
+            make_box(f"Bunk_{bi}_Deck_{lvl}", (bx, by, z0 + deck_z), (bw - 0.14, bl - 0.14, 0.04), CEDAR_DK)
+            for sx in (-1, 1):                         # the side rails the deck sits on
+                make_box(f"Bunk_{bi}_SideRail_{lvl}_{sx:+d}", (bx + sx * (bw / 2.0 - 0.035), by, z0 + deck_z - 0.02),
+                         (0.05, bl - 0.14, 0.12), CEDAR_DK)
+            for sy, nm in ((-1, "Head"), (1, "Foot")):  # end boards, 30 cm over each mattress
+                make_box(f"Bunk_{bi}_{nm}Board_{lvl}", (bx, by + sy * (bl / 2.0 - 0.035), z0 + lz + 0.10),
+                         (bw - 0.14, 0.03, 0.34), CEDAR_DK)
+            make_box(f"Bunk_{bi}_Mattress_{lvl}", (bx, by, z0 + lz), (bw - 0.14 - 0.02, bl - 0.14 - 0.02, 0.14), (0.86, 0.82, 0.74, 1.0))
+            make_box(f"Bunk_{bi}_Blanket_{lvl}", (bx, by - 0.35, z0 + lz + 0.09), (bw - 0.18, 1.0, 0.04), (0.42, 0.46, 0.55, 1.0))
+        rx = bx + bw / 2.0 - 0.035                     # the room side
+        make_box(f"Bunk_{bi}_GuardRail", (rx, by - 0.20, z0 + 1.30 + 0.24), (0.05, bl - 0.70, 0.06), CEDAR_DK)
     # Kitchen at the EAST end: cedar cabinets + wood-stove
     make_box("Q_Counter", (5.1, 4.0, z0 + 0.46), (0.9, 3.2, 0.92), CEDAR_DK)
     make_box("Q_Counter_Top", (5.1, 4.0, z0 + 0.94), (0.95, 3.3, 0.05), CEDAR)
@@ -405,7 +425,7 @@ def build_draft2_density_2026_08():
         make_box(f"Bunk_{bi}_Footlocker", (-4.10, by - 0.55, z0 + 0.20), (0.85, 0.42, 0.40), CEDAR_DK)
     # Folded clothes on one mattress, a guitar leaning at the last bunk.
     # on the upper bunk's blanket (2026-09-22: was 35 cm over it)
-    make_box("Q_Folded_Clothes", (-5.1, 1.35, z0 + 1.475), (0.30, 0.40, 0.10), (0.52, 0.46, 0.42, 1.0))
+    make_box("Q_Folded_Clothes", (-5.1, 1.35, z0 + 1.465), (0.30, 0.40, 0.10), (0.52, 0.46, 0.42, 1.0))   # (2026-12-21) on the thinner blanket
     make_box("Q_Guitar_Body", (-4.35, 6.85, z0 + 0.30), (0.32, 0.10, 0.40), (0.55, 0.38, 0.22, 1.0))
     make_box("Q_Guitar_Neck", (-4.35, 6.88, z0 + 0.75), (0.06, 0.05, 0.55), CEDAR_DK)
     # Kitchen life: kettle on the stove, dish rack, mug pegs, pot rail.
@@ -436,7 +456,8 @@ def build_draft2_density_2026_08():
     make_box("Landing_BootMat", (0.0, 0.7, z0 + 0.055), (1.2, 0.7, 0.02), (0.30, 0.26, 0.22, 1.0))
     for hi, hx in enumerate((-1.7, -1.45, -1.2)):
         make_cyl(f"Landing_Hook_{hi}", (hx, 2.92, z0 + 1.70), 0.015, 0.06, BRASS, axis='Y', segments=6)
-    make_box("Landing_Hung_Coat", (-1.45, 2.86, z0 + 1.25), (0.30, 0.12, 0.85), (0.34, 0.30, 0.28, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Landing_Hung_Coat", (-1.45, 2.89, z0 + 1.70), (0.0, -1.0), (0.34, 0.30, 0.28, 1.0), length=0.85, width=0.40, seed=8)
     make_box("Landing_Bench", (1.5, 1.0, z0 + 0.40), (1.2, 0.42, 0.08), CEDAR)
     make_box("Landing_Bench_Base", (1.5, 1.0, z0 + 0.20), (1.1, 0.36, 0.32), CEDAR_DK)
     # THE WALK: a darker cedar path from the door to the smart glass

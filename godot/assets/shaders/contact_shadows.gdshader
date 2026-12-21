@@ -13,12 +13,12 @@ shader_type spatial;
 render_mode unshaded, blend_mix, cull_disabled, depth_draw_never, depth_test_disabled, shadows_disabled, fog_disabled;
 
 uniform sampler2D depth_tex : hint_depth_texture, filter_nearest;
-uniform float radius = 1.0;           // metres around the point that can occlude it
-uniform float strength = 0.6;         // how dark a fully enclosed crease goes (0..1)
+uniform float radius = 0.6;           // metres around the point that can occlude it
+uniform float strength = 0.4;         // how dark a fully enclosed crease goes (0..1)
 uniform float bias = 0.03;            // metres: a plane does not shadow itself
 uniform float max_distance = 40.0;    // metres: beyond, fade out (far scenery stays clean)
 uniform float power = 1.0;            // shapes the falloff from crease to open wall
-uniform float gain = 3.0;             // occlusion sum -> 0..1
+uniform float gain = 4.0;             // occlusion sum -> 0..1
 uniform bool debug_view = false;      // MM_CONTACT_AO_DEBUG=1: the occlusion alone, white = open
 
 const int SAMPLES = 12;
@@ -47,11 +47,16 @@ void fragment() {
 		float r_uv = radius * PROJECTION_MATRIX[1][1] * 0.5 / max(dist, 0.05);
 		r_uv = min(r_uv, 0.18);
 		float occ = 0.0;
-		// a 4x4 interleaved spin (not white noise): the painter's wash smooths it
-		ivec2 q = ivec2(FRAGCOORD.xy) % 4;
-		float rot = (float(q.x * 4 + q.y) + 0.5) / 16.0 * 6.2831853;
+		// (pass 814) per-pixel jitter of BOTH the spin and the sample radii
+		// (interleaved gradient noise): a fixed 4x4 spin stepped the shading in
+		// bands as samples crossed off the ceiling one by one — the user's "line
+		// running across the center of the screen". Noise the painter smooths
+		// replaces the bands.
+		float ign = fract(52.9829189 * fract(dot(FRAGCOORD.xy, vec2(0.06711056, 0.00583715))));
+		float ign2 = fract(ign * 1.61803399 + 0.5);
+		float rot = ign * 6.2831853;
 		for (int i = 0; i < SAMPLES; i++) {
-			float t = (float(i) + 0.5) / float(SAMPLES);
+			float t = (float(i) + ign2) / float(SAMPLES);
 			float a = rot + float(i) * 2.39996323;          // golden-angle spiral
 			vec2 o = vec2(cos(a), sin(a)) * r_uv * t;
 			o.x *= VIEWPORT_SIZE.y / VIEWPORT_SIZE.x;       // round on screen
@@ -59,8 +64,9 @@ void fragment() {
 			vec3 v = s - p;
 			float len = length(v);
 			float facing = max(dot(n, v / max(len, 1e-4)) - 0.1, 0.0);
-			float range = 1.0 - smoothstep(radius * 0.6, radius * 1.4, len);
-			occ += (len > bias ? facing * range : 0.0);
+			// a smooth falloff to the radius (no in/out step)
+			float range = clamp(1.0 - len / radius, 0.0, 1.0);
+			occ += (len > bias ? facing * range * range : 0.0);
 		}
 		ao = pow(clamp(occ / float(SAMPLES) * gain, 0.0, 1.0), power);
 		ao *= 1.0 - smoothstep(max_distance * 0.6, max_distance, dist);

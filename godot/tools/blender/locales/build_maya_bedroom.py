@@ -241,7 +241,8 @@ def build_dressing():
     make_lathe("Hamper", (-ROOM_W/2.0+0.39, 0.6, 0.0), [(0.21, 0.0), (0.23, 0.02), (0.27, 0.62), (0.28, 0.66), (0.26, 0.68), (0.0, 0.66)], (0.74, 0.62, 0.44, 1.0), segments=12)
     make_lathe("Hamper_Lid", (-ROOM_W/2.0+0.5, 0.6, 0.68), [(0.29, 0.0), (0.29, 0.02), (0.20, 0.045), (0.0, 0.05)], (0.68, 0.56, 0.40, 1.0), segments=12)
     # Floor plant, SE corner
-    make_floor_plant("Plant", (ROOM_W/2.0-0.5, 0.7, 0.0), palette={"leaf": (0.40, 0.60, 0.42, 1.0), "pot": (0.42, 0.72, 0.70, 1.0)})
+    # (2026-12-20, fit: was x ROOM_W/2-0.5, the pot stood 24 cm inside the record-player crate; now west of the crate, fronds clear of it)
+    make_floor_plant("Plant", (ROOM_W/2.0-1.0, 0.7, 0.0), palette={"leaf": (0.40, 0.60, 0.42, 1.0), "pot": (0.42, 0.72, 0.70, 1.0)})
     # Warm string / fairy lights along the north wall
     for i in range(8):
         make_cyl(f"Fairy_{i}", (-1.4+i*0.4, ROOM_D-0.08, 2.44), 0.028, 0.028, (1.0, 0.84, 0.6, 1.0), segments=6)

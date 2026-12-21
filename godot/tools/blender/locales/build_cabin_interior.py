@@ -77,6 +77,8 @@ if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_chair, make_table, make_bed
 from _props.charred_wood import make_hexagon, make_charred_pieces
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-20)
+from _props.geometry import join_named   # (2026-12-20)
 from _props.geometry import (make_taper_cyl, clear_scene, make_box, make_cyl, make_lathe,
                              make_chamfer_box, make_tube, make_rot_box, make_prism, make_heightfield, make_blob, export_glb)
 from _props.structure import make_floor, make_wall, make_ceiling, make_window
@@ -344,7 +346,10 @@ def build_kitchen():
     # this window exists, and the glass + warm pane render opaque — the
     # crow insert was filming a grey pane
     make_window("Kitchen_Window", (-1.6, ROOM_D - 0.10, 1.605), width=1.60, height=1.20,   # 2026-11-10: 1.20 tall, to the loft deck (was 0.95)
-                see_through=True)
+                warm_pane=False)   # the north wall: no sun through it
+    # 2026-12-20: glass again (was see_through). LocaleGlass makes the pane
+    # glass since 2026-10-02, and with no glass part LocaleRain had no pane to
+    # rain on — the Machine: "windows still aren't using the rain effect in spots".
     # …and the black rotary phone on a small table beside it
     make_box("Phone_Table", (-2.60, 5.35, 0.30), (0.45, 0.45, 0.60), COL_WOOD)
     # (pass 457) the telephone itself (make_rotary_phone): "the cabin's
@@ -435,7 +440,9 @@ def build_loft():
                cedar_dk, segments=10)
     # Eddvard's mattress at the north end, the head under the eave
     make_chamfer_box("Loft_Mattress", (-3.25, 7.00, LOFT_Z + 0.10 + 0.09), (1.30, 1.90, 0.18), (0.88, 0.84, 0.76, 1.0), chamfer=0.04)
-    make_chamfer_box("Loft_Blanket", (-3.25, 6.65, LOFT_Z + 0.10 + 0.21), (1.26, 1.10, 0.06), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: its foot ran 6 cm into the loft shelf at the mattress's
+    # foot corner; 1.10->1.02 long, the head end kept at y 7.20)
+    make_chamfer_box("Loft_Blanket", (-3.25, 6.69, LOFT_Z + 0.10 + 0.21), (1.26, 1.02, 0.06), COL_WOOL, chamfer=0.02)
     make_chamfer_box("Loft_Pillow", (-3.25, 7.70, LOFT_Z + 0.10 + 0.22), (0.60, 0.34, 0.08), (0.94, 0.90, 0.84, 1.0), chamfer=0.03)
     # Marina's things at the loft's foot: a folded sweater and the
     # flashlight she came down the ladder with
@@ -534,11 +541,15 @@ def build_stove_corner():
                      COL_WOOD if (r + c) % 2 else COL_WOOD_DK, segments=6, axis='X')
     # The firewood basket: a splayed weave, a rolled rim, the cedar
     # kindling standing in it (draft 5: a lathe, not two tins)
-    make_lathe("Wood_Basket", (1.68, 5.70, 0.0),
+    # (2026-12-20, fit: (1.68, 5.70)→(1.62, 5.59) — it ran 0.11 into the N
+    # wall's sill under the stove window and 0.05 into the stove's belly;
+    # now off the wall face and just west of the stove door)
+    bkx, bky = 1.62, 5.59
+    make_lathe("Wood_Basket", (bkx, bky, 0.0),
                [(0.20, 0.0), (0.22, 0.02), (0.29, 0.36), (0.31, 0.40), (0.29, 0.42), (0.27, 0.40), (0.0, 0.40)],
                (0.56, 0.42, 0.26, 1.0), segments=12)
     for ki, (kdx, kdy) in enumerate(((-0.08, 0.02), (0.05, -0.07), (0.02, 0.09), (0.10, 0.04))):
-        make_rot_box(f"Wood_Basket_Kindling_{ki}", (1.68 + kdx, 5.70 + kdy, 0.42),
+        make_rot_box(f"Wood_Basket_Kindling_{ki}", (bkx + kdx, bky + kdy, 0.42),
                      (0.035, 0.035, 0.46), COL_WOOD_DK if ki % 2 else COL_WOOD,
                      yaw=0.4 * ki, pitch=0.12 + 0.05 * ki)
     # The side table by the wood stove ("She put the stick down on
@@ -569,7 +580,10 @@ def build_stove_corner():
             make_chamfer_box(f"Armchair_{tag}_Arm_{ay:.2f}", (cx, ay, 0.50), (0.62, 0.12, 0.30), upholstery_dk, chamfer=0.03)
             make_cyl(f"Armchair_{tag}_ArmRoll_{ay:.2f}", (cx - 0.05, ay, 0.66), 0.062, 0.52, upholstery_dk, axis='X', segments=10)
     # The wool blanket draped over armchair A
-    make_chamfer_box("Armchair_Blanket", (1.35, 4.05, 0.62), (0.60, 0.10, 0.30), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: a 0.30 m slab standing inside the y 4.04 arm (10 cm);
+    # now folded ON that arm's roll (top z 0.719): (1.35, 4.05, 0.62) 0.60x0.10x0.30
+    # -> (1.30, 4.04, 0.735) 0.52x0.16x0.05)
+    make_chamfer_box("Armchair_Blanket", (1.30, 4.04, 0.735), (0.52, 0.16, 0.05), COL_WOOL, chamfer=0.02)
     # Cedar chest (the wool blankets live in it): chamfered box, a
     # lid with a lip, two iron straps over the top, the hasp at the front
     make_chamfer_box("Cedar_Chest", (2.55, 3.55, 0.26), (0.60, 1.05, 0.52), (0.56, 0.40, 0.24, 1.0), chamfer=0.012)
@@ -789,11 +803,12 @@ def build_east_room():
         # on the wall's room face, glass in front of the frame (2026-09-24: frame and glass
         # were offset from the wall's CENTRE line — inside the wall, never visible)
         # (2026-11-10: 1.40 tall, sill 0.95 over the bed — it was 1.02 with its sill at 1.24)
-        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.65), (0.04, 1.60, 1.53), COL_WOOD_DK)
+        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.65), (0.04, 1.60, 1.53), COL_WOOD_DK,
+                        trim={"room_dir": -1, "face_off": 0.02, "stool_out": 0.10})   # (pass 816) stool, casing, apron: the dish's sill is the stool
         # "the window above the bed gave her the gray-green of cedars" (ch1):
         # the glass was a dark solid pane with nothing behind it (sheet 42) —
         # it is the cedars' grey-green now, with a cross of glazing bars
-        make_box("EBed_Win_Glass", (2.85, 1.45, 1.65), (0.02, 1.46, 1.40), (0.50, 0.58, 0.52, 1.0))
+        make_box("EBed_Win_Glass", (2.85, 1.45, 1.65), (0.02, 1.46, 1.40), (0.50, 0.58, 0.52, 0.30))   # 2026-12-20: alpha 0.30 (was 1.0, an opaque green slab LocaleRain skipped)
         make_box("EBed_Win_Muntin_V", (2.835, 1.45, 1.65), (0.01, 0.04, 1.40), COL_WOOD_DK)
         make_box("EBed_Win_Muntin_H", (2.835, 1.45, 1.65), (0.01, 1.46, 0.04), COL_WOOD_DK)
         # (pass 473) "The cabin smelled like cedar smoke and kerosene and the
@@ -801,16 +816,15 @@ def build_east_room():
         # Saturday" (vol7 ch1_morning n17): the window had no sill and there
         # was no dish — the close-up found beams. A sill board under the
         # window, the clay dish on it, the burnt rosemary sprig and its ash.
-        make_box("EBed_Win_Sill", (2.79, 1.45, 0.885), (0.18, 1.66, 0.03), COL_WOOD_DK)   # the glass stands at x 2.85: the sill runs 15 cm into the room
         clay = (0.66, 0.36, 0.24, 1.0)
-        make_lathe("Clay_Dish_Bowl", (2.775, 1.12, 0.90), [(0.0, 0.0), (0.034, 0.0), (0.048, 0.018), (0.050, 0.024), (0.0, 0.024)], clay, segments=14)
-        make_cyl("Clay_Dish_Ash", (2.775, 1.12, 0.9245), 0.040, 0.001, (0.56, 0.54, 0.50, 1.0), segments=12)
-        make_tube("Rosemary_Sprig", [(2.765, 1.07, 0.926), (2.775, 1.11, 0.928), (2.787, 1.15, 0.929), (2.795, 1.18, 0.930)], 0.0025, (0.30, 0.36, 0.22, 1.0), segments=5)
+        make_lathe("Clay_Dish_Bowl", (2.775, 1.12, 0.9450), [(0.0, 0.0), (0.034, 0.0), (0.048, 0.018), (0.050, 0.024), (0.0, 0.024)], clay, segments=14)
+        make_cyl("Clay_Dish_Ash", (2.775, 1.12, 0.9695), 0.040, 0.001, (0.56, 0.54, 0.50, 1.0), segments=12)
+        make_tube("Rosemary_Sprig", [(2.765, 1.07, 0.9710), (2.775, 1.11, 0.9730), (2.787, 1.15, 0.9740), (2.795, 1.18, 0.9750)], 0.0025, (0.30, 0.36, 0.22, 1.0), segments=5)
         for ni in range(7):
             ny = 1.085 + ni * 0.013
             for sd in (-1, 1):
-                make_box(f"Rosemary_Needle_{ni}_{'L' if sd < 0 else 'R'}", (2.775 + ni * 0.003 + sd * 0.006, ny, 0.9295), (0.012, 0.0025, 0.002), (0.26, 0.40, 0.26, 1.0))
-        make_tube("Rosemary_Burnt_Tip", [(2.763, 1.065, 0.926), (2.759, 1.052, 0.926)], 0.003, (0.12, 0.10, 0.09, 1.0), segments=5)
+                make_box(f"Rosemary_Needle_{ni}_{'L' if sd < 0 else 'R'}", (2.775 + ni * 0.003 + sd * 0.006, ny, 0.9745), (0.012, 0.0025, 0.002), (0.26, 0.40, 0.26, 1.0))
+        make_tube("Rosemary_Burnt_Tip", [(2.763, 1.065, 0.9710), (2.759, 1.052, 0.9710)], 0.003, (0.12, 0.10, 0.09, 1.0), segments=5)
         # one mesh each (perf_gate: 19 parts put the cabin 75 draw calls over its cap)
         from _props.geometry import join_prefix
         join_prefix("Rosemary")
@@ -889,7 +903,8 @@ def build_wall_dressing():
         # Curtained E window in the main… now inside the east room wall
         # segment north of the partition (main room's east outlook)
         # (2026-11-10: 1.40 x 1.40 — it was 1.24 x 0.94)
-        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.65), (0.04, 1.56, 1.56), COL_WOOD_DK, bar=0.08)
+        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.65), (0.04, 1.56, 1.56), COL_WOOD_DK, bar=0.08,
+                        trim={"room_dir": -1, "face_off": 0.02})   # (pass 816) it had no sill at all
         make_box("Window_E_Glass", (2.85, 4.2, 1.65), (0.02, 1.40, 1.40), COL_GLASS)
         for sgn in (-1, +1):
             make_box("Window_E_Curtain_%+d" % sgn, (2.815, 4.2 + sgn * 0.63, 1.65),
@@ -922,17 +937,23 @@ def build_cabin_draft9_2026_10():
     # muntins. 6 cm off the glass now, as wide as the window's frame so the
     # brackets bear on the jambs; the tins and jars against the daylight
     # (the jar of beans no longer stands inside the grinder)
-    sx0, sx1, sy, sz = 1.30, 2.62, ROOM_D - 0.10 - 0.17, 1.55
+    # (2026-12-20, pass 815) OFF the window. The user, of the cabin: "shelves
+    # running across undressed windows looks weird." It hangs on WALL now, under
+    # the antlers (x 0.5..1.1 at 2.1 m) and east of the north-wall picture: the
+    # second north window (x 1.40..2.50) is clear daylight again.
+    # x 0.42..1.32 at 1.45 m: clear of the cedar shelf above the lamp (x -0.16..0.28,
+    # 1.55 m; the overlap gate caught Eddvard's bowl in a tin) and of the window
+    sx0, sx1, sy, sz = 0.42, 1.32, ROOM_D - 0.10 - 0.12, 1.45
     make_box("Stove_Shelf", ((sx0 + sx1) / 2.0, sy, sz), (sx1 - sx0, 0.22, 0.03), COL_WOOD)
     for bi, bx in enumerate((sx0 + 0.07, sx1 - 0.07)):
         make_box(f"Stove_Shelf_Bracket_{bi}", (bx, ROOM_D - 0.10 - 0.08, sz - 0.10), (0.03, 0.16, 0.17), COL_IRON)
     tins = ((0.50, 0.18, 0.14, 0.16), (0.24, 0.32, 0.40, 0.13), (0.70, 0.64, 0.50, 0.11), (0.36, 0.20, 0.16, 0.09))
     for ti, (r, g, b, h) in enumerate(tins):
-        tx = sx0 + 0.16 + ti * 0.17
+        tx = sx0 + 0.09 + ti * 0.125
         make_lathe(f"Stove_Shelf_Tin_{ti}", (tx, sy, sz + 0.015),
                    [(0.055, 0.0), (0.055, h), (0.058, h + 0.005), (0.058, h + 0.02), (0.0, h + 0.02)], (r, g, b, 1.0), segments=12)
     for ji in range(2):
-        jx = sx0 + 0.86 + ji * 0.10
+        jx = sx0 + 0.56 + ji * 0.10
         make_lathe(f"Stove_Shelf_Jar_{ji}", (jx, sy, sz + 0.015),
                    [(0.04, 0.0), (0.045, 0.01), (0.045, 0.12), (0.035, 0.145), (0.033, 0.16)], (0.80, 0.82, 0.72, 0.85), segments=10)
         make_cyl(f"Stove_Shelf_Jar_{ji}_Beans", (jx, sy, sz + 0.065), 0.042, 0.10, (0.38, 0.22, 0.14, 1.0), segments=10)
@@ -940,16 +961,26 @@ def build_cabin_draft9_2026_10():
     make_box("Stove_Shelf_Grinder", (sx1 - 0.10, sy, sz + 0.075), (0.11, 0.11, 0.12), COL_WOOD_DK)
     make_cyl("Stove_Shelf_Grinder_Hopper", (sx1 - 0.10, sy, sz + 0.150), 0.04, 0.03, COL_IRON, segments=8)
     make_box("Stove_Shelf_Grinder_Crank", (sx1 - 0.10, sy, sz + 0.172), (0.10, 0.012, 0.012), COL_IRON)
+    # (pass 815) the goods joined: two meshes, not fourteen — moved off the
+    # window into the room's middle lights, the separate parts cost ~180 draws
+    join_named("Stove_Shelf", ["Stove_Shelf", "Stove_Shelf_Grinder"])
+    join_named("Stove_Shelf_Tin_Iron", [f"Stove_Shelf_Tin_{i}" for i in range(4)]
+               + [f"Stove_Shelf_Bracket_{i}" for i in range(2)]
+               + [f"Stove_Shelf_Jar_{i}_Beans" for i in range(2)]
+               + ["Stove_Shelf_Grinder_Hopper", "Stove_Shelf_Grinder_Crank"])
     # the pegs on the east room's north wall (its north face at y 3.0)
     py, pz = 3.0 + 0.012, 1.68
     make_box("Coat_Peg_Rail", (3.05, py, pz), (1.10, 0.024, 0.09), COL_WOOD)
     for pi, px in enumerate((2.65, 3.05, 3.45)):
         make_cyl(f"Coat_Peg_{pi}", (px, py + 0.05, pz), 0.012, 0.08, COL_WOOD_DK, axis='Y', segments=6)
     # Tem's wool coat, the cap over it, the rain jacket on the third peg
-    make_chamfer_box("Coat_Wool", (2.65, py + 0.07, pz - 0.44), (0.44, 0.09, 0.86), (0.30, 0.30, 0.34, 1.0), chamfer=0.03)
-    make_chamfer_box("Coat_Wool_Collar", (2.65, py + 0.08, pz - 0.03), (0.30, 0.10, 0.08), (0.26, 0.26, 0.30, 1.0), chamfer=0.02)
+    # (2026-12-20) hung coats, not slabs: the Machine read the flat 0.44 x 0.86
+    # boxes as "shadow like rectangles that suggest a window through a wall"
+    make_hanging_coat("Coat_Wool", (2.65, py + 0.05, pz), (0.0, 1.0), (0.30, 0.30, 0.34, 1.0),
+                      length=0.86, width=0.46, seed=1)
     make_lathe("Coat_Cap", (3.05, py + 0.10, pz - 0.10), [(0.09, 0.0), (0.09, 0.06), (0.06, 0.10), (0.0, 0.11)], (0.62, 0.30, 0.28, 1.0), segments=10)
-    make_chamfer_box("Coat_Rain_Jacket", (3.45, py + 0.07, pz - 0.40), (0.42, 0.08, 0.78), (0.24, 0.34, 0.26, 1.0), chamfer=0.03)
+    make_hanging_coat("Coat_Rain_Jacket", (3.45, py + 0.05, pz), (0.0, 1.0), (0.24, 0.34, 0.26, 1.0),
+                      length=0.74, width=0.42, depth=0.11, hood=True, seed=2)
     # a boot tray under them, the shape of a wet day
     make_box("Coat_Boot_Tray", (3.05, 3.30, 0.012), (1.00, 0.40, 0.024), (0.20, 0.20, 0.20, 1.0))
     for bi, bx in enumerate((2.80, 2.95)):
@@ -1016,17 +1047,17 @@ def build_architecture_2026_10():
         make_box(f"Gable_{nm}_Win_Muntin_H", (fx - e * 0.015, 4.0, 4.75), (0.01, 1.16, 0.04), COL_WOOD_DK)
     # the west window north of the shop (opening y 6.60..7.60, z 1.05..2.05)
     # (2026-11-10: 1.20 x 1.15 over the counter, to the loft ledger — it was 1.00 x 1.00)
-    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.625), (0.04, 1.30, 1.25), COL_WOOD_DK)
+    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.625), (0.04, 1.30, 1.25), COL_WOOD_DK,
+                    trim={"room_dir": 1, "face": -ROOM_W / 2.0 + 0.10})   # (pass 816) stool/casing/apron, was a loose sill + end blocks
     make_box("West_Window_Glass", (-ROOM_W / 2.0 + 0.15, 7.10, 1.625), (0.02, 1.16, 1.11), glass)
     make_box("West_Window_Muntin_V", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 0.04, 1.11), COL_WOOD_DK)
     make_box("West_Window_Muntin_H", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 1.16, 0.04), COL_WOOD_DK)
-    make_box("West_Window_Sill", (-ROOM_W / 2.0 + 0.16, 7.10, 1.02), (0.14, 1.36, 0.04), COL_WOOD_DK)
     # the second north window, by the stove (opening x 1.40..2.50, z 1.30..2.30)
-    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.675), (1.20, 0.04, 1.35), COL_WOOD_DK)
+    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.675), (1.20, 0.04, 1.35), COL_WOOD_DK,
+                    trim={"room_dir": -1, "face": ROOM_D - 0.10})   # (pass 816)
     make_box("North_Window_E_Glass", (1.95, ROOM_D - 0.15, 1.675), (1.06, 0.02, 1.21), glass)
     make_box("North_Window_E_Muntin_V", (1.95, ROOM_D - 0.135, 1.675), (0.04, 0.01, 1.21), COL_WOOD_DK)
     make_box("North_Window_E_Muntin_H", (1.95, ROOM_D - 0.135, 1.675), (1.06, 0.01, 0.04), COL_WOOD_DK)
-    make_box("North_Window_E_Sill", (1.95, ROOM_D - 0.16, 1.02), (1.26, 0.14, 0.04), COL_WOOD_DK)
     # ── the annex's ceiling: the east room under its own low cedar lid ──
     make_box("East_Room_Ceil", (2.65, 1.50, ANNEX_CEIL + 0.03), (2.50, 2.80, 0.06), (0.52, 0.38, 0.25, 1.0))   # inside the walls' faces (x 1.4..3.9, y 0.1..2.9)
     for ji, jy in enumerate((0.90, 2.00)):
@@ -1136,10 +1167,10 @@ def build_draft12_2026_10():
     cedar_dk, timber = COL_WOOD_DK, (0.38, 0.27, 0.17, 1.0)
     crow = (0.12, 0.11, 0.12, 1.0)
     # the loft's window: frame, glass, muntins, sill on the room face
-    make_frame_ring("Loft_Window_Frame", (-2.60, ROOM_D - 0.12, 2.85), (0.90, 0.04, 0.70), cedar_dk)
+    make_frame_ring("Loft_Window_Frame", (-2.60, ROOM_D - 0.12, 2.85), (0.90, 0.04, 0.70), cedar_dk,
+                    trim={"room_dir": -1, "face": ROOM_D - 0.10})   # (pass 816)
     make_box("Loft_Window_Glass", (-2.60, ROOM_D - 0.15, 2.85), (0.76, 0.02, 0.56), COL_GLASS)
     make_box("Loft_Window_Muntin_V", (-2.60, ROOM_D - 0.135, 2.85), (0.04, 0.01, 0.56), cedar_dk)
-    make_box("Loft_Window_Sill", (-2.60, ROOM_D - 0.16, 2.52), (0.96, 0.14, 0.04), cedar_dk)
     # the ridge beam's crow heads, out of each gable's inner face
     pitch = 0.80
     ridge_z = CEIL + pitch * (ROOM_D / 2.0 + 0.20)
@@ -1190,11 +1221,8 @@ def build_draft13_2026_10():
             _prism_ccw(f"Tie_Beam_{bi}_Brace_{nm}_Leaf", (0.0, by - 0.06 - 0.005, 0.0),
                        [(e * 3.46 + u, 2.86 + v) for u, v in leaf], 0.01, cedar_lt, axis="Y")
             make_box(f"Tie_Beam_{bi}_Brace_{nm}_Leaf_Vein", (e * 3.46, by - 0.06 - 0.012, 2.86), (0.006, 0.004, 0.18), timber)
-    # the sills' end-blocks
-    for e in (-1, 1):
-        make_box(f"West_Window_Sill_Block_{'S' if e < 0 else 'N'}", (-ROOM_W / 2.0 + 0.17, 7.10 + e * 0.71, 1.03), (0.16, 0.06, 0.06), COL_WOOD_DK)
-        make_box(f"North_Window_E_Sill_Block_{'W' if e < 0 else 'E'}", (1.95 + e * 0.66, ROOM_D - 0.17, 1.03), (0.06, 0.16, 0.06), COL_WOOD_DK)
-        make_box(f"Loft_Window_Sill_Block_{'W' if e < 0 else 'E'}", (-2.60 + e * 0.51, ROOM_D - 0.17, 2.53), (0.06, 0.16, 0.06), COL_WOOD_DK)
+    # (pass 816) the sills' end-blocks are gone: the ring windows have a real
+    # stool, casing and apron now (make_frame_ring trim=)
     # the gable windows' outside casing
     for e, nm in ((-1, "W"), (1, "E")):
         make_frame_ring(f"Gable_{nm}_Win_Casing", (e * (ROOM_W / 2.0 + 0.12), 4.0, 4.75), (0.04, 1.42, 1.12), (0.46, 0.34, 0.22, 1.0))
@@ -1206,7 +1234,8 @@ def build_draft13_2026_10():
     make_box("Front_Door_In_Latch_Keeper", (-0.44, fy + 0.012, 1.05), (0.04, 0.03, 0.09), COL_IRON)
     for pi_, px in enumerate((-0.72, -0.90)):
         make_cyl(f"Coat_Peg_{pi_}", (px, 0.10 + 0.05, 1.75), 0.012, 0.10, COL_WOOD_DK, axis='Y', segments=6)
-    make_chamfer_box("Coat_Peg_Coat", (-0.90, 0.10 + 0.08, 1.30), (0.26, 0.10, 0.86), (0.28, 0.30, 0.34, 1.0), chamfer=0.02)
+    make_hanging_coat("Coat_Peg_Coat", (-0.90, 0.10 + 0.10, 1.75), (0.0, 1.0), (0.28, 0.30, 0.34, 1.0),
+                      length=0.84, width=0.40, seed=3)   # (2026-12-20: hung, was a 0.26 x 0.86 slab)
     # (pass 576) THE SOCK SHELF: "the wool socks the cabin kept on a small
     # shelf by the door for anyone who arrived without their own"
     # (ch1_morning n99). A cedar board over the pegs, three folded pairs.

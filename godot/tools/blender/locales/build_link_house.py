@@ -838,7 +838,9 @@ def build_bed2():
     for s in (-1, 1):
         make_box(f"Bed2_Desk_Side_{s:+d}", (B2_X1 - T / 2.0 - 0.32, 8.20 + s * 0.53, 0.36), (0.58, 0.04, 0.72), OAK_DARK)
     make_chair("Bed2_Desk_Chair", B2_X1 - T / 2.0 - 0.95, 8.20, yaw=-math.pi / 2.0, wood=OAK_DARK)
-    make_curtains("Bed2_Curtains", (b2c, Y1 - 0.10, 1.45), width=1.40, height=1.30, axis='X', room_dir=-1, color=(0.66, 0.60, 0.70, 1.0))
+    # (2026-12-20, fit: the bed's headboard and its lamp stand in front of this window, so the
+    # curtains stop just above them instead of running down through the headboard)
+    make_curtains("Bed2_Curtains", (b2c, Y1 - 0.10, 1.45), width=1.40, height=1.30, axis='X', room_dir=-1, color=(0.66, 0.60, 0.70, 1.0), drop=-0.28)
 
 
 def build_hall_and_infra():

@@ -34,6 +34,7 @@ import math, os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_table, make_chair
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.detail import (make_traffic_wear, make_floor_stain, make_scuff_band, make_wall_tint_band,
                            make_wall_outlet, make_light_switch, make_cord_run, make_thermostat, make_threshold)
 from _props import palette as P
@@ -41,6 +42,8 @@ from _props.geometry import make_blob, clear_scene, make_box, make_chamfer_box, 
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_window, make_wall_with_openings, make_curtains
 from _props.views import make_view
 from _props import kitchen_kit as K
+# (2026-12-20) the Hendersons' range: the pack model in white enamel, not the kit's stainless
+K.PACK_RANGE = {"src": "HouseAppliances/Prefabs/electricstove_01_E.tscn", "desat": 1.0, "tint": (2.4, 2.38, 2.3), "stretch": "box"}
 from _props.geometry import make_lathe, make_tube
 from _props.store_fixtures import make_counter, make_counter_bullnose, make_register
 from _props.shelving import make_snack_aisle, make_endcap
@@ -529,8 +532,10 @@ def build_hall_2026_11():
     make_box("Hall_Hook_Rail", (HALL_X0 + 0.115, hy, 1.62), (0.03, 0.70, 0.09), TRIM)
     for hi in range(4):
         make_cyl(f"Hall_Hook_{hi}", (HALL_X0 + 0.15, hy - 0.27 + hi * 0.18, 1.60), 0.012, 0.06, BRASS, axis='X', segments=6)
-    make_chamfer_box("Hall_Coat_0", (HALL_X0 + 0.20, hy - 0.09, 1.22), (0.12, 0.30, 0.74), (0.26, 0.32, 0.40, 1.0))
-    make_chamfer_box("Hall_Coat_1", (HALL_X0 + 0.19, hy + 0.27, 1.28), (0.10, 0.26, 0.62), (0.52, 0.44, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Hall_Coat_0", (HALL_X0 + 0.16, hy - 0.09, 1.60), (1.0, 0.0), (0.26, 0.32, 0.40, 1.0), length=0.74, width=0.34, seed=6)
+    make_hanging_coat("Hall_Coat_1", (HALL_X0 + 0.16, hy + 0.27, 1.60), (1.0, 0.0), (0.52, 0.44, 0.30, 1.0), length=0.62, width=0.30,
+                      depth=0.11, hood=True, seed=7)
     make_cyl("Hall_Ceiling_Dome", (HALL_CX, 1.40, CEIL - 0.060), 0.15, 0.12, (0.96, 0.90, 0.72, 1.0), segments=12)
     make_light_switch("Hall_Switch", (fdx + 0.80, 0.0), axis='X', face_sign=1, z=1.20)
     make_traffic_wear("Hall_Wear", [(fdx, 0.5), (HALL_CX, 1.5), (W_X - 0.3, DOOR_Y)], width=0.6, tint=(0.52, 0.38, 0.23, 1.0))
@@ -664,6 +669,12 @@ def main():
     # 8 % void through the front window on a 21:9 screen
     make_box("View_S_Ground_Beyond", (-2.5, -46.0, -0.04), (90.0, 40.4, 0.05), (0.34, 0.42, 0.24, 1.0))   # Magnolia: the front yard, the street, the houses across
     make_view("View_N", "N", ROOM_D, SINK_X, kind="back", ground_z=0.0, seed=13)   # past the sink: the back yard, the shed, the cicadas
+    # (2026-12-20) the POLY pack props (_props/pack_props.py): one mesh each, palette baked into Col
+    from _props.pack_props import pack_prop, PACK_ROOT
+    if os.path.isdir(os.path.join(PACK_ROOT, "HouseAppliances")):
+        pack_prop("Fridge", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=["Fridge_Body", "Fridge_Door", "Fridge_Handle"], yaw=-90, align="back", stretch="box", desat=1.0, tint=(2.0, 1.97, 1.9))
+        pack_prop("Microwave", "HouseAppliances/Prefabs/microwave_01_E.tscn", replace=["Microwave"], fit="width", align="back")
+        pack_prop("Kettle", "HouseAppliances/Prefabs/kettle_01_A.tscn", replace=["Kettle"], fit="height", desat=1.0, tint=(0.7, 1.45, 1.35))
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/henderson_kitchen.glb"))
     print(f"\n[build_henderson_kitchen] exporting to {out}")

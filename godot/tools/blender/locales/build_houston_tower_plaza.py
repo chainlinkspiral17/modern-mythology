@@ -387,8 +387,8 @@ def build_street_and_city():
     # street trees on the far sidewalk, and two cars: a Saturday morning, light traffic
     for k in range(7):
         make_broadleaf(f"Street_Tree_{k}", -42.0 + k * 14.0, STREET_Y1 - 1.0, 6.5, (0.30, 0.40, 0.24, 1.0), OAK_BARK, crown=0.36)
-    make_car("Street_Car_0", -14.0, STREET_Y0 - 2.5, 4.6, (0.86, 0.86, 0.84, 1.0), along="X", z0=-0.08)
-    make_car("Street_Car_1", 22.0, STREET_Y0 - 7.2, 4.8, (0.16, 0.20, 0.30, 1.0), along="X", z0=-0.08)
+    make_car("Street_Car_0", -14.0, STREET_Y0 - 2.5, 4.6, (0.86, 0.86, 0.84, 1.0), along="X", z0=-0.08, background=True)
+    make_car("Street_Car_1", 22.0, STREET_Y0 - 7.2, 4.8, (0.16, 0.20, 0.30, 1.0), along="X", z0=-0.08, background=True)
     # the towers across the street (their north faces toward the plaza)
     r = _rng(9796)
     x = -70.0

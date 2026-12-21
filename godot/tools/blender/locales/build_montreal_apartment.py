@@ -6,6 +6,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.objects import make_smartphone
 from _props.furniture import make_lamp
 from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box, make_rot_box
@@ -211,7 +212,10 @@ def build_hero_props():
                      [(0.62, 0.24, 0.24, 1.0), (0.24, 0.42, 0.52, 1.0), (0.72, 0.62, 0.30, 1.0)][k % 3])
     # Fridge + dish rack
     make_box("Fridge", (2.72, 3.4, 0.85), (0.60, 0.60, 1.70), (0.85, 0.84, 0.80, 1.0))
-    make_box("Dish_Rack", (2.35, 4.75, 1.005), (0.30, 0.26, 0.05), (0.60, 0.62, 0.63, 1.0))
+    # (2026-12-20, fit: on Kitch_Top in the gap between the notebook stack and the kettle, turned a quarter
+    # turn: (2.35, 4.75) 0.30 x 0.26 -> (2.495, 4.73) 0.26 x 0.30 -- it stood inside Ziggurat_2, the
+    # notebook stack that moved onto its spot on 2026-09-22)
+    make_box("Dish_Rack", (2.495, 4.73, 1.005), (0.26, 0.30, 0.05), (0.60, 0.62, 0.63, 1.0))
     # THE ALLEY beyond the N window: opposite brick, moss, the
     # graffiti-scarred drainpipe, recycling bins
     # (pass 486) the building across the alley runs past every frame and
@@ -303,7 +307,11 @@ def build_use_states_d4():
     make_box("Kettle_Spout", (2.62, 4.66, 1.06), (0.05, 0.05, 0.04),
              (0.70, 0.70, 0.72, 1.0))
     # Folded laundry on the sofa arm, one sock off the stack
-    make_box("Laundry_Stack", (-1.42, 0.95, 0.52), (0.28, 0.24, 0.14),
+    # (2026-12-21, fit: the stack stood 14 cm into the back cushion and 5 cm
+    # into the arm, and the west seat is the ziggurat's; now ON the arm, on the
+    # throw (top z 0.695), as wide as the arm's roll: (-1.42, 0.95, 0.52)
+    # 0.28x0.24 -> (-1.61, 1.20, 0.76) 0.22x0.26)
+    make_box("Laundry_Stack", (-1.61, 1.20, 0.76), (0.22, 0.26, 0.14),
              (0.76, 0.72, 0.66, 1.0))
     make_box("Laundry_Sock", (-1.25, 0.78, 0.44), (0.08, 0.14, 0.03),
              (0.50, 0.54, 0.60, 1.0))
@@ -479,7 +487,9 @@ def build_entry_hall_2026_11():
     make_box("Hall_Hook_Rail", (-0.99, -2.70, 1.70), (0.02, 0.60, 0.08), wood_dk)
     for hi, hy in enumerate((-2.90, -2.70, -2.50)):
         make_box(f"Hall_Hook_{hi}", (-0.96, hy, 1.70), (0.05, 0.02, 0.02), (0.30, 0.30, 0.32, 1.0))
-    make_box("Hall_Coat", (-0.90, -2.90, 1.22), (0.16, 0.46, 0.92), (0.26, 0.28, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Hall_Coat", (-0.94, -2.90, 1.70), (1.0, 0.0), (0.26, 0.28, 0.30, 1.0), length=0.92, width=0.46,
+                      hood=True, seed=10)
     make_box("Hall_Scarf", (-0.95, -2.50, 1.38), (0.05, 0.14, 0.62), (0.62, 0.20, 0.18, 1.0))
     make_box("Hall_Boot_Tray", (-0.70, -2.85, 0.01), (0.36, 0.56, 0.02), (0.18, 0.18, 0.20, 1.0))
     make_box("Hall_Boot_L", (-0.76, -2.92, 0.13), (0.11, 0.28, 0.22), (0.20, 0.16, 0.12, 1.0))
