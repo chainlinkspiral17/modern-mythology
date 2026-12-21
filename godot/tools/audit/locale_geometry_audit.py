@@ -419,6 +419,12 @@ def install_stubs():
             names |= set(re.findall(r"from _props import ([a-z_0-9]+)", src))
     for sub in sorted(names):
         m = _Any("_props." + sub)
+        if sub == "pack_props":
+            # (2026-12-21) the packs read as ABSENT under the stubs: the kits
+            # test os.path.isdir(os.path.join(PACK_ROOT, ...)) at import, and a
+            # stub value there raised, leaving Cedar Tower, the vehicle cab and
+            # every builder importing kitchen_kit / views / trees unmeasured
+            m.PACK_ROOT = os.path.join(os.sep, "nonexistent", "mm_packs")
         sys.modules["_props." + sub] = m
         setattr(pkg, sub, m)
 

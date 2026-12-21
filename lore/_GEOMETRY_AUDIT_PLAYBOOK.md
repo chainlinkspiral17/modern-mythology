@@ -158,6 +158,21 @@ banisters classed · pans as containers.
 
 ## Recent lessons
 
+### 2026-12-21 · a module-level path test under the stubs hides whole builders (pass 819)
+
+- The pack-props rollout added `USE_PACKS = os.path.isdir(os.path.join(
+  _PK.PACK_ROOT, ...))` at import in kitchen_kit / views / trees. Under the
+  stubs PACK_ROOT is a _StubVal, os.path.join raised, and every builder that
+  imports those kits stopped before recording anything. support_audit and
+  prop_overlap_audit printed a traceback or NOTHING for them — not a failure
+  the eye catches. The stub now gives `_props.pack_props` a real (absent)
+  PACK_ROOT: the packs read as missing, as in a container without them.
+- Builder code that edits bpy objects after the build (vehicle_cab's
+  _raise_jd_roof) returns early unless `bpy.app.version` is a real tuple.
+- The first run after the fix found a real defect the blindness had let in
+  (Cedar Tower's three bunk guard rails, hung in air): after un-blinding a
+  gate, read what it finds before anything else.
+
 ### 2026-12-18 · a stub's length from a sign-flipped subtraction (pass 766)
 
 - The cabin's loft rail west of the ladder gap: centre `(X0 + 0.10 - 3.65) / 2`

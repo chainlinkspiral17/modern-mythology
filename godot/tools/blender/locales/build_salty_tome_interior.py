@@ -401,7 +401,10 @@ def build_office_2026_10():
     # (2026-12-21, fit: centred between the arms (x 2.95->2.90; it was 7 cm into
     # the +1 arm) and 0.50->0.44 deep, front edge kept, off the back cushions)
     _msb("Couch_Wool_Blanket" + _W, (2.90, 6.69, 0.56), (1.46, 0.44, 0.16), _wool, round=0.55, puff=0.3)
-    _msb("Couch_Wool_Blanket_Drop" + _W, (2.90, 6.46, 0.42), (1.40, 0.03, 0.24), _wool_dk, round=0.4)
+    # (2026-12-21) the drop falls against the cushions' front and over the
+    # frame (z 0.20..0.54): it hung 2.5 cm in front of the couch with its hem
+    # in the air once the blanket moved off the +1 arm (furniture_float)
+    _msb("Couch_Wool_Blanket_Drop" + _W, (2.90, 6.50, 0.37), (1.40, 0.03, 0.34), _wool_dk, round=0.4)
     make_blob("Couch_Wool_Blanket_Shoulder" + _W, (3.38, 6.74, 0.62), 0.17, _wool, noise=0.05, seed=31, squash=0.62)
     make_blob("Couch_Wool_Blanket_Hip" + _W, (2.80, 6.72, 0.61), 0.18, _wool, noise=0.05, seed=37, squash=0.58)
     # the filing cabinet in the NE corner, the wastebasket, the rug, the desk chair

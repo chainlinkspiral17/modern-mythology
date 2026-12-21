@@ -3835,6 +3835,28 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 819: the geometry audits see the pack-props builders again.**
+The pack-props merge (PR #14) left Cedar Tower and the vehicle cab (and any
+builder importing kitchen_kit / views / trees) unmeasured: a path test at
+import raised under the stubs, and vehicle_cab's roof raise ran on stub bpy.
+The audit stub gives pack_props an absent PACK_ROOT; the roof raise runs in
+real Blender only. The first measurement found Cedar Tower's bunk guard rails
+floating (8 cm short of the head post, nothing under the open end): they run
+into the post and stand on a stile now. The full suite then found four more
+the blindness had let through from the 2026-12-20/21 fit passes, each fixed:
+the bungalow toilet's bowl 12 cm over the tile (a pedestal); the Miller
+garage bike 2 cm off the floor after its wheels turned axis; Pit Stop's
+Booth N 24 cm into the kitchen partition after the booths re-spaced (each
+booth 1.43 deep now, was 1.54: S 2.28, Mid 3.71, N 5.14); Salty Tome's blanket
+drop hanging in air once the blanket left the arm (it falls against the
+cushions); and the canvas-bag picture's roster centre, still where the bag
+stood before it moved (-2.15 -> -2.46).
+Draft 2 targets: the audits record the JD cab BEFORE its roof is raised —
+record the raise (a recorder for the post-build move) so the gates see the
+cab as built; midground.py / vehicles.py test PACK_ROOT inside functions
+(fine under the new stub, but a `have_pack(sub)` helper in pack_props would
+make one place own the test).
+
 **2026-12-21 · pass 818: the rest of the hung coats.**
 make_hanging_coat now also hangs: the Roberts foyer's three on the rail
 (sleeves tucked — the hooks are 30 cm apart, the overlap gate caught the
