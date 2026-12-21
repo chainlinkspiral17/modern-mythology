@@ -71,6 +71,9 @@ func _run_all() -> void:
 	if _args.has("pad-check"):
 		await _pad_check()
 		return
+	if _args.has("script"):
+		await _scripted(String(_args["script"]))
+		return
 	var runs: int = int(_args.get("runs", "6"))
 	var base_seed: int = int(_args.get("seed", "1"))
 	var scens: Array = _scenarios()
@@ -245,6 +248,123 @@ func _pad_check() -> void:
 	get_tree().quit(1 if bad > 0 else 0)
 
 
+# --script FILE [--only arcana/scenario] [--seed N]: play a run by hand.
+# One command a line, # for comments:
+#   go SPACE        walk one step (costs 1 Time)
+#   play CARD       play a card from the hand (answers its pickers with
+#                   the first option; "play walk >booth_6" picks that row)
+#   buy CARD        buy from the tableau (PLANNING)
+#   pick N          answer an open chooser / modal with button N
+#   end             End the current phase
+#   until action    End phases until the next ACTION
+# Prints the state after every line and the log lines it caused.
+func _state_line(g: Control) -> String:
+	var vis: PackedStringArray = []
+	for vid in g._visitors_state:
+		var st: Dictionary = g._visitors_state[vid]
+		if st.get("arrived", false) and not st.get("consumed", false):
+			vis.append("%s@%s:%s%s" % [vid, st.get("pos", "?"), int(st.get("progress", 0)), "✓" if st.get("connected", false) else ""])
+	return "T%d %s time=%d inertia=%d sanity=%d at=%s conn=%d bindle=%s inv=%s hand=%s | %s" % [
+		g._turn, ["ACTION", "PLANNING", "SHADOW", "DRIFT", "UPKEEP"][int(g._phase)], g._time, g._inertia, g._sanity,
+		g._player_pos, (g._connections_made as Array).size(), g._bindle_assembled, str(g._inventory),
+		",".join(PackedStringArray(g._hand_cards)), " ".join(vis)]
+
+
+func _scripted(path: String) -> void:
+	var key: String = String(_args.get("only", "fool/the_leap"))
+	var arc: String = key.get_slice("/", 0)
+	var sid: String = key.get_slice("/", 1)
+	var setup: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(DATA + arc + "/setup_" + sid + ".json"))
+	var g: Control = GAME.instantiate()
+	g.start_scenario(arc, String(setup.get("location", "")), String(setup.get("hand", "")), sid, false)
+	var sp: String = g._gauntlet_save_path()
+	if FileAccess.file_exists(sp):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path(sp))
+	SaveSystem.set_record("gauntlet_tutorial:%s:%s" % [arc, sid], {"seen": true})
+	g._view_mode = "map"
+	g.rng_seed = int(_args.get("seed", "1"))
+	add_child(g)
+	await get_tree().process_frame
+	g._dismiss_title_card()
+	var lines: PackedStringArray = FileAccess.get_file_as_string(path).split("\n")
+	print("   " + _state_line(g))
+	for raw: String in lines:
+		var ln: String = raw.get_slice("#", 0).strip_edges()
+		if ln == "" or g._game_over:
+			continue
+		var logn: int = (g._log_buffer as PackedStringArray).size()
+		var w: PackedStringArray = ln.split(" ", false)
+		match w[0]:
+			"go":
+				g._on_space_clicked(w[1])
+			"play":
+				if w[1] in g._hand_cards:
+					g._on_play_card(w[1])
+				else:
+					print("     (not in hand: %s)" % w[1])
+			"buy":
+				g._on_buy_card(w[1])
+			"pick":
+				_press_nth(g, int(w[1]))
+			"end":
+				g._on_advance()
+			"until":
+				for _i in 8:
+					if g._game_over or (int(g._phase) == 0 and _i > 0):
+						break
+					g._on_advance()
+					await get_tree().process_frame
+					_drain(g)
+		await get_tree().process_frame
+		# A destination picker: ">space" picks that row, else the first.
+		for ch in g.get_children():
+			if ch is PopupMenu and not ch.is_queued_for_deletion():
+				var want: String = w[w.size() - 1].trim_prefix(">") if w[w.size() - 1].begins_with(">") else ""
+				var idx: int = 0
+				for i in (ch as PopupMenu).item_count:
+					if want != "" and (ch as PopupMenu).get_item_text(i).to_lower().find(_label_of(g, want).to_lower()) >= 0:
+						idx = i
+				(ch as PopupMenu).id_pressed.emit(idx)
+		await get_tree().process_frame
+		var rx := RegEx.new()
+		rx.compile("\\[/?[a-z]+[^\\]]*\\]")
+		var buf: PackedStringArray = g._log_buffer
+		print("> " + ln)
+		for i in range(logn, buf.size()):
+			var t: String = rx.sub(buf[i], "", true).strip_edges()
+			if t != "" and not t.begins_with("» popping"):
+				print("     " + t.left(150))
+		var modal: Node = g._pad_modal()
+		if modal != null and String(modal.name) == "drawn_card_modal":
+			_drain(g)
+		elif modal != null:
+			var bl: Array = []
+			_collect_buttons(modal, bl)
+			print("     [modal open · pick N: %s]" % ", ".join(PackedStringArray(bl.map(func(b: Button) -> String: return (b.text.strip_edges() if b.text.strip_edges() != "" else b.tooltip_text.get_slice("\n", 0)).left(30)))))
+		print("   " + _state_line(g))
+	print("RESULT · %s · turn %d" % [String(g._last_outcome) if g._game_over else "still playing", g._turn])
+	get_tree().quit(0)
+
+
+func _drain(g: Control) -> void:
+	for _i in 6:
+		var m: Node = g.get_node_or_null("drawn_card_modal")
+		if m == null:
+			return
+		m.queue_free()
+		m.name = "drawn_card_gone"
+
+
+func _press_nth(g: Control, n: int) -> void:
+	var modal: Node = g._pad_modal()
+	if modal == null:
+		return
+	var bl: Array = []
+	_collect_buttons(modal, bl)
+	if n < bl.size():
+		(bl[n] as Button).pressed.emit()
+
+
 func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
 	var game: Control = GAME.instantiate()
 	game.start_scenario(sc.arcana, sc.location, sc.hand, sc.id, false)
@@ -259,6 +379,7 @@ func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
 		# rules don't need it. --fp plays with it on.
 		game._view_mode = "map"
 	var t0: int = Time.get_ticks_msec()
+	game.rng_seed = run_seed
 	add_child(game)
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -307,6 +428,8 @@ func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
 				unhandled.append(k)
 	var res := {"ms": Time.get_ticks_msec() - t0, "seed": run_seed, "outcome": outcome, "reason": reason,
 		"turns": int(game._turn), "connections": (game._connections_made as Array).size(),
+		"bindle": bool(game._bindle_assembled), "inertia": int(game._inertia),
+		"faith": bool((game._visitors_state.get("faith", {}) as Dictionary).get("connected", false)),
 		"unhandled": unhandled, "log_tail": (game._log_buffer as Array).slice(-6)}
 	if _args.has("dumplog"):
 		var rx := RegEx.new()
@@ -314,7 +437,7 @@ func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
 		for line: String in game._log_buffer:
 			print("   | " + rx.sub(line, "", true))
 	if _args.has("verbose"):
-		print("   run %d → %s %s t%d c%d  %d ms" % [run_seed, outcome, reason, res.turns, res.connections, res.ms])
+		print("   run %d → %s %s t%d c%d bindle=%s faith=%s inertia=%d  %d ms" % [run_seed, outcome, reason, res.turns, res.connections, res.bindle, res.faith, res.inertia, res.ms])
 	var save_path: String = game._gauntlet_save_path()
 	game.queue_free()
 	await get_tree().process_frame
@@ -416,9 +539,9 @@ func _label_of(game: Control, sid: String) -> String:
 # Where to walk next, by tier: a door once the run can win; a ready
 # order to fetch; someone whose order we carry; someone to meet; a pile.
 func _goal_spaces(game: Control) -> Array:
-	var tiers: Array = [[], [], [], [], [], []]
+	var tiers: Array = [[], [], [], [], [], [], []]
 	var spaces: Array = game._location.get("spaces", [])
-	if game._win_conditions_met():
+	if game._win_conditions_met() or _only_door_missing(game):
 		for s: Dictionary in spaces:
 			if String(s.get("kind", "")) == "threshold":
 				tiers[0].append(String(s.get("id", "")))
@@ -431,17 +554,40 @@ func _goal_spaces(game: Control) -> Array:
 		if not st.get("arrived", false) or st.get("connected", false) or st.get("consumed", false):
 			continue
 		var ord: String = String((game._visitors_def.get(vid, {}) as Dictionary).get("order_item", ""))
+		var cvv: Variant = (game._visitors_def.get(vid, {}) as Dictionary).get("connect_via", null)
+		if cvv is Dictionary and not (cvv as Dictionary).is_empty():
+			continue   # they connect their own way; walking to them does nothing
 		if ord != "" and ord in game._inventory:
 			tiers[2].append(String(st.get("pos", "")))
+		elif int(st.get("progress", 0)) == 0:
+			tiers[6].append(String(st.get("pos", "")))   # greet before they walk out
 		else:
 			tiers[3].append(String(st.get("pos", "")))
 	for pid in game._pile_state:
 		if pid != "order_window" and not (game._pile_state[pid] as Array).is_empty():
 			tiers[4].append(String(pid))
-	for ti in [0, 1, 2, 5, 3, 4]:
+	var order: Array = [0, 1, 2, 6, 5, 3, 4]
+	if (game._connections_made as Array).size() >= 2 or int(game._turn) >= 10:
+		order = [0, 5, 1, 2, 6, 3, 4]   # nearly there: finish the bundle first
+	for ti in order:
 		if not (tiers[ti] as Array).is_empty():
 			return tiers[ti]
 	return []
+
+
+# Everything on the GOAL checklist is done except standing at a door.
+# _win_conditions_met() includes the door, so without this the bot
+# never set off for one (0 LEAP wins in 60 runs).
+func _only_door_missing(game: Control) -> bool:
+	var items: Array = game._goal_items()
+	if items.is_empty():
+		return false
+	for it: Dictionary in items:
+		if String(it.get("label", "")).begins_with("at a door"):
+			continue
+		if not bool(it.get("done", false)):
+			return false
+	return true
 
 
 # The Fool's bundle: the pile that still holds a piece we lack.
@@ -543,6 +689,8 @@ func _act(game: Control) -> void:
 		for pri: String in ["leap", "bundle"]:
 			if pri in playable:
 				pick = pri
+		if pick == "" and game._is_threshold(game._player_pos) and _only_door_missing(game):
+			return   # at the door, short of Time: wait here and LEAP next turn
 		if pick == "" and "call_faith" in playable and not (game._visitors_state.get("faith", {}) as Dictionary).get("connected", false):
 			pick = "call_faith"
 		if pick == "" and _visitor_here(game):
