@@ -52,6 +52,18 @@ def make_broadleaf(prefix, px, py, h, foliage_col, trunk_col,
     """Alder / oak / park tree: tapered trunk + two or three blob
     lobes. The blob facets ARE the foliage at our art scale."""
     s = _seed_of(prefix)
+    # (pack props draft 3, 2026-12-20) with the packs on disk, a POLY Houses street tree:
+    # one mesh of 310 triangles where this build makes eight or nine, sized to the crown
+    # below and toned to this tree's green. A pale trunk (a birch) keeps this build.
+    from . import pack_props as _PK
+    import os as _os
+    if (_os.path.isdir(_os.path.join(_PK.PACK_ROOT, "Houses")) and sum(trunk_col[:3]) < 1.6):
+        g = [((c / 12.92) if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4) for c in foliage_col[:3]]
+        w = 2.5 * h * crown
+        if _PK.pack_prop(prefix, f"Houses/Models/Street/SM_Tree_01_{'ABCD'[s % 4]}.gltf", at=(px, py, 0.0),
+                         size=(w, w, h * 1.02), yaw=(s * 67) % 360, desat=1.0,
+                         target_col=[v * 0.85 for v in g]) is not None:
+            return
     make_taper_cyl(f"{prefix}_Trunk", (px, py, h * 0.28),
                    h * 0.035 + 0.08, h * 0.02 + 0.04, h * 0.56,
                    trunk_col, segments=7)

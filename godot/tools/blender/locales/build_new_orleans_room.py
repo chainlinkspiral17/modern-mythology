@@ -224,9 +224,12 @@ def build_room_over_laundromat_2026_10():
     make_box("Bedside_Rug_Border", (-0.1, 2.35, 0.013), (0.60, 0.80, 0.002), (0.62, 0.52, 0.40, 1.0))
     for i in range(3):
         make_box(f"Paperback_{i}", (-1.62, 3.00, 0.88 + 0.022 * i + 0.011), (0.11 - 0.01 * i, 0.17, 0.022), [(0.52, 0.20, 0.16, 1.0), (0.86, 0.82, 0.72, 1.0), (0.24, 0.34, 0.46, 1.0)][i])
-    make_box("Transistor_Radio", (1.45, 4.70, 0.815), (0.16, 0.08, 0.10), (0.30, 0.28, 0.26, 1.0))
-    make_box("Transistor_Radio_Grille", (1.45, 4.658, 0.815), (0.10, 0.004, 0.07), (0.62, 0.58, 0.50, 1.0))
-    make_cyl("Transistor_Aerial", (1.50, 4.72, 1.02), 0.003, 0.30, (0.70, 0.70, 0.72, 1.0), segments=5)
+    # (2026-12-20, fit: (1.45, 4.70)→(1.12, 4.75), the aerial with it — it stood
+    # 0.07 inside the washbasin's bowl on the desk's E end; on the desk's back
+    # edge now, between the envelope and the basin)
+    make_box("Transistor_Radio", (1.12, 4.75, 0.815), (0.16, 0.08, 0.10), (0.30, 0.28, 0.26, 1.0))
+    make_box("Transistor_Radio_Grille", (1.12, 4.708, 0.815), (0.10, 0.004, 0.07), (0.62, 0.58, 0.50, 1.0))
+    make_cyl("Transistor_Aerial", (1.17, 4.77, 1.02), 0.003, 0.30, (0.70, 0.70, 0.72, 1.0), segments=5)
     make_mug("Desk_Mug", 0.72, 4.72, 0.765, (0.42, 0.44, 0.50, 1.0))
     make_box("Room_Key", (-1.05, 4.25, 0.81), (0.06, 0.025, 0.006), (0.72, 0.62, 0.30, 1.0))
     make_box("Key_Tag", (-1.10, 4.25, 0.81), (0.04, 0.03, 0.006), (0.86, 0.30, 0.26, 1.0))

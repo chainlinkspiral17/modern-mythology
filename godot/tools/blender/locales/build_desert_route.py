@@ -421,8 +421,8 @@ def build_motel():
     make_box("Motel_Sign", (mx + 26.0, my - 20.0, 7.0), (4.4, 0.3, 2.2), trim)
     make_box("Motel_Sign_Vacancy", (mx + 26.0, my - 20.0, 5.4), (2.8, 0.24, 0.6), (0.90, 0.30, 0.24, 1.0))
     voyager("VoyagerMotel", mx + 6.0, my - 6.0, along="Y")
-    make_car("MotelCar_0", mx - 8.0, my - 9.0, 4.8, (0.66, 0.62, 0.52, 1.0), along="Y")
-    make_car("MotelCar_1", mx + 14.0, my - 8.0, 5.2, (0.36, 0.38, 0.42, 1.0), pickup=True, along="Y")
+    make_car("MotelCar_0", mx - 8.0, my - 9.0, 4.8, (0.66, 0.62, 0.52, 1.0), along="Y", background=True)
+    make_car("MotelCar_1", mx + 14.0, my - 8.0, 5.2, (0.36, 0.38, 0.42, 1.0), pickup=True, along="Y", background=True)
 
 
 def _group_tagged(groups):

@@ -640,8 +640,10 @@ def build_amanda():
         make_sofa(f"Am_Couch_{k}", 43.6, y, back=back, w=2.20, d=0.90, seats=3, color=(0.40, 0.30, 0.44, 1.0),
                   cushion_col=(0.46, 0.36, 0.50, 1.0), leg_col=(0.20, 0.16, 0.14, 1.0), arm="roll")
     # towels and blankets on the bed of them (on the cushions, seat_h 0.44)
+    # (2026-12-21, fit: the row ran 4-7 cm into both end arms; between them now,
+    # x 43.0 + k*0.32 -> 43.02 + k*0.29)
     for k in range(5):
-        make_chamfer_box(f"Am_Blanket_{k}", (43.0 + k * 0.32, 3.1 + (k % 2) * 0.26, 0.475), (0.70, 0.90, 0.07),
+        make_chamfer_box(f"Am_Blanket_{k}", (43.02 + k * 0.29, 3.1 + (k % 2) * 0.26, 0.475), (0.70, 0.90, 0.07),
                          ((0.94, 0.94, 0.92, 1.0), (0.30, 0.44, 0.66, 1.0), (0.86, 0.60, 0.50, 1.0))[k % 3], chamfer=0.02)
     # the tall floor lamp, the sheet tented over it, the floor fan blowing
     lx, ly = 43.6, 3.2
@@ -688,8 +690,10 @@ def build_amanda():
             px_ = lx + 0.1 - 1.0 + 0.125 + k * 0.25
             make_rot_box(f"Am_Sheet_Skirt_{tag}_{k}", (px_, ly + sgn * (1.36 + (0.035 if k % 2 else -0.035)), 0.46), (0.27, 0.02, 0.92),
                          (0.90, 0.90, 0.94, 1.0), yaw=(0.38 if k % 2 else -0.38), roll=-sgn * 0.10)
+    # (2026-12-21, fit: the hems lay 7-11 cm under couch 0's back and frame;
+    # out on the floor at the skirt's foot, y ly-1.50 -> ly-1.59)
     for i, (x, r) in enumerate(((lx - 0.5, 0.30), (lx + 0.4, 0.26))):
-        make_blob(f"Am_Sheet_Hem_{i}", (x, ly - 1.50, r * 0.6 - 0.02), r, (0.90, 0.90, 0.94, 1.0), noise=0.12, seed=40 + i, squash=0.6)
+        make_blob(f"Am_Sheet_Hem_{i}", (x, ly - 1.59, r * 0.6 - 0.02), r, (0.90, 0.90, 0.94, 1.0), noise=0.12, seed=40 + i, squash=0.6)
     make_blob("Am_Sheet_Billow", (lx - 0.85, ly - 1.75, 0.10), 0.30, (0.90, 0.90, 0.94, 1.0), noise=0.1, seed=4, squash=0.4)   # the hem on the floor
     fx, fy = lx - 1.6, 1.0
     make_cyl("Am_Fan_Base", (fx, fy, 0.03), 0.22, 0.06, (0.80, 0.80, 0.80, 1.0), segments=12)

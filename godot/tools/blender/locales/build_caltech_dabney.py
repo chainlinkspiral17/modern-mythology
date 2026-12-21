@@ -443,7 +443,12 @@ def build_game_room():
     for k in range(n):
         x = sx0 + 0.50 + k * (sx1 - sx0 - 1.0) / (n - 1)
         dw, dd, dh, dc = decks[k]
-        make_box(f"Deck_{k}", (x, sy - 0.16, 0.64 + dh / 2.0), (dw, dd, dh), (*dc, 1.0))
+        dyc = sy - 0.16
+        if k % 2 == 0:
+            # (2026-12-20, fit: the 0.70-wide, 0.48-deep CRTs sat on decks 0.32-0.43 wide and
+            # 0.26-0.30 deep, hanging 17-19 cm off them; a CRT's deck now takes its footprint)
+            dw, dd, dyc = max(dw, 0.72), 0.49, sy - 0.25
+        make_box(f"Deck_{k}", (x, dyc, 0.64 + dh / 2.0), (dw, dd, dh), (*dc, 1.0))
         tv(f"TV_Low_{k}", x, sy, 0.64 + dh, 0.70 if k % 2 == 0 else 0.86, "crt" if k % 2 == 0 else "lcd", glows[k])
     for k in range(4):
         x = sx0 + 0.95 + k * (sx1 - sx0 - 1.9) / 3.0
@@ -565,7 +570,11 @@ def build_spencer_room():
     make_rot_box("Sp_Laptop_Lid", (fx + 0.10, fy + 0.005, 0.20), (0.30, 0.012, 0.22), (0.24, 0.24, 0.26, 1.0), roll=-0.20)
     make_rot_box("Sp_Laptop_Screen", (fx + 0.10, fy - 0.002, 0.20), (0.27, 0.004, 0.19), (0.40, 0.56, 0.74, 1.0), roll=-0.20)
     # the clothes heaped over the corners
-    for k, (x, y, r) in enumerate(((SX0 + 0.40, SY1 - 0.40, 0.50), (SX0 + 0.30, 1.35, 0.40), (SX1 - 0.45, 2.20, 0.36))):
+    # (2026-12-21, fit: the heaps stood 20 cm into the N and W walls and 9 cm
+    # into the E wall under the window; heap 0 is a touch smaller (r 0.50->0.40,
+    # clear of the magazines) and in from the corner, heap 1 off the W wall
+    # (x SX0+0.30->+0.54), heap 2 off the E wall (x SX1-0.45->-0.52))
+    for k, (x, y, r) in enumerate(((SX0 + 0.52, SY1 - 0.52, 0.40), (SX0 + 0.54, 1.35, 0.40), (SX1 - 0.52, 2.20, 0.36))):
         make_blob(f"Sp_Clothes_{k}", (x, y, r * 0.35), r, ((0.30, 0.34, 0.44, 1.0), (0.60, 0.56, 0.48, 1.0), (0.24, 0.24, 0.26, 1.0))[k],
                   noise=0.35, seed=k + 3, squash=0.45)
     # magazines and textbooks on the floor by the wall

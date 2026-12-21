@@ -5582,6 +5582,13 @@ def build_diner_streetscape():
                  (door_x + 0.35, far_y + 0.79, 1.05),
                  0.02, 0.10, COL_BRASS, segments=4, axis='Y')
 
+    # (pack props draft 6, 2026-12-20) the next street behind the storefronts:
+    # a row of POLY yard trees 12 m back, dark crowns over the shop roofs
+    # against the night instead of the far roofline meeting them bare
+    from _props.midground import make_midground
+    make_midground("Diner_Next_S", (-14.0, far_y - 12.0), (22.0, far_y - 12.0), face=0.0, kind="yards",
+                   step=7.0, seed=11, depth=0.0, trees_per=1, tree_h=(8.0, 11.0), green=(0.16, 0.20, 0.14))
+
     # ── Street lights along River Road (4) ──
     for label, sx in [("R1", -10), ("R2", -2), ("R3", +6), ("R4", +14)]:
         sy = (ROAD_Y_N - 0.5)    # on the north sidewalk

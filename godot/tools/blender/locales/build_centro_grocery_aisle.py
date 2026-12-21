@@ -608,8 +608,8 @@ def build_lot():
         return -1.35 + k * STALL
     for si in range(18):
         make_box(f"Lot_Stripe_{si}", (stall(-8) - STALL / 2.0 + si * STALL, -5.6, -0.008), (0.10, 5.0, 0.006), (0.86, 0.84, 0.72, 1.0))
-    make_car("Lot_Car", stall(-2), -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01)
-    make_car("Lot_Car_2", stall(4), -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01)
+    make_car("Lot_Car", stall(-2), -5.8, 4.5, (0.60, 0.60, 0.62, 1.0), along="Y", z0=-0.01, background=True)
+    make_car("Lot_Car_2", stall(4), -5.6, 4.6, (0.30, 0.32, 0.40, 1.0), along="Y", z0=-0.01, background=True)
     # (pass 549) DIEGO'S TRUCK — "his truck, his red pickup" (vol6 ch9); "He
     # goes to his truck. He gets the paper towels — the half-roll he keeps in
     # the cab" (ch16 n98); "The Altima is in the team's parking row, three
@@ -915,6 +915,10 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/centro_grocery_aisle.glb"))
     print(f"\n[build_centro_grocery_aisle] exporting to {out}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):
+        PK.pack_cooler_pairs([f"Cooler_{i}" for i in range(12)])
     export_glb(out)
 
 

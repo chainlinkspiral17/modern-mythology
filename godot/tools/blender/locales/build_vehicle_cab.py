@@ -684,6 +684,30 @@ def _frame_shirt(name, x, y, z_top):
         for s in (-1, 1):
             make_box(f"{name}_Grain_Side_{s:+d}_{f:+d}", (x + s * 0.1325, fy, tz), (0.035, 0.003, 0.34), grain)
 
+def _raise_jd_roof(rise):
+    """(2026-12-21, draft 8) Faust's sedan shares the pickup's cab shell, whose
+    roof sits too low over a sedan's bench for two grown boys: lift the JD
+    copy's roof, headliner and everything hung from it by `rise`, and stretch
+    the pillars and the glass up to meet it. The pickup itself is untouched."""
+    import bpy
+    up = ("JD_Cab_Roof", "JD_Cab_Headliner", "JD_Cab_Windshield_Header", "JD_Dome_Light",
+          "JD_Rearview_Stalk", "JD_Rearview_Mirror", "JD_Sun_Visor_", "JD_Rearview_Shirt")
+    stretch = ("JD_Cab_Pillar_", "JD_Cab_Glass_", "JD_Cab_Windshield", "JD_Cab_Rear_Glass")
+    for o in bpy.data.objects:
+        n = o.name
+        if n.startswith("JD_Cab_Windshield_Header"):
+            o.location.z += rise
+        elif any(n.startswith(p) for p in up):
+            o.location.z += rise
+        elif any(n.startswith(p) for p in stretch) and o.type == 'MESH':
+            zs = [v.co.z for v in o.data.vertices]
+            lo, hi = min(zs), max(zs)
+            if hi - lo < 1e-4:
+                continue
+            for v in o.data.vertices:
+                v.co.z = lo + (v.co.z - lo) * (hi - lo + rise) / (hi - lo)
+
+
 def build_judgement_day_2026_10():
     """JUDGEMENT DAY (2026-10-29, vol 1 ch 6): Faust's car — club_street's
     "beat-up maroon sedan" with its primer patch — and the three of them in
@@ -726,31 +750,40 @@ def build_judgement_day_2026_10():
         build_old_dash_2026_10()
         # (round 2) an older sedan's FRONT BENCH, not the truck's buckets and
         # console; the column shifter; the rear bench as the truck's
-        make_chamfer_box("Front_Bench_Base", (0.0, 0.15, 0.67), (1.70, 0.55, 0.42), SEAT, chamfer=0.05)
-        make_chamfer_box("Front_Bench_Back", (0.0, -0.18, 1.155), (1.70, 0.12, 0.55), SEAT, chamfer=0.04)
-        make_box("Front_Bench_Bolster", (0.0, 0.15, 0.905), (1.70, 0.55, 0.05), SEAT_DK)
+        # (2026-12-21, draft 8) the bench sits a sedan's height off the floor: its
+        # cushion was 47 cm over the pan and its back 13 cm higher, which left
+        # 0.79 m to the headliner and no room for two grown boys; now 34 cm
+        make_chamfer_box("Front_Bench_Base", (0.0, 0.15, 0.61), (1.70, 0.55, 0.30), SEAT, chamfer=0.05)
+        make_chamfer_box("Front_Bench_Back", (0.0, -0.18, 1.025), (1.70, 0.12, 0.55), SEAT, chamfer=0.04)
+        make_box("Front_Bench_Bolster", (0.0, 0.15, 0.775), (1.70, 0.55, 0.05), SEAT_DK)
         for k in range(5):
-            make_box(f"Front_Bench_Seam_{k}", (-0.68 + k * 0.34, 0.15, 0.932), (0.01, 0.52, 0.004), (0.22, 0.18, 0.15, 1.0))
+            make_box(f"Front_Bench_Seam_{k}", (-0.68 + k * 0.34, 0.15, 0.802), (0.01, 0.52, 0.004), (0.22, 0.18, 0.15, 1.0))
         make_rot_box("Column_Shifter", (-0.30, 0.86, 1.00), (0.24, 0.015, 0.015), CHROME, yaw=0.3, roll=0.0)
         make_chamfer_box("Rear_Bench_Base", (0.0, -0.90, 0.66), (1.70, 0.50, 0.40), SEAT, chamfer=0.05)
         make_chamfer_box("Rear_Bench_Back", (0.0, -1.21, 1.21), (1.70, 0.12, 0.70), SEAT, chamfer=0.04)
         make_box("Rear_Bench_Bolster", (0.0, -0.90, 0.885), (1.70, 0.50, 0.05), SEAT_DK)
-        make_box("Cat_Hair_Seat", (0.45, 0.20, 0.625), (0.34, 0.30, 0.004), (0.78, 0.74, 0.66, 1.0))   # the cat's
+        make_box("Cat_Hair_Seat", (0.45, 0.20, 0.802), (0.34, 0.30, 0.004), (0.78, 0.74, 0.66, 1.0))   # the cat's (2026-12-21: on the cushion, it lay inside the bench)
         _frame_shirt("Rearview_Shirt", 0.0, 1.40, 1.50)   # knotted on the mirror itself, the frame shirt hanging
         make_box("Dash_Fast_Food_Bag", (-0.35, 1.05, 0.98), (0.20, 0.14, 0.10), (0.84, 0.70, 0.42, 1.0))
     # (2026-10-30) the truck's own things are not Faust's: Ben's map on the
     # dash (vol 6 ch14) and the phone in its cradle came along with
     # build_dash. Drop them from this car.
     _drop_parts(("JD_Map_Folded", "JD_Phone"))
+    _raise_jd_roof(0.10)
     # "The boys sit in near silence for a moment." Faust at the wheel, the
     # third boy beside him on the bench; the narrator is the camera, in back
     from _props.figures import make_seated_figure
-    make_seated_figure("JD_Faust", ax - 0.42, ay + 0.12, heading=0.0, seat_h=0.42, h=1.80, z0=0.30 + dz,
+    # (2026-12-21, fit: z0 was 0.30 + dz, but JD_Cab_Floor is laid unshifted,
+    # its top at 0.30, so the shoes sat 0.16 under it and the thighs 0.15 in
+    # the bench base. Feet now on the floor (z0 0.30). Draft 8: the bench is
+    # lowered (cushion top 0.64) and the roof raised 10 cm, so the two are their
+    # full 1.80 and 1.76 m again, seated 4 cm into the cushion (seat_h 0.30))
+    make_seated_figure("JD_Faust", ax - 0.42, ay + 0.12, heading=0.0, seat_h=0.30, h=1.80, z0=0.30,
                        coat=(0.16, 0.16, 0.18, 1.0), pants=(0.20, 0.22, 0.30, 1.0), hair=(0.10, 0.08, 0.06, 1.0), arms="table")
-    make_seated_figure("JD_Front_Passenger", ax + 0.45, ay + 0.12, heading=0.05, seat_h=0.42, h=1.76, z0=0.30 + dz,
+    make_seated_figure("JD_Front_Passenger", ax + 0.45, ay + 0.12, heading=0.05, seat_h=0.30, h=1.76, z0=0.30,
                        coat=(0.56, 0.20, 0.18, 1.0), pants=(0.30, 0.32, 0.40, 1.0), hair=(0.40, 0.28, 0.16, 1.0), arms="lap")
     # the shirt knotted on the rearview, hanging (the draft-1 knot was all of it)
-    _frame_shirt("JD_Rearview_Shirt", ax + 0.0, ay + 1.40, 1.50 + dz)
+    _frame_shirt("JD_Rearview_Shirt", ax + 0.0, ay + 1.40, 1.50 + dz + 0.10)   # (2026-12-21) with the mirror, on the raised roof
     # the street: asphalt, the yellow line, sidewalks, live oaks, power poles, low shops, a painted wall, the overpass
     make_box("JD_Street", (ax, ay + 40.0, 0.0), (14.0, 140.0, 0.04), (0.26, 0.26, 0.27, 1.0))
     for k in range(20):

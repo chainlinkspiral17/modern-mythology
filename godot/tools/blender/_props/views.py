@@ -25,6 +25,16 @@
 #            room: about -2.9)
 # ════════════════════════════════════════════════════════════════
 from .geometry import make_box, make_cyl, make_blob, make_taper_cyl, make_gable, make_wedge
+import math
+import os as _os
+from . import pack_props as _PK
+
+# (2026-12-20) PACK PROPS in the window views: the trees, the street lights
+# and the parked cars are the POLY pack's when the packs are present
+# (godot/tools/blender/packs/Houses, or MM_PACK_ROOT); without them every
+# view builds exactly as before. Set USE_PACKS = False to opt out.
+USE_PACKS = _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "Houses"))
+_PACK_TREES = ("A", "B", "C", "D")
 
 GRASS = (0.38, 0.50, 0.28, 1.0)
 CONCRETE = (0.62, 0.60, 0.56, 1.0)
@@ -126,7 +136,35 @@ def _house(F, pre, u, v, w, d, h, col, door=True, porch_light=False, facing_room
         make_cyl(f"{pre}_Porch_Light", F.p(u + 1.05, v - 0.07, 2.13), 0.06, 0.12, (0.98, 0.86, 0.56, 1.0), segments=8)
 
 
+def _pack_light(F, name, u, v, h, desat=0.6, tint=(0.9, 0.9, 0.92)):
+    """A TownCity road light, its pole at (u, v) and its arm out over the street (+v).
+    Draft 2 (2026-12-20): 596 triangles where the Houses street light was 2,212.
+    The model's arm runs toward its -Y and its box centre sits 0.315 of its height
+    out along the arm from the pole, so `at` is moved out by that much."""
+    if not _os.path.isdir(_os.path.join(_PK.PACK_ROOT, "TownCity")):
+        _PK.pack_prop(name, "Houses/Models/Street/SM_street_light.gltf", at=F.p(u, v, 0.0),
+                      height=h, desat=desat, tint=tint)
+        return
+    ox, oy, _ = F.p(u, v, 0.0)
+    dx, dy, _ = F.p(u, v + 1.0, 0.0)
+    dx, dy = dx - ox, dy - oy
+    yaw = math.degrees(math.atan2(dx, -dy))
+    k = 0.315 * h
+    _PK.pack_prop(name, "TownCity/Prefabs/RoadLight_01_A.tscn", at=(ox + dx * k, oy + dy * k, F.gz),
+                  height=h, yaw=yaw, desat=desat, tint=tint)
+
+
 def _tree(F, pre, u, v, h=4.5, r=1.6, col=(0.30, 0.44, 0.24, 1.0), seed=0):
+    if USE_PACKS:
+        # the pack's low-poly tree, its leaves pulled toward this view's green, sized to
+        # the canopy it stands in for (draft 2: at full height its crown ran into the
+        # cars in the drives beside it)
+        # (greyed first so an autumn variant comes out green too)
+        g = (col[0] / 0.30, col[1] / 0.44, col[2] / 0.24)
+        _PK.pack_prop(f"{pre}_Pack", f"Houses/Models/Street/SM_Tree_01_{_PACK_TREES[seed % 4]}.gltf",
+                      at=F.p(u, v, 0.0), size=(2.2 * r, 2.2 * r, h * 1.1), yaw=(seed * 67) % 360,
+                      tint=(0.62 * g[0], 1.05 * g[1], 0.50 * g[2]), desat=0.7)
+        return
     make_taper_cyl(f"{pre}_Trunk", F.p(u, v, h * 0.35 - 0.06), 0.16, 0.10, h * 0.7 + 0.12, (0.40, 0.32, 0.24, 1.0), segments=8)
     make_blob(f"{pre}_Canopy", F.p(u, v, h * 0.75), r, col, noise=0.24, seed=seed, squash=0.8)
 
@@ -205,6 +243,9 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
         for k, du in enumerate((-2.0, 2.5)):
             make_cyl(f"{prefix}_Sprinkler_{k}", F.p(du, 3.0, 0.03), 0.03, 0.07, (0.30, 0.32, 0.30, 1.0), segments=6)
         for k, du in enumerate((-7.0, 7.0)):
+            if USE_PACKS:
+                _pack_light(F, f"{prefix}_Street_Light_{k}", du, 9.9, 6.0, desat=0.6, tint=(0.9, 0.9, 0.92))
+                continue
             make_cyl(f"{prefix}_Street_Light_{k}_Pole", F.p(du, 9.9, 3.0), 0.08, 6.0, (0.50, 0.50, 0.52, 1.0), segments=6)
             _box(F, f"{prefix}_Street_Light_{k}_Head", du, 10.4, 5.95, 0.30, 1.0, 0.14, (0.40, 0.40, 0.42, 1.0))
     elif kind == "back":
@@ -245,11 +286,41 @@ def make_view(prefix, side, wall_line, center, kind="back", ground_z=0.0, span=2
         # parked (kind 'street', pass 425): u of the two parked cars' centres —
         # Lena's street opens the space under her window for Finn's truck
         for k, du in enumerate(parked):
+            if USE_PACKS:
+                # the pack's cars run along their Y: turn them along the kerb (u)
+                carcol = ((1.0, 1.0, 1.0), (1.0, 0.55, 0.5))[k % 2]
+                _PK.pack_prop(f"{prefix}_Parked_Car_{k}", f"Houses/Prefabs/Vehicles/SM_car_0{1 + (k + seed) % 5}.tscn",
+                              at=F.p(du, 3.6, 0.0), height=1.45, yaw=(90.0 if F.side in ('N', 'S') else 0.0),
+                              tint=carcol, desat=0.0)
+                continue
             _box(F, f"{prefix}_Parked_Car_{k}_Body", du, 3.6, 0.62, 4.2, 1.7, 0.60, ((0.62, 0.64, 0.66, 1.0), (0.40, 0.18, 0.16, 1.0))[k])
             _box(F, f"{prefix}_Parked_Car_{k}_Cabin", du - 0.2, 3.6, 1.12, 2.2, 1.5, 0.42, (0.24, 0.28, 0.30, 1.0))
             for e, (wu, wv) in enumerate(((-1.4, -0.86), (1.4, -0.86), (-1.4, 0.86), (1.4, 0.86))):
                 make_cyl(f"{prefix}_Parked_Car_{k}_Wheel_{e}", F.p(du + wu, 3.6 + wv, 0.31), 0.31, 0.22, (0.14, 0.14, 0.15, 1.0),
                          axis=('Y' if F.side in ('N', 'S') else 'X'), segments=10)
         for k, du in enumerate((-6.0, 6.0)):
+            if USE_PACKS:
+                _pack_light(F, f"{prefix}_Lamp_Post_{k}", du, 2.2, 5.4, desat=0.6, tint=(0.55, 0.55, 0.58))
+                continue
             make_cyl(f"{prefix}_Lamp_Post_{k}", F.p(du, 2.2, 2.6), 0.08, 5.2, (0.30, 0.30, 0.32, 1.0), segments=6)
             _box(F, f"{prefix}_Lamp_Post_{k}_Head", du, 2.2, 5.25, 0.40, 0.40, 0.20, (0.30, 0.30, 0.32, 1.0))
+    # (pack props draft 5, 2026-12-20) THE NEXT STREET past the view: a row of
+    # POLY yard trees behind whatever closes it (the houses across, the
+    # neighbours past the fence, the side neighbour's roof, and (draft 6) the
+    # shop facades across a street), so the window shows crowns over the
+    # rooflines instead of the sky meeting the roofs.
+    # 310 triangles a tree, one every 8 m of the view's run.
+    if USE_PACKS and kind in ("front", "back", "side", "street"):
+        _next_street(F, prefix, kind, span, seed)
+
+
+_NEXT_V = {"front": 34.0, "back": 21.5, "side": 17.0, "street": 25.0}
+
+
+def _next_street(F, prefix, kind, span, seed):
+    from .midground import make_midground
+    v = _NEXT_V[kind]
+    a, b = F.p(-span / 2.0, v, 0.0), F.p(span / 2.0, v, 0.0)
+    make_midground(f"{prefix}_Next", (a[0], a[1]), (b[0], b[1]), face=0.0, kind="yards", step=8.0,
+                   seed=seed + 5, z=a[2] - 0.03, depth=0.0, trees_per=1, tree_h=(7.5, 10.5),
+                   green=(0.26, 0.38, 0.22))

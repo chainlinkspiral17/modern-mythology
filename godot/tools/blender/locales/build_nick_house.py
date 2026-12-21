@@ -477,6 +477,11 @@ def build_street():
     make_box("Streetlamp_Head", (4.0, -7.2, 5.3), (0.30, 1.2, 0.14), (0.30, 0.30, 0.32, 1.0))
     # behind the house: the next street's roofs and trees, dark
     make_box("Far_Houses_Band", (0.0, 40.0, 2.5), (120.0, 0.2, 5.0), (0.10, 0.10, 0.12, 1.0))
+    # (pack props draft 4, 2026-12-20) the back fences' trees between the house and
+    # the next street, crowns dark over grandma's roof (POLY yard trees, 310 triangles each)
+    from _props.midground import make_midground
+    make_midground("Mid_N", (-40.0, 27.0), (40.0, 27.0), face=180.0, kind="yards", step=9.0, seed=3, tree_h=(9.0, 12.5),
+                   depth=0.0, trees_per=1, green=(0.16, 0.20, 0.14))
     for k in range(6):
         make_box(f"Far_Window_Glow_{k}", (-40.0 + k * 16.0, 39.88, 1.6 + (k % 2) * 1.2), (1.2, 0.04, 0.8), (0.86, 0.66, 0.40, 1.0))
 

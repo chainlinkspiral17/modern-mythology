@@ -5619,7 +5619,10 @@ def _build_kwik_shop_strip(cx, cy, ground_z):
     for k, col in enumerate(((0.85, 0.20, 0.18, 1.0),     # red
                               (0.32, 0.55, 0.78, 1.0),     # blue
                               (0.95, 0.85, 0.30, 1.0))):    # yellow
-        gx = kw_cx - 4.8 + k * 0.5
+        # (2026-12-20, fit: kw_cx - 4.8 -> kw_cx - 6.45, still west of the door, in
+        # the gap between the propane cage and the ice freezer: they stood inside
+        # the freezer, which stays where Diego leans on it)
+        gx = kw_cx - 6.45 + k * 0.5
         gz = mesh_z(gx, gum_y)
         # Pedestal
         _make_cyl_local(f"KwikShop_KwikStop_Gum_Stand_{k}",
@@ -6463,9 +6466,14 @@ def _build_kwik_shop_strip(cx, cy, ground_z):
     # ── SLUSHIE MACHINE · 3-flavor frosty barrel beside the
     # roller grill. Each barrel a translucent dome with brightly
     # coloured slush visible inside.
-    sl_x = counter_x + counter_w / 2 - 0.40
-    sl_y = counter_y + counter_d / 2 + 0.50
-    sl_z = ground_z + counter_h + 0.10
+    # (2026-12-20, fit: the slushie, coffee station and roller grill were all set
+    # at the counter's north end + 0.50 (off the counter, 5 cm over its top) and
+    # inside one another. Spaced along the N-S counter top now, each on the top
+    # (ground_z + counter_h + 0.05): slushie and coffee between the tip jar and
+    # the lotto case, the roller grill between the register and the pin pad.)
+    sl_x = counter_x + 0.05
+    sl_y = counter_y + 0.475
+    sl_z = ground_z + counter_h + 0.05
     # Base unit (white box with chrome trim)
     _make_box_local("KwikStop_Slushie_Base",
                     (sl_x, sl_y, sl_z + 0.15),
@@ -6505,9 +6513,9 @@ def _build_kwik_shop_strip(cx, cy, ground_z):
 
     # ── COFFEE STATION · 2-burner drip coffee maker on the back
     # counter, with two glass pots (one regular, one decaf)
-    cof_x = counter_x - counter_w / 2 + 0.80
-    cof_y = counter_y + counter_d / 2 + 0.50
-    cof_z = ground_z + counter_h + 0.10
+    cof_x = counter_x + 0.05        # (2026-12-20, fit: see the slushie's note)
+    cof_y = counter_y + 1.25
+    cof_z = ground_z + counter_h + 0.05
     # Base unit (black coffee maker housing)
     _make_box_local("KwikStop_CoffeeMaker_Body",
                     (cof_x, cof_y, cof_z + 0.20),
@@ -6524,43 +6532,46 @@ def _build_kwik_shop_strip(cx, cy, ground_z):
         (0.85, 0.65, 0.42, 1.0),   # decaf (lighter)
     ]):
         cpx = cof_x - 0.14 + k * 0.28
+        # (2026-12-20, fit: the pots stood inside the maker's body; on the
+        # counter in front of it now, y cof_y -> cof_y - 0.29, z down 0.21)
+        cpy = cof_y - 0.29
         # Pot body (glass-amber cylinder)
         _make_cyl_local(
             f"KwikStop_CoffeePot_{k}",
-            (cpx, cof_y, cof_z + 0.30),
+            (cpx, cpy, cof_z + 0.09),
             0.075, 0.18,
             col_pot, segments=6)
         # Handle (chrome)
         _make_box_local(
             f"KwikStop_CoffeePot_Handle_{k}",
-            (cpx + 0.10, cof_y, cof_z + 0.30),
+            (cpx + 0.10, cpy, cof_z + 0.09),
             (0.04, 0.04, 0.16),
             (0.42, 0.42, 0.45, 1.0))
         # Pot lid
         _make_cyl_local(
             f"KwikStop_CoffeePot_Lid_{k}",
-            (cpx, cof_y, cof_z + 0.40),    # (pass 393) on the pot (its top cof_z + 0.39), not in the brew head
+            (cpx, cpy, cof_z + 0.19),    # (pass 393) on the pot (its top cof_z + 0.18), not in the brew head
             0.075, 0.02,
             (0.20, 0.20, 0.22, 1.0), segments=6)
     # Coffee cup stack beside the maker (cream paper cups)
     for k in range(3):
         _make_cyl_local(
             f"KwikStop_CoffeeCupStack_{k}",
-            (cof_x - 0.40, cof_y, cof_z + 0.20 + k * 0.04),
+            (cof_x - 0.40, cof_y, cof_z + 0.05 + k * 0.04),    # (2026-12-20, fit: on the counter, was 15 cm over it)
             0.045, 0.10,
             (0.95, 0.92, 0.86, 1.0), segments=6)
     # Sugar / creamer caddy
     _make_box_local("KwikStop_CoffeeStation_Caddy",
-                    (cof_x + 0.35, cof_y, cof_z + 0.16),
+                    (cof_x + 0.35, cof_y, cof_z + 0.09),    # (2026-12-20, fit: on the counter, was 7 cm over it)
                     (0.16, 0.20, 0.18),
                     (0.62, 0.62, 0.64, 1.0))
 
     # ── ROLLER GRILL · the classic stainless-steel hot-dog roller
     # at the back of the counter. 4 parallel chrome rollers under
     # a heat lamp.
-    rg_x = counter_x - counter_w / 2 + 0.30
-    rg_y = counter_y + counter_d / 2 + 0.50
-    rg_z = ground_z + counter_h + 0.10
+    rg_x = counter_x + 0.05         # (2026-12-20, fit: see the slushie's note)
+    rg_y = counter_y - 0.95
+    rg_z = ground_z + counter_h + 0.05
     # Base box
     _make_box_local("KwikStop_RollerGrill_Base",
                     (rg_x, rg_y, rg_z + 0.10),
