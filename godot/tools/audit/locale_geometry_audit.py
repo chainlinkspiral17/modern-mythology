@@ -107,6 +107,12 @@ class _StubVal(float):
     def __setitem__(self, _i, _v):
         pass
 
+    def __fspath__(self):
+        # (2026-12-21) a stubbed module's path constant (kitchen_kit's
+        # os.path.join(_PK.PACK_ROOT, ...)): a path that is not there, so the
+        # builder takes its no-packs branch
+        return "/nonexistent/stub"
+
     def __index__(self):
         # Lets builder code use a stub as a list index / range bound
         # (graustark indexes a palette list with a helper return).

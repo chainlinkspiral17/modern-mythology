@@ -98,6 +98,10 @@ def rank():
     man = json.load(open(os.path.join(HERE, "drive_manifest.json"), encoding="utf-8")).get("files", {})
     on_drive = set(k.rsplit("/", 1)[-1] for k in man if k.startswith("godot/assets/art/hero/"))
     placeholders = placeholders - on_drive
+    # (2026-12-21) a chart drawn from data (tools/art_drawn.py) is made
+    drawn_dir = os.path.join(GODOT, "assets", "art", "drawn")
+    if os.path.isdir(drawn_dir):
+        placeholders -= set(os.path.splitext(f)[0] + ".png" for f in os.listdir(drawn_dir))
     # (2026-12-20) a picture made and PICKED (its front.png is on the Drive)
     # but not yet installed into art/hero/ is one button from done, not a
     # generation: the list says "install" for it

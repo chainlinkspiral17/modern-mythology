@@ -232,10 +232,16 @@ def build_lived_in_2026_10():
     gingham = (0.96, 0.86, 0.46, 1.0)
     make_cyl("Curtain_Rod", (SINK_X, Y_BACK - 0.16, 1.56), 0.008, 1.40, (0.80, 0.82, 0.84, 1.0), axis='X', segments=6)
     for e in (-1, 1):   # tied back to the sides, so the radio and the violets show
-        make_box(f"Cafe_Curtain_{e:+d}", (SINK_X + e * 0.57, Y_BACK - 0.16, 1.30), (0.22, 0.04, 0.50), gingham)
+        # (2026-12-21) hemmed 3 cm higher: the 1.05 hem lay on the smallest canister's lid
+        make_box(f"Cafe_Curtain_{e:+d}", (SINK_X + e * 0.57, Y_BACK - 0.16, 1.315), (0.22, 0.04, 0.47), gingham)
         make_box(f"Cafe_Curtain_Tie_{e:+d}", (SINK_X + e * 0.57, Y_BACK - 0.16, 1.22), (0.23, 0.05, 0.03), (0.72, 0.24, 0.20, 1.0))
         make_box(f"Curtain_Rod_Bracket_{e:+d}", (SINK_X + e * 0.70, Y_BACK - 0.08, 1.56), (0.02, 0.17, 0.02), (0.80, 0.82, 0.84, 1.0))
-    make_box("Valance", (SINK_X, Y_BACK - 0.06, 2.00), (1.40, 0.12, 0.16), gingham)
+    # (2026-12-21) the valance hung 8 cm back inside the window's head frame,
+    # which stands 8 cm out of the wall; now a valance on a board in front of
+    # the frame, wide enough to cover the casing, with returns to the wall
+    make_box("Valance", (SINK_X, Y_BACK - 0.14, 2.06), (1.64, 0.10, 0.26), gingham)
+    for e in (-1, 1):
+        make_box(f"Valance_Return_{e:+d}", (SINK_X + e * 0.81, Y_BACK - 0.045, 2.06), (0.02, 0.09, 0.26), gingham)
     for vi, vx in enumerate((SINK_X + 0.12, SINK_X + 0.32)):
         make_lathe(f"Violet_Pot_{vi}", (vx, Y_BACK - 0.07, 1.02), [(0.04, 0.0), (0.05, 0.08), (0.0, 0.08)], (0.74, 0.44, 0.32, 1.0), segments=10)
         make_blob(f"Violet_{vi}", (vx, Y_BACK - 0.07, 1.14), 0.07, (0.30, 0.48, 0.28, 1.0), noise=0.30, seed=50 + vi, squash=0.6)

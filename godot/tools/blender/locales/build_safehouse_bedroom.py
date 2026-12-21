@@ -77,11 +77,14 @@ def build_shell():
         make_box(nm, c, s, WHITE)
     make_box("Window_N_Sill", (WIN_X, FN - 0.07, wz0 - 0.02), (WIN_W + 0.12, 0.16, 0.04), WHITE)
     make_box("Window_N_Glass", (WIN_X, YN, WIN_Z), (WIN_W, 0.01, WIN_H), (0.74, 0.80, 0.84, 0.18))
+    # (2026-12-21) the panels hung 3 to 7 cm off the wall, through both ends of
+    # the 16 cm sill; the rod stands out on longer brackets now, the panels
+    # 1.5 cm clear of the sill's front edge
     for i, cx in enumerate((wx0 - 0.10, wx1 + 0.10)):
-        make_box(f"Curtain_N_{i}", (cx, FN - 0.05, 1.50), (0.30, 0.04, 1.60), (0.92, 0.88, 0.76, 1.0))
-    make_cyl("Curtain_Rod_N", (WIN_X, FN - 0.05, 2.33), 0.012, WIN_W + 0.80, STEEL, axis='X', segments=6)
+        make_box(f"Curtain_N_{i}", (cx, FN - 0.185, 1.50), (0.30, 0.04, 1.60), (0.92, 0.88, 0.76, 1.0))
+    make_cyl("Curtain_Rod_N", (WIN_X, FN - 0.185, 2.33), 0.012, WIN_W + 0.80, STEEL, axis='X', segments=6)
     for i, cx in enumerate((WIN_X - WIN_W / 2.0 - 0.36, WIN_X + WIN_W / 2.0 + 0.36)):
-        make_box(f"Curtain_Rod_Bracket_{i}", (cx, FN - 0.03, 2.33), (0.02, 0.06, 0.03), STEEL)
+        make_box(f"Curtain_Rod_Bracket_{i}", (cx, FN - 0.0925, 2.33), (0.02, 0.185, 0.03), STEEL)
     make_box("Window_E_Sill", (FE - 0.07, WIN_E_Y, 0.70), (0.16, 1.42, 0.04), WHITE)
     make_box("Window_E_Glass", (XE, WIN_E_Y, 1.42), (0.01, 1.30, 1.44), (0.74, 0.80, 0.84, 0.18))
     make_box("Window_E_Meeting_Rail", (XE, WIN_E_Y, 1.42), (0.05, 1.30, 0.05), WHITE)
