@@ -399,6 +399,20 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-20 · a budget cut must be bounded by shape, not by triangles (pass 816)
+
+- A decimate asked for a triangle count takes them from wherever it can. With
+  the UV seams locked (needed: an unlocked cut of an unwelded Meshy mesh
+  tears, a welded one smears the texture across islands), the only places it
+  CAN cut on a character are the few big islands — the face. The cut crushed
+  every face in the cast while the triangle count read "in budget".
+- Cut to an error bound (the deepest cut within a distance of the original,
+  measured both ways) and let the budget be a target. Measure what the user
+  sees — shape, texture coordinates, normals — on a stand-in model before a
+  change to the cut ships (`slim_model_test.py`).
+- Any topology change (decimate, remesh) drops custom normals: copy them back
+  from the original, or every UV island border shows as a crease.
+
 ### 2026-12-20 · read the vendor's new output before adopting it (pass 811)
 
 - Meshy 7.5's "game-ready low-poly copy" came back, for a prop, at 3.6x the

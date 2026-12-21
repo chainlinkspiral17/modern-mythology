@@ -99,7 +99,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:bianca_kitchen_morning][shot:establish_b]She goes downstairs.",
+      "text": "[view:bianca_kitchen_morning_dark][shot:establish_b]She goes downstairs.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/019.mp3"
     },
     {
@@ -130,7 +130,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert sink_light]She does not turn on the overhead. She turns on, instead, the small under-cabinet light over the sink, which gives the kitchen the soft contained light it does in this hour. She fills the coffee pot.",
+      "text": "[view:bianca_kitchen_morning_predawn][shot:insert sink_light]She does not turn on the overhead. She turns on, instead, the small under-cabinet light over the sink, which gives the kitchen the soft contained light it does in this hour. She fills the coffee pot.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/025.ogg"
     },
     {
@@ -210,7 +210,7 @@
     },
     {
       "t": "narrate",
-      "text": "At five oh-two the porch light at the Gellers' across the way comes on. Don Geller is going to work. Don Geller works for the city water department in New Auburn and goes in at five thirty for the early shift.",
+      "text": "[view:bianca_kitchen_morning]At five oh-two the porch light at the Gellers' across the way comes on. Don Geller is going to work. Don Geller works for the city water department in New Auburn and goes in at five thirty for the early shift.",
       "voice": "assets/audio/voice/vol6_ch11_kitchen/041.ogg"
     },
     {

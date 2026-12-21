@@ -51,8 +51,8 @@ const VIEW_GROUPS := {
 	# (ch17), Saturday's in the dark (ch22); the twins join it (view_twin)
 	# (pass 574) the views where the sink's under-cabinet light and the hood
 	# lamp are ON: every view of Bianca's kitchen but Saturday's in the dark
-	"bk_sink": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_day"],
-	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat", "bianca_kitchen_morning_sat_worn"],
+	"bk_sink": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_day", "bianca_kitchen_morning_dark", "bianca_kitchen_morning_predawn"],
+	"bk_dawn": ["bianca_kitchen_morning", "bianca_kitchen_morning_ch17", "bianca_kitchen_morning_sat", "bianca_kitchen_morning_sat_worn", "bianca_kitchen_morning_dark", "bianca_kitchen_morning_predawn"],
 	# (pass 432) every Kwik Stop view but ch6's morning: the office clock at eight oh-two
 	"ks_pm": ["kwik_stop_godseye", "kwik_stop_interior", "kwik_stop_peugeot", "kwik_stop_hood", "kwik_stop_tow", "kwik_stop_towed", "kwik_stop_after", "kwik_stop_interior_card", "kwik_stop_interior_van"],
 	# (pass 450) vol 6 ch15: Mark and Lucy's table by the window — the two water bottles and her brochure,
@@ -1464,6 +1464,35 @@ const CAMERA_PRESETS := {
 		# outside: the store's three "fluorescent" directionals off, a low
 		# eastern sun (Morning_Sun__centro_lot_morning) and a morning sky
 		"strip": ["Key_Fluor1", "Fill_Fluor2", "Back_Cool"],
+		"env": {"sky_top": Color(0.36, 0.52, 0.80, 1), "sky_horizon": Color(0.86, 0.84, 0.80, 1),
+			"ground_horizon": Color(0.52, 0.50, 0.48, 1), "ground_bottom": Color(0.22, 0.22, 0.23, 1),
+			"ambient_color": Color(0.74, 0.76, 0.84, 1), "ambient_energy": 0.80, "fog_color": Color(0.80, 0.80, 0.82, 1)},
+		"far": 400.0,
+		"suppress_input": true,
+	},
+	"centro_lot_morning_gone": {
+		# (pass 815) ch16 n111-119: 'He pulls out of the lot. Diego watches him go to the end of the row, signal left, turn out.' — BT's Altima gone from its stall
+		# vol6 ch16_dawn n87-119: "Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is ... still in the lot." — thirty lines at the two vehicles (the El Diablito packet, the paper towels, BT pulling out, Diego sitting in his truck) played in the grocery aisle. The lot at eight in the morning, from the lane behind the team's row: the beige Altima left, the red pickup right, the storefront behind them.
+		"scene": "res://scenes/locales/centro_grocery_aisle.tscn",
+		"requires_glb": "res://assets/3d/locales/centro_grocery_aisle.glb",
+		# (pass 482, draft 7) TWELVE AISLES: 48 m wide now (godot x -25.4..22.8);
+		# Aisles 1-4 west and 10-12 east of the old floor, the produce side
+		# 10.4 m west, the deli/bakery/frozen/service desk/office 7.8 m east,
+		# the produce walk-in through the north wall behind produce. This lens
+		# and Aisles 5-9 did not move.
+		# Centro Foods' sales floor at supermarket scale (2026-10-07: was a
+		# 10 x 8 m box). 30 x 22 m under a 5.4 m structure: checkouts and the
+		# service desk at the front, produce and its wet wall west, six
+		# front-to-back gondolas (Aisles 5-9, Seven in the middle), dairy,
+		# receiving and the meat counter along the back, deli, bakery and the
+		# frozen bank east. From behind the checkouts by the service desk,
+		# looking NW across the action alley to the aisle mouths and produce.
+		"camera_origin": Vector3(-5.4, 1.65, 12.5),
+		"camera_rotation": Vector3(-0.13, 0.0, 0.0),   # tilted to the asphalt and the cars: level, a wide screen was 60% sky (wide_frame_audit)
+		"fov": 64.0,
+		# outside: the store's three "fluorescent" directionals off, a low
+		# eastern sun (Morning_Sun__centro_lot_morning) and a morning sky
+		"strip": ["Key_Fluor1", "Fill_Fluor2", "Back_Cool", "Beige_Altima"],   # (pass 815) BT has pulled out (n110)
 		"env": {"sky_top": Color(0.36, 0.52, 0.80, 1), "sky_horizon": Color(0.86, 0.84, 0.80, 1),
 			"ground_horizon": Color(0.52, 0.50, 0.48, 1), "ground_bottom": Color(0.22, 0.22, 0.23, 1),
 			"ambient_color": Color(0.74, 0.76, 0.84, 1), "ambient_energy": 0.80, "fog_color": Color(0.80, 0.80, 0.82, 1)},
@@ -3938,7 +3967,36 @@ const CAMERA_PRESETS := {
 		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
 		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
 		# (pass 604) ch11 n17-19: "She puts on the robe ... She goes downstairs" — she is wearing it; the hook by the back door is bare
-		"strip": ["Green_Robe"],
+		"strip": ["Green_Robe", "Table_Pendant_Practical", "Island_Pendant_0_Practical", "Island_Pendant_1_Practical", "Mud_Flushmount_Practical", "FR_Floor_Lamp_Practical"],   # (pass 815) "She does not turn on the overhead. She turns on, instead, the small under-cabinet light over the sink" (ch11 n25): the sink light and the hood lamp (bk_sink) only
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_predawn": {
+		# (pass 815) ch11 n25-40: 'She does not turn on the overhead. She turns on, instead, the small under-cabinet light over the sink' — the sink light alone; Don's porch light comes on at 5:02 (n41, back to bianca_kitchen_morning)
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# (pass 604) ch11 n17-19: "She puts on the robe ... She goes downstairs" — she is wearing it; the hook by the back door is bare
+		"strip": ["Green_Robe", "Table_Pendant_Practical", "Island_Pendant_0_Practical", "Island_Pendant_1_Practical", "Mud_Flushmount_Practical", "FR_Floor_Lamp_Practical", "Don_Porch_Light_Practical"],   # the sink light alone; Don's porch light comes on at 5:02 (n41)
+		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
+		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
+		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
+		"camera_origin": Vector3(3.90, 1.60, -6.00),
+		"camera_rotation": Vector3(-0.106, 2.495, 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
+	"bianca_kitchen_morning_dark": {
+		# (pass 815) ch11 n19-24: 'She goes downstairs ... The kitchen is dark.' — every lamp off, the sink light too, Don's porch light not yet on
+		"scene": "res://scenes/locales/bianca_kitchen_morning.tscn",
+		"requires_glb": "res://assets/3d/locales/bianca_kitchen_morning.glb",
+		# (pass 604) ch11 n17-19: "She puts on the robe ... She goes downstairs" — she is wearing it; the hook by the back door is bare
+		"strip": ["Green_Robe", "Table_Pendant_Practical", "Island_Pendant_0_Practical", "Island_Pendant_1_Practical", "Mud_Flushmount_Practical", "FR_Floor_Lamp_Practical", "UnderCab_Light_Practical", "Range_Hood_Lamp_Lens_Practical", "Don_Porch_Light_Practical", "Fill__"],   # "The kitchen is dark." (n23): every lamp off, the warm fill too (Fill_Dark, the Saturday rig, instead)
+		"env": {"ambient_color": Color(0.52, 0.58, 0.74, 1), "ambient_energy": 0.24},
 		# The Miller kitchen on Meadowlark Circle built big (2026-10-07): a
 		# 9 x 7 m open kitchen, family room and front hall (_props/miller_kitchen.py).
 		# From the sideboard by the east window, looking SW over Mike's chair and the table to the back door's robe and the dark family room.
