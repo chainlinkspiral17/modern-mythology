@@ -164,9 +164,14 @@ def build_booths():
     # — "the corner one, three from the kitchen, with a window"
     # (vol6_ch7); its bench sightline runs N to the pass-through
     # (how Jim Wagner could see the grill in vol6_ch4).
-    _booth("N", 4.90)
-    _booth("Mid", 3.55)
-    _booth("S", 2.20)
+    # (2026-12-20, fit: the booths stood 1.35 apart but each runs 1.54 back to
+    # back, so every bench sat through its neighbour's backrest (the corner
+    # booth's N bench 10 cm into Booth S). The corner booth stays against the
+    # S wall; the row now steps 1.52 north of it: S 2.20->2.37, Mid 3.55->3.89,
+    # N 4.90->5.41, the N back still short of the walk-in at y 6.20)
+    _booth("N", 5.41)
+    _booth("Mid", 3.89)
+    _booth("S", 2.37)
     _booth("Back_Corner", 0.85, corner=True)
 
 
@@ -574,8 +579,8 @@ def build_beyond_glass_2026_08():
     # (pass 71, 2026-10-11) the two cars and THE LOUISIANA PICKUP ("a black pickup with
     # Louisiana plates", vol6_ch2 — the driver never enters) as vehicles, nose-in to
     # the building, where the booth windows look at them (they were box silhouettes)
-    make_car("Lot_Car_A", -7.95, 1.4, 4.2, (0.32, 0.34, 0.40, 1.0), along="X")
-    make_car("Lot_Car_B", -7.95, 7.4, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True)
+    make_car("Lot_Car_A", -7.95, 1.4, 4.2, (0.32, 0.34, 0.40, 1.0), along="X", background=True)
+    make_car("Lot_Car_B", -7.95, 7.4, 4.2, (0.62, 0.60, 0.56, 1.0), along="X", hatch=True, background=True)
     make_car("Lot_LA_Pickup", -8.3, 4.4, 4.8, (0.10, 0.10, 0.11, 1.0), pickup=True, along="X")
     # Lot light pole + far treeline wall (edge-of-set).
     make_cyl("Lot_Pole", (-11.5, 4.5, 3.0), 0.09, 6.0, (0.40, 0.40, 0.42, 1.0), segments=8)
@@ -668,8 +673,9 @@ def build_back_lot_2026_10():
     make_box("Lot_Dumpster_Skid_E", (dmx + 0.80, dmy, 0.05), (0.10, 1.0, 0.10), (0.12, 0.12, 0.12, 1.0))
     make_box("Lot_Recycling_Body", (dmx + 3.6, dmy, 0.55), (1.4, 1.0, 1.1), (0.26, 0.34, 0.52, 1.0))
     make_box("Lot_Recycling_Lid", (dmx + 3.6, dmy, 1.13), (1.45, 1.05, 0.06), (0.14, 0.18, 0.30, 1.0))
-    make_box("Grease_Bin", (dmx + 2.3, dmy + 0.2, 0.50), (0.80, 0.80, 1.00), (0.20, 0.18, 0.14, 1.0))
-    make_box("Grease_Bin_Lid", (dmx + 2.3, dmy + 0.2, 1.03), (0.84, 0.84, 0.06), (0.14, 0.12, 0.10, 1.0))
+    # (2026-12-20, fit: the bin stood IN the pallet, 14 cm into its deck; now on top of it: z 0.50->0.64, lid 1.03->1.17)
+    make_box("Grease_Bin", (dmx + 2.3, dmy + 0.2, 0.64), (0.80, 0.80, 1.00), (0.20, 0.18, 0.14, 1.0))
+    make_box("Grease_Bin_Lid", (dmx + 2.3, dmy + 0.2, 1.17), (0.84, 0.84, 0.06), (0.14, 0.12, 0.10, 1.0))
     make_box("Grease_Bin_Stain", (dmx + 2.3, dmy - 0.5, 0.0015), (0.9, 0.6, 0.003), (0.20, 0.18, 0.14, 1.0))   # (pass 386) on the asphalt, not under it
     # the crushed Powerade bottle by the dumpster's foot; the butt can by the door
     make_cyl("Powerade_Bottle", (dmx + 0.6, dmy - 0.85, 0.03), 0.034, 0.20, (0.30, 0.46, 0.80, 0.8), segments=8, axis='X')

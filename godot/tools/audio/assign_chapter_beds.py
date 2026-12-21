@@ -206,6 +206,7 @@ PLACES = {
         "sam_bedroom": "vol6_new_auburn_kitchen",
         "sam_bedroom_night": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
         "sam_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom's bed
+        "sam_bedroom_asleep_lamp": "vol6_new_auburn_kitchen",   # (view_twin) sam_bedroom_asleep's bed
         "maya_bedroom": "vol6_new_auburn_kitchen",
         "maya_bedroom_asleep": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
         "maya_bedroom_supplies": "vol6_new_auburn_kitchen",   # (view_twin) maya_bedroom's bed
@@ -332,6 +333,7 @@ HUMS = {
         "meadowlark_circle_henderson_ben": "vol6_new_auburn_night",
         "meadowlark_circle_henderson_chief": "vol6_new_auburn_night",
         "kwik_stop_lot_night": "vol6_new_auburn_night",
+        "kwik_stop_lot_night_gone": "vol6_new_auburn_night",   # (view_twin) kwik_stop_lot_night's bed
         "new_auburn_strip_mall": "vol6_new_auburn_night",             # the Foxhole's lot, night and midnight
         "safehouse_porch": "vol6_new_auburn_night",                   # dusk in ch6 (ch7's hour is not given)
         "safehouse_porch_dusk": "vol6_new_auburn_night",   # (view_twin) safehouse_porch's bed

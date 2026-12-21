@@ -83,7 +83,7 @@ def build_station():
     make_box("Far_Walk", (0.0, -22.0, 0.06), (80.0, 3.0, 0.12), CONCRETE)
     city_block("CityS", -40.0, 40.0, -23.5, -1, seed=2)
     for k in range(4):
-        make_car(f"Street_Car_{k}", -20.0 + k * 12.0, -12.4 - (k % 2) * 7.2, 4.4, CITY[(k + 1) % len(CITY)], along="X")
+        make_car(f"Street_Car_{k}", -20.0 + k * 12.0, -12.4 - (k % 2) * 7.2, 4.4, CITY[(k + 1) % len(CITY)], along="X", background=True)
     for k in range(3):
         make_box(f"Term_Wing_{k}", (-26.0 + k * 26.0, 22.0, 6.0), (10.0, 10.0, 12.0), CITY[k])
 

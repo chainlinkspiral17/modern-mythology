@@ -420,6 +420,11 @@ def main():
     build_ceiling_infra()
     build_hero_props()
     build_hero_props_2026_09()
+    # (2026-12-20) the POLY pack props (_props/pack_props.py): one mesh each, palette baked into Col
+    from _props.pack_props import pack_prop, PACK_ROOT
+    if os.path.isdir(os.path.join(PACK_ROOT, "HouseAppliances")):
+        pack_prop("Fridge", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=["Fridge_Body", "Fridge_Door", "Fridge_Handle", "Fridge_Kick"], yaw=90, align="back", stretch="box", desat=1.0, tint=(2.6, 2.6, 2.55))
+        pack_prop("Microwave", "HouseAppliances/Prefabs/microwave_01_E.tscn", replace=["Microwave_"], yaw=90, fit="width", align="back")
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/centro_break_room.glb"))
     print(f"\n[build_centro_break_room] exporting to {out}")

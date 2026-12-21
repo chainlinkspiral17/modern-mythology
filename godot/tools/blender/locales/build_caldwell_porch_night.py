@@ -321,6 +321,11 @@ def build_draft4_2026_09():
     make_lathe("Street_Lamp_Post", (7.5, -4.4, -0.03), [(0.14, 0.0), (0.09, 0.10), (0.06, 5.6), (0.07, 5.8), (0.0, 5.8)], (0.24, 0.24, 0.26, 1.0), segments=8)
     make_lathe("Street_Lamp_Head", (7.5, -4.4, 5.72), [(0.0, 0.0), (0.12, 0.05), (0.16, 0.18), (0.0, 0.22)], (0.98, 0.84, 0.50, 1.0), segments=10)
     make_far_bands("Far", (0.42, 0.38, 0.36, 1.0), [(34.0, 46.0, 5.0, 0.60), (44.0, 60.0, 7.0, 0.45)], sides="S", cy=0.0, profile="roofline")   # (draft 6) behind the houses across: they stood 11 and 18 m out, in the street
+    # pack props draft 3 (2026-12-20): the back-yard crowns of the next street over the
+    # houses across, before the far band (its houses cost 12k triangles and barely showed) (no-op without the packs)
+    from _props.midground import make_midground
+    make_midground("Mid_S", (-40.0, -36.0), (40.0, -36.0), face=0.0, kind="yards", step=9.0, seed=2,
+                   depth=4.0, trees_per=1, green=(0.24, 0.36, 0.20))
 
 
 

@@ -212,7 +212,10 @@ def build_hero_props():
                      [(0.62, 0.24, 0.24, 1.0), (0.24, 0.42, 0.52, 1.0), (0.72, 0.62, 0.30, 1.0)][k % 3])
     # Fridge + dish rack
     make_box("Fridge", (2.72, 3.4, 0.85), (0.60, 0.60, 1.70), (0.85, 0.84, 0.80, 1.0))
-    make_box("Dish_Rack", (2.35, 4.75, 1.005), (0.30, 0.26, 0.05), (0.60, 0.62, 0.63, 1.0))
+    # (2026-12-20, fit: on Kitch_Top in the gap between the notebook stack and the kettle, turned a quarter
+    # turn: (2.35, 4.75) 0.30 x 0.26 -> (2.495, 4.73) 0.26 x 0.30 -- it stood inside Ziggurat_2, the
+    # notebook stack that moved onto its spot on 2026-09-22)
+    make_box("Dish_Rack", (2.495, 4.73, 1.005), (0.26, 0.30, 0.05), (0.60, 0.62, 0.63, 1.0))
     # THE ALLEY beyond the N window: opposite brick, moss, the
     # graffiti-scarred drainpipe, recycling bins
     # (pass 486) the building across the alley runs past every frame and
@@ -304,7 +307,11 @@ def build_use_states_d4():
     make_box("Kettle_Spout", (2.62, 4.66, 1.06), (0.05, 0.05, 0.04),
              (0.70, 0.70, 0.72, 1.0))
     # Folded laundry on the sofa arm, one sock off the stack
-    make_box("Laundry_Stack", (-1.42, 0.95, 0.52), (0.28, 0.24, 0.14),
+    # (2026-12-21, fit: the stack stood 14 cm into the back cushion and 5 cm
+    # into the arm, and the west seat is the ziggurat's; now ON the arm, on the
+    # throw (top z 0.695), as wide as the arm's roll: (-1.42, 0.95, 0.52)
+    # 0.28x0.24 -> (-1.61, 1.20, 0.76) 0.22x0.26)
+    make_box("Laundry_Stack", (-1.61, 1.20, 0.76), (0.22, 0.26, 0.14),
              (0.76, 0.72, 0.66, 1.0))
     make_box("Laundry_Sock", (-1.25, 0.78, 0.44), (0.08, 0.14, 0.03),
              (0.50, 0.54, 0.60, 1.0))

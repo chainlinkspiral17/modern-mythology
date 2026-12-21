@@ -25280,7 +25280,8 @@
             "kwik_stop_morning",
             "kwik_stop_interior_card",
             "kwik_stop_interior_van",
-            "kwik_stop_lot_night"
+            "kwik_stop_lot_night",
+            "kwik_stop_lot_night_gone"
           ]
         }
       ]
@@ -59395,7 +59396,8 @@
             "sam_bedroom_ch9",
             "sam_bedroom_list",
             "sam_bedroom_asleep",
-            "sam_bedroom_night"
+            "sam_bedroom_night",
+            "sam_bedroom_asleep_lamp"
           ]
         }
       ],

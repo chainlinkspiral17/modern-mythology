@@ -119,7 +119,8 @@ def _make_guitar_case(prefix, cx, cy, col, rot_y=False):
 def build_cases():
     # out of the door's swing (2026-09-24, the user: doorways obstructed)
     _make_guitar_case("Case_A", 0.230, 0.70, (0.14,0.12,0.12,1.0), rot_y=False)
-    _make_guitar_case("Case_B", 0.60, 0.55, (0.28,0.20,0.14,1.0), rot_y=True)
+    # (2026-12-20, fit: Case_B was at x 0.60, its body lay 30 cm into Case_A's; now 2 cm east of it, neck short of the rack foot)
+    _make_guitar_case("Case_B", 0.92, 0.55, (0.28,0.20,0.14,1.0), rot_y=True)
 
 def build_setlist_stickers():
     # Taped setlist on the east wall by the door.

@@ -10,8 +10,8 @@
 # every locales/build_*.py in one pass, so `git pull` + this =
 # every scene current.
 #
-# Usage (Steam Deck):
-#   cd /home/deck/Downloads/modern-mythology/godot/tools/blender
+# Usage (the Steam Machine or the Deck):
+#   cd ~/Downloads/modern-mythology/godot/tools/blender
 #   ./build_scenes.sh              # everything
 #   ./build_scenes.sh diner        # just scripts matching 'diner'
 #

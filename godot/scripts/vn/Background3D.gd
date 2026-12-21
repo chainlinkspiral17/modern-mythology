@@ -3391,6 +3391,26 @@ const CAMERA_PRESETS := {
 		"fov": 62.0,
 		"suppress_input": true,
 	},
+	"sam_bedroom_asleep_lamp": {
+		# (pass 817) ch3 n25: 'She wakes at 03:04. She writes the dream down.' — the bedside lamp on for the writing (every other lamp off, the night sky)
+		# (pass 606) 'Sam ... is asleep' (ch19 n236; ch7 n105, her father's text face-up on the dresser): every lamp off, a night sky in the window
+		"scene": "res://scenes/locales/sam_bedroom.tscn",
+		"strip": ["Key", "Fill", "Desk_Lamp_Bulb_Practical", "Fan_Light_Kit_Practical"],   # the bedside lamp stays lit
+		"env": {"sky_top": Color(0.04, 0.05, 0.10, 1), "sky_horizon": Color(0.12, 0.12, 0.17, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.09, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.30, 0.34, 0.46, 1), "ambient_energy": 0.34, "fog_color": Color(0.10, 0.10, 0.14, 1)},
+		"requires_glb": "res://assets/3d/locales/sam_bedroom.glb",
+		# DRAFT 5 (2026-10-09): SAM MILLER's cornflower-blue room, upstairs at
+		# 1428 Meadowlark Circle, 4.8 x 5.6 (godot x in [-2.4,2.4], z in
+		# [0,-5.6]). Bed head to the W wall (godot -1.3,-3.55), the desk on
+		# the E wall, the window on the cul-de-sac N, the fan overhead,
+		# the dresser + closet by the door. Camera inside the door (SE)
+		# looking NW: the bed, the window, the fan.
+		"camera_origin": Vector3(1.60, 1.58, -0.75),
+		"camera_rotation": Vector3(-0.135, deg_to_rad(40.2), 0.0),
+		"fov": 62.0,
+		"suppress_input": true,
+	},
 	"sam_bedroom_list": {
 		# (pass 581) ch4, the morning she writes it: the WEDNESDAY LIST on the legal pad
 		"scene": "res://scenes/locales/sam_bedroom.tscn",
@@ -9721,6 +9741,20 @@ const CAMERA_PRESETS := {
 	# to its right. The day lights leave; the canopy downlights, the sodium lot
 	# lamp and the store's glow through the glass carry it (tagged in the tscn).
 	"kwik_stop_lot_night": {
+		"scene": "res://scenes/locales/kwik_stop.tscn",
+		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
+		"strip": ["Sun_SouthWindows", "Key_FluorescentOverhead", "Back_CoolerGlow"],
+		"camera_origin": Vector3(3.00, 1.55, 12.50),
+		"camera_rotation": Vector3(-0.045, 0.85, 0.0),
+		"fov": 52.0,
+		"env": {"sky_top": Color(0.05, 0.06, 0.10, 1), "sky_horizon": Color(0.15, 0.15, 0.19, 1),
+			"ground_horizon": Color(0.08, 0.08, 0.10, 1), "ground_bottom": Color(0.03, 0.03, 0.04, 1),
+			"ambient_color": Color(0.32, 0.34, 0.44, 1), "ambient_energy": 0.30, "fog_color": Color(0.12, 0.12, 0.16, 1)},
+		"suppress_input": true,
+		"far": 650.0,
+	},
+	"kwik_stop_lot_night_gone": {
+		# (pass 817) ch4 n84-85: 'At ten-oh-four, the sedan pulls out' (n83) — the west stall empty; the reporter sedan is tagged to kwik_stop_lot_night alone
 		"scene": "res://scenes/locales/kwik_stop.tscn",
 		"requires_glb": "res://assets/3d/locales/kwik_stop.glb",
 		"strip": ["Sun_SouthWindows", "Key_FluorescentOverhead", "Back_CoolerGlow"],

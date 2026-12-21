@@ -312,8 +312,10 @@ def build_justice_dressing():
              (0.005, 0.30, 0.040),
              (0.78, 0.62, 0.30, 1.0))
     # Defense counsel's coffee (also untouched, full)
+    # (2026-12-20, fit: x dt_x+0.18→dt_x+0.09 — it stood 0.07 inside Reynaud's
+    # briefcase (build_* below, x from dt_x+0.15); between the brief and the case now)
     make_cyl("DefenseCoffeeCup_Body",
-             (dt_x + 0.18, dt_y, table_top_z + 0.06),
+             (dt_x + 0.09, dt_y, table_top_z + 0.06),
              0.040, 0.10,
              (0.94, 0.90, 0.82, 1.0),
              segments=10, axis='Z')
