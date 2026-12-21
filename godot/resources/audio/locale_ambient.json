@@ -229,6 +229,10 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
       "gain": 0.8
     },
+    "kwik_stop_lot_night_gone": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_night.wav",
+      "gain": 0.8
+    },
     "nexcorp_fueling_station": {
       "bed": "assets/audio/bgm/vol6_two_lane.wav",
       "gain": 0.82
@@ -582,6 +586,10 @@
       "gain": 0.85
     },
     "sam_bedroom_asleep": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.85
+    },
+    "sam_bedroom_asleep_lamp": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.85
     },

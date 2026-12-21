@@ -163,7 +163,7 @@ def build_garage():
     taken = ((0, "S"), (3, "S"), (4, "S"), (7, "S"), (10, "S"), (11, "S"), (1, "N"), (5, "N"), (6, "N"), (9, "N"), (11, "N"))
     for n, (k, side) in enumerate(taken):
         y = 2.7 if side == "S" else 21.3
-        make_car(f"Parked_Car_{n}", 3.0 + k * BAY, y, 4.4, cols[n % len(cols)], along="Y")
+        make_car(f"Parked_Car_{n}", 3.0 + k * BAY, y, 4.4, cols[n % len(cols)], along="Y", background=True)
     # the down-ramp from above, in along the E side (x 40..46, y 10..18)
     make_rot_box("Ramp_Down_Slab", (44.0, 14.0, H / 2.0 - 0.1), (6.0, 8.6, 0.30), CONC, roll=math.atan2(H, 8.0))
     make_box("Ramp_Wall_E", (47.0, 14.0, H / 2.0 + 0.6), (0.30, 9.0, H + 1.2), HD)
@@ -646,8 +646,11 @@ def build_aaron_room_2026_10(ax):
             make_box(f"Aaron_Comic_Stack_{s}_{k}", (ax + 1.1 + s * 0.30, 2.9, 0.006 + k * 0.006), (0.17, 0.26, 0.005), cols[(k + s) % 5])
     for k in range(4):
         make_rot_box(f"Aaron_Comic_Fanned_{k}", (ax + 2.2 + 0.10 * k, 1.9 - 0.04 * k, 0.010 + 0.002 * k), (0.17, 0.26, 0.004), cols[(k + 2) % 5], yaw=0.35 * k)
+    # (2026-12-20, fit: the row's start ax+1.30→ax+1.79 — the last three stood
+    # 0.05 inside the grey console and two leaned on the comic stack; the six
+    # stand in a row just E of the console now)
     for k in range(6):
-        make_box(f"Aaron_Cartridge_{k}", (ax + 1.30 + k * 0.07, 3.8 - 0.09 - 0.70, 0.065), (0.05, 0.12, 0.13), (0.50, 0.50, 0.52, 1.0))
+        make_box(f"Aaron_Cartridge_{k}", (ax + 1.79 + k * 0.07, 3.8 - 0.09 - 0.70, 0.065), (0.05, 0.12, 0.13), (0.50, 0.50, 0.52, 1.0))
     make_blob("Aaron_Beanbag", (ax + 1.7, 2.0, 0.22), 0.40, (0.70, 0.30, 0.24, 1.0), noise=0.15, seed=21, squash=0.55)
 
 

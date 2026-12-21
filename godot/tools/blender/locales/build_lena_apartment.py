@@ -119,7 +119,8 @@ def build_shell():
     # back of the block like the nook's pair.
     make_window("Bedroom_Window", (BED_WIN_X, ROOM_D - 0.10, 1.55), width=0.76, height=1.10, see_through=True)
     make_curtains("Bedroom_Curtain", (BED_WIN_X, ROOM_D - 0.10, 1.55), width=0.76, height=1.10,
-                  color=(0.80, 0.74, 0.70, 1.0), open_frac=0.55, drop=0.10)
+                  color=(0.80, 0.74, 0.70, 1.0), open_frac=0.55, drop=0.10,
+                  reach=(0.20, 0.10))   # (2026-12-20, fit: the E panel and the rod ran into the bedroom's E wall)
     make_wall("Wall_S_W", (-(ROOM_W/4.0+0.5), 0.0, 0), length=ROOM_W/2.0-1.0, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1)
     make_wall_with_openings("Wall_S_E", (+(ROOM_W/4.0+0.5), 0.0, 0), length=ROOM_W/2.0-1.0, height=CEIL, axis='X', palette=PAL_WALL, baseboard_face_sign=+1, openings=[(2.05, 1.50, 1.60, 1.44)])   # 2026-11-10: was 1.00 x 1.20   # (2026-10-09: +0.25, clear of the fridge) cut 2026-10-07: its window was a pane on a solid wall
     make_box("Wall_S_AboveDoor", (0.0, 0.0, CEIL-0.30), (2.0, 0.20, 0.60), PAL_WALL["wall"])
@@ -975,10 +976,13 @@ def build_draft8_2026_11():
             for si in range(4):
                 make_box(f"Drawer_Spoon_{si}", (fx + 0.040, 1.66 + si * 0.035, zc - 0.058), (0.060, 0.012, 0.006), COL_STEEL)
     # the cabinet the coffee lives in, on the wall between the window and the fridge
-    make_box("Upper_Cabinet", (-3.25, 2.20, 1.80), (0.30, 0.44, 0.70), paint)
-    make_box("Upper_Cabinet_Door", (-3.092, 2.20, 1.80), (0.016, 0.40, 0.66), paint)
-    make_box("Upper_Cabinet_Door_Panel", (-3.083, 2.20, 1.80), (0.002, 0.33, 0.57), paint_dk)
-    make_cyl("Upper_Cabinet_Knob", (-3.073, 2.05, 1.53), 0.013, 0.02, china, axis='X', segments=8)
+    # (2026-12-20, fit: y 2.20→2.29, width 0.44→0.32 — it ran 0.06 into the
+    # window's N frame side; now y 2.13..2.45, clear of the casing (to 2.125)
+    # and short of the fridge (from 2.47); door 0.40→0.28, panel 0.33→0.21)
+    make_box("Upper_Cabinet", (-3.25, 2.29, 1.80), (0.30, 0.32, 0.70), paint)
+    make_box("Upper_Cabinet_Door", (-3.092, 2.29, 1.80), (0.016, 0.28, 0.66), paint)
+    make_box("Upper_Cabinet_Door_Panel", (-3.083, 2.29, 1.80), (0.002, 0.21, 0.57), paint_dk)
+    make_cyl("Upper_Cabinet_Knob", (-3.073, 2.18, 1.53), 0.013, 0.02, china, axis='X', segments=8)
     # the shelf above the stove: the filters, the spare cone, a tea tin
     make_box("Stove_Shelf", (-3.29, 0.50, 1.80), (0.22, 0.66, 0.025), COL_WOOD)
     for k, sy in enumerate((0.24, 0.76)):
@@ -1201,6 +1205,12 @@ def main():
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/lena_apartment.glb"))
     print(f"\n[build_lena_apartment] exporting to {out}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "HouseAppliances")):
+        PK.pack_prop("Fridge_Pack", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=['Fridge$', 'Fridge_Door_Seam'],
+                     also_remove=['Fridge_Handle'], face=["Fridge_Handle"],
+                     stretch="box", desat=1.0, match_colour=True, inset=0.012)
     export_glb(out)
 
 

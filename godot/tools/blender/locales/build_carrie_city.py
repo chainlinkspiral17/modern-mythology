@@ -87,7 +87,9 @@ def build_flat():
     make_bed("Charlie_Bed", 1.6, 7.92 - 1.0, head="+Y", w=1.4, d=2.0, made=False, blanket_col=(0.40, 0.42, 0.36, 1.0))
     make_box("Nightstand", (0.08 + 0.26, 7.3, 0.30), (0.44, 0.40, 0.60), (0.44, 0.34, 0.24, 1.0))
     make_lamp("Reading_Lamp", 0.34, 7.3, base_z=0.60, h=0.50)
-    make_box("Book_On_Nightstand", (0.40, 7.15, 0.62), (0.16, 0.22, 0.04), (0.50, 0.20, 0.18, 1.0))
+    # (2026-12-20, fit: a paperback now, 0.16 x 0.22 -> 0.12 x 0.18, at (0.40, 7.15) -> (0.50, 7.20): the
+    # book hung 6 cm off the nightstand's front edge, and the lamp's base fills the back west of x 0.43)
+    make_box("Book_On_Nightstand", (0.50, 7.20, 0.62), (0.12, 0.18, 0.04), (0.50, 0.20, 0.18, 1.0))
     make_box("Dresser", (3.92 - 0.06 - 0.25, 2.0, 0.48), (0.50, 1.10, 0.96), (0.44, 0.34, 0.24, 1.0))
     make_box("Dresser_Clothes_Pile", (3.92 - 0.06 - 0.25, 1.8, 1.00), (0.40, 0.40, 0.08), (0.26, 0.30, 0.40, 1.0))
     # (2026-10-30, the "getting dressed and ready for the day" insert framed a
@@ -485,7 +487,9 @@ def build_sister_house():
     # (pass 167: both sat inside the wall's thickness — on its room face now)
     make_box("Sister_Frame", (85.6, hy1 - T / 2.0 - 0.026, z0 + 1.60), (0.44, 0.02, 0.34), (0.24, 0.20, 0.16, 1.0))
     make_box("Sister_Frame_Photo", (85.6, hy1 - T / 2.0 - 0.038, z0 + 1.60), (0.36, 0.004, 0.26), (0.72, 0.66, 0.56, 1.0))
-    make_box("Sister_Laundry_Fold", (84.9, 7.8, z0 + 0.52), (0.30, 0.26, 0.14), (0.86, 0.84, 0.80, 1.0))
+    # (2026-12-21, fit: it straddled the +1 arm, 13 cm into it; now on the seat
+    # cushion at that arm end, clear of the arm and the back cushion, (84.9, 7.8)->(84.62, 7.74))
+    make_box("Sister_Laundry_Fold", (84.62, 7.74, z0 + 0.52), (0.30, 0.26, 0.14), (0.86, 0.84, 0.80, 1.0))
     make_box("Sister_Remote", (83.6, 5.6, z0 + 0.012), (0.05, 0.16, 0.02), (0.14, 0.14, 0.16, 1.0))
     make_box("Sister_TV_Stand", (82.5, 4.4, z0 + 0.30), (0.50, 0.90, 0.60), (0.40, 0.32, 0.24, 1.0))
     make_chamfer_box("Sister_TV", (82.5, 4.4, z0 + 0.82), (0.42, 0.50, 0.44), (0.16, 0.16, 0.16, 1.0), chamfer=0.03)
@@ -562,7 +566,8 @@ def build_sister_2026_10():
     make_cyl("Box_Fan_Grille", (82.53, 3.0, z0 + 0.26), 0.22, 0.01, (0.40, 0.40, 0.42, 1.0), axis='X', segments=14)
     # clothes on the floor and on the couch, the lone sock
     for k, (x, y, r, col) in enumerate(((83.2, 6.6, 0.22, (0.30, 0.34, 0.50, 1.0)), (85.6, 7.3, 0.18, (0.80, 0.76, 0.70, 1.0)),
-                                        (83.6, 7.75, 0.20, (0.60, 0.20, 0.20, 1.0)), (87.2, 7.9, 0.24, (0.40, 0.46, 0.36, 1.0)))):
+                                        (83.6, 7.69, 0.20, (0.60, 0.20, 0.20, 1.0)), (87.2, 7.9, 0.24, (0.40, 0.46, 0.36, 1.0)))):
+        # (2026-12-21, fit: the heap on the couch, k 2, came forward y 7.75->7.69, off the back cushion it sat 7 cm into)
         z = z0 + 0.47 if k == 2 else z0
         make_blob(f"Sister_Clothes_{k}", (x, y, z + r * 0.27), r, col, noise=0.35, seed=20 + k, squash=0.3)
     make_rot_box("Sister_Lone_Sock", (86.2, 4.6, z0 + 0.012), (0.08, 0.24, 0.02), (0.92, 0.92, 0.90, 1.0), yaw=0.7)

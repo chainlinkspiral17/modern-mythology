@@ -597,10 +597,12 @@ def build_proof_of_life_2026_10():
     make_cyl("Sink_Standing_Water", (-2.0, 5.55, 0.733), 0.17, 0.006, (0.52, 0.60, 0.66, 1.0), segments=12)   # in the basin (2026-10-03)
     make_box("Sink_Drip_Dark", (-2.0, 5.55, 0.737), (0.06, 0.06, 0.003), (0.38, 0.46, 0.52, 1.0))
     # ── dishes drying beside the sink (two of everything), the soap
-    make_box("Dish_Rack_Base", (-1.25, 5.62, 0.9275), (0.42, 0.36, 0.015), steel)   # on the counter (0.92)
-    for i, px in enumerate((-1.36, -1.26, -1.16)):
+    # (2026-12-20, fit: rack x -1.25 -> -1.32, its plates and glasses with it, the 42 cm rack hung 6 cm off
+    # Sink_Counter_E's east edge at -1.10)
+    make_box("Dish_Rack_Base", (-1.32, 5.62, 0.9275), (0.42, 0.36, 0.015), steel)   # on the counter (0.92)
+    for i, px in enumerate((-1.43, -1.33, -1.23)):
         make_cyl(f"Dish_Rack_Plate_{i}", (px, 5.62, 1.052), 0.12, 0.012, cream, segments=12, axis='X')   # standing on the rack
-    for i, (gx, gy) in enumerate(((-1.10, 5.50), (-1.40, 5.74))):
+    for i, (gx, gy) in enumerate(((-1.17, 5.50), (-1.47, 5.74))):
         make_cyl(f"Dish_Rack_Glass_{i}", (gx, gy, 0.978), 0.035, 0.09, (0.80, 0.86, 0.88, 1.0), segments=8)
     make_bottle("Dish_Soap", -1.48, 5.86, 0.92, (0.42, 0.66, 0.36, 1.0), h=0.20, r=0.03)   # on the counter east of the basin (2026-10-03: it stood over the hole)
     make_mug("Mug_Philip", -1.18, 5.30, 0.945, (0.30, 0.34, 0.42, 1.0), handle_side=-1)   # his, beside hers
@@ -1048,6 +1050,12 @@ def main():
         build_house_rooms_2026_10()
     ROOM_W, ROOM_D = ROOM_W_NEW, ROOM_D_NEW
     print(f"\n[build_roberts_kitchen] exporting to {out_path}")
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "HouseAppliances")):
+        PK.pack_prop("Fridge_Pack", "HouseAppliances/Prefabs/fridge_01_B.tscn", replace=['Fridge_Body', 'Fridge_Door_'],
+                     also_remove=['Fridge_Handle_'], face=["Fridge_Handle"],
+                     stretch="box", desat=1.0, match_colour=True, inset=0.012)
     export_glb(out_path)
 
 

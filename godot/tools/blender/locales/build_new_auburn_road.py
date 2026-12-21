@@ -561,9 +561,9 @@ def build_cypress_motel_2026_09():
     make_box("Cypress_Motel_Lot", (-13.0, y0 + 4 * rw - 1.0, 0.015), (14.0, 8 * rw + 4.0, 0.03), lot)
     for si in range(7):
         make_box("Motel_Lot_Stripe_%d" % si, (-17.0, y0 + 2.0 + si * rw, 0.032), (4.6, 0.10, 0.004), (0.50, 0.50, 0.46, 1.0))
-    make_car("Motel_Car_0", -15.5, y0 + 2 * rw + 0.4, 4.4, (0.62, 0.62, 0.60, 1.0), along="Y", z0=0.03)
-    make_car("Motel_Car_1", -15.5, y0 + 6 * rw + 0.4, 4.2, (0.40, 0.26, 0.20, 1.0), along="Y", z0=0.03)
-    make_car("Motel_Car_2", -9.0, y0 + 7 * rw - 1.6, 4.6, (0.20, 0.22, 0.30, 1.0), along="X", z0=0.03)
+    make_car("Motel_Car_0", -15.5, y0 + 2 * rw + 0.4, 4.4, (0.62, 0.62, 0.60, 1.0), along="Y", z0=0.03, background=True)
+    make_car("Motel_Car_1", -15.5, y0 + 6 * rw + 0.4, 4.2, (0.40, 0.26, 0.20, 1.0), along="Y", z0=0.03, background=True)
+    make_car("Motel_Car_2", -9.0, y0 + 7 * rw - 1.6, 4.6, (0.20, 0.22, 0.30, 1.0), along="X", z0=0.03, background=True)
     # the pole sign by the road: CYPRESS · MOTEL · VACANCY
     make_cyl("Cypress_Motel_Sign_Pole", (-5.5, y0 - 2.0, 3.5), 0.14, 7.0, (0.36, 0.36, 0.38, 1.0), segments=8)
     make_box("Cypress_Motel_Sign", (-5.5, y0 - 2.0, 7.8), (0.30, 3.2, 1.60), (0.18, 0.40, 0.36, 1.0))
@@ -641,7 +641,7 @@ def build_front_lot():
     make_box("Front_Walk", (22.8, 47.0, 0.06), (1.6, 22.0, 0.12), (0.56, 0.56, 0.54, 1.0))
     make_box("Foxhole_Front_Door", (22.03, 49.0, 1.05), (0.06, 1.0, 2.10), (0.30, 0.24, 0.20, 1.0))
     make_box("Foxhole_Front_Sign", (22.06, 49.0, 3.2), (0.06, 3.0, 0.7), (0.14, 0.14, 0.15, 1.0))
-    make_car("Lot_Sedan", 28.0, 44.0, 4.4, (0.92, 0.92, 0.90, 1.0), along="Y", z0=0.03)
+    make_car("Lot_Sedan", 28.0, 44.0, 4.4, (0.92, 0.92, 0.90, 1.0), along="Y", z0=0.03, background=True)
     # the tablet's glow on the sedan's windshield rake ((45.10, 0.99) up to
     # (44.50, 1.45) for a sedan nosed north) — 2026-09-25: it hung 1.3 m
     # inside the body's box
@@ -781,7 +781,7 @@ def build_bigbox_lot_2026_10():
                     col = ((0.80, 0.80, 0.80, 1.0), (0.20, 0.20, 0.22, 1.0), (0.56, 0.16, 0.14, 1.0), (0.30, 0.36, 0.46, 1.0),
                            (0.62, 0.60, 0.56, 1.0), (0.90, 0.90, 0.88, 1.0), (0.24, 0.30, 0.24, 1.0))[rnd.randrange(7)]
                     make_car(f"BigBox_Car_Stock_{r}_{k}_{side:+d}", rx + side * 2.5, cy, 4.5, col, pickup=rnd.random() < 0.25,
-                             along="X")
+                             along="X", background=True)
     # light poles down the rows, double heads
     for r, rx in enumerate(rows):
         for k in range(5):

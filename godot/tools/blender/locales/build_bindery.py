@@ -330,8 +330,8 @@ def build_street_2026_12():
         if k < 9:
             make_box(f"Lot_Wheel_Stop_{k}", (sx + 1.4, -3.15, -0.10), (1.60, 0.16, 0.10), concrete)
     make_box("Lot_Drive_Line", (0.0, -12.5, -0.148), (26.0, 0.10, 0.004), stripe)
-    make_car("Lot_Car_W", -8.4, -5.30, 4.4, (0.52, 0.18, 0.16, 1.0), along="Y", z0=-0.15)
-    make_car("Lot_Car_E", 7.0, -5.40, 5.2, (0.70, 0.70, 0.68, 1.0), pickup=True, along="Y", z0=-0.15)
+    make_car("Lot_Car_W", -8.4, -5.30, 4.4, (0.52, 0.18, 0.16, 1.0), along="Y", z0=-0.15, background=True)
+    make_car("Lot_Car_E", 7.0, -5.40, 5.2, (0.70, 0.70, 0.68, 1.0), pickup=True, along="Y", z0=-0.15, background=True)
     for k, px in enumerate((-9.0, 9.0)):
         make_cyl(f"Lot_Pole_{k}", (px, -13.6, 3.35), 0.09, 7.0, (0.40, 0.40, 0.42, 1.0), segments=8)
         make_box(f"Lot_Pole_{k}_Head", (px, -13.25, 6.80), (0.30, 0.80, 0.16), (0.30, 0.30, 0.32, 1.0))

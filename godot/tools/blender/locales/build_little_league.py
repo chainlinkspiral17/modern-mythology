@@ -225,7 +225,7 @@ def build_crowd_side():
         make_box(f"Lot_Stripe_{k}", (-16.0 + k * 4.0, -30.0, 0.012), (0.10, 5.0, 0.004), CHALK)
     cols = [(0.70, 0.12, 0.10, 1.0), (0.86, 0.86, 0.84, 1.0), (0.20, 0.30, 0.50, 1.0), (0.30, 0.30, 0.32, 1.0), (0.60, 0.56, 0.44, 1.0)]
     for k in range(7):
-        make_car(f"Lot_Car_{k}", -14.0 + k * 4.0 + 2.0, -30.0, 4.4, cols[k % 5], pickup=(k % 3 == 0), along="Y")
+        make_car(f"Lot_Car_{k}", -14.0 + k * 4.0 + 2.0, -30.0, 4.4, cols[k % 5], pickup=(k % 3 == 0), along="Y", background=True)
     for k, (x, y) in enumerate(((-26.0, -24.0), (22.0, -26.0), (-30.0, 6.0))):
         make_broadleaf(f"Tree_{k}", x, y, 7.0, (0.30, 0.42, 0.22, 1.0), (0.34, 0.26, 0.20, 1.0))
     # pass 157: the ground ended at the grass disc's edge against a bare sky;

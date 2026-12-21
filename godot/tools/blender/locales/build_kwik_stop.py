@@ -1288,7 +1288,7 @@ def build_wet_floor_cone():
              (0.30, 0.30, 0.04), COL_RUBBER_MAT)
 
 
-def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light_bar=False):
+def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light_bar=False, background=False):
     """The shared kit car (_props.vehicles.make_car), nose toward +axis.
     Under the audits' recorder the kit import resolves the same way
     make_box's does."""
@@ -1298,7 +1298,7 @@ def _kit_car(prefix, cx, cy, length, col, pickup=False, along="Y", z0=0.0, light
         if _os.path.isdir(_os.path.join(_c, "_props")) and _c not in _sys.path:
             _sys.path.insert(0, _c)
     from _props.vehicles import make_car
-    make_car(prefix, cx, cy, length, col, pickup=pickup, along=along, z0=z0, light_bar=light_bar)
+    make_car(prefix, cx, cy, length, col, pickup=pickup, along=along, z0=z0, light_bar=light_bar, background=background)
 
 
 def build_exterior_through_windows():
@@ -1383,7 +1383,7 @@ def build_exterior_through_windows():
                      (px - 0.15 + d_i * 0.15, canopy_y + 0.265 + 0.0081, z0 + 1.40),   # on the display's face
                      (0.10, 0.005, 0.14), (0.94, 0.18, 0.08, 1.0))
     # ── A sedan at the east pump (the kit car, real size) ────────
-    _kit_car("Car", 5.25, canopy_y, 4.70, COL_CAR_BODY)
+    _kit_car("Car", 5.25, canopy_y, 4.70, COL_CAR_BODY, background=True)   # no scene names it: a pack car with the packs on disk
     # ── Lot light on the west edge ──────────────────────────────
     lp_x, lp_y = -12.60, -7.00
     make_box("Streetlamp_Base", (lp_x, lp_y, 0.30),
@@ -2218,7 +2218,10 @@ def build_pizza_warmer():
 
 def build_donut_box_stack():
     # Cardboard donut boxes stacked on the coffee counter
-    bx, by = -5.20, 5.30
+    # (2026-12-20, fit: was (-5.20, 5.30), the stack stood inside the Slurpee
+    # machine's base; now in the free stretch of counter between the donut
+    # case and the Slurpee base, 2 cm clear of each)
+    bx, by = -5.40, 4.95
     base_z = 0.92
     for li in range(3):
         make_box(f"DonutBox_{li}", (bx, by, base_z + li * 0.08),
@@ -3384,6 +3387,10 @@ def main():
     build_red_peugeot()
     build_reporter_sedan()
     build_window_table_2026_11()
+    # draft 2 (2026-12-20): POLY pack models, when the packs are on disk (see _props/pack_props.py)
+    from _props import pack_props as PK
+    if os.path.isdir(os.path.join(PK.PACK_ROOT, "TownCity")):
+        PK.pack_cooler_pairs([f"Cooler_{i}" for i in range(4)])
     export_glb()
 
 

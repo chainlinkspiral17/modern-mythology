@@ -440,7 +440,9 @@ def build_loft():
                cedar_dk, segments=10)
     # Eddvard's mattress at the north end, the head under the eave
     make_chamfer_box("Loft_Mattress", (-3.25, 7.00, LOFT_Z + 0.10 + 0.09), (1.30, 1.90, 0.18), (0.88, 0.84, 0.76, 1.0), chamfer=0.04)
-    make_chamfer_box("Loft_Blanket", (-3.25, 6.65, LOFT_Z + 0.10 + 0.21), (1.26, 1.10, 0.06), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: its foot ran 6 cm into the loft shelf at the mattress's
+    # foot corner; 1.10->1.02 long, the head end kept at y 7.20)
+    make_chamfer_box("Loft_Blanket", (-3.25, 6.69, LOFT_Z + 0.10 + 0.21), (1.26, 1.02, 0.06), COL_WOOL, chamfer=0.02)
     make_chamfer_box("Loft_Pillow", (-3.25, 7.70, LOFT_Z + 0.10 + 0.22), (0.60, 0.34, 0.08), (0.94, 0.90, 0.84, 1.0), chamfer=0.03)
     # Marina's things at the loft's foot: a folded sweater and the
     # flashlight she came down the ladder with
@@ -539,11 +541,15 @@ def build_stove_corner():
                      COL_WOOD if (r + c) % 2 else COL_WOOD_DK, segments=6, axis='X')
     # The firewood basket: a splayed weave, a rolled rim, the cedar
     # kindling standing in it (draft 5: a lathe, not two tins)
-    make_lathe("Wood_Basket", (1.68, 5.70, 0.0),
+    # (2026-12-20, fit: (1.68, 5.70)→(1.62, 5.59) — it ran 0.11 into the N
+    # wall's sill under the stove window and 0.05 into the stove's belly;
+    # now off the wall face and just west of the stove door)
+    bkx, bky = 1.62, 5.59
+    make_lathe("Wood_Basket", (bkx, bky, 0.0),
                [(0.20, 0.0), (0.22, 0.02), (0.29, 0.36), (0.31, 0.40), (0.29, 0.42), (0.27, 0.40), (0.0, 0.40)],
                (0.56, 0.42, 0.26, 1.0), segments=12)
     for ki, (kdx, kdy) in enumerate(((-0.08, 0.02), (0.05, -0.07), (0.02, 0.09), (0.10, 0.04))):
-        make_rot_box(f"Wood_Basket_Kindling_{ki}", (1.68 + kdx, 5.70 + kdy, 0.42),
+        make_rot_box(f"Wood_Basket_Kindling_{ki}", (bkx + kdx, bky + kdy, 0.42),
                      (0.035, 0.035, 0.46), COL_WOOD_DK if ki % 2 else COL_WOOD,
                      yaw=0.4 * ki, pitch=0.12 + 0.05 * ki)
     # The side table by the wood stove ("She put the stick down on
@@ -574,7 +580,10 @@ def build_stove_corner():
             make_chamfer_box(f"Armchair_{tag}_Arm_{ay:.2f}", (cx, ay, 0.50), (0.62, 0.12, 0.30), upholstery_dk, chamfer=0.03)
             make_cyl(f"Armchair_{tag}_ArmRoll_{ay:.2f}", (cx - 0.05, ay, 0.66), 0.062, 0.52, upholstery_dk, axis='X', segments=10)
     # The wool blanket draped over armchair A
-    make_chamfer_box("Armchair_Blanket", (1.35, 4.05, 0.62), (0.60, 0.10, 0.30), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: a 0.30 m slab standing inside the y 4.04 arm (10 cm);
+    # now folded ON that arm's roll (top z 0.719): (1.35, 4.05, 0.62) 0.60x0.10x0.30
+    # -> (1.30, 4.04, 0.735) 0.52x0.16x0.05)
+    make_chamfer_box("Armchair_Blanket", (1.30, 4.04, 0.735), (0.52, 0.16, 0.05), COL_WOOL, chamfer=0.02)
     # Cedar chest (the wool blankets live in it): chamfered box, a
     # lid with a lip, two iron straps over the top, the hasp at the front
     make_chamfer_box("Cedar_Chest", (2.55, 3.55, 0.26), (0.60, 1.05, 0.52), (0.56, 0.40, 0.24, 1.0), chamfer=0.012)

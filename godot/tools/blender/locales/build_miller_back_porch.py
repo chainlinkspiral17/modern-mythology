@@ -425,8 +425,12 @@ def build_don_geller_2026_11():
     make_box("Geller_Lawn", ((24.6 + fx) / 2.0, hy, gz + 0.006), (fx - 24.6, 14.0, 0.012), COL_GRASS)
     make_box("Geller_Front_Walk", ((24.6 + fx) / 2.0, hy, gz + 0.04), (fx - 24.6, 1.2, 0.08), concrete)
     # the porch light Bianca watches, beside the door
-    make_box("Dons_Porch_Light_Bracket", (fx - 0.03, hy + 0.80, gz + 2.26), (0.06, 0.06, 0.06), (0.20, 0.20, 0.22, 1.0))
-    make_box("Dons_Porch_Light", (fx - 0.09, hy + 0.80, gz + 2.12), (0.12, 0.14, 0.22), (0.96, 0.90, 0.72, 1.0))
+    # (2026-12-20, fit: y hy+0.80→hy-0.80 — both lights are Don's, on the same
+    # facade: the house kit hangs its own Geller_Porch_Fixture at hy+0.75 on the
+    # door's N side, and this one sat in it 0.09; it takes the door's S side
+    # now, the pair flanking the door, clear of the kit's windows)
+    make_box("Dons_Porch_Light_Bracket", (fx - 0.03, hy - 0.80, gz + 2.26), (0.06, 0.06, 0.06), (0.20, 0.20, 0.22, 1.0))
+    make_box("Dons_Porch_Light", (fx - 0.09, hy - 0.80, gz + 2.12), (0.12, 0.14, 0.22), (0.96, 0.90, 0.72, 1.0))
     make_cyl("Geller_Mailbox_Post", (24.2, hy - 1.6, gz + 0.55), 0.05, 1.10, (0.30, 0.30, 0.32, 1.0), segments=6)
     make_box("Geller_Mailbox", (24.2, hy - 1.6, gz + 1.20), (0.48, 0.22, 0.24), (0.22, 0.26, 0.34, 1.0))
 

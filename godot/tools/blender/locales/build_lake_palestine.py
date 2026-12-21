@@ -234,6 +234,19 @@ def build_horizon():
                    sides="NEW", cx=0.0, cy=10.0, profile="ridge", corners=True)
 
 
+def build_pack_boats_2026_12():
+    """(pack props draft 4, 2026-12-20) the two bass boats: a MegapolisCity
+    open boat (SM_boat_01, 716 triangles, one mesh) stretched over each
+    builder hull and console, bow to the launch; the builder's outboard
+    stays on the stern. A no-op without the packs."""
+    from _props import pack_props as PK
+    if not os.path.isdir(os.path.join(PK.PACK_ROOT, "MegapolisCity")):
+        return
+    for bi in range(2):
+        PK.pack_prop(f"Bass_Boat_{bi}_Pack", "MegapolisCity/Models/CityProps/SM_boat_01.gltf",
+                     replace=[f"Bass_Boat_{bi}_Hull$", f"Bass_Boat_{bi}_Console$"], fit="box", stretch="box", yaw=90.0)
+
+
 def main():
     clear_scene()
     build_ground_and_lot()
@@ -242,6 +255,7 @@ def main():
     build_lake()
     build_pines()
     build_horizon()
+    build_pack_boats_2026_12()
     out = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
         "../../../assets/3d/locales/lake_palestine.glb"))
     print(f"\n[build_lake_palestine] exporting to {out}")

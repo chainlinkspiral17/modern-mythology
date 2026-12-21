@@ -103,19 +103,27 @@ def build_bedroom():
     # preset) it is gone — "On the nightstand where my clock radio used to sit
     # there was a stick of grey plastic about as long as a pencil" — and the
     # stick lies there instead (Background3D strips `__<preset>` meshes)
+    # (2026-12-20, fit: the clock radios, the stick, lamp and paperback re-laid
+    # on the 0.42 x 0.40 top — the radio x nx-0.06→nx-0.08 clears the lamp's
+    # base; the lamp y ny+0.06→ny+0.01, x nx+0.10→nx+0.12 pulls its shade off
+    # the window's W frame side, which it cut 0.06)
     night = "__ranch_bedroom_night__ranch_bedroom_lamp"
-    make_box("Clock_Radio" + night, (nx - 0.06, ny + 0.04, 0.635), (0.24, 0.12, 0.09), (0.16, 0.14, 0.13, 1.0))
-    make_box("Clock_Radio_Face" + night, (nx - 0.06, ny - 0.022, 0.64), (0.14, 0.004, 0.04), (0.92, 0.28, 0.16, 1.0))
+    make_box("Clock_Radio" + night, (nx - 0.08, ny + 0.04, 0.635), (0.24, 0.12, 0.09), (0.16, 0.14, 0.13, 1.0))
+    make_box("Clock_Radio_Face" + night, (nx - 0.08, ny - 0.022, 0.64), (0.14, 0.004, 0.04), (0.92, 0.28, 0.16, 1.0))
     # vol 3 ch4's day at home (ranch_home_day): the room as it is, clock radio
     # and all (the same house, "ten miles inland from the coast but 'on the
     # coast'" — the user, 2026-10-18)
-    make_box("Clock_Radio_Home__ranch_home_day", (nx - 0.06, ny + 0.04, 0.635), (0.24, 0.12, 0.09), (0.16, 0.14, 0.13, 1.0))
-    make_box("Clock_Radio_Home_Face__ranch_home_day", (nx - 0.06, ny - 0.022, 0.64), (0.14, 0.004, 0.04), (0.92, 0.28, 0.16, 1.0))
-    make_cyl("Grey_Stick__ranch_bedroom_day", (nx - 0.10, ny - 0.12, 0.592), 0.009, 0.17, (0.58, 0.58, 0.60, 1.0),
+    make_box("Clock_Radio_Home__ranch_home_day", (nx - 0.08, ny + 0.04, 0.635), (0.24, 0.12, 0.09), (0.16, 0.14, 0.13, 1.0))
+    make_box("Clock_Radio_Home_Face__ranch_home_day", (nx - 0.08, ny - 0.022, 0.64), (0.14, 0.004, 0.04), (0.92, 0.28, 0.16, 1.0))
+    # (2026-12-20, fit: the stick (nx-0.10, ny-0.12)→(nx-0.08, ny+0.04), on the
+    # radio's own spot — CANON "where my clock radio used to sit" — and out
+    # from under the paperback it ran into)
+    make_cyl("Grey_Stick__ranch_bedroom_day", (nx - 0.08, ny + 0.04, 0.592), 0.009, 0.17, (0.58, 0.58, 0.60, 1.0),
              axis='X', segments=8)
-    make_lamp("Lamp_Reading", nx + 0.10, ny + 0.06, base_z=0.58, h=0.46)
-    make_box("Paperback", (nx + 0.02, ny - 0.10, 0.596), (0.11, 0.18, 0.025), (0.62, 0.24, 0.18, 1.0))
-    make_box("Paperback_Pages", (nx + 0.02, ny - 0.10, 0.598), (0.10, 0.17, 0.02), (0.92, 0.88, 0.76, 1.0))
+    make_lamp("Lamp_Reading", nx + 0.12, ny + 0.01, base_z=0.58, h=0.46)
+    # (2026-12-20, fit: the paperback x nx+0.02→nx-0.03, clear of the lamp's base)
+    make_box("Paperback", (nx - 0.03, ny - 0.10, 0.596), (0.11, 0.18, 0.025), (0.62, 0.24, 0.18, 1.0))
+    make_box("Paperback_Pages", (nx - 0.03, ny - 0.10, 0.598), (0.10, 0.17, 0.02), (0.92, 0.88, 0.76, 1.0))
     # his desk on the E wall: a cassette deck, tapes, a stack of library books
     dx, dy = W / 2.0 - 0.10 - 0.30, 2.30
     make_box("Desk_Top", (dx, dy, 0.74), (0.58, 1.10, 0.03), PINE)
