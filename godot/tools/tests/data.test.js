@@ -19,7 +19,7 @@ suite('data · registries, composer, MIDI files', async t => {
     const DAY = /^\d{4}-\d{2}-\d{2}$/;
     t.ok(DAY.test(reg.checked) && reg.checked >= reg.catalogued, 'registry checked date');
     for (const f of reg.firmwares) {
-      t.ok(DAY.test(f.checked) && f.checked <= reg.checked, f.id + ' checked date');
+      t.ok(DAY.test(f.checked) && f.checked <= (reg.updated || reg.checked), f.id + ' checked date');
       t.ok(f.date === null || DAY.test(f.date), f.id + ' release date is a day or null');
       t.ok(Array.isArray(f.sources) && f.sources.length && f.sources.every(u => /^https:\/\/[^\s]+$/.test(u)), f.id + ' sources are https URLs');
       t.ok(typeof f.buzz === 'string' && f.buzz.length > 20, f.id + ' buzz note');

@@ -55,6 +55,7 @@
 const FM1_REGISTRY = /*FM1-JSON-BEGIN*/{
   "catalogued": "2026-10-10",
   "checked": "2026-11-01",
+  "updated": "2026-12-21",
   "loaders": {
     "usb": ["4d4a:4155", "1209:0002", "4c4a:8057"],
     "names": ["ota-FM-1", "Update", "WL80UBOOT"],
@@ -264,6 +265,26 @@ const FM1_REGISTRY = /*FM1-JSON-BEGIN*/{
                   "https://synthanatomy.com/2026/10/charles-vestal-fomni-1-an-omnichord-custom-firmware-for-the-m-vave-fm-1.html", "https://www.synthtopia.com/?p=155230"],
       "buzz": "73★ / 10 forks on 2026-11-01 (58★ on 2026-10-14); Synth Anatomy and Synthtopia ('pocket Omnichord') articles; forks FuMi-1 and ZEN-1; works with the FM-1 Screen Reader.",
       "stars": { "count": 73, "forks": 10 }
+    },
+    {
+      "id": "shrub", "name": "Shrub", "author": "Xfer Records (Steve Duda)", "url": "https://shrub.audio/",
+      "license": "free download (licence not read)", "version": "beta (sources disagree: 1.5x to 2.4x; read it off the installer)", "date": null, "kind": "synth", "base": "Serum (Xfer Records' own wavetable engine; replaces the FM engine)",
+      "status": "installable", "installer": "https://shrub.audio/", "editor": "https://shrub.audio/", "cli": null,
+      "usb": null, "identity": null, "info": null,
+      "roles": null, "drums": "drum synth (12 voices) and a 303-style bass line from the 1.5x updates; channels not read",
+      "clock": "unknown", "dx7": false,
+      "recovery": "M-VAVE's own updater (M-UPGRADE / FM-1 Open: Device update > Recovery & force update) back to stock; Shrub's site says you can always go back",
+      "warnings": ["beta, not made or supported by M-VAVE: install at your own risk",
+                   "its own site and every review page were unreachable from the cloud session (2026-12-21): USB name, identity, channels and version come from search snippets or are unknown — fill them in from a real unit",
+                   "MIDI IN channel is its own setting (omni, 1-16 or MPE) since 1.5.1, so every tool role may land on one synth",
+                   "not a DX7 engine: the tools must not push DX7 SysEx to it",
+                   "USB host since 1.5x (play it from a class-compliant keyboard; the FM-1 does not power that keyboard)"],
+      "summary": "Xfer Records' free Serum-derived wavetable synth for the FM-1, with a browser editor and a VST3 (macOS / Windows / Linux) that doubles as editor and librarian; later updates add a drum synth, a 303-style bass line, 16 voices, USB host and Bluetooth MIDI.",
+      "checked": "2026-12-21",
+      "sources": ["https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html", "https://www.synth-news.com/en/software/free-open-source/xfer-records-shrub-1-0-free-serum-fm-1-firmware/",
+                  "https://synthtopia.com/content/2026/12/05/steve-dudas-shrub-adds-drum-machine-303-bass-synth-and-smk-37-support", "https://mixdownmag.com.au/news/xfer-records-expands-shrub-with-a-drum-machine-usb-host-and-more-voices/",
+                  "https://audionewsroom.net/2026/11/serum-on-the-70-m-vave-fm-1-whats-the-catch-with-xfer-records-shrub.html", "https://www.matrixsynth.com/2026/11/shrub-xfer-records-serum-port-for-m.html"],
+      "buzz": "The biggest FM-1 story since the open-firmware wave: 'Serum on the $70 FM-1' (Xfer Records, Nov 2026), covered by Synth Anatomy, Synthtopia, MatrixSynth, Mixdown, Audio Newsroom and Noise Harmony, with fast updates through December (drum synth, 303 bass, 16 voices, USB host, SMK-37 as a keyboard). Read from search snippets only."
     },
     {
       "id": "jangada", "name": "Jangada", "author": "zednaked", "url": "https://github.com/zednaked/jangada",
