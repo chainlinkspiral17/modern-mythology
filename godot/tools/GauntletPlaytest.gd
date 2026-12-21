@@ -68,6 +68,9 @@ func _run_all() -> void:
 	if _args.has("resume-check"):
 		await _resume_check()
 		return
+	if _args.has("pad-check"):
+		await _pad_check()
+		return
 	var runs: int = int(_args.get("runs", "6"))
 	var base_seed: int = int(_args.get("seed", "1"))
 	var scens: Array = _scenarios()
@@ -155,6 +158,91 @@ func _resume_check() -> void:
 	print("RESUME CHECK %s\n  saved:   %s\n  resumed: %s" % ["✓" if ok else "✗", str(want), str(got)])
 	g2._clear_gauntlet_save()
 	get_tree().quit(0 if ok else 1)
+
+
+# --pad-check: a turn of THE LEAP on a pad alone, through real joypad
+# events (GamepadMgr turns X into E, B into Esc). Exit 1 on any ✗.
+func _pad(button: int) -> void:
+	for down: bool in [true, false]:
+		var ev := InputEventJoypadButton.new()
+		ev.device = 0
+		ev.button_index = button
+		ev.pressed = down
+		Input.parse_input_event(ev)
+		await get_tree().process_frame
+	for _f in 3:
+		await get_tree().process_frame
+
+
+func _pad_check() -> void:
+	var bad: int = 0
+	var game: Control = GAME.instantiate()
+	game.start_scenario("fool", "dambrosios", "john_frank", "the_leap", false)
+	var sp: String = game._gauntlet_save_path()
+	if FileAccess.file_exists(sp):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path(sp))
+	SaveSystem.set_record("gauntlet_tutorial:fool:the_leap", {"seen": true})
+	game._view_mode = "map"
+	add_child(game)
+	for _f in 6:
+		await get_tree().process_frame
+	var checks: Array = []
+	await _pad(JOY_BUTTON_A)
+	checks.append(["A closes the title card", game._title_overlay == null])
+	var fo: Control = get_viewport().gui_get_focus_owner()
+	checks.append(["a hand card has focus", fo != null and String(fo.get_meta("pad_key", "")).begins_with("hand:")])
+	var k0: String = String(fo.get_meta("pad_key", "")) if fo != null else ""
+	await _pad(JOY_BUTTON_DPAD_RIGHT)
+	fo = get_viewport().gui_get_focus_owner()
+	var k1: String = String(fo.get_meta("pad_key", "")) if fo != null else ""
+	checks.append(["d-pad right moves to the next card (%s → %s)" % [k0, k1], k1 != "" and k1 != k0])
+	# Focus the first playable card, open it with A, play it with A.
+	game._pad_focus_key = ""
+	game._pad_restore_focus()
+	await get_tree().process_frame
+	fo = get_viewport().gui_get_focus_owner()
+	var t0: int = int(game._time)
+	var h0: String = String(fo.get_meta("pad_key", "")) if fo != null else ""
+	await _pad(JOY_BUTTON_A)
+	var modal: Node = game._pad_modal()
+	fo = get_viewport().gui_get_focus_owner()
+	checks.append(["A opens the card view with its play button focused", modal != null and fo != null and fo.has_meta("pad_default")])
+	await _pad(JOY_BUTTON_A)
+	for _f in 12:
+		await get_tree().process_frame
+	checks.append(["A plays %s" % h0, int(game._time) < t0 or game._log_buffer[-1].find("played") >= 0 or (game._log_buffer as Array).slice(-8).any(func(l: String) -> bool: return l.find("played") >= 0)])
+	var pm: PopupMenu = null
+	for ch in game.get_children():
+		if ch is PopupMenu and (ch as PopupMenu).visible:
+			pm = ch
+	if h0 == "hand:walk":
+		checks.append(["WALK opens the destination picker", pm != null])
+		if pm != null:
+			var pos0: String = game._player_pos
+			var ev := InputEventJoypadButton.new()
+			ev.button_index = JOY_BUTTON_A
+			ev.pressed = true
+			pm.window_input.emit(ev)   # what the popup's own window would deliver
+			for _f in 4:
+				await get_tree().process_frame
+			checks.append(["A picks a destination (%s → %s)" % [pos0, game._player_pos], game._player_pos != pos0])
+	game._pad_restore_focus()
+	await get_tree().process_frame
+	fo = get_viewport().gui_get_focus_owner()
+	checks.append(["focus comes back to the hand after the play", fo != null and String(fo.get_meta("pad_key", "")).begins_with("hand:")])
+	await _pad(JOY_BUTTON_A)
+	await _pad(JOY_BUTTON_B)
+	checks.append(["B closes a card view", game._pad_modal() == null])
+	var ph0: int = int(game._phase)
+	await _pad(JOY_BUTTON_X)
+	checks.append(["X ends the action phase", int(game._phase) != ph0])
+	for c: Array in checks:
+		print("  %s %s" % ["✓" if c[1] else "✗", c[0]])
+		if not c[1]:
+			bad += 1
+	print("PAD CHECK · %d of %d" % [checks.size() - bad, checks.size()])
+	game._clear_gauntlet_save()
+	get_tree().quit(1 if bad > 0 else 0)
 
 
 func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:

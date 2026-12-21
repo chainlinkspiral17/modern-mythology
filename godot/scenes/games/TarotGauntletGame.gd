@@ -554,6 +554,15 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventJoypadButton and event.is_action_pressed("menu_select"):
 		if _dismiss_title_card():
 			get_viewport().set_input_as_handled()
+			return
+		# A on the focused button. Godot 4.6's default ui_accept has no
+		# joypad binding (Enter / KP Enter / Space only), and this
+		# project doesn't add one, so A never pressed a focused button;
+		# the A press arrives here unhandled instead.
+		var fo: Control = get_viewport().gui_get_focus_owner()
+		if fo is BaseButton and not (fo as BaseButton).disabled and is_ancestor_of(fo):
+			(fo as BaseButton).pressed.emit()
+			get_viewport().set_input_as_handled()
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
@@ -561,6 +570,14 @@ func _unhandled_key_input(event: InputEvent) -> void:
 	if event is InputEventKey and (event as InputEventKey).pressed and not (event as InputEventKey).echo:
 		var kc: int = (event as InputEventKey).keycode
 		if kc in [KEY_ENTER, KEY_KP_ENTER, KEY_SPACE, KEY_ESCAPE] and _dismiss_title_card():
+			get_viewport().set_input_as_handled()
+			return
+		# E is the pad's X (GamepadMgr synth): end the current phase,
+		# the button a turn presses most. Not over a modal or the title.
+		if kc == KEY_E and not _game_over and _pad_modal() == null \
+				and (_title_overlay == null or not is_instance_valid(_title_overlay)):
+			_pulse_button(_advance_btn)
+			_on_advance()
 			get_viewport().set_input_as_handled()
 			return
 		# J is the pad's Y (GamepadMgr synth): next tutorial tip.
@@ -2010,6 +2027,7 @@ func _build_ui() -> void:
 	_advance_btn.add_theme_color_override("font_hover_color", C_ACCENT.lightened(0.3))
 	_advance_btn.custom_minimum_size = Vector2(120, 24)
 	_advance_btn.pressed.connect(_on_advance)
+	_advance_btn.tooltip_text = "End this phase (E · X on a pad)."
 	hand_title_hb.add_child(_advance_btn)
 	# (Leave moved to the top bar so it isn't adjacent to ADVANCE.)
 	var hand_scroll := ScrollContainer.new()
@@ -2879,6 +2897,7 @@ func _open_card_view(cid: String, mode: String) -> void:
 			_on_play_card(cid)
 		else:
 			_on_buy_card(cid))
+	act_btn.set_meta("pad_default", true)
 	actions.add_child(act_btn)
 
 
@@ -4673,6 +4692,7 @@ func _show_move_popup() -> void:
 	popup.close_requested.connect(func() -> void: popup.queue_free())
 	popup.position = Vector2i(int(get_viewport().get_mouse_position().x),
 		int(get_viewport().get_mouse_position().y))
+	_pad_wire_popup(popup)
 	popup.popup()
 
 
@@ -4784,6 +4804,7 @@ func _prompt_pick_destination(max_hops: int, reason: String) -> void:
 	popup.close_requested.connect(func() -> void: popup.queue_free())
 	popup.position = Vector2i(int(get_viewport().get_mouse_position().x),
 		int(get_viewport().get_mouse_position().y))
+	_pad_wire_popup(popup)
 	popup.popup()
 
 
@@ -4932,6 +4953,8 @@ func _render_hand() -> void:
 			btn.icon = art
 			btn.expand_icon = true
 		btn.disabled = is_disabled
+		btn.set_meta("pad_key", "hand:" + String(cid))
+		btn.focus_entered.connect(func() -> void: _pad_focus_key = "hand:" + String(cid))
 		btn.pressed.connect(func() -> void:
 			_pulse_button(btn)
 			_open_card_view(cid, "play"))
@@ -5008,6 +5031,8 @@ func _render_tableau() -> void:
 			btn.icon = art
 			btn.expand_icon = true
 		btn.disabled = not can_buy
+		btn.set_meta("pad_key", "tab:" + String(cid))
+		btn.focus_entered.connect(func() -> void: _pad_focus_key = "tab:" + String(cid))
 		if _phase != Phase.PLANNING:
 			btn.modulate = Color(0.7, 0.65, 0.55, 0.7)
 		btn.pressed.connect(func() -> void:
@@ -5533,7 +5558,7 @@ func _build_phase_help_modal_body() -> Control:
 	intro.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	intro.add_theme_color_override("default_color", C_TEXT)
 	intro.add_theme_font_size_override("normal_font_size", 13)
-	intro.text = "[i]Each turn cycles through five phases. The phase label at the top of the screen tells you which one you're in. Click the [b]End … →[/b] button above your hand to leave the current phase. The GOAL line under VISITORS ticks off what a win still needs.[/i]"
+	intro.text = "[i]Each turn cycles through five phases. The phase label at the top of the screen tells you which one you're in. Click the [b]End … →[/b] button above your hand to leave the current phase. The GOAL line under VISITORS ticks off what a win still needs.[/i]\n\n[b]On a pad:[/b] d-pad picks a card · A opens and plays it · X ends the phase · B backs out · Y next tutorial tip."
 	vb.add_child(intro)
 	if not _coach_steps().is_empty():
 		var tips_btn := Button.new()
@@ -5685,8 +5710,9 @@ func _win_summary_text() -> String:
 func _loss_summary_text() -> String:
 	var lc: Dictionary = _setup.get("loss_conditions", {})
 	var parts: PackedStringArray = []
-	if lc.has("inertia_max") or _arcana_id == "fool":
-		parts.append("Inertia reaches %d (the 24-hour diner of the soul)" % int(lc.get("inertia_max", 12)))
+	# Every arcana can lose this way (_check_game_end defaults to 12, and
+	# the room's attention raises Inertia for all of them), so say so.
+	parts.append("Inertia reaches %d%s" % [int(lc.get("inertia_max", 12)), " (the 24-hour diner of the soul)" if _arcana_id == "fool" else ""])
 	if lc.has("stagnation_max"):
 		parts.append("Stagnation reaches %d" % int(lc.get("stagnation_max", 12)))
 	if lc.has("doubt_max"):
@@ -5967,8 +5993,12 @@ func _render() -> void:
 		if is_magician:
 			_pieces_label.text = "Pieces %d" % _pieces_completed
 	# Inertia + Sanity are Fool-only — hide for the other arcanas.
+	# EXCEPT once Inertia is climbing: "the room learns you" adds Inertia
+	# on every Gravity reshuffle for every arcana, and _check_game_end
+	# ends the run at 12 — 59 of 140 major-arcana bot runs (2026-12-20)
+	# ended on a stat the screen never showed. Show it while it's live.
 	if _inertia_label != null and is_major_arcana:
-		_inertia_label.visible = false
+		_inertia_label.visible = _inertia > 0
 	if _sanity_label != null and is_major_arcana:
 		_sanity_label.visible = false
 	# Push current pressure to the BGM audio manipulator — Stagnation
@@ -6053,6 +6083,8 @@ func _render() -> void:
 	_update_advance_label()
 	if _coach != null and is_instance_valid(_coach):
 		_coach.refresh()
+	if _pad_mode:
+		call_deferred("_pad_restore_focus")
 
 
 # One-line "GOAL · connect n/m · inertia < k" readout built from the
@@ -6106,6 +6138,9 @@ func _goal_items() -> Array:
 		out.append({"label": "Faith with you", "done": fs.get("arrived", false) and String(fs.get("pos", "")) == _player_pos})
 		out.append({"label": "at a door, then LEAP", "done": _is_threshold(_player_pos)})
 	elif _arcana_id in majors:
+		if _inertia > 0:
+			var im: int = int((_setup.get("loss_conditions", {}) as Dictionary).get("inertia_max", 12))
+			out.append({"label": "inertia < %d" % im, "done": _inertia < im})
 		if bool(wc.get("require_threshold_space", true)):
 			out.append({"label": "at a door", "done": _is_threshold(_player_pos)})
 	else:
@@ -10535,6 +10570,8 @@ var _attract_mood_before: String = ""
 
 
 func _process(delta: float) -> void:
+	if _pad_mode:
+		_pad_tick()
 	if _attract_on:
 		_attract_line_t += delta
 		if _attract_line_t >= ATTRACT_LINE_SECONDS:
@@ -10553,7 +10590,110 @@ func _process(delta: float) -> void:
 		_attract_begin()
 
 
+# ── PAD PLAY (2026-12-20) ────────────────────────────────────────
+# The board was cursor-only on a pad (CONTROLLER playbook W2 deferral):
+# every _render rebuilt the hand, so any focus the d-pad found was freed
+# a moment later. Now, while a pad is in use, the focused card is
+# remembered by id and re-taken after each rebuild, a modal takes focus
+# on its main button, and X (E) ends the phase. A then plays the
+# focused card through the same card view a click opens.
+var _pad_mode: bool = false
+var _pad_focus_key: String = ""
+
+
+# The destination pickers are PopupMenus: their own windows, which take
+# Enter but not the pad's A (see _unhandled_input). Give them A, start
+# them on their first row, and open them mid-board rather than at a
+# mouse position a pad player never set.
+func _pad_wire_popup(popup: PopupMenu) -> void:
+	popup.window_input.connect(func(ev: InputEvent) -> void:
+		if ev is InputEventJoypadButton and (ev as InputEventJoypadButton).pressed \
+				and (ev as InputEventJoypadButton).button_index == JOY_BUTTON_A:
+			var fi: int = popup.get_focused_item()
+			if fi >= 0:
+				popup.id_pressed.emit(popup.get_item_id(fi))
+				popup.hide())
+	if _pad_mode:
+		popup.about_to_popup.connect(func() -> void:
+			var vr: Vector2 = get_viewport_rect().size
+			popup.position = Vector2i(int(vr.x * 0.35), int(vr.y * 0.3))
+			popup.set_focused_item(0))
+
+
+func _pad_modal() -> Node:
+	for nm in ["drawn_card_modal", "pane_modal_dim"]:
+		var m: Node = get_node_or_null(nm)
+		if m != null and is_instance_valid(m) and not m.is_queued_for_deletion():
+			return m
+	return null
+
+
+func _pad_tick() -> void:
+	var owner_c: Control = get_viewport().gui_get_focus_owner()
+	var modal: Node = _pad_modal()
+	if modal != null:
+		if owner_c == null or not modal.is_ancestor_of(owner_c):
+			var def: Button = _pad_find_button(modal, true)
+			if def == null:
+				def = _pad_find_button(modal, false)
+			if def != null:
+				def.grab_focus()
+		return
+	if owner_c == null or not owner_c.is_visible_in_tree():
+		_pad_restore_focus()
+
+
+func _pad_find_button(n: Node, want_default: bool) -> Button:
+	if n is Button:
+		var b := n as Button
+		if b.is_visible_in_tree() and not b.disabled and b.focus_mode != Control.FOCUS_NONE \
+				and (not want_default or b.has_meta("pad_default")):
+			return b
+	for c in n.get_children():
+		var r: Button = _pad_find_button(c, want_default)
+		if r != null:
+			return r
+	return null
+
+
+func _pad_restore_focus() -> void:
+	if not _pad_mode or _game_over or _pad_modal() != null:
+		return
+	if _title_overlay != null and is_instance_valid(_title_overlay):
+		return
+	var first: Button = null
+	var fallback: Button = null
+	var box: Node = _tableau_box if _phase == Phase.PLANNING else _hand_box
+	if box != null:
+		for tile in box.get_children():
+			if tile.is_queued_for_deletion():
+				continue
+			for b in tile.get_children():
+				if b is Button and (b as Button).is_visible_in_tree():
+					if String((b as Button).get_meta("pad_key", "")) == _pad_focus_key and _pad_focus_key != "":
+						(b as Button).grab_focus()
+						return
+					if fallback == null:
+						fallback = b
+					if first == null and not (b as Button).disabled:
+						first = b
+	if first != null:
+		first.grab_focus()
+	elif fallback != null:
+		fallback.grab_focus()
+	elif _advance_btn != null:
+		_advance_btn.grab_focus()
+
+
 func _input(event: InputEvent) -> void:
+	# Which hand is on the controls decides whether the board keeps a
+	# focused card for the d-pad (a mouse player never sees a ring).
+	if event is InputEventJoypadButton or (event is InputEventJoypadMotion and absf((event as InputEventJoypadMotion).axis_value) > 0.5):
+		if not _pad_mode:
+			_pad_mode = true
+			call_deferred("_pad_restore_focus")
+	elif event is InputEventMouseMotion and event.device != 97 and (event as InputEventMouseMotion).relative.length() > 4.0:
+		_pad_mode = false
 	var wake: bool = event is InputEventKey or event is InputEventMouseButton or event is InputEventJoypadButton
 	if not wake and event is InputEventMouseMotion:
 		wake = (event as InputEventMouseMotion).relative.length() > 2.0
