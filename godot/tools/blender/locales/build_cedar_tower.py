@@ -367,7 +367,9 @@ def build_draft2_density_2026_08():
     # Coat rack (one coat — somebody IS here) + umbrella stand.
     make_cyl("Lobby_CoatRack_Pole", (-4.5, 6.8, z0 + 0.95), 0.03, 1.90, CEDAR_DK, segments=8)
     make_cyl("Lobby_CoatRack_Base", (-4.5, 6.8, z0 + 0.03), 0.22, 0.05, CEDAR_DK, segments=10)
-    make_box("Lobby_Coat", (-4.5, 6.75, z0 + 1.30), (0.34, 0.16, 0.85), (0.30, 0.32, 0.38, 1.0))
+    # (pass 818) hung off the rack's pole (radius 3 cm), not a slab
+    make_hanging_coat("Lobby_Coat", (-4.5, 6.8 - 0.03 - 0.06, z0 + 1.75), (0.0, -1.0), (0.30, 0.32, 0.38, 1.0),
+                      length=0.85, width=0.40, seed=31)
     make_cyl("Lobby_Umbrella_Stand", (-4.0, 6.9, z0 + 0.25), 0.11, 0.50, BRASS, segments=10)
     make_cyl("Lobby_Umbrella", (-3.97, 6.87, z0 + 0.55), 0.03, 0.75, (0.20, 0.24, 0.30, 1.0), segments=6)
     # Low table by the bench, brochures fanned.
