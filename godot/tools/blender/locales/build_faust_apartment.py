@@ -59,6 +59,7 @@ from _props.objects import make_drinking_glass, make_mug, make_jar
 from _props.decor import make_wall_clock
 from _props.detail import make_wall_outlet, make_light_switch, make_floor_stain, make_traffic_wear
 from _props.views import make_view
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 818)
 
 ROOM_W = 8.0      # x in [-4, 4]
 ROOM_D = 6.6      # y in [0, 6.6]
@@ -274,12 +275,12 @@ def build_entry():
     for i, ox in enumerate((-0.24, 0.0, 0.24)):
         make_box(f"Coat_Hook_{i}", (rx + ox, YS + 0.045, 1.72), (0.02, 0.05, 0.02), COL_STEEL)
     # "his medical blue uniform and white jacket"
-    make_box("Scrubs_Top", (rx - 0.24, YS + 0.075, 1.40), (0.44, 0.04, 0.62), COL_SCRUBS)
-    make_box("Scrubs_Collar", (rx - 0.24, YS + 0.075, 1.705), (0.16, 0.042, 0.03), (0.24, 0.38, 0.56, 1.0))
-    make_box("White_Coat", (rx + 0.20, YS + 0.085, 1.22), (0.50, 0.06, 0.99), COL_COAT)
-    make_box("White_Coat_Lapel", (rx + 0.20, YS + 0.117, 1.52), (0.14, 0.004, 0.36), (0.80, 0.80, 0.78, 1.0))
-    make_box("White_Coat_Pocket", (rx + 0.09, YS + 0.117, 1.36), (0.11, 0.004, 0.10), (0.84, 0.84, 0.82, 1.0))
-    make_box("White_Coat_Pen", (rx + 0.07, YS + 0.121, 1.42), (0.01, 0.006, 0.08), (0.18, 0.22, 0.42, 1.0))
+    # (pass 818) hung, not slabs: the scrubs top and the white jacket on their hooks
+    # (the lapel / pocket / pen boards were laid on the old slab's face)
+    make_hanging_coat("Scrubs_Top", (rx - 0.24, YS + 0.07, 1.72), (0.0, 1.0), COL_SCRUBS, length=0.62, width=0.44,
+                      depth=0.08, seed=23)
+    make_hanging_coat("White_Coat", (rx + 0.24, YS + 0.07, 1.72), (0.0, 1.0), COL_COAT, length=0.99, width=0.48,
+                      depth=0.11, seed=24)
     make_box("Scrubs_Pants", (rx + 0.0, YS + 0.07, 1.30), (0.30, 0.03, 0.80), COL_SCRUBS)
     for i, (ox, col) in enumerate(((-0.30, (0.16, 0.16, 0.18, 1.0)), (0.05, (0.86, 0.86, 0.84, 1.0)))):
         for j in (-1, 1):

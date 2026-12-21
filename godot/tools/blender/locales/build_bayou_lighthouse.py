@@ -14,6 +14,7 @@ from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, expor
 from _props.structure import make_floor, make_ceiling
 from _props.decor import make_wall_clock, make_calendar
 from _props.safety import make_smoke_detector, make_sprinkler
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 818)
 
 COL_BRICK_WHITE = (0.86, 0.84, 0.78, 1.0); COL_BRICK_SEAM = (0.62, 0.58, 0.52, 1.0)
 COL_FLOOR_PLANK = (0.62, 0.42, 0.28, 1.0); COL_FLOOR_SEAM = (0.32, 0.22, 0.16, 1.0)
@@ -157,8 +158,9 @@ def build_decor():
                  0.18 - ri*0.04, 0.04, (0.62, 0.46, 0.26, 1.0), segments=12)
     # A pair of oilskin coats hanging by the door (S)
     for ci, cx in enumerate([-0.30, +0.30]):
-        make_box(f"Coat_{ci}", (cx, -RADIUS + 0.176, 1.40), (0.40, 0.06, 1.20),   # against the S slabs (2026-09-23: 2.4 cm off)
-                 (0.32, 0.28, 0.22, 1.0))
+        # (pass 818) oilskins hung, hooded, not slabs on the slabs
+        make_hanging_coat(f"Coat_{ci}", (cx, -RADIUS + 0.206, 2.00), (0.0, 1.0), (0.32, 0.28, 0.22, 1.0),
+                          length=1.15, width=0.44, depth=0.13, hood=True, seed=20 + ci)
 
 
 def build_hermit_dressing():

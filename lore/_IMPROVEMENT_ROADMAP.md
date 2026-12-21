@@ -3835,6 +3835,20 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 818: the rest of the hung coats.**
+make_hanging_coat now also hangs: the Roberts foyer's three on the rail
+(sleeves tucked — the hooks are 30 cm apart, the overlap gate caught the
+sleeves in each other), the Bayou lighthouse's two hooded oilskins by the
+door, the Centro break room's jacket, Faust's scrubs top and white jacket
+(the lapel/pocket/pen boards on the old slab's face are gone), the Cedar Tower
+lobby coat and the riverboat's two on their coat racks (the normal is the
+hook arm's direction, the "wall" the pole). Support + overlap clean on all.
+Draft 2 targets: draped jackets (accretion chair, New Orleans sofa, the
+vehicle cab's denim, the diner's Jacket_Draped) want a `make_draped_garment`
+(laid over an edge, not hung); Lena's three-part coats are already shaped
+but are three meshes each; Faust's white coat might want its lapel back as a
+V on the new front; Scrubs_Pants is still a slab.
+
 **2026-12-21 · pass 817: hung coats beyond the cabin.**
 The slab coats that read as dark windows in the cabin (pass 815) were all
 over: ~20 builders carry a coat, robe or jacket as a box. Six that hang on a

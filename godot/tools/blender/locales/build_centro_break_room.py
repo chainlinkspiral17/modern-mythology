@@ -44,6 +44,7 @@ from _props.shelving import make_snack_aisle, make_endcap
 from _props.food_service import make_coffee_pots, make_donut_display
 from _props.decor import make_wall_clock, make_floor_plant, make_faded_poster, make_calendar
 from _props.safety import make_smoke_detector, make_hvac_vent, make_fluorescent_tube_fixture, make_ceiling_speaker
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 818)
 
 ROOM_W = 7.2; ROOM_D = 5.6; CEIL = 2.6   # draft 3 (2026-10-09): was 5.6 x 4.6   # 2026-09-25: 5.0 × 4.0 read cramped on the sheet (the user: "rooms too cramped")
 PAL_WALL = {"wall": (0.74, 0.74, 0.70, 1.0), "baseboard": (0.32, 0.30, 0.28, 1.0)}
@@ -212,7 +213,9 @@ def build_hero_props():
     # Jacket hooks by the doorway (E of it)
     for hi, hx in enumerate((1.55, 1.80, 2.05)):
         make_cyl(f"Jacket_Hook_{hi}", (hx, 0.10, 1.70), 0.015, 0.06, (0.20, 0.19, 0.20, 1.0), axis='Y', segments=6)
-    make_box("Hung_Jacket", (1.80, 0.16, 1.34), (0.18, 0.10, 0.68), (0.30, 0.34, 0.40, 1.0))
+    # (pass 818) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Hung_Jacket", (1.80, 0.13, 1.70), (0.0, 1.0), (0.30, 0.34, 0.40, 1.0), length=0.66, width=0.40,
+                      depth=0.12, seed=22)
 
 
 def build_hero_props_2026_09():

@@ -50,6 +50,7 @@ from _props.detail import (make_wall_outlet, make_wall_tint_band,
 from _props.vehicles import make_car
 from _props.objects import make_mug, make_bottle, make_jar, make_plate, make_bowl
 from _props.cleaning import make_trash_can
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 818)
 
 
 # Roberts house palette — warm domestic Texas: cream walls,
@@ -828,8 +829,9 @@ def build_house_rooms_2026_10():
     make_box("Coat_Rail", (1.215, 1.00, 1.80), (0.03, 0.90, 0.06), wood)
     for i, (hy, col, hang) in enumerate(((0.70, (0.30, 0.34, 0.40, 1.0), 0.78), (1.00, (0.56, 0.44, 0.30, 1.0), 0.70), (1.30, (0.38, 0.42, 0.34, 1.0), 0.60))):
         make_cyl(f"Coat_Hook_{i}", (1.20, hy, 1.80), 0.010, 0.05, steel, segments=6, axis='X')
-        make_chamfer_box(f"Coat_{i}", (1.12, hy, 1.78 - hang / 2.0), (0.14, 0.26, hang), col, chamfer=0.03)
-        make_chamfer_box(f"Coat_{i}_Collar", (1.11, hy, 1.76), (0.16, 0.28, 0.06), (col[0] * 0.85, col[1] * 0.85, col[2] * 0.85, 1.0), chamfer=0.02)
+        # (pass 818) hung, not a slab
+        make_hanging_coat(f"Coat_{i}", (1.175, hy, 1.80), (-1.0, 0.0), col, length=hang, width=0.28, sleeves=False,   # hooks 30 cm apart: the sleeves tucked
+                          hood=(i == 2), seed=11 + i)
     make_cyl("Umbrella", (1.14, 1.72, 0.42), 0.025, 0.84, (0.20, 0.22, 0.30, 1.0), segments=8)
     make_cyl("Umbrella_Handle", (1.14, 1.72, 0.86), 0.012, 0.10, wood, segments=6, axis='Y')
     # the mirror over the hall table, a small photo beside the door

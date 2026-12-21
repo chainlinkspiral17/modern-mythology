@@ -1514,9 +1514,11 @@ def build_back_corridor():
         ang = i * (math.pi / 2)
         cx_pos = +1.0 + math.cos(ang) * 0.18
         cy_pos = +5.4 + math.sin(ang) * 0.18
-        make_box(f"BC_Coat_{i}",
-                 (cx_pos, cy_pos, cz + 1.33),
-                 (0.30, 0.12, 0.90) if i == 0 else (0.12, 0.30, 0.90), col)
+        # (pass 818) hung off its hook arm, not a slab
+        from _props.decor import make_hanging_coat
+        nx_, ny_ = math.cos(ang), math.sin(ang)
+        make_hanging_coat(f"BC_Coat_{i}", (1.0 + nx_ * 0.20, 5.4 + ny_ * 0.20, cz + 1.80), (nx_, ny_), col,
+                          length=0.90, width=0.28, sleeves=False, seed=30 + i)
 
     # Bulletin board — west wall
     # (2026-09-22: the board hung 0.5 m off the hull wall, and the
