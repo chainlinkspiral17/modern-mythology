@@ -244,7 +244,10 @@ def build_living_room():
         make_box(f"Sofa_Arm_{cs:+d}", F(cs * 0.94, 0.0, 0.3575), FS(0.16, 0.80, 0.715), COL_BED_FRAME)
         make_box(f"Futon_Arm_Cap_{cs:+d}", F(cs * 0.94, 0.0, 0.725), FS(0.18, 0.84, 0.02), COL_WOOD_TRIM)
     # Throw pillows (rose accent), leaning on the back
-    for pi, px in enumerate([-0.50, +0.30, +0.70]):
+    # (2026-12-21, fit: pillow 1 sat 11 cm into the hall cat's loaf at the
+    # spot Nicola slept (natalie_apartment_cat); pillows 1 and 2 slide toward
+    # the +u arm, +0.30->+0.45 and +0.70->+0.73)
+    for pi, px in enumerate([-0.50, +0.45, +0.73]):
         make_soft_box(f"Sofa_Pillow_{pi}", F(px, 0.10, 0.53), (0.30, 0.20, 0.18), COL_ACCENT_ROSE,
                       yaw=math.pi / 2.0 + (-0.12, 0.08, -0.05)[pi], round=0.55, puff=0.25)   # on the cushions
     # (draft 5: no coffee table — the low reading table stands in front of

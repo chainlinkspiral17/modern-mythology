@@ -386,8 +386,11 @@ def build_office_2026_10():
     make_lathe("Office_Desk_Lamp_Shade", (3.30, 8.45, 1.10), [(0.03, 0.0), (0.11, 0.0), (0.14, 0.16), (0.0, 0.16)], (0.26, 0.40, 0.34, 1.0), segments=12)
     make_cyl("Office_Ceiling_Light", (2.45, 7.5, CEIL - 0.05), 0.17, 0.10, (0.94, 0.92, 0.86, 1.0), segments=14)
     # Petra's wool blanket folded on the couch's west arm
-    make_box("Office_Blanket", (2.15, 6.85, 0.40), (0.40, 0.56, 0.12), (0.36, 0.30, 0.34, 1.0))
-    make_box("Office_Blanket_Fold", (2.15, 6.85, 0.475), (0.36, 0.50, 0.03), (0.40, 0.33, 0.37, 1.0))
+    # (2026-12-21, fit: it sat at z 0.34..0.49, 12 cm down inside the arm (top
+    # 0.64) and the seat; now ON the arm, folded narrow to the arm's 0.16 m top
+    # (0.40->0.20 wide, fold 0.36->0.18), z 0.40->0.69 and 0.475->0.765)
+    make_box("Office_Blanket", (2.11, 6.85, 0.69), (0.20, 0.56, 0.12), (0.36, 0.30, 0.34, 1.0))
+    make_box("Office_Blanket_Fold", (2.11, 6.85, 0.765), (0.18, 0.50, 0.03), (0.40, 0.33, 0.37, 1.0))
     # (pass 641) vol7 ch14_petra n94-95: "She lay down. Petra came in behind her with
     # a wool blanket and put it over her ... Lena lay on the couch. She closed her eyes."
     # The office view (that chapter's only) has the blanket spread the couch's length
@@ -395,8 +398,10 @@ def build_office_2026_10():
     from _props.geometry import make_soft_box as _msb, make_blob
     _W = "__salty_tome_office"
     _wool, _wool_dk = (0.36, 0.30, 0.34, 1.0), (0.31, 0.26, 0.30, 1.0)
-    _msb("Couch_Wool_Blanket" + _W, (2.95, 6.72, 0.56), (1.46, 0.50, 0.16), _wool, round=0.55, puff=0.3)
-    _msb("Couch_Wool_Blanket_Drop" + _W, (2.95, 6.46, 0.42), (1.40, 0.03, 0.24), _wool_dk, round=0.4)
+    # (2026-12-21, fit: centred between the arms (x 2.95->2.90; it was 7 cm into
+    # the +1 arm) and 0.50->0.44 deep, front edge kept, off the back cushions)
+    _msb("Couch_Wool_Blanket" + _W, (2.90, 6.69, 0.56), (1.46, 0.44, 0.16), _wool, round=0.55, puff=0.3)
+    _msb("Couch_Wool_Blanket_Drop" + _W, (2.90, 6.46, 0.42), (1.40, 0.03, 0.24), _wool_dk, round=0.4)
     make_blob("Couch_Wool_Blanket_Shoulder" + _W, (3.38, 6.74, 0.62), 0.17, _wool, noise=0.05, seed=31, squash=0.62)
     make_blob("Couch_Wool_Blanket_Hip" + _W, (2.80, 6.72, 0.61), 0.18, _wool, noise=0.05, seed=37, squash=0.58)
     # the filing cabinet in the NE corner, the wastebasket, the rug, the desk chair
@@ -763,14 +768,20 @@ def build_alley_2026_09():
     make_box("Carved_Cedar", (-1.48, 11.66, 0.345), (0.07, 0.05, 0.05), cedar_dk)
     # (pass 604) at the crate's front-left corner: clear of the four bowls in ch20's views
     make_box("Kai_Notebook", (-1.785, 11.455, 0.326), (0.11, 0.15, 0.012), (0.30, 0.44, 0.58, 1.0))
-    make_box("Canvas_Bag", (-2.15, 11.55, 0.09), (0.28, 0.20, 0.18), (0.62, 0.58, 0.48, 1.0))
+    # (2026-12-21, fit: x -2.15 -> -2.46; Marina stands at -2.08 in the vigil and
+    # leaving views and her legs went 0.17 into it; now between her and the small bowl)
+    make_box("Canvas_Bag", (-2.46, 11.55, 0.09), (0.28, 0.20, 0.18), (0.62, 0.58, 0.48, 1.0))
     # the four bowls on the asphalt at the wall
     # (pass 603) THE SAME FOUR BOWLS as on the cabin's table and Hans's (_props/cedar_bowls,
     # pass 454): the spiral, the three totems, the flame-mark; the third is the palm-size
     # substrate-bowl. Here they were four brown drums — ch20's and ch21's `insert bowls`
     # looked at them. Untagged, as before: the views without them strip "Cedar_Bowl_".
     from _props.cedar_bowls import make_olaf_bowl
-    for bi, (bx, by, sc, slk) in enumerate(((-2.9, 11.5, 1.0, False), (-3.25, 11.45, 1.0, False),
+    # (2026-12-21, fit: bowl 0 (-2.9, 11.5) -> (-2.96, 11.63), bowl 1 (-3.25, 11.45)
+    # -> (-3.25, 11.62), nearer the wall: Cale, Per, Bernie and Frog stand at
+    # y 11.25 and their left shoes and legs went 3-8 cm into them; bowl 0 a step
+    # west to stay clear of the small bowl)
+    for bi, (bx, by, sc, slk) in enumerate(((-2.96, 11.63, 1.0, False), (-3.25, 11.62, 1.0, False),
                                             (-2.75, 11.72, 0.62, True), (-3.5, 11.7, 1.0, False))):
         make_olaf_bowl(f"Cedar_Bowl_{bi}", bx, by, 0.0, "", s=sc, slicker=slk)
     # the crow on the dumpster lid

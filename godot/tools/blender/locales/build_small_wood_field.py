@@ -294,9 +294,14 @@ def build_practice():
     # facing the field, feet on the row below, hands in her lap.
     # (the night crowd's row 2 leaves a 3 m gap at MID_Y - 4.2: she sits in
     # it, so the two never share a seat in the audits' one record of the set)
+    # (2026-12-21, fit: she sat on step 2's bare tread (x +0.35, seat_h RISE,
+    # z0 step 1), her shins through GS_Bench_1 and her back in GS_Bench_2.
+    # Now on row 2's bench plank itself: x +0.35 -> +0.62, the seat its top
+    # 0.455 over the step (seat_h RISE -> 0.455), feet on row 2's tread,
+    # below the plank (z0 step 1 -> step 2))
     k = 2
-    make_seated_figure("PracticeMay_Stock_0", GS_X0 + 0.30 + TREAD * k + 0.35, MID_Y - 4.2,
-                       heading=-math.pi / 2.0, seat_h=RISE, h=1.64, z0=Z0 + RISE * (k - 1),
+    make_seated_figure("PracticeMay_Stock_0", GS_X0 + 0.30 + TREAD * k + 0.62, MID_Y - 4.2,
+                       heading=-math.pi / 2.0, seat_h=0.455, h=1.64, z0=Z0 + RISE * k,
                        coat=(0.70, 0.30, 0.24, 1.0), pants=(0.20, 0.24, 0.40, 1.0),
                        skin=(0.70, 0.52, 0.40, 1.0), hair=(0.07, 0.05, 0.05, 1.0), arms="lap")
 

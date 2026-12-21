@@ -306,7 +306,11 @@ def build_use_states_d4():
     make_box("Kettle_Spout", (2.62, 4.66, 1.06), (0.05, 0.05, 0.04),
              (0.70, 0.70, 0.72, 1.0))
     # Folded laundry on the sofa arm, one sock off the stack
-    make_box("Laundry_Stack", (-1.42, 0.95, 0.52), (0.28, 0.24, 0.14),
+    # (2026-12-21, fit: the stack stood 14 cm into the back cushion and 5 cm
+    # into the arm, and the west seat is the ziggurat's; now ON the arm, on the
+    # throw (top z 0.695), as wide as the arm's roll: (-1.42, 0.95, 0.52)
+    # 0.28x0.24 -> (-1.61, 1.20, 0.76) 0.22x0.26)
+    make_box("Laundry_Stack", (-1.61, 1.20, 0.76), (0.22, 0.26, 0.14),
              (0.76, 0.72, 0.66, 1.0))
     make_box("Laundry_Sock", (-1.25, 0.78, 0.44), (0.08, 0.14, 0.03),
              (0.50, 0.54, 0.60, 1.0))

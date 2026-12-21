@@ -745,9 +745,15 @@ def build_judgement_day_2026_10():
     # "The boys sit in near silence for a moment." Faust at the wheel, the
     # third boy beside him on the bench; the narrator is the camera, in back
     from _props.figures import make_seated_figure
-    make_seated_figure("JD_Faust", ax - 0.42, ay + 0.12, heading=0.0, seat_h=0.42, h=1.80, z0=0.30 + dz,
+    # (2026-12-21, fit: z0 was 0.30 + dz, but JD_Cab_Floor is laid unshifted,
+    # its top at 0.30, so the shoes sat 0.16 under it and the thighs 0.15 in
+    # the bench base. Feet now on the floor (z0 0.30), the thighs 4 cm into the
+    # bolster cushion (seat_h 0.43, the cushion top at 0.77); the cab leaves
+    # 0.79 m from cushion to headliner (JD_Cab_Roof 1.56), so the two are
+    # scaled to fit it, the hair 1 cm under the roof: h 1.80 -> 1.42, 1.76 -> 1.39)
+    make_seated_figure("JD_Faust", ax - 0.42, ay + 0.12, heading=0.0, seat_h=0.43, h=1.42, z0=0.30,
                        coat=(0.16, 0.16, 0.18, 1.0), pants=(0.20, 0.22, 0.30, 1.0), hair=(0.10, 0.08, 0.06, 1.0), arms="table")
-    make_seated_figure("JD_Front_Passenger", ax + 0.45, ay + 0.12, heading=0.05, seat_h=0.42, h=1.76, z0=0.30 + dz,
+    make_seated_figure("JD_Front_Passenger", ax + 0.45, ay + 0.12, heading=0.05, seat_h=0.43, h=1.39, z0=0.30,
                        coat=(0.56, 0.20, 0.18, 1.0), pants=(0.30, 0.32, 0.40, 1.0), hair=(0.40, 0.28, 0.16, 1.0), arms="lap")
     # the shirt knotted on the rearview, hanging (the draft-1 knot was all of it)
     _frame_shirt("JD_Rearview_Shirt", ax + 0.0, ay + 1.40, 1.50 + dz)

@@ -206,8 +206,10 @@ def build_her_room():
     make_box("Her_Room_Door", (x1 - 0.08, 0.8, 1.02), (0.04, 0.84, 2.04), (0.92, 0.90, 0.86, 1.0))
     # the bed under the window, piled pillows she sits on, the quilt
     make_bed("Her_Bed", 42.4, 3.0, head="+Y", w=1.05, d=1.95, style="frame")
+    # (2026-12-21, fit: pillow 2 sat 8 cm into the stuffed rabbit at the bed's
+    # E edge; the pile packs closer, x 42.05 + k*0.33 -> 42.05 + k*0.295)
     for k in range(3):
-        make_box(f"Her_Bed_Pillow_{k}", (42.05 + k * 0.33, 3.70, 0.70 + (k % 2) * 0.04), (0.34, 0.30, 0.14), ((0.96, 0.90, 0.94, 1.0), (0.80, 0.86, 0.96, 1.0))[k % 2])
+        make_box(f"Her_Bed_Pillow_{k}", (42.05 + k * 0.295, 3.70, 0.70 + (k % 2) * 0.04), (0.34, 0.30, 0.14), ((0.96, 0.90, 0.94, 1.0), (0.80, 0.86, 0.96, 1.0))[k % 2])
     make_box("Her_Bed_Quilt", (42.4, 2.70, 0.585), (1.10, 1.30, 0.04), (0.70, 0.40, 0.52, 1.0))
     # the stethoscope on the quilt: its tubing as a loop, the chest piece, the ear tips
     make_lathe("Stethoscope_Tubing", (42.55, 2.55, 0.615), [(0.10, 0.0), (0.12, 0.0), (0.12, 0.012), (0.10, 0.012)], (0.12, 0.12, 0.14, 1.0), segments=16, loop=True)

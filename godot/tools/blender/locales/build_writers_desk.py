@@ -401,7 +401,9 @@ def build_dawn_2026_10():
     # the street's sheen and its pools, where the car stood among them.
     from _props.figures import make_standing_figure
     # beside the door's E casing, not in front of it (the door inserts look at the door)
-    hx, hy, hz = make_standing_figure("Dawn_Man", 2.20, 0.42, heading=0.0, arms="front", h=1.78,
+    # (2026-12-21, fit: x 2.20 -> 2.08; his right upper arm went 0.10 into
+    # Wall_E_Pier_0 at x 2.40, now 1.6 cm clear of it, still E of the door slab)
+    hx, hy, hz = make_standing_figure("Dawn_Man", 2.08, 0.42, heading=0.0, arms="front", h=1.78,
                                       coat=(0.34, 0.30, 0.26, 1.0), pants=(0.20, 0.20, 0.24, 1.0), hair=(0.14, 0.12, 0.10, 1.0))
     from _props.geometry import make_rot_box as _mrb
     _mrb("Dawn_Man_Waxed_Paper", (hx, hy - 0.02, hz + 0.03), (0.27, 0.004, 0.10), (0.92, 0.90, 0.78, 1.0), yaw=0.0)   # held in both hands

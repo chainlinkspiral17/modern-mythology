@@ -107,7 +107,10 @@ def build_june():
     # the box was a dark shape under eight clothes; now a lived-in reach-in.
     build_june_closet_2026_10()
     # the room: the bed, the desk with a cassette player and a lamp, a poster
-    make_bed("June_Bed", 4.0 - 0.08 - 0.50, 1.6, head="+X", w=0.95, d=1.95, made=False, blanket_col=(0.60, 0.40, 0.56, 1.0))
+    # (2026-12-21, fit: the bed runs along X, so its half-LENGTH 0.975 + the
+    # headboard 0.06 stand off the E wall's face (x 3.92), not the half-width
+    # 0.50; at x 3.42 the pillows and headboard stood ~0.35-0.5 m in the wall)
+    make_bed("June_Bed", 4.0 - 0.08 - 0.975 - 0.06, 1.6, head="+X", w=0.95, d=1.95, made=False, blanket_col=(0.60, 0.40, 0.56, 1.0))
     # (pass 437) clear of the doorway (doorway_audit's open-doorway pass): the desk filled the corner inside the door;
     # it and all on it stand 0.75 m north
     make_table("June_Desk", 0.08 + 0.35, 1.95, w=0.70, d=1.1, h=0.74, wood=(0.56, 0.46, 0.36, 1.0))
@@ -231,7 +234,10 @@ def build_oregon():
     make_box("Oregon_Two_Coats_Hook_Hang", (x0 + 1.9, 0.11, 1.40), (0.60, 0.06, 0.70), (0.30, 0.30, 0.40, 1.0))
     # the bedroom: the bed, the lamp, her bag half-packed for a trip she
     # won't take, two people's clothes
-    make_bed("Oregon_Bed", x0 + 8.0 - 0.08 - 0.75, 3.4, head="+X", w=1.4, d=2.0, made=False, blanket_col=(0.44, 0.30, 0.34, 1.0))
+    # (2026-12-21, fit: head +X, so the half-LENGTH 1.0 + the headboard 0.06
+    # stand off the E wall's face (x 307.92); at x0+7.17 the pillows and the
+    # headboard were in the wall)
+    make_bed("Oregon_Bed", x0 + 8.0 - 0.08 - 1.0 - 0.06, 3.4, head="+X", w=1.4, d=2.0, made=False, blanket_col=(0.44, 0.30, 0.34, 1.0))
     make_box("Oregon_Nightstand", (x0 + 8.0 - 0.08 - 0.22, 5.2, 0.30), (0.40, 0.40, 0.60), (0.44, 0.34, 0.26, 1.0))
     make_lamp("Oregon_Bed_Lamp", x0 + 8.0 - 0.08 - 0.22, 5.2, base_z=0.60, h=0.50)
     make_chamfer_box("Oregon_Duffel_Half_Packed", (x0 + 6.6, 0.6, 0.18), (0.70, 0.36, 0.34), (0.30, 0.34, 0.26, 1.0), chamfer=0.10)
@@ -598,18 +604,27 @@ def build_bbq():
     rr = _r.Random(1206)
     tops = ((0.20, 0.20, 0.24, 1.0), (0.70, 0.30, 0.30, 1.0), (0.30, 0.40, 0.56, 1.0), (0.86, 0.84, 0.78, 1.0), (0.40, 0.50, 0.36, 1.0))
     hairs = ((0.08, 0.06, 0.05, 1.0), (0.30, 0.20, 0.12, 1.0), (0.56, 0.42, 0.24, 1.0))
-    for i, (sy, arms) in enumerate(((8.66, "table"), (9.12, "lap"))):
+    # (2026-12-21, fit: y 8.66 / 9.12 -> 8.60 / 9.18; on the 0.9 m bench 0.46
+    # apart their shoulders went 0.10 into each other. Still shoulder to
+    # shoulder, 2 cm between the arms)
+    for i, (sy, arms) in enumerate(((8.60, "table"), (9.18, "lap"))):
         make_seated_figure(f"BBQ_Group_E_{i}", gx + 0.95, sy, heading=-math.pi / 2.0, seat_h=0.48, h=1.74 - 0.08 * i,
                            coat=tops[i + 1], hair=hairs[i], arms=arms)
     for b in range(1, 4):
         cx = x0 + 2.0 + b * 3.2
         for side in (-1, 1):
-            for sy in (8.68, 9.16):
+            # (2026-12-21, fit: two to a bench at y 8.68 / 9.16, 0.48 apart, the
+            # upper arms went 8 cm into each other: now at 8.62 / 9.22, the names
+            # kept. And "lap" hands came up into the table's edge (the seat 0.48,
+            # the table's underside 0.69): every booth diner's forearms are on the
+            # table now; the draw is kept so the heights and coats stay the same)
+            for sy_name, sy in ((8.68, 8.62), (9.16, 9.22)):
                 if rr.random() < 0.4:
                     continue
-                make_seated_figure(f"BBQ_Diner_{b}_{side:+d}_{sy:.2f}", cx + side * 0.95, sy, heading=-side * math.pi / 2.0, seat_h=0.48,
-                                   h=rr.uniform(1.58, 1.84), coat=tops[rr.randrange(5)], hair=hairs[rr.randrange(3)],
-                                   arms=("table", "lap")[rr.randrange(2)])
+                h_, coat_, hair_ = rr.uniform(1.58, 1.84), tops[rr.randrange(5)], hairs[rr.randrange(3)]
+                rr.randrange(2)
+                make_seated_figure(f"BBQ_Diner_{b}_{side:+d}_{sy_name:.2f}", cx + side * 0.95, sy, heading=-side * math.pi / 2.0, seat_h=0.48,
+                                   h=h_, coat=coat_, hair=hair_, arms="table")
     for k in range(3):
         for s in (-1, 1):
             if rr.random() < 0.35:

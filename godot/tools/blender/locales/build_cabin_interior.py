@@ -435,7 +435,9 @@ def build_loft():
                cedar_dk, segments=10)
     # Eddvard's mattress at the north end, the head under the eave
     make_chamfer_box("Loft_Mattress", (-3.25, 7.00, LOFT_Z + 0.10 + 0.09), (1.30, 1.90, 0.18), (0.88, 0.84, 0.76, 1.0), chamfer=0.04)
-    make_chamfer_box("Loft_Blanket", (-3.25, 6.65, LOFT_Z + 0.10 + 0.21), (1.26, 1.10, 0.06), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: its foot ran 6 cm into the loft shelf at the mattress's
+    # foot corner; 1.10->1.02 long, the head end kept at y 7.20)
+    make_chamfer_box("Loft_Blanket", (-3.25, 6.69, LOFT_Z + 0.10 + 0.21), (1.26, 1.02, 0.06), COL_WOOL, chamfer=0.02)
     make_chamfer_box("Loft_Pillow", (-3.25, 7.70, LOFT_Z + 0.10 + 0.22), (0.60, 0.34, 0.08), (0.94, 0.90, 0.84, 1.0), chamfer=0.03)
     # Marina's things at the loft's foot: a folded sweater and the
     # flashlight she came down the ladder with
@@ -573,7 +575,10 @@ def build_stove_corner():
             make_chamfer_box(f"Armchair_{tag}_Arm_{ay:.2f}", (cx, ay, 0.50), (0.62, 0.12, 0.30), upholstery_dk, chamfer=0.03)
             make_cyl(f"Armchair_{tag}_ArmRoll_{ay:.2f}", (cx - 0.05, ay, 0.66), 0.062, 0.52, upholstery_dk, axis='X', segments=10)
     # The wool blanket draped over armchair A
-    make_chamfer_box("Armchair_Blanket", (1.35, 4.05, 0.62), (0.60, 0.10, 0.30), COL_WOOL, chamfer=0.02)
+    # (2026-12-21, fit: a 0.30 m slab standing inside the y 4.04 arm (10 cm);
+    # now folded ON that arm's roll (top z 0.719): (1.35, 4.05, 0.62) 0.60x0.10x0.30
+    # -> (1.30, 4.04, 0.735) 0.52x0.16x0.05)
+    make_chamfer_box("Armchair_Blanket", (1.30, 4.04, 0.735), (0.52, 0.16, 0.05), COL_WOOL, chamfer=0.02)
     # Cedar chest (the wool blankets live in it): chamfered box, a
     # lid with a lip, two iron straps over the top, the hasp at the front
     make_chamfer_box("Cedar_Chest", (2.55, 3.55, 0.26), (0.60, 1.05, 0.52), (0.56, 0.40, 0.24, 1.0), chamfer=0.012)
