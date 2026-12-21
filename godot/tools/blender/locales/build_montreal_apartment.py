@@ -6,6 +6,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.objects import make_smartphone
 from _props.furniture import make_lamp
 from _props.geometry import clear_scene, make_box, make_cyl, export_glb, make_chamfer_box, make_rot_box
@@ -479,7 +480,9 @@ def build_entry_hall_2026_11():
     make_box("Hall_Hook_Rail", (-0.99, -2.70, 1.70), (0.02, 0.60, 0.08), wood_dk)
     for hi, hy in enumerate((-2.90, -2.70, -2.50)):
         make_box(f"Hall_Hook_{hi}", (-0.96, hy, 1.70), (0.05, 0.02, 0.02), (0.30, 0.30, 0.32, 1.0))
-    make_box("Hall_Coat", (-0.90, -2.90, 1.22), (0.16, 0.46, 0.92), (0.26, 0.28, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Hall_Coat", (-0.94, -2.90, 1.70), (1.0, 0.0), (0.26, 0.28, 0.30, 1.0), length=0.92, width=0.46,
+                      hood=True, seed=10)
     make_box("Hall_Scarf", (-0.95, -2.50, 1.38), (0.05, 0.14, 0.62), (0.62, 0.20, 0.18, 1.0))
     make_box("Hall_Boot_Tray", (-0.70, -2.85, 0.01), (0.36, 0.56, 0.02), (0.18, 0.18, 0.20, 1.0))
     make_box("Hall_Boot_L", (-0.76, -2.92, 0.13), (0.11, 0.28, 0.22), (0.20, 0.16, 0.12, 1.0))

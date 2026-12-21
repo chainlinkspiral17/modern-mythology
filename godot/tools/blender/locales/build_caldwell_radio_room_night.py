@@ -25,6 +25,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.geometry import clear_scene, make_box, make_cyl, make_tube, export_glb
 from _props.furniture import make_table, make_chair, make_lamp
 from _props.views import make_view
@@ -200,8 +201,9 @@ def build_lived_in_2026_10():
     make_box("Nightstand_Book", (0.18, 4.62, 0.615), (0.16, 0.22, 0.03), (0.30, 0.40, 0.52, 1.0))
     # ── the robe on the back of the hall door ──
     make_cyl("Door_Hook", (-0.25, 0.10, 1.78), 0.008, 0.04, (0.70, 0.58, 0.30, 1.0), axis='Y', segments=6)
-    make_chamfer_box("Door_Robe", (-0.25, 0.12, 1.36), (0.42, 0.06, 0.86), (0.36, 0.52, 0.56, 1.0), chamfer=0.02)
-    make_box("Door_Robe_Belt", (-0.25, 0.152, 1.24), (0.40, 0.006, 0.04), (0.30, 0.44, 0.48, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Door_Robe", (-0.25, 0.14, 1.78), (0.0, 1.0), (0.36, 0.52, 0.56, 1.0), length=0.86, width=0.42,
+                      depth=0.10, hood=False, seed=5)
     # ── the family over the bed; frames on the dresser, Thomas in the middle ──
     for fi, (fx, fz, fw, fh) in enumerate(((0.95, 1.62, 0.30, 0.38), (1.40, 1.72, 0.40, 0.30), (1.85, 1.58, 0.26, 0.34), (1.40, 1.42, 0.22, 0.16))):
         make_box(f"Wall_Photo_{fi}", (fx, NF - 0.015, fz), (fw, 0.03, fh), walnut_dk)

@@ -102,7 +102,7 @@ def make_wall(prefix, anchor, *, length, height=3.0, thickness=0.20,
                      (length, 0.012, 0.16), base_col)
 
 
-def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10):
+def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10, trim=None):
     """A window frame as a RING — head, sill and two jambs — from the
     (center, size) of the solid slab a builder used to lay (2026-10-07).
     Twenty windows' "frames" were one thin board the size of the
@@ -126,6 +126,61 @@ def make_frame_ring(prefix, center, size, color, *, bar=0.06, depth=0.10):
             make_box(f"{prefix}_{nm}", (cx, cy + off, cz), (sx, bar, sz - 2 * bar), color)
         else:
             make_box(f"{prefix}_{nm}", (cx + off, cy, cz), (bar, sy, sz - 2 * bar), color)
+    if trim:
+        _frame_ring_trim(prefix, (cx, cy, cz), along, sz, thin_x, sx if thin_x else sy, bar, trim, color)
+        # ring + trim as ONE mesh: nine boards a window would be nine draw calls
+        # per light (the cabin sits at its perf cap)
+        from .geometry import join_prefix
+        join_prefix(prefix)
+
+
+def _frame_ring_trim(prefix, c, along, tall, thin_x, deep, bar, trim, color):
+    """(2026-12-20) The finish a ring window lacked: a STOOL (the inside sill
+    ledge) at the glass's foot, proud of the frame, with horns past the
+    casing; CASING boards flat on the wall round the ring, the legs standing
+    on the stool and running into the head; an APRON under the stool. The
+    Machine, of the cabin: "Window sills or bottom of frame don't look
+    complete." `trim` = {"room_dir": +1/-1 along the wall's thickness axis,
+    "face": the wall's room face on that axis (or "face_off", the same from
+    the ring's centre), "color": optional,
+    "stool_out": how far the stool runs past the ring, default 0.05}."""
+    cx, cy, cz = c
+    rd = 1 if trim.get("room_dir", 1) > 0 else -1
+    # "face_off": the face relative to the ring's centre — use it inside a
+    # builder's coordinate shift (the cabin's _shift moves the ring's centre,
+    # not a number in a dict: an absolute face put the bed window's casing 1 m
+    # into the room)
+    if "face_off" in trim:
+        face = (cx if thin_x else cy) + float(trim["face_off"])
+    else:
+        face = float(trim["face"])
+    col = trim.get("color", color)
+    cw, ct = 0.085, 0.022
+    ring_room = (cx if thin_x else cy) + rd * deep / 2.0     # the ring's room-side face
+    bot = cz - tall / 2.0
+    stool_top = bot + bar
+    half = along / 2.0
+
+    def at(a_off, t, z):        # a_off along the wall, t on the thickness axis
+        return (t, cy + a_off, z) if thin_x else (cx + a_off, t, z)
+
+    def sz(a, t, z):
+        return (t, a, z) if thin_x else (a, t, z)
+
+    # the stool: 3.2 cm board, from 2 cm inside the wall face to 5 cm past the ring
+    t0, t1 = face - rd * 0.02, ring_room + rd * float(trim.get("stool_out", 0.05))
+    make_box(f"{prefix}_Stool", at(0.0, (t0 + t1) / 2.0, stool_top - 0.016),
+             sz(along + 2.0 * cw + 0.08, abs(t1 - t0), 0.032), col)
+    # casing legs on the wall face, from the stool up into the head
+    leg_lo, leg_hi = stool_top, cz + tall / 2.0 + cw
+    for sgn in (-1, 1):
+        make_box(f"{prefix}_Casing_{'A' if sgn < 0 else 'B'}", at(sgn * (half + cw / 2.0), face + rd * ct / 2.0, (leg_lo + leg_hi) / 2.0),
+                 sz(cw, ct, leg_hi - leg_lo), col)
+    make_box(f"{prefix}_Casing_Head", at(0.0, face + rd * (ct + 0.006) / 2.0, cz + tall / 2.0 + (cw + 0.03) / 2.0 - 0.005),
+             sz(along + 2.0 * cw + 0.04, ct + 0.006, cw + 0.03), col)
+    # the apron under the stool, as wide as the casing
+    make_box(f"{prefix}_Apron", at(0.0, face + rd * ct / 2.0, stool_top - 0.032 - 0.045),
+             sz(along + 2.0 * cw, ct, 0.09), col)
 
 
 def make_wall_with_openings(prefix, anchor, *, length, openings, height=3.0, thickness=0.20,

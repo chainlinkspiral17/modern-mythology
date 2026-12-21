@@ -32,6 +32,7 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, export_glb
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.structure import make_wall_with_openings, make_window, make_curtains
 
 CEDAR = (0.58, 0.42, 0.28, 1.0)          # polished cedar
@@ -436,7 +437,8 @@ def build_draft2_density_2026_08():
     make_box("Landing_BootMat", (0.0, 0.7, z0 + 0.055), (1.2, 0.7, 0.02), (0.30, 0.26, 0.22, 1.0))
     for hi, hx in enumerate((-1.7, -1.45, -1.2)):
         make_cyl(f"Landing_Hook_{hi}", (hx, 2.92, z0 + 1.70), 0.015, 0.06, BRASS, axis='Y', segments=6)
-    make_box("Landing_Hung_Coat", (-1.45, 2.86, z0 + 1.25), (0.30, 0.12, 0.85), (0.34, 0.30, 0.28, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Landing_Hung_Coat", (-1.45, 2.89, z0 + 1.70), (0.0, -1.0), (0.34, 0.30, 0.28, 1.0), length=0.85, width=0.40, seed=8)
     make_box("Landing_Bench", (1.5, 1.0, z0 + 0.40), (1.2, 0.42, 0.08), CEDAR)
     make_box("Landing_Bench_Base", (1.5, 1.0, z0 + 0.20), (1.1, 0.36, 0.32), CEDAR_DK)
     # THE WALK: a darker cedar path from the door to the smart glass

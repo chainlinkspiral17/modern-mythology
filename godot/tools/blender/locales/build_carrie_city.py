@@ -36,6 +36,7 @@ _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.geometry import (clear_scene, make_box, make_cyl, make_chamfer_box, make_rot_box, make_blob, make_lathe, make_gable,
                              join_stock, export_glb)
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.structure import make_floor, make_wall, make_wall_with_openings
 from _props.furniture import make_bed, make_chair, make_table, make_lamp, make_sofa
 from _props.decor import make_floor_plant
@@ -196,8 +197,8 @@ def build_flat():
         make_box(f"Living_Sketch_{k}_Line", (BW + 0.0045, sy - w * 0.1, sz + h * 0.05), (0.001, w * 0.55, 0.012), (0.24, 0.20, 0.18, 1.0))
         make_cyl(f"Living_Sketch_{k}_Pin", (BW + 0.007, sy, sz + h / 2.0 - 0.03), 0.008, 0.006, (0.80, 0.20, 0.18, 1.0), axis='X', segments=6)
     make_box("Living_Coat_Hook", (BW + 0.03, 4.85, 1.78), (0.06, 0.03, 0.03), (0.30, 0.26, 0.22, 1.0))
-    make_box("Living_Coat", (BW + 0.10, 4.85, 1.30), (0.14, 0.46, 0.92), (0.30, 0.28, 0.26, 1.0))
-    make_box("Living_Coat_Collar", (BW + 0.10, 4.85, 1.79), (0.12, 0.20, 0.06), (0.24, 0.22, 0.20, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Living_Coat", (BW + 0.06, 4.85, 1.78), (1.0, 0.0), (0.30, 0.28, 0.26, 1.0), length=0.92, width=0.46, seed=9)
     make_lamp("Living_Floor_Lamp", 9.5, 7.5, base_z=0.0, h=1.50)
     make_box("Living_Shelf", (5.0, 7.92 - 0.20, 0.90), (1.6, 0.30, 1.80), (0.44, 0.34, 0.24, 1.0))
     for k in range(10):

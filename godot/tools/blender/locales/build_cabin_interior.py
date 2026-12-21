@@ -794,7 +794,8 @@ def build_east_room():
         # on the wall's room face, glass in front of the frame (2026-09-24: frame and glass
         # were offset from the wall's CENTRE line — inside the wall, never visible)
         # (2026-11-10: 1.40 tall, sill 0.95 over the bed — it was 1.02 with its sill at 1.24)
-        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.65), (0.04, 1.60, 1.53), COL_WOOD_DK)
+        make_frame_ring("EBed_Win_Frame", (2.88, 1.45, 1.65), (0.04, 1.60, 1.53), COL_WOOD_DK,
+                        trim={"room_dir": -1, "face_off": 0.02, "stool_out": 0.10})   # (pass 816) stool, casing, apron: the dish's sill is the stool
         # "the window above the bed gave her the gray-green of cedars" (ch1):
         # the glass was a dark solid pane with nothing behind it (sheet 42) —
         # it is the cedars' grey-green now, with a cross of glazing bars
@@ -806,16 +807,15 @@ def build_east_room():
         # Saturday" (vol7 ch1_morning n17): the window had no sill and there
         # was no dish — the close-up found beams. A sill board under the
         # window, the clay dish on it, the burnt rosemary sprig and its ash.
-        make_box("EBed_Win_Sill", (2.79, 1.45, 0.885), (0.18, 1.66, 0.03), COL_WOOD_DK)   # the glass stands at x 2.85: the sill runs 15 cm into the room
         clay = (0.66, 0.36, 0.24, 1.0)
-        make_lathe("Clay_Dish_Bowl", (2.775, 1.12, 0.90), [(0.0, 0.0), (0.034, 0.0), (0.048, 0.018), (0.050, 0.024), (0.0, 0.024)], clay, segments=14)
-        make_cyl("Clay_Dish_Ash", (2.775, 1.12, 0.9245), 0.040, 0.001, (0.56, 0.54, 0.50, 1.0), segments=12)
-        make_tube("Rosemary_Sprig", [(2.765, 1.07, 0.926), (2.775, 1.11, 0.928), (2.787, 1.15, 0.929), (2.795, 1.18, 0.930)], 0.0025, (0.30, 0.36, 0.22, 1.0), segments=5)
+        make_lathe("Clay_Dish_Bowl", (2.775, 1.12, 0.9450), [(0.0, 0.0), (0.034, 0.0), (0.048, 0.018), (0.050, 0.024), (0.0, 0.024)], clay, segments=14)
+        make_cyl("Clay_Dish_Ash", (2.775, 1.12, 0.9695), 0.040, 0.001, (0.56, 0.54, 0.50, 1.0), segments=12)
+        make_tube("Rosemary_Sprig", [(2.765, 1.07, 0.9710), (2.775, 1.11, 0.9730), (2.787, 1.15, 0.9740), (2.795, 1.18, 0.9750)], 0.0025, (0.30, 0.36, 0.22, 1.0), segments=5)
         for ni in range(7):
             ny = 1.085 + ni * 0.013
             for sd in (-1, 1):
-                make_box(f"Rosemary_Needle_{ni}_{'L' if sd < 0 else 'R'}", (2.775 + ni * 0.003 + sd * 0.006, ny, 0.9295), (0.012, 0.0025, 0.002), (0.26, 0.40, 0.26, 1.0))
-        make_tube("Rosemary_Burnt_Tip", [(2.763, 1.065, 0.926), (2.759, 1.052, 0.926)], 0.003, (0.12, 0.10, 0.09, 1.0), segments=5)
+                make_box(f"Rosemary_Needle_{ni}_{'L' if sd < 0 else 'R'}", (2.775 + ni * 0.003 + sd * 0.006, ny, 0.9745), (0.012, 0.0025, 0.002), (0.26, 0.40, 0.26, 1.0))
+        make_tube("Rosemary_Burnt_Tip", [(2.763, 1.065, 0.9710), (2.759, 1.052, 0.9710)], 0.003, (0.12, 0.10, 0.09, 1.0), segments=5)
         # one mesh each (perf_gate: 19 parts put the cabin 75 draw calls over its cap)
         from _props.geometry import join_prefix
         join_prefix("Rosemary")
@@ -894,7 +894,8 @@ def build_wall_dressing():
         # Curtained E window in the main… now inside the east room wall
         # segment north of the partition (main room's east outlook)
         # (2026-11-10: 1.40 x 1.40 — it was 1.24 x 0.94)
-        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.65), (0.04, 1.56, 1.56), COL_WOOD_DK, bar=0.08)
+        make_frame_ring("Window_E_Frame", (2.88, 4.2, 1.65), (0.04, 1.56, 1.56), COL_WOOD_DK, bar=0.08,
+                        trim={"room_dir": -1, "face_off": 0.02})   # (pass 816) it had no sill at all
         make_box("Window_E_Glass", (2.85, 4.2, 1.65), (0.02, 1.40, 1.40), COL_GLASS)
         for sgn in (-1, +1):
             make_box("Window_E_Curtain_%+d" % sgn, (2.815, 4.2 + sgn * 0.63, 1.65),
@@ -1037,17 +1038,17 @@ def build_architecture_2026_10():
         make_box(f"Gable_{nm}_Win_Muntin_H", (fx - e * 0.015, 4.0, 4.75), (0.01, 1.16, 0.04), COL_WOOD_DK)
     # the west window north of the shop (opening y 6.60..7.60, z 1.05..2.05)
     # (2026-11-10: 1.20 x 1.15 over the counter, to the loft ledger — it was 1.00 x 1.00)
-    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.625), (0.04, 1.30, 1.25), COL_WOOD_DK)
+    make_frame_ring("West_Window_Frame", (-ROOM_W / 2.0 + 0.12, 7.10, 1.625), (0.04, 1.30, 1.25), COL_WOOD_DK,
+                    trim={"room_dir": 1, "face": -ROOM_W / 2.0 + 0.10})   # (pass 816) stool/casing/apron, was a loose sill + end blocks
     make_box("West_Window_Glass", (-ROOM_W / 2.0 + 0.15, 7.10, 1.625), (0.02, 1.16, 1.11), glass)
     make_box("West_Window_Muntin_V", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 0.04, 1.11), COL_WOOD_DK)
     make_box("West_Window_Muntin_H", (-ROOM_W / 2.0 + 0.135, 7.10, 1.625), (0.01, 1.16, 0.04), COL_WOOD_DK)
-    make_box("West_Window_Sill", (-ROOM_W / 2.0 + 0.16, 7.10, 1.02), (0.14, 1.36, 0.04), COL_WOOD_DK)
     # the second north window, by the stove (opening x 1.40..2.50, z 1.30..2.30)
-    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.675), (1.20, 0.04, 1.35), COL_WOOD_DK)
+    make_frame_ring("North_Window_E_Frame", (1.95, ROOM_D - 0.12, 1.675), (1.20, 0.04, 1.35), COL_WOOD_DK,
+                    trim={"room_dir": -1, "face": ROOM_D - 0.10})   # (pass 816)
     make_box("North_Window_E_Glass", (1.95, ROOM_D - 0.15, 1.675), (1.06, 0.02, 1.21), glass)
     make_box("North_Window_E_Muntin_V", (1.95, ROOM_D - 0.135, 1.675), (0.04, 0.01, 1.21), COL_WOOD_DK)
     make_box("North_Window_E_Muntin_H", (1.95, ROOM_D - 0.135, 1.675), (1.06, 0.01, 0.04), COL_WOOD_DK)
-    make_box("North_Window_E_Sill", (1.95, ROOM_D - 0.16, 1.02), (1.26, 0.14, 0.04), COL_WOOD_DK)
     # ── the annex's ceiling: the east room under its own low cedar lid ──
     make_box("East_Room_Ceil", (2.65, 1.50, ANNEX_CEIL + 0.03), (2.50, 2.80, 0.06), (0.52, 0.38, 0.25, 1.0))   # inside the walls' faces (x 1.4..3.9, y 0.1..2.9)
     for ji, jy in enumerate((0.90, 2.00)):
@@ -1157,10 +1158,10 @@ def build_draft12_2026_10():
     cedar_dk, timber = COL_WOOD_DK, (0.38, 0.27, 0.17, 1.0)
     crow = (0.12, 0.11, 0.12, 1.0)
     # the loft's window: frame, glass, muntins, sill on the room face
-    make_frame_ring("Loft_Window_Frame", (-2.60, ROOM_D - 0.12, 2.85), (0.90, 0.04, 0.70), cedar_dk)
+    make_frame_ring("Loft_Window_Frame", (-2.60, ROOM_D - 0.12, 2.85), (0.90, 0.04, 0.70), cedar_dk,
+                    trim={"room_dir": -1, "face": ROOM_D - 0.10})   # (pass 816)
     make_box("Loft_Window_Glass", (-2.60, ROOM_D - 0.15, 2.85), (0.76, 0.02, 0.56), COL_GLASS)
     make_box("Loft_Window_Muntin_V", (-2.60, ROOM_D - 0.135, 2.85), (0.04, 0.01, 0.56), cedar_dk)
-    make_box("Loft_Window_Sill", (-2.60, ROOM_D - 0.16, 2.52), (0.96, 0.14, 0.04), cedar_dk)
     # the ridge beam's crow heads, out of each gable's inner face
     pitch = 0.80
     ridge_z = CEIL + pitch * (ROOM_D / 2.0 + 0.20)
@@ -1211,11 +1212,8 @@ def build_draft13_2026_10():
             _prism_ccw(f"Tie_Beam_{bi}_Brace_{nm}_Leaf", (0.0, by - 0.06 - 0.005, 0.0),
                        [(e * 3.46 + u, 2.86 + v) for u, v in leaf], 0.01, cedar_lt, axis="Y")
             make_box(f"Tie_Beam_{bi}_Brace_{nm}_Leaf_Vein", (e * 3.46, by - 0.06 - 0.012, 2.86), (0.006, 0.004, 0.18), timber)
-    # the sills' end-blocks
-    for e in (-1, 1):
-        make_box(f"West_Window_Sill_Block_{'S' if e < 0 else 'N'}", (-ROOM_W / 2.0 + 0.17, 7.10 + e * 0.71, 1.03), (0.16, 0.06, 0.06), COL_WOOD_DK)
-        make_box(f"North_Window_E_Sill_Block_{'W' if e < 0 else 'E'}", (1.95 + e * 0.66, ROOM_D - 0.17, 1.03), (0.06, 0.16, 0.06), COL_WOOD_DK)
-        make_box(f"Loft_Window_Sill_Block_{'W' if e < 0 else 'E'}", (-2.60 + e * 0.51, ROOM_D - 0.17, 2.53), (0.06, 0.16, 0.06), COL_WOOD_DK)
+    # (pass 816) the sills' end-blocks are gone: the ring windows have a real
+    # stool, casing and apron now (make_frame_ring trim=)
     # the gable windows' outside casing
     for e, nm in ((-1, "W"), (1, "E")):
         make_frame_ring(f"Gable_{nm}_Win_Casing", (e * (ROOM_W / 2.0 + 0.12), 4.0, 4.75), (0.04, 1.42, 1.12), (0.46, 0.34, 0.22, 1.0))

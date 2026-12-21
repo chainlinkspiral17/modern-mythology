@@ -3835,6 +3835,37 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 817: hung coats beyond the cabin.**
+The slab coats that read as dark windows in the cabin (pass 815) were all
+over: ~20 builders carry a coat, robe or jacket as a box. Six that hang on a
+wall or door hook are `make_hanging_coat` now — Natalie's coat by her door,
+the robe on the Caldwell hall door, the Henderson hall's two (one hooded),
+the Cedar Tower landing's one coat, Carrie's living-room coat, the Montreal
+hall coat (hooded); their loose collar/belt boards are gone (the garment has
+its own). Support and overlap gates clean on all six.
+Draft 2 targets: the rest — Faust's white coat (lapel + pen to re-seat on
+the new front), Cedar Tower's lobby coat on a pole rack (needs a rack
+variant: normal from the pole), Bayou lighthouse's coats, Roberts kitchen's
+rail coats, Lena apartment's 3-part coats, Centro's jackets, Riverboat's
+BC_Coat; and draped jackets (chair, sofa, cab seat) want a `make_draped_*`.
+
+**2026-12-21 · pass 816: ring windows get a finish — stool, casing, apron.**
+Following the user's *"Window sills or bottom of frame don't look complete"*:
+the cabin's five ring windows (bed, Window_E, west, the second north, the
+loft) were a 6 cm frame ring with, at best, a loose sill board and end
+blocks below it — Window_E had no sill at all. `structure.make_frame_ring`
+takes `trim={"room_dir", "face" | "face_off", "stool_out", "color"}` now: a
+stool at the glass's foot proud of the frame with horns past the casing,
+casing legs on the wall standing on the stool and running into the head, an
+apron under; ring + trim are joined to one mesh. Use `face_off` inside a
+builder's coordinate shift (an absolute face put the bed window's trim 1 m
+into the room — the support gate caught it). The old sills and end blocks are
+gone; the clay dish and rosemary moved up onto the bed window's stool. Cabin
+worst view 10,006 draw calls (was 10,084).
+Draft 2 targets: the other 20-odd make_frame_ring windows in other builders
+(each needs its wall face); the gable windows (high, casing only); give the
+joined frames a surface-kit class (wood) — `X_Frame` names read bare.
+
 **2026-12-20 · pass 815: the cabin from the Machine — the line, the rectangles, the dry windows, one cloth.**
 The user, with seven screenshots of vol7_ch1_morning: *"not sure what the line
 running across the center of the screen is. windows still aren't using the rain

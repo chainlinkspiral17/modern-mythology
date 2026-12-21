@@ -242,6 +242,20 @@ through them in order.
 
 ## Recent lessons
 
+### 2026-12-21 · a window reads finished by its stool and casing, not its frame (pass 816)
+
+- A frame ring alone (four 6 cm bars) reads as a hole with a border. What
+  makes a window read built is the trim round it: a stool proud of the wall
+  with horns, casing legs that stand on it, an apron under. make_frame_ring
+  trim= does all three.
+- When a gate reports NOTHING for a builder you just edited, run
+  blender_dryrun_audit before believing it: an import pasted inside a
+  multi-line `from … import (` made carrie_city a syntax error, and the
+  support and overlap gates printed no findings for it, not a failure.
+- A kit helper that takes an ABSOLUTE coordinate breaks inside a builder's
+  coordinate shift (the cabin's _shift wraps the builder's make_* names, not
+  numbers in a dict): take offsets from a shifted argument instead.
+
 ### 2026-12-20 · screen-space AO: jitter it, and a flat dark slab reads as a window (pass 815)
 
 - A depth-only AO with a FIXED sample pattern bands: on the Machine it drew a

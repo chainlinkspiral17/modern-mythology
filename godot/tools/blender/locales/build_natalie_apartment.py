@@ -81,6 +81,7 @@ if _BLENDER_TOOLS not in sys.path:
     sys.path.insert(0, _BLENDER_TOOLS)
 
 from _props import palette as P
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.objects import make_smartphone
 from _props.geometry import clear_scene, make_box, make_cyl, make_chamfer_box, make_lathe, make_tube, make_blob, make_rot_box, make_soft_box, export_glb
 from _props.furniture import make_table, make_chair, make_lamp
@@ -638,8 +639,8 @@ def build_draft4_2026_10():
     make_box("Coat_Hook_Rail", (-1.60, 0.115, 1.70), (0.50, 0.03, 0.08), COL_WOOD_TRIM)
     for hi, hx in enumerate((-1.75, -1.45)):
         make_cyl(f"Coat_Hook_{hi}", (hx, 0.16, 1.70), 0.012, 0.06, P.METAL_BLACK, axis='Y', segments=6)
-    make_chamfer_box("Her_Coat", (-1.75, 0.20, 1.24), (0.44, 0.08, 0.90), (0.30, 0.28, 0.34, 1.0), chamfer=0.03)
-    make_box("Her_Coat_Collar", (-1.75, 0.20, 1.68), (0.20, 0.08, 0.06), (0.26, 0.24, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Her_Coat", (-1.75, 0.16, 1.70), (0.0, 1.0), (0.30, 0.28, 0.34, 1.0), length=0.90, width=0.44, seed=4)
     # her work shoes under it, and the soft dance shoes kicked off in the aisle
     for si, (sx_, sy_) in enumerate(((-1.85, 0.30), (-1.66, 0.32))):
         make_chamfer_box(f"Work_Shoe_{si}", (sx_, sy_, 0.04), (0.10, 0.26, 0.08), P.METAL_BLACK, chamfer=0.02)

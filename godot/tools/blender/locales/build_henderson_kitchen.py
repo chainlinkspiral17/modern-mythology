@@ -34,6 +34,7 @@ import math, os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props.furniture import make_table, make_chair
+from _props.decor import make_hanging_coat   # (2026-12-21, pass 817)
 from _props.detail import (make_traffic_wear, make_floor_stain, make_scuff_band, make_wall_tint_band,
                            make_wall_outlet, make_light_switch, make_cord_run, make_thermostat, make_threshold)
 from _props import palette as P
@@ -529,8 +530,10 @@ def build_hall_2026_11():
     make_box("Hall_Hook_Rail", (HALL_X0 + 0.115, hy, 1.62), (0.03, 0.70, 0.09), TRIM)
     for hi in range(4):
         make_cyl(f"Hall_Hook_{hi}", (HALL_X0 + 0.15, hy - 0.27 + hi * 0.18, 1.60), 0.012, 0.06, BRASS, axis='X', segments=6)
-    make_chamfer_box("Hall_Coat_0", (HALL_X0 + 0.20, hy - 0.09, 1.22), (0.12, 0.30, 0.74), (0.26, 0.32, 0.40, 1.0))
-    make_chamfer_box("Hall_Coat_1", (HALL_X0 + 0.19, hy + 0.27, 1.28), (0.10, 0.26, 0.62), (0.52, 0.44, 0.30, 1.0))
+    # (pass 817) hung, not a slab: a flat dark board on a wall reads as a window
+    make_hanging_coat("Hall_Coat_0", (HALL_X0 + 0.16, hy - 0.09, 1.60), (1.0, 0.0), (0.26, 0.32, 0.40, 1.0), length=0.74, width=0.34, seed=6)
+    make_hanging_coat("Hall_Coat_1", (HALL_X0 + 0.16, hy + 0.27, 1.60), (1.0, 0.0), (0.52, 0.44, 0.30, 1.0), length=0.62, width=0.30,
+                      depth=0.11, hood=True, seed=7)
     make_cyl("Hall_Ceiling_Dome", (HALL_CX, 1.40, CEIL - 0.060), 0.15, 0.12, (0.96, 0.90, 0.72, 1.0), segments=12)
     make_light_switch("Hall_Switch", (fdx + 0.80, 0.0), axis='X', face_sign=1, z=1.20)
     make_traffic_wear("Hall_Wear", [(fdx, 0.5), (HALL_CX, 1.5), (W_X - 0.3, DOOR_Y)], width=0.6, tint=(0.52, 0.38, 0.23, 1.0))
