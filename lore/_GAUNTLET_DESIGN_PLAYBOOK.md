@@ -174,6 +174,36 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-20 · the first real play-test · what the data asked for and the engine never did
+
+- **Play it before you trust it.** `tools/GauntletPlaytest.tscn` plays every
+  scenario through the engine's own entry points (bot, not a strong
+  player); `tools/audit_gauntlet_rules.py` checks every setup against the
+  engine. Run both after authoring. The audit exits 1 on anything
+  `broken`, unhandled or ignored; its `named_*_advisory` lists are backlog.
+- **A kind the engine doesn't know is silent.** 214 card / Gravity effects
+  logged "(unhandled effect)" and did nothing, and 174 card gates fell
+  through `_check_requirement` to `return true` (cards playable anywhere).
+  Wave 2 had invented its own vocabulary (`drain_sanity`, `spend_time`,
+  `at_or_adjacent_to_pos`, `flag_set` …). Use a kind the engine handles,
+  or add the handler in the same change.
+- **Named conditions need a card that sets them.** A named win or loss
+  key (`require_tab_settled`, `sat_on_the_stool`) is checked only when a
+  card in the scenario can `set_flag` / `set_meta` / `increment_meta` that
+  key (`require_X` ↔ flag `X`, `require_not_X` ↔ flag `X` false,
+  `require_X_at_least: n` ↔ counter `X` ≥ n). Without one the key stays
+  advisory, because enforcing it would make the scenario unwinnable.
+  Wave 2 scenarios win only at end of shift (`_force_end_of_shift_check`):
+  connections + inertia + these named keys.
+- **Every added space needs an edge.** `scenario_spaces_additions` with
+  no `scenario_adjacency_additions` made islands: six scenarios started the
+  player on one. The engine now ties an edgeless added space to the
+  room's start space; give it its real edges.
+- **Tutorial tips are data.** `"tutorial": {"steps": [...]}` on a setup
+  drives `GauntletCoach.gd` (THE LEAP has ten). Each tip closes itself
+  when its `done_when` holds; the conditions are listed in the script.
+
+
 ### 2026-09-19 · THE CARD — the arcana remembers its runs
 
 - The reading under an ending had three lines built from the run;

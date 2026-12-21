@@ -27099,6 +27099,18 @@ staged like that, using still camera set-ups and camera motion."*
 
 ### Tarot Gauntlet (vol 5 inset)
 
+- **THE PLAY-TEST (2026-12-20) · SHIPPED on claude/tarot-gauntlet-playtest.**
+  First run of every scenario in real Godot (`tools/GauntletPlaytest.tscn`,
+  `tools/audit_gauntlet_rules.py`). Engine now handles the 19 effect and
+  11 gate kinds Wave 2 invented; named win/loss keys enforced where a card
+  sets them; resume keeps connections/bundle; toasts readable; GOAL
+  checklist + visitor pips; THE LEAP tutorial (`GauntletCoach.gd`).
+  **P0 · user's call** — the Wave-2 named-condition backlog: 125 win +
+  96 loss keys across 55 scenarios that no card can set (list in the
+  audit's `-v` output). Each needs a card or Gravity effect that sets its
+  flag, or the key dropped. **P1** — give the 58 edgeless added spaces
+  their real edges (the engine ties them to the start space for now).
+
 - **THE ENDING-CG PROGRAM — HALTED BY USER VERDICT (2026-08-31):
   "don't waste time doing art. you aren't good at it. game design
   and coding."** This closes ALL Claude-side procedural art
