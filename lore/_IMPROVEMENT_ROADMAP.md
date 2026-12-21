@@ -3835,6 +3835,75 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 820: playing on the Machine — whole pictures, a random visualizer, the elements, curtains off the stools.**
+The user, playing on the Steam Machine with screenshots: "images cut off on
+their model not showing the full of it. objects going through other objects.
+character models without texture." / "images also cut off in the music player
+for the album art." / "have an option to view the whole image." / "music
+player is nice. needs a random that changes every song." / "table of elements
+needs the elements, not just the table."
+- THE WHOLE PICTURE. HeroArt never stretches a picture: on a surface of
+  another shape it shows the middle (the laptop's class schedule, the periodic
+  table). In the look (J / pad Y) a picture now offers "E (pad X) whole
+  picture": the picture fit whole to the screen over the frame; E, advance or
+  back returns to the look; stepping or leaving the look closes it.
+- THE MUSIC PLAYER. The sleeve shows the whole album art (was cropped to
+  fill), and a click (or Enter on the focused sleeve) opens it full-size over
+  the card (Esc / click closes). The visualizer menu has "Random (a new one
+  every song)": Settings.music_viz = "random" mounts a different unlocked
+  visualizer on every track change.
+- THE ELEMENTS. The generator drew Diego's periodic table as coloured blocks
+  with no letters. A chart whose point is its text is now DRAWN from data:
+  `godot/tools/art_drawn.py` writes `godot/assets/art/drawn/periodic_table_diego.jpg`
+  (all 118 elements: number, symbol, name; groups 1-18, periods 1-7, the f-block,
+  a colour key, sun-faded, the crease the roster asks for), tracked in git, and
+  HeroArt reads `assets/art/drawn/` before `assets/art/hero/` (the drawn one
+  wins). hero_art_priority counts a drawn picture as made.
+- SAM'S DRAPE. The drapes hung 10 cm off the wall and the window stool runs
+  15 cm into the room: the stool went through both drapes. The rod stands
+  20 cm off the wall now on deeper brackets; the drapes fall in front of the
+  stool (rebuild sam_bedroom). The audit never saw it: hung fabric passed as
+  "draped fabric conforms" (15 cm) and "Window_Stool" passed as a wall part.
+  prop_overlap_audit now judges a hung curtain FIRST: against anything that is
+  not its wall, rod, hardware, glass or trim it may only kiss (2 cm). Repo-wide
+  it found 95 more clips in nine rooms, all real, all fixed here (rebuild each):
+  diego_bedroom (the drawn blackout pair hung at the old 7.5-10 cm depth after
+  make_curtains moved its rod to 22 cm: through the stool), caldwell_kitchen_night
+  (the valance 8 cm back inside the window's head frame — now on a board in
+  front, casing-wide, with returns; the cafe curtains' hem on a canister lid),
+  caldwell_radio_room_night, faust_apartment (and the sill plant inside the N
+  drape), safehouse_bedroom and wagner_home (hand-hung panels through the stool;
+  Wagner's old second sill inside the frame is gone), hospital_room (the straw
+  cup in the privacy curtain's hem), sleep_lab (the hard chair half through the
+  black curtain: the station desk was 1.00 wide, 6 cm into the E wall, its W end
+  a solid panel with no knee room — now 0.84, flush, the W end on posts, the
+  chair pulled in; the CRT's picture moved with it in the roster), tulsa_house
+  (the back bar's shelves ran across both W windows and through both drapes,
+  a bottle in each window: they fit the wall between the drapes now).
+- The other line's pass 819 fixed the five rooms its fit passes had left
+  (Cedar Tower rail, bungalow toilet, Miller bikes, Pit Stop booths, Salty Tome
+  blanket) at the same hour; its versions stand. Rebuild: sam_bedroom and the
+  nine rooms above (and that pass's five).
+- WHITE CHARACTERS (Graciela, Sam): their GLBs were re-cut on the Machine at
+  01:46 (the slim fix, pass 816); the cut keeps the colour map in a test here
+  (a slimmed hero re-cut and imported in Godot: albedo and normal maps both
+  present), so the white is on the Machine's side of the import. New
+  `godot/tools/model_doctor.py` reads each character's GLB (does it carry a
+  colour map?), its extracted maps (there? whole JPEGs? imported?) and its
+  import (newer than the GLB?) and names the first step that fails; the
+  user's run of it decides the fix.
+- The audit stubs caught up with the other line's builders: the dry-run bpy
+  stand-in does arithmetic (build_vehicle_cab's `o.location.z += rise`), and
+  the geometry stub is a path (kitchen_kit's `os.path.join(_PK.PACK_ROOT, …)`)
+  — both had failed every full suite since the fit passes.
+Draft N+1 targets: the model_doctor result; the sprinkler spray (the user's
+eighth screenshot — a glassy figure on the Meadowlark lawn) once the user
+says what went through what; more drawn charts where a generated picture
+lost its text (class schedules, menus, maps); the sleep lab's station wants
+its CRT turned to face the chair's long side (a sitter at the W end looks at
+the screen side-on from 17 cm south); hung fabric over a radiator (Faust) or
+a bed head is the next class the curtain rule should learn to read.
+
 **2026-12-21 · pass 818: the rest of the hung coats.**
 make_hanging_coat now also hangs: the Roberts foyer's three on the rail
 (sleeves tucked — the hooks are 30 cm apart, the overlap gate caught the

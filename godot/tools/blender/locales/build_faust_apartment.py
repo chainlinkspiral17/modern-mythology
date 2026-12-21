@@ -545,7 +545,10 @@ def build_window_e():
     make_box("Win_E_Mullion_H", (wc, wy, wz + 0.10), (0.06, ww - 0.16, 0.05), COL_FRAME)
     make_box("Win_E_Sill", (XE - 0.07, wy, wz - wh / 2.0 - 0.02), (0.16, ww + 0.16, 0.04), COL_FRAME)
     # rod, brackets, curtains bunched at both ends
-    rx, rz = XE - 0.09, wz + wh / 2.0 + 0.14
+    # (2026-12-21) the bunched panels hung 3 to 15 cm off the wall, through
+    # both ends of the window stool (16 cm deep) and the plant on it; the rod
+    # stands out on longer brackets now, the panels 1.5 cm clear of the stool
+    rx, rz = XE - 0.225, wz + wh / 2.0 + 0.14
     make_cyl("Curtain_Rod", (rx, wy, rz), 0.015, ww + 0.70, COL_STEEL, segments=6, axis='Y')
     for i, yb in enumerate((wy - ww / 2.0 - 0.25, wy + ww / 2.0 + 0.25)):
         make_box(f"Curtain_Rod_Bracket_{i}", ((rx + XE) / 2.0, yb, rz), (XE - rx, 0.025, 0.025), COL_STEEL)
@@ -562,8 +565,8 @@ def build_window_e():
         make_box(f"Radiator_Foot_{nm}", (XE - 0.11, y, 0.065), (0.12, 0.05, 0.13), (0.46, 0.44, 0.40, 1.0))
     make_cyl("Radiator_Pipe", (XE - 0.06, ry0 - 0.06, 0.20), 0.02, 0.40, COL_STEEL, segments=6)
     make_cyl("Radiator_Valve", (XE - 0.06, ry0 - 0.06, 0.42), 0.035, 0.05, (0.66, 0.50, 0.26, 1.0), segments=8)
-    make_lathe("Sill_Plant_Pot", (XE - 0.08, wy + 0.70, wz - wh / 2.0), [(0.0, 0.0), (0.06, 0.0), (0.08, 0.13), (0.0, 0.13)], (0.62, 0.36, 0.24, 1.0), segments=10)
-    make_cyl("Sill_Plant_Foliage", (XE - 0.08, wy + 0.70, wz - wh / 2.0 + 0.20), 0.10, 0.14, (0.28, 0.42, 0.24, 1.0), segments=8)
+    make_lathe("Sill_Plant_Pot", (XE - 0.08, wy + 0.55, wz - wh / 2.0), [(0.0, 0.0), (0.06, 0.0), (0.08, 0.13), (0.0, 0.13)], (0.62, 0.36, 0.24, 1.0), segments=10)
+    make_cyl("Sill_Plant_Foliage", (XE - 0.08, wy + 0.55, wz - wh / 2.0 + 0.20), 0.10, 0.14, (0.28, 0.42, 0.24, 1.0), segments=8)
 
 
 def build_painting_corner():

@@ -107,6 +107,23 @@ FLEXISH = re.compile(r"wire|cable|cord|cord_|rope|chain|towel|rag|"
                      r"pennant|festoon|valance|curtain|blind|slat|sock|laundry|shirt|jacket|"
                      r"strap|beanbag|paper\b|twine|bag\b|trashbag|pricetag|tag\b", re.I)
 FLEX_MAX = 0.15   # (2026-09-22: was 0.30)
+# (2026-12-21, the user, of Sam's east drape through the window stool:
+# "objects going through other objects") HUNG fabric here is a rigid box —
+# it does not conform. Against anything but the wall it hangs on, its rod,
+# its hardware and other fabric, a curtain may only kiss (2 cm), whatever
+# the other object is — no later rule excuses it.
+CURTAINISH = re.compile(r"curtain|valance|sheer|^drape(?!d)|_drape(?!d)_", re.I)
+CURTAIN_HW = re.compile(r"rod\b|rod_|bracket|hook|ring|finial|track|tieback", re.I)
+CURTAIN_KIN = re.compile(r"rod|bracket|hook|ring|finial|track|rail|tieback|curtain|drape|sheer|valance|"
+                         r"blind|shade|cloth|fabric|wall|ceiling|header|soffit|cornice|casing|"
+                         r"jamb|trim|molding|moulding|glass|pane|band\b|band_|"
+                         r"carcass|cabinet|coax|cable|cord|wire", re.I)
+
+
+def _hung(n):
+    """a curtain's FABRIC (not its rod or hardware)"""
+    return bool(CURTAINISH.search(n)) and not CURTAIN_HW.search(n)
+CURTAIN_MAX = 0.02
 # Landscaping features are mounded soft dirt — poles, hydrants,
 # signs and wheels sink into berms and beds by planting/parking.
 BERMISH = re.compile(r"berm|mulch|planter|plantstrip|flower_bed|_bed\b|hill", re.I)
@@ -393,6 +410,15 @@ def overlaps(boxes):
                         or (p2f[3] is not None and (not p1f[1] or p2f[3] in p1f[1]))))):
                 continue
             l1, l2 = n1.lower(), n2.lower()
+            # (2026-12-21) a hung curtain against anything not its kin — judged
+            # before every excuse below (the window STOOL is "window", which
+            # NONSOLID passes as glass)
+            if (_hung(n1) and not CURTAIN_KIN.search(n2)) or \
+                    (_hung(n2) and not CURTAIN_KIN.search(n1)):
+                cpen = [(h1[ax] + h2[ax]) - abs(c1[ax] - c2[ax]) for ax in range(3)]
+                if min(cpen) > CURTAIN_MAX:
+                    hits.append((min(cpen), n1, n2, tuple(cpen)))
+                continue
             if ns1 or ns2:
                 continue
             if bu1 or bu2:
