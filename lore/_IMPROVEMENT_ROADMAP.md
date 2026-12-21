@@ -3948,6 +3948,23 @@ pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
   its grain — leave it; re-measure after each change (14 lines ON = 15 min;
   the bit planes and OFF only change when classification does).
 
+**2026-12-21 · pass 817: Sam writes the dream by the lamp; the sedan's stall empty (older N+1s, c319-c320).**
+- vol 6 ch3_sam_bedroom n25 "She wakes at 03:04. She writes the dream down." —
+  the notebook insert in a room with every lamp off. `sam_bedroom_asleep_lamp`
+  (view_twin): the bedside lamp lit, the rest of the night as it was (pass
+  708's N+1).
+- vol 6 ch4_kitchen n84-85: "At ten-oh-four, the sedan pulls out" (n83), then
+  the lot held the white sedan in its stall. `kwik_stop_lot_night_gone`: the
+  same night lot; the reporter sedan is tagged to kwik_stop_lot_night alone, so
+  the twin has the empty stall without a rebuild (pass 701's N+1).
+- c319-c320 read: no wrong frame. (vol 5 ch1_magician n112 rendered black in
+  the cloud: cathedral_interior.glb is not built here — not a game fault.)
+Draft N+1 targets: vol 6 ch10_home's served/unserved pair (the plate on the
+table at n13 "He sits at the table" before n14 "She makes the eggs") needs a
+builder retag (the skillet's eggs and the plate share the view's tag) and a
+rebuild of ramos_kitchen_morning; the Kwik Stop sign's OPEN face is a picture
+to generate.
+
 **2026-12-20 · pass 816: THE SLIM DEFORMED THE CAST — a cut that stops before it crushes.**
 The user, with the GLB viewer working again: "lots of models are getting
 deformed" (Roy's face in flat crumpled planes, Sam's shirt and cheek creased,

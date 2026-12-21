@@ -138,7 +138,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:dream_blur][shot:insert notebook]She wakes at 03:04. She writes the dream down. She goes back to sleep. She does not, this time, dream.",
+      "text": "[view:sam_bedroom_asleep_lamp][mood:dream_blur][shot:insert notebook]She wakes at 03:04. She writes the dream down. She goes back to sleep. She does not, this time, dream.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/025.mp3"
     },
     {

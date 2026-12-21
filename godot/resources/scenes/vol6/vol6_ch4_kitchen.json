@@ -470,7 +470,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
+      "text": "[view:kwik_stop_lot_night_gone][shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
       "voice": "assets/audio/voice/vol6_ch4_kitchen/084.ogg"
     },
     {
