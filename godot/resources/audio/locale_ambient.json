@@ -261,11 +261,23 @@
       "bed": "assets/audio/bgm/vol6_new_auburn_day.wav",
       "gain": 0.7
     },
+    "centro_lot_morning_gone": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_day.wav",
+      "gain": 0.7
+    },
     "centro_lot_seven": {
       "bed": "assets/audio/bgm/vol6_new_auburn_day.wav",
       "gain": 0.7
     },
     "bianca_kitchen_morning": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
+    "bianca_kitchen_morning_predawn": {
+      "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
+      "gain": 0.9
+    },
+    "bianca_kitchen_morning_dark": {
       "bed": "assets/audio/bgm/vol6_new_auburn_kitchen.wav",
       "gain": 0.9
     },

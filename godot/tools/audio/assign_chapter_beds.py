@@ -190,6 +190,8 @@ PLACES = {
         "caldwell_porch_night_blanket_off": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "caldwell_porch_night_car": "vol6_new_auburn_kitchen",   # (view_twin) caldwell_porch_night_blanket's bed
         "bianca_kitchen_morning": "vol6_new_auburn_kitchen",
+        "bianca_kitchen_morning_predawn": "vol6_new_auburn_kitchen",   # (view_twin) bianca_kitchen_morning's bed
+        "bianca_kitchen_morning_dark": "vol6_new_auburn_kitchen",   # (view_twin) bianca_kitchen_morning's bed
         "ramos_kitchen_morning": "vol6_new_auburn_kitchen",
         "ramos_kitchen_soup": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
         "ramos_kitchen_eggs": "vol6_new_auburn_kitchen",   # (view_twin) ramos_kitchen_morning's bed
@@ -340,6 +342,7 @@ HUMS = {
         "pit_stop_back_lot": "vol6_new_auburn_day",
         "bindery_lot": "vol6_new_auburn_day",
         "centro_lot_morning": "vol6_new_auburn_day",
+        "centro_lot_morning_gone": "vol6_new_auburn_day",   # (view_twin) centro_lot_morning's bed
         "centro_lot_seven": "vol6_new_auburn_day",   # (view_twin) centro_lot_morning's bed
         "meadowlark_circle_day": "vol6_new_auburn_day",
     },

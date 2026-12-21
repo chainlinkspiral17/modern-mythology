@@ -649,7 +649,10 @@ def main():
             for vg in list(ob.vertex_groups):
                 ob.vertex_groups.remove(vg)
         if rebuilt is None and passes:
-            _copy_normals(meshes, refs)
+            try:
+                _copy_normals(meshes, refs)
+            except (RuntimeError, TypeError, AttributeError) as ex:   # an older / newer Blender's API: keep the cut
+                print("SLIM-NOTE normals not copied: %s" % ex, flush=True)
         for r in refs.values():          # the originals are not exported
             rm = r.data
             bpy.data.objects.remove(r)

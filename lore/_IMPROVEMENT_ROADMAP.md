@@ -3981,6 +3981,25 @@ Draft N+1 targets: the user's eye on the re-cut cast in the GLB viewer; the
 hero budget itself once the cast is staged (the Deck's draw and memory with
 the over-budget figures); a faster search on 3M-triangle models (each cut is
 a minute or two in Blender).
+**2026-12-20 · pass 815: Bianca's kitchen dark at 4:30; BT's stall empty after he leaves.**
+- vol 6 ch11_kitchen ("The Kitchen at Four Thirty") played with every lamp in
+  the room lit — the table pendant, the island pair, the mudroom flushmount,
+  the family room's floor lamp — under "The kitchen is dark." (n23) and "She
+  does not turn on the overhead. She turns on, instead, the small
+  under-cabinet light over the sink" (n25). Now n19-24 play in
+  `bianca_kitchen_morning_dark` (every lamp off, the sink light too; the
+  Saturday rig's cool dark fill and halved ambient, as ch22 has it), n25-40 in
+  `_predawn` (the sink light and the hood lamp alone), and n41 "At five oh-two
+  the porch light at the Gellers' across the way comes on" cuts to
+  `bianca_kitchen_morning` — the same room with Don's porch light on. The base
+  view loses the overheads for good (ch11 is its only chapter).
+- vol 6 ch16_dawn n111-119: "He pulls out of the lot. / Diego watches him go to
+  the end of the row" — BT's beige Altima stayed in its stall through Diego's
+  last nine lines; `centro_lot_morning_gone` strips it.
+Draft N+1 targets: a scan for "X comes on / goes off" practicals named by the
+text across sets (the Gellers' light is one of a kind: ch17's 4:43 and ch22's
+5:02 are handled); the kitchen's warm fill in the sink-light views may still
+read brighter than "soft contained light" on the Deck.
 
 **2026-12-20 · pass 814: rain the text names, sounds the text names, arrivals outside (scans + c317-c318).**
 - RAIN WITHOUT ITS WEATHER (a scan of the played scenes for rain in the
