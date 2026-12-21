@@ -1,0 +1,63 @@
+# THE LEAP, the intended way, by hand. Replays with --seed 1:
+#   godot --headless --path godot res://tools/GauntletPlaytest.tscn -- \
+#     --script res://tools/gauntlet_routes/fool_the_leap.txt --seed 1
+# Ends "RESULT · won" on turn 7. Other seeds deal a different Gravity
+# deck, so the route may need changes there.
+
+# T1: Cloth from booth 6, walk to the register, buy Faith's call + pick-ups
+go booth_6
+play search
+pick 0
+go counter
+go under_counter
+go bell
+go register
+end
+buy call_faith
+buy pick_up
+buy pick_up
+until action
+# T2: pocket money from the register; the stranger connects at the card wall
+play pick_up
+pick 1
+go card_wall
+play call_faith
+go register
+go bell
+end
+buy call_faith
+until action
+# T3: second call brings Faith; Frasier orders at the counter
+play call_faith
+go under_counter
+go counter
+play greet
+play listen
+go order_window
+end
+buy pick_up
+buy sit_with
+until action
+# T4: collect the order, the Stick from the kitchen, deliver, sit with Frasier
+play pick_up
+go kitchen_alcove
+play pick_up
+go order_window
+go counter
+play deliver
+play sit_with
+until action
+# T5: tie the bundle (no Time left to walk)
+play bundle
+end
+until action
+# T6: five steps to the river window with Faith; too little Time left to LEAP
+go under_counter
+go bell
+go register
+go card_wall
+go river_window
+end
+until action
+# T7: LEAP
+play leap
