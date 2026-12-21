@@ -3835,6 +3835,53 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-20 · pass 815: the cabin from the Machine — the line, the rectangles, the dry windows, one cloth.**
+The user, with seven screenshots of vol7_ch1_morning: *"not sure what the line
+running across the center of the screen is. windows still aren't using the rain
+effect in spots. weird errors and shadow like rectangles that suggest a window
+through a wall, shelves running across undressed windows looks weird"*; then
+*"different fabrics, materials have the same identical pattern, suggest
+unreality"* and *"the 2D background images need to be somewhere between that
+level of clarity and matching the style of the 3D background scene."*
+- CONTACT SHADOWS draft 2: a fixed 4x4 spin banded into a line, and a 1 m
+  reach blocked whole panels dark. Now per-pixel interleaved-gradient jitter of
+  spin and reach, a squared range falloff, radius 0.6 m, strength 0.4.
+- RAIN: the kitchen window had NO glass (built see_through before LocaleGlass
+  existed) and the bed window's glass was alpha 1.0 (an opaque green slab).
+  Both are panes now; 17 cabin panes rain (was 14), the bed window too, on
+  the very line "The window above the bed gave her the gray-green of cedars".
+- THE RECTANGLES: the coats on the pegs were 0.44 x 0.86 chamfer slabs flat on
+  the wall, which read as dark panes. New `_props/decor.make_hanging_coat`: a
+  lofted body pinched at the peg, shoulders, sleeves, collar or hood, placket,
+  hanging out from the wall and back at the hem. Three cabin coats use it.
+- THE SHELF: the stove shelf ran across North_Window_E; it now sits on the
+  wall at x 0.42-1.32 at 1.45 m, between the cedar shelf (the overlap gate
+  caught Eddvard's bowl in a tin at the first spot) and the window; its goods
+  joined into two meshes (`geometry.join_named`).
+- CORNERS (the user, mid-pass: *"Window sills or bottom of frame don't look
+  complete. Gaps at corner connections"*): `structure.make_window`'s head and
+  bottom rails stopped 4 cm short of the stiles' outer edge — a notch at every
+  corner of every make_window window in the game; they run to it now. The
+  casing legs hung 4 cm below the stool beside the apron; they stand on it now.
+  Every set with a make_window is stale: rebuild with `--stale`.
+- GATES: `geometry.make_mesh` (recorded by the geometry audits as the box
+  round its vertices) for hand-built meshes; the coats' body was invisible to
+  the support gate through `_finalize_mesh`. Coats join to `<prefix>_Garment`
+  ("garment" = fabric). Cabin worst view 10,084 draw calls (cap 10,103; HEAD
+  was 9,976): the cabin is ~5x the Deck budget other rooms keep.
+- ONE CLOTH: SurfaceKit picks a variant per THING (room|class|the class word
+  last in the name), not per room, with a per-variant scale (0.7-1.3); fabric
+  has 6 photos now (wool knit, linen, canvas, twill added, ambientCG CC0).
+- PAINTINGS: ArtMask KEEP 0.78 -> 0.45: the hero art keeps less of its own
+  photo clarity and takes more of the painter's hand.
+Draft 3 targets: make_frame_ring windows (the bed window, Window_E) have a
+flush bar for a sill — give them a stool and apron like make_window's; bring
+the cabin's draw calls down (join more prop groups); pick a part's name at a pixel (a probe tool) so "weird
+placement" reports map to parts; the other locales' coats/robes/towels as
+slabs (grep make_chamfer_box.*Coat); rain on the skylight (a horizontal pane:
+beads, no runners); more wood photos for per-thing variety; check KEEP 0.45
+on the Machine with the real hero art (none in this container).
+
 **2026-12-20 · pass 813: CONTACT SHADOWS and bigger bevels.**
 - The user picked (1)+(2) of pass 810's list: "Shadows and bevels".
 - **CONTACT SHADOWS** (`assets/shaders/contact_shadows.gdshader`, added by

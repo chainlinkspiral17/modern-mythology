@@ -20,7 +20,12 @@ extends Node
 
 const HeroArtScript := preload("res://scripts/vn/HeroArt.gd")
 const MASK_DIV: float = 4.0        # the mask renders at a quarter of the view
-const KEEP: float = 0.78           # the pictures keep most of their own pixels
+# (2026-12-20, pass 814) the user: "the 2D background images need to be
+# somewhere between that level of clarity and matching the style of the 3D
+# background scene" — at 0.78 the window views read as photographs pasted
+# into a painting. 0.45: the painter's wash and paper reach them halfway (the
+# director's hold, art_focus, still adds 0.22 when a picture is the subject).
+const KEEP: float = 0.45
 const FOCUS_EASE: float = 2.2      # per second, toward the target
 const AMBIENT_FOCUS: float = 0.35  # a picture prominent in the frame
 const AMBIENT_MIN_H: float = 0.08  # of the frame's height, to count

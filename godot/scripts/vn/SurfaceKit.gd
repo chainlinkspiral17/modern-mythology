@@ -75,7 +75,7 @@ static func apply(root: Node) -> int:
 					or sm.shading_mode == BaseMaterial3D.SHADING_MODE_UNSHADED or sm.emission_enabled):
 				continue                    # already textured, glass, a void, a glow
 			var has_color: bool = (mi.mesh.surface_get_format(si) & Mesh.ARRAY_FORMAT_COLOR) != 0
-			var dressed_mat: StandardMaterial3D = _material_for(sm, cls, has_color, _variant(cls, String(root.name)))
+			var dressed_mat: StandardMaterial3D = _material_for(sm, cls, has_color, _variant(cls, String(root.name), _thing_of(String(mi.name), cls)))
 			if dressed_mat != null:
 				mi.set_surface_override_material(si, dressed_mat)
 				did = true
@@ -327,7 +327,16 @@ static func _words(part_name_full: String) -> PackedStringArray:
 ## Which of a class's picture sets a room wears (pass 763: two plasters, two
 ## floors … so one house doesn't wear the same wall as the next). Steady per
 ## room and class; a room's `"<class>#": n` in the kit's `rooms` pins one.
-static func _variant(cls: String, room: String) -> int:
+## (2026-12-20, pass 814) the user: "different fabrics, materials have the
+## same identical pattern, suggest unreality." The photo was chosen per ROOM and
+## class, so a room's blanket, sheet and couch were one cloth, and every wooden
+## thing one grain at one size. Now per THING: the hash takes the class's own
+## trigger word that names the part (the last one in its name: Bed_Blanket_Drop
+## -> "blanket", Bed_Sheet -> "sheet", every Table_* -> "table"), so one object
+## stays one material while different objects differ. Each photo also has its
+## own scale (VARIANT_SCALE), so two things on one photo still differ in size.
+## A room can still pin a class with "<class>#": N.
+static func _variant(cls: String, room: String, thing: String = "") -> int:
 	var sets: Array = (_classes[cls] as Dictionary)["sets"]
 	if sets.size() < 2:
 		return 0
@@ -335,7 +344,27 @@ static func _variant(cls: String, room: String) -> int:
 		var remap: Dictionary = _rooms[room]
 		if remap.has(cls + "#"):
 			return clampi(int(remap[cls + "#"]) - 1, 0, sets.size() - 1)
-	return posmod((room + "|" + cls).hash(), sets.size())
+	return posmod((room + "|" + cls + "|" + thing).hash(), sets.size())
+
+
+const VARIANT_SCALE: Array[float] = [1.0, 0.78, 1.22, 0.9, 1.12, 0.7, 1.3, 0.84, 1.06]
+
+
+## The trigger entry of `cls` that names this part: of the class's words found
+## in the name, the one that comes LAST (the noun nearest the end).
+static func _thing_of(part_name: String, cls: String) -> String:
+	var words: PackedStringArray = _words(part_name)
+	var best: String = ""
+	var best_at: int = -1
+	for w: String in ((_classes[cls] as Dictionary)["words"] as PackedStringArray):
+		var at: int = -1
+		for t: String in w.split("+"):
+			if not t.begins_with("!"):
+				at = maxi(at, words.find(t))
+		if at > best_at:
+			best_at = at
+			best = w
+	return best
 
 
 static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool, variant: int = 0) -> StandardMaterial3D:
@@ -361,7 +390,7 @@ static func _material_for(src: StandardMaterial3D, cls: String, has_color: bool,
 	m.uv1_triplanar = true
 	m.uv1_world_triplanar = true
 	m.uv1_triplanar_sharpness = 4.0
-	var s: float = 1.0 / maxf(float(c["scale"]), 0.05)
+	var s: float = 1.0 / maxf(float(c["scale"]) * VARIANT_SCALE[variant % VARIANT_SCALE.size()], 0.05)
 	m.uv1_scale = Vector3(s, s, s)
 	if wear != null:
 		# THE WEAR (draft 3): the photograph's broad mottle, multiplied in at

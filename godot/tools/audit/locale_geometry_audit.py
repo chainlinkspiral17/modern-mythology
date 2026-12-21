@@ -310,6 +310,14 @@ def install_stubs():
                       ((max(xs) - min(xs)) / 2.0 + r, (max(ys) - min(ys)) / 2.0 + r, (max(zs) - min(zs)) / 2.0 + r)))
         return _obj_stub(name)
 
+    def _rec_mesh(name, verts, faces=None, color=None, *a, **k):
+        # (2026-12-20) make_mesh: a hand-built loft (a hung coat's body) as
+        # the box round its vertices
+        xs = [float(v[0]) for v in verts]; ys = [float(v[1]) for v in verts]; zs = [float(v[2]) for v in verts]
+        BOXES.append((str(name), ((max(xs) + min(xs)) / 2.0, (max(ys) + min(ys)) / 2.0, (max(zs) + min(zs)) / 2.0),
+                      ((max(xs) - min(xs)) / 2.0, (max(ys) - min(ys)) / 2.0, (max(zs) - min(zs)) / 2.0)))
+        return _obj_stub(name)
+
     def _rec_rot_box(name, center, size, color=None, yaw=0.0, pitch=0.0, roll=0.0, *a, **k):
         import math as _m
         cx, cy, cz = (float(c) for c in center)
@@ -383,6 +391,7 @@ def install_stubs():
         # DETAIL DRAFT 1 primitives (2026-09-05)
         "make_lathe": _rec_lathe, "make_prism": _rec_prism_poly,
         "make_tube": _rec_tube, "make_rot_box": _rec_rot_box,
+        "make_mesh": _rec_mesh,
         # catenary is pure math, not geometry: stubbed to 0.9 it made
         # every strung wire (fences, power lines, chains) record as a
         # point at (0.5, 0.5, 0.5) — invisible to every gate (2026-09-22)

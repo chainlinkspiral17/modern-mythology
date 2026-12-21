@@ -238,7 +238,7 @@ def make_crown_molding(prefix, *, wall_x, wall_y, length, axis,
 
 def make_window(prefix, anchor, *, width=2.60, height=1.50,
                 cross_mullion=True, palette=None, axis='X', room_dir=-1,
-                see_through=False, trim=True):
+                see_through=False, trim=True, warm_pane=True):
     """Mullioned multi-pane glass window.
 
     axis='X' (default): the window lies in a NORTH or SOUTH wall and
@@ -304,13 +304,18 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
         # Glass behind a slight warm tint (sun-through-window canon)
         make_box(f"{prefix}_Glass", _at(0.0, 0.02, 0.0),
                  _sz(width, 0.005, height), glass)
-        make_box(f"{prefix}_Warm", _at(0.0, 0.01, 0.0),
-                 _sz(width * 0.96, 0.001, height * 0.96), warm)
+        if warm_pane:   # (2026-12-20) warm_pane=False: a north window gets no sun, and a
+            # second transparent sheet is a second unmerged draw per light
+            make_box(f"{prefix}_Warm", _at(0.0, 0.01, 0.0),
+                     _sz(width * 0.96, 0.001, height * 0.96), warm)
     # Frame — top + bottom + sides
+    # (2026-12-20) head and bottom rail run OVER the side stiles to their outer
+    # edge (w/2 + 0.09): at width + 0.10 they stopped 4 cm short and every
+    # window had a notch at each corner. The Machine: "Gaps at corner connections".
     make_box(f"{prefix}_FrameT", _at(0.0, 0.04, height / 2.0),
-             _sz(width + 0.10, 0.08, 0.10), frame)
+             _sz(width + 0.18, 0.08, 0.10), frame)
     make_box(f"{prefix}_FrameB", _at(0.0, 0.04, -height / 2.0),
-             _sz(width + 0.10, 0.08, 0.10), frame)
+             _sz(width + 0.18, 0.08, 0.10), frame)
     for sgn in (-1, +1):
         make_box(f"{prefix}_FrameSide_{sgn:+d}",
                  _at(sgn * (width / 2.0 + 0.04), 0.04, 0.0),
@@ -326,9 +331,13 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
         casing = palette.get("casing", (0.84, 0.82, 0.76, 1.0))
         cw, ct = 0.085, 0.022                          # casing board width, thickness
         edge = width / 2.0 + 0.09                      # the frame's outer edge
+        # (2026-12-20) the legs stand ON the stool and run up INTO the head:
+        # they hung 4 cm below the stool's top beside the apron (a stub at each
+        # bottom corner) — the Machine: "sills or bottom of frame don't look complete"
+        leg_lo, leg_hi = -height / 2.0 - 0.05, height / 2.0 + 0.05 + cw
         for sgn in (-1, +1):
-            make_box(f"{prefix}_Casing_{sgn:+d}", _at(sgn * (edge + cw / 2.0), ct / 2.0, 0.0 + 0.0),
-                     _sz(cw, ct, height + 0.10 + cw), casing)
+            make_box(f"{prefix}_Casing_{sgn:+d}", _at(sgn * (edge + cw / 2.0), ct / 2.0, (leg_lo + leg_hi) / 2.0),
+                     _sz(cw, ct, leg_hi - leg_lo), casing)
         make_box(f"{prefix}_Casing_Head", _at(0.0, ct / 2.0 + 0.003, height / 2.0 + 0.05 + cw / 2.0 + 0.01),
                  _sz(2.0 * (edge + cw) + 0.04, ct + 0.006, cw + 0.03), casing)
         stool_z = -height / 2.0 - 0.05 - 0.016

@@ -337,6 +337,41 @@ def join_stock(marker="_Stock_"):
     return joined
 
 
+def make_mesh(name, verts, faces, base_color, center=None):
+    """A hand-built mesh (2026-12-20): verts + faces, wound outward round
+    `center` (default: the vertices' middle). Use this, never _finalize_mesh,
+    from a kit function: the geometry audits record make_mesh (as the box round
+    its vertices) and cannot see _finalize_mesh — a hung coat's sleeves read as
+    floating beside a body the gates never saw."""
+    if center is None:
+        n = float(len(verts)) or 1.0
+        center = (sum(v[0] for v in verts) / n, sum(v[1] for v in verts) / n, sum(v[2] for v in verts) / n)
+    return _finalize_mesh(name, verts, _fix_winding(verts, faces, center), base_color)
+
+
+def join_named(new_name, names):
+    """Join the meshes called `names` into ONE mesh `new_name` (2026-12-20).
+    join_prefix for a group whose names do not share a prefix of their own:
+    the cabin's shelf goods (tins, brackets, the grinder's iron) — fourteen
+    small parts that StaticMerge left separate cost ~180 draw calls under
+    the cabin's 21 lights. Returns the number of parts folded away."""
+    if bpy is None:
+        return 0
+    objs = [bpy.data.objects[n] for n in names if n in bpy.data.objects and bpy.data.objects[n].type == 'MESH']
+    if not objs:
+        return 0
+    if len(objs) > 1:
+        turn_closed_meshes_outward(objs, quiet=True)
+        bpy.ops.object.select_all(action='DESELECT')
+        for o in objs:
+            o.select_set(True)
+        bpy.context.view_layer.objects.active = objs[0]
+        bpy.ops.object.join()
+        bpy.ops.object.select_all(action='DESELECT')
+    objs[0].name = new_name
+    return len(objs) - 1
+
+
 def join_prefix(prefix):
     """Join every mesh named `<prefix>_<part>[__<view tag>]` into ONE mesh
     named `<prefix>[__<view tag>]` (pass 375). A stand-in figure is thirteen
