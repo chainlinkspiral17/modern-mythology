@@ -129,16 +129,14 @@ def build_windows():
 def _booth(tag, by, corner=False):
     """One W-wall booth: two facing vinyl benches + formica table."""
     bx = -ROOM_W/2.0 + 0.68   # flush with the window frames (2026-09-23: the backs sat 10 cm in the wall, 13 in the frames)
-    # (2026-12-21: a booth is 1.44 back to back, was 1.54: four of them must
-    # stand between the storefront (face y 0.10) and the kitchen partition
-    # (face y 5.90). Backs 8 cm thick at +-0.68, benches 40 cm at +-0.50,
-    # the top 66 cm deep: a real diner bench, a few cm under the table edge)
-    for si, (yo, back_yo) in enumerate([(-0.50, -0.68), (0.50, 0.68)]):
-        make_box(f"Booth_{tag}_Seat_{si}", (bx, by+yo, 0.44), (1.10, 0.40, 0.10), COL_BOOTH)
-        make_box(f"Booth_{tag}_Back_{si}", (bx, by+back_yo, 0.80), (1.10, 0.08, 0.85), COL_BOOTH)
-        make_box(f"Booth_{tag}_Base_{si}", (bx, by+yo, 0.20), (1.05, 0.38, 0.38), (0.30, 0.16, 0.14, 1.0))
-    make_box(f"Booth_{tag}_Table", (bx+0.10, by, 0.74), (1.30, 0.66, 0.05), COL_TABLETOP)
-    make_box(f"Booth_{tag}_TableEdge", (bx+0.10, by, 0.71), (1.32, 0.68, 0.02), (0.50, 0.48, 0.44, 1.0))
+    # (2026-12-21) 1.43 back to back (was 1.54): three booths and the corner one
+    # fit the W wall between the S wall and the partition (Part_W, y 5.90)
+    for si, (yo, back_yo) in enumerate([(-0.48, -0.665), (0.48, 0.665)]):
+        make_box(f"Booth_{tag}_Seat_{si}", (bx, by+yo, 0.44), (1.10, 0.42, 0.10), COL_BOOTH)
+        make_box(f"Booth_{tag}_Back_{si}", (bx, by+back_yo, 0.80), (1.10, 0.10, 0.85), COL_BOOTH)
+        make_box(f"Booth_{tag}_Base_{si}", (bx, by+yo, 0.20), (1.05, 0.40, 0.38), (0.30, 0.16, 0.14, 1.0))
+    make_box(f"Booth_{tag}_Table", (bx+0.10, by, 0.74), (1.30, 0.70, 0.05), COL_TABLETOP)
+    make_box(f"Booth_{tag}_TableEdge", (bx+0.10, by, 0.71), (1.32, 0.72, 0.02), (0.50, 0.48, 0.44, 1.0))
     make_cyl(f"Booth_{tag}_Ped", (bx+0.10, by, 0.36), 0.06, 0.70, COL_STEEL_DK, segments=8)
     # Table dress: napkin dispenser + ketchup.
     make_box(f"Booth_{tag}_Napkins", (bx-0.25, by+0.18, 0.82), (0.14, 0.06, 0.12), COL_STEEL)
@@ -173,15 +171,14 @@ def build_booths():
     # booth's N bench 10 cm into Booth S). The corner booth stays against the
     # S wall; the row now steps 1.52 north of it: S 2.20->2.37, Mid 3.55->3.89,
     # N 4.90->5.41, the N back still short of the walk-in at y 6.20)
-    # (2026-12-21: but the N back then stood 28 cm into the kitchen partition,
-    # whose face is y 5.90, and its bench 24 cm. Booths are 1.44 back to back
-    # now (see _booth); the row steps 1.44 from the corner booth, whose S back
-    # clears the storefront wall by 1 cm: 0.83, 2.27, 3.71, 5.15, the N back's
-    # face at 5.87)
-    _booth("N", 5.15)
+    # (2026-12-21) …but at 5.41 Booth N's back stood 24 cm into the partition
+    # (Part_W, y 5.90-6.10; prop_overlap_audit, once the pack-props stubs let it
+    # measure this room again). Each booth is 1.43 deep now and the row steps
+    # 1.43 from the corner booth: S 2.28, Mid 3.71, N 5.14 (its back at 5.855).
+    _booth("N", 5.14)
     _booth("Mid", 3.71)
-    _booth("S", 2.27)
-    _booth("Back_Corner", 0.83, corner=True)
+    _booth("S", 2.28)
+    _booth("Back_Corner", 0.85, corner=True)
 
 
 def build_counter():
@@ -773,13 +770,13 @@ def build_hero_props_2026_09():
         for _k, (_ux, _uy) in enumerate(((-0.062, 0.018), (0.062, 0.018), (-0.062, -0.018), (0.062, -0.018))):
             make_box(f"Ten_Dollar_Bill_Num_{_k}" + tag, (cx + _ux, cy + _uy, top + 0.00285), (0.010, 0.010, 0.0006), (0.86, 0.90, 0.80, 1.0))
     BT = 0.765
-    _bill("__pit_stop_kitchen_ten", -4.75, 0.83, BT)   # (2026-12-21) the corner booth stands at 0.83
+    _bill("__pit_stop_kitchen_ten", -4.75, 0.85, BT)
     # folded in thirds, fold up, the pencil showing on the outer third
     FB = "__pit_stop_back_booth_bill"
-    make_box("Ten_Dollar_Bill_Folded" + FB, (-4.72, 0.83, BT + 0.0025), (0.054, 0.066, 0.005), (0.66, 0.66, 0.58, 1.0))
-    make_box("Ten_Dollar_Bill_Folded_Face" + FB, (-4.72, 0.83, BT + 0.0052), (0.048, 0.060, 0.0005), (0.80, 0.82, 0.74, 1.0))
-    make_box("Ten_Dollar_Bill_Folded_Pencil" + FB, (-4.72, 0.84, BT + 0.0057), (0.036, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
-    make_box("Ten_Dollar_Bill_Folded_Pencil_2" + FB, (-4.724, 0.828, BT + 0.0057), (0.028, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
+    make_box("Ten_Dollar_Bill_Folded" + FB, (-4.72, 0.85, BT + 0.0025), (0.054, 0.066, 0.005), (0.66, 0.66, 0.58, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Face" + FB, (-4.72, 0.85, BT + 0.0052), (0.048, 0.060, 0.0005), (0.80, 0.82, 0.74, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Pencil" + FB, (-4.72, 0.86, BT + 0.0057), (0.036, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
+    make_box("Ten_Dollar_Bill_Folded_Pencil_2" + FB, (-4.724, 0.848, BT + 0.0057), (0.028, 0.004, 0.0005), (0.38, 0.37, 0.36, 1.0))
     # ── BEN'S PHONE · on the prep line (top 0.95) — ch6 only (pass 601): "His phone, in the
     # pocket of his apron ... The phone, at 09:18, buzzes. Ben takes it out" (n6-8). It lay
     # here in every chapter; the stand-in stays for that chapter's two `insert phone` lines ──

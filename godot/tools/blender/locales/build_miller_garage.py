@@ -161,8 +161,7 @@ def build_appliances():
     for wy, nm in [(1.3, "Front"), (2.1, "Rear")]:
         # (2026-12-20, fit: axis 'Y'→'X' — the wheels' discs stood across the
         # frame, 0.64 wide in x, through the shelving's bottom bin; they turn
-        # in the frame's own plane now)
-        # (2026-12-21) the 0.32 m wheels at 0.34 stood 2 cm off the floor (support_audit)
+        # in the frame's own plane now; 2026-12-21: on the floor, they stood 2 cm up)
         make_cyl(f"Bike_Wheel_{nm}", (bkx, wy, 0.32), 0.32, 0.04, COL_TIRE, segments=16, axis='X')
         make_cyl(f"Bike_Hub_{nm}", (bkx, wy, 0.32), 0.05, 0.05, COL_STEEL, segments=8, axis='X')
     make_box("Bike_Frame", (bkx + 0.02, 1.7, 0.55), (0.06, 0.9, 0.10), COL_BIN_B)
