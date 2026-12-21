@@ -1350,13 +1350,21 @@ func _apply_player_visitor_swap() -> void:
 	print("[Gauntlet] player-as-visitor swap applied: %s" % str(to_swap))
 
 
+# -1 = a fresh shuffle every run (play). Tools set it to replay a run.
+var rng_seed: int = -1
+
+
 func _init_run() -> void:
 	# Reseed the global RNG with a time-based value so the gravity
 	# deck (and every other shuffle this run uses) is genuinely
 	# random per session. Without this, Godot's default seed at
 	# engine start would deterministically reproduce the same draw
 	# order across runs from the same launch.
-	randomize()
+	# tools/GauntletPlaytest sets rng_seed so a run can be replayed.
+	if rng_seed >= 0:
+		seed(rng_seed)
+	else:
+		randomize()
 	# Apply the reversed-mode modifier on top of the scenario's
 	# starting_state. _reversed_mode is set by start_scenario when
 	# the player picked the REVERSED tile for this arcana.
@@ -6136,13 +6144,13 @@ func _goal_items() -> Array:
 	if is_fool_schema:
 		var fs: Dictionary = _visitors_state.get("faith", {})
 		out.append({"label": "Faith with you", "done": fs.get("arrived", false) and String(fs.get("pos", "")) == _player_pos})
-		out.append({"label": "at a door, then LEAP", "done": _is_threshold(_player_pos)})
+		out.append({"label": _door_goal_label("at a door, then LEAP"), "done": _is_threshold(_player_pos)})
 	elif _arcana_id in majors:
 		if _inertia > 0:
 			var im: int = int((_setup.get("loss_conditions", {}) as Dictionary).get("inertia_max", 12))
 			out.append({"label": "inertia < %d" % im, "done": _inertia < im})
 		if bool(wc.get("require_threshold_space", true)):
-			out.append({"label": "at a door", "done": _is_threshold(_player_pos)})
+			out.append({"label": _door_goal_label("at a door"), "done": _is_threshold(_player_pos)})
 	else:
 		var mt: int = int(_setup.get("max_turns", 14))
 		out.append({"label": "hold out to turn %d" % mt, "done": _turn > mt})
@@ -8951,6 +8959,12 @@ func _phase_action() -> void:
 	var arrivals_this_turn: Array = []
 	for vid in _visitors_state:
 		var st: Dictionary = _visitors_state[vid]
+		# A visitor the room consumed is gone for the night. They keep
+		# their old scheduled_turn and lose `arrived`, so before this
+		# guard they walked back in every Upkeep after, each time with
+		# a fresh arrival popup (2026-12-20 play-test).
+		if st.get("consumed", false):
+			continue
 		if not st.get("arrived", false) and st.has("scheduled_turn"):
 			if int(st["scheduled_turn"]) <= _turn:
 				st["arrived"] = true
@@ -9185,7 +9199,7 @@ func _phase_drift() -> void:
 	for vid in _visitors_state:
 		var st: Dictionary = _visitors_state[vid]
 		var claim: int = int(st.get("claimed_turn", -1))
-		if claim >= 0 and not st.get("connected", false):
+		if claim >= 0 and not st.get("connected", false) and not st.get("consumed", false):
 			if (_turn - claim) >= max_turns:
 				st["arrived"] = false
 				st["pos"] = ""
@@ -9297,6 +9311,37 @@ func _drift_one_visitor(vid: String) -> void:
 # BFS from `start`, return the first hop along the shortest path
 # toward ANY of the target ids. Empty string if no path or already
 # at a target.
+# Steps (1 Time each) from `start` to the nearest open threshold.
+# -1 when no door can be reached. The play-test found players (and
+# the bot) arriving at the door with too little Time left for LEAP,
+# so the GOAL line says how far the nearest door is.
+func _steps_to_nearest_door(start: String) -> int:
+	if _is_threshold(start):
+		return 0
+	var adj_map: Dictionary = _location.get("adjacency", {})
+	var dist: Dictionary = {start: 0}
+	var queue: Array = [start]
+	while not queue.is_empty():
+		var cur: String = queue.pop_front()
+		for nbr: String in adj_map.get(cur, []):
+			if dist.has(nbr):
+				continue
+			if nbr == "precipice_door" and not _flags.get("precipice_revealed", false):
+				continue
+			dist[nbr] = int(dist[cur]) + 1
+			if _is_threshold(nbr):
+				return int(dist[nbr])
+			queue.append(nbr)
+	return -1
+
+
+func _door_goal_label(base: String) -> String:
+	var n: int = _steps_to_nearest_door(_player_pos)
+	if n <= 0:
+		return base
+	return "%s (nearest is %d step%s away)" % [base, n, "" if n == 1 else "s"]
+
+
 func _bfs_next_hop(start: String, targets: PackedStringArray, adj_map: Dictionary) -> String:
 	if start in targets:
 		return ""

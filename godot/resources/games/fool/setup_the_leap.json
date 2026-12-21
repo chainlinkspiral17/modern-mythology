@@ -240,7 +240,7 @@
    {
     "id": "leap",
     "title": "Leap",
-    "text": "Walk to the PARKING LOT or the RIVER WINDOW with Faith beside you and play LEAP. If LEAP won't play, the GOAL line shows what's still missing.",
+    "text": "Walk to the PARKING LOT or the RIVER WINDOW with Faith beside you and play LEAP. Each step costs 1 Time and LEAP costs 3, so if the door is far, walk there this turn and leap at the start of the next. If LEAP won't play, the GOAL line shows what's still missing.",
     "show_when": {
      "bindle_assembled": true
     },
