@@ -337,9 +337,11 @@ def build_kitchenette():
     make_box("Kit_Sink_Bowl", (XW + 0.32, sy, 0.932), (0.32, 0.36, 0.004), (0.40, 0.42, 0.44, 1.0))
     make_cyl("Kit_Faucet", (XW + 0.07, sy, 1.03), 0.018, 0.20, COL_STEEL, segments=6)
     make_box("Kit_Faucet_Spout", (XW + 0.15, sy, 1.12), (0.16, 0.025, 0.025), COL_STEEL)
-    make_box("Dish_Rack", (XW + 0.32, sy - 0.40, 0.975), (0.34, 0.30, 0.10), (0.70, 0.70, 0.68, 1.0))
+    # (2026-12-20, fit: y sy-0.40→sy-0.34, depth 0.30→0.24, the plates with it —
+    # it ran 0.05 into the hotplate; between the hotplate and the sink now)
+    make_box("Dish_Rack", (XW + 0.32, sy - 0.34, 0.975), (0.34, 0.24, 0.10), (0.70, 0.70, 0.68, 1.0))
     for i in range(3):
-        make_box(f"Dish_Rack_Plate_{i}", (XW + 0.32, sy - 0.48 + i * 0.07, 1.06), (0.24, 0.012, 0.16), (0.88, 0.86, 0.80, 1.0))
+        make_box(f"Dish_Rack_Plate_{i}", (XW + 0.32, sy - 0.41 + i * 0.07, 1.06), (0.24, 0.012, 0.16), (0.88, 0.86, 0.80, 1.0))
     hy = cy0 + 0.30
     make_box("Hotplate", (XW + 0.32, hy, 0.95), (0.32, 0.54, 0.05), (0.18, 0.18, 0.18, 1.0))
     for i, oy in enumerate((-0.13, 0.13)):

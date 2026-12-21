@@ -154,10 +154,16 @@ def build_appliances():
     for cx2 in (-0.2, 0.2):
         make_cyl(f"ToolChest_Caster_{cx2}", (tx + cx2, 0.8, 0.04), 0.04, 0.05, COL_TOOL, segments=6, axis='X')
     # Bicycle leaning on the W wall (simple: two wheels + frame bars)
-    bkx = -ROOM_W / 2.0 + 0.5
+    # (2026-12-20, fit: bkx -W/2+0.50→-W/2+0.63 — the bars ran 0.05 into the
+    # bottom shelf's first bin and the wheels stood through the shelf deck
+    # (to x -W/2+0.57); it leans against the shelving's front posts now)
+    bkx = -ROOM_W / 2.0 + 0.63
     for wy, nm in [(1.3, "Front"), (2.1, "Rear")]:
-        make_cyl(f"Bike_Wheel_{nm}", (bkx, wy, 0.34), 0.32, 0.04, COL_TIRE, segments=16, axis='Y')
-        make_cyl(f"Bike_Hub_{nm}", (bkx, wy, 0.34), 0.05, 0.05, COL_STEEL, segments=8, axis='Y')
+        # (2026-12-20, fit: axis 'Y'→'X' — the wheels' discs stood across the
+        # frame, 0.64 wide in x, through the shelving's bottom bin; they turn
+        # in the frame's own plane now)
+        make_cyl(f"Bike_Wheel_{nm}", (bkx, wy, 0.34), 0.32, 0.04, COL_TIRE, segments=16, axis='X')
+        make_cyl(f"Bike_Hub_{nm}", (bkx, wy, 0.34), 0.05, 0.05, COL_STEEL, segments=8, axis='X')
     make_box("Bike_Frame", (bkx + 0.02, 1.7, 0.55), (0.06, 0.9, 0.10), COL_BIN_B)
     # seat and bars on posts from the frame (2026-09-23: both on air)
     make_box("Bike_SeatPost", (bkx + 0.02, 2.1, 0.66), (0.03, 0.03, 0.12), COL_STEEL_DK)

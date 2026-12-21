@@ -86,7 +86,9 @@ def build_flat():
     make_bed("Charlie_Bed", 1.6, 7.92 - 1.0, head="+Y", w=1.4, d=2.0, made=False, blanket_col=(0.40, 0.42, 0.36, 1.0))
     make_box("Nightstand", (0.08 + 0.26, 7.3, 0.30), (0.44, 0.40, 0.60), (0.44, 0.34, 0.24, 1.0))
     make_lamp("Reading_Lamp", 0.34, 7.3, base_z=0.60, h=0.50)
-    make_box("Book_On_Nightstand", (0.40, 7.15, 0.62), (0.16, 0.22, 0.04), (0.50, 0.20, 0.18, 1.0))
+    # (2026-12-20, fit: a paperback now, 0.16 x 0.22 -> 0.12 x 0.18, at (0.40, 7.15) -> (0.50, 7.20): the
+    # book hung 6 cm off the nightstand's front edge, and the lamp's base fills the back west of x 0.43)
+    make_box("Book_On_Nightstand", (0.50, 7.20, 0.62), (0.12, 0.18, 0.04), (0.50, 0.20, 0.18, 1.0))
     make_box("Dresser", (3.92 - 0.06 - 0.25, 2.0, 0.48), (0.50, 1.10, 0.96), (0.44, 0.34, 0.24, 1.0))
     make_box("Dresser_Clothes_Pile", (3.92 - 0.06 - 0.25, 1.8, 1.00), (0.40, 0.40, 0.08), (0.26, 0.30, 0.40, 1.0))
     # (2026-10-30, the "getting dressed and ready for the day" insert framed a

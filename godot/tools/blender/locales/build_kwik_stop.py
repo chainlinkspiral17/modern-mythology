@@ -2218,7 +2218,10 @@ def build_pizza_warmer():
 
 def build_donut_box_stack():
     # Cardboard donut boxes stacked on the coffee counter
-    bx, by = -5.20, 5.30
+    # (2026-12-20, fit: was (-5.20, 5.30), the stack stood inside the Slurpee
+    # machine's base; now in the free stretch of counter between the donut
+    # case and the Slurpee base, 2 cm clear of each)
+    bx, by = -5.40, 4.95
     base_z = 0.92
     for li in range(3):
         make_box(f"DonutBox_{li}", (bx, by, base_z + li * 0.08),

@@ -162,7 +162,10 @@ def build_dresser_and_room():
     make_box("Gauze_Box", (dx - 0.06, dy - 0.40, top + 0.06), (0.12, 0.14, 0.08), WHITE)
     for i in range(2):
         make_box(f"Saline_Bag_{i}", (dx + 0.04, dy - 0.18 + i * 0.05, top + 0.035 + i * 0.03), (0.16, 0.10, 0.03), (0.86, 0.92, 0.94, 0.7))
-    make_box("Gloves_Box", (dx + 0.10, dy + 0.42, top + 0.05), (0.12, 0.24, 0.10), (0.30, 0.52, 0.72, 1.0))
+    # (2026-12-20, fit: (dx+0.10, dy+0.42, top+0.05)→(dx+0.09, dy+0.31, top+0.052)
+    # — it hung 0.11 off the doily's N edge and sat 2 mm into it; wholly on the
+    # doily now, beside the photographs)
+    make_box("Gloves_Box", (dx + 0.09, dy + 0.31, top + 0.052), (0.12, 0.24, 0.10), (0.30, 0.52, 0.72, 1.0))
     make_cyl("Med_Tape", (dx + 0.08, dy - 0.48, top + 0.035), 0.03, 0.025, WHITE, segments=10)
     # the rag rug, the ceiling fan, the switch and outlets
     make_box("Rag_Rug", (-0.30, 1.40, 0.005), (1.60, 1.10, 0.01), (0.50, 0.46, 0.56, 1.0))

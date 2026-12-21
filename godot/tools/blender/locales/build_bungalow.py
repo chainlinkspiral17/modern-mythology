@@ -1170,7 +1170,7 @@ def build_bathroom():
              0.020, 0.08, (0.78, 0.42, 0.22, 1.0), segments=8)
 
     # Toilet — south side of bathroom
-    tlt_x, tlt_y = -2.95, +0.25
+    tlt_x, tlt_y = -3.50, +0.25   # (2026-12-20, fit: was x -2.95, the bowl stood 30 cm inside the tub; now 5 cm west of it, still on the south side)
     make_box("Bathroom_Toilet_Tank",
              (tlt_x, tlt_y, 0.795),
              (0.40, 0.20, 0.59), COL_TRIM_WHITE)      # down onto the bowl

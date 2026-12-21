@@ -443,7 +443,12 @@ def build_game_room():
     for k in range(n):
         x = sx0 + 0.50 + k * (sx1 - sx0 - 1.0) / (n - 1)
         dw, dd, dh, dc = decks[k]
-        make_box(f"Deck_{k}", (x, sy - 0.16, 0.64 + dh / 2.0), (dw, dd, dh), (*dc, 1.0))
+        dyc = sy - 0.16
+        if k % 2 == 0:
+            # (2026-12-20, fit: the 0.70-wide, 0.48-deep CRTs sat on decks 0.32-0.43 wide and
+            # 0.26-0.30 deep, hanging 17-19 cm off them; a CRT's deck now takes its footprint)
+            dw, dd, dyc = max(dw, 0.72), 0.49, sy - 0.25
+        make_box(f"Deck_{k}", (x, dyc, 0.64 + dh / 2.0), (dw, dd, dh), (*dc, 1.0))
         tv(f"TV_Low_{k}", x, sy, 0.64 + dh, 0.70 if k % 2 == 0 else 0.86, "crt" if k % 2 == 0 else "lcd", glows[k])
     for k in range(4):
         x = sx0 + 0.95 + k * (sx1 - sx0 - 1.9) / 3.0

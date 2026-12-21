@@ -296,7 +296,7 @@ def build_kitchenette():
         make_cyl(f"Stove_Burner_{bi}", (bx, by, 0.96),
                  0.08, 0.02, P.METAL_STEEL)
     # Coffee pots on the counter
-    make_coffee_pots("Coffee", (-2.35, 5.20, top_z), pots=1)   # (draft 3: west, off the phone)
+    make_coffee_pots("Coffee", (-2.35, 5.30, top_z), pots=1)   # (draft 3: west, off the phone) (2026-12-20, fit: y 5.20 -> 5.30, the burner hung 5 cm, and the brewer's front post 12 cm, off the counter top's front edge at 4.65)
     # Fridge — east end of counter run
     # (draft 5: on the N wall east of the stove, in the kitchen run — it
     # stood in the SW corner by the front door, where the record player goes)

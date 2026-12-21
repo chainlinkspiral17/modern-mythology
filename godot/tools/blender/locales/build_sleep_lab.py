@@ -229,7 +229,9 @@ def build_curtain_station():
         make_box(f"Station_Desk_Leg_{s:+d}", (dx + s * 0.47, dy, 0.36), (0.04, 0.66, 0.72), LAB_GREY)
     make_box("Sun_Box", (dx - 0.14, dy + 0.10, 0.775), (0.42, 0.40, 0.06), (0.28, 0.28, 0.30, 1.0))
     crt("Sun_CRT", dx - 0.14, dy + 0.10, 0.805, face="-X", body=(0.30, 0.30, 0.32, 1.0), glow=(0.50, 0.62, 0.78, 1.0))
-    make_box("Sun_Keyboard", (dx - 0.06, dy - 0.24, 0.755), (0.16, 0.44, 0.02), (0.24, 0.24, 0.26, 1.0))
+    # (2026-12-20, fit: was at (dx-0.06, dy-0.24), 0.16 deep, and ran 11 cm off the desk's S edge; now in front of the
+    # CRT's screen, between the desk's W edge and the Sun box, 0.14 deep so it fits that strip)
+    make_box("Sun_Keyboard", (dx - 0.43, dy + 0.10, 0.755), (0.14, 0.44, 0.02), (0.24, 0.24, 0.26, 1.0))
     make_box("Machine_Rack", (X1 - 0.10 - 0.30, CUR_Y + 0.55, 0.60), (0.56, 0.60, 1.20), (0.18, 0.18, 0.20, 1.0))
     for k in range(6):
         make_box(f"Machine_Rack_LED_{k}", (X1 - 0.10 - 0.585, CUR_Y + 0.35 + k * 0.08, 1.02), (0.004, 0.02, 0.012),

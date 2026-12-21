@@ -92,9 +92,9 @@ def build_bar_counter():
     make_tube("Espresso_SteamWand", [(ex + 0.66, ey - 0.20, top_z + 0.40), (ex + 0.74, ey - 0.26, top_z + 0.36), (ex + 0.76, ey - 0.28, top_z + 0.14)],
               0.010, P.METAL_STEEL, segments=6)
     # Pastry case east end of bar
-    make_donut_display("Pastry", (+2.20, 5.20, top_z))
+    make_donut_display("Pastry", (+2.10, 5.20, top_z))   # (2026-12-20, fit: x 2.20 -> 2.10, the 86 cm case hung 8 cm off the bar top's east end at 2.55)
     # Coffee pots west end
-    make_coffee_pots("Coffee", (-2.20, 5.10, top_z), pots=2)
+    make_coffee_pots("Coffee", (-2.20, 5.23, top_z), pots=2)   # (2026-12-20, fit: y 5.10 -> 5.23, the front burner hung 5 cm, and the brewer's front post 12 cm, off the bar top's front edge at 4.55)
 
 def build_seating():
     # Marble round tables (2) with bentwood chairs

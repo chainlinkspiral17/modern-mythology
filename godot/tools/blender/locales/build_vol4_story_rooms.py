@@ -646,8 +646,11 @@ def build_aaron_room_2026_10(ax):
             make_box(f"Aaron_Comic_Stack_{s}_{k}", (ax + 1.1 + s * 0.30, 2.9, 0.006 + k * 0.006), (0.17, 0.26, 0.005), cols[(k + s) % 5])
     for k in range(4):
         make_rot_box(f"Aaron_Comic_Fanned_{k}", (ax + 2.2 + 0.10 * k, 1.9 - 0.04 * k, 0.010 + 0.002 * k), (0.17, 0.26, 0.004), cols[(k + 2) % 5], yaw=0.35 * k)
+    # (2026-12-20, fit: the row's start ax+1.30→ax+1.79 — the last three stood
+    # 0.05 inside the grey console and two leaned on the comic stack; the six
+    # stand in a row just E of the console now)
     for k in range(6):
-        make_box(f"Aaron_Cartridge_{k}", (ax + 1.30 + k * 0.07, 3.8 - 0.09 - 0.70, 0.065), (0.05, 0.12, 0.13), (0.50, 0.50, 0.52, 1.0))
+        make_box(f"Aaron_Cartridge_{k}", (ax + 1.79 + k * 0.07, 3.8 - 0.09 - 0.70, 0.065), (0.05, 0.12, 0.13), (0.50, 0.50, 0.52, 1.0))
     make_blob("Aaron_Beanbag", (ax + 1.7, 2.0, 0.22), 0.40, (0.70, 0.30, 0.24, 1.0), noise=0.15, seed=21, squash=0.55)
 
 

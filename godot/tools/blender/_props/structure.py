@@ -339,14 +339,18 @@ def make_window(prefix, anchor, *, width=2.60, height=1.50,
 
 
 def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
-                  color=(0.62, 0.54, 0.42, 1.0), open_frac=0.30, drop=0.20, rod_col=(0.30, 0.26, 0.20, 1.0)):
+                  color=(0.62, 0.54, 0.42, 1.0), open_frac=0.30, drop=0.20, rod_col=(0.30, 0.26, 0.20, 1.0),
+                  reach=(0.20, 0.20)):
     """Curtains drawn back to both sides of a window (2026-10-20, the Deck:
     "too boxy"). Same anchor convention as make_window: the window's
     centre on the wall face, `room_dir` the room's side. A rod with
     finials over the casing, and two panels gathered into folds — a run of
     soft vertical bulges alternately proud and tucked — each panel covering
     `open_frac` of the opening's width, hanging `drop` below the sill;
-    tie-backs gather them at two-thirds of the way down."""
+    tie-backs gather them at two-thirds of the way down.
+    reach    how far each panel runs past the opening on the (-, +) side;
+             a window by a corner passes less on that side, and the rod
+             then stops short of the side wall too (2026-12-20)."""
     from .geometry import make_cyl, make_soft_box
     cx, cy, cz = anchor
     along_y = str(axis).upper() == 'Y'
@@ -360,12 +364,23 @@ def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
         return (thick, span, tall) if along_y else (span, thick, tall)
 
     rod_z = height / 2.0 + 0.20
-    rod_len = width + 0.70
-    make_cyl(f"{prefix}_Rod", at(0.0, 0.10, rod_z), 0.014, rod_len, rod_col, axis=('Y' if along_y else 'X'), segments=8)
+    # the rod runs 15 cm past each panel; on a side with short reach it stops 6 cm short of the panel's edge
+    ext = [(r + 0.15) if r >= 0.20 else (r - 0.06) for r in reach]
+    rod_len = width + ext[0] + ext[1]
+    rod_c = (ext[1] - ext[0]) / 2.0
+    # (2026-12-20, Andy: "curtains at bottom go through window frame") the
+    # panels hung 7.5 to 15.5 cm off the wall and ran 20 cm past the sill,
+    # straight through the stool, which stands 15 cm into the room. The rod
+    # stands out on longer brackets now and every fold hangs clear of the
+    # stool's front edge (STOOL_D + 1.5 cm).
+    STOOL_D = 0.15
+    rod_in = STOOL_D + 0.07
+    make_cyl(f"{prefix}_Rod", at(rod_c, rod_in, rod_z), 0.014, rod_len, rod_col, axis=('Y' if along_y else 'X'), segments=8)
     for sgn in (-1, +1):
-        make_cyl(f"{prefix}_Finial_{sgn:+d}", at(sgn * (rod_len / 2.0 + 0.02), 0.10, rod_z), 0.03, 0.05, rod_col,
+        end = rod_c + sgn * rod_len / 2.0
+        make_cyl(f"{prefix}_Finial_{sgn:+d}", at(end + sgn * 0.02, rod_in, rod_z), 0.03, 0.05, rod_col,
                  axis=('Y' if along_y else 'X'), segments=8)
-        make_box(f"{prefix}_Bracket_{sgn:+d}", at(sgn * (rod_len / 2.0 - 0.08), 0.05, rod_z), sz(0.02, 0.10, 0.03), rod_col)
+        make_box(f"{prefix}_Bracket_{sgn:+d}", at(end - sgn * 0.08, rod_in / 2.0, rod_z), sz(0.02, rod_in, 0.03), rod_col)
     panel_w = max(0.28, width * open_frac)
     top, bot = rod_z - 0.02, -height / 2.0 - drop
     tall = top - bot
@@ -373,13 +388,14 @@ def make_curtains(prefix, anchor, *, width, height, axis='X', room_dir=-1,
     fw = panel_w / n
     shade = (color[0] * 0.80, color[1] * 0.80, color[2] * 0.80, 1.0)
     for sgn in (-1, +1):
-        inner = width / 2.0 + 0.20 - panel_w        # the panel's inner edge, from the centre
+        r = reach[0] if sgn < 0 else reach[1]
+        inner = width / 2.0 + r - panel_w           # the panel's inner edge, from the centre
         for k in range(n):
             off = sgn * (inner + fw * (k + 0.5))
-            proud = 0.13 if k % 2 == 0 else 0.10
+            proud = STOOL_D + (0.07 if k % 2 == 0 else 0.04)   # fold back face 1.5 cm clear of the stool
             make_soft_box(f"{prefix}_Panel_{sgn:+d}_Fold_{k}", at(off, proud, (top + bot) / 2.0),
                           sz(fw * 1.15, 0.05, tall), color if k % 2 == 0 else shade, round=0.5)
-        make_cyl(f"{prefix}_TieBack_{sgn:+d}", at(sgn * (inner + panel_w / 2.0), 0.155, bot + tall * 0.34), 0.012,
+        make_cyl(f"{prefix}_TieBack_{sgn:+d}", at(sgn * (inner + panel_w / 2.0), STOOL_D + 0.105, bot + tall * 0.34), 0.012,
                  panel_w * 0.9, (color[0] * 0.6, color[1] * 0.6, color[2] * 0.6, 1.0), axis=('Y' if along_y else 'X'), segments=6)
 
 

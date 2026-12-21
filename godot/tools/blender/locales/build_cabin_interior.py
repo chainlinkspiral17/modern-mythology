@@ -534,11 +534,15 @@ def build_stove_corner():
                      COL_WOOD if (r + c) % 2 else COL_WOOD_DK, segments=6, axis='X')
     # The firewood basket: a splayed weave, a rolled rim, the cedar
     # kindling standing in it (draft 5: a lathe, not two tins)
-    make_lathe("Wood_Basket", (1.68, 5.70, 0.0),
+    # (2026-12-20, fit: (1.68, 5.70)→(1.62, 5.59) — it ran 0.11 into the N
+    # wall's sill under the stove window and 0.05 into the stove's belly;
+    # now off the wall face and just west of the stove door)
+    bkx, bky = 1.62, 5.59
+    make_lathe("Wood_Basket", (bkx, bky, 0.0),
                [(0.20, 0.0), (0.22, 0.02), (0.29, 0.36), (0.31, 0.40), (0.29, 0.42), (0.27, 0.40), (0.0, 0.40)],
                (0.56, 0.42, 0.26, 1.0), segments=12)
     for ki, (kdx, kdy) in enumerate(((-0.08, 0.02), (0.05, -0.07), (0.02, 0.09), (0.10, 0.04))):
-        make_rot_box(f"Wood_Basket_Kindling_{ki}", (1.68 + kdx, 5.70 + kdy, 0.42),
+        make_rot_box(f"Wood_Basket_Kindling_{ki}", (bkx + kdx, bky + kdy, 0.42),
                      (0.035, 0.035, 0.46), COL_WOOD_DK if ki % 2 else COL_WOOD,
                      yaw=0.4 * ki, pitch=0.12 + 0.05 * ki)
     # The side table by the wood stove ("She put the stick down on
