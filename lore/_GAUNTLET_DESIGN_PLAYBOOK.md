@@ -174,6 +174,29 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-21 · the second pass · pads, Inertia, and walking the intended route
+
+- **Prove the intended win by hand.** The bot never won THE LEAP with a
+  LEAP. `GauntletPlaytest --script FILE` plays a run from commands
+  (`go`, `play`, `buy`, `pick`, `end`, `until action`) and prints the
+  state after each; `tools/gauntlet_routes/fool_the_leap.txt` wins on
+  turn 7 with `--seed 1`. Keep one route per scenario whose win needs a
+  sequence, and replay it after a data change.
+- **Count the walk to the door.** Each step is 1 Time and LEAP is 3; THE
+  LEAP's nearest door from the counter is five steps, so the player
+  walks one turn and leaps the next. The GOAL line now names the nearest
+  door's distance. Price new thresholds and LEAP-type cards with that walk.
+- **Godot 4.6's `ui_accept` has no joypad binding.** A never pressed a
+  focused button anywhere until the gauntlet handled it in
+  `_unhandled_input`. Any new surface that expects pad play needs the
+  same, or a project-wide joypad event on `ui_accept`.
+- **A loss the player can't see is a bug.** 59 of 140 major-arcana runs
+  ended at Inertia 12 while the stat was hidden. Show any stat that has
+  a loss condition, at least once it's above zero.
+- **Consumed means gone.** A visitor the room consumed re-arrived each
+  Upkeep. Arrival, drift and consume loops all skip `consumed`.
+
+
 ### 2026-12-20 · the first real play-test · what the data asked for and the engine never did
 
 - **Play it before you trust it.** `tools/GauntletPlaytest.tscn` plays every
