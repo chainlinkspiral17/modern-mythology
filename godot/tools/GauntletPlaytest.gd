@@ -65,6 +65,9 @@ func _scenarios() -> Array:
 
 
 func _run_all() -> void:
+	if _args.has("resume-check"):
+		await _resume_check()
+		return
 	var runs: int = int(_args.get("runs", "6"))
 	var base_seed: int = int(_args.get("seed", "1"))
 	var scens: Array = _scenarios()
@@ -108,6 +111,50 @@ func _run_all() -> void:
 		var f := FileAccess.open(String(_args["json"]), FileAccess.WRITE)
 		f.store_string(JSON.stringify(_rows, " "))
 	get_tree().quit(1 if _hung > 0 else 0)
+
+
+# --resume-check: play THE LEAP until someone is connected, quit to the
+# save, start it again, and compare what came back.
+func _resume_check() -> void:
+	var sc: Dictionary = {"arcana": "fool", "id": "the_leap", "location": "dambrosios", "hand": "john_frank", "max_turns": 14}
+	var game: Control = GAME.instantiate()
+	game.start_scenario("fool", "dambrosios", "john_frank", "the_leap", false)
+	var sp: String = game._gauntlet_save_path()
+	if FileAccess.file_exists(sp):
+		DirAccess.remove_absolute(ProjectSettings.globalize_path(sp))
+	game._view_mode = "map"
+	add_child(game)
+	await get_tree().process_frame
+	seed(7)
+	while not game._game_over and (game._connections_made as Array).is_empty() and int(game._turn) < 12:
+		_clear_overlays(game)
+		if int(game._phase) == 0:
+			_act(game)
+		elif int(game._phase) == 1:
+			_plan(game)
+		_clear_overlays(game)
+		if not (game._connections_made as Array).is_empty():
+			break
+		game._on_advance()
+		await get_tree().process_frame
+	game._write_gauntlet_save()
+	var want := {"turn": game._turn, "connections": (game._connections_made as Array).duplicate(),
+		"inventory": (game._inventory as Array).duplicate(), "bindle": game._bindle_assembled,
+		"faith_calls": game._call_faith_count}
+	game._game_over = true   # leave without the exit path clearing the save
+	game.queue_free()
+	await get_tree().process_frame
+	var g2: Control = GAME.instantiate()
+	g2.start_scenario("fool", "dambrosios", "john_frank", "the_leap", false)
+	g2._view_mode = "map"
+	add_child(g2)
+	await get_tree().process_frame
+	var got := {"turn": g2._turn, "connections": g2._connections_made, "inventory": g2._inventory,
+		"bindle": g2._bindle_assembled, "faith_calls": g2._call_faith_count}
+	var ok: bool = str(want) == str(got)
+	print("RESUME CHECK %s\n  saved:   %s\n  resumed: %s" % ["✓" if ok else "✗", str(want), str(got)])
+	g2._clear_gauntlet_save()
+	get_tree().quit(0 if ok else 1)
 
 
 func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
