@@ -3835,6 +3835,19 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-21 · pass 820: stool, casing and apron on three more ring windows.**
+make_frame_ring's trim (pass 816) on the Roberts kitchen's back-yard window
+(painted trim; the sage curtains end on the stool now instead of through it),
+the Kowalski kitchen's east window (painted trim) and Café Olímpico's back
+corner window (wood). Casings checked against the wall piers; support +
+overlap clean.
+Draft 2 targets: the hospice window (its sill carries the votive — re-seat it
+on the stool, z +0.12), Faust's two windows (frames sit in the wall's centre;
+they have sills already — trade them for trim), Nate's garage east window
+(the AC unit sits in it: a stool under the unit), Simon's wall-to-wall front
+window and New Orleans' French windows (tall: casing only, no stool).
+Doors, the drive-thru, the brass / neon / steel office frames stay as they are.
+
 **2026-12-21 · pass 819: the geometry audits see the pack-props builders again.**
 The pack-props merge (PR #14) left Cedar Tower and the vehicle cab (and any
 builder importing kitchen_kit / views / trees) unmeasured: a path test at
