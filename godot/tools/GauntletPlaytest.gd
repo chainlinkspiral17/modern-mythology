@@ -377,6 +377,8 @@ func _play_one(sc: Dictionary, run_seed: int) -> Dictionary:
 		game._view_mode = "map"
 	var t0: int = Time.get_ticks_msec()
 	game.rng_seed = run_seed
+	if _args.has("vantage"):
+		game.fp_vantage_style = String(_args["vantage"])
 	add_child(game)
 	await get_tree().process_frame
 	await get_tree().process_frame

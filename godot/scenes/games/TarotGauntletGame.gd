@@ -2101,6 +2101,7 @@ func _build_ui() -> void:
 	_tableau_scroll.custom_minimum_size = Vector2(480, CARD_ROW_H)
 	_tableau_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	_tableau_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	_tableau_scroll.follow_focus = true
 	cards_vb.add_child(_tableau_scroll)
 	_tableau_box = HBoxContainer.new()
 	_tableau_box.add_theme_constant_override("separation", 4)
@@ -2147,6 +2148,9 @@ func _build_ui() -> void:
 	hand_scroll.custom_minimum_size = Vector2(480, CARD_ROW_H)
 	hand_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	hand_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	# A long hand scrolls to whichever card the pad (or Tab) focuses, so
+	# the cards past the right edge are reachable without the mouse.
+	hand_scroll.follow_focus = true
 	cards_vb.add_child(hand_scroll)
 	_hand_box = HBoxContainer.new()
 	_hand_box.add_theme_constant_override("separation", 4)
@@ -3616,11 +3620,21 @@ const _STANDALONE_SPACE_VANTAGES := {
 }
 
 
+# "table": stand at the space and face the table's yaw. "room": stand
+# a quarter of the way out from the room's middle and look at the
+# space, so the camera is inside the room and the space is in frame.
+var fp_vantage_style: String = "table"
+
+
 func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
 	var loc_table: Dictionary = _STANDALONE_SPACE_VANTAGES.get(_location_id, {})
 	var entry: Variant = loc_table.get(space_id, null)
 	if entry == null:
 		return {}
+	if fp_vantage_style == "room":
+		var rv: Dictionary = _room_vantage(loc_table, entry)
+		if not rv.is_empty():
+			return rv
 	var b_x: float = entry[0]
 	var b_y: float = entry[1]
 	# Riverboat uses 4-element entries (multi-deck): [x, y, floor_z, yaw].
@@ -3639,6 +3653,32 @@ func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
 		"origin":   Vector3(b_x, floor_z + 2.30, -b_y),
 		"rotation": Vector3(-0.05, deg_to_rad(godot_yaw_deg), 0.0),
 		"fov":      62.0,
+	}
+
+
+func _room_vantage(loc_table: Dictionary, entry: Array) -> Dictionary:
+	var c := Vector2.ZERO
+	var n: int = 0
+	for k in loc_table:
+		var e: Array = loc_table[k]
+		c += Vector2(float(e[0]), float(e[1]))
+		n += 1
+	if n == 0:
+		return {}
+	c /= float(n)
+	var x := Vector2(float(entry[0]), float(entry[1]))
+	var floor_z: float = float(entry[2]) if entry.size() >= 4 else 0.0
+	var d: Vector2 = x - c
+	if d.length() < 0.8:
+		return {}
+	var cam: Vector2 = c + d * 0.25
+	# Blender (x, y) → Godot (x, -y); look along d.
+	var dir := Vector3(d.x, 0.0, -d.y).normalized()
+	var yaw: float = atan2(-dir.x, -dir.z)
+	return {
+		"origin":   Vector3(cam.x, floor_z + 1.75, -cam.y),
+		"rotation": Vector3(-0.12, yaw, 0.0),
+		"fov":      66.0,
 	}
 
 
@@ -5757,7 +5797,11 @@ func _render_visitors() -> void:
 			# connects through a scenario card (its tutorial note says which).
 			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()) \
 					or not _action_cards.has("greet"):
-				status += "  [color=#ffd07a]· their own way (click)[/color]"
+				var via: PackedStringArray = _connect_cards_for(String(vid))
+				if via.is_empty():
+					status += "  [color=#ffd07a]· their own way (click)[/color]"
+				else:
+					status += "  [color=#ffd07a]· through [b]%s[/b][/color]" % " / ".join(via)
 			elif not v.get("helper", false):
 				var vp: int = clampi(int(st.get("progress", 0)), 0, 4)
 				var pips: String = "●".repeat(vp) + "○".repeat(4 - vp)
@@ -6411,7 +6455,47 @@ func _goal_line_text() -> String:
 	for it: Dictionary in _goal_items():
 		var done: bool = bool(it.get("done", false))
 		parts.append("[color=%s]%s %s[/color]" % ["#7cffb0" if done else "#e8d8b0", "✓" if done else "○", String(it.get("label", ""))])
-	return "  [color=#c8a268][b]GOAL[/b][/color]  " + "  ".join(parts)
+	var out: String = "  [color=#c8a268][b]GOAL[/b][/color]  " + "  ".join(parts)
+	var clocks: PackedStringArray = _deadline_lines()
+	if not clocks.is_empty():
+		out += "\n  [color=#ffb060][b]CLOCK[/b][/color]  " + "  ".join(clocks)
+	return out
+
+
+# Loss clocks still running (scenario_deadlines whose key is a loss
+# condition): "○ register closed at mausoleum · by turn 8". Red on the
+# last turn. Story beats (keys that aren't losses) stay a surprise.
+func _deadline_lines() -> PackedStringArray:
+	var lines: PackedStringArray = []
+	var lc: Dictionary = _setup.get("loss_conditions", {})
+	for d in (_setup.get("scenario_deadlines", []) as Array):
+		if not (d is Dictionary):
+			continue
+		var dd: Dictionary = d
+		var key: String = String(dd.get("key", ""))
+		if not lc.has(key) or _flag_or_meta_true(key):
+			continue
+		var unless: String = String(dd.get("unless", ""))
+		if unless != "" and _flag_or_meta_true(unless):
+			continue
+		var by_turn: int = int(dd.get("by_turn", 0))
+		var af: String = String(dd.get("after_flag", ""))
+		if af != "":
+			var sk: String = "deadline_started:" + key
+			if not _meta.has(sk):
+				if not _flag_or_meta_true(af):
+					continue
+				by_turn = _turn + int(dd.get("turns", 1)) - 1
+			else:
+				by_turn = int(_meta[sk]) + int(dd.get("turns", 1)) - 1
+		if by_turn <= 0:
+			continue
+		var col: String = "#ff6a50" if _turn >= by_turn else "#e8d8b0"
+		if unless != "":
+			lines.append("[color=%s]○ %s · by the end of turn %d[/color]" % [col, unless.replace("_", " "), by_turn])
+		else:
+			lines.append("[color=%s]○ finish by the end of turn %d, or: %s[/color]" % [col, by_turn, key.replace("_", " ")])
+	return lines
 
 
 # The win as a checklist the player can read at a glance: each part
@@ -6762,6 +6846,51 @@ const _STEP_VERBS := ["GREET", "LISTEN", "DELIVER", "SIT WITH"]
 # nothing else, so it read as progress: the 2026-12-20 play-test bot
 # greeted the Booth-Six Stranger six times running (she connects
 # through the cloth and the card wall, never through talk).
+var _connect_cards_cache: Dictionary = {}   # vid → PackedStringArray of card titles
+
+
+# Which cards in this run can connect a visitor: any card whose effects
+# (at any depth) mark_connection them, plus a card_at_pos connect_via.
+# Read from the cards themselves, so the visitors list never points at
+# a card the scenario doesn't have.
+func _connect_cards_for(vid: String) -> PackedStringArray:
+	if _connect_cards_cache.has(vid):
+		return _connect_cards_cache[vid]
+	var out: PackedStringArray = []
+	var cv: Variant = (_visitors_def.get(vid, {}) as Dictionary).get("connect_via", null)
+	if cv is Dictionary and String((cv as Dictionary).get("kind", "")).begins_with("card_"):
+		var ccid: String = String((cv as Dictionary).get("card", ""))
+		if _action_cards.has(ccid):
+			out.append(String(_action_cards[ccid].get("title", ccid)))
+	for cid: String in _action_cards:
+		var c: Dictionary = _action_cards[cid]
+		var t: String = String(c.get("title", cid))
+		if not (t in out) and _effects_connect(c.get("effects", []), vid):
+			out.append(t)
+		if out.size() >= 2:
+			break
+	_connect_cards_cache[vid] = out
+	return out
+
+
+func _effects_connect(effects: Variant, vid: String) -> bool:
+	if not (effects is Array):
+		return false
+	for e in effects:
+		if not (e is Dictionary):
+			continue
+		var ed: Dictionary = e
+		if String(ed.get("kind", "")) == "mark_connection" and String(ed.get("visitor", "")) == vid:
+			return true
+		for sub in ["then", "else", "effects"]:
+			if _effects_connect(ed.get(sub, null), vid):
+				return true
+		for opt in (ed.get("options", []) as Array):
+			if opt is Dictionary and _effects_connect((opt as Dictionary).get("effects", null), vid):
+				return true
+	return false
+
+
 func _visitor_step_feedback(vid: String, step_idx: int, cur_prog: int, advanced: bool) -> void:
 	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var nm: String = String(vdef.get("name", vid))
@@ -9379,9 +9508,19 @@ func _maybe_schedule_auto_advance() -> void:
 # Phase transition banner — slides in from the top center, fades out
 # after 1.4s. Gives the player a clear "we just moved phases" beat
 # without forcing them to read the small phase label.
+var _phase_banner_node: Control = null
+
+
 func _show_phase_banner(text: String) -> void:
+	if not bool(_FPC_SCRIPT.hud_visible):
+		return
+	# Phases can pass in one click (SHADOW → DRIFT → UPKEEP → ACTION);
+	# show only the newest banner instead of stacking them half-faded.
+	if _phase_banner_node != null and is_instance_valid(_phase_banner_node):
+		_phase_banner_node.queue_free()
 	var view: Vector2 = get_viewport_rect().size
 	var pop := PanelContainer.new()
+	_phase_banner_node = pop
 	pop.add_theme_stylebox_override("panel", _make_panel_style())
 	pop.z_index = 90   # below modals (100) but above everything else
 	pop.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -9392,6 +9531,8 @@ func _show_phase_banner(text: String) -> void:
 	lbl.add_theme_font_size_override("font_size", 16)
 	pop.add_child(lbl)
 	await get_tree().process_frame
+	if not is_instance_valid(pop) or pop.is_queued_for_deletion():
+		return
 	pop.position = Vector2((view.x - pop.size.x) * 0.5, 50.0)
 	pop.modulate = Color(1, 1, 1, 0)
 	var t := create_tween()
