@@ -66,7 +66,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "He's going to be okay.",
+      "text": "He's going to be — is he going to be okay? He's okay. Right?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/011.mp3"
     },
@@ -80,7 +80,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "You sure.",
+      "text": "You sure?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/013.mp3"
     },
@@ -94,7 +94,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Why are you sure.",
+      "text": "Like — sure sure? How?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/015.mp3"
     },
@@ -118,7 +118,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup jesse]I love him, Ben.",
+      "text": "[shot:closeup jesse]I love him, Ben. That's a weird thing to say on a porch. I love him.",
       "expr": "sad",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/019.mp3"
     },
@@ -156,14 +156,14 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Get some sleep, Jess. Tomorrow's the courthouse for Sam. We're not all going. But she's going to need texts. We're on text duty.",
+      "text": "Get some sleep, Jess. Monday they put Sam's dad under oath. We're not all going. But she's going to need texts. We're on text duty.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/025.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "I'll text her in the morning.",
+      "text": "I'll text her. In the morning. I'll write it out first, so it comes out right.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/026.mp3"
     },
@@ -191,7 +191,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Thank you.",
+      "text": "Thanks. For — the whole — thank you.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch7_henderson_driveway/030.mp3"
     },

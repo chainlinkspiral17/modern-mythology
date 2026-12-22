@@ -190,3 +190,22 @@ arraignment Ch 8). Now (`godot/tools/vol6_voice/draft6_chief.py`):
   (the Kwik Stop, the Gas & Go lot and dinner). Next: the rest of Sam's 33 scenes,
   then Maya, Jesse, Diego, Ben, the Chief through the first half; the second half
   keeps its vibe (lines touched only where a character's voice must carry).
+
+## Lessons (the mechanics of a voice pass)
+
+- **Keep every line's leading cues** (`[shot:]`, `[mood:]`, `[sfx:]`, `[view:]`):
+  rewrite the words after them. Check it before applying (the drafts' check script:
+  same leading cue run, node is say/think/narrate).
+- **A changed fact echoes forward.** The delayed turn needed four scenes nobody had
+  listed — Mom's Friday texts, Sam's Friday-night thoughts, Maya's list of adults,
+  and Graciela's "your father turned himself in yesterday" on Saturday. Grep every
+  later scene for the old fact (names, "arraign", "turned himself in") before
+  calling a change carried.
+- **Mind the sets.** Sam's Saturday call happens inside her Corolla (the scene's
+  bg), so the chief could not take her keys — he limits where the car goes instead.
+- **Regenerate the liner notes** after text edits (`python3
+  godot/tools/music_liner_notes.py`): they quote a line from a scene each track
+  plays in, and the suite's `liner_notes` gate fails when a quoted line changed.
+- **The applier matches the file's escape style** (raw UTF-8 or `\u` escapes) and
+  refuses a node-count change; it edits interlude cards too (`CARD`).
+

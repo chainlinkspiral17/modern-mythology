@@ -110,7 +110,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "She's — she's going to be okay. They said the surgery is straightforward. She's seventy-one but she's strong. They said three weeks in rehab. Then home.",
+   "text": "She's — she's going to be okay. They said the surgery's straightforward. She's seventy-one but she's tough. Three weeks of rehab. Then home. That's what they said. I wrote it down.",
    "expr": "sad",
    "voice": "assets/audio/voice/vol6_ch7_hospital/019.mp3"
   },
@@ -152,7 +152,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup maya~]She has been carrying this for thirty-seven years. Since 1989. Since my grandfather. She has — she has been holding it for thirty-seven years. And then I came, and then this week happened, and she — she let it down. She let it down enough to fall.",
+   "text": "[shot:closeup maya~]She's been carrying this for thirty-seven years. Since my grandfather. And then I showed up, and then this week happened, and she — she put it down. Just enough to fall. That's on me. Right? Kind of?",
    "expr": "sad",
    "voice": "assets/audio/voice/vol6_ch7_hospital/025.mp3"
   },
@@ -194,7 +194,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "I know.",
+   "text": "I know. I know. Okay.",
    "expr": "sad",
    "voice": "assets/audio/voice/vol6_ch7_hospital/031.mp3"
   },
@@ -227,7 +227,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]I — I don't know. I haven't — the social worker came down. I told her I have a friend. I — I do not, technically, have a guardian alternate listed.",
+   "text": "[shot:closeup person_b]I — I don't know. The social worker came down. I told her I have a friend. Apparently I don't technically have a guardian alternate listed. I didn't know that was a form. Everything is a form.",
    "expr": "sad",
    "voice": "assets/audio/voice/vol6_ch7_hospital/036.mp3"
   },
@@ -272,7 +272,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person]Are you sure.",
+   "text": "[shot:closeup person]Are you sure? Your family doesn't even know me. I'm a lot.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_hospital/043.mp3"
   },
@@ -293,7 +293,7 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "I am sure.",
+   "text": "I'm sure.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch7_hospital/046.mp3"
   },

@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 831: vol 6 voice drafts 9-10 (Ch 7-8 without Sam; the early scenes).**
+Draft 9: Ben and Eileen in the Pit Stop booth — the book's other recitation
+("Three things. The first is the easiest. Your husband came in here on Wednesday at
+eleven-fifteen ...") is now a seventeen-year-old who practised in the walk-in;
+Eileen's fourteen-item list and Mr. Henderson's broken confession kept as written;
+the porch (Jesse: "I'll write it out first, so it comes out right"), the hospital
+(Maya: "Everything is a form"), Anita's kitchen. Continuity: the darkroom is no
+longer a "broom closet" anywhere; Saturday's "tomorrow's the courthouse" (it is
+Monday) fixed. Draft 10: Ch 2's roll call of shifts (pure coordinates) now says how
+each kid is; the Gas & Go handoff loses its stopwatch; Ben's legal pad in his own
+block-letter voice. 1,109 lines logged for new takes.
+Draft N+1 targets: the read-through of Ch 0-9 in order (one voice per character
+across scenes; the chief's arc; where the web visibly tightens — his officers on
+screen); Ch 1-4's remaining narration-heavy scenes (the speak-and-spell, Cosmic
+Comics); the interlude cards' clock times; then the vol 7 history draft.
+
 **2026-12-22 · pass 830: vol 6 voice drafts 7-8 (Sam's Ch 6-9; the friends alone).**
 Draft 7: Friday at the Kwik Stop (Jen: "You look like death"; Ben's slushie, the
 news told the way Ben would — "First word."), Saturday's call with Graciela (her
