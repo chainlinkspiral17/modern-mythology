@@ -141,6 +141,30 @@ around his dad, listens for him, flinches at the safelight under the door.
 **Diego Ramos** (gone; in texts, memory, the tape). The "k" texter. Funny when
 he bothers. The absence everyone keeps talking around.
 
+## The chief's turn, delayed — proposal (2026-12-22, Andy: "Delay his turn")
+
+In the text he comes clean in week one: the box (Ch 4), his statement to Ramirez
+Friday (Ch 6) that makes the rescue happen, the guilty plea and Dean's offer at
+Monday's arraignment (Ch 8). Delayed:
+
+- **Week one, he stays in.** Ch 4: the box is insurance against the people above
+  him, told as a warning. The midnight kitchen talk: he decides to protect the
+  family by keeping the town quiet a while longer. Ch 5: his Thursday meeting is
+  with the people above him; driving home he slows past the Henderson garage and
+  clocks every car in the driveway. At Meadowlark, Sam's mother doesn't announce
+  a confession — she begs Sam to stop, and asks her to go to the lake with him Sunday.
+- **The rescue happens without him.** Ch 6: Friday morning he goes to the
+  substation to shut Ramirez down; Ramirez won't be shut down. Ramirez, Claire,
+  F.T.'s imps and Graciela's people get Diego out anyway. At dinner the landline is
+  Ramirez: "They got him." The chief had nothing to do with it — true — and knows
+  the people above him will blame him. He takes her car keys. The web tightens.
+- **The lake (Ch 8) stays a father and daughter**, but it isn't a confession: he
+  names Dean — the man nobody says no to, the man he's worked for since 2017 — as a
+  warning. He asks her to stop. She won't. It ends badly.
+- **The turn lands in the second half**: the box opened, the full statement, the
+  plea, Dean's offer — the courthouse scene's content, moved to where the book
+  needs it.
+
 ## Status
 
 - Draft 1 (2026-12-22): Sam's first scenes — the prelude's Sam and kitchen beats,
