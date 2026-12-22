@@ -1,0 +1,39 @@
+# STATIC BLOOM by hand: Gloria on the floor, Table 12's wave, the six-top
+# in private dining, Aria at the stand, down the gangway.
+#   --script res://tools/gauntlet_routes/empress_static_bloom.txt --only empress/static_bloom --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: onto the floor; Gloria
+go main_dining_room
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+end
+until action
+# T2: Table 12, then the partition
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go private_dining
+end
+until action
+# T3: the private dining six-top
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go main_dining_room
+end
+until action
+# T4: back to the stand; Aria, the second voice
+go maitre_d_stand
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+end
+until action
+# T5: down the gangway
+go gangway
+play leap

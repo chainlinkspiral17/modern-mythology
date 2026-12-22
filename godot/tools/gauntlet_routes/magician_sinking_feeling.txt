@@ -1,0 +1,31 @@
+# SINKING FEELING by hand: two-beat pieces at the workbench, the tapes and the
+# BBS; SHOW for Elicia and the bird-watcher, TUNE for Mackenzie, LEAP at the river.
+#   --script res://tools/gauntlet_routes/magician_sinking_feeling.txt --only magician/sinking_feeling --seed 1
+# Ends "RESULT · won" on turn 6.
+play draft
+play record
+end
+buy show
+buy show
+until action
+play draft
+go priestess
+play show
+end
+until action
+play draft
+end
+until action
+play draft
+end
+until action
+go hermit
+play draft
+play show
+end
+until action
+play draft
+play tune
+go strength
+go river_window
+play leap

@@ -38,24 +38,26 @@
    "pour_neat",
    "make_the_rounds",
    "press_the_intercom",
-   "the_decree"
+   "the_decree",
+   "ask_after_the_room",
+   "say_the_small_thing",
+   "stay_a_count_of_nine",
+   "leap"
   ]
  },
- "visitors_present_at_start": [],
+ "visitors_present_at_start": [
+  "the_margin_note",
+  "sammy_for_dante"
+ ],
  "visitor_schedule": [
   {
-   "visitor": "sammy_for_dante",
-   "arrival_turn": 2,
+   "visitor": "verett_on_the_line",
+   "arrival_turn": 3,
    "arrival_space": "helm"
   },
   {
    "visitor": "mrs_karras",
    "arrival_turn": 6,
-   "arrival_space": "table_17"
-  },
-  {
-   "visitor": "the_margin_note",
-   "arrival_turn": 3,
    "arrival_space": "table_17"
   }
  ],
@@ -174,12 +176,36 @@
    "lore_text": "'Verett Sr. carried us, March–June.' Pencil, from a man who inked everything — pencil because a debt of carrying isn't a ledger entry, and he knew it, and he wanted his son to find it someday holding this exact file.",
    "accent": "#b8a888",
    "mood": "lonely",
+   "stationary": true,
    "tutorial_note": "The note connects through reading it BEFORE the hold music ends — let 1981 be in the room for the call without letting it run the call.",
    "steps": {
     "greet": "It's faded to the color of the paper almost. You have to angle the page at the window.",
     "listen": "March to June, 1981: the spring the boiler went. Verett Sr. delivered on credit for fourteen weeks and never once mentioned it at church, which everyone knew, because everyone knew.",
     "deliver": "You put the note back in the file, face up. The call proceeds: shortages named, prices held, firm and specific. And the last line of the call is yours: 'Your father carried this boat once. Invoice the difference; the account stays.'",
     "sit_with": "Verett Jr. is quiet three seconds — the exact length of finding out your father was better than you knew. The Friday cases arrive complete from then on. Some contracts renew on paper. This one renewed in pencil."
+   }
+  },
+  {
+   "id": "verett_on_the_line",
+   "name": "Verett Jr. (on the line)",
+   "as_hand_id": null,
+   "arrival": {
+    "kind": "scheduled",
+    "turn": 3,
+    "from": "phone_call",
+    "to": "helm"
+   },
+   "arrives_as": "phone_voice",
+   "stationary": true,
+   "lore_token": "verett_heard_the_list",
+   "lore_text": "Verett Produce, second generation. Took the account over from his father in '09 and has been shaving the Friday cases since spring, a case here, a flat there, the way a man tests whether anyone upstairs still counts.",
+   "accent": "#8a9a6a",
+   "mood": "preoccupied",
+   "steps": {
+    "greet": "The hold music stops mid-bar. 'Mr. D'Ambrosio. Sorry to keep you. Annual call.' He sounds like a man with a list of his own.",
+    "listen": "You let him run his number first. Four percent, fuel and the weather. He says it the way a man says a number he has practiced in the truck.",
+    "deliver": "Then yours, off the file: eleven Fridays short-cased, by date, by count. Firm, specific, no heat in it. You can hear his pen on the other end.",
+    "sit_with": "He reads your list back to you, every date. Neither of you hurries the last word. The account stays open, on terms both of you said out loud."
    }
   }
  ],

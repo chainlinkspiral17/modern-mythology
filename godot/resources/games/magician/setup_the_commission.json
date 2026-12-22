@@ -28,6 +28,7 @@
   "doubt": 1,
   "doubt_max": 7,
   "inspiration": 0,
+  "piece_threshold": 2,
   "starting_hand": [
    "walk",
    "focus",
@@ -36,7 +37,9 @@
    "draft",
    "burn",
    "record",
-   "tune"
+   "tune",
+   "leap",
+   "cut_to_size"
   ]
  },
  "visitors_present_at_start": [
@@ -62,7 +65,7 @@
  "win_conditions": {
   "require_pieces_completed_min": 5,
   "require_visitors_connected_min": 3,
-  "require_hard_mood_connections_min": 3,
+  "require_hard_mood_connections_min": 1,
   "require_doubt_below": 7,
   "require_stagnation_below": 10,
   "require_threshold_space": true,
@@ -200,6 +203,8 @@
    "lore_text": "Nicola measured the shop counter's free corner and wrote it on the back of a receipt: 9 by 6, 'and not taller than the register, it has to lose to the register.' The last constraint is the real commission — a piece that knows its place in someone else's room.",
    "accent": "#a8c890",
    "mood": "preoccupied",
+   "stationary": true,
+   "connect_via": {"kind": "card_at_pos", "card": "focus", "player_pos": "magician"},
    "tutorial_note": "The measurements connect through FOCUS at the bench — build inside them. The constraint is the collaboration.",
    "steps": {
     "greet": "The receipt is in your pocket. 9 by 6. Has to lose to the register.",
@@ -210,5 +215,26 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "cut_to_size",
+      "title": "CUT TO SIZE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Work inside Nicola's 9 by 6. Once the receipt is part of the piece, every piece goes faster: the box decides half of it for you. Plays once the receipt is connected (FOCUS at the bench): a second beat on the piece you're at, every turn.",
+      "requires": [
+        {
+          "kind": "visitor_connected",
+          "visitor": "the_counter_measurements"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "advance_piece_at_my_pos",
+          "amount": 1
+        }
+      ]
+    }
+  ]
 }

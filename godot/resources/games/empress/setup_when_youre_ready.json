@@ -30,7 +30,7 @@
     "doubt_max": 7,
     "harvest": 1,
     "bloom": 2,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "greet_the_party", "seat_at_the_table", "smooth_the_apron", "pour_water_for_the_table", "the_infuriating_grace"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "greet_the_party", "seat_at_the_table", "smooth_the_apron", "pour_water_for_the_table", "the_infuriating_grace", "stand_a_beat", "leap"]
   },
   "visitors_present_at_start": ["dante_at_the_helm", "sammy_at_the_bar", "hector_at_the_pass", "the_imperious_table_12", "aria_interior", "gloria_at_the_floor", "the_bus_kid"],
   "visitor_schedule": [

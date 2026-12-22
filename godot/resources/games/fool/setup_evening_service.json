@@ -30,11 +30,12 @@
     "starting_hand": ["walk", "focus", "search", "short_rest", "clean", "greet", "listen", "deliver"]
   },
 
-  "visitors_present_at_start": ["bus_kid", "line_cook", "frasier", "stranger", "dawn_cook"],
+  "visitors_present_at_start": ["bus_kid", "line_cook", "frasier", "stranger"],
   "visitor_schedule": [
     {"visitor": "bbs_caller", "arrival_turn": 1, "arrival_space": "register"},
     {"visitor": "the_demon",  "arrival_turn": 2, "arrival_space": "bar_stools"},
     {"visitor": "faith",      "arrival_turn": 2, "arrival_space": "under_counter"},
+    {"visitor": "dawn_cook",  "arrival_turn": 3, "arrival_space": "kitchen_alcove"},
     {"visitor": "elicia",     "arrival_turn": 4, "arrival_space": "booth_4"},
     {"visitor": "alberto",    "arrival_turn": 5, "arrival_space": "booth_1"}
   ],
@@ -70,5 +71,26 @@
   ],
 
   "max_turns": 12,
-  "notes": "Hard-difficulty companion to THE LEAP. Bar is OPEN — the closed half of the diner from THE LEAP is in play, with its own visitor spawns and pull. Inertia ticks +2 at the bottom of the scale and +3 once it hits 7. Starts already at 1 inertia + 4 sanity. The room expects you to use every helper. max_turns 12 — last call is final. Spec: lore/_TAROT_GAUNTLET_SCENARIOS.md."
+  "notes": "Hard-difficulty companion to THE LEAP. Bar is OPEN — the closed half of the diner from THE LEAP is in play, with its own visitor spawns and pull. Inertia ticks +2 at the bottom of the scale and +3 once it hits 7. Starts already at 1 inertia + 4 sanity. The room expects you to use every helper. max_turns 12 — last call is final. Spec: lore/_TAROT_GAUNTLET_SCENARIOS.md.",
+  "scenario_action_cards": [
+    {
+      "id": "pick_up",
+      "title": "PICK UP",
+      "time_cost": 0,
+      "starter": false,
+      "stock": 8,
+      "flavor": "Wrap your fingers around it. A full house is plates, plates, plates: there are more of these in the tableau tonight.",
+      "requires": [
+        {
+          "kind": "item_at_pos",
+          "any": true
+        }
+      ],
+      "effects": [
+        {
+          "kind": "take_item_at_pos"
+        }
+      ]
+    }
+  ]
 }

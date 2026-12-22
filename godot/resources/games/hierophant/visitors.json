@@ -4,6 +4,7 @@
   "visitors": [
     {
       "id": "gloria_reyes",
+      "tutorial_note": "Connects in four beats worked at their own space: COUNT SINS is one, PRONOUNCE two, THE CLAP ON THE SHOULDER one.",
       "name": "Gloria Reyes (waitress)",
       "scenarios": ["sunday_brunch", "the_bandstand_calls"],
       "arrival": { "kind": "on_board_at_start", "pos": "dambrosios_dining_room" },
@@ -21,6 +22,7 @@
     },
     {
       "id": "hector_the_cook",
+      "tutorial_note": "Connects in four beats worked at their own space: COUNT SINS is one, PRONOUNCE two, THE CLAP ON THE SHOULDER one.",
       "name": "Hector (cook)",
       "scenarios": ["sunday_brunch"],
       "arrival": { "kind": "on_board_at_start", "pos": "dambrosios_kitchen" },
@@ -38,6 +40,7 @@
     },
     {
       "id": "the_brunch_court",
+      "tutorial_note": "Connects in four beats worked at their own space: COUNT SINS is one, PRONOUNCE two, THE CLAP ON THE SHOULDER one.",
       "name": "The Brunch Court (council, business)",
       "scenarios": ["sunday_brunch", "the_bandstand_calls"],
       "arrival": { "kind": "scheduled", "turn": 1, "from": "dambrosios_curb", "to": "table_17" },
@@ -55,6 +58,7 @@
     },
     {
       "id": "maya_age_7",
+      "tutorial_note": "Connects in four beats worked at their own space: COUNT SINS is one, PRONOUNCE two, THE CLAP ON THE SHOULDER one.",
       "name": "Maya Daigle (age 7)",
       "scenarios": ["st_judes_morning"],
       "arrival": { "kind": "on_board_at_start", "pos": "church_steps" },
@@ -72,6 +76,7 @@
     },
     {
       "id": "jimmy_at_the_steps",
+      "tutorial_note": "Connects in four beats worked at their own space: COUNT SINS is one, PRONOUNCE two, THE CLAP ON THE SHOULDER one.",
       "name": "Jimmy Daigle (at the steps)",
       "scenarios": ["st_judes_morning"],
       "arrival": { "kind": "on_board_at_start", "pos": "church_steps" },
@@ -89,6 +94,7 @@
     },
     {
       "id": "antonio_phone_for_paul",
+      "stationary": true,
       "name": "Antonio D'Ambrosio (phone)",
       "scenarios": ["the_bandstand_calls"],
       "arrival": { "kind": "scheduled", "turn": 2, "from": "phone_call", "to": "the_black_car" },

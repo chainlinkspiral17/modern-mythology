@@ -1,20 +1,47 @@
-# THE HANDOFF by hand: sign the night with Pearl, write the report in order with four o'clock
-# in it, read Delphine the night out loud at the station, out the south door.
+# THE HANDOFF by hand: a pitcher a round in all five rooms, sign the night with Pearl, write the
+# report in order with four o'clock in it, read Delphine the night out loud a stretch a turn, out the south door.
 #   --script res://tools/gauntlet_routes/death_the_handoff.txt --only death/the_handoff --seed 1
-# Ends "RESULT · won" on turn 5.
-play close_eyes
+# Ends "RESULT · won" on turn 8.
+go ward_4
+go ward_5
+play round
+go ward_4
+go nurses_station
 end
 until action
 play check_chart
+go ward_4
+play round
+go nurses_station
 end
 until action
 play focus
+go ward_3
+play round
+go nurses_station
 end
 until action
-play close_eyes
+go ward_2
+play round
+go nurses_station
 end
 until action
 pick 0
+go ward_2
+go ward_1
+play round
+go ward_2
+go nurses_station
+end
+until action
+play read_it_out_loud
+play close_eyes
+end
+until action
+play read_it_out_loud
+play close_eyes
+end
+until action
 play read_it_out_loud
 pick 0
 go ward_2

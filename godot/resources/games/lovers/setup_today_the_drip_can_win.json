@@ -25,12 +25,12 @@
     "sanity": 3,
     "sanity_max": 5,
     "stagnation": 4,
-    "stagnation_per_turn": 2,
+    "stagnation_per_turn": 1,
     "doubt": 3,
     "doubt_max": 7,
     "verb": 1,
     "starting_sync": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden", "today_the_drip_can_win"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden", "today_the_drip_can_win", "leap", "say_his_name"]
   },
   "visitors_present_at_start": ["philip_roberts", "mackenzies_sister"],
   "visitor_schedule": [

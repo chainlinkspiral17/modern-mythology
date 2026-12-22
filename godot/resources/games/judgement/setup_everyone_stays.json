@@ -70,7 +70,7 @@
       "title": "READ NAME",
       "time_cost": 1,
       "starter": true,
-      "flavor": "At the lectern or at a vault. Stand. Open the missal. Read one name aloud. Say the dates if you have them. The ensemble keeps reading after you. The chain is the chain.",
+      "flavor": "At the lectern or at a vault. Stand. Open the missal. Read one name aloud. Say the dates if you have them. The ensemble keeps reading after you. The chain is the chain. Your names come when Sister Beatrice reaches the end of her clipped list, from turn 4; one name a turn.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -82,6 +82,10 @@
             "path_spine_n",
             "path_spine_s"
           ]
+        },
+        {
+          "kind": "flag_set",
+          "key": "beatrice_calls_your_names"
         }
       ],
       "effects": [
@@ -307,6 +311,14 @@
           ]
         }
       ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "beatrice_calls_your_names",
+      "by_turn": 3,
+      "style": "beat",
+      "text": "Sister Beatrice reaches the bottom of the clipped list and looks across the vaults at you. The names in the back of your missal are next."
     }
   ]
 }

@@ -157,6 +157,7 @@
    "lore_token": "called_focus_on_a_ghost",
    "lore_text": "The countdown leader, the focus chart, the china girl — projected into full daylight, visible the way heat shimmer is visible. Calling focus on it is a skill with maybe thirty living practitioners. The drive-in has two of them and one is fourteen.",
    "accent": "#a8a8c0",
+   "stationary": true,
    "mood": "preoccupied",
    "tutorial_note": "The picture connects through FOCUS at the picture_window — read the chart's true edge inside the ghost. Say 'sharp' only when it's sharp. The screen knows the difference and so does the kid.",
    "steps": {
@@ -179,6 +180,7 @@
    "lore_token": "walked_the_hum_row",
    "lore_text": "Every post hums when the transmitter's up. A dead post is silence in the choir, and silence is how you find the broken ones — you walk the rows in daylight LISTENING, which from the road looks like a person pacing an empty parking lot, communing.",
    "accent": "#8898b8",
+   "stationary": true,
    "mood": "lonely",
    "tutorial_note": "The hum connects through SEARCH along the lot rows — walk row three end to end and find the dead post. There's always one.",
    "steps": {
@@ -386,6 +388,7 @@
       "id": "search",
       "time_cost": 1,
       "title": "SEARCH",
+      "flavor": "From the lot porch, once the speaker posts are humming: walk row three end to end and find the dead post.",
       "double_success": "Look at top 2 of the current Item deck, take 1.",
       "single_success": "Take the top of the current Item deck.",
       "failure": "No item.",

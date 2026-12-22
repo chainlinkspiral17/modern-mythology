@@ -275,6 +275,67 @@
         { "kind": "tick_master_reel", "amount": 2 },
         { "kind": "gain_doubt", "amount": 1 }
       ]
+    },
+    {
+      "id": "take_a_look",
+      "title": "TAKE A LOOK",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Pick up the phone, open the tab, walk into the room. Look at what's there before you decide anything about it. Plays wherever the text, the comment, the screen or the memory is.",
+      "requires": [ { "kind": "visitor_at_my_pos" } ],
+      "effects": [
+        { "kind": "advance_visitor_step", "step": "greet" },
+        { "kind": "lose_stagnation", "amount": 1 }
+      ]
+    },
+    {
+      "id": "read_it_through",
+      "title": "READ IT THROUGH",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "All of it, to the end, the way you watch a take through before you cut it. After you've looked.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 1 } ],
+      "effects": [
+        { "kind": "advance_visitor_step", "step": "listen" }
+      ]
+    },
+    {
+      "id": "decide_on_purpose",
+      "title": "DECIDE ON PURPOSE",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Answer it, cut it, leave it, set it down: whichever it is, on purpose, in the light. After you've read it through.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 2 } ],
+      "effects": [
+        { "kind": "advance_visitor_step", "step": "deliver" }
+      ]
+    },
+    {
+      "id": "let_it_sit",
+      "title": "LET IT SIT",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Set the phone face-down. Leave the tab open. Let what you decided sit in the room a beat before you move on. Closes it with whatever you looked at, read through and decided on; the room loosens a notch.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 3 } ],
+      "effects": [
+        { "kind": "connect_visitor_at_my_pos" },
+        { "kind": "lose_stagnation", "amount": 1 }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 3,
+      "starter": false,
+      "flavor": "The reel can hold without you tonight. Go: out the front door, through the back gate, or off the roof with the wide shot.",
+      "requires": [ { "kind": "at_threshold" }, { "kind": "win_conditions_met" } ],
+      "effects": [
+        { "kind": "trigger_win", "from_threshold": "player_pos" }
+      ]
     }
   ]
 }

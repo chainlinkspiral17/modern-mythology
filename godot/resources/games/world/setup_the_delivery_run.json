@@ -44,7 +44,7 @@
  "visitor_schedule": [
   {
    "visitor": "the_nephew_on_the_porch",
-   "arrival_turn": 3,
+   "arrival_turn": 6,
    "arrival_space": "county_line"
   },
   {
@@ -144,11 +144,12 @@
  "scenario_visitors": [
   {
    "id": "the_nephew_on_the_porch",
+   "stationary": true,
    "name": "Theroux's nephew, foot up, radio on",
    "as_hand_id": null,
    "arrival": {
     "kind": "scheduled",
-    "turn": 3,
+    "turn": 6,
     "from": "county_line",
     "to": "county_line"
    },
@@ -166,6 +167,7 @@
   },
   {
    "id": "the_county_line_turnaround",
+   "stationary": true,
    "name": "the county line sign and the wide gravel shoulder",
    "as_hand_id": null,
    "arrival": {
@@ -178,7 +180,7 @@
    "lore_text": "The sign says you are leaving the parish. The shoulder past it is wide enough to keep going and call it a scenic route. Ezra's uncle used to say the line was the most honest spot in the county: it asks the question flat and takes any answer.",
    "accent": "#c8b878",
    "mood": "lonely",
-   "tutorial_note": "The turnaround connects through WALK at the county_line — get out, stand at the sign for one beat, get back in facing home. The beat is the mechanic.",
+   "tutorial_note": "The turnaround connects through TURN AROUND at the county_line — get out, stand at the sign for one beat, get back in facing home. The beat is the mechanic.",
    "steps": {
     "greet": "The gravel crunches once when you stop. Then the road noise is gone and it's just the bugs administering the silence.",
     "listen": "The line doesn't say anything. That's its method. The road going on ahead of you says plenty.",
@@ -205,7 +207,7 @@
       "title": "STOCK TACKLE",
       "time_cost": 1,
       "starter": true,
-      "flavor": "At the pegboard, or at the county line with the order. Lures, hooks, the small box of weights. At the line: hand the order over item by item, in the order he'd have picked them off the pegboard himself.",
+      "flavor": "At the pegboard, or at the county line with the order. Lures, hooks, the small box of weights. At the line: hand the order over item by item, in the order he'd have picked them off the pegboard himself. Pack it at the pegboard first; he hobbles out to his porch at the line around ten past one, turn 6.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -236,21 +238,33 @@
                   "visitor": "the_nephew_on_the_porch",
                   "then": [
                     {
-                      "kind": "set_flag",
-                      "key": "delivery_handed_over",
-                      "value": true
-                    },
-                    {
-                      "kind": "mark_connection",
-                      "visitor": "the_nephew_on_the_porch"
-                    },
-                    {
-                      "kind": "lose_inertia",
-                      "amount": 1
-                    },
-                    {
-                      "kind": "log",
-                      "text": "Two dozen nightcrawlers, a filter sponge, the good stink bait, item by item. He takes the thanks part seriously."
+                      "kind": "if_flag_set",
+                      "key": "order_packed",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "delivery_handed_over",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_nephew_on_the_porch"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Two dozen nightcrawlers, a filter sponge, the good stink bait, item by item. He takes the thanks part seriously."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "The cooler has the nightcrawlers and nothing else. The filter sponge and the stink bait are still on the pegboard back at the shop."
+                        }
+                      ]
                     }
                   ],
                   "else": [
@@ -290,6 +304,22 @@
                 {
                   "kind": "log",
                   "text": "Pegboard checked. Two hooks pushed back into their cards. Done."
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "order_packed",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "order_packed",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The filter sponge and the good stink bait come off the pegboard and into the cooler with the nightcrawlers. The order is packed."
+                    }
+                  ]
                 }
               ]
             }

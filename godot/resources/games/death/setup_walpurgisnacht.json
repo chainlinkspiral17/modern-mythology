@@ -31,8 +31,8 @@
   },
   "visitors_present_at_start": ["pearl_at_the_station"],
   "visitor_schedule": [
-    {"visitor": "the_attending_dr_savoy", "arrival_turn": 4, "arrival_space": "corridor_s"},
-    {"visitor": "the_family_in_the_hall", "arrival_turn": 6, "arrival_space": "corridor_s"}
+    {"visitor": "the_attending_dr_savoy", "arrival_turn": 6, "arrival_space": "corridor_s"},
+    {"visitor": "the_family_in_the_hall", "arrival_turn": 7, "arrival_space": "corridor_s"}
   ],
   "win_conditions": {
     "require_candles_lit_min": 5,
@@ -69,7 +69,7 @@
       "title": "ROUND",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Walk to the ward. Open the door. Take the small candle from your apron pocket. Light it. Set it on the windowsill. Say the room's blessing. Close the door. Move to the next ward.",
+      "flavor": "Walk to the ward. Open the door. Take the small candle from your apron pocket. Light it. Set it on the windowsill. Say the room's blessing. Close the door. Move to the next ward. One candle a turn: the vigil keeps its own pace.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -98,25 +98,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_1",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Candle lit. The room takes the small flame. The room knows."
+                  "kind": "if_played_this_turn",
+                  "card": "hold_hand",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_1",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Candle lit. The room takes the small flame. The room knows."
+                    }
+                  ]
                 }
               ]
             }
@@ -137,25 +149,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_2",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Candle lit. The room takes the small flame. The room knows."
+                  "kind": "if_played_this_turn",
+                  "card": "hold_hand",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_2",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Candle lit. The room takes the small flame. The room knows."
+                    }
+                  ]
                 }
               ]
             }
@@ -176,25 +200,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_3",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Candle lit. The room takes the small flame. The room knows."
+                  "kind": "if_played_this_turn",
+                  "card": "hold_hand",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_3",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Candle lit. The room takes the small flame. The room knows."
+                    }
+                  ]
                 }
               ]
             }
@@ -215,25 +251,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_4",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Candle lit. The room takes the small flame. The room knows."
+                  "kind": "if_played_this_turn",
+                  "card": "hold_hand",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_4",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Candle lit. The room takes the small flame. The room knows."
+                    }
+                  ]
                 }
               ]
             }
@@ -254,25 +302,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_5",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Candle lit. The room takes the small flame. The room knows."
+                  "kind": "if_played_this_turn",
+                  "card": "hold_hand",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_5",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Candle lit. The room takes the small flame. The room knows."
+                    }
+                  ]
                 }
               ]
             }
@@ -285,7 +345,7 @@
       "title": "HOLD HAND",
       "time_cost": 2,
       "starter": true,
-      "flavor": "Sit at the bed. There is no patient. You set your hand on the rail anyway. You say the prayer the patient would have wanted. You count to fifty. The room is the patient now. A candle on the windowsill before you go.",
+      "flavor": "Sit at the bed. There is no patient. You set your hand on the rail anyway. You say the prayer the patient would have wanted. You count to fifty. The room is the patient now. A candle on the windowsill before you go. One candle a turn, whichever way you light it.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -324,25 +384,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_1",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                  "kind": "if_played_this_turn",
+                  "card": "round",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_1",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                    }
+                  ]
                 }
               ]
             }
@@ -363,25 +435,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_2",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                  "kind": "if_played_this_turn",
+                  "card": "round",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_2",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                    }
+                  ]
                 }
               ]
             }
@@ -402,25 +486,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_3",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                  "kind": "if_played_this_turn",
+                  "card": "round",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_3",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                    }
+                  ]
                 }
               ]
             }
@@ -441,25 +537,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_4",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                  "kind": "if_played_this_turn",
+                  "card": "round",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_4",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                    }
+                  ]
                 }
               ]
             }
@@ -480,25 +588,37 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "candle_lit_in_ward_5",
-                  "value": true
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit"
-                },
-                {
-                  "kind": "increment_meta",
-                  "key": "candles_lit_count"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "log",
-                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                  "kind": "if_played_this_turn",
+                  "card": "round",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "One candle a turn. The vigil keeps its own pace; this room's candle waits for the next."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "candle_lit_in_ward_5",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "candles_lit_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                    }
+                  ]
                 }
               ]
             }

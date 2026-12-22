@@ -38,27 +38,25 @@
    "seat_at_the_table",
    "smooth_the_apron",
    "pour_water_for_the_table",
-   "the_infuriating_grace"
+   "the_infuriating_grace",
+   "stand_a_beat",
+   "leap"
   ]
  },
  "visitors_present_at_start": [
-  "sammy_at_the_bar"
+  "sammy_at_the_bar",
+  "the_new_dish"
  ],
  "visitor_schedule": [
   {
    "visitor": "hector_at_the_pass",
    "arrival_turn": 2,
-   "arrival_space": "helm"
+   "arrival_space": "the_pass"
   },
   {
    "visitor": "dante_at_the_helm",
    "arrival_turn": 5,
    "arrival_space": "maitre_d_stand"
-  },
-  {
-   "visitor": "the_new_dish",
-   "arrival_turn": 1,
-   "arrival_space": "table_17"
   }
  ],
  "win_conditions": {
@@ -164,13 +162,12 @@
  "scenario_visitors": [
   {
    "id": "the_new_dish",
+   "stationary": true,
    "name": "the unnamed dish, center table, steaming",
    "as_hand_id": null,
    "arrival": {
-    "kind": "scheduled",
-    "turn": 1,
-    "from": "helm",
-    "to": "helm"
+    "kind": "on_board_at_start",
+    "pos": "table_17"
    },
    "lore_token": "told_hector_the_truth",
    "lore_text": "Twice a year Hector cooks the thing that isn't for the menu — it's for the question underneath the menu: am I still the cook I think I am. The dish is always almost right. The 'almost' is where the kitchen's next six months live.",

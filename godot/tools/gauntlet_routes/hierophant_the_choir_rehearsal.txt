@@ -1,0 +1,34 @@
+# THE CHOIR REHEARSAL by hand: READ THE PART and REVOICE BAR 12 before the
+# run, then Gloria and Hector at D'Ambrosio's; LEAP out through the kitchen.
+#   --script res://tools/gauntlet_routes/hierophant_the_choir_rehearsal.txt --only hierophant/the_choir_rehearsal --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: read Mrs. Fontenot's part over her shoulder, revoice bar 12; out to the car
+play read_the_part
+play revoice_bar_twelve
+go church_steps
+go the_black_car
+end
+until action
+# T2: to D'Ambrosio's; Gloria in the dining room
+go dambrosios_curb
+go dambrosios_dining_room
+play count_sins
+play pronounce
+end
+until action
+# T3: Gloria; through to the kitchen, Hector at the line
+play count_sins
+go back_corridor
+go dambrosios_kitchen
+play pronounce
+end
+until action
+# T4: Hector; the office holds; back to the corridor
+play count_sins
+play pronounce
+play the_office_holds
+go back_corridor
+end
+until action
+# T5: out through the kitchen
+play leap

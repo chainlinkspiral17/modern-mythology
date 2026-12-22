@@ -58,7 +58,7 @@
     },
     {
       "visitor": "your_lawyer_on_the_phone",
-      "arrival_turn": 8,
+      "arrival_turn": 9,
       "arrival_space": "pit_desk"
     }
   ],
@@ -165,6 +165,7 @@
       "id": "the_missing_pages_four_and_seven",
       "name": "The missing pages \u00b7 service history 4 and 7",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
         "turn": 2,
@@ -187,6 +188,7 @@
       "id": "the_compliance_report_deadline",
       "name": "The Gaming Commission compliance report \u00b7 Monday 4 PM",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
         "turn": 4,
@@ -236,9 +238,10 @@
       "id": "your_lawyer_on_the_phone",
       "name": "Barb Hebert (attorney \u00b7 property matters \u00b7 3 years on retainer)",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
-        "turn": 8,
+        "turn": 9,
         "from": "pit_desk",
         "to": "pit_desk"
       },
@@ -432,7 +435,7 @@
       "title": "BET",
       "time_cost": 0,
       "starter": true,
-      "flavor": "At the pit desk: draft the compliance report accurately, the pattern of failures included. Don't soften the pattern language. Bet on transparency.",
+      "flavor": "At the pit desk: draft the compliance report, one section a sitting. The cause, once Terry has called the spindle. The service history, once the sale folder is out of the safe. The pattern, once Maddox has told you what he knew. Don't soften the pattern language.",
       "requires": [],
       "effects": [
         {
@@ -454,21 +457,111 @@
                   ],
                   "else": [
                     {
-                      "kind": "set_flag",
-                      "key": "compliance_report_drafted",
-                      "value": true
-                    },
-                    {
-                      "kind": "mark_connection",
-                      "visitor": "the_compliance_report_deadline"
-                    },
-                    {
-                      "kind": "lose_inertia",
-                      "amount": 2
-                    },
-                    {
-                      "kind": "log",
-                      "text": "The report, drafted: three cracks in the same spot in eighteen months. It will match Terry's."
+                      "kind": "if_meta_at_least",
+                      "key": "report_sections",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "maddox_account_heard",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "compliance_report_drafted",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_compliance_report_deadline"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The report, drafted: three cracks in the same spot in eighteen months, and the '94 hesitation nobody wrote down. It will match Terry's."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Two sections down. The pattern section needs what Maddox knew. He's in at 11."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "report_sections",
+                          "value": 1,
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "sale_folder_pulled",
+                              "then": [
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "report_sections"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Section two, the service history: pages 4 and 7 missing from the folder, missing from the seller's disclosure."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "The service history section needs the sale folder from the owner's safe."
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "repair_or_replace_decision_made",
+                              "then": [
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "report_sections"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Section one, the mechanical cause: a hairline crack in the spindle housing, Terry's finding, his repair order attached."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "The cause section needs Terry's call on the spindle."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -529,6 +622,11 @@
                   "visitor": "maddox_at_eleven"
                 },
                 {
+                  "kind": "set_flag",
+                  "key": "maddox_account_heard",
+                  "value": true
+                },
+                {
                   "kind": "lose_inertia",
                   "amount": 2
                 },
@@ -553,7 +651,7 @@
       "title": "CASH OUT",
       "time_cost": 2,
       "starter": true,
-      "flavor": "Call Barb Hebert and put a $2,000 retainer refresher on your line of credit. Give her three bullet points and let her ask the questions.",
+      "flavor": "At the pit desk, call Barb Hebert. First call: give her three bullet points and let her ask the questions. When she calls back, put a $2,000 retainer refresher on your line of credit.",
       "requires": [
         {
           "kind": "at_pos",
@@ -570,21 +668,42 @@
               "visitor": "your_lawyer_on_the_phone",
               "then": [
                 {
-                  "kind": "set_flag",
-                  "key": "lawyer_on_retainer",
-                  "value": true
-                },
-                {
-                  "kind": "mark_connection",
-                  "visitor": "your_lawyer_on_the_phone"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 1
-                },
-                {
-                  "kind": "log",
-                  "text": "Barb Hebert on the phone. Three bullet points. The retainer on your line of credit. She asks the questions."
+                  "kind": "if_flag_set",
+                  "key": "barb_briefed",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "lawyer_on_retainer",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "your_lawyer_on_the_phone"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Barb calls back with the parish file open. The retainer goes on your line of credit. She'll schedule the Monday review."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "barb_briefed",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Barb Hebert on the phone. Three bullet points. She asks the questions, then says she'll pull the parish file and call you back."
+                    }
+                  ]
                 }
               ]
             }
@@ -592,7 +711,7 @@
           "else": [
             {
               "kind": "log",
-              "text": "Barb is on the line at 1. Not yet."
+              "text": "Barb's line is busy. She takes calls until noon on Saturdays. Try again."
             }
           ]
         }
@@ -609,9 +728,9 @@
     },
     {
       "key": "no_lawyer_contacted",
-      "by_turn": 12,
+      "by_turn": 11,
       "unless": "lawyer_on_retainer",
-      "warning": "Last turn to call Barb about the disclosure case.",
+      "warning": "Barb stops taking calls at noon. Last turn to get her on retainer.",
       "text": "The morning ends without a lawyer on the disclosure angle."
     }
   ]

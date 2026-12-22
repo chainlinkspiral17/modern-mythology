@@ -31,7 +31,8 @@
    "clean",
    "greet",
    "listen",
-   "deliver"
+   "deliver",
+   "roll_the_silver"
   ]
  },
  "visitors_present_at_start": [
@@ -46,7 +47,7 @@
   {
    "visitor": "dawn_cook",
    "arrival_turn": 4,
-   "arrival_space": "counter"
+   "arrival_space": "kitchen_alcove"
   },
   {
    "visitor": "the_late_ride",
@@ -58,7 +59,8 @@
   "require_bindle_assembled": false,
   "require_faith_adjacent": false,
   "require_visitors_connected_min": 3,
-  "require_orders_delivered_min": 4,
+  "require_orders_delivered_min": 0,
+  "require_silver_rolled_min": 4,
   "require_inertia_below": 7,
   "require_threshold_space": true
  },
@@ -135,11 +137,12 @@
    "id": "the_late_ride",
    "name": "Faith's ride, twenty minutes late and counting",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 5,
-    "from": "booth_4",
-    "to": "booth_4"
+    "from": "hostess_stand",
+    "to": "hostess_stand"
    },
    "lore_token": "sorted_faiths_ride",
    "lore_text": "Faith's cousin drives her Tuesdays. The cousin's shift ran over at the plant. Faith has checked the window four times and said nothing four times, because asking for help on a split shift feels like spending money she doesn't have.",
@@ -155,5 +158,117 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+ "scenario_action_cards": [
+  {
+   "id": "roll_the_silver",
+   "title": "ROLL THE SILVER",
+   "time_cost": 1,
+   "starter": true,
+   "flavor": "At the counter: a fork, a knife, a spoon, a napkin, rolled tight. One bundle a turn, with the radio on. Four bundles and the dinner tables are set before the bell.",
+   "requires": [
+    {
+     "kind": "at_pos",
+     "pos": "counter"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "increment_meta",
+     "key": "silver_rolled"
+    },
+    {
+     "kind": "lose_inertia",
+     "amount": 1
+    },
+    {
+     "kind": "if_meta_at_least",
+     "key": "silver_rolled",
+     "value": 4,
+     "then": [
+      {
+       "kind": "log",
+       "text": "Another bundle on the pile. The silver for dinner is rolled."
+      }
+     ],
+     "else": [
+      {
+       "kind": "log",
+       "text": "Fork, knife, spoon, napkin, rolled tight. The radio does the talking."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "offer_the_phone",
+   "title": "OFFER THE PHONE",
+   "time_cost": 1,
+   "starter": true,
+   "flavor": "At the hostess stand, where Faith keeps checking the lot for a car that isn't there: hand her the diner phone before she asks.",
+   "requires": [
+    {
+     "kind": "at_pos",
+     "pos": "hostess_stand"
+    }
+   ],
+   "effects": [
+    {
+     "kind": "if_visitor_present",
+     "visitor": "the_late_ride",
+     "then": [
+      {
+       "kind": "if_visitor_unconnected",
+       "visitor": "the_late_ride",
+       "then": [
+        {
+         "kind": "mark_connection",
+         "visitor": "the_late_ride"
+        },
+        {
+         "kind": "lose_inertia",
+         "amount": 1
+        },
+        {
+         "kind": "log",
+         "text": "You hand her the diner phone before she asks. The cousin answers on two."
+        }
+       ]
+      }
+     ],
+     "else": [
+      {
+       "kind": "log",
+       "text": "The lot is empty and Faith hasn't looked at it yet. Her ride isn't late yet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "short_rest",
+   "title": "SHORT REST",
+   "time_cost": 1,
+   "starter": true,
+   "flavor": "Lean on the counter for two breaths. In the kitchen alcove, the turn the dawn cook comes in to start dinner prep: lean there with her instead.",
+   "requires": [],
+   "effects": [
+    {
+     "kind": "recover_sanity",
+     "amount": 1
+    },
+    {
+     "kind": "if_at_pos_and_visitor_arrived_this_turn",
+     "pos": "kitchen_alcove",
+     "visitor": "dawn_cook",
+     "then": [
+      {
+       "kind": "mark_connection",
+       "visitor": "dawn_cook"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

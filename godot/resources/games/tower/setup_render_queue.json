@@ -66,12 +66,12 @@
     {
       "id": "kill_signal",
       "title": "KILL SIGNAL",
-      "time_cost": 2,
+      "time_cost": 3,
       "starter": true,
       "available_in_locations": [
         "wgur_transmitter_shack"
       ],
-      "flavor": "The trunk severed by hand. The under-floor cut. The carrier ends. The render queue cannot, with the trunk gone, find an antenna.",
+      "flavor": "The trunk severed by hand. The under-floor cut. The carrier ends. The render queue cannot, with the trunk gone, find an antenna. Only once the bypass has carried the carrier a full turn, with Rashid at the panel as spotter.",
       "requires": [
         {
           "kind": "at_or_adjacent_to_pos",
@@ -79,7 +79,7 @@
         },
         {
           "kind": "flag_set",
-          "key": "bypass_routed"
+          "key": "bypass_holding"
         }
       ],
       "effects": [
@@ -120,7 +120,7 @@
       "available_in_locations": [
         "wgur_transmitter_shack"
       ],
-      "flavor": "Route the signal through the bypass jacks. Yellow patch from rack-A out to bypass-in. Blue patch from bypass-out to monitor. The carrier now has a route that doesn't go through the trunk. The trunk is now severable.",
+      "flavor": "Route the signal through the bypass jacks. Yellow patch from rack-A out to bypass-in. Blue patch from bypass-out to monitor. The carrier now has a route that doesn't go through the trunk. The trunk is now severable. The yellow you can seat alone. The blue takes a second pair of hands on the carrier: Rashid's, when his headlights come up the access road.",
       "requires": [
         {
           "kind": "at_pos",
@@ -129,33 +129,77 @@
       ],
       "effects": [
         {
-          "kind": "set_flag",
+          "kind": "if_flag_set",
           "key": "bypass_routed",
-          "value": true
-        },
-        {
-          "kind": "lose_inertia",
-          "amount": 2
-        },
-        {
-          "kind": "log",
-          "text": "Yellow up. Blue down. The bypass holds. KILL SIGNAL is now a verb that will land."
-        },
-        {
-          "kind": "if_visitor_present",
-          "visitor": "the_other_engineer_rashid",
           "then": [
             {
-              "kind": "if_visitor_unconnected",
+              "kind": "log",
+              "text": "The bypass is up. Rashid watches the monitor. Give it a full turn before the trunk."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
               "visitor": "the_other_engineer_rashid",
               "then": [
                 {
-                  "kind": "mark_connection",
-                  "visitor": "the_other_engineer_rashid"
+                  "kind": "set_flag",
+                  "key": "yellow_patched",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "bypass_routed",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
                 },
                 {
                   "kind": "log",
-                  "text": "Rashid hands you the yellow patch. He doesn't take the lead. He's here to be there."
+                  "text": "Yellow up. Blue down. The bypass holds. Let it carry the carrier a full turn; then KILL SIGNAL is a verb that will land."
+                },
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_other_engineer_rashid",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_other_engineer_rashid"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Rashid hands you the yellow patch. He doesn't take the lead. He's here to be there."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "yellow_patched",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The yellow's seated. The blue needs someone holding the carrier while you seat it. Rashid is on his way."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "yellow_patched",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Yellow up, rack-A out to bypass-in. The blue waits for a second pair of hands."
+                    }
+                  ]
                 }
               ]
             }
@@ -219,6 +263,13 @@
       "unless": "trunk_severed",
       "warning": "The queue is near a thousand. Last turn to sever the trunk: PATCH AROUND at the patch panel, then KILL SIGNAL.",
       "text": "The queue hits 1000. The broadcast becomes its own audience."
+    },
+    {
+      "key": "bypass_holding",
+      "after_flag": "bypass_routed",
+      "turns": 1,
+      "warning": "The bypass is carrying the carrier. Give it this turn; Rashid watches the monitor.",
+      "text": "The bypass has carried the carrier a full turn. Rashid, from the panel: 'Trunk now.' KILL SIGNAL."
     }
   ]
 }

@@ -32,7 +32,7 @@
   "visitors_present_at_start": ["maddox_in_the_pit"],
   "visitor_schedule": [
     {"visitor": "the_regular_at_the_table", "arrival_turn": 1, "arrival_space": "roulette_table"},
-    {"visitor": "the_inspector",            "arrival_turn": 5, "arrival_space": "cashier_cage"},
+    {"visitor": "the_inspector",            "arrival_turn": 8, "arrival_space": "cashier_cage"},
     {"visitor": "your_brother_calling",      "arrival_turn": 7, "arrival_space": "cashier_cage"}
   ],
   "win_conditions": {

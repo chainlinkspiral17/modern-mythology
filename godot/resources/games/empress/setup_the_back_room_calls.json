@@ -30,7 +30,7 @@
     "doubt_max": 7,
     "harvest": 2,
     "bloom": 3,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "greet_the_party", "seat_at_the_table", "smooth_the_apron", "pour_water_for_the_table", "listen_inside", "the_infuriating_grace"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "greet_the_party", "seat_at_the_table", "smooth_the_apron", "pour_water_for_the_table", "listen_inside", "the_infuriating_grace", "stand_a_beat", "leap"]
   },
   "visitors_present_at_start": ["dante_at_the_helm", "sammy_at_the_bar", "hector_at_the_pass", "aria_interior", "gloria_at_the_floor", "the_bus_kid"],
   "visitor_schedule": [
@@ -40,7 +40,7 @@
     { "visitor": "halsey_farms_dropoff",       "arrival_turn": 5, "arrival_space": "back_corridor" }
   ],
   "win_conditions": {
-    "require_visitors_connected_min": 5,
+    "require_visitors_connected_min": 3,
     "require_hard_mood_connections_min": 2,
     "require_doubt_below": 7,
     "require_stagnation_below": 10,

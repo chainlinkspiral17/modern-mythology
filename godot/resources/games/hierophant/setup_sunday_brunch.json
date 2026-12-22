@@ -29,8 +29,8 @@
     "doubt": 1,
     "doubt_max": 7,
     "doctrine": 1,
-    "starting_signal": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff", "the_office_holds"]
+    "signal": 1,
+    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff", "the_office_holds", "leap"]
   },
   "visitors_present_at_start": ["the_brunch_court", "gloria_reyes", "hector_the_cook", "the_driver"],
   "visitor_schedule": [],

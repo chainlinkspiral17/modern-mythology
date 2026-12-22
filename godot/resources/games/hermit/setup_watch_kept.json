@@ -39,7 +39,8 @@
     "require_lamp_tended": true,
     "require_log_entries_min": 3,
     "require_visitors_connected_min": 2,
-    "require_inertia_below": 8
+    "require_inertia_below": 8,
+    "require_lamp_tended_on_the_hour_twice": true
   },
   "loss_conditions": {
     "inertia_max": 12,
@@ -75,7 +76,7 @@
       "title": "LOG",
       "time_cost": 0,
       "starter": true,
-      "flavor": "Pick up the pen. Write the line. Time, condition of the lamp, condition of the bayou, any traffic. Two short clauses. The page registers and the watch is on record.",
+      "flavor": "Pick up the pen. Write the line. Time, condition of the lamp, condition of the bayou, any traffic. Two short clauses. The page registers and the watch is on record. After the half-sleep with Captain Eaves, the entry comes next turn, once you're awake.",
       "requires": [
         {
           "kind": "at_pos",
@@ -108,12 +109,24 @@
               "visitor": "the_predecessor",
               "then": [
                 {
-                  "kind": "mark_connection",
-                  "visitor": "the_predecessor"
-                },
-                {
-                  "kind": "log",
-                  "text": "You write the entry after the half-sleep. Captain Eaves, '52 to '72. His coat is still on the peg."
+                  "kind": "if_played_this_turn",
+                  "card": "withdraw",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "You're still half in the half-sleep. The entry about him comes after: LOG again next turn."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_predecessor"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You write the entry after the half-sleep. Captain Eaves, '52 to '72. His coat is still on the peg."
+                    }
+                  ]
                 }
               ]
             }
@@ -213,7 +226,7 @@
       "title": "TEND LAMP",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Up the spiral. Trim the wick. Wipe the brass. Read the lamp's flame for colour and steadiness. The lamp does not, this hour, need much. The work is the work.",
+      "flavor": "Up the spiral. Trim the wick. Wipe the brass. Read the lamp's flame for colour and steadiness. The lamp does not, this hour, need much. The work is the work. It counts on the hour: once from three o'clock, once from four. When Jules's skiff is off the north window, tend from the north window and flash twice.",
       "requires": [
         {
           "kind": "at_or_adjacent_to_pos",
@@ -239,14 +252,64 @@
           "text": "Lamp tended. Brass cleaner residue on your thumb. The flame is the right colour."
         },
         {
-          "kind": "if_meta_at_least",
-          "key": "lamp_tended_count",
-          "value": 2,
+          "kind": "if_flag_set",
+          "key": "the_hour_three",
           "then": [
             {
-              "kind": "set_flag",
-              "key": "lamp_tended_on_the_hour_twice",
-              "value": true
+              "kind": "if_flag_set",
+              "key": "tended_at_three",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "the_hour_four",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "tended_at_four",
+                      "then": [],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "tended_at_four",
+                          "value": true
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "lamp_tended_on_the_hour_twice",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The four o'clock trim. Twice on the hour tonight. The watch is kept."
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Between the hours. The next one that counts is four o'clock."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "tended_at_three",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "The three o'clock trim. One more on the hour: four o'clock."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Before the hour. The trims that count tonight are at three and at four."
             }
           ]
         },
@@ -297,6 +360,16 @@
       "unless": "lamp_tended_on_the_hour_twice",
       "warning": "Dawn is coming. Last turn to tend the lamp before the watch ends.",
       "text": "Dawn over the bayou, and the lamp not tended on the hour. The watch was not kept."
+    },
+    {
+      "key": "the_hour_three",
+      "by_turn": 1,
+      "text": "Three o'clock. The lamp wants its trim on the hour (TEND LAMP)."
+    },
+    {
+      "key": "the_hour_four",
+      "by_turn": 6,
+      "text": "Four o'clock. The second trim on the hour (TEND LAMP)."
     }
   ]
 }

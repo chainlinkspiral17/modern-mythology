@@ -1,15 +1,24 @@
-# DAWN AT THE WAGON by hand: SOOTHE in the dog's sight turns 1-3 (before the milk truck),
-# STAND GROUND at the front gate for Sarah, STEP THROUGH.
-#   --script res://tools/gauntlet_routes/strength_dawn_at_the_wagon.txt --only strength/dawn_at_the_wagon --seed 1   (ends "RESULT · won" on turn 4)
+# DAWN AT THE WAGON by hand: SOOTHE in the dog's sight turns 1-3 (before the milk truck at seven),
+# the programme from the ticket booth (CARRY), STAND GROUND at the front gate for Sarah, CARRY to the jogger.
+#   --script res://tools/gauntlet_routes/strength_dawn_at_the_wagon.txt --only strength/dawn_at_the_wagon --seed 1   (ends "RESULT · won" on turn 6)
 play soothe
 end
 until action
 play soothe
 end
 until action
+play soothe
+go ticket_booth
+play carry
+end
+until action
+go lion_cage
 play soothe
 end
 until action
 go front_gate
 play stand_ground
+end
+until action
+play carry
 play step_through

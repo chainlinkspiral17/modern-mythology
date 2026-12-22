@@ -1,6 +1,6 @@
 # THE LION CAGE OPEN by hand: SOOTHE three times in the dog's sight, STAND GROUND twice to
-# consecrate the cage, CARRY to the kid at the ticket booth, STEP THROUGH at the wagon.
-#   --script res://tools/gauntlet_routes/strength_lion_cage_open.txt --only strength/lion_cage_open --seed 1   (ends "RESULT · won" on turn 5)
+# consecrate the cage, CARRY to the kid at the ticket booth, STAND GROUND with Old Pell, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/strength_lion_cage_open.txt --only strength/lion_cage_open --seed 1   (ends "RESULT · won" on turn 8)
 play soothe
 play stand_ground
 end
@@ -20,4 +20,16 @@ until action
 go ticket_booth
 play carry
 go lion_cage
+end
+until action
+play soothe
+play carry
+end
+until action
+play soothe
+play carry
+end
+until action
+play stand_ground
+go front_gate
 play step_through

@@ -50,18 +50,18 @@
     },
     {
       "visitor": "the_insurance_adjuster",
-      "arrival_turn": 5,
+      "arrival_turn": 7,
       "arrival_space": "front_gate"
     },
     {
       "visitor": "the_kid_with_the_cat_carrier",
-      "arrival_turn": 8,
+      "arrival_turn": 10,
       "arrival_space": "ticket_booth"
     }
   ],
   "win_conditions": {
     "require_cage_addressed": true,
-    "require_visitors_connected_min": 2,
+    "require_visitors_connected_min": 3,
     "require_inertia_below": 9,
     "require_threshold_space": false
   },
@@ -148,6 +148,7 @@
       "id": "the_canvas_heap",
       "name": "The collapsed big-top canvas",
       "helper": true,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
         "turn": 1,
@@ -198,7 +199,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 5,
+        "turn": 7,
         "from": "front_gate",
         "to": "front_gate"
       },
@@ -226,7 +227,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 8,
+        "turn": 10,
         "from": "ticket_booth",
         "to": "ticket_booth"
       },
@@ -269,7 +270,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself. At the big top with Marv: fold the canvas at his pace, three turns of it.",
       "requires": [],
       "effects": [
         {
@@ -293,18 +294,53 @@
                   "visitor": "marv_the_groomer",
                   "then": [
                     {
-                      "kind": "mark_connection",
-                      "visitor": "marv_the_groomer"
+                      "kind": "increment_meta",
+                      "key": "canvas_folds"
                     },
                     {
-                      "kind": "log",
-                      "text": "You fold the canvas in silence, matching his pace. \"She had the prettiest coat I ever groomed.\""
+                      "kind": "if_meta_at_least",
+                      "key": "canvas_folds",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "marv_the_groomer"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You fold the last panel together. He weights it with the spare tire from his pickup. \"That'll hold till spring.\""
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "canvas_folds",
+                          "value": 2,
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Ten minutes of folding in silence. He says, finally: \"She had the prettiest coat I ever groomed.\" One more turn of it."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "log",
+                              "text": "He nods. \"Roy.\" He hands you a corner of the canvas. You match his pace. Eighteen panels; this is the first few."
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ],
                   "else": []
                 }
               ],
-              "else": []
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The canvas is too big to fold alone. Marv's pickup comes up the access road before noon."
+                }
+              ]
             }
           ],
           "else": []
@@ -319,7 +355,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway.",
+      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway. The boy with the cat carrier, if he's standing where you are.",
       "requires": [
         {
           "kind": "at_or_adjacent_to_pos",
@@ -367,62 +403,154 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "Secure the swinging door open with the brass pin from the truck bed and hold the position. The storm-test is the new consecration.",
+      "flavor": "Secure the swinging door open with the brass pin from the truck bed and hold the position. The storm-test is the new consecration. Beside Lavelle, once his sedan is on the lot: stand with him through the four pages, one a turn.",
       "requires": [
         {
-          "kind": "at_pos",
-          "pos": "lion_cage"
+          "kind": "at_any_pos",
+          "any_of": [
+            "lion_cage",
+            "front_gate",
+            "merry_go_round"
+          ]
         }
       ],
       "effects": [
         {
-          "kind": "if_flag_set",
-          "key": "has_brass_pin",
+          "kind": "if_at_pos",
+          "pos": "lion_cage",
           "then": [
             {
-              "kind": "increment_meta",
-              "key": "stand_ground_count"
-            },
-            {
-              "kind": "if_meta_at_least",
-              "key": "stand_ground_count",
-              "value": 2,
+              "kind": "if_flag_set",
+              "key": "has_brass_pin",
               "then": [
                 {
-                  "kind": "set_flag",
-                  "key": "cage_addressed",
-                  "value": true
+                  "kind": "increment_meta",
+                  "key": "stand_ground_count"
                 },
                 {
-                  "kind": "set_flag",
-                  "key": "cage_consecrated",
-                  "value": true
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 3
-                },
-                {
-                  "kind": "log",
-                  "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                  "kind": "if_meta_at_least",
+                  "key": "stand_ground_count",
+                  "value": 2,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "cage_addressed",
+                      "value": true
+                    },
+                    {
+                      "kind": "set_flag",
+                      "key": "cage_consecrated",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 3
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You stand. The wagon knows."
+                    }
+                  ]
                 }
               ],
               "else": [
                 {
-                  "kind": "lose_inertia",
-                  "amount": 1
-                },
-                {
                   "kind": "log",
-                  "text": "You stand. The wagon knows."
+                  "text": "The door swings in the gusts. Without the brass pin from the truck bed it won't hold open."
                 }
               ]
             }
           ],
+          "else": []
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_insurance_adjuster",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_insurance_adjuster",
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "adjuster_pages"
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "adjuster_pages",
+                  "value": 4,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_insurance_adjuster"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You hand the clipboard back without page four. He nods. \"That's a choice you can make.\" He'll be back Monday with the contractor."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "adjuster_pages",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "You sign page three. He says: \"Page four is the wagon. Do you want to claim it?\" You look at the wagon. You look at him."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "adjuster_pages",
+                          "value": 2,
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Page two: banner posts, $340 each. You sign. He doesn't mention the wagon."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "log",
+                              "text": "\"Mr Toussaint. Sorry about the storm. Got a few pages.\" Page one: the big top, a total loss. You sign."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": []
+            }
+          ],
           "else": [
             {
-              "kind": "log",
-              "text": "The door swings in the gusts. Without the brass pin from the truck bed it won't hold open."
+              "kind": "if_at_pos",
+              "pos": "lion_cage",
+              "then": [],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Nobody here to stand with. The adjuster's white sedan isn't on the lot yet."
+                }
+              ]
             }
           ]
         }

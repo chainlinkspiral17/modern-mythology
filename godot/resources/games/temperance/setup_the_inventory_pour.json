@@ -147,6 +147,7 @@
    "id": "the_count_sheet",
    "name": "the count sheet, carbon paper, the gin line blank",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 2,
@@ -221,7 +222,7 @@
         "modifier"
       ],
       "starter": true,
-      "flavor": "At the backbar: count everything in order. The gin line goes last, after Maddie.",
+      "flavor": "At the backbar: count everything in order. The gin line goes last, after Maddie. One line of the sheet a turn: beer and wine, the walk-in, spirits, then the gin.",
       "effects": [
         {
           "kind": "if_at_pos",
@@ -244,7 +245,7 @@
                     {
                       "kind": "if_meta_at_least",
                       "key": "count_lines",
-                      "value": 2,
+                      "value": 3,
                       "then": [
                         {
                           "kind": "if_flag_set",
@@ -318,7 +319,7 @@
                         {
                           "kind": "if_meta_at_least",
                           "key": "count_lines",
-                          "value": 2,
+                          "value": 3,
                           "then": [
                             {
                               "kind": "log",
@@ -327,8 +328,21 @@
                           ],
                           "else": [
                             {
-                              "kind": "log",
-                              "text": "Rail to top shelf. Beer and wine, counted."
+                              "kind": "if_meta_at_least",
+                              "key": "count_lines",
+                              "value": 2,
+                              "then": [
+                                {
+                                  "kind": "log",
+                                  "text": "The walk-in: kegs by weight, the bottled beer by the case, the back stock. Counted. Spirits next."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "log",
+                                  "text": "Rail to top shelf. Beer and wine, counted."
+                                }
+                              ]
                             }
                           ]
                         }
@@ -546,7 +560,7 @@
   "scenario_deadlines": [
     {
       "key": "count_unfinished_at_doors",
-      "by_turn": 12,
+      "by_turn": 16,
       "unless": "count_finished_before_doors",
       "warning": "Last turn before doors at five. The sheet needs every line, the gin line last, after Maddie.",
       "text": "Doors at five. The count sheet is still open on the backbar."

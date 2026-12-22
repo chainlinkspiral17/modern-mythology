@@ -53,7 +53,7 @@
   },
   {
    "visitor": "the_two_forty_bus",
-   "arrival_turn": 5,
+   "arrival_turn": 7,
    "arrival_space": "front_door"
   }
  ],
@@ -61,6 +61,7 @@
   "require_visitors_connected_min": 3,
   "require_inertia_below": 7,
   "require_practice_shoe_dealt": true,
+  "require_met_the_bus": true,
   "require_threshold_space": true
  },
  "loss_conditions": {
@@ -145,6 +146,7 @@
    "id": "the_practice_shoe",
    "name": "the practice shoe, six decks, yours",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 3,
@@ -167,9 +169,10 @@
    "id": "the_two_forty_bus",
    "name": "the 2:40 bus from Slidell, actually stopping",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
-    "turn": 5,
+    "turn": 7,
     "from": "front_door",
     "to": "front_door"
    },
@@ -199,7 +202,7 @@
       "tags": [
         "modifier"
       ],
-      "flavor": "Steady your breath. At the roulette table: deal the practice shoe clean, all the way to the cut card, witnesses or none.",
+      "flavor": "Steady your breath. At the roulette table: deal the practice shoe clean, witnesses or none. Three decks a sitting; the second sitting reaches the cut card.",
       "requires": [],
       "effects": [
         {
@@ -215,17 +218,34 @@
                   "visitor": "the_practice_shoe",
                   "then": [
                     {
-                      "kind": "set_flag",
-                      "key": "practice_shoe_dealt",
-                      "value": true
+                      "kind": "increment_meta",
+                      "key": "practice_shoe_sittings"
                     },
                     {
-                      "kind": "mark_connection",
-                      "visitor": "the_practice_shoe"
-                    },
-                    {
-                      "kind": "log",
-                      "text": "The practice shoe, dealt clean all the way to the cut card."
+                      "kind": "if_meta_at_least",
+                      "key": "practice_shoe_sittings",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "practice_shoe_dealt",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_practice_shoe"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The practice shoe, dealt clean all the way to the cut card."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Three decks, dealt clean. Burn, pitch, pitch, pitch. The rhythm is coming back. The cut card is still in the shoe."
+                        }
+                      ]
                     }
                   ]
                 }
@@ -384,7 +404,7 @@
   "scenario_deadlines": [
     {
       "key": "floor_unkept_at_the_bus",
-      "by_turn": 6,
+      "by_turn": 8,
       "unless": "met_the_bus",
       "warning": "The bus that does stop is on the plaza. Last turn to meet it at the door.",
       "text": "The bus doors open on an empty door. The floor wasn't kept."

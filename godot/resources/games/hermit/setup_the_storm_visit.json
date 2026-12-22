@@ -52,12 +52,12 @@
     },
     {
       "visitor": "the_father_in_the_doorway",
-      "arrival_turn": 4,
+      "arrival_turn": 6,
       "arrival_space": "door"
     },
     {
       "visitor": "the_two_kids_at_the_stove",
-      "arrival_turn": 5,
+      "arrival_turn": 7,
       "arrival_space": "bunk"
     }
   ],
@@ -165,7 +165,8 @@
         "listen": "You tell him you don't have a visual yet \u00b7 pier under spray \u00b7 lens is on, signal lamp is on. He says: \"Roger. We have a cutter at the cut. Will hold until your confirm.\"",
         "deliver": "When the skiff makes the pier and the family is in the bunk room, you signal the Coast Guard. \"Estelle to Venice \u00b7 all souls on station \u00b7 three accounted for \u00b7 request stand-down.\"",
         "sit_with": "Aucoin says: \"Venice confirms stand-down \u00b7 cutter returning to base \u00b7 good watch, Estelle.\" He says it the way you've heard him say it forty times. He says it the way you'll miss when the station goes automatic next month."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_skiff_at_the_pier",
@@ -187,7 +188,8 @@
         "listen": "You drop the signal lamp two degrees east. The beam catches the skiff's white hull. You hear the father shouting to the kids \u00b7 faint, carried by the wind.",
         "deliver": "The skiff makes the windward cleat. The father ties off \u00b7 two wraps \u00b7 he knows the cleat. The two kids stay low in the boat. The bow lamp goes off when the father shuts the battery off.",
         "sit_with": "From the lens stage you watch them climb out. The kids first, then the father. He picks up the smaller one. He carries her up the pier in the rain. The pier holds. The watch held."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_father_in_the_doorway",
@@ -195,7 +197,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 4,
+        "turn": 6,
         "from": "door",
         "to": "writing_desk"
       },
@@ -223,7 +225,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 5,
+        "turn": 7,
         "from": "bunk",
         "to": "bunk"
       },
@@ -399,7 +401,7 @@
       "title": "SIGNAL",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Key the mic. \"Coast Guard New Orleans, Bayou Light, on station, radio check.\" Release the key. Wait for the response. At the lens stage: drop the signal lamp's beam two degrees east to guide the skiff in.",
+      "flavor": "Key the mic. \"Coast Guard New Orleans, Bayou Light, on station, radio check.\" Release the key. Wait for the response. At the lens stage: drop the signal lamp's beam two degrees east to guide the skiff in, once a turn, three times, the last hundred yards. At the desk: the all-clear, once the kids are warm and dry.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -423,16 +425,37 @@
                   "visitor": "the_skiff_at_the_pier",
                   "then": [
                     {
-                      "kind": "mark_connection",
-                      "visitor": "the_skiff_at_the_pier"
+                      "kind": "increment_meta",
+                      "key": "skiff_guide_beams"
                     },
                     {
-                      "kind": "lose_inertia",
-                      "amount": 1
-                    },
-                    {
-                      "kind": "log",
-                      "text": "You drop the beam two degrees east. The skiff makes the windward cleat instead of the cypress shore."
+                      "kind": "if_meta_at_least",
+                      "key": "skiff_guide_beams",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_skiff_at_the_pier"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You drop the beam two degrees east. The skiff makes the windward cleat instead of the cypress shore."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Two degrees east. The skiff's bow comes round to the beam and holds it. Closer. Guide it again next turn."
+                        }
+                      ]
                     }
                   ],
                   "else": [
@@ -476,21 +499,38 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "all_clear_radioed",
-                  "value": true
-                },
-                {
-                  "kind": "mark_connection",
-                  "visitor": "the_radio_coast_guard"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 1
-                },
-                {
-                  "kind": "log",
-                  "text": "'Coast Guard New Orleans, Bayou Light. Three safe at the station.' They stand down the search."
+                  "kind": "if_flag_set",
+                  "key": "kids_warm_and_dry",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "all_clear_radioed",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_radio_coast_guard"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "'Coast Guard New Orleans, Bayou Light. Three safe at the station.' They stand down the search."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "signal_broadcast_this_turn",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Mic keyed. 'Bayou Light. They're in. Stand by.' Not the all-clear yet: the kids are still shivering at the stove."
+                    }
+                  ]
                 }
               ]
             }
@@ -548,7 +588,7 @@
   "scenario_deadlines": [
     {
       "key": "family_left_cold",
-      "by_turn": 3,
+      "by_turn": 5,
       "unless": "bunk_room_warmed_before_arrival",
       "warning": "The skiff is at the pier. Last turn to warm the bunk room.",
       "text": "The father carries the kids in. The bunk room is cold. They sit shivering at the kitchen table until 2 AM."
@@ -559,6 +599,12 @@
       "unless": "lamp_tended_during_visit",
       "warning": "The squall is on the lens. Last turn to keep it tended through the visit.",
       "text": "You stayed downstairs. The lens went dim, and a passing barge lost the light in the squall."
+    },
+    {
+      "key": "kids_warm_and_dry",
+      "by_turn": 8,
+      "warning": "The kids are at the stove under the cedar-chest blankets. One more turn.",
+      "text": "Cypriane's hair is dry. Th\u00e9ophile is asleep against her. They're warm. Radio the all-clear (SIGNAL at the desk)."
     }
   ]
 }

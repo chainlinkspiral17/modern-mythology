@@ -23,12 +23,12 @@
       "stock": 99,
       "flavor": "Deliver the sentence you've prepared. Wielded. Calibrated. The pause before the verb. Costs doctrine; the visitor at your space takes a step.",
       "requires": [
-        { "kind": "visitor_at_my_pos_progress_at_least", "n": 1 },
+        { "kind": "visitor_at_my_pos" },
         { "kind": "has_doctrine_at_least", "n": 1 }
       ],
       "effects": [
         { "kind": "spend_doctrine", "amount": 1 },
-        { "kind": "advance_visitor_step", "step": "deliver" }
+        { "kind": "advance_visitor_step", "target": "any_at_my_pos", "amount": 2 }
       ]
     },
     {
@@ -39,10 +39,10 @@
       "stock": 99,
       "flavor": "Sweep the room. Pause your eyes on the people worth pausing on. Make small entries in the private ledger nobody else can see. The little girl on the steps will, much later, recognize the feeling for what it was.",
       "requires": [
-        { "kind": "visitor_at_my_pos_progress_at_least", "n": 0 }
+        { "kind": "visitor_at_my_pos" }
       ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "listen" },
+        { "kind": "advance_visitor_step", "target": "any_at_my_pos", "amount": 1 },
         { "kind": "gain_doctrine", "amount": 1 }
       ]
     },
@@ -80,9 +80,9 @@
       "stock": 2,
       "buy_only_at": "church_steps",
       "flavor": "A hard, deliberate sound. The sound of two pieces of wood being put together in a way that means something. The man you clapped will, later, tell his wife about it. The wife will know exactly which clap.",
-      "requires": [ { "kind": "at_pos", "pos": "church_steps" } ],
+      "requires": [ { "kind": "at_pos", "pos": "church_steps" }, { "kind": "visitor_at_my_pos" } ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "greet" },
+        { "kind": "advance_visitor_step", "target": "any_at_my_pos", "amount": 1 },
         { "kind": "tick_signal", "amount": 1 }
       ]
     },
@@ -96,7 +96,7 @@
       "flavor": "Refer to a man who is still alive in the past tense. The phrase 'bless his memory' goes by quickly, as if you had not meant to use it. The other people at the table register it. They do not, today, ask. The implication is more useful than confirmation.",
       "requires": [ { "kind": "at_pos", "pos": "table_17" } ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "deliver" },
+        { "kind": "advance_visitor_step", "target": "the_brunch_court", "amount": 2 },
         { "kind": "gain_doctrine", "amount": 2 },
         { "kind": "gain_doubt", "amount": 1 }
       ]
@@ -125,7 +125,7 @@
       "flavor": "Speak the sentence you wrote in the back of the car this morning. Reference his father in the past tense. Mention his brother in the present. The implication is more useful than the demand. He'll hang up. Then he'll do what hanging up does, which is leave him with the silt.",
       "requires": [ { "kind": "at_pos", "pos": "the_black_car" } ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "deliver" },
+        { "kind": "mark_connection", "visitor": "antonio_phone_for_paul" },
         { "kind": "gain_doctrine", "amount": 1 }
       ]
     },
@@ -139,6 +139,27 @@
       "effects": [
         { "kind": "freeze_patience", "turns": 1 },
         { "kind": "tick_signal", "amount": 2 }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Step off the circuit while the office still holds. Plays at a door once everything on the GOAL line is done.",
+      "requires": [
+        {
+          "kind": "at_threshold"
+        },
+        {
+          "kind": "win_conditions_met"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "trigger_win",
+          "from_threshold": "player_pos"
+        }
       ]
     }
   ]

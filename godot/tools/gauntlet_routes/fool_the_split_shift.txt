@@ -1,0 +1,31 @@
+# THE SPLIT SHIFT by hand: roll the silver a bundle a turn, call Faith twice, lean in the kitchen alcove with the
+# dawn cook the turn she comes in, offer Faith the phone at the hostess stand when her ride is late, out the lot.
+#   --script res://tools/gauntlet_routes/fool_the_split_shift.txt --only fool/the_split_shift --seed 1
+# Ends "RESULT · won" on turn 6.
+play roll_the_silver
+end
+buy call_faith
+buy call_faith
+until action
+play roll_the_silver
+play call_faith
+play call_faith
+end
+until action
+play roll_the_silver
+end
+until action
+play roll_the_silver
+go order_window
+go kitchen_alcove
+play short_rest
+end
+until action
+go order_window
+go counter
+go hostess_stand
+play offer_the_phone
+go parking_lot
+end
+until action
+play leap

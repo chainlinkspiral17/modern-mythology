@@ -1,7 +1,7 @@
 # MATINS · THE MORNING AFTER by hand: strip the bed in ward 5, read and sign both pages of the
-# Bishop's letter, one more round with Emile, out the south door before the crew comes at 9.
+# Bishop's letter, two rounds with Emile (he moves on between them), out the south door before the crew comes at 9.
 #   --script res://tools/gauntlet_routes/death_matins_the_morning_after.txt --only death/matins_the_morning_after --seed 1
-# Ends "RESULT · won" on turn 4.
+# Ends "RESULT · won" on turn 5.
 go ward_4
 go ward_5
 play hold_hand
@@ -16,6 +16,13 @@ play check_chart
 go ward_2
 go corridor_s
 play round
+end
+until action
+go ward_2
+go ward_1
+play round
+go ward_2
+go corridor_s
 end
 until action
 play step_through

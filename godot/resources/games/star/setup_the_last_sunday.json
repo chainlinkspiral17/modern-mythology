@@ -35,6 +35,7 @@
       "wipe_glass",
       "check_compressor",
       "bag_ice",
+      "hear_the_stories",
       "walk_to_the_truck"
     ]
   },
@@ -49,22 +50,22 @@
     },
     {
       "visitor": "mr_theriot_with_the_shovel",
-      "arrival_turn": 6,
+      "arrival_turn": 5,
       "arrival_space": "parking_lot"
     },
     {
       "visitor": "the_magnolia_sapling",
-      "arrival_turn": 6,
+      "arrival_turn": 5,
       "arrival_space": "parking_lot"
     },
     {
       "visitor": "the_thank_you_sentence",
-      "arrival_turn": 8,
+      "arrival_turn": 6,
       "arrival_space": "parking_lot"
     },
     {
       "visitor": "the_final_lock_at_six",
-      "arrival_turn": 10,
+      "arrival_turn": 7,
       "arrival_space": "dock_door"
     }
   ],
@@ -162,13 +163,14 @@
       "accent": "#c0d0d0",
       "mood": "preoccupied",
       "patience": 14,
-      "tutorial_note": "The thirty-two people are the compound gathering \u00b7 they connect through WALK on the retail floor and in the parking lot \u00b7 the gesture is circulating, greeting each person you cross, not staying still at any one station. Move through them. Receive them. Do not, in any conversation, apologize for the closing or express your own private grief \u00b7 today is theirs.",
+      "tutorial_note": "The thirty-two people are the compound gathering \u00b7 they connect through HEAR THE STORIES on the retail floor and in the parking lot \u00b7 the gesture is circulating, greeting each person you cross, not staying still at any one station. Move through them. Receive them. Do not, in any conversation, apologize for the closing or express your own private grief \u00b7 today is theirs.",
       "steps": {
         "greet": "You start at the retail counter. Mrs Aucoin greets you first \u00b7 she hands you a small bowl of \u00e9touff\u00e9e and a plastic spoon. You accept.",
         "listen": "You circulate. You cross the retail floor. You cross to the dock. You cross to the parking lot. Every three or four steps someone touches your elbow or your shoulder. Each touch is a story about to be told.",
         "deliver": "You hear stories. Mrs Fontenot's father at V-E day (he came here for a fifty-pound block for the block party). Mr Landry's wedding in 1961 (he came here for two hundred pounds for the reception cooler). Twelve total across the afternoon.",
         "sit_with": "By 4:48 PM you have heard ten. You start declining to hear more \u00b7 not rudely \u00b7 you say \u00b7 'Save the eleventh for a phone call this fall.' Everyone accepts this. Ten is your cap. Ten is enough. Ten is what you can carry today."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "mrs_aucoin_with_the_etouffee",
@@ -198,7 +200,7 @@
       "as_hand_id": "wilfred",
       "arrival": {
         "kind": "scheduled",
-        "turn": 6,
+        "turn": 5,
         "from": "parking_lot",
         "to": "parking_lot"
       },
@@ -211,7 +213,7 @@
         "He is standing by the empty planter. The magnolia sapling is beside him. He is holding a shovel \u00b7 older than any shovel you thought was in the shed."
       ],
       "mood": "preoccupied",
-      "tutorial_note": "Mr Theriot connects through PULL BLOCK at parking_lot (repurposed as 'plant sapling') \u00b7 the gesture is accepting the shovel from him without questioning, planting the sapling, tamping the soil, handing the shovel back. He will take the shovel home to Baton Rouge and mail it back to you Wednesday \u00b7 you will find it in the mail at your house.",
+      "tutorial_note": "Mr Theriot connects through PLANT THE MAGNOLIA at parking_lot \u00b7 the gesture is accepting the shovel from him without questioning, planting the sapling, tamping the soil, handing the shovel back. He will take the shovel home to Baton Rouge and mail it back to you Wednesday \u00b7 you will find it in the mail at your house.",
       "steps": {
         "greet": "You cross the parking lot. He hands you the shovel. He says: \"Emile's. 1949. You didn't know it was still here.\" You take it.",
         "listen": "The handle is worn to the shape of your grandfather's hand \u00b7 which is \u00b7 genetically \u00b7 the shape of your father's hand and the shape of your hand. The tool remembers three people. You are the fourth.",
@@ -225,7 +227,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 6,
+        "turn": 5,
         "from": "parking_lot",
         "to": "parking_lot"
       },
@@ -233,13 +235,14 @@
       "lore_text": "A three-year magnolia sapling \u00b7 Magnolia grandiflora \u00b7 about four feet tall in its burlap \u00b7 bought at the Lowe's on Chef Menteur Highway at 8 AM this morning for $47 with a $6.20 bag of Miracle-Gro tree-and-shrub soil. Delphine will learn on Monday that it was Mr Bertaut \u00b7 the twenty-pound-bag Wednesday regular \u00b7 who bought it.",
       "accent": "#a0c0a0",
       "mood": "preoccupied",
-      "tutorial_note": "The sapling is planted through the PULL BLOCK-repurposed 'plant sapling' action at parking_lot \u00b7 connects with Mr Theriot's shovel as the ceremonial pairing. Water it. Do not, at the moment of planting, cry \u00b7 your face is public today. You will cry Monday morning at your kitchen table when you learn Mr Bertaut bought it. Public and private grief separated.",
+      "tutorial_note": "The sapling is planted through PLANT THE MAGNOLIA at parking_lot \u00b7 connects with Mr Theriot's shovel as the ceremonial pairing. Water it. Do not, at the moment of planting, cry \u00b7 your face is public today. You will cry Monday morning at your kitchen table when you learn Mr Bertaut bought it. Public and private grief separated.",
       "steps": {
         "greet": "The sapling is next to the planter. Its burlap-wrapped root ball is heavy \u00b7 about eleven pounds. You pull the burlap off carefully.",
         "listen": "The roots are healthy \u00b7 the nursery kept it well. You lower it into the hole. The soil is Mr Bertaut's Miracle-Gro (you don't yet know it was him). The sapling stands on its own once the soil is tamped.",
         "deliver": "You water it from the Bunn pitcher. Two gallons. The soil darkens. The roots drink. The sapling settles by an inch as the soil compresses under its weight.",
         "sit_with": "You step back. The sapling is planted. It is four feet tall. It will \u00b7 in twenty years \u00b7 be twenty-eight feet tall. The plant is closing. The magnolia is opening. Both are true. Neither replaces the other."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_thank_you_sentence",
@@ -247,7 +250,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 8,
+        "turn": 6,
         "from": "parking_lot",
         "to": "parking_lot"
       },
@@ -255,13 +258,14 @@
       "lore_text": "The one-sentence thank-you to the room. Delphine has not composed it in advance because the shape of it depends on the shape of the ceremony \u00b7 which she did not plan. At 5:30 the room will fall quiet. She will say one sentence. Not two. One. If she says two the ceremony becomes a speech and the ceremony leaves the room.",
       "accent": "#e0c890",
       "mood": "preoccupied",
-      "tutorial_note": "The thank-you connects through BAG ICE-repurposed 'give the sentence' at parking_lot \u00b7 the gesture is one sentence, in your voice, thanking the room. Suggested shape: 'Thank you all for coming to say goodbye to my grandfather's plant with me today.' Or similar. Say ONE sentence. Loss condition triggers on two.",
+      "tutorial_note": "The thank-you connects through SAY ONE SENTENCE at parking_lot \u00b7 the gesture is one sentence, in your voice, thanking the room. Suggested shape: 'Thank you all for coming to say goodbye to my grandfather's plant with me today.' Or similar. Say ONE sentence. Loss condition triggers on two.",
       "steps": {
         "greet": "5:30. Mr Theriot signals the room to quiet. Thirty-two faces turn toward you. Your grandfather's photograph on the easel is at your left elbow. The sapling is at your right elbow.",
         "listen": "You feel the sentence coming up before you say it. It is not the sentence you would have written. It is the sentence the ceremony wants.",
         "deliver": "You say: \"Thank you all for coming to say goodbye to my grandfather's plant with me today.\" You do not add a second sentence. You do not clarify. You do not explain. You do not thank anyone specifically. One sentence.",
         "sit_with": "The room says amen \u00b7 not because it is a prayer \u00b7 because Mrs Aucoin says it first and the room follows her. People clap \u00b7 briefly \u00b7 not too loud. They resume their conversations. The one sentence held. You go back to circulating. You have twenty-five minutes until you lock the plant."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_final_lock_at_six",
@@ -269,7 +273,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 10,
+        "turn": 7,
         "from": "dock_door",
         "to": "dock_door"
       },
@@ -277,13 +281,14 @@
       "lore_text": "The final lock at 6:00 \u00b7 you turn the key in the dock door first, then walk through the retail floor, then turn the key in the storefront door. Both keys are the plant's original 1949 keys \u00b7 they have been on the same ring since your father's father. The keys go home in your truck tonight \u00b7 not to the electrician tomorrow (he will use the building-owner's separate key).",
       "accent": "#a0a0a0",
       "mood": "preoccupied",
-      "tutorial_note": "The lock connects through WIPE GLASS-repurposed 'lock up' at dock_door and then again at storefront \u00b7 the gesture is the two-step lock, quiet, at 6:00 exactly. The remaining people (six by 6:00 \u00b7 Mrs Aucoin, Mr Theriot, Mr Bertaut, Mrs Trujillo, and two others) will walk out with you. You lock behind them. You walk to your truck.",
+      "tutorial_note": "The lock connects through LOCK UP at dock_door and then again at storefront \u00b7 the gesture is the two-step lock, quiet, at 6:00 exactly. The remaining people (six by 6:00 \u00b7 Mrs Aucoin, Mr Theriot, Mr Bertaut, Mrs Trujillo, and two others) will walk out with you. You lock behind them. You walk to your truck.",
       "steps": {
         "greet": "5:58. The last six people are lingering by the door. You catch Mrs Aucoin's eye. She nods. She gathers the last two coffee cups.",
         "listen": "5:59. You walk to the dock door with them. Mr Theriot is last \u00b7 he wants to be. He walks out. You turn the key in the dock door lock. Click. The dock is locked.",
         "deliver": "6:00 sharp. You walk through the retail floor. You look up at the grandfather photograph one final time. You go to the storefront. Mrs Aucoin is at the sidewalk. You step through. You turn the key in the storefront lock. Click.",
         "sit_with": "The plant is locked. The neon ICE letters on the parapet are still on \u00b7 they will go off tomorrow morning \u00b7 but tonight they are on. You walk to your truck. Three cardboard boxes of records in the passenger seat. You do not, on the drive home, cry. You cry Monday morning at your kitchen table when you learn Mr Bertaut bought the sapling. The public ceremony finished. The private grief begins."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_spaces_additions": [
@@ -311,6 +316,7 @@
       "id": "short_rest",
       "title": "SHORT REST",
       "time_cost": 1,
+      "flavor": "At the retail counter, when Mrs Aucoin hands you a bowl: eat some. Tell her it's good.",
       "double_success": "Recover 2 Sanity.",
       "single_success": "Recover 1 Sanity.",
       "failure": "No Sanity recovered.",
@@ -381,15 +387,11 @@
       ]
     },
     {
-      "id": "focus",
-      "title": "FOCUS",
+      "id": "hear_the_stories",
+      "title": "HEAR THE STORIES",
       "time_cost": 1,
-      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
-      "single_success": "Reduce Threshold roll cost by 1 next card.",
-      "failure": "No effect.",
-      "tags": [
-        "modifier"
-      ],
+      "starter": true,
+      "flavor": "Anywhere on the floor or in the lot. Someone touches your elbow; then someone else. Two stories a turn. Ten is what you can carry today.",
       "effects": [
         {
           "kind": "if_flag_set",
@@ -474,10 +476,10 @@
     },
     {
       "id": "pull_block",
-      "title": "PULL BLOCK",
+      "title": "PLANT THE MAGNOLIA",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Open the block freezer. Tongs out. Lift the 30 lb cake onto the counter. The cake sweats immediately in the room air. The sweat is part of the morning.",
+      "flavor": "In the parking lot, at five, when Mr Theriot calls the room to attention and hands you the shovel. Emile's shovel. 1949.",
       "requires": [
         {
           "kind": "at_pos",
@@ -589,10 +591,10 @@
     },
     {
       "id": "bag_ice",
-      "title": "BAG ICE",
+      "title": "SAY ONE SENTENCE",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Five-pound polythene bags. Filled from the chest freezer with the scoop. Heat-sealed at the small machine. Stacked on the shelf for the eight o'clock walk-in crowd.",
+      "flavor": "In the parking lot, at 5:30, when Mr Theriot quiets the room. One sentence. Not two.",
       "requires": [
         {
           "kind": "at_pos",
@@ -677,10 +679,10 @@
     },
     {
       "id": "wipe_glass",
-      "title": "WIPE GLASS",
+      "title": "LOCK UP",
       "time_cost": 0,
       "starter": true,
-      "flavor": "The compulsive verb. Cloth in hand. Storefront glass. Two seconds of clear and then the fog comes back. The lesson of the Star is that some clearings are not yours to make.",
+      "flavor": "At six, after the last six walk out with you. The dock door first, then the storefront.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -825,7 +827,7 @@
   "scenario_deadlines": [
     {
       "key": "refused_the_ceremony",
-      "by_turn": 10,
+      "by_turn": 7,
       "unless": "ceremony_received",
       "warning": "Last turn to receive it: the \u00e9touff\u00e9e, the ten stories, the magnolia.",
       "text": "6:00. You did not eat, or hear them, or plant the sapling. You refused the ceremony."

@@ -1,0 +1,49 @@
+# THE COMFORTING VOID by hand: everything at the editing desk first (Anya
+# on the screen, John's email, FT's comment, the compliance flag when it
+# lands), then lostchild in the storage closet, off the roof.
+#   --script res://tools/gauntlet_routes/priestess_the_comforting_void.txt --only priestess/the_comforting_void --seed 1
+# Ends "RESULT · won" on turn 7.
+# T1: Anya on the screen
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T2: John's email
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T3: FT's comment
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T4: RES_SOL_VERIFY, the compliance flag
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T5: the storage closet; lostchild
+go the_storage_closet
+play take_a_look
+play read_it_through
+play decide_on_purpose
+end
+until action
+# T6: leave a light on; through the kitchen to the roof
+play let_it_sit
+go living_room
+go the_kitchen
+go roof
+end
+until action
+# T7: LEAP
+play leap

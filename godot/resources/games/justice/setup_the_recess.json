@@ -161,6 +161,7 @@
    "id": "the_sandwich_in_paper",
    "name": "the sandwich from Ninth Street, still wrapped",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 1,
@@ -495,7 +496,7 @@
   "scenario_deadlines": [
     {
       "key": "worked_through_lunch",
-      "by_turn": 8,
+      "by_turn": 10,
       "unless": "sandwich_eaten",
       "warning": "Last turn of the recess. Eat the sandwich in chambers (SHORT REST).",
       "text": "1:30. The sandwich is still in its paper. You worked through lunch."

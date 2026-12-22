@@ -25,12 +25,12 @@
     "sanity": 3,
     "sanity_max": 5,
     "stagnation": 3,
-    "stagnation_per_turn": 2,
+    "stagnation_per_turn": 1,
     "doubt": 2,
     "doubt_max": 7,
     "doctrine": 2,
-    "starting_signal": 2,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff", "the_office_holds"]
+    "signal": 2,
+    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff", "the_office_holds", "leap", "the_back_of_the_car"]
   },
   "visitors_present_at_start": ["the_driver"],
   "visitor_schedule": [

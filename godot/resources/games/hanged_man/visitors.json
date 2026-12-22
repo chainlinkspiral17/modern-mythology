@@ -23,7 +23,8 @@
         "listen":  "You let the voicemail run. It says everything it's going to say. It has thirteen seconds of recorded greeting and nine seconds of silence after.",
         "deliver": "(You don't deliver to the voicemail. The phone has to ring; you have to be in the kitchenette; you have to answer.)",
         "sit_with": "You sit through the whole loop. The silence at the end is the part that's most his. You let the silence go on past where it ends in the recording."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_landlord",

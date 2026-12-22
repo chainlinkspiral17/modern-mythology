@@ -34,7 +34,8 @@
    "pull_block",
    "wipe_glass",
    "check_compressor",
-   "bag_ice"
+   "bag_ice",
+   "answer_the_phone"
   ]
  },
  "visitors_present_at_start": [
@@ -66,7 +67,8 @@
  "loss_conditions": {
   "inertia_max": 12,
   "missed_a_call_past_third_ring": true,
-  "erased_a_line_alone": true
+  "erased_a_line_alone": true,
+  "board_half_written_at_eight": true
  },
  "inertia_thresholds": [
   {
@@ -131,7 +133,7 @@
    "flavor": "Your truck. Parked on Calliope. Passenger seat has three cardboard boxes of your grandfather's records · ledgers, receipts, the 1949 building permit. You will drive them home. You will not, tonight, open the boxes."
   }
  ],
- "max_turns": 14,
+ "max_turns": 7,
  "notes": "Fourth setup (Wave-3C, 2026-07-19) · mid-tier at a distinct hour per the bookend pattern. Scaffolding inherited from a sibling; functional win/loss contract is the generic evaluator; named keys are the scenario's narrative contract.",
  "scenario_visitors": [
   {
@@ -147,8 +149,9 @@
    "lore_token": "took_robichauxs_order_by_heart",
    "lore_text": "Robichaux's has ordered the same Wednesday block order for eleven years: four blocks, two crushed, one for the oyster table. The call takes ninety seconds and eighty of them are Etienne asking after the freezer, the truck, and Delphine's mother, in that order.",
    "accent": "#88b8d8",
+   "stationary": true,
    "mood": "preoccupied",
-   "tutorial_note": "The call connects through FOCUS at the retail_counter — answer before the third ring and say the order back before Etienne gives it. The knowing-by-heart IS the service.",
+   "tutorial_note": "The call connects through ANSWER THE PHONE at the retail_counter — answer before the third ring and say the order back before Etienne gives it. The knowing-by-heart IS the service.",
    "steps": {
     "greet": "Ring one. Ring two. The cord reaches. It always reaches.",
     "listen": "Etienne asks after the freezer (singing), the truck (fine), your mother (fine, and she says hello, which she did, on Sunday, generally).",
@@ -169,6 +172,7 @@
    "lore_token": "left_the_blank_lines_blank",
    "lore_text": "The board has a line per standing customer, painted rules, chalk names. Broussard's line and the Twin Pines line have been blank since spring. Erasing a painted line takes solvent and a decision. Delphine has the solvent.",
    "accent": "#c8c8b0",
+   "stationary": true,
    "mood": "lonely",
    "tutorial_note": "The board connects through FOCUS — write the morning's orders in call order, and leave the blank lines alone one more week. That's not denial. That's Wednesday.",
    "steps": {
@@ -183,32 +187,44 @@
  "scenario_adjacency_additions": [],
   "scenario_action_cards": [
     {
-      "id": "focus",
-      "title": "FOCUS",
+      "id": "answer_the_phone",
+      "title": "ANSWER THE PHONE",
       "time_cost": 1,
-      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
-      "single_success": "Reduce Threshold roll cost by 1 next card.",
-      "failure": "No effect.",
-      "tags": [
-        "modifier"
+      "starter": true,
+      "flavor": "The phone by the register; the cord reaches the board. Robichaux's at 7:51, then the oyster place, then Miss Vi. One call a ring.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "retail_counter"
+        }
       ],
       "effects": [
         {
-          "kind": "if_at_pos",
-          "pos": "retail_counter",
+          "kind": "if_visitor_present",
+          "visitor": "the_first_call",
           "then": [
             {
-              "kind": "if_visitor_present",
-              "visitor": "the_first_call",
+              "kind": "if_flag_set",
+              "key": "all_calls_in",
               "then": [
                 {
-                  "kind": "if_flag_set",
-                  "key": "call_answered",
-                  "then": [],
-                  "else": [
+                  "kind": "log",
+                  "text": "The phone is quiet. That's the morning's calls."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "increment_meta",
+                  "key": "calls_taken"
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "calls_taken",
+                  "value": 3,
+                  "then": [
                     {
                       "kind": "set_flag",
-                      "key": "call_answered",
+                      "key": "all_calls_in",
                       "value": true
                     },
                     {
@@ -216,9 +232,31 @@
                       "amount": 1
                     },
                     {
-                      "kind": "if_visitor_present",
-                      "visitor": "the_first_call",
+                      "kind": "log",
+                      "text": "Miss Vi. Her cousin's crawfish thing is on. Two blocks, Saturday, and how is your mother. Then the phone is quiet. Write the board."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "calls_taken",
+                      "value": 2,
                       "then": [
+                        {
+                          "kind": "log",
+                          "text": "The oyster place. Six blocks, all crushed, on the dock by nine. You hold it in your head for the board."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "call_answered",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
                         {
                           "kind": "if_visitor_unconnected",
                           "visitor": "the_first_call",
@@ -238,7 +276,33 @@
                   ]
                 }
               ]
-            },
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The phone hasn't rung yet. Robichaux's calls at 7:51 like clockwork."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "flavor": "At the board behind the counter, once the last call is in: the live lines in call order, the blank lines left alone.",
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
             {
               "kind": "if_visitor_present",
               "visitor": "the_order_board",
@@ -255,7 +319,7 @@
                   "else": [
                     {
                       "kind": "if_flag_set",
-                      "key": "call_answered",
+                      "key": "all_calls_in",
                       "then": [
                         {
                           "kind": "if_flag_set",
@@ -347,7 +411,7 @@
                       "else": [
                         {
                           "kind": "log",
-                          "text": "No orders to write yet. The phone hasn't rung."
+                          "text": "Not yet. The phone isn't done ringing; write the board when the last call is in."
                         }
                       ]
                     }
@@ -425,6 +489,13 @@
       "key": "eight_oclock",
       "by_turn": 5,
       "text": "8:00. The restaurants have called."
+    },
+    {
+      "key": "board_half_written_at_eight",
+      "by_turn": 5,
+      "unless": "board_full_by_eight",
+      "warning": "Last turn before eight. Get the board written.",
+      "text": "8:00. The board is half-written. The trucks go out on guesses."
     }
   ]
 }

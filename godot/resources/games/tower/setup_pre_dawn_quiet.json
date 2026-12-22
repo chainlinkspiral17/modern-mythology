@@ -81,7 +81,8 @@
         "listen":  "You read the first six headlines. Standard overnight. The markets · standard. Hong Kong futures · standard. The cattle prices for the parish · standard.",
         "deliver": "You patch the feed through to the FM annex backup. The route lights green on the third try. The feed will go out on Evangeline's normal cue at 6 AM.",
         "sit_with": "You set the feed to auto-cue. You take your hand off the patch panel. The routine has held. The shack is quiet again. The wire keeps clattering in its corner."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "rashid_back_with_the_binder",
@@ -97,7 +98,7 @@
         "Rashid's truck. He parks at the gate. He gets out with a fat black three-ring binder under one arm and a paper bag in the other hand."
       ],
       "mood": "preoccupied",
-      "tutorial_note": "Rashid connects through STAND GROUND at the operator desk · the gesture is letting him sit with you while you both wait for the station manager's call. He doesn't want to debrief yet. He wants to be in the room with you and the binder open between you.",
+      "tutorial_note": "Rashid connects through WAIT WITH RASHID at the operator desk · the gesture is letting him sit with you while you both wait for the station manager's call. He doesn't want to debrief yet. He wants to be in the room with you and the binder open between you.",
       "steps": {
         "greet":   "He comes in. He sets the binder on the desk. He sets a breakfast taco next to it. He says: \"Bacon-egg-cheese. Eat it.\" He doesn't sit yet.",
         "listen":  "He tells you the binder section · 47.B · the after-event report. He flips to it. He puts his finger on the trunk-sever line. He says: \"We are clean. We are textbook.\" He says it twice.",
@@ -119,13 +120,14 @@
         "The caller ID shows Carl's car. He drives a 1993 Cadillac DeVille with one of the first parish car phones."
       ],
       "mood": "gruff",
-      "tutorial_note": "Carl connects through CHECK CHART · pull the night log and read him the events in order. He doesn't want narrative · he wants the timeline. Read it clean. He'll do the rest.",
+      "tutorial_note": "Carl connects through READ CARL THE LOG · pull the night log and read him the events in order. He doesn't want narrative · he wants the timeline. Read it clean. He'll do the rest.",
       "steps": {
         "greet":   "You pick up. He says: \"E.\" Two seconds of road noise. He says: \"Talk to me.\"",
         "listen":  "You read him the timeline. 11:00 PM carrier on. 11:14 PM first sign the queue wasn't draining. 1:14 AM first kill switch · no effect. 2:48 AM Rashid arrived. 3:51 AM patch-around complete. 3:51 AM trunk severed.",
         "deliver": "Carl is silent through the timeline. When you finish he says: \"That's the after-event report. Word for word. Rashid signs first, you sign second, I sign third. I'll be there at 5:45.\"",
         "sit_with": "Before he hangs up he says: \"E. The reason I'm not yelling is because you did it right. The carrier was going to win that fight. You shorted it the only way it could be shorted. I'll tell the FCC inspector that. I'll tell him it twice.\" He hangs up. The phone clicks. The shack is quiet."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_action_cards": [
@@ -253,7 +255,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "WAIT WITH RASHID",
       "time_cost": 1,
       "starter": true,
       "flavor": "Stay at the operator desk with Rashid and the binder open between you. Don't debrief yet.",
@@ -298,7 +300,7 @@
     },
     {
       "id": "check_chart",
-      "title": "CHECK CHART",
+      "title": "READ CARL THE LOG",
       "time_cost": 1,
       "starter": true,
       "flavor": "Pull the night log and read Carl the events in order. The timeline, not a story.",

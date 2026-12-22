@@ -1,14 +1,24 @@
-# THE SUNDAY AFTERNOON by hand: ask Lou for the jacket (not under the drop cloth), CARRY the
-# chairs, the last cup of the urn, WALK OUT the front door, STEP THROUGH.
-#   --script res://tools/gauntlet_routes/devil_the_sunday_afternoon.txt --only devil/the_sunday_afternoon --seed 1   (ends "RESULT · won" on turn 4)
+# THE SUNDAY AFTERNOON by hand: ask Lou for the jacket (not under the drop cloth), PUT THE CHAIRS AWAY (the backwards
+# chair, then the rack), SETTLE UP to keep the chain down, the last cup once the urn is back on, WALK OUT, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/devil_the_sunday_afternoon.txt --only devil/the_sunday_afternoon --seed 1   (ends "RESULT · won" on turn 6)
 play look_for_your_jacket
 pick 1
+play settle_up
 end
 until action
 go back_room_door
 play carry
 end
 until action
+play carry
+go bar
+play settle_up
+end
+until action
+play settle_up
+end
+until action
+go back_room_door
 play short_rest
 go bar
 go front_door

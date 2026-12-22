@@ -67,7 +67,7 @@
      "visible_from_start": true,
      "flavor": "The parish register lives in the central mausoleum's vestibule. Trahan's name has to be added to the page. The page has to be closed before noon-thirty."}
   ],
-  "max_turns": 14,
+  "max_turns": 10,
   "notes": "Death scenario · hardest variant. The committal-for-the-unattended rite has three parts and the win condition requires all three: opening at the gate, the full six-verse graveside at vault_row_n (using HOLD HAND and ROUND on alternating turns to walk the rite), closing register at the mausoleum. Loss: vigil pin at 12 (Beatrice shortened the rite) OR register unclosed by turn 8 (noon-thirty). Three new visitors: Henri the gravedigger (passive starting presence under the oak, connects through ROUND when Beatrice does the graveside without rushing); the diocese secretary in the camel-hair coat (gruff · connects through STAND GROUND, the gesture is finishing the rite properly while he watches); the_wandered_in_widow (an elderly woman who came to visit a 1992 grave and saw the procession · connects through SOOTHE, doesn't know Trahan but stays for the rite). The fourth 'visitor' is Trahan himself · the presence in the grave · he connects when the six-verse rite is fully spoken.",
   "scenario_visitors": [
     {
@@ -136,6 +136,7 @@
       "id": "trahan_himself_in_the_grave",
       "name": "Bertrand Trahan (the man in the grave)",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {"kind": "scheduled", "turn": 7, "from": "vault_row_n", "to": "vault_row_n"},
       "lore_token": "trahan_was_honored",
       "lore_text": "Bertrand Trahan, sixty-two. Korean War veteran. Lived alone for eighteen years at the Robicheaux Senior Home. Has no surviving family. Walked the cemetery on Sundays for the last decade. Knew his plot. Asked to be committed with the full six-verse rite even though the diocese minimum is four.",
@@ -207,7 +208,7 @@
       "title": "ROUND",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Walk the edge of the open grave at the rite's pace and say a verse. Alternate with HOLD HAND: one verse a turn.",
+      "flavor": "Walk the edge of the open grave at the rite's pace and say a verse. Alternate with HOLD HAND: one verse a turn, starting the turn after the rite opens at the gate.",
       "requires": [
         {
           "kind": "at_pos",
@@ -225,56 +226,68 @@
         },
         {
           "kind": "if_played_this_turn",
-          "card": "hold_hand",
+          "card": "close_eyes",
           "then": [
             {
               "kind": "log",
-              "text": "Too soon after the last verse. You wait. The verse waits with you."
+              "text": "Henri and the pallbearers are still bringing him up the path spine. The first verse waits for the casket at the grave."
             }
           ],
           "else": [
             {
-              "kind": "increment_meta",
-              "key": "graveside_verses"
-            },
-            {
-              "kind": "lose_inertia",
-              "amount": 1
-            },
-            {
-              "kind": "if_meta_at_least",
-              "key": "graveside_verses",
-              "value": 6,
+              "kind": "if_played_this_turn",
+              "card": "hold_hand",
               "then": [
                 {
-                  "kind": "set_flag",
-                  "key": "full_six_verse_graveside",
-                  "value": true
-                },
-                {
-                  "kind": "mark_connection",
-                  "visitor": "trahan_himself_in_the_grave"
-                },
-                {
-                  "kind": "if_visitor_at_pos",
-                  "visitor": "the_diocese_secretary",
-                  "pos": "vault_row_n",
-                  "then": [
-                    {
-                      "kind": "mark_connection",
-                      "visitor": "the_diocese_secretary"
-                    }
-                  ]
-                },
-                {
                   "kind": "log",
-                  "text": "The sixth verse. All of it, none of it shortened. The ground takes Bertrand Trahan the long way."
+                  "text": "Too soon after the last verse. You wait. The verse waits with you."
                 }
               ],
               "else": [
                 {
-                  "kind": "log",
-                  "text": "A verse of the long rite, said at its own pace."
+                  "kind": "increment_meta",
+                  "key": "graveside_verses"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "graveside_verses",
+                  "value": 6,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "full_six_verse_graveside",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "trahan_himself_in_the_grave"
+                    },
+                    {
+                      "kind": "if_visitor_at_pos",
+                      "visitor": "the_diocese_secretary",
+                      "pos": "vault_row_n",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_diocese_secretary"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The sixth verse. All of it, none of it shortened. The ground takes Bertrand Trahan the long way."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "A verse of the long rite, said at its own pace."
+                    }
+                  ]
                 }
               ]
             }
@@ -287,7 +300,7 @@
       "title": "HOLD HAND",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Set your hand on the edge of the vault and say a verse. Alternate with ROUND: one verse a turn.",
+      "flavor": "Set your hand on the edge of the vault and say a verse. Alternate with ROUND: one verse a turn, starting the turn after the rite opens at the gate.",
       "requires": [
         {
           "kind": "at_pos",
@@ -301,56 +314,68 @@
       "effects": [
         {
           "kind": "if_played_this_turn",
-          "card": "round",
+          "card": "close_eyes",
           "then": [
             {
               "kind": "log",
-              "text": "Too soon after the last verse. You wait. The verse waits with you."
+              "text": "Henri and the pallbearers are still bringing him up the path spine. The first verse waits for the casket at the grave."
             }
           ],
           "else": [
             {
-              "kind": "increment_meta",
-              "key": "graveside_verses"
-            },
-            {
-              "kind": "lose_inertia",
-              "amount": 1
-            },
-            {
-              "kind": "if_meta_at_least",
-              "key": "graveside_verses",
-              "value": 6,
+              "kind": "if_played_this_turn",
+              "card": "round",
               "then": [
                 {
-                  "kind": "set_flag",
-                  "key": "full_six_verse_graveside",
-                  "value": true
-                },
-                {
-                  "kind": "mark_connection",
-                  "visitor": "trahan_himself_in_the_grave"
-                },
-                {
-                  "kind": "if_visitor_at_pos",
-                  "visitor": "the_diocese_secretary",
-                  "pos": "vault_row_n",
-                  "then": [
-                    {
-                      "kind": "mark_connection",
-                      "visitor": "the_diocese_secretary"
-                    }
-                  ]
-                },
-                {
                   "kind": "log",
-                  "text": "The sixth verse. All of it, none of it shortened. The ground takes Bertrand Trahan the long way."
+                  "text": "Too soon after the last verse. You wait. The verse waits with you."
                 }
               ],
               "else": [
                 {
-                  "kind": "log",
-                  "text": "A verse of the long rite, said at its own pace."
+                  "kind": "increment_meta",
+                  "key": "graveside_verses"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "graveside_verses",
+                  "value": 6,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "full_six_verse_graveside",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "trahan_himself_in_the_grave"
+                    },
+                    {
+                      "kind": "if_visitor_at_pos",
+                      "visitor": "the_diocese_secretary",
+                      "pos": "vault_row_n",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_diocese_secretary"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The sixth verse. All of it, none of it shortened. The ground takes Bertrand Trahan the long way."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "A verse of the long rite, said at its own pace."
+                    }
+                  ]
                 }
               ]
             }
@@ -422,7 +447,7 @@
   "scenario_deadlines": [
     {
       "key": "graveside_shortened",
-      "by_turn": 7,
+      "by_turn": 8,
       "unless": "full_six_verse_graveside",
       "warning": "Last turn to finish the six verses before the secretary calls it at four.",
       "text": "The diocese secretary reads his watch out loud. The graveside ends at four verses."

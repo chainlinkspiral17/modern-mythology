@@ -49,6 +49,7 @@
       "lore_token": "you_saw_yourself_at_daigles",
       "lore_text": "A figure at the other end of the bar in clothes you wore in 2009. The room does this sometimes. You do not look directly at them for very long.",
       "accent": "#ffa860",
+      "stationary": true,
       "placeholder_name": "someone at the other end of the bar",
       "pre_arrival_hints": [
         "A new pour gets a new glass at the far end.",

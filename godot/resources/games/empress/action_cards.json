@@ -9,10 +9,11 @@
       "starter": true,
       "stock": 99,
       "flavor": "At the maître d' stand. Welcome them with the smile that is not, strictly, what the smile means. Take the coats. Ask after the wife / husband / child who they referenced last visit and you remembered.",
-      "requires": [ { "kind": "at_pos", "pos": "maitre_d_stand" } ],
+      "requires": [ { "kind": "visitor_at_my_pos" } ],
       "effects": [
         { "kind": "advance_visitor_step", "step": "greet" },
-        { "kind": "gain_harvest", "amount": 1 }
+        { "kind": "gain_harvest", "amount": 1 },
+        { "kind": "lose_stagnation", "amount": 1 }
       ]
     },
     {
@@ -81,7 +82,10 @@
       "stock": 1,
       "buy_only_at": "maitre_d_stand",
       "flavor": "Stand at the maître d' stand. Take the breath. Say the name in your head: Aria. The second voice, hearing the name, becomes the named thing — quieter, more articulate, a little less afraid. The flag aria_named_by_nicola goes on. Once.",
+      "requires": [ { "kind": "at_pos", "pos": "maitre_d_stand" } ],
       "effects": [
+        { "kind": "set_flag", "key": "aria_named_by_nicola" },
+        { "kind": "mark_connection", "visitor": "aria_interior" },
         { "kind": "gain_harvest", "amount": 2 },
         { "kind": "lose_stagnation", "amount": 2 },
         { "kind": "lose_doubt", "amount": 2 }
@@ -274,6 +278,30 @@
       "effects": [
         { "kind": "lose_doubt", "amount": 1 },
         { "kind": "lose_stagnation", "amount": 1 }
+      ]
+    },
+    {
+      "id": "stand_a_beat",
+      "title": "STAND A BEAT",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Don't move on to the next table yet. Stand there one full beat, doing nothing, the way Gloria would. Closes the evening with someone you've greeted, seated and poured for, wherever they are; the room holds a little longer.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 3 } ],
+      "effects": [
+        { "kind": "connect_visitor_at_my_pos" },
+        { "kind": "lose_stagnation", "amount": 1 }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 3,
+      "starter": false,
+      "flavor": "The night is holding without you. Untie the apron at a door: down the gangway, out the staff exit, the side door if it's open.",
+      "requires": [ { "kind": "at_threshold" }, { "kind": "win_conditions_met" } ],
+      "effects": [
+        { "kind": "trigger_win", "from_threshold": "player_pos" }
       ]
     }
   ]

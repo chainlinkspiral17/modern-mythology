@@ -29,7 +29,7 @@
     "doubt_max": 7,
     "verb": 1,
     "starting_sync": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden", "leap", "say_his_name"]
   },
   "visitors_present_at_start": ["philip_roberts"],
   "visitor_schedule": [

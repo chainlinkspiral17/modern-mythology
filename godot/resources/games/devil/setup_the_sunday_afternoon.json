@@ -51,7 +51,7 @@
   },
   {
    "visitor": "the_warm_urn",
-   "arrival_turn": 3,
+   "arrival_turn": 5,
    "arrival_space": "back_room_door"
   },
   {
@@ -176,8 +176,9 @@
    "lore_token": "racked_the_last_chair",
    "lore_text": "Twelve chairs. The morning meeting folds its own but the rack takes a shoulder to roll, and Lou's shoulder is spoken for by the mop. The chairs in the circle are the hardest furniture in the parish. The chairs on the rack are just chairs. The folding is the whole theology.",
    "accent": "#b09878",
+   "stationary": true,
    "mood": "lonely",
-   "tutorial_note": "The chairs connect through CARRY at the back_room_door — roll the rack into the back room. In the room, empty, is fine to be. That's the discovery.",
+   "tutorial_note": "The chairs connect through PUT THE CHAIRS AWAY at the back_room_door — roll the rack into the back room. In the room, empty, is fine to be. That's the discovery.",
    "steps": {
     "greet": "The rack leans where somebody left it half-rolled. One chair is on backwards. There's always one on backwards.",
     "listen": "The back room in daylight is a plain room. Folding table, the urn, the laminated serenity card gone soft at the corners. Rooms are only what's happening in them.",
@@ -191,13 +192,14 @@
    "as_hand_id": null,
    "arrival": {
     "kind": "scheduled",
-    "turn": 3,
+    "turn": 5,
     "from": "back_room_door",
     "to": "back_room_door"
    },
    "lore_token": "took_the_last_cup",
    "lore_text": "The urn does forty cups and the morning meeting drinks thirty-some. The last cups go to whoever's around Sunday afternoon — Lou, the delivery guy, once famously a lost cyclist. Urn coffee is bad in a way that people drive across the parish for.",
    "accent": "#c89868",
+   "stationary": true,
    "mood": "lonely",
    "tutorial_note": "The urn connects through SHORT REST — take the last cup and drink it at the folding table like a person with somewhere to be later, because you are one.",
    "steps": {
@@ -268,10 +270,10 @@
     },
     {
       "id": "carry",
-      "title": "CARRY",
+      "title": "PUT THE CHAIRS AWAY",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Help Lou with one thing · one. Fix the backwards chair and roll the rack into the back room.",
+      "flavor": "Help Lou with one thing · one. At the back room door: fix the backwards chair, then, next turn, roll the rack into the back room.",
       "requires": [
         {
           "kind": "at_pos",
@@ -288,20 +290,37 @@
               "visitor": "the_folded_chairs",
               "then": [
                 {
-                  "kind": "mark_connection",
-                  "visitor": "the_folded_chairs"
+                  "kind": "increment_meta",
+                  "key": "chair_steps"
                 },
                 {
-                  "kind": "mark_connection",
-                  "visitor": "lou_behind_the_bar"
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 1
-                },
-                {
-                  "kind": "log",
-                  "text": "You fix the backwards chair and roll the rack in. It takes a shoulder. You have one. Lou nods once at the mop."
+                  "kind": "if_meta_at_least",
+                  "key": "chair_steps",
+                  "value": 2,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_folded_chairs"
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "lou_behind_the_bar"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You fix the backwards chair and roll the rack in. It takes a shoulder. You have one. Lou nods once at the mop."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "One chair on the rack is folded backwards. You turn it the right way. Now the rack."
+                    }
+                  ]
                 }
               ],
               "else": [
@@ -325,6 +344,7 @@
       "id": "short_rest",
       "title": "SHORT REST",
       "time_cost": 1,
+      "flavor": "At the back room door, once Lou has the urn back on: the last cup, sitting at the folding table. Not at the bar.",
       "double_success": "Recover 2 Sanity.",
       "single_success": "Recover 1 Sanity.",
       "failure": "No Sanity recovered.",
@@ -347,6 +367,10 @@
                     {
                       "kind": "mark_connection",
                       "visitor": "the_warm_urn"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
                     },
                     {
                       "kind": "log",

@@ -163,7 +163,8 @@
         "listen": "You take the flashlight from under the counter. You do not turn it on inside the concession \u00b7 you will turn it on when you're halfway across the lot so Charles sees the light coming.",
         "deliver": "You cross the lot. Thirty yards. You turn the flashlight on at fifteen yards \u00b7 pointed at your own chest so Charles can see you're a person, not a threat.",
         "sit_with": "You reach the Ciera. Charles is asleep. His breathing is deep \u00b7 normal-sleep \u00b7 not medical-emergency. He is fine. He just fell asleep during Black Narcissus."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_open_notebook_on_the_counter",
@@ -185,7 +186,8 @@
         "listen": "You look at page 49. The last sigil you drew \u00b7 at approximately 12:44 during the third act of Black Narcissus. It looks like an eye without a pupil. You feel the pull to draw a page 50 \u00b7 with a pupil this time.",
         "deliver": "You do not draw page 50. You pick up the pen. You put the pen in the pen cup on the far side of the counter \u00b7 out of arm's reach. You close the notebook. You do not, in closing it, mark the page.",
         "sit_with": "You put the notebook in your bag under the counter. You zip the bag. You will look at pages 47-49 Thursday afternoon in daylight with coffee \u00b7 not at 1:14 AM at the concession \u00b7 not tonight. The three pages are the three pages. Page 50 does not, tonight, exist."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_driver_in_the_ciera",
@@ -201,7 +203,7 @@
       "lore_text": "Charles Menard. Sixty-eight. Retired algebra teacher at Slidell Junior High (thirty-four years). Wednesday-double-feature regular at the Static since '94. Has slept through the closing credits at the drive-in six times in eighteen months. His wife Estelle usually rides with him and wakes him for the drive home \u00b7 she's in the hospital tonight for a scheduled procedure (routine \u00b7 she'll be home Friday). Charles came alone. He fell asleep at the third act of Black Narcissus. He is fine. His son Marcus lives twelve minutes away and will come pick him up.",
       "accent": "#c0a880",
       "mood": "preoccupied",
-      "tutorial_note": "Charles connects through STAND GROUND at row_three_space_six \u00b7 the gesture is tapping gently on the driver's window, saying his name so he wakes to a familiar voice, offering to call Marcus from the concession phone. Do not, at any point, treat this as documentary material. Do not go back to the concession and open the notebook to write about him.",
+      "tutorial_note": "Charles connects through TAP ON HIS WINDOW at row_three_space_six \u00b7 the gesture is tapping gently on the driver's window, saying his name so he wakes to a familiar voice, offering to call Marcus from the concession phone. Do not, at any point, treat this as documentary material. Do not go back to the concession and open the notebook to write about him.",
       "steps": {
         "greet": "You tap on the window with one knuckle. Twice. Softly. You say: \"Charles \u00b7 it's Natalie. From the drive-in.\"",
         "listen": "He wakes gradually. He sees your face. He recognizes you. He says: \"Aw \u00b7 sha \u00b7 I fell asleep again.\" He is embarrassed but not disoriented. His speech is clear.",
@@ -229,7 +231,8 @@
         "listen": "You look. You stand still for three seconds. You see the notebook-hunch. You see the sleep debt in your face. You see that your posture in the reflection is not your posture in the mirror at home \u00b7 this is a different you.",
         "deliver": "You stand up straighter. You take a breath. You do not fix your hair. You do not \u00b7 in the reflection \u00b7 smile. This is who you are at 1:38 AM at the Static with the notebook zipped in the bag. This is fine. This is the version you are today.",
         "sit_with": "You look at your reflection two more seconds. You feel the sleep coming. You will sleep tonight. You will not, tomorrow morning, open the notebook until after 10 AM. You will not, this week, write pages 50 or 51. You know this now. The reflection knew before you did."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_last_lock_at_two",
@@ -245,13 +248,14 @@
       "lore_text": "The lot's close-out sequence \u00b7 concession lock (deadbolt + tumbler), porch gate padlock, marquee-side light switch, screen-shed light switch, lot gate padlock. Five steps. Ollie's daily close-out procedure \u00b7 Natalie is doing it tonight because she gave Ollie the night off from close-out at 12:58 when Ollie asked if she could go.",
       "accent": "#a0a0a0",
       "mood": "preoccupied",
-      "tutorial_note": "The last lock connects through WATCH SCREEN-repurposed 'lock sequence' at concession_lock \u00b7 the gesture is doing the five-step sequence in Ollie's order without shortcuts. Do not skip the screen-shed light (that is the light Ollie forgot to turn off in September and the moths ate the shed's insulation).",
+      "tutorial_note": "The last lock connects through LOCK SEQUENCE at concession_lock \u00b7 the gesture is doing the five-step sequence in Ollie's order without shortcuts. Do not skip the screen-shed light (that is the light Ollie forgot to turn off in September and the moths ate the shed's insulation).",
       "steps": {
         "greet": "1:58 AM. Marcus and Charles are gone. The lot is empty. You start the close-out.",
         "listen": "Concession deadbolt. Concession tumbler. Porch gate padlock (you use Ollie's key). Marquee-side light switch (the one under the porch overhang \u00b7 you have to reach). Screen-shed light switch (all the way across the lot \u00b7 you walk it).",
         "deliver": "You cross back to the lot gate. You padlock it. You test the padlock \u00b7 it holds. You walk to your car outside the gate.",
         "sit_with": "You start your car. You sit for one minute with the headlights off. The lot behind the gate is dark. The screen is a paler dark shape against the sky. The lot is closed. The notebook is in your bag. Page 50 does not exist. You put the car in gear. You drive home. You sleep."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_spaces_additions": [
@@ -362,6 +366,7 @@
       "id": "focus",
       "title": "FOCUS",
       "time_cost": 1,
+      "flavor": "At the counter: close the notebook. Pen in the pen cup. No page 50.",
       "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
       "single_success": "Reduce Threshold roll cost by 1 next card.",
       "failure": "No effect.",
@@ -440,7 +445,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "TAP ON HIS WINDOW",
       "time_cost": 1,
       "starter": true,
       "flavor": "At the Ciera: one knuckle on the window, twice, softly. Say his name. Then stay with him until his son comes.",
@@ -563,6 +568,7 @@
       "id": "short_rest",
       "title": "SHORT REST",
       "time_cost": 1,
+      "flavor": "At the counter, once your reflection is in the glass: three seconds without turning away.",
       "double_success": "Recover 2 Sanity.",
       "single_success": "Recover 1 Sanity.",
       "failure": "No Sanity recovered.",

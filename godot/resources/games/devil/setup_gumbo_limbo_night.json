@@ -46,7 +46,7 @@
   "visitor_schedule": [
     {
       "visitor": "the_one_who_got_out",
-      "arrival_turn": 3,
+      "arrival_turn": 5,
       "arrival_space": "front_door"
     },
     {
@@ -219,7 +219,7 @@
       "title": "GREET AT THE DOOR",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Tess stops three feet inside the door. Say hello first. Don't offer her anything from the bar.",
+      "flavor": "Tess stops three feet inside the door. Say hello first. Don't offer her anything from the bar. Give her a minute before the booth.",
       "requires": [
         {
           "kind": "visitor_at_pos",
@@ -243,11 +243,15 @@
       "title": "SIT WITH HER",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Walk her to the booth. Sit her on the bar side so her back is to the bar.",
+      "flavor": "The turn after the hello, once she has her bearings: find her where she's standing and walk her to the booth. Sit her on the bar side so her back is to the bar.",
       "requires": [
         {
           "kind": "flag_set",
           "key": "tess_greeted"
+        },
+        {
+          "kind": "flag_set",
+          "key": "tess_has_her_bearings"
         },
         {
           "kind": "visitor_at_pos",
@@ -346,6 +350,13 @@
       "unless": "tab_settled",
       "warning": "Last turn before close. The tab is still on the brass clip.",
       "text": "Lou rings the bell. The bar closes with your tab uncovered."
+    },
+    {
+      "key": "tess_has_her_bearings",
+      "after_flag": "tess_greeted",
+      "turns": 0,
+      "style": "beat",
+      "text": "Tess has stopped looking at the bar. The booth is right there."
     }
   ]
 }

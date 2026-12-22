@@ -4,6 +4,7 @@
   "visitors": [
     {
       "id": "theroux_on_the_log",
+      "stationary": true,
       "name": "Theroux (the bullfrog)",
       "as_hand_id": null,
       "arrival": {"kind": "on_board_at_start", "pos": "frog_tank"},
@@ -67,6 +68,7 @@
     },
     {
       "id": "uncle_em_on_the_phone",
+      "stationary": true,
       "name": "Uncle Em (8:00 call)",
       "as_hand_id": "em",
       "arrival": {"kind": "scheduled", "turn": 7, "from": "retail_counter", "to": "retail_counter"},

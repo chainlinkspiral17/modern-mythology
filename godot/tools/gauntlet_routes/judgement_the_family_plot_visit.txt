@@ -1,7 +1,7 @@
 # THE FAMILY PLOT VISIT by hand: ivy with Marta, names with Solange, Léonce's story,
 # Théo left alone until the bench at five, all five on the bench, yes to the diner at the gate.
 #   --script res://tools/gauntlet_routes/judgement_the_family_plot_visit.txt --only judgement/the_family_plot_visit --seed 1
-# Ends "RESULT · won" on turn 7.
+# Ends "RESULT · won" on turn 5.
 play walk_row
 play read_name
 play stand_ground
@@ -24,10 +24,6 @@ end
 until action
 # A CANDLE BLEW OUT: re-light it
 pick 0
-end
-until action
-end
-until action
 go gate
 play stand_ground
 pick 0

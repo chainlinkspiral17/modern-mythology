@@ -1,0 +1,41 @@
+# THE SUPPLIER CALL by hand: read the 1981 note during the hold music,
+# go down to Sammy receiving the dry goods, back up for Verett when the
+# hold music ends, out the gangway before Mrs. Karras is at the rail.
+#   --script res://tools/gauntlet_routes/emperor_the_supplier_call.txt --only emperor/the_supplier_call --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: the note in the margin, on hold
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+play the_decree
+go office_staircase
+end
+until action
+# T2: down to Sammy receiving the dry goods at the bar
+go main_dining_room
+go sammys_bar
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+end
+until action
+# T3: back up to the helm; Verett comes on the line
+go main_dining_room
+go office_staircase
+go helm
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+end
+until action
+# T4: the last word on the call, then down to the gangway
+play stay_a_count_of_nine
+go office_staircase
+go maitre_d_stand
+go gangway
+end
+until action
+# T5: LEAP
+play leap

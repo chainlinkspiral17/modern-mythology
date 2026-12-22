@@ -29,7 +29,7 @@
     "doubt_max": 7,
     "verb": 1,
     "starting_sync": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden", "today_the_drip_can_win"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "pour_coffee", "set_the_wrench_down", "hold_him", "look_at_the_garden", "today_the_drip_can_win", "leap", "say_his_name", "answer_the_door"]
   },
   "visitors_present_at_start": ["philip_roberts"],
   "visitor_schedule": [
@@ -78,5 +78,39 @@
     "the radio jingle for d'ambrosio's houston location plays for the second time this morning.",
     "the bowl of pinecones on the front hallway table has four octobers of dust on it. the dust is also part of the bowl now."
   ],
-  "ambient_every_n": 2
+  "ambient_every_n": 2,
+  "scenario_action_cards": [
+    {
+      "id": "answer_the_door",
+      "title": "ANSWER THE DOOR",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 0,
+      "flavor": "The boy on the porch asks for Mr. Roberts. Philip has to be the one at the door: SAY HIS NAME first. The boy says his sentence, hands Philip the envelope and walks back to the station wagon. OPEN THE ENVELOPE in the hallway after.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "front_door"
+        },
+        {
+          "kind": "partner_at_my_pos"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_boy_with_the_envelope",
+          "pos": "front_door"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "the_boy_with_the_envelope"
+        },
+        {
+          "kind": "set_flag",
+          "key": "envelope_in_hand"
+        }
+      ]
+    }
+  ]
 }

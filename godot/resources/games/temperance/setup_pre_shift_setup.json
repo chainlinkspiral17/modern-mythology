@@ -38,18 +38,14 @@
     ]
   },
   "visitors_present_at_start": [
-    "maddie_doing_pre_shift"
+    "maddie_doing_pre_shift",
+    "the_back_bar_count"
   ],
   "visitor_schedule": [
     {
       "visitor": "the_delivery_at_the_alley",
-      "arrival_turn": 3,
+      "arrival_turn": 4,
       "arrival_space": "alley_door"
-    },
-    {
-      "visitor": "the_back_bar_count",
-      "arrival_turn": 1,
-      "arrival_space": "back_bar"
     },
     {
       "visitor": "the_first_walk_in_at_six",
@@ -142,10 +138,11 @@
     {
       "id": "the_delivery_at_the_alley",
       "name": "Tuesday delivery \u00b7 combined produce + Friday liquor",
+      "stationary": true,
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 3,
+        "turn": 4,
         "from": "alley_door",
         "to": "alley_door"
       },
@@ -169,6 +166,7 @@
     {
       "id": "the_back_bar_count",
       "name": "The Sunday-to-Tuesday speed rack count",
+      "stationary": true,
       "as_hand_id": null,
       "arrival": {
         "kind": "on_board_at_start",
@@ -243,7 +241,7 @@
       "available_in_locations": [
         "mixing_glass"
       ],
-      "flavor": "Refill your soda. You don't ask. Maddie pours when she has a half-second between drinks. The act of you needing nothing is half of what you bring to the bar.",
+      "flavor": "Refill your soda. You don't ask. Maddie pours when she has a half-second between drinks. The act of you needing nothing is half of what you bring to the bar. At the alley door: the cage stock, and when Reggie rings the bell at 5:18, count the delivery before you sign. Then POUR again at the back bar to stock it.",
       "requires": [],
       "effects": [
         {
@@ -568,6 +566,24 @@
               "kind": "if_flag_set",
               "key": "speed_rack_counted",
               "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_back_bar_count",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_back_bar_count",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_back_bar_count"
+                        }
+                      ],
+                      "else": []
+                    }
+                  ],
+                  "else": []
+                },
                 {
                   "kind": "log",
                   "text": "The speed rack matches the corrected count."

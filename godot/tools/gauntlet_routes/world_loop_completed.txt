@@ -1,7 +1,7 @@
 # LOOP COMPLETED by hand: the three tanks fed once each (Theroux last), the porch open
-# for Mr Hebert, the keys locked in at the front door and the walk south without looking back.
+# for Mr Hebert and again for Lily's jar, then Em's eight o'clock call, the keys locked in at the front door and the walk south.
 #   --script res://tools/gauntlet_routes/world_loop_completed.txt --only world/loop_completed --seed 1
-# Ends "RESULT · won" on turn 4.
+# Ends "RESULT · won" on turn 7.
 go pegboard_w
 go minnow_tank
 play feed_tank
@@ -17,6 +17,13 @@ go pegboard_e
 go retail_counter
 go porch
 play open_porch
+end
+until action
+end
+until action
+play open_porch
+end
+until action
 go front_door
 end
 until action

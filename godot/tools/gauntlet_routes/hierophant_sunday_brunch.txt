@@ -1,0 +1,35 @@
+# SUNDAY BRUNCH by hand: HOLD COURT at Table 17 while the court comes round,
+# Gloria in the dining room, Hector at the line; LEAP out the back corridor.
+#   --script res://tools/gauntlet_routes/hierophant_sunday_brunch.txt --only hierophant/sunday_brunch --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: at Table 17 with the brunch court; hold court, count them, pronounce
+play hold_court
+play count_sins
+play pronounce
+play smooth_the_cuff
+end
+until action
+# T2: the court; out to Gloria in the dining room
+play hold_court
+play count_sins
+go dambrosios_dining_room
+play pronounce
+play the_office_holds
+end
+until action
+# T3: Gloria; through the back corridor to the kitchen
+play count_sins
+play pronounce
+go back_corridor
+go dambrosios_kitchen
+end
+until action
+# T4: Hector at the line
+play count_sins
+play pronounce
+end
+until action
+# T5: Hector; out the back corridor
+play count_sins
+go back_corridor
+play leap

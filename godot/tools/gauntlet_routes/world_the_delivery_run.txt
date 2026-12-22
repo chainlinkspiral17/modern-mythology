@@ -1,18 +1,35 @@
-# THE DELIVERY RUN by hand: out the front door to the county line, the order handed over
-# item by item, one beat at the sign and back in facing home, LOCK UP with the keys in hand.
+# THE DELIVERY RUN by hand: the order packed off the pegboard, the tanks fed while the nephew is still inside,
+# out the front door to the county line, the order handed over at ten past one, one beat at the sign and back in facing home, LOCK UP.
 #   --script res://tools/gauntlet_routes/world_the_delivery_run.txt --only world/the_delivery_run --seed 1
-# Ends "RESULT · won" on turn 4.
+# Ends "RESULT · won" on turn 7.
+go pegboard_w
+play stock_tackle
+go minnow_tank
+play feed_tank
+end
+until action
+go catfish_tank
+play feed_tank
+end
+until action
+go frog_tank
+play feed_tank
+play check_filter
+end
+until action
+go pegboard_e
+go retail_counter
+end
+until action
 go front_door
 go county_line
 end
 until action
-end
-until action
 play stock_tackle
-end
-until action
 play turn_around
 pick 0
 go front_door
 play lock_up
+end
+until action
 play step_through

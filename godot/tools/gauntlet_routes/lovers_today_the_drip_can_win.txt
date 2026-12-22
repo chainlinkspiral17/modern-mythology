@@ -1,0 +1,33 @@
+# TODAY THE DRIP CAN WIN by hand: HOLD HIM twice at the faucet, call Elicia
+# back, HAND PHILIP THE PHONE when Sammy calls; LEAP out the front door with
+# Philip beside you.
+#   --script res://tools/gauntlet_routes/lovers_today_the_drip_can_win.txt --only lovers/today_the_drip_can_win --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: to the faucet; hold him, set the wrench down, let the drip win today
+go kitchen_faucet
+play hold_him
+play set_the_wrench_down
+play today_the_drip_can_win
+end
+buy call_elicia
+until action
+# T2: hold him again; to the table where the phone is
+play hold_him
+go kitchen_table
+end
+buy hand_philip_the_phone
+until action
+# T3: call Elicia back; Philip takes Sammy's call
+play call_elicia
+play say_his_name
+play hand_philip_the_phone
+end
+until action
+# T4: to the front door; say his name
+go front_hallway
+go front_door
+play say_his_name
+end
+until action
+# T5: out the front door together
+play leap

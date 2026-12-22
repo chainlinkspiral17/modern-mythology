@@ -4,6 +4,7 @@
   "cards": [
     {
       "id": "check_the_beam",
+      "available_in_locations": ["ember_ash_office"],
       "title": "CHECK THE BEAM",
       "time_cost": 1,
       "starter": true,
@@ -14,11 +15,12 @@
       ],
       "effects": [
         { "kind": "tick_miles", "amount": 1 },
-        { "kind": "advance_visitor_step", "step": "listen" }
+        { "kind": "advance_visitor_step", "target": "the_foreman", "amount": 2 }
       ]
     },
     {
       "id": "let_it_ring",
+      "available_in_locations": ["ember_ash_office"],
       "title": "LET IT RING",
       "time_cost": 0,
       "starter": true,
@@ -33,6 +35,7 @@
     },
     {
       "id": "pick_up",
+      "available_in_locations": ["ember_ash_office"],
       "title": "PICK UP",
       "time_cost": 1,
       "starter": true,
@@ -43,11 +46,13 @@
       ],
       "effects": [
         { "kind": "gain_doubt", "amount": 1 },
-        { "kind": "lose_stagnation", "amount": 1 }
+        { "kind": "lose_stagnation", "amount": 1 },
+        { "kind": "advance_visitor_step", "target": "q_paul", "amount": 2 }
       ]
     },
     {
       "id": "uncap_the_bourbon",
+      "available_in_locations": ["ember_ash_office"],
       "title": "UNCAP THE BOURBON",
       "time_cost": 0,
       "starter": true,
@@ -63,6 +68,7 @@
     },
     {
       "id": "sit_with_jimmy",
+      "available_in_locations": ["ember_ash_office"],
       "title": "SIT WITH JIMMY",
       "time_cost": 2,
       "starter": false,
@@ -70,16 +76,17 @@
       "buy_only_at": "back_stair",
       "flavor": "Sit with Jimmy on the back stair. He has options one through three. He has option four. You don't ask, yet.",
       "requires": [
-        { "kind": "visitor_at_my_pos_progress_at_least", "n": 1 }
+        { "kind": "at_pos", "pos": "back_stair" }
       ],
       "effects": [
         { "kind": "spend_fuel", "amount": 1 },
-        { "kind": "advance_visitor_step", "step": "deliver" },
+        { "kind": "mark_connection", "visitor": "jimmy_daigle" },
         { "kind": "tick_miles", "amount": 1 }
       ]
     },
     {
       "id": "call_lila",
+      "available_in_locations": ["ember_ash_office"],
       "title": "CALL LILA",
       "time_cost": 2,
       "starter": false,
@@ -92,12 +99,13 @@
       ],
       "effects": [
         { "kind": "spend_fuel", "amount": 1 },
-        { "kind": "advance_visitor_step", "step": "listen" },
+        { "kind": "mark_connection", "visitor": "lila_bao" },
         { "kind": "lose_doubt", "amount": 1 }
       ]
     },
     {
       "id": "walk_the_floor",
+      "available_in_locations": ["ember_ash_office"],
       "title": "WALK THE FLOOR",
       "time_cost": 1,
       "starter": false,
@@ -113,6 +121,7 @@
     },
     {
       "id": "the_thumb_above_dad",
+      "available_in_locations": ["ember_ash_office"],
       "title": "THE THUMB ABOVE DAD",
       "time_cost": 1,
       "starter": false,
@@ -124,11 +133,13 @@
       ],
       "effects": [
         { "kind": "gain_doubt", "amount": 2 },
-        { "kind": "tick_miles", "amount": 2 }
+        { "kind": "tick_miles", "amount": 2 },
+        { "kind": "mark_connection", "visitor": "dante_phone" }
       ]
     },
     {
       "id": "look_out_the_window",
+      "available_in_locations": ["ember_ash_office"],
       "title": "LOOK OUT THE WINDOW",
       "time_cost": 1,
       "starter": false,
@@ -139,12 +150,13 @@
         { "kind": "at_pos", "pos": "leaded_window" }
       ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "greet" },
+        { "kind": "advance_visitor_step", "target": "the_older_man_in_charcoal", "amount": 2 },
         { "kind": "gain_doubt", "amount": 1 }
       ]
     },
     {
       "id": "step_outside",
+      "available_in_locations": ["ember_ash_office"],
       "title": "STEP OUTSIDE",
       "time_cost": 2,
       "starter": false,
@@ -172,6 +184,7 @@
     },
     {
       "id": "turn_wrench",
+      "available_in_locations": ["lacombe_service_garage"],
       "title": "TURN WRENCH",
       "time_cost": 1,
       "starter": true,
@@ -187,6 +200,7 @@
     },
     {
       "id": "fetch_part",
+      "available_in_locations": ["lacombe_service_garage"],
       "title": "FETCH PART",
       "time_cost": 1,
       "starter": true,
@@ -201,6 +215,7 @@
     },
     {
       "id": "check_oil",
+      "available_in_locations": ["lacombe_service_garage"],
       "title": "CHECK OIL",
       "time_cost": 1,
       "starter": true,
@@ -216,6 +231,7 @@
     },
     {
       "id": "start_engine",
+      "available_in_locations": ["lacombe_service_garage"],
       "title": "START ENGINE",
       "time_cost": 2,
       "starter": true,
@@ -226,6 +242,27 @@
       ],
       "effects": [
         { "kind": "tick_miles", "amount": 2 }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "The day is moving and so are you. Pick a door and drive through it. Plays at a door once everything on the GOAL line is done.",
+      "requires": [
+        {
+          "kind": "at_threshold"
+        },
+        {
+          "kind": "win_conditions_met"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "trigger_win",
+          "from_threshold": "player_pos"
+        }
       ]
     }
   ]

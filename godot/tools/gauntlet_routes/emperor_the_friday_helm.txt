@@ -1,0 +1,34 @@
+# THE FRIDAY HELM by hand: down the stair, the round with Nicola at the
+# stand, Mrs. Karras in the dining room, Sammy at the well; out the gangway.
+#   --script res://tools/gauntlet_routes/emperor_the_friday_helm.txt --only emperor/the_friday_helm --seed 1
+# Ends "RESULT · won" on turn 4.
+# T1: down to the stand; the round with Nicola
+go office_staircase
+go maitre_d_stand
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+end
+until action
+# T2: Mrs. Karras (arrived), then over to the bar
+go main_dining_room
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+go sammys_bar
+end
+until action
+# T3: Sammy at the well, then back toward the gangway
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+go main_dining_room
+go maitre_d_stand
+end
+until action
+# T4: out the gangway
+go gangway
+play leap

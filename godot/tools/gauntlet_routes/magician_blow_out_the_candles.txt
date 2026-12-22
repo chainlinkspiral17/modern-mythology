@@ -1,0 +1,46 @@
+# BLOW OUT THE CANDLES by hand: light the candles first (RAISE A GLASS needs
+# them), every piece gets its second beat from MAKE IT A GIFT, the hard guests
+# at the BBS, the stool and the globe; LEAP from the bay.
+#   --script res://tools/gauntlet_routes/magician_blow_out_the_candles.txt --only magician/blow_out_the_candles --seed 1
+# Ends "RESULT · won" on turn 6.
+play light_the_candles
+play draft
+play make_it_a_gift
+end
+buy show
+buy show
+until action
+go priestess
+go hermit
+play raise_a_glass
+play show
+play draft
+play make_it_a_gift
+end
+until action
+play show
+go lovers
+go justice
+go death
+go devil
+play raise_a_glass
+end
+until action
+play raise_a_glass
+play draft
+play make_it_a_gift
+go sun
+play record
+end
+until action
+go world
+play raise_a_glass
+play draft
+play make_it_a_gift
+go warehouse_bay
+play record
+end
+until action
+play draft
+play make_it_a_gift
+play leap

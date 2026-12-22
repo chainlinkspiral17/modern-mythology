@@ -30,13 +30,13 @@
     "doubt_max": 7,
     "authority": 2,
     "ledger": 2,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "watch_from_the_helm", "pour_neat", "make_the_rounds", "press_the_intercom", "the_decree"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "watch_from_the_helm", "pour_neat", "make_the_rounds", "press_the_intercom", "the_decree", "ask_after_the_room", "say_the_small_thing", "stay_a_count_of_nine", "call_first_sunday_of_an_even_month", "take_albertos_call", "leap"]
   },
   "visitors_present_at_start": ["sammy_for_dante", "hector_for_dante", "nicola_for_dante", "mrs_karras"],
   "visitor_schedule": [
     { "visitor": "antonio_first_sunday",       "arrival_turn": 2, "arrival_space": "helm" },
     { "visitor": "paul_at_table_17_for_dante", "arrival_turn": 3, "arrival_space": "table_17" },
-    { "visitor": "alberto_for_dante",          "arrival_turn": 4, "arrival_space": "helm" }
+    { "visitor": "alberto_for_dante",          "arrival_turn": 4, "arrival_space": "maitre_d_stand" }
   ],
   "win_conditions": {
     "require_visitors_connected_min": 4,
@@ -79,5 +79,63 @@
     "the catering office phone has, this morning, rung eleven times. you have, this morning, answered none.",
     "the card on the desk is square to the corner. you have not, this morning, looked at it."
   ],
-  "ambient_every_n": 2
+  "ambient_every_n": 2,
+  "scenario_action_cards": [
+    {
+      "id": "call_first_sunday_of_an_even_month",
+      "title": "CALL · 1st SUNDAY · EVEN MONTH",
+      "time_cost": 2,
+      "starter": false,
+      "stock": 0,
+      "flavor": "You don't wait for him to be reachable; you dial. From the helm phone, the first Sunday of an even month. Third ring. You both say the things you say. One call, start to finish. Costs a Doubt.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "helm"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "antonio_first_sunday"
+        },
+        {
+          "kind": "tick_ledger",
+          "amount": 1
+        },
+        {
+          "kind": "gain_doubt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "take_albertos_call",
+      "title": "TAKE ALBERTO'S CALL",
+      "time_cost": 2,
+      "starter": false,
+      "stock": 0,
+      "flavor": "Turn 4, the stand line. Nicola holds the receiver out across the maitre d' stand: your son, Houston. Calling you first, for once. Take it there. Costs a Doubt.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "alberto_for_dante"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "alberto_for_dante"
+        },
+        {
+          "kind": "tick_ledger",
+          "amount": 1
+        },
+        {
+          "kind": "gain_doubt",
+          "amount": 1
+        }
+      ]
+    }
+  ]
 }

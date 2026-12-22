@@ -167,6 +167,7 @@
    "id": "the_returned_blanket",
    "name": "the horse blanket, folded on the ring rail",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 5,
@@ -281,7 +282,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself. At the front gate with Curtis: one tagged piece up onto the flatbed a turn, five in all, until the tags run out.",
       "requires": [],
       "effects": [
         {
@@ -315,6 +316,10 @@
                       "visitor": "the_flatbed_driver",
                       "then": [
                         {
+                          "kind": "increment_meta",
+                          "key": "tagged_loads"
+                        },
+                        {
                           "kind": "mark_connection",
                           "visitor": "the_flatbed_driver"
                         },
@@ -325,33 +330,80 @@
                       ],
                       "else": [
                         {
-                          "kind": "choose",
-                          "options": [
+                          "kind": "increment_meta",
+                          "key": "tagged_loads"
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "tagged_loads",
+                          "value": 5,
+                          "then": [
                             {
-                              "label": "Load the rest of the tagged pieces (tagged pieces loaded)",
-                              "effects": [
-                                {
-                                  "kind": "set_flag",
-                                  "key": "tagged_pieces_loaded",
-                                  "value": true
-                                },
-                                {
-                                  "kind": "log",
-                                  "text": "Everything with a tag goes up. Everything without one stays in the dark."
-                                }
-                              ]
+                              "kind": "log",
+                              "text": "The last tag. Curtis looks at the wagon under its tarp, then at you."
                             },
                             {
-                              "label": "Load the untagged things from the wagon too (the wagon is stripped bare: the run is lost)",
-                              "effects": [
+                              "kind": "choose",
+                              "options": [
                                 {
-                                  "kind": "set_flag",
-                                  "key": "wagon_stripped_bare_by_midnight",
-                                  "value": true
+                                  "label": "Load the rest of the tagged pieces (tagged pieces loaded)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "tagged_pieces_loaded",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "Everything with a tag goes up. Everything without one stays in the dark."
+                                    }
+                                  ]
                                 },
                                 {
+                                  "label": "Load the untagged things from the wagon too (the wagon is stripped bare: the run is lost)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "wagon_stripped_bare_by_midnight",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You load the untagged things too. The wagon is bare."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "tagged_loads",
+                              "value": 4,
+                              "then": [
+                                {
                                   "kind": "log",
-                                  "text": "You load the untagged things too. The wagon is bare."
+                                  "text": "The cog set from the carousel's belly, in its crate. Heavier than it looks. One tag left."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "tagged_loads",
+                                  "value": 3,
+                                  "then": [
+                                    {
+                                      "kind": "log",
+                                      "text": "The bigger banner posts, two at a time. He straps them down without a word."
+                                    }
+                                  ],
+                                  "else": [
+                                    {
+                                      "kind": "log",
+                                      "text": "The carousel horses come off their poles. You hand them up one by one; he stands them in a row."
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -445,6 +497,60 @@
             {
               "kind": "log",
               "text": "You stand at the wagon. The flatbed idles at the gate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "let_go",
+      "title": "LET GO",
+      "time_cost": 2,
+      "starter": false,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "At the ring, once the horse blanket is folded on the rail: take it back the way it was offered, without making it a moment.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "ring"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_returned_blanket",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_returned_blanket",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_returned_blanket"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "You put your hand on the fold. It still smells like the ring. You carry it back to the wagon; the kid watches where it goes."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The blanket is back in the wagon."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The ring rail is bare. Nothing here to take back yet."
             }
           ]
         }

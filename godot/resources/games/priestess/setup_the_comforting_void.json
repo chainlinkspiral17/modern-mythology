@@ -30,7 +30,7 @@
     "doubt_max": 7,
     "insight": 2,
     "starting_master_reel": 3,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "frame_the_shot", "pick_up_the_teacup", "open_the_laptop", "smoke_on_the_porch", "exit_through_the_gift_shop"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "frame_the_shot", "pick_up_the_teacup", "open_the_laptop", "smoke_on_the_porch", "exit_through_the_gift_shop", "take_a_look", "read_it_through", "decide_on_purpose", "let_it_sit", "leap"]
   },
   "visitors_present_at_start": ["anya_on_screen", "mrmyst_memory", "mackenzie_texts_priestess", "john_email", "ft_veil_comment"],
   "visitor_schedule": [

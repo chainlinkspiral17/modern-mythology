@@ -191,30 +191,49 @@
       "title": "SET OUT TWO BOWLS",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Mae came up the back stairs with soup. Set out two bowls. Sit with her at the kitchen table.",
+      "flavor": "Mae came up the back stairs with soup. In the kitchenette: set out two bowls. Sit with her at the kitchen table.",
       "requires": [
         {
           "kind": "at_pos",
-          "pos": "kitchenette"
-        },
-        {
-          "kind": "visitor_at_pos",
-          "visitor": "the_neighbor_below",
           "pos": "kitchenette"
         }
       ],
       "effects": [
         {
-          "kind": "mark_connection",
-          "visitor": "the_neighbor_below"
-        },
-        {
-          "kind": "lose_inertia",
-          "amount": 1
-        },
-        {
-          "kind": "log",
-          "text": "Two bowls. Mae tells you about Simon's last week. You eat the soup."
+          "kind": "if_visitor_present",
+          "visitor": "the_neighbor_below",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_neighbor_below",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_neighbor_below"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Two bowls. Mae tells you about Simon's last week. You eat the soup."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Two bowls on the table already. Mae's spoon is in hers."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Nobody has come up the back stairs yet."
+            }
+          ]
         }
       ]
     }

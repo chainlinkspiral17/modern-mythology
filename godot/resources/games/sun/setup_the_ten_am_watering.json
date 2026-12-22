@@ -54,7 +54,7 @@
     },
     {
       "visitor": "the_eleven_am_coffee_break",
-      "arrival_turn": 6,
+      "arrival_turn": 4,
       "arrival_space": "central_oak"
     }
   ],
@@ -144,6 +144,7 @@
     },
     {
       "id": "the_new_wand_bouchon_bought",
+      "stationary": true,
       "name": "The new plastic-tipped wand (Bouchon bought yesterday)",
       "as_hand_id": null,
       "arrival": {
@@ -166,6 +167,7 @@
     },
     {
       "id": "the_over_watered_salvia_bed",
+      "stationary": true,
       "name": "The salvia bed \u00b7 looking heavy",
       "as_hand_id": null,
       "arrival": {
@@ -178,7 +180,7 @@
       "lore_text": "The salvia bed at the north-west corner. Bouchon watered it Tuesday. The plants look dark green with weight \u00b7 which can mean 'thriving' but can also mean 'over-watered' \u00b7 Frank is not sure. This bed is the test of whether Frank will pretend to know or will ask.",
       "accent": "#607040",
       "mood": "preoccupied",
-      "tutorial_note": "The salvia connects through STAND GROUND at bed_nw (not TEND BED) \u00b7 the gesture is calling across to Bouchon instead of watering. Ask first. Do not assume. The connection is the asking.",
+      "tutorial_note": "The salvia connects through ASK ABOUT THE SALVIA at bed_nw (not TEND BED) \u00b7 the gesture is calling across to Bouchon instead of watering. Ask first. Do not assume. The connection is the asking.",
       "steps": {
         "greet": "You approach the salvia bed. You lift the wand. You lower it. You look at the leaves.",
         "listen": "The leaves are dark-green-heavy. You can see water still beading on the underside of two of them from Tuesday. The soil at the base is dark.",
@@ -188,11 +190,12 @@
     },
     {
       "id": "the_eleven_am_coffee_break",
+      "stationary": true,
       "name": "The 11 AM coffee break on the central-oak bench",
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 6,
+        "turn": 4,
         "from": "central_oak",
         "to": "central_oak"
       },
@@ -235,7 +238,7 @@
       "title": "TEND BED",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed.",
+      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed. This Saturday it is the hose: three waterings at the NW bed, one a turn with a WALK PATH between, then the wand back to the pergola and coffee at eleven (turn 4).",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -533,7 +536,7 @@
                       "kind": "choose",
                       "options": [
                         {
-                          "label": "Lower the wand. Ask Etienne first (STAND GROUND).",
+                          "label": "Lower the wand. Ask Etienne first (ASK ABOUT THE SALVIA).",
                           "effects": [
                             {
                               "kind": "log",
@@ -1097,7 +1100,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "ASK ABOUT THE SALVIA",
       "time_cost": 1,
       "starter": true,
       "flavor": "Don't water yet. Call across the arch and ask. Do not assume. The connection is the asking.",

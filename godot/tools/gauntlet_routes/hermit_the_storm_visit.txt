@@ -1,7 +1,7 @@
-# THE STORM VISIT by hand: warm the bunk room before the skiff, guide it in from the lens,
-# tend the lamp twice through the visit, a chair for Lemuel, Cypriane at the lens, the all-clear.
+# THE STORM VISIT by hand: warm the bunk room early, guide the skiff the last hundred yards from the lens
+# (SIGNAL ×3) while tending the lamp, a chair for Lemuel, Cypriane at the lens, the all-clear once they're dry.
 #   --script res://tools/gauntlet_routes/hermit_the_storm_visit.txt --only hermit/the_storm_visit --seed 1
-# Ends "RESULT · won" on turn 5.
+# Ends "RESULT · won" on turn 9.
 go bunk
 play warm_the_bunk_room
 go writing_desk
@@ -10,21 +10,37 @@ end
 until action
 pick 1
 play log
+play tend_lamp
 end
 until action
 go lens_hatch
-play tend_lamp
 play signal
+play tend_lamp
 end
 until action
+play signal
 play tend_lamp
+end
+until action
+play signal
+play tend_lamp
+end
+until action
 go writing_desk
 play short_rest
+play log
 end
 until action
+play log
 go lens_hatch
 play tend_lamp
+end
+until action
+play tend_lamp
 go writing_desk
+play log
+end
+until action
 play signal
-go lens_hatch
+go door
 play step_through

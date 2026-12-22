@@ -1,0 +1,36 @@
+# TWO HORSES, ONE WRECK by hand: THE LONG HAUL first, the beam for the miles,
+# SIT WITH JIMMY, CALL LILA, PICK UP twice for Q. Paul; LEAP into the back alley.
+#   --script res://tools/gauntlet_routes/chariot_two_horses_one_wreck.txt --only chariot/two_horses_one_wreck --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: pick up for Q. Paul, the long haul, down to the beam
+play pick_up
+play the_long_haul
+go back_stair
+go warehouse_floor
+go cypress_beam
+end
+buy sit_with_jimmy
+until action
+# T2: the foreman's first look; back up to Jimmy
+play check_the_beam
+go warehouse_floor
+go back_stair
+end
+until action
+# T3: sit with Jimmy, up to the desk, Q. Paul again
+play sit_with_jimmy
+go desk
+play pick_up
+end
+buy call_lila
+until action
+# T4: a pour for fuel, call Houston, Q. Paul's second call
+play uncap_the_bourbon
+play call_lila
+play pick_up
+end
+until action
+# T5: out the back stair to the alley
+go back_stair
+go back_alley
+play leap

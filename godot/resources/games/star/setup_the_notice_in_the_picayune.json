@@ -60,8 +60,8 @@
     },
     {
       "visitor": "your_own_grandfather_at_the_dock",
-      "arrival_turn": 10,
-      "arrival_space": "dock_door"
+      "arrival_turn": 6,
+      "arrival_space": "the_grandfather_photo_over_the_register"
     }
   ],
   "win_conditions": {
@@ -184,7 +184,8 @@
         "listen": "They come in at 7:04, 7:22, 7:38, 7:51, and 8:14. Each brings the Picayune. Each has a story \u00b7 you hear five stories. You take five orders. You process five transactions clean.",
         "deliver": "You do not, in any of the five transactions, apologize for the closing. Each of them ends the transaction with some version of \"see you next Wednesday, then.\" You say each time: \"See you next Wednesday.\"",
         "sit_with": "At 8:22 the parking lot is empty. The rush is over. The next regulars will trickle in through the morning \u00b7 but the first wave was the wave. You look up at the grandfather photo. You do not, in the looking, cry."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "mr_theriot_who_taught_your_father",
@@ -246,21 +247,22 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 10,
-        "from": "dock_door",
-        "to": "dock_door"
+        "turn": 6,
+        "from": "the_grandfather_photo_over_the_register",
+        "to": "the_grandfather_photo_over_the_register"
       },
       "lore_token": "you_looked_up_at_your_grandfather",
       "lore_text": "Your grandfather Emile Christian \u00b7 in the framed photograph over the register \u00b7 opening day 1949 \u00b7 thirty-four years old \u00b7 standing at the dock in a white shirt with his sleeves rolled up. Has been over the register since '49. Has watched every day of the plant \u00b7 has watched you since you were five. You look up at him four times this morning \u00b7 at 7:04, 7:38, 8:22, and once at 9:14 which is \u00b7 in some sense \u00b7 the moment he arrives back.",
       "accent": "#e0c890",
       "mood": "left_alone",
-      "tutorial_note": "Emile connects through FOCUS at the_grandfather_photo_over_the_register at approximately turn 10 \u00b7 the gesture is looking up at him one deliberate final time and understanding, in the look, that he built this to end well as well as start well. The plant closing is not a failure of the plant. It is the plant finishing. Emile knows this. You know it too now.",
+      "tutorial_note": "Emile connects through FOCUS at the_grandfather_photo_over_the_register at approximately turn 6 \u00b7 the gesture is looking up at him one deliberate final time and understanding, in the look, that he built this to end well as well as start well. The plant closing is not a failure of the plant. It is the plant finishing. Emile knows this. You know it too now.",
       "steps": {
         "greet": "9:14 AM. You look up from the register at the photograph. He is thirty-four. He is at the dock in the white shirt.",
         "listen": "You have looked up at him three times already this morning \u00b7 reflex, mostly \u00b7 but this time you actually look. His face is his face. He is proud. He is proud right now, in 1949, of what you are doing in 1996.",
         "deliver": "You do not say anything to him out loud. You are in the retail counter with two customers in the store \u00b7 you cannot say anything out loud. You lift your hand to the counter \u00b7 one gesture \u00b7 a small mirror of the way his hand is on the dock in the photograph. Your hand is his hand.",
         "sit_with": "You look back down at the register. The plant continues its Wednesday morning. You feel \u00b7 for the first time since Sunday's family vote \u00b7 that closing the plant is honoring him, not disappointing him. Emile at the dock in 1949 is Delphine at the counter in 1996 is the same person doing the same work in different weather. The star was not the plant. The star was the work. The work continues even after the plant closes. You will find where it continues next."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_spaces_additions": [
@@ -802,14 +804,15 @@
             }
           ]
         }
-      ]
+      ],
+      "flavor": "At the grandfather photo over the register, once the morning has slowed enough to look up. Look at him on purpose."
     },
     {
       "id": "turn_the_sign",
       "title": "TURN THE SIGN",
       "time_cost": 0,
       "starter": true,
-      "flavor": "The OPEN sign on the storefront glass. 11 AM is the normal close.",
+      "flavor": "The OPEN sign on the storefront glass. 11 AM is the normal close; leave it on OPEN till then.",
       "requires": [
         {
           "kind": "at_pos",
@@ -863,7 +866,7 @@
   "scenario_deadlines": [
     {
       "key": "stayed_open_till_eleven",
-      "by_turn": 13,
+      "by_turn": 9,
       "text": "11:00 AM. Your normal close. The plant was a plant today."
     }
   ]

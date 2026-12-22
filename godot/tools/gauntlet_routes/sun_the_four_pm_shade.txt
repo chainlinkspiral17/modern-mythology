@@ -1,7 +1,7 @@
 # THE FOUR PM SHADE by hand: read the sundial, move to the east beds and SIT IN SUN with Pepper,
-# TEND BED with Bouchon, read again at 4:40 for the sprinklers, point at the gap for the kite, STEP THROUGH.
+# TEND BED with Bouchon, read again after 4:40 for the sprinklers, point at the gap for the kite, keep the shade till 5:18, STEP THROUGH.
 #   --script res://tools/gauntlet_routes/sun_the_four_pm_shade.txt --only sun/the_four_pm_shade --seed 1
-# Ends "RESULT · won" on turn 3.
+# Ends "RESULT · won" on turn 8.
 go central_oak
 go sundial
 play read_sundial
@@ -12,17 +12,33 @@ end
 until action
 pick 0
 play tend_bed
-go central_oak
-go sundial
-play read_sundial
 end
 until action
 pick 0
-play read_sundial
 go central_oak
 go lawn
 play walk_path
 pick 0
+end
+until action
+go central_oak
+go sundial
+play read_sundial
+go central_oak
+go east_beds
+play sit_in_sun
+end
+until action
+play sit_in_sun
+end
+until action
+play sit_in_sun
+play tend_bed
+end
+until action
+play sit_in_sun
+end
+until action
 go central_oak
 go gate
 play step_through

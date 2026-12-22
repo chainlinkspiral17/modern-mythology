@@ -1,7 +1,7 @@
 # THE INVENTORY POUR by hand: talk to Maddie over the limes first (GARNISH at the backbar),
 # count the sheet line by line (FOCUS at the backbar), gin line last; COMP for the owner; alley door.
 #   --script res://tools/gauntlet_routes/temperance_the_inventory_pour.txt --only temperance/the_inventory_pour --seed 1
-# Ends "RESULT · won" on turn 8.
+# Ends "RESULT · won" on turn 9.
 go backbar
 play garnish
 play stir
@@ -28,6 +28,9 @@ play stir
 end
 until action
 play stir
+end
+until action
+play focus
 play comp
 go bar_stool_mid
 go booth_3

@@ -1,7 +1,7 @@
-# THE HOUSE EDGE by hand: hedge twice in Maddox's sightline, run the table out with a hand
-# on the float, the second cash-out with the inspector at the cage, out the front door.
+# THE HOUSE EDGE by hand: hedge twice in Maddox's sightline, two sign-offs at the cage, keep the
+# tilt down until the cage phone rings, take Hugh's call (or cash out with Brodie), out the front door.
 #   --script res://tools/gauntlet_routes/wheel_of_fortune_the_house_edge.txt --only wheel_of_fortune/the_house_edge --seed 1
-# Ends "RESULT · won" on turn 6.
+# Ends "RESULT · won" on turn 7.
 play hedge
 play bet
 go cashier_cage
@@ -11,21 +11,31 @@ until action
 go roulette_table
 play hedge
 play bet
-end
-until action
-play hedge
-play bet
-end
-until action
-play hedge
-play bet
-end
-until action
-play bet
 go cashier_cage
 play cash_out
 go roulette_table
 end
 until action
+play hedge
+play bet
+play watch_wheel
+end
+until action
+play hedge
+play bet
+play watch_wheel
+end
+until action
+play hedge
+play bet
+end
+until action
+play hedge
+play bet
+go cashier_cage
+end
+until action
+play pick_up_the_phone
+go roulette_table
 go front_door
 play step_through

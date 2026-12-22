@@ -89,6 +89,7 @@
       "lore_token": "the_buckle_was_the_pretext",
       "lore_text": "Your belt buckle. Silver-and-turquoise, made by a Zuni silversmith outside Gallup in 1988. You bought it the week you got your first year's coin. You left it on the stool Tuesday night when you settled up · you don't remember taking the belt off · but Lou found it after close and put it in the register drawer to give back to you. It is the pretext for the daylight visit. It is also, unavoidably, real: you love the buckle and you would have missed it.",
       "accent": "#a0a8c0",
+      "stationary": true,
       "mood": "preoccupied",
       "tutorial_note": "The buckle connects through FOCUS at the bar · the gesture is picking it up without sitting down. Look at it briefly. Put it in your pocket. Do not put the belt back on at the bar (that is a sitting-adjacent action). Wait until you're in the parking lot.",
       "steps": {
@@ -106,6 +107,7 @@
       "lore_token": "you_agreed_to_sponsor_lou",
       "lore_text": "Lou's real ask · she needs a sponsor with three or more years for her six-month program · she has been thinking about who to ask since her 90-day coin and settled on you at Tuesday's 1:14 AM check-out. The ask is small in duration (thirty seconds to voice) and large in consequence.",
       "accent": "#d4b890",
+      "stationary": true,
       "mood": "preoccupied",
       "tutorial_note": "The ask connects through SHORT REST at the bar (standing) after the buckle has been retrieved and the pretext has resolved · the gesture is holding space for Lou's actual reason for calling. Don't rush past it. Don't decline reflexively. She thought about this for four months.",
       "steps": {
@@ -123,6 +125,7 @@
       "lore_token": "you_did_not_sit_on_the_stool",
       "lore_text": "Your regular stool. The one worn into the shape of you across three Tuesday-years. In daylight it is just a stool · but the shape of it is still the shape of you · sitting on it even in daylight without a drink would still be sitting on it. The stool wants you to sit down. This is what it does.",
       "accent": "#a08080",
+      "stationary": true,
       "mood": "gruff",
       "tutorial_note": "The stool connects through STAND GROUND at the bar for the full duration of the visit · the gesture is not-sitting. If you use any sit-adjacent action (SHORT REST at bar_stool, ANOTHER ROUND standing near stool while leaning) the loss condition sat_on_the_stool fires. Stand up. Stay standing.",
       "steps": {
@@ -138,6 +141,7 @@
       "id": "focus",
       "title": "FOCUS",
       "time_cost": 1,
+      "flavor": "At the bar, standing: pick up the buckle. Look at it briefly. Pocket it.",
       "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
       "single_success": "Reduce Threshold roll cost by 1 next card.",
       "failure": "No effect.",
@@ -195,6 +199,7 @@
       "id": "short_rest",
       "title": "SHORT REST",
       "time_cost": 1,
+      "flavor": "At the bar, standing, once the buckle is in your pocket and the pretext runs out: let Lou ask.",
       "double_success": "Recover 2 Sanity.",
       "single_success": "Recover 1 Sanity.",
       "failure": "No Sanity recovered.",

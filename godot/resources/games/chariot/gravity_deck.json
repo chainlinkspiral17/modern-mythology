@@ -1,7 +1,7 @@
 {
   "scope": "chariot",
   "notes": "Gravity for Ember & Ash. The phone rings; the foreman wants a decision; the AC dies for the afternoon; somebody on the crew is talking to somebody they shouldn't be. The endgame cards bring the older man in the charcoal suit. Specificity, not animism — the office is hot because it is August and Jimmy installed the AC; the silt rises because Antonio has been letting the phone ring for fourteen days.",
-  "deck": [
+  "cards": [
     { "id": "phone_buzzes_again", "title": "the phone buzzes again",
       "flavor": "Q. PAUL on the screen. twenty-seven seconds to voicemail. you do not look at the screen. you know what it says.",
       "effects": [ { "kind": "gain_stagnation", "amount": 1 } ] },

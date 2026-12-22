@@ -67,6 +67,7 @@
       "id": "the_bishops_letter",
       "name": "The Bishop's letter on the station desk",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {"kind": "scheduled", "turn": 1, "from": "nurses_station", "to": "nurses_station"},
       "lore_token": "the_bishop_released_her",
       "lore_text": "The diocese letter formally releasing Sister Beatrice from her chaplaincy of Ward C. Dated yesterday. Hand-delivered overnight. Has been on the station desk since 6 AM. Two pages, two signature lines.",
@@ -298,7 +299,7 @@
       "title": "ROUND",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Do rounds one more time. If Emile is here, match his pace. Don't assign him tasks. He knows the rooms.",
+      "flavor": "Do rounds one more time. If Emile is here, match his pace: two rounds with him, one a turn. Don't assign him tasks. He knows the rooms.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -327,12 +328,29 @@
               "visitor": "the_custodian_emile",
               "then": [
                 {
-                  "kind": "mark_connection",
-                  "visitor": "the_custodian_emile"
+                  "kind": "increment_meta",
+                  "key": "rounds_with_emile"
                 },
                 {
-                  "kind": "log",
-                  "text": "Emile falls in beside you. One more round together, at his pace. He knows the rooms."
+                  "kind": "if_meta_at_least",
+                  "key": "rounds_with_emile",
+                  "value": 2,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_custodian_emile"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "At ward 4 he stops. He tells you about his wife, ward 2, '88. He never thanked you. He goes in with the cart."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Emile falls in beside you. Wards 1, 2, 3, in silence, at his pace. He knows the rooms. One more round and you'll reach ward 4."
+                    }
+                  ]
                 }
               ],
               "else": [

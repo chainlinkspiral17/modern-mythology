@@ -31,7 +31,7 @@
   },
   "visitors_present_at_start": ["erica_on_the_bench", "tessier_counsel"],
   "visitor_schedule": [
-    {"visitor": "the_witness_avant",   "arrival_turn": 3, "arrival_space": "rear_door"},
+    {"visitor": "the_witness_avant",   "arrival_turn": 5, "arrival_space": "rear_door"},
     {"visitor": "the_court_clerk",     "arrival_turn": 1, "arrival_space": "judge_bench"}
   ],
   "win_conditions": {
@@ -834,11 +834,16 @@
       "available_in_locations": [
         "courthouse_chamber"
       ],
-      "flavor": "Approach the bench. \"Your honour, plaintiff requests a brief recess for chambers conference.\" Erica will, this morning, grant it. Ten minutes in chambers. Just you and her. No record.",
+      "flavor": "Approach the bench. \"Your honour, plaintiff requests a brief recess for chambers conference.\" Erica will, this morning, grant it. Ten minutes in chambers. Just you and her. No record. Once three pieces are on the record.",
       "requires": [
         {
           "kind": "at_or_adjacent_to_pos",
           "pos": "judge_bench"
+        },
+        {
+          "kind": "meta_at_least",
+          "key": "evidence_entered",
+          "value": 3
         }
       ],
       "effects": [
@@ -908,7 +913,7 @@
       "available_in_locations": [
         "courthouse_chamber"
       ],
-      "flavor": "Call the witness. Mr Avant from the rear door. Two questions only — the prior approval, the geotechnical conclusion. Five minutes maximum. Sit him down. Send him back to the hallway. The cross is the bridge from procedure to merits.",
+      "flavor": "Call the witness. Mr Avant from the rear door. Two questions only — the prior approval, the geotechnical conclusion. Five minutes maximum. Sit him down. Send him back to the hallway. The cross is the bridge from procedure to merits. The bailiff brings him to the rear door mid-hearing.",
       "requires": [
         {
           "kind": "at_pos",

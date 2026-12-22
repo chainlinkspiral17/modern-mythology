@@ -43,7 +43,7 @@
  "visitor_schedule": [
   {
    "visitor": "the_neighbor_below",
-   "arrival_turn": 2,
+   "arrival_turn": 5,
    "arrival_space": "front_door"
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "visitor": "the_landlord",
-   "arrival_turn": 5,
+   "arrival_turn": 7,
    "arrival_space": "front_door"
   }
  ],
@@ -61,7 +61,8 @@
   "require_visitors_connected_min": 3,
   "require_inertia_below": 7,
   "require_mail_brought_up_unopened": true,
-  "require_threshold_space": true
+  "require_threshold_space": true,
+  "require_landlords_knock_answered": true
  },
  "loss_conditions": {
   "inertia_max": 12,
@@ -180,7 +181,8 @@
     "listen": "Circulars, the electric bill, a postcard with a lighthouse on it that you do not turn over, and a padded envelope that shifts like cassette tapes.",
     "deliver": "You carry it up in both hands like a covered dish. You set it on the kitchenette counter square with the edge. Not opened. Placed.",
     "sit_with": "The rubber band goes in the drawer where Simon kept rubber bands. There is such a drawer. Of course there is such a drawer."
-   }
+   },
+   "stationary": true
   },
   {
    "id": "the_flat_kettle",
@@ -202,7 +204,8 @@
     "listen": "It starts as breath, finds the note, holds it flat and true to its own flatness. Simon would hold up one finger here. Wait for it.",
     "deliver": "You wait for it. The whole note, all the way up, kitchen filling with steam and the specific pitch of a man's whole tenancy.",
     "sit_with": "Two cups out of habit. You drink yours at the front window. The other one steams next to the mail, and that's allowed, and nobody has to say what it is."
-   }
+   },
+   "stationary": true
   }
  ],
  "scenario_adjacency_additions": [],
@@ -216,7 +219,8 @@
       "requires": [
         {
           "kind": "visitor_at_pos",
-          "visitor": "the_mail_stack"
+          "visitor": "the_mail_stack",
+          "pos": "the_mailboxes_below"
         },
         {
           "kind": "flag_not_set",
@@ -336,7 +340,7 @@
       "tags": [
         "sanity"
       ],
-      "flavor": "Sit down for a minute. In the kitchenette: put the kettle on and stay until the note finishes rising.",
+      "flavor": "Sit down for a minute. In the kitchenette: put the kettle on, and come back to take it off only when the note has finished rising (a turn later).",
       "requires": [],
       "effects": [
         {
@@ -344,16 +348,49 @@
           "pos": "kitchenette",
           "then": [
             {
-              "kind": "if_visitor_present",
+              "kind": "if_visitor_unconnected",
               "visitor": "the_flat_kettle",
               "then": [
                 {
-                  "kind": "mark_connection",
-                  "visitor": "the_flat_kettle"
-                },
-                {
-                  "kind": "log",
-                  "text": "The kettle on. You don't take it off until the note finishes rising. Simon called it the note."
+                  "kind": "if_flag_set",
+                  "key": "kettle_note_risen",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_flat_kettle"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The whole note, all the way up. You take the kettle off only now. Simon called it the note."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "kettle_on",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Not yet. It's still finding the note. Leave it on."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "kettle_on",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Water, burner, the tick of the heating element. The kettle is on. It will find the note in its own time."
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -365,10 +402,16 @@
   "scenario_deadlines": [
     {
       "key": "missed_the_landlords_knock",
-      "by_turn": 6,
+      "by_turn": 8,
       "unless": "landlords_knock_answered",
       "warning": "The landlord is knocking. Last turn to open the door.",
       "text": "The knocking stops. The landlord goes back down the stairs."
+    },
+    {
+      "key": "kettle_note_risen",
+      "after_flag": "kettle_on",
+      "turns": 1,
+      "text": "The kettle finds the flat note and holds it. You can take it off now (SHORT REST in the kitchenette)."
     }
   ]
 }

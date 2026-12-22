@@ -61,12 +61,14 @@
   "require_visitors_connected_min": 3,
   "require_inertia_below": 7,
   "require_moved_with_the_shade": true,
-  "require_sundial_read_min": 1
+  "require_sundial_read_min": 1,
+  "require_stayed_till_five_eighteen": true
  },
  "loss_conditions": {
   "inertia_max": 12,
   "crossed_the_sprinklers_mid_hour": true,
-  "coached_the_kite": true
+  "coached_the_kite": true,
+  "left_before_five_eighteen": true
  },
  "inertia_thresholds": [
   {
@@ -165,6 +167,7 @@
   },
   {
    "id": "the_sprinkler_hour",
+   "stationary": true,
    "name": "the west-side sprinklers, 4:15 to 4:40",
    "as_hand_id": null,
    "arrival": {
@@ -339,7 +342,7 @@
       "title": "READ SUNDIAL",
       "time_cost": 0,
       "starter": true,
-      "flavor": "Stand at the bronze plate. Read the gnomon's shadow against the etched hours. The reading is the small honoring of the work you came here to do.",
+      "flavor": "Stand at the bronze plate. Read the gnomon's shadow against the etched hours. The reading is the small honoring of the work you came here to do. The west sprinklers run 4:15 to 4:40; a reading after they stop, from turn 4, is the one that counts.",
       "requires": [
         {
           "kind": "at_pos",
@@ -372,9 +375,8 @@
               "key": "sprinkler_hour_read"
             },
             {
-              "kind": "if_meta_at_least",
-              "key": "sprinkler_hour_read",
-              "value": 2,
+              "kind": "if_flag_set",
+              "key": "four_forty",
               "then": [
                 {
                   "kind": "set_flag",
@@ -523,6 +525,73 @@
           ]
         }
       ]
+    },
+    {
+      "id": "step_through",
+      "title": "STEP THROUGH",
+      "time_cost": 2,
+      "starter": false,
+      "flavor": "The pergola arch and the bricked walk to the gate. Not before five-eighteen: about ten minutes a turn, so 5:18 comes on turn 8.",
+      "requires": [
+        {
+          "kind": "at_threshold"
+        },
+        {
+          "kind": "win_conditions_met"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "stayed_till_five_eighteen",
+          "then": [
+            {
+              "kind": "trigger_win",
+              "from_threshold": "player_pos"
+            }
+          ],
+          "else": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Go back to the shade. It isn't five-eighteen.",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You turn back on the brick path. The east beds are still in shade."
+                    }
+                  ]
+                },
+                {
+                  "label": "Walk out before 5:18 (you lose the run)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "left_before_five_eighteen",
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "four_forty",
+      "by_turn": 3,
+      "style": "beat",
+      "text": "4:39. The west sprinklers are on their last sweep. Be at the sundial for the stop."
+    },
+    {
+      "key": "stayed_till_five_eighteen",
+      "by_turn": 7,
+      "style": "beat",
+      "text": "5:18 PM. The shade has gone all the way over the east beds. The afternoon did its one trick, and you moved with it."
     }
   ]
 }

@@ -43,7 +43,7 @@
   "visitor_schedule": [
     {
       "visitor": "the_milk_truck_driver",
-      "arrival_turn": 4,
+      "arrival_turn": 5,
       "arrival_space": "front_gate"
     },
     {
@@ -59,7 +59,7 @@
   ],
   "win_conditions": {
     "require_cage_addressed": true,
-    "require_visitors_connected_min": 2,
+    "require_visitors_connected_min": 3,
     "require_inertia_below": 7,
     "require_threshold_space": false
   },
@@ -139,7 +139,7 @@
       "as_hand_id": "boudin",
       "arrival": {
         "kind": "scheduled",
-        "turn": 4,
+        "turn": 5,
         "from": "front_gate",
         "to": "front_gate"
       },
@@ -437,7 +437,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself. At the ticket booth: the old programme from the bottom drawer. Then hold it out to the jogger as he loops past you.",
       "requires": [],
       "effects": [
         {
@@ -499,7 +499,7 @@
   "scenario_deadlines": [
     {
       "key": "cage_unaddressed_at_milktruck",
-      "by_turn": 3,
+      "by_turn": 4,
       "unless": "cage_addressed",
       "warning": "The milk truck comes at seven. Last turn before it does.",
       "text": "The milk truck pulls up to the gate. Sarah sees Roy at the open wagon. The gesture is public now."

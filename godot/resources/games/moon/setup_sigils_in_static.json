@@ -34,8 +34,8 @@
   },
   "visitors_present_at_start": ["the_projectionist_at_the_booth"],
   "visitor_schedule": [
-    {"visitor": "a_family_in_a_truck", "arrival_turn": 2, "arrival_space": "counter"},
-    {"visitor": "the_kid_alone_in_row_three", "arrival_turn": 4, "arrival_space": "counter"}
+    {"visitor": "a_family_in_a_truck", "arrival_turn": 4, "arrival_space": "counter"},
+    {"visitor": "the_kid_alone_in_row_three", "arrival_turn": 5, "arrival_space": "counter"}
   ],
   "win_conditions": {
     "require_concession_ran": true,
@@ -75,7 +75,7 @@
       "available_in_locations": [
         "static_drive_in"
       ],
-      "flavor": "The brass bell on the wall behind the counter. Three short rings. The lot returns to its cars. The projectionist starts the second feature on the cue. The run, after the bell, is the run that gets out cleanly.",
+      "flavor": "At 10:58, not before: the brass bell on the wall behind the counter. Three short rings. The lot returns to its cars. The projectionist starts the second feature on the cue. The run, after the bell, is the run that gets out cleanly.",
       "requires": [
         {
           "kind": "at_or_adjacent_to_pos",
@@ -84,32 +84,44 @@
       ],
       "effects": [
         {
-          "kind": "set_flag",
-          "key": "bell_rung_at_close",
-          "value": true
-        },
-        {
-          "kind": "lose_inertia",
-          "amount": 3
-        },
-        {
-          "kind": "log",
-          "text": "Three rings. The lot moves. Feature two cues."
-        },
-        {
-          "kind": "if_visitor_unconnected",
-          "visitor": "the_projectionist_at_the_booth",
+          "kind": "if_flag_set",
+          "key": "ten_fifty_eight",
           "then": [
             {
-              "kind": "mark_connection",
-              "visitor": "the_projectionist_at_the_booth"
+              "kind": "set_flag",
+              "key": "bell_rung_at_close",
+              "value": true
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 3
             },
             {
               "kind": "log",
-              "text": "The intercom clicks twice from the booth. Theo heard you."
+              "text": "Three rings. The lot moves. Feature two cues."
+            },
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_projectionist_at_the_booth",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_projectionist_at_the_booth"
+                },
+                {
+                  "kind": "log",
+                  "text": "The intercom clicks twice from the booth. Theo heard you."
+                }
+              ],
+              "else": []
             }
           ],
-          "else": []
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. There's still a line, and the bell is for 10:58."
+            }
+          ]
         }
       ]
     },
@@ -268,6 +280,14 @@
           "else": []
         }
       ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "ten_fifty_eight",
+      "by_turn": 5,
+      "style": "beat",
+      "text": "10:58. Two minutes to the second feature. Ring them back to their cars."
     }
   ]
 }

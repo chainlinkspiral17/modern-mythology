@@ -1,0 +1,33 @@
+# THE BANDSTAND CALLS by hand: THE BACK OF THE CAR brings Antonio on early,
+# THE CALL TO ANTONIO, the driver, then Gloria at D'Ambrosio's; THE OFFICE
+# HOLDS for the signal; LEAP out the back corridor.
+#   --script res://tools/gauntlet_routes/hierophant_the_bandstand_calls.txt --only hierophant/the_bandstand_calls --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: in the back of the car; count the driver
+play the_back_of_the_car
+play count_sins
+play smooth_the_cuff
+end
+buy the_phone_call_to_antonio
+until action
+# T2: Antonio is on the line
+play the_phone_call_to_antonio
+end
+until action
+# T3: the driver; out to the curb
+play count_sins
+play pronounce
+go dambrosios_curb
+end
+until action
+# T4: Gloria in the dining room; the office holds
+go dambrosios_dining_room
+play count_sins
+play pronounce
+play the_office_holds
+end
+until action
+# T5: Gloria; out the back corridor
+play count_sins
+go back_corridor
+play leap

@@ -47,7 +47,7 @@
   "visitor_schedule": [
     {
       "visitor": "the_fcc_inspector",
-      "arrival_turn": 1,
+      "arrival_turn": 3,
       "arrival_space": "door"
     },
     {
@@ -149,13 +149,14 @@
       "lore_text": "FCC after-event report 47.B \u00b7 twelve pages. Drafted by Rashid Wednesday morning \u00b7 revised by Carl Wednesday afternoon \u00b7 waiting on Evangeline's third signature since Wednesday evening. Three signature lines \u00b7 two signed. Has been on the operator desk for forty hours.",
       "accent": "#d0c890",
       "mood": "preoccupied",
-      "tutorial_note": "The report connects through CHECK CHART without revising \u00b7 the gesture is reading every page in order while the inspector watches and not changing any sentence. The third signature line is the win condition \u00b7 sign last, after the inspector has read all twelve pages.",
+      "tutorial_note": "The report connects through READ THE REPORT without revising \u00b7 the gesture is reading every page in order while the inspector watches and not changing any sentence. The third signature line is the win condition \u00b7 sign last, after the inspector has read all twelve pages.",
       "steps": {
         "greet": "You pick the report up. The cover page is the cover page \u00b7 WGUR, FCC 47.B, the date, the time the carrier went dark, the time the trunk was severed.",
         "listen": "You read every page in order. Page 4 is Rashid's narrative \u00b7 the kill-switch attempts, the carrier returning. Page 7 is Carl's authorization for the patch-around. Page 11 is the timeline.",
         "deliver": "You read page 12 \u00b7 the personnel-recommendation page \u00b7 in front of the inspector. It says: 'Operator E. Babineaux acted correctly under sustained pressure. The trunk-sever was the appropriate response.' You do not change the word 'appropriate' to a stronger word.",
         "sit_with": "The inspector finishes reading. He nods once. You sign the third signature line \u00b7 the operator's line. The report is whole. The yellow tape on the patch panel will stay on for the rest of the week."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_fcc_inspector",
@@ -163,7 +164,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 1,
+        "turn": 3,
         "from": "door",
         "to": "operator_desk"
       },
@@ -177,7 +178,7 @@
         "He walks to the gate. Carl meets him there. They shake hands. They walk together to the shack door."
       ],
       "mood": "gruff",
-      "tutorial_note": "Holloway connects through STAND GROUND at the operator desk \u00b7 the gesture is staying in the chair while he walks the shack, reads the report, asks his questions. Don't volunteer extra information. Answer what he asks. Sign last.",
+      "tutorial_note": "Holloway connects through STAY IN THE CHAIR at the operator desk \u00b7 the gesture is staying in the chair while he walks the shack, reads the report, asks his questions. Don't volunteer extra information. Answer what he asks. Sign last.",
       "steps": {
         "greet": "He comes in. He shakes your hand. He says: \"Ms Babineaux. I'm Bert Holloway. I'm not here to make your day difficult.\" He sets the briefcase on the visitor chair.",
         "listen": "He reads the report in front of you. He turns pages slowly. He stops at page 7 \u00b7 Carl's authorization \u00b7 and reads it twice. He stops at page 11 \u00b7 the timeline \u00b7 and traces a finger down the times.",
@@ -231,7 +232,7 @@
         "It's Jules. He's in clean clothes, not yesterday's coffee-stained intern shirt."
       ],
       "mood": "preoccupied",
-      "tutorial_note": "Jules connects through HOLD HAND at the door \u00b7 the gesture is acknowledging that he came back because he cared, then sending him to make coffee in the kitchenette instead of into the shack proper while the inspection is on. Don't make him stand through the inspection. Don't send him away entirely.",
+      "tutorial_note": "Jules connects through SEND HIM FOR COFFEE \u00b7 the gesture is acknowledging that he came back because he cared, then sending him to make coffee in the kitchenette instead of into the shack proper while the inspection is on. Don't make him stand through the inspection. Don't send him away entirely.",
       "steps": {
         "greet": "He stands at the door. He says: \"Sorry. Carl said stay home. I wanted to be here.\"",
         "listen": "You step outside with him for thirty seconds. He says: \"I just \u00b7 I want to learn how to write the after-event part. For next time.\"",
@@ -254,10 +255,10 @@
   "scenario_action_cards": [
     {
       "id": "check_chart",
-      "title": "CHECK CHART",
+      "title": "READ THE REPORT",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Read the after-event report through with the inspector, every page in order, without changing a sentence.",
+      "flavor": "Read the after-event report through with the inspector, every page in order, without changing a sentence. Four pages a turn, once he has walked the shack and sat down at the desk.",
       "requires": [
         {
           "kind": "at_pos",
@@ -270,72 +271,45 @@
           "visitor": "the_fcc_inspector",
           "then": [
             {
-              "kind": "if_flag_set",
-              "key": "report_read_unchanged",
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_fcc_inspector",
               "then": [
                 {
                   "kind": "log",
-                  "text": "All twelve pages are read."
+                  "text": "He isn't reading yet. He's walking the racks with his camera. Stay in the chair while he does (STAY IN THE CHAIR)."
                 }
               ],
               "else": [
                 {
-                  "kind": "if_meta_at_least",
-                  "key": "report_pages_read",
-                  "value": 4,
+                  "kind": "if_played_this_turn",
+                  "card": "stand_ground",
                   "then": [
                     {
-                      "kind": "if_meta_at_least",
-                      "key": "report_pages_read",
-                      "value": 8,
+                      "kind": "log",
+                      "text": "He's only just sat down from the racks. He'll open the report next turn."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "report_read_unchanged",
                       "then": [
                         {
-                          "kind": "increment_meta",
-                          "key": "report_pages_read",
-                          "by": 4
-                        },
-                        {
-                          "kind": "lose_inertia",
-                          "amount": 1
-                        },
-                        {
                           "kind": "log",
-                          "text": "Pages 9 to 12. The timeline, then the personnel page, read aloud as written."
-                        },
-                        {
-                          "kind": "if_meta_at_least",
-                          "key": "report_pages_read",
-                          "value": 12,
-                          "then": [
-                            {
-                              "kind": "set_flag",
-                              "key": "report_read_unchanged",
-                              "value": true
-                            },
-                            {
-                              "kind": "if_visitor_present",
-                              "visitor": "the_after_event_report",
-                              "then": [
-                                {
-                                  "kind": "mark_connection",
-                                  "visitor": "the_after_event_report"
-                                }
-                              ]
-                            },
-                            {
-                              "kind": "log",
-                              "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
-                            }
-                          ]
+                          "text": "All twelve pages are read."
                         }
                       ],
                       "else": [
                         {
-                          "kind": "choose",
-                          "options": [
+                          "kind": "if_meta_at_least",
+                          "key": "report_pages_read",
+                          "value": 4,
+                          "then": [
                             {
-                              "label": "Read page 6 as written",
-                              "effects": [
+                              "kind": "if_meta_at_least",
+                              "key": "report_pages_read",
+                              "value": 8,
+                              "then": [
                                 {
                                   "kind": "increment_meta",
                                   "key": "report_pages_read",
@@ -347,7 +321,7 @@
                                 },
                                 {
                                   "kind": "log",
-                                  "text": "Pages 5 to 8. Rashid's kill-switch attempts, both of them. Carl's authorization on page 7. As written."
+                                  "text": "Pages 9 to 12. The timeline, then the personnel page, read aloud as written."
                                 },
                                 {
                                   "kind": "if_meta_at_least",
@@ -375,64 +349,115 @@
                                     }
                                   ]
                                 }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "choose",
+                                  "options": [
+                                    {
+                                      "label": "Read page 6 as written",
+                                      "effects": [
+                                        {
+                                          "kind": "increment_meta",
+                                          "key": "report_pages_read",
+                                          "by": 4
+                                        },
+                                        {
+                                          "kind": "lose_inertia",
+                                          "amount": 1
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "Pages 5 to 8. Rashid's kill-switch attempts, both of them. Carl's authorization on page 7. As written."
+                                        },
+                                        {
+                                          "kind": "if_meta_at_least",
+                                          "key": "report_pages_read",
+                                          "value": 12,
+                                          "then": [
+                                            {
+                                              "kind": "set_flag",
+                                              "key": "report_read_unchanged",
+                                              "value": true
+                                            },
+                                            {
+                                              "kind": "if_visitor_present",
+                                              "visitor": "the_after_event_report",
+                                              "then": [
+                                                {
+                                                  "kind": "mark_connection",
+                                                  "visitor": "the_after_event_report"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Skip the second kill-switch pull on page 6 \u00b7 LOSES THE RUN: the inspector clocks you shortening it",
+                                      "effects": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "report_shortened_to_pass",
+                                          "value": true
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "You skip the paragraph about the second kill-switch pull. Holloway's finger stops on the page. He clocked it."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
                               ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "increment_meta",
+                              "key": "report_pages_read",
+                              "by": 4
                             },
                             {
-                              "label": "Skip the second kill-switch pull on page 6 \u00b7 LOSES THE RUN: the inspector clocks you shortening it",
-                              "effects": [
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Pages 1 to 4. The cover page, the dates, the time the carrier went dark."
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "report_pages_read",
+                              "value": 12,
+                              "then": [
                                 {
                                   "kind": "set_flag",
-                                  "key": "report_shortened_to_pass",
+                                  "key": "report_read_unchanged",
                                   "value": true
                                 },
                                 {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "the_after_event_report",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_after_event_report"
+                                    }
+                                  ]
+                                },
+                                {
                                   "kind": "log",
-                                  "text": "You skip the paragraph about the second kill-switch pull. Holloway's finger stops on the page. He clocked it."
+                                  "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
                                 }
                               ]
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ],
-                  "else": [
-                    {
-                      "kind": "increment_meta",
-                      "key": "report_pages_read",
-                      "by": 4
-                    },
-                    {
-                      "kind": "lose_inertia",
-                      "amount": 1
-                    },
-                    {
-                      "kind": "log",
-                      "text": "Pages 1 to 4. The cover page, the dates, the time the carrier went dark."
-                    },
-                    {
-                      "kind": "if_meta_at_least",
-                      "key": "report_pages_read",
-                      "value": 12,
-                      "then": [
-                        {
-                          "kind": "set_flag",
-                          "key": "report_read_unchanged",
-                          "value": true
-                        },
-                        {
-                          "kind": "if_visitor_present",
-                          "visitor": "the_after_event_report",
-                          "then": [
-                            {
-                              "kind": "mark_connection",
-                              "visitor": "the_after_event_report"
-                            }
-                          ]
-                        },
-                        {
-                          "kind": "log",
-                          "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
                         }
                       ]
                     }
@@ -455,7 +480,7 @@
       "title": "SIGN LAST",
       "time_cost": 1,
       "starter": true,
-      "flavor": "The third signature line. Rashid and Carl have signed. Sign after the inspector has read all twelve pages.",
+      "flavor": "The third signature line. Rashid and Carl have signed. Sign after the inspector has read all twelve pages and closed the report: the turn after the last page.",
       "requires": [
         {
           "kind": "at_pos",
@@ -468,42 +493,54 @@
           "key": "report_read_unchanged",
           "then": [
             {
-              "kind": "if_flag_set",
-              "key": "report_signed_last",
+              "kind": "if_played_this_turn",
+              "card": "check_chart",
               "then": [
                 {
                   "kind": "log",
-                  "text": "Your signature is on the third line."
+                  "text": "He's still on page twelve. Let him close it. Sign next turn."
                 }
               ],
               "else": [
                 {
-                  "kind": "set_flag",
+                  "kind": "if_flag_set",
                   "key": "report_signed_last",
-                  "value": true
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 2
-                },
-                {
-                  "kind": "if_visitor_unconnected",
-                  "visitor": "the_fcc_inspector",
                   "then": [
                     {
                       "kind": "log",
-                      "text": "You sign the third line. Holloway hasn't finished with you yet \u00b7 stay in the chair."
+                      "text": "Your signature is on the third line."
                     }
                   ],
                   "else": [
                     {
                       "kind": "set_flag",
-                      "key": "inspection_passed",
+                      "key": "report_signed_last",
                       "value": true
                     },
                     {
-                      "kind": "log",
-                      "text": "You sign the third line, last. Holloway signs the inspection slip. Passed."
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_fcc_inspector",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "You sign the third line. Holloway hasn't finished with you yet \u00b7 stay in the chair."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "inspection_passed",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You sign the third line, last. Holloway signs the inspection slip. Passed."
+                        }
+                      ]
                     }
                   ]
                 }
@@ -521,7 +558,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "STAY IN THE CHAIR",
       "time_cost": 1,
       "starter": true,
       "flavor": "Stay in the operator's chair while he walks the shack and asks his questions. Answer what he asks.",
@@ -627,16 +664,11 @@
     },
     {
       "id": "hold_hand",
-      "title": "HOLD HAND",
+      "title": "SEND HIM FOR COFFEE",
       "time_cost": 1,
       "starter": true,
-      "flavor": "At the door: he came back because he cared. Send him to make coffee, not into the inspection.",
-      "requires": [
-        {
-          "kind": "at_pos",
-          "pos": "door"
-        }
-      ],
+      "flavor": "Where Jules is standing: he came back because he cared. Send him to make coffee, not into the inspection.",
+      "requires": [],
       "effects": [
         {
           "kind": "if_visitor_at_pos",
@@ -664,7 +696,7 @@
           "else": [
             {
               "kind": "log",
-              "text": "Nobody at the door."
+              "text": "Jules isn't here. He came in at the door; go to him."
             }
           ]
         }

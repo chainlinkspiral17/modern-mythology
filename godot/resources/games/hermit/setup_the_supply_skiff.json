@@ -51,8 +51,8 @@
   },
   {
    "visitor": "the_radio_voice",
-   "arrival_turn": 5,
-   "arrival_space": "lamp_room"
+   "arrival_turn": 7,
+   "arrival_space": "writing_desk"
   },
   {
    "visitor": "the_grocery_manifest",
@@ -194,7 +194,8 @@
     "listen": "Read in order, it's groceries. Read twice, it's eleven years of someone noticing what runs out early.",
     "deliver": "You sign the bottom copy and hand it back. Under your name you write 'both received' — Jules will know which both.",
     "sit_with": "The biscuit tin goes on the shelf where the old keeper kept his. Some shelves have jobs."
-   }
+   },
+   "stationary": true
   }
  ],
  "scenario_spaces_additions": [
@@ -304,7 +305,7 @@
       "title": "WAIT",
       "time_cost": 0,
       "starter": true,
-      "flavor": "Stand with both hands at your sides. Listen. Give the boy enough silence to ask in.",
+      "flavor": "Stand with both hands at your sides. Listen. Give the boy enough silence to ask in. Wherever he is: one question a turn, and the real one comes third.",
       "requires": [],
       "effects": [
         {
@@ -322,17 +323,47 @@
               ],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "learned_the_boys_name",
-                  "value": true
+                  "kind": "increment_meta",
+                  "key": "silences_given_remy"
                 },
                 {
-                  "kind": "lose_inertia",
-                  "amount": 1
-                },
-                {
-                  "kind": "log",
-                  "text": "Enough silence. He asks about the light. His name is Rémy."
+                  "kind": "if_meta_at_least",
+                  "key": "silences_given_remy",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "learned_the_boys_name",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Enough silence. He asks the real one: whether it's lonely. His name is Rémy. LOG him; he should be in the book."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "silences_given_remy",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Quieter, he asks whether you ever get used to the fog horn. You let the question sit. There's another one under it."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Given room, he asks how far the light reaches. Eighteen miles on a clear night. He nods like a man filing it."
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -351,7 +382,7 @@
       "title": "THANK JULES",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Jules has been rowing out here eleven years with the cans and the mail. Thank him before the skiff pushes off.",
+      "flavor": "Jules has been rowing out here eleven years with the cans and the mail. At the pier, as he ships his oars to go: thank him before the skiff pushes off.",
       "requires": [
         {
           "kind": "visitor_at_pos",
@@ -364,21 +395,33 @@
       ],
       "effects": [
         {
-          "kind": "set_flag",
-          "key": "jules_thanked",
-          "value": true
-        },
-        {
-          "kind": "mark_connection",
-          "visitor": "jules_in_a_skiff"
-        },
-        {
-          "kind": "lose_inertia",
-          "amount": 1
-        },
-        {
-          "kind": "log",
-          "text": "You thank Jules for the month of cans and the mail. Eleven years of it."
+          "kind": "if_flag_set",
+          "key": "jules_shipping_oars",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "jules_thanked",
+              "value": true
+            },
+            {
+              "kind": "mark_connection",
+              "visitor": "jules_in_a_skiff"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You thank Jules for the month of cans and the mail. Eleven years of it."
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. He's still handing up cans, and he'd wave it off. Thank him when he ships his oars."
+            }
+          ]
         }
       ]
     },
@@ -493,6 +536,11 @@
       "unless": "lamp_tended",
       "warning": "6:40 is coming. Last turn to tend the lamp before dusk.",
       "text": "Dusk on the bayou, and the lamp untended."
+    },
+    {
+      "key": "jules_shipping_oars",
+      "by_turn": 6,
+      "text": "The last crate is up. Jules ships his oars at the pier. Thank him before he pushes off (THANK JULES at the pier)."
     }
   ]
 }

@@ -26,7 +26,7 @@
     "tension_label": "INDECISION",
     "tension_max": 10,
     "starting_hand": ["walk", "focus", "search", "short_rest",
-                      "light_votive", "ring_bell", "kneel", "witness"]
+                      "light_votive", "ring_bell", "kneel", "witness", "leap"]
   },
   "visitors_present_at_start": [],
   "visitors_arrival_schedule": [

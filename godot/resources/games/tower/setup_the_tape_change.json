@@ -139,7 +139,8 @@
     "listen": "Rack C's bottom shelf holds a box labeled 'ROUND THINGS (AUDIO).' Inside, immaculate, sorted by diameter: the reel.",
     "deliver": "You take it and leave the box exactly as found, because the box, absurdly, is the best-organized thing in the shack.",
     "sit_with": "Threading it with four minutes to spare, you decide not to tell Jules the story of the box. You will tell Rashid. Rashid will tell everyone."
-   }
+   },
+   "stationary": true
   },
   {
    "id": "the_noon_tone",
@@ -161,7 +162,8 @@
     "listen": "The last twenty seconds of any hour at a transmitter are longer than other seconds. Known fact. Unpublished.",
     "deliver": "12:00:00. The tone drops. The tape is running. The needle kicks. The streak continues, unofficial and holy.",
     "sit_with": "Rashid, still on hold, raises his coffee an inch without looking over. The parts house picks up at 12:01, which is the parts house all over."
-   }
+   },
+   "stationary": true
   }
  ],
  "scenario_spaces_additions": [],
@@ -261,7 +263,7 @@
       "available_in_locations": [
         "wgur_transmitter_shack"
       ],
-      "flavor": "Insert a station ident. Ten seconds of bumper music. The carrier goes from voice to bumper. The room exhales because the room has been hearing your February voice for three hours.",
+      "flavor": "Insert a station ident. Ten seconds of bumper music. The carrier goes from voice to bumper. The room exhales because the room has been hearing your February voice for three hours. With the spare reel in hand: lace it left-over-right under one bumper, start the take-up under the next.",
       "requires": [
         {
           "kind": "at_pos",
@@ -279,13 +281,30 @@
               "then": [],
               "else": [
                 {
-                  "kind": "set_flag",
-                  "key": "tape_threaded_before_noon",
-                  "value": true
-                },
-                {
-                  "kind": "log",
-                  "text": "Under the bumper's ten seconds you thread the spare reel on the logger. Four minutes to spare."
+                  "kind": "if_flag_set",
+                  "key": "tape_laced",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "tape_threaded_before_noon",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Under the second bumper you start the take-up. The leader catches. The logger is rolling on the spare. Four minutes to spare."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "tape_laced",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Under the bumper's ten seconds you lace the spare reel left-over-right through the heads. The take-up starts under the next bumper."
+                    }
+                  ]
                 }
               ]
             }
@@ -403,7 +422,7 @@
       "key": "tone_dropped_on_dead_tape",
       "by_turn": 5,
       "unless": "tape_threaded_before_noon",
-      "warning": "Last turn before noon. Find the reel (SEARCH at rack C) and thread it under a bumper (CUE BREAK).",
+      "warning": "Last turn before noon. Find the reel (SEARCH at rack C) and thread it: CUE BREAK laces it, a second CUE BREAK starts the take-up.",
       "text": "12:00:00. The tone drops on dead tape. The FCC does not accept 'mostly recorded.'"
     }
   ]

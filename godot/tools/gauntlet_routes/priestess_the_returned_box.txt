@@ -1,0 +1,45 @@
+# THE RETURNED BOX by hand: out to the box on the porch first, back to
+# the bookshelf when Anya's text lands, Philip's noon call at the editing
+# desk (not at the box), out the front door.
+#   --script res://tools/gauntlet_routes/priestess_the_returned_box.txt --only priestess/the_returned_box --seed 1
+# Ends "RESULT · won" on turn 6.
+# T1: out to the porch; read the outside of the box
+go living_room
+go the_porch
+play take_a_look
+play read_it_through
+play decide_on_purpose
+end
+until action
+# T2: let it sit; back to the bookshelf for Anya's text
+play let_it_sit
+go living_room
+go the_bookshelf
+play take_a_look
+end
+until action
+# T3: Anya's text, then toward the studio
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+go living_room
+go the_studio
+end
+until action
+# T4: the editing desk; Philip's noon call
+go the_editing_desk
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T5: out through the house
+go the_studio
+go living_room
+go the_porch
+go front_door
+end
+until action
+# T6: LEAP
+play leap

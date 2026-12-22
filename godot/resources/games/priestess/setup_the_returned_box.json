@@ -38,10 +38,17 @@
    "pick_up_the_teacup",
    "open_the_laptop",
    "smoke_on_the_porch",
-   "exit_through_the_gift_shop"
+   "exit_through_the_gift_shop",
+   "take_a_look",
+   "read_it_through",
+   "decide_on_purpose",
+   "let_it_sit",
+   "leap"
   ]
  },
- "visitors_present_at_start": [],
+ "visitors_present_at_start": [
+  "the_box_itself"
+ ],
  "visitor_schedule": [
   {
    "visitor": "anya_text",
@@ -52,11 +59,6 @@
    "visitor": "philip_phone_priestess",
    "arrival_turn": 4,
    "arrival_space": "the_editing_desk"
-  },
-  {
-   "visitor": "the_box_itself",
-   "arrival_turn": 1,
-   "arrival_space": "the_porch"
   }
  ],
  "win_conditions": {
@@ -162,13 +164,12 @@
  "scenario_visitors": [
   {
    "id": "the_box_itself",
+   "stationary": true,
    "name": "the returned box, eleven pounds, her own handwriting",
    "as_hand_id": null,
    "arrival": {
-    "kind": "scheduled",
-    "turn": 1,
-    "from": "the_bookshelf",
-    "to": "the_bookshelf"
+    "kind": "on_board_at_start",
+    "pos": "the_porch"
    },
    "lore_token": "read_the_returned_box",
    "lore_text": "March-Elicia wrote the address in the good pen, carefully, the way you address a box when the move is still a decision you're proud of. The postal service added its yellow sticker without comment. Between the two inscriptions is the whole spring.",

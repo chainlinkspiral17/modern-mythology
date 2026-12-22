@@ -26,7 +26,7 @@
     "tension_label": "FATIGUE",
     "tension_max": 10,
     "starting_hand": ["walk", "focus", "search", "short_rest",
-                      "turn_wrench", "fetch_part", "check_oil", "start_engine"]
+                      "turn_wrench", "fetch_part", "check_oil", "start_engine", "leap"]
   },
   "visitors_present_at_start": [],
   "visitors_arrival_schedule": [

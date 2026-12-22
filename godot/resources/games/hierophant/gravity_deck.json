@@ -1,7 +1,7 @@
 {
   "scope": "hierophant",
   "notes": "Gravity for Paul's Sunday. The cicadas hush, the cuff twists, the council men nod, the boat bell rings, the driver opens the door. Endgame: the brittle thing nearly shows; the crow lands; the call from Antonio arrives. Grounded reality — the office is the office because Paul has spent thirty years building it, not because the room is alive to him.",
-  "deck": [
+  "cards": [
     { "id": "the_cuff_twists", "title": "the cuff twists",
       "flavor": "the right cuff has, sometime in the last fifteen minutes, gotten a millimeter shorter than the left. you did not, today, notice yourself doing it.",
       "effects": [ { "kind": "gain_doubt", "amount": 1 } ] },

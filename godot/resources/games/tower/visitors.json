@@ -40,7 +40,8 @@
         "listen":  "He tells you, in the quiet careful way he has, what the carrier sounded like when it took your February voice and started saying your name. He has been listening for two hours. He has been wanting to call. He waited until 2 to be polite.",
         "deliver": "You key the mic with him on the line. You say one minute of live. He laughs once on the line. The carrier carries the laugh briefly — your audience hears a stranger laugh at three of your sentences. It is, for sixty seconds, a radio show again instead of a recording in a room.",
         "sit_with": "At 2:54 he says: 'Eva. Take care of yourself.' He hangs up. You stare at the receiver for a count of five. You set it down. You go to the patch panel."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_other_engineer_rashid",

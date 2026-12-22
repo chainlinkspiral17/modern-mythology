@@ -1,34 +1,36 @@
-# WALPURGISNACHT by hand: a candle in each of the five wards, HOLD HAND in ward 3 when Dr Savoy
-# comes down, the vigil logged with Pearl at the station, out the south door before dawn.
+# WALPURGISNACHT by hand: one candle a turn in each of the five wards, HOLD HAND in ward 3 when
+# Dr Savoy comes down, the vigil logged with Pearl at the station, out the south door before dawn.
 #   --script res://tools/gauntlet_routes/death_walpurgisnacht.txt --only death/walpurgisnacht --seed 1
-# Ends "RESULT · won" on turn 5.
-go ward_3
-play round
+# Ends "RESULT · won" on turn 7.
 go ward_4
-play hold_hand
+play round
 end
 until action
 go ward_5
 play round
+end
+until action
 go ward_4
 go nurses_station
 go ward_2
+go ward_1
+play round
 end
 until action
-play round
-go ward_1
-play hold_hand
 go ward_2
+play round
 end
 until action
 go nurses_station
 go ward_3
+play round
+end
+until action
 play hold_hand
 go nurses_station
 play check_chart
 end
 until action
-pick 0
 go ward_2
 go corridor_s
 play step_through

@@ -1,0 +1,28 @@
+# THE FAUCET WINS by hand: HOLD HIM twice at the faucet, two coffees for the
+# sister, SAY HIS NAME at the front door; LEAP out together.
+#   --script res://tools/gauntlet_routes/lovers_the_faucet_wins.txt --only lovers/the_faucet_wins --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: to the faucet; hold him, set the wrench down
+go kitchen_faucet
+play hold_him
+play set_the_wrench_down
+end
+until action
+# T2: hold him again; back to the table
+play hold_him
+go kitchen_table
+end
+until action
+# T3: the sister lets herself in; pour her a coffee
+play pour_coffee
+end
+until action
+# T4: the second coffee; to the front door, say his name
+play pour_coffee
+go front_hallway
+go front_door
+play say_his_name
+end
+until action
+# T5: out the front door together
+play leap

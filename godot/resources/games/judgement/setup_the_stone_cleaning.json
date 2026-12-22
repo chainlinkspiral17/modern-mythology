@@ -147,6 +147,7 @@
  "scenario_visitors": [
   {
    "id": "the_sixth_stone",
+   "stationary": true,
    "name": "the sixth flagged stone, name almost gone",
    "as_hand_id": null,
    "arrival": {
@@ -379,7 +380,7 @@
     },
     {
       "id": "answer_the_child",
-      "title": "ANSWER TRUE",
+      "title": "ANSWER THE CHILD",
       "time_cost": 1,
       "starter": true,
       "flavor": "The child with the rosary, officially carrying water, asks the questions everyone else has learned not to. Answer with true things.",

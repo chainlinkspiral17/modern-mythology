@@ -70,6 +70,7 @@
     },
     {
       "id": "mackenzie_remote",
+      "stationary": true,
       "name": "Mackenzie (over the BBS)",
       "arrival": {"kind": "scheduled", "turn": 6, "from": "(signal)", "to": "hermit"},
       "lore_token": "mackenzie_called_via_bbs",
@@ -276,6 +277,7 @@
     },
     {
       "id": "the_demon",
+      "stationary": true,
       "name": "the man at the stool",
       "scenarios": ["watch_party", "blow_out_the_candles"],
       "arrival": {"kind": "scheduled", "turn": 7, "from": "(unseen)", "to": "devil"},

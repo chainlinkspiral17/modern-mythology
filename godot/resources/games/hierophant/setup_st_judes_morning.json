@@ -28,8 +28,8 @@
     "doubt": 0,
     "doubt_max": 7,
     "doctrine": 1,
-    "starting_signal": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff"]
+    "signal": 1,
+    "starting_hand": ["walk", "focus", "search", "short_rest", "hold_court", "pronounce", "count_sins", "smooth_the_cuff", "leap"]
   },
   "visitors_present_at_start": ["maya_age_7", "jimmy_at_the_steps", "the_driver"],
   "visitor_schedule": [],

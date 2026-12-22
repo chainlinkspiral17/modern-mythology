@@ -95,6 +95,7 @@
     {
       "id": "bbs_caller",
       "name": "The BBS Caller",
+      "stationary": true,
       "arrival": {"kind": "scheduled", "turn": 6, "from": "(signal)", "to": "register"},
       "lore_token": "sysop_ember_ash",
       "lore_text": "sysop ember.ash.rest.bbs — the network has been counting the dead all night.",
@@ -152,6 +153,7 @@
     {
       "id": "anya_recording",
       "name": "Anya's Recording",
+      "stationary": true,
       "arrival": {"kind": "conditional", "if_contents": "cassette_spine"},
       "connect_via": {"kind": "auto_on_bundle_with_contents", "contents": "cassette_spine"},
       "lore_token": "priestess_older_than_chapter",
@@ -282,6 +284,7 @@
       ],
       "mood": "gruff",
       "order_item": "order_crab_bisque",
+      "spawns_togo_on_listen": "order_togo_crab_poboy",
       "notes": "The Devil cameo — his presence makes the room's claim ticks one space closer. Engine support for this aura coming later.",
       "steps": {
         "greet":   "He doesn't look up. \"You know me.\"",

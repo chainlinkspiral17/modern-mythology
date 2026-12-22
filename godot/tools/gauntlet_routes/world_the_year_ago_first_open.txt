@@ -16,8 +16,6 @@ play check_filter
 play feed_tank
 end
 until action
-end
-until action
 go retail_counter
 play short_rest
 go pegboard_w
@@ -32,5 +30,7 @@ play open_sign
 end
 until action
 go porch
+end
+until action
 play stand_ground
 play step_through

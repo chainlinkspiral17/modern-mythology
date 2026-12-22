@@ -28,6 +28,7 @@
     "doubt": 1,
     "doubt_max": 7,
     "inspiration": 0,
+    "piece_threshold": 2,
     "starting_hand": [
       "walk",
       "focus",
@@ -36,7 +37,9 @@
       "draft",
       "burn",
       "record",
-      "tune"
+      "tune",
+      "leap",
+      "pause_on_a_frame"
     ]
   },
   "visitors_present_at_start": [
@@ -86,7 +89,7 @@
     }
   ],
   "win_conditions": {
-    "require_pieces_completed_min": 5,
+    "require_pieces_completed_min": 3,
     "require_visitors_connected_min": 5,
     "require_hard_mood_connections_min": 3,
     "require_doubt_below": 7,
@@ -210,5 +213,24 @@
     "the superfan is whispering along to a passage.",
     "outside, the river goes by at the rate it has gone by for fifty years."
   ],
-  "ambient_every_n": 3
+  "ambient_every_n": 3,
+  "scenario_action_cards": [
+    {
+      "id": "pause_on_a_frame",
+      "title": "PAUSE ON A FRAME",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Pause the episode on a frame and talk about it with whoever is standing there. Everyone at a watch party has a frame they've been waiting to argue about. Connects one guest on your space, once a turn.",
+      "requires": [
+        {
+          "kind": "visitor_at_my_pos"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "force_connect_visitor_at_my_pos"
+        }
+      ]
+    }
+  ]
 }

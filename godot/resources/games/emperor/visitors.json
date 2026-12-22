@@ -91,6 +91,7 @@
     },
     {
       "id": "antonio_first_sunday",
+      "stationary": true,
       "name": "Antonio (phone · 1st Sunday)",
       "as_hand_id": "antonio",
       "scenarios": ["six_weeks_apart"],
@@ -110,6 +111,7 @@
     },
     {
       "id": "alberto_for_dante",
+      "stationary": true,
       "name": "Alberto (older son · Houston)",
       "scenarios": ["six_weeks_apart"],
       "arrival": { "kind": "scheduled", "turn": 4, "from": "phone_call", "to": "helm" },

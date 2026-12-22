@@ -51,7 +51,7 @@
   },
   {
    "visitor": "the_day_nurse_delphine",
-   "arrival_turn": 5,
+   "arrival_turn": 6,
    "arrival_space": "corridor_s"
   }
  ],
@@ -59,6 +59,7 @@
   "require_visitors_connected_min": 3,
   "require_inertia_below": 7,
   "require_report_read_aloud": true,
+  "require_pitchers_filled": true,
   "require_threshold_space": true
  },
  "loss_conditions": {
@@ -143,6 +144,7 @@
    "id": "the_night_report",
    "name": "the night report, blank page, waiting pen",
    "as_hand_id": null,
+   "stationary": true,
    "arrival": {
     "kind": "scheduled",
     "turn": 3,
@@ -167,7 +169,7 @@
    "as_hand_id": null,
    "arrival": {
     "kind": "scheduled",
-    "turn": 5,
+    "turn": 6,
     "from": "corridor_s",
     "to": "corridor_s"
    },
@@ -234,6 +236,282 @@
       ]
     },
     {
+      "id": "round",
+      "title": "ROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Walk the ward with the water jug. Fill the pitcher on the bedside table, one room a round, so the day shift starts with fresh water in all five.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "ward_1",
+            "ward_2",
+            "ward_3",
+            "ward_4",
+            "ward_5"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_1",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "pitcher_filled_in_ward_1",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "This pitcher is already full."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "pitcher_filled_in_ward_1",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "pitchers_filled_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "The pitcher in ward 1, filled from the jug. Fresh water for the day shift's first round."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "pitchers_filled_count",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pitchers_filled",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five rooms, five full pitchers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_2",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "pitcher_filled_in_ward_2",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "This pitcher is already full."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "pitcher_filled_in_ward_2",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "pitchers_filled_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "The pitcher in ward 2, filled from the jug. Fresh water for the day shift's first round."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "pitchers_filled_count",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pitchers_filled",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five rooms, five full pitchers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_3",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "pitcher_filled_in_ward_3",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "This pitcher is already full."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "pitcher_filled_in_ward_3",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "pitchers_filled_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "The pitcher in ward 3, filled from the jug. Fresh water for the day shift's first round."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "pitchers_filled_count",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pitchers_filled",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five rooms, five full pitchers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_4",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "pitcher_filled_in_ward_4",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "This pitcher is already full."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "pitcher_filled_in_ward_4",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "pitchers_filled_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "The pitcher in ward 4, filled from the jug. Fresh water for the day shift's first round."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "pitchers_filled_count",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pitchers_filled",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five rooms, five full pitchers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_5",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "pitcher_filled_in_ward_5",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "This pitcher is already full."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "pitcher_filled_in_ward_5",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "pitchers_filled_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "The pitcher in ward 5, filled from the jug. Fresh water for the day shift's first round."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "pitchers_filled_count",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pitchers_filled",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five rooms, five full pitchers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "check_chart",
       "title": "CHECK CHART",
       "time_cost": 1,
@@ -281,7 +559,7 @@
       "title": "READ IT OUT LOUD",
       "time_cost": 1,
       "starter": true,
-      "flavor": "At the station, read Delphine the night OUT LOUD. Ward 3 did not sleep. The out-loud is the rite; paper alone is a record.",
+      "flavor": "At the station, read Delphine the night OUT LOUD, in order, a stretch of it a turn: the evening, the small hours, then four o'clock. Ward 3 did not sleep. The out-loud is the rite; paper alone is a record.",
       "requires": [
         {
           "kind": "at_pos",
@@ -302,46 +580,89 @@
           "visitor": "the_day_nurse_delphine",
           "then": [
             {
-              "kind": "choose",
-              "options": [
+              "kind": "increment_meta",
+              "key": "night_read_aloud_parts"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "night_read_aloud_parts",
+              "value": 3,
+              "then": [
                 {
-                  "label": "Read it as it happened · Ward 3 did not sleep",
-                  "effects": [
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Read it as it happened · Ward 3 did not sleep",
+                      "effects": [
+                        {
+                          "kind": "move_visitor",
+                          "visitor": "the_day_nurse_delphine",
+                          "to": "nurses_station"
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "report_read_aloud",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_day_nurse_delphine"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You read Delphine the night out loud, in order. Ward 3 did not sleep. Four o'clock. She takes it in."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Hand Ward 3 over as 'resting' (the run ends · the night softened in the telling)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "softened_the_night_in_the_telling",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "'Ward 3 is resting.' Delphine writes it down. It isn't what the night said."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "night_read_aloud_parts",
+                  "value": 2,
+                  "then": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The small hours, read out loud: the 2 AM round, the pitchers, the names at three. Delphine writes as you read. Four o'clock is next."
+                    }
+                  ],
+                  "else": [
                     {
                       "kind": "move_visitor",
                       "visitor": "the_day_nurse_delphine",
                       "to": "nurses_station"
                     },
                     {
-                      "kind": "set_flag",
-                      "key": "report_read_aloud",
-                      "value": true
-                    },
-                    {
-                      "kind": "mark_connection",
-                      "visitor": "the_day_nurse_delphine"
-                    },
-                    {
                       "kind": "lose_inertia",
-                      "amount": 2
+                      "amount": 1
                     },
                     {
                       "kind": "log",
-                      "text": "You read Delphine the night out loud, in order. Ward 3 did not sleep. Four o'clock. She takes it in."
-                    }
-                  ]
-                },
-                {
-                  "label": "Hand Ward 3 over as 'resting' (the run ends · the night softened in the telling)",
-                  "effects": [
-                    {
-                      "kind": "set_flag",
-                      "key": "softened_the_night_in_the_telling",
-                      "value": true
-                    },
-                    {
-                      "kind": "log",
-                      "text": "'Ward 3 is resting.' Delphine writes it down. It isn't what the night said."
+                      "text": "Delphine puts the second coffee in your hands. You read her the evening, in order: ten o'clock, the meds round, every name."
                     }
                   ]
                 }
@@ -361,7 +682,7 @@
   "scenario_deadlines": [
     {
       "key": "keys_passed_without_the_report",
-      "by_turn": 8,
+      "by_turn": 9,
       "unless": "report_read_aloud",
       "warning": "Delphine wants the keys. Last turn to read her the night.",
       "text": "The keys change hands. The night report stays on the desk, unread."

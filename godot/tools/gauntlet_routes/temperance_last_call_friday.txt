@@ -1,7 +1,7 @@
 # LAST CALL FRIDAY by hand: water for the green shirt (STIR at the C stool), the shake station (SHAKE),
 # tickets at the back bar, the ice chest walk-in → well (POUR ×2), sit with Reggie (SHORT REST), FOCUS+STIR the tilt.
 #   --script res://tools/gauntlet_routes/temperance_last_call_friday.txt --only temperance/last_call_friday --seed 1
-# Ends "RESULT · won" on turn 7.
+# Ends "RESULT · won" on turn 10.
 go bar_stool_c
 play stir
 go bar_stool_mid
@@ -28,11 +28,23 @@ until action
 play stir
 end
 until action
-end
-until action
 go bar_stool_w
 play short_rest
 go bar_stool_mid
+end
+until action
+play stir
+end
+until action
+play stir
+play shake
+end
+until action
+play stir
+end
+until action
+play stir
+play shake
 end
 until action
 play focus

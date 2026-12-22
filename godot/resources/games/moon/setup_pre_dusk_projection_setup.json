@@ -140,7 +140,8 @@
         "listen": "You read the note. DO NOT ENTER \u00b7 SETUP DONE \u00b7 O. You have read this note twelve times before. Ollie is right every time.",
         "deliver": "You do not touch the doorknob. You continue past the booth. You go to the porch.",
         "sit_with": "At 7:44 when Ollie is due back you look at the booth door one more time \u00b7 the note is still there \u00b7 you did not touch the door \u00b7 Ollie will remove the note when she comes back and she will know you honored it because the note is still folded the way she folded it."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "your_sandwich_in_the_fridge",
@@ -162,7 +163,8 @@
         "listen": "You take it out. You unwrap the wax paper. It smells like your kitchen this morning.",
         "deliver": "You carry it to the porch. You sit in your chair \u00b7 not Ollie's chair. You eat it. It takes seven minutes.",
         "sit_with": "You finish the sandwich. You eat the dill spear. You crumple the wax paper and put it in your apron pocket. You will throw it away when you get up. You feel the dinner in your body. This is the dinner-effect that skipping-dinner has been depriving you of for eleven days."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_lot_porch_at_seven_thirty",
@@ -184,7 +186,8 @@
         "listen": "You watch the sky. You do not count the blues. You do not name them. You do not, in your head, compose a sentence about them for the documentary voiceover.",
         "deliver": "The sky goes through its blues on its own. You do not participate in the blues. You are present to them. This is different than watching them.",
         "sit_with": "At 7:38 you close your eyes for two minutes. When you open them the sky is a different blue than it was when you closed them. You did not miss anything by closing your eyes. This is a lesson \u00b7 you do not, tonight, unpack it."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "ollie_back_at_seven_forty_five",
@@ -205,7 +208,7 @@
         "She gets out. She has her coffee thermos and her second-features cue-sheet."
       ],
       "mood": "preoccupied",
-      "tutorial_note": "Ollie connects through STAND GROUND at counter \u00b7 the gesture is greeting her, telling her the note held, letting her go into the booth without you following. Do not offer to help her prep the second feature \u00b7 her booth, her prep \u00b7 you are the concession.",
+      "tutorial_note": "Ollie connects through GREET OLLIE at counter \u00b7 the gesture is greeting her, telling her the note held, letting her go into the booth without you following. Do not offer to help her prep the second feature \u00b7 her booth, her prep \u00b7 you are the concession.",
       "steps": {
         "greet": "She comes into the snack bar. She holds up the thermos. She says: \"Kingston's coffee is Kingston's coffee.\" You say: \"How was the CFS?\" She says: \"CFS was the CFS.\"",
         "listen": "She glances at the booth door. She sees the note still folded the way she folded it. Her face does a small thing \u00b7 a nod, without her head moving.",
@@ -230,6 +233,7 @@
       "id": "focus",
       "title": "FOCUS",
       "time_cost": 1,
+      "flavor": "At the booth door: read Ollie's note and walk past. Don't go in.",
       "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
       "single_success": "Reduce Threshold roll cost by 1 next card.",
       "failure": "No effect.",
@@ -303,6 +307,7 @@
       "id": "short_rest",
       "title": "SHORT REST",
       "time_cost": 1,
+      "flavor": "At the counter: the sandwich out of the mini-fridge. Eat it on the porch, not walking.",
       "double_success": "Recover 2 Sanity.",
       "single_success": "Recover 1 Sanity.",
       "failure": "No Sanity recovered.",
@@ -468,7 +473,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "GREET OLLIE",
       "time_cost": 1,
       "starter": true,
       "flavor": "Greet Ollie. Tell her the note held. Let her go into the booth without you following.",

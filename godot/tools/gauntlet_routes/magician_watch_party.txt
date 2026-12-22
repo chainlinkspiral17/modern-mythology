@@ -1,0 +1,39 @@
+# WATCH PARTY by hand: PAUSE ON A FRAME connects one guest a turn, SHOW the
+# other two at the BBS corner; three two-beat pieces, the critic last, LEAP
+# out the bay.
+#   --script res://tools/gauntlet_routes/magician_watch_party.txt --only magician/watch_party --seed 1
+# Ends "RESULT · won" on turn 6.
+play draft
+go priestess
+play pause_on_a_frame
+go hermit
+end
+buy show
+buy show
+until action
+play draft
+end
+until action
+play draft
+play pause_on_a_frame
+play show
+play show
+go priestess
+go magician
+end
+until action
+play draft
+play pause_on_a_frame
+end
+until action
+go justice
+go death
+go moon
+go world
+play draft
+play pause_on_a_frame
+end
+until action
+play draft
+go warehouse_bay
+play leap

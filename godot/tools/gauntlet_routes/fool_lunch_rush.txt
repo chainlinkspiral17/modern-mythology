@@ -1,0 +1,64 @@
+# THE RUSH by hand: Frasier's coffee, Nicola's special and her to-go, the cloth from booth 6,
+# the BBS caller at the register, the card wall, the chicken-and-waffles to-go out to the lot, Faith called twice, LEAP.
+#   --script res://tools/gauntlet_routes/fool_lunch_rush.txt --only fool/lunch_rush --seed 1
+# Ends "RESULT · won" on turn 7. Buy PICK UP early: it takes a plate, a to-go or the cloth.
+play greet
+play listen
+go order_window
+end
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy address_the_bbs
+until action
+play pick_up
+go counter
+play deliver
+go hostess_stand
+play greet
+play listen
+go booth_6
+end
+until action
+play pick_up
+go counter
+go order_window
+play pick_up
+play pick_up
+go counter
+go hostess_stand
+play deliver
+go counter
+end
+until action
+go under_counter
+go bell
+go register
+play greet
+play listen
+play address_the_bbs
+go card_wall
+end
+until action
+go register
+go bell
+go under_counter
+go counter
+go order_window
+play pick_up
+play pick_up
+go counter
+end
+buy call_faith
+buy call_faith
+until action
+play call_faith
+play call_faith
+go hostess_stand
+go parking_lot
+end
+until action
+play leap

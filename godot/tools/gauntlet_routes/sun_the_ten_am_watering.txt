@@ -1,7 +1,7 @@
 # THE 10 AM WATERING by hand: three waterings of the western beds with a WALK PATH between,
-# STAND GROUND to ask about the salvia, return the wand to the pergola, coffee at eleven, STEP THROUGH.
+# ASK ABOUT THE SALVIA, return the wand to the pergola, coffee at eleven (turn 4), STEP THROUGH.
 #   --script res://tools/gauntlet_routes/sun_the_ten_am_watering.txt --only sun/the_ten_am_watering --seed 1
-# Ends "RESULT · won" on turn 6.
+# Ends "RESULT · won" on turn 5.
 go central_oak
 go flowerbed_nw
 play tend_bed
@@ -24,13 +24,9 @@ pick 0
 go central_oak
 go pergola
 play walk_path
-end
-until action
-pick 0
-end
-until action
-pick 0
 go central_oak
 play short_rest
 go gate
+end
+until action
 play step_through

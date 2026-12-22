@@ -38,7 +38,8 @@
     "require_sundial_read_min": 2,
     "require_visitors_connected_min": 2,
     "require_seat_given_at_least_once": true,
-    "require_inertia_below": 8
+    "require_inertia_below": 8,
+    "require_shadow_moved_three_hours": true
   },
   "loss_conditions": {
     "inertia_max": 12,
@@ -247,7 +248,7 @@
       "title": "STEP THROUGH",
       "time_cost": 2,
       "starter": false,
-      "flavor": "The pergola arch and the bricked walk to the gate. Not before five-eighteen.",
+      "flavor": "The pergola arch and the bricked walk to the gate. Not before five-eighteen: the long afternoon is half an hour a turn, and 5:18 comes on turn 7.",
       "requires": [
         {
           "kind": "at_threshold"
@@ -299,7 +300,7 @@
   "scenario_deadlines": [
     {
       "key": "shadow_moved_three_hours",
-      "by_turn": 13,
+      "by_turn": 6,
       "text": "5:18 PM. The oak's shadow has moved three hours. The work was to sit, and you sat."
     }
   ]

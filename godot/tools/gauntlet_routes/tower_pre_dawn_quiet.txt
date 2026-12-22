@@ -1,4 +1,4 @@
-# PRE-DAWN QUIET by hand: read the night log (CHECK CHART), drink the coffee Jules brings
+# PRE-DAWN QUIET by hand: read the night log (READ CARL THE LOG), drink the coffee Jules brings
 # (SHORT REST at the operator desk), route the 5 AM AP feed to the annex (PATCH AROUND), out the door.
 #   --script res://tools/gauntlet_routes/tower_pre_dawn_quiet.txt --only tower/pre_dawn_quiet --seed 1
 # Ends "RESULT · won" on turn 4.

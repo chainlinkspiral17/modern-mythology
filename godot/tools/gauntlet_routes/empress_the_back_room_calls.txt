@@ -1,0 +1,50 @@
+# THE BACK ROOM CALLS by hand: up to Dante at the helm for the envelope,
+# Gloria on the floor, Hector at the pass, then down the back corridor and
+# out the staff exit. Keep the stagnation off 10: every STAND A BEAT and
+# LISTEN INSIDE takes one off.
+#   --script res://tools/gauntlet_routes/empress_the_back_room_calls.txt --only empress/the_back_room_calls --seed 1
+# Ends "RESULT · won" on turn 7.
+# T1: up the stair to Dante
+go office_staircase
+go helm
+play greet_the_party
+play seat_at_the_table
+end
+until action
+# T2: the envelope; back down to the floor
+play pour_water_for_the_table
+play stand_a_beat
+go office_staircase
+go main_dining_room
+end
+until action
+# T3: Gloria on the floor
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+end
+until action
+# T4: through the bar to the pass; Hector
+go sammys_bar
+go the_pass
+play greet_the_party
+play seat_at_the_table
+end
+until action
+# T5: Hector, then into the kitchen
+play pour_water_for_the_table
+play stand_a_beat
+play listen_inside
+go kitchen
+end
+until action
+# T6: down the back corridor toward the staff exit
+go back_corridor
+go catering_office
+go staff_locker_room
+go staff_exit
+end
+until action
+# T7: LEAP
+play leap

@@ -1,0 +1,47 @@
+# BROKEN GLASS FRACTAL by hand: Mackenzie's text, MrMyst's memory in the
+# bedroom, Anya's text on the studio desk, Anya on the editing screen,
+# out the front door.
+#   --script res://tools/gauntlet_routes/priestess_broken_glass_fractal.txt --only priestess/broken_glass_fractal --seed 1
+# Ends "RESULT · won" on turn 6.
+# T1: from the shard to the living room; Mackenzie
+go living_room
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T2: the bedroom; MrMyst
+go the_bedroom
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T3: the studio; Anya's text
+go living_room
+go the_studio
+play take_a_look
+play read_it_through
+play decide_on_purpose
+end
+until action
+# T4: let it sit; Anya on the editing screen
+play let_it_sit
+go the_editing_desk
+play take_a_look
+play read_it_through
+play decide_on_purpose
+end
+until action
+# T5: lock the cut; out through the house
+play let_it_sit
+go the_studio
+go living_room
+go the_porch
+go front_door
+end
+until action
+# T6: LEAP
+play leap

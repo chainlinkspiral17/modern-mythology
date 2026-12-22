@@ -22,6 +22,7 @@
     },
     {
       "id": "the_foreman",
+      "tutorial_note": "Connects through CHECK THE BEAM at the cypress beam, twice: two looks and he says it is straight enough.",
       "name": "The Foreman",
       "scenarios": ["hot_office", "two_horses_one_wreck", "option_four"],
       "arrival": { "kind": "scheduled", "turn": 2, "from": "warehouse_floor", "to": "cypress_beam" },
@@ -39,6 +40,7 @@
     },
     {
       "id": "lila_bao",
+      "stationary": true,
       "name": "Lila Bao (chef, Houston)",
       "scenarios": ["hot_office", "two_horses_one_wreck"],
       "arrival": { "kind": "scheduled", "turn": 3, "from": "phone_call", "to": "desk" },
@@ -57,6 +59,8 @@
     },
     {
       "id": "q_paul",
+      "tutorial_note": "Connects through PICK UP at the desk, twice. Every call costs a little Doubt.",
+      "stationary": true,
       "name": "Q. Paul (phone)",
       "scenarios": ["two_horses_one_wreck", "option_four"],
       "arrival": { "kind": "scheduled", "turn": 1, "from": "phone_call", "to": "desk" },
@@ -75,6 +79,7 @@
     },
     {
       "id": "the_older_man_in_charcoal",
+      "tutorial_note": "Connects through LOOK OUT THE WINDOW at the leaded window, twice: you look until he knows you have seen him.",
       "name": "The Older Man in the Charcoal Suit",
       "scenarios": ["two_horses_one_wreck", "option_four"],
       "arrival": { "kind": "scheduled", "turn": 2, "from": "sidewalk", "to": "corner_across" },
@@ -92,6 +97,7 @@
     },
     {
       "id": "dante_phone",
+      "stationary": true,
       "name": "Antonio's Father (phone)",
       "as_hand_id": "dante",
       "scenarios": ["option_four"],
@@ -111,6 +117,7 @@
     },
     {
       "id": "alberto_phone",
+      "stationary": true,
       "name": "Alberto (older brother, Houston)",
       "scenarios": ["option_four"],
       "arrival": { "kind": "scheduled", "turn": 5, "from": "phone_call", "to": "desk" },

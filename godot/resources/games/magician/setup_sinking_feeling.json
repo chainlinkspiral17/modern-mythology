@@ -28,6 +28,7 @@
     "doubt": 0,
     "doubt_max": 7,
     "inspiration": 0,
+    "piece_threshold": 2,
     "starting_hand": [
       "walk",
       "focus",
@@ -36,7 +37,8 @@
       "draft",
       "burn",
       "record",
-      "tune"
+      "tune",
+      "leap"
     ]
   },
   "visitors_present_at_start": [

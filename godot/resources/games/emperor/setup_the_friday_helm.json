@@ -29,7 +29,7 @@
     "doubt_max": 7,
     "authority": 1,
     "ledger": 1,
-    "starting_hand": ["walk", "focus", "search", "short_rest", "watch_from_the_helm", "pour_neat", "make_the_rounds", "press_the_intercom"]
+    "starting_hand": ["walk", "focus", "search", "short_rest", "watch_from_the_helm", "pour_neat", "make_the_rounds", "press_the_intercom", "ask_after_the_room", "say_the_small_thing", "stay_a_count_of_nine", "leap"]
   },
   "visitors_present_at_start": ["sammy_for_dante", "hector_for_dante", "nicola_for_dante"],
   "visitor_schedule": [

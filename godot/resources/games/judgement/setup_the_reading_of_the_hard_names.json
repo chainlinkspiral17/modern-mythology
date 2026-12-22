@@ -162,7 +162,7 @@
       "lore_text": "Sister Beatrice \u00b7 at the central-mausoleum lectern for the second hour \u00b7 with the twenty-two-name second-hour list. She and Mother Cluney compiled this list over three years by going through the parish archive and asking the parish's oldest members for names that were not read in prior All Souls' services. This is the third year the second hour has existed. It gets easier each year. It is not yet easy.",
       "accent": "#d0a8d0",
       "mood": "preoccupied",
-      "tutorial_note": "Sister Beatrice connects through STAND GROUND at central_mausoleum during your readings \u00b7 the gesture is looking at her before each of your three names \u00b7 she nods when you're ready \u00b7 she is timing the ensemble with you. She will not correct you if you stumble \u00b7 but she will pick up your line if the ensemble doesn't.",
+      "tutorial_note": "Sister Beatrice connects through WAIT FOR THE NOD at central_mausoleum during your readings \u00b7 the gesture is looking at her before each of your three names \u00b7 she nods when you're ready \u00b7 she is timing the ensemble with you. She will not correct you if you stumble \u00b7 but she will pick up your line if the ensemble doesn't.",
       "steps": {
         "greet": "She sees you approach the lectern at 8:50. She nods. She has your three names highlighted on the printed list \u00b7 Willa May at line 4, Terry & Bertrand at line 11, Louis at line 17.",
         "listen": "Before each name you read she catches your eye. You nod. She nods. The ensemble around you nods.",
@@ -172,6 +172,7 @@
     },
     {
       "id": "willa_may_fontenot_1958",
+      "stationary": true,
       "name": "Willa May Fontenot (stillborn 1958 \u00b7 daughter of Cecile Fontenot)",
       "as_hand_id": null,
       "arrival": {
@@ -194,6 +195,7 @@
     },
     {
       "id": "terry_and_bertrand_1979",
+      "stationary": true,
       "name": "Terry Aucoin & Bertrand Boudreaux (1979 house-fire couple)",
       "as_hand_id": null,
       "arrival": {
@@ -216,6 +218,7 @@
     },
     {
       "id": "louis_landry_1988",
+      "stationary": true,
       "name": "Louis Landry (overdose 1988 \u00b7 your high-school friend)",
       "as_hand_id": null,
       "arrival": {
@@ -238,6 +241,7 @@
     },
     {
       "id": "the_ensemble_keeping_pace",
+      "stationary": true,
       "name": "The ensemble around you (forty readers)",
       "as_hand_id": null,
       "arrival": {
@@ -695,7 +699,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "WAIT FOR THE NOD",
       "time_cost": 1,
       "starter": true,
       "flavor": "At the lectern. Before your name, look at Sister Beatrice. Wait for the nod. She is timing the ensemble with you.",

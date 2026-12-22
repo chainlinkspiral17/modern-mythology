@@ -1,0 +1,35 @@
+# OPTION FOUR by hand: THE LONG HAUL, two looks at the beam for the foreman,
+# SIT WITH JIMMY and ACCEPT OPTION FOUR before the silt reaches ten, THE THUMB
+# ABOVE DAD once Dante is on the line; LEAP into the back alley.
+#   --script res://tools/gauntlet_routes/chariot_option_four.txt --only chariot/option_four --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: the long haul, then straight down to the beam for the foreman's first look
+play the_long_haul
+go back_stair
+go warehouse_floor
+go cypress_beam
+play check_the_beam
+end
+buy sit_with_jimmy
+until action
+# T2: the second look settles the beam
+play check_the_beam
+go warehouse_floor
+end
+until action
+# T3: sit with Jimmy on the back stair; say yes to option four
+go back_stair
+play sit_with_jimmy
+play accept_option_four
+end
+buy the_thumb_above_dad
+until action
+# T4: up to the desk; the thumb above Dad's number; back to the stair
+go desk
+play the_thumb_above_dad
+go back_stair
+end
+until action
+# T5: the alley
+go back_alley
+play leap

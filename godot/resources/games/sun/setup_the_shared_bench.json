@@ -54,12 +54,12 @@
     },
     {
       "visitor": "the_moment_of_greeting",
-      "arrival_turn": 6,
+      "arrival_turn": 4,
       "arrival_space": "central_oak"
     },
     {
       "visitor": "pepper_at_your_feet_at_three_thirty",
-      "arrival_turn": 9,
+      "arrival_turn": 5,
       "arrival_space": "bench_s"
     }
   ],
@@ -156,7 +156,7 @@
       "accent": "#c0a888",
       "mood": "preoccupied",
       "patience": 14,
-      "tutorial_note": "Mr Wagner connects through STAND GROUND at central_oak at turn 6 \u00b7 but only after he looks up first (which happens at the sundial's shadow moving past a certain point at approximately 3:00 PM). Don't approach him before he's ready. When you do approach, don't tell him it's your bench. Introduce yourself. Sit on the south bench and talk across the space. He will offer to make room after twenty minutes. Sit next to him at 4:44 for the last twenty minutes. Do not sit before he offers.",
+      "tutorial_note": "Mr Wagner connects through SAY HELLO at central_oak at turn 4 \u00b7 but only after he looks up first (which happens at the sundial's shadow moving past a certain point at approximately 3:00 PM). Don't approach him before he's ready. When you do approach, don't tell him it's your bench. Introduce yourself. Sit on the south bench and talk across the space. He will offer to make room after twenty minutes. Sit next to him at 4:44 for the last twenty minutes. Do not sit before he offers.",
       "steps": {
         "greet": "At 3:04 PM he looks up from the folded newspaper. He sees you at the south bench. He nods. You nod back.",
         "listen": "At 3:14 you walk over. Not to sit \u00b7 to say hello. You say: \"I'm Frank. I come Wednesdays.\" He says: \"Rufus. First Wednesday. I heard about the garden from Father Malbrun.\"",
@@ -189,6 +189,7 @@
     },
     {
       "id": "the_south_bench_as_home",
+      "stationary": true,
       "name": "The south bench (your seat for the afternoon)",
       "as_hand_id": null,
       "arrival": {
@@ -211,11 +212,12 @@
     },
     {
       "id": "the_moment_of_greeting",
+      "stationary": true,
       "name": "The moment when you can approach (3:14 PM)",
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 6,
+        "turn": 4,
         "from": "central_oak",
         "to": "central_oak"
       },
@@ -223,7 +225,7 @@
       "lore_text": "The moment the stranger looks up on his own \u00b7 at 3:04 PM when the sundial's shadow crosses the notch in the marble base that Bouchon has been meaning to fix. He looks up, sees Frank at the south bench, nods. This is the greeting-invitation. Approaching before this moment is approaching too early. Approaching after it is approaching at his pace.",
       "accent": "#d0c890",
       "mood": "preoccupied",
-      "tutorial_note": "The moment of greeting connects through WALK to central_oak-adjacent (do NOT sit on the oak bench \u00b7 stand near it or approach along the path) at turn 6 or later \u00b7 the gesture is coming over ten minutes after he first looked up \u00b7 giving him the space of the sundial notch. Loss condition: greeted_stranger_too_early if you WALK to central_oak before turn 6.",
+      "tutorial_note": "The moment of greeting connects through WALK to central_oak-adjacent (do NOT sit on the oak bench \u00b7 stand near it or approach along the path) at turn 4 or later \u00b7 the gesture is coming over ten minutes after he first looked up \u00b7 giving him the space of the sundial notch. Loss condition: greeted_stranger_too_early if you WALK to central_oak before turn 4.",
       "steps": {
         "greet": "3:04 PM. You look up from your Kinnell. Rufus is looking at the sundial. His face shifts. He looks over at you. He nods.",
         "listen": "You nod back. You do not stand up yet. You give it ten more minutes \u00b7 you finish the poem you were reading.",
@@ -237,7 +239,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 9,
+        "turn": 5,
         "from": "bench_s",
         "to": "bench_s"
       },
@@ -429,10 +431,10 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "SAY HELLO",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Stand on the brick path six feet from the oak bench. Do not sit. Go over when he looks up first, not before.",
+      "flavor": "Stand on the brick path six feet from the oak bench. Do not sit. Go over when he looks up first, not before: he looks up at the sundial notch on turn 4.",
       "requires": [
         {
           "kind": "at_pos",
@@ -684,12 +686,12 @@
   "scenario_deadlines": [
     {
       "key": "four_forty_four",
-      "by_turn": 12,
+      "by_turn": 8,
       "text": "4:44 PM. Rufus folds the newspaper and stands."
     },
     {
       "key": "stayed_till_five_oh_four",
-      "by_turn": 13,
+      "by_turn": 9,
       "text": "5:04 PM. You stayed the three hours."
     }
   ]

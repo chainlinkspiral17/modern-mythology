@@ -1,0 +1,36 @@
+# HE WAVED by hand: HOLD HIM twice, Philip ANSWERs THE DOOR for the boy, OPEN
+# THE ENVELOPE in the hallway, WALK DOWN THE DRIVE to Mrs. Theriot; LEAP from
+# the driveway together.
+#   --script res://tools/gauntlet_routes/lovers_he_waved.txt --only lovers/he_waved --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: to the faucet; hold him, set the wrench down
+go kitchen_faucet
+play hold_him
+play set_the_wrench_down
+end
+buy open_the_envelope
+until action
+# T2: hold him again; through the kitchen to the hallway
+play hold_him
+go kitchen_table
+go front_hallway
+end
+buy walk_down_the_drive
+until action
+# T3: the boy is on the porch; Philip answers the door
+go front_door
+play say_his_name
+play answer_the_door
+go front_hallway
+end
+until action
+# T4: open the envelope; down the drive to Mrs. Theriot; Philip comes
+play open_the_envelope
+go front_door
+go driveway
+play walk_down_the_drive
+play say_his_name
+end
+until action
+# T5: out the driveway together
+play leap

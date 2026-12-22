@@ -56,7 +56,7 @@
     "require_coffee_drunk": true,
     "require_personal_topic_raised": true,
     "require_no_tessier_lobbying": true,
-    "require_visitors_connected_min": 1,
+    "require_visitors_connected_min": 2,
     "require_inertia_below": 5
   },
   "loss_conditions": {
@@ -165,6 +165,7 @@
       "id": "the_bailiffs_radio",
       "name": "The bailiff's radio \u00b7 9:11 AM",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
         "turn": 6,
@@ -426,7 +427,7 @@
       "available_in_locations": [
         "courthouse_chamber"
       ],
-      "flavor": "Stand. \"Counsel is correct on the date of incorporation, your honour; plaintiff so stipulates.\" Sit. The small concession that clears the small thing out so the large thing can have the air.",
+      "flavor": "Stand. \"Counsel is correct on the date of incorporation, your honour; plaintiff so stipulates.\" Sit. The small concession that clears the small thing out so the large thing can have the air. In the corridor, when Marcellette brings the bench card at 9:08: ask after her grandson and take the card for Erica.",
       "requires": [],
       "effects": [
         {

@@ -49,7 +49,7 @@
     },
     {
       "visitor": "the_closing_sheet",
-      "arrival_turn": 5,
+      "arrival_turn": 4,
       "arrival_space": "count_table"
     }
   ],
@@ -159,6 +159,7 @@
       "id": "the_pit_sheet_explanation",
       "name": "The pit sheet \u00b7 $400 float explanation",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
         "turn": 2,
@@ -181,9 +182,10 @@
       "id": "the_closing_sheet",
       "name": "The closing sheet \u00b7 owner's signature required",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {
         "kind": "scheduled",
-        "turn": 5,
+        "turn": 4,
         "from": "count_table",
         "to": "count_table"
       },

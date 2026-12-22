@@ -56,7 +56,7 @@
     },
     {
       "visitor": "the_till_float_from_the_safe",
-      "arrival_turn": 5,
+      "arrival_turn": 4,
       "arrival_space": "retail_counter"
     },
     {
@@ -153,6 +153,7 @@
   "scenario_visitors": [
     {
       "id": "ems_written_opening_sheet",
+      "stationary": true,
       "name": "Em's written opening sheet \u00b7 nine steps \u00b7 in his hand",
       "as_hand_id": null,
       "arrival": {
@@ -175,6 +176,7 @@
     },
     {
       "id": "the_three_tank_lights_in_order",
+      "stationary": true,
       "name": "The three tank lights \u00b7 minnows, catfish, Theroux \u00b7 in that order",
       "as_hand_id": null,
       "arrival": {
@@ -197,11 +199,12 @@
     },
     {
       "id": "the_till_float_from_the_safe",
+      "stationary": true,
       "name": "The till float \u00b7 $200 in tens and fives \u00b7 from Em's safe",
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 5,
+        "turn": 4,
         "from": "retail_counter",
         "to": "retail_counter"
       },
@@ -231,7 +234,7 @@
       "lore_text": "R\u00e9gis Guidry. Sixty-one. Em's late-wife Odette's older brother. Retired oyster-boat captain. Buys shrimp bait every Tuesday and Friday at 7:00 sharp \u00b7 has for eleven years. Knew Em was training Ezra \u00b7 came Tuesday specifically to be Ezra's first customer \u00b7 will not, in eleven years, comment on any mistake he sees a keeper make \u00b7 but he will remember it and mention it to Em at the family dinner on Sunday.",
       "accent": "#a0a0c0",
       "mood": "preoccupied",
-      "tutorial_note": "R\u00e9gis connects through STAND GROUND at porch at 6:59 \u00b7 the gesture is being at the door with the OPEN sign already on when he arrives, greeting him by name, taking his shrimp-bait order (three pounds live \u00b7 standard) cleanly, not making the transaction about your first morning. Do not tell him it's your first morning \u00b7 he knows \u00b7 he came because it's your first morning \u00b7 but making it about that is asking him to reassure you, which he will not do. Run the transaction as if it were the fiftieth Tuesday.",
+      "tutorial_note": "R\u00e9gis connects through GREET R\u00c9GIS at porch at 6:59 \u00b7 the gesture is being at the door with the OPEN sign already on when he arrives, greeting him by name, taking his shrimp-bait order (three pounds live \u00b7 standard) cleanly, not making the transaction about your first morning. Do not tell him it's your first morning \u00b7 he knows \u00b7 he came because it's your first morning \u00b7 but making it about that is asking him to reassure you, which he will not do. Run the transaction as if it were the fiftieth Tuesday.",
       "steps": {
         "greet": "6:59. You are at the door with the OPEN sign already on. His pickup pulls in. He walks up the porch steps. You open the door. You say: \"R\u00e9gis.\" He says: \"Ezra.\"",
         "listen": "He comes to the counter. He says: \"Three pounds live shrimp bait.\" You say: \"Yes sir.\" You go to the bait cooler. You scoop three pounds. You bag them.",
@@ -241,6 +244,7 @@
     },
     {
       "id": "the_moment_you_did_not_double_check",
+      "stationary": true,
       "name": "The moment (6:58 AM) where you did NOT double-check",
       "as_hand_id": null,
       "arrival": {
@@ -1306,7 +1310,7 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "GREET R\u00c9GIS",
       "time_cost": 1,
       "starter": true,
       "flavor": "At the door at 6:59. Greet him by name. Run the transaction as if it were the fiftieth Tuesday.",

@@ -29,7 +29,7 @@
     "doubt_max": 7,
     "fuel": 1,
     "starting_miles": 0,
-    "starting_hand": ["walk","focus","search","short_rest","check_the_beam","let_it_ring","pick_up","uncap_the_bourbon"]
+    "starting_hand": ["walk","focus","search","short_rest","check_the_beam","let_it_ring","pick_up","uncap_the_bourbon","leap"]
   },
   "visitors_present_at_start": ["jimmy_daigle"],
   "visitor_schedule": [

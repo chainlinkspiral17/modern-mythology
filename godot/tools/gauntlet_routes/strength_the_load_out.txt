@@ -1,20 +1,30 @@
 # THE LOAD-OUT by hand: SOOTHE for the dog, STAND GROUND with Pell, CARRY at the gate with
-# Curtis twice (load only the tagged pieces), STEP THROUGH the front gate.
-#   --script res://tools/gauntlet_routes/strength_the_load_out.txt --only strength/the_load_out --seed 1   (ends "RESULT · won" on turn 4)
+# Curtis one tagged piece a turn (five, load only the tagged ones), LET GO for the blanket, STEP THROUGH the gate.
+#   --script res://tools/gauntlet_routes/strength_the_load_out.txt --only strength/the_load_out --seed 1   (ends "RESULT · won" on turn 7)
 go lion_cage
 play soothe
 play stand_ground
-play carry
 end
 until action
 play soothe
 play stand_ground
-play carry
 end
 until action
 play soothe
 go front_gate
 play carry
+end
+until action
+play carry
+play soothe
+end
+until action
+play carry
+play soothe
+end
+until action
+play carry
+play soothe
 end
 until action
 play carry

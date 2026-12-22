@@ -1,0 +1,81 @@
+# FULL HOUSE by hand: Frasier's coffee, the man at the bar's bisque and his po-boy to-go, the dawn cook in the
+# alcove the turn she comes in, the cloth, Elicia and Alberto (and his to-go), Faith called twice, the BBS, the card wall, LEAP.
+#   --script res://tools/gauntlet_routes/fool_evening_service.txt --only fool/evening_service --seed 1
+# Ends "RESULT · won" on turn 8. CLEAN on the last turn buys the one Time the walk out needs.
+play greet
+play listen
+go order_window
+end
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy pick_up
+buy address_the_bbs
+until action
+play pick_up
+go counter
+play deliver
+go bar_stools
+play greet
+play listen
+go counter
+end
+until action
+go order_window
+play pick_up
+play pick_up
+go kitchen_alcove
+play short_rest
+go order_window
+go counter
+go bar_stools
+end
+until action
+play deliver
+go counter
+go hostess_stand
+go booth_6
+play pick_up
+go booth_4
+play greet
+play listen
+go booth_1
+end
+buy call_faith
+buy call_faith
+until action
+play greet
+play listen
+play call_faith
+play call_faith
+go hostess_stand
+end
+until action
+go counter
+go order_window
+play pick_up
+play pick_up
+play pick_up
+go counter
+go hostess_stand
+go booth_1
+play deliver
+end
+until action
+go booth_4
+play deliver
+go booth_6
+go counter
+go under_counter
+go bell
+end
+until action
+play clean
+go register
+play address_the_bbs
+go card_wall
+go river_window
+play leap

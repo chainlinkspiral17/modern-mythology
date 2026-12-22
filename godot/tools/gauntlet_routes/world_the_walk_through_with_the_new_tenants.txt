@@ -1,7 +1,7 @@
 # THE WALK-THROUGH WITH THE NEW TENANTS by hand: minnows, catfish, Theroux in Em's order
-# ("ask Em"), the zip-tie colors once for Ferdinand, the porch once, the till sheet, out at 10:44.
+# ("ask Em"), the zip-tie colors once for Ferdinand, the porch once, the till sheet, out the door with turns to spare before 10:44.
 #   --script res://tools/gauntlet_routes/world_the_walk_through_with_the_new_tenants.txt --only world/the_walk_through_with_the_new_tenants --seed 1
-# Ends "RESULT · won" on turn 8.
+# Ends "RESULT · won" on turn 5.
 go pegboard_w
 go minnow_tank
 play feed_tank
@@ -23,13 +23,7 @@ go retail_counter
 go porch
 play open_porch
 go retail_counter
-end
-until action
 play short_rest
-end
-until action
-end
-until action
 end
 until action
 go front_door

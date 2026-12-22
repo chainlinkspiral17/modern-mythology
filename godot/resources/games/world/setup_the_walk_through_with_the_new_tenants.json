@@ -54,12 +54,12 @@
     },
     {
       "visitor": "ems_till_counting_sheet",
-      "arrival_turn": 5,
+      "arrival_turn": 4,
       "arrival_space": "retail_counter"
     },
     {
       "visitor": "the_ten_forty_four_exit",
-      "arrival_turn": 8,
+      "arrival_turn": 5,
       "arrival_space": "front_door"
     }
   ],
@@ -171,6 +171,7 @@
     },
     {
       "id": "the_three_tanks_in_teaching_order",
+      "stationary": true,
       "name": "The three tanks \u00b7 in teaching order",
       "as_hand_id": null,
       "arrival": {
@@ -193,6 +194,7 @@
     },
     {
       "id": "the_tackle_pegboard_inventory",
+      "stationary": true,
       "name": "The pegboard inventory system",
       "as_hand_id": null,
       "arrival": {
@@ -215,11 +217,12 @@
     },
     {
       "id": "ems_till_counting_sheet",
+      "stationary": true,
       "name": "Em's till counting sheet \u00b7 the daily-close ritual",
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 5,
+        "turn": 4,
         "from": "retail_counter",
         "to": "retail_counter"
       },
@@ -237,11 +240,12 @@
     },
     {
       "id": "the_ten_forty_four_exit",
+      "stationary": true,
       "name": "The 10:44 exit (Em's deadline)",
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 8,
+        "turn": 5,
         "from": "front_door",
         "to": "front_door"
       },
@@ -249,7 +253,7 @@
       "lore_text": "Em's instruction Sunday night when he handed Ezra the keys back: 'Do the walk-through, do it clean, be gone by 10:45 so they can close their own first loop. If you stay past that you're not doing them a favor.' Ezra has been running the walk-through with this deadline in mind. It is 10:38. He has six minutes.",
       "accent": "#a0a0a0",
       "mood": "preoccupied",
-      "tutorial_note": "The exit connects through LOCK UP-adjacent action WALK at front_door before turn 8 \u00b7 the gesture is being at the door at 10:44 with the walk-through complete. Do not linger. Do not offer to come back tomorrow. Do not say 'call me if you have questions in the first week.' Aur\u00e9lie and Ferdinand have your and Em's numbers. They will call if they need. Trust the handoff.",
+      "tutorial_note": "The exit connects through LOCK UP-adjacent action WALK at front_door by the end of turn 8 \u00b7 the gesture is being at the door at 10:44 with the walk-through complete. Do not linger. Do not offer to come back tomorrow. Do not say 'call me if you have questions in the first week.' Aur\u00e9lie and Ferdinand have your and Em's numbers. They will call if they need. Trust the handoff.",
       "steps": {
         "greet": "10:38 you glance at the clock. You have six minutes.",
         "listen": "You do the final circuit \u00b7 a quick sweep \u00b7 make sure you haven't missed anything \u00b7 you haven't.",
@@ -684,7 +688,7 @@
       "title": "LOCK UP",
       "time_cost": 2,
       "starter": false,
-      "flavor": "10:44 at the front door with the walk-through complete. Do not linger. Do not offer to come back tomorrow. Trust the handoff.",
+      "flavor": "10:44 at the front door with the walk-through complete. Do not linger. Do not offer to come back tomorrow. Trust the handoff. The door is yours from turn 5, once the till sheet is shown; Em's 10:44 is the end of turn 8.",
       "requires": [
         {
           "kind": "at_pos",

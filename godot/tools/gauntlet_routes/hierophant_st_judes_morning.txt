@@ -1,0 +1,25 @@
+# ST. JUDE'S MORNING by hand: COUNT SINS and PRONOUNCE on the steps for Maya
+# and Jimmy, THE OFFICE HOLDS for the signal; LEAP back into the church.
+#   --script res://tools/gauntlet_routes/hierophant_st_judes_morning.txt --only hierophant/st_judes_morning --seed 1
+# Ends "RESULT · won" on turn 4.
+# T1: on the steps; count Maya, pronounce
+play count_sins
+play pronounce
+play smooth_the_cuff
+end
+buy the_office_holds
+until action
+# T2: Maya; then Jimmy
+play count_sins
+play pronounce
+end
+until action
+# T3: Jimmy; the office holds
+play count_sins
+play pronounce
+play the_office_holds
+go church_interior
+end
+until action
+# T4: back into the church
+play leap

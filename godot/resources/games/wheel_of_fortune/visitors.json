@@ -69,6 +69,7 @@
       "id": "your_brother_calling",
       "name": "Hugh from Houston",
       "as_hand_id": null,
+      "stationary": true,
       "arrival": {"kind": "scheduled", "turn": 7, "from": "cashier_cage", "to": "cashier_cage"},
       "lore_token": "hugh_called_at_eleven_fifteen",
       "lore_text": "Hugh, Mickey's older brother. Lives in Houston. Has been the lender of last resort during Le Roulant's first six months. Calls the cage's hardline because he knows Mickey will be at the cage.",

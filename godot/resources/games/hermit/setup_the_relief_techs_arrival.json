@@ -126,7 +126,8 @@
         "listen":  "The calibration card is folded against the octant's base. You can read your father's pencil note on the corner: 'for the next one.'",
         "deliver": "You wrap the towel back over the octant. You make the decision. You either put it in the sea-bag now or carry it up the spiral stair to the lens stage and set it on the brass shelf next to the wick-trim kit.",
         "sit_with": "You don't undo the decision. The brass either rides home with you in the skiff or stays at the lens. Whichever you chose, the next morning the room will be the room without the octant in it."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_action_cards": [

@@ -1,0 +1,36 @@
+# PACKING by hand: MrMyst's things in the bedroom, Mackenzie's text in the
+# living room, Anya's text on the studio desk, out the front door.
+#   --script res://tools/gauntlet_routes/priestess_packing.txt --only priestess/packing --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: the bedroom; what he left
+go the_bedroom
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T2: Mackenzie's three words, in the living room
+go living_room
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T3: Anya's text, on the studio desk
+go the_studio
+play take_a_look
+play read_it_through
+play decide_on_purpose
+play let_it_sit
+end
+until action
+# T4: through the house to the front door
+go living_room
+go the_porch
+go front_door
+end
+until action
+# T5: LEAP
+play leap

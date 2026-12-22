@@ -1,0 +1,47 @@
+# WHEN YOU'RE READY by hand: Aria at the stand first, Table 12's wave,
+# Dean at fourteen when he's seated, Gloria on the floor, Antonio's call on
+# the stand line, down the gangway.
+#   --script res://tools/gauntlet_routes/empress_when_youre_ready.txt --only empress/when_youre_ready --seed 1
+# Ends "RESULT · won" on turn 6.
+# T1: Aria, at the stand
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go main_dining_room
+end
+until action
+# T2: Table 12 (the wave), then Dean is seated
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go table_17
+end
+until action
+# T3: Dean at fourteen
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go main_dining_room
+end
+until action
+# T4: Gloria on the floor, then back to the stand
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go maitre_d_stand
+end
+until action
+# T5: Antonio on the stand line, then the gangway
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go gangway
+end
+until action
+# T6: LEAP
+play leap

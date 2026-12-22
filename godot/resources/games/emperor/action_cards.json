@@ -31,14 +31,15 @@
     {
       "id": "make_the_rounds",
       "title": "MAKE THE ROUNDS",
-      "time_cost": 2,
+      "time_cost": 1,
       "starter": true,
       "stock": 99,
       "flavor": "Down the iron stair. Among the tables. Shake a hand. Bend to murmur something into Mrs. Karras's ear that makes her laugh, which has been the goal. Clap Sammy on the shoulder with affection that is not, for once, performative. Nod to Nicola.",
-      "requires": [ { "kind": "at_pos", "pos": "main_dining_room" } ],
+      "requires": [ { "kind": "visitor_at_my_pos" } ],
       "effects": [
         { "kind": "advance_visitor_step", "step": "greet" },
-        { "kind": "tick_ledger", "amount": 1 }
+        { "kind": "tick_ledger", "amount": 1 },
+        { "kind": "lose_stagnation", "amount": 1 }
       ]
     },
     {
@@ -149,6 +150,54 @@
       "effects": [
         { "kind": "freeze_patience", "turns": 1 },
         { "kind": "tick_ledger", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ask_after_the_room",
+      "title": "ASK AFTER THE ROOM",
+      "time_cost": 0,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Two words and a look: how's the room. Whoever you've greeted tells you, in the length they think you can stand. Costs nothing; plays wherever they are.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 1 } ],
+      "effects": [
+        { "kind": "advance_visitor_step", "step": "listen" }
+      ]
+    },
+    {
+      "id": "say_the_small_thing",
+      "title": "SAY THE SMALL THING",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "The in-joke, the candy dish, the glass of water off the pass. In your world the kindness is small and exact, and it comes after you've asked.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 2 } ],
+      "effects": [
+        { "kind": "advance_visitor_step", "step": "deliver" }
+      ]
+    },
+    {
+      "id": "stay_a_count_of_nine",
+      "title": "STAY A COUNT OF NINE",
+      "time_cost": 1,
+      "starter": true,
+      "stock": 99,
+      "flavor": "Don't leave yet. Stand there a count of nine. Neither of you has to say it. Closes the round with someone you've greeted, asked after and told the small thing, and the floor stays floor-shaped a while longer.",
+      "requires": [ { "kind": "visitor_at_my_pos_progress_at_least", "n": 3 } ],
+      "effects": [
+        { "kind": "connect_visitor_at_my_pos" },
+        { "kind": "lose_stagnation", "amount": 1 }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 3,
+      "starter": false,
+      "flavor": "The ledger is closed for the night. The boat can hold without you. Step off at a door: the gangway, the staff exit, the side door if it's open.",
+      "requires": [ { "kind": "at_threshold" }, { "kind": "win_conditions_met" } ],
+      "effects": [
+        { "kind": "trigger_win", "from_threshold": "player_pos" }
       ]
     }
   ]

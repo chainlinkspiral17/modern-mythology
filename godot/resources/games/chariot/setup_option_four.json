@@ -26,12 +26,12 @@
     "sanity": 3,
     "sanity_max": 5,
     "stagnation": 5,
-    "stagnation_per_turn": 2,
+    "stagnation_per_turn": 1,
     "doubt": 3,
     "doubt_max": 7,
     "fuel": 2,
     "starting_miles": 2,
-    "starting_hand": ["walk","focus","search","short_rest","check_the_beam","let_it_ring","pick_up","uncap_the_bourbon","the_long_haul"]
+    "starting_hand": ["walk","focus","search","short_rest","check_the_beam","let_it_ring","pick_up","uncap_the_bourbon","the_long_haul","leap","accept_option_four"]
   },
   "visitors_present_at_start": ["jimmy_daigle", "the_foreman", "the_older_man_in_charcoal"],
   "visitor_schedule": [
@@ -82,5 +82,76 @@
     "the bourbon is on the desk. you have not, today, poured.",
     "your phone is face-up. there are eleven new voicemails. there are forty-six total."
   ],
-  "ambient_every_n": 2
+  "ambient_every_n": 2,
+  "scenario_action_cards": [
+    {
+      "id": "accept_option_four",
+      "title": "ACCEPT OPTION FOUR",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 0,
+      "flavor": "Jimmy has had option four in his pocket all afternoon. Once you've sat with him on the back stair, say yes to it. The silt drains out of the day all at once. What it costs comes later. Once.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "back_stair"
+        },
+        {
+          "kind": "visitor_connected",
+          "visitor": "jimmy_daigle"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "option_four_accepted"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "option_four_accepted"
+        },
+        {
+          "kind": "lose_stagnation",
+          "amount": 3
+        },
+        {
+          "kind": "tick_miles",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "call_alberto",
+      "title": "CALL ALBERTO",
+      "time_cost": 2,
+      "starter": false,
+      "stock": 1,
+      "flavor": "Call your brother in Houston once he's on the line, turn 5. He has already paid off two of the vendors. He says so the way he says everything: like he's improving on the original. The silt goes down by two.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "desk"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "alberto_phone",
+          "pos": "desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "alberto_phone"
+        },
+        {
+          "kind": "lose_stagnation",
+          "amount": 2
+        },
+        {
+          "kind": "gain_doubt",
+          "amount": 1
+        }
+      ]
+    }
+  ]
 }

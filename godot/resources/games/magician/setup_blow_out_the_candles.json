@@ -28,6 +28,7 @@
     "doubt": 2,
     "doubt_max": 7,
     "inspiration": 1,
+    "piece_threshold": 2,
     "starting_hand": [
       "walk",
       "focus",
@@ -37,7 +38,10 @@
       "burn",
       "record",
       "tune",
-      "light_the_candles"
+      "light_the_candles",
+      "leap",
+      "make_it_a_gift",
+      "raise_a_glass"
     ]
   },
   "visitors_present_at_start": [
@@ -92,7 +96,7 @@
   ],
   "starting_steamboat_progress": 4,
   "win_conditions": {
-    "require_pieces_completed_min": 6,
+    "require_pieces_completed_min": 5,
     "require_visitors_connected_min": 6,
     "require_hard_mood_connections_min": 4,
     "require_doubt_below": 7,
@@ -227,5 +231,51 @@
     "outside, somebody is dancing on the gravel.",
     "the steamboat's smokestack is taller than it was an hour ago."
   ],
-  "ambient_every_n": 2
+  "ambient_every_n": 2,
+  "scenario_action_cards": [
+    {
+      "id": "make_it_a_gift",
+      "title": "MAKE IT A GIFT",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Spend 1 Inspiration: whatever's in your hands becomes a birthday present for Elicia. A second beat on the piece you're at, once a turn. RECORD and the candles refill Inspiration.",
+      "requires": [
+        {
+          "kind": "has_inspiration_at_least",
+          "n": 1
+        }
+      ],
+      "effects": [
+        {
+          "kind": "spend_inspiration",
+          "amount": 1
+        },
+        {
+          "kind": "advance_piece_at_my_pos",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "raise_a_glass",
+      "title": "RAISE A GLASS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Once the candles are lit, the whole room is inside the same thirty seconds. Raise a glass with whoever is on your space and they're with you. One guest a turn.",
+      "requires": [
+        {
+          "kind": "flag_set",
+          "key": "cake_lit"
+        },
+        {
+          "kind": "visitor_at_my_pos"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "force_connect_visitor_at_my_pos"
+        }
+      ]
+    }
+  ]
 }

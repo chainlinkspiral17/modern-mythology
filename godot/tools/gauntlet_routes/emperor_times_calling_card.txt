@@ -1,0 +1,43 @@
+# TIME'S CALLING CARD by hand: Mrs. Karras in the dining room, Dean at
+# fourteen when he's seated, Sammy at the well, Nicola last at the stand,
+# out the gangway.
+#   --script res://tools/gauntlet_routes/emperor_times_calling_card.txt --only emperor/times_calling_card --seed 1
+# Ends "RESULT · won" on turn 5.
+# T1: down the stair to the dining room; Mrs. Karras
+go office_staircase
+go main_dining_room
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+end
+until action
+# T2: Dean is seated at fourteen
+go table_17
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+go main_dining_room
+end
+until action
+# T3: Sammy at the well
+go sammys_bar
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+go main_dining_room
+end
+until action
+# T4: Nicola at the stand, then the gangway
+go maitre_d_stand
+play make_the_rounds
+play ask_after_the_room
+play say_the_small_thing
+play stay_a_count_of_nine
+go gangway
+end
+until action
+# T5: LEAP
+play leap

@@ -4,6 +4,7 @@
   "visitors": [
     {
       "id": "anya_on_screen",
+      "stationary": true,
       "name": "Anya (on screen)",
       "scenarios": ["packing", "broken_glass_fractal", "the_comforting_void"],
       "arrival": { "kind": "on_board_at_start", "pos": "the_editing_desk" },
@@ -22,6 +23,7 @@
     },
     {
       "id": "mackenzie_texts_priestess",
+      "stationary": true,
       "name": "Mackenzie (text)",
       "scenarios": ["packing", "broken_glass_fractal"],
       "arrival": { "kind": "scheduled", "turn": 1, "from": "phone_text", "to": "living_room" },
@@ -39,6 +41,7 @@
     },
     {
       "id": "john_email",
+      "stationary": true,
       "as_hand_id": "john_frank",
       "name": "John (email, Montreal)",
       "scenarios": ["broken_glass_fractal", "the_comforting_void"],
@@ -58,6 +61,7 @@
     },
     {
       "id": "philip_phone_priestess",
+      "stationary": true,
       "name": "Philip Roberts (phone · brief)",
       "scenarios": ["the_comforting_void"],
       "arrival": { "kind": "scheduled", "turn": 4, "from": "phone_call", "to": "living_room" },
@@ -76,6 +80,7 @@
     },
     {
       "id": "mrmyst_memory",
+      "stationary": true,
       "name": "MrMyst (memory only)",
       "scenarios": ["packing", "broken_glass_fractal", "the_comforting_void"],
       "arrival": { "kind": "interior", "pos": "the_bedroom" },
@@ -94,6 +99,7 @@
     },
     {
       "id": "ft_veil_comment",
+      "stationary": true,
       "name": "FT (veil.tv comment)",
       "as_hand_id": "frasier_temple",
       "scenarios": ["packing", "broken_glass_fractal", "the_comforting_void"],
@@ -114,6 +120,7 @@
     },
     {
       "id": "res_sol_verify",
+      "stationary": true,
       "name": "RES_SOL_VERIFY (compliance comment)",
       "scenarios": ["broken_glass_fractal", "the_comforting_void"],
       "arrival": { "kind": "scheduled", "turn": 3, "from": "screen", "to": "the_editing_desk" },
@@ -133,6 +140,7 @@
     },
     {
       "id": "lostchild_comment",
+      "stationary": true,
       "name": "lostchild (comment)",
       "as_hand_id": "natalie",
       "scenarios": ["broken_glass_fractal", "the_comforting_void"],
@@ -153,6 +161,7 @@
     },
     {
       "id": "anya_text",
+      "stationary": true,
       "name": "Anya (text · the reshoot)",
       "scenarios": ["packing", "broken_glass_fractal"],
       "arrival": { "kind": "scheduled", "turn": 2, "from": "phone_text", "to": "the_studio" },
@@ -171,6 +180,7 @@
     },
     {
       "id": "veil_tv_system",
+      "stationary": true,
       "name": "veil.tv (system notice · domain lapse)",
       "scenarios": ["packing", "broken_glass_fractal", "the_comforting_void"],
       "arrival": { "kind": "scheduled", "turn": 5, "from": "screen", "to": "the_editing_desk" },
@@ -190,6 +200,7 @@
     },
     {
       "id": "un_named_em_dash",
+      "stationary": true,
       "name": "— (the un-named figure · comment)",
       "scenarios": ["broken_glass_fractal", "the_comforting_void"],
       "arrival": { "kind": "scheduled", "turn": 5, "from": "screen", "to": "the_storage_closet" },
@@ -209,6 +220,7 @@
     },
     {
       "id": "halsey_farms_text",
+      "stationary": true,
       "name": "Halsey Farms (delivery confirmation)",
       "scenarios": ["packing", "the_comforting_void"],
       "arrival": { "kind": "scheduled", "turn": 2, "from": "phone_text", "to": "the_kitchen" },
@@ -227,6 +239,7 @@
     },
     {
       "id": "roberts_kids_text",
+      "stationary": true,
       "name": "The Roberts kids (text · from kenz's phone)",
       "scenarios": ["packing", "broken_glass_fractal"],
       "arrival": { "kind": "scheduled", "turn": 4, "from": "phone_text", "to": "the_porch" },

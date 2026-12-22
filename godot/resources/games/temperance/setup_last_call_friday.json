@@ -188,6 +188,7 @@
     {
       "id": "the_ice_well_at_half",
       "name": "The ice well \u00b7 half capacity \u00b7 burning down",
+      "stationary": true,
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
@@ -210,6 +211,7 @@
     {
       "id": "the_three_drink_tickets",
       "name": "The three drink tickets on the rail",
+      "stationary": true,
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
@@ -427,7 +429,7 @@
         "modifier"
       ],
       "starter": true,
-      "flavor": "At the middle stool: watch for the tilt before the off pour.",
+      "flavor": "At the middle stool: watch for the tilt before the off pour. Near two, with the ice running low, her wrist starts to count slow.",
       "effects": [
         {
           "kind": "if_at_pos",
@@ -789,7 +791,7 @@
         "sanity"
       ],
       "starter": true,
-      "flavor": "At the W stool: sit next to him, order a soda water, and listen first.",
+      "flavor": "At the W stool: sit next to him, order a soda water, and listen first. He sits down at 1:48 already asking; get there before Maddie pours his fifth.",
       "effects": [
         {
           "kind": "if_at_pos",
@@ -838,7 +840,7 @@
   "scenario_deadlines": [
     {
       "key": "off_pour_tilt_coming",
-      "by_turn": 6,
+      "by_turn": 9,
       "unless": "",
       "warning": "",
       "text": "Maddie's wrist is starting to count slow. The off pour is coming \u00b7 FOCUS at the middle stool."
@@ -859,7 +861,7 @@
     },
     {
       "key": "w_stool_overserved",
-      "by_turn": 13,
+      "by_turn": 6,
       "unless": "reggie_listened_to",
       "warning": "Last turn to sit with Reggie at the W stool (SHORT REST) before he asks for a fifth.",
       "text": "Reggie gets one more he shouldn't have had."

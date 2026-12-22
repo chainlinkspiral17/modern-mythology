@@ -37,7 +37,7 @@
   ],
   "win_conditions": {
     "require_cage_addressed": true,
-    "require_visitors_connected_min": 2,
+    "require_visitors_connected_min": 3,
     "require_inertia_below": 8,
     "require_threshold_space": false
   },
@@ -139,7 +139,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself. Miss Lavergne's boy, once he's at the fence: bring him a horse-pole brass cap where he's standing.",
       "requires": [],
       "effects": [
         {
@@ -182,7 +182,7 @@
       "available_in_locations": [
         "carnival_lot"
       ],
-      "flavor": "Hold the position. The consecration. You stand at the open door and you say her name out loud and you do not move for the count of fifty. Some weights are the kind you sit with.",
+      "flavor": "Hold the position. The consecration. You stand at the open door and you say her name out loud and you do not move for the count of fifty. Some weights are the kind you sit with. When Old Pell comes in from the big top near dusk, he stands where you stand.",
       "requires": [
         {
           "kind": "at_pos",

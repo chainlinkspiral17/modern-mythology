@@ -65,7 +65,7 @@
     },
     {
       "visitor": "closing_the_meeting_at_one_fifteen",
-      "arrival_turn": 9,
+      "arrival_turn": 8,
       "arrival_space": "chair_circle_north"
     }
   ],
@@ -168,7 +168,8 @@
         "listen": "You count them one more time. Eleven. You count the Big Books on the coffee table. Eight \u00b7 one for each expected attendee. The extras will get shared.",
         "deliver": "You set one paper cup at each chair \u00b7 except Lou's, which will get her ironic mug because she requested it (but the mug is on the bar-side of the back-room door \u00b7 she'll bring it when she comes down).",
         "sit_with": "12:04 \u00b7 Lou opens the back-room door. The circle is ready. You did the setup. The room is a room now."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "lou_at_twelve_oh_four",
@@ -238,7 +239,7 @@
         "At turn 5 (approximately 12:38) he is on minute six of what was supposed to be a four-minute share."
       ],
       "mood": "preoccupied",
-      "tutorial_note": "Ronnie connects through RACK EM at chair_circle_east \u00b7 the gesture is a gentle interruption at the six-minute mark \u00b7 'Thanks, Ronnie \u00b7 let's hear from someone else this round.' Say his name. Say thanks. Say the redirect. Do not apologize. Do not soften with 'if that's okay.' The gentle-firm is the connection \u00b7 Ronnie will not be hurt \u00b7 he will thank you at coffee after.",
+      "tutorial_note": "Ronnie connects through REDIRECT THE SHARE at chair_circle_east \u00b7 the gesture is a gentle interruption at the six-minute mark \u00b7 'Thanks, Ronnie \u00b7 let's hear from someone else this round.' Say his name. Say thanks. Say the redirect. Do not apologize. Do not soften with 'if that's okay.' The gentle-firm is the connection \u00b7 Ronnie will not be hurt \u00b7 he will thank you at coffee after.",
       "steps": {
         "greet": "Ronnie starts his share at 12:32. He is on the third round of shares \u00b7 the format allows four minutes per share.",
         "listen": "At the six-minute mark you see the second-timer next to Marisol glance at her watch. That is your signal. You wait one more sentence \u00b7 through the natural pause \u00b7 then you raise your hand slightly.",
@@ -260,13 +261,14 @@
       "lore_text": "The seventh-tradition basket \u00b7 a small wicker bowl from Lou's kitchenette \u00b7 passed at the standard 60% mark of any meeting to collect voluntary contributions that pay for the room rent, the coffee, the Big Books, the meeting cards. AA is self-supporting. The basket has to be passed. Cannot be forgotten.",
       "accent": "#c0b090",
       "mood": "preoccupied",
-      "tutorial_note": "The basket connects through SETTLE UP at chair_circle_center at approximately 1:04 \u00b7 the gesture is picking up the basket, saying the seventh-tradition preamble ('this is a meeting for those alcoholics who wish to solve their common problem \u00b7 we are self-supporting through our own contributions \u00b7 a basket will now be passed'), placing a dollar in it yourself first, passing it clockwise. Do not skip the passing. Do not linger with the basket while people fumble for cash.",
+      "tutorial_note": "The basket connects through PASS THE BASKET \u00b7 CLOSE at chair_circle_center at approximately 1:04 \u00b7 the gesture is picking up the basket, saying the seventh-tradition preamble ('this is a meeting for those alcoholics who wish to solve their common problem \u00b7 we are self-supporting through our own contributions \u00b7 a basket will now be passed'), placing a dollar in it yourself first, passing it clockwise. Do not skip the passing. Do not linger with the basket while people fumble for cash.",
       "steps": {
         "greet": "At 1:04 \u00b7 during the last-share round \u00b7 you pick up the basket from the center table.",
         "listen": "You wait for the current share to end. You say the seventh-tradition preamble. You put a dollar in yourself \u00b7 this both models the practice and legitimizes the basket for first-timers.",
         "deliver": "You pass the basket clockwise to Lou. She adds. She passes. It goes around the circle. It comes back to you at 1:11. There are twelve dollars in it. Marisol contributed. Ronnie contributed. Everyone contributed.",
         "sit_with": "You set the basket back at the center of the coffee table. You will count it after close, log it in the meeting-treasurer's notebook, put it in the envelope for next-Saturday's rent (Lou will use it for coffee and Big Books \u00b7 the group has agreed)."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "closing_the_meeting_at_one_fifteen",
@@ -274,7 +276,7 @@
       "as_hand_id": null,
       "arrival": {
         "kind": "scheduled",
-        "turn": 9,
+        "turn": 8,
         "from": "chair_circle_north",
         "to": "chair_circle_north"
       },
@@ -282,13 +284,14 @@
       "lore_text": "The 1:15 close \u00b7 Lou reads the closing statement \u00b7 everyone stands \u00b7 Lou leads the Serenity Prayer (the meeting has agreed at 12:16 to use the Serenity Prayer, not the Lord's Prayer, because Marisol asked and the group votes yes on newcomer preference). The meeting ends. People collect their coats. The room resets.",
       "accent": "#d4a8a8",
       "mood": "preoccupied",
-      "tutorial_note": "The close connects through SETTLE UP at chair_circle_north at exactly 1:15 \u00b7 the gesture is looking at the wall clock, saying 'that's our time \u00b7 Lou, will you close us out?' and giving her the floor. Do not let the last share run past 1:14. Do not let the closing announcements go long. 1:15 sharp is the promise you made to the room at open.",
+      "tutorial_note": "The close connects through PASS THE BASKET \u00b7 CLOSE at chair_circle_north at exactly 1:15 \u00b7 the gesture is looking at the wall clock, saying 'that's our time \u00b7 Lou, will you close us out?' and giving her the floor. Do not let the last share run past 1:14. Do not let the closing announcements go long. 1:15 sharp is the promise you made to the room at open.",
       "steps": {
         "greet": "At 1:13 you say: \"That's our time. Are there any announcements before we close?\" There are two \u00b7 a birthday coin at next Wednesday's Slidell meeting, a picnic in October.",
         "listen": "At 1:14 you say: \"Lou, will you close us out?\" She stands. Everyone stands. She reads the closing statement \u00b7 thirty seconds.",
         "deliver": "At 1:15 \u00b7 exactly \u00b7 she leads the Serenity Prayer. God \u00b7 grant me the serenity \u00b7 to accept the things I cannot change \u00b7 courage to change the things I can \u00b7 and wisdom to know the difference. Amen.",
         "sit_with": "The room says amen. Chairs scrape. Coffee cups get carried to the sink. Marisol asks about the sheet. Ronnie thanks you about the redirect. Lou refills the percolator for herself. You lock up at 1:30. You bring the key to Lou at the front bar door at 3:45. You do not go through the front door. You go through the parking lot to the back. The first meeting held. There will be a second one next Saturday."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_spaces_additions": [
@@ -402,7 +405,8 @@
           ],
           "else": []
         }
-      ]
+      ],
+      "flavor": "At the center of the circle, before the meeting opens: one last walk around the chairs."
     },
     {
       "id": "short_rest",
@@ -446,7 +450,8 @@
           ],
           "else": []
         }
-      ]
+      ],
+      "flavor": "At the back room door, when Marisol comes in: the welcome, a Big Book, a meeting card."
     },
     {
       "id": "stand_ground",
@@ -613,7 +618,7 @@
     },
     {
       "id": "settle_up",
-      "title": "SETTLE UP",
+      "title": "PASS THE BASKET \u00b7 CLOSE",
       "time_cost": 2,
       "starter": true,
       "flavor": "Pass the seventh-tradition basket at the center at 1:04. Close at the north chair at 1:15 sharp.",
@@ -793,7 +798,7 @@
       "key": "meeting_ran_late",
       "by_turn": 9,
       "unless": "closed_at_one_fifteen_sharp",
-      "warning": "1:15 is this turn. Close at the north chair.",
+      "warning": "Last turn to close on time. The north chair: 'that's our time.'",
       "text": "1:20. The meeting ran late. People are looking at their watches."
     }
   ]

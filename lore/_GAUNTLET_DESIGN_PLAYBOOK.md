@@ -174,6 +174,40 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-22 (later) · middle pace, cameras per space, faces in the room
+
+- **Andy's pace call:** an average run should win near the middle of its
+  clock. Route win turn targets: easy about 50% of `max_turns`, medium
+  60%, hard 70%, within one turn. A route that can win on turn 2 or
+  needs the very last turn is a pacing bug.
+- **Slow a scenario with story beats, not padding.** Move an arrival to
+  the turn its clock time names, split one card into steps a turn apart
+  ("lace the reel, then start the take-up"), or gate a card on an
+  `after_flag` beat. Check every deadline's `by_turn` against the clock
+  the setup states (start time plus minutes a turn).
+- **Basic cards rest a turn.** A rite that must run every turn needs its
+  own starter card, not a FOCUS override.
+- **Majors need their own way to win.** Chapter-0 arcana are left out of
+  STEP THROUGH, so each needs a LEAP card in the starting hand and a
+  connect chain that works wherever the visitor stands. Gravity decks
+  must use the key `"cards"` (three used `"deck"` and dealt nothing), and
+  room-specific starter cards need `available_in_locations`. All 86
+  scenarios with a finished setup now have a winning route.
+- **Things don't walk.** Mark phones, letters, objects and moments
+  `"stationary": true`; they don't drift and get no figure in the room.
+- **Cameras come from data.** Each location JSON has `fp_cameras`
+  (`{space: {pos, look_at, fov}}`, Blender Z-up coordinates) for every
+  space, including spaces a setup adds. Aim so the subject sits left of
+  x≈900 and above y≈520 at 1280×720, clear of the HUD panels. Check with
+  `GauntletPlaytest --camera-tour arcana/id --hud off`; contact sheets
+  live in the project files under gauntlet-playtest/cameras/.
+- **`visitor_schedule` turn 1 shows on turn 2.** Put a visitor in
+  `scenario_visitors` with a start space to have them present on turn 1.
+- **Open engine wishes from the pace pass:** a `turn_at_least`
+  requirement, an "any of" requirement group, `advance_visitor_step`
+  picking the visitor whose next step matches, and showing card-gating
+  beats on the CLOCK line.
+
 ### 2026-12-22 · Andy's rule calls, and every named rule wired
 
 - **Andy's calls (2026-12-22):** THE LEAP needs the LEAP (`"shift_end_wins":

@@ -1,7 +1,7 @@
 {
   "scope": "lovers",
   "notes": "Gravity for the Roberts house. The drip, the bird, the radio, the seismic report, the casserole in the freezer, the unopened mail. Endgame cards bring the boy with the envelope, Mrs. Theriot in the station wagon, and the holding-each-other-in-the-kitchen finale. Grounded reality: the faucet drips because the pipes are from the seventies; the radio jingle for D'Ambrosio's Houston ad is what comes after the seismic report. No animism.",
-  "deck": [
+  "cards": [
     { "id": "the_drip", "title": "the drip",
       "flavor": "drip. drip. drip. philip's metronome this morning. it has, by the time you notice it again, gotten louder.",
       "effects": [ { "kind": "gain_stagnation", "amount": 1 } ] },

@@ -108,6 +108,7 @@
     },
     {
       "id": "aria_interior",
+      "stationary": true,
       "name": "Aria (the second voice, interior)",
       "scenarios": ["static_bloom", "when_youre_ready", "the_back_room_calls"],
       "arrival": { "kind": "interior", "pos": "maitre_d_stand" },
@@ -144,6 +145,7 @@
     },
     {
       "id": "antonio_phone_brief",
+      "stationary": true,
       "name": "Antonio (phone · brief)",
       "as_hand_id": "antonio_dambrosio",
       "scenarios": ["static_bloom", "when_youre_ready"],
@@ -216,6 +218,7 @@
     },
     {
       "id": "quentin_paul_phone",
+      "stationary": true,
       "name": "Quentin Paul (phone)",
       "as_hand_id": "quentin_paul",
       "scenarios": ["the_back_room_calls"],

@@ -4,6 +4,7 @@
   "cards": [
     {
       "id": "pour_coffee",
+      "available_in_locations": ["roberts_house"],
       "title": "POUR COFFEE",
       "time_cost": 1,
       "starter": true,
@@ -12,11 +13,13 @@
       "requires": [ { "kind": "at_pos", "pos": "kitchen_table" } ],
       "effects": [
         { "kind": "gain_verb", "amount": 1 },
-        { "kind": "lose_doubt", "amount": 1 }
+        { "kind": "lose_doubt", "amount": 1 },
+        { "kind": "advance_visitor_step", "target": "mackenzies_sister", "amount": 2 }
       ]
     },
     {
       "id": "set_the_wrench_down",
+      "available_in_locations": ["roberts_house"],
       "title": "SET THE WRENCH DOWN",
       "time_cost": 1,
       "starter": true,
@@ -30,6 +33,7 @@
     },
     {
       "id": "hold_him",
+      "available_in_locations": ["roberts_house"],
       "title": "HOLD HIM",
       "time_cost": 2,
       "starter": true,
@@ -38,11 +42,13 @@
       "requires": [ { "kind": "partner_at_my_pos" } ],
       "effects": [
         { "kind": "tick_sync_if_partner_here", "amount": 2 },
-        { "kind": "lose_doubt", "amount": 1 }
+        { "kind": "lose_doubt", "amount": 1 },
+        { "kind": "advance_visitor_step", "target": "philip_roberts", "amount": 2 }
       ]
     },
     {
       "id": "look_at_the_garden",
+      "available_in_locations": ["roberts_house"],
       "title": "LOOK AT THE GARDEN",
       "time_cost": 1,
       "starter": true,
@@ -56,6 +62,7 @@
     },
     {
       "id": "sit_at_the_loom",
+      "available_in_locations": ["roberts_house"],
       "title": "SIT AT THE LOOM",
       "time_cost": 2,
       "starter": false,
@@ -70,6 +77,7 @@
     },
     {
       "id": "open_the_envelope",
+      "available_in_locations": ["roberts_house"],
       "title": "OPEN THE ENVELOPE",
       "time_cost": 1,
       "starter": false,
@@ -77,16 +85,19 @@
       "buy_only_at": "front_hallway",
       "flavor": "The boy gave it to Philip. Philip handed it to you. You turn it over. The handwriting on the front is not one you recognize.",
       "requires": [
-        { "kind": "at_pos", "pos": "front_hallway" }
+        { "kind": "at_pos", "pos": "front_hallway" },
+        { "kind": "flag_set", "key": "envelope_in_hand" },
+        { "kind": "flag_not_set", "key": "envelope_opened" }
       ],
       "effects": [
-        { "kind": "advance_visitor_step", "step": "deliver" },
+        { "kind": "set_flag", "key": "envelope_opened" },
         { "kind": "gain_doubt", "amount": 2 },
         { "kind": "lose_stagnation", "amount": 2 }
       ]
     },
     {
       "id": "name_the_brother",
+      "available_in_locations": ["roberts_house"],
       "title": "NAME THE BROTHER",
       "time_cost": 1,
       "starter": false,
@@ -104,6 +115,7 @@
     },
     {
       "id": "send_a_text",
+      "available_in_locations": ["roberts_house"],
       "title": "SEND A TEXT",
       "time_cost": 1,
       "starter": false,
@@ -120,6 +132,7 @@
     },
     {
       "id": "step_out_to_the_garden",
+      "available_in_locations": ["roberts_house"],
       "title": "STEP OUT TO THE GARDEN",
       "time_cost": 1,
       "starter": false,
@@ -134,6 +147,7 @@
     },
     {
       "id": "today_the_drip_can_win",
+      "available_in_locations": ["roberts_house"],
       "title": "TODAY THE DRIP CAN WIN",
       "time_cost": 0,
       "starter": false,
@@ -146,6 +160,7 @@
     },
     {
       "id": "light_votive",
+      "available_in_locations": ["roadside_chapel"],
       "title": "LIGHT VOTIVE",
       "time_cost": 1,
       "starter": true,
@@ -161,6 +176,7 @@
     },
     {
       "id": "ring_bell",
+      "available_in_locations": ["roadside_chapel"],
       "title": "RING BELL",
       "time_cost": 1,
       "starter": true,
@@ -176,6 +192,7 @@
     },
     {
       "id": "kneel",
+      "available_in_locations": ["roadside_chapel"],
       "title": "KNEEL",
       "time_cost": 1,
       "starter": true,
@@ -191,6 +208,7 @@
     },
     {
       "id": "witness",
+      "available_in_locations": ["roadside_chapel"],
       "title": "WITNESS",
       "time_cost": 2,
       "starter": true,
@@ -199,6 +217,151 @@
       "effects": [
         { "kind": "tick_miles", "amount": 1 },
         { "kind": "advance_visitor_step", "step": "sit_with" }
+      ]
+    },
+    {
+      "id": "say_his_name",
+      "available_in_locations": [
+        "roberts_house"
+      ],
+      "title": "SAY HIS NAME",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Say his name from wherever you are in the house. Philip sets the wrench down and comes to you. HOLD HIM, the duets and the paired LEAP all need him on your space.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "move_visitor",
+          "visitor": "philip_roberts",
+          "to": "player_pos"
+        }
+      ]
+    },
+    {
+      "id": "walk_down_the_drive",
+      "available_in_locations": [
+        "roberts_house"
+      ],
+      "title": "WALK DOWN THE DRIVE",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 1,
+      "buy_only_at": "driveway",
+      "flavor": "Walk down the gravel drive to the station wagon. She won't get out of the car, so you go to her. Plays at the DRIVEWAY once the envelope is open: now you have the question to ask her.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "driveway"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "mrs_theriot",
+          "pos": "driveway"
+        },
+        {
+          "kind": "flag_set",
+          "key": "envelope_opened"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "mrs_theriot"
+        },
+        {
+          "kind": "gain_doubt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "call_elicia",
+      "available_in_locations": [
+        "roberts_house"
+      ],
+      "title": "CALL ELICIA",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 1,
+      "buy_only_at": "kitchen_table",
+      "flavor": "Call her back from the kitchen table. Seven rings. Tell her about the Polaroid. Plays at the KITCHEN TABLE once Elicia is on the line.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "kitchen_table"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "elicia_phone",
+          "pos": "kitchen_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "elicia_phone"
+        },
+        {
+          "kind": "lose_doubt",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "hand_philip_the_phone",
+      "available_in_locations": [
+        "roberts_house"
+      ],
+      "title": "HAND PHILIP THE PHONE",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 1,
+      "buy_only_at": "kitchen_table",
+      "flavor": "Sammy is on the line for Philip. Hand him the phone and stay close while he tells it. Plays at the KITCHEN TABLE with Philip beside you, once Sammy has called.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "kitchen_table"
+        },
+        {
+          "kind": "partner_at_my_pos"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "sammy_phone",
+          "pos": "kitchen_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "sammy_phone"
+        },
+        {
+          "kind": "tick_sync_if_partner_here",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "leap",
+      "title": "LEAP",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Go out the door together, Philip beside you. Plays at a door once everything on the GOAL line is done and Philip is on your space.",
+      "requires": [
+        {
+          "kind": "at_threshold"
+        },
+        {
+          "kind": "win_conditions_met"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "trigger_win",
+          "from_threshold": "player_pos"
+        }
       ]
     }
   ]

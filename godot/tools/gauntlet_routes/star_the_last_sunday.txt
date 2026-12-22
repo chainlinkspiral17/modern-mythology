@@ -1,8 +1,8 @@
-# THE LAST SUNDAY by hand: FOCUS for stories every other turn, SHORT REST for the etouffee,
-# PULL BLOCK plants the magnolia, BAG ICE gives the one sentence, WIPE GLASS locks dock then storefront, STEP THROUGH.
+# THE LAST SUNDAY by hand: HEAR THE STORIES every turn, SHORT REST for the etouffee, a minute at the truck each turn,
+# PLANT THE MAGNOLIA at five, SAY ONE SENTENCE at 5:30, LOCK UP the dock then the storefront at six, STEP THROUGH.
 #   --script res://tools/gauntlet_routes/star_the_last_sunday.txt --only star/the_last_sunday --seed 1
-# Ends "RESULT · won" on turn 11.
-play focus
+# Ends "RESULT · won" on turn 8.
+play hear_the_stories
 go parking_lot
 play walk_to_the_truck
 pick 0
@@ -11,34 +11,27 @@ until action
 pick 0
 go retail_counter
 play short_rest
-end
-until action
-pick 0
-play focus
+play hear_the_stories
 go parking_lot
 play walk_to_the_truck
 pick 0
 end
 until action
 pick 0
+play hear_the_stories
 play walk_to_the_truck
 pick 0
 end
 until action
 pick 0
-play focus
+play hear_the_stories
 play walk_to_the_truck
 pick 0
 end
 until action
 pick 0
+play hear_the_stories
 play pull_block
-play walk_to_the_truck
-pick 0
-end
-until action
-pick 0
-play focus
 play walk_to_the_truck
 pick 0
 end
@@ -46,10 +39,6 @@ until action
 pick 0
 play bag_ice
 pick 0
-end
-until action
-pick 0
-play focus
 play walk_to_the_truck
 pick 0
 end

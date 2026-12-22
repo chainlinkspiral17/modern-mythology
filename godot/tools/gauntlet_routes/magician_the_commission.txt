@@ -1,0 +1,43 @@
+# THE COMMISSION by hand: FOCUS at the bench connects Nicola's receipt, and
+# from then on CUT TO SIZE gives every piece its second beat; five pieces,
+# SHOW for John and Nicola, LEAP out the warehouse bay.
+#   --script res://tools/gauntlet_routes/magician_the_commission.txt --only magician/the_commission --seed 1
+# Ends "RESULT · won" on turn 6.
+# T1-T2: the workbench piece; SHOW twice from the tableau
+play draft
+end
+buy show
+buy show
+until action
+play draft
+end
+until action
+# T3: the receipt arrives; FOCUS at the bench, then two beats at the diner model
+play focus
+go fool
+play draft
+play cut_to_size
+end
+until action
+# T4: John at the letters: a piece there, SHOW
+go empress
+play draft
+play cut_to_size
+play show
+end
+until action
+# T5: past the wheel to the stool: a piece there, SHOW for Nicola, on to the lamp
+go wheel
+go devil
+play draft
+play cut_to_size
+play show
+go sun
+end
+until action
+# T6: the fifth piece at the solar lamp, out the bay
+play draft
+play cut_to_size
+go judgement
+go warehouse_bay
+play leap

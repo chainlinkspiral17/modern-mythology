@@ -171,7 +171,8 @@
         "listen": "She says: \"I was afraid the machine would answer.\" You say: \"I know.\" She is quiet for eight seconds. She says: \"Are you at the apartment.\" You say: \"Yes.\" She says: \"Good. Thank you for going.\"",
         "deliver": "You don't tell her anything about the room. You don't tell her about the chair. You don't tell her about the boot. You say: \"I'm going to stay through midnight. Then I'll come tomorrow morning to Metairie.\" She says: \"Bring me some of his shirts. The blue ones. I want to smell his kitchen on them.\"",
         "sit_with": "She says: \"Natalie. Was he alone in the apartment tonight when you got there.\" You say: \"Yes.\" She says: \"Good. He is with you now. Sleep at your own house tonight. Come tomorrow.\" She hangs up. You put the phone back in the cradle. You do not right the kitchen chair."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "simons_boot_on_the_floor",
@@ -193,7 +194,8 @@
         "listen": "The laces are untied. You can see the pattern of wear on the sole \u00b7 the way he walked, favoring the outside edge of the right foot.",
         "deliver": "You carry the boot to the coat peg by the front door. You hang it by its laces. It swings once and stops. You step back. The boot is on the peg. You did that.",
         "sit_with": "You do not go back to the kitchenette to look at the chair. You sit in the armchair. You look at the boot on the peg. You do not, at this hour, know why you hung it there. You will understand in three days when you come back to the room."
-      }
+      },
+      "stationary": true
     },
     {
       "id": "the_neighbor_who_heard",
@@ -242,7 +244,8 @@
         "listen": "You look at the chair on the floor. You look at your hands. You put your hands in your pockets. You walk back to the armchair. You sit down. You do not right the chair.",
         "deliver": "You do not right the chair a second time at 1:14 AM when the impulse comes again. You put your hands in your pockets. You sit in the armchair. The chair on the kitchen floor is the chair on the kitchen floor.",
         "sit_with": "At 1:48 AM you understand \u00b7 for the first time \u00b7 why you have to leave the chair. Simon tipped it in the moment. The chair being tipped IS Simon. If you right the chair you unmake the moment. You cannot, tonight, unmake the moment. You may, three days from now, want to have Simon still in the room. Leave the chair."
-      }
+      },
+      "stationary": true
     }
   ],
   "scenario_spaces_additions": [

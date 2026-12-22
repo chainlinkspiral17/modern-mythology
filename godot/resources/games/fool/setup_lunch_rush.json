@@ -70,5 +70,26 @@
   ],
 
   "max_turns": 10,
-  "notes": "Medium-difficulty companion to THE LEAP. Same diner, different shift. Inertia ticks at +2 per turn instead of +1. Two helper visitors on the board reduce the cost of being elsewhere. The bar is still closed; that's the Evening setup. max_turns 10 — lunch service ends; if you haven't met conditions, you're behind. Spec: lore/_TAROT_GAUNTLET_SCENARIOS.md."
+  "notes": "Medium-difficulty companion to THE LEAP. Same diner, different shift. Inertia ticks at +2 per turn instead of +1. Two helper visitors on the board reduce the cost of being elsewhere. The bar is still closed; that's the Evening setup. max_turns 10 — lunch service ends; if you haven't met conditions, you're behind. Spec: lore/_TAROT_GAUNTLET_SCENARIOS.md.",
+  "scenario_action_cards": [
+    {
+      "id": "pick_up",
+      "title": "PICK UP",
+      "time_cost": 0,
+      "starter": false,
+      "stock": 6,
+      "flavor": "Wrap your fingers around it. Lunch is plates, plates, plates: there are more of these in the tableau today.",
+      "requires": [
+        {
+          "kind": "item_at_pos",
+          "any": true
+        }
+      ],
+      "effects": [
+        {
+          "kind": "take_item_at_pos"
+        }
+      ]
+    }
+  ]
 }

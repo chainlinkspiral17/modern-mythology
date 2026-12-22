@@ -32,7 +32,7 @@
   "visitors_present_at_start": ["marta_with_clippers", "leonce_at_charles_plot", "theo_at_rose_plot_alone", "solange_at_the_wreath"],
   "visitor_schedule": [
     {"visitor": "the_five_at_the_central_bench_at_five", "arrival_turn": 4, "arrival_space": "central_mausoleum"},
-    {"visitor": "someone_suggesting_dinner_at_five_thirty","arrival_turn": 7, "arrival_space": "gate"}
+    {"visitor": "someone_suggesting_dinner_at_five_thirty","arrival_turn": 5, "arrival_space": "gate"}
   ],
   "win_conditions": {
     "require_ivy_trimmed_together": true,
@@ -90,7 +90,7 @@
       "lore_text": "Léonce Menard. Your father Charles's younger brother. Sixty-seven. Drove down from Baton Rouge with his son Théo. Has visited the plot four times a year for eight years · always alone until today. Brought Théo this time because Théo asked to come · Léonce didn't ask why.",
       "accent": "#a0a0c0",
       "mood": "preoccupied",
-      "tutorial_note": "Léonce connects through STAND GROUND at Charles's plot (vault_row_e slot 17) · the gesture is standing at your father's stone next to your uncle for five minutes · letting him tell you a story about Charles you haven't heard · not interrupting.",
+      "tutorial_note": "Léonce connects through STAY AND LISTEN at Charles's plot (vault_row_e slot 17) · the gesture is standing at your father's stone next to your uncle for five minutes · letting him tell you a story about Charles you haven't heard · not interrupting.",
       "steps": {
         "greet":   "You go to Charles's plot. Léonce is standing at the head of the stone. He nods when you arrive. He gestures at Théo, who is at Rose's plot.",
         "listen":  "He tells you a Charles story you have not heard. 1962. Charles at the shipyard in Slidell. A crane operator's near-miss. Charles pulled the guy out of the cab and walked him back to the office. Never told anyone.",
@@ -134,6 +134,7 @@
     },
     {
       "id": "the_five_at_the_central_bench_at_five",
+      "stationary": true,
       "name": "The central-bench moment (5:00 PM · all five sitting)",
       "as_hand_id": null,
       "arrival": {"kind": "scheduled", "turn": 4, "from": "central_mausoleum", "to": "central_mausoleum"},
@@ -151,14 +152,15 @@
     },
     {
       "id": "someone_suggesting_dinner_at_five_thirty",
+      "stationary": true,
       "name": "The dinner suggestion (5:32 · Léonce)",
       "as_hand_id": null,
-      "arrival": {"kind": "scheduled", "turn": 7, "from": "gate", "to": "gate"},
+      "arrival": {"kind": "scheduled", "turn": 5, "from": "gate", "to": "gate"},
       "lore_token": "you_all_went_to_dinner",
       "lore_text": "At 5:32 PM · as you walk toward the gate · Léonce says: \"Diner on Chef Menteur. My treat.\" Nobody asked him to. Nobody said no. Solange has never been to that diner. Théo has not been to that diner in eight years. Everyone said yes without saying yes.",
       "accent": "#d0a880",
       "mood": "preoccupied",
-      "tutorial_note": "The dinner-suggestion connects through STAND GROUND at gate · the gesture is nodding when Léonce suggests it · not saying 'I can't, I have to be somewhere' · not deflecting with a rain-check · accepting immediately. Loss condition: declined_dinner if you use WALK to gate before turn 7 (leaving before the suggestion is made).",
+      "tutorial_note": "The dinner-suggestion connects through STAY AND LISTEN at gate · the gesture is nodding when Léonce suggests it · not saying 'I can't, I have to be somewhere' · not deflecting with a rain-check · accepting immediately. Loss condition: declined_dinner if you use WALK to gate before turn 5 (leaving before the suggestion is made).",
       "steps": {
         "greet":   "5:30. You all stand from the bench. You walk toward the gate together. Léonce is beside you.",
         "listen":  "5:32. He says: \"Diner on Chef Menteur. My treat.\" He does not look at you when he says it · he says it to the group.",
@@ -286,10 +288,10 @@
     },
     {
       "id": "stand_ground",
-      "title": "STAND GROUND",
+      "title": "STAY AND LISTEN",
       "time_cost": 1,
       "starter": true,
-      "flavor": "At Charles's plot, or at the gate at 5:30. Stay where you are. Do not interrupt. Let the family say what it says.",
+      "flavor": "At Charles's plot, or at the gate at 5:30. Stay where you are. Do not interrupt. Let the family say what it says. Léonce brings up the diner at the gate on turn 5.",
       "requires": [
         {
           "kind": "at_any_pos",
@@ -383,10 +385,10 @@
     },
     {
       "id": "rose_plot",
-      "title": "ROSE'S PLOT",
+      "title": "GIVE THÉO TIME",
       "time_cost": 1,
       "starter": true,
-      "flavor": "Plot 16. Théo is at Rose's stone, eight feet back, hands in his pockets. He needs ten minutes alone. He will come to you when he is done.",
+      "flavor": "Plot 16. Théo is at Rose's stone, eight feet back, hands in his pockets. He needs ten minutes alone. He will come to you when he is done: when the family drifts to the bench at five, turn 4.",
       "requires": [
         {
           "kind": "at_pos",

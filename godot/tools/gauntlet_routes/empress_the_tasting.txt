@@ -1,0 +1,47 @@
+# THE TASTING by hand: taste the dish first at the staff table, find
+# Hector polishing behind the pass, Sammy at the bar while Dante is still
+# upstairs, Dante when he drifts down to the stand, down the gangway.
+#   --script res://tools/gauntlet_routes/empress_the_tasting.txt --only empress/the_tasting --seed 1
+# Ends "RESULT · won" on turn 6.
+# T1: to the staff table; taste it first
+go main_dining_room
+go table_17
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+end
+until action
+# T2: say the true thing; then back through to the pass
+play stand_a_beat
+go main_dining_room
+go sammys_bar
+go the_pass
+play greet_the_party
+end
+until action
+# T3: Hector, then Sammy at the bar
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go sammys_bar
+play greet_the_party
+end
+until action
+# T4: Sammy, then up to the stand
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go main_dining_room
+go maitre_d_stand
+end
+until action
+# T5: Dante comes down to the stand once; then the gangway
+play greet_the_party
+play seat_at_the_table
+play pour_water_for_the_table
+play stand_a_beat
+go gangway
+end
+until action
+# T6: LEAP
+play leap
