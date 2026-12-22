@@ -9,7 +9,10 @@ what a player would run into:
   effect_unhandled     a card / Gravity / item effect the engine logs as
                        "(unhandled effect)" and skips
   requirement_ignored  a card gate whose kind falls through _check_requirement
-                       to `return true` (the card plays anywhere)
+                       to `return true` (the card plays anywhere); gates inside
+                       an `any_of` {of: [...]} group are checked too
+  requirement_unworded a gate _describe_requirement has no words for, so the
+                       "(needs …)" line shows the raw kind
   named_win_advisory   a named win key (require_tab_settled …) that no card in
                        the scenario can set, so the engine can't check it
   named_loss_advisory  the same for a named loss key (sat_on_the_stool …)
@@ -20,7 +23,7 @@ what a player would run into:
   broken               a reference to a card / visitor / space that doesn't load
 
 Run from godot/:  python3 tools/audit_gauntlet_rules.py [-v] [--json out.json]
-Exit 1 if anything is `broken`, unhandled or ignored (the advisory lists are
+Exit 1 if anything is `broken`, unhandled, ignored or unworded (the advisory lists are
 authoring backlog, not failures).
 """
 import json, re, sys
@@ -51,6 +54,31 @@ def match_labels(body):
 
 EFFECTS = match_labels(func_body("_resolve_effect"))
 REQS = match_labels(func_body("_check_requirement"))
+# Requirement kinds the "(needs …)" line has words for; has_<stat>_at_least
+# is worded by a generic rule.
+REQ_WORDS = match_labels(func_body("_describe_requirement"))
+
+
+def req_worded(kind):
+    return kind in REQ_WORDS or (kind.startswith("has_") and kind.endswith("_at_least"))
+
+
+def flat_reqs(reqs, where, out, iss):
+    """Requirements with any_of groups opened up; malformed turn_at_least /
+    any_of entries go to `broken`."""
+    for r in reqs or []:
+        if not isinstance(r, dict):
+            continue
+        kind = r.get("kind", "")
+        out.append((kind, where))
+        if kind == "turn_at_least" and not isinstance(r.get("turn", r.get("n")), int):
+            iss["broken"].append(f"turn_at_least without a whole-number 'turn' ({where})")
+        if kind == "any_of":
+            sub = r.get("of")
+            if not isinstance(sub, list) or not sub:
+                iss["broken"].append(f"any_of without a list of requirements in 'of' ({where})")
+            else:
+                flat_reqs(sub, where, out, iss)
 COND_READ = set(re.findall(r'\.get\("((?:require_|inertia_max|visitors_claimed_max|stagnation_max|doubt_max|steamboat_|river_|master_reel|ledger_|signal_)[a-z0-9_]*)"', ENGINE))
 SETTERS = {"set_flag", "set_meta", "increment_meta"}
 
@@ -129,8 +157,7 @@ def audit(arcana, path):
     eff, reqs, settable = [], [], set()
     for cid, c in cards.items():
         walk(c.get("effects", []), eff, f"card:{cid}", settable)
-        for r in c.get("requires", []) or []:
-            reqs.append((r.get("kind", ""), f"card:{cid}"))
+        flat_reqs(c.get("requires", []), f"card:{cid}", reqs, iss)
     gp = DATA / arcana / f"gravity_deck_{sid}.json"
     grav = load(gp) if gp.exists() else load(DATA / arcana / "gravity_deck.json")
     for g in grav.get("cards", []):
@@ -175,6 +202,8 @@ def audit(arcana, path):
     for kind, where in reqs:
         if kind and kind not in REQS:
             iss["requirement_ignored"].append(f"{kind} ({where})")
+        elif kind and not req_worded(kind):
+            iss["requirement_unworded"].append(f"{kind} ({where}): the card's \"needs\" line would show the raw kind")
     st = s.get("starting_state", {})
     for cid in st.get("starting_hand", []):
         if cid not in cards:
@@ -238,7 +267,7 @@ def main():
                         print(f"   {k}: {x}")
     if "--json" in sys.argv:
         Path(sys.argv[sys.argv.index("--json") + 1]).write_text(json.dumps(rows, indent=1))
-    bad = sum(tot[k] for k in ("broken", "effect_unhandled", "requirement_ignored"))
+    bad = sum(tot[k] for k in ("broken", "effect_unhandled", "requirement_ignored", "requirement_unworded"))
     sys.exit(1 if bad else 0)
 
 

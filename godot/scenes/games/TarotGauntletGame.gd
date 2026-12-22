@@ -210,6 +210,11 @@ const BASIC_RESTING := ["walk", "focus", "search", "short_rest"]
 var _basic_played_on: Dictionary = {}
 # Set by connect_visitor_at_my_pos; read by end_action_phase.only_if_connected.
 var _sat_and_connected: bool = false
+var _end_action_pending: bool = false
+# The visitor the last GREET / LISTEN / DELIVER / SIT WITH step landed
+# on, so the card's follow-on effects (place the order, take it, sit)
+# act on the same person on a crowded space.
+var _last_step_vid: String = ""
 var _meta: Dictionary = {}
 # Every flag / meta key this run's cards and Gravity deck can set. A
 # NAMED win or loss condition (require_tab_settled, sat_on_the_stool)
@@ -927,8 +932,55 @@ func _visitor_face_texture(vid: String) -> Texture2D:
 		return png
 	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var accent: Color = Color(String(vdef.get("accent", "#c8a268")))
+	# A thing (a letter, a dish, a phone on the bar) wears a card face,
+	# not a human bust.
+	if bool(vdef.get("stationary", false)):
+		return _object_card_icon(vid, accent)
 	var mood: String = String(vdef.get("mood", "neutral"))
 	return _VISITOR_BUST.texture(vid, mood, accent, "open", _derive_visitor_look(vid, vdef))
+
+
+# A small upright card in the visitor's accent colour with a diamond pip:
+# the icon for stationary visitors in the visitor list, the arrival
+# popup and the card view.
+var _object_icon_cache: Dictionary = {}
+func _object_card_icon(vid: String, accent: Color) -> Texture2D:
+	if _object_icon_cache.has(vid):
+		return _object_icon_cache[vid]
+	var n: int = 96
+	var img := Image.create(n, n, false, Image.FORMAT_RGBA8)
+	img.fill(Color(0, 0, 0, 0))
+	var w: int = 62
+	var h: int = 88
+	var x0: int = (n - w) / 2
+	var y0: int = (n - h) / 2
+	var face := Color(0.09, 0.08, 0.10)
+	var inner := accent.darkened(0.55)
+	for y in range(y0, y0 + h):
+		for x in range(x0, x0 + w):
+			var dx: int = mini(x - x0, x0 + w - 1 - x)
+			var dy: int = mini(y - y0, y0 + h - 1 - y)
+			# Rounded corners: skip the outer pixels of each corner.
+			if dx + dy < 3:
+				continue
+			var c: Color = face
+			if dx < 3 or dy < 3:
+				c = accent
+			elif dx == 6 or dy == 6:
+				c = inner
+			img.set_pixel(x, y, c)
+	# The pip: a filled diamond in the middle.
+	var cx: int = n / 2
+	var cy: int = n / 2
+	var r: int = 16
+	for y in range(cy - r, cy + r + 1):
+		for x in range(cx - r, cx + r + 1):
+			var d: int = absi(x - cx) + absi(y - cy)
+			if d <= r:
+				img.set_pixel(x, y, accent if d < r - 2 else accent.lightened(0.35))
+	var tex := ImageTexture.create_from_image(img)
+	_object_icon_cache[vid] = tex
+	return tex
 
 
 # Curated bespoke faces for the marquee RECURRING cast (the D'Ambrosio
@@ -1125,9 +1177,12 @@ func _art_path_meeple(id: String) -> String:
 
 # ── Data loading ─────────────────────────────────────────────────────
 
-func _load_json(path: String) -> Dictionary:
+func _load_json(path: String, optional: bool = false) -> Dictionary:
 	if not FileAccess.file_exists(path):
-		push_error("Gauntlet: missing data file: " + path)
+		# An optional file (threats.json: most arcana have none) is
+		# simply absent; only a required one is an error.
+		if not optional:
+			push_error("Gauntlet: missing data file: " + path)
 		return {}
 	var f := FileAccess.open(path, FileAccess.READ)
 	if f == null:
@@ -1228,7 +1283,7 @@ func _load_data() -> void:
 	_piles_def = i_def.get("piles", {})
 	_items_def = i_def.get("items", {})
 	# Threats (optional file)
-	var t_def := _load_json(arc_root + "threats.json")
+	var t_def := _load_json(arc_root + "threats.json", true)
 	_threats_def = t_def.get("threats", {})
 	# Location + hand
 	_location = _load_json(DATA_ROOT + "locations/" + _location_id + ".json")
@@ -1611,6 +1666,13 @@ func _init_run() -> void:
 			"claimed_turn": -1,
 			"progress": 0,
 		}
+		# Turn 1 means present on turn 1. Arrivals run at the start of
+		# each turn from turn 2 on, so before this a turn-1 entry walked
+		# in on turn 2, the same as a turn-2 one.
+		if int(_visitors_state[vid2]["scheduled_turn"]) <= 1:
+			_visitors_state[vid2]["arrived"] = true
+			_visitors_state[vid2]["arrived_turn"] = 1
+			_visitors_state[vid2]["pos"] = _visitors_state[vid2]["arrival_pos"]
 	# Conditional visitors — their arrival is triggered by an in-game
 	# event, not by scenario placement. Register them so the trigger
 	# can flip them to arrived later, but don't surface them yet.
@@ -5726,9 +5788,37 @@ func _describe_requirement(r: Dictionary) -> String:
 		"flag_set": return String(r.get("key", "?")).replace("_", " ")
 		"has_item": return "carry %s" % String(r.get("item", "?")).replace("_", " ").to_upper()
 		"partner_at_my_pos": return "your partner on your space"
+		"visitor_at_pos":
+			var vap_name: String = String(_visitors_def.get(String(r.get("visitor", "")), {}).get("name", String(r.get("visitor", "someone")).replace("_", " ")))
+			if String(r.get("pos", "")) == "":
+				return "%s on your space" % vap_name
+			return "%s at %s" % [vap_name, _req_space_label(String(r.get("pos", "")))]
+		"flag_not_set": return "not after: %s" % String(r.get("key", "?")).replace("_", " ")
+		"any_flag_set":
+			var afs: PackedStringArray = []
+			for afk in (r.get("keys", []) as Array):
+				afs.append(String(afk).replace("_", " "))
+			return "one of: " + " / ".join(afs)
+		"meta_at_least": return "%s at least %d" % [String(r.get("key", "?")).replace("_", " "), int(r.get("value", r.get("n", 1)))]
+		"inventory_count_at_least": return "carry %d × %s" % [int(r.get("n", r.get("value", 1))), String(r.get("item", "?")).replace("_", " ").to_upper()]
+		"has_stagnation_below": return "Stagnation under %d" % int(r.get("n", 12))
+		"has_doubt_below": return "Doubt under %d" % int(r.get("n", 7))
+		"has_master_reel_below": return "master reel under %d" % int(r.get("n", 6))
+		"visitor_in_bright_space": return "someone in a lit space"
+		"turn_at_least": return "turn %d or later" % int(r.get("turn", r.get("n", 1)))
+		"any_of":
+			var aof: PackedStringArray = []
+			for sub in (r.get("of", []) as Array):
+				if sub is Dictionary:
+					aof.append(_describe_requirement(sub))
+			return "one of: " + " / ".join(aof)
 	if String(r.get("kind", "")).begins_with("has_") and String(r.get("kind", "")).ends_with("_at_least"):
 		return "%d %s" % [int(r.get("n", 1)), String(r.get("kind", "")).trim_prefix("has_").trim_suffix("_at_least").replace("_", " ")]
 	return String(r.get("kind", "?"))
+
+
+func _req_space_label(pos: String) -> String:
+	return String(_space_def(pos).get("label", pos.replace("_", " ").to_upper()))
 
 
 # Convert one effect dict into a one-line English phrase. Keeps card
@@ -6741,7 +6831,69 @@ func _deadline_lines() -> PackedStringArray:
 			lines.append("[color=%s]○ %s · by the end of turn %d[/color]" % [col, unless.replace("_", " "), by_turn])
 		else:
 			lines.append("[color=%s]○ finish by the end of turn %d, or: %s[/color]" % [col, by_turn, key.replace("_", " ")])
+	lines.append_array(_waiting_beat_lines())
 	return lines
+
+
+# Story beats a card in hand is waiting on, so a gated card doesn't read
+# as broken: "○ Beatrice calls your names · turn 4". A beat is a
+# scenario_deadlines entry whose key isn't a loss; it sets its flag at
+# the start of the turn after by_turn. A turn_at_least gate shows too.
+func _waiting_beat_lines() -> PackedStringArray:
+	var out: PackedStringArray = []
+	var lc: Dictionary = _setup.get("loss_conditions", {})
+	var beats: Dictionary = {}
+	for d in (_setup.get("scenario_deadlines", []) as Array):
+		if d is Dictionary and not lc.has(String((d as Dictionary).get("key", ""))):
+			beats[String((d as Dictionary).get("key", ""))] = d
+	var seen: Dictionary = {}
+	for cid in _hand_cards:
+		var card: Dictionary = _action_cards.get(cid, {})
+		var flat: Array = []
+		_flatten_requirements(card.get("requires", []), flat)
+		for r: Dictionary in flat:
+			var rk: String = String(r.get("kind", ""))
+			if rk == "turn_at_least":
+				var tn: int = int(r.get("turn", r.get("n", 1)))
+				var tkey: String = "turn:%s" % cid
+				if _turn < tn and not seen.has(tkey):
+					seen[tkey] = true
+					out.append("[color=#c8a268]○ %s opens · turn %d[/color]" % [String(card.get("title", cid)), tn])
+				continue
+			if rk != "flag_set":
+				continue
+			var key: String = String(r.get("key", ""))
+			if key == "" or seen.has(key) or not beats.has(key) or _flag_or_meta_true(key):
+				continue
+			seen[key] = true
+			var bd: Dictionary = beats[key]
+			var words: String = key.replace("_", " ")
+			words = words[0].to_upper() + words.substr(1)
+			var when: String = ""
+			var af: String = String(bd.get("after_flag", ""))
+			if af != "":
+				var sk: String = "deadline_started:" + key
+				if _meta.has(sk):
+					when = "turn %d" % (int(_meta[sk]) + int(bd.get("turns", 1)))
+				else:
+					when = "after %s" % af.replace("_", " ")
+			elif int(bd.get("by_turn", 0)) > 0:
+				when = "turn %d" % (int(bd.get("by_turn", 0)) + 1)
+			if when == "":
+				continue
+			out.append("[color=#c8a268]○ %s · %s[/color]" % [words, when])
+	return out
+
+
+func _flatten_requirements(reqs: Variant, out: Array) -> void:
+	if not (reqs is Array):
+		return
+	for r in reqs:
+		if not (r is Dictionary):
+			continue
+		out.append(r)
+		if String((r as Dictionary).get("kind", "")) == "any_of":
+			_flatten_requirements((r as Dictionary).get("of", []), out)
 
 
 # The win as a checklist the player can read at a glance: each part
@@ -7001,6 +7153,15 @@ func _check_requirement(req: Dictionary) -> bool:
 				return false
 			var ps: Dictionary = _visitors_state.get(_lovers_partner_id, {})
 			return String(ps.get("pos", "")) == _player_pos
+		"turn_at_least":
+			# A card that opens on a turn (the clock reaching 8:00).
+			return _turn >= int(req.get("turn", req.get("n", 1)))
+		"any_of":
+			# Any one of the listed requirements holds.
+			for sub_r in (req.get("of", []) as Array):
+				if sub_r is Dictionary and _check_requirement(sub_r):
+					return true
+			return false
 		"visitor_in_bright_space":
 			# MOTH-style. True if any arrived, unconnected visitor is
 			# at one of the cathedral's "lit" stations. Bright = the
@@ -7162,6 +7323,63 @@ func _visitor_step_feedback(vid: String, step_idx: int, cur_prog: int, advanced:
 		var need: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else ""
 		_log_line("[color=#ffd07a][i]%s isn't ready for that yet · %s first[/i][/color]" % [nm, need])
 		_show_toast("Not yet · %s first with %s" % [need, nm], "#ffd07a")
+
+
+# The step a card names, for this visitor: the internal step names, or
+# the visitor's own verb_labels (Priestess's "remember" is her LISTEN).
+func _step_index_for(vid: String, step: String) -> int:
+	var idx: int = _step_index(step)
+	if idx > 0:
+		return idx
+	var vl: Dictionary = (_visitors_def.get(vid, {}) as Dictionary).get("verb_labels", {}) as Dictionary
+	for k in vl:
+		if String(vl[k]).replace(" ", "_") == step.replace(" ", "_"):
+			return _step_index(String(k))
+	return 0
+
+
+func _step_name_of(idx: int) -> String:
+	return ["", "greet", "listen", "deliver", "sit_with"][clampi(idx, 0, 4)]
+
+
+# Visitors that connect by the GREET → SIT WITH chain (no other path).
+func _connects_through_steps(vid: String) -> bool:
+	var cv: Variant = (_visitors_def.get(vid, {}) as Dictionary).get("connect_via", null)
+	return not (cv is Dictionary) or (cv as Dictionary).is_empty() \
+		or String((cv as Dictionary).get("kind", "")) in ["", "steps", "sit_with"]
+
+
+# The unconnected visitor on the player's space a step card lands on:
+# one whose next step is this card's (DELIVER prefers the one whose
+# order you're carrying), else the furthest along.
+func _step_target_at_my_pos(step_name: String) -> String:
+	var match_vid: String = ""
+	var match_rank: int = -1
+	var far_vid: String = ""
+	var far_prog: int = -1
+	for vid_s in _visitors_state:
+		var vst_s: Dictionary = _visitors_state[vid_s]
+		if not vst_s.get("arrived", false): continue
+		if vst_s.get("connected", false): continue
+		if vst_s.get("consumed", false): continue
+		if vst_s.get("pos", "") != _player_pos: continue
+		var p: int = int(vst_s.get("progress", 0))
+		if p > far_prog:
+			far_prog = p
+			far_vid = String(vid_s)
+		var si: int = _step_index_for(String(vid_s), step_name)
+		if si > 0 and si == p + 1:
+			var rank: int = 1
+			if _connects_through_steps(String(vid_s)):
+				rank += 1
+			if si == 3:
+				var ord: String = String(_visitors_def.get(vid_s, {}).get("order_item", ""))
+				if ord != "" and _inventory.has(ord):
+					rank += 2
+			if rank > match_rank:
+				match_rank = rank
+				match_vid = String(vid_s)
+	return match_vid if match_vid != "" else far_vid
 
 
 func _step_index(step: String) -> int:
@@ -7598,6 +7816,8 @@ func _on_play_card(cid: String) -> void:
 	if card_flavor != "":
 		_log_line("[color=#7c8398][i]   %s[/i][/color]" % card_flavor)
 	# Resolve effects
+	_sat_and_connected = false
+	_last_step_vid = ""
 	_resolve_effects(card.get("effects", []))
 	# Threat-clearing: any card whose id is named in an active threat's
 	# `cleared_by.card` clears that threat when played at the threat's
@@ -7621,6 +7841,40 @@ func _on_play_card(cid: String) -> void:
 		pass
 	_render()
 	_check_game_end()
+
+
+# end_action_phase (SIT WITH that connects, THE LONG NIGHT): runs the
+# same ACTION → PLANNING step as the End Action button.
+func _finish_end_action_phase() -> void:
+	if not _end_action_pending:
+		return
+	_end_action_pending = false
+	if _game_over or _phase != Phase.ACTION:
+		return
+	_on_advance()
+
+
+# The loss line when Stagnation or Doubt tops out, in this scenario's
+# own words: the label its <stat>_thresholds give the top level
+# ("the audience stopped waiting."), else a neutral line. Before this
+# every major arcana printed Magician's "The maker forgets the make."
+func _pressure_max_line(thresholds_key: String, at_max: int, fallback: String) -> String:
+	var best_lvl: int = -1
+	var label: String = ""
+	for t in (_setup.get(thresholds_key, []) as Array):
+		if not (t is Dictionary):
+			continue
+		var lvl: int = int((t as Dictionary).get("level", 0))
+		var lb: String = String((t as Dictionary).get("label", "")).strip_edges()
+		if lb != "" and lvl <= at_max and lvl > best_lvl:
+			best_lvl = lvl
+			label = lb
+	if label == "":
+		return fallback
+	label = label[0].to_upper() + label.substr(1)
+	if not (label.ends_with(".") or label.ends_with("!") or label.ends_with("?")):
+		label += "."
+	return label
 
 
 func _is_starter(cid: String) -> bool:
@@ -7777,9 +8031,14 @@ func _resolve_effect(e: Dictionary) -> void:
 			# sitting closes a connection (Andy, 2026-12-22).
 			if bool(e.get("only_if_connected", false)) and not _sat_and_connected:
 				_log_line("[i]you stay a while. the phase goes on.[/i]")
-			else:
-				_phase = Phase.PLANNING
+			elif _phase == Phase.ACTION and not _end_action_pending:
+				# End the phase the normal way (planning refreshes Time
+				# and brings the starters back), once the card that
+				# asked has finished resolving. Setting _phase here
+				# skipped _phase_planning, so the next turn began short.
+				_end_action_pending = true
 				_log_line("[i]action phase ends.[/i]")
+				call_deferred("_finish_end_action_phase")
 		"if_visitor_adjacent":
 			var vid2: String = e.get("visitor", "")
 			var vst: Dictionary = _visitors_state.get(vid2, {})
@@ -7887,8 +8146,15 @@ func _resolve_effect(e: Dictionary) -> void:
 			# moment but doesn't artificially close the connection.
 			# Waiter visitors (no special connect_via) connect only
 			# after GREET → LISTEN → DELIVER (progress >= 3).
-			_sat_and_connected = false
-			for vid_p in _visitors_state:
+			# The step itself may already have closed it (4/4).
+			if _sat_and_connected:
+				return
+			# The visitor this card's SIT WITH step landed on goes first.
+			var sit_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and sit_order.has(_last_step_vid):
+				sit_order.erase(_last_step_vid)
+				sit_order.push_front(_last_step_vid)
+			for vid_p in sit_order:
 				var vst_p: Dictionary = _visitors_state[vid_p]
 				if not vst_p.get("arrived", false): continue
 				if vst_p.get("connected", false): continue
@@ -7910,7 +8176,11 @@ func _resolve_effect(e: Dictionary) -> void:
 			# whose progress was just bumped, look up their
 			# order_item, spawn it as pending in the order_window
 			# pile. Skip if they already have a pending order.
-			for vid_o in _visitors_state:
+			var order_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and order_order.has(_last_step_vid):
+				order_order.erase(_last_step_vid)
+				order_order.push_front(_last_step_vid)
+			for vid_o in order_order:
 				var vst_o: Dictionary = _visitors_state[vid_o]
 				if not vst_o.get("arrived", false): continue
 				if vst_o.get("connected", false): continue
@@ -7942,7 +8212,11 @@ func _resolve_effect(e: Dictionary) -> void:
 			# DELIVER follow-on. The visitor's order_item is consumed
 			# from inventory, and the delivered-order count ticks up
 			# so the lunch/evening win conditions can see it.
-			for vid_c in _visitors_state:
+			var take_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and take_order.has(_last_step_vid):
+				take_order.erase(_last_step_vid)
+				take_order.push_front(_last_step_vid)
+			for vid_c in take_order:
 				var vst_c: Dictionary = _visitors_state[vid_c]
 				if not vst_c.get("arrived", false): continue
 				if vst_c.get("connected", false): continue
@@ -7999,34 +8273,36 @@ func _resolve_effect(e: Dictionary) -> void:
 				else:
 					_show_toast("%s · %d/4" % [tname, np], "#7cffb0")
 				return
-			var target_vid: String = ""
-			var best_progress: int = -1
-			for vid_s in _visitors_state:
-				var vst_s: Dictionary = _visitors_state[vid_s]
-				if not vst_s.get("arrived", false): continue
-				if vst_s.get("connected", false): continue
-				if vst_s.get("pos", "") != _player_pos: continue
-				var p: int = int(vst_s.get("progress", 0))
-				if p > best_progress:
-					best_progress = p
-					target_vid = vid_s
+			# Who on this space does the step land on? The unconnected
+			# visitor whose NEXT step is this one (on a crowded space
+			# a second visitor could never be greeted while the first
+			# was further along); failing that, the furthest along.
+			var target_vid: String = _step_target_at_my_pos(step_name)
 			if target_vid == "":
 				_log_line("[i]nobody here to %s[/i]" % step_name)
 				return
+			_last_step_vid = target_vid
 			# Only advance progress if this is the *next* step for
 			# them. SIT WITH on a visitor still at 0 (the stranger,
 			# composite path) logs the moment but doesn't bump them
 			# to step 4. Out-of-order or repeat plays log the flavor
 			# line but leave progress alone.
-			var step_idx: int = _step_index(step_name)
+			var step_idx: int = _step_index_for(target_vid, step_name)
 			var cur_prog: int = int(_visitors_state[target_vid].get("progress", 0))
 			var advanced: bool = false
 			if step_idx > 0 and step_idx == cur_prog + 1:
 				_visitors_state[target_vid]["progress"] = step_idx
 				advanced = true
-			_log_visitor_step_line(target_vid, step_name)
+			_log_visitor_step_line(target_vid, _step_name_of(step_idx) if step_idx > 0 else step_name)
 			if advanced:
 				_inertia = max(0, _inertia - 1)
+			# The fourth step closes the chain, as the targeted form
+			# does at 4/4 (a SIT WITH-style card with no connect effect
+			# of its own, like WITNESS, left them at 4/4 forever).
+			if advanced and step_idx >= 4 and _connects_through_steps(target_vid):
+				_connect_visitor(target_vid)
+				_sat_and_connected = true
+				return
 			_visitor_step_feedback(target_vid, step_idx, cur_prog, advanced)
 
 		# ── Magician-arcana effects ──────────────────────────────
@@ -8042,7 +8318,7 @@ func _resolve_effect(e: Dictionary) -> void:
 			_doubt = min(_doubt_max, _doubt + da)
 			_log_line("[color=#ff8060]+%d Doubt[/color] → %d / %d" % [da, _doubt, _doubt_max])
 			if _doubt >= _doubt_max:
-				_log_line("[color=#ff5040][b]Doubt at max — the maker breaks.[/b][/color]")
+				_log_line("[color=#ff5040][b]Doubt at max. %s[/b][/color]" % _pressure_max_line("doubt_thresholds", _doubt_max, "You stop trusting your hands."))
 				_trigger_loss("doubt_max")
 		"lose_doubt":
 			_doubt = max(0, _doubt - int(e.get("amount", 1)))
@@ -8058,6 +8334,11 @@ func _resolve_effect(e: Dictionary) -> void:
 		"advance_piece_at_my_pos":
 			var amt: int = int(e.get("amount", 1))
 			var cur: int = int(_piece_progress.get(_player_pos, 0))
+			if cur >= _piece_threshold:
+				# Already finished here: drafting again doesn't make a
+				# second piece.
+				_log_line("[color=#7c8398][i]the piece at %s is already finished.[/i][/color]" % _player_pos.to_upper())
+				return
 			cur += amt
 			_piece_progress[_player_pos] = cur
 			_log_line("[color=#c8a268]piece at %s · %d / %d[/color]" % [_player_pos.to_upper(), cur, _piece_threshold])
@@ -9882,7 +10163,7 @@ func _phase_action() -> void:
 		_stagnation += _stagnation_per_turn
 		var s_max: int = int(_setup.get("loss_conditions", {}).get("stagnation_max", 12))
 		if _stagnation >= s_max:
-			_log_line("[color=#ff5040][b]Stagnation at max. The maker forgets the make.[/b][/color]")
+			_log_line("[color=#ff5040][b]Stagnation at max. %s[/b][/color]" % _pressure_max_line("stagnation_thresholds", s_max, "The work stops."))
 			_trigger_loss("stagnation_max")
 			return
 	# Active demons tick down their durations.
