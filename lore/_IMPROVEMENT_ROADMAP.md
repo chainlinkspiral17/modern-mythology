@@ -3835,7 +3835,7 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
-**2026-12-22 · pass 823: Faust's two windows trimmed.**
+**2026-12-22 · pass 824: Faust's two windows trimmed.**
 make_frame_ring trim on Faust's east window over the radiator (the loose
 sill board is the stool now, as deep as it was and 8 cm higher on the ring's
 bottom bar; the sill plant moved up with it) and the north window over the
@@ -3845,6 +3845,36 @@ Left as they are, with reasons: Simon's front window runs wall to wall (no
 wall for a casing); the New Orleans French windows' shutters fold back
 exactly where a casing would lie. Remaining ring "windows" are doors, a
 drive-thru, office glass and neon/brass frames.
+**2026-12-22 · pass 823: every model wears its own pictures.**
+The user, of Graciela and Sam playing white on the Machine: "Maybe the models
+are getting stripped of texture?" Not in the files — the seven re-cut heroes the
+Machine committed (alberto … nicola) each carry four maps and a material that
+names them. They are stripped at the IMPORT: Godot paints a model with the maps
+it extracts beside the GLB (<stem>_Image_0.jpg …) and replaces an extracted map
+only when its .import holds an md5 of its own. The .import files this pipeline
+writes (model_texture_settings) never held one, and neither do the ones Godot
+writes for maps that arrive by drive-pull. So every model kept the FIRST maps it
+was given, through every re-cut and re-make: measured in Godot 4.6, a re-cut GLB
+with a red-tinted colour map re-imported and the game still showed the old map;
+in this checkout all of alberto's and antonio's maps differ from their GLBs. A
+model re-made from a new original (Sam's, 2026-12-15) wears the old model's
+pictures on its new texture layout — white, grey or scrambled.
+- `meshy_pipeline.py maps` rewrites any extracted map that is not the GLB's own
+  bytes (what Godot writes when it extracts); model_texture_settings runs it, so
+  every install and re-cut does too, and `tools/play.sh` runs it before each game
+  (cheap: it writes only what differs). Measured: the red map reached the game.
+- The pipeline's .import keeps the texture's uid and carries an md5 entry
+  ("stale" until Godot records the real one), so Godot's own import replaces a
+  map when the model changes.
+- play.sh and reimport_models.sh import twice when models changed: one pass that
+  re-imported a model's maps left the model itself for the next pass.
+- model_doctor reports "MAPS ARE NOT THIS MODEL'S OWN PICTURES".
+Draft N+1 targets: the user's play after the pull says whether Graciela's and
+Sam's white was this (it is for any model whose maps differ; a map that was
+right but a model still white would point at the import of the GLB itself);
+SAVE uploads the corrected maps to the Drive, so a drive-pull no longer carries
+stale ones — or stop putting extracted maps on the Drive at all (the GLB holds
+them).
 
 **2026-12-22 · pass 822: the hospice and garage windows trimmed.**
 make_frame_ring trim on the hospice room's north window (its loose sill board

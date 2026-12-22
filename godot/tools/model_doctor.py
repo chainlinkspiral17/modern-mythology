@@ -40,6 +40,31 @@ def glb_json(p):
         return None
 
 
+def embedded_pictures(glb):
+    """{map file name: the GLB's own bytes for it} — what Godot writes when it
+    extracts the map (<stem>_<image name or index>.jpg / .png)."""
+    out = {}
+    try:
+        b = Path(glb).read_bytes()
+        jl = struct.unpack_from("<I", b, 12)[0]
+        j = json.loads(b[20:20 + jl])
+        off = 20 + jl
+        bl = struct.unpack_from("<I", b, off)[0]
+        binc = b[off + 8:off + 8 + bl]
+    except (OSError, ValueError, struct.error):
+        return out
+    views = j.get("bufferViews", [])
+    for i, im in enumerate(j.get("images", [])):
+        bv = im.get("bufferView")
+        if not isinstance(bv, int) or bv >= len(views):
+            continue
+        ext = "png" if "png" in (im.get("mimeType") or "") else "jpg"
+        v = views[bv]
+        o = int(v.get("byteOffset", 0))
+        out["%s_%s.%s" % (Path(glb).stem, im.get("name") or str(i), ext)] = binc[o:o + int(v["byteLength"])]
+    return out
+
+
 def imported_of(path):
     """The newest file in .godot/imported made from `path` (name-hash.*)."""
     if not IMPORTED.is_dir():
@@ -72,7 +97,8 @@ def check(glb):
                     "re-cut it from its _full/ original: python3 godot/tools/meshy_pipeline.py slim --force %s"
                     % (len(images), base_refs, glb.stem))
         return rows, info
-    missing, unimported, broken = [], [], []
+    missing, unimported, broken, stale = [], [], [], []
+    own = embedded_pictures(glb)
     for i, im in enumerate(images):
         ext = "png" if "png" in (im.get("mimeType") or "") else "jpg"
         name = im.get("name") or str(i)
@@ -88,6 +114,8 @@ def check(glb):
             or (ext == "png" and data[:8] == b"\x89PNG\r\n\x1a\n")
         if not ok_pic:
             broken.append("%s (%d bytes)" % (mp.name, len(data)))
+        elif mp.name in own and own[mp.name] != data:
+            stale.append(mp.name)
         imp = mp.with_name(mp.name + ".import")
         ctex = imported_of(mp)
         if not imp.exists() or ctex is None:
@@ -100,6 +128,11 @@ def check(glb):
         rows.append("3 THE IMPORT IS OLDER THAN THE GLB — the game plays the previous model: bash godot/tools/reimport_models.sh")
     if missing:
         rows.append("2 MAPS NOT EXTRACTED: %s — Godot has not unpacked this GLB's pictures (re-import)" % ", ".join(missing))
+    if stale:
+        rows.append("2 MAPS ARE NOT THIS MODEL'S OWN PICTURES: %s — Godot extracted them from an older version "
+                    "of the model and never replaced them, so the game paints old pictures on it (white, grey or "
+                    "scrambled). Fix: python3 godot/tools/meshy_pipeline.py maps  (then bash godot/tools/play.sh)"
+                    % ", ".join(stale))
     if broken:
         rows.append("2 MAP FILES BROKEN: %s — a cut-off download or copy; delete them and re-import "
                     "(Godot unpacks them again from the GLB)" % ", ".join(broken))
