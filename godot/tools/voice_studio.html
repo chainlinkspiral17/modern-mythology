@@ -71,7 +71,10 @@
   .scene-info {
     display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
     margin-bottom: 14px;
+    /* (2026-12-22) stays in view while the lines scroll: KEEP ALL lives here */
+    position: sticky; top: -20px; z-index: 5; background: var(--bg); padding: 10px 0;
   }
+  .scene-info button.keepall { font-size: 13px; padding: 8px 16px; }
   .scene-info .pill {
     background: var(--panel); border: 1px solid var(--border);
     padding: 3px 10px; border-radius: 12px; font-size: 12px; color: var(--text-dim);
@@ -224,6 +227,12 @@
       <span class="pill" id="sceneTitlePill">—</span>
       <span class="pill" id="lineCountPill">0 lines</span>
       <span style="margin-left:auto;" class="pill" id="recordedPill">0 recorded</span>
+      <!-- (2026-12-22, the user: "really needs a keep all button") at the top of
+           the lines, in view while they scroll, with the count waiting -->
+      <button id="keepAllTop" class="primary keepall" style="display:none"
+              title="put every waiting new take in the game (each take there now is kept aside: Restore)">Keep all new takes</button>
+      <button id="discardAllTop" class="danger small" style="display:none"
+              title="throw away every waiting new take (the takes in the game stay)">Discard all new takes</button>
     </div>
 
     <table class="lines" id="linesTable" style="display:none;">
@@ -395,8 +404,28 @@ $('sceneFile').addEventListener('change', async (e) => {
     $('sceneStatus').textContent = `${file.name}: ${lines.length} voiceable line${lines.length===1?'':'s'}`;
     $('sceneStatus').className = 'status good';
     $('helpBanner').style.display = 'none';
+    // (2026-12-22, the user: "really needs a keep all button") with Hero
+    // Studio running, a scene works like a performance: each new take is saved
+    // at once, and KEEP ALL puts the scene's new takes straight in the game
+    // (no zip). Without it, the scene works as before (Export drop-in zip).
+    try {
+      const sl = await hsJson('/api/voice/scene?id=' + encodeURIComponent(json.id));
+      if (sl.lines && sl.lines.length) {
+        perf = { key: null, scene: json.id, voice_id: '', lines: sl.lines };
+        lines = sl.lines.map(l => ({
+          index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
+          charKey: l.chain[0], chain: l.chain, text: l.text,
+          scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
+          take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced,
+          audioBlob: null, audioUrl: null, status: '',
+        }));
+        $('sceneStatus').textContent += ` · ${lines.filter(l => l.take_url).length} with a take in the game · ` +
+          `${lines.filter(l => l.pending_url).length} new take(s) waiting — new takes are saved at once; Keep all puts them in the game`;
+      }
+    } catch (e) { /* Hero Studio not running: the zip way */ }
     renderScene();
     buildVoiceMap();
+    updateKeepAll();
     $('exportBtn').disabled = false;
   } catch (err) {
     $('sceneStatus').textContent = 'Load failed: ' + err.message;
@@ -406,8 +435,9 @@ $('sceneFile').addEventListener('change', async (e) => {
 
 function renderScene() {
   $('sceneInfo').style.display = 'flex';
-  $('sceneIdPill').textContent = perf ? `performance · ${perf.key}` : scene.id;
-  $('sceneTitlePill').textContent = perf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : (scene.title || '—');
+  const asPerf = perf && perf.key;
+  $('sceneIdPill').textContent = asPerf ? `performance · ${perf.key}` : (scene ? scene.id : perf.scene);
+  $('sceneTitlePill').textContent = asPerf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : ((scene && scene.title) || '—');
   $('lineCountPill').textContent = `${lines.length} lines`;
   updateRecordedCount();
 
@@ -419,8 +449,8 @@ function renderScene() {
 
     const idxTd = document.createElement('td');
     idxTd.className = 'idx';
-    idxTd.textContent = perf ? `${line.scene} · ${String(line.index).padStart(3, '0')}` : String(line.index).padStart(3, '0');
-    if (perf) idxTd.style.whiteSpace = 'normal';
+    idxTd.textContent = (perf && perf.key) ? `${line.scene} · ${String(line.index).padStart(3, '0')}` : String(line.index).padStart(3, '0');
+    if (perf && perf.key) idxTd.style.whiteSpace = 'normal';
     tr.appendChild(idxTd);
 
     const kindTd = document.createElement('td');
@@ -1080,7 +1110,7 @@ async function renderEleven(line) {
 
 async function batchGenerate(startListIdx) {
   for (let i = startListIdx; i < lines.length; i++) {
-    if (lines[i].audioBlob) continue;
+    if (lines[i].audioBlob || lines[i].pending_url) continue;
     const row = $(`row-${i}`);
     if (row) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
     try {
@@ -1251,6 +1281,7 @@ async function loadPerformance(key) {
     $('exportBtn').disabled = true;
     renderScene();
     buildVoiceMap();
+    updateKeepAll();
   } catch (e) {
     $('perfStatus').textContent = 'Could not read the performance: ' + e.message;
     $('perfStatus').className = 'status bad';
@@ -1303,7 +1334,19 @@ function _player(url, label) {
   return box;
 }
 
+function updateKeepAll() {
+  const n = perf ? lines.filter(l => l.pending_url).length : 0;
+  const top = $('keepAllTop'), drop = $('discardAllTop'), side = $('perfKeepAll');
+  top.style.display = perf ? '' : 'none';
+  drop.style.display = perf && n ? '' : 'none';
+  top.disabled = !n;
+  top.textContent = n ? `Keep all new takes (${n})` : 'Keep all new takes (none waiting)';
+  if (side) { side.disabled = !n; side.textContent = n ? `Keep all new takes (${n})` : 'Keep all new takes'; }
+  if (perf) $('recordedPill').textContent = `${n} new take(s) waiting · ${lines.filter(l => l.take_url).length} / ${lines.length} in the game`;
+}
+
 function refreshPerfRow(listIdx) {
+  updateKeepAll();
   const line = lines[listIdx];
   const target = $(`player-${listIdx}`);
   if (!target) return;
@@ -1381,6 +1424,7 @@ async function keepTakes(idxs) {
       ((j.failed || []).length ? ` · ${(j.failed || []).length} not kept (see the lines)` : '') +
       ' · play.sh re-imports them; SAVE in Hero Studio puts them on the Drive';
     $('perfStatus').className = (j.failed || []).length ? 'status warn' : 'status good';
+    updateKeepAll();
   } catch (e) {
     $('perfStatus').textContent = 'KEEP failed: ' + e.message;
     $('perfStatus').className = 'status bad';
@@ -1389,6 +1433,20 @@ async function keepTakes(idxs) {
 
 $('perfLoadBtn').addEventListener('click', () => loadPerformance($('castSelect').value));
 $('perfKeepAll').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
+$('keepAllTop').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
+$('discardAllTop').addEventListener('click', async () => {
+  const idxs = lines.map((l, i) => i).filter(i => lines[i].pending_url);
+  if (!idxs.length || !window.confirm(`Throw away ${idxs.length} waiting new take(s)? The takes in the game stay as they are.`)) return;
+  for (const i of idxs) {
+    try {
+      await hsJson('/api/voice/discard', { method: 'POST', body: JSON.stringify({ scene: lines[i].scene, index: lines[i].index }),
+                                          headers: { 'Content-Type': 'application/json' } });
+      lines[i].pending_url = ''; lines[i].audioBlob = null; lines[i].status = 'new take discarded'; lines[i].statusClass = '';
+    } catch (e) { lines[i].status = 'discard failed: ' + e.message; lines[i].statusClass = 'bad'; }
+    refreshPlayer(i);
+  }
+  updateKeepAll();
+});
 $('perfGenAll').addEventListener('click', async () => {
   if (!perf) return;
   const ownOnly = $('perfOwnOnly').checked;

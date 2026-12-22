@@ -3798,6 +3798,10 @@ def make_handler(runner, roster_path):
                 # (2026-12-22) the Voice Studio's PERFORMANCE panel: every voice + its lines
                 import voice_recast
                 return self._json({"cast": voice_recast.cast()})
+            if p == "/api/voice/scene":
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                return self._json(voice_recast.scene_lines((q.get("id") or [""])[0]))
             if p == "/api/voice/performance":
                 import voice_recast
                 q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)

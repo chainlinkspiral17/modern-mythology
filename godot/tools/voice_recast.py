@@ -104,11 +104,15 @@ def _replaced(scene_id, index):
     return sorted((f for f in d.glob(f"{index:03d}.*") if f.is_file()), key=lambda f: f.stat().st_mtime)
 
 
-def _iter_lines(vmap):
-    """(scene_id, vol, index, node, key, chain) for every voiceable line."""
+def _iter_lines(vmap, only=None):
+    """(scene_id, vol, index, node, key, chain) for every voiceable line
+    (of one scene when `only` names it)."""
     aliases = VC.alias_table(vmap)
     chars = vmap.get("characters", {})
-    for path in VC.find_scenes(index_order=True):
+    paths = [_scene_file(only)] if only else VC.find_scenes(index_order=True)
+    for path in paths:
+        if path is None:
+            continue
         data = VC.load_scene(path)
         if data is None:
             continue
@@ -184,6 +188,25 @@ def performance(key):
     entry = vmap.get("characters", {}).get(key) or {}
     return {"key": key, "voice_id": (entry.get("voice_id") or ""), "lines": lines,
             "chars": sum(len(VC.speakable_text(l["text"])) for l in lines if l["role"] != "chorus")}
+
+
+def scene_lines(scene_id):
+    """Every voiced line of ONE scene, in the performance's shape (the Voice
+    Studio's scene view: KEEP ALL puts a scene's new takes in the game too)."""
+    _SCAN.clear()
+    vmap = _vmap()
+    lines = []
+    for sid, vol, i, n, k, chain in _iter_lines(vmap, only=scene_id):
+        take = _take_on_disk(sid, i, n)
+        pend = _pending(sid, i)
+        lines.append({
+            "scene": sid, "vol": vol, "index": i, "kind": n["t"], "char": n.get("char") or "",
+            "text": n.get("text", ""), "chain": chain, "role": "own", "speaker": _speaker(vmap, chain),
+            "take": take, "take_url": ("/" + take) if take else "",
+            "pending": pend, "pending_url": ("/" + pend) if pend else "",
+            "replaced": len(_replaced(sid, i)),
+        })
+    return {"scene": scene_id, "lines": lines}
 
 
 def _node(scene_id, index):

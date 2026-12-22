@@ -3860,6 +3860,13 @@ character's performance and regenerate them" — "or replace them".
 - Tested here: in a browser, a voice's lines found, a take uploaded (saved as
   waiting), KEPT (in the game); in Python, a webm take converted, a changed line
   refused, KEEP archiving the old take and RESTORE bringing it back.
+- KEEP ALL, AT THE TOP. The user: "really needs a keep all button" (it was only
+  in the side panel, out of sight while working down the lines). The bar over the
+  lines now carries KEEP ALL NEW TAKES (n) and DISCARD ALL NEW TAKES, and stays in
+  view while the lines scroll. A SCENE dropped on the page works the same way when
+  Hero Studio runs (/api/voice/scene): each new take saved at once, KEEP ALL puts
+  the scene's takes straight in the game — no zip, no import (the zip way stays
+  for when Hero Studio is not running). Tested in a browser, opened as a file.
 Draft N+1 targets: after a recast, run sound_survey.py for the voice's scenes
 from the panel (the new takes play unlevelled until it runs); a search box over
 the cast; play a scene's lines in order with the new takes (A/B the old ones).
