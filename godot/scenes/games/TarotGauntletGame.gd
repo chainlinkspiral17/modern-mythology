@@ -3231,7 +3231,9 @@ func _render_board() -> void:
 	#   4. Top-down map.
 	var host: Node = _find_gauntlet_host()
 	if host != null and host.has_method("get_fp_camera_for_space"):
-		var cam_spec: Dictionary = host.get_fp_camera_for_space(_player_pos)
+		var cam_spec: Dictionary = _data_fp_camera(_player_pos)
+		if cam_spec.is_empty():
+			cam_spec = host.get_fp_camera_for_space(_player_pos)
 		if not cam_spec.is_empty():
 			_render_fp_3d(cam_spec, null)
 			return
@@ -3626,7 +3628,35 @@ const _STANDALONE_SPACE_VANTAGES := {
 var fp_vantage_style: String = "table"
 
 
+# A camera framed for the board, stored in the location's JSON:
+#   "fp_cameras": {"<space>": {"pos": [x, y, z], "look_at": [x, y, z], "fov": 60}}
+# in Blender coordinates (Z up, metres), the frame the locale builders
+# use. This is the camera only; where a player stands in the walkable
+# locale stays in the hosts' SPACE_MAPs. Wins over the host and the table.
+func _data_fp_camera(space_id: String) -> Dictionary:
+	var cams: Variant = _location.get("fp_cameras", null)
+	if not (cams is Dictionary) or not (cams as Dictionary).has(space_id):
+		return {}
+	var c: Dictionary = (cams as Dictionary)[space_id]
+	var p: Array = c.get("pos", [])
+	var l: Array = c.get("look_at", [])
+	if p.size() < 3 or l.size() < 3:
+		return {}
+	var origin := Vector3(float(p[0]), float(p[2]), -float(p[1]))
+	var target := Vector3(float(l[0]), float(l[2]), -float(l[1]))
+	var dir: Vector3 = target - origin
+	if dir.length() < 0.01:
+		return {}
+	dir = dir.normalized()
+	var yaw: float = atan2(-dir.x, -dir.z)
+	var pitch: float = asin(clampf(dir.y, -1.0, 1.0))
+	return {"origin": origin, "rotation": Vector3(pitch, yaw, 0.0), "fov": float(c.get("fov", 62.0))}
+
+
 func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
+	var data_cam: Dictionary = _data_fp_camera(space_id)
+	if not data_cam.is_empty():
+		return data_cam
 	var loc_table: Dictionary = _STANDALONE_SPACE_VANTAGES.get(_location_id, {})
 	var entry: Variant = loc_table.get(space_id, null)
 	if entry == null:
@@ -3888,7 +3918,9 @@ func _camera_spec_for_space(space_id: String) -> Dictionary:
 		return {}
 	var host: Node = _find_gauntlet_host()
 	if host != null and host.has_method("get_fp_camera_for_space"):
-		var spec: Dictionary = host.get_fp_camera_for_space(space_id)
+		var spec: Dictionary = _data_fp_camera(space_id)
+		if spec.is_empty():
+			spec = host.get_fp_camera_for_space(space_id)
 		if not spec.is_empty():
 			return spec
 	return _standalone_fp_camera_for_space(space_id)
@@ -4108,7 +4140,9 @@ func _warmup_fp_cam() -> void:
 	var cam_spec: Dictionary = {}
 	var host: Node = _find_gauntlet_host()
 	if host != null and host.has_method("get_fp_camera_for_space"):
-		cam_spec = host.get_fp_camera_for_space(_player_pos)
+		cam_spec = _data_fp_camera(_player_pos)
+		if cam_spec.is_empty():
+			cam_spec = host.get_fp_camera_for_space(_player_pos)
 	if cam_spec.is_empty():
 		cam_spec = _standalone_fp_camera_for_space(_player_pos)
 	if cam_spec.is_empty():
@@ -9907,6 +9941,14 @@ func _faith_follow(prev_pos: String) -> void:
 # they wait there until claimed or connected. Adds atmosphere AND
 # pressure: visitors you ignored start leaving the spaces where you
 # could connect with them.
+# A visitor that is a thing or a presence rather than a person (a
+# stone, a sign, a reel, the canvas heap): "stationary": true in its
+# definition. Helpers stay put too. Neither drifts nor walks out.
+func _visitor_stays_put(vid: String) -> bool:
+	var vd: Dictionary = _visitors_def.get(vid, {})
+	return bool(vd.get("stationary", false)) or bool(vd.get("helper", false))
+
+
 func _run_drift() -> void:
 	var attractors_def: Dictionary = _location.get("drift_attractors", {})
 	if attractors_def.is_empty():
@@ -9924,6 +9966,8 @@ func _run_drift() -> void:
 		var st: Dictionary = _visitors_state[vid]
 		if vid == "faith":
 			continue   # Faith follows John, not the room
+		if _visitor_stays_put(String(vid)):
+			continue   # a stone, a sign, a reel: things don't wander
 		if not st.get("arrived", false):
 			continue
 		if st.get("connected", false):
@@ -9968,6 +10012,8 @@ func _drift_one_visitor(vid: String) -> void:
 			continue
 		var st: Dictionary = _visitors_state[v]
 		if v == "faith" or not st.get("arrived", false) or st.get("connected", false):
+			continue
+		if _visitor_stays_put(String(v)):
 			continue
 		var cur: String = String(st.get("pos", ""))
 		var hop: String = _bfs_next_hop(cur, pri, _location.get("adjacency", {}))
@@ -10179,6 +10225,12 @@ func _tick_visitor_patience() -> void:
 		var vdef: Dictionary = _visitors_def.get(vid, {})
 		if vdef.get("helper", false): continue
 		if vid == "faith": continue
+		if _visitor_stays_put(String(vid)): continue
+		# Arcana with no GREET card connect visitors through scenario
+		# cards, which a player can't start on "progress"; patience
+		# would walk them out for not being greeted by a card that
+		# doesn't exist. Inertia's claim markers still apply.
+		if not _action_cards.has("greet"): continue
 		# Visitors with a composite/auto connect path don't need
 		# the waiter sequence at all — they wait on their own
 		# rules and shouldn't time out on patience.

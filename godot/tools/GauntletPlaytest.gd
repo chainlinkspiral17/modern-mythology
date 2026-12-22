@@ -1,4 +1,5 @@
 extends Node
+const _FPC = preload("res://scripts/FirstPersonController.gd")
 ## GAUNTLET PLAY-TEST BOT (2026-12-20): plays every TAROT GAUNTLET
 ## scenario end to end, the way a player would, and reports what happened.
 ##
@@ -70,6 +71,9 @@ func _run_all() -> void:
 		return
 	if _args.has("pad-check"):
 		await _pad_check()
+		return
+	if _args.has("camera-tour"):
+		await _camera_tour(String(_args["camera-tour"]))
 		return
 	if _args.has("script"):
 		await _scripted(String(_args["script"]))
@@ -175,6 +179,49 @@ func _pad(button: int) -> void:
 		await get_tree().process_frame
 	for _f in 3:
 		await get_tree().process_frame
+
+
+# --camera-tour arcana/scenario [--spaces a,b] [--shots DIR] [--hud off]
+# Stands the player on each space of the scenario's board in turn and
+# screenshots the first-person view: one picture per space, for framing
+# the 3D cameras (location JSON "fp_cameras"). Needs a real renderer
+# (xvfb-run ... --rendering-driver opengl3), not --headless.
+func _camera_tour(key: String) -> void:
+	var sc: Dictionary = {}
+	for s: Dictionary in _scenarios():
+		if String(s.key) == key:
+			sc = s
+	if sc.is_empty():
+		print("no scenario %s" % key)
+		return
+	var game: Control = GAME.instantiate()
+	game.start_scenario(sc.arcana, sc.location, sc.hand, sc.id, false)
+	SaveSystem.set_record("gauntlet_tutorial:%s:%s" % [sc.arcana, sc.id], {"seen": true})
+	add_child(game)
+	for _f in 10:
+		await get_tree().process_frame
+	game._dismiss_title_card()
+	var dir: String = String(_args.get("shots", "/tmp/camera_tour"))
+	DirAccess.make_dir_recursive_absolute(dir)
+	if String(_args.get("hud", "on")) == "off":
+		_FPC.hud_visible = false
+	var only: PackedStringArray = String(_args.get("spaces", "")).split(",", false)
+	for sp: Dictionary in (game._location.get("spaces", []) as Array):
+		var sid: String = String(sp.get("id", ""))
+		if not only.is_empty() and not (sid in only):
+			continue
+		game._player_pos = sid
+		game._render()
+		for _f in 30:
+			await get_tree().process_frame
+		await get_tree().create_timer(0.6).timeout
+		var img: Image = get_viewport().get_texture().get_image()
+		var out: String = "%s/%s_%s.png" % [dir, String(sc.location), sid]
+		img.save_png(out)
+		var spec: Dictionary = game._camera_spec_for_space(sid)
+		print("TOUR %s · %s · fp=%s · cam=%s" % [sc.location, sid, str(game._fp_backdrop), str(spec.get("origin", "-"))])
+	_FPC.hud_visible = true
+	game.queue_free()
 
 
 func _pad_check() -> void:
