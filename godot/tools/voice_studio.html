@@ -158,6 +158,7 @@
       <p id="perfStatus" class="status"></p>
       <div id="perfActions" style="display:none">
         <label><input type="checkbox" id="perfOwnOnly" checked> only this voice's own lines (not the ones it reads as a stand-in, or chorus lines)</label>
+        <label><input type="checkbox" id="perfRewrittenOnly"> only lines whose words were REWRITTEN (their takes say the old words)</label>
         <div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap">
           <button id="perfGenAll" class="primary">Generate new takes</button>
           <button id="perfKeepAll">Keep all new takes</button>
@@ -416,7 +417,7 @@ $('sceneFile').addEventListener('change', async (e) => {
           index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
           charKey: l.chain[0], chain: l.chain, text: l.text,
           scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: 'own',
-          take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced,
+          take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
           audioBlob: null, audioUrl: null, status: '',
         }));
         $('sceneStatus').textContent += ` · ${lines.filter(l => l.take_url).length} with a take in the game · ` +
@@ -1242,7 +1243,8 @@ async function loadCast() {
     (j.cast || []).forEach(r => {
       const o = document.createElement('option');
       o.value = r.key;
-      o.textContent = `${r.key} — ${r.lines} lines in ${r.scenes} scenes · ${r.voiced} with a take${r.voice_id ? '' : ' · NO VOICE ID'}`;
+      o.textContent = `${r.key} — ${r.lines} lines in ${r.scenes} scenes · ${r.voiced} with a take` +
+        (r.rewritten ? ` · ${r.rewritten} REWRITTEN (need new takes)` : '') + (r.voice_id ? '' : ' · NO VOICE ID');
       sel.appendChild(o);
     });
     if (keep) sel.value = keep;
@@ -1268,7 +1270,7 @@ async function loadPerformance(key) {
       index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
       charKey: l.chain[0], chain: l.chain, text: l.text,
       scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: l.role,
-      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced,
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced, rewritten: !!l.rewritten,
       audioBlob: null, audioUrl: null, status: '',
     }));
     const own = lines.filter(l => l.role === 'own').length;
@@ -1352,6 +1354,12 @@ function refreshPerfRow(listIdx) {
   if (!target) return;
   target.innerHTML = '';
   const tr = $(`row-${listIdx}`);
+  if (line.rewritten && !line.pending_url) {
+    const w = document.createElement('div');
+    w.className = 'status warn';
+    w.textContent = 'WORDS REWRITTEN — the take in the game still says the old words: make a new one';
+    target.appendChild(w);
+  }
   if (line.take_url) target.appendChild(_player(HS + line.take_url, 'in the game now'));
   else {
     const n = document.createElement('div'); n.className = 'status'; n.textContent = 'no take in the game yet';
@@ -1413,7 +1421,7 @@ async function keepTakes(idxs) {
       if (!r) return;
       if (r.error) { lines[i].status = 'not kept: ' + r.error; lines[i].statusClass = 'bad'; }
       else {
-        lines[i].take_url = '/' + r.take; lines[i].pending_url = ''; lines[i].audioBlob = null;
+        lines[i].take_url = '/' + r.take; lines[i].pending_url = ''; lines[i].audioBlob = null; lines[i].rewritten = false;
         lines[i].replaced = (lines[i].replaced || 0) + ((r.archived || []).length ? 1 : 0);
         lines[i].status = 'in the game now' + ((r.archived || []).length ? ' (the old take is kept: Restore)' : '');
         lines[i].statusClass = 'good';
@@ -1450,7 +1458,9 @@ $('discardAllTop').addEventListener('click', async () => {
 $('perfGenAll').addEventListener('click', async () => {
   if (!perf) return;
   const ownOnly = $('perfOwnOnly').checked;
-  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url && (!ownOnly || lines[i].role === 'own'));
+  const rewOnly = $('perfRewrittenOnly').checked;
+  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url && (!ownOnly || lines[i].role === 'own')
+                                                 && (!rewOnly || lines[i].rewritten));
   if (!todo.length) { $('perfStatus').textContent = 'every line already has a new take waiting'; return; }
   const chars = todo.reduce((n, i) => n + speakableText(lines[i].text).length, 0);
   const vid = (voiceMap[perf.key] || '').trim();

@@ -53,6 +53,24 @@ TOOLS = Path(__file__).resolve().parent
 TAKES = TOOLS / "voice_takes"
 REPLACED = TOOLS / "voice_replaced"
 LEVELS = VC.REPO / "resources" / "audio" / "voice_levels.json"
+REWRITES = TOOLS / "voice_rewrites.json"   # lines rewritten after their take (vol6_voice_pass.py)
+
+
+def _rewrites():
+    try:
+        return json.loads(REWRITES.read_text(encoding="utf-8")).get("lines", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _forget_rewrite(scene_id, index):
+    """A new take was kept for a rewritten line: it no longer needs one."""
+    try:
+        d = json.loads(REWRITES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    if d.get("lines", {}).pop(f"{scene_id}#{index}", None) is not None:
+        REWRITES.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 MODELS_CHANGED = VC.REPO / ".godot" / "models_changed"     # play.sh re-imports when it is there
 KEEP_EXTS = {".mp3", ".ogg"}
 CONVERT_EXTS = {".webm", ".wav", ".m4a", ".opus", ".flac"}
@@ -147,6 +165,7 @@ def _speaker(vmap, chain):
 def cast():
     _SCAN.clear()
     vmap = _vmap()
+    rew = _rewrites()
     out = {}
     for sid, _vol, i, n, key, chain in _iter_lines(vmap):
         who = _speaker(vmap, chain)
@@ -155,6 +174,7 @@ def cast():
                                    "voice_id": ((vmap.get("characters", {}).get(k) or {}).get("voice_id") or "")})
             r["lines"] += 1
             r["scenes"].add(sid)
+            r["rewritten"] = r.get("rewritten", 0) + (1 if f"{sid}#{i}" in rew else 0)
             if _take_on_disk(sid, i, n):
                 r["voiced"] += 1
     rows = []
@@ -169,7 +189,9 @@ def performance(key):
     """Every line `key` speaks: its own lines, the lines it reads as a stand-in
     (a character with no voice of its own falls to the narrator), and chorus
     lines it is one of the speakers of (flagged; their take is the chorus's)."""
+    _SCAN.clear()
     vmap = _vmap()
+    rew = _rewrites()
     lines = []
     for sid, vol, i, n, k, chain in _iter_lines(vmap):
         who = _speaker(vmap, chain)
@@ -184,6 +206,7 @@ def performance(key):
             "take": take, "take_url": ("/" + take) if take else "",
             "pending": pend, "pending_url": ("/" + pend) if pend else "",
             "replaced": len(_replaced(sid, i)),
+            "rewritten": f"{sid}#{i}" in rew,
         })
     entry = vmap.get("characters", {}).get(key) or {}
     return {"key": key, "voice_id": (entry.get("voice_id") or ""), "lines": lines,
@@ -195,6 +218,7 @@ def scene_lines(scene_id):
     Studio's scene view: KEEP ALL puts a scene's new takes in the game too)."""
     _SCAN.clear()
     vmap = _vmap()
+    rew = _rewrites()
     lines = []
     for sid, vol, i, n, k, chain in _iter_lines(vmap, only=scene_id):
         take = _take_on_disk(sid, i, n)
@@ -205,6 +229,7 @@ def scene_lines(scene_id):
             "take": take, "take_url": ("/" + take) if take else "",
             "pending": pend, "pending_url": ("/" + pend) if pend else "",
             "replaced": len(_replaced(sid, i)),
+            "rewritten": f"{sid}#{i}" in rew,
         })
     return {"scene": scene_id, "lines": lines}
 
@@ -372,6 +397,7 @@ def keep(scene_id, index):
     rel = dst.relative_to(VC.REPO).as_posix()
     _set_voice_key(scene_file, data, index, rel)
     levels = _drop_levels(scene_id, index)
+    _forget_rewrite(scene_id, index)
     _mark_changed()
     return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
 

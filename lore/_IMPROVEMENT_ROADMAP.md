@@ -3835,6 +3835,43 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 827: Planned Community finds its voice — draft 1 (Sam's first scenes).**
+Andy, playing vol 6: "the dialogue is all around terrible. stilted, robotic,
+monotone ... these young people don't feel like teenagers, there's no anxiety,
+no high energy, no fear, no crushing weight of emotion and decision. Sam is one
+of the worst offenders ... All Yeahs and Okays." Then, over the session: they
+need personalities, quirks, humor, playfulness; banter, not recaps of what
+happened and what should; "a journey with them, not being told of their
+coordinates at all times"; the chief a threatening authority (a network of
+officers, himself part of a system of control; resenting the boy taking his
+daughter away); more conflict and stakes in the first half, the web tightening
+around the kids as they try to free Diego; Maya less sure of herself, an
+outsider, sarcastic and nerdy; Jesse a mess who can only say it right when he's
+rehearsed it, afraid of his father in his darkroom; Ben's moments to shine.
+- `lore/_VOL6_VOICES.md`: every one of those directions, verbatim, and what they
+  mean for each voice — the rules every rewrite follows (talk, don't report; no
+  coordinates; teenagers sound seventeen; banter; stakes and friction in the first
+  half; keep the introspection) and the voiced-chapter mechanics.
+- `godot/tools/vol6_voice_pass.py` applies a draft (`godot/tools/vol6_voice/*.py`:
+  new words, a line moved to another speaker, a choice's options, a coordinate-only
+  narration retired in place) without moving a node, keeping each file's layout,
+  and records every rewritten line in `godot/tools/voice_rewrites.json`.
+- Draft 1 rewrites 8 scenes (158 lines): the prelude's Sam and the chief's
+  kitchen thoughts; Ch 1 — the stranger (Gary the one-eyed decal hamburger),
+  the shift change (Jen, and Buzz the stockroom light), Graciela (a conversation
+  now, not a monologue — three of her lines become Sam's), the garage (the chief:
+  "Your shift ended at four." "Don't get smart."), the bedroom; Ch 2 — the Kwik
+  Stop (Sunburn Man; Graciela's text now says delete this), the Gas & Go lot (Maya
+  nervous in periods, Sam misreading them) and dinner (the chief: "Stay behind the
+  counter, Sam. Let the cameras do the watching."). No fact of the text changed.
+- THE TAKES: those lines' voice takes say the old words. The Voice Studio now marks
+  them (WORDS REWRITTEN, a count per voice in the cast list, and "only lines whose
+  words were REWRITTEN" for Generate new takes); keeping a new take clears the mark.
+Draft N+1 targets: Andy's read of draft 1; then Sam's other 25 scenes (Ch 3 the
+Circle K, the back room, Jesse's bedroom … Ch 15 the Kwik Stop), Maya's, Jesse's,
+Diego's and Ben's lines, and the chief through the first half; the interlude cards'
+clock times (Monday · 13:47) are coordinates too.
+
 **2026-12-22 · pass 826: the Voice Studio recasts a whole performance.**
 The user: "I'd like to be able to replace a voice actor's lines for their whole
 performance, if I'm unhappy, so an easy way to find all the lines for a

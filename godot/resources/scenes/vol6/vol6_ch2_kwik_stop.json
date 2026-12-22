@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:fluorescent_corridor][shot:closeup customer]Sam is behind the counter when the man with the golf-shirt sunburn comes back in.",
+      "text": "[mood:fluorescent_corridor][shot:closeup customer]Sam is behind the counter when Sunburn Man comes back.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/006.mp3"
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "t": "narrate",
-      "text": "He is, she registers, wearing the same clothes he had on yesterday. The sunburn has not faded. His eyes do not go to the back cooler this time.",
+      "text": "Same golf shirt as yesterday. Same sunburn. This time he doesn't even pretend to want the beer.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/008.ogg"
     },
     {
       "t": "narrate",
-      "text": "They go, briefly, to her — the same three-second look in the convex mirror he had used yesterday — and then to the little snack section, where he picks up a bag of pretzels and a Snickers.",
+      "text": "His eyes go to her in the convex mirror — the same three-second look as yesterday, she'd know it anywhere now — and then to the snack rack, where he picks up pretzels and a Snickers like a normal person.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/009.ogg"
     },
     {
@@ -122,57 +122,57 @@
       "t": "say",
       "char": "Sunburn Man",
       "expr": "neutral",
-      "text": "[shot:closeup person](looking at the pretzels, not at Sam) \"Hot one today.\"",
+      "text": "[shot:closeup person](to the pretzels, not to her) \"Hot one.\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/019.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"Yeah.\"",
+      "text": "\"Ha — yeah. So hot. Record hot. They say that every day, but. Today they mean it.\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/020.mp3"
     },
     {
       "t": "say",
       "char": "Sunburn Man",
       "expr": "neutral",
-      "text": "\"You working tomorrow?\"",
+      "text": "\"You on tomorrow?\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/021.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "\"I'm — yes.\"",
+      "text": "\"I'm — yeah. Yes. Why?\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/022.mp3"
     },
     {
       "t": "say",
       "char": "Sunburn Man",
       "expr": "neutral",
-      "text": "\"Morning or evening?\"",
+      "text": "\"Morning or night?\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam]Sam's throat goes tight. The cold returns.",
+      "text": "[shot:closeup sam]Sam's throat goes tight. Here's the cold again.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/024.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
-      "text": "(lying, effortlessly) \"Morning. Six to two.\"",
+      "text": "(and the lie just comes out, smooth as anything) \"Mornings. Six to two. Living the dream.\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/025.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is, in fact, off tomorrow. She has nothing scheduled until Wednesday.",
+      "text": "She's off tomorrow. She doesn't work again until Wednesday. She has no idea where that came from. Okay — she has some idea. Her dad lies like that. Easy. Like breathing.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/026.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert receipt][sfx:vn_shop_bell @86%]The man nods. He pays cash. He takes his receipt. He does not, on the way out, say anything else. The bell chimes.",
+      "text": "[shot:insert receipt][sfx:vn_shop_bell @86%]He nods. Pays cash. Takes the receipt. Doesn't say another word. The bell does its cheerful little chime on his way out like nothing happened.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/027.mp3"
     },
     {
@@ -181,27 +181,27 @@
     },
     {
       "t": "narrate",
-      "text": "Sam watches him cross the parking lot to the white sedan. He does not get in the driver's seat. He gets in the passenger seat.",
+      "text": "She watches him cross the lot to the white sedan — and he gets in the passenger side.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/029.ogg"
     },
     {
       "t": "narrate",
-      "text": "There is, Sam now sees, another person in the driver's seat — a woman she had not seen yesterday, who had not been visible through the tinted windshield from this angle until the man opened the passenger door.",
+      "text": "Somebody's driving. A woman, younger, invisible behind the tint until the door swings open.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/030.ogg"
     },
     {
       "t": "narrate",
-      "text": "The woman is younger. The woman is also wearing a press lanyard, which Sam can see briefly flash when the man hands her the Snickers.",
+      "text": "She's wearing a press lanyard. It flashes when he hands her the Snickers.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_away 0.25]The sedan pulls out. It still has no front plate.",
+      "text": "[sfx:vn_pull_away 0.25]The sedan pulls out. Still no front plate. Of course.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/032.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]Sam stares at the door for a long moment. Then she takes out her phone. She texts Graciela Ramos:",
+      "text": "[shot:insert door]Sam stares at the door until the bell stops swinging. Then she texts Graciela, thumbs not totally working:",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/033.mp3"
     },
     {
@@ -210,12 +210,12 @@
       "char": "Sam",
       "role": "— text · 13:48 —",
       "expr": "neutral",
-      "text": "the sedan came back. two people this time. one of them is wearing a press lanyard. i think they are watching me. i don't know what to do.",
+      "text": "THE SEDAN CAME BACK. 2 people this time. one of them has a PRESS lanyard?? i think they're watching me. what do i do. what do i do",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/034.mp3"
     },
     {
       "t": "narrate",
-      "text": "The reply comes in forty seconds.",
+      "text": "The answer comes back before she's even done panicking.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/035.mp3"
     },
     {
@@ -224,65 +224,65 @@
       "char": "Graciela Ramos",
       "role": "— text —",
       "expr": "neutral",
-      "text": "Mija. They are not watching you. They are protecting you. Do not approach them. Do not avoid them. Continue as you have been. — G.",
+      "text": "Mija. Breathe. Delete this after you read it. They are not watching you. They are watching OUT for you. Don't go to them. Don't hide from them. Be boring. — G.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/036.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]Sam reads the message three times. She puts the phone down.",
+      "text": "[shot:insert phone]Sam reads it three times. Delete this. Watching out for me. From what, Graciela. Watching out for me from WHAT.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/037.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She looks around the empty Kwik Stop — the row of slushie machines grinding softly under the fluorescent lights, the buzzing stockroom light, the decal hamburger missing its eye, the coolers humming,",
+      "text": "[shot:establish]She looks around the empty store — the slushie machines churning, Buzz buzzing in the stockroom, Gary on the window with his one good eye,",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/038.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert microwave]the microwave clock reading 13:59 when the time is actually 13:50 — and she thinks, with the small clear honesty that has, since yesterday afternoon, become the tone of her interior voice:",
+      "text": "[shot:insert microwave]the microwave lying about the time like always — and she thinks, very clearly, in the new quiet voice that's been in her head since yesterday:",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/039.ogg"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "[mood:macro_haze][shot:closeup sam]I am inside a thing. I have been inside a thing for longer than I realized. I am not the first person to notice it. Other people have been noticing it for a long time, and they are, apparently, also watching out for me.",
+      "text": "[mood:macro_haze][shot:closeup sam]I'm inside something. I've been inside it way longer than I knew. And I'm not the first one who noticed — other people have been noticing for a long time, and some of them are apparently looking out for me. Which is nice. And also the scariest sentence I've ever thought.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/040.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "I am going to have to learn, quickly, how to be the kind of person who is watched out for without needing it to be named as such.",
+      "text": "I'm going to have to get used to being protected by people I can't see. Great. Love that for me.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/041.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Graciela knew the sedan. Graciela answered in forty seconds. Graciela has been in communication with people I do not know about. Graciela is a node.",
+      "text": "Graciela knew about the sedan. Graciela answered in, like, forty seconds. Graciela has people. My boyfriend's abuela has people.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "She does not, until this moment, have the word node for what she is beginning to map.",
+      "text": "She doesn't have a word for it yet — for Graciela, for the sedan, for whatever shape this is.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/043.ogg"
     },
     {
       "t": "narrate",
-      "text": "The word will come later, from Maya, who will give it to her in late June at a table in the back of Cosmic Comics over two iced coffees, and who will say — \"that's what F.T. called them, and it's the least wrong word I've heard.\"",
+      "text": "The word will come from Maya Daigle, weeks from now, across a table at the back of Cosmic Comics, over two iced coffees — \"node,\" Maya will say. \"That's what F.T. called them. It's the least wrong word I've got.\"",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/044.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam will say, who is F.T. Maya will say, I'm still figuring that out.",
+      "text": "Sam will say, who's F.T.? Maya will say, still working on that.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/045.ogg"
     },
     {
       "t": "narrate",
-      "text": "But that is three weeks away.",
+      "text": "But that's weeks away.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/046.mp3"
     },
     {
       "t": "narrate",
-      "text": "Today, in the empty Kwik Stop, Sam Miller has only the small word inside, and the small word thing, and the slightly larger word node which she has not yet met. She registers the deficit. She notes it for future correction.",
+      "text": "Today Sam only has the little word thing, and the feeling of standing on a dock that's started moving.",
       "voice": "assets/audio/voice/vol6_ch2_kwik_stop/047.ogg"
     },
     {

@@ -82,18 +82,18 @@
     },
     {
       "t": "narrate",
-      "text": "She has been not asleep since approximately 4:40, when she woke from a dream she cannot fully recall — something with water, something with [wave amp=6 freq=2]a door that wouldn't close[/wave] — and lay in the dark with the specific awareness that something is wrong.",
+      "text": "She woke in the dark out of a dream that is already leaving — water, and [wave amp=6 freq=2]a door that wouldn't close[/wave] — and the dream went, and the feeling it left behind did not: something is wrong.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/015.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Something is wrong.",
+      "text": "Something's wrong. Something is wrong and I can't find it, which is so much worse.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "She has not been able to locate the wrongness. This is the most unsettling part. Sam Miller is a person who locates things. It is, according to her father, her defining characteristic, delivered as a compliment that functions as a warning.",
+      "text": "This is not how she works. Sam Miller finds things — lost keys, lost cats, the one bad egg in the carton before anybody cracks it. Her dad calls it her superpower. He says it like a compliment. It has never totally sounded like one.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/017.mp3"
     },
     {
@@ -102,34 +102,34 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]The light through her curtains shifts from black to grey to the particular color of early June at 6:13 in a Texas suburb, which is the color of a sheet of paper that has been left on a desk near a window for a few months too long.",
+      "text": "[shot:insert window]The window goes black to grey to the washed-out paper color of a Texas June that hasn't decided yet how hot it's going to be.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/019.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Diego hasn't texted back.",
+      "text": "Diego. Still nothing. Diego, I swear to God.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/020.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]She had texted him at 11:30 the previous night. She had texted him again at 12:04. The messages show as delivered. They do not show as read. This is not, by itself, unusual. Diego Ramos is not a person who reads texts promptly.",
+      "text": "[shot:insert phone]She checks anyway. Two texts, both delivered, neither read: you alive? and then, later, because she has no pride, DIEGO. Which is not weird. Not by itself.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/021.ogg"
     },
     {
       "t": "narrate",
-      "text": "Diego Ramos is a person who will sometimes not read a text for sixteen hours and then respond with a single letter, the letter being, usually, k.",
+      "text": "Diego Ramos once took sixteen hours to answer a text and then answered it with k. She has it screenshotted. It's evidence.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/022.ogg"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "But something is wrong.",
+      "text": "But something's wrong. I know it. I know it the way you know there's a step missing in the dark.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/023.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window]She sits up. Outside, the cracked sprinkler head throws its angled jet across the sidewalk. She can hear it. She watches the stripe of light on her wall until it shifts enough to mean it is fully morning, and then she gets up.",
+      "text": "[shot:insert window]She sits up. Outside, the busted sprinkler head flicks its crooked little jet across the sidewalk the way it does every Sunday, like nothing's different. She waits for the light on the wall to turn into actual morning. Then she gets up.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/024.mp3"
     },
     {
@@ -559,19 +559,19 @@
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "Sammy won't let it go. She's been asking about NexCorp since March. I told her it was nothing. I told her I'd look into it.",
+      "text": "Sammy's been chewing on NexCorp since March. I told her it was nothing. She looked at me like she was taking notes. She was always going to be a better cop than me. That's the problem.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/107.ogg"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "I looked into it and I found what I expected to find, which is that there is nothing on paper that shouldn't be there, and I know enough about how these things work to know that means either there really is nothing, or the paper is very clean.",
+      "text": "I looked. I found exactly what I expected: nothing on paper that shouldn't be there. Which means there's nothing. Or the paper is very, very clean.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/108.ogg"
     },
     {
       "t": "think",
       "char": "Chief Miller",
-      "text": "And Diego Ramos is missing. And Graciela Ramos has not called me yet, which means she either doesn't know or doesn't want to make it official. And I have a reporter from the Statesman texting me at six in the morning.",
+      "text": "And the Ramos boy is gone, and his grandmother hasn't called it in, and there's a reporter texting me before sunrise. And some part of me — the part I don't take to church — is relieved. That boy was going to take her out of this town. She'd already half gone with him.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/109.mp3"
     },
     {
@@ -629,19 +629,19 @@
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Sam. You up?",
+      "text": "Samantha. You up?",
       "voice": "assets/audio/voice/vol6_ch0_prelude/121.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah.",
+      "text": "...Define up.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/122.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Come down when you're ready. I want to talk to you about something.",
+      "text": "Kitchen. Five minutes. We need to talk.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/123.mp3"
     },
     {
@@ -652,17 +652,17 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Is it a good talk or a bad talk?",
       "voice": "assets/audio/voice/vol6_ch0_prelude/125.mp3"
     },
     {
       "t": "narrate",
-      "text": "The word okay, in Sam Miller's voice, at 6:28 on this particular Sunday morning, carries in it — if you know her, and her father knows her —",
+      "text": "He doesn't answer. Which is an answer.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/126.ogg"
     },
     {
       "t": "narrate",
-      "text": "the full weight of a person who has been awake since 4:40, who has already decided something is wrong, and who has been waiting since then for someone else to say it out loud.",
+      "text": "She stands at the top of the stairs a second longer than she has to, with the bad feeling sitting on her chest like a cat, waiting — the way she has been waiting since the dark — for somebody to finally say it out loud.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/127.ogg"
     },
     {
