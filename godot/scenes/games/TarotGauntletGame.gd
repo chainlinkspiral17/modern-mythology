@@ -254,6 +254,16 @@ var _bindle_label: Label = null
 # them — invisible-but-clickable controls were eating clicks over the
 # fullscreen map (a player could play cards blind).
 var _top_bar_panel: PanelContainer = null
+var _fp_backdrop: bool = false          # the board is showing 1st-person art / 3D
+var _board_frame: PanelContainer = null # the board's own panel (hidden behind FP)
+var _board_header_panel: PanelContainer = null
+var _hud_shade: Control = null          # gradients under the docks
+var _log_panel_box: PanelContainer = null
+var _cards_panel_box: PanelContainer = null
+var _tableau_title: Label = null
+var _tableau_peek: bool = false         # tableau shown outside PLANNING
+var _tableau_peek_btn: Button = null
+var _fp_debug_mat: ShaderMaterial = null
 var _right_column: VBoxContainer = null
 var _bottom_strip: PanelContainer = null
 # Live goal readout in the VISITORS pane header area, rebuilt on _render.
@@ -1673,7 +1683,16 @@ func _init_run() -> void:
 # content and give the board whatever is left, never the reverse.
 const MID_BOTTOM := -384     # board + right column offset_bottom
 const STRIP_TOP := -380      # bottom strip offset_top
-const CARD_ROW_H := 152      # tableau/hand scroll min height (144 tile + scrollbar)
+const CARD_ROW_H := 128      # tableau/hand scroll min height (118 tile + scrollbar)
+const CARD_TILE := 88        # card art square in the hand / tableau
+const HUD_RIGHT_W := 372     # right column width
+const HUD_LOG_W := 392       # log panel width (bottom-left)
+# Round 3 (Andy, 2026-12-22): "The art and 3D background should be
+# featured with the UI elements on top but still legible." The 3D
+# room (or the painted space) fills the screen; the HUD sits on it in
+# translucent panels with outlined text, and a soft shade under the
+# docks keeps the type readable over bright walls.
+const HUD_ALPHA := 0.70
 
 func _build_ui() -> void:
 	_bg = ColorRect.new()
@@ -1688,8 +1707,8 @@ func _build_ui() -> void:
 	top.offset_top = 6
 	top.offset_left = 8
 	top.offset_right = -8
-	top.offset_bottom = 44
-	top.add_theme_stylebox_override("panel", _make_panel_style())
+	top.offset_bottom = 42
+	top.add_theme_stylebox_override("panel", _make_hud_style())
 	add_child(top)
 	var top_hb := HBoxContainer.new()
 	top_hb.add_theme_constant_override("separation", 24)
@@ -1753,27 +1772,65 @@ func _build_ui() -> void:
 	# why fullscreen worked (uses FULL_RECT) but normal mode was black.)
 	_board_root = Control.new()
 	_board_root.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_board_root.offset_top = 52
-	_board_root.offset_left = 8
-	_board_root.offset_bottom = MID_BOTTOM
-	_board_root.offset_right = -440
-	# Outer panel + stylebox so the board reads as its own window.
+	# Outer panel + stylebox so the board reads as its own window
+	# (in map mode; behind the 1st-person view it hides).
 	var board_panel := PanelContainer.new()
+	_board_frame = board_panel
 	board_panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	board_panel.add_theme_stylebox_override("panel", _make_panel_style())
 	board_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_board_root.add_child(board_panel)
 	add_child(_board_root)
+	# The board is the picture: draw it first, under every HUD panel.
+	move_child(_board_root, 1)
+	# Shade under the docks (bottom) and the right column, so light
+	# walls don't wash out the type. Plain gradients, no shader.
+	_hud_shade = Control.new()
+	_hud_shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_hud_shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	for side in ["bottom", "right", "top"]:
+		var g := Gradient.new()
+		g.set_color(0, Color(0, 0, 0, 0.0))
+		g.set_color(1, Color(0, 0, 0, 0.62 if side != "top" else 0.45))
+		var gt := GradientTexture2D.new()
+		gt.gradient = g
+		gt.width = 64
+		gt.height = 64
+		var tr := TextureRect.new()
+		tr.texture = gt
+		tr.stretch_mode = TextureRect.STRETCH_SCALE
+		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		match side:
+			"bottom":
+				gt.fill_from = Vector2(0, 0)
+				gt.fill_to = Vector2(0, 1)
+				tr.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+				tr.offset_top = -340
+			"right":
+				gt.fill_from = Vector2(0, 0)
+				gt.fill_to = Vector2(1, 0)
+				tr.set_anchors_preset(Control.PRESET_RIGHT_WIDE)
+				tr.offset_left = -470
+			"top":
+				gt.fill_from = Vector2(0, 1)
+				gt.fill_to = Vector2(0, 0)
+				tr.set_anchors_preset(Control.PRESET_TOP_WIDE)
+				tr.offset_bottom = 90
+		_hud_shade.add_child(tr)
+	add_child(_hud_shade)
+	move_child(_hud_shade, 2)
 	# Header bar — title + fullscreen toggle. Pinned to the top of
 	# the board area so the board has its own visible "window" with
 	# a label, like every other panel in the layout.
 	var board_header := PanelContainer.new()
+	_board_header_panel = board_header
 	board_header.set_anchors_preset(Control.PRESET_TOP_WIDE)
 	board_header.offset_top = 0
 	board_header.offset_left = 0
 	board_header.offset_right = 0
 	board_header.offset_bottom = 26
-	board_header.add_theme_stylebox_override("panel", _make_panel_style())
+	board_header.add_theme_stylebox_override("panel", _make_hud_style())
 	board_header.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	# Lift the header above the content layer so its buttons always
 	# win the click test even if content drifts up via clip overflow
@@ -1864,9 +1921,9 @@ func _build_ui() -> void:
 	var right := VBoxContainer.new()
 	_right_column = right
 	right.set_anchors_preset(Control.PRESET_RIGHT_WIDE)
-	right.offset_top = 52
+	right.offset_top = 50
 	right.offset_right = -8
-	right.offset_left = -432
+	right.offset_left = -HUD_RIGHT_W - 8
 	right.offset_bottom = MID_BOTTOM
 	right.add_theme_constant_override("separation", 6)
 	add_child(right)
@@ -1880,7 +1937,7 @@ func _build_ui() -> void:
 
 	# VISITORS — dominant
 	var v_panel := PanelContainer.new()
-	v_panel.add_theme_stylebox_override("panel", _make_panel_style())
+	v_panel.add_theme_stylebox_override("panel", _make_hud_style())
 	v_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var v_vb := VBoxContainer.new()
 	v_panel.add_child(v_vb)
@@ -1911,8 +1968,8 @@ func _build_ui() -> void:
 
 	# GRAVITY — slim summary bar
 	var grav_panel := PanelContainer.new()
-	grav_panel.add_theme_stylebox_override("panel", _make_panel_style())
-	grav_panel.custom_minimum_size = Vector2(420, 48)
+	grav_panel.add_theme_stylebox_override("panel", _make_hud_style())
+	grav_panel.custom_minimum_size = Vector2(HUD_RIGHT_W, 46)
 	var grav_vb := VBoxContainer.new()
 	grav_vb.add_theme_constant_override("separation", 2)
 	grav_panel.add_child(grav_vb)
@@ -1934,8 +1991,8 @@ func _build_ui() -> void:
 
 	# INVENTORY / BINDLE — slim summary bar (full list in the ⛶ modal)
 	var inv_panel := PanelContainer.new()
-	inv_panel.add_theme_stylebox_override("panel", _make_panel_style())
-	inv_panel.custom_minimum_size = Vector2(420, 48)
+	inv_panel.add_theme_stylebox_override("panel", _make_hud_style())
+	inv_panel.custom_minimum_size = Vector2(HUD_RIGHT_W, 46)
 	var inv_vb := VBoxContainer.new()
 	inv_vb.add_theme_constant_override("separation", 2)
 	inv_panel.add_child(inv_vb)
@@ -1969,47 +2026,74 @@ func _build_ui() -> void:
 	bottom.offset_left = 8
 	bottom.offset_right = -8
 	bottom.offset_bottom = -6
-	bottom.add_theme_stylebox_override("panel", _make_panel_style())
+	# The strip itself is clear; the log and the cards each get their
+	# own translucent panel so the room shows between them.
+	bottom.add_theme_stylebox_override("panel", StyleBoxEmpty.new())
+	bottom.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bottom)
 	var bottom_hb := HBoxContainer.new()
-	bottom_hb.add_theme_constant_override("separation", 6)
+	bottom_hb.add_theme_constant_override("separation", 8)
+	bottom_hb.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	bottom.add_child(bottom_hb)
 
-	# Left: log (takes the spare horizontal space)
+	# Left: log
+	var log_box := PanelContainer.new()
+	_log_panel_box = log_box
+	log_box.add_theme_stylebox_override("panel", _make_hud_style())
+	log_box.custom_minimum_size = Vector2(HUD_LOG_W, 0)
+	log_box.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	bottom_hb.add_child(log_box)
 	var log_vb := VBoxContainer.new()
 	log_vb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	log_vb.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	bottom_hb.add_child(log_vb)
+	log_box.add_child(log_vb)
 	log_vb.add_child(_make_pane_header("LOG", "log"))
-	var log_panel := PanelContainer.new()
-	log_panel.add_theme_stylebox_override("panel", _make_panel_style())
-	log_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	log_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_log = RichTextLabel.new()
 	_log.bbcode_enabled = true
 	_log.scroll_following = true
+	_log.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	_log.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_log.add_theme_color_override("default_color", C_TEXT)
-	log_panel.add_child(_log)
-	log_vb.add_child(log_panel)
+	_log.add_theme_font_size_override("normal_font_size", 13)
+	_log.add_theme_font_size_override("italics_font_size", 13)
+	_log.add_theme_font_size_override("bold_font_size", 13)
+	log_vb.add_child(_log)
 
-	# Right: tableau (top) + hand (bottom), flush against the log
+	# Right: tableau (top) + hand (bottom)
+	var cards_box := PanelContainer.new()
+	_cards_panel_box = cards_box
+	cards_box.add_theme_stylebox_override("panel", _make_hud_style())
+	cards_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	cards_box.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	bottom_hb.add_child(cards_box)
 	var cards_vb := VBoxContainer.new()
 	cards_vb.add_theme_constant_override("separation", 3)
-	cards_vb.custom_minimum_size = Vector2(540, 0)
+	cards_vb.custom_minimum_size = Vector2(480, 0)
 	cards_vb.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	bottom_hb.add_child(cards_vb)
+	cards_box.add_child(cards_vb)
 
 	# Tableau row (shop)
 	var tableau_title_hb := HBoxContainer.new()
 	cards_vb.add_child(tableau_title_hb)
 	var tableau_label := Label.new()
+	_tableau_title = tableau_label
 	tableau_label.text = "  TABLEAU  · click to buy in planning"
 	tableau_label.add_theme_color_override("font_color", C_ACCENT)
 	tableau_label.add_theme_font_size_override("font_size", 12)
 	tableau_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	tableau_title_hb.add_child(tableau_label)
+	# The shop row folds away during ACTION so the room can show; it
+	# opens itself in PLANNING, and this button peeks at it any time.
+	_tableau_peek_btn = Button.new()
+	_tableau_peek_btn.text = "Show"
+	_tableau_peek_btn.add_theme_font_size_override("font_size", 11)
+	_tableau_peek_btn.tooltip_text = "Show or hide the tableau (it opens by itself in PLANNING)."
+	_tableau_peek_btn.pressed.connect(func() -> void:
+		_tableau_peek = not _tableau_peek
+		_relayout_hud())
+	tableau_title_hb.add_child(_tableau_peek_btn)
 	_tableau_scroll = ScrollContainer.new()
-	_tableau_scroll.custom_minimum_size = Vector2(540, CARD_ROW_H)
+	_tableau_scroll.custom_minimum_size = Vector2(480, CARD_ROW_H)
 	_tableau_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	_tableau_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	cards_vb.add_child(_tableau_scroll)
@@ -2055,13 +2139,15 @@ func _build_ui() -> void:
 	hand_title_hb.add_child(_advance_btn)
 	# (Leave moved to the top bar so it isn't adjacent to ADVANCE.)
 	var hand_scroll := ScrollContainer.new()
-	hand_scroll.custom_minimum_size = Vector2(540, CARD_ROW_H)
+	hand_scroll.custom_minimum_size = Vector2(480, CARD_ROW_H)
 	hand_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_AUTO
 	hand_scroll.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	cards_vb.add_child(hand_scroll)
 	_hand_box = HBoxContainer.new()
 	_hand_box.add_theme_constant_override("separation", 4)
 	hand_scroll.add_child(_hand_box)
+	_apply_legible_theme()
+	_relayout_hud()
 
 
 func _make_panel_style() -> StyleBoxFlat:
@@ -2075,6 +2161,113 @@ func _make_panel_style() -> StyleBoxFlat:
 	st.content_margin_top = 4
 	st.content_margin_bottom = 4
 	return st
+
+
+# A locale .tscn whose model (.glb, built by the Blender scripts and
+# kept out of git) isn't on this machine loads as an empty sky. Treat
+# it as missing so the board falls back to the painted space or the map.
+var _locale_ready_cache: Dictionary = {}
+
+func _locale_scene_ready(path: String) -> bool:
+	if _locale_ready_cache.has(path):
+		return bool(_locale_ready_cache[path])
+	var ok: bool = ResourceLoader.exists(path)
+	if ok:
+		for dep: String in ResourceLoader.get_dependencies(path):
+			var dp: String = ""
+			for part: String in dep.split("::"):
+				if part.ends_with(".glb"):
+					dp = part
+			if dp != "" and not ResourceLoader.exists(dp):
+				push_warning("[Gauntlet FP] %s needs %s, which isn't built; using the map" % [path, dp])
+				ok = false
+				break
+	_locale_ready_cache[path] = ok
+	return ok
+
+
+# HUD panels over the room: see-through dark glass with a soft shadow,
+# so the 3D view reads through and the panel still lifts off it.
+func _make_hud_style() -> StyleBoxFlat:
+	var st := _make_panel_style()
+	st.bg_color = Color(C_PANEL.r * 0.6, C_PANEL.g * 0.6, C_PANEL.b * 0.6, HUD_ALPHA)
+	st.border_color = Color(C_BORDER.r, C_BORDER.g, C_BORDER.b, 0.55)
+	st.set_corner_radius_all(6)
+	st.shadow_color = Color(0, 0, 0, 0.35)
+	st.shadow_size = 6
+	return st
+
+
+# Dark outlines on every label, rich text and button in the gauntlet,
+# so type stays readable wherever it lands on the picture.
+func _apply_legible_theme() -> void:
+	var th: Theme = theme.duplicate() if theme != null else Theme.new()
+	var outline := Color(0.02, 0.015, 0.01, 0.92)
+	for cls in ["Label", "Button", "RichTextLabel", "LinkButton", "CheckBox"]:
+		th.set_color("font_outline_color", cls, outline)
+		th.set_constant("outline_size", cls, 4)
+	theme = th
+
+
+# Places the HUD over the board. The 1st-person room fills the screen
+# behind translucent panels; the top-down map keeps its own window in
+# the space the panels leave free. The bottom dock grows in PLANNING
+# (or when the tableau is peeked) and the right column follows it.
+func _relayout_hud() -> void:
+	if _bottom_strip == null or _right_column == null or _board_root == null:
+		return
+	var show_tableau: bool = _phase == Phase.PLANNING or _tableau_peek
+	if _tableau_scroll != null:
+		_tableau_scroll.visible = show_tableau
+	if _tableau_peek_btn != null:
+		_tableau_peek_btn.visible = _phase != Phase.PLANNING
+		_tableau_peek_btn.text = "Hide" if _tableau_peek else "Show"
+	if _tableau_title != null:
+		_tableau_title.text = "  TABLEAU  · buy in planning" if _phase != Phase.PLANNING else "  TABLEAU  · click a card to buy it"
+	var dock_h: int = 22 + 26 + CARD_ROW_H + 14 + (CARD_ROW_H + 4 if show_tableau else 0)
+	_bottom_strip.offset_top = -dock_h - 6
+	_right_column.offset_bottom = -dock_h - 14
+	if _board_fullscreen:
+		return
+	if _fp_backdrop:
+		_board_root.offset_top = 0
+		_board_root.offset_left = 0
+		_board_root.offset_right = 0
+		_board_root.offset_bottom = 0
+		if _board_frame != null:
+			_board_frame.visible = false
+		if _board_content != null:
+			_board_content.offset_top = 0
+			_board_content.offset_left = 0
+			_board_content.offset_right = 0
+			_board_content.offset_bottom = 0
+		if _board_header_panel != null:
+			# A small tab under the top bar, not a full-width title bar.
+			_board_header_panel.set_anchors_preset(Control.PRESET_TOP_LEFT)
+			_board_header_panel.offset_left = 8
+			_board_header_panel.offset_top = 48
+			_board_header_panel.offset_right = 8 + 360
+			_board_header_panel.offset_bottom = 48 + 26
+	else:
+		_board_root.offset_top = 50
+		_board_root.offset_left = 8
+		_board_root.offset_right = -HUD_RIGHT_W - 16
+		_board_root.offset_bottom = -dock_h - 14
+		if _board_frame != null:
+			_board_frame.visible = true
+		if _board_content != null:
+			_board_content.offset_top = 28
+			_board_content.offset_left = 4
+			_board_content.offset_right = -4
+			_board_content.offset_bottom = -4
+		if _board_header_panel != null:
+			_board_header_panel.set_anchors_preset(Control.PRESET_TOP_WIDE)
+			_board_header_panel.offset_left = 0
+			_board_header_panel.offset_top = 0
+			_board_header_panel.offset_right = 0
+			_board_header_panel.offset_bottom = 26
+	if _hud_shade != null:
+		_hud_shade.visible = _fp_backdrop
 
 
 # Header row with a title label + a small ⛶ expand button. Used at
@@ -2999,6 +3192,19 @@ func _render_board() -> void:
 	# Atmosphere hooks — fire once per actual movement / stat shift.
 	_log_arrival_beat_if_changed()
 	_log_pressure_tier_crossings()
+	var was_backdrop: bool = _fp_backdrop
+	_fp_backdrop = not (_board_fullscreen or _view_mode == "map")
+	if _fp_backdrop:
+		var has_3d: bool = false
+		var host_b: Node = _find_gauntlet_host()
+		if host_b != null and host_b.has_method("get_fp_camera_for_space"):
+			has_3d = true
+		else:
+			var sc_b: String = _LOCATION_SCENE_PATHS.get(_location_id, "")
+			has_3d = sc_b != "" and _locale_scene_ready(sc_b) and not _standalone_fp_camera_for_space(_player_pos).is_empty()
+		_fp_backdrop = has_3d or ResourceLoader.exists(_art_path_fp(_player_pos))
+	if was_backdrop != _fp_backdrop:
+		_relayout_hud()
 	if _board_fullscreen or _view_mode == "map":
 		_render_topdown_map()
 		return
@@ -3023,7 +3229,7 @@ func _render_board() -> void:
 	# Standalone — fetch coords from embedded table, load locale.
 	var standalone_spec: Dictionary = _standalone_fp_camera_for_space(_player_pos)
 	var standalone_scene: String = _LOCATION_SCENE_PATHS.get(_location_id, "")
-	if not standalone_spec.is_empty() and standalone_scene != "" and ResourceLoader.exists(standalone_scene):
+	if not standalone_spec.is_empty() and standalone_scene != "" and _locale_scene_ready(standalone_scene):
 		_render_fp_3d(standalone_spec, standalone_scene)
 		return
 	if ResourceLoader.exists(_art_path_fp(_player_pos)):
@@ -3680,6 +3886,13 @@ func _insert_cut_return() -> void:
 func get_fp_shader_material() -> ShaderMaterial:
 	if _cached_fp_vc == null or not is_instance_valid(_cached_fp_vc):
 		return null
+	# The debug overlay takes the view: swap the trip's material out
+	# for the debug stack it dials (strength 0 = pass-through).
+	if _fp_debug_mat != null and _cached_fp_vc.material != _fp_debug_mat:
+		var trip_d: Node = get_node_or_null("/root/TripSync")
+		if trip_d != null and trip_d.has_method("detach"):
+			trip_d.call("detach", _cached_fp_vc)
+		_cached_fp_vc.material = _fp_debug_mat
 	return _cached_fp_vc.material as ShaderMaterial
 
 
@@ -3805,6 +4018,15 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 		sm.set_shader_parameter("posterize_lvl", 32.0)
 		sm.set_shader_parameter("temp_shift", 0.0)
 		vc.material = sm
+		_fp_debug_mat = sm
+	# THE TRIP runs on the room, not on the cards: the gauntlet is a
+	# trip_local surface (like the VN), so TripSync's screen layer
+	# steps aside and the trip paints this 3D view only. Its screen
+	# pass was washing every label in the HUD green.
+	var trip_l: Node = get_node_or_null("/root/TripSync")
+	if trip_l != null and trip_l.has_method("attach"):
+		add_to_group("trip_local")
+		trip_l.call("attach", vc)
 	print("[Gauntlet FP] cache built — vp=%s container=%s" % [vp.size, vc.size])
 	# Warm the cache. First render after a cold build is reliably
 	# grey (locale _ready cascade still committing materials + light
@@ -4739,6 +4961,21 @@ func _toggle_board_fullscreen() -> void:
 		# Hide the in-header expand button while fullscreen — the
 		# viewport-level overlay exit button is the working one.
 		_board_expand_btn.visible = false
+		if _board_frame != null:
+			_board_frame.visible = true
+		if _hud_shade != null:
+			_hud_shade.visible = false
+		if _board_content != null:
+			_board_content.offset_top = 28
+			_board_content.offset_left = 4
+			_board_content.offset_right = -4
+			_board_content.offset_bottom = -4
+		if _board_header_panel != null:
+			_board_header_panel.set_anchors_preset(Control.PRESET_TOP_WIDE)
+			_board_header_panel.offset_left = 0
+			_board_header_panel.offset_right = 0
+			_board_header_panel.offset_top = 0
+			_board_header_panel.offset_bottom = 26
 		_board_root.z_index = 10
 		# Hide the covered chrome. z_index only changes draw order —
 		# invisible controls under the fullscreen board kept input
@@ -4755,10 +4992,7 @@ func _toggle_board_fullscreen() -> void:
 		# edge and produces a negative-width rect when offset_right
 		# is negative, which is what was freezing the board.
 		_board_root.set_anchors_preset(Control.PRESET_FULL_RECT)
-		_board_root.offset_top = 52
-		_board_root.offset_left = 8
-		_board_root.offset_bottom = MID_BOTTOM
-		_board_root.offset_right = -440
+		_relayout_hud()
 		_board_expand_btn.visible = true
 		_board_expand_btn.text = "⛶"
 		_board_expand_btn.tooltip_text = "Open the top-down MAP (fullscreen). 1st-person of the current space is the default normal view."
@@ -4961,7 +5195,7 @@ func _render_hand() -> void:
 		var tile := VBoxContainer.new()
 		tile.add_theme_constant_override("separation", 2)
 		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(108, 108)
+		btn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
 		var playable: bool = _can_play_card(card)
 		var is_disabled: bool = (not playable) or (_phase != Phase.ACTION) or _game_over
 		# Tooltip leads with a "why not" line when the card is
@@ -4995,7 +5229,7 @@ func _render_hand() -> void:
 		title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		title_lbl.custom_minimum_size = Vector2(108, 34)
+		title_lbl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
 		title_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		# Grey title out if card isn't playable
 		if not playable or _phase != Phase.ACTION or _game_over:
@@ -5014,7 +5248,7 @@ func _render_hand() -> void:
 		rtile.tooltip_text = "%s is resting: you used it %s. It's back in your hand %s." % [
 			rcard.get("title", rcid), "last turn" if back_in == "next turn" else "this turn", back_in]
 		var rbtn := Button.new()
-		rbtn.custom_minimum_size = Vector2(108, 108)
+		rbtn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
 		rbtn.disabled = true
 		rbtn.focus_mode = Control.FOCUS_NONE
 		rbtn.tooltip_text = rtile.tooltip_text
@@ -5031,7 +5265,7 @@ func _render_hand() -> void:
 		rl.add_theme_color_override("font_color", C_TEXT)
 		rl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		rl.custom_minimum_size = Vector2(108, 34)
+		rl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
 		rl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		rtile.add_child(rl)
 		_hand_box.add_child(rtile)
@@ -5071,7 +5305,7 @@ func _render_tableau() -> void:
 		var tile := VBoxContainer.new()
 		tile.add_theme_constant_override("separation", 2)
 		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(108, 108)
+		btn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
 		var can_buy: bool = (_phase == Phase.PLANNING) and (_time >= price) and not _game_over
 		var why_blocked: String = ""
 		if not can_buy:
@@ -5104,13 +5338,13 @@ func _render_tableau() -> void:
 		var title_lbl := Label.new()
 		var stock_n: int = int(_tableau_stock.get(cid, 0))
 		var exp_prefix: String = "[exp] " if card.get("experimental", false) else ""
-		title_lbl.text = "%s%s · buy %dt · ×%d" % [exp_prefix, card.get("title", cid), price, stock_n]
-		title_lbl.add_theme_font_size_override("font_size", 12)
+		title_lbl.text = "%s%s\n%dt · ×%d left" % [exp_prefix, card.get("title", cid), price, stock_n]
+		title_lbl.add_theme_font_size_override("font_size", 11)
 		title_lbl.add_theme_color_override("font_color", C_TEXT)
 		title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		title_lbl.custom_minimum_size = Vector2(108, 34)
+		title_lbl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
 		title_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		if not can_buy:
 			title_lbl.add_theme_color_override("font_color", Color(C_TEXT.r, C_TEXT.g, C_TEXT.b, 0.45))
@@ -6015,6 +6249,7 @@ func _render() -> void:
 		_show_toast("[b]%s[/b] is in your hand — play it at a door." % st_t, "#ffd07a")
 	_phase_label.text = "PHASE: " + Phase.keys()[_phase]
 	_phase_label.tooltip_text = _phase_what_now(_phase) + "\n\n(Click for full rules.)"
+	_relayout_hud()
 	var max_turns_ui: int = int(_setup.get("max_turns", 14))
 	_turn_label.text  = "Turn %d / %d" % [_turn, max_turns_ui]
 	_time_label.text  = "Time %d / %d" % [_time, _next_time_reset]
