@@ -150,5 +150,124 @@
     "primary": "retail_counter",
     "secondary": "block_freezer",
     "tertiary": "chest_freezer_a"
+  },
+  "fp_cameras": {
+    "retail_counter": {
+      "pos": [
+        2.0,
+        0.4,
+        1.8
+      ],
+      "look_at": [
+        0.0,
+        2.5,
+        1.0
+      ],
+      "fov": 62
+    },
+    "block_freezer": {
+      "pos": [
+        -2.6,
+        1.4,
+        1.9
+      ],
+      "look_at": [
+        0.0,
+        3.8,
+        1.1
+      ],
+      "fov": 62
+    },
+    "chest_freezer_a": {
+      "pos": [
+        -1.9,
+        2.6,
+        1.85
+      ],
+      "look_at": [
+        -3.9,
+        4.6,
+        0.5
+      ],
+      "fov": 62
+    },
+    "chest_freezer_b": {
+      "pos": [
+        -1.7,
+        5.4,
+        1.8
+      ],
+      "look_at": [
+        -3.9,
+        6.4,
+        0.5
+      ],
+      "fov": 58
+    },
+    "chest_freezer_c": {
+      "pos": [
+        -2.1,
+        9.8,
+        1.8
+      ],
+      "look_at": [
+        -3.9,
+        8.1,
+        0.5
+      ],
+      "fov": 60
+    },
+    "compressor_1": {
+      "pos": [
+        -0.6,
+        4.9,
+        1.8
+      ],
+      "look_at": [
+        2.0,
+        6.5,
+        0.7
+      ],
+      "fov": 62
+    },
+    "brine_tank": {
+      "pos": [
+        -0.4,
+        10.2,
+        1.9
+      ],
+      "look_at": [
+        1.8,
+        8.4,
+        1.0
+      ],
+      "fov": 62
+    },
+    "dock_door": {
+      "pos": [
+        -1.2,
+        6.6,
+        1.9
+      ],
+      "look_at": [
+        0.3,
+        11.0,
+        1.4
+      ],
+      "fov": 62
+    },
+    "storefront": {
+      "pos": [
+        1.2,
+        -3.5,
+        1.8
+      ],
+      "look_at": [
+        0.0,
+        0.5,
+        1.6
+      ],
+      "fov": 64
+    }
   }
 }

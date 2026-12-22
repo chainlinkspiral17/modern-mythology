@@ -146,5 +146,20 @@
     "primary": "retail_counter",
     "secondary": "minnow_tank",
     "tertiary": "catfish_tank"
+  },
+  "fp_cameras": {
+    "retail_counter": {"pos": [-1.6, 0.4, 1.75], "look_at": [0.27, 1.81, 0.8], "fov": 62},
+    "minnow_tank": {"pos": [0.2, 4, 1.65], "look_at": [-1.19, 6.68, 1.01], "fov": 60},
+    "catfish_tank": {"pos": [-0.6, 3.6, 1.6], "look_at": [0.5, 6.19, 0.92], "fov": 60},
+    "frog_tank": {"pos": [-0.3, 4, 1.65], "look_at": [2.09, 5.95, 1], "fov": 60},
+    "tank_row": {"pos": [0, 2.9, 2.1], "look_at": [0.74, 6.32, 0.78], "fov": 66},
+    "nightcrawler": {"pos": [0.6, 0.6, 1.7], "look_at": [2.59, 1.76, 0.4], "fov": 62},
+    "pegboard_w": {"pos": [0.6, 3.2, 1.7], "look_at": [-2.35, 5.61, 1.08], "fov": 62},
+    "pegboard_e": {"pos": [-0.8, 5.8, 1.8], "look_at": [2.45, 3.94, 1.09], "fov": 62},
+    "pegboard": {"pos": [2, 2.8, 1.9], "look_at": [-2.2, 5.9, 0.95], "fov": 64},
+    "porch": {"pos": [1.4, -2.8, 1.7], "look_at": [0.2, -0.34, 1.06], "fov": 64},
+    "front_door": {"pos": [0.9, 3.4, 1.7], "look_at": [-0.6, 0.4, 0.82], "fov": 62},
+    "the_safe_in_the_back": {"pos": [0.6, 4.4, 1.6], "look_at": [2.18, 2.43, 0.19], "fov": 60},
+    "county_line": {"pos": [0, -0.5, 1.7], "look_at": [-1.15, -5.81, 0.71], "fov": 66}
   }
 }

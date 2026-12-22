@@ -103,5 +103,98 @@
     "primary": "merry_go_round",
     "secondary": "big_top",
     "tertiary": "ticket_booth"
+  },
+  "fp_cameras": {
+    "merry_go_round": {
+      "pos": [
+        2.0,
+        -6.8,
+        2.6
+      ],
+      "look_at": [
+        6.0,
+        0.0,
+        2.0
+      ],
+      "fov": 62
+    },
+    "big_top": {
+      "pos": [
+        2.5,
+        5.5,
+        2.4
+      ],
+      "look_at": [
+        -6.0,
+        0.0,
+        3.2
+      ],
+      "fov": 64
+    },
+    "ticket_booth": {
+      "pos": [
+        2.6,
+        2.8,
+        1.8
+      ],
+      "look_at": [
+        0.0,
+        7.0,
+        1.4
+      ],
+      "fov": 62
+    },
+    "lion_cage": {
+      "pos": [
+        -5.0,
+        -2.8,
+        2.0
+      ],
+      "look_at": [
+        -1.5,
+        -5.5,
+        1.1
+      ],
+      "fov": 62
+    },
+    "banner_posts": {
+      "pos": [
+        -4.2,
+        -11.0,
+        2.1
+      ],
+      "look_at": [
+        -3.4,
+        -6.5,
+        1.2
+      ],
+      "fov": 64
+    },
+    "front_gate": {
+      "pos": [
+        1.2,
+        -4.2,
+        2.2
+      ],
+      "look_at": [
+        -0.1,
+        -9.0,
+        0.6
+      ],
+      "fov": 60
+    },
+    "carousel": {
+      "pos": [
+        10.5,
+        -4.5,
+        1.8
+      ],
+      "look_at": [
+        6.0,
+        0.0,
+        1.6
+      ],
+      "fov": 62
+    }
   }
 }

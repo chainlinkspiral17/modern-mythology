@@ -107,5 +107,19 @@
     "primary": "roulette_table",
     "secondary": "slot_bank",
     "tertiary": "cashier_cage"
+  },
+  "fp_cameras": {
+    "roulette_table": {"pos": [1.8, 2.3, 2], "look_at": [0.21, 4.77, 0.61], "fov": 60},
+    "slot_bank": {"pos": [-1.6, 5.6, 1.9], "look_at": [-5.1, 4.13, 0.77], "fov": 64},
+    "cashier_cage": {"pos": [4.6, 6.4, 1.9], "look_at": [3.79, 8.86, 1.18], "fov": 62},
+    "neon_sign": {"pos": [-1.6, 0.6, 1.6], "look_at": [0.59, 3.08, 2.42], "fov": 64},
+    "plaza_center": {"pos": [-1.8, 0.6, 2.5], "look_at": [1.84, 5.33, 0.03], "fov": 68},
+    "front_door": {"pos": [2.2, 3.4, 1.9], "look_at": [-0.59, 0.57, 0.85], "fov": 64},
+    "count_table": {"pos": [1.4, 6, 2], "look_at": [2.74, 3.79, 0.59], "fov": 60},
+    "cage_tray": {"pos": [4.3, 7.2, 1.75], "look_at": [3.67, 8.59, 0.98], "fov": 58},
+    "count_door": {"pos": [1.2, 3, 1.8], "look_at": [5.65, 4.09, 0.8], "fov": 64},
+    "alley_door": {"pos": [1.5, 5, 1.9], "look_at": [-3.05, 9.78, 0.62], "fov": 64},
+    "pit_desk": {"pos": [0.2, 3.3, 1.7], "look_at": [-2.07, 2.26, 0.6], "fov": 60},
+    "the_owner_safe": {"pos": [-0.5, 5.8, 2], "look_at": [5.33, 7.39, 0.27], "fov": 64}
   }
 }

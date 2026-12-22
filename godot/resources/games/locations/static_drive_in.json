@@ -107,5 +107,124 @@
     "primary": "counter",
     "secondary": "popcorn",
     "tertiary": "soda_fountain"
+  },
+  "fp_cameras": {
+    "counter": {
+      "pos": [
+        -2.9,
+        0.8,
+        1.75
+      ],
+      "look_at": [
+        -1.7,
+        3.2,
+        1.0
+      ],
+      "fov": 62
+    },
+    "popcorn": {
+      "pos": [
+        2.6,
+        1.0,
+        1.6
+      ],
+      "look_at": [
+        1.0,
+        3.2,
+        1.4
+      ],
+      "fov": 62
+    },
+    "soda_fountain": {
+      "pos": [
+        0.6,
+        4.5,
+        1.6
+      ],
+      "look_at": [
+        -0.9,
+        3.1,
+        1.15
+      ],
+      "fov": 62
+    },
+    "candy_case": {
+      "pos": [
+        3.2,
+        1.6,
+        1.7
+      ],
+      "look_at": [
+        2.2,
+        3.2,
+        1.1
+      ],
+      "fov": 62
+    },
+    "picture_window": {
+      "pos": [
+        -1.6,
+        0.6,
+        1.8
+      ],
+      "look_at": [
+        0.4,
+        5.0,
+        1.7
+      ],
+      "fov": 64
+    },
+    "lot_porch": {
+      "pos": [
+        1.6,
+        -5.0,
+        1.5
+      ],
+      "look_at": [
+        -0.2,
+        -3.0,
+        0.6
+      ],
+      "fov": 64
+    },
+    "concession_lock": {
+      "pos": [
+        -3.1,
+        4.6,
+        1.7
+      ],
+      "look_at": [
+        -2.0,
+        3.1,
+        1.0
+      ],
+      "fov": 64
+    },
+    "lot_gate": {
+      "pos": [
+        3.6,
+        6.4,
+        1.7
+      ],
+      "look_at": [
+        -0.5,
+        14.0,
+        2.0
+      ],
+      "fov": 64
+    },
+    "row_three_space_six": {
+      "pos": [
+        1.5,
+        5.8,
+        1.6
+      ],
+      "look_at": [
+        -1.5,
+        8.0,
+        0.8
+      ],
+      "fov": 62
+    }
   }
 }

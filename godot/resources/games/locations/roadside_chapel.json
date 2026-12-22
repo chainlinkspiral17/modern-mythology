@@ -120,5 +120,14 @@
     "primary": "altar",
     "secondary": "pew_front",
     "tertiary": "pew_rear"
+  },
+  "fp_cameras": {
+    "altar": {"pos": [-1.9, 4.3, 1.75], "look_at": [0.25, 5.29, 0.97], "fov": 62},
+    "pew_front": {"pos": [1.9, 5.3, 1.8], "look_at": [-0.78, 3.05, 0.25], "fov": 62},
+    "pew_rear": {"pos": [-1.5, 0.4, 1.75], "look_at": [1.09, 3, 0.23], "fov": 62},
+    "votive_rack": {"pos": [2.1, 3.4, 1.5], "look_at": [2.04, 5.64, 0.4], "fov": 62},
+    "statue_niche": {"pos": [-1.6, 2.6, 1.6], "look_at": [2.27, 2.38, 1.38], "fov": 60},
+    "bell_pull": {"pos": [-0.1, 2.6, 1.6], "look_at": [-2.54, 1.25, 0.89], "fov": 62},
+    "narthex": {"pos": [-0.9, -6.8, 1.7], "look_at": [1.69, -0.91, 1.06], "fov": 62}
   }
 }

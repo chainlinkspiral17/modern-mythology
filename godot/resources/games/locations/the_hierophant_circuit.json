@@ -161,5 +161,150 @@
       { "level": 5, "label": "one more carefully crafted sentence and the day is the day you wanted it to be.",  "intensity": 0.85 },
       { "level": 6, "label": "the office holds. the fear of you did its work. the empire is the means.",         "intensity": 1.0 }
     ]
+  },
+  "fp_cameras": {
+    "church_interior": {
+      "pos": [
+        -1.6,
+        -0.3,
+        2.0
+      ],
+      "look_at": [
+        0.2,
+        3.1,
+        1.0
+      ],
+      "fov": 64
+    },
+    "church_steps": {
+      "pos": [
+        7.0,
+        -17.0,
+        1.9
+      ],
+      "look_at": [
+        0.0,
+        -7.0,
+        4.2
+      ],
+      "fov": 64
+    },
+    "the_black_car": {
+      "pos": [
+        -1.0,
+        -14.2,
+        1.7
+      ],
+      "look_at": [
+        -2.6,
+        -10.0,
+        0.9
+      ],
+      "fov": 62
+    },
+    "dambrosios_curb": {
+      "pos": [
+        1.6,
+        29.6,
+        1.75
+      ],
+      "look_at": [
+        -1.2,
+        33.6,
+        1.4
+      ],
+      "fov": 62
+    },
+    "dambrosios_dining_room": {
+      "pos": [
+        -1.0,
+        35.0,
+        3.0
+      ],
+      "look_at": [
+        4.0,
+        37.2,
+        1.8
+      ],
+      "fov": 64
+    },
+    "table_17": {
+      "pos": [
+        11.0,
+        32.0,
+        3.4
+      ],
+      "look_at": [
+        11.4,
+        35.3,
+        1.9
+      ],
+      "fov": 62
+    },
+    "dambrosios_kitchen": {
+      "pos": [
+        4.0,
+        35.4,
+        2.9
+      ],
+      "look_at": [
+        7.2,
+        38.2,
+        2.3
+      ],
+      "fov": 62
+    },
+    "back_corridor": {
+      "pos": [
+        13.2,
+        35.8,
+        2.9
+      ],
+      "look_at": [
+        11.2,
+        38.6,
+        2.3
+      ],
+      "fov": 62
+    },
+    "park_bandstand": {
+      "pos": [
+        2.6,
+        12.4,
+        1.75
+      ],
+      "look_at": [
+        0.0,
+        17.6,
+        2.0
+      ],
+      "fov": 64
+    },
+    "old_armory": {
+      "pos": [
+        -9.0,
+        6.2,
+        1.7
+      ],
+      "look_at": [
+        -13.5,
+        10.4,
+        2.4
+      ],
+      "fov": 64
+    },
+    "riverfront": {
+      "pos": [
+        -8.5,
+        29.0,
+        1.8
+      ],
+      "look_at": [
+        -3.6,
+        34.0,
+        0.5
+      ],
+      "fov": 64
+    }
   }
 }
