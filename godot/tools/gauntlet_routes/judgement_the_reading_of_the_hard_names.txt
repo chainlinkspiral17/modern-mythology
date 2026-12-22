@@ -1,0 +1,48 @@
+# THE READING OF THE HARD NAMES by hand: Beatrice's nod, then each name at its own row as it comes
+# (Willa May with her mother, Terry & Bertrand in one line, Louis clean), WALK ROW for the ensemble, a candle with Cecile.
+#   --script res://tools/gauntlet_routes/judgement_the_reading_of_the_hard_names.txt --only judgement/the_reading_of_the_hard_names --seed 1
+# Ends "RESULT · won" on turn 10.
+play stand_ground
+play light_candle
+end
+until action
+go vault_row_w
+play read_name
+pick 0
+play light_candle
+end
+until action
+go central_mausoleum
+play light_candle
+end
+until action
+go vault_row_n
+play light_candle
+end
+until action
+# A CANDLE BLEW OUT: re-light it
+pick 0
+play read_name
+pick 0
+play light_candle
+end
+until action
+play light_candle
+end
+until action
+play light_candle
+go central_mausoleum
+go vault_row_e
+end
+until action
+play read_name
+pick 0
+play walk_row
+end
+until action
+play light_candle
+end
+until action
+play light_candle
+go louiss_mothers_hand
+play step_through

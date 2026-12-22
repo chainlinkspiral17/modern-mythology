@@ -34,7 +34,9 @@
       "pop_corn",
       "pour_soda",
       "watch_screen",
-      "read_static"
+      "read_static",
+      "sit_on_the_porch",
+      "stand_ground"
     ]
   },
   "visitors_present_at_start": [
@@ -220,6 +222,287 @@
       "pos_xy": [
         0,
         0
+      ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "booth_door",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "did_not_enter_booth",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The note is still folded the way Ollie folded it."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Go in and check Ollie's setup (you entered the booth: the run is lost)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "entered_the_booth",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You open the booth door. Going in is meaning-making dressed as diligence."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Read the note and walk past (-1 Setup Focus)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "did_not_enter_booth",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "ollies_note_on_the_booth_door"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "DO NOT ENTER \u00b7 SETUP DONE \u00b7 O. You do not touch the doorknob. You go on to the porch."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "your_sandwich_in_the_fridge",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "sandwich_out",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The sandwich is out. Eat it on the porch, not walking."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "sandwich_out",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You open the mini-fridge. Turkey and provolone on rye. You unwrap the wax paper. Carry it to the porch."
+                    }
+                  ]
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "sit_on_the_porch",
+      "title": "SIT ON THE PORCH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Ten minutes with the sky, two turns running. Sit in your chair, not Ollie's. Don't look for shapes.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "lot_porch"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_lot_porch_at_seven_thirty",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Take the notebook out and write down the blues (you opened the notebook before dark: the run is lost)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "opened_the_notebook_pre_dark",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You take the notebook out of your apron. It is not dark yet."
+                    }
+                  ]
+                },
+                {
+                  "label": "Just sit. Don't count the blues (-1 Setup Focus)",
+                  "effects": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "porch_sits"
+                    },
+                    {
+                      "kind": "if_flag_set",
+                      "key": "sandwich_out",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "dinner_eaten",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "dinner_eaten",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "your_sandwich_in_the_fridge"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You eat it. It takes seven minutes. You feel the dinner in your body."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": []
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "porch_sits",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "ten_minutes_on_porch",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "ten_minutes_on_porch",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_lot_porch_at_seven_thirty"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Ten minutes. The sky is a different blue than when you sat down. You did not miss anything."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "The chair creaks the way it creaks. You do not name the blues."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "It isn't 7:30 yet. The sky is still doing its daytime blue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Greet Ollie. Tell her the note held. Let her go into the booth without you following.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "counter"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "ollie_back_at_seven_forty_five",
+          "pos": "counter"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "ollie_back_at_seven_forty_five",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "ollie_back_at_seven_forty_five"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "\"Thanks for the walk-past-only, Nat.\" She goes into the booth. You stay at the concession."
+            }
+          ],
+          "else": []
+        }
       ]
     }
   ]

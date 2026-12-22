@@ -34,7 +34,11 @@
       "pop_corn",
       "pour_soda",
       "watch_screen",
-      "read_static"
+      "read_static",
+      "stand_ground",
+      "call_marcus",
+      "lock_sequence",
+      "lock_the_lot_gate"
     ]
   },
   "visitors_present_at_start": [
@@ -276,6 +280,457 @@
       "pos_xy": [
         0,
         0
+      ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "watch_screen",
+      "title": "WATCH SCREEN",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Through the snack bar's picture window. The screen is blank. The static between features is what the static between features is. Watching it is a documentary research move; the documentary research move is a problem.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "row_three_space_six",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_driver_in_the_ciera",
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Watch him sleep the way you watch the static (you treated the driver as documentary material: the run is lost)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "treated_driver_as_documentary",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You watch Charles sleep the way you watch the static. He is page fifty now."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Look away and tap the window instead",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "You look away from the window. He is a person in a car, not a scene."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The Ciera's windows are fogged. You don't look for shapes in the fog."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "gain_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "reveal_lore_token",
+              "token": "natalie_watched_the_static_tonight"
+            }
+          ]
+        }
+      ],
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "picture_window",
+            "row_three_space_six"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_open_notebook_on_the_counter",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "notebook_closed_no_new_pages",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The notebook is zipped in the bag. Page 50 does not exist."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Draw page 50, an eye with a pupil this time (you wrote a new sigil in the notebook: the run is lost)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "wrote_new_sigil_in_notebook",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You draw page 50. Drift completes its work."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Put the pen in the pen cup and close the notebook (-1 Meaning Pull)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "notebook_closed_no_new_pages",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_open_notebook_on_the_counter"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The pen goes in the pen cup out of arm's reach. You close the notebook without marking the page. Into the bag."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the Ciera: one knuckle on the window, twice, softly. Say his name. Then stay with him until his son comes.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "row_three_space_six"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_driver_in_the_ciera",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "driver_checked_on_as_person",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "marcus_called",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "driver_safe",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "The Ciera's taillights go out the gate."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "driver_safe",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You stay with him at the car until Marcus comes. Marcus drives the Ciera home."
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Charles is awake in the car. Call Marcus from the concession phone."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "driver_checked_on_as_person",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_driver_in_the_ciera"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "\"Charles \u00b7 it's Natalie. From the drive-in.\" He wakes slowly. \"Aw \u00b7 sha \u00b7 I fell asleep again.\" His speech is clear."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You can see the Ciera from here. Somebody is in the driver's seat, head against the window."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "call_marcus",
+      "title": "CALL MARCUS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The 24-hour payphone at the concession. Marcus answers on the third ring.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "counter"
+        },
+        {
+          "kind": "flag_set",
+          "key": "driver_checked_on_as_person"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "marcus_called"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "marcus_called",
+          "value": true
+        },
+        {
+          "kind": "log",
+          "text": "\"Pop again?\" \"Pop again.\" Marcus says he'll be there in fifteen. Go back to the car."
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "your_own_reflection_in_the_glass",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "your_own_reflection_in_the_glass",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "your_own_reflection_in_the_glass"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You look at yourself in the glass for three seconds without turning away. You stand up straighter. This is fine."
+                    }
+                  ],
+                  "else": []
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "lock_sequence",
+      "title": "LOCK SEQUENCE",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Ollie's order, no shortcuts: deadbolt, tumbler, porch gate padlock, marquee-side light, screen-shed light.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "concession_lock"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_last_lock_at_two",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "concession_locked",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The concession is locked."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "concession_locked",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_last_lock_at_two"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Deadbolt. Tumbler. Padlock. Marquee-side light. You walk the lot to the screen-shed light. All five."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "It isn't 2:00 yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lock_the_lot_gate",
+      "title": "LOCK THE LOT GATE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The steel-tube gate at the lot entrance. Ollie's key. 2:00 sharp. Then your car.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "lot_gate"
+        },
+        {
+          "kind": "flag_set",
+          "key": "concession_locked"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "close_out_completed"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "driver_safe",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "close_out_completed",
+              "value": true
+            },
+            {
+              "kind": "log",
+              "text": "You padlock the gate. You test it. It holds."
+            }
+          ],
+          "else": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Lock up and drive out anyway (you left the lot before the driver was safe: the run is lost)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "left_lot_before_driver_safe",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You lock the gate with the Ciera still in row three."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back to the Ciera first (+1 Meaning Pull)",
+                  "effects": [
+                    {
+                      "kind": "gain_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Not yet. Charles is still in row three."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ]

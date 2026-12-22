@@ -142,5 +142,345 @@
         "sit_with": "You step back from the kitchenette. The chair is upright now (or is tipped forever). The room has, at last, resolved the shape it will be in when you walk out for the eighth time tonight. The seventh evening completed. The Hanged Man's hour is done."
       }
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "search",
+      "time_cost": 1,
+      "title": "SEARCH",
+      "double_success": "Look at top 2 of the current Item deck, take 1.",
+      "single_success": "Take the top of the current Item deck.",
+      "failure": "No item.",
+      "tags": [
+        "item",
+        "movement_required:search_pile"
+      ],
+      "flavor": "At the banker's boxes by the door: open a box, pack one category. Don't overpack · Marcelle is coming Saturday for the rest.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "front_door",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "The blue shirts and the cast-iron skillet · for Marcelle",
+                  "effects": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "packed_for_marcelle",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "That box is already packed."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "packed_for_marcelle",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "objects_sorted"
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_banker_boxes_by_the_door"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The blue shirts, folded. The cast-iron skillet. The box for Marcelle."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "The kitchen tools and the photographs · for donation",
+                  "effects": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "packed_for_donation",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "That box is already packed."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "packed_for_donation",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "objects_sorted"
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_banker_boxes_by_the_door"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The kitchen tools and the photographs. The box for donation."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "The small handful · comes home with you",
+                  "effects": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "packed_to_take_home",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "That box is already packed."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "packed_to_take_home",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "objects_sorted"
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_banker_boxes_by_the_door"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The small handful that comes home with you."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer_call",
+      "title": "ANSWER CALL",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Marcelle calls at 7:30 to check in · pick up on the second ring. Mr Prevost knocks at 8:14 · let him in for five minutes and sign the non-renewal.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_landlord_at_eight",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_landlord_at_eight",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "landlord_notified",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_landlord_at_eight"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Mr Prevost, five minutes. You sign the non-renewal form on the kitchen counter. The keys on July 31."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "marcelle_calling_at_seven_thirty",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "marcelle_calling_at_seven_thirty",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "marcelle_calling_at_seven_thirty"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Marcelle. Saturday: what time, which boxes, the blue shirts. The conversation is about logistics now. Progress."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The phone is quiet. Nobody at the door."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right_the_chair",
+      "title": "RIGHT THE CHAIR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Two steps to the kitchen floor. Bend at the knees. Pick the chair up. After seven evenings of not-righting, righting is the deliberate release.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "tipped_chair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_chair_you_can_now_right",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "chair_addressed_by_choice",
+              "value": true
+            },
+            {
+              "kind": "set_flag",
+              "key": "chair_uprighted",
+              "value": true
+            },
+            {
+              "kind": "mark_connection",
+              "visitor": "the_chair_you_can_now_right"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 2
+            },
+            {
+              "kind": "log",
+              "text": "You right the chair. It stands. You don't immediately step back."
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. The chair is waiting for the evening to get later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sit_still",
+      "title": "SIT STILL",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stay in the chair. Notice the room. Leaving the chair tipped is a choice too, if you commit to it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "armchair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_chair_you_can_now_right",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "sat_with_the_tipped_chair"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "sat_with_the_tipped_chair",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "chair_addressed_by_choice",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_chair_you_can_now_right"
+                },
+                {
+                  "kind": "log",
+                  "text": "The chair stays tipped, as a memorial. A note for Prevost: the tipped chair stays through July 31."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You sit and look at the tipped chair. Once more and leaving it is a decision."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You sit. The armchair holds you the way it always does. You let it."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "lease_lapsed_undecided",
+      "by_turn": 7,
+      "unless": "landlord_notified",
+      "warning": "Mr Prevost is at the door. Last turn to tell him you won't renew.",
+      "text": "Prevost leaves without a decision. The lease runs out undecided."
+    },
+    {
+      "key": "boot_unaddressed_by_end",
+      "by_turn": 9,
+      "unless": "boot_addressed",
+      "warning": "Last turn to decide about the boot.",
+      "text": "The evening ends. The boot is still on the peg, undecided."
+    }
   ]
 }

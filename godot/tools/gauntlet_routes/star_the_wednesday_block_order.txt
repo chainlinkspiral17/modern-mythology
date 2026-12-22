@@ -1,0 +1,22 @@
+# THE WEDNESDAY BLOCK ORDER by hand: FOCUS at the counter answers the 7:51 call before the third ring,
+# FOCUS again fills the board by eight with the blank lines left alone, PULL BLOCK at the storefront for the kid, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/star_the_wednesday_block_order.txt --only star/the_wednesday_block_order --seed 1
+# Ends "RESULT · won" on turn 4.
+play pull_block
+end
+until action
+pick 0
+play focus
+play pull_block
+end
+until action
+pick 0
+play pull_block
+end
+until action
+pick 0
+play focus
+pick 0
+go storefront
+play pull_block
+play step_through

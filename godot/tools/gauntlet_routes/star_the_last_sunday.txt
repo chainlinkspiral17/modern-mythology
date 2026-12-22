@@ -1,0 +1,70 @@
+# THE LAST SUNDAY by hand: FOCUS for stories every other turn, SHORT REST for the etouffee,
+# PULL BLOCK plants the magnolia, BAG ICE gives the one sentence, WIPE GLASS locks dock then storefront, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/star_the_last_sunday.txt --only star/the_last_sunday --seed 1
+# Ends "RESULT · won" on turn 11.
+play focus
+go parking_lot
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+go retail_counter
+play short_rest
+end
+until action
+pick 0
+play focus
+go parking_lot
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+play focus
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+play pull_block
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+play focus
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+play bag_ice
+pick 0
+end
+until action
+pick 0
+play focus
+play walk_to_the_truck
+pick 0
+end
+until action
+pick 0
+go retail_counter
+go compressor_1
+go dock_door
+play wipe_glass
+play check_compressor
+go compressor_1
+go retail_counter
+end
+until action
+pick 0
+go storefront
+play wipe_glass
+play step_through

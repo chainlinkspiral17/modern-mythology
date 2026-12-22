@@ -34,7 +34,10 @@
    "pop_corn",
    "pour_soda",
    "watch_screen",
-   "read_static"
+   "read_static",
+   "call_focus",
+   "keep_the_kid_company",
+   "shut_down_the_booth"
   ]
  },
  "visitors_present_at_start": [
@@ -187,5 +190,292 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "watch_screen",
+      "title": "WATCH SCREEN",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "static_drive_in"
+      ],
+      "flavor": "Through the snack bar's picture window. The screen is blank. The static between features is what the static between features is. Watching it is a documentary research move; the documentary research move is a problem.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "picture_window"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "gain_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "reveal_lore_token",
+          "token": "natalie_watched_the_static_tonight"
+        },
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Look away on the count of three",
+              "effects": [
+                {
+                  "kind": "log",
+                  "text": "One, two, three. You look away. The kid is still watching."
+                }
+              ]
+            },
+            {
+              "label": "Keep watching the ghost for a shape (you watched the screen too long: the run is lost)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "watched_the_screen_too_long",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You keep watching. The ghost picture starts to mean something."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "call_focus",
+      "title": "CALL FOCUS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Soft, soft, better · SHARP. A ghost picture still has a true edge. Say sharp only when it's sharp.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "picture_window"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "focus_called_true"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_daylight_picture",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Call it soft and let it come in (one more call)",
+                  "effects": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "focus_calls"
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "focus_calls",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Better. The chart's edge is true inside the ghost now."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Soft. The edges breathe with the projector."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Call SHARP (if the edge isn't true yet, you called sharp early: the run is lost)",
+                  "effects": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "focus_calls",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "focus_called_true",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_daylight_picture"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "SHARP. The projectionist locks it. Tonight four hundred people see a clean picture."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "called_sharp_early",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You call SHARP. It isn't. The kid doesn't look over."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The leader isn't up yet. Nothing to call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keep_the_kid_company",
+      "title": "KEEP THE KID COMPANY",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Stand by the kid and watch the screen that is showing nothing. Don't make it a thing.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_kid_alone_in_row_three"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "the_kid_alone_in_row_three",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_kid_alone_in_row_three"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Neither of you makes it a thing. The carrier hum covers the not-talking."
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "time_cost": 1,
+      "title": "SEARCH",
+      "double_success": "Look at top 2 of the current Item deck, take 1.",
+      "single_success": "Take the top of the current Item deck.",
+      "failure": "No item.",
+      "tags": [
+        "item",
+        "movement_required:search_pile"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "lot_porch",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_carrier_hum",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_carrier_hum",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_carrier_hum"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Post to post, then a hole in the sound. Row three, post six. You tag the dead post with the orange ribbon."
+                    }
+                  ],
+                  "else": []
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "shut_down_the_booth",
+      "title": "SHUT DOWN THE BOOTH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "When the reel runs out: lamp off, reels down, the booth shut down clean for tonight.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_projectionist_at_the_booth"
+        },
+        {
+          "kind": "flag_set",
+          "key": "focus_called_true"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "booth_shut_down_clean",
+          "then": [
+            {
+              "kind": "log",
+              "text": "The booth is shut down. Tonight it opens clean."
+            }
+          ],
+          "else": [
+            {
+              "kind": "set_flag",
+              "key": "booth_shut_down_clean",
+              "value": true
+            },
+            {
+              "kind": "mark_connection",
+              "visitor": "the_projectionist_at_the_booth"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "The leader runs out. Lamp off, reels down. The booth is shut down clean."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

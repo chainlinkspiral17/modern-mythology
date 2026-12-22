@@ -63,5 +63,250 @@
      "flavor": "The iron gate, half-open. The street beyond is the parish, the small lit shops, the All Souls' service at the cathedral two blocks east."}
   ],
   "max_turns": 12,
-  "notes": "Judgement scenario. Win = read three names aloud (READ NAME at the lectern or at a vault), light at least one candle (LIGHT CANDLE at any vault), connect 2 visitors. Loss: pin at THE CALL 12, OR stop reading a name midway through (the call passes you over and the ensemble has to take your line)."
+  "notes": "Judgement scenario. Win = read three names aloud (READ NAME at the lectern or at a vault), light at least one candle (LIGHT CANDLE at any vault), connect 2 visitors. Loss: pin at THE CALL 12, OR stop reading a name midway through (the call passes you over and the ensemble has to take your line).",
+  "scenario_action_cards": [
+    {
+      "id": "read_name",
+      "title": "READ NAME",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the lectern or at a vault. Stand. Open the missal. Read one name aloud. Say the dates if you have them. The ensemble keeps reading after you. The chain is the chain.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n",
+            "path_spine_n",
+            "path_spine_s"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Read the name all the way through, wind or no wind (−1 CALL, one name read)",
+              "effects": [
+                {
+                  "kind": "increment_meta",
+                  "key": "names_read_count"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "names_read"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Name read. The ensemble registers."
+                }
+              ]
+            },
+            {
+              "label": "Stop mid-name when the wind picks up (ends the run: the call passes you over)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "mid_name_stopped",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You stopped mid-name. The call passes you over and the ensemble has to take your line."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light_candle",
+      "title": "LIGHT CANDLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Pick a vault. Set the small white candle on the lintel. Strike the match. Light the wick. Cup the flame against the wind until the wick takes.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "candles_lit_count"
+        },
+        {
+          "kind": "increment_meta",
+          "key": "candle_lit"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Candle on the lintel. The wick caught on the second match. The flame is small."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_w",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_child_with_a_rosary",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_child_with_a_rosary"
+                },
+                {
+                  "kind": "log",
+                  "text": "The grandmother nods at you. The child with the rosary lights it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leave_flower",
+      "title": "LEAVE FLOWER",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "A single flower from the chapel basket at the gate. Marigolds tonight — they hold the All Souls' colour. Set it at the foot of a vault.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "A marigold at the base. The wind moves the petals once. The petals stay."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "central_mausoleum",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_widow_at_the_mausoleum",
+              "pos": "central_mausoleum",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_widow_at_the_mausoleum"
+                },
+                {
+                  "kind": "log",
+                  "text": "Mrs Trahan brought her own. You set yours next to hers."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring_lamp",
+      "title": "RING LAMP",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "The central spine's third lamp has a brass bell at its base. Pull the cord once. The bell carries to the W and E rows. The bell means a name is about to be read.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "lamp_central"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Bell once. The W row's reader pauses. The E row's reader looks up. The space for your reading is made."
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "sister_beatrice_at_the_lectern"
+        },
+        {
+          "kind": "log",
+          "text": "Sister Beatrice nods at you from the central mausoleum lectern."
+        }
+      ]
+    },
+    {
+      "id": "walk_row",
+      "title": "WALK ROW",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "End to end. Read each vault's name in your head as you pass. Do not read them aloud; that is for the lectern and for the chosen names. The walking is the body's reading.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "increment_meta",
+          "key": "rows_walked_count"
+        },
+        {
+          "kind": "log",
+          "text": "Row walked. The names register without your voice. The walking is the witness."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_caretaker_with_lantern",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_caretaker_with_lantern"
+            },
+            {
+              "kind": "log",
+              "text": "Mr Decoteau walks the last third of the row with you. He doesn't say much."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

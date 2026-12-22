@@ -1,0 +1,25 @@
+# THE RELIEF TECH'S ARRIVAL by hand: welcome Tasha at the door, walk Marcus through the
+# lens stage, write the last page clean, decide the octant, out the door.
+#   --script res://tools/gauntlet_routes/hermit_the_relief_techs_arrival.txt --only hermit/the_relief_techs_arrival --seed 1
+# Ends "RESULT · won" on turn 4.
+play log
+end
+until action
+pick 1
+go door
+play signal
+go spiral_stair
+go lens_hatch
+play tend_lamp
+end
+until action
+go writing_desk
+play log
+pick 0
+go bunk
+play focus
+pick 1
+end
+until action
+go door
+play step_through

@@ -66,5 +66,138 @@
      "flavor": "Glass door onto Calliope. The neon ICE letters above your head."}
   ],
   "max_turns": 12,
-  "notes": "Star scenario, easy difficulty. Win = open doors at 6 (DOCK DOOR + STOREFRONT), receive Mr Couvillon's morning block, connect 2 visitors. Loss: fogging pin at 12, OR the doors closed at 6:15 (the plant didn't open today, the news travels)."
+  "notes": "Star scenario, easy difficulty. Win = open doors at 6 (DOCK DOOR + STOREFRONT), receive Mr Couvillon's morning block, connect 2 visitors. Loss: fogging pin at 12, OR the doors closed at 6:15 (the plant didn't open today, the news travels).",
+  "scenario_action_cards": [
+    {
+      "id": "check_compressor",
+      "title": "CHECK COMPRESSOR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Walk to the brine tank. Bleed the line a quarter-turn. Listen for the click to settle. It will, in the next sixty seconds, settle.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "brine_tank"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Quarter-turn bled. Compressor sings, settles, sings on the right note."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_other_shift_leaving",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_other_shift_leaving",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_other_shift_leaving"
+                },
+                {
+                  "kind": "log",
+                  "text": "Marcel walks over with you on his way out. He shows you the trick he didn't say: the second quarter-turn, after the click."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pull_block",
+      "title": "PULL BLOCK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the block freezer. Tongs out. Lift the 30 lb cake onto the counter. The cake sweats immediately in the room air. The sweat is part of the morning.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "block_freezer"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "blocks_pulled_count"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Block on the counter. The tongs go back on the hook."
+        },
+        {
+          "kind": "if_flag_set",
+          "key": "doors_opened_at_six",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "mr_couvillon_at_six_fourteen",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "mr_couvillon_at_six_fourteen",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "mr_couvillon_at_six_fourteen"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "6:14. Mr Couvillon at the storefront. The block is ready. You carry it to his truck together."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "if_at_pos",
+              "pos": "storefront",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_kid_at_the_glass",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_kid_at_the_glass",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_kid_at_the_glass"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The kid at the glass. You wave through the fog. You hold up the block. She nods. The exchange is the exchange."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "doors_closed_at_six_fifteen",
+      "by_turn": 5,
+      "unless": "doors_opened_at_six",
+      "warning": "Last turn to open the doors before 6:15.",
+      "text": "6:15. The doors are still closed. The plant didn't open today, and the news travels."
+    }
+  ]
 }

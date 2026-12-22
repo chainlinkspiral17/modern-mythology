@@ -62,5 +62,970 @@
      "flavor": "Out the back. The hallway that runs to the chambers. Erica's chambers."}
   ],
   "max_turns": 10,
-  "notes": "Justice scenario, ten-turn run (a single motion hearing). Win = enter three pieces of evidence on the record AND get the motion denied. Loss: WEIGHT pin at 12, or the motion granted (the technicality wins)."
+  "notes": "Justice scenario, ten-turn run (a single motion hearing). Win = enter three pieces of evidence on the record AND get the motion denied. Loss: WEIGHT pin at 12, or the motion granted (the technicality wins).",
+  "scenario_action_cards": [
+    {
+      "id": "enter_evidence",
+      "title": "ENTER EVIDENCE",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. Tender the exhibit to the clerk. Number it. Read the citation into the record. The exhibit is now on the record and the motion will, in any honest ruling, have to deal with it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "plaintiff_table"
+        },
+        {
+          "kind": "any_flag_set",
+          "keys": [
+            "has_exhibit_b_survey",
+            "has_exhibit_c_letter",
+            "has_exhibit_d_geotech"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "has_exhibit_b_survey",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "entered_exhibit_b",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "has_exhibit_c_letter",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "entered_exhibit_c",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "has_exhibit_d_geotech",
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "entered_exhibit_d",
+                              "then": [
+                                {
+                                  "kind": "log",
+                                  "text": "Everything in the folder is already on the record."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "entered_exhibit_d",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "evidence_entered"
+                                },
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "evidence_entered_count"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 2
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Exhibit D, the geotechnical report. Tendered. Numbered. Page fourteen is on the record."
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "evidence_entered",
+                                  "value": 3,
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "the_court_clerk",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "the_court_clerk"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "evidence_entered",
+                                  "value": 3,
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_unconnected",
+                                      "visitor": "erica_on_the_bench",
+                                      "then": [],
+                                      "else": [
+                                        {
+                                          "kind": "if_flag_set",
+                                          "key": "motion_denied",
+                                          "then": [],
+                                          "else": [
+                                            {
+                                              "kind": "set_flag",
+                                              "key": "motion_denied",
+                                              "value": true
+                                            },
+                                            {
+                                              "kind": "lose_inertia",
+                                              "amount": 1
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "log",
+                              "text": "Everything in the folder is already on the record."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "entered_exhibit_c",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "evidence_entered"
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "evidence_entered_count"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Exhibit C, the prior approval letter. Tendered. Numbered. The 1997 variance is on the record."
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "evidence_entered",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_court_clerk",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_court_clerk"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "evidence_entered",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "erica_on_the_bench",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "if_flag_set",
+                                  "key": "motion_denied",
+                                  "then": [],
+                                  "else": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "motion_denied",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "lose_inertia",
+                                      "amount": 1
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "has_exhibit_d_geotech",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "entered_exhibit_d",
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Everything in the folder is already on the record."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "entered_exhibit_d",
+                              "value": true
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "evidence_entered"
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "evidence_entered_count"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Exhibit D, the geotechnical report. Tendered. Numbered. Page fourteen is on the record."
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "evidence_entered",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "the_court_clerk",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_court_clerk"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "evidence_entered",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "erica_on_the_bench",
+                                  "then": [],
+                                  "else": [
+                                    {
+                                      "kind": "if_flag_set",
+                                      "key": "motion_denied",
+                                      "then": [],
+                                      "else": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "motion_denied",
+                                          "value": true
+                                        },
+                                        {
+                                          "kind": "lose_inertia",
+                                          "amount": 1
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Everything in the folder is already on the record."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "entered_exhibit_b",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "evidence_entered"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "evidence_entered_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Exhibit B, the 1974 survey. Tendered. Numbered. The setback line in red pencil is on the record."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "evidence_entered",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_court_clerk",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_court_clerk"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "evidence_entered",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "erica_on_the_bench",
+                      "then": [],
+                      "else": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "motion_denied",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "motion_denied",
+                              "value": true
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "has_exhibit_c_letter",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "entered_exhibit_c",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "has_exhibit_d_geotech",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "entered_exhibit_d",
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Everything in the folder is already on the record."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "entered_exhibit_d",
+                              "value": true
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "evidence_entered"
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "evidence_entered_count"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Exhibit D, the geotechnical report. Tendered. Numbered. Page fourteen is on the record."
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "evidence_entered",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "the_court_clerk",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_court_clerk"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "evidence_entered",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "erica_on_the_bench",
+                                  "then": [],
+                                  "else": [
+                                    {
+                                      "kind": "if_flag_set",
+                                      "key": "motion_denied",
+                                      "then": [],
+                                      "else": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "motion_denied",
+                                          "value": true
+                                        },
+                                        {
+                                          "kind": "lose_inertia",
+                                          "amount": 1
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Everything in the folder is already on the record."
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "entered_exhibit_c",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "evidence_entered"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "evidence_entered_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Exhibit C, the prior approval letter. Tendered. Numbered. The 1997 variance is on the record."
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "evidence_entered",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_court_clerk",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_court_clerk"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "evidence_entered",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "erica_on_the_bench",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "motion_denied",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "motion_denied",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "has_exhibit_d_geotech",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "entered_exhibit_d",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Everything in the folder is already on the record."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "entered_exhibit_d",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "evidence_entered"
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "evidence_entered_count"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Exhibit D, the geotechnical report. Tendered. Numbered. Page fourteen is on the record."
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "evidence_entered",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_court_clerk",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_court_clerk"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "evidence_entered",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "erica_on_the_bench",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "if_flag_set",
+                                  "key": "motion_denied",
+                                  "then": [],
+                                  "else": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "motion_denied",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "lose_inertia",
+                                      "amount": 1
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Everything in the folder is already on the record."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stipulate",
+      "title": "STIPULATE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. \"Counsel is correct on the date of incorporation, your honour; plaintiff so stipulates.\" Sit. The small concession that clears the small thing out so the large thing can have the air.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "gain_time",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Stipulated. Tessier's counsel nods, surprised by the grace. The room thaws by half a degree."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "tessier_counsel",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "tessier_counsel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "SEARCH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Your own table: the brief, and the exhibits in the folder under it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "plaintiff_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "has_exhibit_b_survey",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "has_exhibit_d_geotech",
+              "then": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Anna's brief in opposition. Twenty-two pages. The footnote on page nine was added at midnight Tuesday."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "has_exhibit_d_geotech",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "Exhibit D, the geotechnical report. Eighty pages. ENTER EVIDENCE will take it."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "set_flag",
+              "key": "has_exhibit_b_survey",
+              "value": true
+            },
+            {
+              "kind": "log",
+              "text": "Exhibit B, the 1974 survey. The setback line is in red pencil. ENTER EVIDENCE will take it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recess",
+      "title": "RECESS",
+      "time_cost": 1,
+      "starter": false,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Approach the bench. \"Your honour, plaintiff requests a brief recess for chambers conference.\" Erica will, this morning, grant it. Ten minutes in chambers. Just you and her. No record.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "judge_bench"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "gain_time",
+          "amount": 2
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 3
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "erica_on_the_bench",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "erica_on_the_bench"
+            }
+          ]
+        },
+        {
+          "kind": "log",
+          "text": "Recess granted. In chambers Erica says: \"Anna.\" You say: \"Erica.\" Neither of you says anything else for the count of three. Then she says: \"Take me through the survey.\""
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "evidence_entered",
+          "value": 3,
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "erica_on_the_bench",
+              "then": [],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "motion_denied",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "motion_denied",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "title": "CROSS",
+      "time_cost": 2,
+      "starter": false,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Call the witness. Mr Avant from the rear door. Two questions only — the prior approval, the geotechnical conclusion. Five minutes maximum. Sit him down. Send him back to the hallway. The cross is the bridge from procedure to merits.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "witness_stand"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_witness_avant",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "avant_crossed",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Two questions. You asked them. Don't ask three."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "avant_crossed",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_witness_avant"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "evidence_entered"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "evidence_entered_count"
+                },
+                {
+                  "kind": "log",
+                  "text": "Mr Avant testifies in two paragraphs. The defense objects on relevance. Erica overrules. The testimony is on the record."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "evidence_entered",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_court_clerk",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_court_clerk"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "evidence_entered",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "erica_on_the_bench",
+                      "then": [],
+                      "else": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "motion_denied",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "motion_denied",
+                              "value": true
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Erica, from the bench: \"The motion to dismiss is denied.\" The clerk writes it on the minute order."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Mr Avant is still in the hallway."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "motion_granted",
+      "by_turn": 9,
+      "unless": "motion_denied",
+      "warning": "Last turn before Erica rules on the motion. Three exhibits on the record and Erica in chambers (RECESS), or it's granted.",
+      "text": "Erica rules from the bench. The motion is granted on the technicality."
+    }
+  ]
 }

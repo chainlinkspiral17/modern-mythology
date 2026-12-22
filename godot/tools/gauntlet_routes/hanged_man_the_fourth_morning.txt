@@ -1,0 +1,30 @@
+# THE FOURTH MORNING by hand: the kettle on until the note, Mae at the door, the mail
+# brought up unopened, the landlord's knock answered, out the front door.
+#   --script res://tools/gauntlet_routes/hanged_man_the_fourth_morning.txt --only hanged_man/the_fourth_morning --seed 1
+# Ends "RESULT · won" on turn 5.
+play sit_still
+end
+until action
+go kitchenette
+play short_rest
+go armchair
+play sit_still
+go front_door
+play open_the_door
+end
+until action
+go armchair
+play sit_still
+go the_mailboxes_below
+play wait
+pick 0
+go armchair
+end
+until action
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play open_the_door
+play step_through

@@ -27,7 +27,7 @@
     "tension_label": "GLARE",
     "tension_max": 10,
     "starting_hand": ["walk", "focus", "search", "short_rest",
-                      "sit_in_sun", "walk_path", "tend_bed", "read_sundial"]
+                      "sit_in_sun", "walk_path", "tend_bed", "read_sundial", "give_seat"]
   },
   "visitors_present_at_start": ["pepper_the_dog_off_leash"],
   "visitor_schedule": [
@@ -62,5 +62,245 @@
      "flavor": "The pergola arch and the bricked walk to the gate. Walking out before five-eighteen is, this Wednesday, the loss."}
   ],
   "max_turns": 14,
-  "notes": "Sun scenario, easy. Win = read the sundial twice (at the start and at three-fifteen), connect 2 visitors, give up your bench seat at least once (when the grandfather arrives — let him sit, take the south bench instead), stay through to 5:18 PM. Loss: GLARE pin at 12, OR leave before three hours have passed (the work was to sit and you did not sit through)."
+  "notes": "Sun scenario, easy. Win = read the sundial twice (at the start and at three-fifteen), connect 2 visitors, give up your bench seat at least once (when the grandfather arrives — let him sit, take the south bench instead), stay through to 5:18 PM. Loss: GLARE pin at 12, OR leave before three hours have passed (the work was to sit and you did not sit through).",
+  "scenario_action_cards": [
+    {
+      "id": "read_sundial",
+      "title": "READ SUNDIAL",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stand at the bronze plate. Read the gnomon's shadow against the etched hours. The reading is the small honoring of the work you came here to do.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "sundial"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "sundial_read_count"
+        },
+        {
+          "kind": "increment_meta",
+          "key": "sundial_read"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Sundial read. The shadow at the hour you expected."
+        }
+      ]
+    },
+    {
+      "id": "sit_in_sun",
+      "title": "SIT IN SUN",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stay on the bench. Notice the shape of the bench under you. Notice the dust motes in the slant of light coming through the oak. Notice that you noticed.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_oak",
+            "bench_n",
+            "bench_s",
+            "bench_e",
+            "bench_w"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "increment_meta",
+          "key": "sit_in_sun_count"
+        },
+        {
+          "kind": "log",
+          "text": "You sit. The dust motes do what they do."
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "sit_in_sun_count",
+          "value": 2,
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "pepper_the_dog_off_leash",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "pepper_the_dog_off_leash",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "pepper_the_dog_off_leash"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Pepper comes to your bench and lies down across your feet. You don't pet her. The not-petting is the connection."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "give_seat",
+      "title": "GIVE SEAT",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "Stand up from the oak bench. Gesture at the grandfather. Take the south bench. The afternoon is not, this afternoon, only yours.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_oak",
+            "bench_s"
+          ]
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "a_grandfather_with_a_newspaper"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "seat_given",
+          "value": true
+        },
+        {
+          "kind": "set_flag",
+          "key": "seat_given_at_least_once",
+          "value": true
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "a_grandfather_with_a_newspaper"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "You stand. You point at the oak bench with an open hand. He says: 'Bless you, son.' He sits. You take the south bench. The sun finds you from the other angle."
+        }
+      ]
+    },
+    {
+      "id": "tend_bed",
+      "title": "TEND BED",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "flowerbed_ne"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Three weeds. One spent head. Hands a little dirty."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_groundskeeper_mr_bouchon",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_groundskeeper_mr_bouchon",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_groundskeeper_mr_bouchon"
+                },
+                {
+                  "kind": "log",
+                  "text": "Bouchon, from the path: 'I noticed the roses in April. Thank you for the pinch on the heads.'"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "step_through",
+      "title": "STEP THROUGH",
+      "time_cost": 2,
+      "starter": false,
+      "flavor": "The pergola arch and the bricked walk to the gate. Not before five-eighteen.",
+      "requires": [
+        {
+          "kind": "at_threshold"
+        },
+        {
+          "kind": "win_conditions_met"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "shadow_moved_three_hours",
+          "then": [
+            {
+              "kind": "trigger_win",
+              "from_threshold": "player_pos"
+            }
+          ],
+          "else": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Sit back down. The shadow hasn't moved three hours.",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You turn back on the brick path. The bench is still there."
+                    }
+                  ]
+                },
+                {
+                  "label": "Walk out before 5:18 (you lose the run)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "left_before_three_hours",
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "shadow_moved_three_hours",
+      "by_turn": 13,
+      "text": "5:18 PM. The oak's shadow has moved three hours. The work was to sit, and you sat."
+    }
+  ]
 }

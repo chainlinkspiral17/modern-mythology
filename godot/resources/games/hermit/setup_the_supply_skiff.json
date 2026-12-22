@@ -53,6 +53,11 @@
    "visitor": "the_radio_voice",
    "arrival_turn": 5,
    "arrival_space": "lamp_room"
+  },
+  {
+   "visitor": "the_grocery_manifest",
+   "arrival_turn": 1,
+   "arrival_space": "pier"
   }
  ],
  "win_conditions": {
@@ -212,5 +217,282 @@
    ]
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "log",
+      "title": "LOG",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Pick up the pen. Write the line. Time, condition of the lamp, condition of the bayou, any traffic. Two short clauses. The page registers and the watch is on record. Today: the delivery, the amendments, and the boy's name.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "writing_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "log_entries"
+        },
+        {
+          "kind": "increment_meta",
+          "key": "log_entries_count"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "log_entries",
+          "value": 2,
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_grocery_manifest",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_grocery_manifest",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_grocery_manifest"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The delivery entered, and the amendments. The amendments are the part the log is for."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Line written. The delivery is in the book. The amendments are next."
+            }
+          ]
+        },
+        {
+          "kind": "if_flag_set",
+          "key": "learned_the_boys_name",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_boy_who_rows",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_boy_who_rows"
+                },
+                {
+                  "kind": "log",
+                  "text": "Rémy, in the book. He should be in the book."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "title": "WAIT",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stand with both hands at your sides. Listen. Give the boy enough silence to ask in.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_boy_who_rows",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "learned_the_boys_name",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "You wait with Rémy. He watches the light."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "learned_the_boys_name",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Enough silence. He asks about the light. His name is Rémy."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You wait. The lens turns. Nothing happens for a measure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thank_jules",
+      "title": "THANK JULES",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Jules has been rowing out here eleven years with the cans and the mail. Thank him before the skiff pushes off.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "jules_in_a_skiff"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "jules_thanked"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "jules_thanked",
+          "value": true
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "jules_in_a_skiff"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You thank Jules for the month of cans and the mail. Eleven years of it."
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "SIGNAL",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Key the mic. \"Coast Guard New Orleans, Bayou Light, on station, radio check.\" Release the key. Wait for the response.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "writing_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "signal_broadcast_this_turn",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Mic keyed. Mic released. Coast Guard responds at the second beat — 'Bayou Light, read you five by five.'"
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_radio_voice",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_radio_voice",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_radio_voice"
+                },
+                {
+                  "kind": "log",
+                  "text": "The voice answers back. You answer the voice."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tend_lamp",
+      "title": "TEND LAMP",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Up the spiral. Trim the wick. Wipe the brass. Read the lamp's flame for colour and steadiness. The lamp does not, this hour, need much. The work is the work. The light doesn't need you until 6:40. At 6:40 it gets tended, no matter who is on the pier.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "spiral_stair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "lamp_tended_count"
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_radio_voice",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "lamp_tended",
+              "value": true
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 2
+            },
+            {
+              "kind": "log",
+              "text": "6:40. Lamp tended. Brass cleaner residue on your thumb. The flame is the right colour."
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Not 6:40 yet. You check the wick anyway. The light doesn't need you until dusk."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "skiff_left_unthanked",
+      "by_turn": 9,
+      "unless": "jules_thanked",
+      "warning": "Jules is shipping his oars. Last turn to thank him.",
+      "text": "The skiff pushes off. Jules rows back without a word from you."
+    },
+    {
+      "key": "lamp_untended_at_dusk",
+      "by_turn": 10,
+      "unless": "lamp_tended",
+      "warning": "6:40 is coming. Last turn to tend the lamp before dusk.",
+      "text": "Dusk on the bayou, and the lamp untended."
+    }
+  ]
 }

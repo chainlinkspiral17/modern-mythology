@@ -1,0 +1,25 @@
+# MOTION TO DISMISS by hand: the survey from your folder (SEARCH), three exhibits on the
+# record (ENTER EVIDENCE, CROSS Mr Avant), Erica in chambers (RECESS) denies it; out the rear door.
+#   --script res://tools/gauntlet_routes/justice_motion_to_dismiss.txt --only justice/motion_to_dismiss --seed 1
+# Ends "RESULT · won" on turn 4.
+play search
+play stipulate
+play enter_evidence
+end
+buy recess
+until action
+play enter_evidence
+go defense_table
+go witness_stand
+play recess
+end
+until action
+play cross
+go defense_table
+go plaintiff_table
+end
+until action
+play search
+play enter_evidence
+go rear_door
+play step_through

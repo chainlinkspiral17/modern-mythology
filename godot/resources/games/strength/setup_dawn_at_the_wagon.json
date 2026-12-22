@@ -226,5 +226,283 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "soothe",
+      "title": "SOOTHE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Two slow taps on the bar. Your palm comes away red with rust."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_dog_in_the_field",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "soothed_in_her_sight"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "soothed_in_her_sight",
+              "value": 3,
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "cage_addressed",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "cage_addressed",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_dog_in_the_field"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Three times in her sight-line. The dog comes to the wagon's step and takes the water."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The dog watches from the field. The light is colder. She comes a little nearer."
+                }
+              ]
+            }
+          ],
+          "else": []
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "doc_henrietta",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "doc_henrietta",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "doc_henrietta"
+                },
+                {
+                  "kind": "log",
+                  "text": "\"Hi, Roy.\" She stands at the open door. She does not look in. You don't ask about the chart."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "On the wagon step, three turns running, the dawn lets you sit with it. At the front gate, let Sarah see you're okay.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "lion_cage",
+            "front_gate"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "lion_cage",
+          "then": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "increment_meta",
+              "key": "stand_ground_count"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "stand_ground_count",
+              "value": 3,
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "cage_addressed",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "cage_addressed",
+                      "value": true
+                    },
+                    {
+                      "kind": "set_flag",
+                      "key": "cage_consecrated",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Three dawns' worth of standing in one. The cage is the place where Lila used to wait."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You stand on the wagon step. The dew stands on the floor inside."
+                }
+              ]
+            }
+          ],
+          "else": []
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "front_gate",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_milk_truck_driver",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_milk_truck_driver",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_milk_truck_driver"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "\"You're out here early again, hoss.\" She doesn't cross the chain. She sees you're okay."
+                    }
+                  ],
+                  "else": []
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The road past the gate is empty. The milk truck comes at seven."
+                }
+              ]
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "title": "CARRY",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You set the weight where weights go. The lot inhales a little."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ticket_booth",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "programme_in_hand",
+              "value": true
+            },
+            {
+              "kind": "log",
+              "text": "The bottom drawer of the ticket booth. The programme from the '94 fall season."
+            }
+          ],
+          "else": []
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_morning_jogger",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "programme_in_hand",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_morning_jogger",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_morning_jogger"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You hold it out as he comes around. He takes it without stopping. \"Strong morning.\""
+                    }
+                  ],
+                  "else": []
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "cage_unaddressed_at_milktruck",
+      "by_turn": 3,
+      "unless": "cage_addressed",
+      "warning": "The milk truck comes at seven. Last turn before it does.",
+      "text": "The milk truck pulls up to the gate. Sarah sees Roy at the open wagon. The gesture is public now."
+    }
   ]
 }

@@ -233,5 +233,478 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "pour",
+      "title": "POUR",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "Refill your soda. You don't ask. Maddie pours when she has a half-second between drinks. The act of you needing nothing is half of what you bring to the bar.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "alley_door",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_delivery_at_the_alley",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_delivery_at_the_alley",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_delivery_at_the_alley"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You count the produce, seven cases. You count the liquor, six bottles. Then you sign the BOL."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "if_flag_set",
+              "key": "carrying_cage_stock",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Your arms are full already. The back bar is waiting."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "carrying_cage_stock",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You load the bottles from the alley storage cage. The back bar is next."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "back_bar",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "back_bar_stocked",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The back bar is stocked."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "carrying_cage_stock",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "back_bar_stocked",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You stock the back bar from the cage, bottle by bottle, at Maddie's pace."
+                        },
+                        {
+                          "kind": "if_flag_set",
+                          "key": "citrus_tray_cut",
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "back_bar_stocked",
+                              "then": [
+                                {
+                                  "kind": "if_flag_set",
+                                  "key": "speed_rack_counted",
+                                  "then": [
+                                    {
+                                      "kind": "if_flag_set",
+                                      "key": "ready_for_doors",
+                                      "then": [],
+                                      "else": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "ready_for_doors",
+                                          "value": true
+                                        },
+                                        {
+                                          "kind": "lose_inertia",
+                                          "amount": 1
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "Citrus tray cut. Back bar stocked. Speed rack counted. The work is done before the door."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "The back bar is half-stocked from Sunday. The rest is in the storage cage by the alley door."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_at_pos",
+                  "pos": "backbar",
+                  "then": [
+                    {
+                      "kind": "gain_time",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You hold the glass out without looking up. Maddie tops you off without looking up."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garnish",
+      "title": "GARNISH",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "The finish that the bar would forget without you. You point at the cherry tray with your eyes. Maddie picks the pick up. You point at the bitters with your eyes. Maddie reaches for the bitters. The intervention is the smallness.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "back_bar",
+            "backbar",
+            "bar_stool_w"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "back_bar",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "citrus_tray_cut",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The citrus tray is cut."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "citrus_tray_cut",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You cut a citrus tray beside her. Lemons, limes, the orange for the peels."
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "citrus_tray_cut",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "back_bar_stocked",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "speed_rack_counted",
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "ready_for_doors",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "ready_for_doors",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Citrus tray cut. Back bar stocked. Speed rack counted. The work is done before the door."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "bar_stool_w",
+              "then": [
+                {
+                  "kind": "if_visitor_at_pos",
+                  "visitor": "the_first_walk_in_at_six",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_first_walk_in_at_six"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Her Negroni is on the bar before she sits down. The orange peel, expressed over the glass the second she settles."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The W stool is empty. Cordelia comes in at six, exactly."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "off_pour_landing_window_open",
+                  "then": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 3
+                    },
+                    {
+                      "kind": "set_flag",
+                      "key": "off_pour_caught",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Cherry on. Bitters on. Lemon zest. The drink lands. Booth four says thank you. The night re-finds itself."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You eye the cherries. Maddie nods, smiles, sets the pick on the drink."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "SEARCH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the back bar: walk the speed rack bottle by bottle against Sunday's count.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "back_bar",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "speed_rack_counted",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The speed rack matches the corrected count."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "speed_rack_counted",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_back_bar_count",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_back_bar_count"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "You walk the rack bottle by bottle against Sunday's column. Plymouth slot 3, Bols slot 4 \u00b7 swapped Sunday. You write the correction yourself."
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "citrus_tray_cut",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "back_bar_stocked",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "speed_rack_counted",
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "ready_for_doors",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "ready_for_doors",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Citrus tray cut. Back bar stocked. Speed rack counted. The work is done before the door."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "take_item_at_pos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stir",
+      "title": "STIR",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "A small gesture at the bar \u2014 clear your throat at the right beat, set your glass down a quarter-inch off-centre, fold a napkin. The room reads it. Maddie reads it.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "back_bar",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "maddie_doing_pre_shift",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "maddie_doing_pre_shift",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "maddie_doing_pre_shift"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You work the count alongside her. You don't ask about the off-by-one. She finds it herself."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You stir. The room adjusts by a half-degree."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "doors_opened_unprepared",
+      "by_turn": 7,
+      "unless": "ready_for_doors",
+      "warning": "Last turn before doors at six: citrus tray (GARNISH), back bar stocked from the alley cage (POUR), speed rack counted (SEARCH), all at the back bar.",
+      "text": "6 PM. The doors open with the back bar half-stocked."
+    }
   ]
 }

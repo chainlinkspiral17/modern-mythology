@@ -34,7 +34,8 @@
       "log",
       "tend_lamp",
       "wait",
-      "signal"
+      "signal",
+      "warm_the_bunk_room"
     ]
   },
   "visitors_present_at_start": [],
@@ -253,6 +254,311 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "warm_the_bunk_room",
+      "title": "WARM THE BUNK ROOM",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The kerosene reserve heater is on in the bunk room. Check it, turn it up, and get the spare blankets out of the cedar chest under the bunk. Before the family arrives.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "bunk"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "bunk_room_warmed_before_arrival"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "bunk_room_warmed_before_arrival",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Heater checked and turned up. The spare blankets out of the cedar chest, on the bunks. The room is ready."
+        }
+      ]
+    },
+    {
+      "id": "tend_lamp",
+      "title": "TEND LAMP",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Up the spiral. Trim the wick. Wipe the brass. Read the lamp's flame for colour and steadiness. The lamp does not, this hour, need much. The work is the work. The storm doesn't pause for hospitality.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "spiral_stair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "lamp_tended_count"
+        },
+        {
+          "kind": "set_flag",
+          "key": "lamp_tended",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_skiff_at_the_pier",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "lamp_tended_during_visit_count"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "lamp_tended_during_visit_count",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "lamp_tended_during_visit",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "Tended twice through the visit. The storm didn't pause and neither did the lamp."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Lamp tended with the family coming in. The storm doesn't pause."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Lamp tended. Brass cleaner residue on your thumb. The flame is the right colour."
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "lens_hatch",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_two_kids_at_the_stove",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "bunk_room_warmed_before_arrival",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_father_in_the_doorway",
+                      "then": [],
+                      "else": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "the_two_kids_at_the_stove",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_two_kids_at_the_stove"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Cypriane up the spiral stair with you while Th\u00e9ophile sleeps under the blanket. Ten minutes as keeper of the lens."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "SIGNAL",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Key the mic. \"Coast Guard New Orleans, Bayou Light, on station, radio check.\" Release the key. Wait for the response. At the lens stage: drop the signal lamp's beam two degrees east to guide the skiff in.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "writing_desk",
+            "lens_hatch"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "lens_hatch",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_skiff_at_the_pier",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_skiff_at_the_pier",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_skiff_at_the_pier"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You drop the beam two degrees east. The skiff makes the windward cleat instead of the cypress shore."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The skiff is in and tied."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Nothing on the water yet but the squall."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_father_in_the_doorway",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "signal_broadcast_this_turn",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Mic keyed. Mic released. Coast Guard responds at the second beat \u2014 'Bayou Light, read you five by five.'"
+                },
+                {
+                  "kind": "log",
+                  "text": "Not the all-clear yet. They aren't in."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "all_clear_radioed",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_radio_coast_guard"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "'Coast Guard New Orleans, Bayou Light. Three safe at the station.' They stand down the search."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "flavor": "Sit for a minute. At the writing desk: give Lemuel a chair and a hot cup of something while the kids warm up.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "writing_desk",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_father_in_the_doorway",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_father_in_the_doorway",
+                  "then": [
+                    {
+                      "kind": "move_visitor",
+                      "visitor": "the_father_in_the_doorway",
+                      "to": "writing_desk"
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_father_in_the_doorway"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "A chair and a hot cup for Lemuel at the desk while the kids warm at the stove. He lands."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "family_left_cold",
+      "by_turn": 3,
+      "unless": "bunk_room_warmed_before_arrival",
+      "warning": "The skiff is at the pier. Last turn to warm the bunk room.",
+      "text": "The father carries the kids in. The bunk room is cold. They sit shivering at the kitchen table until 2 AM."
+    },
+    {
+      "key": "lamp_dark_during_visit",
+      "by_turn": 8,
+      "unless": "lamp_tended_during_visit",
+      "warning": "The squall is on the lens. Last turn to keep it tended through the visit.",
+      "text": "You stayed downstairs. The lens went dim, and a passing barge lost the light in the squall."
     }
   ]
 }

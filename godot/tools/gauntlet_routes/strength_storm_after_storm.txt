@@ -1,0 +1,16 @@
+# STORM AFTER STORM by hand: the brass pin from the truck bed, STAND GROUND twice at the wagon,
+# CARRY at the big top (Marv and the canvas), STEP THROUGH at the wagon.
+#   --script res://tools/gauntlet_routes/strength_storm_after_storm.txt --only strength/storm_after_storm --seed 1   (ends "RESULT · won" on turn 2)
+go merry_go_round
+go the_truck_bed
+play take_the_brass_pin
+go merry_go_round
+go lion_cage
+play stand_ground
+end
+until action
+play stand_ground
+go big_top
+play carry
+go lion_cage
+play step_through

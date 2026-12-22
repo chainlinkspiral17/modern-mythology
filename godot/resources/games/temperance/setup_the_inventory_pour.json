@@ -34,7 +34,8 @@
    "pour",
    "stir",
    "shake",
-   "garnish"
+   "garnish",
+   "sit"
   ]
  },
  "visitors_present_at_start": [
@@ -207,5 +208,348 @@
    ]
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At the backbar: count everything in order. The gin line goes last, after Maddie.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "backbar",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_count_sheet",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "count_finished_before_doors",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The sheet is done."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "count_lines",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "maddie_spoken_to_before_gin_line",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "count_finished_before_doors",
+                              "value": true
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_count_sheet",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_count_sheet"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You write the gin line true, and next to it, in the margin the sheet leaves for this: 'comps.' The count is done."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "choose",
+                              "options": [
+                                {
+                                  "label": "Leave the gin line blank until you've talked to Maddie",
+                                  "effects": [
+                                    {
+                                      "kind": "log",
+                                      "text": "A blank line is not a lie; it's a held breath."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Write the gin line now, short · LOSES THE RUN: you haven't talked to Maddie",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "wrote_the_gin_line_cold",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You write the gin line short, in pen, without asking her. A short count read the loud way."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "count_lines"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "count_lines",
+                          "value": 2,
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Spirits, everything but the well gin, counted. The gin line is last."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "log",
+                              "text": "Rail to top shelf. Beer and wine, counted."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The count sheet isn't on the backbar yet."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garnish",
+      "title": "GARNISH",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "The finish that the bar would forget without you. You point at the cherry tray with your eyes. Maddie picks the pick up. You point at the bitters with your eyes. Maddie reaches for the bitters. The intervention is the smallness.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "backbar"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "maddie_behind_the_stick",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "maddie_spoken_to_before_gin_line",
+              "then": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You cut limes beside her. Nobody's doing math out loud."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "wrote_the_gin_line_cold",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "maddie_spoken_to_before_gin_line",
+                      "value": true
+                    }
+                  ]
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "maddie_behind_the_stick"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "You cut limes beside her and ask about the comps. She tells you. Heavy hand on the regulars, a kindness problem. Now you can write the line."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You eye the cherries. Maddie nods, smiles, sets the pick on the drink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "title": "SIT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Sit with the beer rep and let the stories run. The first two are the toll. The third is the delivery.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_early_beer_rep",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_early_beer_rep",
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "rep_stories"
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "rep_stories",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_early_beer_rep"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Story three, quieter: the bar two parishes over that lost a good bartender because an owner read a short count the loud way."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "rep_stories",
+                      "value": 2,
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Story two: the wedding keg misdelivered to a funeral, and what the funeral did (kept it)."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Story one: the walk-in that flooded in Chalmette."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The beer rep isn't sitting here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp",
+      "title": "COMP",
+      "time_cost": 2,
+      "starter": false,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "You wave the owner over. You comp the booth's third round on your bar tab. It's a small bill to settle the night. The owner does not, this time, ask why.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "bar_stool_mid"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_owner_closing_out",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_owner_closing_out",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_owner_closing_out"
+                },
+                {
+                  "kind": "log",
+                  "text": "You settle the comp on your tab. The owner nods."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Round three on Frank. Booth two does not know it's been comped. Booth two laughs at the right pitch on the next beat."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "count_unfinished_at_doors",
+      "by_turn": 12,
+      "unless": "count_finished_before_doors",
+      "warning": "Last turn before doors at five. The sheet needs every line, the gin line last, after Maddie.",
+      "text": "Doors at five. The count sheet is still open on the backbar."
+    }
+  ]
 }

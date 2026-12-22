@@ -34,7 +34,10 @@
    "another_round",
    "rack_em",
    "feed_the_juke",
-   "settle_up"
+   "settle_up",
+   "look_for_your_jacket",
+   "carry",
+   "walk_out"
   ]
  },
  "visitors_present_at_start": [
@@ -205,5 +208,207 @@
    }
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "look_for_your_jacket",
+      "title": "LOOK FOR YOUR JACKET",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "You came for your jacket, left Wednesday. Everybody knows a jacket takes five minutes.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "bar"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "jacket_retrieved"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Lift the drop cloth and look under it (you lifted the drop cloth: the run is lost)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "lifted_the_drop_cloth",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You lift the drop cloth. Under it the bar is the bar."
+                }
+              ]
+            },
+            {
+              "label": "Ask Lou where she put it (jacket retrieved)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "jacket_retrieved",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Lou doesn't look up from the mop. \"Hook by the register, hoss.\" Five minutes. Not a minute more."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "title": "CARRY",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Help Lou with one thing · one. Fix the backwards chair and roll the rack into the back room.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "back_room_door"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_folded_chairs",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_folded_chairs",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_folded_chairs"
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "lou_behind_the_bar"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You fix the backwards chair and roll the rack in. It takes a shoulder. You have one. Lou nods once at the mop."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The rack is in. The room is a plain room. That was the one thing."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The chairs are still on the morning's rack somewhere. Not yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "back_room_door",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_warm_urn",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_warm_urn",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_warm_urn"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You take the last cup and drink it at the folding table. Sitting. Not at the bar."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The cup is rinsed and mouth-down on the towel with the others."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The urn isn't on yet."
+                }
+              ]
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "walk_out",
+      "title": "WALK OUT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Six steps. The front door is propped for the mop bucket. Go out it while the sun's still on it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "front_door"
+        },
+        {
+          "kind": "flag_set",
+          "key": "jacket_retrieved"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "left_by_the_front_door",
+          "value": true
+        },
+        {
+          "kind": "log",
+          "text": "Jacket over your arm. Six steps. The sun is still on the door."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "stayed_past_sundown",
+      "by_turn": 12,
+      "unless": "left_by_the_front_door",
+      "warning": "Last turn of sun on the front door.",
+      "text": "The sun goes off the front door. You stayed past sundown."
+    }
+  ]
 }

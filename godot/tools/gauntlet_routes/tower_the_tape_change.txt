@@ -1,0 +1,27 @@
+# THE TAPE CHANGE by hand: Rashid's patch (PATCH AROUND), the reel where someone new would put it
+# (SEARCH at rack C), thread it under a bumper (CUE BREAK), watch the meters at noon (FOCUS), door.
+#   --script res://tools/gauntlet_routes/tower_the_tape_change.txt --only tower/the_tape_change --seed 1
+# Ends "RESULT · won" on turn 6.
+go patch_panel
+play patch_around
+go operator_desk
+end
+until action
+go rack_a
+go rack_c
+play search
+pick 0
+go rack_a
+go operator_desk
+end
+until action
+play cue_break
+end
+until action
+end
+until action
+end
+until action
+play focus
+go door
+play step_through

@@ -203,6 +203,7 @@
         "He nods to you. The nod is not the same nod as Avant's."
       ],
       "mood": "gruff",
+      "patience": 10,
       "tutorial_note": "Reynaud connects through STIPULATE \u2014 but specifically, the connection comes through NOT objecting when he makes the comment about your sleep at turn 8-9. The gesture is treating his bait as off the record. He is testing whether you will lose your composure. Don't.",
       "steps": {
         "greet": "He stands when Erica calls the matter. He says: \"Good morning, Your Honor.\" He glances at you. He does not, this time, say good morning to opposing counsel.",
@@ -293,6 +294,630 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "enter_evidence",
+      "title": "ENTER EVIDENCE",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. Tender the exhibit to the clerk. Number it. Read the citation into the record. The exhibit is now on the record and the motion will, in any honest ruling, have to deal with it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "plaintiff_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "supplemental_disclosure_entered",
+          "then": [
+            {
+              "kind": "log",
+              "text": "The disclosure is in the record. Let Erica read."
+            }
+          ],
+          "else": [
+            {
+              "kind": "set_flag",
+              "key": "supplemental_disclosure_entered",
+              "value": true
+            },
+            {
+              "kind": "increment_meta",
+              "key": "limine_points"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 2
+            },
+            {
+              "kind": "if_visitor_present",
+              "visitor": "erica_on_the_bench",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "erica_on_the_bench"
+                }
+              ]
+            },
+            {
+              "kind": "log",
+              "text": "You tender the June 14 supplemental disclosure. Page 4, the geotechnical expert's CV. You stand back. Erica reads it silently for one minute and forty seconds."
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "limine_points",
+              "value": 3,
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "motion_in_limine_denied",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "motion_in_limine_denied",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Erica rules from the bench: \"Motion in limine denied. The geotechnical report will be admitted at trial.\""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object",
+      "title": "OBJECT",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Rise. \"Objection \u2014 Rule 12(b)(6) does not permit the defense to import facts.\" Sit. The objection is in the record. Erica will rule on it before she rules on anything else.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "plaintiff_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "reynaud_made_the_sleep_comment",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "no_bait_taken_about_sleep",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "supplemental_disclosure_entered",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "objected_rule_26",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "OBJECTION. Erica considers. \"Sustained.\" The clerk writes."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "objected_rule_26",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "limine_points"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "\"Objection \u00b7 the index error is clerical. The CV was disclosed June 14 by certified mail.\" Erica: \"Sustained.\""
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "limine_points",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "motion_in_limine_denied",
+                              "then": [],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "motion_in_limine_denied",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 2
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Erica rules from the bench: \"Motion in limine denied. The geotechnical report will be admitted at trial.\""
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Nothing to object to yet \u00b7 the supplemental disclosure isn't in the record."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Let the comment sit \u00b7 object only to the Rule 26 framing",
+                      "effects": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "supplemental_disclosure_entered",
+                          "then": [
+                            {
+                              "kind": "if_flag_set",
+                              "key": "objected_rule_26",
+                              "then": [
+                                {
+                                  "kind": "log",
+                                  "text": "OBJECTION. Erica considers. \"Sustained.\" The clerk writes."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "objected_rule_26",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "limine_points"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "\"Objection \u00b7 the index error is clerical. The CV was disclosed June 14 by certified mail.\" Erica: \"Sustained.\""
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "limine_points",
+                                  "value": 3,
+                                  "then": [
+                                    {
+                                      "kind": "if_flag_set",
+                                      "key": "motion_in_limine_denied",
+                                      "then": [],
+                                      "else": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "motion_in_limine_denied",
+                                          "value": true
+                                        },
+                                        {
+                                          "kind": "lose_inertia",
+                                          "amount": 2
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "Erica rules from the bench: \"Motion in limine denied. The geotechnical report will be admitted at trial.\""
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Nothing to object to yet \u00b7 the supplemental disclosure isn't in the record."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Object to his comment about your sleep \u00b7 LOSES THE RUN: Erica sees you lose your composure",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "took_the_bait_about_sleep",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "\"Objection, Your Honor \u00b7 that's personal.\" Erica's pen stops. Reynaud has what he came for."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "supplemental_disclosure_entered",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "objected_rule_26",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "OBJECTION. Erica considers. \"Sustained.\" The clerk writes."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "objected_rule_26",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "limine_points"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "\"Objection \u00b7 the index error is clerical. The CV was disclosed June 14 by certified mail.\" Erica: \"Sustained.\""
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "limine_points",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "motion_in_limine_denied",
+                          "then": [],
+                          "else": [
+                            {
+                              "kind": "set_flag",
+                              "key": "motion_in_limine_denied",
+                              "value": true
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Erica rules from the bench: \"Motion in limine denied. The geotechnical report will be admitted at trial.\""
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Nothing to object to yet \u00b7 the supplemental disclosure isn't in the record."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "title": "CROSS",
+      "time_cost": 2,
+      "starter": false,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Call the witness. Mr Avant from the rear door. Two questions only \u2014 the prior approval, the geotechnical conclusion. Five minutes maximum. Sit him down. Send him back to the hallway. The cross is the bridge from procedure to merits.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "clerk_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_clerk_with_the_index",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "certified_mail_on_record",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "\"June 14, 1996.\" It's on the record already."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "certified_mail_on_record",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "limine_points"
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_clerk_with_the_index"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "\"Madam Clerk, please note the original certified mailing date.\" Marcellette, into the record: \"June 14, 1996.\" The record holds."
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "limine_points",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "motion_in_limine_denied",
+                      "then": [],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "motion_in_limine_denied",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Erica rules from the bench: \"Motion in limine denied. The geotechnical report will be admitted at trial.\""
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Marcellette isn't at the clerk's desk yet \u00b7 she brings the index at turn 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stipulate",
+      "title": "STIPULATE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. \"Counsel is correct on the date of incorporation, your honour; plaintiff so stipulates.\" Sit. The small concession that clears the small thing out so the large thing can have the air.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "reynaud_made_the_sleep_comment",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "no_bait_taken_about_sleep",
+              "then": [
+                {
+                  "kind": "gain_time",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Stipulated. The room thaws by half a degree."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "no_bait_taken_about_sleep",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "tessier_lead_counsel",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "tessier_lead_counsel"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "You let his comment sit. You write CERTIFIED MAIL JUNE 14 on your legal pad and underline it. Off the record is where it stays."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "gain_time",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Stipulated. Reynaud nods, surprised by the grace. He's still waiting to see if you'll bite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "starter": true,
+      "flavor": "At the plaintiff's table: be visibly steady where Avant can see you.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "plaintiff_table",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "avant_alone_in_the_second_pew",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "avant_alone_in_the_second_pew",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "avant_alone_in_the_second_pew"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You drink the water slowly. You don't look back at the second pew. Avant sees his lawyer steady."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At the plaintiff's table: register the gallery without breaking from the argument.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "plaintiff_table",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_neighbor_who_waited",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_neighbor_who_waited",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_neighbor_who_waited"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Time: 11:24. Gallery: 7. You note Mrs Trujillo in the trial binder without turning around."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "reynaud_made_the_sleep_comment",
+      "by_turn": 7,
+      "unless": "",
+      "warning": "",
+      "text": "Reynaud, to the bench: \"Your Honor \u00b7 I notice opposing counsel looks a bit tired. I assume she's had a long week.\" Don't OBJECT to that. STIPULATE, and let it sit."
+    },
+    {
+      "key": "geotechnical_excluded",
+      "by_turn": 10,
+      "unless": "motion_in_limine_denied",
+      "warning": "Last turn before Erica rules on the motion in limine: the disclosure in (ENTER EVIDENCE), the Rule 26 framing answered (OBJECT), the certified mail on the record (CROSS at the clerk's desk).",
+      "text": "Erica rules. The geotechnical report is excluded \u00b7 the disclosure never got into the record cleanly."
     }
   ]
 }

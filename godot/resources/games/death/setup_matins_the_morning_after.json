@@ -130,5 +130,236 @@
         "sit_with": "She sits in the visitor's chair in ward 4 for ten minutes. You sit with her. You do not speak. She gets up. She says: \"He liked the peppermints. Don't let them forget him there.\" She walks back down the corridor. The bag stays. You will mail it tomorrow."
       }
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "hold_hand",
+      "title": "HOLD HAND",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Sit at the bed. There is no patient. You set your hand on the rail anyway. You say the prayer the patient would have wanted. You count to fifty. The room is the patient now. In ward 5 this morning: strip the bed, so strangers don't.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "ward_1",
+            "ward_2",
+            "ward_3",
+            "ward_4",
+            "ward_5",
+            "gurney",
+            "wheelchair",
+            "corridor_s",
+            "nurses_station"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 3
+        },
+        {
+          "kind": "increment_meta",
+          "key": "hold_hand_count"
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_5",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "ward_5_stripped",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The bed in ward 5 is stripped. The sheets are folded at the foot."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "ward_5_stripped",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You strip the bed in ward 5 and fold the sheets at the foot. Strangers won't strip it."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_wrong_day_visitor",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_wrong_day_visitor",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_wrong_day_visitor"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You are the one who tells Mrs Hadley: transferred Wednesday, and nobody told her. You take the failure on the diocese's behalf. You stay until she's ready to drive home."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Fifty count. You stand. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check_chart",
+      "title": "CHECK CHART",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the station: read the Bishop's letter, then sign both pages. Both signature lines, and you have formally released yourself.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "nurses_station"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_bishops_letter",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "bishops_letter_signed",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Both pages are signed."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "increment_meta",
+                  "key": "bishops_letter_signatures"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "bishops_letter_signatures",
+                  "value": 2,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "bishops_letter_signed",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_bishops_letter"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The second signature line. Signed. Ward C releases you, and you release it."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "You read the Bishop's letter and sign the first page. One line left."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The binder is closed. The Bishop's letter isn't on the desk yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round",
+      "title": "ROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Do rounds one more time. If Emile is here, match his pace. Don't assign him tasks. He knows the rooms.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "ward_1",
+            "ward_2",
+            "ward_3",
+            "ward_4",
+            "ward_5",
+            "nurses_station",
+            "corridor_s"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_custodian_emile",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_custodian_emile",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_custodian_emile"
+                },
+                {
+                  "kind": "log",
+                  "text": "Emile falls in beside you. One more round together, at his pace. He knows the rooms."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "A round of the ward with Emile."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "A round of the ward. The fluorescent over ward 3 still buzzes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "ward_5_unstripped_at_noon",
+      "by_turn": 7,
+      "unless": "ward_5_stripped",
+      "warning": "The maintenance crew comes at 9. Last turn to strip the bed in ward 5.",
+      "text": "The maintenance crew comes at 9. Strangers strip the bed in ward 5."
+    }
   ]
 }

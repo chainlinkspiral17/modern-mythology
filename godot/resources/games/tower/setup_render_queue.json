@@ -61,5 +61,164 @@
      "flavor": "Out into the parking lot at the base of the tower. The red on the obstruction lights makes the gravel red."}
   ],
   "max_turns": 12,
-  "notes": "Tower scenario, hard. Win = sever the trunk at the patch panel (requires patch_around to route to bypass first, then KILL SIGNAL on the trunk), connect 2 visitors (Jules + one arrival), keep CARRIER below 9 at sever. Loss: carrier pin at 12 (the tower screams), OR the queue hits 1000 (the broadcast becomes its own audience)."
+  "notes": "Tower scenario, hard. Win = sever the trunk at the patch panel (requires patch_around to route to bypass first, then KILL SIGNAL on the trunk), connect 2 visitors (Jules + one arrival), keep CARRIER below 9 at sever. Loss: carrier pin at 12 (the tower screams), OR the queue hits 1000 (the broadcast becomes its own audience).",
+  "scenario_action_cards": [
+    {
+      "id": "kill_signal",
+      "title": "KILL SIGNAL",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "The trunk severed by hand. The under-floor cut. The carrier ends. The render queue cannot, with the trunk gone, find an antenna.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "patch_panel"
+        },
+        {
+          "kind": "flag_set",
+          "key": "bypass_routed"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "trunk_severed",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 5
+        },
+        {
+          "kind": "log",
+          "text": "Trunk cut. The carrier dies. The room dies with it for a count of two. Then the obstruction lights, the room, the cable hum, are the room without a broadcast inside it."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "jules_the_intern_asleep",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "jules_the_intern_asleep"
+            },
+            {
+              "kind": "log",
+              "text": "Jules wakes because the cable hum has stopped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patch_around",
+      "title": "PATCH AROUND",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Route the signal through the bypass jacks. Yellow patch from rack-A out to bypass-in. Blue patch from bypass-out to monitor. The carrier now has a route that doesn't go through the trunk. The trunk is now severable.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "patch_panel"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "bypass_routed",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Yellow up. Blue down. The bypass holds. KILL SIGNAL is now a verb that will land."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_other_engineer_rashid",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_other_engineer_rashid",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_other_engineer_rashid"
+                },
+                {
+                  "kind": "log",
+                  "text": "Rashid hands you the yellow patch. He doesn't take the lead. He's here to be there."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcast",
+      "title": "BROADCAST",
+      "time_cost": 1,
+      "starter": false,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Key the Bakelite mic. Talk over the carrier. Your live voice replaces the February tape. The carrier is still on; but the audience, for the count of one minute, is hearing you and not the queue.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "mic_stand"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_late_night_caller",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_late_night_caller",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_late_night_caller"
+                }
+              ]
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 3
+            },
+            {
+              "kind": "log",
+              "text": "Mic keyed. Your live voice. 'WGUR, two-eighteen AM, this is Evangeline. We're working on the carrier; bear with us.' The phone line stays open. The caller laughs once into the phone."
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The phone is quiet. Nobody's on the line yet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "queue_at_thousand",
+      "by_turn": 10,
+      "unless": "trunk_severed",
+      "warning": "The queue is near a thousand. Last turn to sever the trunk: PATCH AROUND at the patch panel, then KILL SIGNAL.",
+      "text": "The queue hits 1000. The broadcast becomes its own audience."
+    }
+  ]
 }

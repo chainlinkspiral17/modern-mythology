@@ -1,0 +1,15 @@
+# CHAMBERS AT NINE by hand: knock at Erica's desk and ask after her father (FOCUS),
+# drink the coffee she pours (SHORT REST), walk back to the corridor, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/justice_chambers_at_nine.txt --only justice/chambers_at_nine --seed 1
+# Ends "RESULT · won" on turn 3.
+go plaintiff_table
+go judge_desk
+play focus
+end
+until action
+play short_rest
+go plaintiff_table
+go chambers_corridor
+end
+until action
+play step_through

@@ -34,7 +34,8 @@
       "pull_block",
       "wipe_glass",
       "check_compressor",
-      "bag_ice"
+      "bag_ice",
+      "walk_to_the_truck"
     ]
   },
   "visitors_present_at_start": [
@@ -160,6 +161,7 @@
       "lore_text": "Thirty-two people at Christian Ice Co at 3:14 PM Sunday. Not on an invite list. The neighborhood arrived on its own between 2:30 and 3:00 \u00b7 each carrying something \u00b7 food, chairs, coffee, cups, the photograph enlargement, the sapling and its bag of soil, the folding tables, the paper plates. Nobody organized it. All of them did.",
       "accent": "#c0d0d0",
       "mood": "preoccupied",
+      "patience": 14,
       "tutorial_note": "The thirty-two people are the compound gathering \u00b7 they connect through WALK on the retail floor and in the parking lot \u00b7 the gesture is circulating, greeting each person you cross, not staying still at any one station. Move through them. Receive them. Do not, in any conversation, apologize for the closing or express your own private grief \u00b7 today is theirs.",
       "steps": {
         "greet": "You start at the retail counter. Mrs Aucoin greets you first \u00b7 she hands you a small bowl of \u00e9touff\u00e9e and a plastic spoon. You accept.",
@@ -302,6 +304,531 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "mrs_aucoin_with_the_etouffee",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "etouffee_eaten",
+                  "value": true
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "mrs_aucoin_with_the_etouffee",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "mrs_aucoin_with_the_etouffee",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "mrs_aucoin_with_the_etouffee"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "\"Made from Wednesday's block, sha. The last one.\" You eat some. You tell her the \u00e9touff\u00e9e is good. You don't apologize for closing."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "etouffee_eaten",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "ten_stories_heard",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "magnolia_planted",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "ceremony_received",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "ten_stories_heard",
+          "then": [
+            {
+              "kind": "log",
+              "text": "'Save the eleventh for a phone call this fall.' Everyone accepts this. Ten is enough."
+            }
+          ],
+          "else": [
+            {
+              "kind": "increment_meta",
+              "key": "stories_heard"
+            },
+            {
+              "kind": "increment_meta",
+              "key": "stories_heard"
+            },
+            {
+              "kind": "log",
+              "text": "Someone touches your elbow. A story. Then another, from someone else."
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "stories_heard",
+              "value": 10,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "ten_stories_heard",
+                  "value": true
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_thirty_two_people_at_your_plant",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_thirty_two_people_at_your_plant",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_thirty_two_people_at_your_plant"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Ten stories. Mrs Fontenot's father at V-E day. Mr Landry's wedding in 1961. Ten is your cap. Ten is what you can carry today."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "etouffee_eaten",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "ten_stories_heard",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "magnolia_planted",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "ceremony_received",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pull_block",
+      "title": "PULL BLOCK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the block freezer. Tongs out. Lift the 30 lb cake onto the counter. The cake sweats immediately in the room air. The sweat is part of the morning.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "parking_lot"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "mr_theriot_with_the_shovel",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "magnolia_planted",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The sapling is planted. It will, in twenty years, be twenty-eight feet tall."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "magnolia_planted",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "He hands you the shovel. \"Emile's. 1949.\" You dig one shovel-length. You place the roots. You tamp the soil with the shovel's back. You water it."
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "mr_theriot_with_the_shovel",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "mr_theriot_with_the_shovel",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "mr_theriot_with_the_shovel"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You hand the shovel back to Mr Theriot. \"I'll mail it to you Wednesday.\" \"Thank you.\""
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_magnolia_sapling",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_magnolia_sapling",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_magnolia_sapling"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The sapling stands on its own. The plant is closing. The magnolia is opening. Both are true."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "etouffee_eaten",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "ten_stories_heard",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "magnolia_planted",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "ceremony_received",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The planter has been empty since '78. Mr Theriot will call the room to attention at five."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bag_ice",
+      "title": "BAG ICE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Five-pound polythene bags. Filled from the chest freezer with the scoop. Heat-sealed at the small machine. Stacked on the shelf for the eight o'clock walk-in crowd.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "parking_lot"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_thank_you_sentence",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "thank_you_one_sentence",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The one sentence held. You go back to circulating."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "\"Thank you all for coming to say goodbye to my grandfather's plant with me today.\" One sentence.",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "thank_you_one_sentence",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_thank_you_sentence",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_thank_you_sentence",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_thank_you_sentence"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You do not add a second sentence. Mrs Aucoin says amen and the room follows her."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Add a second sentence, then a third (a speech: you lose the run)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "thank_you_became_speech",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. At 5:30 Mr Theriot will quiet the room. The sentence will come to you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wipe_glass",
+      "title": "WIPE GLASS",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "The compulsive verb. Cloth in hand. Storefront glass. Two seconds of clear and then the fog comes back. The lesson of the Star is that some clearings are not yours to make.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "dock_door",
+            "storefront"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_final_lock_at_six",
+          "then": [
+            {
+              "kind": "if_at_pos",
+              "pos": "dock_door",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "dock_door_locked",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "5:59. Mr Theriot is last out. You turn the key in the dock door lock. Click."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "dock_door_locked",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "locked_at_six",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_final_lock_at_six",
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "the_final_lock_at_six",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_final_lock_at_six"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "6:00 sharp. You step through. You turn the key in the storefront lock. Click. The neon ICE letters are still on."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The dock door first, then the storefront."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. The keys lock up at six, after the last six people walk out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_to_the_truck",
+      "title": "WALK TO THE TRUCK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Your truck on Calliope. Three boxes of your grandfather's records in the passenger seat. A minute of air.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "parking_lot",
+            "the_truck"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "locked_at_six",
+          "then": [
+            {
+              "kind": "log",
+              "text": "The plant is locked. The truck is where you left it."
+            }
+          ],
+          "else": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "A minute of air, then back in. Thirty-two people came on their own.",
+                  "effects": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You touch the truck's door handle. You go back in. Today is theirs."
+                    }
+                  ]
+                },
+                {
+                  "label": "Drive home with the records before six (you lose the run)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "left_before_six",
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "refused_the_ceremony",
+      "by_turn": 10,
+      "unless": "ceremony_received",
+      "warning": "Last turn to receive it: the \u00e9touff\u00e9e, the ten stories, the magnolia.",
+      "text": "6:00. You did not eat, or hear them, or plant the sapling. You refused the ceremony."
     }
   ]
 }

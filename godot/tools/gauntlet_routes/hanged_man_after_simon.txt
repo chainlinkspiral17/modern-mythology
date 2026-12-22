@@ -1,0 +1,38 @@
+# AFTER SIMON by hand: sit with the tipped chair twice, take the boot down, let Mr Halloran
+# in at the door, set out two bowls for Mae, out the front door.
+#   --script res://tools/gauntlet_routes/hanged_man_after_simon.txt --only hanged_man/after_simon --seed 1
+# Ends "RESULT · won" on turn 8.
+play sit_still
+go kitchenette
+play take_down_the_boot
+pick 0
+end
+until action
+go armchair
+play sit_still
+end
+until action
+play sit_still
+end
+until action
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play open_the_door
+go armchair
+end
+until action
+play sit_still
+end
+until action
+go kitchenette
+play set_out_two_bowls
+go armchair
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play step_through

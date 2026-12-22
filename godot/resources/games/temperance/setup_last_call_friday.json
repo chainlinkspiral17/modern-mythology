@@ -303,5 +303,566 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "pour",
+      "title": "POUR",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "Refill your soda. You don't ask. Maddie pours when she has a half-second between drinks. The act of you needing nothing is half of what you bring to the bar.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "the_back_walk_in",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "ice_chest_carried",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The chest is already in your arms."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "ice_chest_carried",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You lift the second chest with your legs. Forty pounds is forty pounds. Now the ice well."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "ice_well",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "ice_well_refilled",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The well is at three-quarters."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "ice_chest_carried",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "ice_well_refilled",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_ice_well_at_half",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_ice_well_at_half"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You pour the cubes in clean, no spillage. The well is back to three-quarters. Maddie nods."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "The well is at half. The second chest is in the back walk-in."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_at_pos",
+                  "pos": "backbar",
+                  "then": [
+                    {
+                      "kind": "gain_time",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You hold the glass out without looking up. Maddie tops you off without looking up."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At the middle stool: watch for the tilt before the off pour.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bar_stool_mid",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_tilt_coming",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "off_pour_landing_window_open",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "off_pour_landing_window_open",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You catch the tilt from the middle stool: her wrist counting slow, the jigger down a beat early. Intervene now \u00b7 STIR, or GARNISH at the back bar."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You watch the rail from the middle stool. Not yet."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stir",
+      "title": "STIR",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "A small gesture at the bar \u2014 clear your throat at the right beat, set your glass down a quarter-inch off-centre, fold a napkin. The room reads it. Maddie reads it.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "off_pour_landing_window_open",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_prevented",
+              "then": [],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_prevented",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_caught",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "log",
+                  "text": "You redirect: a hand on the next ticket, a word to the rail. Maddie resets. The count starts over."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "bar_stool_c",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_c_stool_party",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_c_stool_party",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "c_stool_cut_off_clean",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_c_stool_party"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "A pint glass of water. Your hand on his shoulder, firm, not gripping. \"Ride with your boys for the next one.\" You don't say no. T-Bird takes the water."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The C stool is quiet."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "back_bar",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_three_drink_tickets",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_three_drink_tickets",
+                      "then": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "tickets_worked"
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "tickets_worked",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_three_drink_tickets"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The round lands at the booth as one set. The booth-two left top calls a toast."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You pull the next ticket off the rail and work it, in order, without crowding her station."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake",
+      "title": "SHAKE",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "A louder gesture. You move to a different stool. You go to the back of the room. The owner notices, when you do this; Maddie notices what the owner notices.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "back_bar",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "maddie_solo_behind_the_stick",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "maddie_solo_behind_the_stick",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "maddie_solo_behind_the_stick"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You take the shake station while she handles the stirred drinks. Three Sazeracs back-to-back."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "if_at_pos",
+              "pos": "back_bar",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_three_drink_tickets",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_three_drink_tickets",
+                      "then": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "tickets_worked"
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "tickets_worked",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_three_drink_tickets"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The round lands at the booth as one set. The booth-two left top calls a toast."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You pull the next ticket off the rail and work it, in order, without crowding her station."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The shake station is at the back bar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garnish",
+      "title": "GARNISH",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "The finish that the bar would forget without you. You point at the cherry tray with your eyes. Maddie picks the pick up. You point at the bitters with your eyes. Maddie reaches for the bitters. The intervention is the smallness.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "back_bar",
+            "backbar"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "off_pour_landing_window_open",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_prevented",
+              "then": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You eye the cherries. Maddie nods, smiles, sets the pick on the drink."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_prevented",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_caught",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "log",
+                  "text": "Cherry on. Bitters on. Lemon zest. The drink lands. Booth four says thank you. The night re-finds itself."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You eye the cherries. Maddie nods, smiles, sets the pick on the drink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "starter": true,
+      "flavor": "At the W stool: sit next to him, order a soda water, and listen first.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bar_stool_w",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_w_stool_regular_at_four",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_w_stool_regular_at_four",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "reggie_listened_to",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_w_stool_regular_at_four"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You take the stool next to him and order a soda water. You wait. He tells you why he's here. You order him a club soda with two limes. He doesn't ask for the fifth."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The W stool regular comes in later."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "off_pour_tilt_coming",
+      "by_turn": 6,
+      "unless": "",
+      "warning": "",
+      "text": "Maddie's wrist is starting to count slow. The off pour is coming \u00b7 FOCUS at the middle stool."
+    },
+    {
+      "key": "c_stool_fight_started",
+      "by_turn": 9,
+      "unless": "c_stool_cut_off_clean",
+      "warning": "Last turn to cut off the green shirt at the C stool cleanly (STIR there) before his fifth.",
+      "text": "The green shirt at the C stool gets his fifth and stands up. The fight starts."
+    },
+    {
+      "key": "off_pour_landed",
+      "by_turn": 11,
+      "unless": "off_pour_prevented",
+      "warning": "Last turn to catch the off pour: FOCUS at the middle stool, then STIR or GARNISH.",
+      "text": "The off pour lands. The night tilts."
+    },
+    {
+      "key": "w_stool_overserved",
+      "by_turn": 13,
+      "unless": "reggie_listened_to",
+      "warning": "Last turn to sit with Reggie at the W stool (SHORT REST) before he asks for a fifth.",
+      "text": "Reggie gets one more he shouldn't have had."
+    }
   ]
 }

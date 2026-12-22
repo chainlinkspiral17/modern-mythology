@@ -1,0 +1,37 @@
+# THE SERVICE CALL, SATURDAY by hand: take Terry's repair recommendation, pull the sale folder
+# from the owner's safe, draft the compliance report straight, sit with Maddox at eleven, call Barb.
+#   --script res://tools/gauntlet_routes/wheel_of_fortune_the_service_call_saturday.txt --only wheel_of_fortune/the_service_call_saturday --seed 1
+# Ends "RESULT · won" on turn 8.
+go roulette_table
+play hedge
+pick 0
+play bet
+end
+until action
+play bet
+go the_owner_safe
+play search
+go roulette_table
+go pit_desk
+end
+until action
+play bet
+end
+until action
+play bet
+end
+until action
+play bet
+end
+until action
+play double_down
+play bet
+end
+until action
+play bet
+end
+until action
+play cash_out
+go roulette_table
+go front_door
+play step_through

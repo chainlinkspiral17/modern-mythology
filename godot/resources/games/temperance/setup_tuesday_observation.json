@@ -63,5 +63,311 @@
      "flavor": "The side-alley entrance. The street face has no door. You go in and out the way the staff do."}
   ],
   "max_turns": 14,
-  "notes": "Temperance scenario, low difficulty. Win = CATCH the off pour (recognise the moment via FOCUS at the bar when a pressure-tier ticks, then GARNISH or STIR your way to a deflection); connect 3 visitors (Maddie + first-date + the regular OR the owner); keep inertia below 8. Loss paths: pressure pin at OFF POUR 12 (the pour lands wrong and the night tilts), or the bar closes without the off pour being caught (Maddie loses the night). The 0-cost grounding card is POUR — Frank refilling his own soda, which the bar notices."
+  "notes": "Temperance scenario, low difficulty. Win = CATCH the off pour (recognise the moment via FOCUS at the bar when a pressure-tier ticks, then GARNISH or STIR your way to a deflection); connect 3 visitors (Maddie + first-date + the regular OR the owner); keep inertia below 8. Loss paths: pressure pin at OFF POUR 12 (the pour lands wrong and the night tilts), or the bar closes without the off pour being caught (Maddie loses the night). The 0-cost grounding card is POUR — Frank refilling his own soda, which the bar notices.",
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At the middle stool: watch for the small things that come before a tilt.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bar_stool_mid",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_tilt_coming",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "off_pour_landing_window_open",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "off_pour_landing_window_open",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You see it: the jigger set down a quarter-second too soon, the garnish skipped. Catch the pour now · STIR, or GARNISH at the back bar."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You watch. The rhythm is the rhythm, for now."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stir",
+      "title": "STIR",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "A small gesture at the bar — clear your throat at the right beat, set your glass down a quarter-inch off-centre, fold a napkin. The room reads it. Maddie reads it.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "off_pour_landing_window_open",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_caught",
+              "then": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "The count holds at nine."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_caught",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "maddie_behind_the_stick",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "maddie_behind_the_stick"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "Maddie's eyes catch yours. She resets. The shaker goes back down. The count starts over. The room re-finds nine."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_regular_at_the_w_stool",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_regular_at_the_w_stool",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_regular_at_the_w_stool"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "A small nod. You fold his napkin the way he likes it folded. The room re-finds his pattern."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You stir. The room adjusts by a half-degree."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You stir. The room adjusts by a half-degree."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garnish",
+      "title": "GARNISH",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "The finish that the bar would forget without you. You point at the cherry tray with your eyes. Maddie picks the pick up. You point at the bitters with your eyes. Maddie reaches for the bitters. The intervention is the smallness.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "backbar"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "off_pour_landing_window_open",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "off_pour_caught",
+              "then": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "The count holds at nine."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "off_pour_caught",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "maddie_behind_the_stick",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "maddie_behind_the_stick"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "Cherry on. Bitters on. Lemon zest. The drink lands. Booth four says thank you. The night re-finds itself."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You eye the cherries. Maddie nods, smiles, sets the pick on the drink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp",
+      "title": "COMP",
+      "time_cost": 2,
+      "starter": false,
+      "available_in_locations": [
+        "mixing_glass"
+      ],
+      "flavor": "You wave the owner over. You comp the booth's third round on your bar tab. It's a small bill to settle the night. The owner does not, this time, ask why.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "bar_stool_mid"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_owner_closing_out",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_owner_closing_out",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_owner_closing_out"
+                },
+                {
+                  "kind": "log",
+                  "text": "You settle the comp on your tab. The owner nods. You're someone the bar trusts now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_first_date_in_booth_two",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_first_date_in_booth_two",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_first_date_in_booth_two"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Round three on Frank. Booth two does not know it's been comped. Booth two laughs at the right pitch on the next beat."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "off_pour_tilt_coming",
+      "by_turn": 5,
+      "unless": "",
+      "warning": "",
+      "text": "Something in the rhythm slips. The off pour is coming · FOCUS at the middle stool to see it."
+    },
+    {
+      "key": "off_pour_uncaught_at_close",
+      "by_turn": 13,
+      "unless": "off_pour_caught",
+      "warning": "Last turn before close. FOCUS at the middle stool, then STIR or GARNISH to catch the pour.",
+      "text": "Close. The off pour landed and nobody caught it. Maddie loses the night."
+    }
+  ]
 }

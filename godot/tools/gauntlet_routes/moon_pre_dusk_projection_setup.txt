@@ -1,0 +1,21 @@
+# PRE-DUSK PROJECTION SETUP by hand: FOCUS at the booth door (read the note, walk past), SHORT
+# REST takes the sandwich out, SIT ON THE PORCH two turns without the notebook, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/moon_pre_dusk_projection_setup.txt --only moon/pre_dusk_projection_setup --seed 1   (ends "RESULT · won" on turn 4)
+go booth_door
+play focus
+pick 1
+go counter
+end
+until action
+play short_rest
+go soda_fountain
+go lot_porch
+end
+until action
+play sit_on_the_porch
+pick 1
+end
+until action
+play sit_on_the_porch
+pick 1
+play step_through

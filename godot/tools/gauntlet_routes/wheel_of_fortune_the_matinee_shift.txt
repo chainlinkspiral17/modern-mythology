@@ -1,0 +1,23 @@
+# THE MATINEE SHIFT by hand: comp the regular, hedge twice where Maddox can see it,
+# deal the practice shoe clean, meet the bus that does stop at the front door, out the door.
+#   --script res://tools/gauntlet_routes/wheel_of_fortune_the_matinee_shift.txt --only wheel_of_fortune/the_matinee_shift --seed 1
+# Ends "RESULT · won" on turn 5.
+play bet
+end
+until action
+play hedge
+play bet
+end
+until action
+play focus
+play hedge
+play bet
+end
+until action
+play bet
+end
+until action
+play bet
+go front_door
+play search
+play step_through

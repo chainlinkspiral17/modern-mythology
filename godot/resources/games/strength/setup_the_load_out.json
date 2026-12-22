@@ -206,5 +206,249 @@
    ]
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "soothe",
+      "title": "SOOTHE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Two slow taps on the bar. Your palm comes away red with rust."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_dog_in_the_field",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_dog_in_the_field",
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "soothed_in_her_sight"
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "soothed_in_her_sight",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_dog_in_the_field"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Three times now, in her sight-line. The dog reads the gesture as the gesture Lila knew. She comes to the wagon's step."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The dog watches from the field. She doesn't come closer. Not yet."
+                    }
+                  ]
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "title": "CARRY",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You set the weight where weights go. The lot inhales a little."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "front_gate",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_flatbed_driver",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "tagged_pieces_loaded",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The tagged pieces are on the flatbed. What's left is yours."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_flatbed_driver",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_flatbed_driver"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You take one end of the ticket booth. He takes the other. It goes up onto the flatbed."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "choose",
+                          "options": [
+                            {
+                              "label": "Load the rest of the tagged pieces (tagged pieces loaded)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "tagged_pieces_loaded",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Everything with a tag goes up. Everything without one stays in the dark."
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Load the untagged things from the wagon too (the wagon is stripped bare: the run is lost)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "wagon_stripped_bare_by_midnight",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You load the untagged things too. The wagon is bare."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The flatbed isn't at the gate yet."
+                }
+              ]
+            }
+          ],
+          "else": []
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "miss_lavergne_kid",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "miss_lavergne_kid",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "miss_lavergne_kid"
+                },
+                {
+                  "kind": "log",
+                  "text": "A banner ribbon, light. You bring it to the kid. The kid holds it and doesn't say anything."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Old Pell doesn't want to talk. He came to be at the wagon with you. Stand with him.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "wagon",
+            "lion_cage"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "old_pell",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "old_pell",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "old_pell"
+                },
+                {
+                  "kind": "log",
+                  "text": "Pell stops walking the lot. He stands beside you at the wagon. The clipboard stays unread."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Pell is here. The wagon keeps what it keeps."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You stand at the wagon. The flatbed idles at the gate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

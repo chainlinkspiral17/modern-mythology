@@ -27,7 +27,7 @@
     "tension_label": "FAMILY WEIGHT",
     "tension_max": 8,
     "starting_hand": ["walk", "focus", "search", "short_rest",
-                      "read_name", "light_candle", "leave_flower", "walk_row"]
+                      "read_name", "light_candle", "leave_flower", "walk_row", "stand_ground", "rose_plot"]
   },
   "visitors_present_at_start": ["marta_with_clippers", "leonce_at_charles_plot", "theo_at_rose_plot_alone", "solange_at_the_wreath"],
   "visitor_schedule": [
@@ -165,6 +165,361 @@
         "deliver": "You nod. Marta says: \"Solange has never been.\" Théo says: \"I haven't been in eight years.\" It is settled.",
         "sit_with": "You walk out through the iron gate together. Two cars. Léonce drove Théo · you drive Marta and Solange. Six blocks to the diner. You will sit at the big round table in the back. You will order shrimp étouffée and hush puppies. Léonce will pay · you will not fight him for the check. Théo will laugh once at something Solange says. Everyone came home this Saturday. The All Souls' Eve on Monday will just be the second act."
       }
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "walk_row",
+      "title": "WALK ROW",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "End to end. Read each vault's name in your head as you pass. Do not read them aloud; that is for the lectern and for the chosen names. The walking is the body's reading.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "increment_meta",
+          "key": "rows_walked_count"
+        },
+        {
+          "kind": "log",
+          "text": "Row walked. The names register without your voice. The walking is the witness."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_e",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "marta_with_clippers",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "marta_with_clippers",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "ivy_trimmed_together",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "marta_with_clippers"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You hold the ivy off Sylvie's stone. Marta cuts. The stone is clean around the letters by 4:36 PM."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read_name",
+      "title": "READ NAME",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the lectern or at a vault. Stand. Open the missal. Read one name aloud. Say the dates if you have them. The ensemble keeps reading after you. The chain is the chain.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n",
+            "path_spine_n",
+            "path_spine_s"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "names_read_count"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Name read. The ensemble registers."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_e",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "solange_at_the_wreath",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "solange_at_the_wreath"
+                },
+                {
+                  "kind": "log",
+                  "text": "Sylvie 1892-1974. Emile 1889-1972. Charles 1922-1993. Solange reads them with you. Rose after Théo has had his time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At Charles's plot, or at the gate at 5:30. Stay where you are. Do not interrupt. Let the family say what it says.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "vault_row_e",
+            "gate"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_e",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "leonce_at_charles_plot",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "leonce_at_charles_plot"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You stand at your father's stone next to Léonce. He tells you a Charles story you have not heard. You do not add to it."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "someone_suggesting_dinner_at_five_thirty",
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Nod when Léonce says the diner (−1 FAMILY WEIGHT, dinner agreed to)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "dinner_agreed_to",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "someone_suggesting_dinner_at_five_thirty"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You nod. Marta says: \"Solange has never been.\" Théo says: \"I haven't been in eight years.\" It is settled."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Say you can't, you have to be somewhere (ends the run: you declined dinner)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "declined_dinner",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You say you have to be somewhere. Léonce nods. Nobody goes to the diner."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Not 5:30 yet. Nobody has said anything about dinner."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rose_plot",
+      "title": "ROSE'S PLOT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Plot 16. Théo is at Rose's stone, eight feet back, hands in his pockets. He needs ten minutes alone. He will come to you when he is done.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "vault_row_e"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "theo_left_alone_with_rose",
+          "then": [
+            {
+              "kind": "log",
+              "text": "Théo has had his time. Solange reads Rose's stone quietly on her own."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_five_at_the_central_bench_at_five",
+              "pos": "central_mausoleum",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "theo_left_alone_with_rose",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "theo_at_rose_plot_alone"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "He steps away from Rose's plot. You meet him at the row's center. \"Good to see you, cousin.\" \"Good to be here.\""
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Give him the ten minutes · stay at Sylvie's plot (−1 FAMILY WEIGHT)",
+                      "effects": [
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You do not approach. You do not look at Théo across the row. You give him the space."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Walk over to Rose's plot now (ends the run: you interrupted Théo)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "interrupted_theo_at_rose",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You interrupted him. He wasn't done."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "central_mausoleum",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_five_at_the_central_bench_at_five",
+              "pos": "central_mausoleum",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "theo_left_alone_with_rose",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "all_five_at_central_bench",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_five_at_the_central_bench_at_five"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "All five on the central-mausoleum bench. Nobody speaks first. Théo says: \"Thank you all for coming.\" The moment holds."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Théo is still at Rose's plot. The bench waits for all five."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -205,5 +205,170 @@
    }
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "wait",
+      "title": "WAIT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Stand at the mailboxes with the stack. Take it upstairs unopened. The carrying is the entire gesture. Opening is a different day.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_mail_stack"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "mail_brought_up_unopened"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Carry it upstairs unopened",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "mail_brought_up_unopened",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_mail_stack"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "The whole stack under your arm. Up the stairs. Nothing opened."
+                }
+              ]
+            },
+            {
+              "label": "Open the padded envelope (the run ends · opening is a different day)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "opened_the_padded_envelope",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You open the padded envelope on the stairs. It was a different day's job."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open_the_door",
+      "title": "OPEN THE DOOR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Someone at the door. Open it.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_landlord",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "landlords_knock_answered",
+              "value": true
+            },
+            {
+              "kind": "mark_connection",
+              "visitor": "the_landlord"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Mr Halloran. The mail, the rent. You tell him the mail is coming up today."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "the_neighbor_below",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_neighbor_below"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Mae from the apartment below, on the landing. You let her in for a minute."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Nobody on the landing."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "flavor": "Sit down for a minute. In the kitchenette: put the kettle on and stay until the note finishes rising.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "kitchenette",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_flat_kettle",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_flat_kettle"
+                },
+                {
+                  "kind": "log",
+                  "text": "The kettle on. You don't take it off until the note finishes rising. Simon called it the note."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "missed_the_landlords_knock",
+      "by_turn": 6,
+      "unless": "landlords_knock_answered",
+      "warning": "The landlord is knocking. Last turn to open the door.",
+      "text": "The knocking stops. The landlord goes back down the stairs."
+    }
+  ]
 }

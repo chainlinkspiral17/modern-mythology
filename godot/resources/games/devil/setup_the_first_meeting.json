@@ -34,7 +34,9 @@
       "another_round",
       "rack_em",
       "feed_the_juke",
-      "settle_up"
+      "settle_up",
+      "stand_ground",
+      "pour_a_cup"
     ]
   },
   "visitors_present_at_start": [
@@ -343,6 +345,456 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "chair_circle_center",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "meeting_opened_at_twelve_fifteen",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The meeting is open. The chairs have done their work."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_eleven_folding_chairs_arranged",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_eleven_folding_chairs_arranged"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You walk the circle. You adjust two chairs by an inch each. Eleven. The room is a room now."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Eleven chairs. You counted."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_first_time_attendee",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_first_time_attendee",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "first_timer_welcomed",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_first_time_attendee"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "\"My name is Gil and I'm an alcoholic \u00b7 welcome to this meeting.\" You hand her a Big Book and a meeting card. She sits closest to the door."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Let Lou take the east seat without offering her the north chair. You are chairing. She is attending.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "chair_circle_east"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "lou_at_twelve_oh_four",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "lou_at_twelve_oh_four",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "lou_at_twelve_oh_four"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "She takes the east seat immediately to your right. She is giving you the room."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Lou is in the east chair. The geometry holds."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Lou isn't down from upstairs yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed_the_juke",
+      "title": "READ THE PREAMBLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "12:15 sharp, from the north chair, when the last of the attendees is seated. Read the preamble.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "chair_circle_north"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "meeting_opened_at_twelve_fifteen",
+          "then": [
+            {
+              "kind": "log",
+              "text": "The meeting is open. Hold the time."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "first_timer_welcomed",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "meeting_opened_at_twelve_fifteen",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You read the preamble. You give the topic. The meeting is open."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Not everyone is seated yet. Marisol isn't in the room."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rack_em",
+      "title": "REDIRECT THE SHARE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the six-minute mark: say his name, say thanks, say the redirect. Don't apologize.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "chair_circle_east"
+        },
+        {
+          "kind": "flag_set",
+          "key": "meeting_opened_at_twelve_fifteen"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_monopolizer",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_monopolizer",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "monopolizer_gently_redirected",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_monopolizer"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "\"Thanks, Ronnie. Let's hear from someone else this round.\" He nods. \"Yeah, chair. My bad.\""
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Ronnie is sitting back. The share-time holds."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Nobody is running long yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settle_up",
+      "title": "SETTLE UP",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Pass the seventh-tradition basket at the center at 1:04. Close at the north chair at 1:15 sharp.",
+      "requires": [
+        {
+          "kind": "flag_set",
+          "key": "meeting_opened_at_twelve_fifteen"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "chair_circle_center",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_seventh_tradition_basket",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "seventh_tradition_taken",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The basket is back at the center of the coffee table."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "seventh_tradition_taken",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_seventh_tradition_basket"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You say the seventh-tradition preamble. You put a dollar in first. You pass it clockwise to Lou."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "It isn't 1:04 yet. The basket stays on the table."
+                }
+              ]
+            }
+          ],
+          "else": []
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "chair_circle_north",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "closing_the_meeting_at_one_fifteen",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "closed_at_one_fifteen_sharp",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The room said amen."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "closed_at_one_fifteen_sharp",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "closing_the_meeting_at_one_fifteen"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "\"That's our time \u00b7 Lou, will you close us out?\" 1:15, exactly. The room says amen."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "It isn't 1:15 yet. Hold the time."
+                }
+              ]
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "pour_a_cup",
+      "title": "POUR A CUP",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The percolator is hot. Use one of the paper cups.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "lou_at_twelve_oh_four",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Drink from the closest mug, WORLD'S OKAYEST BARTENDER (you drank from Lou's mug: the run is lost)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "you_drank_from_lous_mug",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You drink from Lou's mug. It's the closest one."
+                    }
+                  ]
+                },
+                {
+                  "label": "Use a paper cup (-1 Chair Nerves)",
+                  "effects": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "A paper cup. The coffee tastes like the church basement."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "A paper cup. The coffee tastes like the church basement."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "first_timer_left_before_share",
+      "by_turn": 4,
+      "unless": "first_timer_welcomed",
+      "warning": "Marisol is by the door. Welcome her before the first share.",
+      "text": "Marisol stands up and leaves before the first share. Nobody said welcome."
+    },
+    {
+      "key": "meeting_ran_late",
+      "by_turn": 9,
+      "unless": "closed_at_one_fifteen_sharp",
+      "warning": "1:15 is this turn. Close at the north chair.",
+      "text": "1:20. The meeting ran late. People are looking at their watches."
     }
   ]
 }

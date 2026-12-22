@@ -64,5 +64,203 @@
      "flavor": "The chain across the gate has been unlocked since September. You haven't locked it. Nobody has. Nobody comes."}
   ],
   "max_turns": 14,
-  "notes": "Strength scenario. Win = address the cage (LET GO to strike the hinge OR STAND GROUND to formally consecrate it), connect 2 of 3 visitors. Loss: strain pin at 12, or run to max_turns with the cage unaddressed (the lot keeps you). Lila is the absent center — three visitors arrive who each carry a piece of her in their own register."
+  "notes": "Strength scenario. Win = address the cage (LET GO to strike the hinge OR STAND GROUND to formally consecrate it), connect 2 of 3 visitors. Loss: strain pin at 12, or run to max_turns with the cage unaddressed (the lot keeps you). Lila is the absent center — three visitors arrive who each carry a piece of her in their own register.",
+  "scenario_action_cards": [
+    {
+      "id": "soothe",
+      "title": "SOOTHE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Two slow taps on the bar. Your palm comes away red with rust."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_dog_in_the_field",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_dog_in_the_field",
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "soothed_in_her_sight"
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "soothed_in_her_sight",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_dog_in_the_field"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Three times now, in her sight-line. The dog reads the gesture as the gesture Lila knew. She comes to the wagon's step."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The dog watches from the field. She doesn't come closer. Not yet."
+                    }
+                  ]
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "title": "CARRY",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You set the weight where weights go. The lot inhales a little."
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "miss_lavergne_kid",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "miss_lavergne_kid",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "miss_lavergne_kid"
+                },
+                {
+                  "kind": "log",
+                  "text": "A horse-pole brass cap, light in your hand. You bring it to him. He turns it over twice and pockets it."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "Hold the position. The consecration. You stand at the open door and you say her name out loud and you do not move for the count of fifty. Some weights are the kind you sit with.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "stand_ground_count"
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "stand_ground_count",
+          "value": 2,
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "cage_addressed",
+              "value": true
+            },
+            {
+              "kind": "set_flag",
+              "key": "cage_consecrated",
+              "value": true
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 3
+            },
+            {
+              "kind": "log",
+              "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You stand. The wagon knows."
+            }
+          ]
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "old_pell",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "old_pell",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "old_pell"
+                },
+                {
+                  "kind": "log",
+                  "text": "Old Pell doesn't talk. He came to be at the wagon with you. He stands where you stand."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "cage_unaddressed_at_dusk",
+      "by_turn": 14,
+      "unless": "cage_addressed",
+      "warning": "Last light. Strike the hinge or stand with the open door.",
+      "text": "Dusk. The door is still open. The lot keeps you."
+    }
+  ]
 }

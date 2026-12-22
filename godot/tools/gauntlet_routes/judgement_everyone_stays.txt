@@ -1,0 +1,25 @@
+# EVERYONE STAYS by hand: three names read all the way through (one a turn),
+# a candle on the lectern vault, the lamp bell for Sister Beatrice, a row walked with Decoteau.
+#   --script res://tools/gauntlet_routes/judgement_everyone_stays.txt --only judgement/everyone_stays --seed 1
+# Ends "RESULT · won" on turn 4.
+play read_name
+pick 0
+play light_candle
+go lamp_central
+end
+until action
+play ring_lamp
+go central_mausoleum
+play read_name
+pick 0
+end
+until action
+play read_name
+pick 0
+go vault_row_w
+play walk_row
+end
+until action
+go central_mausoleum
+go gate
+play step_through

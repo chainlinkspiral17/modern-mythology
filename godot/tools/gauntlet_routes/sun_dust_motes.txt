@@ -1,0 +1,87 @@
+# DUST MOTES by hand: sit twice for Pepper, GIVE SEAT to Mr Hebert at the south bench,
+# read the sundial twice, then sit out the three hours and STEP THROUGH at the gate.
+#   --script res://tools/gauntlet_routes/sun_dust_motes.txt --only sun/dust_motes --seed 1
+# Ends "RESULT · won" on turn 14.
+play sit_in_sun
+go sundial
+play read_sundial
+go central_oak
+end
+until action
+pick 0
+play sit_in_sun
+go bench_s
+play give_seat
+go sundial
+play read_sundial
+end
+until action
+# the work is to sit: keep the GLARE down until 5:18
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+play read_sundial
+go central_oak
+play sit_in_sun
+go sundial
+end
+until action
+go gate
+play step_through

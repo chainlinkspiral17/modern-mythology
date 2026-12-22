@@ -62,5 +62,557 @@
      "flavor": "Out into the main hospital corridor. Past the chapel. Toward the staff entrance and the dawn that's coming."}
   ],
   "max_turns": 14,
-  "notes": "Death scenario. Win = light a candle in all five wards (ROUND or HOLD HAND at each ward), log the vigil (CHECK CHART at the station), connect 2 visitors (Pearl always; one of Dr Savoy or the family). Loss: vigil pin at 12 (chaplain has become the room), or dawn arrives without the vigil being logged."
+  "notes": "Death scenario. Win = light a candle in all five wards (ROUND or HOLD HAND at each ward), log the vigil (CHECK CHART at the station), connect 2 visitors (Pearl always; one of Dr Savoy or the family). Loss: vigil pin at 12 (chaplain has become the room), or dawn arrives without the vigil being logged.",
+  "scenario_action_cards": [
+    {
+      "id": "round",
+      "title": "ROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Walk to the ward. Open the door. Take the small candle from your apron pocket. Light it. Set it on the windowsill. Say the room's blessing. Close the door. Move to the next ward.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "ward_1",
+            "ward_2",
+            "ward_3",
+            "ward_4",
+            "ward_5"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_1",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_1",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_1",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Candle lit. The room takes the small flame. The room knows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_2",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_2",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_2",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Candle lit. The room takes the small flame. The room knows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_3",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_3",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_3",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Candle lit. The room takes the small flame. The room knows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_4",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_4",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_4",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Candle lit. The room takes the small flame. The room knows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_5",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_5",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_5",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Candle lit. The room takes the small flame. The room knows."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hold_hand",
+      "title": "HOLD HAND",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Sit at the bed. There is no patient. You set your hand on the rail anyway. You say the prayer the patient would have wanted. You count to fifty. The room is the patient now. A candle on the windowsill before you go.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "ward_1",
+            "ward_2",
+            "ward_3",
+            "ward_4",
+            "ward_5",
+            "gurney",
+            "wheelchair"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "increment_meta",
+          "key": "hold_hand_count"
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_1",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_1",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_1",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_2",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_2",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_2",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_3",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_3",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_3",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_4",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_4",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_4",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_5",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "candle_lit_in_ward_5",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "There's already a candle on this windowsill."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "candle_lit_in_ward_5",
+                  "value": true
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "candles_lit_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Fifty count, and a candle on the sill. The bed has the prayer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_3",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_attending_dr_savoy",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_attending_dr_savoy",
+                  "then": [
+                    {
+                      "kind": "move_visitor",
+                      "visitor": "the_attending_dr_savoy",
+                      "to": "ward_3"
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_attending_dr_savoy"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Dr Savoy stops at the door of ward 3. Mrs Begnaud's room, '99. He was the attending. Tonight he lets you lead."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "ward_4",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_family_in_the_hall",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_family_in_the_hall",
+                  "then": [
+                    {
+                      "kind": "move_visitor",
+                      "visitor": "the_family_in_the_hall",
+                      "to": "ward_4"
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_family_in_the_hall"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You take Mireille to ward 4 and sit with her in the room. You don't speak first."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check_chart",
+      "title": "CHECK CHART",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the binder. Read the last five names. Write the vigil entry: time, candle count, condition of the ward. Close the binder. Pearl signs next to you.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "nurses_station"
+        },
+        {
+          "kind": "meta_at_least",
+          "key": "candles_lit",
+          "value": 5
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "vigil_logged",
+          "value": true
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "pearl_at_the_station"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Entry written. Five candles. Ward C, last vigil. Pearl's signature next to yours."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "vigil_unlogged_at_dawn",
+      "by_turn": 12,
+      "unless": "vigil_logged",
+      "warning": "Dawn is an hour away. Last turn to log the vigil.",
+      "text": "Dawn finds the ward with the vigil unlogged."
+    }
+  ]
 }

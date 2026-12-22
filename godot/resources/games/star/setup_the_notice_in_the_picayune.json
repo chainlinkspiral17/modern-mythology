@@ -34,7 +34,9 @@
       "pull_block",
       "wipe_glass",
       "check_compressor",
-      "bag_ice"
+      "bag_ice",
+      "stand_ground",
+      "turn_the_sign"
     ]
   },
   "visitors_present_at_start": [
@@ -270,6 +272,599 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "pull_block",
+      "title": "PULL BLOCK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the block freezer. Tongs out. Lift the 30 lb cake onto the counter. The cake sweats immediately in the room air. The sweat is part of the morning.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "block_freezer"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "blocks_pulled_count"
+        },
+        {
+          "kind": "log",
+          "text": "Block on the counter. The tongs go back on the hook."
+        },
+        {
+          "kind": "if_flag_set",
+          "key": "mrs_aucoin_block_pulled",
+          "then": [
+            {
+              "kind": "if_at_pos",
+              "pos": "retail_counter",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_five_trucks_in_the_lot",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "five_regulars_orders_taken",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "The first wave was the wave. The next regulars will trickle in through the morning."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_played_this_turn",
+                          "card": "bag_ice",
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Don't rush them. Let each cross the parking lot when they're ready."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "increment_meta",
+                              "key": "regulars_orders"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "A truck engine cuts. A regular with the Picayune. A story, an order, a clean transaction. \"See you next Wednesday.\""
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "regulars_orders",
+                              "value": 5,
+                              "then": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "five_regulars_orders_taken",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "set_flag",
+                                  "key": "no_apology_for_closing",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "the_five_trucks_in_the_lot",
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_unconnected",
+                                      "visitor": "the_five_trucks_in_the_lot",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "the_five_trucks_in_the_lot"
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "8:22. The parking lot is empty. Five orders, five stories, and not one apology. You look up at the grandfather photo."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "mrs_aucoin_with_the_paper",
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Fifty pounds, same as always. Take her cash, give her the receipt.",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "mrs_aucoin_block_pulled",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "mrs_aucoin_with_the_paper",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "mrs_aucoin_with_the_paper",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "mrs_aucoin_with_the_paper"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "She reads your grandfather's signature-block on the receipt. \"I will miss him too, hoss.\" She does not, on the way out, look back."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Tell her you're sorry about the closing (you lose the run)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "apologized_for_closing",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_at_pos",
+                  "pos": "retail_counter",
+                  "then": [
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_five_trucks_in_the_lot",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "five_regulars_orders_taken",
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "The first wave was the wave. The next regulars will trickle in through the morning."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "if_played_this_turn",
+                              "card": "bag_ice",
+                              "then": [
+                                {
+                                  "kind": "log",
+                                  "text": "Don't rush them. Let each cross the parking lot when they're ready."
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "regulars_orders"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "A truck engine cuts. A regular with the Picayune. A story, an order, a clean transaction. \"See you next Wednesday.\""
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "regulars_orders",
+                                  "value": 5,
+                                  "then": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "five_regulars_orders_taken",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "no_apology_for_closing",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "the_five_trucks_in_the_lot",
+                                      "then": [
+                                        {
+                                          "kind": "if_visitor_unconnected",
+                                          "visitor": "the_five_trucks_in_the_lot",
+                                          "then": [
+                                            {
+                                              "kind": "mark_connection",
+                                              "visitor": "the_five_trucks_in_the_lot"
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "8:22. The parking lot is empty. Five orders, five stories, and not one apology. You look up at the grandfather photo."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bag_ice",
+      "title": "BAG ICE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Five-pound polythene bags. Filled from the chest freezer with the scoop. Heat-sealed at the small machine. Stacked on the shelf for the eight o'clock walk-in crowd.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "chest_freezer_a"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "bags_filled_count"
+        },
+        {
+          "kind": "log",
+          "text": "Bag, scoop, scoop, seal. Bag, scoop, scoop, seal. The rhythm finds you."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_five_trucks_in_the_lot",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "five_regulars_orders_taken",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The first wave was the wave. The next regulars will trickle in through the morning."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_played_this_turn",
+                      "card": "pull_block",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "Don't rush them. Let each cross the parking lot when they're ready."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "regulars_orders"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A truck engine cuts. A regular with the Picayune. A story, an order, a clean transaction. \"See you next Wednesday.\""
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "regulars_orders",
+                          "value": 5,
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "five_regulars_orders_taken",
+                              "value": true
+                            },
+                            {
+                              "kind": "set_flag",
+                              "key": "no_apology_for_closing",
+                              "value": true
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_five_trucks_in_the_lot",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "the_five_trucks_in_the_lot",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_five_trucks_in_the_lot"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "8:22. The parking lot is empty. Five orders, five stories, and not one apology. You look up at the grandfather photo."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check_compressor",
+      "title": "CHECK COMPRESSOR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Walk to the brine tank. Bleed the line a quarter-turn. Listen for the click to settle. It will, in the next sixty seconds, settle.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "brine_tank"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Quarter-turn bled. Compressor sings, settles, sings on the right note."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "mr_theriot_who_taught_your_father",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "mr_theriot_who_taught_your_father",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "mr_theriot_who_taught_your_father"
+                },
+                {
+                  "kind": "log",
+                  "text": "Wilfred puts a hand on the housing. Three days, one broken belt, your father's thumb on the fifth bolt. It is still running. He can hear his own work in it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Ninety seconds, on the record, at the counter. State facts. Do not editorialize.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "retail_counter"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_reporter_from_the_gambit",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_reporter_from_the_gambit",
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Opened 1949. Three generations. The '99 codes, the $340,000 overhaul, the family's vote in April.",
+                      "effects": [
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_reporter_from_the_gambit",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_reporter_from_the_gambit",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_reporter_from_the_gambit"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "She takes notes. \"That's what I needed. Thank you.\" She photographs the neon ICE letters from outside. Her piece runs Friday. It is honest."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Blame the codes and the developers (the story comes out wrong: you lose the run)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "reporter_got_the_story_wrong",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You stand at the counter. You are not going to fix this. You are going to be present with it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "the_grandfather_photo_over_the_register",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "your_own_grandfather_at_the_dock",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "your_own_grandfather_at_the_dock",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "your_own_grandfather_at_the_dock"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "9:14. This time you actually look. You lift your hand to the counter, a small mirror of his on the dock. The star was not the plant. The star was the work."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn_the_sign",
+      "title": "TURN THE SIGN",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "The OPEN sign on the storefront glass. 11 AM is the normal close.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "storefront"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "stayed_open_till_eleven",
+          "then": [
+            {
+              "kind": "log",
+              "text": "11:00. Normal close. Open again Thursday, normal hours."
+            }
+          ],
+          "else": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Leave it on OPEN. The neighborhood needs the plant to be a plant today.",
+                  "effects": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You leave the sign. Another truck in the lot."
+                    }
+                  ]
+                },
+                {
+                  "label": "Turn it to CLOSED and lock up early (you lose the run)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "closed_early_from_grief",
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "stayed_open_till_eleven",
+      "by_turn": 13,
+      "text": "11:00 AM. Your normal close. The plant was a plant today."
     }
   ]
 }

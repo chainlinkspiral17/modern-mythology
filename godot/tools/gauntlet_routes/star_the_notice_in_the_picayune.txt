@@ -1,0 +1,88 @@
+# THE NOTICE IN THE PICAYUNE by hand: PULL BLOCK for Mrs Aucoin (no apology), one BAG ICE order a turn for the five trucks,
+# CHECK COMPRESSOR with Wilfred, STAND GROUND for the reporter, FOCUS at the photo, leave the sign on OPEN till eleven, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/star_the_notice_in_the_picayune.txt --only star/the_notice_in_the_picayune --seed 1
+# Ends "RESULT · won" on turn 14.
+play pull_block
+pick 0
+play stand_ground
+end
+until action
+pick 0
+play bag_ice
+play stand_ground
+end
+until action
+pick 0
+play bag_ice
+play stand_ground
+end
+until action
+pick 0
+play bag_ice
+play stand_ground
+go compressor_1
+play check_compressor
+go retail_counter
+end
+until action
+pick 0
+play bag_ice
+play stand_ground
+end
+until action
+pick 0
+play bag_ice
+play stand_ground
+end
+until action
+pick 0
+play stand_ground
+pick 0
+end
+until action
+pick 0
+play stand_ground
+go storefront
+play turn_the_sign
+pick 0
+go retail_counter
+end
+until action
+pick 0
+play stand_ground
+go compressor_1
+play check_compressor
+go retail_counter
+end
+until action
+pick 0
+go the_grandfather_photo_over_the_register
+play focus
+go retail_counter
+play stand_ground
+end
+until action
+pick 0
+play stand_ground
+go storefront
+play turn_the_sign
+pick 0
+go retail_counter
+end
+until action
+pick 0
+play stand_ground
+go compressor_1
+play check_compressor
+go retail_counter
+end
+until action
+pick 0
+play stand_ground
+go storefront
+play turn_the_sign
+pick 0
+end
+until action
+pick 0
+play step_through

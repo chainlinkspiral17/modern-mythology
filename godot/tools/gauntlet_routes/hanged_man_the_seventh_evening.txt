@@ -1,0 +1,45 @@
+# THE SEVENTH EVENING by hand: three boxes packed at the door, the boot taken down,
+# Marcelle's 7:30 call, the chair righted, the non-renewal signed with Prevost, out the door.
+#   --script res://tools/gauntlet_routes/hanged_man_the_seventh_evening.txt --only hanged_man/the_seventh_evening --seed 1
+# Ends "RESULT · won" on turn 6.
+go front_door
+play search
+pick 0
+go armchair
+play sit_still
+end
+until action
+play sit_still
+go kitchenette
+play take_down_the_boot
+pick 0
+go armchair
+end
+until action
+play sit_still
+go kitchenette
+play answer_call
+go armchair
+go front_door
+play search
+pick 1
+end
+until action
+go armchair
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play search
+pick 2
+go armchair
+go kitchenette
+play right_the_chair
+end
+until action
+go armchair
+play sit_still
+go front_door
+play answer_call
+play step_through

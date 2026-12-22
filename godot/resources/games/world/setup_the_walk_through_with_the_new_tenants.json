@@ -277,5 +277,502 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "feed_tank",
+      "title": "FEED TANK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Show them Ezra's feeding technique at the tank, in the order Ezra learned them from Em: minnows first, catfish second, Theroux last. Show, then let Aur\u00e9lie note it.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "minnow_tank",
+            "catfish_tank",
+            "frog_tank"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "minnow_tank",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "minnows_walked_through",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The minnows are walked through. Catfish next."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "minnows_walked_through",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Minnows first. 0.4 grams flake per tank per day, the twice-weekly water test. Aur\u00e9lie takes notes."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "catfish_tank",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "catfish_walked_through",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The catfish are walked through. Theroux last."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "minnows_walked_through",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "catfish_walked_through",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Catfish second. Summer schedule, twice a day. The shrimp-pellet supplement Em uses."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Minnows first. Em's order is minnows, catfish, Theroux."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "all_three_tanks_walked_through",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "All three tanks walked through cleanly."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "catfish_walked_through",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "all_three_tanks_walked_through",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_three_tanks_in_teaching_order"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Theroux last. The diet, the tank temperature range, the substrate schedule. Aur\u00e9lie looks up from her notebook: \"How old is he? Ferd was asking me.\""
+                        },
+                        {
+                          "kind": "choose",
+                          "options": [
+                            {
+                              "label": "\"Ask Em when you meet him. He'll tell you the whole story.\"",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "did_not_answer_theroux_age_question",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "aurelie_with_the_notebook",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "aurelie_with_the_notebook"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "She writes 'ask Em' in her notebook."
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Tell her how old he is and the whole story (ends the run: you answered the Theroux age question)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "answered_theroux_age_question",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You tell her the whole story. It was Em's to tell."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Theroux last, because Theroux is the deepest to explain. Minnows and catfish first."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock_tackle",
+      "title": "STOCK TACKLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the pegboard. Walk Ferdinand through the zip-tie colors once, let him photograph, move on. Do not restock anything; it doesn't need it.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "pegboard",
+            "pegboard_w",
+            "pegboard_e"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "pegboard_inventory_shown",
+          "then": [
+            {
+              "kind": "gain_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Ferdinand has it photographed. Explaining the colors again is over-teaching."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_tackle_pegboard_inventory",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "pegboard_inventory_shown",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_tackle_pegboard_inventory"
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "ferdinand_with_the_camera",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "ferdinand_with_the_camera"
+                    }
+                  ]
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Red \u00b7 Monday. Yellow \u00b7 Friday. Blue \u00b7 seasonal. Green \u00b7 never. Ferdinand photographs the pegboard from six angles."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Pegboard checked. Two hooks pushed back into their cards. Done."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "till_sheet_shown",
+              "else": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "ems_till_counting_sheet",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "till_sheet_shown",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "ems_till_counting_sheet"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The till drawer open. Opening float, register total, cash count, discrepancy: $0 for 47 nights. Aur\u00e9lie: \"We'll keep the form.\""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open_porch",
+      "title": "OPEN PORCH",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Open the screen door to the porch. Set the small wedge. The morning bayou comes in. The aquarium tanks' filter sound, on the porch side, is faintly louder.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "porch"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "porch_shown",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Leave the porch at that. Ferdinand has the photographs (\u22121 TEACHING)",
+                  "effects": [
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Once is enough. He does not ask a second time."
+                    }
+                  ]
+                },
+                {
+                  "label": "Walk them through the porch again (+1 TEACHING \u00b7 a third time ends the run)",
+                  "effects": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "porch_walks"
+                    },
+                    {
+                      "kind": "gain_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "porch_walks",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "porch_walked_three_times",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The porch, a third time. Over-taught."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "You show them the porch tackle display again. He photographs it again."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "set_flag",
+              "key": "porch_shown",
+              "value": true
+            },
+            {
+              "kind": "increment_meta",
+              "key": "porch_walks"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You show Ferdinand the porch tackle display once. He photographs it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lock_up",
+      "title": "LOCK UP",
+      "time_cost": 2,
+      "starter": false,
+      "flavor": "10:44 at the front door with the walk-through complete. Do not linger. Do not offer to come back tomorrow. Trust the handoff.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "front_door"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "walked_out_at_ten_forty_four",
+          "then": [
+            {
+              "kind": "log",
+              "text": "You're out. The new tenants get to close their own first loop."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_ten_forty_four_exit",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "walked_out_at_ten_forty_four",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_ten_forty_four_exit"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "10:44. \"That's everything.\" You walk out. You do not, from the sidewalk, look back through the storefront window."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Not 10:44 yet. There is still walk-through to do."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "stayed_past_ten_forty_five",
+      "by_turn": 8,
+      "unless": "walked_out_at_ten_forty_four",
+      "warning": "10:44. Last turn to walk out. Em said not past 10:45.",
+      "text": "10:45 came and went. You stayed. They needed to close the loop themselves."
+    }
+  ],
+  "scenario_adjacency_additions": [
+    [
+      "tank_row",
+      "retail_counter"
+    ],
+    [
+      "tank_row",
+      "minnow_tank"
+    ],
+    [
+      "tank_row",
+      "catfish_tank"
+    ],
+    [
+      "tank_row",
+      "frog_tank"
+    ],
+    [
+      "pegboard",
+      "retail_counter"
+    ],
+    [
+      "pegboard",
+      "pegboard_w"
+    ],
+    [
+      "pegboard",
+      "pegboard_e"
+    ]
   ]
 }

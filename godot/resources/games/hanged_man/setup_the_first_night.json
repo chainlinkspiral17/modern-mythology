@@ -255,5 +255,283 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "answer_call",
+      "title": "ANSWER CALL",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Pick up on the second ring, before the answering machine catches Simon's outgoing message. She cannot, tonight, hear Simon's voice on the machine.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "kitchenette"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "simons_mother_on_the_phone",
+          "pos": "kitchenette"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "mother_called_back"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "mother_called_back",
+          "value": true
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "simons_mother_on_the_phone"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "It's Simon's mother. She says one sentence and waits for you to say one sentence back."
+        }
+      ]
+    },
+    {
+      "id": "take_down_the_boot",
+      "title": "TAKE DOWN THE BOOT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Simon's boot is on the floor near the chair. Pick it up and hang it on the coat peg by the laces. Or leave it where he left it. Either is an answer.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "kitchenette"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "simons_boot_on_the_floor",
+          "pos": "kitchenette"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "boot_placed_on_peg_or_left"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Hang it on the coat peg by the laces",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "boot_placed_on_peg_or_left",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "boot_hung_on_the_peg",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "simons_boot_on_the_floor"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "You carry the boot to the coat peg. You hang it there by the laces."
+                }
+              ]
+            },
+            {
+              "label": "Leave it on the floor where he left it",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "boot_placed_on_peg_or_left",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "boot_left_on_the_floor",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "simons_boot_on_the_floor"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You leave the boot on the floor near the chair. Where he left it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right_the_chair",
+      "title": "RIGHT THE CHAIR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Two steps to the kitchen floor. Bend at the knees. Pick the chair up. Set it back where it goes. It will not be the chair Simon owned anymore, after this.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "tipped_chair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Leave it tipped \u00b7 keep your hands at your sides",
+              "effects": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Your hands want to. You keep them at your sides. The chair stays tipped."
+                }
+              ]
+            },
+            {
+              "label": "Right it (you can't un-right it \u00b7 the run ends)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "chair_righted_first_night",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "You right the chair. It stands. You cannot un-right it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sit_still",
+      "title": "SIT STILL",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stay in the chair. Notice the room. Your hands want the kitchen chair. Don't act on it.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "armchair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_kitchen_chair_still_upright_in_your_head",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "sat_still_with_the_chair"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "sat_still_with_the_chair",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "chair_not_righted",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_kitchen_chair_still_upright_in_your_head"
+                },
+                {
+                  "kind": "log",
+                  "text": "Twice now you have sat with the chair and not righted it. It stays tipped. That's the first night's choice."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You sit. The chair is upright in your head. On the floor it is tipped. You leave it."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You sit. The armchair holds you the way it always does. You let it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "flavor": "Sit down for a minute. If Mr Ruiz came up, let him in and sit with him in the armchairs.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_neighbor_who_heard",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_neighbor_who_heard"
+            },
+            {
+              "kind": "log",
+              "text": "Mr Ruiz from downstairs. You let him in. Ten minutes in the armchairs. Nobody talks about what happened."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "mother_call_missed",
+      "by_turn": 3,
+      "unless": "mother_called_back",
+      "warning": "The phone in the kitchenette is on its second ring.",
+      "text": "The answering machine picks up. Simon's outgoing message, to his mother."
+    },
+    {
+      "key": "stayed_past_three_am",
+      "by_turn": 11,
+      "warning": "Nearly three. You have to sleep tonight.",
+      "text": "Three AM. You are still in Simon's armchair."
+    }
   ]
 }

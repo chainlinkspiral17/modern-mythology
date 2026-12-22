@@ -1,0 +1,83 @@
+# THE SHARED BENCH by hand: sit the south bench (three turns), FOCUS on Pepper from the sundial,
+# STAND GROUND only once he looks up (turn 6), SHORT REST for Pepper at 3:30, sit with Rufus at 4:44, STEP THROUGH after 5:04.
+#   --script res://tools/gauntlet_routes/sun_the_shared_bench.txt --only sun/the_shared_bench --seed 1
+# Ends "RESULT · won" on turn 14.
+play read_sundial
+go bench_s
+play sit_in_sun
+end
+until action
+pick 0
+play sit_in_sun
+go sundial
+play focus
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+# 3:04, he looks up first: now go over
+go central_oak
+play stand_ground
+go bench_s
+play sit_in_sun
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+# 3:30, Pepper comes to your feet
+play short_rest
+play sit_in_sun
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
+end
+until action
+# 4:44, Rufus sits next to you on the south bench
+play sit_in_sun
+end
+until action
+go gate
+play step_through

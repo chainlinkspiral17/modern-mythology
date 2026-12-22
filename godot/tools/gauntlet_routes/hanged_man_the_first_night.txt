@@ -1,0 +1,40 @@
+# THE FIRST NIGHT by hand: answer Marcelle on the second ring, hang the boot on the peg,
+# let Mr Ruiz in, leave the chair tipped and sit still with it twice, out the front door.
+#   --script res://tools/gauntlet_routes/hanged_man_the_first_night.txt --only hanged_man/the_first_night --seed 1
+# Ends "RESULT · won" on turn 8.
+play sit_still
+end
+until action
+go kitchenette
+play answer_call
+play take_down_the_boot
+pick 0
+go armchair
+play sit_still
+end
+until action
+play sit_still
+go tipped_chair
+play right_the_chair
+pick 0
+end
+until action
+go armchair
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play short_rest
+end
+until action
+go armchair
+play sit_still
+end
+until action
+play sit_still
+end
+until action
+play sit_still
+go front_door
+play step_through

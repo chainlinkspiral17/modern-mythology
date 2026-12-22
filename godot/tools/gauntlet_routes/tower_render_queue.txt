@@ -1,0 +1,17 @@
+# THE RENDER QUEUE by hand: route the bypass (PATCH AROUND) and cut the trunk (KILL SIGNAL),
+# Jules wakes; answer the caller on air (BROADCAST at the mic stand), out the door.
+#   --script res://tools/gauntlet_routes/tower_render_queue.txt --only tower/render_queue --seed 1
+# Ends "RESULT · won" on turn 3.
+go patch_panel
+play patch_around
+play kill_signal
+end
+buy broadcast
+until action
+go operator_desk
+go mic_stand
+play broadcast
+go door
+end
+until action
+play step_through

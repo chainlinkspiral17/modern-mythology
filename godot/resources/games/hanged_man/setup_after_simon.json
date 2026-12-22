@@ -157,5 +157,76 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "open_the_door",
+      "title": "OPEN THE DOOR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Mr Halloran at the door. Let him explain the rent. Tell him about Simon; the room provides the words.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_landlord"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "the_landlord"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Mr Halloran explains the rent. You tell him about Simon. He doesn't stay long. The offer to stay mattered."
+        }
+      ]
+    },
+    {
+      "id": "set_out_two_bowls",
+      "title": "SET OUT TWO BOWLS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Mae came up the back stairs with soup. Set out two bowls. Sit with her at the kitchen table.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "kitchenette"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_neighbor_below",
+          "pos": "kitchenette"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "the_neighbor_below"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Two bowls. Mae tells you about Simon's last week. You eat the soup."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "phone_unanswered_when_it_rings",
+      "after_flag": "phone_is_ringing_this_turn",
+      "turns": 1,
+      "unless": "phone_answered",
+      "warning": "The phone is ringing. Answer it this turn.",
+      "text": "The phone stops ringing. Nobody picked up."
+    }
   ]
 }

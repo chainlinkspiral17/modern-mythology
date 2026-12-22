@@ -128,5 +128,323 @@
         "sit_with": "You don't undo the decision. The brass either rides home with you in the skiff or stays at the lens. Whichever you chose, the next morning the room will be the room without the octant in it."
       }
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "tend_lamp",
+      "title": "TEND LAMP",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Up the spiral. Trim the wick. Wipe the brass. Read the lamp's flame for colour and steadiness. The lamp does not, this hour, need much. The work is the work. Today, at the lens stage, it's instruction: show Marcus the way it's done.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "spiral_stair"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "lamp_tended_count"
+        },
+        {
+          "kind": "set_flag",
+          "key": "lamp_tended",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "lens_hatch",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_relief_tech_lead",
+              "then": [
+                {
+                  "kind": "move_visitor",
+                  "visitor": "the_relief_tech_lead",
+                  "to": "lens_hatch"
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "lens_walked_with_crew",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_relief_tech_lead"
+                },
+                {
+                  "kind": "log",
+                  "text": "Marcus up the spiral with you. The daily rotation check, the wick trim, the brass-polish cycle. Sixty-seven conversions and he still wants to see the keeper do it."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Lamp tended. Brass cleaner residue on your thumb. The flame is the right colour."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Lamp tended. Brass cleaner residue on your thumb. The flame is the right colour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "SIGNAL",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Key the mic. \"Coast Guard New Orleans, Bayou Light, on station, radio check.\" Release the key. Wait for the response. When Tasha comes in: meet her eye and welcome her into the room.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "writing_desk",
+            "door"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_relief_tech_apprentice",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_relief_tech_apprentice",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_relief_tech_apprentice"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You meet Tasha's eye and welcome her into the room, the way your predecessor welcomed you in 1972."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "signal_broadcast_this_turn",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Mic keyed. Mic released. Coast Guard responds at the second beat — 'Bayou Light, read you five by five.'"
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "door",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Nobody at the door."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "signal_broadcast_this_turn",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Mic keyed. Mic released. Coast Guard responds at the second beat — 'Bayou Light, read you five by five.'"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "flavor": "Steady your breath. At the bunk: unwrap your father's octant and decide. Take it home, or leave it on the lens stage for the next keeper.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bunk",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_octant_in_the_towel",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_octant_in_the_towel",
+                  "then": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Take it home",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "estelle_kept_the_octant",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_octant_in_the_towel"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The octant goes in the sea-bag, in the towel he wrapped it in. It comes home."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Leave it on the lens stage for the next keeper",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "octant_left_on_the_lens_stage",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_octant_in_the_towel"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The octant on the lens stage, by the lens scale it pairs with. For whoever keeps the station later."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "title": "LOG",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Pick up the pen. Write the line. Time, condition of the lamp, condition of the bayou, any traffic. Two short clauses. The page registers and the watch is on record. The last page is the last entry: write it clean.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "writing_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "last_logbook_entry_written",
+          "then": [
+            {
+              "kind": "log",
+              "text": "The last page is written. The pen is capped."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "lens_walked_with_crew",
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Write it clean · the date, the lamp, the handover",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "last_logbook_entry_written",
+                          "value": true
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "log_entries_count"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "The last entry, in your hand. LAMP STEADY. RELIEF ON STATION. No shortening. Nothing bitter."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Write what you think of the automation (the run ends · a bitter line in the book)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "bitter_entry_in_logbook",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A bitter sentence, on the last page of the logbook."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "increment_meta",
+                  "key": "log_entries_count"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Line written. The page is the watch. The last page waits until the crew has seen the lens."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

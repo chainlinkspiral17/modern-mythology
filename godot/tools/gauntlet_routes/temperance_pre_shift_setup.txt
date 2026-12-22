@@ -1,0 +1,29 @@
+# PRE-SHIFT SETUP by hand: at the back bar count the speed rack (SEARCH), cut the citrus tray
+# (GARNISH), work beside Maddie (STIR); cage stock from the alley (POUR there, BOL signed), POUR at the back bar.
+#   --script res://tools/gauntlet_routes/temperance_pre_shift_setup.txt --only temperance/pre_shift_setup --seed 1
+# Ends "RESULT · won" on turn 5.
+go back_bar
+play search
+play garnish
+play stir
+end
+until action
+go bar_stool_mid
+go booth_3
+go alley_door
+play pour
+end
+until action
+play pour
+go booth_3
+go bar_stool_mid
+end
+until action
+go back_bar
+play pour
+go bar_stool_mid
+end
+until action
+go booth_3
+go alley_door
+play step_through

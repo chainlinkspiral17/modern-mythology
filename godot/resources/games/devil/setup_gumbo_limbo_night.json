@@ -34,7 +34,10 @@
       "another_round",
       "rack_em",
       "feed_the_juke",
-      "settle_up"
+      "settle_up",
+      "greet_at_the_door",
+      "sit_with_tess",
+      "walk_past"
     ]
   },
   "visitors_present_at_start": [
@@ -152,6 +155,197 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "settle_up",
+      "title": "SETTLE UP",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "daigles_roadhouse"
+      ],
+      "flavor": "Slide the bills across the brass clip. Lou doesn't count them in front of you. He never does. That's part of the trick.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "bar"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "increment_meta",
+          "key": "settle_up_count"
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "settle_up_count",
+          "value": 2,
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "tab_settled",
+              "value": true
+            },
+            {
+              "kind": "mark_connection",
+              "visitor": "lou_behind_the_bar"
+            },
+            {
+              "kind": "reveal_threshold",
+              "threshold": "back_alley"
+            },
+            {
+              "kind": "log",
+              "text": "Tab settled. Lou nods. The back alley is suddenly closer than the front door."
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Bills across the brass clip. Lou taps the wood once. There's more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greet_at_the_door",
+      "title": "GREET AT THE DOOR",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Tess stops three feet inside the door. Say hello first. Don't offer her anything from the bar.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_one_who_got_out"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "tess_greeted",
+          "value": true
+        },
+        {
+          "kind": "log",
+          "text": "She says hello. Her voice is steady. She is not steady."
+        }
+      ]
+    },
+    {
+      "id": "sit_with_tess",
+      "title": "SIT WITH HER",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Walk her to the booth. Sit her on the bar side so her back is to the bar.",
+      "requires": [
+        {
+          "kind": "flag_set",
+          "key": "tess_greeted"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_one_who_got_out"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "the_one_who_got_out",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_one_who_got_out"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Tess sits. She says: 'I'm going to be okay.' She leaves before you have to decide."
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Tess is gone. The booth is a booth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_past",
+      "title": "WALK PAST",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Don't greet them. Walk past them on the way to the bathroom. Walk past them on the way back.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "bar_stool"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "someone_you_used_to_be",
+          "pos": "bar_stool"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "someone_you_used_to_be",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "walked_past_the_kid"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "walked_past_the_kid",
+              "value": 3,
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "someone_you_used_to_be"
+                },
+                {
+                  "kind": "log",
+                  "text": "The third time you walk past them they are gone. The stool is wet from condensation."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "You walk past. You overhear: 'I'm just going to have one.' You said that. You used to."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The stool is wet from condensation; nobody has wiped it down."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "tab_uncovered_at_close",
+      "by_turn": 12,
+      "unless": "tab_settled",
+      "warning": "Last turn before close. The tab is still on the brass clip.",
+      "text": "Lou rings the bell. The bar closes with your tab uncovered."
     }
   ]
 }

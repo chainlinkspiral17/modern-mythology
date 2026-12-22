@@ -187,5 +187,207 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "flavor": "Steady your breath. At the roulette table: deal the practice shoe clean, all the way to the cut card, witnesses or none.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "roulette_table",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_practice_shoe",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_practice_shoe",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "practice_shoe_dealt",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_practice_shoe"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The practice shoe, dealt clean all the way to the cut card."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "time_cost": 1,
+      "title": "SEARCH",
+      "double_success": "Look at top 2 of the current Item deck, take 1.",
+      "single_success": "Take the top of the current Item deck.",
+      "failure": "No item.",
+      "tags": [
+        "item",
+        "movement_required:search_pile"
+      ],
+      "flavor": "Look around. At the front door: be there when the bus doors sigh open.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "front_door",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_two_forty_bus",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_two_forty_bus",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "met_the_bus",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_two_forty_bus"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The doors sigh open. The first face they see is the house."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bet",
+      "title": "BET",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "A small house gesture. Wave the cocktail waitress over. Comp the regular's next scotch. The room's small hospitality, paid in house chips, that keeps the room a room and not a contest.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Comp signaled. The bartender pours. The regular nods without looking up."
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_regular_at_the_table",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_regular_at_the_table",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_regular_at_the_table"
+                },
+                {
+                  "kind": "log",
+                  "text": "The regular is seen. He's not here for the coffee."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hedge",
+      "title": "HEDGE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Pull the high-denomination chips from the rack. Reset the table to thousand-dollar maximums. Catch Tomás's eye and have him reset the wheel on the next idle minute. Do it where Maddox can see it; he reads the signal.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "roulette_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Hedge. Tomás resets. The wheel takes a half-revolution to find its centre. The hesitation is, for one rotation, gone."
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "maddox_in_the_pit",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "hedges_in_maddoxs_sightline"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "hedges_in_maddoxs_sightline",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "maddox_in_the_pit",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "maddox_in_the_pit"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Twice in his sightline. You don't talk to Maddox about the wheel. He reads the signal."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Maddox sees the hedge from the pit. Once."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "floor_unkept_at_the_bus",
+      "by_turn": 6,
+      "unless": "met_the_bus",
+      "warning": "The bus that does stop is on the plaza. Last turn to meet it at the door.",
+      "text": "The bus doors open on an empty door. The floor wasn't kept."
+    }
+  ]
 }

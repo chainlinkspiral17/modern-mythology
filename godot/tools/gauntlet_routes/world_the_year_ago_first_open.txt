@@ -1,0 +1,36 @@
+# THE YEAR AGO · FIRST OPEN by hand: Em's nine steps in his order, none checked twice —
+# porch and storefront lights, the sheet read once, tanks at six, the float, pegboard, porch display, OPEN, Régis at 6:59.
+#   --script res://tools/gauntlet_routes/world_the_year_ago_first_open.txt --only world/the_year_ago_first_open --seed 1
+# Ends "RESULT · won" on turn 7.
+play porch_light
+play storefront_light
+go retail_counter
+end
+until action
+play focus
+go tank_row
+end
+until action
+play tank_lights
+play check_filter
+play feed_tank
+end
+until action
+end
+until action
+go retail_counter
+play short_rest
+go pegboard_w
+play stock_tackle
+end
+until action
+go retail_counter
+go porch
+play stock_tackle
+go front_door
+play open_sign
+end
+until action
+go porch
+play stand_ground
+play step_through

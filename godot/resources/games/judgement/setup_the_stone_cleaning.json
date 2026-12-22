@@ -34,7 +34,10 @@
    "read_name",
    "light_candle",
    "leave_flower",
-   "walk_row"
+   "walk_row",
+   "clean_stone",
+   "the_nephews_wire_brush",
+   "answer_the_child"
   ]
  },
  "visitors_present_at_start": [
@@ -166,5 +169,302 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "clean_stone",
+      "title": "CLEAN STONE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "One of the six flagged stones. Soft brush, distilled water, no bleach ever. Circular strokes, from the center out. Slow is the technique: one stone a turn.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_w",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_sixth_stone",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "sixth_stone_cleaned",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The sixth name is legible from the path. Legible from the path is the standard."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "sixth_stone_cleaned",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "stones_cleaned"
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_sixth_stone"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The name comes back a letter at a time. Twenty minutes, center outward, and the name is legible from the path."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "flagged_stones_cleaned",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "Five flagged stones done. The sixth is the west row's, the name almost gone."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "flagged_stones_cleaned"
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "stones_cleaned"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Circular strokes, from the center out. A flagged stone, legible again."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "flagged_stones_cleaned",
+              "value": 5,
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Five flagged stones done. The sixth is the west row's, the name almost gone."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "increment_meta",
+                  "key": "flagged_stones_cleaned"
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "stones_cleaned"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Circular strokes, from the center out. A flagged stone, legible again."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "stones_cleaned",
+          "value": 6,
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "six_stones_cleaned",
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "six_stones_cleaned",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "Six stones. All six legible from the path."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the_nephews_wire_brush",
+      "title": "THE NEPHEW'S WIRE BRUSH",
+      "time_cost": 1,
+      "starter": false,
+      "stock": 1,
+      "flavor": "The nephew has a wire brush. Beatrice has already seen it. Soft brushes, distilled water, no bleach ever.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "choose",
+          "options": [
+            {
+              "label": "Hand it to Sister Beatrice and take a soft brush (−1 CALL)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "wire_brush_disarmed",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "sister_beatrice_at_the_lectern",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "sister_beatrice_at_the_lectern"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "Beatrice takes it, gently. The nephew gets a soft brush and the materials sermon."
+                }
+              ]
+            },
+            {
+              "label": "Use the wire brush on the stone, it's faster (ends the run: wire brush used)",
+              "effects": [
+                {
+                  "kind": "set_flag",
+                  "key": "wire_brush_used",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "The wire brush takes the lichen and the edges of the letters with it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer_the_child",
+      "title": "ANSWER TRUE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The child with the rosary, officially carrying water, asks the questions everyone else has learned not to. Answer with true things.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_child_with_a_rosary"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "mark_connection",
+          "visitor": "the_child_with_a_rosary"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You answer with a true thing. The child nods and goes back to carrying water."
+        }
+      ]
+    },
+    {
+      "id": "leave_flower",
+      "title": "LEAVE FLOWER",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "A single flower from the chapel basket at the gate. Marigolds tonight — they hold the All Souls' colour. Set it at the foot of a vault.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "A marigold at the base. The wind moves the petals once. The petals stay."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "central_mausoleum",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_widow_at_the_mausoleum",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "widow_left_her_stone",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_widow_at_the_mausoleum"
+                },
+                {
+                  "kind": "log",
+                  "text": "The widow is doing her own one stone with her own cloth, as is her right. You leave her to it and set your flower next to hers."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "skipped_the_sixth_stone",
+      "by_turn": 10,
+      "unless": "sixth_stone_cleaned",
+      "warning": "Last turn to clean the sixth stone on the west row.",
+      "text": "The sixth stone is left as it is. Another season and the name is gone."
+    }
+  ]
 }

@@ -50,6 +50,11 @@
    "visitor": "the_boy_with_the_kite",
    "arrival_turn": 3,
    "arrival_space": "lawn"
+  },
+  {
+   "visitor": "the_sprinkler_hour",
+   "arrival_turn": 2,
+   "arrival_space": "west_path"
   }
  ],
  "win_conditions": {
@@ -210,5 +215,314 @@
    ]
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "sit_in_sun",
+      "title": "SIT IN SUN",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stay on the bench. Notice the shape of the bench under you. Notice the dust motes in the slant of light coming through the oak. Notice that you noticed.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_oak",
+            "bench_n",
+            "bench_s",
+            "bench_e",
+            "bench_w",
+            "east_beds"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "increment_meta",
+          "key": "sit_in_sun_count"
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "east_beds",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "moved_with_the_shade",
+              "value": true
+            },
+            {
+              "kind": "log",
+              "text": "You moved fifteen feet with the rest of the garden. The shade at the east beds is the four o'clock trick."
+            },
+            {
+              "kind": "if_visitor_present",
+              "visitor": "pepper_the_dog_off_leash",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "pepper_the_dog_off_leash",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "pepper_the_dog_off_leash"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Pepper pre-positioned. She is already in the shade at the east beds, and she lies down at your feet."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "You sit. The dust motes do what they do. The shade line is moving toward the east beds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tend_bed",
+      "title": "TEND BED",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "flowerbed_ne",
+            "east_beds"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Three weeds. One spent head. Hands a little dirty."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_groundskeeper_mr_bouchon",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_groundskeeper_mr_bouchon",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_groundskeeper_mr_bouchon"
+                },
+                {
+                  "kind": "log",
+                  "text": "Bouchon, at the east beds: 'Frank.' He moved with the shade too. He always does."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "read_sundial",
+      "title": "READ SUNDIAL",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stand at the bronze plate. Read the gnomon's shadow against the etched hours. The reading is the small honoring of the work you came here to do.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "sundial"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "sundial_read_count"
+        },
+        {
+          "kind": "increment_meta",
+          "key": "sundial_read"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Sundial read. The shadow at the hour you expected."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_sprinkler_hour",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "sprinkler_hour_read"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "sprinkler_hour_read",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "sprinklers_finished",
+                  "value": true
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_sprinkler_hour",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_sprinkler_hour",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_sprinkler_hour"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "4:40. The west sprinklers stop mid-arc, all at once. You were there for it. That was the whole assignment."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "4:15. The west sprinklers have started. They run till 4:40. Let the garden's other clock run."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_path",
+      "title": "WALK PATH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Once around. The cross paths under the oak, the perimeter brick. The walking is the inverse of the sitting; the small circulation that lets the sitting go on.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "gain_time",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You walk the loop. The garden is the garden in motion."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "west_path",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_sprinkler_hour",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "sprinklers_finished",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Take the long way around. Thirty extra steps.",
+                          "effects": [
+                            {
+                              "kind": "log",
+                              "text": "You take the long way around. The garden notices things like this and files them in your favor."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Cross the west path mid-hour (you lose the run)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "crossed_the_sprinklers_mid_hour",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "lawn",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_boy_with_the_kite",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_boy_with_the_kite",
+                  "then": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Point at the gap between the oaks. Don't touch the string.",
+                          "effects": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_boy_with_the_kite"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The string goes slack. You point at the gap where the wind actually is. It flies past eleven seconds, and he counts every one out loud."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Take the string and coach him (you lose the run)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "coached_the_kite",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

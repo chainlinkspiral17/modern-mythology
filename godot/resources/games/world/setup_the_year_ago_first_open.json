@@ -34,7 +34,12 @@
       "feed_tank",
       "check_filter",
       "stock_tackle",
-      "lock_up"
+      "lock_up",
+      "porch_light",
+      "storefront_light",
+      "tank_lights",
+      "open_sign",
+      "stand_ground"
     ]
   },
   "visitors_present_at_start": [],
@@ -276,5 +281,1115 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "porch_light",
+      "title": "PORCH LIGHT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Em's step 1. The porch switch by the front door. Click. Trust the click.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "front_door",
+            "porch"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 1,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 1, the porch light, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the porch light again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 0,
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "opening_step"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Porch light. Click. The porch is lit. You do not walk outside to check it."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the porch light now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storefront_light",
+      "title": "STOREFRONT LIGHT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Em's step 2. The storefront lights, the switch inside the front door.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "front_door",
+            "retail_counter"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 2,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 2, the storefront light, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the storefront light again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 1,
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "opening_step"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Storefront light. The shop is the shop, lit, at 5:50 in the morning."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the storefront light now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tank_lights",
+      "title": "TANK LIGHTS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Em's step 3. Three switches beside the tanks. Minnows first, wait ten seconds, catfish, wait ten seconds, Theroux.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "tank_row",
+            "minnow_tank",
+            "catfish_tank",
+            "frog_tank"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 3,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 3, the tank lights, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the tank lights again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_three_tank_lights_in_order",
+                  "then": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "opening_step"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_three_tank_lights_in_order"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Minnows, wait, catfish, wait, Theroux. He does not move but his eyes track the light."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The tank row is not ready yet. Give it a minute."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the tank lights now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "check_filter",
+      "title": "CHECK FILTER",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the tank lid. Listen to the pump. Touch the intake tube with the back of your hand. Close the lid. The check is done.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "tank_row",
+            "minnow_tank",
+            "catfish_tank",
+            "frog_tank"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 4,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 4, the tank filters, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the tank filters again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 3,
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "opening_step"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Filter is the filter. The pump's pulse is the pulse it has been."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the tank filters now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed_tank",
+      "title": "FEED TANK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the canister. Tap the right amount onto the surface. Watch the rise. Close the canister. Set it back on the shelf in the canister's place.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "tank_row",
+            "minnow_tank",
+            "catfish_tank",
+            "frog_tank"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 5,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 5, the tank feed, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the tank feed again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 4,
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "opening_step"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Tank feed, measured on the sheet. The rise is the right rise."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the tank feed now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 6,
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Trust it. Step 6, the till float, is done",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "You feel the impulse to check. You do not act on it."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Go back and check the till float again (ends the run: you double-checked a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "double_checked_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You checked it twice. You will check it twice every morning for a year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "opening_step",
+                  "value": 5,
+                  "then": [
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_till_float_from_the_safe",
+                      "then": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "opening_step"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_till_float_from_the_safe"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "12 \u00b7 4 \u00b7 8. The tumbler clicks on the third turn. Ten $10s, twenty $5s. $200, counted once."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "The float comes from the safe after the tanks. Not yet."
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Look at Em's sheet first. Em's order, not your own",
+                          "effects": [
+                            {
+                              "kind": "log",
+                              "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Do the till float now, out of Em's order (ends the run: you skipped a step)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "skipped_a_step",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "A step skipped on the morning that templates the year."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stock_tackle",
+      "title": "STOCK TACKLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Em's step 7 at the pegboard: a visual check. Em's step 8 on the porch: the tackle display.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "pegboard_w",
+            "pegboard_e",
+            "porch"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "porch",
+          "then": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 8,
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Trust it. Step 8, the porch tackle display, is done",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "You feel the impulse to check. You do not act on it."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Go back and check the porch tackle display again (ends the run: you double-checked a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "double_checked_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You checked it twice. You will check it twice every morning for a year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "opening_step",
+                  "value": 7,
+                  "then": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "opening_step"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The porch tackle display, set out the way Em sets it out."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Look at Em's sheet first. Em's order, not your own",
+                          "effects": [
+                            {
+                              "kind": "log",
+                              "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Do the porch tackle display now, out of Em's order (ends the run: you skipped a step)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "skipped_a_step",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "A step skipped on the morning that templates the year."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 7,
+              "then": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Trust it. Step 7, the pegboard visual check, is done",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "You feel the impulse to check. You do not act on it."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Go back and check the pegboard visual check again (ends the run: you double-checked a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "double_checked_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You checked it twice. You will check it twice every morning for a year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "opening_step",
+                  "value": 6,
+                  "then": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "opening_step"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Pegboard visual check. Everything is where Em left it Friday night."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Look at Em's sheet first. Em's order, not your own",
+                          "effects": [
+                            {
+                              "kind": "log",
+                              "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Do the pegboard visual check now, out of Em's order (ends the run: you skipped a step)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "skipped_a_step",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "A step skipped on the morning that templates the year."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open_sign",
+      "title": "OPEN SIGN",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Em's step 9. The wooden hanger on the door hook, CLOSED on one side, OPEN on the other. Flip it without going back to check anything.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "front_door"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_meta_at_least",
+          "key": "opening_step",
+          "value": 9,
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Trust it. Step 9, the OPEN sign, is done",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You feel the impulse to check. You do not act on it."
+                    }
+                  ]
+                },
+                {
+                  "label": "Go back and check the OPEN sign again (ends the run: you double-checked a step)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "double_checked_a_step",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You checked it twice. You will check it twice every morning for a year."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "opening_step",
+              "value": 8,
+              "then": [
+                {
+                  "kind": "increment_meta",
+                  "key": "opening_step"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "open_sign_on_by_seven",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "all_nine_steps_in_order",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "no_step_double_checked",
+                  "value": true
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_moment_you_did_not_double_check",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_moment_you_did_not_double_check"
+                    }
+                  ]
+                },
+                {
+                  "kind": "log",
+                  "text": "You do not go check. You flip it to OPEN. The nine steps are the nine steps."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Look at Em's sheet first. Em's order, not your own",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "Em's sheet, in his hand, in front of the register. One step at a time, in his order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Do the OPEN sign now, out of Em's order (ends the run: you skipped a step)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "skipped_a_step",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "A step skipped on the morning that templates the year."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "ems_written_opening_sheet",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "ems_written_opening_sheet"
+                },
+                {
+                  "kind": "log",
+                  "text": "The sheet is under the stapler where Em said. Nine steps, read once, set in front of the register. Not folded."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the door at 6:59. Greet him by name. Run the transaction as if it were the fiftieth Tuesday.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "porch"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "uncle_regis_at_seven_sharp",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "open_sign_on_by_seven",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "regis_greeted_on_time",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "uncle_regis_at_seven_sharp"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "\"R\u00e9gis.\" \"Ezra.\" Three pounds live shrimp bait. $12.75. \"Same time Friday, hoss.\""
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The sign on the door still says CLOSED."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The bayou road is dark. R\u00e9gis comes at 6:59."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "regis_arrived_before_open_sign",
+      "by_turn": 6,
+      "unless": "open_sign_on_by_seven",
+      "warning": "Last turn to have the OPEN sign on before R\u00e9gis pulls in at 6:59.",
+      "text": "R\u00e9gis's headlights come up the bayou road. The sign on the door still says CLOSED."
+    }
+  ],
+  "scenario_adjacency_additions": [
+    [
+      "tank_row",
+      "retail_counter"
+    ],
+    [
+      "tank_row",
+      "minnow_tank"
+    ],
+    [
+      "tank_row",
+      "catfish_tank"
+    ],
+    [
+      "tank_row",
+      "frog_tank"
+    ],
+    [
+      "the_safe_in_the_back",
+      "retail_counter"
+    ]
   ]
 }

@@ -1,0 +1,35 @@
+# POST-DECISION REVIEW by hand: tender the June 14 disclosure, OBJECT to the Rule 26 framing,
+# CROSS for the certified mail at the clerk's desk; at turn 8 let Reynaud's dig sit (STIPULATE).
+#   --script res://tools/gauntlet_routes/justice_post_decision_review.txt --only justice/post_decision_review --seed 1
+# Ends "RESULT · won" on turn 8.
+play enter_evidence
+play short_rest
+play object
+end
+until action
+pick 0
+end
+until action
+pick 0
+go clerk_desk
+play cross
+go plaintiff_table
+end
+until action
+pick 0
+end
+until action
+pick 0
+end
+until action
+pick 0
+play focus
+end
+until action
+pick 0
+end
+until action
+pick 0
+play stipulate
+go rear_door
+play step_through

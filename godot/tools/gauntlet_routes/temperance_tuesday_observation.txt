@@ -1,0 +1,26 @@
+# TUESDAY OBSERVATION by hand: a nod to the W-stool regular (STIR there); when the rhythm slips,
+# FOCUS at the middle stool and STIR to catch the off pour; COMP for the owner and booth two; alley door.
+#   --script res://tools/gauntlet_routes/temperance_tuesday_observation.txt --only temperance/tuesday_observation --seed 1
+# Ends "RESULT · won" on turn 7.
+end
+buy comp
+until action
+end
+until action
+end
+until action
+go bar_stool_w
+play stir
+go bar_stool_mid
+end
+until action
+end
+until action
+play focus
+play stir
+end
+until action
+play comp
+go booth_3
+go alley_door
+play step_through

@@ -1,0 +1,18 @@
+# THE WEDNESDAY CALL by hand: FOCUS picks up the buckle at the bar, SHORT REST hears
+# the ask, STAND GROUND answers Lou, SHIFT YOUR WEIGHT stays off the stool, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/devil_the_wednesday_call.txt --only devil/the_wednesday_call --seed 1   (ends "RESULT · won" on turn 4)
+go bar
+end
+until action
+play focus
+play stand_ground
+end
+until action
+play short_rest
+play stand_ground
+end
+until action
+play shift_your_weight
+pick 1
+go front_door
+play step_through

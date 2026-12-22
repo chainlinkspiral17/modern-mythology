@@ -1,0 +1,27 @@
+# THE CLEAR MORNING by hand: let Carl bridge (CUE BREAK), stay in the chair (STAND GROUND), send Jules
+# for coffee (HOLD HAND at the door), read all twelve pages unchanged (CHECK CHART ×3), SIGN LAST, door.
+#   --script res://tools/gauntlet_routes/tower_the_clear_morning.txt --only tower/the_clear_morning --seed 1
+# Ends "RESULT · won" on turn 5.
+play cue_break
+end
+until action
+play cue_break
+end
+until action
+play check_chart
+play stand_ground
+play cue_break
+go door
+end
+until action
+play hold_hand
+go operator_desk
+play check_chart
+pick 0
+play cue_break
+end
+until action
+play check_chart
+play sign_last
+go door
+play step_through

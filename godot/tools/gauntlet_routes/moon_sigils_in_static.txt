@@ -1,0 +1,28 @@
+# SIGILS IN STATIC by hand: POP CORN and POUR SODA twice, RESTOCK CANDY, serve the Heberts,
+# RING BELL (Theo), hand the kid the food, STEP THROUGH the lot porch.
+#   --script res://tools/gauntlet_routes/moon_sigils_in_static.txt --only moon/sigils_in_static --seed 1   (ends "RESULT · won" on turn 4)
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go candy_case
+end
+until action
+go popcorn
+play pop_corn
+go soda_fountain
+play pour_soda
+go counter
+end
+until action
+go candy_case
+play restock_candy
+go counter
+play serve_the_heberts
+play ring_bell
+end
+until action
+play hand_the_kid_the_food
+go soda_fountain
+go lot_porch
+play step_through

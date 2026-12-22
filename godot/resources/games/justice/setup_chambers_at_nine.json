@@ -203,5 +203,309 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At Erica's desk: raise something neutral first \u00b7 her kids, her summer, her father.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "judge_desk",
+          "then": [
+            {
+              "kind": "if_visitor_at_pos",
+              "visitor": "erica_in_chambers",
+              "pos": "judge_desk",
+              "then": [],
+              "else": [
+                {
+                  "kind": "move_visitor",
+                  "visitor": "erica_in_chambers",
+                  "to": "judge_desk"
+                }
+              ]
+            },
+            {
+              "kind": "advance_visitor_step",
+              "step": "greet"
+            },
+            {
+              "kind": "if_flag_set",
+              "key": "personal_topic_raised",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Her father's surgery is Tuesday. You've asked. She's told you."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "personal_topic_raised",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You ask after her father before she can ask after anything. The second cataract surgery, Tuesday. She pours you a cup."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "starter": true,
+      "flavor": "At Erica's desk, once she pours: drink the coffee at the pace she sets.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "judge_desk",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "coffee_drunk",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The cup is empty. The croissant is crumbs."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "personal_topic_raised",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "coffee_drunk",
+                      "value": true
+                    },
+                    {
+                      "kind": "set_flag",
+                      "key": "no_tessier_lobbying",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "erica_in_chambers",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "erica_in_chambers"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You drink the coffee at the pace she sets. The croissant. Your nephew's shoes at the preschool door. Nobody says Tessier."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The pot is on. She hasn't poured yet \u00b7 ask after her first."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enter_evidence",
+      "title": "ENTER EVIDENCE",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. Tender the exhibit to the clerk. Number it. Read the citation into the record. The exhibit is now on the record and the motion will, in any honest ruling, have to deal with it.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "plaintiff_table",
+            "judge_desk"
+          ]
+        },
+        {
+          "kind": "any_flag_set",
+          "keys": [
+            "has_exhibit_b_survey",
+            "has_exhibit_c_letter",
+            "has_exhibit_d_geotech"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "judge_desk",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Leave it in the bag \u00b7 this is coffee",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "The folder stays in the bag. The case stays downstairs."
+                    }
+                  ]
+                },
+                {
+                  "label": "Slide the exhibit across her desk \u00b7 LOSES THE RUN: that's lobbying about Tessier",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "lobbied_about_tessier",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You mention the 9:14. Erica sets her cup down. She heard you do it."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "increment_meta",
+              "key": "evidence_entered_count"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 2
+            },
+            {
+              "kind": "log",
+              "text": "Tendered. Numbered. Read into the record. The clerk's pen registers it. The defense's brief is, by an exhibit, smaller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stipulate",
+      "title": "STIPULATE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "courthouse_chamber"
+      ],
+      "flavor": "Stand. \"Counsel is correct on the date of incorporation, your honour; plaintiff so stipulates.\" Sit. The small concession that clears the small thing out so the large thing can have the air.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "judge_desk",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Say nothing about the case",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You don't. She doesn't. The coffee is the coffee."
+                    }
+                  ]
+                },
+                {
+                  "label": "Concede the 9:14 motion's small point to her \u00b7 LOSES THE RUN: that's lobbying about Tessier",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "lobbied_about_tessier",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You mention the 9:14. Erica sets her cup down. She heard you do it."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "chambers_corridor",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_clerk_at_the_corridor",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_clerk_at_the_corridor"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You ask after her grandson. You take the bench card from her: \"I'll save you the trip \u00b7 she's pouring the second coffee.\""
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The corridor is empty. Marcellette brings the bench card at 9:08."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "gain_time",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Stipulated. Tessier's counsel nods, surprised by the grace. The room thaws by half a degree."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

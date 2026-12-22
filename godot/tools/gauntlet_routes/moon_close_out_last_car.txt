@@ -1,0 +1,92 @@
+# CLOSE-OUT · LAST CAR by hand: close the notebook (FOCUS), STAND GROUND at the Ciera, CALL
+# MARCUS, stay until he comes, the reflection (SHORT REST), LOCK SEQUENCE, the lot gate, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/moon_close_out_last_car.txt --only moon/close_out_last_car --seed 1   (ends "RESULT · won" on turn 10)
+# T1
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T2 the notebook
+play focus
+pick 1
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T3 the driver
+go row_three_space_six
+play stand_ground
+go counter
+play call_marcus
+go soda_fountain
+play pour_soda
+go counter
+end
+until action
+# T4
+go row_three_space_six
+play stand_ground
+go counter
+go soda_fountain
+play pour_soda
+go counter
+end
+until action
+# T5
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T6 the reflection
+play short_rest
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T7
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T8
+go soda_fountain
+play pour_soda
+go popcorn
+play pop_corn
+go soda_fountain
+go counter
+end
+until action
+# T9 the last lock
+go concession_lock
+play lock_sequence
+go counter
+go soda_fountain
+play pour_soda
+go counter
+end
+until action
+# T10
+go lot_gate
+play lock_the_lot_gate
+play step_through

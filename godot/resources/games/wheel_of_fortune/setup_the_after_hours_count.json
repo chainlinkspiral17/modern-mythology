@@ -237,5 +237,226 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "flavor": "Steady your breath. At the count table: read the pit sheet's explanation for the float without pushing back on it.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "count_table",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_pit_sheet_explanation",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_pit_sheet_explanation",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "pit_sheet_read",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_pit_sheet_explanation"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "A comped drink round from the bachelor party, written against the float. Standard practice. It matches a receipt. Maddox documented it before you asked."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double_down",
+      "title": "DOUBLE DOWN",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "Let Maddox run the count. Sit across from him at the count table and verify the totals from the pit sheet at the end. Don't count for him. Don't ask leading questions.",
+      "requires": [
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "maddox_at_the_count_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "maddox_ran_the_count",
+          "value": true
+        },
+        {
+          "kind": "mark_connection",
+          "visitor": "maddox_at_the_count_table"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Maddox runs the count. You watch it. You verify the totals at the end."
+        }
+      ]
+    },
+    {
+      "id": "hedge",
+      "title": "HEDGE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "On the way through the count: ask Denise a normal question about her kid. Her count is clean.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "roulette_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "denise_at_the_cage_tray",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "denise_at_the_cage_tray",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "denise_at_the_cage_tray"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You ask Denise about her kid. She tells you. Her count is clean; it doesn't need verifying."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The wheel is pulled for service. Nothing to hedge tonight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cash_out",
+      "title": "CASH OUT",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the count table: cross-reference both trays against the pit sheet. When the closing sheet comes, sign it after Maddox and Denise have signed their lines. Do not linger over the signature.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "count_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "count_reconciled",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_closing_sheet",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_closing_sheet",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "closing_sheet_signed",
+                      "value": true
+                    },
+                    {
+                      "kind": "set_flag",
+                      "key": "no_lingering_past_three_fifteen",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_closing_sheet"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Maddox and Denise have signed. You read the totals and sign. You don't linger over the signature. The alley door at 3:15."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The count is reconciled. The closing sheet isn't ready yet."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "pit_sheet_read",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "count_reconciled",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Both trays cross-referenced against the pit sheet. Light by $400, and the pit sheet says why. The count is reconciled."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The float is light by $400. Read the pit sheet first."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "owner_lingered_past_close",
+      "by_turn": 5,
+      "warning": "3:15. Maddox and Denise have their coats on. Walk out the alley door with them.",
+      "text": "Maddox and Denise go out the alley door. You stay in the count room alone."
+    }
   ]
 }

@@ -27,7 +27,10 @@
     "tension_label": "MOONDRIFT",
     "tension_max": 10,
     "starting_hand": ["walk", "focus", "search", "short_rest",
-                      "pop_corn", "pour_soda", "watch_screen", "read_static"]
+                      "pop_corn", "pour_soda", "watch_screen", "read_static",
+                      "restock_candy",
+                      "serve_the_heberts",
+                      "hand_the_kid_the_food"]
   },
   "visitors_present_at_start": ["the_projectionist_at_the_booth"],
   "visitor_schedule": [
@@ -62,5 +65,209 @@
      "flavor": "Out the front of the snack bar. The lot. The pickups."}
   ],
   "max_turns": 10,
-  "notes": "Moon scenario. Win = run the concession (POP CORN twice, POUR SODA twice, restock candy), RING BELL at 10:58, connect 2 visitors, keep MOONDRIFT below 8 at close. Loss: drift pin at 12, OR you wrote the pattern in your notebook (the documentary takes you)."
+  "notes": "Moon scenario. Win = run the concession (POP CORN twice, POUR SODA twice, restock candy), RING BELL at 10:58, connect 2 visitors, keep MOONDRIFT below 8 at close. Loss: drift pin at 12, OR you wrote the pattern in your notebook (the documentary takes you).",
+  "scenario_action_cards": [
+    {
+      "id": "ring_bell",
+      "title": "RING BELL",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "static_drive_in"
+      ],
+      "flavor": "The brass bell on the wall behind the counter. Three short rings. The lot returns to its cars. The projectionist starts the second feature on the cue. The run, after the bell, is the run that gets out cleanly.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "counter"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "bell_rung_at_close",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 3
+        },
+        {
+          "kind": "log",
+          "text": "Three rings. The lot moves. Feature two cues."
+        },
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "the_projectionist_at_the_booth",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_projectionist_at_the_booth"
+            },
+            {
+              "kind": "log",
+              "text": "The intercom clicks twice from the booth. Theo heard you."
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "restock_candy",
+      "title": "RESTOCK CANDY",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Fill the gaps in the candy case before the break ends. Then the concession has run.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "candy_case"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "candy_restocked",
+          "value": true
+        },
+        {
+          "kind": "if_meta_at_least",
+          "key": "popped_count",
+          "value": 2,
+          "then": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "poured_count",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "concession_ran",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Case restocked. Two batches popped, the sodas poured. The concession ran through the break."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Case restocked. Pour the sodas."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Case restocked. Pop the next batch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serve_the_heberts",
+      "title": "SERVE THE HEBERTS",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Two large sodas and a Reese's from the case. Large means large.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "counter"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "a_family_in_a_truck",
+          "pos": "counter"
+        },
+        {
+          "kind": "meta_at_least",
+          "key": "poured_count",
+          "value": 2
+        },
+        {
+          "kind": "flag_set",
+          "key": "candy_restocked"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "a_family_in_a_truck",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "a_family_in_a_truck"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "Two large, a Reese's, the popcorn not undercounted. The Heberts go back to the truck."
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "hand_the_kid_the_food",
+      "title": "HAND THE KID THE FOOD",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Popcorn and a soda. Don't ask about his mother. Hand him the food. He'll come back.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "counter"
+        },
+        {
+          "kind": "visitor_at_pos",
+          "visitor": "the_kid_alone_in_row_three",
+          "pos": "counter"
+        },
+        {
+          "kind": "meta_at_least",
+          "key": "popped_count",
+          "value": 1
+        },
+        {
+          "kind": "meta_at_least",
+          "key": "poured_count",
+          "value": 1
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_unconnected",
+          "visitor": "the_kid_alone_in_row_three",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "the_kid_alone_in_row_three"
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "You hand him the food. You don't ask. He goes back to row three."
+            }
+          ],
+          "else": []
+        }
+      ]
+    }
+  ]
 }

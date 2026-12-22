@@ -1,0 +1,13 @@
+# GUMBO LIMBO NIGHT by hand: SETTLE UP twice (Lou), GREET Tess at the door and SIT WITH
+# her, STEP THROUGH the front door.
+#   --script res://tools/gauntlet_routes/devil_gumbo_limbo_night.txt --only devil/gumbo_limbo_night --seed 1   (ends "RESULT · won" on turn 3)
+play settle_up
+end
+until action
+play settle_up
+end
+until action
+go front_door
+play greet_at_the_door
+play sit_with_tess
+play step_through

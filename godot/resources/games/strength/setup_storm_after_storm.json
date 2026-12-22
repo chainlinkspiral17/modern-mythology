@@ -35,7 +35,8 @@
       "carry",
       "stand_ground",
       "let_go",
-      "harness"
+      "harness",
+      "take_the_brass_pin"
     ]
   },
   "visitors_present_at_start": [
@@ -257,6 +258,212 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "carry",
+      "title": "CARRY",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "A thing that wants to be moved. A banner post that's about to fall. A horse pole that's loose in its housing. You take the weight before the weight takes itself.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You set the weight where weights go. The lot inhales a little."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "big_top",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "marv_the_groomer",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "marv_the_groomer",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "marv_the_groomer"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You fold the canvas in silence, matching his pace. \"She had the prettiest coat I ever groomed.\""
+                    }
+                  ],
+                  "else": []
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "soothe",
+      "title": "SOOTHE",
+      "time_cost": 0,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "The hand on the flank. The two slow taps Lila knew. You do it to the bars now. The wagon knows it isn't her. The wagon takes it anyway.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Two slow taps on the bar. Your palm comes away red with rust."
+        },
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_kid_with_the_cat_carrier",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_kid_with_the_cat_carrier",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_kid_with_the_cat_carrier"
+                },
+                {
+                  "kind": "log",
+                  "text": "You crouch down. \"I haven't seen her. What does she look like.\" You don't tell him about Lila."
+                }
+              ],
+              "else": []
+            }
+          ],
+          "else": []
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "carnival_lot"
+      ],
+      "flavor": "Secure the swinging door open with the brass pin from the truck bed and hold the position. The storm-test is the new consecration.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "lion_cage"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "has_brass_pin",
+          "then": [
+            {
+              "kind": "increment_meta",
+              "key": "stand_ground_count"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "stand_ground_count",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "cage_addressed",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "cage_consecrated",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "log",
+                  "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You stand. The wagon knows."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The door swings in the gusts. Without the brass pin from the truck bed it won't hold open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "take_the_brass_pin",
+      "title": "TAKE THE BRASS PIN",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "The brass pin Old Pell gave you in '94, in your truck bed. The pin you would use to consecrate the door open.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "the_truck_bed"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "has_brass_pin"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "has_brass_pin",
+          "value": true
+        },
+        {
+          "kind": "log",
+          "text": "The brass pin is in your hand. Two months you haven't used it."
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "cage_unaddressed_at_dusk",
+      "by_turn": 16,
+      "unless": "cage_addressed",
+      "warning": "Last light. Latch the door or pin it open.",
+      "text": "Dusk. The door is still swinging. The storm has had a vote and won the vote."
     }
   ]
 }

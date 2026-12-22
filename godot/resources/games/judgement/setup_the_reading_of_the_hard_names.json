@@ -34,7 +34,8 @@
       "read_name",
       "light_candle",
       "leave_flower",
-      "walk_row"
+      "walk_row",
+      "stand_ground"
     ]
   },
   "visitors_present_at_start": [
@@ -295,5 +296,441 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "read_name",
+      "title": "READ NAME",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the lectern or at a vault. Stand. Open the missal. Read one name aloud. Say the dates if you have them. The ensemble keeps reading after you. The chain is the chain.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n",
+            "path_spine_n",
+            "path_spine_s"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_w",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "willa_may_read_clean",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Willa May's name has been said. Line 11 next: Terry & Bertrand, the north row."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "willa_may_fontenot_1958",
+                  "then": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Read her with her mother: \"Willa May Fontenot. Daughter of Cecile. 1958.\" (\u22121 HARD CALL)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "willa_may_read_clean",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "willa_may_fontenot_1958"
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "names_read_count"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You read it clean. The ensemble echoes: \"We remember.\""
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Read it fast and move on to the next name (ends the run: you rushed the second hour)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "rushed_the_second_hour",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The name read hastily, without its weight. The second hour has become recitation."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Willa May is line 4. Sister Beatrice has not reached her yet."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "vault_row_n",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "terry_and_bertrand_read_together",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "Terry & Bertrand have been read. Line 17 next: Louis, the east row."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "terry_and_bertrand_1979",
+                      "then": [
+                        {
+                          "kind": "choose",
+                          "options": [
+                            {
+                              "label": "Read both names as one line, no pause: \"Terry Aucoin and Bertrand Boudreaux. 1979.\" (\u22121 HARD CALL)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "terry_and_bertrand_read_together",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "terry_and_bertrand_1979"
+                                },
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "names_read_count"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "One line, one breath, one name-set. The ensemble echoes: \"We remember.\""
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Read Terry, pause, then Bertrand (ends the run: you read them separately)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "read_terry_and_bertrand_separately",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "A comma-pause between them. Two names where the stone has one."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "Terry & Bertrand are line 11. Not yet."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_at_pos",
+                  "pos": "vault_row_e",
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "louis_read_clean",
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "You said his name. The ensemble kept pace."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "louis_landry_1988",
+                          "then": [
+                            {
+                              "kind": "choose",
+                              "options": [
+                                {
+                                  "label": "Say his full name, nothing added: \"Louis Alexander Landry. 1966 to 1988.\" (\u22121 HARD CALL)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "louis_landry_read_without_stumbling",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "louis_read_clean",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "louis_landry_1988"
+                                    },
+                                    {
+                                      "kind": "increment_meta",
+                                      "key": "names_read_count"
+                                    },
+                                    {
+                                      "kind": "lose_inertia",
+                                      "amount": 1
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You get it out. You do not add anything. The ensemble echoes: \"We remember.\""
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Add \"my friend Louis\" and lose the line halfway (ends the run: you stumbled on Louis)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "stumbled_on_louis",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You stumbled. The ensemble had to take his line."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "log",
+                              "text": "Louis is line 17. Not yet."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "names_read_count"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Name read. The ensemble registers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light_candle",
+      "title": "LIGHT CANDLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Pick a vault. Set the small white candle on the lintel. Strike the match. Light the wick. Cup the flame against the wind until the wick takes.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_mausoleum",
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "candles_lit_count"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Candle on the lintel. The wick caught on the second match. The flame is small."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "vault_row_e",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "louis_read_clean",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "louiss_mother_still_alive_at_seventy_eight",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "louiss_mother_acknowledged",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "louiss_mother_still_alive_at_seventy_eight"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Cecile's hand is on top of yours. The candle catches. The next name is read by someone else. She still holds your hand."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_row",
+      "title": "WALK ROW",
+      "time_cost": 1,
+      "starter": false,
+      "flavor": "End to end. Read each vault's name in your head as you pass. Do not read them aloud; that is for the lectern and for the chosen names. The walking is the body's reading.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "vault_row_w",
+            "vault_row_e",
+            "vault_row_n"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "increment_meta",
+          "key": "rows_walked_count"
+        },
+        {
+          "kind": "log",
+          "text": "Row walked. The names register without your voice. The walking is the witness."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_ensemble_keeping_pace",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "louis_landry_read_without_stumbling",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "ensemble_kept_pace",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_ensemble_keeping_pace"
+                },
+                {
+                  "kind": "log",
+                  "text": "After Louis the response is the loudest of the three. They kept pace. They got you through Louis."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Behind you: \"We remember.\" You don't turn to look. You move to the next name."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the lectern. Before your name, look at Sister Beatrice. Wait for the nod. She is timing the ensemble with you.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "central_mausoleum"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "sister_beatrice_at_the_lectern_second_hour",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "sister_beatrice_at_the_lectern_second_hour"
+            },
+            {
+              "kind": "log",
+              "text": "She catches your eye. You nod. She nods. The ensemble around you nods."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_adjacency_additions": [
+    [
+      "louiss_mothers_hand",
+      "vault_row_e"
+    ]
   ]
 }

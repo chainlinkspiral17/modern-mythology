@@ -279,5 +279,340 @@
         0
       ]
     }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "hedge",
+      "title": "HEDGE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Stand next to Terry while he shows you the crack under the loupe. Ask his professional recommendation: repair or replace the spindle.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "roulette_table"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "terry_with_the_wheel_apart",
+          "pos": "roulette_table",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "repair_or_replace_decision_made",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The spindle decision is made."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Repair \u00b7 $8,400 and six weeks (Terry's recommendation)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "repair_or_replace_decision_made",
+                          "value": true
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "spindle_repair_ordered",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "terry_with_the_wheel_apart"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Repair. $8,400 is workable. Terry nods and writes up the order."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Replace \u00b7 $34,000 and one week (+2 STAKES \u00b7 the cash position can't carry it)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "repair_or_replace_decision_made",
+                          "value": true
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "spindle_replacement_ordered",
+                          "value": true
+                        },
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "terry_with_the_wheel_apart"
+                        },
+                        {
+                          "kind": "gain_inertia",
+                          "amount": 2
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Replace. $34,000. Terry writes it up. The number sits on you."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Terry isn't at the wheel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "time_cost": 1,
+      "title": "SEARCH",
+      "double_success": "Look at top 2 of the current Item deck, take 1.",
+      "single_success": "Take the top of the current Item deck.",
+      "failure": "No item.",
+      "tags": [
+        "item",
+        "movement_required:search_pile"
+      ],
+      "flavor": "Look around. At the owner's safe: pull the property-sale folder and cross-reference the service history against the seller's disclosure form.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "the_owner_safe",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_missing_pages_four_and_seven",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_missing_pages_four_and_seven",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "sale_folder_pulled",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_missing_pages_four_and_seven"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The safe behind the framed gaming license. The property-sale folder. The disclosure form should have included pages 4 and 7. It didn't."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bet",
+      "title": "BET",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "At the pit desk: draft the compliance report accurately, the pattern of failures included. Don't soften the pattern language. Bet on transparency.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "pit_desk",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_compliance_report_deadline",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "compliance_report_drafted",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The compliance report is drafted."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "compliance_report_drafted",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_compliance_report_deadline"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 2
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The report, drafted: three cracks in the same spot in eighteen months. It will match Terry's."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "The records folder is open on the pit desk. The report is due Monday."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "log",
+              "text": "A small house gesture. The house is closed this morning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double_down",
+      "title": "DOUBLE DOWN",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Sit down with Maddox at the desk while he tells you what he knew and when. Then tell him you don't hold his six-year silence against him.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "pit_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "maddox_at_eleven",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "maddox_at_eleven",
+              "then": [
+                {
+                  "kind": "move_visitor",
+                  "visitor": "maddox_at_eleven",
+                  "to": "pit_desk"
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "maddox_at_eleven"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "Maddox at the desk. What he knew and when. You don't hold six years of silence against him. You need him now."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Maddox comes in at 11."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cash_out",
+      "title": "CASH OUT",
+      "time_cost": 2,
+      "starter": true,
+      "flavor": "Call Barb Hebert and put a $2,000 retainer refresher on your line of credit. Give her three bullet points and let her ask the questions.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "pit_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "your_lawyer_on_the_phone",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "your_lawyer_on_the_phone",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "lawyer_on_retainer",
+                  "value": true
+                },
+                {
+                  "kind": "mark_connection",
+                  "visitor": "your_lawyer_on_the_phone"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Barb Hebert on the phone. Three bullet points. The retainer on your line of credit. She asks the questions."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Barb is on the line at 1. Not yet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "compliance_report_deferred",
+      "by_turn": 10,
+      "unless": "compliance_report_drafted",
+      "warning": "Last turn to draft the compliance report before you tell yourself Monday.",
+      "text": "You tell yourself you'll file Monday morning. Terry knows the pattern."
+    },
+    {
+      "key": "no_lawyer_contacted",
+      "by_turn": 12,
+      "unless": "lawyer_on_retainer",
+      "warning": "Last turn to call Barb about the disclosure case.",
+      "text": "The morning ends without a lawyer on the disclosure angle."
+    }
   ]
 }

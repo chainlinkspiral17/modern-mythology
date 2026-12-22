@@ -1,0 +1,57 @@
+# THE FIRST MEETING by hand: chairs, Lou east, welcome Marisol, preamble, redirect Ronnie,
+# basket at 1:04, close at 1:15 sharp, paper cups throughout, STEP THROUGH the back room door.
+#   --script res://tools/gauntlet_routes/devil_the_first_meeting.txt --only devil/the_first_meeting --seed 1   (ends "RESULT · won" on turn 9)
+go bar
+go chair_circle_center
+play focus
+play pour_a_cup
+end
+until action
+go bar
+go chair_circle_east
+play stand_ground
+play pour_a_cup
+pick 1
+end
+until action
+go bar
+go back_room_door
+play short_rest
+go bar
+go chair_circle_north
+play feed_the_juke
+end
+until action
+play pour_a_cup
+pick 1
+end
+until action
+go bar
+go chair_circle_east
+play rack_em
+play pour_a_cup
+pick 1
+end
+until action
+play pour_a_cup
+pick 1
+end
+until action
+go bar
+go chair_circle_center
+play settle_up
+play pour_a_cup
+pick 1
+end
+until action
+go bar
+go chair_circle_north
+play pour_a_cup
+pick 1
+end
+until action
+pick 0
+play settle_up
+go bar
+go back_room_door
+play step_through

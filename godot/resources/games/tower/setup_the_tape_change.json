@@ -165,5 +165,246 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "search",
+      "title": "SEARCH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Check the shelf that makes sense to a person who has never done this under time pressure.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "rack_c",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_missing_reel",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "has_spare_reel",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "You have the reel."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Look where someone new would put it",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "has_spare_reel",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_missing_reel"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Rack C's bottom shelf: a box labeled 'ROUND THINGS (AUDIO).' Inside, sorted by diameter: the reel. You leave the box exactly as found."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Tear rack C apart and put it back your way · LOSES THE RUN: you reorganized Jules's system in anger",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "reorganized_jules_system_in_anger",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You pull every box off rack C and re-sort it your way. Jules's system is gone. So is the morning."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "Rack C. Nothing yet that looks like a reel."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "take_item_at_pos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cue_break",
+      "title": "CUE BREAK",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Insert a station ident. Ten seconds of bumper music. The carrier goes from voice to bumper. The room exhales because the room has been hearing your February voice for three hours.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "operator_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "has_spare_reel",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "tape_threaded_before_noon",
+              "then": [],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "tape_threaded_before_noon",
+                  "value": true
+                },
+                {
+                  "kind": "log",
+                  "text": "Under the bumper's ten seconds you thread the spare reel on the logger. Four minutes to spare."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "BUMPER. Ten seconds of the WGUR sting. Your shoulders drop a half-inch."
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "starter": true,
+      "flavor": "At the operator desk at noon: be watching the meters when the tone drops.",
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "operator_desk",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_noon_tone",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_noon_tone",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_noon_tone"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "12:00:00. The tone drops. You're watching the meters. The tape is running. The needle kicks."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patch_around",
+      "title": "PATCH AROUND",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Route the signal through the bypass jacks. Yellow patch from rack-A out to bypass-in. Blue patch from bypass-out to monitor. The carrier now has a route that doesn't go through the trunk. The trunk is now severable.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "patch_panel"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "bypass_routed",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Yellow up. Blue down. The bypass holds. KILL SIGNAL is now a verb that will land."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_other_engineer_rashid",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_other_engineer_rashid",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_other_engineer_rashid"
+                },
+                {
+                  "kind": "log",
+                  "text": "Rashid, still on hold, hands you the yellow patch without looking over. His call stays his call."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "tone_dropped_on_dead_tape",
+      "by_turn": 5,
+      "unless": "tape_threaded_before_noon",
+      "warning": "Last turn before noon. Find the reel (SEARCH at rack C) and thread it under a bumper (CUE BREAK).",
+      "text": "12:00:00. The tone drops on dead tape. The FCC does not accept 'mostly recorded.'"
+    }
+  ]
 }

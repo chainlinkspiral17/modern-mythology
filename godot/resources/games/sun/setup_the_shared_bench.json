@@ -34,7 +34,8 @@
       "sit_in_sun",
       "walk_path",
       "tend_bed",
-      "read_sundial"
+      "read_sundial",
+      "stand_ground"
     ]
   },
   "visitors_present_at_start": [
@@ -154,6 +155,7 @@
       "lore_text": "Rufus Wagner. Seventy-three. Retired shrimp-boat captain, docked out of Slidell. Widower two months as of Sunday \u00b7 his wife Odille passed in early May. Has heard about Solenade Memorial Garden from someone at his church. Came for the first time today. Chose the bench under the oak because it looked shaded and comfortable. Does not know it is Frank's bench. Would give it up immediately if told.",
       "accent": "#c0a888",
       "mood": "preoccupied",
+      "patience": 14,
       "tutorial_note": "Mr Wagner connects through STAND GROUND at central_oak at turn 6 \u00b7 but only after he looks up first (which happens at the sundial's shadow moving past a certain point at approximately 3:00 PM). Don't approach him before he's ready. When you do approach, don't tell him it's your bench. Introduce yourself. Sit on the south bench and talk across the space. He will offer to make room after twenty minutes. Sit next to him at 4:44 for the last twenty minutes. Do not sit before he offers.",
       "steps": {
         "greet": "At 3:04 PM he looks up from the folded newspaper. He sees you at the south bench. He nods. You nod back.",
@@ -176,6 +178,7 @@
       "lore_text": "Pepper, the Bouchons' English spaniel. Twelve years old. Has been coming to the garden since she was two. Does not usually sleep next to strangers \u00b7 takes forty minutes to warm to a new visitor. Was asleep next to Mr Wagner when Frank arrived at 1:30. Had chosen him at some point before Frank got there.",
       "accent": "#e8d0a0",
       "mood": "left_alone",
+      "patience": 8,
       "tutorial_note": "Pepper connects through FOCUS at central_oak \u00b7 observing without approaching \u00b7 the gesture is registering that she chose the stranger and not making it a story about yourself. Do not try to lure her over to the south bench with treats or clicks. She will come at 3:30 on her own.",
       "steps": {
         "greet": "You notice Pepper asleep at his feet. You do not, at first, believe it. You look twice.",
@@ -260,6 +263,434 @@
         0,
         0
       ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "sit_in_sun",
+      "title": "SIT IN SUN",
+      "time_cost": 0,
+      "starter": true,
+      "flavor": "Stay on the bench. Notice the shape of the bench under you. Notice the dust motes in the slant of light coming through the oak. Notice that you noticed.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "central_oak",
+            "bench_n",
+            "bench_s",
+            "bench_e",
+            "bench_w",
+            "the_east_bench_behind_the_tree"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "central_oak",
+          "then": [
+            {
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Stay standing. The bench is not yours today.",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "You don't sit. You walk back to the south bench."
+                    }
+                  ]
+                },
+                {
+                  "label": "Sit back down on the oak bench (you lose the run)",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "reclaimed_the_bench",
+                      "value": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "the_east_bench_behind_the_tree",
+              "then": [
+                {
+                  "kind": "gain_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Behind the trunk. Almost-invisible. That would be a way of sulking."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "sit_in_sun_count"
+                },
+                {
+                  "kind": "log",
+                  "text": "You sit. The dust motes do what they do."
+                },
+                {
+                  "kind": "if_at_pos",
+                  "pos": "bench_s",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "south_bench_sat_at",
+                      "value": true
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "south_bench_sits"
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "south_bench_sits",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_south_bench_as_home",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_south_bench_as_home",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_south_bench_as_home"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "The south bench faces east. The shadow comes toward you across the afternoon, not away. Not lesser."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "if_flag_set",
+                      "key": "four_forty_four",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "stranger_greeted_at_his_pace",
+                          "then": [
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_stranger_on_your_bench",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "the_stranger_on_your_bench",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_stranger_on_your_bench"
+                                    },
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "bench_not_reclaimed",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "4:44. He comes to the south bench and sits next to you. 'You take the oak bench next Wednesday.' You do not argue. 'You'll be back next Wednesday, then.' 'Yes.'"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Stand on the brick path six feet from the oak bench. Do not sit. Go over when he looks up first, not before.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "central_oak"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "stranger_greeted_at_his_pace",
+          "then": [
+            {
+              "kind": "log",
+              "text": "You said hello already. He has the newspaper folded smaller now. Go back to the south bench."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_moment_of_greeting",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "stranger_greeted_at_his_pace",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_moment_of_greeting",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_moment_of_greeting",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_moment_of_greeting"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "3:14. You do not sit. 'I'm Frank. I come Wednesdays.' He says: 'Rufus. First Wednesday.' The greeting held. The pace was his."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Walk back to the south bench. He hasn't looked up yet.",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "He is still with the folded newspaper. Not yet."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Say hello now, before he looks up (you lose the run)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "greeted_stranger_too_early",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "sundial",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "pepper_at_the_strangers_feet",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "pepper_at_the_strangers_feet",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "pepper_at_the_strangers_feet"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "She is deep asleep at his feet. She chose him. The choice is not against you. You do not begrudge her."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_at_pos",
+              "pos": "bench_s",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "pepper_at_the_strangers_feet",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "pepper_at_the_strangers_feet",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "pepper_at_the_strangers_feet"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "She is deep asleep at his feet. She chose him. The choice is not against you. You do not begrudge her."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bench_s",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "pepper_at_your_feet_at_three_thirty",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "pepper_at_your_feet_at_three_thirty",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "pepper_at_your_feet_at_three_thirty"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "3:30. Pepper lies down at your feet. You put a hand on her head once. You go back to reading. Nothing is a lesson."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_path",
+      "title": "WALK PATH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Once around. The cross paths under the oak, the perimeter brick. The walking is the inverse of the sitting; the small circulation that lets the sitting go on.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "gain_time",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You walk the loop. The garden is the garden in motion."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "gate",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "stayed_till_five_oh_four",
+              "then": [],
+              "else": [
+                {
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Turn back at the pergola arch. Stay till 5:04.",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "You turn back. The south bench is still yours for the afternoon."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Walk out before 5:04 (you lose the run)",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "left_before_five_oh_four",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "four_forty_four",
+      "by_turn": 12,
+      "text": "4:44 PM. Rufus folds the newspaper and stands."
+    },
+    {
+      "key": "stayed_till_five_oh_four",
+      "by_turn": 13,
+      "text": "5:04 PM. You stayed the three hours."
     }
   ]
 }

@@ -34,7 +34,11 @@
       "push_render",
       "cue_break",
       "kill_signal",
-      "patch_around"
+      "patch_around",
+      "check_chart",
+      "sign_last",
+      "stand_ground",
+      "hold_hand"
     ]
   },
   "visitors_present_at_start": [
@@ -244,6 +248,426 @@
       "pos_xy": [
         0,
         0
+      ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "check_chart",
+      "title": "CHECK CHART",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Read the after-event report through with the inspector, every page in order, without changing a sentence.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "operator_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_fcc_inspector",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "report_read_unchanged",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "All twelve pages are read."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "report_pages_read",
+                  "value": 4,
+                  "then": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "report_pages_read",
+                      "value": 8,
+                      "then": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "report_pages_read",
+                          "by": 4
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Pages 9 to 12. The timeline, then the personnel page, read aloud as written."
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "report_pages_read",
+                          "value": 12,
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "report_read_unchanged",
+                              "value": true
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_after_event_report",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_after_event_report"
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "choose",
+                          "options": [
+                            {
+                              "label": "Read page 6 as written",
+                              "effects": [
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "report_pages_read",
+                                  "by": 4
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Pages 5 to 8. Rashid's kill-switch attempts, both of them. Carl's authorization on page 7. As written."
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "report_pages_read",
+                                  "value": 12,
+                                  "then": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "report_read_unchanged",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "the_after_event_report",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "the_after_event_report"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Skip the second kill-switch pull on page 6 \u00b7 LOSES THE RUN: the inspector clocks you shortening it",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "report_shortened_to_pass",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You skip the paragraph about the second kill-switch pull. Holloway's finger stops on the page. He clocked it."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "increment_meta",
+                      "key": "report_pages_read",
+                      "by": 4
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Pages 1 to 4. The cover page, the dates, the time the carrier went dark."
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "report_pages_read",
+                      "value": 12,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "report_read_unchanged",
+                          "value": true
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_after_event_report",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_after_event_report"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Page 12. Every page read in order, not one sentence changed. Now the third signature line."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The inspector isn't at the desk. The report waits for him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sign_last",
+      "title": "SIGN LAST",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The third signature line. Rashid and Carl have signed. Sign after the inspector has read all twelve pages.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "operator_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "report_read_unchanged",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "report_signed_last",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "Your signature is on the third line."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "report_signed_last",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_fcc_inspector",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "You sign the third line. Holloway hasn't finished with you yet \u00b7 stay in the chair."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "inspection_passed",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You sign the third line, last. Holloway signs the inspection slip. Passed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Not yet. Sign last, after he's read all twelve pages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Stay in the operator's chair while he walks the shack and asks his questions. Answer what he asks.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "operator_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_fcc_inspector",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_fcc_inspector",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_fcc_inspector"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "He asks three questions. You answer what he asks and nothing more. You stay in the chair."
+                },
+                {
+                  "kind": "if_flag_set",
+                  "key": "report_signed_last",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "inspection_passed",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Holloway signs the inspection slip. Passed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The inspector isn't at the desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cue_break",
+      "title": "CUE BREAK",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Insert a station ident. Ten seconds of bumper music. The carrier goes from voice to bumper. The room exhales because the room has been hearing your February voice for three hours.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "operator_desk"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "BUMPER. Ten seconds of the WGUR sting. Your shoulders drop a half-inch."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "carl_in_the_parking_lot",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "carl_in_the_parking_lot",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "carl_in_the_parking_lot"
+                },
+                {
+                  "kind": "log",
+                  "text": "Carl bridges the room: the introductions, his thumb on page 11. You let him manage it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hold_hand",
+      "title": "HOLD HAND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the door: he came back because he cared. Send him to make coffee, not into the inspection.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "door"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_at_pos",
+          "visitor": "the_intern_jules_at_nine",
+          "then": [
+            {
+              "kind": "if_visitor_unconnected",
+              "visitor": "the_intern_jules_at_nine",
+              "then": [
+                {
+                  "kind": "mark_connection",
+                  "visitor": "the_intern_jules_at_nine"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You hand him the carafe. \"Make a fresh pot. Then read your copy of 47.B. We'll talk at noon.\" He nods."
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "Nobody at the door."
+            }
+          ]
+        }
       ]
     }
   ]

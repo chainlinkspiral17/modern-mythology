@@ -1,0 +1,18 @@
+# THE DELIVERY RUN by hand: out the front door to the county line, the order handed over
+# item by item, one beat at the sign and back in facing home, LOCK UP with the keys in hand.
+#   --script res://tools/gauntlet_routes/world_the_delivery_run.txt --only world/the_delivery_run --seed 1
+# Ends "RESULT · won" on turn 4.
+go front_door
+go county_line
+end
+until action
+end
+until action
+play stock_tackle
+end
+until action
+play turn_around
+pick 0
+go front_door
+play lock_up
+play step_through

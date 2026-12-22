@@ -180,5 +180,251 @@
   }
  ],
  "scenario_spaces_additions": [],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [],
+  "scenario_action_cards": [
+    {
+      "id": "focus",
+      "title": "FOCUS",
+      "time_cost": 1,
+      "double_success": "Reduce Threshold roll cost by 2 next card; draw +1 Time.",
+      "single_success": "Reduce Threshold roll cost by 1 next card.",
+      "failure": "No effect.",
+      "tags": [
+        "modifier"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "retail_counter",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_first_call",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "call_answered",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "call_answered",
+                      "value": true
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_first_call",
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "the_first_call",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_first_call"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Ring two. The cord reaches. You say the order back before he gives it: four, two crushed, one oyster. He laughs the laugh of a man correctly known."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_order_board",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "board_full_by_eight",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "The board is full. Decent week."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "call_answered",
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "eight_oclock",
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "Eight came and went with the board half-written."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "choose",
+                              "options": [
+                                {
+                                  "label": "Fill the live lines in call order. Leave Broussard's and Twin Pines blank.",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "board_full_by_eight",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "blank_lines_left_alone",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "lose_inertia",
+                                      "amount": 1
+                                    },
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "the_order_board",
+                                      "then": [
+                                        {
+                                          "kind": "if_visitor_unconnected",
+                                          "visitor": "the_order_board",
+                                          "then": [
+                                            {
+                                              "kind": "mark_connection",
+                                              "visitor": "the_order_board"
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "You fill the live lines in call order. The blank lines stay. The stub survives, barely, a hero."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "mr_couvillon_at_six_fourteen",
+                                      "then": [
+                                        {
+                                          "kind": "if_visitor_unconnected",
+                                          "visitor": "mr_couvillon_at_six_fourteen",
+                                          "then": [
+                                            {
+                                              "kind": "mark_connection",
+                                              "visitor": "mr_couvillon_at_six_fourteen"
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "Couvillon reads the finished board from his chair. 'Decent week,' he says. It is."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Take the solvent to the two blank lines (you lose the run)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "erased_a_line_alone",
+                                      "value": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "No orders to write yet. The phone hasn't rung."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pull_block",
+      "title": "PULL BLOCK",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Open the block freezer. Tongs out. Lift the 30 lb cake onto the counter. The cake sweats immediately in the room air. The sweat is part of the morning.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "block_freezer"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "increment_meta",
+          "key": "blocks_pulled_count"
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Block on the counter. The tongs go back on the hook."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "storefront",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_kid_at_the_glass",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_kid_at_the_glass",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_kid_at_the_glass"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "The kid at the glass. You wave. You hold up the block. She nods. The exchange is the exchange."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "missed_a_call_past_third_ring",
+      "by_turn": 3,
+      "unless": "call_answered",
+      "warning": "Ring two. Answer before the third ring.",
+      "text": "Ring three. Ring four. Robichaux's hangs up."
+    },
+    {
+      "key": "eight_oclock",
+      "by_turn": 5,
+      "text": "8:00. The restaurants have called."
+    }
+  ]
 }

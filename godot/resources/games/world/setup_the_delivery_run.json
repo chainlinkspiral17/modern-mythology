@@ -34,7 +34,8 @@
    "feed_tank",
    "check_filter",
    "stock_tackle",
-   "lock_up"
+   "lock_up",
+   "turn_around"
   ]
  },
  "visitors_present_at_start": [
@@ -50,6 +51,11 @@
    "visitor": "theroux_on_the_log",
    "arrival_turn": 6,
    "arrival_space": "porch"
+  },
+  {
+   "visitor": "the_county_line_turnaround",
+   "arrival_turn": 4,
+   "arrival_space": "county_line"
   }
  ],
  "win_conditions": {
@@ -192,5 +198,251 @@
    ]
   }
  ],
- "scenario_adjacency_additions": []
+ "scenario_adjacency_additions": [["county_line", "front_door"]],
+  "scenario_action_cards": [
+    {
+      "id": "stock_tackle",
+      "title": "STOCK TACKLE",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "At the pegboard, or at the county line with the order. Lures, hooks, the small box of weights. At the line: hand the order over item by item, in the order he'd have picked them off the pegboard himself.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "pegboard_w",
+            "pegboard_e",
+            "county_line"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "county_line",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "delivery_handed_over",
+              "then": [
+                {
+                  "kind": "log",
+                  "text": "The order is handed over. The cooler is empty. Turn around."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_nephew_on_the_porch",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "delivery_handed_over",
+                      "value": true
+                    },
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_nephew_on_the_porch"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Two dozen nightcrawlers, a filter sponge, the good stink bait, item by item. He takes the thanks part seriously."
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "Nobody on the porch yet. Theroux's nephew is still inside with his foot up."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "increment_meta",
+              "key": "stock_tackle_count"
+            },
+            {
+              "kind": "if_meta_at_least",
+              "key": "stock_tackle_count",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "gain_inertia",
+                  "amount": 2
+                },
+                {
+                  "kind": "log",
+                  "text": "You stocked it a second time. The lures are in the same places. This is not a chore now."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Pegboard checked. Two hooks pushed back into their cards. Done."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn_around",
+      "title": "TURN AROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "The county line sign and the wide gravel shoulder. Get out, stand at the sign for one beat, get back in facing home. Not before the line, not after.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "county_line"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_flag_set",
+          "key": "turned_around_at_the_line",
+          "then": [
+            {
+              "kind": "log",
+              "text": "You're facing home. The road goes back the way it came."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_flag_set",
+              "key": "delivery_handed_over",
+              "then": [
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_county_line_turnaround",
+                  "then": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Stand at the sign one beat, get back in facing home (−1 CLOSURE)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "turned_around_at_the_line",
+                              "value": true
+                            },
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_county_line_turnaround"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "One beat at the sign. Back in, facing home. The turning around is the game."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Keep driving past the line (ends the run: you kept driving past the line)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "kept_driving_past_the_line",
+                              "value": true
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The county line sign goes by in the mirror. The road keeps going and so do you."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "log",
+                      "text": "The sign and the wide gravel shoulder are just up the road. One more minute to the line."
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "log",
+                  "text": "The order is still in the cooler. Hand it over first."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lock_up",
+      "title": "LOCK UP",
+      "time_cost": 2,
+      "starter": false,
+      "flavor": "Sealed until you're back from the line. Front door, keys in your hand, and Lily hands the counter back.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "front_door"
+        },
+        {
+          "kind": "flag_set",
+          "key": "turned_around_at_the_line"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "keys_in_hand_at_close",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Back in through the front door, the keys in your hand. Out, hand it over, turn around, come back."
+        },
+        {
+          "kind": "if_visitor_present",
+          "visitor": "lily_with_the_jar",
+          "then": [
+            {
+              "kind": "mark_connection",
+              "visitor": "lily_with_the_jar"
+            },
+            {
+              "kind": "log",
+              "text": "Lily hands the counter back. She reports that the no-refunds policy held."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scenario_deadlines": [
+    {
+      "key": "shop_left_past_two",
+      "by_turn": 10,
+      "unless": "keys_in_hand_at_close",
+      "warning": "Last turn to be back behind the counter before two.",
+      "text": "Two o'clock. Lily has had the shop alone past two."
+    }
+  ]
 }

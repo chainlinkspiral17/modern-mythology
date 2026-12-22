@@ -1,0 +1,28 @@
+# THE AFTER-HOURS COUNT by hand: let Maddox run the count, read the pit sheet, reconcile,
+# ask Denise about her kid, sign the closing sheet at 3:10, out the alley door at 3:15.
+#   --script res://tools/gauntlet_routes/wheel_of_fortune_the_after_hours_count.txt --only wheel_of_fortune/the_after_hours_count --seed 1
+# Ends "RESULT · won" on turn 5.
+go roulette_table
+go count_table
+play double_down
+play bet
+end
+until action
+play focus
+play cash_out
+go roulette_table
+play hedge
+end
+until action
+play bet
+go count_table
+end
+until action
+play bet
+end
+until action
+play bet
+play cash_out
+go roulette_table
+go alley_door
+play step_through

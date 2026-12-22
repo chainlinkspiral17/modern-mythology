@@ -34,7 +34,8 @@
       "sit_in_sun",
       "walk_path",
       "tend_bed",
-      "read_sundial"
+      "read_sundial",
+      "stand_ground"
     ]
   },
   "visitors_present_at_start": [
@@ -225,6 +226,1038 @@
       "pos_xy": [
         0,
         0
+      ]
+    }
+  ],
+  "scenario_action_cards": [
+    {
+      "id": "tend_bed",
+      "title": "TEND BED",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed.",
+      "requires": [
+        {
+          "kind": "at_any_pos",
+          "any_of": [
+            "bed_nw",
+            "flowerbed_nw"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "bed_nw",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_over_watered_salvia_bed",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "asked_bouchon_about_salvia",
+                  "then": [
+                    {
+                      "kind": "log",
+                      "text": "You skip the salvia. You water the phlox behind it."
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "western_waterings",
+                      "value": 1,
+                      "then": [
+                        {
+                          "kind": "if_flag_set",
+                          "key": "walked_since_watering",
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "walked_since_watering",
+                              "value": false
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "western_waterings"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_new_wand_bouchon_bought",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "the_new_wand_bouchon_bought",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_new_wand_bouchon_bought"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "western_waterings",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "western_beds_watered",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "mr_bouchon_at_the_tap",
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_unconnected",
+                                      "visitor": "mr_bouchon_at_the_tap",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "mr_bouchon_at_the_tap"
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "unpaced_waterings",
+                              "value": 1,
+                              "then": [
+                                {
+                                  "kind": "choose",
+                                  "options": [
+                                    {
+                                      "label": "Set the wand down. WALK PATH first, at his rhythm.",
+                                      "effects": [
+                                        {
+                                          "kind": "log",
+                                          "text": "You set the wand down. His rhythm is the slow rhythm."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "label": "Water on without a pause (you lose the run)",
+                                      "effects": [
+                                        {
+                                          "kind": "set_flag",
+                                          "key": "rushed_the_watering",
+                                          "value": true
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "unpaced_waterings"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Through the arch you can hear Bouchon: five slow passes, then move. You are going faster than that."
+                                },
+                                {
+                                  "kind": "set_flag",
+                                  "key": "walked_since_watering",
+                                  "value": false
+                                },
+                                {
+                                  "kind": "increment_meta",
+                                  "key": "western_waterings"
+                                },
+                                {
+                                  "kind": "lose_inertia",
+                                  "amount": 1
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                                },
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "the_new_wand_bouchon_bought",
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_unconnected",
+                                      "visitor": "the_new_wand_bouchon_bought",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "the_new_wand_bouchon_bought"
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "if_meta_at_least",
+                                  "key": "western_waterings",
+                                  "value": 3,
+                                  "then": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "western_beds_watered",
+                                      "value": true
+                                    },
+                                    {
+                                      "kind": "if_visitor_present",
+                                      "visitor": "mr_bouchon_at_the_tap",
+                                      "then": [
+                                        {
+                                          "kind": "if_visitor_unconnected",
+                                          "visitor": "mr_bouchon_at_the_tap",
+                                          "then": [
+                                            {
+                                              "kind": "mark_connection",
+                                              "visitor": "mr_bouchon_at_the_tap"
+                                            },
+                                            {
+                                              "kind": "log",
+                                              "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "walked_since_watering",
+                          "value": false
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "western_waterings"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_new_wand_bouchon_bought",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_new_wand_bouchon_bought",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_new_wand_bouchon_bought"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "western_waterings",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "western_beds_watered",
+                              "value": true
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "mr_bouchon_at_the_tap",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "mr_bouchon_at_the_tap",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "mr_bouchon_at_the_tap"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "choose",
+                      "options": [
+                        {
+                          "label": "Lower the wand. Ask Etienne first (STAND GROUND).",
+                          "effects": [
+                            {
+                              "kind": "log",
+                              "text": "You lift the wand. You lower it. You look at the leaves."
+                            }
+                          ]
+                        },
+                        {
+                          "label": "Water the salvia without asking (you lose the run)",
+                          "effects": [
+                            {
+                              "kind": "set_flag",
+                              "key": "did_not_ask_about_salvia",
+                              "value": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "western_waterings",
+                  "value": 1,
+                  "then": [
+                    {
+                      "kind": "if_flag_set",
+                      "key": "walked_since_watering",
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "walked_since_watering",
+                          "value": false
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "western_waterings"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_new_wand_bouchon_bought",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_new_wand_bouchon_bought",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_new_wand_bouchon_bought"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "western_waterings",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "western_beds_watered",
+                              "value": true
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "mr_bouchon_at_the_tap",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "mr_bouchon_at_the_tap",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "mr_bouchon_at_the_tap"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "unpaced_waterings",
+                          "value": 1,
+                          "then": [
+                            {
+                              "kind": "choose",
+                              "options": [
+                                {
+                                  "label": "Set the wand down. WALK PATH first, at his rhythm.",
+                                  "effects": [
+                                    {
+                                      "kind": "log",
+                                      "text": "You set the wand down. His rhythm is the slow rhythm."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "label": "Water on without a pause (you lose the run)",
+                                  "effects": [
+                                    {
+                                      "kind": "set_flag",
+                                      "key": "rushed_the_watering",
+                                      "value": true
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "increment_meta",
+                              "key": "unpaced_waterings"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Through the arch you can hear Bouchon: five slow passes, then move. You are going faster than that."
+                            },
+                            {
+                              "kind": "set_flag",
+                              "key": "walked_since_watering",
+                              "value": false
+                            },
+                            {
+                              "kind": "increment_meta",
+                              "key": "western_waterings"
+                            },
+                            {
+                              "kind": "lose_inertia",
+                              "amount": 1
+                            },
+                            {
+                              "kind": "log",
+                              "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "the_new_wand_bouchon_bought",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "the_new_wand_bouchon_bought",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "the_new_wand_bouchon_bought"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "kind": "if_meta_at_least",
+                              "key": "western_waterings",
+                              "value": 3,
+                              "then": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "western_beds_watered",
+                                  "value": true
+                                },
+                                {
+                                  "kind": "if_visitor_present",
+                                  "visitor": "mr_bouchon_at_the_tap",
+                                  "then": [
+                                    {
+                                      "kind": "if_visitor_unconnected",
+                                      "visitor": "mr_bouchon_at_the_tap",
+                                      "then": [
+                                        {
+                                          "kind": "mark_connection",
+                                          "visitor": "mr_bouchon_at_the_tap"
+                                        },
+                                        {
+                                          "kind": "log",
+                                          "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "walked_since_watering",
+                      "value": false
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "western_waterings"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_new_wand_bouchon_bought",
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "the_new_wand_bouchon_bought",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_new_wand_bouchon_bought"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "western_waterings",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "western_beds_watered",
+                          "value": true
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "mr_bouchon_at_the_tap",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "mr_bouchon_at_the_tap",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "mr_bouchon_at_the_tap"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "western_waterings",
+              "value": 1,
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "walked_since_watering",
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "walked_since_watering",
+                      "value": false
+                    },
+                    {
+                      "kind": "increment_meta",
+                      "key": "western_waterings"
+                    },
+                    {
+                      "kind": "lose_inertia",
+                      "amount": 1
+                    },
+                    {
+                      "kind": "log",
+                      "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "the_new_wand_bouchon_bought",
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "the_new_wand_bouchon_bought",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "the_new_wand_bouchon_bought"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "western_waterings",
+                      "value": 3,
+                      "then": [
+                        {
+                          "kind": "set_flag",
+                          "key": "western_beds_watered",
+                          "value": true
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "mr_bouchon_at_the_tap",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "mr_bouchon_at_the_tap",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "mr_bouchon_at_the_tap"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "else": [
+                    {
+                      "kind": "if_meta_at_least",
+                      "key": "unpaced_waterings",
+                      "value": 1,
+                      "then": [
+                        {
+                          "kind": "choose",
+                          "options": [
+                            {
+                              "label": "Set the wand down. WALK PATH first, at his rhythm.",
+                              "effects": [
+                                {
+                                  "kind": "log",
+                                  "text": "You set the wand down. His rhythm is the slow rhythm."
+                                }
+                              ]
+                            },
+                            {
+                              "label": "Water on without a pause (you lose the run)",
+                              "effects": [
+                                {
+                                  "kind": "set_flag",
+                                  "key": "rushed_the_watering",
+                                  "value": true
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "increment_meta",
+                          "key": "unpaced_waterings"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Through the arch you can hear Bouchon: five slow passes, then move. You are going faster than that."
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "walked_since_watering",
+                          "value": false
+                        },
+                        {
+                          "kind": "increment_meta",
+                          "key": "western_waterings"
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 1
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                        },
+                        {
+                          "kind": "if_visitor_present",
+                          "visitor": "the_new_wand_bouchon_bought",
+                          "then": [
+                            {
+                              "kind": "if_visitor_unconnected",
+                              "visitor": "the_new_wand_bouchon_bought",
+                              "then": [
+                                {
+                                  "kind": "mark_connection",
+                                  "visitor": "the_new_wand_bouchon_bought"
+                                },
+                                {
+                                  "kind": "log",
+                                  "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "western_waterings",
+                          "value": 3,
+                          "then": [
+                            {
+                              "kind": "set_flag",
+                              "key": "western_beds_watered",
+                              "value": true
+                            },
+                            {
+                              "kind": "if_visitor_present",
+                              "visitor": "mr_bouchon_at_the_tap",
+                              "then": [
+                                {
+                                  "kind": "if_visitor_unconnected",
+                                  "visitor": "mr_bouchon_at_the_tap",
+                                  "then": [
+                                    {
+                                      "kind": "mark_connection",
+                                      "visitor": "mr_bouchon_at_the_tap"
+                                    },
+                                    {
+                                      "kind": "log",
+                                      "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "kind": "set_flag",
+                  "key": "walked_since_watering",
+                  "value": false
+                },
+                {
+                  "kind": "increment_meta",
+                  "key": "western_waterings"
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "Five slow passes per plant, then move. The plastic tip's softer spread sits longer on the leaves."
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_new_wand_bouchon_bought",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_new_wand_bouchon_bought",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_new_wand_bouchon_bought"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You water with the new wand. You don't comment on it being new. You take the difference as instruction."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "if_meta_at_least",
+                  "key": "western_waterings",
+                  "value": 3,
+                  "then": [
+                    {
+                      "kind": "set_flag",
+                      "key": "western_beds_watered",
+                      "value": true
+                    },
+                    {
+                      "kind": "if_visitor_present",
+                      "visitor": "mr_bouchon_at_the_tap",
+                      "then": [
+                        {
+                          "kind": "if_visitor_unconnected",
+                          "visitor": "mr_bouchon_at_the_tap",
+                          "then": [
+                            {
+                              "kind": "mark_connection",
+                              "visitor": "mr_bouchon_at_the_tap"
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The western beds are done. Across the arch, Bouchon nods. He didn't ask you for speed."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stand_ground",
+      "title": "STAND GROUND",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Don't water yet. Call across the arch and ask. Do not assume. The connection is the asking.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "bed_nw"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "if_visitor_present",
+          "visitor": "the_over_watered_salvia_bed",
+          "then": [
+            {
+              "kind": "set_flag",
+              "key": "asked_bouchon_about_salvia",
+              "value": true
+            },
+            {
+              "kind": "lose_inertia",
+              "amount": 1
+            },
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_over_watered_salvia_bed",
+              "then": [
+                {
+                  "kind": "if_visitor_unconnected",
+                  "visitor": "the_over_watered_salvia_bed",
+                  "then": [
+                    {
+                      "kind": "mark_connection",
+                      "visitor": "the_over_watered_salvia_bed"
+                    },
+                    {
+                      "kind": "log",
+                      "text": "\"Etienne \u00b7 the salvia looks heavy. Should I skip it today.\" He walks over. He looks. \"Good eye. Skip it. Water the phlox behind it instead.\""
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "else": [
+            {
+              "kind": "log",
+              "text": "The bed looks fine. Nothing to ask yet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walk_path",
+      "title": "WALK PATH",
+      "time_cost": 1,
+      "starter": true,
+      "flavor": "Once around. The cross paths under the oak, the perimeter brick. The walking is the inverse of the sitting; the small circulation that lets the sitting go on.",
+      "requires": [],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "gain_time",
+          "amount": 1
+        },
+        {
+          "kind": "set_flag",
+          "key": "walked_since_watering",
+          "value": true
+        },
+        {
+          "kind": "log",
+          "text": "You walk the loop. The garden is the garden in motion."
+        },
+        {
+          "kind": "if_at_pos",
+          "pos": "pergola",
+          "then": [
+            {
+              "kind": "if_flag_set",
+              "key": "western_beds_watered",
+              "then": [
+                {
+                  "kind": "if_flag_set",
+                  "key": "wand_cleaned_returned",
+                  "then": [],
+                  "else": [
+                    {
+                      "kind": "set_flag",
+                      "key": "wand_cleaned_returned",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You rinse the wand at the tap and hang it on the pergola arch, cleaned."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short_rest",
+      "title": "SHORT REST",
+      "time_cost": 1,
+      "double_success": "Recover 2 Sanity.",
+      "single_success": "Recover 1 Sanity.",
+      "failure": "No Sanity recovered.",
+      "tags": [
+        "sanity"
+      ],
+      "effects": [
+        {
+          "kind": "if_at_pos",
+          "pos": "central_oak",
+          "then": [
+            {
+              "kind": "if_visitor_present",
+              "visitor": "the_eleven_am_coffee_break",
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "coffee_break_taken",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "if_visitor_present",
+                  "visitor": "the_eleven_am_coffee_break",
+                  "then": [
+                    {
+                      "kind": "if_visitor_unconnected",
+                      "visitor": "the_eleven_am_coffee_break",
+                      "then": [
+                        {
+                          "kind": "mark_connection",
+                          "visitor": "the_eleven_am_coffee_break"
+                        },
+                        {
+                          "kind": "log",
+                          "text": "11:00. Two enamel mugs. He tells you about the '78 pergola project. You listen more than talk. You don't look at your watch."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
       ]
     }
   ]
