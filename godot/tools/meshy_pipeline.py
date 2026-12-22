@@ -743,6 +743,8 @@ DRIVE_DIRS = [
     "godot/assets/concept/scenes",       # PAINT OR PASS — generations + composites
     "godot/assets/video",                # the opening movie (install_intro_video.sh)
     "godot/assets/audio/voice",          # Voice Studio lines (import_voice_dropins.sh)
+    "godot/tools/voice_takes",           # (2026-12-22) new takes waiting for KEEP (voice_recast.py)
+    "godot/tools/voice_replaced",        # takes a new one replaced: the user's, kept
     "godot/assets/audio/drive",          # music + sound sent from the AUDIO page
 ]
 DRIVE_EXTS = {".glb", ".png", ".jpg", ".jpeg", ".webp", ".ogv", ".mp3", ".ogg", ".wav"}
@@ -3734,7 +3736,7 @@ def make_handler(runner, roster_path):
 
         def _file_page_save_route(self):
             path = urllib.parse.urlparse(self.path).path
-            return (path in ("/api/voice_map", "/api/tool_state")
+            return ((path in ("/api/voice_map", "/api/tool_state") or path.startswith("/api/voice/"))
                     and self.headers.get("Origin") == "null"
                     and self.client_address[0] in ("127.0.0.1", "::1"))
 
@@ -3792,6 +3794,14 @@ def make_handler(runner, roster_path):
                 except (OSError, ValueError):
                     vmap = {}
                 return self._json({"ids": voice_ids.load_ids(), "map": vmap})
+            if p == "/api/voice/cast":
+                # (2026-12-22) the Voice Studio's PERFORMANCE panel: every voice + its lines
+                import voice_recast
+                return self._json({"cast": voice_recast.cast()})
+            if p == "/api/voice/performance":
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                return self._json(voice_recast.performance((q.get("key") or [""])[0]))
             if p == "/api/scenes":
                 return self._json({"scenes": list_scene_frames()})
             if p == "/api/audio":
@@ -3895,6 +3905,36 @@ def make_handler(runner, roster_path):
                 print("Hero Studio: quit requested — stopping.", flush=True)
                 threading.Thread(target=lambda: (time.sleep(0.3), os._exit(0)), daemon=True).start()
                 return
+            if p.startswith("/api/voice/"):
+                # (2026-12-22) a voice's performance re-taken: a new take is saved
+                # at once (voice_takes/), KEEP puts it in the game, the old take is
+                # kept (voice_replaced/), RESTORE brings it back — voice_recast.py
+                if self.client_address[0] not in ("127.0.0.1", "::1"):
+                    return self._json({"error": "localhost only"}, 403)
+                import voice_recast
+                q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+                try:
+                    if p == "/api/voice/pending":
+                        rel = voice_recast.save_pending((q.get("scene") or [""])[0], int((q.get("index") or ["-1"])[0]),
+                                                        (q.get("ext") or ["mp3"])[0], self._body(),
+                                                        (q.get("text") or [None])[0])
+                        return self._json({"pending": rel, "pending_url": "/" + rel})
+                    req = json.loads(self._body().decode("utf-8") or "{}")
+                    if p == "/api/voice/keep":
+                        done, bad = [], []
+                        for it in req.get("items") or []:
+                            try:
+                                done.append(voice_recast.keep(str(it.get("scene")), int(it.get("index"))))
+                            except (ValueError, RuntimeError, OSError) as ex:
+                                bad.append({"scene": it.get("scene"), "index": it.get("index"), "error": str(ex)})
+                        return self._json({"kept": done, "failed": bad})
+                    if p == "/api/voice/restore":
+                        return self._json(voice_recast.restore(str(req.get("scene")), int(req.get("index"))))
+                    if p == "/api/voice/discard":
+                        return self._json(voice_recast.discard(str(req.get("scene")), int(req.get("index"))))
+                except (ValueError, RuntimeError, OSError) as ex:
+                    return self._json({"error": str(ex)}, 400)
+                return self._json({"error": "unknown voice route"}, 404)
             if p == "/api/tool_state":
                 if self.client_address[0] not in ("127.0.0.1", "::1"):
                     return self._json({"error": "localhost only"}, 403)

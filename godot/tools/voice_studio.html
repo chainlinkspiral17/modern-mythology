@@ -147,6 +147,22 @@
       <p id="sceneStatus" class="status">No scene loaded.</p>
     </div>
 
+    <div class="step" id="perfStep">
+      <h2>1b · A voice's whole performance</h2>
+      <p>Every line one voice speaks, in every scene — to re-take them all (a new actor, a new voice ID) or replace them one by one. Each new take is saved at once and waits beside the game until you KEEP it; the take it replaces is kept too (RESTORE). Needs Hero Studio running.</p>
+      <select id="castSelect"><option value="">— the cast loads from Hero Studio —</option></select>
+      <div style="margin-top:6px"><button id="perfLoadBtn">Find all lines</button></div>
+      <p id="perfStatus" class="status"></p>
+      <div id="perfActions" style="display:none">
+        <label><input type="checkbox" id="perfOwnOnly" checked> only this voice's own lines (not the ones it reads as a stand-in, or chorus lines)</label>
+        <div style="margin-top:6px; display:flex; gap:6px; flex-wrap:wrap">
+          <button id="perfGenAll" class="primary">Generate new takes</button>
+          <button id="perfKeepAll">Keep all new takes</button>
+        </div>
+        <p class="status">Generate uses the ElevenLabs method and this voice's ID in the voice map below — change the ID first to recast. Record / Upload work line by line.</p>
+      </div>
+    </div>
+
     <div class="step">
       <h2>2 · Pick a method</h2>
       <label><input type="radio" name="mode" value="record" checked> Record yourself (mic)</label>
@@ -362,6 +378,8 @@ $('sceneFile').addEventListener('change', async (e) => {
       throw new Error('not a scene JSON (missing id or nodes)');
     }
     scene = json;
+    perf = null;
+    $('perfActions').style.display = 'none';
     lines = [];
     json.nodes.forEach((node, i) => {
       if (!VOICE_KINDS.has(node.t)) return;
@@ -388,8 +406,8 @@ $('sceneFile').addEventListener('change', async (e) => {
 
 function renderScene() {
   $('sceneInfo').style.display = 'flex';
-  $('sceneIdPill').textContent = scene.id;
-  $('sceneTitlePill').textContent = scene.title || '—';
+  $('sceneIdPill').textContent = perf ? `performance · ${perf.key}` : scene.id;
+  $('sceneTitlePill').textContent = perf ? `${new Set(lines.map(l => l.scene)).size} scenes · voice ${perf.voice_id || '(no ID)'}` : (scene.title || '—');
   $('lineCountPill').textContent = `${lines.length} lines`;
   updateRecordedCount();
 
@@ -401,7 +419,8 @@ function renderScene() {
 
     const idxTd = document.createElement('td');
     idxTd.className = 'idx';
-    idxTd.textContent = String(line.index).padStart(3, '0');
+    idxTd.textContent = perf ? `${line.scene} · ${String(line.index).padStart(3, '0')}` : String(line.index).padStart(3, '0');
+    if (perf) idxTd.style.whiteSpace = 'normal';
     tr.appendChild(idxTd);
 
     const kindTd = document.createElement('td');
@@ -413,6 +432,7 @@ function renderScene() {
     charTd.className = 'char';
     charTd.textContent = charKey(line.char) === line.charKey
       ? line.char : `${line.char} → ${line.charKey}`;
+    if (perf && line.role && line.role !== 'own') charTd.textContent += line.role === 'stand_in' ? ' (stand-in)' : ' (chorus)';
     tr.appendChild(charTd);
 
     const textTd = document.createElement('td');
@@ -447,6 +467,7 @@ function buildActionWidget(listIdx) {
 }
 
 function refreshPlayer(listIdx) {
+  if (perf) return refreshPerfRow(listIdx);
   const line = lines[listIdx];
   const target = $(`player-${listIdx}`);
   if (!target) return;
@@ -527,6 +548,7 @@ function recordWidget(listIdx) {
         lines[listIdx].audioUrl = null;
         lines[listIdx].status = `recorded (${(blob.size/1024).toFixed(1)} KB)`;
         lines[listIdx].statusClass = 'good';
+        onNewTake(listIdx);
         refreshPlayer(listIdx);
         updateRecordedCount();
         stream.getTracks().forEach(t => t.stop());
@@ -560,6 +582,7 @@ function uploadWidget(listIdx) {
     lines[listIdx].audioUrl = null;
     lines[listIdx].status = `${f.name} (${(f.size/1024).toFixed(1)} KB)`;
     lines[listIdx].statusClass = 'good';
+    onNewTake(listIdx);
     refreshPlayer(listIdx);
     updateRecordedCount();
   };
@@ -961,6 +984,7 @@ function elevenWidget(listIdx) {
       lines[listIdx].audioUrl = null;
       lines[listIdx].status = `generated as ${lines[listIdx].voiceKey || '?'} (${(blob.size/1024).toFixed(1)} KB)`;
       lines[listIdx].statusClass = 'good';
+      await onNewTake(listIdx);
     } catch (err) {
       lines[listIdx].status = 'Failed: ' + err.message;
       lines[listIdx].statusClass = 'bad';
@@ -1012,7 +1036,7 @@ async function renderEleven(line) {
   const chain = line.chain.slice();
   const known = voiceMeta.known || [];
   if (chain.length === 1 && !known.includes(chain[0])) {
-    narratorChain(scene).forEach(k => { if (!chain.includes(k)) chain.push(k); });
+    narratorChain(line.sceneObj || scene).forEach(k => { if (!chain.includes(k)) chain.push(k); });
   }
   const hit = chain.find(k => (voiceMap[k] || '').trim());
   const voiceId = hit ? voiceMap[hit].trim() : '';
@@ -1067,6 +1091,7 @@ async function batchGenerate(startListIdx) {
       lines[i].audioUrl = null;
       lines[i].status = `generated as ${lines[i].voiceKey || "?"} (${(blob.size/1024).toFixed(1)} KB)`;
       lines[i].statusClass = 'good';
+      await onNewTake(i);
     } catch (err) {
       lines[i].status = 'Failed: ' + err.message;
       lines[i].statusClass = 'bad';
@@ -1157,6 +1182,245 @@ $('elevenModel').addEventListener('change', () => {
 $('elevenConsistency').addEventListener('change', () => {
   try { localStorage.setItem('mm_eleven_consistency', $('elevenConsistency').value); } catch (e) {}
 });
+
+// ── A VOICE'S WHOLE PERFORMANCE (2026-12-22) ──────────────────────────────
+// The user: "I'd like to be able to replace a voice actor's lines for their
+// whole performance, if I'm unhappy, so an easy way to find all the lines for
+// a character's performance and regenerate them" — "or replace them".
+// Hero Studio (voice_recast.py) finds every line a voice speaks in every
+// scene, resolved as the game resolves it. A new take is written to disk at
+// once (godot/tools/voice_takes/) — a take paid for is never only in this
+// browser — and KEEP puts it in the game, keeping the old take aside
+// (godot/tools/voice_replaced/, RESTORE brings it back).
+let perf = null;                    // { key, voice_id, lines } while a performance is loaded
+const HS = SERVED ? '' : 'http://127.0.0.1:8877';
+
+async function hsJson(path, opts) {
+  const r = await fetch(HS + path, Object.assign({ cache: 'no-store' }, opts || {}));
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || `HTTP ${r.status}`);
+  return j;
+}
+
+let _castTimer = null;
+async function loadCast() {
+  try {
+    const j = await hsJson('/api/voice/cast');
+    const sel = $('castSelect');
+    const keep = sel.value;
+    sel.innerHTML = '<option value="">— pick a voice —</option>';
+    (j.cast || []).forEach(r => {
+      const o = document.createElement('option');
+      o.value = r.key;
+      o.textContent = `${r.key} — ${r.lines} lines in ${r.scenes} scenes · ${r.voiced} with a take${r.voice_id ? '' : ' · NO VOICE ID'}`;
+      sel.appendChild(o);
+    });
+    if (keep) sel.value = keep;
+    $('perfStatus').textContent = `${(j.cast || []).length} voices.`;
+    $('perfStatus').className = 'status';
+  } catch (e) {
+    $('perfStatus').textContent = 'Hero Studio is not running, so the cast cannot be read — start it: bash godot/tools/hero_studio.sh (this tries again every 10 s)';
+    $('perfStatus').className = 'status bad';
+    clearTimeout(_castTimer);
+    _castTimer = setTimeout(loadCast, 10000);
+  }
+}
+
+async function loadPerformance(key) {
+  if (!key) return;
+  $('perfStatus').textContent = `finding every line ${key} speaks …`;
+  $('perfStatus').className = 'status';
+  try {
+    const p = await hsJson('/api/voice/performance?key=' + encodeURIComponent(key));
+    perf = p;
+    scene = null;
+    lines = p.lines.map(l => ({
+      index: l.index, kind: l.kind, char: l.char || l.speaker, rawChar: l.char || '',
+      charKey: l.chain[0], chain: l.chain, text: l.text,
+      scene: l.scene, vol: l.vol, sceneObj: { id: l.scene, vol: l.vol }, role: l.role,
+      take_url: l.take_url, pending_url: l.pending_url, replaced: l.replaced,
+      audioBlob: null, audioUrl: null, status: '',
+    }));
+    const own = lines.filter(l => l.role === 'own').length;
+    const waiting = lines.filter(l => l.pending_url).length;
+    $('perfStatus').textContent = `${key}: ${lines.length} lines (${own} its own, ${lines.length - own} stand-in or chorus) · ` +
+      `${lines.filter(l => l.take_url).length} have a take in the game · ${waiting} new take(s) waiting · ${p.chars} characters to speak`;
+    $('perfStatus').className = 'status good';
+    $('perfActions').style.display = '';
+    $('helpBanner').style.display = 'none';
+    $('exportBtn').disabled = true;
+    renderScene();
+    buildVoiceMap();
+  } catch (e) {
+    $('perfStatus').textContent = 'Could not read the performance: ' + e.message;
+    $('perfStatus').className = 'status bad';
+  }
+}
+
+function extOfBlob(blob) {
+  const t = (blob && blob.type) || '';
+  if (t.includes('mpeg') || t.includes('mp3')) return 'mp3';
+  if (t.includes('ogg')) return 'ogg';
+  if (t.includes('wav')) return 'wav';
+  if (t.includes('webm')) return 'webm';
+  const n = (blob && blob.name) || '';
+  const m = /\.([a-z0-9]+)$/i.exec(n);
+  return m ? m[1].toLowerCase() : 'mp3';
+}
+
+// a new take (generated, recorded, uploaded) → a file on disk at once
+async function onNewTake(listIdx) {
+  if (!perf) return;
+  const line = lines[listIdx];
+  if (!line.audioBlob) return;
+  const q = `scene=${encodeURIComponent(line.scene)}&index=${line.index}&ext=${extOfBlob(line.audioBlob)}&text=${encodeURIComponent(line.text)}`;
+  try {
+    const j = await hsJson('/api/voice/pending?' + q, { method: 'POST', body: line.audioBlob,
+      headers: { 'Content-Type': line.audioBlob.type || 'application/octet-stream' } });
+    line.pending_url = j.pending_url;
+    line.status = 'new take saved (not in the game yet) — KEEP puts it in';
+    line.statusClass = 'good';
+  } catch (e) {
+    line.status = 'the new take could NOT be saved: ' + e.message + ' — it is only in this page until it is';
+    line.statusClass = 'bad';
+  }
+  refreshPlayer(listIdx);
+}
+
+function _player(url, label) {
+  const box = document.createElement('div');
+  box.style.marginTop = '4px';
+  const l = document.createElement('div');
+  l.className = 'status';
+  l.textContent = label;
+  box.appendChild(l);
+  const a = document.createElement('audio');
+  a.controls = true;
+  a.preload = 'none';
+  a.src = url;
+  a.style.width = '100%';
+  box.appendChild(a);
+  return box;
+}
+
+function refreshPerfRow(listIdx) {
+  const line = lines[listIdx];
+  const target = $(`player-${listIdx}`);
+  if (!target) return;
+  target.innerHTML = '';
+  const tr = $(`row-${listIdx}`);
+  if (line.take_url) target.appendChild(_player(HS + line.take_url, 'in the game now'));
+  else {
+    const n = document.createElement('div'); n.className = 'status'; n.textContent = 'no take in the game yet';
+    target.appendChild(n);
+  }
+  if (line.pending_url) {
+    target.appendChild(_player(HS + line.pending_url + '?v=' + Date.now(), 'NEW take — waiting'));
+    const keep = document.createElement('button');
+    keep.className = 'small primary'; keep.textContent = 'Keep'; keep.style.marginTop = '4px';
+    keep.title = 'put this take in the game (the one there now is kept aside)';
+    keep.onclick = () => keepTakes([listIdx]);
+    const drop = document.createElement('button');
+    drop.className = 'small danger'; drop.textContent = 'Discard'; drop.style.margin = '4px 0 0 4px';
+    drop.onclick = async () => {
+      try { await hsJson('/api/voice/discard', { method: 'POST', body: JSON.stringify({ scene: line.scene, index: line.index }),
+                                                 headers: { 'Content-Type': 'application/json' } });
+            line.pending_url = ''; line.audioBlob = null; line.status = 'new take discarded'; line.statusClass = ''; }
+      catch (e) { line.status = 'discard failed: ' + e.message; line.statusClass = 'bad'; }
+      refreshPlayer(listIdx);
+    };
+    target.appendChild(keep); target.appendChild(drop);
+  } else if (line.audioBlob) {
+    target.appendChild(_player(line.audioUrl || (line.audioUrl = URL.createObjectURL(line.audioBlob)), 'new take (not saved yet)'));
+  }
+  if (line.replaced) {
+    const back = document.createElement('button');
+    back.className = 'small'; back.textContent = `Restore earlier take (${line.replaced} kept)`; back.style.marginTop = '4px';
+    back.onclick = async () => {
+      try {
+        const j = await hsJson('/api/voice/restore', { method: 'POST', body: JSON.stringify({ scene: line.scene, index: line.index }),
+                                                       headers: { 'Content-Type': 'application/json' } });
+        line.take_url = '/' + j.take; line.status = 'the earlier take is back in the game (the newer one is kept)'; line.statusClass = 'good';
+      } catch (e) { line.status = 'restore failed: ' + e.message; line.statusClass = 'bad'; }
+      refreshPlayer(listIdx);
+    };
+    target.appendChild(back);
+  }
+  if (tr) tr.classList.toggle('has-audio', !!line.pending_url);
+  if (line.status) {
+    const s = document.createElement('div');
+    s.className = 'status ' + (line.statusClass || '');
+    s.textContent = line.status;
+    target.appendChild(s);
+  }
+}
+
+async function keepTakes(idxs) {
+  const items = idxs.filter(i => lines[i].pending_url).map(i => ({ scene: lines[i].scene, index: lines[i].index }));
+  if (!items.length) { $('perfStatus').textContent = 'no new takes are waiting'; return; }
+  $('perfStatus').textContent = `putting ${items.length} new take(s) in the game …`;
+  try {
+    const j = await hsJson('/api/voice/keep', { method: 'POST', body: JSON.stringify({ items }),
+                                                headers: { 'Content-Type': 'application/json' } });
+    const byKey = {};
+    (j.kept || []).forEach(k => { byKey[`${k.scene}#${k.index}`] = k; });
+    (j.failed || []).forEach(f => { byKey[`${f.scene}#${f.index}`] = f; });
+    idxs.forEach(i => {
+      const r = byKey[`${lines[i].scene}#${lines[i].index}`];
+      if (!r) return;
+      if (r.error) { lines[i].status = 'not kept: ' + r.error; lines[i].statusClass = 'bad'; }
+      else {
+        lines[i].take_url = '/' + r.take; lines[i].pending_url = ''; lines[i].audioBlob = null;
+        lines[i].replaced = (lines[i].replaced || 0) + ((r.archived || []).length ? 1 : 0);
+        lines[i].status = 'in the game now' + ((r.archived || []).length ? ' (the old take is kept: Restore)' : '');
+        lines[i].statusClass = 'good';
+      }
+      refreshPlayer(i);
+    });
+    $('perfStatus').textContent = `${(j.kept || []).length} take(s) in the game` +
+      ((j.failed || []).length ? ` · ${(j.failed || []).length} not kept (see the lines)` : '') +
+      ' · play.sh re-imports them; SAVE in Hero Studio puts them on the Drive';
+    $('perfStatus').className = (j.failed || []).length ? 'status warn' : 'status good';
+  } catch (e) {
+    $('perfStatus').textContent = 'KEEP failed: ' + e.message;
+    $('perfStatus').className = 'status bad';
+  }
+}
+
+$('perfLoadBtn').addEventListener('click', () => loadPerformance($('castSelect').value));
+$('perfKeepAll').addEventListener('click', () => keepTakes(lines.map((_, i) => i)));
+$('perfGenAll').addEventListener('click', async () => {
+  if (!perf) return;
+  const ownOnly = $('perfOwnOnly').checked;
+  const todo = lines.map((l, i) => i).filter(i => !lines[i].pending_url && (!ownOnly || lines[i].role === 'own'));
+  if (!todo.length) { $('perfStatus').textContent = 'every line already has a new take waiting'; return; }
+  const chars = todo.reduce((n, i) => n + speakableText(lines[i].text).length, 0);
+  const vid = (voiceMap[perf.key] || '').trim();
+  if (!$('elevenKey').value.trim()) { $('perfStatus').textContent = 'paste the ElevenLabs API key first (ElevenLabs method)'; return; }
+  if (!vid) { $('perfStatus').textContent = `${perf.key} has no voice ID in the voice map — paste the new voice's ID first`; return; }
+  if (!window.confirm(`Generate ${todo.length} new take(s) — ${chars} characters — with ${perf.key}'s voice ${vid}?\n` +
+                      `ElevenLabs charges for every one. Each is saved as it arrives and waits for KEEP.`)) return;
+  const radio = document.querySelector('input[name=mode][value=eleven]');
+  if (radio && !radio.checked) { radio.checked = true; $('elevenPanel').style.display = 'block'; renderScene(); }
+  let done = 0, failed = 0;
+  for (const i of todo) {
+    const row = $(`row-${i}`);
+    if (row) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    try {
+      lines[i].status = 'generating…'; lines[i].statusClass = 'warn'; refreshPlayer(i);
+      const blob = await renderEleven(lines[i]);
+      lines[i].audioBlob = blob; lines[i].audioUrl = null;
+      await onNewTake(i);
+      done++;
+    } catch (err) {
+      lines[i].status = 'Failed: ' + err.message; lines[i].statusClass = 'bad'; failed++;
+      refreshPlayer(i);
+    }
+    $('perfStatus').textContent = `generated ${done} of ${todo.length}` + (failed ? ` · ${failed} failed` : '') + ' — listen, then Keep all new takes';
+    await new Promise(r => setTimeout(r, 200));
+  }
+});
+loadCast();
 
 // Restore voice map + imported aliases on page load: this browser's copy,
 // then the repo's (which the page also writes back to)

@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 826: the Voice Studio recasts a whole performance.**
+The user: "I'd like to be able to replace a voice actor's lines for their whole
+performance, if I'm unhappy, so an easy way to find all the lines for a
+character's performance and regenerate them" — "or replace them".
+- `godot/tools/voice_recast.py` (through Hero Studio): the CAST — every voice in
+  the book with its lines, scenes and takes (210 voices; `_narrator_vol6` reads
+  4,911 lines) — and a voice's PERFORMANCE: every line it speaks in every scene,
+  resolved as the game resolves it (voice_common: aliases, scene aliases, the
+  per-volume narrator), its own lines, the ones it reads as a stand-in, and the
+  chorus lines it is in, each with its take in the game and any new one waiting.
+- The Voice Studio's panel "1b · A voice's whole performance": pick a voice, FIND
+  ALL LINES, then per line generate / record / upload as before, or GENERATE NEW
+  TAKES for all of them (it names the count and the characters and asks first —
+  ElevenLabs charges per character). Every new take is written to disk the moment
+  it exists (godot/tools/voice_takes/), not held in the browser; KEEP (per line or
+  KEEP ALL) puts it in the game: the old take moves to godot/tools/voice_replaced/
+  (kept, stamped; RESTORE brings it back), the scene's "voice" key is set (that
+  key only, the file otherwise byte for byte), the line's level in
+  voice_levels.json is dropped (it measured the old take), and play.sh re-imports.
+  A take for a line whose words changed since the page loaded is refused.
+  webm / wav become Ogg; mp3 and ogg go in as they are. Both folders ride the
+  Drive with the voice lines (DRIVE_DIRS) and carry a .gdignore.
+- Tested here: in a browser, a voice's lines found, a take uploaded (saved as
+  waiting), KEPT (in the game); in Python, a webm take converted, a changed line
+  refused, KEEP archiving the old take and RESTORE bringing it back.
+Draft N+1 targets: after a recast, run sound_survey.py for the voice's scenes
+from the panel (the new takes play unlevelled until it runs); a search box over
+the cast; play a scene's lines in order with the new takes (A/B the old ones).
+
 **2026-12-22 · pass 825: the white cast — a colour profile Godot cannot read.**
 The user, after pass 823: "Still white". The cause, found and measured: every
 JPEG the Steam Machine's Blender writes carries an ICC colour profile (an APP2
