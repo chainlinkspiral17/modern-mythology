@@ -51,7 +51,11 @@ echo "hero models on disk:"
 for f in godot/assets/3d/characters/heroes/{john_frank,frasier_temple,elicia_temple,nicola,dante_dambrosio,antonio,alberto}.glb; do
 	[ -f "$f" ] && printf "  %-18s %s MB\n" "$(basename "$f" .glb)" "$(( $(stat -c %s "$f") / 1000000 ))"
 done
+# (2026-12-22) each model's map files made its own pictures first (see play.sh)
+command -v python3 >/dev/null 2>&1 && python3 godot/tools/meshy_pipeline.py maps || true
 echo "re-importing (this can take a few minutes for big models) …"
 "${GODOT[@]}" --headless --path godot --import 2>&1 | grep -iE "error|import|reimport" | tail -20 || true
+# a second pass: one that re-imports a model's maps can leave the model for the next
+"${GODOT[@]}" --headless --path godot --import >/dev/null 2>&1 || true
 rm -f godot/.godot/models_changed
 echo "REIMPORT DONE — run the game; the new models play"

@@ -399,6 +399,25 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-22 · Godot extracts a model's maps ONCE — the pipeline keeps them the model's own (pass 823)
+
+- With `gltf/embedded_image_handling=1` (extract), Godot writes each picture a
+  GLB carries beside it as `<stem>_<image name>.jpg` and paints the model with
+  THAT file. On a later import it overwrites the file only when the file's
+  .import has `generator_parameters={"md5": …}` and the md5 differs. A .import
+  with no md5 — every one this pipeline wrote, every one Godot writes for a
+  picture that came by drive-pull — means "not from a glTF, do not touch": the
+  map is never replaced. Re-cuts, re-makes and pulls all kept their first maps.
+- So the model on disk can be right (Hero Studio's GLB viewer shows it right:
+  it reads the GLB) while the game is wrong. Check the extracted file's bytes
+  against the GLB's embedded bytes (`model_doctor.py`), not the GLB alone.
+- The fix lives in the pipeline, not in Godot's md5 logic: `sync_model_maps`
+  writes the GLB's own bytes to each map file whenever they differ; the
+  pipeline's .import keeps the uid and carries an md5 entry so Godot's own path
+  works too. play.sh runs the sync before every game.
+- `--import` once is not always enough: a pass that re-imported four maps left
+  the GLB for the next pass. Import twice when models changed.
+
 ### 2026-12-20 · a budget cut must be bounded by shape, not by triangles (pass 816)
 
 - A decimate asked for a triangle count takes them from wherever it can. With

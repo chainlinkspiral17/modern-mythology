@@ -1768,6 +1768,75 @@ def _glb_json(path):
         return None
 
 
+def glb_pictures(path):
+    """The pictures a GLB carries: [(index, map file name, bytes)], the map
+    file named as Godot extracts it beside the GLB (<stem>_<image name or
+    index>.jpg / .png). [] when the file is unreadable or carries none."""
+    import struct
+    path = Path(path)
+    try:
+        b = path.read_bytes()
+        if b[:4] != b"glTF":
+            return []
+        jl = struct.unpack_from("<I", b, 12)[0]
+        j = json.loads(b[20:20 + jl])
+        off = 20 + jl
+        bl = struct.unpack_from("<I", b, off)[0]
+        binc = b[off + 8:off + 8 + bl]
+    except (OSError, ValueError, struct.error):
+        return []
+    out = []
+    views = j.get("bufferViews", [])
+    for i, im in enumerate(j.get("images", [])):
+        mime = im.get("mimeType") or ""
+        ext = "png" if "png" in mime else "jpg" if "jpeg" in mime or "jpg" in mime else None
+        bv = im.get("bufferView")
+        name = im.get("name") or str(i)
+        if ext is None or not isinstance(bv, int) or bv >= len(views) or not re.fullmatch(r"[A-Za-z0-9_\-]+", name):
+            continue
+        v = views[bv]
+        o = int(v.get("byteOffset", 0))
+        out.append((i, f"{path.stem}_{name}.{ext}", binc[o:o + int(v["byteLength"])]))
+    return out
+
+
+def sync_model_maps(glb, log=print):
+    """Make the map files beside `glb` the GLB's OWN pictures (2026-12-22).
+
+    Godot paints a model with the maps it extracted beside the GLB, and it
+    only ever extracts them once: an extracted map whose .import carries no
+    md5 of its own (every .import this pipeline wrote, and every one Godot
+    writes for a picture that arrived by drive-pull) is never overwritten
+    again. So a re-cut, a re-generated model or a pulled one kept the FIRST
+    maps it was given — measured in Godot 4.6: a re-cut GLB with a red-tinted
+    colour map re-imported, and the game still showed the old map. A model
+    re-made from a new original (Sam, 2026-12-15) then wore the old model's
+    pictures on its new texture layout: white, grey, or scrambled. The map
+    files are written from the GLB's own bytes (the same bytes Godot writes
+    when it extracts), so what the model carries is what the game shows.
+    Returns how many files it rewrote."""
+    wrote = 0
+    for _i, fname, data in glb_pictures(glb):
+        mp = Path(glb).parent / fname
+        try:
+            if mp.exists() and mp.read_bytes() == data:
+                continue
+            tmp = mp.with_name(mp.name + ".part")
+            tmp.write_bytes(data)
+            os.replace(tmp, mp)
+            wrote += 1
+        except OSError as ex:
+            log(f"    maps · {fname}: not written ({ex})")
+    if wrote:
+        log(f"    maps · {Path(glb).name}: {wrote} map file(s) were not the model's own pictures — rewritten from the GLB")
+        try:
+            (REPO / ".godot").mkdir(exist_ok=True)
+            (REPO / ".godot" / "models_changed").touch()
+        except OSError:
+            pass
+    return wrote
+
+
 def model_texture_settings(glb, kind, log=print):
     # `kind` is a budget CLASS (budget_class(entry)); a bare kind still works
     """Write the .import of every texture Godot extracts from `glb`
@@ -1779,6 +1848,7 @@ def model_texture_settings(glb, kind, log=print):
     Godot has already extracted — run after an import. Returns how many
     files it wrote."""
     glb = Path(glb).resolve()
+    sync_model_maps(glb, log=log)
     budget = SLIM_BUDGET.get(kind)
     j = _glb_json(glb)
     if budget is None or not j:
@@ -1813,11 +1883,21 @@ def model_texture_settings(glb, kind, log=print):
         nm = 1 if r == "normal" else 0
         want = [f"process/size_limit={limit}", "compress/mode=2", f"compress/normal_map={nm}"]
         imp = path.with_name(path.name + ".import")
-        if imp.exists() and all(w in imp.read_text() for w in want):
+        old = imp.read_text(errors="replace") if imp.exists() else ""
+        # (2026-12-22) an md5 entry in generator_parameters is what lets
+        # Godot's glTF import replace this map when the model changes; with
+        # none it keeps the first one for good (see sync_model_maps). Any
+        # value but the true one ("stale") makes the next import rewrite it
+        # from the GLB and record the real one. The uid is kept, so the
+        # model's imported scene still finds the texture by it.
+        if old and all(w in old for w in want) and '"md5"' in old:
             continue
+        uid = re.search(r'^uid="(uid://[^"]+)"', old, re.M)
         res = "res://" + str(path.relative_to(REPO)).replace(os.sep, "/")
         imp.write_text("\n".join([
-            "[remap]", "", 'importer="texture"', 'type="CompressedTexture2D"', "",
+            "[remap]", "", 'importer="texture"', 'type="CompressedTexture2D"']
+            + ([f'uid="{uid.group(1)}"'] if uid else [])
+            + ['generator_parameters={"md5": "stale"}', "",
             "[deps]", "", f'source_file="{res}"', "",
             "[params]", "",
             "compress/mode=2", "compress/high_quality=false", "compress/lossy_quality=0.8",
@@ -1981,6 +2061,31 @@ def _drop_stale_maps(glb, log=print):
             dropped += 1
     if dropped:
         log(f"    slim · {glb.name}: removed {dropped} stale full-size map file(s)")
+
+
+def cmd_maps(roster, args):
+    """Every installed model's extracted maps made its own pictures, and their
+    import settings set (see sync_model_maps). Cheap: it reads each GLB once
+    and writes only what differs, so tools/play.sh runs it before each game."""
+    sel = set(args.slugs or [])
+    quiet = bool(getattr(args, "quiet", False))
+    models = fixed = 0
+    say = (lambda *_a, **_k: None) if quiet else print
+    for e in roster["entries"]:
+        kind = budget_class(e)
+        if not kind or (sel and e["slug"] not in sel):
+            continue
+        out = entry_out_path(e)
+        if not out.exists():
+            continue
+        models += 1
+        n = sync_model_maps(out, log=print)
+        model_texture_settings(out, kind, log=say)
+        fixed += 1 if n else 0
+    if fixed or not quiet:
+        print(f"maps · {models} model(s) read · {fixed} wore pictures that were not their own — fixed; "
+              + ("the game re-imports them before it starts (tools/play.sh)" if fixed else "nothing to do"))
+    return 0
 
 
 def cmd_slim(args):
@@ -4141,6 +4246,10 @@ def main():
                         "texture coordinates, maps baked from the original): for a model the locked cut distorted. "
                         "A model in shards is rebuilt without being asked.")
     sub.add_parser("drive-pull", help="download the models and pictures this checkout lacks from Google Drive")
+    p = sub.add_parser("maps", help="make every installed model's map files its OWN pictures (a re-cut, re-made or "
+                                    "pulled model kept the maps it was first given) — tools/play.sh runs it")
+    p.add_argument("slugs", nargs="*", help="only these (default: every installed model)")
+    p.add_argument("--quiet", action="store_true", help="print only what changed")
     sub.add_parser("budget", help="what the models cost: per budget class, disk + video memory (measured / estimated), the heaviest sets")
 
     p = sub.add_parser("serve", help="serve the browser UI + JSON API")
@@ -4183,6 +4292,8 @@ def main():
         return 0
 
     roster = load_roster()
+    if args.cmd == "maps":
+        return cmd_maps(roster, args)
     if args.cmd == "list":
         return cmd_list(roster, args)
     if args.cmd == "budget":
