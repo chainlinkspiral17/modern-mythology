@@ -6,21 +6,27 @@ play close_eyes
 go central_mausoleum
 go vault_row_n
 play round
+play close_eyes
 end
 until action
 play hold_hand
+play close_eyes
 end
 until action
 play round
+play close_eyes
 end
 until action
 play hold_hand
+play close_eyes
 end
 until action
 play round
+play close_eyes
 end
 until action
 play hold_hand
+play close_eyes
 end
 until action
 play round

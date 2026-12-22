@@ -19,8 +19,8 @@
     "player_pos": "lion_cage",
     "time": 7,
     "time_per_turn": 7,
-    "inertia": 3,
-    "inertia_per_turn": 1,
+    "inertia": 4,
+    "inertia_per_turn": 2,
     "sanity": 5,
     "sanity_max": 7,
     "tension_stat": "strain",
@@ -433,22 +433,34 @@
                   "value": 2,
                   "then": [
                     {
-                      "kind": "set_flag",
+                      "kind": "if_flag_set",
                       "key": "cage_addressed",
-                      "value": true
-                    },
-                    {
-                      "kind": "set_flag",
-                      "key": "cage_consecrated",
-                      "value": true
-                    },
-                    {
-                      "kind": "lose_inertia",
-                      "amount": 3
-                    },
-                    {
-                      "kind": "log",
-                      "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                      "then": [
+                        {
+                          "kind": "log",
+                          "text": "The pin holds the door open. Standing here again changes nothing. The work is out on the lot."
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "set_flag",
+                          "key": "cage_addressed",
+                          "value": true
+                        },
+                        {
+                          "kind": "set_flag",
+                          "key": "cage_consecrated",
+                          "value": true
+                        },
+                        {
+                          "kind": "lose_inertia",
+                          "amount": 3
+                        },
+                        {
+                          "kind": "log",
+                          "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                        }
+                      ]
                     }
                   ],
                   "else": [
@@ -510,6 +522,10 @@
                       "value": 3,
                       "then": [
                         {
+                          "kind": "gain_inertia",
+                          "amount": 2
+                        },
+                        {
                           "kind": "log",
                           "text": "You sign page three. He says: \"Page four is the wagon. Do you want to claim it?\" You look at the wagon. You look at him."
                         }
@@ -521,11 +537,19 @@
                           "value": 2,
                           "then": [
                             {
+                              "kind": "gain_inertia",
+                              "amount": 1
+                            },
+                            {
                               "kind": "log",
                               "text": "Page two: banner posts, $340 each. You sign. He doesn't mention the wagon."
                             }
                           ],
                           "else": [
+                            {
+                              "kind": "gain_inertia",
+                              "amount": 1
+                            },
                             {
                               "kind": "log",
                               "text": "\"Mr Toussaint. Sorry about the storm. Got a few pages.\" Page one: the big top, a total loss. You sign."

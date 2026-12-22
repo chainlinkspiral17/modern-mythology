@@ -19,8 +19,8 @@
     "player_pos": "sundial",
     "time": 6,
     "time_per_turn": 6,
-    "inertia": 2,
-    "inertia_per_turn": 1,
+    "inertia": 4,
+    "inertia_per_turn": 3,
     "sanity": 5,
     "sanity_max": 7,
     "tension_stat": "glare",
@@ -632,10 +632,6 @@
       "requires": [],
       "effects": [
         {
-          "kind": "lose_inertia",
-          "amount": 1
-        },
-        {
           "kind": "gain_time",
           "amount": 1
         },
@@ -679,6 +675,37 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "tend_bed",
+      "title": "TEND BED",
+      "time_cost": 1,
+      "starter": true,
+      "available_in_locations": [
+        "solenade_garden"
+      ],
+      "flavor": "Crouch at the NE flowerbed. Pull the three small weeds you have been pulling on Wednesdays. Pinch the spent rose head. Set the head on the dirt. Mr Bouchon doesn't, on most Wednesdays, mention it; he has noticed.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "flowerbed_ne"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "lose_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "advance_visitor_step",
+          "target": "the_groundskeeper_mr_bouchon",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "Three weeds. One spent head. Your eye goes back to the oak bench anyway."
         }
       ]
     }

@@ -1,19 +1,28 @@
 # THE CLEAR MORNING by hand: let Carl bridge (CUE BREAK), stay in the chair while Holloway walks the shack,
 # send Jules for coffee, read all twelve pages unchanged (READ THE REPORT ×3), SIGN LAST the turn after, door.
+# Inspection pressure rises 2 a turn and reading Rashid's kill-switch pulls aloud costs 2 more: a bumper and the
+# render queue (PUSH RENDER) every turn you can, the night's bypass checked once, and leave the trunk alone.
 #   --script res://tools/gauntlet_routes/tower_the_clear_morning.txt --only tower/the_clear_morning --seed 1
 # Ends "RESULT · won" on turn 8.
 play cue_break
+play push_render
+go patch_panel
+play patch_around
+go operator_desk
 end
 until action
 play cue_break
+play push_render
 end
 until action
 play cue_break
+play push_render
 play check_chart
 end
 until action
 play stand_ground
 play check_chart
+play push_render
 go door
 play hold_hand
 go operator_desk
@@ -21,15 +30,20 @@ end
 until action
 play check_chart
 play cue_break
+play push_render
 end
 until action
 play check_chart
 pick 0
 play cue_break
+play push_render
 end
 until action
 play check_chart
 play sign_last
+pick 0
+play cue_break
+play push_render
 end
 until action
 play sign_last

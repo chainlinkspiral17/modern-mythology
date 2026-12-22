@@ -1,20 +1,30 @@
 # THE SHARED BENCH by hand: sit the south bench (three turns), FOCUS on Pepper from the sundial,
 # SAY HELLO only once he looks up (turn 4), SHORT REST for Pepper at 3:30 (turn 5), sit with Rufus at 4:44, STEP THROUGH after 5:04 (turn 10).
+# Property-mind rises 3 a turn while he has Frank's bench: keep busy with the bed (TEND BED), the sundial and the sun.
 #   --script res://tools/gauntlet_routes/sun_the_shared_bench.txt --only sun/the_shared_bench --seed 1
 # Ends "RESULT · won" on turn 10.
 play read_sundial
 go bench_s
 play sit_in_sun
+go central_oak
+go flowerbed_ne
+play tend_bed
 end
 until action
 pick 0
+go central_oak
+go bench_s
 play sit_in_sun
 go sundial
 play focus
 play read_sundial
-go bench_s
+go bench_e
+go flowerbed_ne
 end
 until action
+play tend_bed
+go central_oak
+go bench_s
 play sit_in_sun
 go sundial
 play read_sundial
@@ -26,13 +36,31 @@ go central_oak
 play stand_ground
 go bench_s
 play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
 end
 until action
 # 3:30, Pepper comes to your feet
 play short_rest
 play sit_in_sun
+go central_oak
+go flowerbed_ne
+play tend_bed
 end
 until action
+go central_oak
+go bench_s
+play sit_in_sun
+go sundial
+play read_sundial
+go bench_e
+go flowerbed_ne
+end
+until action
+play tend_bed
+go central_oak
+go bench_s
 play sit_in_sun
 go sundial
 play read_sundial
@@ -40,19 +68,18 @@ go bench_s
 end
 until action
 play sit_in_sun
-go sundial
-play read_sundial
-go bench_s
-end
-until action
-play sit_in_sun
-go sundial
-play read_sundial
+go central_oak
+go flowerbed_ne
+play tend_bed
+go central_oak
 go bench_s
 end
 until action
 # 4:44, Rufus sits next to you on the south bench
 play sit_in_sun
+go sundial
+play read_sundial
+go bench_s
 end
 until action
 go gate

@@ -1,5 +1,6 @@
 # THE STORM VISIT by hand: warm the bunk room early, guide the skiff the last hundred yards from the lens
 # (SIGNAL ×3) while tending the lamp, a chair for Lemuel, Cypriane at the lens, the all-clear once they're dry.
+# The squall raises Exposure 3 a turn: LOG and TEND LAMP every turn, or it runs away.
 #   --script res://tools/gauntlet_routes/hermit_the_storm_visit.txt --only hermit/the_storm_visit --seed 1
 # Ends "RESULT · won" on turn 9.
 go bunk
@@ -13,22 +14,27 @@ play log
 play tend_lamp
 end
 until action
+play log
+play tend_lamp
+go lens_hatch
+play signal
+end
+until action
+play signal
+go writing_desk
+play log
+end
+until action
 go lens_hatch
 play signal
 play tend_lamp
-end
-until action
-play signal
-play tend_lamp
-end
-until action
-play signal
-play tend_lamp
-end
-until action
 go writing_desk
+play log
+end
+until action
 play short_rest
 play log
+play tend_lamp
 end
 until action
 play log
