@@ -222,10 +222,7 @@ func _pad_check() -> void:
 		checks.append(["WALK opens the destination picker", pm != null])
 		if pm != null:
 			var pos0: String = game._player_pos
-			var ev := InputEventJoypadButton.new()
-			ev.button_index = JOY_BUTTON_A
-			ev.pressed = true
-			pm.window_input.emit(ev)   # what the popup's own window would deliver
+			await _pad(JOY_BUTTON_A)   # ui_accept on the popup's focused item
 			for _f in 4:
 				await get_tree().process_frame
 			checks.append(["A picks a destination (%s → %s)" % [pos0, game._player_pos], game._player_pos != pos0])

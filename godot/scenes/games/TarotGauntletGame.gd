@@ -563,14 +563,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		if _dismiss_title_card():
 			get_viewport().set_input_as_handled()
 			return
-		# A on the focused button. Godot 4.6's default ui_accept has no
-		# joypad binding (Enter / KP Enter / Space only), and this
-		# project doesn't add one, so A never pressed a focused button;
-		# the A press arrives here unhandled instead.
-		var fo: Control = get_viewport().gui_get_focus_owner()
-		if fo is BaseButton and not (fo as BaseButton).disabled and is_ancestor_of(fo):
-			(fo as BaseButton).pressed.emit()
-			get_viewport().set_input_as_handled()
+		# A on a focused button is ui_accept: project.godot adds the
+		# pad's A to it (Godot 4.6's default has keys only).
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
@@ -10716,13 +10710,7 @@ var _pad_focus_key: String = ""
 # them on their first row, and open them mid-board rather than at a
 # mouse position a pad player never set.
 func _pad_wire_popup(popup: PopupMenu) -> void:
-	popup.window_input.connect(func(ev: InputEvent) -> void:
-		if ev is InputEventJoypadButton and (ev as InputEventJoypadButton).pressed \
-				and (ev as InputEventJoypadButton).button_index == JOY_BUTTON_A:
-			var fi: int = popup.get_focused_item()
-			if fi >= 0:
-				popup.id_pressed.emit(popup.get_item_id(fi))
-				popup.hide())
+	# A picks the focused item through ui_accept (project.godot).
 	if _pad_mode:
 		popup.about_to_popup.connect(func() -> void:
 			var vr: Vector2 = get_viewport_rect().size
