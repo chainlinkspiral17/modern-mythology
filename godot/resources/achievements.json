@@ -23,7 +23,7 @@
   {
    "id": "fool_complete",
    "title": "JOHN'S WHOLE SHIFT",
-   "desc": "Win all four Fool scenarios (THE LEAP, THE RUSH, FULL HOUSE).",
+   "desc": "Win all four Fool scenarios (THE LEAP, THE RUSH, THE SPLIT SHIFT, FULL HOUSE).",
    "trigger": {
     "kind": "all_scenarios",
     "arcana": "fool",

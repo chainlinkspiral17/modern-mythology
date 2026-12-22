@@ -1222,6 +1222,12 @@ const FOOL_SCENARIOS := [
 		"flavor": "Sunlit room, full booths, tickets ahead of you. Bus kid and line cook on the board to keep pace. Win by serving four orders, connecting three visitors, and reaching the parking lot."
 	},
 	{
+		"id": "the_split_shift",
+		"title": "THE SPLIT SHIFT",
+		"subtitle": "Medium · 3:12 PM · Between Lunches and Dinners",
+		"flavor": "The lunch rush left at 2:20 like weather. The radio is allowed on at this hour. Roll the silver, serve four orders, connect three visitors, and be at a threshold when the dinner prep bell goes."
+	},
+	{
 		"id": "evening_service",
 		"title": "FULL HOUSE",
 		"subtitle": "Hard · 8:42 PM · Evening Service",

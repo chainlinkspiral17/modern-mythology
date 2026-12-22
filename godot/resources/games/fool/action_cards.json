@@ -78,14 +78,14 @@
       "title": "SIT WITH",
       "time_cost": 1,
       "starter": false,
-      "flavor": "Stay put. Be witnessed. Only closes if they're ready (GREET → LISTEN → DELIVER done) or if their path is open another way. Always ends the action phase.",
+      "flavor": "Stay put. Be witnessed. Only closes if they're ready (GREET → LISTEN → DELIVER done) or if their path is open another way. Ends the action phase when it connects.",
       "requires": [
         {"kind": "visitor_at_my_pos"}
       ],
       "effects": [
         {"kind": "advance_visitor_step", "step": "sit_with"},
         {"kind": "connect_visitor_at_my_pos"},
-        {"kind": "end_action_phase"}
+        {"kind": "end_action_phase", "only_if_connected": true}
       ]
     },
     {

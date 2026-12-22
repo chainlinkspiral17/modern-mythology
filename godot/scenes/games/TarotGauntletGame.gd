@@ -202,6 +202,14 @@ var _flags: Dictionary = {}
 # 2026-12-20 only call_faith_count was stored; every other key was
 # dropped on the floor, so the counters 14 arcana are built on never
 # counted.
+# The four basic cards come back to the hand, but a card used on one
+# turn rests through the next (Andy, 2026-12-22: "those 4 should come
+# back but not every turn, used cards can't be used two turns in a
+# row"). cid → the turn it was played.
+const BASIC_RESTING := ["walk", "focus", "search", "short_rest"]
+var _basic_played_on: Dictionary = {}
+# Set by connect_visitor_at_my_pos; read by end_action_phase.only_if_connected.
+var _sat_and_connected: bool = false
 var _meta: Dictionary = {}
 # Every flag / meta key this run's cards and Gravity deck can set. A
 # NAMED win or loss condition (require_tab_settled, sat_on_the_stool)
@@ -4983,6 +4991,39 @@ func _render_hand() -> void:
 			title_lbl.add_theme_color_override("font_color", Color(C_TEXT.r, C_TEXT.g, C_TEXT.b, 0.45))
 		tile.add_child(title_lbl)
 		_hand_box.add_child(tile)
+	# Resting basic cards: shown dim so the player knows they come back.
+	for rcid: String in _basic_played_on.keys():
+		if rcid in _hand_cards:
+			continue
+		var rcard: Dictionary = _action_cards.get(rcid, {})
+		var back_in: String = "next turn" if int(_basic_played_on[rcid]) < _turn else "the turn after next"
+		var rtile := VBoxContainer.new()
+		rtile.add_theme_constant_override("separation", 2)
+		rtile.modulate = Color(1, 1, 1, 0.38)
+		rtile.tooltip_text = "%s is resting: you used it %s. It's back in your hand %s." % [
+			rcard.get("title", rcid), "last turn" if back_in == "next turn" else "this turn", back_in]
+		var rbtn := Button.new()
+		rbtn.custom_minimum_size = Vector2(108, 108)
+		rbtn.disabled = true
+		rbtn.focus_mode = Control.FOCUS_NONE
+		rbtn.tooltip_text = rtile.tooltip_text
+		var rart: Texture2D = _load_texture_silent(_art_path_card(rcid))
+		if rart == null:
+			rart = CARD_FACE.face(rcid, rcard, _arcana_id)
+		if rart:
+			rbtn.icon = rart
+			rbtn.expand_icon = true
+		rtile.add_child(rbtn)
+		var rl := Label.new()
+		rl.text = "%s · back %s" % [rcard.get("title", rcid), back_in]
+		rl.add_theme_font_size_override("font_size", 11)
+		rl.add_theme_color_override("font_color", C_TEXT)
+		rl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		rl.custom_minimum_size = Vector2(108, 34)
+		rl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		rtile.add_child(rl)
+		_hand_box.add_child(rtile)
 
 
 # Tableau: every non-starter card in the action tableau, available for
@@ -5219,7 +5260,7 @@ func _describe_effect(e: Dictionary) -> String:
 			for se: Dictionary in then_e3:
 				sub3.append(_describe_effect(se))
 			return "after %d %s: %s" % [int(e.get("value", 0)), String(e.get("key", "")), " · ".join(sub3)]
-		"end_action_phase": return "ends your action phase"
+		"end_action_phase": return "ends your action phase if they connect" if bool(e.get("only_if_connected", false)) else "ends your action phase"
 		"if_visitor_adjacent":
 			var then_e4: Array = e.get("then", [])
 			var sub4: PackedStringArray = []
@@ -5588,7 +5629,7 @@ func _build_phase_help_modal_body() -> Control:
 				"Frame-cards (WALK / SPRINT / FOCUS / SEARCH / SHORT REST / LONG REST / DISTRACTION / GUARD / CLOSE CALL / SPEND IT / IMPROVISE) roll the Threshold dice; the outcome determines what they do.",
 				"Click the [b]MOVE ↪[/b] button (or any adjacent space marker on the board) to walk 1 hop for 1 Time, no card needed.",
 				"Pick up an item with PICK UP at a search-pile space.",
-				"Phase ends when you click [b]Advance →[/b] (some cards end it automatically — e.g. SIT WITH).",
+				"Phase ends when you click [b]Advance →[/b] (some cards end it automatically — e.g. SIT WITH when it connects).",
 			],
 		},
 		{
@@ -5597,7 +5638,7 @@ func _build_phase_help_modal_body() -> Control:
 			"do": [
 				"The TABLEAU row above the HAND shows non-starter cards available for purchase. Click a tableau card to buy it — costs the card's Time.",
 				"Time refreshes — unspent Time carries over and adds to the base (6 per turn). End with 2 unspent → next turn starts with 8.",
-				"Played starter cards (e.g. WIPE COUNTER, SHORT REST, ADDRESS THE BELL) return to your hand for free.",
+				"Played starter cards (e.g. WIPE COUNTER, ADDRESS THE BELL) return to your hand for free. WALK, FOCUS, SEARCH and SHORT REST come back too, but a card you used rests through the next turn.",
 				"BUNDLE auto-enters your hand when you have stick + cloth + a contents item. LEAP auto-enters once BUNDLE is played.",
 			],
 		},
@@ -6852,6 +6893,8 @@ func _on_play_card(cid: String) -> void:
 		_apply_framework_card_mechanic(card.get("id", ""), "passive")
 	# Remove from hand (except for starter Zero Cost — they refresh next planning)
 	_hand_cards.erase(cid)
+	if cid in BASIC_RESTING:
+		_basic_played_on[cid] = _turn
 	if _is_starter(cid):
 		# Zero Cost starters refresh: rebuy automatically next planning
 		# (For now just re-add)
@@ -6999,8 +7042,13 @@ func _resolve_effect(e: Dictionary) -> void:
 			else:
 				_resolve_effects(e.get("else", []))
 		"end_action_phase":
-			_phase = Phase.PLANNING
-			_log_line("[i]action phase ends.[/i]")
+			# only_if_connected: SIT WITH ends the phase only when the
+			# sitting closes a connection (Andy, 2026-12-22).
+			if bool(e.get("only_if_connected", false)) and not _sat_and_connected:
+				_log_line("[i]you stay a while. the phase goes on.[/i]")
+			else:
+				_phase = Phase.PLANNING
+				_log_line("[i]action phase ends.[/i]")
 		"if_visitor_adjacent":
 			var vid2: String = e.get("visitor", "")
 			var vst: Dictionary = _visitors_state.get(vid2, {})
@@ -7106,6 +7154,7 @@ func _resolve_effect(e: Dictionary) -> void:
 			# moment but doesn't artificially close the connection.
 			# Waiter visitors (no special connect_via) connect only
 			# after GREET → LISTEN → DELIVER (progress >= 3).
+			_sat_and_connected = false
 			for vid_p in _visitors_state:
 				var vst_p: Dictionary = _visitors_state[vid_p]
 				if not vst_p.get("arrived", false): continue
@@ -7121,6 +7170,7 @@ func _resolve_effect(e: Dictionary) -> void:
 					_log_line("[i]they're not ready to be sat with yet.[/i]")
 					continue
 				_connect_visitor(vid_p)
+				_sat_and_connected = true
 				break
 		"place_pending_order_for_visitor":
 			# LISTEN follow-on. Find the visitor at the player's pos
@@ -9019,8 +9069,17 @@ func _phase_planning() -> void:
 	# Free reset of starters back into hand if they were played
 	for cid: String in _action_cards.keys():
 		var card: Dictionary = _action_cards[cid]
+		if cid in BASIC_RESTING:
+			continue   # basic cards follow the rest rule below
 		if card.get("starter", false) and not (cid in _hand_cards):
 			_hand_cards.append(cid)
+	# A basic card played last turn or earlier comes back; one played
+	# this turn rests through the next.
+	for bcid: String in _basic_played_on.keys():
+		if int(_basic_played_on[bcid]) < _turn and not (bcid in _hand_cards):
+			_hand_cards.append(bcid)
+			_basic_played_on.erase(bcid)
+			_log_line("[color=#7c8398][i]· %s is back in your hand.[/i][/color]" % String(_action_cards.get(bcid, {}).get("title", bcid)))
 	# THE LEAP economy: time REFRESHES each turn — leftover Time
 	# does not carry. The tightness is the point; the 24-hour diner
 	# of the soul doesn't bank minutes for you. Modifiers and
@@ -9543,6 +9602,12 @@ func _force_end_of_shift_check() -> void:
 		and orders_served >= need_orders
 		and _inertia < max_inertia
 		and _named_win_conditions_met())
+	# A scenario whose win is an act (THE LEAP's leap) sets
+	# "shift_end_wins": false, so holding out to closing isn't a win.
+	if meets and not bool(_setup.get("shift_end_wins", true)):
+		_log_line("[color=#ff5040][b]· the shift ends and you're still here. Tonight needed the leap.[/b][/color]")
+		_trigger_loss("shift_over")   # uses the shift-over finale
+		return
 	if meets:
 		_log_line("[color=#7cffb0][b]· you made it to closing. The shift holds.[/b][/color]")
 		_trigger_win("shift_end")
@@ -10475,7 +10540,7 @@ const _SAVE_EXTRA_VARS := [
 	"_master_reel", "_insight", "_episode_states", "_episodes_advanced_this_run",
 	"_cast_crew_sit_with_count", "_bloom", "_harvest", "_authority", "_ledger",
 	"_doctrine", "_signal", "_sync", "_verb", "_lovers_partner_id", "_miles", "_fuel",
-	"_order_pending", "_played_this_turn",
+	"_order_pending", "_played_this_turn", "_basic_played_on",
 ]
 
 

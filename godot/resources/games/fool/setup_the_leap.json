@@ -143,7 +143,8 @@
  ],
  "max_turns": 14,
  "notes": "Spec source: lore/_TAROT_GAUNTLET.md §IV.2-IV.6. max_turns 14 — 3:47 AM has a long off-shift before dawn.",
- "difficulty": "medium",
+ "difficulty": "easy",
+ "shift_end_wins": false,
  "tutorial": {
   "notes": "First-night tips (GauntletCoach.gd). Shown the first time THE LEAP is played; How to Play > Show the tutorial tips brings them back. Each tip closes itself when its done_when holds. Instructional copy, not scene prose: rewrite freely.",
   "steps": [
@@ -176,7 +177,7 @@
    {
     "id": "people",
     "title": "Meet people",
-    "text": "When you share a space with someone, play GREET, then LISTEN: they order. Once the bell rings, pick the order up at the ORDER WINDOW, bring it back and DELIVER it, then SIT WITH to connect. SIT WITH ends your action phase, so play it last. The dots under VISITORS show who's next for what.",
+    "text": "When you share a space with someone, play GREET, then LISTEN: they order. Once the bell rings, pick the order up at the ORDER WINDOW, bring it back and DELIVER it, then SIT WITH to connect. A SIT WITH that connects ends your action phase, so do everything else first. The dots under VISITORS show who's next for what.",
     "done_when": {
      "visitor_progress_any": true
     }
