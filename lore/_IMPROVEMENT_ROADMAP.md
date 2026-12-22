@@ -3862,8 +3862,16 @@ their committed .import) — the music player's covers never loaded on any machi
   gives the game and what the PORTRAIT draws with; model_doctor flags a picture
   with a profile. Hero Studio names a half-merged roster instead of a traceback
   (the user: "hero studio didn't start up").
-Draft N+1 targets: the user's play after the pull; why Hero Studio did not start
-(its own words); a gate that no JPEG under godot/assets carries an ICC profile.
+- HERO STUDIO IN THE BACKGROUND. The user: "I have to manually start up hero
+  studio, then it says ... Hero Studio is NOT running". The Studio ran in the
+  terminal that started it, so closing that terminal or using it for the next
+  command (the pull, play.sh) ended it. `hero_studio.sh` now starts it detached
+  (setsid + nohup, log in ~/.cache/hero_studio.log), checks it came up, and
+  returns the prompt; `--foreground` keeps the old way. Stop: the page's QUIT or
+  `meshy_pipeline.py stop`; restart after a pull: the same command.
+Draft N+1 targets: the user's play after the pull; a gate that no JPEG under
+godot/assets carries an ICC profile; a login autostart for the Studio if the
+user wants one (outside the repo: their go-ahead first).
 
 **2026-12-22 · pass 824: Faust's two windows trimmed.**
 make_frame_ring trim on Faust's east window over the radiator (the loose
