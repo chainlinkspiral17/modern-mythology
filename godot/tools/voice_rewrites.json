@@ -2914,6 +2914,918 @@
    "take": "assets/audio/voice/vol6_ch4_sam_list/030.mp3",
    "at": "2026-12-22",
    "new": "[mood:rain_interior][shot:establish]Sam stands at the window until her breath fogs it. The face doesn't come back. The rain doesn't stop. Eventually she makes herself turn around and get dressed for work, because that's on the list. Basically."
+  },
+  "vol6_ch5_garage#7": {
+   "old": "[shot:insert workbench]He swept the garage at five PM because his mother asked him to. He swept it again, without being asked, at six, because the first sweep had missed a small drift of paint chips in the corner by the workbench,",
+   "take": "assets/audio/voice/vol6_ch5_garage/007.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert workbench]He swept it once because his mom asked. He swept it again, without being asked, because the first time he missed a little drift of paint chips by the workbench,"
+  },
+  "vol6_ch5_garage#8": {
+   "old": "and because Jesse has decided — without being able to articulate exactly why — that tonight's practice should take place in a garage that has been swept twice.",
+   "take": "assets/audio/voice/vol6_ch5_garage/008.ogg",
+   "at": "2026-12-22",
+   "new": "and because he's decided — he couldn't tell you why — that tonight has to happen in a garage that's been swept twice."
+  },
+  "vol6_ch5_garage#12": {
+   "old": "[shot:closeup jesse]Jesse sits on the workbench. He is drinking a warm can of Mountain Dew. He is waiting for Nate and Carl and Em. He is, at seven-fourteen, thinking about the ten-dollar bill.",
+   "take": "assets/audio/voice/vol6_ch5_garage/012.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup jesse]Jesse sits on the workbench with a warm can of Mountain Dew, waiting for Nate and Carl and Em, thinking about a ten-dollar bill."
+  },
+  "vol6_ch5_garage#13": {
+   "old": "The bill is at the Pit Stop, folded, in Ben's apron pocket. Ben had texted Jesse at eight-oh-seven PM on Wednesday: bill is safe. Jesse had replied: thanks. He had not asked for more. Ben had not offered more.",
+   "take": "assets/audio/voice/vol6_ch5_garage/013.ogg",
+   "at": "2026-12-22",
+   "new": "The bill is at the Pit Stop, folded in Ben's apron pocket. Ben texted last night: bill is safe. Jesse texted back: thanks. He didn't ask for more. Ben didn't offer more."
+  },
+  "vol6_ch5_garage#14": {
+   "old": "Ben had offered, instead, at seven-fifty PM: do you want me at practice thursday. Jesse had replied, yes. Ben is coming tonight.",
+   "take": "assets/audio/voice/vol6_ch5_garage/014.ogg",
+   "at": "2026-12-22",
+   "new": "What Ben offered instead: do you want me at practice thursday. Jesse said yes. Then sorry. Then yes again. Ben's coming."
+  },
+  "vol6_ch5_garage#15": {
+   "old": "Ben is also bringing Sam and Maya, because Jesse had, at eleven PM last night, texted all three at once: practice thursday at 7. suburban blight. come if you can. Sam had replied in four minutes: i'll be there.",
+   "take": "assets/audio/voice/vol6_ch5_garage/015.ogg",
+   "at": "2026-12-22",
+   "new": "Ben's bringing Sam and Maya too, because last night Jesse sent all three of them the same text, rewritten eleven times: practice thurs 7. suburban blight. come if u want. or not. no pressure. Sam answered in four minutes: i'm there."
+  },
+  "vol6_ch5_garage#16": {
+   "old": "Maya had replied in seven minutes: i don't know music. is that ok. Jesse had replied: maya it's a garage band. nobody knows music. Maya had replied: ok.",
+   "take": "assets/audio/voice/vol6_ch5_garage/016.ogg",
+   "at": "2026-12-22",
+   "new": "Maya answered in seven: I don't know anything about music. Is that okay. Jesse wrote back: maya it's a garage band. nobody knows anything about music. Maya wrote: Okay. Then: Should I bring anything. Then: Sorry."
+  },
+  "vol6_ch5_garage#19": {
+   "old": "[shot:insert workbench]Jesse sits on the workbench and drinks his Mountain Dew and listens to the rain on the garage roof, which is tapering, and tries — for the first time all day — not to think about his father. He does not, in the end, succeed.",
+   "take": "assets/audio/voice/vol6_ch5_garage/019.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert workbench]Jesse sits on the workbench and drinks his Mountain Dew and listens to the rain thin out on the roof, and tries, for the first time all day, not to think about his father. It doesn't work. It never works."
+  },
+  "vol6_ch5_garage#23": {
+   "old": "[trip:1.2][shot:insert truck]Ben arrives first. He is in his truck. He parks at the curb.",
+   "take": "assets/audio/voice/vol6_ch5_garage/023.ogg",
+   "at": "2026-12-22",
+   "new": "[trip:1.2][shot:insert truck]Ben gets there first, in his truck, and parks at the curb."
+  },
+  "vol6_ch5_garage#24": {
+   "old": "He does not pull into the driveway, because the driveway is where Jesse's father parks, and Ben — who has never been inside this house but who has, over the past forty-one hours, begun to build a small careful map of it in his head —",
+   "take": "assets/audio/voice/vol6_ch5_garage/024.ogg",
+   "at": "2026-12-22",
+   "new": "Not the driveway. The driveway is where Jesse's dad parks — and Ben, who has never been inside this house but has spent two days building a careful map of it in his head,"
+  },
+  "vol6_ch5_garage#25": {
+   "old": "does not want to be where Jesse's father would park, on the theory that Jesse's father may come home during practice and that Ben does not want to be the thing Jesse's father sees first.",
+   "take": "assets/audio/voice/vol6_ch5_garage/025.ogg",
+   "at": "2026-12-22",
+   "new": "does not want to be the first thing Mr. Henderson sees if Mr. Henderson comes home early."
+  },
+  "vol6_ch5_garage#26": {
+   "old": "[view:meadowlark_circle_henderson][shot:insert bike]Sam arrives second. She is in the Corolla. She parks behind Ben's truck. Maya arrives third. She is on her bike, in the rain, with her backpack on and her hair wet. She chains the bike to the light post at the end of the driveway.",
+   "take": "assets/audio/voice/vol6_ch5_garage/026.ogg",
+   "at": "2026-12-22",
+   "new": "[view:meadowlark_circle_henderson][shot:insert bike]Sam pulls the Corolla in behind him. Maya comes last, on her bike, in the rain, backpack on, hair plastered flat, and locks the bike to the light post at the end of the driveway like this is a normal amount of rain to bike in."
+  },
+  "vol6_ch5_garage#27": {
+   "old": "Ben, watching her through his windshield, winces slightly — Ben has registered that Maya has been on her bike in every weather since April,",
+   "take": "assets/audio/voice/vol6_ch5_garage/027.ogg",
+   "at": "2026-12-22",
+   "new": "Ben, watching through the windshield, winces. Maya's been on that bike in every kind of weather since April,"
+  },
+  "vol6_ch5_garage#28": {
+   "old": "that Maya is the only one of the four of them without a car, that this is a condition that has not, until this moment, been something the other three have explicitly thought about.",
+   "take": "assets/audio/voice/vol6_ch5_garage/028.ogg",
+   "at": "2026-12-22",
+   "new": "and she's the only one of them without a car, and somehow none of the rest of them has thought about that once until right now."
+  },
+  "vol6_ch5_garage#29": {
+   "old": "[mood:dusk][shot:closeup ben]We need to get her a ride home tonight.",
+   "take": "assets/audio/voice/vol6_ch5_garage/029.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:dusk][shot:closeup ben]She's getting a ride home tonight. And every night."
+  },
+  "vol6_ch5_garage#33": {
+   "old": "[shot:establish]The three of them converge at the foot of the driveway. They do not, immediately, go up.",
+   "take": "assets/audio/voice/vol6_ch5_garage/033.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]The three of them meet at the bottom of the driveway. Nobody goes up yet."
+  },
+  "vol6_ch5_garage#34": {
+   "old": "How is everybody.",
+   "take": "assets/audio/voice/vol6_ch5_garage/034.mp3",
+   "at": "2026-12-22",
+   "new": "Hey. How's everybody doing. Really."
+  },
+  "vol6_ch5_garage#35": {
+   "old": "I don't know.",
+   "take": "assets/audio/voice/vol6_ch5_garage/035.mp3",
+   "at": "2026-12-22",
+   "new": "Bad! Great. Bad. I don't know. You?"
+  },
+  "vol6_ch5_garage#36": {
+   "old": "Tired.",
+   "take": "assets/audio/voice/vol6_ch5_garage/036.mp3",
+   "at": "2026-12-22",
+   "new": "Wet. I'm mostly wet. Emotionally, also wet."
+  },
+  "vol6_ch5_garage#37": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_garage/037.mp3",
+   "at": "2026-12-22",
+   "new": "Same. Minus the wet."
+  },
+  "vol6_ch5_garage#38": {
+   "old": "They stand for a moment.",
+   "take": "assets/audio/voice/vol6_ch5_garage/038.mp3",
+   "at": "2026-12-22",
+   "new": "Nobody moves toward the house."
+  },
+  "vol6_ch5_garage#39": {
+   "old": "Okay. We go in. We do not talk about any of it in there. Jesse has his band practicing in twenty minutes. The band doesn't know. We do not tell the band.",
+   "take": "assets/audio/voice/vol6_ch5_garage/039.ogg",
+   "at": "2026-12-22",
+   "new": "Rules. We go in. We don't talk about any of it in there. The band doesn't know. The band doesn't find out."
+  },
+  "vol6_ch5_garage#40": {
+   "old": "We sit, we watch, we eat whatever pizza Jesse's mom sends down, we leave at nine-thirty. After practice, the four of us talk in my truck for ten minutes. Then we all go home and do not do anything else tonight. Okay?",
+   "take": "assets/audio/voice/vol6_ch5_garage/040.ogg",
+   "at": "2026-12-22",
+   "new": "We sit. We watch. We eat whatever pizza Jesse's mom sends down. Nine-thirty, we go. After, ten minutes in my truck. Then home. Nobody does anything else tonight."
+  },
+  "vol6_ch5_garage#41": {
+   "old": "[shot:closeup person]Okay.",
+   "take": "assets/audio/voice/vol6_ch5_garage/041.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Wow. Okay, Coach."
+  },
+  "vol6_ch5_garage#42": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_garage/042.mp3",
+   "at": "2026-12-22",
+   "new": "I like rules. Rules are good. Can I get them in writing?"
+  },
+  "vol6_ch5_garage#44": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_garage/044.mp3",
+   "at": "2026-12-22",
+   "new": "What."
+  },
+  "vol6_ch5_garage#45": {
+   "old": "Thank you for being like this.",
+   "take": "assets/audio/voice/vol6_ch5_garage/045.mp3",
+   "at": "2026-12-22",
+   "new": "Thanks. For being like this. The — the rules guy. The truck guy."
+  },
+  "vol6_ch5_garage#46": {
+   "old": "Ben pauses.",
+   "take": "assets/audio/voice/vol6_ch5_garage/046.mp3",
+   "at": "2026-12-22",
+   "new": "Ben doesn't answer right away. Ben never answers right away."
+  },
+  "vol6_ch5_garage#47": {
+   "old": "[shot:closeup ben]Sam. I've been waiting to get to have friends. I had not, until Monday, understood that waiting was over. I am — I am very glad you are my friends. I am doing what I know how to do.",
+   "take": "assets/audio/voice/vol6_ch5_garage/047.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup ben]I've been waiting a long time to have people to do this for. Didn't know it'd be this. I'll take it."
+  },
+  "vol6_ch5_garage#48": {
+   "old": "Sam looks at him for a long moment.",
+   "take": "assets/audio/voice/vol6_ch5_garage/048.mp3",
+   "at": "2026-12-22",
+   "new": "Sam looks at him — all six-foot-four of him, rained on, completely serious — and has to look somewhere else before her face does something."
+  },
+  "vol6_ch5_garage#49": {
+   "old": "[shot:establish]Okay. Let's go in.",
+   "take": "assets/audio/voice/vol6_ch5_garage/049.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Okay. Let's go in before I hug you."
+  },
+  "vol6_ch5_garage#56": {
+   "old": "[shot:insert workbench][trip:1.2][air:clear]Jesse, when he sees the three of them coming up the driveway together, makes the small unguarded sound a person makes when a thing he had not, consciously, expected to be given is, in fact, given. He hops off the workbench. He meets them at the door.",
+   "take": "assets/audio/voice/vol6_ch5_garage/056.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert workbench][trip:1.2][air:clear]When Jesse sees the three of them coming up the driveway together, he makes a small, unguarded sound — the sound of being handed something he didn't know he'd asked for. He hops off the workbench and meets them at the door."
+  },
+  "vol6_ch5_garage#57": {
+   "old": "Guys.",
+   "take": "assets/audio/voice/vol6_ch5_garage/057.mp3",
+   "at": "2026-12-22",
+   "new": "Guys. Oh — guys. You came. All of you. Hi. You — hi."
+  },
+  "vol6_ch5_garage#58": {
+   "old": "Sam hugs him. Sam does not, generally, hug Jesse.",
+   "take": "assets/audio/voice/vol6_ch5_garage/058.ogg",
+   "at": "2026-12-22",
+   "new": "Sam hugs him. Sam doesn't, as a rule, hug Jesse."
+  },
+  "vol6_ch5_garage#59": {
+   "old": "Sam and Jesse have been in the same friend orbit since ninth grade, have sat at the same lunch table for two years, have, on some occasions, watched movies on the same couch, but have not, in Sam's memory, been huggers of each other.",
+   "take": "assets/audio/voice/vol6_ch5_garage/059.ogg",
+   "at": "2026-12-22",
+   "new": "They've been in the same orbit since ninth grade — same lunch table for two years, same couch for a few bad movies — but they have never been huggers. Not with each other."
+  },
+  "vol6_ch5_garage#60": {
+   "old": "Sam hugs him anyway. Jesse hugs back. Briefly, firmly, with the small surprised gratitude of someone who has just discovered a category his friend group has been refusing to occupy and has, tonight, entered.",
+   "take": "assets/audio/voice/vol6_ch5_garage/060.ogg",
+   "at": "2026-12-22",
+   "new": "She hugs him anyway. Jesse hugs back, quick and hard, surprised and grateful, like the whole friend group just unlocked a feature it's been refusing to use."
+  },
+  "vol6_ch5_garage#61": {
+   "old": "Ben shakes Jesse's hand. Maya — to Ben and Sam's collective small surprise — hugs Jesse too. Maya is not, any of them will later realize, a hugger in her usual register. Maya is here to announce a membership.",
+   "take": "assets/audio/voice/vol6_ch5_garage/061.ogg",
+   "at": "2026-12-22",
+   "new": "Ben shakes Jesse's hand, very formally, like they're closing on a house. And Maya — to everyone's surprise, including possibly Maya's — hugs Jesse too. Maya is not a hugger. Maya is here to announce that she's a member."
+  },
+  "vol6_ch5_garage#64": {
+   "old": "[shot:closeup person]Come in. Pizza's on the way. Nate and Carl and Em will be here any minute. You guys know them?",
+   "take": "assets/audio/voice/vol6_ch5_garage/064.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Come in, come — pizza's coming. Nate and Carl and Em'll be here any — do you guys know them? You probably know them."
+  },
+  "vol6_ch5_garage#65": {
+   "old": "I know Nate from Algebra.",
+   "take": "assets/audio/voice/vol6_ch5_garage/065.mp3",
+   "at": "2026-12-22",
+   "new": "Nate's in my Algebra. He sleeps through it. Professionally."
+  },
+  "vol6_ch5_garage#66": {
+   "old": "I don't know any of them.",
+   "take": "assets/audio/voice/vol6_ch5_garage/066.mp3",
+   "at": "2026-12-22",
+   "new": "I don't know anybody. I've lived here two months. I know the comic shop, the library, and one squirrel."
+  },
+  "vol6_ch5_garage#67": {
+   "old": "I know Carl. He comes into the Pit Stop on weekends.",
+   "take": "assets/audio/voice/vol6_ch5_garage/067.mp3",
+   "at": "2026-12-22",
+   "new": "Carl comes in Saturdays. Two pancakes. Says thank you to the plate."
+  },
+  "vol6_ch5_garage#68": {
+   "old": "Cool. Okay. Uh. This is them.",
+   "take": "assets/audio/voice/vol6_ch5_garage/068.mp3",
+   "at": "2026-12-22",
+   "new": "Cool. Cool cool. Okay. Uh. This is them. They're — they're here."
+  },
+  "vol6_ch5_garage#69": {
+   "old": "The band arrives in a staggered burst over the next four minutes. Nate — the bassist, seventeen, a skateboarder whose hair has, this month, been dyed the specific green of a traffic-light go.",
+   "take": "assets/audio/voice/vol6_ch5_garage/069.ogg",
+   "at": "2026-12-22",
+   "new": "The band shows up in a staggered burst. Nate — bass, seventeen, skateboarder, hair dyed this month the exact green of a traffic light that says go."
+  },
+  "vol6_ch5_garage#72": {
+   "old": "They converge. They set up. They tune.",
+   "take": "assets/audio/voice/vol6_ch5_garage/072.ogg",
+   "at": "2026-12-22",
+   "new": "They set up. They tune. They bicker."
+  },
+  "vol6_ch5_garage#74": {
+   "old": "Sam and Maya and Ben sit on the workbench, then on the camping chairs Jesse pulls out from under the workbench, and drink warm Mountain Dew from the cooler Nate has brought, and watch.",
+   "take": "assets/audio/voice/vol6_ch5_garage/074.ogg",
+   "at": "2026-12-22",
+   "new": "Sam and Maya and Ben sit on the workbench, then on the camping chairs Jesse drags out from under it, and drink warm Mountain Dew out of the cooler Nate brought, and watch."
+  },
+  "vol6_ch5_garage#75": {
+   "old": "Jesse, at the mic, is doing the small pre-practice check he always does — one two one two, Carl you ready, Em ready, okay count it. Carl counts it: one, two, three, four —",
+   "take": "assets/audio/voice/vol6_ch5_garage/075.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse, at the mic, does his little pre-practice ritual — one two, one two, Carl you ready, Em ready, okay count it. Carl counts it: one, two, three, four —"
+  },
+  "vol6_ch5_garage#80": {
+   "old": "[shot:insert workbench]The song is loud. The song is, in Jesse's garage, on a Thursday evening in late May after a thunderstorm, exactly what the three on the workbench need. Sam feels her shoulders drop two inches. Maya closes her eyes.",
+   "take": "assets/audio/voice/vol6_ch5_garage/080.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert workbench]It's loud. It's exactly, completely what the three on the workbench need. Sam feels her shoulders come down two inches. Maya closes her eyes."
+  },
+  "vol6_ch5_garage#81": {
+   "old": "Ben leans back against the garage wall and, for the first time in forty-one hours, does not think about cars.",
+   "take": "assets/audio/voice/vol6_ch5_garage/081.ogg",
+   "at": "2026-12-22",
+   "new": "And Ben leans back against the garage wall and, for the first time in two days, doesn't think about cars."
+  },
+  "vol6_ch5_garage#85": {
+   "old": "[shot:closeup person]I have been in this garage maybe ten times in my life. This is the first time it has felt like a garage and not, you know. A chief's house's garage.",
+   "take": "assets/audio/voice/vol6_ch5_garage/085.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]I've been in this garage like ten times. This is the first time it's felt like a garage and not, you know. Evidence."
+  },
+  "vol6_ch5_garage#86": {
+   "old": "[shot:closeup person_b]That's a sentence, Sam.",
+   "take": "assets/audio/voice/vol6_ch5_garage/086.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]That's an extremely cop-kid sentence, Sam."
+  },
+  "vol6_ch5_garage#87": {
+   "old": "Sam laughs. It is the first time Sam has laughed in five days. Ben, across the two chairs, hears the laugh. Ben does not react externally.",
+   "take": "assets/audio/voice/vol6_ch5_garage/087.mp3",
+   "at": "2026-12-22",
+   "new": "Sam laughs — really laughs — for the first time since Sunday. Across the chairs, Ben hears it. Ben's face doesn't move."
+  },
+  "vol6_ch5_garage#88": {
+   "old": "Sam Miller laughed. First time since Sunday. The laugh was in response to Maya, in a garage, during practice. Note: this, also, is data.",
+   "take": "assets/audio/voice/vol6_ch5_garage/088.mp3",
+   "at": "2026-12-22",
+   "new": "Sam laughed. First time since Sunday. Because of Maya, in a garage, in the middle of a song about the power grid. Write that down. No. Don't write that down. Just know it."
+  },
+  "vol6_ch5_garage#89": {
+   "old": "Ben has been keeping a mental ledger of the emotional weather of the group. He has not, yet, written any of it in the legal pad. He is not sure whether the ledger belongs in the legal pad.",
+   "take": "assets/audio/voice/vol6_ch5_garage/089.ogg",
+   "at": "2026-12-22",
+   "new": "Ben's been keeping a ledger in his head of how everybody's doing. He hasn't put any of it on the legal pad. He's not sure it belongs there."
+  },
+  "vol6_ch5_garage#90": {
+   "old": "He is beginning to suspect that it does not — that the ledger is for him, privately, as the thing he does with the attention he has been cultivating for the past three months, now that the attention has, at last, become about people rather than cars.",
+   "take": "assets/audio/voice/vol6_ch5_garage/090.ogg",
+   "at": "2026-12-22",
+   "new": "He's starting to think it doesn't — that it's just his. That this is what he does with all that attention he's been building up for three months, now that it's finally about people instead of cars."
+  },
+  "vol6_ch5_garage#91": {
+   "old": "[shot:insert door]At eight-seventeen the garage door rumbles. All three of them — Sam, Maya, Ben — tense. The band continues playing. They have not, with the volume of Grid Failure at this point, heard the door.",
+   "take": "assets/audio/voice/vol6_ch5_garage/091.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert door]Then the garage door rumbles. Sam, Maya and Ben all go rigid at once. The band doesn't even hear it over Grid Failure."
+  },
+  "vol6_ch5_garage#92": {
+   "old": "The door opens two feet, then pauses. It is not Chief Miller. It is not Mr. Henderson.",
+   "take": "assets/audio/voice/vol6_ch5_garage/092.ogg",
+   "at": "2026-12-22",
+   "new": "It lifts two feet and stops. It's not Chief Miller. It's not Mr. Henderson."
+  },
+  "vol6_ch5_garage#97": {
+   "old": "Mom, you're a hero.",
+   "take": "assets/audio/voice/vol6_ch5_garage/097.mp3",
+   "at": "2026-12-22",
+   "new": "Mom. You're a — you're a hero. A pizza hero."
+  },
+  "vol6_ch5_garage#102": {
+   "old": "[shot:closeup person_b]Hi, ma'am. I'm Maya.",
+   "take": "assets/audio/voice/vol6_ch5_garage/102.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Hi, ma'am. I'm Maya. I brought — nothing. Sorry. I didn't bring anything."
+  },
+  "vol6_ch5_garage#104": {
+   "old": "Thanks, Mom.",
+   "take": "assets/audio/voice/vol6_ch5_garage/104.mp3",
+   "at": "2026-12-22",
+   "new": "Thanks, Mom. Love — thanks."
+  },
+  "vol6_ch5_garage#107": {
+   "old": "[shot:insert bass]The band eats. The four teenagers and the three band members eat. The Telecaster is set aside. Nate has taken his bass off. Carl has come out from behind the kit and is sitting on the floor with his back against the amp.",
+   "take": "assets/audio/voice/vol6_ch5_garage/107.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert bass]The band eats. Seven kids and a pizza. The Telecaster goes on its stand. Nate takes his bass off. Carl comes out from behind the kit and sits on the floor with his back against the amp."
+  },
+  "vol6_ch5_garage#109": {
+   "old": "[shot:closeup person]So. Sam, Maya, Ben. You have a request? You guys came to hear something.",
+   "take": "assets/audio/voice/vol6_ch5_garage/109.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]So. Sam, Maya, Ben. Requests? You came to hear something. Probably. Or not, you can just—"
+  },
+  "vol6_ch5_garage#110": {
+   "old": "[mood:candlelight_low][shot:closeup sam]Sam, without thinking about it, says: \"Blowback.\" Blowback is Jesse's band's second-oldest original. Jesse has not played it in four months because he has decided, quietly, that the song is not good. Sam has not, in her life, requested Blowback.",
+   "take": "assets/audio/voice/vol6_ch5_garage/110.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:candlelight_low][shot:closeup sam]Sam says, before she can think about it: \"Blowback.\" The band's second-oldest song. Jesse hasn't played it in four months, because he decided, privately, that it's bad. Sam has never once requested Blowback."
+  },
+  "vol6_ch5_garage#111": {
+   "old": "Jesse looks at her.",
+   "take": "assets/audio/voice/vol6_ch5_garage/111.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse stares at her."
+  },
+  "vol6_ch5_garage#112": {
+   "old": "Blowback.",
+   "take": "assets/audio/voice/vol6_ch5_garage/112.mp3",
+   "at": "2026-12-22",
+   "new": "Blowback. Really?"
+  },
+  "vol6_ch5_garage#113": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_garage/113.mp3",
+   "at": "2026-12-22",
+   "new": "Really."
+  },
+  "vol6_ch5_garage#114": {
+   "old": "Why.",
+   "take": "assets/audio/voice/vol6_ch5_garage/114.mp3",
+   "at": "2026-12-22",
+   "new": "But — why? It's bad. It's a bad song. I decided."
+  },
+  "vol6_ch5_garage#116": {
+   "old": "The chorus. I've always liked the chorus.",
+   "take": "assets/audio/voice/vol6_ch5_garage/116.mp3",
+   "at": "2026-12-22",
+   "new": "The chorus. I've always liked the chorus. Shut up, I have taste."
+  },
+  "vol6_ch5_garage#117": {
+   "old": "Jesse is quiet for a moment.",
+   "take": "assets/audio/voice/vol6_ch5_garage/117.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse's quiet for a second. Then he turns around."
+  },
+  "vol6_ch5_garage#118": {
+   "old": "You remember Blowback.",
+   "take": "assets/audio/voice/vol6_ch5_garage/118.mp3",
+   "at": "2026-12-22",
+   "new": "You guys remember Blowback?"
+  },
+  "vol6_ch5_garage#119": {
+   "old": "[shot:closeup person_b]Of course.",
+   "take": "assets/audio/voice/vol6_ch5_garage/119.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Dude. Obviously."
+  },
+  "vol6_ch5_garage#121": {
+   "old": "Yep.",
+   "take": "assets/audio/voice/vol6_ch5_garage/121.mp3",
+   "at": "2026-12-22",
+   "new": "Obviously, man."
+  },
+  "vol6_ch5_garage#123": {
+   "old": "I'll pick it up.",
+   "take": "assets/audio/voice/vol6_ch5_garage/123.mp3",
+   "at": "2026-12-22",
+   "new": "I'll fake it. I'm great at faking it."
+  },
+  "vol6_ch5_garage#124": {
+   "old": "[shot:closeup person]Okay. Sam. For you.",
+   "take": "assets/audio/voice/vol6_ch5_garage/124.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Okay. This one's — Sam. For Sam."
+  },
+  "vol6_ch5_garage#127": {
+   "old": "[shot:closeup sam~]Sam, on the camping chair, does not cry. She does not, she realizes, need to cry.",
+   "take": "assets/audio/voice/vol6_ch5_garage/127.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]Sam, in the camping chair, doesn't cry. She doesn't need to, it turns out."
+  },
+  "vol6_ch5_garage#128": {
+   "old": "The four lines fall into her chest in the specific way good lyrics fall into a person's chest when the person hears them at the only moment in their life that they will ever, exactly, mean.",
+   "take": "assets/audio/voice/vol6_ch5_garage/128.ogg",
+   "at": "2026-12-22",
+   "new": "The four lines just drop into her chest, the way the right song does when you hear it at the one moment in your life it was written for."
+  },
+  "vol6_ch5_garage#129": {
+   "old": "She mouths the last line under her breath. Ben, watching her, notes it. Maya, on her chair, has her head tipped back against the workbench, her eyes closed.",
+   "take": "assets/audio/voice/vol6_ch5_garage/129.ogg",
+   "at": "2026-12-22",
+   "new": "She mouths the last line under her breath. Ben sees her do it. Maya has her head tipped back against the workbench, eyes shut."
+  },
+  "vol6_ch5_garage#131": {
+   "old": "Thanks, Sam. For asking.",
+   "take": "assets/audio/voice/vol6_ch5_garage/131.mp3",
+   "at": "2026-12-22",
+   "new": "Thanks for — for asking for that one. Nobody asks for that one."
+  },
+  "vol6_ch5_garage#132": {
+   "old": "Thanks, Jesse. For — yeah. Thanks.",
+   "take": "assets/audio/voice/vol6_ch5_garage/132.mp3",
+   "at": "2026-12-22",
+   "new": "Thanks for playing it. It's a good song, Jesse. Stop saying it's bad."
+  },
+  "vol6_ch5_garage#133": {
+   "old": "The band takes a break. At nine-oh-six the band resumes.",
+   "take": "assets/audio/voice/vol6_ch5_garage/133.ogg",
+   "at": "2026-12-22",
+   "new": "The band takes a break, and then they come back."
+  },
+  "vol6_ch5_garage#134": {
+   "old": "They play one more song — a cover, Pixies' Here Comes Your Man, which Jesse's version is not quite right but which is, in Jesse's version, exactly right for a garage on a Thursday in late May. At nine-thirty, the band packs up.",
+   "take": "assets/audio/voice/vol6_ch5_garage/134.ogg",
+   "at": "2026-12-22",
+   "new": "One more — a Pixies cover, Here Comes Your Man, which Jesse's version gets a little wrong and which is, in this garage on this Thursday, exactly right. Then the band packs up."
+  },
+  "vol6_ch5_garage#138": {
+   "old": "Okay. Truck, ten minutes, as agreed.",
+   "take": "assets/audio/voice/vol6_ch5_garage/138.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Truck. Ten minutes. Like we said."
+  },
+  "vol6_ch5_garage#139": {
+   "old": "[view:meadowlark_circle_henderson][mood:dusk][shot:insert truck]They walk to the curb. Ben's truck. Bench seat. Four people. It is tight. It smells of grease and Mountain Dew and old Pit Stop french fries.",
+   "take": "assets/audio/voice/vol6_ch5_garage/139.mp3",
+   "at": "2026-12-22",
+   "new": "[view:meadowlark_circle_henderson][mood:dusk][shot:insert truck]They walk down to the curb. Ben's truck. One bench seat, four people. It's a lot of elbows. It smells like fryer grease and Mountain Dew and old Pit Stop fries."
+  },
+  "vol6_ch5_truck#8": {
+   "old": "[mood:night]Ben, in the driver's seat, does not start the engine.",
+   "take": "assets/audio/voice/vol6_ch5_truck/008.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:night]Ben doesn't start the engine. The windows fog up almost immediately. Four people, one bench seat, a lot of knees."
+  },
+  "vol6_ch5_truck#9": {
+   "old": "[shot:closeup person]Okay. We have eight minutes. Go. What does everyone know that the others don't.",
+   "take": "assets/audio/voice/vol6_ch5_truck/009.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Eight minutes. Everybody says what they know that nobody else does. Go."
+  },
+  "vol6_ch5_truck#16": {
+   "old": "Maya goes first. Maya says, in a flat steady voice that surprises Sam:",
+   "take": "assets/audio/voice/vol6_ch5_truck/016.mp3",
+   "at": "2026-12-22",
+   "new": "Maya goes first, which surprises everyone, including Maya."
+  },
+  "vol6_ch5_truck#17": {
+   "old": "[shot:closeup maya]Rick told me yesterday. F.T. is Frasier Temple. He lives in a warehouse in Graustark. He is a friend of my father's.",
+   "take": "assets/audio/voice/vol6_ch5_truck/017.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup maya]Okay. Rick told me yesterday. F.T. is Frasier Temple. He lives in a warehouse in Graustark, and he was friends with my dad, which — I'm still processing that, so nobody look at me."
+  },
+  "vol6_ch5_truck#18": {
+   "old": "He has been running what he calls imps — some kind of software — through the electronic systems of this subdivision for some period of time. His imps are how he knows what he knows.",
+   "take": "assets/audio/voice/vol6_ch5_truck/018.ogg",
+   "at": "2026-12-22",
+   "new": "He runs these things he calls imps. Software, kind of? Through basically every electronic system in the subdivision. That's how he knows things. He's like the Oracle, if the Oracle lived in a warehouse and didn't return calls."
+  },
+  "vol6_ch5_truck#19": {
+   "old": "He told Rick they are fond of me, which is an unusual sentence.",
+   "take": "assets/audio/voice/vol6_ch5_truck/019.ogg",
+   "at": "2026-12-22",
+   "new": "He told Rick the imps are 'fond of me.' Which is the strangest compliment I've ever gotten, and once a substitute teacher complimented my handwriting while crying."
+  },
+  "vol6_ch5_truck#20": {
+   "old": "He told Rick they are moving Diego tomorrow morning from the east-side building to Zone-G, whatever Zone-G is, and that the intercept happens Friday morning, and that the sedan people are handling the mechanics.",
+   "take": "assets/audio/voice/vol6_ch5_truck/020.ogg",
+   "at": "2026-12-22",
+   "new": "And — they're moving Diego tomorrow morning. From the east-side building to someplace called Zone-G. The intercept's Friday morning. The sedan people are doing the — the actual part."
+  },
+  "vol6_ch5_truck#21": {
+   "old": "The sedan people have a name?",
+   "take": "assets/audio/voice/vol6_ch5_truck/021.mp3",
+   "at": "2026-12-22",
+   "new": "The sedan people have NAMES?"
+  },
+  "vol6_ch5_truck#22": {
+   "old": "The woman is Claire Moyer. She's with the Houston Chronicle. She is working on a piece. Her partner is — I don't know his name. I think he's her brother. My grandmother has met them. My grandmother vouched.",
+   "take": "assets/audio/voice/vol6_ch5_truck/022.mp3",
+   "at": "2026-12-22",
+   "new": "The woman's Claire Moyer. Houston Chronicle, she's writing something. Her partner — I don't know his name. I think maybe her brother? Same eyebrows. My grandmother met them. She vouched."
+  },
+  "vol6_ch5_truck#23": {
+   "old": "[shot:closeup person]Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/023.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Your grandmother vouched for Sunburn Man."
+  },
+  "vol6_ch5_truck#24": {
+   "old": "Okay. Sam?",
+   "take": "assets/audio/voice/vol6_ch5_truck/024.mp3",
+   "at": "2026-12-22",
+   "new": "Sam. You're up."
+  },
+  "vol6_ch5_truck#30": {
+   "old": "[shot:closeup sam]Detective Hernando Ramirez, NAPD. Came into the Kwik Stop Wednesday. Told me the PSA deleted my missing-persons report. Gave me a fake-name card. Told me to save him as Dr. Patel.",
+   "take": "assets/audio/voice/vol6_ch5_truck/030.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Patel. It's a whole thing."
+  },
+  "vol6_ch5_truck#31": {
+   "old": "Told me my dad is — and I am quoting — doing what he is told, and he is good at keeping the town quiet while he does it. He is not, as far as I can tell, the bad guy in this.",
+   "take": "assets/audio/voice/vol6_ch5_truck/031.ogg",
+   "at": "2026-12-22",
+   "new": "He said my dad — quote — does what he's told and keeps the town quiet while he does it. He said Dad's not the bad guy. He's the middle. Which, cool. Love being the daughter of the middle."
+  },
+  "vol6_ch5_truck#32": {
+   "old": "He is realizing that he may have to decide which side of the road he is standing on. Ramirez is — he's a good guy. He's off the books on this. He's outside the subdivision's PSA jurisdiction.",
+   "take": "assets/audio/voice/vol6_ch5_truck/032.ogg",
+   "at": "2026-12-22",
+   "new": "He said my dad's figuring out which side of the road he's on. And Ramirez is — I think he's okay? He's outside the subdivision. The PSA can't touch him."
+  },
+  "vol6_ch5_truck#33": {
+   "old": "Ben nods.",
+   "take": "assets/audio/voice/vol6_ch5_truck/033.mp3",
+   "at": "2026-12-22",
+   "new": "Ben nods, slowly. Filing it."
+  },
+  "vol6_ch5_truck#34": {
+   "old": "And. Last night at dinner my dad — my dad told me about a safe deposit box at the Bank of New Auburn on Live Oak. Box number 287. The key is in his sock drawer.",
+   "take": "assets/audio/voice/vol6_ch5_truck/034.ogg",
+   "at": "2026-12-22",
+   "new": "And then last night at dinner my dad tells me about a safe deposit box. Bank of New Auburn. Live Oak. Box 287. Key's in a tin in his sock drawer. Like a spy movie, except it's my dad. And his socks."
+  },
+  "vol6_ch5_truck#35": {
+   "old": "He said if anything happens to him, what I need to know is in that box. He said he is choosing the accounting. He is not dying. He said I love you. He left at seven-thirty to handle something.",
+   "take": "assets/audio/voice/vol6_ch5_truck/035.ogg",
+   "at": "2026-12-22",
+   "new": "He said if anything happens to him, it's all in the box. He said when he answers for it, that's his choice. He said he's not dying. He said he loves me. Then he got a text and left."
+  },
+  "vol6_ch5_truck#36": {
+   "old": "He came home at midnight and talked to my mom in the kitchen for four hours. I am going to be told in the morning — this morning, today — what he decided. I have not been told yet.",
+   "take": "assets/audio/voice/vol6_ch5_truck/036.ogg",
+   "at": "2026-12-22",
+   "new": "He came home at midnight and talked to my mom in the kitchen till it got light. They're supposed to tell me this morning — today — what he decided. And they didn't. So I'm just — waiting. In a truck. With you guys."
+  },
+  "vol6_ch5_truck#37": {
+   "old": "[shot:closeup person_b]Jesus.",
+   "take": "assets/audio/voice/vol6_ch5_truck/037.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Jesus, Sam."
+  },
+  "vol6_ch5_truck#38": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_truck/038.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. Your turn's coming, Jess, don't think I can't see you sweating."
+  },
+  "vol6_ch5_truck#39": {
+   "old": "[shot:closeup person]Jess?",
+   "take": "assets/audio/voice/vol6_ch5_truck/039.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Jess."
+  },
+  "vol6_ch5_truck#41": {
+   "old": "[shot:closeup jesse]My dad came to the Pit Stop Wednesday afternoon. He sat in the back booth for forty-one minutes without ordering. He left a ten-dollar bill on the table on the way out with a pencil note on the back.",
+   "take": "assets/audio/voice/vol6_ch5_truck/041.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup jesse]Okay. So. My dad — Wednesday. He came to the Pit Stop. He sat in the back booth for — a long time. Forty minutes? And didn't order anything. Who goes to a diner and doesn't — sorry. He left a ten on the table. With a note. In pencil."
+  },
+  "vol6_ch5_truck#42": {
+   "old": "The note said: The red light lies. I am sorry. I will come back when I can. Ben has the bill. My dad is — something is using his camera. Something is using his eyes. He is fighting it. He came to the diner to be near me.",
+   "take": "assets/audio/voice/vol6_ch5_truck/042.ogg",
+   "at": "2026-12-22",
+   "new": "It said The red light lies. I am sorry. I will come back when I can. Ben has it. And I think — I think something's using his camera. Using his eyes. And he's fighting it. And he came to the diner to be — near me. That's the — sorry. I'm saying it wrong."
+  },
+  "vol6_ch5_truck#43": {
+   "old": "He could not come inside. He sat as close as he could. That's — that's where we are.",
+   "take": "assets/audio/voice/vol6_ch5_truck/043.ogg",
+   "at": "2026-12-22",
+   "new": "He couldn't come in. So he sat as close as he could. That's — that's where we are. That's my thing."
+  },
+  "vol6_ch5_truck#45": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_truck/045.mp3",
+   "at": "2026-12-22",
+   "new": "I know. I know, I said it wrong—"
+  },
+  "vol6_ch5_truck#46": {
+   "old": "[shot:closeup person]Your dad is a good man.",
+   "take": "assets/audio/voice/vol6_ch5_truck/046.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]You said it fine. Your dad's a good man. He came as close as he could."
+  },
+  "vol6_ch5_truck#47": {
+   "old": "I'm — yeah, Sam. I know. Thanks.",
+   "take": "assets/audio/voice/vol6_ch5_truck/047.mp3",
+   "at": "2026-12-22",
+   "new": "I — yeah. Okay. Thanks. Don't be nice to me right now or I'll lose it in Ben's truck."
+  },
+  "vol6_ch5_truck#49": {
+   "old": "[mood:macro_haze][shot:closeup ben]Okay. Me. I have been keeping a legal pad for three months. You can read it whenever you want. Short version: McClary backyard wrestling is an informal recruitment filter.",
+   "take": "assets/audio/voice/vol6_ch5_truck/049.ogg",
+   "at": "2026-12-22",
+   "new": "[mood:macro_haze][shot:closeup ben]My turn. Legal pad. Three months. You can all read it. Short version: the backyard wrestling at the McClary place isn't wrestling. It's a filter."
+  },
+  "vol6_ch5_truck#50": {
+   "old": "Certain off-duty officers show up, certain parents encourage it, certain kids get evaluated. They evaluated me Saturday. My wrist brace is fake — I engineered the injury to sit out the next match. Jesse is next.",
+   "take": "assets/audio/voice/vol6_ch5_truck/050.ogg",
+   "at": "2026-12-22",
+   "new": "Off-duty cops show up. Some parents push it. Some kids get looked at. They looked at me Saturday. The wrist brace is fake. I hurt myself on purpose so I'd sit out the next one. Jesse's next."
+  },
+  "vol6_ch5_truck#51": {
+   "old": "Diego, I now believe, was already evaluated earlier this spring and — flagged. The red dots on his phone, Jess — they mapped specific shifts at the Gas & Go when NexCorp handoffs were happening. He saw something.",
+   "take": "assets/audio/voice/vol6_ch5_truck/051.ogg",
+   "at": "2026-12-22",
+   "new": "Diego got looked at this spring. And flagged. Those red dots on his phone, Jess — they lined up with shifts at the Gas & Go when the NexCorp handoffs happened. He saw something."
+  },
+  "vol6_ch5_truck#52": {
+   "old": "He was seen seeing it. That's what got him taken. The McClary thing is — I think the McClary thing is how they've been quietly identifying kids who can be — and I hate the word — processed.",
+   "take": "assets/audio/voice/vol6_ch5_truck/052.ogg",
+   "at": "2026-12-22",
+   "new": "And somebody saw him see it. That's why he's gone. I think McClary's is how they quietly pick out kids who can be — (he stops) — I hate the word. Processed."
+  },
+  "vol6_ch5_truck#53": {
+   "old": "[mood:night][shot:establish]A long silence in the truck.",
+   "take": "assets/audio/voice/vol6_ch5_truck/053.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:night][shot:establish]Nobody says anything. The windshield's completely fogged now. Nobody wipes it."
+  },
+  "vol6_ch5_truck#54": {
+   "old": "I think the building on the east side that is not on any map is either a holding location or a processing location. I do not know which. I suspect both. Frasier's imps — through Rick — are running surveillance.",
+   "take": "assets/audio/voice/vol6_ch5_truck/054.ogg",
+   "at": "2026-12-22",
+   "new": "The building on the east side, the one that's not on the map — holding, or processing. Maybe both. Frasier's imps are watching it, through Rick."
+  },
+  "vol6_ch5_truck#55": {
+   "old": "The reporter is working on the piece that would, if published, destroy NexCorp's cover in this town. The piece cannot go public until we have Diego out, because if it goes public before, Diego does not get out. That is the timing.",
+   "take": "assets/audio/voice/vol6_ch5_truck/055.ogg",
+   "at": "2026-12-22",
+   "new": "And the reporter's story would blow NexCorp open in this town. But it can't run till Diego's out. If it runs before, he doesn't get out. That's the clock."
+  },
+  "vol6_ch5_truck#56": {
+   "old": "That's why Claire has been watching Sam. She's protecting the story's source — Sam is not, yet, a source, but Sam is the key to the story's credibility, because Sam is the chief's daughter.",
+   "take": "assets/audio/voice/vol6_ch5_truck/056.mp3",
+   "at": "2026-12-22",
+   "new": "That's why Claire's been on Sam. Sam's not a source. Yet. But she's the chief's daughter. She's the credibility. She's the guy in act three who makes everybody believe the hero."
+  },
+  "vol6_ch5_truck#58": {
+   "old": "Yeah. That's my read too.",
+   "take": "assets/audio/voice/vol6_ch5_truck/058.mp3",
+   "at": "2026-12-22",
+   "new": "That's my read too."
+  },
+  "vol6_ch5_truck#59": {
+   "old": "[shot:closeup person_b]We are in a thing.",
+   "take": "assets/audio/voice/vol6_ch5_truck/059.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Cool. So I'm a plot device. Awesome. We're in a thing."
+  },
+  "vol6_ch5_truck#60": {
+   "old": "[beat:still]We are in a thing.",
+   "take": "assets/audio/voice/vol6_ch5_truck/060.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:still]We're in a thing."
+  },
+  "vol6_ch5_truck#61": {
+   "old": "What do we do tomorrow.",
+   "take": "assets/audio/voice/vol6_ch5_truck/061.mp3",
+   "at": "2026-12-22",
+   "new": "So what do we — tomorrow. What do we do tomorrow? We should do something. Shouldn't we do something?"
+  },
+  "vol6_ch5_truck#62": {
+   "old": "[shot:closeup ben]Tomorrow is the rescue. Tomorrow is the adults. Tomorrow is not us. Tomorrow, we stay visible and normal in our usual places and we do not go near anything out of pattern.",
+   "take": "assets/audio/voice/vol6_ch5_truck/062.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup ben]Tomorrow's the rescue. Tomorrow's the grown-ups. Tomorrow's not us. Tomorrow we stay where people can see us, doing normal stuff, and we stay away from anything weird."
+  },
+  "vol6_ch5_truck#63": {
+   "old": "If the rescue works, Diego is in a safe house by Friday afternoon. If it does not work, we go to Plan B. Plan B is the map and the five of us and one hell of a Saturday.",
+   "take": "assets/audio/voice/vol6_ch5_truck/063.ogg",
+   "at": "2026-12-22",
+   "new": "If it works, Diego's in a safe house by Friday afternoon. If it doesn't — Plan B. The map, the five of us, and one hell of a Saturday."
+  },
+  "vol6_ch5_truck#64": {
+   "old": "What's Plan B.",
+   "take": "assets/audio/voice/vol6_ch5_truck/064.mp3",
+   "at": "2026-12-22",
+   "new": "What's Plan B? Ben. What is Plan B."
+  },
+  "vol6_ch5_truck#65": {
+   "old": "I don't know yet. I am not going to know until we see if Plan A works. Plan A is, on paper, better. Plan A is the adults. We let them.",
+   "take": "assets/audio/voice/vol6_ch5_truck/065.mp3",
+   "at": "2026-12-22",
+   "new": "Don't know yet. Can't till we see if A works. A's better. A is grown-ups with lawyers and badges. We let them."
+  },
+  "vol6_ch5_truck#66": {
+   "old": "Saturday.",
+   "take": "assets/audio/voice/vol6_ch5_truck/066.mp3",
+   "at": "2026-12-22",
+   "new": "I hate letting people. For the record."
+  },
+  "vol6_ch5_truck#67": {
+   "old": "Yeah. Saturday, separately: my breakfast with Jesse's mom. She needs to know. She is going to need to be told about the bill. She is going to need to help with Mr.",
+   "take": "assets/audio/voice/vol6_ch5_truck/067.ogg",
+   "at": "2026-12-22",
+   "new": "Saturday's also breakfast with Jesse's mom. She has to know. About the bill. About Mr."
+  },
+  "vol6_ch5_truck#68": {
+   "old": "Henderson, because what's using his camera is — I do not know what it is, but it is not something Mr. Henderson is going to get clear of without his wife. We have to make sure Eileen is a node before the thing using him escalates.",
+   "take": "assets/audio/voice/vol6_ch5_truck/068.ogg",
+   "at": "2026-12-22",
+   "new": "Henderson. Whatever's using his camera, he's not getting loose of it without her. We need Eileen on our side before it gets worse."
+  },
+  "vol6_ch5_truck#69": {
+   "old": "Jesse exhales.",
+   "take": "assets/audio/voice/vol6_ch5_truck/069.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse lets out a breath that shakes on the way out."
+  },
+  "vol6_ch5_truck#70": {
+   "old": "[shot:closeup person]You want to tell my mother —",
+   "take": "assets/audio/voice/vol6_ch5_truck/070.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]You want to tell my mom that her husband is—"
+  },
+  "vol6_ch5_truck#72": {
+   "old": "— that her husband is being —",
+   "take": "assets/audio/voice/vol6_ch5_truck/072.mp3",
+   "at": "2026-12-22",
+   "new": "—that he's being—"
+  },
+  "vol6_ch5_truck#73": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_truck/073.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. Me. Not you. I'll say it."
+  },
+  "vol6_ch5_truck#75": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_truck/075.mp3",
+   "at": "2026-12-22",
+   "new": "Mm."
+  },
+  "vol6_ch5_truck#76": {
+   "old": "Thank you.",
+   "take": "assets/audio/voice/vol6_ch5_truck/076.mp3",
+   "at": "2026-12-22",
+   "new": "Thank you. I couldn't — I'd say it wrong. I'd say it so wrong."
+  },
+  "vol6_ch5_truck#77": {
+   "old": "Yeah, Jess.",
+   "take": "assets/audio/voice/vol6_ch5_truck/077.mp3",
+   "at": "2026-12-22",
+   "new": "I know, Jess. That's why it's me."
+  },
+  "vol6_ch5_truck#78": {
+   "old": "[shot:establish]They sit for a moment.",
+   "take": "assets/audio/voice/vol6_ch5_truck/078.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]They sit with that for a while."
+  },
+  "vol6_ch5_truck#79": {
+   "old": "Friday, I — I have the six-to-two at the Kwik Stop. I am on shift when the rescue is happening.",
+   "take": "assets/audio/voice/vol6_ch5_truck/079.mp3",
+   "at": "2026-12-22",
+   "new": "Friday I have the six-to-two. I'm going to be ringing up Slim Jims while they're — while it's happening. That's insane."
+  },
+  "vol6_ch5_truck#80": {
+   "old": "Yeah. On purpose. You are in a public location, visible, with Jen as a witness, doing exactly what a seventeen-year-old should be doing. That is your alibi. That is also the thing that makes your dad sleep slightly better Friday night.",
+   "take": "assets/audio/voice/vol6_ch5_truck/080.mp3",
+   "at": "2026-12-22",
+   "new": "On purpose. You're in public, on camera, with Jen watching, doing exactly what a seventeen-year-old should be doing. That's your alibi. And it lets your dad breathe a little Friday night."
+  },
+  "vol6_ch5_truck#81": {
+   "old": "[shot:closeup sam~]My dad is going to be involved in the rescue.",
+   "take": "assets/audio/voice/vol6_ch5_truck/081.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]My dad's going to be there. At the rescue. Isn't he."
+  },
+  "vol6_ch5_truck#82": {
+   "old": "Yes. In some way. I don't know which side of it. But yes.",
+   "take": "assets/audio/voice/vol6_ch5_truck/082.mp3",
+   "at": "2026-12-22",
+   "new": "Some way. I don't know which side of it. But yeah."
+  },
+  "vol6_ch5_truck#83": {
+   "old": "A long silence.",
+   "take": "assets/audio/voice/vol6_ch5_truck/083.mp3",
+   "at": "2026-12-22",
+   "new": "Nobody says anything for a long time."
+  },
+  "vol6_ch5_truck#84": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/084.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. I'm — okay. That's fine. That's totally fine."
+  },
+  "vol6_ch5_truck#85": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/085.mp3",
+   "at": "2026-12-22",
+   "new": "It's not fine."
+  },
+  "vol6_ch5_truck#86": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/086.mp3",
+   "at": "2026-12-22",
+   "new": "It's extremely not fine."
+  },
+  "vol6_ch5_truck#87": {
+   "old": "[shot:closeup person]Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/087.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]It's — no. Not fine. But — okay."
+  },
+  "vol6_ch5_truck#88": {
+   "old": "Home. Sleep. Text each other by midnight that you made it in. We regroup Saturday morning — I'll text Maya the meet time. Jesse, I'll see you Saturday at breakfast with your mom. Sam — text me Friday morning when you're on shift.",
+   "take": "assets/audio/voice/vol6_ch5_truck/088.ogg",
+   "at": "2026-12-22",
+   "new": "Home. Sleep. Text the group when you're inside, before midnight. Saturday morning we regroup — I'll text Maya the time. Jess, breakfast with your mom. Sam, text me Friday when you're behind the counter."
+  },
+  "vol6_ch5_truck#89": {
+   "old": "If I don't hear from you by seven-thirty, I'm calling Ramirez.",
+   "take": "assets/audio/voice/vol6_ch5_truck/089.ogg",
+   "at": "2026-12-22",
+   "new": "If I don't hear from you by seven-thirty, I call Ramirez. I'm not kidding."
+  },
+  "vol6_ch5_truck#90": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_truck/090.mp3",
+   "at": "2026-12-22",
+   "new": "I know you're not. You've never kidded in your life."
+  },
+  "vol6_ch5_truck#91": {
+   "old": "Ben. My bike's here. I —",
+   "take": "assets/audio/voice/vol6_ch5_truck/091.mp3",
+   "at": "2026-12-22",
+   "new": "Ben. My bike's here, I can just—"
+  },
+  "vol6_ch5_truck#92": {
+   "old": "I'm driving you home. Truck, now. Sam and Jesse, out.",
+   "take": "assets/audio/voice/vol6_ch5_truck/092.mp3",
+   "at": "2026-12-22",
+   "new": "In this? No. I'm driving you. Sam, Jess — out."
+  },
+  "vol6_ch5_truck#93": {
+   "old": "[shot:establish][sfx:vn_engine_start 0.35 @31%]Sam and Jesse get out. Ben starts the engine. Maya, in the passenger seat, looks at Ben.",
+   "take": "assets/audio/voice/vol6_ch5_truck/093.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish][sfx:vn_engine_start 0.35 @31%]Sam and Jesse climb out. Ben starts the engine. Maya, in the passenger seat, looks over at him."
+  },
+  "vol6_ch5_truck#97": {
+   "old": "Thank you.",
+   "take": "assets/audio/voice/vol6_ch5_truck/097.mp3",
+   "at": "2026-12-22",
+   "new": "...Thank you. You didn't have to."
   }
  }
 }

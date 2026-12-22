@@ -3835,6 +3835,35 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 828: the voice pass through Ch 5 (drafts 2–4).**
+Andy, on draft 1: "Voice is right." Drafts 2–4 (`godot/tools/vol6_voice/`)
+carry it through Ch 3–5 — the chief's list at breakfast ("And I'll know where you
+are"), Maya's speech on an index card in the back room, the sedan following Sam
+home and the chief's "Saw that.", Jesse's texts (a mess), Sam's Wednesday list, Detective
+Ramirez, the box told by a frightened, frightening chief ("there are people above
+me ... Pray you never do"), the night without its clock, the garage (Blowback; Ben:
+"I've been waiting a long time to have people to do this for"), and the eight
+minutes in Ben's truck — the book's clearest "everyone recite what you know",
+now crosstalk that keeps every fact. 637 lines logged for new takes.
+More of Andy's notes, verbatim in `lore/_VOL6_VOICES.md` and, for vol 7,
+`lore/_VOL7_VOICES.md` (the triumvirate as weary young adults meeting Aria three
+ways; a shared history from twelve to their mid-twenties to draft first; "different
+ages ... different ways of speaking, but ... a journey").
+TWO KNOTS for Andy (not fixed: the text decides):
+- THE CHIEF TURNS IN WEEK ONE. In the text he decides to come clean by Ch 4–5
+  (the box; Ch 5's Meadowlark: a full statement to Ramirez Friday, arrest Monday,
+  the arraignment). That is the first half's biggest convenience against "a
+  threatening authority figure ... more conflict, more stakes". Ch 5's Meadowlark
+  scene and the chief's later scenes wait on Andy's call: keep the plot and change
+  only the telling, or move/complicate the turn.
+- BEN'S AGE. The prelude makes Ben Kowalski fifty-four, the Pit Stop's owner;
+  every later scene makes him a six-foot-four seventeen-year-old on the football
+  team (two-a-days, his father Bill). Andy's "quiet giant" reads as the teenager.
+Draft N+1 targets: Andy's call on the chief; then Ch 6–9 (Kwik Stop open / text /
+slushie, the Miller kitchen, Sam's bedroom, the safehouse, the Miller truck, Lake
+Palestine, the courthouse), Ch 11's kitchen and Ch 15's Kwik Stop; the interlude
+cards' clock times.
+
 **2026-12-22 · pass 827: Planned Community finds its voice — draft 1 (Sam's first scenes).**
 Andy, playing vol 6: "the dialogue is all around terrible. stilted, robotic,
 monotone ... these young people don't feel like teenagers, there's no anxiety,

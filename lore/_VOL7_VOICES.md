@@ -24,6 +24,10 @@
 - "there should be more of a history and imagined life between all the characters,
   drafting their experiences from ages 12 or so to their mid-20s and the
   townspeople who have watched them is probably worth second drafting."
+- "the dialogue has the same sorts of problems as planned community, not human
+  enough, not enough anxiety and fear and humor and playfulness."
+- "different ages of the characters, so different ways of speaking, but the
+  dialogue shouldn't feel like coordinates, it should feel like a journey."
 
 ## What it means
 
