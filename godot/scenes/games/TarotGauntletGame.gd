@@ -2472,9 +2472,13 @@ func _show_next_visitor_arrival() -> void:
 	var name_s: String = String(v.get("name", vid))
 	var pos_s: String = String(st.get("pos", "")).replace("_", " ")
 	var hints: Array = v.get("pre_arrival_hints", [])
-	var flavor: String = String(hints[hints.size() - 1]) if not hints.is_empty() else "%s walks in." % name_s
+	# A thing ("stationary") doesn't walk in; it's just there now.
+	var walk_in: String = "%s is here." if bool(v.get("stationary", false)) else "%s walks in."
+	var flavor: String = String(hints[hints.size() - 1]) if not hints.is_empty() else walk_in % name_s
 	var accent_hex: String = String(v.get("accent", "#c8a268"))
-	_log_line("[color=#7c8398][i]» popping arrival modal for %s[/i][/color]" % name_s)
+	# (Round 5: a debug line, "» popping arrival modal for …", was
+	# going to the player's LOG; it reads as noise there.)
+	print("[Gauntlet] arrival modal · %s" % name_s)
 	_cue_visitor_signature(vid)
 	# Tear down any prior drawn-card popup so this one stacks cleanly.
 	var existing: Node = get_node_or_null("drawn_card_modal")
@@ -3683,6 +3687,7 @@ func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
 		"origin":   Vector3(b_x, floor_z + 2.30, -b_y),
 		"rotation": Vector3(-0.05, deg_to_rad(godot_yaw_deg), 0.0),
 		"fov":      62.0,
+		"floor_y":  floor_z,
 	}
 
 
@@ -3709,6 +3714,7 @@ func _room_vantage(loc_table: Dictionary, entry: Array) -> Dictionary:
 		"origin":   Vector3(cam.x, floor_z + 1.75, -cam.y),
 		"rotation": Vector3(-0.12, yaw, 0.0),
 		"fov":      66.0,
+		"floor_y":  floor_z,
 	}
 
 
@@ -3858,6 +3864,11 @@ var _gauntlet_bg3d: Node = null   # cached Background3D instance
 var _cached_fp_vc: SubViewportContainer = null
 var _cached_fp_vp: SubViewport = null
 var _cached_fp_cam: Camera3D = null
+# Round 5 (2026-12-22): the visitors in the room, standing in the 3D
+# view (hero GLB when one matches, else a billboard of their face).
+const _CAST_SCRIPT := preload("res://scenes/games/GauntletCast3D.gd")
+var _fp_cast: Node3D = null
+var _fp_cast_faces: Dictionary = {}   # vid → Texture2D
 var _cached_fp_standalone_loaded: bool = false
 
 
@@ -3896,10 +3907,69 @@ func _render_fp_3d(cam_spec: Dictionary, standalone_scene) -> void:
 		_cached_fp_cam.rotation = cam_spec.get("rotation", Vector3.ZERO)
 		_cached_fp_cam.fov = float(cam_spec.get("fov", 62.0))
 		_cached_fp_cam.current = true
+	_update_fp_cast(cam_spec)
 	# Re-pin persistent meeple overlays above the cached SubViewport
 	_restore_persistent_meeples_overlay()
 	print("[Gauntlet FP] retargeted → space=%s cam=%s" %
 		[_player_pos, cam_spec.get("origin", Vector3.ZERO)])
+
+
+# The visitors standing at the player's space, as figures in the 3D
+# view. Things ("stationary": true) get none; consumed and not-yet-
+# arrived visitors are hidden. Cheap: figures are cached per visitor.
+func _update_fp_cast(cam_spec: Dictionary) -> void:
+	if _fp_cast == null or not is_instance_valid(_fp_cast):
+		return
+	var entries: Array = []
+	for vid: String in _visitors_state:
+		var st: Dictionary = _visitors_state[vid]
+		if not st.get("arrived", false) or st.get("consumed", false):
+			continue
+		if String(st.get("pos", "")) != _player_pos:
+			continue
+		var vd: Dictionary = _visitors_def.get(vid, {})
+		if bool(vd.get("stationary", false)):
+			continue
+		if not _fp_cast_faces.has(vid):
+			_fp_cast_faces[vid] = _visitor_face_texture(vid)
+		var remote: bool = _CAST_SCRIPT.is_remote(vid, vd)
+		entries.append({
+			"vid": vid,
+			"hero": "" if remote else _fp_cast.hero_path_for(vid, vd),
+			"face": _fp_cast_faces[vid],
+			"connected": bool(st.get("connected", false)),
+			"remote": remote,
+		})
+	var fh: float = NAN
+	if cam_spec.has("floor_y"):
+		fh = float(cam_spec["floor_y"])
+	_fp_cast.sync(_cached_fp_cam, entries, fh)
+	_fp_cast.sync_held_prop(_cached_fp_cam, _held_prop_path())
+
+
+# A Hero Studio prop to carry in view: the Fool's bindle once tied,
+# else the first inventory item with a model (assets/3d/props/
+# <arcana>_<item>.glb or <item>.glb). "" when none exists — the GLBs
+# come from the Drive and are usually absent here.
+const _PROPS_DIR := "res://assets/3d/props/"
+var _prop_exists_cache: Dictionary = {}
+func _prop_glb(base: String) -> String:
+	var path: String = _PROPS_DIR + base + ".glb"
+	if not _prop_exists_cache.has(path):
+		_prop_exists_cache[path] = ResourceLoader.exists(path)
+	return path if bool(_prop_exists_cache[path]) else ""
+
+
+func _held_prop_path() -> String:
+	if _arcana_id == "fool" and _bindle_assembled:
+		return _prop_glb("fool_bindle")
+	for it in _inventory:
+		var item: String = String(it)
+		for base in [_arcana_id + "_" + item, item]:
+			var p: String = _prop_glb(base)
+			if p != "":
+				return p
+	return ""
 
 
 # ── Direction pass · comic insert cuts on the FP camera ─────────
@@ -4053,6 +4123,15 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 	cam.far = 200.0
 	cam.current = true
 	vp.add_child(cam)
+	# The cast — figures for the visitors at the player's space.
+	var cast: Node3D = _CAST_SCRIPT.new()
+	cast.name = "fp_cast"
+	if standalone_scene != null and standalone_scene != "":
+		cast.probe_root = vp
+	else:
+		cast.probe_root = _find_gauntlet_host()
+	vp.add_child(cast)
+	_fp_cast = cast
 	# Cache
 	_cached_fp_vc = vc
 	_cached_fp_vp = vp
@@ -5266,6 +5345,13 @@ func _why_blocked_play(card: Dictionary) -> String:
 func _render_hand() -> void:
 	for c in _hand_box.get_children():
 		c.queue_free()
+	# Round 5 (flow): in ACTION, playable cards wear a soft warm rim and
+	# the one card that moves the GOAL along right now (connects
+	# someone here, takes their next step, sets a goal flag, the LEAP)
+	# a brighter one with a ▸ on its title.
+	var in_action: bool = _phase == Phase.ACTION and not _game_over
+	var next_cid: String = _next_goal_card() if in_action else ""
+	var any_playable: bool = false
 	for cid in _hand_cards:
 		var card: Dictionary = _action_cards.get(cid, {})
 		var time_cost: int = int(card.get("time_cost", 1))
@@ -5293,6 +5379,9 @@ func _render_hand() -> void:
 			btn.icon = art
 			btn.expand_icon = true
 		btn.disabled = is_disabled
+		if not is_disabled:
+			any_playable = true
+			_rim_button(btn, String(cid) == next_cid)
 		btn.set_meta("pad_key", "hand:" + String(cid))
 		btn.focus_entered.connect(func() -> void: _pad_focus_key = "hand:" + String(cid))
 		btn.pressed.connect(func() -> void:
@@ -5305,6 +5394,9 @@ func _render_hand() -> void:
 		title_lbl.text = "%s · %dt" % [card.get("title", cid), time_cost]
 		title_lbl.add_theme_font_size_override("font_size", 12)
 		title_lbl.add_theme_color_override("font_color", C_TEXT)
+		if String(cid) == next_cid and not is_disabled:
+			title_lbl.text = "▸ " + title_lbl.text
+			title_lbl.add_theme_color_override("font_color", Color(1.0, 0.84, 0.5))
 		title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -5348,6 +5440,126 @@ func _render_hand() -> void:
 		rl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		rtile.add_child(rl)
 		_hand_box.add_child(rtile)
+	_nothing_to_play_nudge(in_action and not any_playable and not _hand_cards.is_empty())
+
+
+# The warm rim on a playable hand card; brighter (and thicker) on the
+# card that moves the goal along. Built from the button's own
+# stylebox, so the theme's look survives.
+func _rim_button(btn: Button, strong: bool) -> void:
+	var col: Color = Color(1.0, 0.80, 0.45, 0.95) if strong else Color(0.86, 0.70, 0.45, 0.55)
+	var w: int = 3 if strong else 1
+	for st in ["normal", "hover", "focus"]:
+		var base: StyleBox = btn.get_theme_stylebox(st)
+		var sb: StyleBoxFlat
+		if base is StyleBoxFlat:
+			sb = (base as StyleBoxFlat).duplicate()
+		else:
+			sb = StyleBoxFlat.new()
+			sb.bg_color = Color(0, 0, 0, 0) if st != "hover" else Color(1, 1, 1, 0.06)
+			sb.draw_center = st == "hover"
+		if st == "focus":
+			col = col.lightened(0.25)
+		sb.border_color = col
+		sb.set_border_width_all(maxi(w, sb.border_width_left))
+		if strong:
+			sb.shadow_color = Color(1.0, 0.75, 0.4, 0.35)
+			sb.shadow_size = 6
+		btn.add_theme_stylebox_override(st, sb)
+
+
+# The card in hand that most plainly moves the run's goal along right
+# now, or "". Ranked: the LEAP / a winning move, then a card that
+# connects someone standing here, then the next step with someone
+# here, then a card that sets a goal flag still unset. Ties go to the
+# cheaper card. Only playable cards count.
+func _next_goal_card() -> String:
+	var best: String = ""
+	var best_score: int = 0
+	var best_cost: int = 99
+	var here: Array = []
+	for vid: String in _visitors_state:
+		var st: Dictionary = _visitors_state[vid]
+		if st.get("arrived", false) and not st.get("connected", false) and not st.get("consumed", false) \
+				and String(st.get("pos", "")) == _player_pos:
+			here.append(vid)
+	var wc: Dictionary = _setup.get("win_conditions", {})
+	for cid: String in _hand_cards:
+		var card: Dictionary = _action_cards.get(cid, {})
+		if card.is_empty() or not _can_play_card(card):
+			continue
+		var effs: Array = card.get("effects", [])
+		var score: int = 0
+		if cid == "leap" or cid == "bundle" or cid == "step_through" \
+				or _effects_find(effs, func(e: Dictionary) -> bool: return String(e.get("kind", "")) == "trigger_win"):
+			score = 100
+		for vid: String in here:
+			if score >= 90:
+				break
+			var vd: Dictionary = _visitors_def.get(vid, {})
+			var cv: Variant = vd.get("connect_via", null)
+			if (cv is Dictionary and String((cv as Dictionary).get("card", "")) == cid) or _effects_connect(effs, vid):
+				score = maxi(score, 90)
+				continue
+			var steps_visitor: bool = not vd.get("helper", false) and _action_cards.has("greet") \
+					and not (cv is Dictionary and not (cv as Dictionary).is_empty()) and vid != "faith"
+			if steps_visitor:
+				var p: int = clampi(int((_visitors_state[vid] as Dictionary).get("progress", 0)), 0, 3)
+				var want: String = ["greet", "listen", "deliver", "sit_with"][p]
+				if _effects_find(effs, func(e: Dictionary) -> bool:
+						return String(e.get("kind", "")) == "advance_visitor_step" and String(e.get("step", "")) == want):
+					score = maxi(score, 80)
+			if _effects_find(effs, func(e: Dictionary) -> bool:
+					return String(e.get("kind", "")) == "advance_visitor_step" and e.has("target") \
+						and (String(e.get("target", "")) == vid or String(e.get("target", "")).begins_with("any_at"))):
+				score = maxi(score, 75)
+		if score < 70 and _effects_find(effs, func(e: Dictionary) -> bool:
+				if String(e.get("kind", "")) != "set_flag":
+					return false
+				var k: String = String(e.get("key", ""))
+				return k != "" and wc.has("require_" + k) and not _flag_or_meta_true(k)):
+			score = 70
+		var cost: int = int(card.get("time_cost", 1))
+		if score > best_score or (score == best_score and score > 0 and cost < best_cost):
+			best = cid
+			best_score = score
+			best_cost = cost
+	return best
+
+
+func _effects_find(effects: Variant, pred: Callable) -> bool:
+	if not (effects is Array):
+		return false
+	for e in effects:
+		if not (e is Dictionary):
+			continue
+		var ed: Dictionary = e
+		if pred.call(ed):
+			return true
+		for sub in ["then", "else", "effects"]:
+			if _effects_find(ed.get(sub, null), pred):
+				return true
+		for opt in (ed.get("options", []) as Array):
+			if opt is Dictionary and _effects_find((opt as Dictionary).get("effects", null), pred):
+				return true
+	return false
+
+
+# Round 5 (flow): when nothing in hand can be played, say so once a
+# turn and light End Action, so the player never hunts for a move.
+var _nothing_hint_turn: int = -1
+func _nothing_to_play_nudge(on: bool) -> void:
+	if _advance_btn == null:
+		return
+	_advance_btn.modulate = Color(1.3, 1.12, 0.8) if on else Color(1, 1, 1)
+	if not on or _nothing_hint_turn == _turn:
+		return
+	_nothing_hint_turn = _turn
+	_show_toast("Nothing left to play · End Action (X)", "#ffd07a")
+	var t := create_tween()
+	for _i in 2:
+		t.tween_callback(_pulse_button.bind(_advance_btn))
+		t.tween_interval(0.45)
 
 
 # Tableau: every non-starter card in the action tableau, available for
@@ -9097,9 +9309,34 @@ func _connect_visitor(vid: String) -> void:
 	var needed: int = int((_setup.get("win_conditions", {}) as Dictionary).get("require_visitors_connected_min", 3))
 	_log_line("[color=#7c8398][i]Connections: %d / %d toward the leap.[/i][/color]" % [total, needed])
 	_log_line("")
-	_show_toast("Connected with [b]%s[/b]" % name_s, "#7cffb0")
+	_celebrate_connection(vid, name_s, total, needed)
 	if v.has("lore_token"):
 		_collect_lore_token(v["lore_token"])
+
+
+# Round 5: the connection beat — the visitor's face, their name and
+# one warm word, centred for ~1.5 s (any press skips it). Replaces the
+# small toast so a connection reads as the high point of a turn.
+const _CELEBRATION_SCRIPT := preload("res://scenes/games/GauntletCelebration.gd")
+func _celebrate_connection(vid: String, name_s: String, total: int, needed: int) -> void:
+	if not bool(_FPC_SCRIPT.hud_visible):
+		return   # F4: a clean picture
+	var old: Node = get_node_or_null("connect_celebration")
+	if old != null:
+		old.queue_free()
+		old.name = "connect_celebration_old"
+	var face: Texture2D = _fp_cast_faces.get(vid, null)
+	if face == null:
+		face = _visitor_face_texture(vid)
+	var sub: String = "connected"
+	if not (_setup.get("win_conditions", {}) as Dictionary).has("require_visitors_connected_min"):
+		needed = 0
+	if needed > 0:
+		sub = "connected  ·  %d of %d" % [total, needed] if total < needed else "connected  ·  %d of %d · enough" % [total, needed]
+	var cel: Control = _CELEBRATION_SCRIPT.new()
+	add_child(cel)
+	cel.add_to_group("ui")
+	cel.setup(face, name_s, sub, Color(1.0, 0.80, 0.48))
 
 
 # Per-visitor narrative beat that fires on connection. Each one is
@@ -9524,6 +9761,9 @@ var _auto_advance_serial: int = 0
 func _maybe_schedule_auto_advance() -> void:
 	if _game_over:
 		return
+	if _phase == Phase.SHADOW:
+		_schedule_shadow_auto_advance()
+		return
 	if _phase != Phase.DRIFT and _phase != Phase.UPKEEP:
 		return
 	_auto_advance_serial += 1
@@ -9537,6 +9777,42 @@ func _maybe_schedule_auto_advance() -> void:
 		if int(_phase) != phase_at_schedule:
 			return   # the player already advanced during the beat
 		_on_advance())
+
+
+# Round 5 (flow): SHADOW moves on by itself once the Gravity card has
+# been on screen ~2.5 s — unless the card asked a question (a chooser
+# or a destination picker), which always waits for the answer and then
+# moves on a beat later. The drawn-card view is closed on the way. A
+# click or E during the wait runs _on_advance itself (the serial and
+# the phase check retire this timer); the harness's `until action`
+# ends phases faster than the timer and is unaffected.
+func _schedule_shadow_auto_advance(delay: float = 2.5) -> void:
+	_auto_advance_serial += 1
+	var my_serial: int = _auto_advance_serial
+	NodeDelay.after(self, delay, func() -> void:
+		if _game_over or not is_inside_tree():
+			return
+		if my_serial != _auto_advance_serial or _phase != Phase.SHADOW:
+			return
+		if _shadow_choice_open():
+			_schedule_shadow_auto_advance(0.6)   # wait for the answer
+			return
+		var dm: Node = get_node_or_null("drawn_card_modal")
+		if dm != null and is_instance_valid(dm) and not dm.is_queued_for_deletion():
+			dm.name = "drawn_card_closing"
+			var tw := create_tween()
+			tw.tween_property(dm, "modulate:a", 0.0, 0.2)
+			tw.tween_callback(dm.queue_free)
+		_on_advance())
+
+
+func _shadow_choice_open() -> bool:
+	if get_node_or_null("pane_modal_dim") != null:
+		return true
+	for ch in get_children():
+		if ch is PopupMenu and (ch as PopupMenu).visible and not ch.is_queued_for_deletion():
+			return true
+	return false
 
 
 # Phase transition banner — slides in from the top center, fades out
@@ -11099,6 +11375,46 @@ func _show_end_screen(won: bool, title: String, body: String, cg_path: String = 
 	t.add_theme_color_override("font_color", C_GOOD if won else C_BAD)
 	t.add_theme_font_size_override("font_size", 26)
 	vb.add_child(t)
+	# Round 5: a win gets its ceremony — a warm rim on the panel, the
+	# title landing with a small punch, and the faces of everyone you
+	# connected with, in the order you met them.
+	if won:
+		var wsb: StyleBox = panel.get_theme_stylebox("panel")
+		if wsb is StyleBoxFlat:
+			var wsb2: StyleBoxFlat = (wsb as StyleBoxFlat).duplicate()
+			wsb2.border_color = Color(1.0, 0.80, 0.48)
+			wsb2.set_border_width_all(2)
+			wsb2.shadow_color = Color(1.0, 0.75, 0.40, 0.30)
+			wsb2.shadow_size = 22
+			panel.add_theme_stylebox_override("panel", wsb2)
+		if not _connections_made.is_empty():
+			var met := HBoxContainer.new()
+			met.alignment = BoxContainer.ALIGNMENT_CENTER
+			met.add_theme_constant_override("separation", 10)
+			vb.add_child(met)
+			for mv in _connections_made.slice(0, 8):
+				var mvid: String = String(mv)
+				var col := VBoxContainer.new()
+				col.add_theme_constant_override("separation", 2)
+				var ftr := TextureRect.new()
+				var ftex: Texture2D = _fp_cast_faces.get(mvid, null)
+				ftr.texture = ftex if ftex != null else _visitor_face_texture(mvid)
+				ftr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+				ftr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+				ftr.custom_minimum_size = Vector2(56, 56)
+				col.add_child(ftr)
+				var fl := Label.new()
+				fl.text = String((_visitors_def.get(mvid, {}) as Dictionary).get("name", mvid)).get_slice(" (", 0).left(16)
+				fl.add_theme_font_size_override("font_size", 10)
+				fl.add_theme_color_override("font_color", Color(1.0, 0.86, 0.62))
+				fl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+				col.add_child(fl)
+				met.add_child(col)
+		t.pivot_offset = Vector2(panel.size.x * 0.5, 16)
+		t.scale = Vector2(1.18, 1.18)
+		var tp := create_tween()
+		tp.tween_interval(0.35)
+		tp.tween_property(t, "scale", Vector2.ONE, 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	# Narrative + lore tokens, scrollable so long endings fit
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
