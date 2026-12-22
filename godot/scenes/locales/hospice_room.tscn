@@ -376,7 +376,8 @@ metadata/fov = 36.0
 ; blender (1.5, 5.36, 0.9); the lens turns north-east to it)
 [node name="shot_insert_rose" type="Marker3D" parent="." groups=["vn_shot"]]
 position = Vector3(1.050, 1.180, -4.850)
-rotation = Vector3(-0.2310, -0.7230, 0.0)
+; (pass 822: the rose stands on the window stool now, 10 cm higher)
+rotation = Vector3(-0.0892, -0.7230, 0.0)
 metadata/fov = 30.0
 
 ; insert: the visitor chair by the window - where the presence sits

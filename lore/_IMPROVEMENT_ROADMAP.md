@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 822: the hospice and garage windows trimmed.**
+make_frame_ring trim on the hospice room's north window (its loose sill board
+is the stool now, 14 cm proud; the rose's votive moved up onto it, z 1.00;
+the sheer curtains clear of the casing and ending at the stool) and Nate's
+garage east window (the window AC sits on the stool). Support + overlap
+clean; both rendered.
+Draft 2 targets: Faust's two windows (frames in the wall's centre, sills
+already — trade for trim), Simon's front window and the New Orleans French
+windows (casing only).
+
 **2026-12-21 · pass 821: stool, casing and apron on three more ring windows.**
 make_frame_ring's trim (pass 816) on the Roberts kitchen's back-yard window
 (painted trim; the sage curtains end on the stool now instead of through it),
