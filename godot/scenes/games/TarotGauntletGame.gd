@@ -463,6 +463,9 @@ static func _normalize_arcana_id(raw: String) -> String:
 
 func _ready() -> void:
 	add_to_group("ui")   # F4 master-toggle sweep (CLAUDE.md hard rule)
+	# The gauntlet IS a game surface: F4 must not hide the room. It
+	# hides the HUD panels on top of it instead (_sync_f4_hud).
+	add_to_group("game_surface")
 	# THE TRIP register for this pillar; pops when the game leaves the tree.
 	var trip_reg: Node = get_node_or_null("/root/TripSync")
 	if trip_reg != null and trip_reg.has_method("push_register"):
@@ -813,6 +816,8 @@ var _toast_live: int = 0
 
 
 func _show_toast(text: String, accent_hex: String = "#c8a268") -> void:
+	if not bool(_FPC_SCRIPT.hud_visible):
+		return   # F4 is hiding the HUD for a clean picture
 	var view: Vector2 = get_viewport_rect().size
 	var pop := PanelContainer.new()
 	pop.add_theme_stylebox_override("panel", _make_panel_style())
@@ -2267,7 +2272,7 @@ func _relayout_hud() -> void:
 			_board_header_panel.offset_right = 0
 			_board_header_panel.offset_bottom = 26
 	if _hud_shade != null:
-		_hud_shade.visible = _fp_backdrop
+		_hud_shade.visible = _fp_backdrop and bool(_FPC_SCRIPT.hud_visible)
 
 
 # Header row with a title label + a small ⛶ expand button. Used at
@@ -5748,7 +5753,10 @@ func _render_visitors() -> void:
 			# Where this person stands with you, and what's next: the
 			# four beats as pips, or a note that they connect another way.
 			var vcv: Variant = v.get("connect_via", null)
-			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()):
+			# Wave-2 arcana have no GREET/LISTEN cards: every visitor there
+			# connects through a scenario card (its tutorial note says which).
+			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()) \
+					or not _action_cards.has("greet"):
 				status += "  [color=#ffd07a]· their own way (click)[/color]"
 			elif not v.get("helper", false):
 				var vp: int = clampi(int(st.get("progress", 0)), 0, 4)
@@ -6693,7 +6701,9 @@ func _meta_value(key: String) -> int:
 # Once turn by_turn has ended and `unless` (a flag or counter) is
 # still unset, `key` is set, which a loss_conditions entry of the same
 # name turns into a loss. A warning shows the turn before.
-func _tick_scenario_deadlines() -> void:
+func _tick_scenario_deadlines(final: bool = false) -> void:
+	# final: the shift is over, so every clock that ends on this turn runs out.
+	var now_turn: int = _turn + 1 if final else _turn
 	for d in (_setup.get("scenario_deadlines", []) as Array):
 		if not (d is Dictionary):
 			continue
@@ -6701,16 +6711,30 @@ func _tick_scenario_deadlines() -> void:
 		var key: String = String(dd.get("key", ""))
 		var by_turn: int = int(dd.get("by_turn", 0))
 		var unless: String = String(dd.get("unless", ""))
+		# after_flag + turns: the clock starts when a flag is first set
+		# (THE PHONE RINGS → answer it within a turn).
+		var after_flag: String = String(dd.get("after_flag", ""))
+		if after_flag != "":
+			var started_key: String = "deadline_started:" + key
+			if not _meta.has(started_key):
+				if not _flag_or_meta_true(after_flag):
+					continue
+				_meta[started_key] = now_turn
+			by_turn = int(_meta[started_key]) + int(dd.get("turns", 1)) - 1
 		if key == "" or by_turn <= 0 or _flag_or_meta_true(key):
 			continue
 		if unless != "" and _flag_or_meta_true(unless):
 			continue
-		if _turn > by_turn:
+		if now_turn > by_turn:
 			_flags[key] = true
 			var t: String = String(dd.get("text", ""))
 			if t != "":
-				_log_line("[color=#ff5040][b]· %s[/b][/color]" % t)
-		elif _turn == by_turn:
+				# A key that isn't a loss condition is a timed story beat.
+				if String(dd.get("style", "")) == "beat" or not (_setup.get("loss_conditions", {}) as Dictionary).has(key):
+					_log_line("[color=#c8a268][i]· %s[/i][/color]" % t)
+				else:
+					_log_line("[color=#ff5040][b]· %s[/b][/color]" % t)
+		elif now_turn == by_turn and not final:
 			var w: String = String(dd.get("warning", ""))
 			if w == "" and unless != "":
 				w = "Last turn for: %s" % unless.replace("_", " ")
@@ -7574,6 +7598,32 @@ func _resolve_effect(e: Dictionary) -> void:
 			# visitor flavor line for that step (falling back to a
 			# mood-default if no per-visitor line is set).
 			var step_name: String = String(e.get("step", ""))
+			# Targeted form (Wave-2 data): {"target": vid, "amount": n}
+			# with no step moves that visitor n beats along; four beats
+			# connect them. "any_at_*" targets mean whoever is on your
+			# space. Before this the form only logged "nobody here to".
+			if step_name == "" and e.has("target"):
+				var tgt: String = String(e.get("target", ""))
+				if not _visitors_state.has(tgt):
+					tgt = ""
+					for vid_t in _visitors_state:
+						var vt: Dictionary = _visitors_state[vid_t]
+						if vt.get("arrived", false) and not vt.get("connected", false) and String(vt.get("pos", "")) == _player_pos:
+							tgt = String(vid_t)
+							break
+				if tgt == "":
+					return
+				var vt2: Dictionary = _visitors_state[tgt]
+				if not vt2.get("arrived", false) or vt2.get("connected", false) or vt2.get("consumed", false):
+					return
+				var np: int = mini(4, int(vt2.get("progress", 0)) + int(e.get("amount", 1)))
+				vt2["progress"] = np
+				var tname: String = String(_visitors_def.get(tgt, {}).get("name", tgt))
+				if np >= 4:
+					_connect_visitor(tgt)
+				else:
+					_show_toast("%s · %d/4" % [tname, np], "#7cffb0")
+				return
 			var target_vid: String = ""
 			var best_progress: int = -1
 			for vid_s in _visitors_state:
@@ -8537,13 +8587,38 @@ func _prompt_choose(options: Array) -> void:
 		btn.text = String(opt.get("label", "(option)"))
 		btn.add_theme_font_size_override("font_size", 13)
 		btn.custom_minimum_size = Vector2(0, 40)
+		btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		var opt_effects: Array = opt.get("effects", [])
+		# An option that ends the run (sets a named loss) is drawn red,
+		# so the cost is visible before the press, whatever its label says.
+		if _effects_set_loss(opt_effects):
+			btn.add_theme_color_override("font_color", Color(1.0, 0.45, 0.38))
+			btn.add_theme_color_override("font_hover_color", Color(1.0, 0.55, 0.48))
+			btn.tooltip_text = "Choosing this ends the run."
+		elif options.find(opt) == 0:
+			btn.set_meta("pad_default", true)
 		btn.pressed.connect(func() -> void:
 			_log_line("[color=#c8a268]→ chose:[/color] %s" % opt.get("label", ""))
 			_close_pane_modal(dim)
 			_resolve_effects(opt_effects)
-			_render())
+			_render()
+			_check_game_end())
 		vb.add_child(btn)
+
+
+func _effects_set_loss(effects: Array) -> bool:
+	var lc: Dictionary = _setup.get("loss_conditions", {})
+	for e in effects:
+		if not (e is Dictionary):
+			continue
+		var ed: Dictionary = e
+		if String(ed.get("kind", "")) == "set_flag" and lc.has(String(ed.get("key", ""))) \
+				and bool(ed.get("value", true)) == bool(lc[String(ed.get("key", ""))]):
+			return true
+		for sub in ["then", "else"]:
+			if ed.get(sub, null) is Array and _effects_set_loss(ed[sub]):
+				return true
+	return false
 
 
 func _prompt_discard_cards(amount: int) -> void:
@@ -9331,6 +9406,9 @@ func _phase_action() -> void:
 	_turn += 1
 	_played_this_turn.clear()
 	_tick_scenario_deadlines()
+	_check_game_end()
+	if _game_over:
+		return
 	# Reset per-turn Gravity modifiers + framework-card buffs
 	_this_turn_cost_bump_min = 99
 	_this_turn_cost_bump_amt = 0
@@ -9999,6 +10077,10 @@ func _tick_visitor_patience() -> void:
 # not, trigger a loss with reason "shift_over".
 func _force_end_of_shift_check() -> void:
 	if _game_over:
+		return
+	# A deadline that falls on the last turn loses under its own name.
+	_tick_scenario_deadlines(true)
+	if _check_named_losses():
 		return
 	# Reuse the same predicate the LEAP card uses but without
 	# requiring a threshold. Different scenarios have different
@@ -11092,7 +11174,24 @@ var _attract_line_i: int = 0
 var _attract_mood_before: String = ""
 
 
+var _f4_last: int = -1   # last FirstPersonController.hud_visible seen (-1 = never)
+
+
+# F4 on the gauntlet: hide the panels floating over the room (top bar,
+# visitors column, log + hand dock, board tab, edge shading, tips) so
+# a screenshot is just the room; F4 again brings them back.
+func _sync_f4_hud() -> void:
+	var vis: bool = bool(_FPC_SCRIPT.hud_visible)
+	if int(vis) == _f4_last:
+		return
+	_f4_last = int(vis)
+	for n in [_top_bar_panel, _right_column, _bottom_strip, _board_header_panel, _hud_shade, _coach]:
+		if n != null and is_instance_valid(n):
+			(n as CanvasItem).visible = vis
+
+
 func _process(delta: float) -> void:
+	_sync_f4_hud()
 	if _pad_mode:
 		_pad_tick()
 	if _attract_on:

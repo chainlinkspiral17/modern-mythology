@@ -174,6 +174,34 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-22 · Andy's rule calls, and every named rule wired
+
+- **Andy's calls (2026-12-22):** THE LEAP needs the LEAP (`"shift_end_wins":
+  false`); SIT WITH ends the phase only when it connects; WALK, FOCUS,
+  SEARCH and SHORT REST come back but rest a turn after use; room attention
+  raising Inertia in major-arcana runs is the intended pressure.
+- **Every scenario needs a way to connect each visitor.** Wave-2 arcana have
+  no GREET/LISTEN/SIT WITH, and their visitors' `tutorial_note` named a
+  card nobody had wired, so before this round no Wave-2 scenario could be
+  won. Scenario cards now `mark_connection` the way each note says.
+- **Scenario cards live in the setup.** `scenario_action_cards` (override an
+  arcana card by id for one run) and `scenario_deadlines` (`by_turn`,
+  `unless`, or `after_flag` + `turns`; a key that isn't a loss condition is
+  a timed beat). Add them with `tools/json_append_keys.py` so the file keeps
+  its layout.
+- **Wrong choices are options, not trap cards.** A loss that is a choice
+  sits in a `choose` beside the right answer; the engine draws it red and
+  ends the run at once.
+- **Gate on "visitor on my space", not a fixed space.** Unconnected
+  visitors drift toward the room's attractors each turn, objects included.
+- **Every scenario has a route.** `tools/gauntlet_routes/<arcana>_<id>.txt`
+  wins it by hand with `--seed 1` (57 of them). Replay them all after a
+  data or engine change; the bot is a smoke test, not a player.
+- **Wave-2 wins at a door.** STEP THROUGH joins the hand once only the door
+  is left; doors include the setup's `thresholds[]`. Holding out to the
+  last turn still wins where `shift_end_wins` isn't false.
+
+
 ### 2026-12-21 · the second pass · pads, Inertia, and walking the intended route
 
 - **Prove the intended win by hand.** The bot never won THE LEAP with a
