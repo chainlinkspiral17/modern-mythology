@@ -47,7 +47,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Ben. Tell me something about your family.",
+      "text": "[shot:closeup person]Ben. Can I — tell me something about your family. Sorry. That's a weird thing to ask in a truck.",
       "voice": "assets/audio/voice/vol6_ch5_radio/008.mp3"
     },
     {
@@ -59,7 +59,7 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "Your family. I don't know anything about you. I realized tonight I don't know anything about any of you. I don't know anybody's family. I'm doing this all through other people's information.",
+      "text": "Your family. I just realized I don't know anything about you. About any of you. I know everybody's license plate and nobody's dog. I'm doing this whole thing off other people's files. It's very NSA of me.",
       "voice": "assets/audio/voice/vol6_ch5_radio/010.mp3"
     },
     {
@@ -70,13 +70,13 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "[shot:closeup ben]My dad works at the water plant in New Auburn. He's been there twenty-two years. He comes home smelling of chlorine. My mom is a nurse. She works nights. I have a little sister. Her name is Gracie. She's eleven.",
+      "text": "[shot:closeup ben]Dad's at the water plant in New Auburn. Twenty-two years. Comes home smelling like a swimming pool. Mom's a nurse. Nights. My little sister's Gracie. She's eleven.",
       "voice": "assets/audio/voice/vol6_ch5_radio/012.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "She thinks I'm the funniest person she knows. I am not. I am, in fact, the opposite. But she laughs at my jokes so I keep telling them. Our house is small. There's a back yard. We have a dog named Daisy. Daisy is a mutt.",
+      "text": "She thinks I'm the funniest person she knows. I'm not. I'm the opposite. But she laughs, so I keep telling them. Small house. Back yard. A dog named Daisy. Daisy's a mutt.",
       "voice": "assets/audio/voice/vol6_ch5_radio/013.ogg"
     },
     {
@@ -93,19 +93,19 @@
     {
       "t": "say",
       "char": "Maya",
-      "text": "I'd like to meet Daisy someday.",
+      "text": "I'd like to meet Daisy. I'm also a coward. We'd get along.",
       "voice": "assets/audio/voice/vol6_ch5_radio/016.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "Saturday after the breakfast. Come by. I'll introduce you.",
+      "text": "Saturday, after the breakfast. Come by. I'll introduce you. She'll hide under the porch. That means she likes you.",
       "voice": "assets/audio/voice/vol6_ch5_radio/017.mp3"
     },
     {
       "t": "say",
       "char": "Maya",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]...Okay. Yeah. Okay.",
       "voice": "assets/audio/voice/vol6_ch5_radio/018.mp3"
     },
     {
@@ -275,7 +275,7 @@
     },
     {
       "t": "narrate",
-      "text": "She sleeps. Tomorrow is Friday. Tomorrow is the rescue. She is ready to let the adults do it, for one more day. She sleeps well. She does not, tonight, dream.",
+      "text": "Tomorrow's Friday. Tomorrow's the rescue. She can let the grown-ups do it, for one more day. She sleeps. For once, she doesn't dream.",
       "voice": "assets/audio/voice/vol6_ch5_radio/052.mp3"
     },
     {

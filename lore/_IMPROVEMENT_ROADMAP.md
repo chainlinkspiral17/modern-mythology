@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 830: vol 6 voice drafts 7-8 (Sam's Ch 6-9; the friends alone).**
+Draft 7: Friday at the Kwik Stop (Jen: "You look like death"; Ben's slushie, the
+news told the way Ben would — "First word."), Saturday's call with Graciela (her
+"your father turned himself in yesterday" goes with the delayed turn: now Diego
+asked whether Sam's father knew where he was, and she didn't answer), Tuesday at
+the safehouse (Sam explains the imps: "this is going to sound insane"); the
+courthouse's chief now sleeps at the station after the Sunday-night chicken.
+Draft 8: Ben and Maya in the truck (Daisy: "She'll hide under the porch. That means
+she likes you"), Jesse alone with the news, Maya and F.T. ("I'm bad at faces.
+But okay."). 1,023 lines logged for new takes; liner notes regenerated.
+Draft N+1 targets: Ch 7 without Sam (the Pit Stop breakfast, the Henderson
+kitchen and driveway, the hospital), Ch 8's Kowalski kitchen; Ch 1-2's scenes
+without Sam (the Gas & Go, the oracles, the Pit Stop office); then the read-through
+of Ch 0-9 in order.
+
 **2026-12-22 · pass 829: the chief's turn, delayed (vol 6 voice draft 6).**
 Andy: "Delay his turn", then "Move plea, chief lies". 295 lines across Ch 5, 6, 8
 and 11 (`godot/tools/vol6_voice/draft6_chief.py`; plan as written in

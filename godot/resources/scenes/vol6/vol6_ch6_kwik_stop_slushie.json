@@ -51,17 +51,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup customer]Ben. Ben is in his Pit Stop shirt. His apron is off. He is, she registers, walking with the small specific casualness of a man who is trying very hard not to walk with anything other than casualness, which is — for those who know how to read Ben — a tell.",
+      "text": "[shot:closeup customer]Ben. In his Pit Stop shirt, apron off, walking with the very specific casualness of a guy trying extremely hard to walk casually — which, if you know how to read Ben, is a tell the size of a billboard.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam's heart begins to do a slow steady thing in her chest.",
+      "text": "Sam's heart starts doing a slow, heavy thing.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert slushie]Ben walks to the counter. He picks up a blue raspberry slushie cup. He fills it. He brings it to the counter. He sets it down.",
+      "text": "[shot:insert slushie]Ben goes to the machine. Picks a blue raspberry cup. Fills it. Brings it to the counter and sets it down very carefully, like it's evidence.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/011.mp3"
     },
     {
@@ -84,41 +84,41 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Diego is at a safehouse. He is alive. He is concussed and dehydrated but he is alive. The van got him out of the subdivision Wednesday night. The intercept happened this morning at seven thirty.",
+      "text": "He's out. He's alive. Concussion, dehydrated. But alive. They got him out of the subdivision Wednesday night, and this morning they got him off the van.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/015.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
-      "text": "Boyd — the man who hurt him — is in Nevada by tonight. Vince walked. Tomé took a payoff. Diego asked about you. He asked your name. That was the first word he said when Doyle put him in the van.",
+      "text": "Boyd — the one who hurt him — is headed for Nevada. Vince walked. Tomé took the money. And Sam. When Doyle put him in the car, the first thing he said was your name. First word.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/016.ogg"
     },
     {
       "t": "narrate",
-      "text": "[beat:lift][shot:closeup sam~]Sam holds the five in her hand. She does not, immediately, give him the change. She does not, immediately, do anything.",
+      "text": "[beat:lift][shot:closeup sam~]Sam stands there holding the five. She doesn't make change. She doesn't do anything.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "Then her face does the thing faces do when the thing the face has been holding for five days finally — finally — has somewhere to go.",
+      "text": "Then her face does the thing a face does when what it's been holding for five days finally — finally — has somewhere to go.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert register]Sam puts the five in the register. She gives Ben his change. The change is one dollar and seventy-one cents. She places the change in his palm. She closes his fingers over it, gently, with both of her hands.",
+      "text": "[shot:insert register]She puts the five in the register. Counts out his change, a dollar seventy-one, and puts it in his palm, and closes his fingers over it with both her hands.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/019.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup sam]She does not cry at the counter. The store is, for this moment, empty, but the security camera at the corner is on, and Sam Miller has, in the past five days, learned to live as if the cameras were always recording.",
+      "text": "[shot:closeup sam]She does not cry at the counter. The store's empty, but the camera in the corner is on, and Sam Miller has spent five days learning to live like every camera is always recording.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/020.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Thank you for the slushie order, sir.",
+      "text": "Thank you for choosing Kwik Stop, sir. Have a. Have a great day.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/021.mp3"
     },
@@ -131,7 +131,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert door]He turns. He walks to the door. He pushes it open. He pauses, half outside, and says, over his shoulder, in his normal voice:",
+      "text": "[shot:insert door]He turns and walks to the door, pushes it open, and stops halfway out to say over his shoulder, in his normal voice:",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/023.mp3"
     },
     {
@@ -144,7 +144,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah, Ben. I'm good.",
+      "text": "Yeah. Yeah, Ben. I'm good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/025.mp3"
     },
@@ -166,17 +166,17 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Sam stands behind the counter for one minute. Then two. Then she goes to the back, into the small employee bathroom, and she turns on the tap, and she leans her forehead against the cold porcelain of the sink, and she cries —",
+      "text": "[shot:establish]Sam stands behind the counter for a minute. Two. Then she goes in the back, to the tiny employee bathroom, turns the tap on so nobody can hear, leans her forehead against the cold sink, and cries —",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/029.ogg"
     },
     {
       "t": "narrate",
-      "text": "quietly, with the particular efficient relief of a person who has been carrying a five-day-long grief that has just, finally, been given permission to start putting itself down.",
+      "text": "quietly, with the efficient relief of somebody who's been carrying five days of grief and has just been told she can start setting it down.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/030.ogg"
     },
     {
       "t": "narrate",
-      "text": "She cries for two minutes. She washes her face. She comes back out. She finishes her shift.",
+      "text": "Two minutes. Then she washes her face, fixes her ponytail, and goes back out and finishes her shift, because the slushie machine doesn't care.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/031.mp3"
     },
     {

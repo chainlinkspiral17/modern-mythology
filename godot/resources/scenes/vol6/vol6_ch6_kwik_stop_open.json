@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:morning_bright][shot:establish]Sam clocks in. Jen is at the back counter doing the morning prep — the coffee carafes, the breakfast burrito warmer, the small stack of NEW AUBURN SENTINEL papers stacked beside the register.",
+      "text": "[mood:morning_bright][shot:establish]Sam clocks in. Jen's at the back counter doing morning prep — the coffee carafes, the breakfast burrito warmer, the stack of New Auburn Sentinels by the register.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/005.mp3"
     },
     {
@@ -52,20 +52,20 @@
     {
       "t": "say",
       "char": "Jen",
-      "text": "Morning, Sammy.",
+      "text": "Morning, sunshine. You look like death.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/009.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]Morning.",
+      "text": "[shot:closeup sam]Thanks, Jen. Morning to you too.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/010.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup jen]Jen looks at her for a second longer than usual.",
+      "text": "[shot:closeup jen]Jen looks at her a second longer than usual.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/011.mp3"
     },
     {
@@ -85,60 +85,60 @@
     {
       "t": "say",
       "char": "Jen",
-      "text": "You good today.",
+      "text": "You good today, baby?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/014.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I'm good.",
+      "text": "Totally. Super good. Never better. Why.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/015.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
-      "text": "You let me know if you need a break, alright? I'm here all day.",
+      "text": "Uh huh. You need a break, you take one. Don't ask me. Just go. I'm here all day.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/016.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "...Okay. Thanks.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/017.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup jen~]Jen does not, this morning, ask about Diego. Jen had, on Wednesday afternoon when Detective Ramirez left, walked over from the back office where she had been doing inventory and had said, quietly: Sammy.",
+      "text": "[shot:closeup jen~]Jen doesn't ask about Diego. On Wednesday, after Detective Ramirez left, Jen had come out of the back office where she'd been doing inventory and said, quietly: Sammy.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/018.ogg"
     },
     {
       "t": "narrate",
-      "text": "I don't know what's happening but I'm here, and I'm going to act like I don't know what's happening, and that's because that's what I think you need from me. Sam had nodded. Jen had returned to inventory.",
+      "text": "I don't know what's going on, and I'm going to act like I don't know what's going on, because I think that's what you need from me. But I'm here. Sam had nodded. Jen had gone back to inventory.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/019.ogg"
     },
     {
       "t": "narrate",
-      "text": "It was the most adult thing anybody but Graciela had said to Sam in a week.",
+      "text": "It was the most grown-up thing anybody but Graciela had said to her all week.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/020.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert clock]Sam puts on her apron. She stocks the front cooler. She watches the parking lot. She watches the clock — the actual clock, the one on the wall by the office door, which is not nine minutes fast. The actual clock reads 06:58. The microwave clock reads 07:07.",
+      "text": "[shot:insert clock]Sam puts on her apron. Stocks the front cooler. Watches the lot. Watches the clock — the real one, by the office door, not the microwave, which runs nine minutes fast and lies to everyone.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/021.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "In sixty-two minutes my mother will text me.",
+      "text": "Somewhere this morning, on some highway, somebody's going to stop a van. And I'm going to be ringing up breakfast burritos.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "She works.",
+      "text": "She works. It's the only thing she can do.",
       "voice": "assets/audio/voice/vol6_ch6_kwik_stop_open/023.mp3"
     },
     {

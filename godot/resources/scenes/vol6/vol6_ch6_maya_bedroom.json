@@ -35,7 +35,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright][shot:insert laptop]Maya has been at her ThinkPad since one. She has not been doing anything productive. She has been scrolling, refreshing, scrolling again.",
+      "text": "[mood:day_bright][shot:insert laptop]Maya's been at her ThinkPad since one, doing nothing productive. Scroll. Refresh. Scroll. Refresh. If anxiety burned calories she'd be an Olympian.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/006.ogg"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "t": "narrate",
-      "text": "She has not, since that message, received another. She refreshes the chat window.",
+      "text": "Nothing since. She refreshes. Again. Again.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/008.mp3"
     },
     {
@@ -120,7 +120,7 @@
       "via": "text",
       "t": "say",
       "char": "Maya",
-      "text": "Okay. I will.",
+      "text": "Okay. I will. (I'm bad at faces. But okay.)",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/019.mp3"
     },
@@ -134,13 +134,13 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bed]Maya closes the laptop. She lies down on her bed. She stares at the ceiling. The pale yellow ceiling. She does not nap.",
+      "text": "[shot:insert bed]Maya closes the laptop and lies down and stares at her ceiling, which is pale yellow and has no answers. She does not nap.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/021.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "[mood:macro_haze][shot:closeup maya~]One of the adults is going to have an issue this weekend. F.T. doesn't know which. The Demons flagged an anomaly. I am supposed to look at faces and trust my read.",
+      "text": "[mood:macro_haze][shot:closeup maya~]One of the grown-ups is going to 'have an issue' this weekend. F.T. doesn't know which. The Demons flagged an 'anomaly.' And I'm supposed to look at faces and trust my read. Me. I once thought the school librarian hated me for an entire year. She had allergies.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/022.mp3"
     },
     {
@@ -152,19 +152,19 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "And the people I haven't met yet — somewhere there is a Miriam I've heard about, somewhere there is, presumably, my father, whose status this week I have not been told.",
+      "text": "And the people I haven't met — somewhere there's a Miriam I keep hearing about, and somewhere there's, presumably, my father, whose status this week nobody has told me. Cool. Normal.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/024.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Eleven adults. One of them is going to have an issue.",
+      "text": "Eleven grown-ups. One of them's going to have an issue.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/025.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "I need to pay attention to faces tomorrow.",
+      "text": "I need to pay attention to faces tomorrow. I'm going to stare at everybody. That won't be weird at all.",
       "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/026.mp3"
     },
     {
