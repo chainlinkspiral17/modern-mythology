@@ -6000,6 +6000,13 @@ func _render() -> void:
 		_hand_cards.append("leap")
 		_log_line("[color=#ffd07a][b]LEAP in hand[/b] — bindle assembled.[/color]")
 		_show_toast("[b]LEAP[/b] unlocked — play it at any open threshold.", "#ffd07a")
+	# THE RUSH, FULL HOUSE, THE SPLIT SHIFT: no bundle, so LEAP comes
+	# once the orders and connections are done, for the walk out.
+	if _arcana_id == "fool" and not bool((_setup.get("win_conditions", {}) as Dictionary).get("require_bindle_assembled", true)) \
+			and _action_cards.has("leap") and not ("leap" in _hand_cards) and not _game_over and _wave2_ready_but_door():
+		_hand_cards.append("leap")
+		_log_line("[color=#ffd07a][b]LEAP in hand[/b] — the shift's work is done; walk out a door.[/color]")
+		_show_toast("[b]LEAP[/b] is in your hand — play it at a door.", "#ffd07a")
 	if _action_cards.has("step_through") and not ("step_through" in _hand_cards) \
 			and not _game_over and _wave2_ready_but_door():
 		_hand_cards.append("step_through")
@@ -6171,7 +6178,7 @@ func _goal_line_text() -> String:
 func _goal_items() -> Array:
 	var wc: Dictionary = _setup.get("win_conditions", {})
 	var out: Array = []
-	if _arcana_id == "fool":
+	if _arcana_id == "fool" and bool(wc.get("require_bindle_assembled", true)):
 		out.append({"label": "bundle", "done": _bindle_assembled})
 	var need_connect: int = int(wc.get("require_visitors_connected_min", 3))
 	out.append({"label": "connect %d/%d" % [_connections_made.size(), need_connect],
@@ -6201,7 +6208,8 @@ func _goal_items() -> Array:
 		out.append({"label": lbl, "done": ok})
 	if is_fool_schema:
 		var fs: Dictionary = _visitors_state.get("faith", {})
-		out.append({"label": "Faith with you", "done": fs.get("arrived", false) and String(fs.get("pos", "")) == _player_pos})
+		if bool(wc.get("require_faith_adjacent", true)):
+			out.append({"label": "Faith with you", "done": fs.get("arrived", false) and String(fs.get("pos", "")) == _player_pos})
 		out.append({"label": _door_goal_label("at a door, then LEAP"), "done": _is_threshold(_player_pos)})
 	elif _arcana_id in majors:
 		if _inertia > 0:
@@ -6886,15 +6894,23 @@ func _win_conditions_met() -> bool:
 			return false
 		return true
 	# ── Fool schema (default) ───────────────────────────────────
-	if not _bindle_assembled:
+	# THE RUSH / FULL HOUSE / THE SPLIT SHIFT set the bundle and Faith
+	# to false and count orders instead; this check used to demand the
+	# bundle and Faith in every Fool scenario.
+	if bool(wc.get("require_bindle_assembled", true)) and not _bindle_assembled:
 		return false
 	if _connections_made.size() < int(wc.get("require_visitors_connected_min", 3)):
 		return false
+	if int(_flags.get("orders_delivered", 0)) < int(wc.get("require_orders_delivered_min", 0)):
+		return false
 	if _inertia >= int(wc.get("require_inertia_below", 7)):
+		return false
+	if not _named_win_conditions_met():
 		return false
 	# Faith adjacent
 	var faith_state: Dictionary = _visitors_state.get("faith", {})
-	if not (faith_state.get("arrived", false) and faith_state.get("pos", "") == _player_pos):
+	if bool(wc.get("require_faith_adjacent", true)) \
+			and not (faith_state.get("arrived", false) and faith_state.get("pos", "") == _player_pos):
 		return false
 	# Threshold space
 	if not _is_threshold(_player_pos):
@@ -9527,6 +9543,7 @@ func _inertia_cap() -> int:
 func _wave2_ready_but_door() -> bool:
 	var wc: Dictionary = _setup.get("win_conditions", {})
 	return (_connections_made.size() >= int(wc.get("require_visitors_connected_min", 0))
+		and int(_flags.get("orders_delivered", 0)) >= int(wc.get("require_orders_delivered_min", 0))
 		and _inertia < int(wc.get("require_inertia_below", 99))
 		and _named_win_conditions_met())
 
