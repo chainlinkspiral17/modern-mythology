@@ -3869,9 +3869,20 @@ their committed .import) — the music player's covers never loaded on any machi
   (setsid + nohup, log in ~/.cache/hero_studio.log), checks it came up, and
   returns the prompt; `--foreground` keeps the old way. Stop: the page's QUIT or
   `meshy_pipeline.py stop`; restart after a pull: the same command.
+- SAVE IN THE BACKGROUND. The user: "it stops when I save" — the page said
+  "Hero Studio is not running" in the middle of a SAVE. SAVE ran inside one
+  request; a long Drive upload (the cleaned models and maps are many MB) outlived
+  the browser's patience for one answer (Firefox: 300 s), the request failed, and
+  the page took any failed request for a stopped Studio. Now POST /api/git/push
+  starts SAVE in a thread and returns at once; the page asks GET /api/git/save
+  every 2 s (the button counts SAVING… m:ss) and shows the steps at the end; a
+  SAVE that dies reports its error and the Studio stays up; a failed request
+  first asks the Studio whether it is there before saying it is not. Tested in
+  a browser here: SAVE runs, polls and reports.
 Draft N+1 targets: the user's play after the pull; a gate that no JPEG under
 godot/assets carries an ICC profile; a login autostart for the Studio if the
-user wants one (outside the repo: their go-ahead first).
+user wants one (outside the repo: their go-ahead first); live SAVE steps while
+it runs (now they come at the end).
 
 **2026-12-22 · pass 824: Faust's two windows trimmed.**
 make_frame_ring trim on Faust's east window over the radiator (the loose
