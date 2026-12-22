@@ -193,6 +193,7 @@ func _camera_tour(key: String) -> void:
 			sc = s
 	if sc.is_empty():
 		print("no scenario %s" % key)
+		get_tree().quit(1)
 		return
 	var game: Control = GAME.instantiate()
 	game.start_scenario(sc.arcana, sc.location, sc.hand, sc.id, false)
@@ -222,6 +223,7 @@ func _camera_tour(key: String) -> void:
 		print("TOUR %s · %s · fp=%s · cam=%s" % [sc.location, sid, str(game._fp_backdrop), str(spec.get("origin", "-"))])
 	_FPC.hud_visible = true
 	game.queue_free()
+	get_tree().quit(0)
 
 
 func _pad_check() -> void:
