@@ -686,6 +686,14 @@ def main():
     bpy.ops.export_scene.gltf(filepath=dst, export_format="GLB", export_image_format="JPEG",
                               export_jpeg_quality=o["quality"], export_apply=True,
                               export_animations=False, export_yup=True)
+    # (2026-12-22) the JPEGs this Blender writes may carry an ICC colour
+    # profile Godot 4.6 cannot decode — the model then imports with no colour
+    # map and plays WHITE (the Machine's re-cut cast). Dropped losslessly.
+    try:
+        import jpeg_clean
+        jpeg_clean.clean_glb(dst)
+    except ImportError:
+        print("SLIM-NOTE jpeg_clean not found: the maps keep any colour profile", flush=True)
     integrity = meshy_integrity.measure(dst) if meshy_integrity is not None else None
     print("SLIM " + json.dumps({
         "tris_in": tris_in, "tris_out": tris_out,

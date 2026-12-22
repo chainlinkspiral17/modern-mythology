@@ -98,7 +98,7 @@ fi
 # the first maps it was given (white or scrambled on a new model). This
 # rewrites any map that is not the GLB's own and leaves the mark below.
 if command -v python3 >/dev/null 2>&1; then
-	python3 "$ROOT/godot/tools/meshy_pipeline.py" maps --quiet 2>/dev/null || true
+	python3 "$ROOT/godot/tools/meshy_pipeline.py" maps --quiet || echo "  !! the model-picture check failed (the lines above say why) — send Claude those lines"
 fi
 # (2026-11-10) Godot plays a model from its import cache, not from the .glb:
 # a model the pipeline just re-cut (`meshy_pipeline.py slim` leaves this
