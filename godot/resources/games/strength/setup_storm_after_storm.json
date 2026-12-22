@@ -144,6 +144,27 @@
   "notes": "Strength scenario \u00b7 hardest variant. Higher inertia start (3), tighter strain cap (11 \u2192 loss at 13), larger time-per-turn cost. Win: cage addressed (LET GO on hinges to close OR STAND GROUND with brass pin to consecrate open) + 2 of 3 visitors. Loss: strain pin at 13 (door tears off), OR run to max_turns with cage unaddressed (the storm has had a vote and won the vote). The_canvas_heap is a passive starting presence that connects through CARRY (helping Marv fold). Three new visitors: Marv the long-time groomer (knew Lila better than anyone except Roy), the insurance adjuster Charles Lavelle (paperwork-shaped \u00b7 doesn't connect through gesture, connects through STAND GROUND while Roy signs the depreciation schedule), the_kid_with_the_cat_carrier (a kid named Henry whose family cat went missing in the storm \u00b7 he's asking everyone in town if they've seen her \u00b7 he doesn't know about Lila and Roy doesn't tell him).",
   "scenario_visitors": [
     {
+      "id": "the_canvas_heap",
+      "name": "The collapsed big-top canvas",
+      "helper": true,
+      "arrival": {
+        "kind": "scheduled",
+        "turn": 1,
+        "pos": "big_top",
+        "to": "big_top"
+      },
+      "connect_via": {
+        "kind": "card_at_pos",
+        "card": "carry",
+        "player_pos": "big_top"
+      },
+      "lore_token": "the_canvas_holds_its_shape",
+      "lore_text": "The big-top canvas, dropped flat by the storm. Eighteen panels of dyed cotton duck stitched in 1986. Still smells like elephant straw if you push your face into it.",
+      "accent": "#b0a080",
+      "mood": "preoccupied",
+      "tutorial_note": "The canvas connects through CARRY at the big top: you help Marv fold it."
+    },
+    {
       "id": "marv_the_groomer",
       "name": "Marv DeJean (groomer \u00b7 '78 to '93)",
       "as_hand_id": "marv",

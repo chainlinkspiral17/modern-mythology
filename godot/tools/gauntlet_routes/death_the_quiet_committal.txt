@@ -1,0 +1,27 @@
+# THE QUIET COMMITTAL by hand: open at the gate, six verses at vault row N
+# alternating ROUND and HOLD HAND, close the register, STEP THROUGH.
+#   --script res://tools/gauntlet_routes/death_the_quiet_committal.txt --only death/the_quiet_committal --seed 1
+# Ends "RESULT · won" on turn 6.
+play close_eyes
+go central_mausoleum
+go vault_row_n
+play round
+play hold_hand
+end
+until action
+play hold_hand
+end
+until action
+play round
+end
+until action
+play hold_hand
+end
+until action
+play round
+end
+until action
+play hold_hand
+go central_mausoleum
+play check_chart
+play step_through

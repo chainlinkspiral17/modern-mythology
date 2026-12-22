@@ -1168,6 +1168,17 @@ func _load_data() -> void:
 	# universal card of the same id for this run only.
 	for c: Dictionary in _setup.get("scenario_action_cards", []):
 		_action_cards[c["id"]] = c
+	# Wave-2 arcana had no card that ends a run at a door, so they won
+	# only at the end of the shift. STEP THROUGH is that card; it joins
+	# the hand once the win conditions short of the door are met.
+	if not (_arcana_id in ["fool", "magician", "chariot", "lovers", "hierophant", "emperor", "empress", "priestess"]) \
+			and not _action_cards.has("step_through"):
+		_action_cards["step_through"] = {
+			"id": "step_through", "title": String(_setup.get("exit_card_title", "STEP THROUGH")),
+			"time_cost": 2, "starter": false,
+			"flavor": String(_setup.get("exit_card_flavor", "The night has what it needed from you. Go through.")),
+			"requires": [{"kind": "at_threshold"}, {"kind": "win_conditions_met"}],
+			"effects": [{"kind": "trigger_win", "from_threshold": "player_pos"}]}
 	# Hand-drafting pools (Wave 2). Universal + per-hand add-card ids;
 	# eligibility against the merged _action_cards happens at draft time.
 	_draft_pools_def = _load_json(FRAMEWORK_DRAFT_POOLS)
@@ -1178,7 +1189,7 @@ func _load_data() -> void:
 	for cid: String in _action_cards.keys():
 		var c: Dictionary = _action_cards[cid]
 		if c.get("starter", false): continue
-		if cid == "leap" or cid == "bundle": continue
+		if cid == "leap" or cid == "bundle" or cid == "step_through": continue
 		_tableau_stock[cid] = int(c.get("stock", 2))
 	# Visitors → id-keyed dict, plus the mood→step fallback table.
 	var v_def := _load_json(arc_root + "visitors.json")
@@ -1306,6 +1317,9 @@ func _load_data() -> void:
 		_collect_settable_keys((_action_cards[sk_c] as Dictionary).get("effects", []))
 	for sk_g in (_gravity_deck_def.get("cards", []) as Array):
 		_collect_settable_keys((sk_g as Dictionary).get("effects", []))
+	for sk_d in (_setup.get("scenario_deadlines", []) as Array):
+		if sk_d is Dictionary and String((sk_d as Dictionary).get("key", "")) != "":
+			_settable_keys[String((sk_d as Dictionary).get("key", ""))] = true
 
 
 # ── Run initialization ──────────────────────────────────────────────
@@ -2926,7 +2940,7 @@ func _make_track_label(text: String) -> Label:
 func _inertia_mood(level: int) -> String:
 	var thresholds: Array = _setup.get("inertia_thresholds", [])
 	if thresholds.is_empty():
-		return "Inertia %d / 12 — the room's hold on you. 12 = the loop closes." % level
+		return "%s %d / %d — the room's hold on you. At %d the run ends." % [_inertia_name(), level, _inertia_cap(), _inertia_cap()]
 	var matched: Dictionary = {}
 	for t: Dictionary in thresholds:
 		if int(t.get("level", 0)) <= level:
@@ -2934,7 +2948,7 @@ func _inertia_mood(level: int) -> String:
 	var label: String = String(matched.get("label", "")) if not matched.is_empty() else ""
 	# Rich tooltip — current label + a sense of the next step
 	var out: PackedStringArray = []
-	out.append("Inertia %d / 12" % level)
+	out.append("%s %d / %d" % [_inertia_name(), level, _inertia_cap()])
 	if label != "":
 		out.append("\"" + label + "\"")
 	# What's coming
@@ -2947,7 +2961,10 @@ func _inertia_mood(level: int) -> String:
 		var diff: int = int(next_t.get("level", 12)) - level
 		out.append("In %d more tick%s: %s" % [diff, "" if diff == 1 else "s", String(next_t.get("label", ""))])
 	out.append("")
-	out.append("Inertia is the room's hold on you. At 12 the loop closes — the 24-hour diner of the soul.")
+	if _arcana_id == "fool":
+		out.append("Inertia is the room's hold on you. At %d the loop closes — the 24-hour diner of the soul." % _inertia_cap())
+	else:
+		out.append("%s is the room's hold on you. At %d the run ends." % [_inertia_name(), _inertia_cap()])
 	return "\n".join(out)
 
 
@@ -5039,7 +5056,7 @@ func _render_tableau() -> void:
 		var card: Dictionary = _action_cards[cid]
 		if card.get("starter", false):
 			continue
-		if cid == "leap" or cid == "bundle":
+		if cid == "leap" or cid == "bundle" or cid == "step_through":
 			continue   # milestone awards, not purchases
 		if int(_tableau_stock.get(cid, 0)) <= 0:
 			continue   # out of stock — purchased out this run
@@ -5983,12 +6000,18 @@ func _render() -> void:
 		_hand_cards.append("leap")
 		_log_line("[color=#ffd07a][b]LEAP in hand[/b] — bindle assembled.[/color]")
 		_show_toast("[b]LEAP[/b] unlocked — play it at any open threshold.", "#ffd07a")
+	if _action_cards.has("step_through") and not ("step_through" in _hand_cards) \
+			and not _game_over and _wave2_ready_but_door():
+		_hand_cards.append("step_through")
+		var st_t: String = String(_action_cards["step_through"].get("title", "STEP THROUGH"))
+		_log_line("[color=#ffd07a][b]%s in hand[/b] — everything's done but the door.[/color]" % st_t)
+		_show_toast("[b]%s[/b] is in your hand — play it at a door." % st_t, "#ffd07a")
 	_phase_label.text = "PHASE: " + Phase.keys()[_phase]
 	_phase_label.tooltip_text = _phase_what_now(_phase) + "\n\n(Click for full rules.)"
 	var max_turns_ui: int = int(_setup.get("max_turns", 14))
 	_turn_label.text  = "Turn %d / %d" % [_turn, max_turns_ui]
 	_time_label.text  = "Time %d / %d" % [_time, _next_time_reset]
-	_inertia_label.text = "Inertia %d / 12" % _inertia
+	_inertia_label.text = "%s %d / %d" % [_inertia_name(), _inertia, _inertia_cap()]
 	_sanity_label.text  = "Sanity %d" % _sanity
 	# Major-arcana per-hand stats. Stagnation + Doubt are shared across
 	# Magician / Priestess / Empress (all three feel the room sour and
@@ -6188,7 +6211,9 @@ func _goal_items() -> Array:
 			out.append({"label": _door_goal_label("at a door"), "done": _is_threshold(_player_pos)})
 	else:
 		var mt: int = int(_setup.get("max_turns", 14))
-		out.append({"label": "hold out to turn %d" % mt, "done": _turn > mt})
+		if bool(wc.get("require_threshold_space", true)):
+			out.append({"label": _door_goal_label("at a door, then STEP THROUGH"), "done": _is_threshold(_player_pos)})
+		out.append({"label": "or hold out to turn %d" % mt, "done": _turn > mt})
 	return out
 
 
@@ -6419,6 +6444,38 @@ func _meta_value(key: String) -> int:
 	return int(v) if (v is int or v is float) else 0
 
 
+# scenario_deadlines: named losses with a clock. Each entry is
+#   {"key": "ward_5_unstripped_at_noon", "by_turn": 8,
+#    "unless": "ward_5_stripped", "text": "..."}
+# Once turn by_turn has ended and `unless` (a flag or counter) is
+# still unset, `key` is set, which a loss_conditions entry of the same
+# name turns into a loss. A warning shows the turn before.
+func _tick_scenario_deadlines() -> void:
+	for d in (_setup.get("scenario_deadlines", []) as Array):
+		if not (d is Dictionary):
+			continue
+		var dd: Dictionary = d
+		var key: String = String(dd.get("key", ""))
+		var by_turn: int = int(dd.get("by_turn", 0))
+		var unless: String = String(dd.get("unless", ""))
+		if key == "" or by_turn <= 0 or _flag_or_meta_true(key):
+			continue
+		if unless != "" and _flag_or_meta_true(unless):
+			continue
+		if _turn > by_turn:
+			_flags[key] = true
+			var t: String = String(dd.get("text", ""))
+			if t != "":
+				_log_line("[color=#ff5040][b]· %s[/b][/color]" % t)
+		elif _turn == by_turn:
+			var w: String = String(dd.get("warning", ""))
+			if w == "" and unless != "":
+				w = "Last turn for: %s" % unless.replace("_", " ")
+			if w != "":
+				_show_toast(w, "#ffb060")
+				_log_line("[color=#ffb060]· %s[/color]" % w)
+
+
 func _flag_or_meta_true(key: String) -> bool:
 	if key == "":
 		return false
@@ -6534,6 +6591,11 @@ func _is_threshold(pos: String) -> bool:
 	for s: Dictionary in _location.get("spaces", []):
 		if s.get("id", "") == pos and s.get("kind", "") == "threshold":
 			return true
+	# A setup's thresholds[] names its exits (with their ending tokens),
+	# and some are rooms the location calls "named" (a mausoleum).
+	for t_v in _setup.get("thresholds", []):
+		if t_v is Dictionary and String((t_v as Dictionary).get("id", "")) == pos:
+			return not _threshold_token_locked(pos)
 	return false
 
 
@@ -6810,6 +6872,19 @@ func _win_conditions_met() -> bool:
 		if bool(wc.get("require_threshold_space", true)) and not _is_threshold(_player_pos):
 			return false
 		return true
+	# ── Wave-2 schema (every arcana without a branch above) ─────
+	# Connections + Inertia + the scenario's named conditions, at one
+	# of its doors. STEP THROUGH (added in _load_data) plays it.
+	if _arcana_id != "fool":
+		if _connections_made.size() < int(wc.get("require_visitors_connected_min", 0)):
+			return false
+		if _inertia >= int(wc.get("require_inertia_below", 99)):
+			return false
+		if not _named_win_conditions_met():
+			return false
+		if bool(wc.get("require_threshold_space", true)) and not _is_threshold(_player_pos):
+			return false
+		return true
 	# ── Fool schema (default) ───────────────────────────────────
 	if not _bindle_assembled:
 		return false
@@ -6885,6 +6960,7 @@ func _on_play_card(cid: String) -> void:
 		_resolve_framework_card(card)
 	elif card.has("passive_effect"):
 		_apply_framework_card_mechanic(card.get("id", ""), "passive")
+	_check_card_connects(cid)
 	# Remove from hand (except for starter Zero Cost — they refresh next planning)
 	_hand_cards.erase(cid)
 	if cid in BASIC_RESTING:
@@ -6908,6 +6984,17 @@ func _resolve_effects(effects: Array) -> void:
 
 func _resolve_effect(e: Dictionary) -> void:
 	var kind: String = e.get("kind", "")
+	# Wave-2 setups name Inertia after their own pressure
+	# (starting_state.tension_stat: "indecision", "vigil", "strain").
+	# lose_<that> / gain_<that> are Inertia under that name.
+	var tstat: String = String((_setup.get("starting_state", {}) as Dictionary).get("tension_stat", ""))
+	if kind == "lose_indecision" and tstat != "indecision":
+		kind = "lose_inertia"   # Lovers' votive: indecision is the Lovers' inertia
+	if tstat != "" and tstat != "inertia":
+		if kind == "lose_" + tstat:
+			kind = "lose_inertia"
+		elif kind == "gain_" + tstat:
+			kind = "gain_inertia"
 	match kind:
 		"gain_time":
 			# In-turn modifier only — Time refreshes next turn and
@@ -6923,7 +7010,7 @@ func _resolve_effect(e: Dictionary) -> void:
 				_flags["guard_ignore_next_gravity_inertia"] = false
 				_log_line("[color=#7cffb0]GUARD absorbed +%d Inertia.[/color]" % e.get("amount", 0))
 			else:
-				_inertia = min(12, _inertia + int(e.get("amount", 0)))
+				_inertia = min(_inertia_cap(), _inertia + int(e.get("amount", 0)))
 				_log_line("[color=#ff8060]+%d Inertia[/color] → %d" % [e.get("amount", 0), _inertia])
 		"lose_inertia":
 			_inertia = max(0, _inertia - int(e.get("amount", 0)))
@@ -7081,7 +7168,9 @@ func _resolve_effect(e: Dictionary) -> void:
 		"auto_connect_visitor":
 			_connect_visitor(e.get("visitor", ""))
 		"trigger_win":
-			_trigger_win(e.get("from_threshold", _player_pos))
+			# "player_pos" names wherever the player stands (LEAP).
+			var ft: String = String(e.get("from_threshold", "player_pos"))
+			_trigger_win(_player_pos if ft == "player_pos" else ft)
 		"set_next_time_reset":
 			_next_time_reset = int(e.get("value", 6))
 		"if_played_this_turn":
@@ -7403,6 +7492,37 @@ func _resolve_effect(e: Dictionary) -> void:
 				lines.append("  %d · %s" % [i + 1, card_p.get("title", cid_p)])
 			_log_line("\n".join(lines))
 
+		"choose_discard_one_peeked":
+			# VAGRANT: after the peek, bury one of those Gravity cards
+			# (send it to the bottom of the draw pile). Uses the choose
+			# modal; "Keep them" leaves the order alone.
+			var peek_n: int = min(3, _gravity_draw_pile.size())
+			var opts: Array = []
+			for i in peek_n:
+				var idx: int = _gravity_draw_pile.size() - 1 - i
+				var gid: String = _gravity_draw_pile[idx]
+				var gtitle: String = String(_find_gravity_card(gid).get("title", gid))
+				opts.append({"label": "Bury %s" % gtitle,
+					"effects": [{"kind": "bury_gravity_card", "id": gid}]})
+			if not opts.is_empty():
+				opts.append({"label": "Keep them", "effects": []})
+				_prompt_choose(opts)
+		"bury_gravity_card":
+			var bid: String = String(e.get("id", ""))
+			var bi: int = _gravity_draw_pile.find(bid)
+			if bi >= 0:
+				_gravity_draw_pile.remove_at(bi)
+				_gravity_draw_pile.insert(0, bid)
+				_log_line("[color=#c8a268][i]%s goes to the bottom of the deck.[/i][/color]" % String(_find_gravity_card(bid).get("title", bid)))
+		"decrement_random_demon_stock":
+			var demon_ids: Array = []
+			for dcid: String in _tableau_stock.keys():
+				if String((_action_cards.get(dcid, {}) as Dictionary).get("category", "")) == "demon" and int(_tableau_stock[dcid]) > 0:
+					demon_ids.append(dcid)
+			if not demon_ids.is_empty():
+				var pick_d: String = demon_ids[randi() % demon_ids.size()]
+				_tableau_stock[pick_d] = int(_tableau_stock[pick_d]) - 1
+				_log_line("[color=#ff8060]· one %s is gone from the tableau (%d left).[/color]" % [String(_action_cards[pick_d].get("title", pick_d)), int(_tableau_stock[pick_d])])
 		"set_cross_arcana_flag":
 			var target: String = String(e.get("target", ""))
 			var key_s: String = String(e.get("key", ""))
@@ -7850,6 +7970,32 @@ func _check_composite_connections() -> void:
 				break
 		if all_met:
 			_connect_visitor(vid)
+
+
+# connect_via kinds that fire on a card play: card_at_pos (play CARD
+# at PLAYER_POS) and card_at_pos_on_arrival_turn (the same, on the
+# turn they arrive). These were described in tooltips but never
+# checked, so those visitors could not connect.
+func _check_card_connects(cid: String) -> void:
+	for vid in _visitors_def:
+		var cv_v: Variant = (_visitors_def[vid] as Dictionary).get("connect_via", null)
+		if not (cv_v is Dictionary):
+			continue
+		var cv: Dictionary = cv_v
+		var kind: String = String(cv.get("kind", ""))
+		if kind != "card_at_pos" and kind != "card_at_pos_on_arrival_turn":
+			continue
+		var st: Dictionary = _visitors_state.get(vid, {})
+		if st.is_empty() or not st.get("arrived", false) or st.get("connected", false) or st.get("consumed", false):
+			continue
+		if String(cv.get("card", "")) != cid:
+			continue
+		var want_pos: String = String(cv.get("player_pos", ""))
+		if want_pos != "" and want_pos != _player_pos:
+			continue
+		if kind == "card_at_pos_on_arrival_turn" and int(st.get("arrived_turn", -1)) != _turn:
+			continue
+		_connect_visitor(String(vid))
 
 
 func _check_connect_subcondition(sub: Dictionary) -> bool:
@@ -8754,7 +8900,7 @@ func _apply_framework_card_mechanic(cid: String, result: String) -> void:
 				"s":
 					_pop_top_gravity_card()
 				"fail":
-					_inertia = min(12, _inertia + 1)
+					_inertia = min(_inertia_cap(), _inertia + 1)
 		"guard":
 			# Sets a flag that next Gravity-card Inertia tick is ignored.
 			if result == "ss" or result == "s":
@@ -8800,7 +8946,7 @@ func _apply_framework_card_mechanic(cid: String, result: String) -> void:
 						if last_card.has("double_success"):
 							_apply_framework_card_mechanic(_last_played_cid, "s")
 					"fail":
-						_inertia = min(12, _inertia + 1)
+						_inertia = min(_inertia_cap(), _inertia + 1)
 
 
 func _pop_top_gravity_card() -> void:
@@ -8933,6 +9079,7 @@ func _phase_action() -> void:
 	# Start of new turn — increment, reset played-this-turn
 	_turn += 1
 	_played_this_turn.clear()
+	_tick_scenario_deadlines()
 	# Reset per-turn Gravity modifiers + framework-card buffs
 	_this_turn_cost_bump_min = 99
 	_this_turn_cost_bump_amt = 0
@@ -8948,7 +9095,7 @@ func _phase_action() -> void:
 	var tick: int = int((_setup.get("starting_state", {}) as Dictionary).get("inertia_per_turn", 1))
 	tick += _room_attention
 	if tick > 0:
-		_inertia = min(12, _inertia + tick)
+		_inertia = min(_inertia_cap(), _inertia + tick)
 	# Magician arcana: stagnation ticks per turn the same way
 	# inertia does. Triggers loss at stagnation_max (default 12).
 	if _stagnation_per_turn > 0:
@@ -9264,7 +9411,7 @@ func _phase_drift() -> void:
 				_show_toast("[b]%s[/b] consumed by the room" % nm, "#ff6060")
 	# Counter-haunted flag: standing on COUNTER adds +1 Inertia
 	if _counter_haunted and _player_pos == "counter":
-		_inertia = min(12, _inertia + 1)
+		_inertia = min(_inertia_cap(), _inertia + 1)
 		_log_line("[color=#ff8060]+1 Inertia (counter is calling)[/color]")
 
 
@@ -9364,6 +9511,26 @@ func _drift_one_visitor(vid: String) -> void:
 # BFS from `start`, return the first hop along the shortest path
 # toward ANY of the target ids. Empty string if no path or already
 # at a target.
+# What this run calls Inertia (a Wave-2 setup's tension_label,
+# e.g. "Strain") and where it ends the run (loss_conditions.inertia_max).
+func _inertia_name() -> String:
+	var tl: String = String((_setup.get("starting_state", {}) as Dictionary).get("tension_label", ""))
+	return tl.capitalize() if tl != "" else "Inertia"
+
+
+func _inertia_cap() -> int:
+	return int((_setup.get("loss_conditions", {}) as Dictionary).get("inertia_max", 12))
+
+
+# Wave-2 win conditions with the door left out: when this holds,
+# STEP THROUGH joins the hand.
+func _wave2_ready_but_door() -> bool:
+	var wc: Dictionary = _setup.get("win_conditions", {})
+	return (_connections_made.size() >= int(wc.get("require_visitors_connected_min", 0))
+		and _inertia < int(wc.get("require_inertia_below", 99))
+		and _named_win_conditions_met())
+
+
 # Steps (1 Time each) from `start` to the nearest open threshold.
 # -1 when no door can be reached. The play-test found players (and
 # the bot) arriving at the door with too little Time left for LEAP,

@@ -139,8 +139,38 @@ def audit(arcana, path):
     for iid, it in (items.items() if isinstance(items, dict) else []):
         for k in ("on_pickup", "side_effects", "on_use"):
             walk(it.get(k, []), eff, f"item:{iid}", set())
+    for d in s.get("scenario_deadlines", []):
+        if d.get("key"):
+            settable.add(d["key"])
+    for d in s.get("scenario_deadlines", []):
+        u = d.get("unless", "")
+        if u and u not in settable:
+            iss["broken"].append(f"deadline '{d.get('key')}' waits on '{u}', which no card sets")
+    # Spaces that scenario cards name must be on this board.
+    def _pos_names(objs):
+        for o in objs or []:
+            if not isinstance(o, dict):
+                continue
+            for k in ("pos", "at_pos"):
+                if isinstance(o.get(k), str) and o.get(k) not in ("", "player_pos"):
+                    yield o[k]
+            for k in ("any_of", "positions"):
+                if isinstance(o.get(k), list):
+                    yield from (x for x in o[k] if isinstance(x, str))
+            for k in ("then", "else", "effects"):
+                if isinstance(o.get(k), list):
+                    yield from _pos_names(o[k])
+            for opt in o.get("options", []) if isinstance(o.get("options"), list) else []:
+                if isinstance(opt, dict):
+                    yield from _pos_names(opt.get("effects", []))
+    for c in s.get("scenario_action_cards", []):
+        for pn in set(_pos_names(c.get("requires", []))) | set(_pos_names(c.get("effects", []))):
+            if pn not in spaces:
+                iss["broken"].append(f"scenario card '{c.get('id')}' names space '{pn}', which isn't on this board")
+    tstat = (s.get("starting_state", {}) or {}).get("tension_stat", "")
+    aliases = ({f"lose_{tstat}", f"gain_{tstat}"} if tstat else set()) | {"lose_indecision"}
     for kind, where in eff:
-        if kind and kind not in EFFECTS:
+        if kind and kind not in EFFECTS and kind not in aliases:
             iss["effect_unhandled"].append(f"{kind} ({where})")
     for kind, where in reqs:
         if kind and kind not in REQS:
@@ -187,8 +217,10 @@ def audit(arcana, path):
 
 
 def main():
+    only = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--only=")), "")
     rows = [audit(d.name, p) for d in sorted(x for x in DATA.iterdir() if x.is_dir())
-            for p in sorted(d.glob("setup_*.json"))]
+            for p in sorted(d.glob("setup_*.json"))
+            if not only or d.name == only or f"{d.name}/{p.stem[6:]}" == only]
     tot, hit = defaultdict(int), defaultdict(int)
     for r in rows:
         for k, v in r["issues"].items():
