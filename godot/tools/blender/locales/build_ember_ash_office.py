@@ -41,7 +41,7 @@ import os, sys, math
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, make_tube, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_tube, make_taper_cyl, export_glb
 from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_window
 from _props.decor import make_wall_clock, make_faded_poster
 from _props.safety import make_smoke_detector
@@ -71,6 +71,7 @@ COL_BRASS       = (0.78, 0.62, 0.30, 1.0)
 COL_RADIO_BODY  = (0.40, 0.30, 0.22, 1.0)
 
 ROOM_W = 6.0; ROOM_D = 5.0; CEIL = 2.80
+ALLEY_LAMP_Y = 14.47; ALLEY_LAMP_Z = 2.45   # the alley gooseneck lamp (y, height over the warehouse floor)
 
 
 def build_shell():
@@ -565,8 +566,26 @@ def build_warehouse_2026_08():
     # ── BACK ALLEY · north of the shell ──
     make_box("Alley_Ground", (0.0, 15.6, WF - 0.09), (16.6, 3.0, 0.18), (0.30, 0.29, 0.28, 1.0))
     make_box("Alley_OppositeWall", (0.0, 17.2, WF + 3.0), (16.6, 0.25, 7.5), brick_dk)
-    make_box("Alley_Door", (2.4, 14.02, WF + 1.05), (0.9, 0.08, 2.10), iron)
-    make_box("Alley_DoorLamp", (2.4, 13.90, WF + 2.45), (0.16, 0.10, 0.14), (0.88, 0.76, 0.48, 1.0))
+    # (round 6) The door and its lamp were drawn INSIDE WH_Wall_N (y 13.85
+    # .. 14.15): from the alley there was a bare wall and the lamp's light
+    # sat in the brick. The door now has a leaf on each face, a frame on
+    # the alley side, and the lamp is a gooseneck over it, out in the
+    # alley (its practical: Prac_Alley_DoorLamp, at the bulb).
+    al_y = 14.15                      # WH_Wall_N's alley face
+    make_box("Alley_Door", (2.4, al_y + 0.04, WF + 1.05), (0.9, 0.08, 2.10), iron)
+    make_box("Alley_Door_Inside", (2.4, 13.85 - 0.03, WF + 1.05), (0.9, 0.06, 2.10), iron)
+    for fi, fx in enumerate((2.4 - 0.50, 2.4 + 0.50)):
+        make_box("Alley_DoorFrame_%d" % fi, (fx, al_y + 0.05, WF + 1.10), (0.10, 0.10, 2.20), rust)
+    make_box("Alley_DoorFrame_Head", (2.4, al_y + 0.05, WF + 2.25), (1.10, 0.10, 0.10), rust)
+    make_box("Alley_Door_Bar", (2.4 + 0.28, al_y + 0.10, WF + 1.05), (0.04, 0.04, 0.24), rust)
+    lz = WF + ALLEY_LAMP_Z
+    make_box("Alley_DoorLamp_Plate", (2.4, al_y + 0.01, lz + 0.18), (0.14, 0.02, 0.14), iron)
+    make_box("Alley_DoorLamp_Arm", (2.4, al_y + 0.17, lz + 0.18), (0.03, 0.30, 0.03), iron)
+    make_box("Alley_DoorLamp_Drop", (2.4, ALLEY_LAMP_Y, lz + 0.11), (0.03, 0.03, 0.14), iron)
+    make_taper_cyl("Alley_DoorLamp", (2.4, ALLEY_LAMP_Y, lz), 0.17, 0.05, 0.10,
+                   (0.24, 0.34, 0.30, 1.0), segments=12)
+    make_cyl("Alley_DoorLamp_Bulb", (2.4, ALLEY_LAMP_Y, lz - 0.06), 0.045, 0.06,
+             (0.98, 0.88, 0.60, 1.0), segments=10)
     make_box("Alley_SmokeCrate", (3.4, 14.7, WF + 0.22), (0.5, 0.5, 0.44), lumber)
     make_cyl("Alley_ButtCan", (3.0, 14.5, WF + 0.30), 0.09, 0.60, iron, segments=8)
     # ── SIDEWALK + CORNER ACROSS · south, street level ──

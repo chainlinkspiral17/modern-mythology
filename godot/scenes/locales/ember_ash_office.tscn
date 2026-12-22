@@ -205,10 +205,10 @@ light_energy = 2.2
 omni_range = 6.5
 
 [node name="Prac_Alley_DoorLamp" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, -2.05, -13.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, -2.11, -14.47)
 light_color = Color(0.94, 0.84, 0.66, 1)
-light_energy = 1.5
-omni_range = 5.0
+light_energy = 2.6
+omni_range = 6.0
 
 [node name="Prac_Corner_Streetlight_Head" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2, 0.6, 6.8)

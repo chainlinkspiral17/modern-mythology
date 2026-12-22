@@ -10,7 +10,7 @@ _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 if _BT not in sys.path: sys.path.insert(0, _BT)
 import math
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, export_glb
+from _props.geometry import clear_scene, make_box, make_cyl, make_rot_box, make_prism, export_glb
 from _props.structure import make_floor, make_ceiling
 from _props.decor import make_wall_clock, make_calendar
 from _props.safety import make_smoke_detector, make_sprinkler
@@ -25,42 +25,166 @@ COL_BAYOU_WATER = (0.20, 0.28, 0.22, 0.65); COL_CYPRESS = (0.32, 0.22, 0.16, 1.0
 COL_PAPER = (0.92, 0.86, 0.74, 1.0); COL_OIL_LAMP = (0.96, 0.62, 0.28, 1.0)
 
 RADIUS = 2.40; CEIL = 6.00  # ground floor; lens stage rises above
+# the N window's opening and the door's (round 6)
+WIN_W = 0.70; WIN_Z0 = 1.50; WIN_Z1 = 2.90
+DOOR_W = 0.84; DOOR_H = 2.05
+# the lens hatch: a real hole in the ceiling under the lens
+HATCH = 0.80; HATCH_X = 0.0; HATCH_Y = 0.80
 
 
 from _props.structure import make_frame_ring   # (2026-10-07: the frame boards → rings)
 
+# ── The round wall (round 6, 2026-12-22) ─────────────────────────
+# A 16-sided ring of brick slabs, each TURNED to its tangent. Until now
+# the 16 boxes were all axis-aligned: on the E and W sides they stood
+# edge-on, 20 cm fins with the sky between them, and the N window sat
+# inside a slab. Side k is centred at k * 22.5 deg, so the four compass
+# sides (E 0, N 4, W 8, S 12) and the diagonals (NE 2, SW 10, SE 14)
+# have a flat face to hang things on.
+WALL_SEGS = 16
+WALL_T = 0.20
+INNER = RADIUS - WALL_T / 2.0        # 2.30 · the room face
+# one slab spans the OUTER face's side (+1 cm), so neighbours overlap
+# everywhere inside the wall; the spare end is hidden behind the next
+# slab's room face
+SEG_LEN = 2.0 * (RADIUS + WALL_T / 2.0) * math.tan(math.pi / WALL_SEGS) + 0.01
+WINDOW_SEG = 4                       # N · the bayou window
+DOOR_SEG = 14                        # SE · the door (clear of bunk and desk)
+
+
+def seg_deg(k):
+    return k * 360.0 / WALL_SEGS
+
+
+def on_face(deg, lat, out, z):
+    """A point on the room face of the side centred at `deg`: `lat` to the
+    right of someone facing that wall, `out` toward the room."""
+    a = math.radians(deg)
+    nx, ny = math.cos(a), math.sin(a)           # outward
+    rx, ry = math.sin(a), -math.cos(a)          # viewer's right
+    r = INNER - out
+    return (nx * r + rx * lat, ny * r + ry * lat, z)
+
+
+def face_yaw(deg):
+    """Yaw that lays a box's X along the face (to the viewer's right) and
+    its Y through the wall."""
+    return math.radians(deg - 90.0)
+
+
+def _wall_piece(name, k, lat0, lat1, z0, z1):
+    deg = seg_deg(k)
+    lc = (lat0 + lat1) / 2.0
+    # centred on the wall's centre line (out = -WALL_T/2 from the face)
+    c = on_face(deg, lc, -WALL_T / 2.0, (z0 + z1) / 2.0)
+    make_rot_box(name, c, (lat1 - lat0, WALL_T, z1 - z0), COL_BRICK_WHITE, yaw=face_yaw(deg))
+
+
 def build_cylindrical_shell():
     make_floor("Floor", (0.0, 0.0, 0.0), size_x=RADIUS*2 + 0.4, size_y=RADIUS*2 + 0.4,
                palette={"vinyl": COL_FLOOR_PLANK, "seam": COL_FLOOR_SEAM}, style="plank")
-    # Curved wall — approximate cylinder with 16 short wall segments
-    SEGS = 16
-    for si in range(SEGS):
-        ang = si * (2*math.pi/SEGS)
-        next_ang = (si+1) * (2*math.pi/SEGS)
-        mx = math.cos((ang + next_ang)/2.0) * RADIUS
-        my = math.sin((ang + next_ang)/2.0) * RADIUS
-        # Box oriented tangentially
-        chord = 2 * RADIUS * math.sin(math.pi/SEGS)
-        thickness = 0.20
-        # Approximate orientation via short boxes — pure axis-aligned blob (acceptable for vertex-color scene)
-        make_box(f"WallSeg_{si}", (mx, my, CEIL/2.0),
-                 (chord*1.05, thickness, CEIL), COL_BRICK_WHITE)
-    # Ceiling
-    make_ceiling("Ceil", (0.0, 0.0, CEIL), size_x=RADIUS*2 + 0.4, size_y=RADIUS*2 + 0.4, with_grid=False)
-    # Hatch in ceiling (cutout faked with darker square)
-    make_box("Ceil_Hatch", (0.0, +0.80, CEIL-0.02), (0.80, 0.80, 0.04), (0.10, 0.08, 0.06, 1.0))
+    h = SEG_LEN / 2.0
+    for si in range(WALL_SEGS):
+        if si == WINDOW_SEG:
+            # an opening WIN_W wide from the sill to the head
+            w = WIN_W / 2.0
+            _wall_piece(f"WallSeg_{si}_Below", si, -w, w, 0.0, WIN_Z0)
+            _wall_piece(f"WallSeg_{si}_Above", si, -w, w, WIN_Z1, CEIL)
+            _wall_piece(f"WallSeg_{si}_L", si, -h, -w, 0.0, CEIL)
+            _wall_piece(f"WallSeg_{si}_R", si, w, h, 0.0, CEIL)
+        elif si == DOOR_SEG:
+            w = DOOR_W / 2.0
+            _wall_piece(f"WallSeg_{si}_Above", si, -w, w, DOOR_H, CEIL)
+            _wall_piece(f"WallSeg_{si}_L", si, -h, -w, 0.0, CEIL)
+            _wall_piece(f"WallSeg_{si}_R", si, w, h, 0.0, CEIL)
+        else:
+            _wall_piece(f"WallSeg_{si}", si, -h, h, 0.0, CEIL)
+    # Ceiling, with the lens hatch CUT through it (round 6: the hatch was a
+    # dark square painted under a solid slab, so the lens above it could
+    # never be seen). Four slabs around the hole.
+    hx0, hx1 = HATCH_X - HATCH / 2.0, HATCH_X + HATCH / 2.0
+    hy0, hy1 = HATCH_Y - HATCH / 2.0, HATCH_Y + HATCH / 2.0
+    E = RADIUS + 0.2
+    tile = P.CEILING_TILE
+    cz = CEIL + 0.05
+    make_box("Ceil_Plane_S", (0.0, (-E + hy0) / 2.0, cz), (2 * E, hy0 + E, 0.10), tile)
+    make_box("Ceil_Plane_N", (0.0, (hy1 + E) / 2.0, cz), (2 * E, E - hy1, 0.10), tile)
+    make_box("Ceil_Plane_W", ((-E + hx0) / 2.0, HATCH_Y, cz), (hx0 + E, HATCH, 0.10), tile)
+    make_box("Ceil_Plane_E", ((hx1 + E) / 2.0, HATCH_Y, cz), (E - hx1, HATCH, 0.10), tile)
+    # the hatch's coaming: a dark timber frame round the hole, on the ceiling
+    fr = 0.08
+    dark = (0.10, 0.08, 0.06, 1.0)
+    make_box("Ceil_Hatch_N", (HATCH_X, hy1 + fr / 2.0, CEIL - 0.02), (HATCH + 2 * fr, fr, 0.04), dark)
+    make_box("Ceil_Hatch_S", (HATCH_X, hy0 - fr / 2.0, CEIL - 0.02), (HATCH + 2 * fr, fr, 0.04), dark)
+    make_box("Ceil_Hatch_W", (hx0 - fr / 2.0, HATCH_Y, CEIL - 0.02), (fr, HATCH, 0.04), dark)
+    make_box("Ceil_Hatch_E", (hx1 + fr / 2.0, HATCH_Y, CEIL - 0.02), (fr, HATCH, 0.04), dark)
+    # the lantern room's roof, so a look past the lens through the hatch's
+    # corners finds a roof, not open sky
+    make_cyl("LensRoom_Roof", (HATCH_X, HATCH_Y, CEIL + 1.60), 1.30, 0.10, (0.16, 0.14, 0.12, 1.0), segments=16)
+    # the two water stains make_ceiling drew (same tint, same places)
+    stain = P.CEILING_STAIN
+    tint = tuple(tile[k] * 0.72 + stain[k] * 0.28 for k in range(3)) + (1.0,)
+    size = RADIUS * 2 + 0.4
+    for si, (fx, fy, r) in enumerate(((-0.26, -0.20, 0.34), (0.22, 0.28, 0.26))):
+        sx, sy = fx * size, fy * size
+        for pi, (ox, oy, k) in enumerate(((0.0, 0.0, 1.0), (0.14, 0.06, 0.62), (-0.08, 0.12, 0.48))):
+            make_box(f"Ceil_Stain_{si}_{pi}",
+                     (sx + ox * r * 2.0, sy + oy * r * 2.0, CEIL - 0.003 - 0.0005 * pi),
+                     (r * k, r * k * 0.8, 0.002), tint)
+
+
+def build_door():
+    """The keeper's door, closed, in the SE side (round 6: the room had a
+    "door" space and no door). Plank leaf recessed in the reveal, strap
+    hinges, a latch, a threshold."""
+    deg = seg_deg(DOOR_SEG)
+    yaw = face_yaw(deg)
+    w = DOOR_W / 2.0
+    bar = 0.06
+    frame = (0.40, 0.32, 0.24, 1.0)
+    leaf = (0.44, 0.56, 0.48, 1.0)          # weathered green paint
+    # frame lining the reveal: two jambs and a head, the wall's full depth
+    for nm, lat in (("JambL", -w + bar / 2.0), ("JambR", w - bar / 2.0)):
+        make_rot_box(f"Door_Frame_{nm}", on_face(deg, lat, -WALL_T / 2.0, DOOR_H / 2.0),
+                     (bar, WALL_T, DOOR_H), frame, yaw=yaw)
+    make_rot_box("Door_Frame_Head", on_face(deg, 0.0, -WALL_T / 2.0, DOOR_H - bar / 2.0),
+                 (DOOR_W, WALL_T, bar), frame, yaw=yaw)
+    make_rot_box("Door_Threshold", on_face(deg, 0.0, -WALL_T / 2.0, 0.015),
+                 (DOOR_W, WALL_T, 0.03), frame, yaw=yaw)
+    # the leaf, 3 cm back from the room face
+    lw, lh = DOOR_W - 2 * bar, DOOR_H - bar - 0.03
+    make_rot_box("Door_Leaf", on_face(deg, 0.0, -0.055, 0.03 + lh / 2.0),
+                 (lw, 0.05, lh), leaf, yaw=yaw)
+    # ledges across the room face of the leaf
+    for bi, bz in enumerate((0.30, 1.00, 1.70)):
+        make_rot_box(f"Door_Ledge_{bi}", on_face(deg, 0.0, -0.0225, bz),
+                     (lw - 0.04, 0.015, 0.12), leaf, yaw=yaw)
+    # strap hinges on the left (hinge) side, a latch on the right
+    for hi, hz in enumerate((0.30, 1.70)):
+        make_rot_box(f"Door_Hinge_{hi}", on_face(deg, -lw / 2.0 + 0.17, -0.012, hz),
+                     (0.32, 0.006, 0.035), COL_STAIR_IRON, yaw=yaw)
+    make_rot_box("Door_LatchPlate", on_face(deg, lw / 2.0 - 0.10, -0.012, 1.02),
+                 (0.05, 0.006, 0.14), COL_STAIR_IRON, yaw=yaw)
+    make_rot_box("Door_LatchHandle", on_face(deg, lw / 2.0 - 0.10, 0.0, 1.02),
+                 (0.025, 0.045, 0.10), COL_STAIR_IRON, yaw=yaw)
 
 
 def build_spiral_stair():
     # 16-step iron spiral hugging the W wall, going clockwise upward
     STEPS = 16
+    STAIR_A0 = 150.0                 # bottom tread, NW
+    STAIR_STEP = 16.0                # top tread at 150 + 15 * 16 = 390 = 30 deg (NE)
     inner_r = 0.40
     outer_r = RADIUS - 0.30
     center_pole_h = CEIL
     # Center pole
     make_cyl("Stair_Pole", (0.0, 0.0, center_pole_h/2.0), 0.10, center_pole_h, COL_STAIR_IRON)
+    # (round 6) the flight turns through 240 deg, not 360: it starts at the
+    # NW, climbs round by W, S and E, and its top tread stops beside the
+    # lens hatch, so the hatch has open air under it (a full turn put
+    # tread 12 directly under the hatch, 1.2 m below it)
     for si in range(STEPS):
-        ang = si * (2*math.pi/STEPS) + math.pi  # start at W side
+        ang = math.radians(STAIR_A0 + si * STAIR_STEP)
         mx = math.cos(ang) * (inner_r + outer_r)/2.0
         my = math.sin(ang) * (inner_r + outer_r)/2.0
         sz = (si + 1) * (center_pole_h / STEPS) - 0.10
@@ -103,10 +227,15 @@ def build_keepers_quarters():
 
 
 def build_bayou_view_window():
-    # Single arched window on the N side, cypress water + tree visible
-    make_frame_ring("Window_N_Frame", (0.0, +RADIUS-0.04, 2.20), (1.40, 0.04, 1.40), COL_BRASS)
-    make_box("Window_N_Glass", (0.0, +RADIUS-0.06, 2.20), (1.20, 0.005, 1.20),
+    # Single window on the N side, cypress water + tree visible.
+    # (round 6) It stands IN its opening (build_cylindrical_shell leaves
+    # WIN_W x WIN_Z0..WIN_Z1 open in side 4): the frame lines the reveal,
+    # the glass sits in the middle of the wall, a sill board inside.
+    wz = (WIN_Z0 + WIN_Z1) / 2.0
+    make_frame_ring("Window_N_Frame", (0.0, RADIUS, wz), (WIN_W, WALL_T, WIN_Z1 - WIN_Z0), COL_BRASS)
+    make_box("Window_N_Glass", (0.0, RADIUS, wz), (WIN_W - 0.12, 0.005, WIN_Z1 - WIN_Z0 - 0.12),
              (0.78, 0.84, 0.86, 0.50))
+    make_box("Window_N_Sill", (0.0, INNER - 0.05, WIN_Z0 - 0.02), (WIN_W + 0.14, 0.10, 0.04), COL_DESK)
     # Outside backdrop — bayou water + cypress at distance
     make_box("Bayou_Backdrop_Water", (0.0, +RADIUS + 6.0, 0.50), (12.0, 0.04, 1.00),
              COL_BAYOU_WATER)
@@ -140,7 +269,7 @@ def build_lens_stage_above():
 
 
 def build_ceiling_infra():
-    make_smoke_detector("Smoke", (0.0, 0.0, CEIL-0.05))
+    make_smoke_detector("Smoke", (-0.90, -0.60, CEIL-0.05))   # (round 6) it was inside the stair pole
     make_sprinkler("Spr", (1.40, -1.40, CEIL))   # the kit hangs from the anchor (2026-09-22: 5 cm short)
 
 
@@ -148,7 +277,8 @@ def build_decor():
     # Wall clock on the E wall, brass calendar on the W wall
     # on WallSeg_1's inner face (y 1.233 at x 1.50..2.49) — at x 2.35 it
     # hung past the slab's end, 4.5 cm off it (2026-09-23)
-    make_wall_clock("Clock", (2.00, 1.233, 2.40), frozen_hour=4, frozen_min=15, facing='-Y')
+    # (round 6) on the E side's room face, over the desk
+    make_wall_clock("Clock", (INNER, 0.20, 2.40), frozen_hour=4, frozen_min=15, facing='-X')
     # (2026-09-24: the kit calendar that stood here was inside WallSeg_6,
     # and the room already has its calendar — the brass one on the NE
     # wall, build_calendar below. Removed.)
@@ -159,7 +289,7 @@ def build_decor():
     # A pair of oilskin coats hanging by the door (S)
     for ci, cx in enumerate([-0.30, +0.30]):
         # (pass 818) oilskins hung, hooded, not slabs on the slabs
-        make_hanging_coat(f"Coat_{ci}", (cx, -RADIUS + 0.206, 2.00), (0.0, 1.0), (0.32, 0.28, 0.22, 1.0),
+        make_hanging_coat(f"Coat_{ci}", (cx, -INNER + 0.06, 2.00), (0.0, 1.0), (0.32, 0.28, 0.22, 1.0),
                           length=1.15, width=0.44, depth=0.13, hood=True, seed=20 + ci)
 
 
@@ -275,42 +405,33 @@ def build_hermit_dressing():
              (0.62, 0.20, 0.16, 1.0),
              segments=10, axis='Z')
 
-    # Wall calendar with the last Tuesday circled
-    # on the NE wall slab's inner face (WallSeg_2: y 1.896 at x 0.84..1.83).
-    # 2026-09-22: it hung at (2.1, 2.4) — r 3.2, outside the tower.
-    cal_x = 1.33
-    cal_y = 1.896
+    # Wall calendar with the last Tuesday circled, flat on the NE side's
+    # room face (round 6: the sides are turned to the ring now, so the
+    # calendar is laid on side 2 with face_yaw, not on an axis)
+    cal_deg = seg_deg(2)
+    cal_yaw = face_yaw(cal_deg)
     cal_cz = 1.70
-    make_box("Calendar_Backing",
-             (cal_x, cal_y - 0.005, cal_cz),
-             (0.40, 0.005, 0.50),
-             (0.94, 0.90, 0.80, 1.0))
-    make_box("Calendar_Photo",
-             (cal_x, cal_y - 0.006, cal_cz + 0.14),
-             (0.34, 0.005, 0.18),
-             (0.30, 0.36, 0.40, 1.0))
-    # 5 × 7 date grid
+
+    def cal_at(lat, out, z):
+        return on_face(cal_deg, lat, out, z)
+
+    make_rot_box("Calendar_Backing", cal_at(0.0, 0.005, cal_cz),
+                 (0.40, 0.005, 0.50), (0.94, 0.90, 0.80, 1.0), yaw=cal_yaw)
+    make_rot_box("Calendar_Photo", cal_at(0.0, 0.006, cal_cz + 0.14),
+                 (0.34, 0.005, 0.18), (0.30, 0.36, 0.40, 1.0), yaw=cal_yaw)
+    # 5 x 7 date grid
     for ri in range(5):
         for ci in range(7):
-            dx = cal_x - 0.16 + ci * 0.054
-            dz = cal_cz - 0.04 - ri * 0.05
-            make_box("Calendar_Cell_%d_%d" % (ri, ci),
-                     (dx, cal_y - 0.007, dz),
-                     (0.04, 0.0005, 0.04),
-                     (0.18, 0.18, 0.18, 1.0))
-    # Red circle on row 3 col 2 (the last Tuesday)
-    cx = cal_x - 0.16 + 2 * 0.054
-    cz = cal_cz - 0.04 - 3 * 0.05
-    make_cyl("Calendar_TuesdayCircle_Outer",
-             (cx, cal_y - 0.008, cz),
-             0.030, 0.0005,
-             (0.86, 0.18, 0.16, 1.0),
-             segments=10, axis='Y')
-    make_cyl("Calendar_TuesdayCircle_Inner",
-             (cx, cal_y - 0.0083, cz),
-             0.022, 0.0005,
-             (0.94, 0.90, 0.80, 1.0),
-             segments=10, axis='Y')
+            make_rot_box("Calendar_Cell_%d_%d" % (ri, ci),
+                         cal_at(-0.16 + ci * 0.054, 0.007, cal_cz - 0.04 - ri * 0.05),
+                         (0.04, 0.0005, 0.04), (0.18, 0.18, 0.18, 1.0), yaw=cal_yaw)
+    # Red circle on row 3 col 2 (the last Tuesday): two thin discs
+    def disc(name, out, r, col):
+        poly = [(math.cos(i * math.pi / 5.0) * r, math.sin(i * math.pi / 5.0) * r) for i in range(10)]
+        make_prism(name, cal_at(-0.16 + 2 * 0.054, out, cal_cz - 0.04 - 3 * 0.05), poly, 0.0005,
+                   col, axis="Y", yaw=cal_yaw)
+    disc("Calendar_TuesdayCircle_Outer", 0.008, 0.030, (0.86, 0.18, 0.16, 1.0))
+    disc("Calendar_TuesdayCircle_Inner", 0.0083, 0.022, (0.94, 0.90, 0.80, 1.0))
 
 
 def build_hermit_wave2_props():
@@ -423,8 +544,10 @@ def build_hermit_wave2_props():
              0.008, 0.06,
              (0.32, 0.30, 0.32, 1.0), segments=6, axis='Y')
 
-    heater_x = -1.00
-    heater_y = +2.60
+    # (round 6) inside the tower, by the N window: it stood at r 2.8,
+    # outside the wall, and the closed ring hid it
+    heater_x = -0.95
+    heater_y = +1.80
     make_box("KeroseneHeater_Body",
              (heater_x, heater_y, 0.21),
              (0.24, 0.28, 0.42),
@@ -484,24 +607,28 @@ def build_hermit_props_pass():
     make_cyl("LensDrive_Chain", (mx + 0.10, my, 5.635), 0.012, 0.65, COL_STAIR_IRON, segments=6)
     make_box("LensDrive_Weight", (mx + 0.10, my, 5.13), (0.14, 0.14, 0.36), COL_STAIR_IRON)
 
-    # ── Life ring on the S wall (maritime keeper's kit) ──
-    ring_cx, ring_cz = -1.33, 1.70
-    ring_wy = -1.896 + 0.051   # flat on the SW wall slab's inner face (2026-09-22: it sat at r 2.5, inside the wall)
+    # ── Life ring on the SW side (maritime keeper's kit) ──
+    # (round 6) flat on side 10's room face, turned to it
+    ring_deg = seg_deg(10)
+    ring_yaw = face_yaw(ring_deg)
+    ring_cz = 1.70
+    ring_out = 0.051
     ring_R = 0.34
     for ai in range(16):
         aa = ai * (2*math.pi/16)
-        rx = ring_cx + math.cos(aa) * ring_R
-        rz = ring_cz + math.sin(aa) * ring_R
         quad = int(aa / (math.pi/2)) % 2
         col = (0.92, 0.92, 0.90, 1.0) if quad == 0 else (0.88, 0.26, 0.16, 1.0)
-        make_box("LifeRing_Seg_%d" % ai, (rx, ring_wy, rz), (0.10, 0.10, 0.12), col)
+        make_rot_box("LifeRing_Seg_%d" % ai,
+                     on_face(ring_deg, math.cos(aa) * ring_R, ring_out, ring_cz + math.sin(aa) * ring_R),
+                     (0.10, 0.10, 0.12), col, yaw=ring_yaw)
     for gi, ga in enumerate([math.pi/4, 3*math.pi/4, 5*math.pi/4, 7*math.pi/4]):
-        gx = ring_cx + math.cos(ga) * (ring_R + 0.05)
-        gz = ring_cz + math.sin(ga) * (ring_R + 0.05)
-        make_box("LifeRing_Grab_%d" % gi, (gx, ring_wy + 0.02, gz), (0.05, 0.05, 0.05),
-                 (0.72, 0.60, 0.34, 1.0))
-    make_cyl("LifeRing_Peg", (ring_cx, ring_wy - 0.001, ring_cz + ring_R + 0.05),   # from the wall through the ring
-             0.02, 0.10, COL_STAIR_IRON, segments=6, axis='Y')
+        make_rot_box("LifeRing_Grab_%d" % gi,
+                     on_face(ring_deg, math.cos(ga) * (ring_R + 0.05), ring_out + 0.02,
+                             ring_cz + math.sin(ga) * (ring_R + 0.05)),
+                     (0.05, 0.05, 0.05), (0.72, 0.60, 0.34, 1.0), yaw=ring_yaw)
+    # the peg, from the wall through the ring
+    make_rot_box("LifeRing_Peg", on_face(ring_deg, 0.0, 0.05, ring_cz + ring_R + 0.05),
+                 (0.035, 0.10, 0.035), COL_STAIR_IRON, yaw=ring_yaw)
 
     # ── Brass keeper's telescope on a tripod at the water window (N) ──
     tel_x, tel_y = -1.20, +1.40
@@ -520,6 +647,7 @@ def build_hermit_props_pass():
 def main():
     clear_scene()
     build_cylindrical_shell()
+    build_door()
     build_spiral_stair()
     build_keepers_quarters()
     build_bayou_view_window()
