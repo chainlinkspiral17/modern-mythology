@@ -3177,7 +3177,7 @@
    "plays_in_more": 11,
    "heard_in": "",
    "quote": {
-    "text": "I am going to learn how to be my dad's daughter in a house where my dad is doing something he has not told me about.",
+    "text": "Okay. Okay okay okay. I can listen. I'm good at listening. I'm literally the best listener I know.",
     "who": "Sam",
     "scene": "vol6_ch1_bedroom",
     "scene_title": "Ch 1 — I Am Going to Find Diego"
@@ -3696,10 +3696,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "a man named Gerald Pruitt, described at the time as the color of a bruise that doesn't know it's a bruise yet.",
+    "text": "She tosses the phone on the seat, starts the Corolla, and drives home with the radio up too loud so she doesn't have to think.",
     "who": "",
-    "scene": "vol6_ch1_gas_and_go",
-    "scene_title": "Ch 1 — NexCorp Gas & Go"
+    "scene": "vol6_ch2_gas_go_lot",
+    "scene_title": "Ch 2 — The Gas & Go Lot"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_gas_and_go_interior.jpg",
@@ -3940,10 +3940,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I waited. I worked. I — I kept the apartment. I learned the radio. The radio was your grandfather's. He had built it himself.",
-    "who": "Linda Caldwell",
-    "scene": "vol6_ch8_hospital_318",
-    "scene_title": "Ch 8 — Room 318"
+    "text": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody.",
+    "who": "",
+    "scene": "vol6_ch5_miller_drive",
+    "scene_title": "Ch 5 — Two Houses Down"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_ambient.jpg",
@@ -7091,10 +7091,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "This silence is the silence of two people who have been doing the same drive together since one of them was five — to the same lake, in the same truck,",
-    "who": "Sam",
-    "scene": "vol6_ch8_miller_truck",
-    "scene_title": "Ch 8 — Two Vehicles"
+    "text": "The HOA has, in a memo circulated in 2014, described this arrangement as the grid's quiet efficiency.",
+    "who": "",
+    "scene": "vol6_ch4_storm",
+    "scene_title": "Ch 4 — Static on the Line"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_two_lane.jpg",

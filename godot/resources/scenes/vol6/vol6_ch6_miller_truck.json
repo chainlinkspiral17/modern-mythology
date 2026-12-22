@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:dawn_warm]He has not been to the New Auburn Police Department substation in nine years.",
+      "text": "[trip:1.2][mood:dawn_warm]He hasn't set foot at the New Auburn Police Department substation in nine years.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/005.ogg"
     },
     {
@@ -44,27 +44,27 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%][sfx:vn_pull_in 0.3]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
+      "text": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%][sfx:vn_pull_in 0.3]Chief Miller pulls in before seven and parks in the end space, three down from the door. Puts it in park. Turns the engine off. Sits.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "Detective Ramirez's car is already in the lot. Ramirez is at the side door, a coffee in each hand, waiting. Ramirez does not wave.",
+      "text": "Detective Ramirez's car is already here. Ramirez is at the side door with a coffee in each hand, waiting. He doesn't wave.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/009.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ramirez has, Miller registers, the particular still presence of a man who has done this kind of intake before and has decided, on each occasion, to extend the small dignity of not making the moment harder than it needs to be.",
+      "text": "Ramirez has, Miller notes, the stillness of a man who's had this conversation before — with other men, in other lots — and who has decided, every time, to let them say it out loud first.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "Miller takes a long breath. He thinks: Sammy is asleep. He thinks: In two hours she will be at the Kwik Stop. In two hours she will know I am here, because her mother will tell her. She will work her shift.",
+      "text": "Miller sits. He thinks: Sammy's at the Kwik Stop by now. Behind the counter. In public. On camera. Where I can't touch her, and neither can they.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/011.ogg"
     },
     {
       "t": "narrate",
-      "text": "She will do what she is told. She is, this morning and from this morning forward, exactly the daughter I had hoped to raise without ever having had any business hoping it, given what I was doing while I raised her.",
+      "text": "Somewhere west of here, right now, somebody's driving the Ramos boy toward a stretch of highway Hernando picked out. Hernando thinks I don't know which stretch. I know which stretch.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/012.ogg"
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish][sfx:vn_car_door 0.45 @28%]He gets out of the truck. He walks across the parking lot. Ramirez hands him a coffee.",
+      "text": "[shot:establish][sfx:vn_car_door 0.45 @28%]He gets out. Walks across the lot. Ramirez hands him a coffee.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/014.mp3"
     },
     {
@@ -113,51 +113,51 @@
     },
     {
       "t": "narrate",
-      "text": "Miller nods.",
+      "text": "Miller doesn't look at the door.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/020.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Thank you.",
+      "text": "I'm not going inside, Hernando.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/021.mp3"
     },
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "Mike. Last thing before we go in. You know that whatever you say in there, in the next four hours, becomes the rest of your life. There is no take-back. If you want one more night to think it over, I will lose this morning's coffee and we'll do it tomorrow.",
+      "text": "Then why are you here, Mike? You drove forty minutes at dawn to drink my coffee in a parking lot?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/022.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup miller]Miller looks at him.",
+      "text": "[shot:closeup miller]Miller looks at him for a long time.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/023.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "Hernando. Sammy needs to come home from her shift today and find her mother and her father in the kitchen. She needs to have one more dinner. Then I need this to be done. Tomorrow is one more day she has to spend pretending.",
+      "text": "Call it off. Whatever's on the road this morning — call it off, and I make the Ramos thing go away. No report. No building. No kid. He goes home to his grandmother and nobody ever asks him a single question.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/024.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
-      "text": "I am not going to make her spend it.",
+      "text": "Because if you don't, I can't stop what comes after. Not for you. Not for the boy. Not for mine.",
       "expr": "neutral"
     },
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "Okay, Mike. Let's go.",
+      "text": "It's already moving, Mike. It's been moving since four. Go home. Have dinner with your daughter. And when you're ready to come inside — the lawyer stays till Monday.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/026.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]They go inside.",
+      "text": "[shot:establish]Ramirez goes inside. Miller stands alone in the lot with a coffee he never drinks.",
       "voice": "assets/audio/voice/vol6_ch6_miller_truck/027.mp3"
     },
     {

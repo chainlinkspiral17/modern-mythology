@@ -29,12 +29,12 @@
     },
     {
       "t": "narrate",
-      "text": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]In the kitchen at 1428 Meadowlark, Sam comes home to a house that is, for the first time in some years, completely dark except for the small under-cabinet light her mother leaves on when her mother is awake upstairs. Sam goes up.",
+      "text": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]Sam comes home to a house that's completely dark except the little under-cabinet light her mom leaves on when she's awake upstairs. Sam goes up.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/005.ogg"
     },
     {
       "t": "narrate",
-      "text": "[view:sam_bedroom_night]Her bedroom door is open. Her mother is sitting on her bed.",
+      "text": "[view:sam_bedroom_night]Her bedroom door is open. Her mom is sitting on her bed.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/006.ogg"
     },
     {
@@ -58,105 +58,105 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Hey, Mom.",
+      "text": "...Hey. Mom. Am I in trouble? I feel like I'm in trouble.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/010.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Did you have a good time.",
+      "text": "Did you have a good time?",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/011.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Yeah. It was good.",
+      "text": "Yeah. It was — yeah. Jesse's band played a song for me.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/012.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Sammy, sit.",
+      "text": "Sammy. Sit.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam sits.",
+      "text": "Sam sits. Her stomach drops anyway.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/014.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "[shot:closeup person]Your father is downstairs in his office. He'll be up in a bit. I want to tell you something first, alone, because I didn't get to tell you enough of it last night.",
+      "text": "[shot:closeup person]Your father's downstairs in his office. He'll be up in a bit. I want to tell you something first, just us, because I didn't get to last night.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/015.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "Okay.",
+      "text": "Okay. Okay, you're scaring me.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/016.mp3"
     },
     {
       "t": "narrate",
-      "text": "Her mother takes her hand.",
+      "text": "Her mom takes her hand. Her mom's hand is cold.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/017.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "[beat:hit][shot:closeup mrs_miller]Your father has, tomorrow morning, agreed to meet with Detective Ramirez at the NAPD substation at seven AM. He is going to give Ramirez a — everything he has. What he knows. Who he knows. What he's done. Everything.",
+      "text": "[beat:hit][shot:closeup mrs_miller]Your father went to see them tonight. The people he works for. He's not going to Hernando Ramirez, baby. He's not going to anybody. He's going to keep doing what they ask.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/018.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "This is not a negotiation. This is him making a full statement with a lawyer.",
+      "text": "He thinks that's how he keeps you safe. He thinks if he keeps the town quiet, they'll keep their hands off his daughter.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/019.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Ramirez has agreed to keep him out of custody through the weekend so he can see the — the rescue thing, which I am not supposed to know about but which I know about, through. He will be arrested Monday morning.",
+      "text": "And he knows about Friday. The — the rescue thing, which I'm not supposed to know about, and do. He knows, Sam. I don't know what he's going to do about it. I don't think he knows either.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/020.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam stares at her.",
+      "text": "Sam stares at her. The room tips a little.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/021.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "He wanted me to tell you three things. I'm going to tell you them. One. He loves you. He has loved you every second of your life including the seconds he was doing the bad things.",
+      "text": "He wanted me to tell you three things, so I'm going to tell you them. One: he loves you. He has loved you every second of your life, including the seconds he was doing the bad things.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/022.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "He wants you to understand the two facts do not cancel each other. Two. He is asking you, for Monday, if you will come to the arraignment if it happens on Monday afternoon. Not to support him. Just to be there.",
+      "text": "He wants you to understand those two don't cancel out. Two: he's asking you to stop. Whatever you're doing with those kids. Stop, and he says he can make all of it go away. Like it never happened.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/023.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "He does not expect you to and will not be angry if you refuse. But he is asking. Three. The blue tin in his sock drawer also has, inside it, a letter to you that he has been updating over the years. It is in a manila envelope.",
+      "text": "And if you don't stop, he can't protect you. I don't know if that's a threat or a — I don't think he knows the difference anymore. Three: the blue tin in his sock drawer has a letter in it. For you. He's been writing it for years. Manila envelope.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/024.ogg"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "He is asking you not to read it until — until he's gone to wherever he goes after Monday. I don't know when that is. He thinks it might be six, seven years. Maybe ten. It depends on what he can plead to.",
+      "text": "You don't read it unless something happens to him. Something real. Not a bad day at work. That's the deal.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/025.ogg"
     },
     {
       "t": "narrate",
-      "text": "Sam does not, immediately, speak.",
+      "text": "Sam doesn't say anything. She can't find a single word.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/026.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "I am going to stand by him. We have talked about it. We agreed. I am not going to leave him. I want you to know that separately from his decision, because you are seventeen, and you get to make your own.",
+      "text": "I'm staying with him. We've talked about it. I'm not leaving him — and I'm not going to lie to you for him, either. That's my line. You're seventeen, Sammy. You get to draw your own.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/027.mp3"
     },
     {
@@ -168,24 +168,24 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "[shot:closeup sam]I will come to the arraignment.",
+      "text": "[shot:closeup sam]I'm not stopping.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/029.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
-      "text": "Sammy, you don't have to —",
+      "text": "Sammy—",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/030.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
-      "text": "I said I will come. I love him. I don't like him right now but I love him. He's my dad.",
+      "text": "Mom. I'm not stopping. I love him. I don't like him right now, like, at all. But I love him. He's my dad. That's WHY I'm not stopping.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/031.mp3"
     },
     {
       "t": "narrate",
-      "text": "Her mother cries, quietly, for about ten seconds. Then she stops. She kisses Sam on the forehead. She says, \"I'm proud of you.\" She gets up. She leaves Sam's room. She closes the door behind her.",
+      "text": "Her mom cries — quietly, about ten seconds' worth. Then she stops. She kisses Sam on the forehead and says, \"I know, baby. God help me, I'm proud of you.\" She gets up. She goes out. She closes the door behind her.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/032.mp3"
     },
     {
@@ -194,17 +194,17 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:establish]Sam sits on her bed. Outside, the rain has stopped entirely.",
+      "text": "[mood:night][shot:establish]Sam sits on her bed. Outside, the rain has stopped completely.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/034.ogg"
     },
     {
       "t": "narrate",
-      "text": "The Texas night is doing its post-storm thing — the cicadas tuning up, the mockingbirds confused by the sudden change of pressure, the small far-off hum of the substation that Sam has, all her life, not heard and that she is, this week, starting to.",
+      "text": "The Texas night is doing its after-a-storm thing — the cicadas tuning up, the mockingbirds confused by the pressure change, and under it the faint hum of the substation, which Sam has never once heard in her life and has been hearing all week.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/035.ogg"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone]She takes out her phone. She texts Ben: home. She texts Maya: home. She texts Jesse: home. She gets, within four minutes, three replies: home, home, home. She puts the phone down. She lies on her back on the bed.",
+      "text": "[shot:insert phone]She texts Ben: home. Maya: home. Jesse: home. Inside four minutes she has three answers: home, home, home. She puts the phone down and lies flat on her back.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/036.ogg"
     },
     {
@@ -215,36 +215,36 @@
     {
       "t": "think",
       "char": "Sam",
-      "text": "Friday.",
+      "text": "Friday: Diego.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/038.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Saturday.",
+      "text": "Saturday: Plan B. If there's a Plan B.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/039.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "Monday.",
+      "text": "And Dad. Every morning. At breakfast. Knowing.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/040.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "[shot:closeup sam~]The Emperor is stepping down on Monday and I am going to be there when he does.",
+      "text": "[shot:closeup sam~]The Emperor isn't stepping down. He's digging in. And I'm the thing he's digging in against.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/041.mp3"
     },
     {
       "t": "think",
       "char": "Sam",
-      "text": "I am ready for all of it. I didn't know I would be. But I am.",
+      "text": "I'm not ready for any of this. I'm doing it anyway.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/042.mp3"
     },
     {
       "t": "narrate",
-      "text": "She sleeps.",
+      "text": "She doesn't sleep. Then, somehow, she does.",
       "voice": "assets/audio/voice/vol6_ch5_meadowlark/043.mp3"
     },
     {

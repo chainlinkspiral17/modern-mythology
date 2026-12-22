@@ -4006,6 +4006,1749 @@
    "take": "assets/audio/voice/vol6_ch4_speak_spell/008.mp3",
    "at": "2026-12-22",
    "new": "[shot:insert speak_and_spell~]It is broadcasting now. Its red speaker grille is glowing faintly. Not the ordinary amber of its ordinary LED — a different red, more like the red of the darkroom safelight in the half-bath Mr. Henderson turned into a darkroom, across town."
+  },
+  "vol6_ch11_kitchen#51": {
+   "old": "[shot:establish_c]About the courthouse and the man in the charcoal suit and the federal arrangement and the small careful way Hernando had explained to her, in the hallway after, what the next ten years were probably going to look like.",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/051.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish_c]About the courthouse, and Mike's right hand up while he lied. About the man in the charcoal suit. About the June night Mike finally called Hernando from wherever Dean's people had been keeping him and said, I'm ready, bring the lawyer. And about the small careful way Hernando had explained to her, after the plea, what the next ten years were probably going to look like."
+  },
+  "vol6_ch5_meadowlark#5": {
+   "old": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]In the kitchen at 1428 Meadowlark, Sam comes home to a house that is, for the first time in some years, completely dark except for the small under-cabinet light her mother leaves on when her mother is awake upstairs. Sam goes up.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/005.ogg",
+   "at": "2026-12-22",
+   "new": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]Sam comes home to a house that's completely dark except the little under-cabinet light her mom leaves on when she's awake upstairs. Sam goes up."
+  },
+  "vol6_ch5_meadowlark#6": {
+   "old": "[view:sam_bedroom_night]Her bedroom door is open. Her mother is sitting on her bed.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/006.ogg",
+   "at": "2026-12-22",
+   "new": "[view:sam_bedroom_night]Her bedroom door is open. Her mom is sitting on her bed."
+  },
+  "vol6_ch5_meadowlark#10": {
+   "old": "Hey, Mom.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/010.mp3",
+   "at": "2026-12-22",
+   "new": "...Hey. Mom. Am I in trouble? I feel like I'm in trouble."
+  },
+  "vol6_ch5_meadowlark#11": {
+   "old": "Did you have a good time.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/011.mp3",
+   "at": "2026-12-22",
+   "new": "Did you have a good time?"
+  },
+  "vol6_ch5_meadowlark#12": {
+   "old": "Yeah. It was good.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/012.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. It was — yeah. Jesse's band played a song for me."
+  },
+  "vol6_ch5_meadowlark#13": {
+   "old": "Sammy, sit.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/013.mp3",
+   "at": "2026-12-22",
+   "new": "Sammy. Sit."
+  },
+  "vol6_ch5_meadowlark#14": {
+   "old": "Sam sits.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/014.mp3",
+   "at": "2026-12-22",
+   "new": "Sam sits. Her stomach drops anyway."
+  },
+  "vol6_ch5_meadowlark#15": {
+   "old": "[shot:closeup person]Your father is downstairs in his office. He'll be up in a bit. I want to tell you something first, alone, because I didn't get to tell you enough of it last night.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/015.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Your father's downstairs in his office. He'll be up in a bit. I want to tell you something first, just us, because I didn't get to last night."
+  },
+  "vol6_ch5_meadowlark#16": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/016.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Okay, you're scaring me."
+  },
+  "vol6_ch5_meadowlark#17": {
+   "old": "Her mother takes her hand.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/017.mp3",
+   "at": "2026-12-22",
+   "new": "Her mom takes her hand. Her mom's hand is cold."
+  },
+  "vol6_ch5_meadowlark#18": {
+   "old": "[beat:hit][shot:closeup mrs_miller]Your father has, tomorrow morning, agreed to meet with Detective Ramirez at the NAPD substation at seven AM. He is going to give Ramirez a — everything he has. What he knows. Who he knows. What he's done. Everything.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/018.ogg",
+   "at": "2026-12-22",
+   "new": "[beat:hit][shot:closeup mrs_miller]Your father went to see them tonight. The people he works for. He's not going to Hernando Ramirez, baby. He's not going to anybody. He's going to keep doing what they ask."
+  },
+  "vol6_ch5_meadowlark#19": {
+   "old": "This is not a negotiation. This is him making a full statement with a lawyer.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/019.ogg",
+   "at": "2026-12-22",
+   "new": "He thinks that's how he keeps you safe. He thinks if he keeps the town quiet, they'll keep their hands off his daughter."
+  },
+  "vol6_ch5_meadowlark#20": {
+   "old": "Ramirez has agreed to keep him out of custody through the weekend so he can see the — the rescue thing, which I am not supposed to know about but which I know about, through. He will be arrested Monday morning.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/020.ogg",
+   "at": "2026-12-22",
+   "new": "And he knows about Friday. The — the rescue thing, which I'm not supposed to know about, and do. He knows, Sam. I don't know what he's going to do about it. I don't think he knows either."
+  },
+  "vol6_ch5_meadowlark#21": {
+   "old": "Sam stares at her.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/021.mp3",
+   "at": "2026-12-22",
+   "new": "Sam stares at her. The room tips a little."
+  },
+  "vol6_ch5_meadowlark#22": {
+   "old": "He wanted me to tell you three things. I'm going to tell you them. One. He loves you. He has loved you every second of your life including the seconds he was doing the bad things.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/022.ogg",
+   "at": "2026-12-22",
+   "new": "He wanted me to tell you three things, so I'm going to tell you them. One: he loves you. He has loved you every second of your life, including the seconds he was doing the bad things."
+  },
+  "vol6_ch5_meadowlark#23": {
+   "old": "He wants you to understand the two facts do not cancel each other. Two. He is asking you, for Monday, if you will come to the arraignment if it happens on Monday afternoon. Not to support him. Just to be there.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/023.ogg",
+   "at": "2026-12-22",
+   "new": "He wants you to understand those two don't cancel out. Two: he's asking you to stop. Whatever you're doing with those kids. Stop, and he says he can make all of it go away. Like it never happened."
+  },
+  "vol6_ch5_meadowlark#24": {
+   "old": "He does not expect you to and will not be angry if you refuse. But he is asking. Three. The blue tin in his sock drawer also has, inside it, a letter to you that he has been updating over the years. It is in a manila envelope.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/024.ogg",
+   "at": "2026-12-22",
+   "new": "And if you don't stop, he can't protect you. I don't know if that's a threat or a — I don't think he knows the difference anymore. Three: the blue tin in his sock drawer has a letter in it. For you. He's been writing it for years. Manila envelope."
+  },
+  "vol6_ch5_meadowlark#25": {
+   "old": "He is asking you not to read it until — until he's gone to wherever he goes after Monday. I don't know when that is. He thinks it might be six, seven years. Maybe ten. It depends on what he can plead to.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/025.ogg",
+   "at": "2026-12-22",
+   "new": "You don't read it unless something happens to him. Something real. Not a bad day at work. That's the deal."
+  },
+  "vol6_ch5_meadowlark#26": {
+   "old": "Sam does not, immediately, speak.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/026.mp3",
+   "at": "2026-12-22",
+   "new": "Sam doesn't say anything. She can't find a single word."
+  },
+  "vol6_ch5_meadowlark#27": {
+   "old": "I am going to stand by him. We have talked about it. We agreed. I am not going to leave him. I want you to know that separately from his decision, because you are seventeen, and you get to make your own.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/027.mp3",
+   "at": "2026-12-22",
+   "new": "I'm staying with him. We've talked about it. I'm not leaving him — and I'm not going to lie to you for him, either. That's my line. You're seventeen, Sammy. You get to draw your own."
+  },
+  "vol6_ch5_meadowlark#29": {
+   "old": "[shot:closeup sam]I will come to the arraignment.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/029.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]I'm not stopping."
+  },
+  "vol6_ch5_meadowlark#30": {
+   "old": "Sammy, you don't have to —",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/030.mp3",
+   "at": "2026-12-22",
+   "new": "Sammy—"
+  },
+  "vol6_ch5_meadowlark#31": {
+   "old": "I said I will come. I love him. I don't like him right now but I love him. He's my dad.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/031.mp3",
+   "at": "2026-12-22",
+   "new": "Mom. I'm not stopping. I love him. I don't like him right now, like, at all. But I love him. He's my dad. That's WHY I'm not stopping."
+  },
+  "vol6_ch5_meadowlark#32": {
+   "old": "Her mother cries, quietly, for about ten seconds. Then she stops. She kisses Sam on the forehead. She says, \"I'm proud of you.\" She gets up. She leaves Sam's room. She closes the door behind her.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/032.mp3",
+   "at": "2026-12-22",
+   "new": "Her mom cries — quietly, about ten seconds' worth. Then she stops. She kisses Sam on the forehead and says, \"I know, baby. God help me, I'm proud of you.\" She gets up. She goes out. She closes the door behind her."
+  },
+  "vol6_ch5_meadowlark#34": {
+   "old": "[mood:night][shot:establish]Sam sits on her bed. Outside, the rain has stopped entirely.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/034.ogg",
+   "at": "2026-12-22",
+   "new": "[mood:night][shot:establish]Sam sits on her bed. Outside, the rain has stopped completely."
+  },
+  "vol6_ch5_meadowlark#35": {
+   "old": "The Texas night is doing its post-storm thing — the cicadas tuning up, the mockingbirds confused by the sudden change of pressure, the small far-off hum of the substation that Sam has, all her life, not heard and that she is, this week, starting to.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/035.ogg",
+   "at": "2026-12-22",
+   "new": "The Texas night is doing its after-a-storm thing — the cicadas tuning up, the mockingbirds confused by the pressure change, and under it the faint hum of the substation, which Sam has never once heard in her life and has been hearing all week."
+  },
+  "vol6_ch5_meadowlark#36": {
+   "old": "[shot:insert phone]She takes out her phone. She texts Ben: home. She texts Maya: home. She texts Jesse: home. She gets, within four minutes, three replies: home, home, home. She puts the phone down. She lies on her back on the bed.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/036.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]She texts Ben: home. Maya: home. Jesse: home. Inside four minutes she has three answers: home, home, home. She puts the phone down and lies flat on her back."
+  },
+  "vol6_ch5_meadowlark#38": {
+   "old": "Friday.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/038.mp3",
+   "at": "2026-12-22",
+   "new": "Friday: Diego."
+  },
+  "vol6_ch5_meadowlark#39": {
+   "old": "Saturday.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/039.mp3",
+   "at": "2026-12-22",
+   "new": "Saturday: Plan B. If there's a Plan B."
+  },
+  "vol6_ch5_meadowlark#40": {
+   "old": "Monday.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/040.mp3",
+   "at": "2026-12-22",
+   "new": "And Dad. Every morning. At breakfast. Knowing."
+  },
+  "vol6_ch5_meadowlark#41": {
+   "old": "[shot:closeup sam~]The Emperor is stepping down on Monday and I am going to be there when he does.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/041.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]The Emperor isn't stepping down. He's digging in. And I'm the thing he's digging in against."
+  },
+  "vol6_ch5_meadowlark#42": {
+   "old": "I am ready for all of it. I didn't know I would be. But I am.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/042.mp3",
+   "at": "2026-12-22",
+   "new": "I'm not ready for any of this. I'm doing it anyway."
+  },
+  "vol6_ch5_meadowlark#43": {
+   "old": "She sleeps.",
+   "take": "assets/audio/voice/vol6_ch5_meadowlark/043.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't sleep. Then, somehow, she does."
+  },
+  "vol6_ch5_miller_drive#6": {
+   "old": "He is, at this moment, returning from a meeting at the NAPD substation in New Auburn, the meeting he asked for three hours ago,",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/006.ogg",
+   "at": "2026-12-22",
+   "new": "He's coming back from a meeting at the usual place — the substation lot on Gallatin, after dark — the meeting he asked for,"
+  },
+  "vol6_ch5_miller_drive#7": {
+   "old": "the meeting he has been preparing for since Wednesday night in the kitchen with his wife and the blue tin, the meeting whose content he will not, for some days, be able to summarize to his daughter.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/007.ogg",
+   "at": "2026-12-22",
+   "new": "the one he spent Wednesday night at the kitchen table with his wife and the blue tin deciding how to walk into. He walked in. He walked back out still the chief. He isn't going to tell his daughter what was said. He isn't going to tell anybody."
+  },
+  "vol6_ch5_miller_drive#9": {
+   "old": "[shot:insert vent]He is driving home slowly. He passes Jesse Henderson's house. From inside the house — from the garage, with its single open vent at the top of the door — he can hear, faintly, the distorted Telecaster doing its three-chord figure.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/009.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert vent]He drives home slow. Past the Henderson house. From the garage — through the one open vent at the top of the door — comes the faint grind of a distorted Telecaster doing a three-chord figure."
+  },
+  "vol6_ch5_miller_drive#10": {
+   "old": "He slows further. He can see, through the strobing Christmas lights visible at the garage vent, the bodies of teenagers. He can see, in the driveway, Ben Kowalski's truck. He can see, at the curb, his own daughter's Corolla.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/010.ogg",
+   "at": "2026-12-22",
+   "new": "He slows down more. Through the vent, in the strobing Christmas lights, the shapes of teenagers. At the curb, Ben Kowalski's truck, and behind it his own daughter's Corolla. Chained to the light post, a girl's bike."
+  },
+  "vol6_ch5_miller_drive#11": {
+   "old": "[shot:insert patrol]He stops. He puts the patrol vehicle in park. He does not get out. He watches the garage for perhaps forty seconds. His phone, in the cupholder, is face-down.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/011.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert patrol]He stops. Puts it in park. Doesn't get out. Watches the garage for maybe forty seconds. His phone is face-down in the cupholder."
+  },
+  "vol6_ch5_miller_drive#12": {
+   "old": "His phone has been face-down since six-fifteen, when he came out of the New Auburn meeting and made the decision to turn it over and leave it over until morning. The phone has not buzzed in the two hours since.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/012.ogg",
+   "at": "2026-12-22",
+   "new": "It's been face-down since he pulled out of the lot on Gallatin. It hasn't buzzed once. That's worse. When they're happy with you, they text."
+  },
+  "vol6_ch5_miller_drive#13": {
+   "old": "The phone has also not buzzed because Chief Miller has, for the first time in nine years, switched off the notification routing for his encrypted line — a piece of hardware discipline that will, by Friday morning, become evidence at a meeting he does not yet know he will be attending.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/013.ogg",
+   "at": "2026-12-22",
+   "new": "Nine years, and tonight there's no thank-you and no next time. Just quiet. He knows what quiet means. Quiet is what they send before they send somebody."
+  },
+  "vol6_ch5_miller_drive#14": {
+   "old": "[shot:closeup chief_miller]Sammy is in there.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup chief_miller]Sammy's in there."
+  },
+  "vol6_ch5_miller_drive#15": {
+   "old": "Sammy is in there with her friends.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/015.mp3",
+   "at": "2026-12-22",
+   "new": "With the Kowalski boy. The Daigle girl. Henderson's kid. I could write down every one of those plates from memory. So could the men I just left."
+  },
+  "vol6_ch5_miller_drive#16": {
+   "old": "I have, somewhere in the past week, stopped being the kind of man my daughter can have a safe house around. I have been telling myself for nine years that I was.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/016.mp3",
+   "at": "2026-12-22",
+   "new": "Somewhere this week I stopped being a man my daughter is safe around. Nine years I told myself I was the safe thing."
+  },
+  "vol6_ch5_miller_drive#18": {
+   "old": "This is okay. This is how it works.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/018.mp3",
+   "at": "2026-12-22",
+   "new": "Fine. Then I keep her out of the garage."
+  },
+  "vol6_ch5_miller_drive#19": {
+   "old": "[shot:establish]He shifts the vehicle back into drive. He continues down Meadowlark. He turns into his own driveway two houses down. He parks. He does not, immediately, go inside. He sits for another six minutes.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/019.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish]He puts it back in drive. Rolls on down Meadowlark and turns into his own driveway two houses down. Parks. Doesn't go in. Sits there another six minutes."
+  },
+  "vol6_ch5_miller_drive#20": {
+   "old": "His wife, at the kitchen window, is watching him through the sheer curtain. He knows she is watching him. He does not, yet, get out.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/020.ogg",
+   "at": "2026-12-22",
+   "new": "His wife is at the kitchen window, watching him through the sheer curtain. He knows she's watching. He doesn't get out yet."
+  },
+  "vol6_ch5_miller_drive#22": {
+   "old": "He gets out, eventually, at seven-fifty-two. He goes inside.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/022.ogg",
+   "at": "2026-12-22",
+   "new": "Eventually he gets out. He goes inside."
+  },
+  "vol6_ch5_miller_drive#23": {
+   "old": "[shot:insert photographs]His wife has, on the counter, a fresh plate of cacciatore leftovers warmed in the microwave, a glass of red wine, and a small stack of photographs she has pulled, over the course of the afternoon, from the album in the hall closet.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/023.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert photographs]On the counter: last night's cacciatore warmed up, a glass of red, and a little stack of photographs she spent the afternoon pulling out of the album in the hall closet."
+  },
+  "vol6_ch5_miller_drive#24": {
+   "old": "The photographs are of Sam, at various ages, from one through fourteen.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/024.ogg",
+   "at": "2026-12-22",
+   "new": "Sam. One through fourteen."
+  },
+  "vol6_ch5_miller_drive#26": {
+   "old": "[shot:insert photographs]He sits at the counter. He eats. He looks at the photographs.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/026.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert photographs]He sits at the counter. He eats. He looks at the pictures and doesn't touch them."
+  },
+  "vol6_ch5_miller_drive#27": {
+   "old": "[mood:kitchen_practical][shot:closeup chief_miller]Hon. I'm going to be gone for a while, when this is over. I just want to be ready for that.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/027.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:kitchen_practical][shot:closeup chief_miller]It's done, hon. I told them we're fine. We're fine."
+  },
+  "vol6_ch5_miller_drive#28": {
+   "old": "I know, love.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/028.mp3",
+   "at": "2026-12-22",
+   "new": "Are we."
+  },
+  "vol6_ch5_miller_drive#29": {
+   "old": "You okay with that.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/029.mp3",
+   "at": "2026-12-22",
+   "new": "We are if she stops."
+  },
+  "vol6_ch5_miller_drive#30": {
+   "old": "No.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/030.mp3",
+   "at": "2026-12-22",
+   "new": "And if she doesn't?"
+  },
+  "vol6_ch5_miller_drive#31": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/031.mp3",
+   "at": "2026-12-22",
+   "new": "She will."
+  },
+  "vol6_ch5_miller_drive#32": {
+   "old": "[shot:closeup person]But I'm okay with you doing what you need to do. That's different.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/032.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]You don't know your daughter, Mike."
+  },
+  "vol6_ch5_miller_drive#33": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/033.mp3",
+   "at": "2026-12-22",
+   "new": "I know her fine. She's mine."
+  },
+  "vol6_ch5_miller_drive#35": {
+   "old": "[shot:establish]He eats his pasta. From two houses down, over the faint thump of Jesse Henderson's garage band, the storm-damp evening in Harmony Creek Estates does its small settling.",
+   "take": "assets/audio/voice/vol6_ch5_miller_drive/035.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]He eats his pasta. Two houses down, under the thump of Jesse Henderson's garage band, the storm-damp evening in Harmony Creek Estates settles, the way it always does, like nothing's wrong."
+  },
+  "vol6_ch6_kwik_stop_text#7": {
+   "old": "He went in. They're in the room together. Lawyer's there. I'm going to be okay. Eat lunch. Dad sends his love.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/007.mp3",
+   "at": "2026-12-22",
+   "new": "He left the house at five. He wouldn't say where. His phone is off. Stay at work. Do NOT leave the store. Eat lunch."
+  },
+  "vol6_ch6_kwik_stop_text#8": {
+   "old": "Sam reads it twice. She types back.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/008.mp3",
+   "at": "2026-12-22",
+   "new": "Sam reads it three times. She types back with her thumbs shaking."
+  },
+  "vol6_ch6_kwik_stop_text#9": {
+   "old": "I love him too. Tell him.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/009.mp3",
+   "at": "2026-12-22",
+   "new": "mom where did he go"
+  },
+  "vol6_ch6_kwik_stop_text#10": {
+   "old": "I will, baby. Ramirez says he'll have him home by 5. We're having dinner together tonight. All three of us. He wants to.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/010.mp3",
+   "at": "2026-12-22",
+   "new": "I don't know, baby. He just texted me. He says he'll be home by 5. Dinner, all three of us. He wants to. Please just be home by 5."
+  },
+  "vol6_ch6_kwik_stop_text#11": {
+   "old": "ok mom. love you.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/011.mp3",
+   "at": "2026-12-22",
+   "new": "ok. ok mom. love you"
+  },
+  "vol6_ch6_kwik_stop_text#13": {
+   "old": "[shot:insert phone]Sam puts the phone face-down on the counter. She picks up the rag. She wipes the counter. A customer comes in — an older man, regular, wants two scratch-offs and a coffee. She rings him up. She hands him his coffee. He says, \"Thanks, miss.\" He leaves.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/013.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]Sam puts the phone face-down on the counter. Picks up the rag. Wipes the counter, which is already clean. A regular comes in — an older man, two scratch-offs and a coffee. She rings him up. He says, \"Thanks, miss.\" He leaves. She has no memory of any of it."
+  },
+  "vol6_ch6_kwik_stop_text#14": {
+   "old": "[shot:insert window]She puts the rag down. She looks out the window at the parking lot. The white sedan is not there. The white sedan is, she now knows, ninety-eight miles west, at a NexCorp fueling station, doing whatever Claire is doing.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert window]She puts the rag down and looks out at the lot. No white sedan. The white sedan is, she knows now, ninety-eight miles west, at a NexCorp fueling station, doing whatever Claire does."
+  },
+  "vol6_ch6_kwik_stop_text#15": {
+   "old": "[shot:closeup sam~]I do not know how this morning will end. I know my father is, right now, choosing the worse and harder thing. I know Diego is somewhere west of me being driven, at this moment, by a man whose name I do not know.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/015.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]I don't know how this morning ends. I don't know where my father is. I know Diego's somewhere west of me in the back of somebody's van. And I know my dad left the house at five in the morning without his coffee. He has never once in my life left without his coffee."
+  },
+  "vol6_ch6_kwik_stop_text#16": {
+   "old": "I know the four of my friends are at their stations doing the small ordinary work of being teenagers in a Texas town on a Friday in late May.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/016.ogg",
+   "at": "2026-12-22",
+   "new": "And my friends are all at their posts, doing the small ordinary work of being teenagers in a Texas town on a Friday in late May. Like it's a heist movie. Except in a heist movie you get to know the plan."
+  },
+  "vol6_ch6_kwik_stop_text#17": {
+   "old": "The older system has, this morning, sent me to the Kwik Stop to be the visible safe daughter. The older system has a sense of irony.",
+   "take": "assets/audio/voice/vol6_ch6_kwik_stop_text/017.mp3",
+   "at": "2026-12-22",
+   "new": "The older system sent me to the Kwik Stop this morning to be the visible, safe daughter. The older system has a really sick sense of humor."
+  },
+  "vol6_ch6_maya_bedroom#23": {
+   "old": "Which adults are in my life right now. My grandmother. Rick. Hal. Claire. Doyle. Detective Ramirez. Eileen Henderson. Chief Miller. Frasier himself, by extension. Mr. Henderson, who is fighting whatever's using him.",
+   "take": "assets/audio/voice/vol6_ch6_maya_bedroom/023.ogg",
+   "at": "2026-12-22",
+   "new": "Which adults are in my life right now. My grandmother. Rick. Hal. Claire. Doyle. Detective Ramirez. Eileen Henderson. Chief Miller, who is either the worst person on this list or the most scared, and I genuinely can't tell which. Frasier himself, by extension. Mr. Henderson, who is fighting whatever's using him."
+  },
+  "vol6_ch6_miller_kitchen#10": {
+   "old": "[shot:closeup miller]When Sam comes in, he stands. He hugs her. He hugs her in the way he has not hugged her since she was twelve. She hugs him back. She does not cry. He does not cry.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/010.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]When Sam comes in, he stands up and hugs her — the way he hasn't hugged her since she was twelve. Too long. Like he's checking she's real. Like somebody told him today she might not be. She hugs him back. Nobody cries."
+  },
+  "vol6_ch6_miller_kitchen#11": {
+   "old": "[shot:insert oven]Her mother, at the stove, also does not cry, though her shoulders shake very slightly, and she does not turn from the cast-iron, and the chicken keeps roasting.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/011.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert oven]Her mother, at the stove, doesn't cry either, though her shoulders shake a little, and she doesn't turn around from the cast-iron, and the chicken keeps roasting."
+  },
+  "vol6_ch6_miller_kitchen#15": {
+   "old": "[shot:closeup person]Yeah. Yours?",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/015.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Where'd you go this morning?"
+  },
+  "vol6_ch6_miller_kitchen#16": {
+   "old": "[shot:closeup person]Long.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/016.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Work."
+  },
+  "vol6_ch6_miller_kitchen#17": {
+   "old": "You good?",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/017.mp3",
+   "at": "2026-12-22",
+   "new": "Mom said your phone was off."
+  },
+  "vol6_ch6_miller_kitchen#18": {
+   "old": "Yeah, Sammy. I'm good.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/018.mp3",
+   "at": "2026-12-22",
+   "new": "Sit down, Sammy. Your mother made a chicken."
+  },
+  "vol6_ch6_miller_kitchen#19": {
+   "old": "[shot:establish]They sit. Her mother brings the chicken to the table. They eat. They do not, for the first ten minutes of dinner, talk about any of it.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/019.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish]They sit. The chicken comes to the table. They eat. For the first ten minutes nobody talks about any of it, like they all agreed to that in a meeting Sam wasn't invited to."
+  },
+  "vol6_ch6_miller_kitchen#20": {
+   "old": "They talk, instead, about the cat her mother has been thinking of adopting, which Sam has, this evening, decided to be in favor of.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/020.ogg",
+   "at": "2026-12-22",
+   "new": "They talk instead about the cat her mom's been thinking about adopting, which Sam, tonight, decides she's strongly in favor of. Very pro-cat. Extremely pro-cat."
+  },
+  "vol6_ch6_miller_kitchen#21": {
+   "old": "[shot:insert fridge]They talk about the pickle jar in the fridge that has, Sam's mother claims, been there since 2022 and that they should, finally, throw out.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/021.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert fridge]They talk about the pickle jar in the fridge that her mom swears has been in there since 2022 and that they should, finally, throw out. Nobody gets up to throw it out."
+  },
+  "vol6_ch6_miller_kitchen#22": {
+   "old": "They talk about a movie her father wants to watch tomorrow night with her — a movie from the eighties, one Sam has never seen, one her father has been quietly recommending to her for three years and which she has, until this Friday, never agreed to.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/022.ogg",
+   "at": "2026-12-22",
+   "new": "They talk about a movie her dad wants to watch with her tomorrow night — an eighties movie she's never seen, one he's been quietly recommending for three years, which she has, until tonight, refused on principle."
+  },
+  "vol6_ch6_miller_kitchen#23": {
+   "old": "She agrees to it now.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/023.ogg",
+   "at": "2026-12-22",
+   "new": "Tonight she says yes."
+  },
+  "vol6_ch6_miller_kitchen#24": {
+   "old": "He smiles. The smile is small and tired and real.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/024.mp3",
+   "at": "2026-12-22",
+   "new": "He smiles. It's small and tired and real, and it's the worst thing she's seen all day."
+  },
+  "vol6_ch6_miller_kitchen#25": {
+   "old": "[shot:insert landline][sfx:vn_landline_ring 0.45 @19%]At seven oh-three the phone in the kitchen rings. It is the landline. The landline never rings.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/025.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert landline][sfx:vn_landline_ring 0.45 @19%]Then the kitchen phone rings. The landline. The landline never rings."
+  },
+  "vol6_ch6_miller_kitchen#26": {
+   "old": "Sam's father had, in 2014, kept it active because he had read a column in the New Auburn Sentinel about how landlines were good for emergencies, and because he had liked the column, and because the cost was small.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/026.ogg",
+   "at": "2026-12-22",
+   "new": "Her dad kept it in 2014 because of a column in the New Auburn Sentinel about landlines being good in emergencies. He liked the column. It was cheap. It has rung maybe four times since."
+  },
+  "vol6_ch6_miller_kitchen#28": {
+   "old": "Sam's mother answers it. She listens for a moment.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/028.mp3",
+   "at": "2026-12-22",
+   "new": "Her mom answers. She listens."
+  },
+  "vol6_ch6_miller_kitchen#29": {
+   "old": "Yes. He's right here.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/029.mp3",
+   "at": "2026-12-22",
+   "new": "...Yes. He's right here."
+  },
+  "vol6_ch6_miller_kitchen#30": {
+   "old": "[shot:insert phone]She holds the phone out to Sam's father. He takes it.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/030.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]She holds the phone out. Sam's dad takes it."
+  },
+  "vol6_ch6_miller_kitchen#32": {
+   "old": "[shot:closeup miller]He listens. His face — Sam, watching, can see — does the small thing it does when a man has been told a thing he had not, until that moment, been certain whether he would be told.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/032.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]He listens. And his face — Sam's watching — does the small thing a man's face does when he's been told something he already knew was coming and hoped wouldn't."
+  },
+  "vol6_ch6_miller_kitchen#33": {
+   "old": "Okay. Thank you for letting me know.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/033.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Thanks for letting me know."
+  },
+  "vol6_ch6_miller_kitchen#34": {
+   "old": "He hangs up. He sits down.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/034.mp3",
+   "at": "2026-12-22",
+   "new": "He hangs up. He sits back down. He doesn't pick up his fork."
+  },
+  "vol6_ch6_miller_kitchen#35": {
+   "old": "That was Hernando. They got him. The Ramos kid. He's at a safehouse. He's banged up but he's going to be fine. The mother and the grandmother have been told. They're with him now.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/035.mp3",
+   "at": "2026-12-22",
+   "new": "That was Hernando. They got him. The Ramos kid. He's at a safehouse. Banged up. He'll be fine. His mother and grandmother are with him."
+  },
+  "vol6_ch6_miller_kitchen#36": {
+   "old": "[shot:closeup mrs_miller]Her mother, at the stove, leans against the counter, and lets the breath out she has been holding all afternoon.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/036.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup mrs_miller]Her mom, at the counter, leans back against it and lets out a breath she's been holding all day. Sam can't breathe at all."
+  },
+  "vol6_ch6_miller_kitchen#37": {
+   "old": "Sammy. I want you to know I had nothing to do with the rescue. I was not allowed to. I was, by then, a witness, not an officer.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/037.ogg",
+   "at": "2026-12-22",
+   "new": "Sammy. Look at me. I had nothing to do with that. Nothing. If anybody ever asks you — anybody — I was in this house all day with your mother."
+  },
+  "vol6_ch6_miller_kitchen#38": {
+   "old": "But the rescue was, in part — the rescue happened today because I told them everything I knew this morning. Ramirez routed it to the right people. The right people moved fast.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/038.ogg",
+   "at": "2026-12-22",
+   "new": "And from now on the Corolla goes to the Kwik Stop and back. That's it. Not the comic shop. Not the Kowalski boy's. Nowhere. I'll know."
+  },
+  "vol6_ch6_miller_kitchen#39": {
+   "old": "Dad. Thank you.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/039.mp3",
+   "at": "2026-12-22",
+   "new": "Dad. This morning. Were you — were you trying to stop it?"
+  },
+  "vol6_ch6_miller_kitchen#40": {
+   "old": "Sammy. I'm sorry.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/040.mp3",
+   "at": "2026-12-22",
+   "new": "Eat your dinner, Sammy.",
+   "speaker": "Chief Miller"
+  },
+  "vol6_ch6_miller_kitchen#41": {
+   "old": "I know.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/041.mp3",
+   "at": "2026-12-22",
+   "new": "...Okay."
+  },
+  "vol6_ch6_miller_kitchen#42": {
+   "old": "They eat the rest of the chicken. The chicken is, Sam will later remember as the second-best her mother ever made. The best is the one she will make on the Sunday night before the arraignment. But they do not, tonight, know about Sunday yet. Tonight, they eat.",
+   "take": "assets/audio/voice/vol6_ch6_miller_kitchen/042.mp3",
+   "at": "2026-12-22",
+   "new": "Nobody finishes the chicken. Sam will remember it, later, as the second-best chicken her mother ever made — the best is the one she makes the Sunday night before the hearing. But tonight nobody tastes it. Tonight they just keep their forks moving."
+  },
+  "vol6_ch6_miller_truck#5": {
+   "old": "[trip:1.2][mood:dawn_warm]He has not been to the New Auburn Police Department substation in nine years.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/005.ogg",
+   "at": "2026-12-22",
+   "new": "[trip:1.2][mood:dawn_warm]He hasn't set foot at the New Auburn Police Department substation in nine years."
+  },
+  "vol6_ch6_miller_truck#8": {
+   "old": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%][sfx:vn_pull_in 0.3]Chief Miller pulls into the lot at 06:42. He parks at the end space, three from the door. He puts the truck in park. He turns the engine off. He sits.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/008.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller~][sfx:vn_engine_off 0.35 @80%][sfx:vn_pull_in 0.3]Chief Miller pulls in before seven and parks in the end space, three down from the door. Puts it in park. Turns the engine off. Sits."
+  },
+  "vol6_ch6_miller_truck#9": {
+   "old": "Detective Ramirez's car is already in the lot. Ramirez is at the side door, a coffee in each hand, waiting. Ramirez does not wave.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/009.ogg",
+   "at": "2026-12-22",
+   "new": "Detective Ramirez's car is already here. Ramirez is at the side door with a coffee in each hand, waiting. He doesn't wave."
+  },
+  "vol6_ch6_miller_truck#10": {
+   "old": "Ramirez has, Miller registers, the particular still presence of a man who has done this kind of intake before and has decided, on each occasion, to extend the small dignity of not making the moment harder than it needs to be.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/010.ogg",
+   "at": "2026-12-22",
+   "new": "Ramirez has, Miller notes, the stillness of a man who's had this conversation before — with other men, in other lots — and who has decided, every time, to let them say it out loud first."
+  },
+  "vol6_ch6_miller_truck#11": {
+   "old": "Miller takes a long breath. He thinks: Sammy is asleep. He thinks: In two hours she will be at the Kwik Stop. In two hours she will know I am here, because her mother will tell her. She will work her shift.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/011.ogg",
+   "at": "2026-12-22",
+   "new": "Miller sits. He thinks: Sammy's at the Kwik Stop by now. Behind the counter. In public. On camera. Where I can't touch her, and neither can they."
+  },
+  "vol6_ch6_miller_truck#12": {
+   "old": "She will do what she is told. She is, this morning and from this morning forward, exactly the daughter I had hoped to raise without ever having had any business hoping it, given what I was doing while I raised her.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/012.ogg",
+   "at": "2026-12-22",
+   "new": "Somewhere west of here, right now, somebody's driving the Ramos boy toward a stretch of highway Hernando picked out. Hernando thinks I don't know which stretch. I know which stretch."
+  },
+  "vol6_ch6_miller_truck#14": {
+   "old": "[shot:establish][sfx:vn_car_door 0.45 @28%]He gets out of the truck. He walks across the parking lot. Ramirez hands him a coffee.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish][sfx:vn_car_door 0.45 @28%]He gets out. Walks across the lot. Ramirez hands him a coffee."
+  },
+  "vol6_ch6_miller_truck#20": {
+   "old": "Miller nods.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/020.mp3",
+   "at": "2026-12-22",
+   "new": "Miller doesn't look at the door."
+  },
+  "vol6_ch6_miller_truck#21": {
+   "old": "Thank you.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/021.mp3",
+   "at": "2026-12-22",
+   "new": "I'm not going inside, Hernando."
+  },
+  "vol6_ch6_miller_truck#22": {
+   "old": "Mike. Last thing before we go in. You know that whatever you say in there, in the next four hours, becomes the rest of your life. There is no take-back. If you want one more night to think it over, I will lose this morning's coffee and we'll do it tomorrow.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/022.mp3",
+   "at": "2026-12-22",
+   "new": "Then why are you here, Mike? You drove forty minutes at dawn to drink my coffee in a parking lot?"
+  },
+  "vol6_ch6_miller_truck#23": {
+   "old": "[shot:closeup miller]Miller looks at him.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/023.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]Miller looks at him for a long time."
+  },
+  "vol6_ch6_miller_truck#24": {
+   "old": "Hernando. Sammy needs to come home from her shift today and find her mother and her father in the kitchen. She needs to have one more dinner. Then I need this to be done. Tomorrow is one more day she has to spend pretending.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/024.mp3",
+   "at": "2026-12-22",
+   "new": "Call it off. Whatever's on the road this morning — call it off, and I make the Ramos thing go away. No report. No building. No kid. He goes home to his grandmother and nobody ever asks him a single question."
+  },
+  "vol6_ch6_miller_truck#26": {
+   "old": "Okay, Mike. Let's go.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/026.mp3",
+   "at": "2026-12-22",
+   "new": "It's already moving, Mike. It's been moving since four. Go home. Have dinner with your daughter. And when you're ready to come inside — the lawyer stays till Monday."
+  },
+  "vol6_ch6_miller_truck#27": {
+   "old": "[shot:establish]They go inside.",
+   "take": "assets/audio/voice/vol6_ch6_miller_truck/027.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Ramirez goes inside. Miller stands alone in the lot with a coffee he never drinks."
+  },
+  "vol6_ch6_sam_bedroom#11": {
+   "old": "Below her, in the kitchen, her parents are doing the dishes together. Her mother is washing. Her father is drying. They are not, tonight, talking.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/011.ogg",
+   "at": "2026-12-22",
+   "new": "Below her, in the kitchen, her parents are doing the dishes together. Her mom washes. Her dad dries. They aren't talking."
+  },
+  "vol6_ch6_sam_bedroom#12": {
+   "old": "They are, in some specific marital way, doing the dishes together because they have run out of words and because the dishes are the only conversation left.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/012.ogg",
+   "at": "2026-12-22",
+   "new": "They're doing the dishes together because they've run out of words, and the dishes are the only conversation left in the house."
+  },
+  "vol6_ch6_sam_bedroom#13": {
+   "old": "[shot:closeup sam~]We got him. We got Diego. The adults did it. The teens got to be visible and ordinary and that was, in the end, the assignment.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/013.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]We got him. We got Diego. The grown-ups did it, and we got to be visible and ordinary, and that was the whole assignment, and it WORKED."
+  },
+  "vol6_ch6_sam_bedroom#14": {
+   "old": "Maya was right. This is what I am like when I have a plan. I am steady.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/014.mp3",
+   "at": "2026-12-22",
+   "new": "Maya was right. This is what I'm like when I have a plan. I'm steady. Mostly. Kind of steady."
+  },
+  "vol6_ch6_sam_bedroom#15": {
+   "old": "I am, on Monday, going to a courthouse to watch my father be arraigned for a list of crimes I do not, yet, know the length of.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/015.mp3",
+   "at": "2026-12-22",
+   "new": "And Dad says the Corolla goes to work and back. I'll know. Like I haven't been watching him know things all week. He's met me, right? He literally raised me."
+  },
+  "vol6_ch6_sam_bedroom#16": {
+   "old": "I am going to be fine. I am, on the other side of all of this, going to be fine.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/016.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to be fine. On the other side of all of this, I'm going to be fine. Probably. Eventually. Ask me in a year."
+  },
+  "vol6_ch6_sam_bedroom#22": {
+   "old": "Her father, at the sink, turns. He smiles.",
+   "take": "assets/audio/voice/vol6_ch6_sam_bedroom/021.mp3",
+   "at": "2026-12-22",
+   "new": "Her father, at the sink, turns around. He smiles — the Dad smile. The automatic one."
+  },
+  "vol6_ch8_courthouse#5": {
+   "old": "[mood:studio]The arraignment is set for two PM.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/005.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:studio]The court of inquiry is set for two PM."
+  },
+  "vol6_ch8_courthouse#6": {
+   "old": "It does not, as is usual, start at two PM. The judge is finishing lunch. The bailiffs are coordinating with the holding deputies.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/006.ogg",
+   "at": "2026-12-22",
+   "new": "It doesn't start at two. Nothing in a courthouse starts when it says. The judge is finishing lunch. The clerk is hunting for a binder."
+  },
+  "vol6_ch8_courthouse#7": {
+   "old": "The attorneys are at the long pew at the front, going through a stack of folders that arrived this morning at eleven and that nobody, until eleven, had been told would be the size that they were.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/007.ogg",
+   "at": "2026-12-22",
+   "new": "The lawyers at the front are working through a stack of folders that showed up at eleven this morning — bigger, from their faces, than anybody told them they'd be."
+  },
+  "vol6_ch8_courthouse#12": {
+   "old": "Ramirez is not, technically, here in any official capacity.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/012.ogg",
+   "at": "2026-12-22",
+   "new": "A court of inquiry — Sam looked it up at one in the morning — is a Texas thing: a judge asks the questions, under oath, before anybody's been charged with anything. Ramirez asked for this one. He took Diego's statement and the photo of Sam's deleted report to the county on Saturday, and the county took them to a judge."
+  },
+  "vol6_ch8_courthouse#13": {
+   "old": "Ramirez is here because he asked to be, and because Sam's mother — who had only met Ramirez for the first time at six AM today when he had come by the house to drive her father to the courthouse — had, after meeting him, asked him to be.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/013.ogg",
+   "at": "2026-12-22",
+   "new": "He's sitting with them because Sam's mother asked him to — Sam's mother, who met him for the first time at six this morning, when he came to the door to tell her Mike would be called at two, and to say he was sorry."
+  },
+  "vol6_ch8_courthouse#15": {
+   "old": "He is, Sam has noticed in the four hours she has now spent in his presence, a man who occupies a chair the way a man occupies a chair when he has spent twenty years occupying chairs in courtrooms — without slumping,",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/015.ogg",
+   "at": "2026-12-22",
+   "new": "He sits, Sam notices, like a man who's spent twenty years in courtroom chairs — no slumping,"
+  },
+  "vol6_ch8_courthouse#16": {
+   "old": "without performing alertness, with the small steady patience of a person who is aware that the room's center of gravity will, in a moment, shift, and who intends to be where he needs to be when it does.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/016.ogg",
+   "at": "2026-12-22",
+   "new": "no performing how alert he is, just the patience of somebody who knows the room's center of gravity is about to move and plans to be standing where it lands."
+  },
+  "vol6_ch8_courthouse#18": {
+   "old": "Sam's mother has, since pulling out of the driveway at one PM, not let go of it.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/018.mp3",
+   "at": "2026-12-22",
+   "new": "She hasn't let go of it since they pulled out of the driveway. Her father told Sam not to come. Her mother drove her anyway."
+  },
+  "vol6_ch8_courthouse#20": {
+   "old": "The room is — Sam registers, with the small steady attention she has been doing for ten days now — bigger than she had expected. The ceilings are higher. The wood is darker.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/020.ogg",
+   "at": "2026-12-22",
+   "new": "The room is bigger than she expected. Higher ceilings. Darker wood. Like a church that's mad at you."
+  },
+  "vol6_ch8_courthouse#21": {
+   "old": "[shot:establish_b]The smell is of old varnish and the specific brand of carpet shampoo that municipal facilities have been using since the nineteen-eighties. There are — Sam counts — twelve other people in the gallery besides her group.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/021.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish_b]It smells like old varnish and the carpet shampoo every municipal building in Texas has used since the eighties. Sam counts twelve other people in the gallery besides them."
+  },
+  "vol6_ch8_courthouse#22": {
+   "old": "Three of them look like reporters. Two of them look like NexCorp lawyers — she does not, technically, recognize them as NexCorp lawyers, but they are, as a category, recognizable. The rest are unidentifiable.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/022.ogg",
+   "at": "2026-12-22",
+   "new": "Three of them look like reporters. Two are definitely NexCorp lawyers — she couldn't prove it, but they're wearing the same tie, and they keep glancing at the empty chair up front with her father's name card on it. The rest she can't place."
+  },
+  "vol6_ch8_courthouse#26": {
+   "old": "The eyes are — Sam realizes — exactly the eyes from the dream she had on Tuesday night, at three AM, the dream she had written down and then folded into the back of her notebook.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/026.mp3",
+   "at": "2026-12-22",
+   "new": "Those eyes. Those are the eyes from the dream — Tuesday night, three in the morning. I wrote it down and folded it into the back of my notebook so I wouldn't have to look at it."
+  },
+  "vol6_ch8_courthouse#27": {
+   "old": "She does not look away.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/027.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't look away."
+  },
+  "vol6_ch8_courthouse#28": {
+   "old": "He does, in time, look away first.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/028.mp3",
+   "at": "2026-12-22",
+   "new": "Eventually, he does."
+  },
+  "vol6_ch8_courthouse#29": {
+   "old": "[shot:insert folder]He returns to his folder.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/029.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert folder]He goes back to his folder."
+  },
+  "vol6_ch8_courthouse#30": {
+   "old": "[mood:studio][shot:closeup mrs_miller]Sam's mother, who has felt the small change in Sam's hand, says, very quietly:",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/030.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:studio][shot:closeup mrs_miller]Her mother feels the change in Sam's hand and says, very quietly:"
+  },
+  "vol6_ch8_courthouse#31": {
+   "old": "Sammy. Who is that.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/031.mp3",
+   "at": "2026-12-22",
+   "new": "Sammy. Who is that?"
+  },
+  "vol6_ch8_courthouse#32": {
+   "old": "That's Dean.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/032.mp3",
+   "at": "2026-12-22",
+   "new": "That's Dean. Mom — that's him."
+  },
+  "vol6_ch8_courthouse#33": {
+   "old": "Her mother's hand tightens.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/033.mp3",
+   "at": "2026-12-22",
+   "new": "Her mother's hand clamps down."
+  },
+  "vol6_ch8_courthouse#35": {
+   "old": "[shot:insert bench]At 14:31 the judge enters.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/035.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert bench]The judge comes in."
+  },
+  "vol6_ch8_courthouse#37": {
+   "old": "The judge is a woman Sam has never heard of — Judge Patricia Halverson, sixty-something, NAUC bench since 2006, with the small patient expression of a judge who has,",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/037.ogg",
+   "at": "2026-12-22",
+   "new": "Judge Patricia Halverson — sixty-something, on the bench since 2006, a name Sam's never heard — with the patient face of a judge who learned, over twenty years,"
+  },
+  "vol6_ch8_courthouse#38": {
+   "old": "over twenty years, learned that the best thing she can do for the dignity of her courtroom is to be unimpressed by everyone in it equally.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/038.ogg",
+   "at": "2026-12-22",
+   "new": "that the best thing she can do for the dignity of her courtroom is to be equally unimpressed by everyone in it."
+  },
+  "vol6_ch8_courthouse#39": {
+   "old": "[shot:establish]The clerk reads the docket.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/039.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]The clerk reads the matter into the record: an inquiry into the disappearance of Diego Ramos, a minor, and the conduct of the Harmony Creek Estates Private Security Authority."
+  },
+  "vol6_ch8_courthouse#40": {
+   "old": "[shot:closeup miller]Sam's father is brought in from the side door.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/040.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]And then Sam's father walks in through the main doors."
+  },
+  "vol6_ch8_courthouse#42": {
+   "old": "He is in his civilian clothes — the gray slacks her mother had laid out this morning, the white shirt, no tie. His hands are not cuffed.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/042.ogg",
+   "at": "2026-12-22",
+   "new": "He's in his dress uniform — the one he wears to funerals and the Fourth of July. Pressed. Every pin. Nobody's cuffed him. Nobody's going to. A court of inquiry doesn't charge anybody. Not yet."
+  },
+  "vol6_ch8_courthouse#43": {
+   "old": "He has, Ramirez had explained at six AM, agreed to a self-surrender arrangement that did not involve cuffs as long as he was cooperating, which he is, fully, intending to do.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/043.ogg",
+   "at": "2026-12-22",
+   "new": "He didn't come home last night. Her mother said he slept at the station. He looks like he slept fine."
+  },
+  "vol6_ch8_courthouse#44": {
+   "old": "He looks, in the courtroom light, smaller than Sam had ever seen him.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/044.ogg",
+   "at": "2026-12-22",
+   "new": "In the courtroom light he looks bigger than she's ever seen him. Like the room was built around him."
+  },
+  "vol6_ch8_courthouse#45": {
+   "old": "[shot:insert table]He sits at the defense table beside the lawyer Ramirez had arranged.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/045.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]He sits up front beside the two lawyers with the matching ties."
+  },
+  "vol6_ch8_courthouse#46": {
+   "old": "He does not, in the moment of being seated, look at the gallery.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/046.mp3",
+   "at": "2026-12-22",
+   "new": "He doesn't look at the gallery."
+  },
+  "vol6_ch8_courthouse#47": {
+   "old": "He has been told — Ramirez had told him at six AM — not to look at his daughter during the proceedings. Ramirez had explained: Mike, the press in the back row will see the look. The look will be the photograph.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/047.ogg",
+   "at": "2026-12-22",
+   "new": "Somebody told him not to. Sam watched one of the lawyers lean in and say it in the hallway: Chief, the press in the back row will see the look. The look will be the photograph."
+  },
+  "vol6_ch8_courthouse#48": {
+   "old": "You don't want her face to be the photograph. Wait until afterward.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/048.ogg",
+   "at": "2026-12-22",
+   "new": "You don't want her face to be the photograph."
+  },
+  "vol6_ch8_courthouse#49": {
+   "old": "[shot:establish_b]He has accepted this counsel.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/049.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish_b]He took the advice."
+  },
+  "vol6_ch8_courthouse#51": {
+   "old": "The arraignment proceeds with the small specific tedium of arraignments.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/051.mp3",
+   "at": "2026-12-22",
+   "new": "The inquiry grinds along. A NexCorp facilities manager reads a statement about storage annexes. A PSA records clerk says the word protocol nine times. Then the clerk says: the court calls Chief Miller."
+  },
+  "vol6_ch8_courthouse#52": {
+   "old": "[shot:establish]The prosecution lists the charges. The list is — the list is longer than Sam had let herself imagine. There are eleven counts. They are, in summary: official misconduct. Multiple. Conspiracy to commit kidnapping. Multiple.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/052.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Her father takes the stand. He raises his right hand and swears to tell the truth, the whole truth, and nothing but the truth, so help him God — in the voice he uses at HOA meetings."
+  },
+  "vol6_ch8_courthouse#53": {
+   "old": "Conspiracy to defraud the public. Aggravated. Failure to act on multiple federal mandatory reports. The federal counts are, the prosecutor notes, going to be filed separately by a federal prosecutor in a different proceeding.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/053.ogg",
+   "at": "2026-12-22",
+   "new": "The county's attorney asks him the questions Sam has been asking herself for a week. Was a missing-persons report on Diego Ramos filed with the PSA last Wednesday? Did the PSA, or anyone working with it, hold a minor at the facility on the east side? Where were you Wednesday night, Chief?"
+  },
+  "vol6_ch8_courthouse#54": {
+   "old": "The defense — Sam's father's lawyer, a woman named Ana Rivera, calm, fifty-something, who had been the lawyer Ramirez had brought up from Houston for the Friday morning intake — enters a plea of guilty on all eleven counts.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/054.mp3",
+   "at": "2026-12-22",
+   "new": "Her father answers every one. Calm. Clear. Looking at the attorney, never at the gallery. No report was filed; the system shows none. The east-side building is a NexCorp storage annex, and the PSA has never detained a juvenile there or anywhere. Wednesday night he was at home. With his wife."
+  },
+  "vol6_ch8_courthouse#55": {
+   "old": "There is a small sound from the gallery — a stir, the sound a courtroom makes when it has just been told a thing it had been expecting to be made to wait for.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/055.mp3",
+   "at": "2026-12-22",
+   "new": "There's a small sound from the gallery. It takes Sam a second to realize it came out of her. Beside her, her mother's hand has gone cold. Wednesday night he left the table at seven-thirty and didn't come home until after midnight. They both watched him go."
+  },
+  "vol6_ch8_courthouse#57": {
+   "old": "[shot:closeup person]Counsel. The court accepts the plea. Sentencing will be scheduled per — ",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/057.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Thank you, Chief. Unless counsel has anything further, the witness may step —"
+  },
+  "vol6_ch8_courthouse#58": {
+   "old": "She is going to say per the standard sixty-day calendar. She is going to give the date. The date is going to be in late July. Sam and her mother are going to sit through it.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/058.mp3",
+   "at": "2026-12-22",
+   "new": "She's going to excuse him. He's going to step down with his lie sitting in the record, under oath, and walk out the main doors and go home and eat dinner. And Sam and her mother are going to sit across from him and pass the salt."
+  },
+  "vol6_ch8_courthouse#64": {
+   "old": "[shot:closeup person]I am, your honor. By the second amended docket filed this morning at ten forty-six, I am listed as an interested party with rights to address the court at the arraignment. I have the documentation.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/064.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]I am, your honor. By the second amended docket, filed this morning at ten forty-six, I'm listed as an interested party with rights to address the court in this inquiry. I have the documentation."
+  },
+  "vol6_ch8_courthouse#71": {
+   "old": "He does not, Sam notes, walk like the men around him.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/071.ogg",
+   "at": "2026-12-22",
+   "new": "He doesn't, Sam notices, walk like the men around him."
+  },
+  "vol6_ch8_courthouse#72": {
+   "old": "He walks the way the man in her dream had walked — without hurry, without exaggerated patience, with the small specific economy of a person who has, in some sense, already arrived everywhere he is currently going.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/072.ogg",
+   "at": "2026-12-22",
+   "new": "He walks the way the man in her dream walked — no hurry, no showy patience, the economy of somebody who has, in some sense, already arrived everywhere he's going."
+  },
+  "vol6_ch8_courthouse#76": {
+   "old": "The courtroom is very quiet.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/076.mp3",
+   "at": "2026-12-22",
+   "new": "The courtroom is very, very quiet."
+  },
+  "vol6_ch8_courthouse#78": {
+   "old": "[shot:closeup person]Mr. Dean. I am — I am going to take a brief recess to confer with counsel. Bailiff — please ask the gallery to remain seated. We will reconvene in twenty minutes.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/078.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Mr. Dean. I'm — I'm going to take a brief recess to confer with counsel. Bailiff, please ask the gallery to remain seated. We'll reconvene in twenty minutes."
+  },
+  "vol6_ch8_courthouse#80": {
+   "old": "The bailiffs ask the gallery to remain seated. The defense lawyer — Ana Rivera — turns and looks at Sam's mother. Her face does the specific thing a lawyer's face does when something unexpected has happened that has not, yet, been characterized.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/080.mp3",
+   "at": "2026-12-22",
+   "new": "The bailiffs ask the gallery to stay seated. The county's attorney turns around and looks straight at Ramirez. Her face does the thing a lawyer's face does when something has happened that nobody's named yet."
+  },
+  "vol6_ch8_courthouse#83": {
+   "old": "He gets up. He goes to the front. He confers, briefly, with Ana. He confers, briefly, with the prosecutor.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/083.ogg",
+   "at": "2026-12-22",
+   "new": "He goes to the front. He talks to the county's attorney. He talks to the clerk."
+  },
+  "vol6_ch8_courthouse#84": {
+   "old": "He confers, after a long moment, with the man in the charcoal suit, who answers him with a small calm courtesy that — Sam can see, even from the third row — does not change.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/084.ogg",
+   "at": "2026-12-22",
+   "new": "Then, after a long moment, he talks to the man in the charcoal suit, who answers with a small, calm courtesy that — Sam can see it from the third row — never changes."
+  },
+  "vol6_ch8_courthouse#87": {
+   "old": "[shot:closeup person_b]Mary. Mike's plea has been — accepted. The charges are not changing.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/087.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Mary. They're suspending it. The inquiry. Everything Mike just said stays in the record. Sealed."
+  },
+  "vol6_ch8_courthouse#88": {
+   "old": "What Dean has filed is — Dean has filed a request with the court that Mike be permitted to enter what's essentially a witness-protection program in lieu of a custodial sentence.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/088.ogg",
+   "at": "2026-12-22",
+   "new": "Dean's filed a federal hold. He says the east-side building is part of a federal investigation — bigger than this one — and that Mike's a material witness in it."
+  },
+  "vol6_ch8_courthouse#89": {
+   "old": "Dean is offering — or his organization is offering — to relocate the family, to provide ongoing security, in exchange for Mike's continued cooperation on a federal investigation that is, apparently, larger than this one.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/089.ogg",
+   "at": "2026-12-22",
+   "new": "And he's asking the court to release Mike into his office's custody. Today. Protective custody, he's calling it. For Mike's own safety."
+  },
+  "vol6_ch8_courthouse#91": {
+   "old": "Hernando. Dean is offering this.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/091.mp3",
+   "at": "2026-12-22",
+   "new": "Hernando. Dean is asking for this. Dean."
+  },
+  "vol6_ch8_courthouse#92": {
+   "old": "[shot:closeup person_b]Yeah. Mary. I don't — I don't know what he is. I have never, in twenty-two years, been in a room with him. The folder he filed is real. The federal docket is real. The investigation he's referring to is — it's real.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/092.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Yeah. Mary, I don't — I don't know what he is. Twenty-two years and I've never once been in a room with him. The folder's real. The federal docket's real. The investigation he's citing is real."
+  },
+  "vol6_ch8_courthouse#93": {
+   "old": "I called a friend in the marshals during the recess. There is, in fact, an open federal investigation that requires Mike's cooperation. The witness-protection offer is — it's standard, in those cases.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/093.ogg",
+   "at": "2026-12-22",
+   "new": "I called a friend in the marshals during the recess. There's an open federal case, and it names Mike. A protective hold on a material witness — that's standard, in those cases."
+  },
+  "vol6_ch8_courthouse#94": {
+   "old": "It's not a trick, on its face.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/094.ogg",
+   "at": "2026-12-22",
+   "new": "It's not a trick. On its face. That's what scares me."
+  },
+  "vol6_ch8_courthouse#95": {
+   "old": "Hernando. Dean is the bad guy. Mike just told Sammy yesterday morning, at the lake, that Dean is the man he has been working for since 2017.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/095.mp3",
+   "at": "2026-12-22",
+   "new": "Hernando. Mike told Sammy yesterday, at the lake. Dean is the man he's been working for since 2017. Dean is who he just lied for."
+  },
+  "vol6_ch8_courthouse#97": {
+   "old": "[shot:closeup person_b]Mary. I think — I think Dean might also be the man who is, inside the federal apparatus, the one running this investigation. I think — I think he is on multiple sides of this at once. I think he has been, for some time.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/097.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Mary. I think — I think Dean might also be the man running that federal case. I think he's on every side of this at once. I think he has been for a long time."
+  },
+  "vol6_ch8_courthouse#99": {
+   "old": "He is, again, reading a folder.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/099.mp3",
+   "at": "2026-12-22",
+   "new": "He's reading a folder again."
+  },
+  "vol6_ch8_courthouse#100": {
+   "old": "He does not, this time, look up.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/100.mp3",
+   "at": "2026-12-22",
+   "new": "This time he doesn't look up."
+  },
+  "vol6_ch8_courthouse#101": {
+   "old": "She has seen him before. Not in a hallway.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/101.ogg",
+   "at": "2026-12-22",
+   "new": "She's seen him before. Not in a hallway."
+  },
+  "vol6_ch8_courthouse#104": {
+   "old": "The older system has its reasons. The older system has been running my father since 2017 and is, today, offering my father an exit. The older system is not, in any human sense, on a side.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/104.ogg",
+   "at": "2026-12-22",
+   "new": "He lied for them. He put his hand up and lied — about me, about Mom, about Diego — to keep them happy. And they're taking him anyway."
+  },
+  "vol6_ch8_courthouse#105": {
+   "old": "The older system is, in some sense, the chessboard, and the chessboard is, today, rearranging itself in a way I am not equipped, at seventeen, to understand.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/105.ogg",
+   "at": "2026-12-22",
+   "new": "The older system isn't on a side. It's the board. And today the board is moving my dad, and I'm seventeen, and I don't even know what game this is."
+  },
+  "vol6_ch8_courthouse#106": {
+   "old": "Dad will choose. I will be okay with whatever he chooses.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/106.mp3",
+   "at": "2026-12-22",
+   "new": "Dad doesn't get to choose. Not today. Maybe that's the whole point."
+  },
+  "vol6_ch8_courthouse#107": {
+   "old": "I will be okay because the people in the gallery on my side now include my mother, Detective Ramirez, four friends my own age, three additional adults I have, this past week, met, my grandmother on my mother's side from beyond the grave, and — she now realizes,",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/107.ogg",
+   "at": "2026-12-22",
+   "new": "But I'm not alone in this room. On my side: my mom. Detective Ramirez. Four friends my own age who aren't even here. Three grown-ups I met this week. My grandma, from beyond the actual grave. And — she realizes,"
+  },
+  "vol6_ch8_courthouse#108": {
+   "old": "looking at the third row of the gallery directly across the aisle from her own row, where a silver-haired woman in a gray wool coat has, at some point during the recess, quietly seated herself — at least one woman she has never met but whose face she now recognizes from Maya's description of Miriam.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/108.ogg",
+   "at": "2026-12-22",
+   "new": "looking across the aisle at the third row on the other side, where a silver-haired woman in a gray wool coat has quietly sat down sometime during the recess — at least one woman she's never met but knows from Maya's description. Miriam."
+  },
+  "vol6_ch8_courthouse#111": {
+   "old": "[shot:establish]Miriam smiles, small and unworried.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/111.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Miriam smiles. Small. Not worried at all."
+  },
+  "vol6_ch8_courthouse#114": {
+   "old": "The recess continues.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/114.mp3",
+   "at": "2026-12-22",
+   "new": "The recess drags on."
+  },
+  "vol6_ch8_courthouse#115": {
+   "old": "Judge Halverson returns at 14:54.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/115.mp3",
+   "at": "2026-12-22",
+   "new": "Judge Halverson comes back."
+  },
+  "vol6_ch8_courthouse#117": {
+   "old": "[mood:studio][shot:establish]Mr. Miller. Please rise.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/117.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:studio][shot:establish]Chief Miller. Please rise."
+  },
+  "vol6_ch8_courthouse#119": {
+   "old": "The court has accepted your plea on all eleven counts. The court has also received and reviewed an emergency motion filed by an interested party requesting an alternative custodial arrangement pending federal proceedings.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/119.ogg",
+   "at": "2026-12-22",
+   "new": "This court has received and reviewed an emergency federal motion filed by an interested party. This inquiry is suspended pending the federal proceeding it cites. Today's testimony is sealed."
+  },
+  "vol6_ch8_courthouse#120": {
+   "old": "The court is, at this time, deferring sentencing to a date no earlier than ninety days from today, pending the outcome of the federal proceeding referenced in the motion.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/120.ogg",
+   "at": "2026-12-22",
+   "new": "And I'll say this, Chief, since it's sealed anyway. I've been on this bench twenty years, and I know what a man sounds like when he's reading. This court will see you again."
+  },
+  "vol6_ch8_courthouse#121": {
+   "old": "You will be remanded to federal custody pending the outcome of that proceeding. You are, at this time, technically a federal witness rather than a state convict, although your state plea stands. Do you understand.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/121.ogg",
+   "at": "2026-12-22",
+   "new": "In the meantime, you're released to the custody of the federal investigation, as a material witness. Do you understand?"
+  },
+  "vol6_ch8_courthouse#125": {
+   "old": "[shot:insert door]Sam's father is, at 15:04, escorted out the side door — by federal marshals, not by state deputies. He does not, on the way out, look at the gallery.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/125.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert door]Sam's father is walked out the side door — not by deputies, not by marshals. By two men in charcoal suits who came in during the recess, whom nobody introduces. He doesn't look at the gallery."
+  },
+  "vol6_ch8_courthouse#126": {
+   "old": "But just before the door closes behind him, he raises his right hand to the back of his neck in the small specific gesture Sam knows from her childhood — the gesture he had made when she was small and he was leaving for a long shift.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/126.ogg",
+   "at": "2026-12-22",
+   "new": "But just before the door closes behind him, he lifts his right hand to the back of his neck — the little gesture Sam knows from when she was small, when he was leaving for a long shift."
+  },
+  "vol6_ch8_courthouse#129": {
+   "old": "Her father does not, technically, see it. The door has closed.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/129.mp3",
+   "at": "2026-12-22",
+   "new": "He doesn't see it. The door's already closed."
+  },
+  "vol6_ch8_courthouse#131": {
+   "old": "Whatever he is going to be, in the next five years or ten or however many, he is going to be alive. He is going to be a witness. He is going to be in a place I do not know the address of. He is going to come home, eventually.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/131.ogg",
+   "at": "2026-12-22",
+   "new": "He lied. Under oath. In front of me and Mom and Judge Halverson and God. And they took him anyway. Wherever he's going, I don't get the address."
+  },
+  "vol6_ch8_courthouse#132": {
+   "old": "Or I am going to be told, eventually, where to go. The older system, today, has chosen to keep him.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/132.ogg",
+   "at": "2026-12-22",
+   "new": "He's alive. He'll stay alive — they need him. The older system, today, has decided to keep him."
+  },
+  "vol6_ch8_courthouse#133": {
+   "old": "I will, in the next year, learn how to feel about this.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/133.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to have to learn how to feel about this. Probably for years."
+  },
+  "vol6_ch8_courthouse#134": {
+   "old": "I will, today, only have to feel that he is alive and that the room is, in its strange way, on his side.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/134.mp3",
+   "at": "2026-12-22",
+   "new": "Today I only have to feel two things at once. He's alive. He lied. Both. Fine. Great. Both."
+  },
+  "vol6_ch8_courthouse#135": {
+   "old": "She lets her hand fall.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/135.mp3",
+   "at": "2026-12-22",
+   "new": "She lets her hand drop."
+  },
+  "vol6_ch8_courthouse#136": {
+   "old": "Her mother, beside her, presses her hand once.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/136.mp3",
+   "at": "2026-12-22",
+   "new": "Her mother squeezes her other hand, once."
+  },
+  "vol6_ch8_courthouse#138": {
+   "old": "[shot:insert folder]The man in the charcoal suit, in the second row of the prosecution side, gathers his folders. He stands. He does not, at any point, look at Sam.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/138.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert folder]The man in the charcoal suit gathers his folders and stands. Not once does he look at Sam."
+  },
+  "vol6_ch8_courthouse#142": {
+   "old": "[shot:establish]Sam, her mother, and Detective Ramirez stand together in the gallery, not moving.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/142.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Sam, her mother and Detective Ramirez stand together in the gallery and don't move."
+  },
+  "vol6_ch8_courthouse#144": {
+   "old": "Mary, Sam. I am Miriam. I am — I'm a friend of friends. I won't intrude long. I just wanted to tell you in person: he's going to be okay. Where he's going is — it isn't pretty, but it isn't punitive.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/144.ogg",
+   "at": "2026-12-22",
+   "new": "Mary. Sam. I'm Miriam — a friend of friends. I won't keep you. I wanted to tell you in person: he's going to stay alive. Where they're taking him isn't pretty. It isn't a cell, either. Not yet."
+  },
+  "vol6_ch8_courthouse#145": {
+   "old": "He's going to be doing the federal thing. He'll be in touch within a month, in writing, from a routed address. You won't be able to write back at first. By next year you will.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/145.ogg",
+   "at": "2026-12-22",
+   "new": "He'll write. Within a month, from a routed address. You won't be able to write back at first."
+  },
+  "vol6_ch8_courthouse#146": {
+   "old": "By Christmas next year, probably, you'll be able to see him.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/146.ogg",
+   "at": "2026-12-22",
+   "new": "And Sam — what he said up there today won't be the last thing he ever says under oath. Men like your father get one more chance. Most of them don't take it. Some do."
+  },
+  "vol6_ch8_courthouse#148": {
+   "old": "I have a car at the curb. I can give you a ride home. It's the green one. Let me know.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/148.mp3",
+   "at": "2026-12-22",
+   "new": "I've got a car at the curb. I can drive you home. It's the green one. Just say."
+  },
+  "vol6_ch8_courthouse#150": {
+   "old": "Sam, her mother, and Ramirez stand for another long moment.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/150.mp3",
+   "at": "2026-12-22",
+   "new": "Sam, her mother and Ramirez stand there another long moment."
+  },
+  "vol6_ch8_courthouse#197": {
+   "old": "The town will, in its small ways, begin to learn what it is, after a Saturday that did not kill any of them and a Monday that did not, against expectation, take her father from her.",
+   "take": "assets/audio/voice/vol6_ch8_courthouse/194.mp3",
+   "at": "2026-12-22",
+   "new": "The town will, in its small ways, start to learn what it is, after a Saturday that didn't kill any of them and a Monday that took her father from her after all — just not the way anybody in the gallery expected."
+  },
+  "vol6_ch8_lake_palestine#13": {
+   "old": "Sammy. I want to do this here because — because this was the first place I ever brought you outside the subdivision. You were five. I had — I had taken the day off because your mother was sick and you were being a handful.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/013.ogg",
+   "at": "2026-12-22",
+   "new": "Five years old. First place I ever took you outside the subdivision. Your mother had the flu and you were being a terror, so I took the day and brought you up here."
+  },
+  "vol6_ch8_lake_palestine#14": {
+   "old": "I brought you up here. We didn't fish. We sat on the dock and ate Cheez-Its out of a box. You told me, that morning, that when you grew up you wanted to be a quote librarian or a hawk.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/014.ogg",
+   "at": "2026-12-22",
+   "new": "We didn't fish. We sat on that dock and ate Cheez-Its out of the box, and you told me that when you grew up you were going to be, quote, a librarian or a hawk."
+  },
+  "vol6_ch8_lake_palestine#16": {
+   "old": "[shot:closeup person]I don't remember that.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/016.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]A librarian or a HAWK? I was such a weird kid."
+  },
+  "vol6_ch8_lake_palestine#17": {
+   "old": "You wouldn't. You were five. But I remember it. I have remembered it every time I have driven up here since.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/017.mp3",
+   "at": "2026-12-22",
+   "new": "You were. I've thought about it every time I've driven up here since. Still haven't decided which one you turned into."
+  },
+  "vol6_ch8_lake_palestine#19": {
+   "old": "I want to tell you some things. Not all the things. Most of them are going to come out tomorrow at the arraignment, or in the discovery, or in the — the stuff that's going to happen over the next year.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/019.ogg",
+   "at": "2026-12-22",
+   "new": "Tomorrow at two, Hernando Ramirez puts me under oath in a New Auburn courtroom. A court of inquiry. The judge asks the questions. I answer them."
+  },
+  "vol6_ch8_lake_palestine#20": {
+   "old": "I am not going to make you sit through the whole list this morning. But there are some things I want to be the one to tell you, before a lawyer or a reporter or a man in a suit gets to. Is that okay.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/020.ogg",
+   "at": "2026-12-22",
+   "new": "You're not going to be there. And before you hear any of it from a lawyer, or a reporter, or a man in a suit, you're going to hear some of it from me. Some. Not all. Understood?"
+  },
+  "vol6_ch8_lake_palestine#21": {
+   "old": "[shot:closeup person]Yes, Dad.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/021.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]...Understood."
+  },
+  "vol6_ch8_lake_palestine#25": {
+   "old": "[shot:insert dock]They walk to the dock — the same dock, she registers, that he is talking about, which is, twelve years on, the same wood, very slightly more weathered, with the same metal cleat at the far end where she had, at six, decided cleats were boring and had returned to the Cheez-It box.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/025.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert dock]They walk out to the dock — the same dock, she realizes, twelve years on. Same wood, a little more weathered. Same metal cleat at the far end that she decided, at six, was boring, so she went back to the Cheez-Its."
+  },
+  "vol6_ch8_lake_palestine#26": {
+   "old": "[view:lake_palestine_dock]They walk to the end of the dock. They sit on the edge with their feet over the water, the way you sit on docks when you do not, on this particular morning, plan to fish.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/026.ogg",
+   "at": "2026-12-22",
+   "new": "[view:lake_palestine_dock]They sit at the end with their feet hanging over the water, the way you sit on a dock when nobody's planning to fish."
+  },
+  "vol6_ch8_lake_palestine#33": {
+   "old": "She does not, immediately, react.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/033.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't react. She doesn't let herself."
+  },
+  "vol6_ch8_lake_palestine#34": {
+   "old": "Before I made Chief — that was the year I made Chief, in October. Before that, I was a deputy. The PSA was — different then. Smaller. The Chief at the time was a man named Ken Brower.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/034.ogg",
+   "at": "2026-12-22",
+   "new": "The year I made Chief. October. Before that I was a deputy, and the PSA was six guys and a radio. The Chief was a man named Ken Brower."
+  },
+  "vol6_ch8_lake_palestine#35": {
+   "old": "Ken had been doing the job since the subdivision opened. He had — he had an understanding with NexCorp Residential Solutions.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/035.ogg",
+   "at": "2026-12-22",
+   "new": "Ken had been Chief since the subdivision opened. And Ken had an understanding. With NexCorp Residential Solutions."
+  },
+  "vol6_ch8_lake_palestine#36": {
+   "old": "[shot:closeup person]The understanding was, the PSA looked the other way on certain — operations — that took place inside the subdivision in exchange for two things.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/036.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]The understanding was: the PSA doesn't see certain things that happen inside the walls. In exchange, two things."
+  },
+  "vol6_ch8_lake_palestine#37": {
+   "old": "One: NexCorp covered the PSA's payroll, which the city of New Auburn had been threatening, every two years, to cut.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/037.ogg",
+   "at": "2026-12-22",
+   "new": "One. NexCorp makes the PSA's payroll. New Auburn had been threatening to cut us every two years. NexCorp made that go away."
+  },
+  "vol6_ch8_lake_palestine#38": {
+   "old": "Two: NexCorp made specific people — certain specific people — disappear in ways that did not look like disappearances. I want you to understand that I am, this morning, simplifying. The actual arrangement was complicated.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/038.ogg",
+   "at": "2026-12-22",
+   "new": "Two. People who were a problem stopped being a problem. Not like the movies — nobody got buried in a field. They moved. They lost jobs. Their kids got scholarships somewhere far away. I'm simplifying."
+  },
+  "vol6_ch8_lake_palestine#39": {
+   "old": "There were — there were forms. There were — there were other agencies, other names. But that is, in essence, what it was.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/039.ogg",
+   "at": "2026-12-22",
+   "new": "There were forms. Other agencies. Other names on the forms. But that's what it was."
+  },
+  "vol6_ch8_lake_palestine#41": {
+   "old": "[shot:closeup person]Ken died in September of 2016. Heart attack. He was sixty-one. NexCorp came to me — a man in a suit, not the man I have been dealing with this past year, an earlier man — and offered me Chief. He offered me three things.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/041.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Ken died September of 2016. Heart attack at sixty-one. A week after the funeral, a man in a suit — not the one I deal with now, an earlier one — offered me Chief. Three things."
+  },
+  "vol6_ch8_lake_palestine#42": {
+   "old": "One: a forty percent raise. Two: the same payroll arrangement, with NexCorp covering the PSA's books.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/042.ogg",
+   "at": "2026-12-22",
+   "new": "Forty percent raise. NexCorp keeps covering the books."
+  },
+  "vol6_ch8_lake_palestine#43": {
+   "old": "Three: he said, very quietly, that there would be — favors — that I would be asked to perform from time to time, and that I would be told what they were when they came up, and that I would be told I had a choice but that the choice would not, practically, be a choice.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/043.ogg",
+   "at": "2026-12-22",
+   "new": "And favors. From time to time. I'd be told what they were when they came up. I'd be told I had a choice. He made very sure I understood the choice wasn't a choice."
+  },
+  "vol6_ch8_lake_palestine#44": {
+   "old": "He said this to me in the parking lot of the substation on Gallatin at eleven PM on a Thursday. I drove home. I sat in the driveway for two hours. I went inside. Your mother asked what was wrong.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/044.ogg",
+   "at": "2026-12-22",
+   "new": "He told me that in the substation lot on Gallatin. Eleven at night, a Thursday. I drove home and sat in the driveway two hours. Your mother came out and asked me what was wrong."
+  },
+  "vol6_ch8_lake_palestine#45": {
+   "old": "I told her — I told her about the raise. I did not tell her about the favors. I took the job. The first favor came in March of 2017.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/045.ogg",
+   "at": "2026-12-22",
+   "new": "I told her about the raise. I didn't tell her about the favors. I took the job. The first favor came that March."
+  },
+  "vol6_ch8_lake_palestine#46": {
+   "old": "[shot:closeup person_b]What was it.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/046.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]What was it. Dad. What was the favor."
+  },
+  "vol6_ch8_lake_palestine#47": {
+   "old": "The first one was small, Sammy. It was — it was a man named Kowalski. Not — not Ben's family. Different Kowalski. Older man. He had been complaining at HOA meetings about the substation. They asked me to — to handle it.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/047.ogg",
+   "at": "2026-12-22",
+   "new": "Small. A man named Kowalski — not Ben's people, a different Kowalski, an old guy. He kept standing up at HOA meetings about the substation. They asked me to handle it."
+  },
+  "vol6_ch8_lake_palestine#48": {
+   "old": "Handle meant, in this case, to make sure Mr. Kowalski's rental property ran into a series of code violations that prevented him from renewing his lease. I — I did it. He left town within six weeks.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/048.ogg",
+   "at": "2026-12-22",
+   "new": "Handle meant his rental property started failing inspections. Every inspection. He couldn't renew the lease. He was gone in six weeks."
+  },
+  "vol6_ch8_lake_palestine#49": {
+   "old": "I told myself, at the time, that he was a difficult man. I told myself it was just paperwork. I told myself many things.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/049.ogg",
+   "at": "2026-12-22",
+   "new": "I told myself he was a difficult man. I told myself it was paperwork. I'm good at telling myself things, Sammy. You get that from me."
+  },
+  "vol6_ch8_lake_palestine#51": {
+   "old": "[shot:closeup person]By 2019 the favors had — they had grown. By 2021 I was making — choices — about whether specific kids stayed in town. Kids who had — kids who had drawn the wrong attention. Whose parents had drawn the wrong attention.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/051.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]By 2019 they weren't small. By 2021 I was deciding which kids got to stay in this town. Kids who'd drawn the wrong attention. Kids whose parents had."
+  },
+  "vol6_ch8_lake_palestine#52": {
+   "old": "By 2023 I was — I was doing what I did this past week. Or a version of it.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/052.ogg",
+   "at": "2026-12-22",
+   "new": "By 2023 I was doing what I did last week. Or near enough."
+  },
+  "vol6_ch8_lake_palestine#53": {
+   "old": "With — with the Ramos boy this past Saturday I was — I was told about him, in the same conversation Ken had been told about people in 2007, at the same parking lot, by the man I have, since 2018, been dealing with.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/053.ogg",
+   "at": "2026-12-22",
+   "new": "The Ramos boy — I got told about him the same way Ken got told about people in 2007. Same parking lot. By the man I've dealt with since 2018. And I'll tell you something for free: I didn't fight it. I didn't like that boy. He was taking you somewhere I couldn't follow."
+  },
+  "vol6_ch8_lake_palestine#54": {
+   "old": "The man's name is Dean. D. Dean. I do not know what the D stands for. I have asked. He has never told me. He is — Sammy. I want you to understand. He is not a normal man.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/054.ogg",
+   "at": "2026-12-22",
+   "new": "His name is Dean. D. Dean. I don't know what the D stands for. I asked once. Once. Sammy — listen to me. He is not a normal man."
+  },
+  "vol6_ch8_lake_palestine#55": {
+   "old": "He is — he is the kind of man whose presence in a room you cannot, after the meeting, fully describe. He is — he was older than me when I met him in 2017 and he has not, in nine years, gotten older.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/055.ogg",
+   "at": "2026-12-22",
+   "new": "You walk out of a room with him and you can't say what he looked like. He was older than me when I met him, and he hasn't gotten one day older since. Not one."
+  },
+  "vol6_ch8_lake_palestine#56": {
+   "old": "I do not know what to do with that fact. I have, for nine years, declined to think about that fact.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/056.ogg",
+   "at": "2026-12-22",
+   "new": "I don't know what to do with that. So for nine years I haven't thought about it."
+  },
+  "vol6_ch8_lake_palestine#57": {
+   "old": "[mood:arcana_cool][shot:closeup sam]Sam, on the dock, is very still.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/057.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:arcana_cool][shot:closeup sam]Sam, on the dock, has gone very still."
+  },
+  "vol6_ch8_lake_palestine#62": {
+   "old": "[shot:closeup person]Sammy. How.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/062.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]...How. How do you know that name."
+  },
+  "vol6_ch8_lake_palestine#63": {
+   "old": "Maya's grandmother. Her grandfather, too. He took a picture in Graustark in the seventies. D. Dean cost him fifteen years. He is — Dad, he is not new. He is old. Whatever he is.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/063.mp3",
+   "at": "2026-12-22",
+   "new": "Maya's grandmother. Her grandfather took a picture of him in Graustark in the seventies, Dad. The SEVENTIES. It cost him fifteen years. He's not new. He's old. Whatever he is."
+  },
+  "vol6_ch8_lake_palestine#64": {
+   "old": "[shot:closeup miller~]Her father exhales — a long careful exhale.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/064.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller~]Her father lets out a long, careful breath."
+  },
+  "vol6_ch8_lake_palestine#66": {
+   "old": "Okay, Sammy. That makes — that makes some things easier to tell you.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/066.mp3",
+   "at": "2026-12-22",
+   "new": "Then you know more than I ever wanted you to. That makes this easier. And a lot worse."
+  },
+  "vol6_ch8_lake_palestine#68": {
+   "old": "I was going to spend the next twenty minutes trying to explain to you how the man I have been working for is — strange — without sounding like a crazy person. You have just told me you already know.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/068.ogg",
+   "at": "2026-12-22",
+   "new": "I was going to spend twenty minutes trying to explain the man I work for without sounding crazy. You already know. So I'll skip it."
+  },
+  "vol6_ch8_lake_palestine#69": {
+   "old": "[shot:closeup person]So I am going to skip that part. I am going to tell you, instead, the part that is harder for me, which is: I knew. I knew he was strange. I knew the favors were — wrong. I did them anyway.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/069.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Here's the part that's harder. I knew. I knew he was strange. I knew the favors were wrong. I did them anyway."
+  },
+  "vol6_ch8_lake_palestine#70": {
+   "old": "I told myself, every year, that I was doing them for you. I told myself I was doing them for the mortgage. I told myself I was doing them so we could afford the things you had. I told myself I was — managing.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/070.ogg",
+   "at": "2026-12-22",
+   "new": "Every year I told myself I was doing it for you. For the mortgage. For the things you had. I told myself I was managing."
+  },
+  "vol6_ch8_lake_palestine#71": {
+   "old": "I was not managing, Sammy. I was — I was being managed. I want you to understand the difference. I did not, until this past week, fully understand the difference.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/071.ogg",
+   "at": "2026-12-22",
+   "new": "I wasn't managing anything, Sammy. I was being managed. And you need to hear this part: nobody stops being managed. Ken didn't. You don't walk away from that man with a lawyer and a fresh start. You get a code violation. A scholarship. A ride somewhere."
+  },
+  "vol6_ch8_lake_palestine#72": {
+   "old": "Sam is silent.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/072.mp3",
+   "at": "2026-12-22",
+   "new": "Sam doesn't say anything."
+  },
+  "vol6_ch8_lake_palestine#73": {
+   "old": "[shot:closeup person_b]When did you — when did you decide.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/073.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Then go to Ramirez. Tomorrow. Tell the judge. Dad — just tell the truth. That's it. That's the whole thing."
+  },
+  "vol6_ch8_lake_palestine#74": {
+   "old": "Wednesday morning. After dinner Tuesday — when I — when I told you about the safe deposit box — I went to my office and I sat for an hour. I had had, that day, the message that the Ramos boy was being moved up.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/074.ogg",
+   "at": "2026-12-22",
+   "new": "Wednesday night. After the van left the east side. I sat in my truck in our driveway with the phone in my hand. That man had just moved the Ramos boy on my say-so."
+  },
+  "vol6_ch8_lake_palestine#75": {
+   "old": "I had had — it doesn't matter. I sat for an hour. I thought about what — I thought about what kind of man I would be, in five years, if I made the move he wanted me to make Wednesday. I thought about your mother.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/075.ogg",
+   "at": "2026-12-22",
+   "new": "I thought about what kind of man I'd be in five years if I kept doing what he wanted. I thought about your mother."
+  },
+  "vol6_ch8_lake_palestine#76": {
+   "old": "I thought about you. I thought about Ken Brower in the parking lot in 2016, and how Ken had, by 2016, been a man I would not have, at twenty, recognized as a man I was willing to become. I — I made the decision.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/076.ogg",
+   "at": "2026-12-22",
+   "new": "I thought about you. I thought about Ken Brower, and how by the end Ken was a man I wouldn't have recognized at twenty. I had Hernando's number up on the screen."
+  },
+  "vol6_ch8_lake_palestine#77": {
+   "old": "I called Hernando Ramirez at one AM. He did not seem surprised. He told me to come in Friday morning. I did.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/077.ogg",
+   "at": "2026-12-22",
+   "new": "And I put it down. I went inside and told your mother everything. Thursday I told them we're fine. Friday I drove out to Hernando's to make him stop, and he didn't, and the boy's out anyway. And tomorrow, under oath, I'm going to say whatever keeps you alive."
+  },
+  "vol6_ch8_lake_palestine#82": {
+   "old": "What did Mom know.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/082.mp3",
+   "at": "2026-12-22",
+   "new": "What does Mom know."
+  },
+  "vol6_ch8_lake_palestine#84": {
+   "old": "Some. Not all. She knew the favors existed. She — she has, over the years, asked enough questions to learn the shape, even when I declined to tell her the contents. She has, I think, known longer than she has said.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/084.ogg",
+   "at": "2026-12-22",
+   "new": "Some. Not all. She knew the favors were there. She asked enough over the years to learn the shape of it, even when I wouldn't tell her what was inside. She's known longer than she's let on."
+  },
+  "vol6_ch8_lake_palestine#85": {
+   "old": "Wednesday night I told her everything. Everything I am telling you now and the long version. She listened. She did not — she did not ask me to make any decisions about what to do. She let me make them.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/085.ogg",
+   "at": "2026-12-22",
+   "new": "Wednesday night I told her all of it. The long version. She listened. She didn't tell me what to do. She told me one thing: she won't lie for me. Not to you."
+  },
+  "vol6_ch8_lake_palestine#86": {
+   "old": "That was — that was, Sammy, the most generous thing she has ever done for me. I do not know if I deserved it. She gave it anyway.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/086.ogg",
+   "at": "2026-12-22",
+   "new": "That's the hardest thing anybody's ever said to me, Sammy. And she's the only person alive who could've said it."
+  },
+  "vol6_ch8_lake_palestine#87": {
+   "old": "Sam nods.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/087.mp3",
+   "at": "2026-12-22",
+   "new": "Sam nods. Slowly."
+  },
+  "vol6_ch8_lake_palestine#88": {
+   "old": "[shot:closeup person_b]Okay.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/088.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]...Okay."
+  },
+  "vol6_ch8_lake_palestine#93": {
+   "old": "Sammy. Nothing. I — I want you to know what I did and why I did it. I want you to be able to make your own decisions about what part of me, going forward, you keep. I do not — I do not want you to forgive me. Not on a timeline.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/093.ogg",
+   "at": "2026-12-22",
+   "new": "Stop. That's what I want. The Kowalski boy, the Daigle girl, Henderson's kid, the legal pad, the comic shop. Stop. Diego Ramos is out. Let that be the end of it."
+  },
+  "vol6_ch8_lake_palestine#94": {
+   "old": "I want you to be able to say, when you are forty-five, my dad did some things I have to figure out how to think about, and he tried, in the end, to be honest about them. That is — that is what I want.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/094.ogg",
+   "at": "2026-12-22",
+   "new": "Because if you keep going, I can't keep you on the right side of the line. I can keep you off a list. I can't keep you off a list and keep that man happy, both. Not anymore."
+  },
+  "vol6_ch8_lake_palestine#95": {
+   "old": "The forgiveness — the forgiveness is your business. I am not going to ask for it.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/095.ogg",
+   "at": "2026-12-22",
+   "new": "I'm not asking you to forgive me. I'm telling you to stop."
+  },
+  "vol6_ch8_lake_palestine#97": {
+   "old": "She is silent for a long minute.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/097.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't say anything for a long minute."
+  },
+  "vol6_ch8_lake_palestine#98": {
+   "old": "Dad. I have been angry at you all week. I am still angry. I am going to be angry for a long time. I want you to know that. But I also — I love you. I have loved you my whole life.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/098.ogg",
+   "at": "2026-12-22",
+   "new": "Dad. I've been angry at you all week. I'm still angry. I'm going to be angry for a really long time. And I love you. I've loved you my whole life. Those are both true. At the same time. It's awful."
+  },
+  "vol6_ch8_lake_palestine#99": {
+   "old": "I am not, this morning, going to pretend that the love stopped because the anger started. They are — they are doing two things, in two parts of me, at the same time. I am going to live with both of them for a while.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/099.ogg",
+   "at": "2026-12-22",
+   "new": "But I'm not stopping. There were other kids, Dad. You just said it. Kids whose parents drew the wrong attention. Somebody has to say their names out loud."
+  },
+  "vol6_ch8_lake_palestine#100": {
+   "old": "That is going to be the part where I am okay.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/100.ogg",
+   "at": "2026-12-22",
+   "new": "If you won't, I will. That's the part where I'm okay."
+  },
+  "vol6_ch8_lake_palestine#101": {
+   "old": "[shot:closeup miller]Her father, on the dock, makes a small sound that is not, quite, a sob.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/101.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]Her father, on the dock, makes a small sound. It isn't a sob. It isn't anything she's ever heard him make."
+  },
+  "vol6_ch8_lake_palestine#102": {
+   "old": "He puts his hand, lightly, on her shoulder.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/102.mp3",
+   "at": "2026-12-22",
+   "new": "He puts his hand on her shoulder. Heavy. Like he could hold her in place."
+  },
+  "vol6_ch8_lake_palestine#105": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/105.mp3",
+   "at": "2026-12-22",
+   "new": "Then God help us both.",
+   "speaker": "Chief Miller"
+  },
+  "vol6_ch8_lake_palestine#106": {
+   "old": "They sit on the dock for another twenty minutes.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/106.mp3",
+   "at": "2026-12-22",
+   "new": "They sit on the dock another twenty minutes and don't say anything."
+  },
+  "vol6_ch8_lake_palestine#107": {
+   "old": "[mood:day_bright][shot:establish~]The sun comes up over the trees on the eastern shore. The light gets into the water. The water lights up. Two bass boats — finally, at seven-fifteen — emerge from the launch on the far side and begin their slow patient circuits along the cove.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/107.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:day_bright][shot:establish~]The sun comes up over the trees on the east shore. The light gets into the water and the water lights up. Two bass boats — finally — nose out of the launch on the far side and start their slow patient laps around the cove."
+  },
+  "vol6_ch8_lake_palestine#109": {
+   "old": "You brought sandwiches at six AM.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/109.mp3",
+   "at": "2026-12-22",
+   "new": "You brought sandwiches. At six in the morning. To the conversation where you threaten me."
+  },
+  "vol6_ch8_lake_palestine#110": {
+   "old": "Your mother packed them. She knew we would not eat breakfast.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/110.mp3",
+   "at": "2026-12-22",
+   "new": "Your mother packed them. She knew we wouldn't eat breakfast."
+  },
+  "vol6_ch8_lake_palestine#111": {
+   "old": "What kind.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/111.mp3",
+   "at": "2026-12-22",
+   "new": "...What kind."
+  },
+  "vol6_ch8_lake_palestine#112": {
+   "old": "Turkey and Swiss. For both of us. Mustard for me, mayo for you.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/112.mp3",
+   "at": "2026-12-22",
+   "new": "Turkey and Swiss. Both of us. Mustard for me, mayo for you."
+  },
+  "vol6_ch8_lake_palestine#114": {
+   "old": "Dad. I have not eaten mayo since I was twelve.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/114.mp3",
+   "at": "2026-12-22",
+   "new": "Dad. I haven't eaten mayo since I was twelve."
+  },
+  "vol6_ch8_lake_palestine#118": {
+   "old": "Sammy. You have been eating mayo on every sandwich your mother and I have ever made for you for five years.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/118.mp3",
+   "at": "2026-12-22",
+   "new": "Sammy. You've eaten mayo on every sandwich your mother and I have made you for five years."
+  },
+  "vol6_ch8_lake_palestine#120": {
+   "old": "Why did you not say something.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/120.mp3",
+   "at": "2026-12-22",
+   "new": "Why didn't you say something?"
+  },
+  "vol6_ch8_lake_palestine#122": {
+   "old": "He is quiet for a second.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/122.mp3",
+   "at": "2026-12-22",
+   "new": "He's quiet for a second."
+  },
+  "vol6_ch8_lake_palestine#123": {
+   "old": "He bursts out laughing — a real laugh, the kind of laugh that surprises him, the kind of laugh that has not, for some weeks, been available to him. The laugh goes on for maybe nine seconds.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/123.mp3",
+   "at": "2026-12-22",
+   "new": "Then he bursts out laughing — a real laugh, the kind that ambushes him, the kind that hasn't been available to him in weeks. It goes on for maybe nine seconds."
+  },
+  "vol6_ch8_lake_palestine#126": {
+   "old": "He looks at her.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/126.mp3",
+   "at": "2026-12-22",
+   "new": "He looks at her. The laugh goes out of him."
+  },
+  "vol6_ch8_lake_palestine#127": {
+   "old": "Yeah, kid. You are.",
+   "take": "assets/audio/voice/vol6_ch8_lake_palestine/127.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah, kid. You are. That's what scares me.",
+   "speaker": "Chief Miller"
+  },
+  "vol6_ch8_miller_truck#13": {
+   "old": "[shot:closeup sam~]This is not, Sam realizes, the silence she had expected.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/013.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]This isn't the silence Sam was braced for."
+  },
+  "vol6_ch8_miller_truck#14": {
+   "old": "She had expected, this morning, a careful adult silence — the kind silence is when two people know there is a conversation to have and have chosen, for the moment, not to start it. This silence is different.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/014.ogg",
+   "at": "2026-12-22",
+   "new": "She'd expected the careful grown-up kind — two people who both know there's a conversation coming and have both decided not to start it. It's not that."
+  },
+  "vol6_ch8_miller_truck#15": {
+   "old": "This silence is the silence of two people who have been doing the same drive together since one of them was five — to the same lake, in the same truck,",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/015.ogg",
+   "at": "2026-12-22",
+   "new": "It's the silence of two people who've done this same drive together since one of them was five — same lake, same truck,"
+  },
+  "vol6_ch8_miller_truck#16": {
+   "old": "on countless Sunday mornings before whichever Little League season or fishing trip had been the day's official excuse — and who do not, at this hour and on this drive, need to fill it.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/016.ogg",
+   "at": "2026-12-22",
+   "new": "a hundred Sunday mornings with a Little League season or a fishing trip for an excuse — and who don't, on this road at this hour, have to fill it."
+  },
+  "vol6_ch8_miller_truck#17": {
+   "old": "She is, she realizes, comforted by it.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/017.mp3",
+   "at": "2026-12-22",
+   "new": "She hates that it comforts her."
+  },
+  "vol6_ch8_miller_truck#18": {
+   "old": "She had not expected, this morning, to be comforted by anything.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/018.mp3",
+   "at": "2026-12-22",
+   "new": "It does anyway."
+  },
+  "vol6_ch8_miller_truck#19": {
+   "old": "[shot:insert console]At 06:14 her father reaches across the console without taking his eyes off the road and adjusts the AC down two clicks.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/019.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert console]He reaches across the console without taking his eyes off the road and turns the AC down two clicks."
+  },
+  "vol6_ch8_miller_truck#35": {
+   "old": "Yeah, Dad.",
+   "take": "assets/audio/voice/vol6_ch8_miller_truck/035.mp3",
+   "at": "2026-12-22",
+   "new": "You kind of didn't give me a choice, Dad."
   }
  }
 }

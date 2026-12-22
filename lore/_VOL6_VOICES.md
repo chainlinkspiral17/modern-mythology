@@ -141,32 +141,50 @@ around his dad, listens for him, flinches at the safelight under the door.
 **Diego Ramos** (gone; in texts, memory, the tape). The "k" texter. Funny when
 he bothers. The absence everyone keeps talking around.
 
-## The chief's turn, delayed — proposal (2026-12-22, Andy: "Delay his turn")
+## The chief's turn, delayed — AS WRITTEN (draft 6, 2026-12-22)
 
-In the text he comes clean in week one: the box (Ch 4), his statement to Ramirez
-Friday (Ch 6) that makes the rescue happen, the guilty plea and Dean's offer at
-Monday's arraignment (Ch 8). Delayed:
+Andy: "Delay his turn", then "Move plea, chief lies". In the text he came clean in
+week one (the box Ch 4, a full statement to Ramirez Friday Ch 6 that made the
+rescue happen, a guilty plea and Dean's witness-protection offer at Monday's
+arraignment Ch 8). Now (`godot/tools/vol6_voice/draft6_chief.py`):
 
-- **Week one, he stays in.** Ch 4: the box is insurance against the people above
-  him, told as a warning. The midnight kitchen talk: he decides to protect the
-  family by keeping the town quiet a while longer. Ch 5: his Thursday meeting is
-  with the people above him; driving home he slows past the Henderson garage and
-  clocks every car in the driveway. At Meadowlark, Sam's mother doesn't announce
-  a confession — she begs Sam to stop, and asks her to go to the lake with him Sunday.
-- **The rescue happens without him.** Ch 6: Friday morning he goes to the
-  substation to shut Ramirez down; Ramirez won't be shut down. Ramirez, Claire,
-  F.T.'s imps and Graciela's people get Diego out anyway. At dinner the landline is
-  Ramirez: "They got him." The chief had nothing to do with it — true — and knows
-  the people above him will blame him. He takes her car keys. The web tightens.
-- **The lake (Ch 8) stays a father and daughter**, but it isn't a confession: he
-  names Dean — the man nobody says no to, the man he's worked for since 2017 — as a
-  warning. He asks her to stop. She won't. It ends badly.
-- **The turn lands in the second half**: the box opened, the full statement, the
-  plea, Dean's offer — the courthouse scene's content, moved to where the book
-  needs it.
+- **Week one, he stays in.** Ch 4's box is still told, but as a frightened man's
+  warning. Ch 5: his Thursday meeting is at "the usual place" — the substation lot
+  on Gallatin, where NexCorp first made him Chief — and he tells them they're fine.
+  Driving home he clocks every plate at the Henderson garage ("So could the men I
+  just left ... Then I keep her out of the garage"). At Meadowlark Sam's mother
+  tells her he is staying in, that he knows about Friday, and that he asks her to
+  stop; Sam: "I'm not stopping ... That's WHY I'm not stopping."
+- **The rescue happens without him.** Ch 6: at dawn he drives to Ramirez's
+  substation to call it off ("Call it off, and I make the Ramos thing go away");
+  it is already moving. At dinner, after the call: "I had nothing to do with that
+  ... I was in this house all day", and the Corolla goes "to the Kwik Stop and
+  back ... I'll know." (Not the keys: Saturday's call with Graciela happens in her
+  Corolla at the Kwik Stop.)
+- **The lake (Ch 8)**: the history (Ken Brower, the favors, the kids, Dean) is told
+  as a warning — "nobody stops being managed" — and he admits he resented Diego
+  ("He was taking you somewhere I couldn't follow"). Wednesday night he had
+  Ramirez's number up and put the phone down. He asks her to stop; she won't
+  ("Somebody has to say their names out loud"). The mustard-and-mayo joke stays
+  and turns: "Yeah, kid. You are. That's what scares me."
+- **Monday is a Texas court of inquiry** (a judge's sworn inquiry before any
+  charge) into Diego's disappearance, which Ramirez got the county to call. The
+  chief, in dress uniform, lies under oath: no report, no detention, home Wednesday
+  night with his wife — while his wife sits in the gallery knowing he wasn't. Dean
+  files a federal hold: the inquiry is suspended and sealed; the chief is released
+  into "protective custody" as a material witness and walked out by two men in
+  charcoal. The judge: "I know what a man sounds like when he's reading. This
+  court will see you again." Miriam: "Men like your father get one more chance."
+- **His real turn falls between the halves**: Ch 11's Bianca remembers the June
+  night Mike called Hernando from wherever Dean's people had kept him — "I'm
+  ready, bring the lawyer" — and the plea after. The second half's facts
+  (sentencing, Alabama, the letters) stand as written.
 
 ## Status
 
+- Drafts 2-6 (2026-12-22): Ch 3-5 (Sam, Maya, Jesse, Ben, Ramirez, the chief);
+  the prelude fixed (Mr. Henderson's darkroom, Ben seventeen, Maya's call); the
+  chief's delayed turn through Ch 5, 6, 8 and Ch 11 (above).
 - Draft 1 (2026-12-22): Sam's first scenes — the prelude's Sam and kitchen beats,
   Ch 1 (the stranger, the shift change, Graciela, the garage, the bedroom), Ch 2
   (the Kwik Stop, the Gas & Go lot and dinner). Next: the rest of Sam's 33 scenes,

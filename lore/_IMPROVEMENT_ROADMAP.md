@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 829: the chief's turn, delayed (vol 6 voice draft 6).**
+Andy: "Delay his turn", then "Move plea, chief lies". 295 lines across Ch 5, 6, 8
+and 11 (`godot/tools/vol6_voice/draft6_chief.py`; plan as written in
+`lore/_VOL6_VOICES.md`): he stays in through week one, tries to call the rescue off
+at dawn Friday and fails, warns Sam at the lake instead of confessing, and on
+Monday lies under oath at a Texas court of inquiry until Dean's federal hold
+suspends it and walks him out in "protective custody". His plea falls between the
+halves (Ch 11: the June night he called Hernando). No node moved; 957 lines are
+now logged for new takes. Also fixed: Ch 5 parked Ben's truck in the Henderson
+driveway though the garage scene has him at the curb on purpose.
+KNOTS for Andy (the text's own names, not fixed): the chief is "Dale" in the
+prelude and "Mike" everywhere after; Sam's mother is "Mary" in the courthouse and
+Bianca everywhere else; the van's NexCorp man is "F. Thomas Henderson".
+Draft N+1 targets: the rest of the first half's voices (Ch 6's Kwik Stop scenes
+and safehouse, Ch 7, Ch 9) in the new register; Maya, Jesse and Ben scenes that
+don't include Sam; a read-through of Ch 4-8 in order for the chief's arc; the
+interlude cards' clock times.
+
 **2026-12-22 · pass 828: the voice pass through Ch 5 (drafts 2–4).**
 Andy, on draft 1: "Voice is right." Drafts 2–4 (`godot/tools/vol6_voice/`)
 carry it through Ch 3–5 — the chief's list at breakfast ("And I'll know where you
