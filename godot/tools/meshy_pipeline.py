@@ -649,6 +649,42 @@ def save_tool_state(key, value, saved_at=None):
     return {"saved": True, "key": key, "saved_at": rec["saved_at"]}
 
 
+# (2026-12-22, the Steam Machine: "it stops when I save") SAVE ran inside the
+# page's request: a long Drive upload outlived the browser's patience for one
+# answer (Firefox gives up after 300 s), the request failed, and the page said
+# "Hero Studio is NOT running" while the Studio was still uploading. SAVE now
+# runs in the background; the page starts it and asks how it is going.
+_SAVE_JOB = {"running": False, "started": 0.0, "finished": 0.0, "result": None}
+_SAVE_JOB_LOCK = threading.Lock()
+
+
+def start_save(message=None):
+    """Start SAVE in the background unless one is running. Returns the job."""
+    with _SAVE_JOB_LOCK:
+        if _SAVE_JOB["running"]:
+            return dict(_SAVE_JOB)
+        _SAVE_JOB.update(running=True, started=time.time(), finished=0.0, result=None)
+
+    def run():
+        try:
+            res = git_save_push(message)
+        except BaseException as ex:  # noqa: BLE001 — a SAVE that dies says so, and the Studio stays up
+            res = {"ok": False, "steps": [f"SAVE stopped with an error: {type(ex).__name__}: {ex}"],
+                   "status": git_status()}
+            print(f"Hero Studio: SAVE stopped with an error: {type(ex).__name__}: {ex}", flush=True)
+        with _SAVE_JOB_LOCK:
+            _SAVE_JOB.update(running=False, finished=time.time(), result=res)
+    threading.Thread(target=run, daemon=True).start()
+    return dict(_SAVE_JOB)
+
+
+def save_job():
+    with _SAVE_JOB_LOCK:
+        j = dict(_SAVE_JOB)
+    j["seconds"] = round((time.time() if j["running"] else (j["finished"] or time.time())) - (j["started"] or time.time()))
+    return j
+
+
 def git_save_push(message=None):
     """SAVE: git FIRST (the small files — scene JSON, roster, manifest), then
     the big files to Google Drive, then the updated manifest to git.
@@ -3768,6 +3804,8 @@ def make_handler(runner, roster_path):
                 return self._json({"prompt": scene_prompt((q.get("preset") or [""])[0], (q.get("note") or [""])[0])})
             if p == "/api/git":
                 return self._json(git_status())
+            if p == "/api/git/save":
+                return self._json(save_job())
             if p == "/api/roster":
                 roster = load_roster(roster_path)
                 for e in roster["entries"]:
@@ -3939,8 +3977,11 @@ def make_handler(runner, roster_path):
                     req = json.loads(self._body().decode("utf-8") or "{}")
                 except json.JSONDecodeError:
                     req = {}
-                res = git_save_push(str(req.get("message") or "").strip() or None)
-                return self._json(res, 200 if res.get("ok") else 409)
+                msg = str(req.get("message") or "").strip() or None
+                if req.get("wait"):          # the old one-request SAVE (scripts)
+                    res = git_save_push(msg)
+                    return self._json(res, 200 if res.get("ok") else 409)
+                return self._json(start_save(msg), 202)
             if p == "/api/assign":
                 # a recovered model (concept/meshy/recovered/<task>.glb) → a roster entry's canonical GLB
                 try:
