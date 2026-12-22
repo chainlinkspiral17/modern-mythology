@@ -951,6 +951,1969 @@
    "take": "assets/audio/voice/vol6_ch0_prelude/109.mp3",
    "at": "2026-12-22",
    "new": "And the Ramos boy is gone, and his grandmother hasn't called it in, and there's a reporter texting me before sunrise. And some part of me — the part I don't take to church — is relieved. That boy was going to take her out of this town. She'd already half gone with him."
+  },
+  "vol6_ch3_back_room#5": {
+   "old": "[shot:insert door][mood:day_bright]The door at the back of the strip mall is unlocked, exactly as promised.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/005.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert door][mood:day_bright]The back door is unlocked. Of course it is. Maya said it would be."
+  },
+  "vol6_ch3_back_room#8": {
+   "old": "[shot:establish]Sam slips in.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/008.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Sam slips in and immediately knocks over a stack of something."
+  },
+  "vol6_ch3_back_room#9": {
+   "old": "The back room of Cosmic Comics is smaller than she imagined — an L-shaped storage and office area, lit by a single overhead with a pull chain, stacked with long boxes and cardboard cartons of new releases still in shrink.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/009.ogg",
+   "at": "2026-12-22",
+   "new": "The back room of Cosmic Comics is smaller than she pictured — an L of storage and office under one bare bulb with a pull chain, stacked with long boxes and cartons of new releases still in their shrink-wrap."
+  },
+  "vol6_ch3_back_room#10": {
+   "old": "There is a small desk in one corner, a mini-fridge, a calendar of cats from 2022 nobody has taken down.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/010.ogg",
+   "at": "2026-12-22",
+   "new": "A little desk in the corner, a mini-fridge, and a calendar of cats from 2022 that nobody has had the heart to take down."
+  },
+  "vol6_ch3_back_room#11": {
+   "old": "[shot:closeup maya]Maya is sitting on the desk. She has two iced coffees. She hands one to Sam.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/011.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup maya]Maya is perched on the desk with two iced coffees, holding one out at arm's length like she's offering it to a wild animal."
+  },
+  "vol6_ch3_back_room#12": {
+   "old": "\"Hey.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/012.mp3",
+   "at": "2026-12-22",
+   "new": "\"Hi. Um. I got you a coffee. I didn't know how you take it, so I got it how I take it, which is — sorry — a lot of caramel.\""
+  },
+  "vol6_ch3_back_room#13": {
+   "old": "\"Hey.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/013.mp3",
+   "at": "2026-12-22",
+   "new": "\"Caramel's great. Caramel's the best. Hi.\""
+  },
+  "vol6_ch3_back_room#14": {
+   "old": "[shot:insert coffee]Sam takes the coffee. Sam sits on an overturned milk crate opposite the desk. Maya closes the door. She slides a bolt Sam did not realize was there.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert coffee]Sam takes it and sits on an overturned milk crate. Maya hops down, shuts the door, and slides a bolt Sam didn't know was there. Then checks it. Then checks it again."
+  },
+  "vol6_ch3_back_room#15": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/015.mp3",
+   "at": "2026-12-22",
+   "new": "\"Okay, so the bolt's not ominous at all.\""
+  },
+  "vol6_ch3_back_room#16": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/016.mp3",
+   "at": "2026-12-22",
+   "new": "\"The bolt is for the boxes. People steal boxes. Comics people are… intense.\" A pause. \"It's also a little ominous.\""
+  },
+  "vol6_ch3_back_room#17": {
+   "old": "They look at each other.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/017.mp3",
+   "at": "2026-12-22",
+   "new": "They look at each other. Nobody knows who's supposed to start."
+  },
+  "vol6_ch3_back_room#18": {
+   "old": "Maya is, Sam registers, about three inches shorter than she is. Dark hair in a single braid over one shoulder. Glasses. A shirt from a band Sam doesn't know. The specific careful stillness of a kid who has trained herself out of fidgeting.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/018.mp3",
+   "at": "2026-12-22",
+   "new": "Maya's shorter than Sam remembered. Dark braid over one shoulder, glasses she keeps pushing up, a t-shirt for a band Sam has never heard of and suspects is fake. She's holding very still, the way people hold still when somebody once told them they fidget."
+  },
+  "vol6_ch3_back_room#19": {
+   "old": "[shot:closeup person]\"I don't know what I'm doing here.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/019.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]\"I honestly don't even know why I'm here. I just texted you. Like a crazy person.\""
+  },
+  "vol6_ch3_back_room#20": {
+   "old": "\"I know. That's fine.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/020.mp3",
+   "at": "2026-12-22",
+   "new": "\"No, you're — you're not crazy. Probably. Sorry. That came out wrong.\""
+  },
+  "vol6_ch3_back_room#21": {
+   "old": "\"I — my boyfriend is —\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/021.mp3",
+   "at": "2026-12-22",
+   "new": "\"It's my boyfriend. He's—\""
+  },
+  "vol6_ch3_back_room#22": {
+   "old": "\"Diego. Yeah. I know.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/022.mp3",
+   "at": "2026-12-22",
+   "new": "\"Diego.\" She winces. \"Sorry. I know. I mean — I know about Diego.\""
+  },
+  "vol6_ch3_back_room#23": {
+   "old": "Sam exhales.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/023.mp3",
+   "at": "2026-12-22",
+   "new": "All the air goes out of Sam at once."
+  },
+  "vol6_ch3_back_room#24": {
+   "old": "[shot:closeup person]\"Maya. How do you know.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/024.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]\"How. How do you know. I didn't tell anybody. I didn't even tell my mom.\""
+  },
+  "vol6_ch3_back_room#25": {
+   "old": "[shot:closeup person_b]\"Because somebody told me. Somebody who told me before you knew yourself, actually. I want to tell you three things, and if any of them freak you out, you can leave and I won't follow up. Okay?\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/025.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]\"Somebody told me. Before you knew yourself, kind of? Which sounds insane. Okay. I wrote down what I'm supposed to say—\" she pulls a folded index card out of her pocket \"—and if any of it freaks you out, you can leave, and I won't, like, follow you. Socially.\""
+  },
+  "vol6_ch3_back_room#26": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/026.mp3",
+   "at": "2026-12-22",
+   "new": "\"You wrote it on a card?\""
+  },
+  "vol6_ch3_back_room#27": {
+   "old": "\"Thing one: Diego is alive. He is not at home. He is being held somewhere on the east side of the subdivision. I don't know exactly where yet, but I will by next Sunday. My source on this is a person called F.T.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/027.ogg",
+   "at": "2026-12-22",
+   "new": "\"I get nervous! There's three things. One: Diego's alive. He's not home — he's being kept somewhere on the east side of the subdivision. I don't know where yet. I think I can know by next Sunday. The person who told me signs things F.T.\""
+  },
+  "vol6_ch3_back_room#28": {
+   "old": "I don't know who F.T. is. Rick, up front, does know. Rick is not going to tell us. Rick knows some things about our dads that I don't. My grandmother knows some other things about some other people.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/028.ogg",
+   "at": "2026-12-22",
+   "new": "\"Alive. He's alive. Okay — wait. Who's F.T.? What is F.T.? Is that a person, is that a code, is that—\"",
+   "speaker": "Sam"
+  },
+  "vol6_ch3_back_room#29": {
+   "old": "[shot:closeup sam]Sam is silent.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/029.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Sam realizes she's standing up. She does not remember standing up."
+  },
+  "vol6_ch3_back_room#30": {
+   "old": "\"Thing two: your dad knows. About Diego. Not necessarily because he caused it — I don't know that part yet. But he knows, and he has chosen not to tell you. He came by Diego's grandmother's house Sunday morning at seven.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/030.ogg",
+   "at": "2026-12-22",
+   "new": "\"I don't know who F.T. is! Rick knows. Rick, up front, the ponytail. He won't tell me. He says there are things about our dads I'm 'not ready for.' Which, rude. My grandmother knows some other things about some other people. Nobody tells me the whole thing. It's like reading a crossover event out of order.\""
+  },
+  "vol6_ch3_back_room#31": {
+   "old": "He sat in his truck at the end of the driveway for eleven minutes. He did not knock.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/031.ogg",
+   "at": "2026-12-22",
+   "new": "\"Two's the bad one.\" She looks at the card instead of at Sam. \"Your dad knows. About Diego. I don't know if he did anything. But he knows, and he hasn't told you. He went to Graciela's on Sunday morning, and sat in his truck at the end of her driveway for a long time, and didn't knock.\""
+  },
+  "vol6_ch3_back_room#33": {
+   "old": "(gently) \"I am sorry I am the one telling you this.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/033.mp3",
+   "at": "2026-12-22",
+   "new": "(very small) \"I'm sorry. I'm sorry it's me telling you. You should have somebody better.\""
+  },
+  "vol6_ch3_back_room#34": {
+   "old": "\"Don't — Maya. I already figured it out. I figured it out last night. I watched him text somebody under the kitchen table at dinner. It was — I already knew. Keep going.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/034.mp3",
+   "at": "2026-12-22",
+   "new": "\"Don't — Maya, it's okay. I knew. I figured it out last night — he was texting somebody under the table at dinner like a — I knew. Keep going. Please just keep going.\""
+  },
+  "vol6_ch3_back_room#35": {
+   "old": "[shot:closeup person_b]\"Thing three: there are other adults in this town who know. I don't mean bad. I mean on your side. My grandmother. Rick. A bookshop guy in New Auburn named Hal. Diego's grandmother.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/035.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]\"Three's the good one. There are grown-ups on our side. Actual ones. My grandmother. Rick, even though he's annoying. A guy who runs a bookshop in New Auburn named Hal, who I've never met but who sounds like the side character who turns out to matter. Graciela.\""
+  },
+  "vol6_ch3_back_room#36": {
+   "old": "There's a reporter from the Houston Chronicle working on something. There are two people in a white sedan parked at the Kwik Stop for the past two days —\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/036.ogg",
+   "at": "2026-12-22",
+   "new": "\"There's a reporter — a real one, a newspaper one — working on something. And the two people in the white sedan at the Kwik Stop—\""
+  },
+  "vol6_ch3_back_room#37": {
+   "old": "\"I saw them —\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/037.mp3",
+   "at": "2026-12-22",
+   "new": "\"Sunburn Man! I KNEW it—\""
+  },
+  "vol6_ch3_back_room#38": {
+   "old": "\"— who are watching out for you. Not watching you. Watching over you. Graciela vouched for them.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/038.mp3",
+   "at": "2026-12-22",
+   "new": "\"—are watching out for you. Not watching you. Watching OUT. Graciela vouched for them. Also, maybe don't call him Sunburn Man to his face.\""
+  },
+  "vol6_ch3_back_room#39": {
+   "old": "[shot:closeup sam~]Sam puts her forehead on her hand.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/039.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam~]Sam sits back down on the milk crate, hard, and puts her forehead in her hand."
+  },
+  "vol6_ch3_back_room#40": {
+   "old": "(not quite steadily) \"Maya. This is — this is so much.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/040.mp3",
+   "at": "2026-12-22",
+   "new": "(not quite steady) \"This is so much. Maya. This is so much information. I came here for, like, a coffee.\""
+  },
+  "vol6_ch3_back_room#41": {
+   "old": "\"I know.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/041.mp3",
+   "at": "2026-12-22",
+   "new": "\"I know. I'm a lot. Everybody says. I'll — I can stop.\""
+  },
+  "vol6_ch3_back_room#42": {
+   "old": "\"How did — how did you get here first.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/042.mp3",
+   "at": "2026-12-22",
+   "new": "\"No — don't stop. Just — how are you so far ahead of me? You moved here in April.\""
+  },
+  "vol6_ch3_back_room#43": {
+   "old": "Maya thinks about it. Then she says, honestly:",
+   "take": "assets/audio/voice/vol6_ch3_back_room/043.mp3",
+   "at": "2026-12-22",
+   "new": "Maya turns the index card over. There's nothing written on the back. She looks at it anyway."
+  },
+  "vol6_ch3_back_room#44": {
+   "old": "[shot:closeup person_b]\"Because my dad was in it. Not this specifically. Something like this, somewhere else, a long time ago. He sent me up here to get out of it. My grandmother has been waiting.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/044.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]\"Because my dad was in something like this. Not this. Somewhere else, a long time ago. He sent me up here to get me out of it. My grandmother's been waiting ever since for — I don't know. A phone call. A sign. Somebody.\""
+  },
+  "vol6_ch3_back_room#45": {
+   "old": "The people she was waiting to hear from started talking to her last week. They told her I was ready.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/045.ogg",
+   "at": "2026-12-22",
+   "new": "\"Last week somebody called. They told her I was ready. Which — I'm not. Obviously. Look at me. I made a card.\""
+  },
+  "vol6_ch3_back_room#46": {
+   "old": "\"Your dad.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/046.mp3",
+   "at": "2026-12-22",
+   "new": "\"Your dad. Jimmy Daigle.\""
+  },
+  "vol6_ch3_back_room#47": {
+   "old": "\"Jimmy Daigle.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/047.mp3",
+   "at": "2026-12-22",
+   "new": "\"Jimmy Daigle. Famous in this town for all the wrong reasons. You can make the face. Everybody makes the face.\""
+  },
+  "vol6_ch3_back_room#48": {
+   "old": "\"I know. I mean — are you okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/048.mp3",
+   "at": "2026-12-22",
+   "new": "\"I'm not making a face. I'm — Maya, are you okay?\""
+  },
+  "vol6_ch3_back_room#49": {
+   "old": "Maya pauses.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/049.mp3",
+   "at": "2026-12-22",
+   "new": "Maya opens her mouth, and closes it, and for a second she looks about nine years old."
+  },
+  "vol6_ch3_back_room#50": {
+   "old": "[shot:closeup person_b]\"That's a nice question. I don't — yeah. I think so. I'm not, maybe. But I'm okay for now. Thank you for asking.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/050.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]\"Nobody asks me that. That's — huh. I don't know. No? Kind of no. But I'm okay enough for right now. Thank you. That was a really nice question. I'm going to think about it later, probably for way too long.\""
+  },
+  "vol6_ch3_back_room#51": {
+   "old": "[shot:closeup person]\"Sure.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/051.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]\"You're kind of a lot.\" A beat. \"I like it.\""
+  },
+  "vol6_ch3_back_room#52": {
+   "old": "[shot:insert coffee]Sam drinks some of her coffee. Her hand is, she notices, not shaking. She had expected it to be shaking. She makes a small mental note to come back, later, to the fact that it is not.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/052.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert coffee]Sam drinks some of the coffee — which is mostly caramel with a rumor of coffee in it — and notices her hand isn't shaking. She expected it to be. She files that away for later, the way you'd file away a weird noise your car makes."
+  },
+  "vol6_ch3_back_room#53": {
+   "old": "\"What do we do.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/053.mp3",
+   "at": "2026-12-22",
+   "new": "\"So what do we do? What's the move? Do we — do we go get him?\""
+  },
+  "vol6_ch3_back_room#54": {
+   "old": "\"Today? Nothing. We let ourselves meet. We let me make the map I am going to make. We let you go home and practice being a regular teenager around your regular father for the next five days.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/054.ogg",
+   "at": "2026-12-22",
+   "new": "\"Today? Nothing. Which I know is the worst answer. Today we just — meet. I make my map. You go home and act like a normal teenager in front of your normal dad for five days.\""
+  },
+  "vol6_ch3_back_room#55": {
+   "old": "F.T. thinks you are going to be fast when you decide to move. He is not wrong to think that. He also thinks we are not supposed to move yet.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/055.ogg",
+   "at": "2026-12-22",
+   "new": "\"F.T. says you're going to be fast when you decide to move. Like, scary fast. He also says we're not supposed to move yet. I think he's right? He's right about most things, which is annoying.\""
+  },
+  "vol6_ch3_back_room#56": {
+   "old": "\"Five days.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/056.mp3",
+   "at": "2026-12-22",
+   "new": "\"Five days. Five DAYS, Maya. He could be — he's somewhere right now, and you want me to eat dinner with my dad for five days?\""
+  },
+  "vol6_ch3_back_room#57": {
+   "old": "\"Yeah. Sunday. Rick will get a thing to me Sunday night. I will show it to you Monday. Then we make a plan.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/057.mp3",
+   "at": "2026-12-22",
+   "new": "\"Sunday. Rick's getting something to me Sunday night. I'll show you Monday. Then we make a plan. A real one. With steps.\""
+  },
+  "vol6_ch3_back_room#58": {
+   "old": "Sam nods.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/058.mp3",
+   "at": "2026-12-22",
+   "new": "Sam doesn't nod. She makes herself not say anything for one whole breath, which is harder than anything she's done all week."
+  },
+  "vol6_ch3_back_room#59": {
+   "old": "\"I need to ask you something. And I want you to tell me the truth.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/059.mp3",
+   "at": "2026-12-22",
+   "new": "\"I need to ask you something. And you have to tell me the truth, even if it's bad. Especially if it's bad.\""
+  },
+  "vol6_ch3_back_room#60": {
+   "old": "[shot:closeup person_b]\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/060.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]\"Okay. I'm bad at lying anyway. My face does a thing.\""
+  },
+  "vol6_ch3_back_room#61": {
+   "old": "\"Is Diego — is he being hurt.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/061.mp3",
+   "at": "2026-12-22",
+   "new": "\"Is he being hurt?\""
+  },
+  "vol6_ch3_back_room#62": {
+   "old": "Maya is quiet.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/062.mp3",
+   "at": "2026-12-22",
+   "new": "Maya looks at the floor for a long second, and the long second says most of it."
+  },
+  "vol6_ch3_back_room#63": {
+   "old": "\"I don't know. F.T. said not okay, but alive. That is all he said. I am going to assume it is the worse of the possible meanings until I learn otherwise. I think we should both assume that. But I do not know.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/063.mp3",
+   "at": "2026-12-22",
+   "new": "\"I don't know. F.T. said not okay, but alive. That's all. I've been assuming the worse kind of 'not okay' until I hear different. I think we have to. I'm sorry. I really don't know.\""
+  },
+  "vol6_ch3_back_room#64": {
+   "old": "Sam closes her eyes. Sam opens them.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/064.mp3",
+   "at": "2026-12-22",
+   "new": "Sam closes her eyes. Behind them, for one awful second, she can see it. She opens them again."
+  },
+  "vol6_ch3_back_room#65": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/065.mp3",
+   "at": "2026-12-22",
+   "new": "\"Okay. Okay okay okay.\""
+  },
+  "vol6_ch3_back_room#67": {
+   "old": "\"Yeah.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/067.mp3",
+   "at": "2026-12-22",
+   "new": "\"What.\""
+  },
+  "vol6_ch3_back_room#68": {
+   "old": "\"I don't know you very well yet. But I'm going to say this, because my grandmother said it to me last night and it helped: you are allowed to be this scared. You are allowed to be this angry.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/068.ogg",
+   "at": "2026-12-22",
+   "new": "\"I don't really know you yet. But my grandmother said something to me last night and it helped, so I'm going to say it, probably badly: you're allowed to be this scared. You're allowed to be this angry."
+  },
+  "vol6_ch3_back_room#69": {
+   "old": "What you are not allowed to be is alone in it. I'm here. I'm the one who was sent, or I volunteered, or both — I don't know. But I'm in this with you until we find him.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/069.ogg",
+   "at": "2026-12-22",
+   "new": "What you're not allowed to be is alone in it. I'm here. I either got sent or I volunteered, I honestly can't tell anymore. But I'm in it with you till we find him. That's — that's the end of the card.\""
+  },
+  "vol6_ch3_back_room#70": {
+   "old": "[shot:closeup sam]Sam looks at her for a long moment.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/070.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Sam looks at her for a long moment — this strange, nervous, too-honest girl with a speech on an index card."
+  },
+  "vol6_ch3_back_room#71": {
+   "old": "\"Thank you.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/071.mp3",
+   "at": "2026-12-22",
+   "new": "\"Thank you. Seriously.\""
+  },
+  "vol6_ch3_back_room#72": {
+   "old": "\"Yeah.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/072.mp3",
+   "at": "2026-12-22",
+   "new": "\"You're welcome. Seriously.\""
+  },
+  "vol6_ch3_back_room#74": {
+   "old": "\"Yeah.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/074.mp3",
+   "at": "2026-12-22",
+   "new": "\"Yeah?\""
+  },
+  "vol6_ch3_back_room#75": {
+   "old": "\"I might need you to tell me things like that sometimes. Even if it feels dumb.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/075.mp3",
+   "at": "2026-12-22",
+   "new": "\"I might need you to say stuff like that sometimes. Even if it feels dumb.\""
+  },
+  "vol6_ch3_back_room#77": {
+   "old": "\"It will.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/077.mp3",
+   "at": "2026-12-22",
+   "new": "\"It'll feel so dumb.\""
+  },
+  "vol6_ch3_back_room#78": {
+   "old": "\"Okay. I'll tell you anyway.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/078.mp3",
+   "at": "2026-12-22",
+   "new": "\"Okay, it'll feel a little dumb. I'll say it anyway. I'll make more cards.\""
+  },
+  "vol6_ch3_back_room#79": {
+   "old": "[shot:establish]They sit for a minute. Sam drinks her coffee. Maya drinks hers.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/079.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]They sit and drink their terrible coffees and don't say anything for a minute, and it's the first minute in two days Sam hasn't felt alone."
+  },
+  "vol6_ch3_back_room#80": {
+   "old": "\"One more thing, and then we are going to go out to the store and you are going to browse for forty-five minutes and I am going to ring you up for a back issue of something, and we are going to look like two girls who went to the comic shop together on a Tuesday.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/080.mp3",
+   "at": "2026-12-22",
+   "new": "\"Okay. One more thing, and then we go out front, and you browse for forty-five minutes, and I ring you up for a back issue of something embarrassing, and we look like two girls who went to the comic shop on a Tuesday.\""
+  },
+  "vol6_ch3_back_room#81": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/081.mp3",
+   "at": "2026-12-22",
+   "new": "\"How embarrassing are we talking?\""
+  },
+  "vol6_ch3_back_room#82": {
+   "old": "\"Ben Kowalski.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/082.mp3",
+   "at": "2026-12-22",
+   "new": "\"Very. It's cover. Okay — Ben Kowalski.\""
+  },
+  "vol6_ch3_back_room#83": {
+   "old": "\"Ben — the one at the Pit Stop?\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/083.mp3",
+   "at": "2026-12-22",
+   "new": "\"Ben? Pit Stop Ben? Giant Ben?\""
+  },
+  "vol6_ch3_back_room#84": {
+   "old": "\"Yeah.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/084.mp3",
+   "at": "2026-12-22",
+   "new": "\"Giant Ben.\""
+  },
+  "vol6_ch3_back_room#85": {
+   "old": "\"What about him.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/085.mp3",
+   "at": "2026-12-22",
+   "new": "\"What about him? He's said, like, eleven words to me total. Nice words. Quiet ones.\""
+  },
+  "vol6_ch3_back_room#86": {
+   "old": "[shot:closeup person]\"He's keeping a legal pad. He has been watching cars and off-duty cops and the backyard wrestling at the McClary place since March. He's one of us. He doesn't know that yet. Jesse Henderson found out yesterday.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/086.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]\"He's been keeping a legal pad since March. Cars. Off-duty cops. The backyard wrestling at the McClary place. He's one of us — he just doesn't know it yet. And Jesse Henderson found out yesterday."
+  },
+  "vol6_ch3_back_room#87": {
+   "old": "Jesse's dad is taking photographs that are — Jesse's dad is not okay, Sam. His photographs are showing figures that were not in the frame. One of the figures is looking at him.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/087.ogg",
+   "at": "2026-12-22",
+   "new": "Jesse's dad's been taking pictures, and the pictures — Sam, there are people in them who weren't there. One of them's looking at him. At Jesse's dad. Out of the photo.\""
+  },
+  "vol6_ch3_back_room#88": {
+   "old": "\"His dad is —\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/088.mp3",
+   "at": "2026-12-22",
+   "new": "\"Okay, no. No thank you. His dad is—\""
+  },
+  "vol6_ch3_back_room#89": {
+   "old": "\"His dad is something. I don't know what yet. F.T. hasn't told me. I don't know if F.T. knows. But Jesse is going to need us too.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/089.mp3",
+   "at": "2026-12-22",
+   "new": "\"His dad is something. I don't know what. I don't know if F.T. knows. But Jesse's going to need us too, and Jesse is — you'll see. Jesse is a lot in a different way than me.\""
+  },
+  "vol6_ch3_back_room#90": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/090.mp3",
+   "at": "2026-12-22",
+   "new": "\"Cool. Great. A haunted dad. Love that.\""
+  },
+  "vol6_ch3_back_room#91": {
+   "old": "\"That's the group. Five of us. Plus the adults who are watching. You, me, Ben, Jesse. And Diego, when we get him.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/091.mp3",
+   "at": "2026-12-22",
+   "new": "\"So that's us. Five. Plus the grown-ups watching. You, me, Ben, Jesse. And Diego, when we get him.\""
+  },
+  "vol6_ch3_back_room#92": {
+   "old": "[beat:chill][shot:closeup sam]When. Not if. Sam catches it. She nods.",
+   "take": "assets/audio/voice/vol6_ch3_back_room/092.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:chill][shot:closeup sam]When. Not if. Sam hears it. She holds on to it with both hands."
+  },
+  "vol6_ch3_back_room#93": {
+   "old": "\"Okay. Five.\"",
+   "take": "assets/audio/voice/vol6_ch3_back_room/093.mp3",
+   "at": "2026-12-22",
+   "new": "\"Five. Okay. Five.\""
+  },
+  "vol6_ch3_circle_k#6": {
+   "old": "[mood:morning_bright][shot:closeup sam]Sam is down before her father for the first time in six months.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/006.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:morning_bright][shot:closeup sam]For the first time in months, Sam beats her father downstairs."
+  },
+  "vol6_ch3_circle_k#7": {
+   "old": "She has been awake since five-thirty.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/007.ogg",
+   "at": "2026-12-22",
+   "new": "Sleep was not happening. She gave up on it somewhere in the fours."
+  },
+  "vol6_ch3_circle_k#8": {
+   "old": "[shot:insert paper]She has been at the kitchen table since six-fifty, with a bowl of cereal and the sports page of the New Auburn Sentinel her father reads every morning, which she has no interest in but which is the kind of thing people read who have been awake for exactly the right amount of time.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/008.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert paper]She's at the kitchen table with a bowl of cereal going soggy and the sports page of the New Auburn Sentinel — which her father reads every morning and which she has never once in her life cared about — because it's the kind of thing a person reads who definitely slept fine."
+  },
+  "vol6_ch3_circle_k#9": {
+   "old": "She has cycled through the section twice. She has, in fact, read a recap of a Little League game in a town she has never heard of, in case her father asks.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/009.ogg",
+   "at": "2026-12-22",
+   "new": "She has read it twice. She now knows more about a Little League game in a town she's never heard of than any human should, in case he asks."
+  },
+  "vol6_ch3_circle_k#10": {
+   "old": "Her father does not ask.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/010.mp3",
+   "at": "2026-12-22",
+   "new": "He does not ask."
+  },
+  "vol6_ch3_circle_k#12": {
+   "old": "[shot:closeup miller]He comes downstairs at 07:14. He is already in uniform. He pauses at the doorway.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/012.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]He comes down already in uniform and stops in the doorway."
+  },
+  "vol6_ch3_circle_k#13": {
+   "old": "His expression does the small adjustment faces make when a parent registers, in their peripheral vision, that their child has rearranged the default order of the household without announcement.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/013.ogg",
+   "at": "2026-12-22",
+   "new": "His face does a tiny recalculation — a man who walks into his own kitchen and finds the furniture moved."
+  },
+  "vol6_ch3_circle_k#14": {
+   "old": "\"Morning, Sammy.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/014.mp3",
+   "at": "2026-12-22",
+   "new": "\"Well. Look who's up.\""
+  },
+  "vol6_ch3_circle_k#15": {
+   "old": "\"Morning, Dad.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/015.mp3",
+   "at": "2026-12-22",
+   "new": "\"Morning! I didn't make coffee. Morning.\""
+  },
+  "vol6_ch3_circle_k#16": {
+   "old": "\"You're up early.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/016.mp3",
+   "at": "2026-12-22",
+   "new": "\"You're never up before me.\""
+  },
+  "vol6_ch3_circle_k#17": {
+   "old": "\"Couldn't sleep.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/017.mp3",
+   "at": "2026-12-22",
+   "new": "\"Couldn't sleep. Big day. Huge day. Lots of… cereal.\""
+  },
+  "vol6_ch3_circle_k#18": {
+   "old": "[shot:insert paper][sfx:vn_pour 0.35 @44%]He crosses to the coffee pot. He pours a mug. He looks at the paper.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/018.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert paper][sfx:vn_pour 0.35 @44%]He pours himself a mug and glances at the paper in front of her."
+  },
+  "vol6_ch3_circle_k#19": {
+   "old": "[shot:closeup person]\"Anything good?\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/019.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]\"Since when do you read the sports page?\""
+  },
+  "vol6_ch3_circle_k#20": {
+   "old": "\"Brewers won.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/020.mp3",
+   "at": "2026-12-22",
+   "new": "\"Since today. Brewers won. Go… Brewers.\""
+  },
+  "vol6_ch3_circle_k#21": {
+   "old": "\"Huh.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/021.mp3",
+   "at": "2026-12-22",
+   "new": "\"We don't root for the Brewers.\""
+  },
+  "vol6_ch3_circle_k#22": {
+   "old": "[shot:closeup miller]He sits across from her. He picks up the paper. He reads. Sam watches him, carefully, without watching him.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/022.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]He sits across from her and takes the paper back without asking. Reads. Sam watches him without watching him, which turns out to be really, really hard."
+  },
+  "vol6_ch3_circle_k#23": {
+   "old": "She has decided, at about three AM, that her first task is to learn her father's morning. She has been in this kitchen, at breakfast, with this man, almost every morning of her seventeen years.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/023.ogg",
+   "at": "2026-12-22",
+   "new": "Somewhere around three a.m. she decided step one is learning her father's mornings. She's sat across from this man at breakfast her whole life."
+  },
+  "vol6_ch3_circle_k#24": {
+   "old": "She has not, until today, paid attention. She catalogues, now, what she has never catalogued.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/024.ogg",
+   "at": "2026-12-22",
+   "new": "She has never once paid attention. She pays attention now."
+  },
+  "vol6_ch3_circle_k#25": {
+   "old": "07:15 — his first sip of coffee. He makes a small grunt. Every morning. I have heard the grunt every morning and have never, until today, registered it as information.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/025.mp3",
+   "at": "2026-12-22",
+   "new": "First sip of coffee: the grunt. He does the grunt every single morning. I've heard that grunt ten thousand times and I never knew it was data."
+  },
+  "vol6_ch3_circle_k#26": {
+   "old": "[shot:insert phone]07:17 — his phone buzzes. He does not look at it. He lets it buzz itself out.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/026.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]Phone buzzes. He doesn't even look. Lets it buzz itself out. Who doesn't look at their phone?"
+  },
+  "vol6_ch3_circle_k#27": {
+   "old": "07:22 — his phone buzzes again. This time he looks. He frowns, briefly. He types a short response with his thumb and sets the phone face-down again.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/027.mp3",
+   "at": "2026-12-22",
+   "new": "Buzzes again. This time he looks — tiny frown, there and gone — thumbs something short, turns it face-down. Face-down. Again. Who are you texting, Dad."
+  },
+  "vol6_ch3_circle_k#28": {
+   "old": "[shot:insert sink_light]07:24 — he stands up. He rinses his mug. He puts it in the drying rack. He says, without turning:",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/028.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert sink_light]Then he's up, rinsing his mug at the sink with his back to her, and he says, without turning around:"
+  },
+  "vol6_ch3_circle_k#30": {
+   "old": "(evenly) \"I'm gonna meet up with Maya Daigle at Cosmic Comics this morning. She's at the shop till five. I'll probably stay a while and help her sort back issues.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/030.mp3",
+   "at": "2026-12-22",
+   "new": "(way too casually) \"Gonna hang out with Maya Daigle at Cosmic Comics. She works till five. I'll probably help her sort back issues. Super nerdy. You'd hate it.\""
+  },
+  "vol6_ch3_circle_k#31": {
+   "old": "[shot:closeup miller~]He pauses at the sink. Not long. Maybe a second and a half. Just long enough that she registers the pause without, quite, being able to claim she did.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/031.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller~]He stops at the sink. Not long. A second and a half. Just long enough that she notices, and not quite long enough that she could prove it."
+  },
+  "vol6_ch3_circle_k#33": {
+   "old": "[shot:closeup sam]\"Yeah. Jimmy Daigle's daughter. She moved in with her grandma in April.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/033.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]\"Jimmy Daigle's kid? She moved in with her grandma in April—\""
+  },
+  "vol6_ch3_circle_k#35": {
+   "old": "She does not say anything.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/035.mp3",
+   "at": "2026-12-22",
+   "new": "Sam shuts up."
+  },
+  "vol6_ch3_circle_k#36": {
+   "old": "[shot:closeup miller](in a small careful voice that is not quite the voice he uses with her ordinarily) \"She doing alright over there?\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/036.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller](quieter — almost careful) \"She doing alright over there?\""
+  },
+  "vol6_ch3_circle_k#37": {
+   "old": "\"I think so. I don't know her that well yet.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/037.mp3",
+   "at": "2026-12-22",
+   "new": "\"I mean — I think so? I barely know her. She uses a lot of periods.\""
+  },
+  "vol6_ch3_circle_k#39": {
+   "old": "He dries his hands. He turns.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/039.mp3",
+   "at": "2026-12-22",
+   "new": "He dries his hands. Turns around."
+  },
+  "vol6_ch3_circle_k#40": {
+   "old": "\"You got your phone on you today?\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/040.mp3",
+   "at": "2026-12-22",
+   "new": "\"You have your phone?\""
+  },
+  "vol6_ch3_circle_k#41": {
+   "old": "[shot:closeup sam]\"Yeah.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/041.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]\"It's literally always on me. It's basically an organ.\""
+  },
+  "vol6_ch3_circle_k#42": {
+   "old": "\"Good. Text me if you head anywhere that's not on the list.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/042.mp3",
+   "at": "2026-12-22",
+   "new": "\"Good. You text me if you go anywhere that's not on the list.\""
+  },
+  "vol6_ch3_circle_k#43": {
+   "old": "(blinking) \"The list.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/043.mp3",
+   "at": "2026-12-22",
+   "new": "(blinking) \"...The list?\""
+  },
+  "vol6_ch3_circle_k#45": {
+   "old": "\"Dad. I've never had a list.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/045.mp3",
+   "at": "2026-12-22",
+   "new": "\"Dad. I'm seventeen. I've never had a list. Since when is there a list?\""
+  },
+  "vol6_ch3_circle_k#46": {
+   "old": "[beat:chill]\"Today you do.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/046.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:chill]\"Since today.\""
+  },
+  "vol6_ch3_circle_k#47": {
+   "old": "[shot:closeup sam]She looks at him. He smiles — the automatic smile, the Dad smile, the one he has been smiling at her since she was born.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/047.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]She stares at him. And he smiles — the Dad smile, the automatic one — and somehow that's the scariest part."
+  },
+  "vol6_ch3_circle_k#48": {
+   "old": "\"Just indulge me, Sammy. Couple of weird things coming across my desk this week. Probably nothing. But it makes me feel better if I know where you are.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/048.mp3",
+   "at": "2026-12-22",
+   "new": "\"Humor me, Sammy. Some weird things crossing my desk this week. Probably nothing. I just sleep better knowing where you are.\" A beat. \"And I'll know where you are.\""
+  },
+  "vol6_ch3_circle_k#49": {
+   "old": "\"Okay.\"",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/049.mp3",
+   "at": "2026-12-22",
+   "new": "\"...Copy that.\""
+  },
+  "vol6_ch3_circle_k#52": {
+   "old": "[shot:insert table]He leaves through the garage. Sam listens to his truck start, reverse out, and leave. She sits at the table. She finishes her cereal.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/052.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]He goes out through the garage. She listens to the truck start, back out, and go — and then she just sits there with her soggy cereal and love you too still in her mouth, tasting strange."
+  },
+  "vol6_ch3_circle_k#54": {
+   "old": "[mood:macro_haze][shot:insert phone][sfx:vn_phone_buzz]At 07:33, her phone buzzes. A text from an unknown number, no area code visible.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/054.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:macro_haze][shot:insert phone][sfx:vn_phone_buzz]Her phone buzzes. Unknown number. No area code."
+  },
+  "vol6_ch3_circle_k#55": {
+   "old": "Graciela says trust Maya. Go see her. Do not tell anyone you have this number. — M.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/055.mp3",
+   "at": "2026-12-22",
+   "new": "Graciela says trust Maya. Go see her. Don't tell anyone you have this number. Not your father. — M."
+  },
+  "vol6_ch3_circle_k#56": {
+   "old": "Sam reads it three times. She does not reply. She deletes the thread.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/056.mp3",
+   "at": "2026-12-22",
+   "new": "Sam reads it three times. Her heart is doing something stupid. She doesn't reply. She deletes the thread, then checks it's really deleted, then checks again."
+  },
+  "vol6_ch3_circle_k#57": {
+   "old": "[shot:establish]She clears her bowl. She puts it in the drying rack next to her father's mug. She goes upstairs to get dressed.",
+   "take": "assets/audio/voice/vol6_ch3_circle_k/057.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]She sets her bowl in the rack next to his mug, very neatly, like neatness will help, and goes upstairs to get dressed."
+  },
+  "vol6_ch3_jesse_bedroom#7": {
+   "old": "He has eaten dinner — chicken and rice, which his mother made, which he ate without tasting — and he has been sitting on the floor with his back against his bed ever since, with his Telecaster unplugged in his lap, not playing it, just holding it.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/007.mp3",
+   "at": "2026-12-22",
+   "new": "Chicken and rice. His mom made it. He ate it without tasting any of it, and since then he's been on the floor with his back against the bed and his Telecaster across his lap, unplugged, not playing it. Just holding it. Like a dog that might run."
+  },
+  "vol6_ch3_jesse_bedroom#9": {
+   "old": "hey.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/009.mp3",
+   "at": "2026-12-22",
+   "new": "hey"
+  },
+  "vol6_ch3_jesse_bedroom#10": {
+   "old": "hey. you ok?",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/010.mp3",
+   "at": "2026-12-22",
+   "new": "hey!! hi. are you ok. sorry. hi"
+  },
+  "vol6_ch3_jesse_bedroom#11": {
+   "old": "yeah. sort of. i met maya today. we talked. she filled me in.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/011.mp3",
+   "at": "2026-12-22",
+   "new": "kind of?? met maya today. she told me. like, all of it. jess"
+  },
+  "vol6_ch3_jesse_bedroom#12": {
+   "old": "jess i don't know what to do about your dad.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/012.mp3",
+   "at": "2026-12-22",
+   "new": "jess i don't know what to do about your dad"
+  },
+  "vol6_ch3_jesse_bedroom#13": {
+   "old": "He stares at the screen.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/013.mp3",
+   "at": "2026-12-22",
+   "new": "He types five different answers and deletes all five."
+  },
+  "vol6_ch3_jesse_bedroom#14": {
+   "old": "[shot:closeup person]me neither.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]me neither"
+  },
+  "vol6_ch3_jesse_bedroom#15": {
+   "old": "ben says we wait for one more thing. maya says sunday or monday. i am trying to be patient.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/015.mp3",
+   "at": "2026-12-22",
+   "new": "maya says sunday or monday. ben says we wait for one more thing. i am being SO patient. i am the most patient person alive. i want to scream"
+  },
+  "vol6_ch3_jesse_bedroom#16": {
+   "old": "are you ok. like, at home. with him.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/016.mp3",
+   "at": "2026-12-22",
+   "new": "are you ok though. at home. with him"
+  },
+  "vol6_ch3_jesse_bedroom#17": {
+   "old": "[mood:macro_haze][shot:closeup jesse]Jesse looks up at his bedroom door. It is closed. Behind it, somewhere in the house, he can hear the faint sound of his mother running the dishwasher. He cannot hear his father. His father has been in the darkroom since six-fifteen.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/017.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:macro_haze][shot:closeup jesse]Jesse looks at his bedroom door. Closed. Somewhere downstairs his mom's running the dishwasher. He can't hear his dad. He never can, anymore. His dad's been in the darkroom since before dinner, and the darkroom is quiet the way a held breath is quiet."
+  },
+  "vol6_ch3_jesse_bedroom#18": {
+   "old": "idk. he's been weird. mom is pretending she doesn't notice. he doesn't come up for meals some nights. he goes down there and stays down there.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/018.mp3",
+   "at": "2026-12-22",
+   "new": "idk. hes been. weird?? not weird. mom pretends she doesnt notice. he skips dinner. he goes down there and he stays down there and when he comes up he looks at me like hes checking if im a photo"
+  },
+  "vol6_ch3_jesse_bedroom#19": {
+   "old": "is he scary weird or sad weird.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/019.mp3",
+   "at": "2026-12-22",
+   "new": "ok that's terrifying. scary weird or sad weird"
+  },
+  "vol6_ch3_jesse_bedroom#20": {
+   "old": "Jesse thinks.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/020.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse thinks about it so long the screen dims."
+  },
+  "vol6_ch3_jesse_bedroom#21": {
+   "old": "both. mostly sad. sometimes scary. not at me. at himself.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/021.mp3",
+   "at": "2026-12-22",
+   "new": "both?? mostly sad. sometimes scary. not at me. at himself. i think. sorry thats not an answer"
+  },
+  "vol6_ch3_jesse_bedroom#22": {
+   "old": "[shot:closeup person]ok. that's a data point. hold on to it. we'll figure it out.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/022.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]it's an answer. it's a data point. hold onto it. we'll figure it out"
+  },
+  "vol6_ch3_jesse_bedroom#24": {
+   "old": "thank you for trusting me.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/024.mp3",
+   "at": "2026-12-22",
+   "new": "thank you for telling me. for real"
+  },
+  "vol6_ch3_jesse_bedroom#25": {
+   "old": "[shot:insert guitar]He puts the phone face-down on the carpet. He picks up the Telecaster. He strums a single unplugged chord — E minor. The first chord he ever learned, the chord he plays when he does not know what to play. The strings hum.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/025.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert guitar]He puts the phone face-down on the carpet and picks up the Telecaster and plays one unplugged chord — E minor. The first chord he ever learned. The one he plays when he doesn't know what else to play. The strings hum."
+  },
+  "vol6_ch3_jesse_bedroom#26": {
+   "old": "The hum goes nowhere, because the amp is off, but the guitar, against his chest, vibrates.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/026.ogg",
+   "at": "2026-12-22",
+   "new": "The hum goes nowhere, because the amp is off. But against his chest the guitar shakes a little, the way it always does."
+  },
+  "vol6_ch3_jesse_bedroom#27": {
+   "old": "It has always been a comforting vibration. It is less comforting tonight.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/027.mp3",
+   "at": "2026-12-22",
+   "new": "It's always been the one thing that makes sense. Tonight it doesn't, totally."
+  },
+  "vol6_ch3_jesse_bedroom#28": {
+   "old": "He thinks about the photograph of the man in the charcoal suit. He thinks about the kid at the streetlight across from McClary's, who Ben saw, who should not have been visible, who waved.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/028.ogg",
+   "at": "2026-12-22",
+   "new": "He thinks about the photograph of the man in the charcoal suit. He thinks about the kid under the streetlight across from McClary's — the one Ben saw, who shouldn't have been there, who waved."
+  },
+  "vol6_ch3_jesse_bedroom#29": {
+   "old": "He thinks about his father, alone in the red light of the darkroom, looking at prints that had people in them who were not in the frame.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/029.ogg",
+   "at": "2026-12-22",
+   "new": "He thinks about his father, alone down there in the red light, bent over prints with people in them who were never in the frame."
+  },
+  "vol6_ch3_jesse_bedroom#30": {
+   "old": "My dad is being used as a camera. And he is the only person in the house who does not know it.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/030.mp3",
+   "at": "2026-12-22",
+   "new": "Something's looking through my dad. Like he's a — like a camera. And he's the only one in the house who doesn't know it. Or he knows. Which is worse? I don't know which is worse."
+  },
+  "vol6_ch3_jesse_bedroom#31": {
+   "old": "My mom knows something is wrong. My mom is going to need to be told. My mom is not, yet, going to believe me. That is the next thing.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/031.mp3",
+   "at": "2026-12-22",
+   "new": "Mom has to know. Somebody has to tell her. She won't believe me. I can't even say it right in my head. If I said it out loud it would come out as, like, soup."
+  },
+  "vol6_ch3_jesse_bedroom#32": {
+   "old": "[shot:insert phone]He sets the guitar aside. He picks up the phone. He texts Ben:",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/032.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]He sets the guitar down and picks the phone back up and texts Ben, which takes four tries:"
+  },
+  "vol6_ch3_jesse_bedroom#33": {
+   "old": "hey. i need help with my mom. not tonight. soon. thinking maybe this weekend. will you help.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/033.mp3",
+   "at": "2026-12-22",
+   "new": "hey. i need help w my mom. not tonight. soon. maybe this weekend?? you dont have to. sorry. will you help"
+  },
+  "vol6_ch3_jesse_bedroom#34": {
+   "old": "Ben replies in eight seconds.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/034.mp3",
+   "at": "2026-12-22",
+   "new": "Ben answers before Jesse has even put the phone down."
+  },
+  "vol6_ch3_jesse_bedroom#35": {
+   "old": "yes. bring her to the pit stop on saturday morning. i'll be on shift. tell her it's breakfast. i'll handle it.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/035.mp3",
+   "at": "2026-12-22",
+   "new": "yes. bring her to the pit stop saturday morning. i'm on. tell her it's breakfast. i'll handle it."
+  },
+  "vol6_ch3_jesse_bedroom#36": {
+   "old": "Jesse exhales.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/036.mp3",
+   "at": "2026-12-22",
+   "new": "Jesse lets out a breath he's been holding since roughly Thursday."
+  },
+  "vol6_ch3_jesse_bedroom#37": {
+   "old": "thanks, ben.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/037.mp3",
+   "at": "2026-12-22",
+   "new": "thanks ben. sorry. thank you"
+  },
+  "vol6_ch3_jesse_bedroom#38": {
+   "old": "[beat:lift]it's what friends do, jess.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/038.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:lift]stop saying sorry, jess. you're not a bother. you're my friend."
+  },
+  "vol6_ch3_jesse_bedroom#39": {
+   "old": "[shot:closeup jesse~]Jesse sets the phone down. He does not, tonight, cry.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/039.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup jesse~]Jesse puts the phone down. He doesn't cry. Not tonight."
+  },
+  "vol6_ch3_jesse_bedroom#40": {
+   "old": "But his eyes fill, briefly, and he lets them, and he does not wipe them, and he sits on the floor of his bedroom with the Telecaster beside him and his mother running the dishwasher one floor down and his father in the red light two floors below,",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/040.ogg",
+   "at": "2026-12-22",
+   "new": "But his eyes fill up, and he lets them, and he doesn't wipe them — just sits there on the floor with the Telecaster beside him and his mom running the dishwasher downstairs and his father in the red light under everything,"
+  },
+  "vol6_ch3_jesse_bedroom#41": {
+   "old": "and he thinks, in the small settled voice that has begun, in the past twenty-four hours, to be an interior voice he recognizes as his own adult one:",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/041.ogg",
+   "at": "2026-12-22",
+   "new": "and he thinks, in a voice that's only lately started to sound like his own:"
+  },
+  "vol6_ch3_jesse_bedroom#42": {
+   "old": "I am going to be okay. I am going to be okay if I have Ben and Sam and Maya. I am, as of tonight, going to have Ben and Sam and Maya.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/042.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to be okay. If I have Ben and Sam and Maya, I'm going to be okay. And I think — I think as of tonight I have Ben and Sam and Maya."
+  },
+  "vol6_ch3_jesse_bedroom#43": {
+   "old": "[shot:insert door]He gets up. He puts the Telecaster back in its case. He opens his bedroom door. He goes downstairs to say goodnight to his mother — because he has not, he realizes, said goodnight to his mother in eight days.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/043.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert door]He gets up and puts the Telecaster in its case and opens his door and goes downstairs to say goodnight to his mom — because he realizes he hasn't, not once, in more than a week."
+  },
+  "vol6_ch3_jesse_bedroom#48": {
+   "old": "[mood:kitchen_practical][shot:closeup mrs_henderson]She is at the sink, drying her hands.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/048.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:kitchen_practical][shot:closeup mrs_henderson]She's at the sink, drying her hands."
+  },
+  "vol6_ch3_jesse_bedroom#50": {
+   "old": "\"Hey, Mom.\"",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/050.mp3",
+   "at": "2026-12-22",
+   "new": "\"Hey. Mom. Hi. I'm — hi.\""
+  },
+  "vol6_ch3_jesse_bedroom#51": {
+   "old": "He hugs her. She is startled, briefly, then pats his back in the way mothers pat the backs of teenage boys when the teenage boys hug them for no apparent reason —",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/051.ogg",
+   "at": "2026-12-22",
+   "new": "He hugs her. She goes stiff with surprise for half a second, then pats his back the way moms pat teenage boys who hug them for no reason —"
+  },
+  "vol6_ch3_jesse_bedroom#52": {
+   "old": "which is to say with the small careful warmth of not wanting to make the hug feel remarkable in case the remarkable-ness might cause the hugger to reconsider.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/052.ogg",
+   "at": "2026-12-22",
+   "new": "gently, carefully, like she's afraid that if she makes a big deal of it, he'll stop."
+  },
+  "vol6_ch3_jesse_bedroom#54": {
+   "old": "\"Yeah, Mom. Just — yeah. Night.\"",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/054.mp3",
+   "at": "2026-12-22",
+   "new": "\"Yeah. I'm — yeah. Good. I'm good. Night. Goodnight. Love — night.\""
+  },
+  "vol6_ch3_jesse_bedroom#56": {
+   "old": "[shot:establish]He goes back upstairs.",
+   "take": "assets/audio/voice/vol6_ch3_jesse_bedroom/056.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]He goes back upstairs before his face can give anything away."
+  },
+  "vol6_ch3_parking_lot#5": {
+   "old": "[mood:day_bright][shot:insert sedan~]The white sedan is parked in the lot when Sam comes out.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/005.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:day_bright][shot:insert sedan~]The white sedan is in the lot when Sam comes out."
+  },
+  "vol6_ch3_parking_lot#6": {
+   "old": "The driver — the woman with the HOUSTON CHRONICLE lanyard — is alone. She does not make eye contact as Sam crosses the lot. She is reading something on a tablet.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/006.mp3",
+   "at": "2026-12-22",
+   "new": "The woman with the Houston Chronicle lanyard is alone in it, reading something on a tablet, and very carefully not looking at Sam."
+  },
+  "vol6_ch3_parking_lot#8": {
+   "old": "[shot:establish][sfx:vn_pull_away 0.35 @15%]Sam gets into the Corolla. She pulls out. She does not look at the sedan as she passes. In the rearview, just before she turns onto Linden, she sees the sedan pull out behind her.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/008.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish][sfx:vn_pull_away 0.35 @15%]Sam gets in the Corolla and pulls out without looking at the sedan, which is the hardest not-looking she has ever done. In the rearview, just before she turns onto Linden, the sedan pulls out behind her."
+  },
+  "vol6_ch3_parking_lot#9": {
+   "old": "[shot:insert sedan]The sedan takes the left turn Sam takes. The sedan stays three cars back for the entire five-minute drive to the Kwik Stop — where Sam is not scheduled but where she is going anyway,",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/009.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert sedan]It takes the same left she takes. It stays three cars back the whole way to the Kwik Stop — where Sam isn't on the schedule, but where she's going anyway,"
+  },
+  "vol6_ch3_parking_lot#10": {
+   "old": "because she has decided she wants Jen to see her with her hair up and her eyes clear and her back straight, so that Jen knows, without being told, that Sam has heard her.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/010.ogg",
+   "at": "2026-12-22",
+   "new": "because she wants Jen to see her with her hair up and her eyes clear and her back straight, so Jen knows without being told: I heard you. I called her."
+  },
+  "vol6_ch3_parking_lot#11": {
+   "old": "When Sam parks at the Kwik Stop, the sedan does not park. It drives past, turns at the next intersection, and is gone.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/011.mp3",
+   "at": "2026-12-22",
+   "new": "When she parks, the sedan doesn't. It drives on past, turns at the next light, and is gone, like it was never following anybody."
+  },
+  "vol6_ch3_parking_lot#14": {
+   "old": "[shot:closeup jen]Sam goes inside. Jen is at the register. Jen sees her.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup jen]Sam goes in. Jen's at the register. Jen's eyebrows go up."
+  },
+  "vol6_ch3_parking_lot#16": {
+   "old": "\"I know.\"",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/016.mp3",
+   "at": "2026-12-22",
+   "new": "\"I know. I'm a customer. Treat me with respect.\""
+  },
+  "vol6_ch3_parking_lot#18": {
+   "old": "\"No. I want a slushie. Blue.\"",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/018.mp3",
+   "at": "2026-12-22",
+   "new": "\"I want a slushie. Blue. The bluest one.\""
+  },
+  "vol6_ch3_parking_lot#19": {
+   "old": "Jen looks at her for a long moment.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/019.mp3",
+   "at": "2026-12-22",
+   "new": "Jen looks at her for a long moment, and whatever she's checking for, she finds it."
+  },
+  "vol6_ch3_parking_lot#20": {
+   "old": "\"On the house.\"",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/020.mp3",
+   "at": "2026-12-22",
+   "new": "\"On the house, baby.\""
+  },
+  "vol6_ch3_parking_lot#21": {
+   "old": "[shot:insert slushie]Sam makes the slushie. She pays anyway — a dollar seventy-nine in cash. Jen takes it without comment. Jen puts the cash in her tip cup instead of the register.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/021.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert slushie]Sam pours it and pays anyway, a dollar seventy-nine in sweaty change. Jen takes it without a word and drops it in her tip cup instead of the register."
+  },
+  "vol6_ch3_parking_lot#22": {
+   "old": "[shot:insert slushie]Sam drinks the slushie at one of the three tables by the window. She reads the day-old paper Jen has folded there. The paper is running a feature on local high school sports banquets.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/022.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert slushie]Sam drinks it at one of the three little tables by the window, pretending to read yesterday's paper. A feature on high school sports banquets. Riveting stuff."
+  },
+  "vol6_ch3_parking_lot#23": {
+   "old": "[shot:insert phone][sfx:vn_phone_buzz]At 12:31, her phone buzzes.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/023.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone][sfx:vn_phone_buzz]Her phone buzzes."
+  },
+  "vol6_ch3_parking_lot#25": {
+   "old": "Kwik Stop. Got a slushie.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/025.mp3",
+   "at": "2026-12-22",
+   "new": "kwik stop!! slushie. it's on the list 🙂"
+  },
+  "vol6_ch3_parking_lot#26": {
+   "old": "Okay. Be careful driving home. Lot of construction on Linden.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/026.mp3",
+   "at": "2026-12-22",
+   "new": "Saw that. Be careful driving home. Lot of construction on Linden."
+  },
+  "vol6_ch3_parking_lot#27": {
+   "old": "Will do.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/027.mp3",
+   "at": "2026-12-22",
+   "new": "will do"
+  },
+  "vol6_ch3_parking_lot#28": {
+   "old": "[shot:insert slushie]She finishes the slushie. She drops the cup in the trash. She waves at Jen. She leaves.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/028.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert slushie]Saw that. She reads it twice. She finishes the slushie too fast and gets a headache and drops the cup in the trash and waves at Jen like everything's normal."
+  },
+  "vol6_ch3_parking_lot#30": {
+   "old": "[view:kwik_stop_interior_van][mood:macro_haze][shot:insert van]There is no construction on Linden. She drives it anyway. She notices, at the intersection with Fifth, a NexCorp van parked at the corner lot of a dental office that is closed on Tuesdays. The van's engine is running. The van is facing her direction.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/030.mp3",
+   "at": "2026-12-22",
+   "new": "[view:kwik_stop_interior_van][mood:macro_haze][shot:insert van]There's no construction on Linden. She takes it anyway — because he told her not to. At the corner of Linden and Fifth, in the lot of a dentist's office that's closed on Tuesdays, there's a NexCorp van with its engine running, nose pointed her way."
+  },
+  "vol6_ch3_parking_lot#31": {
+   "old": "[view:vehicle_cab_corolla][mood:day_bright]She does not slow down. She does not speed up. She drives the posted limit.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/031.mp3",
+   "at": "2026-12-22",
+   "new": "[view:vehicle_cab_corolla][mood:day_bright]She doesn't slow down. She doesn't speed up. She drives exactly the speed limit, like her dad taught her, while her dad's van — no. Not his van. A van. — watches her go by."
+  },
+  "vol6_ch3_parking_lot#32": {
+   "old": "Maya is right. I am going to be fast when I decide. I am not deciding today.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/032.mp3",
+   "at": "2026-12-22",
+   "new": "Maya's right. I'm going to be fast when I decide. Just not today. Today I'm going the speed limit."
+  },
+  "vol6_ch3_parking_lot#33": {
+   "old": "She drives home.",
+   "take": "assets/audio/voice/vol6_ch3_parking_lot/033.mp3",
+   "at": "2026-12-22",
+   "new": "She drives home with both hands on the wheel."
+  },
+  "vol6_ch4_kitchen#4": {
+   "old": "[mood:dusk][air:rain_light]Sam gets home from the Kwik Stop at a quarter to seven. The rain has settled into the lighter more ambient variation it always settles into by evening. The driveway is a shallow puddle. She parks.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/004.ogg",
+   "at": "2026-12-22",
+   "new": "[mood:dusk][air:rain_light]By the time Sam gets home the rain has gone soft and steady, the evening kind. The driveway's one big puddle."
+  },
+  "vol6_ch4_kitchen#5": {
+   "old": "She runs the twelve feet from the Corolla to the front door. She comes in soaking.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/005.ogg",
+   "at": "2026-12-22",
+   "new": "She sprints from the Corolla to the front door anyway and comes in dripping."
+  },
+  "vol6_ch4_kitchen#7": {
+   "old": "[shot:closeup mrs_miller]Her mother is in the kitchen. Her mother is at the stove. She is making something that smells like chicken cacciatore. Sam's mother's chicken cacciatore is, in the family's informal hierarchy of her mother's cooking, a top-five dish.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/007.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup mrs_miller]Her mom's at the stove. Chicken cacciatore — top-five Mom dish, no question, the one she makes when she's either celebrating or nervous."
+  },
+  "vol6_ch4_kitchen#8": {
+   "old": "Sammy! You're soaked.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/008.mp3",
+   "at": "2026-12-22",
+   "new": "Sammy! Look at you, you're soaked."
+  },
+  "vol6_ch4_kitchen#10": {
+   "old": "Yeah. It's — Mom, it's coming down hard.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/010.mp3",
+   "at": "2026-12-22",
+   "new": "It's biblical out there, Mom. I saw a duck file for asylum."
+  },
+  "vol6_ch4_kitchen#12": {
+   "old": "Sam goes upstairs. She changes. She comes down.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/012.mp3",
+   "at": "2026-12-22",
+   "new": "Sam goes up, changes, and comes back down, toweling her hair — and stops."
+  },
+  "vol6_ch4_kitchen#14": {
+   "old": "[shot:closeup miller]Her father is at the kitchen table. He is not in uniform. He is in jeans and a short-sleeve shirt — the kind of shirt Sam has not, in some years, seen him in on a weekday evening. He has a glass of red wine.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/014.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller]Her father's at the table. Not in uniform. Jeans, a short-sleeve shirt — the weekend-dad shirt she hasn't seen on a weekday in years. A glass of red wine he hasn't touched."
+  },
+  "vol6_ch4_kitchen#15": {
+   "old": "He is, when she comes in, looking at nothing in particular. He is looking in the direction of the window, which faces the cul-de-sac, which is dark and full of rain and empty.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/015.ogg",
+   "at": "2026-12-22",
+   "new": "He's looking at the window. At the dark cul-de-sac full of rain. At nothing."
+  },
+  "vol6_ch4_kitchen#16": {
+   "old": "Hey, Sammy.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/016.mp3",
+   "at": "2026-12-22",
+   "new": "Sit down, Sam."
+  },
+  "vol6_ch4_kitchen#17": {
+   "old": "Hey, Dad. You're off early.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/017.mp3",
+   "at": "2026-12-22",
+   "new": "...You're home early. You're never home early."
+  },
+  "vol6_ch4_kitchen#18": {
+   "old": "Took the evening. Needed a break.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/018.mp3",
+   "at": "2026-12-22",
+   "new": "Took the evening."
+  },
+  "vol6_ch4_kitchen#19": {
+   "old": "[shot:closeup person]Oh. Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/019.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Oh. Cool. Great. Love that."
+  },
+  "vol6_ch4_kitchen#20": {
+   "old": "[shot:insert table]Her mother brings the platter to the table. Pasta. Chicken. Bread she made this afternoon. A salad with the vinaigrette Sam has loved since she was six. They sit. They eat.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/020.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]Her mom brings the platter. Pasta, chicken, bread she baked this afternoon, the salad with the vinaigrette Sam's loved since she was six. They sit. They eat."
+  },
+  "vol6_ch4_kitchen#21": {
+   "old": "Her father is quiet for the first seven minutes. Sam is quiet. Her mother does the talking — the sweet light chatter she does when the room is tense in a way Sam cannot, yet, identify the source of.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/021.ogg",
+   "at": "2026-12-22",
+   "new": "Her father doesn't say a word. Sam doesn't either. Her mom talks for all three of them — the bright, light, too-fast chatter she does when a room is tense in a way Sam can't name yet."
+  },
+  "vol6_ch4_kitchen#22": {
+   "old": "The chatter covers the sound of the rain hitting the windows. The chatter covers the small absence of Sam's father's voice.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/022.ogg",
+   "at": "2026-12-22",
+   "new": "The chatter covers the rain on the windows. It covers the hole where her father's voice should be."
+  },
+  "vol6_ch4_kitchen#24": {
+   "old": "[shot:closeup miller~]At seven-oh-four, her father sets down his fork.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/024.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup miller~]Then her father puts down his fork. Carefully. Like it might go off."
+  },
+  "vol6_ch4_kitchen#26": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/026.mp3",
+   "at": "2026-12-22",
+   "new": "...Yeah?"
+  },
+  "vol6_ch4_kitchen#27": {
+   "old": "You ever think about —",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/027.mp3",
+   "at": "2026-12-22",
+   "new": "You ever think about—"
+  },
+  "vol6_ch4_kitchen#28": {
+   "old": "He pauses. He looks at his wife. Her mother looks back. Something passes between them that Sam does not catch. Then her father looks at her.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/028.mp3",
+   "at": "2026-12-22",
+   "new": "He stops. Looks at her mom. Her mom looks back. Something passes between them, quick and heavy, and Sam misses it. Then he looks at her."
+  },
+  "vol6_ch4_kitchen#29": {
+   "old": "[shot:closeup person]You ever think about where you want to be in, say, five years?",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/029.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]You ever think about where you want to be in five years?"
+  },
+  "vol6_ch4_kitchen#30": {
+   "old": "Sam's heart, unexpectedly, speeds up.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/030.mp3",
+   "at": "2026-12-22",
+   "new": "Sam's heart starts going way too fast for a question about five years."
+  },
+  "vol6_ch4_kitchen#31": {
+   "old": "I'm seventeen, Dad.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/031.mp3",
+   "at": "2026-12-22",
+   "new": "Dad. I'm seventeen. I don't know where I want to be on Friday."
+  },
+  "vol6_ch4_kitchen#33": {
+   "old": "Five years is a lot.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/033.mp3",
+   "at": "2026-12-22",
+   "new": "Five years is, like, a third of my life."
+  },
+  "vol6_ch4_kitchen#34": {
+   "old": "[shot:closeup person_b]I know.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/034.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]I know, Sam."
+  },
+  "vol6_ch4_kitchen#35": {
+   "old": "[shot:closeup person_b]I haven't — I haven't really thought about it.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/035.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]I haven't — no. I haven't thought about it. Is this a college thing? This feels like it's not a college thing."
+  },
+  "vol6_ch4_kitchen#36": {
+   "old": "[sfx:vn_glass_down 0.35 @99%]Her father nods. He picks up his wine. He drinks. He sets the glass down.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/036.mp3",
+   "at": "2026-12-22",
+   "new": "[sfx:vn_glass_down 0.35 @99%]He picks up the wine, drinks half of it in one go, and sets the glass down too hard."
+  },
+  "vol6_ch4_kitchen#37": {
+   "old": "I'm going to say something that is going to sound strange. I want you to know it is not, I promise you, the beginning of a conversation I am about to have with you that you are not ready for. I am saying it because — because I love you. Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/037.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to tell you something, and it's going to sound strange. This isn't the start of some talk you're not ready for. You don't ask me about it after. You don't repeat it. You just listen. Can you do that?"
+  },
+  "vol6_ch4_kitchen#39": {
+   "old": "Her mother puts down her fork.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/039.mp3",
+   "at": "2026-12-22",
+   "new": "Her mom puts her fork down."
+  },
+  "vol6_ch4_kitchen#40": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/040.mp3",
+   "at": "2026-12-22",
+   "new": "...I can do that."
+  },
+  "vol6_ch4_kitchen#41": {
+   "old": "[shot:closeup person]If anything ever happened to me — anything at all — I want you to know that there is a safe deposit box at the Bank of New Auburn on Live Oak Street, box number 287, and the key is in the blue tin in my sock drawer.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/041.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]If anything ever happens to me — anything — there's a safe deposit box at the Bank of New Auburn on Live Oak Street. Box 287. The key's in the blue tin in my sock drawer."
+  },
+  "vol6_ch4_kitchen#42": {
+   "old": "Inside the box is everything you need to know about me. Not just the household stuff. The other things. The things I have not told you. I put it all there three years ago. Your mother knows. I am telling you tonight because —",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/042.ogg",
+   "at": "2026-12-22",
+   "new": "Everything you'd need to know about me is in that box. Not the house stuff. The other stuff. The things I've never told you. I put it there three years ago. Your mother knows. I'm telling you tonight because—"
+  },
+  "vol6_ch4_kitchen#43": {
+   "old": "He paused. His voice did the thing voices did when a man was trying to keep a thing at a manageable volume, and the thing was, despite his best efforts, moving.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/043.mp3",
+   "at": "2026-12-22",
+   "new": "He stops. His voice does the thing a man's voice does when he's trying to keep something at a manageable volume and it won't stay down."
+  },
+  "vol6_ch4_kitchen#44": {
+   "old": "Because it has been on my mind this week. I am not dying. I am not sick. I am just — I want you to know.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/044.mp3",
+   "at": "2026-12-22",
+   "new": "Because it's been on my mind this week. I'm not dying. I'm not sick. Don't look at me like that. I just need you to know."
+  },
+  "vol6_ch4_kitchen#45": {
+   "old": "[shot:closeup sam]Her mother is looking at her plate. Sam does not, for a long moment, know what to do with her face.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/045.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Her mom is staring at her plate. Sam has no idea what to do with her face. Her face is doing something without her."
+  },
+  "vol6_ch4_kitchen#46": {
+   "old": "Okay, Dad. Thank you for telling me.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/046.mp3",
+   "at": "2026-12-22",
+   "new": "Dad, you're kind of scaring me."
+  },
+  "vol6_ch4_kitchen#48": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/048.mp3",
+   "at": "2026-12-22",
+   "new": "What."
+  },
+  "vol6_ch4_kitchen#49": {
+   "old": "I have — I have not been the man I wanted to be in all the ways I wanted to be him. I have done some things I am going to have to account for.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/049.ogg",
+   "at": "2026-12-22",
+   "new": "I haven't been the man I wanted to be. Not all the way. I've done some things I'm going to have to answer for. And there are people above me, Sam — people you've never heard of. Pray you never do."
+  },
+  "vol6_ch4_kitchen#50": {
+   "old": "If — when — I do account for them, I want you to know that the accounting was my choice and not something that happened to me. Okay?",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/050.ogg",
+   "at": "2026-12-22",
+   "new": "If — when — I answer for it, you remember that I chose to. Nobody made me. You hear me? That part was mine."
+  },
+  "vol6_ch4_kitchen#51": {
+   "old": "Sam looks at him. She sees, for the first time in her seventeen years, her father as a man. Not as her father. As a man.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/051.ogg",
+   "at": "2026-12-22",
+   "new": "Sam looks at him, and for the first time in her whole life she sees him — not her dad, not the chief. A man."
+  },
+  "vol6_ch4_kitchen#52": {
+   "old": "[shot:insert table]A tired, frightened, careful man, sitting at his own kitchen table, eating his wife's cacciatore, drinking a glass of red wine, saying the only thing he has figured out how to say in the forty-eight hours since whatever happened to him on Monday happened.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/052.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]A tired, scared, careful man at his own kitchen table, eating his wife's cacciatore, drinking too fast, saying the only thing he's figured out how to say since whatever happened to him on Monday happened."
+  },
+  "vol6_ch4_kitchen#53": {
+   "old": "Okay, Dad.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/053.mp3",
+   "at": "2026-12-22",
+   "new": "...I hear you."
+  },
+  "vol6_ch4_kitchen#54": {
+   "old": "She does not say more. She does not have more. He nods, once. Her mother reaches across the table. She takes her father's hand. She holds it for maybe eight seconds. Then she lets go. They finish dinner. Nobody talks about it.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/054.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't say anything else. She doesn't have anything else. He nods, once. Her mom reaches across and takes his hand and holds it, hard, for a long few seconds, then lets go. They finish dinner. Nobody says anything about any of it."
+  },
+  "vol6_ch4_kitchen#55": {
+   "old": "[sfx:vn_phone_buzz @10%]At seven-thirty-one, her father's phone buzzes. He takes it out of his pocket. He looks at the screen. His face does the small careful neutral thing it does now, which Sam has learned, in the past three days, to read.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/055.mp3",
+   "at": "2026-12-22",
+   "new": "[sfx:vn_phone_buzz @10%]Then his phone buzzes. He looks at the screen, and his face goes to the careful, neutral, nothing face — the one Sam has learned to read in three days flat, and hates."
+  },
+  "vol6_ch4_kitchen#57": {
+   "old": "Of course.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/057.mp3",
+   "at": "2026-12-22",
+   "new": "Of course you do."
+  },
+  "vol6_ch4_kitchen#58": {
+   "old": "He stands. He kisses her mother on the temple. He squeezes Sam's shoulder on the way past. He goes to the mudroom. Sam hears him put on his uniform. Sam hears him leave through the garage. The garage door motor hums. The garage door closes.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/058.mp3",
+   "at": "2026-12-22",
+   "new": "He stands. Kisses her mom on the temple. Squeezes Sam's shoulder on the way past — a little too hard. In the mudroom, the sounds of him putting the uniform back on. Then the garage door, humming up, and down."
+  },
+  "vol6_ch4_kitchen#60": {
+   "old": "[shot:establish]Sam and her mother sit at the table.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/060.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Sam and her mom sit at the table with the rain."
+  },
+  "vol6_ch4_kitchen#63": {
+   "old": "Yeah, Mom.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/063.mp3",
+   "at": "2026-12-22",
+   "new": "Mom, I swear I didn't—"
+  },
+  "vol6_ch4_kitchen#64": {
+   "old": "[beat:still]I know you know.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/064.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:still]I know you know, baby."
+  },
+  "vol6_ch4_kitchen#65": {
+   "old": "[shot:closeup mrs_miller]Sam looks up. Her mother's face is the face of a woman who has been holding something for longer than Sam has been aware there was a something to hold.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/065.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup mrs_miller]Sam looks up. Her mom's face is the face of somebody who's been carrying something since before Sam knew there was anything to carry."
+  },
+  "vol6_ch4_kitchen#66": {
+   "old": "I know I know.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/066.mp3",
+   "at": "2026-12-22",
+   "new": "...I know that you know that I know. This is so messed up."
+  },
+  "vol6_ch4_kitchen#68": {
+   "old": "Mom —",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/068.mp3",
+   "at": "2026-12-22",
+   "new": "Mom—"
+  },
+  "vol6_ch4_kitchen#69": {
+   "old": "I'm sorry it's your father. I'm sorry it's this town. I'm sorry I let you grow up in it. I'm sorry about a lot of things.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/069.mp3",
+   "at": "2026-12-22",
+   "new": "I'm sorry it's your father. I'm sorry it's this town. I'm sorry I let you grow up in it. I'm sorry about so many things, Sam."
+  },
+  "vol6_ch4_kitchen#70": {
+   "old": "[shot:closeup person_b]Mom, don't.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/070.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Mom. Don't. Please don't."
+  },
+  "vol6_ch4_kitchen#71": {
+   "old": "No, Sammy. Let me. Just for a minute.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/071.mp3",
+   "at": "2026-12-22",
+   "new": "No — let me. Just for a minute. Let me."
+  },
+  "vol6_ch4_kitchen#73": {
+   "old": "I don't know everything. I know enough to know I don't know everything. I know he's decided to do something. I don't know what it is. I know he's scared. I know he's going to tell me tonight, when he gets back.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/073.ogg",
+   "at": "2026-12-22",
+   "new": "I don't know everything. I know enough to know I don't. He's decided something. I don't know what. He's scared — I've been married to him twenty years and I've never seen him scared. He's going to tell me tonight when he gets back."
+  },
+  "vol6_ch4_kitchen#74": {
+   "old": "And I know that whatever he's decided, you are going to be told first thing in the morning, because your father and I have discussed it and we agree on that one part.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/074.ogg",
+   "at": "2026-12-22",
+   "new": "And whatever it is, you'll hear it first thing in the morning. That's the one thing your father and I agree on. And until then you stay in this house. Do you understand me? You stay in this house."
+  },
+  "vol6_ch4_kitchen#75": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/075.mp3",
+   "at": "2026-12-22",
+   "new": "...Okay, Mom. Okay."
+  },
+  "vol6_ch4_kitchen#77": {
+   "old": "I love you too, Mom.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/077.mp3",
+   "at": "2026-12-22",
+   "new": "I love you too."
+  },
+  "vol6_ch4_kitchen#79": {
+   "old": "Sam eats her pasta. It is, it has always been, the best pasta.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/079.mp3",
+   "at": "2026-12-22",
+   "new": "Sam eats her pasta. It's still the best pasta. That's almost the worst part."
+  },
+  "vol6_ch4_kitchen#82": {
+   "old": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan][sfx:vn_pull_in 0.35 @52%]Outside the rain comes down. At nine-seventeen, in the Kwik Stop parking lot half a mile away, the white sedan pulls up. The reporter and her partner sit in the car. They are waiting.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/082.mp3",
+   "at": "2026-12-22",
+   "new": "[view:kwik_stop_lot_night][mood:macro_haze][shot:insert sedan][sfx:vn_pull_in 0.35 @52%]Outside, the rain keeps on. Late, in the Kwik Stop lot half a mile away, the white sedan pulls in. The reporter and her partner sit in the dark car. Waiting."
+  },
+  "vol6_ch4_kitchen#83": {
+   "old": "[sfx:vn_pull_away 0.35 @9%]At ten-oh-four, the sedan pulls out and drives, without lights, to a position three blocks from the building on the east side of the subdivision that is not currently on any map.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/083.ogg",
+   "at": "2026-12-22",
+   "new": "[sfx:vn_pull_away 0.35 @9%]Later still, it pulls out with its lights off and creeps to a spot three blocks from the building on the east side of the subdivision — the one that isn't on any map."
+  },
+  "vol6_ch4_kitchen#84": {
+   "old": "[view:kwik_stop_lot_night_gone][shot:establish]At ten-thirty-six, a white unmarked van pulls into the lot of the building that is not on the map. At ten-fifty-eight, the van pulls out.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/084.ogg",
+   "at": "2026-12-22",
+   "new": "[view:kwik_stop_lot_night_gone][shot:establish]A white unmarked van pulls into that building's lot. Not long after, it pulls out again."
+  },
+  "vol6_ch4_kitchen#85": {
+   "old": "The van is transporting Diego Ramos from Zone to Zone-G. The transport is being watched. The sedan follows, three vehicles back, into the storm.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/085.mp3",
+   "at": "2026-12-22",
+   "new": "In the van is Diego Ramos, being moved from Zone to Zone-G. Somebody is watching the move. The sedan follows, three cars back, into the storm."
+  },
+  "vol6_ch4_kitchen#86": {
+   "old": "[view:meadowlark_circle_night]At eleven-fifty-one, Chief Miller — who has been at the east-side building since eight-thirty — is back in his truck in his own driveway. He sits. He does not go inside. He is on the phone. At eleven-fifty-five, he hangs up.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/086.ogg",
+   "at": "2026-12-22",
+   "new": "[view:meadowlark_circle_night]Close to midnight, Chief Miller — who has spent the evening at the east-side building — pulls into his own driveway and doesn't get out. He's on the phone. Then he isn't."
+  },
+  "vol6_ch4_kitchen#87": {
+   "old": "He sits in the truck for another sixteen minutes.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/087.ogg",
+   "at": "2026-12-22",
+   "new": "He sits there in the dark truck a long time anyway."
+  },
+  "vol6_ch4_kitchen#88": {
+   "old": "[view:miller_kitchen_ch4_late][shot:insert table]At twelve-oh-eleven, he goes inside. His wife is awake. His wife is in the kitchen. There is coffee. There is, on the kitchen table, the blue tin from his sock drawer. He sits across from her. He begins to talk.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/088.mp3",
+   "at": "2026-12-22",
+   "new": "[view:miller_kitchen_ch4_late][shot:insert table]When he finally goes in, his wife is awake, in the kitchen, with coffee. On the table between them, the blue tin from his sock drawer. He sits down across from her. He starts to talk."
+  },
+  "vol6_ch4_kitchen#90": {
+   "old": "[mood:night][shot:closeup sam]Upstairs, Sam is in her bed, not asleep, hearing only the low murmur of her father's voice through the floor, and her mother's softer replies, and occasionally a long silence, and the rain, which has begun, at last, to ease.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/090.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:night][shot:closeup sam]Upstairs, Sam is lying in bed wide awake, catching only the low murmur of her father's voice through the floor, her mother's softer answers, the long silences in between, and the rain, finally — finally — starting to let up."
+  },
+  "vol6_ch4_kitchen#93": {
+   "old": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere, on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van at three cars' distance through a thunderstorm that is, itself, just easing.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/093.ogg",
+   "at": "2026-12-22",
+   "new": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van through a thunderstorm that's finally starting to ease."
+  },
+  "vol6_ch4_kitchen#94": {
+   "old": "[shot:insert sedan]In the sedan's backseat, unseen by any observer, a black cat — small, unregistered, the one from Gallatin Avenue, which had walked north toward the cedar scrub on Sunday and had continued west — is asleep.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/094.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert sedan]In the sedan's back seat, unseen, a small black cat is asleep — nobody's cat, the one from Gallatin Avenue, the one that walked north into the cedar scrub on Sunday and just kept going west."
+  },
+  "vol6_ch4_kitchen#95": {
+   "old": "The cat had, at some point in the night, chosen to be there. The cat had not, as far as the reporter could determine, ever been invited.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/095.ogg",
+   "at": "2026-12-22",
+   "new": "At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it."
+  },
+  "vol6_ch4_kitchen#96": {
+   "old": "The cat is going to be part of Friday morning's operation, in a way neither Claire nor her partner has yet, this Wednesday night, been made aware of.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/096.ogg",
+   "at": "2026-12-22",
+   "new": "The cat is going to matter on Friday morning, in a way Claire and her partner haven't been told about yet."
+  },
+  "vol6_ch4_kitchen#97": {
+   "old": "The Empress card, reversed, nurtures what she must. Even the uninvited. The rain eases. The van keeps west. The sedan follows.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/097.mp3",
+   "at": "2026-12-22",
+   "new": "The Empress, reversed, nurtures what she must — even the uninvited. The rain eases. The van keeps heading west. The sedan keeps following."
+  },
+  "vol6_ch4_kitchen#98": {
+   "old": "[shot:insert van]Diego, in the van, is alive. He is also, in the specific harder meaning of the word, not okay. But he is, as of eleven-fifty-eight PM on Wednesday, being driven toward the only intercept point the network has managed to establish.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/098.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert van]Diego, in the van, is alive. He is also, in the hard meaning of the words, not okay. And he's being driven toward the only intercept point the network has managed to set up."
+  },
+  "vol6_ch4_kitchen#99": {
+   "old": "Friday is coming. The five of them, in five different beds, sleep badly. They will need, in the morning, to begin the final compression.",
+   "take": "assets/audio/voice/vol6_ch4_kitchen/099.mp3",
+   "at": "2026-12-22",
+   "new": "Friday's coming. Five kids in five beds sleep badly. In the morning, everything starts to close in."
+  },
+  "vol6_ch4_kwik_stop#4": {
+   "old": "[mood:rain_interior][air:rain]The rain has not stopped. It has settled into the steady insistent pattern that Texas rain settles into about once a season — heavy enough to turn the parking lot into a shallow lake at the low corner by the dumpster,",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/004.ogg",
+   "at": "2026-12-22",
+   "new": "[mood:rain_interior][air:rain]The rain hasn't stopped. It's settled into that steady, stubborn Texas rain that shows up about once a season — enough to turn the low corner of the lot by the dumpster into a lake,"
+  },
+  "vol6_ch4_kwik_stop#5": {
+   "old": "light enough not to trigger the flash-flood warning, sustained enough that the local TV weather is giving it the name spring-into-summer transition event.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/005.ogg",
+   "at": "2026-12-22",
+   "new": "not enough for a flash-flood warning, and long enough that the TV weather guy has started calling it a \"spring-into-summer transition event\" like it's a sale."
+  },
+  "vol6_ch4_kwik_stop#6": {
+   "old": "[shot:insert roller]The Kwik Stop is empty. Sam has been on shift for two hours. The ice cream novelty cooler has been acting up. The hot dog roller has been ignored because nobody is coming in.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/006.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert roller]The Kwik Stop is dead. The novelty ice cream cooler is making a noise like it's dying, too. Nobody's touched the hot dog roller. The hot dogs know."
+  },
+  "vol6_ch4_kwik_stop#7": {
+   "old": "She has, between eight and ten, rung up exactly four customers: a retiree buying scratch-off tickets, a construction guy buying a breakfast burrito from the warmer that Jen had set out before leaving,",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/007.ogg",
+   "at": "2026-12-22",
+   "new": "All morning, exactly four customers: a retiree with scratch-offs, a construction guy who bought the breakfast burrito Jen left in the warmer,"
+  },
+  "vol6_ch4_kwik_stop#8": {
+   "old": "[shot:establish]a woman Sam has never seen before buying a single cigarette loose and not giving Sam an explanation for why (the Kwik Stop does not legally sell single cigarettes;",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/008.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:establish]a woman Sam had never seen who wanted one single cigarette and did not explain why (the Kwik Stop does not legally sell single cigarettes;"
+  },
+  "vol6_ch4_kwik_stop#9": {
+   "old": "Sam sold her one anyway, from her own pack, for fifty cents, because the woman had looked like a person who needed one and because Sam has never, in two years, refused that specific request), and — at ten-oh-four — a man she did recognize.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/009.ogg",
+   "at": "2026-12-22",
+   "new": "Sam sold her one out of her own pack for fifty cents, because the woman looked like she needed it, and Sam has never once said no to that particular face) — and then a man she did recognize."
+  },
+  "vol6_ch4_kwik_stop#10": {
+   "old": "[shot:closeup customer]The man was the New Auburn Police Department's Detective Ramirez. He had come in in his civilian clothes — jeans, a dark polo, a rain jacket he had shrugged off his shoulders and held over his arm as he came in.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/010.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:closeup customer]Detective Ramirez. New Auburn PD. Out of uniform — jeans, a dark polo, a rain jacket slung over his arm, dripping on the floor she just mopped."
+  },
+  "vol6_ch4_kwik_stop#11": {
+   "old": "He had walked directly to the counter. He had not pretended to shop.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/011.ogg",
+   "at": "2026-12-22",
+   "new": "He came straight to the counter. He didn't even pretend to shop."
+  },
+  "vol6_ch4_kwik_stop#15": {
+   "old": "Yes.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/015.mp3",
+   "at": "2026-12-22",
+   "new": "...Depends who's asking. Sorry. Yes. Yes, I'm Sam."
+  },
+  "vol6_ch4_kwik_stop#16": {
+   "old": "I'm Detective Hernando Ramirez, NAPD. I'm here off the books. Your dad doesn't know I'm talking to you. I'd appreciate it if you didn't tell him.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/016.mp3",
+   "at": "2026-12-22",
+   "new": "Detective Hernando Ramirez, NAPD. This is off the books. Your dad doesn't know I'm here, and I'd like to keep it that way."
+  },
+  "vol6_ch4_kwik_stop#17": {
+   "old": "[shot:closeup sam]Sam had, without moving her face, gripped the edge of the counter.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/017.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Sam grips the edge of the counter, hard, without letting it reach her face."
+  },
+  "vol6_ch4_kwik_stop#19": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/019.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Cool. Super normal Wednesday."
+  },
+  "vol6_ch4_kwik_stop#20": {
+   "old": "You filed a missing-persons report on a Diego Ramos this morning. At zero-nine-fourteen, to the PSA's online portal.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/020.mp3",
+   "at": "2026-12-22",
+   "new": "You filed a missing-persons report on Diego Ramos this morning. Through the online portal."
+  },
+  "vol6_ch4_kwik_stop#21": {
+   "old": "Yes sir.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/021.mp3",
+   "at": "2026-12-22",
+   "new": "...Yes sir. Is that — was I not supposed to—"
+  },
+  "vol6_ch4_kwik_stop#22": {
+   "old": "You filed it from your phone while sitting in the employee break nook of this convenience store.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/022.mp3",
+   "at": "2026-12-22",
+   "new": "From your phone. Sitting in the break nook of this store."
+  },
+  "vol6_ch4_kwik_stop#23": {
+   "old": "Yes sir.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/023.mp3",
+   "at": "2026-12-22",
+   "new": "How do you know where I was sitting?"
+  },
+  "vol6_ch4_kwik_stop#24": {
+   "old": "[mood:macro_haze][shot:closeup customer~]The report was logged. Forty minutes later it was deleted from the system. The server shows no record of it ever having been filed.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/024.ogg",
+   "at": "2026-12-22",
+   "new": "[mood:macro_haze][shot:closeup customer~]It got logged. Forty minutes later, somebody deleted it. As far as the server's concerned, it never existed."
+  },
+  "vol6_ch4_kwik_stop#25": {
+   "old": "I know it was filed because I have the automated notification that pipes certain keywords to a watchlist I keep on my own time. Your report tripped the watchlist. By the time I went to look at it, it was gone.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/025.ogg",
+   "at": "2026-12-22",
+   "new": "I know it existed because I've got a keyword alert I run on my own time. Your report tripped it. By the time I went to look, it was gone."
+  },
+  "vol6_ch4_kwik_stop#27": {
+   "old": "[beat:chill]Someone deleted it.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/027.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:chill]Somebody deleted it. Somebody deleted Diego."
+  },
+  "vol6_ch4_kwik_stop#28": {
+   "old": "Yes.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/028.mp3",
+   "at": "2026-12-22",
+   "new": "Somebody deleted the report."
+  },
+  "vol6_ch4_kwik_stop#29": {
+   "old": "Who can delete a PSA report?",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/029.mp3",
+   "at": "2026-12-22",
+   "new": "Who even can? Who's allowed to do that?"
+  },
+  "vol6_ch4_kwik_stop#30": {
+   "old": "Three people. Your father, the deputy chief, and the NexCorp system admin.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/030.mp3",
+   "at": "2026-12-22",
+   "new": "Three people. Your father. The deputy chief. And the NexCorp system admin."
+  },
+  "vol6_ch4_kwik_stop#31": {
+   "old": "[shot:closeup sam]Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/031.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Oh."
+  },
+  "vol6_ch4_kwik_stop#32": {
+   "old": "I'm not here to accuse your father of anything, Sam. I'm here to tell you that you are not imagining things, that the report did exist, and that I have a photograph of the report on my personal phone.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/032.ogg",
+   "at": "2026-12-22",
+   "new": "I'm not here to accuse your father of anything. I'm here to tell you you're not crazy. The report existed. I have a picture of it on my own phone."
+  },
+  "vol6_ch4_kwik_stop#33": {
+   "old": "You are not going to be able to use the PSA for this case. You need to know that going forward.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/033.ogg",
+   "at": "2026-12-22",
+   "new": "And you can't use the system for this. Not now. Get that through your head before you try it again."
+  },
+  "vol6_ch4_kwik_stop#34": {
+   "old": "Sam had nodded.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/034.mp3",
+   "at": "2026-12-22",
+   "new": "Sam nods, because she can't find her voice."
+  },
+  "vol6_ch4_kwik_stop#35": {
+   "old": "I'm going to give you my number. I want you to save it under a woman's name. Your pediatrician. Whatever. Do not text me unless it's something I can do something about. If you do text me, assume it is not a secure thread. Speak in code.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/035.mp3",
+   "at": "2026-12-22",
+   "new": "I'm giving you a number. Save it under a woman's name — a doctor, a dentist, whatever. Don't text it unless it's something I can actually do something about. And assume anything you send gets read. Talk in code."
+  },
+  "vol6_ch4_kwik_stop#36": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/036.mp3",
+   "at": "2026-12-22",
+   "new": "Code. Sure. I'm great at code. I'm — okay."
+  },
+  "vol6_ch4_kwik_stop#37": {
+   "old": "[shot:insert card]He had handed her a card. The card said MARTINEZ RE-ROOFING & SIDING with a phone number. Sam had taken it. She had tucked it into her Kwik Stop apron pocket.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/037.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert card]He slides her a card: MARTINEZ RE-ROOFING & SIDING, and a phone number. She tucks it into her apron pocket like it might go off."
+  },
+  "vol6_ch4_kwik_stop#38": {
+   "old": "One more thing. Your dad is good at his job in a specific narrow way. The specific narrow way is: he does what he is told, and he is good at keeping the town quiet while he does it.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/038.ogg",
+   "at": "2026-12-22",
+   "new": "One more thing. Your dad's good at his job in one narrow way. He does what he's told, and he keeps the town quiet while he does it."
+  },
+  "vol6_ch4_kwik_stop#39": {
+   "old": "He is not, as far as I can tell, the bad guy in this. He is a man who has been working for the bad guy for some years and who is, right now, realizing that he may have to decide which side of the road he is standing on.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/039.ogg",
+   "at": "2026-12-22",
+   "new": "He's not the top of this. He's the middle. And the middle's the worst place to stand when things start moving — he's just now figuring out which side of the road he's on."
+  },
+  "vol6_ch4_kwik_stop#40": {
+   "old": "He loves you. I've known him a long time. He loves you. I am telling you this because the next two weeks are going to be hard, and you are going to be asked, at some point, to decide how much of him is the bad guy.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/040.ogg",
+   "at": "2026-12-22",
+   "new": "He loves you. I've known him a long time. He does. I'm telling you because the next couple of weeks are going to get ugly, and somewhere in there you're going to have to decide how much of him is the bad guy."
+  },
+  "vol6_ch4_kwik_stop#41": {
+   "old": "My advice: not all of him. Not yet. Leave him room.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/041.ogg",
+   "at": "2026-12-22",
+   "new": "My advice? Not all of him. Not yet. Leave him some room. Room's the only thing that'll save him."
+  },
+  "vol6_ch4_kwik_stop#42": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/042.mp3",
+   "at": "2026-12-22",
+   "new": "...That's a lot to put on a cashier, Detective."
+  },
+  "vol6_ch4_kwik_stop#43": {
+   "old": "Take care of yourself, Sam. Call the rerouting number if you need the rerouting number. Don't, otherwise.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/043.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. Sorry, kid. Take care of yourself. Call the roofer if you need a roofer. Otherwise, don't."
+  },
+  "vol6_ch4_kwik_stop#44": {
+   "old": "[shot:insert door]He had put on his rain jacket. He had left. The bell had chimed.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/044.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert door]He shrugs the jacket back on and goes out into the rain. The bell chimes like it didn't hear any of that."
+  },
+  "vol6_ch4_kwik_stop#46": {
+   "old": "[shot:closeup sam]It was now ten-eighteen. Sam was standing at the counter, empty-handed, the rain still coming down, and her hands — for the first time in three days — were shaking.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/046.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup sam]Sam stands at the counter with her hands empty, and the rain coming down, and for the first time since Sunday her hands are shaking — really shaking — and she can't make them stop."
+  },
+  "vol6_ch4_kwik_stop#48": {
+   "old": "[shot:insert phone]She took the card out of her apron. She saved the number under Dr. Patel. Dr. Patel was not her pediatrician. Dr. Patel was, in fact, a character in a book she had been assigned in ninth grade.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/048.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert phone]She takes the card out and saves the number under Dr. Patel. Dr. Patel isn't her pediatrician. Dr. Patel is a character from a book she read in ninth grade."
+  },
+  "vol6_ch4_kwik_stop#49": {
+   "old": "She had chosen the name because the character had, in the book, been trustworthy in the specific way you needed a doctor in a book to be trustworthy: she had noticed a thing and said the thing and not, in saying it, needed to be thanked.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/049.ogg",
+   "at": "2026-12-22",
+   "new": "She picks the name because the doctor in that book was trustworthy in exactly the way you need a book doctor to be: she noticed the thing, she said the thing, and she didn't need a thank-you for it."
+  },
+  "vol6_ch4_kwik_stop#50": {
+   "old": "[mood:rain_interior][shot:establish]She put the card back in her apron. She took a breath. She made herself a coffee. The microwave clock, running nine minutes fast on purpose, read ten-twenty-seven.",
+   "take": "assets/audio/voice/vol6_ch4_kwik_stop/050.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:rain_interior][shot:establish]She puts the card back. She makes herself a coffee she doesn't want. The microwave clock, nine minutes fast, lies to her about the time, and for once she lets it."
+  },
+  "vol6_ch4_sam_list#4": {
+   "old": "[shot:insert lamp][mood:rain_interior][air:storm]Sam has been awake since five-fifty-two. She is at her desk now, in her pajamas, with the lamp on against the grey of the storm.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/004.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert lamp][mood:rain_interior][air:storm]Sam's been up since before six. Pajamas, desk, the lamp on against the grey, the storm going at the window like it wants in."
+  },
+  "vol6_ch4_sam_list#5": {
+   "old": "[shot:insert notebook]She has in front of her a notebook she bought at the Kwik Stop last night on her way home — one of the small cheap spiral-bound ones they stock for high-school kids, ninety-nine cents, lined pages, stapled on the short edge.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/005.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert notebook]In front of her: a notebook she bought at the Kwik Stop last night on the way home. The cheap ninety-nine-cent kind they stock for high schoolers, the spiral already trying to escape."
+  },
+  "vol6_ch4_sam_list#6": {
+   "old": "She has not, until this summer, been a person who kept a notebook.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/006.ogg",
+   "at": "2026-12-22",
+   "new": "She has never been a notebook person. She's a notebook person now, apparently. Great."
+  },
+  "vol6_ch4_sam_list#7": {
+   "old": "[shot:insert list]She is making a list. The list has a small header at the top in block capitals: WEDNESDAY LIST.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/007.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert list]She's making a list. Header in block capitals, underlined twice, because if you're going to have a breakdown you might as well have it neatly: WEDNESDAY LIST."
+  },
+  "vol6_ch4_sam_list#8": {
+   "old": "1. Do not call dad during the day unless he calls first. If he calls first, answer on the third ring.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/008.mp3",
+   "at": "2026-12-22",
+   "new": "1. Don't call Dad during the day unless he calls first. If he calls, pick up on the third ring. (Not the first. The first is suspicious. Who picks up on the first.)"
+  },
+  "vol6_ch4_sam_list#9": {
+   "old": "2. Do not go to the Gas & Go. Do not drive past the Gas & Go. Take the alternate route to Cosmic Comics if I go there.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/009.mp3",
+   "at": "2026-12-22",
+   "new": "2. Do not go to the Gas & Go. Do not drive PAST the Gas & Go. Take the long way to Cosmic Comics. It's like four minutes longer. You'll live."
+  },
+  "vol6_ch4_sam_list#10": {
+   "old": "[shot:insert list]3. Do not contact Maya during her shift unless she contacts me first.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/010.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert list]3. Don't text Maya during her shift unless she texts first."
+  },
+  "vol6_ch4_sam_list#11": {
+   "old": "4. If sedan shows up at Kwik Stop during my shift, do not acknowledge.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/011.mp3",
+   "at": "2026-12-22",
+   "new": "4. If the sedan shows up at work: do not wave. Do NOT wave. You are going to want to wave."
+  },
+  "vol6_ch4_sam_list#12": {
+   "old": "[shot:insert list]5. Eat lunch. Do not skip it.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/012.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert list]5. Eat lunch. An actual lunch. Slushies are not lunch."
+  },
+  "vol6_ch4_sam_list#13": {
+   "old": "6. If dad asks about last night's thunder, say I slept through it.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/013.mp3",
+   "at": "2026-12-22",
+   "new": "6. If Dad asks about the thunder last night: slept right through it. Like a baby. A baby who isn't lying."
+  },
+  "vol6_ch4_sam_list#14": {
+   "old": "[shot:insert list]7. Remember that whatever F.T. is, I am, right now, being watched by someone who wants to help. It is okay to let myself be watched.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/014.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert list]7. Whoever F.T. is, somebody is watching me who wants to help. It's okay to let them. (It is not okay. It's fine. It's fine.)"
+  },
+  "vol6_ch4_sam_list#15": {
+   "old": "8. Write down everything dad says today. Every sentence. Even the boring ones. Patterns are in the boring.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/015.mp3",
+   "at": "2026-12-22",
+   "new": "8. Write down everything Dad says today. Every sentence. Even the boring ones. Especially the boring ones. That's where he hides stuff."
+  },
+  "vol6_ch4_sam_list#17": {
+   "old": "[shot:insert list]She looks at the list. She crosses out item 3. She rewrites it: If Maya contacts me, answer in under five minutes. If Maya does not contact me, do not worry — she is working.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/017.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert list]She looks at it. She crosses out number 3 so hard the pen goes through. Rewrites it: If Maya texts, answer in under five minutes. If Maya doesn't text, DON'T SPIRAL. She is at work. People work."
+  },
+  "vol6_ch4_sam_list#18": {
+   "old": "She looks at the list again. She adds item 9: Breathe.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/018.mp3",
+   "at": "2026-12-22",
+   "new": "She looks at it again. Adds number 9: Breathe. Then, smaller: in through the nose."
+  },
+  "vol6_ch4_sam_list#19": {
+   "old": "She adds item 10: It is Wednesday. Diego has been missing for four days. I am going to find him. I do not need to find him today.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/019.mp3",
+   "at": "2026-12-22",
+   "new": "Number 10: It's Wednesday. Diego's been gone four days. I'm going to find him. I don't have to find him today. I don't have to find him today. I don't have to"
+  },
+  "vol6_ch4_sam_list#20": {
+   "old": "[shot:insert notebook]She closes the notebook. She slides it between the mattress and the box spring.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/020.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert notebook]She closes the notebook and shoves it between the mattress and the box spring, which is the first place anyone would look, but it's the place she's got."
+  },
+  "vol6_ch4_sam_list#21": {
+   "old": "[shot:insert window]She stands. She goes to the window. The rain is hitting the window hard.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/021.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert window]She goes to the window. The rain is hitting it hard enough to hurt."
+  },
+  "vol6_ch4_sam_list#22": {
+   "old": "The cul-de-sac below is running with a thin sheet of water that is not, quite, flooding — the grid's quiet efficiency holding, as advertised — but that is, for the first time in Sam's memory,",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/022.ogg",
+   "at": "2026-12-22",
+   "new": "The cul-de-sac is running with a thin sheet of water — not flooding, not quite, the drainage doing its smug planned-community best — but for the first time she can remember, it's one continuous sheet,"
+  },
+  "vol6_ch4_sam_list#23": {
+   "old": "visible as a sheet, continuous, catching the overhead streetlight in a long rippling silver that extends across all three driveways opposite and down toward the storm drain at the bend.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/023.ogg",
+   "at": "2026-12-22",
+   "new": "catching the streetlight in a long rippling silver that runs across all three driveways opposite and down toward the storm drain at the bend."
+  },
+  "vol6_ch4_sam_list#24": {
+   "old": "[mood:arcana][shot:insert window~]In the silver, for a single instant, she sees — she thinks she sees — a reflection that is not the lamp in her own window. Not her window at all. A different window. A different lamp. A different face.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/024.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:arcana][shot:insert window~]And in the silver, for one second, she sees — she thinks she sees — a reflection that isn't her lamp. Isn't her window. A different window. A different lamp. A different face."
+  },
+  "vol6_ch4_sam_list#26": {
+   "old": "She blinks. The face is gone. It had been, she realizes with a small slow settling-in, a face she half-recognized. An older woman. Dark hair going silver. Kind eyes. A face that was not, in any way Sam could articulate, frightening.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/026.mp3",
+   "at": "2026-12-22",
+   "new": "She blinks, and it's gone. But she knew it. An older woman. Dark hair going silver. Kind eyes. Not scary. That's what's so scary about it — it wasn't scary at all."
+  },
+  "vol6_ch4_sam_list#27": {
+   "old": "That was my grandmother.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/027.mp3",
+   "at": "2026-12-22",
+   "new": "That was Grandma. That was — that was my grandma."
+  },
+  "vol6_ch4_sam_list#28": {
+   "old": "Her grandmother on her mother's side had died in 2019.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/028.mp3",
+   "at": "2026-12-22",
+   "new": "Her mom's mom. Who died in 2019. Who is not, Sam is pretty sure, supposed to be in the storm drain."
+  },
+  "vol6_ch4_sam_list#30": {
+   "old": "[mood:rain_interior][shot:establish]Sam stands at the window for another forty-five seconds. The face does not reappear. The rain keeps coming down. She turns away. She goes to the closet. She gets dressed for work.",
+   "take": "assets/audio/voice/vol6_ch4_sam_list/030.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:rain_interior][shot:establish]Sam stands at the window until her breath fogs it. The face doesn't come back. The rain doesn't stop. Eventually she makes herself turn around and get dressed for work, because that's on the list. Basically."
   }
  }
 }

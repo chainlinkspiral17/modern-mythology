@@ -35,11 +35,11 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:night]Jesse has been in his bedroom since seven."
+   "text": "[trip:1.2][mood:night]Jesse has been in his room since dinner."
   },
   {
    "t": "narrate",
-   "text": "He has eaten dinner — chicken and rice, which his mother made, which he ate without tasting — and he has been sitting on the floor with his back against his bed ever since, with his Telecaster unplugged in his lap, not playing it, just holding it.",
+   "text": "Chicken and rice. His mom made it. He ate it without tasting any of it, and since then he's been on the floor with his back against the bed and his Telecaster across his lap, unplugged, not playing it. Just holding it. Like a dog that might run.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/007.mp3"
   },
   {
@@ -53,7 +53,7 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "hey.",
+   "text": "hey",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/009.mp3"
   },
   {
@@ -62,7 +62,7 @@
    "char": "Jesse",
    "role": "— text —",
    "expr": "neutral",
-   "text": "hey. you ok?",
+   "text": "hey!! hi. are you ok. sorry. hi",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/010.mp3"
   },
   {
@@ -71,7 +71,7 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "yeah. sort of. i met maya today. we talked. she filled me in.",
+   "text": "kind of?? met maya today. she told me. like, all of it. jess",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/011.mp3"
   },
   {
@@ -80,12 +80,12 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "jess i don't know what to do about your dad.",
+   "text": "jess i don't know what to do about your dad",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/012.mp3"
   },
   {
    "t": "narrate",
-   "text": "He stares at the screen.",
+   "text": "He types five different answers and deletes all five.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/013.mp3"
   },
   {
@@ -94,7 +94,7 @@
    "char": "Jesse",
    "role": "— text —",
    "expr": "neutral",
-   "text": "[shot:closeup person]me neither.",
+   "text": "[shot:closeup person]me neither",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/014.mp3"
   },
   {
@@ -103,7 +103,7 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "ben says we wait for one more thing. maya says sunday or monday. i am trying to be patient.",
+   "text": "maya says sunday or monday. ben says we wait for one more thing. i am being SO patient. i am the most patient person alive. i want to scream",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/015.mp3"
   },
   {
@@ -112,12 +112,12 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "are you ok. like, at home. with him.",
+   "text": "are you ok though. at home. with him",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/016.mp3"
   },
   {
    "t": "narrate",
-   "text": "[mood:macro_haze][shot:closeup jesse]Jesse looks up at his bedroom door. It is closed. Behind it, somewhere in the house, he can hear the faint sound of his mother running the dishwasher. He cannot hear his father. His father has been in the darkroom since six-fifteen.",
+   "text": "[mood:macro_haze][shot:closeup jesse]Jesse looks at his bedroom door. Closed. Somewhere downstairs his mom's running the dishwasher. He can't hear his dad. He never can, anymore. His dad's been in the darkroom since before dinner, and the darkroom is quiet the way a held breath is quiet.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/017.mp3"
   },
   {
@@ -126,7 +126,7 @@
    "char": "Jesse",
    "role": "— text —",
    "expr": "neutral",
-   "text": "idk. he's been weird. mom is pretending she doesn't notice. he doesn't come up for meals some nights. he goes down there and stays down there.",
+   "text": "idk. hes been. weird?? not weird. mom pretends she doesnt notice. he skips dinner. he goes down there and he stays down there and when he comes up he looks at me like hes checking if im a photo",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/018.mp3"
   },
   {
@@ -135,12 +135,12 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "is he scary weird or sad weird.",
+   "text": "ok that's terrifying. scary weird or sad weird",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/019.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jesse thinks.",
+   "text": "Jesse thinks about it so long the screen dims.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/020.mp3"
   },
   {
@@ -149,7 +149,7 @@
    "char": "Jesse",
    "role": "— text —",
    "expr": "neutral",
-   "text": "both. mostly sad. sometimes scary. not at me. at himself.",
+   "text": "both?? mostly sad. sometimes scary. not at me. at himself. i think. sorry thats not an answer",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/021.mp3"
   },
   {
@@ -158,7 +158,7 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "[shot:closeup person]ok. that's a data point. hold on to it. we'll figure it out.",
+   "text": "[shot:closeup person]it's an answer. it's a data point. hold onto it. we'll figure it out",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/022.mp3"
   },
   {
@@ -176,49 +176,49 @@
    "char": "Sam",
    "role": "— text —",
    "expr": "neutral",
-   "text": "thank you for trusting me.",
+   "text": "thank you for telling me. for real",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/024.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert guitar]He puts the phone face-down on the carpet. He picks up the Telecaster. He strums a single unplugged chord — E minor. The first chord he ever learned, the chord he plays when he does not know what to play. The strings hum.",
+   "text": "[shot:insert guitar]He puts the phone face-down on the carpet and picks up the Telecaster and plays one unplugged chord — E minor. The first chord he ever learned. The one he plays when he doesn't know what else to play. The strings hum.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/025.ogg"
   },
   {
    "t": "narrate",
-   "text": "The hum goes nowhere, because the amp is off, but the guitar, against his chest, vibrates.",
+   "text": "The hum goes nowhere, because the amp is off. But against his chest the guitar shakes a little, the way it always does.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/026.ogg"
   },
   {
    "t": "narrate",
-   "text": "It has always been a comforting vibration. It is less comforting tonight.",
+   "text": "It's always been the one thing that makes sense. Tonight it doesn't, totally.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/027.mp3"
   },
   {
    "t": "narrate",
-   "text": "He thinks about the photograph of the man in the charcoal suit. He thinks about the kid at the streetlight across from McClary's, who Ben saw, who should not have been visible, who waved.",
+   "text": "He thinks about the photograph of the man in the charcoal suit. He thinks about the kid under the streetlight across from McClary's — the one Ben saw, who shouldn't have been there, who waved.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/028.ogg"
   },
   {
    "t": "narrate",
-   "text": "He thinks about his father, alone in the red light of the darkroom, looking at prints that had people in them who were not in the frame.",
+   "text": "He thinks about his father, alone down there in the red light, bent over prints with people in them who were never in the frame.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/029.ogg"
   },
   {
    "t": "think",
    "char": "Jesse",
-   "text": "My dad is being used as a camera. And he is the only person in the house who does not know it.",
+   "text": "Something's looking through my dad. Like he's a — like a camera. And he's the only one in the house who doesn't know it. Or he knows. Which is worse? I don't know which is worse.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/030.mp3"
   },
   {
    "t": "think",
    "char": "Jesse",
-   "text": "My mom knows something is wrong. My mom is going to need to be told. My mom is not, yet, going to believe me. That is the next thing.",
+   "text": "Mom has to know. Somebody has to tell her. She won't believe me. I can't even say it right in my head. If I said it out loud it would come out as, like, soup.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/031.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert phone]He sets the guitar aside. He picks up the phone. He texts Ben:",
+   "text": "[shot:insert phone]He sets the guitar down and picks the phone back up and texts Ben, which takes four tries:",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/032.mp3"
   },
   {
@@ -227,12 +227,12 @@
    "char": "Jesse",
    "role": "— text · to Ben —",
    "expr": "neutral",
-   "text": "hey. i need help with my mom. not tonight. soon. thinking maybe this weekend. will you help.",
+   "text": "hey. i need help w my mom. not tonight. soon. maybe this weekend?? you dont have to. sorry. will you help",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/033.mp3"
   },
   {
    "t": "narrate",
-   "text": "Ben replies in eight seconds.",
+   "text": "Ben answers before Jesse has even put the phone down.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/034.mp3"
   },
   {
@@ -241,12 +241,12 @@
    "char": "Ben",
    "role": "— text —",
    "expr": "neutral",
-   "text": "yes. bring her to the pit stop on saturday morning. i'll be on shift. tell her it's breakfast. i'll handle it.",
+   "text": "yes. bring her to the pit stop saturday morning. i'm on. tell her it's breakfast. i'll handle it.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/035.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jesse exhales.",
+   "text": "Jesse lets out a breath he's been holding since roughly Thursday.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/036.mp3"
   },
   {
@@ -255,7 +255,7 @@
    "char": "Jesse",
    "role": "— text —",
    "expr": "neutral",
-   "text": "thanks, ben.",
+   "text": "thanks ben. sorry. thank you",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/037.mp3"
   },
   {
@@ -264,33 +264,33 @@
    "char": "Ben",
    "role": "— text —",
    "expr": "neutral",
-   "text": "[beat:lift]it's what friends do, jess.",
+   "text": "[beat:lift]stop saying sorry, jess. you're not a bother. you're my friend.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/038.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup jesse~]Jesse sets the phone down. He does not, tonight, cry.",
+   "text": "[shot:closeup jesse~]Jesse puts the phone down. He doesn't cry. Not tonight.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/039.ogg"
   },
   {
    "t": "narrate",
-   "text": "But his eyes fill, briefly, and he lets them, and he does not wipe them, and he sits on the floor of his bedroom with the Telecaster beside him and his mother running the dishwasher one floor down and his father in the red light two floors below,",
+   "text": "But his eyes fill up, and he lets them, and he doesn't wipe them — just sits there on the floor with the Telecaster beside him and his mom running the dishwasher downstairs and his father in the red light under everything,",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/040.ogg"
   },
   {
    "t": "narrate",
-   "text": "and he thinks, in the small settled voice that has begun, in the past twenty-four hours, to be an interior voice he recognizes as his own adult one:",
+   "text": "and he thinks, in a voice that's only lately started to sound like his own:",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/041.ogg"
   },
   {
    "t": "think",
    "char": "Jesse",
-   "text": "I am going to be okay. I am going to be okay if I have Ben and Sam and Maya. I am, as of tonight, going to have Ben and Sam and Maya.",
+   "text": "I'm going to be okay. If I have Ben and Sam and Maya, I'm going to be okay. And I think — I think as of tonight I have Ben and Sam and Maya.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/042.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]He gets up. He puts the Telecaster back in its case. He opens his bedroom door. He goes downstairs to say goodnight to his mother — because he has not, he realizes, said goodnight to his mother in eight days.",
+   "text": "[shot:insert door]He gets up and puts the Telecaster in its case and opens his door and goes downstairs to say goodnight to his mom — because he realizes he hasn't, not once, in more than a week.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/043.mp3"
   },
   {
@@ -315,7 +315,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:kitchen_practical][shot:closeup mrs_henderson]She is at the sink, drying her hands.",
+   "text": "[mood:kitchen_practical][shot:closeup mrs_henderson]She's at the sink, drying her hands.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/048.mp3"
   },
   {
@@ -329,17 +329,17 @@
    "t": "say",
    "char": "Jesse",
    "expr": "neutral",
-   "text": "\"Hey, Mom.\"",
+   "text": "\"Hey. Mom. Hi. I'm — hi.\"",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/050.mp3"
   },
   {
    "t": "narrate",
-   "text": "He hugs her. She is startled, briefly, then pats his back in the way mothers pat the backs of teenage boys when the teenage boys hug them for no apparent reason —",
+   "text": "He hugs her. She goes stiff with surprise for half a second, then pats his back the way moms pat teenage boys who hug them for no reason —",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/051.ogg"
   },
   {
    "t": "narrate",
-   "text": "which is to say with the small careful warmth of not wanting to make the hug feel remarkable in case the remarkable-ness might cause the hugger to reconsider.",
+   "text": "gently, carefully, like she's afraid that if she makes a big deal of it, he'll stop.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/052.ogg"
   },
   {
@@ -353,7 +353,7 @@
    "t": "say",
    "char": "Jesse",
    "expr": "neutral",
-   "text": "\"Yeah, Mom. Just — yeah. Night.\"",
+   "text": "\"Yeah. I'm — yeah. Good. I'm good. Night. Goodnight. Love — night.\"",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/054.mp3"
   },
   {
@@ -365,7 +365,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]He goes back upstairs.",
+   "text": "[shot:establish]He goes back upstairs before his face can give anything away.",
    "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/056.mp3"
   },
   {
