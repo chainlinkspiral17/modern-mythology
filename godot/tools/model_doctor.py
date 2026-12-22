@@ -99,6 +99,13 @@ def check(glb):
         return rows, info
     missing, unimported, broken, stale = [], [], [], []
     own = embedded_pictures(glb)
+    # (2026-12-22) a JPEG with an ICC profile: Godot 4.6 cannot decode it, and
+    # a colour map it cannot decode is no colour map — the model plays white
+    icc_in = sorted(n for n, d in own.items() if b"ICC_PROFILE\x00" in d[:65536])
+    if icc_in:
+        rows.append("1 PICTURES IN THE GLB GODOT CANNOT READ: %s carry a colour profile (Blender writes one) — the "
+                    "model imports WHITE. Fix: python3 godot/tools/meshy_pipeline.py maps  (then bash godot/tools/play.sh)"
+                    % ", ".join(icc_in))
     for i, im in enumerate(images):
         ext = "png" if "png" in (im.get("mimeType") or "") else "jpg"
         name = im.get("name") or str(i)
@@ -112,6 +119,8 @@ def check(glb):
             data = b""
         ok_pic = (ext == "jpg" and data[:2] == b"\xff\xd8" and data.rstrip(b"\x00")[-2:] == b"\xff\xd9") \
             or (ext == "png" and data[:8] == b"\x89PNG\r\n\x1a\n")
+        if ok_pic and ext == "jpg" and b"ICC_PROFILE\x00" in data[:65536]:
+            broken.append("%s (a colour profile Godot cannot read)" % mp.name)
         if not ok_pic:
             broken.append("%s (%d bytes)" % (mp.name, len(data)))
         elif mp.name in own and own[mp.name] != data:

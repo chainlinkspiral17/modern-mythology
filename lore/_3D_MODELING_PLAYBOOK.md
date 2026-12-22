@@ -399,6 +399,21 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-22 · Godot 4.6 cannot read a JPEG with Blender's ICC profile (pass 825)
+
+- The Steam Machine's Blender writes an APP2 "ICC_PROFILE" segment into every
+  JPEG (glTF export, save_render). Godot 4.6 refuses those files outright: a
+  GLB's colour map it cannot decode is NO colour map, and the model plays white;
+  a picture file it cannot decode never imports (`valid=false`). The Hero Studio
+  GLB viewer (a browser) reads them fine, so the model looks right everywhere
+  but in the game. A PIL JPEG with an sRGB profile decodes — test the files
+  Godot actually gets, in Godot, not a stand-in.
+- The cloud's Blender (the bpy module) does not write the profile, so every
+  test of the slim step here passed. When the user's machine and the test bench
+  disagree, compare the bytes the user's machine produced (its commits).
+- Dropping the segment is lossless (the scan is untouched): jpeg_clean.py, run
+  by slim_model.py, the picture installer and play.sh's `maps`.
+
 ### 2026-12-22 · Godot extracts a model's maps ONCE — the pipeline keeps them the model's own (pass 823)
 
 - With `gltf/embedded_image_handling=1` (extract), Godot writes each picture a

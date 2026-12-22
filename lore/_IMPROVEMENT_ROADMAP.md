@@ -3835,6 +3835,36 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 825: the white cast — a colour profile Godot cannot read.**
+The user, after pass 823: "Still white". The cause, found and measured: every
+JPEG the Steam Machine's Blender writes carries an ICC colour profile (an APP2
+"ICC_PROFILE" segment, 480 bytes, lcms), and Godot 4.6 will not decode such a
+JPEG (`load_jpg_from_buffer` → ERR_PARSE_ERROR; the glTF import: "Couldn't load
+image index '0'"). The Machine re-cut the cast on 2026-12-21 (pass 816's fix), so
+every re-cut model's colour map is one Godot cannot read: the model imports with
+NO colour map and plays WHITE — Graciela and Sam, and by the same files alberto,
+antonio, dante, elicia, frasier, john_frank and nicola (the Machine's own commits:
+two of four maps each refused). Measured end to end in Godot: the Machine's
+alberto.glb as it is imports white; with the profile dropped (the scan data is
+byte-for-byte the same, so nothing in the picture changes) it imports with its
+map. The 69 music sleeves the Machine made were refused too (`valid=false` in
+their committed .import) — the music player's covers never loaded on any machine.
+- `godot/tools/jpeg_clean.py`: drops the profile from a JPEG file or from every
+  JPEG inside a GLB (the binary chunk repacked, the mesh untouched).
+- slim_model.py cleans every GLB it writes; the picture installer's Blender path
+  cleans its JPEG; `meshy_pipeline.py maps` (run by play.sh before each game)
+  cleans every installed model and every JPEG under godot/assets, then makes the
+  extracted maps the model's own (pass 823).
+- Cleaned in the repo: the seven tracked hero GLBs, the 69 sleeves, the Vol 6 map
+  panel. graciela_ramos / sam_miller (not in git) are cleaned on the Machine by
+  play.sh.
+- `tools/model_probe.sh <slugs>` prints what the FILE carries, what the IMPORT
+  gives the game and what the PORTRAIT draws with; model_doctor flags a picture
+  with a profile. Hero Studio names a half-merged roster instead of a traceback
+  (the user: "hero studio didn't start up").
+Draft N+1 targets: the user's play after the pull; why Hero Studio did not start
+(its own words); a gate that no JPEG under godot/assets carries an ICC profile.
+
 **2026-12-22 · pass 824: Faust's two windows trimmed.**
 make_frame_ring trim on Faust's east window over the radiator (the loose
 sill board is the stool now, as deep as it was and 8 cm higher on the ring's

@@ -1405,7 +1405,16 @@ REQUIRED_ENTRY_KEYS = ("slug", "kind", "name", "file", "prompt")
 def load_roster(path=ROSTER_PATH):
     if not path.exists():
         sys.exit(f"roster not found: {path}")
-    data = json.loads(path.read_text())
+    raw = path.read_text()
+    try:
+        data = json.loads(raw)
+    except ValueError as ex:
+        # (2026-12-22, "hero studio didn't start up") say WHY instead of a traceback
+        if "<<<<<<<" in raw or ">>>>>>>" in raw:
+            sys.exit(f"Hero Studio cannot start: {rel(path)} is half-merged (the last git pull stopped in a conflict). "
+                     f"Send Claude the output of:  git status --short | head -20")
+        sys.exit(f"Hero Studio cannot start: {rel(path)} is not readable JSON ({ex}). "
+                 f"Send Claude the output of:  git status --short | head -20")
     entries = data.get("entries")
     if not isinstance(entries, list) or not entries:
         sys.exit("roster has no 'entries' list")
@@ -1816,6 +1825,17 @@ def sync_model_maps(glb, log=print):
     when it extracts), so what the model carries is what the game shows.
     Returns how many files it rewrote."""
     wrote = 0
+    # (2026-12-22) first the GLB itself: a JPEG in it with an ICC colour
+    # profile (every one the Steam Machine's Blender writes) is one Godot 4.6
+    # cannot decode, and the model imports WHITE. Dropped losslessly (jpeg_clean).
+    try:
+        import jpeg_clean
+        fixed = jpeg_clean.clean_glb(glb)
+    except ImportError:
+        fixed = 0
+    if fixed:
+        log(f"    maps · {Path(glb).name}: {fixed} picture(s) in it had a colour profile Godot cannot read — removed")
+        wrote += fixed
     for _i, fname, data in glb_pictures(glb):
         mp = Path(glb).parent / fname
         try:
@@ -1827,8 +1847,9 @@ def sync_model_maps(glb, log=print):
             wrote += 1
         except OSError as ex:
             log(f"    maps · {fname}: not written ({ex})")
+    if wrote > fixed:
+        log(f"    maps · {Path(glb).name}: {wrote - fixed} map file(s) were not the model's own pictures — rewritten from the GLB")
     if wrote:
-        log(f"    maps · {Path(glb).name}: {wrote} map file(s) were not the model's own pictures — rewritten from the GLB")
         try:
             (REPO / ".godot").mkdir(exist_ok=True)
             (REPO / ".godot" / "models_changed").touch()
@@ -1890,7 +1911,7 @@ def model_texture_settings(glb, kind, log=print):
         # value but the true one ("stale") makes the next import rewrite it
         # from the GLB and record the real one. The uid is kept, so the
         # model's imported scene still finds the texture by it.
-        if old and all(w in old for w in want) and '"md5"' in old:
+        if old and all(w in old for w in want) and '"md5"' in old and "\nvalid=false" not in old:
             continue
         uid = re.search(r'^uid="(uid://[^"]+)"', old, re.M)
         res = "res://" + str(path.relative_to(REPO)).replace(os.sep, "/")
@@ -2082,8 +2103,23 @@ def cmd_maps(roster, args):
         n = sync_model_maps(out, log=print)
         model_texture_settings(out, kind, log=say)
         fixed += 1 if n else 0
+    # (2026-12-22) every other JPEG the game reads (music sleeves, hero art,
+    # panels): one with an ICC profile does not import at all (valid=false)
+    pics = []
+    try:
+        import jpeg_clean
+        pics = jpeg_clean.clean_tree(str(REPO / "assets"))
+    except ImportError:
+        pass
+    if pics:
+        print(f"maps · {len(pics)} picture(s) had a colour profile Godot cannot read — removed (the game re-imports them)")
+        try:
+            (REPO / ".godot").mkdir(exist_ok=True)
+            (REPO / ".godot" / "models_changed").touch()
+        except OSError:
+            pass
     if fixed or not quiet:
-        print(f"maps · {models} model(s) read · {fixed} wore pictures that were not their own — fixed; "
+        print(f"maps · {models} model(s) read · {fixed} wore pictures that were not their own or that Godot cannot read — fixed; "
               + ("the game re-imports them before it starts (tools/play.sh)" if fixed else "nothing to do"))
     return 0
 
@@ -2213,6 +2249,13 @@ def _to_jpeg(src, dst, max_w, quality):
     if size is None:
         tail = ((r.stderr or "") + (r.stdout or "")).strip()[-600:] or f"(no output; exit code {r.returncode})"
         raise RuntimeError(f"Blender could not write {dst.name}: {tail}")
+    # (2026-12-22) Blender's JPEG carries an ICC profile Godot 4.6 cannot
+    # decode (the picture then never imports): dropped, losslessly
+    try:
+        import jpeg_clean
+        jpeg_clean.clean_jpeg_file(dst)
+    except ImportError:
+        pass
     return size
 
 
