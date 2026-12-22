@@ -332,7 +332,7 @@
     },
     {
       "t": "narrate",
-      "text": "He had driven the truck off the property himself, with Boyd in the passenger seat, in the third gear that Boyd's grandmother heard from her window and that was, he had known even then, going to be the small specific sound that would tell her he was not the one driving.",
+      "text": "He had driven the truck off the property himself, with Boyd in the passenger seat, in third gear the whole way down the street — the wrong gear, the one he never used — the sound his grandmother would hear from her window and know meant he was not driving because he wanted to.",
       "voice": "assets/audio/voice/vol6_ch9_room/061.mp3"
     },
     {
@@ -605,7 +605,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "Diego. I know where you are. You don't have to be afraid.",
+      "text": "Diego. I know where you are. You don't have to be scared.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_room/112.mp3"
     },
@@ -619,7 +619,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "You can be afraid and not have to be alone in it. I am here. The others are coming.",
+      "text": "You can be scared. You just don't have to be alone with it. I'm here. The others are coming.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_room/114.mp3"
     },
@@ -633,7 +633,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "You don't know them yet. You will. They are good. The biggest one will lift you. The one with glasses will make you laugh. The musician will give you songs. Be ready.",
+      "text": "You don't know them yet. You will. They're good. The big one's going to lift you. The one with glasses is going to make you laugh. The musician's going to give you songs. Be ready, okay?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_room/116.mp3"
     },
@@ -650,7 +650,7 @@
     {
       "t": "say",
       "char": "Sam",
-      "text": "We are coming, mi vida.",
+      "text": "We're coming, mi vida.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch9_room/119.mp3"
     },

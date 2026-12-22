@@ -74,14 +74,14 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Day side.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/013.mp3"
     },
     {
       "t": "say",
       "char": "Marisol",
-      "text": "Carl again, probably. Carl has been stacking like that since June.",
+      "text": "Carl again. Carl's been stacking like that since June. Carl stacks like he's mad at the cans.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/014.mp3"
     },
@@ -95,7 +95,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "I've told Jessa. Jessa has told Don. Don has told Carl. Carl will, by September, learn. Carl is fifty-eight years old, Diego. Don't hold your breath.",
+      "text": "I told Jessa. Jessa told Don. Don told Carl. Carl will learn by September. Carl is fifty-eight years old, Diego. Don't hold your breath, baby.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/016.mp3"
     },
@@ -106,7 +106,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pallet]Diego parks the hand truck. He starts pulling cases of stewed tomatoes off the pallet and onto the lower shelf. The store is, at three-fourteen AM, doing the quiet of a building that has not had a customer since eleven.",
+      "text": "[shot:insert pallet]Diego parks the hand truck and starts pulling cases of stewed tomatoes onto the bottom shelf. At three in the morning the store has the particular quiet of a building that hasn't seen a customer since eleven.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/018.ogg"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "t": "narrate",
-      "text": "by the cover, identify — has been on the same loop since he got here at ten. He has stopped, around midnight, hearing it.",
+      "text": "by the cover, identify — has been looping since he clocked in at ten. Somewhere around midnight he stopped hearing it.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/020.ogg"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "t": "narrate",
-      "text": "He has been making this distinction for himself since his first shift at Centro five weeks ago. The distinction is, by his fifth week, automatic. He no longer has to make it. The fluorescent is a fluorescent. The hum is a hum.",
+      "text": "He's been making that distinction since his first shift here, five weeks ago. Five weeks in, he doesn't have to make it anymore. The fluorescent is a fluorescent. The hum is a hum.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/024.ogg"
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup jessa]Jessa comes through Aisle Seven at three twenty-one. She does not stop. She is doing her midnight-to-four-AM walk-through, which she does on every shift,",
+      "text": "[shot:closeup jessa]Jessa comes through Aisle Seven on her walk-through. She doesn't stop. She does the walk-through every shift, sometime between midnight and four,",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/036.ogg"
     },
     {
@@ -230,14 +230,14 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Carl.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/042.mp3"
     },
     {
       "t": "say",
       "char": "Jessa",
-      "text": "You had the corner wide. Good.",
+      "text": "You took the corner wide. Good.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/043.mp3"
     },
@@ -277,7 +277,7 @@
     },
     {
       "t": "narrate",
-      "text": "He has, at home in his bedroom, thought about this. He has thought about it at four-thirty in the afternoon when he is waking up to the smell of his grandmother starting his breakfast — which is, for him, dinner — downstairs.",
+      "text": "He's thought about this at home. At four-thirty in the afternoon, waking up to the smell of his grandmother starting his breakfast downstairs — which is, for him, dinner.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/051.ogg"
     },
     {
@@ -378,7 +378,7 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "[shot:closeup person]Stack the yogurt on the empty pallet by receiving. Tag them with a shelf-pending. Jessa will route them in the morning.",
+      "text": "[shot:closeup person]Stack the yogurt on the empty pallet by receiving. Tag it shelf-pending. Jessa'll route it in the morning.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/071.mp3"
     },
@@ -421,7 +421,7 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "Yogurt doesn't go in the cooler. Yogurt goes in the case. The case is full. Stack them on the pallet. Tag them. Jessa in the morning.",
+      "text": "Yogurt doesn't go in the cooler. Yogurt goes in the case. The case is full. Pallet. Tag. Jessa. Morning.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/078.mp3"
     },
@@ -433,7 +433,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "Why would Russell tell me to put them in the cooler if they don't go in the cooler.",
+      "text": "Why would Russell tell me to put it in the cooler if it doesn't go in the cooler?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/080.mp3"
     },
@@ -496,7 +496,7 @@
     },
     {
       "t": "narrate",
-      "text": "The four AM break is in the break room.",
+      "text": "The four a.m. break is in the break room.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/093.mp3"
     },
     {
@@ -555,7 +555,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jessa comes in at four oh-three.",
+      "text": "Jessa comes in a few minutes into the break.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/104.mp3"
     },
     {
@@ -583,21 +583,21 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "I know, Jess.",
+      "text": "I know, Jess. I know.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/109.mp3"
     },
     {
       "t": "say",
       "char": "Jessa",
-      "text": "Day side is sending three. Don't let them put the day-side three on cereal. Day side has been bad on cereal all summer. Put them on frozen and produce.",
+      "text": "Day side's sending three. Do not let them put the day-side three on cereal. Day side's been bad on cereal all summer. Frozen and produce.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/110.mp3"
     },
     {
       "t": "say",
       "char": "Marisol",
-      "text": "Got it.",
+      "text": "Got it, boss.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/111.mp3"
     },
@@ -622,14 +622,14 @@
     {
       "t": "say",
       "char": "Jessa",
-      "text": "You're inventory-ready?",
+      "text": "You inventory-ready?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/115.mp3"
     },
     {
       "t": "say",
       "char": "BT",
-      "text": "Yeah.",
+      "text": "Yeah. Totally.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/116.mp3"
     },
@@ -641,7 +641,7 @@
     {
       "t": "say",
       "char": "Jessa",
-      "text": "Good. Sleep this week. Sleep is the thing.",
+      "text": "Good. Sleep this week. Sleep's the thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/118.mp3"
     },
@@ -667,7 +667,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "[shot:closeup person_b]Friday is going to be a thing.",
+      "text": "[shot:closeup person_b]Friday's gonna be a thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/123.mp3"
     },
@@ -681,7 +681,7 @@
     {
       "t": "say",
       "char": "Marisol",
-      "text": "Friday is going to be a bigger thing. Day side is sending Carl and Don and Patty. Patty is good. Carl and Don are not. We're going to be carrying.",
+      "text": "Friday's gonna be a BIGGER thing. Day side's sending Carl and Don and Patty. Patty's good. Carl and Don are not. We're gonna be carrying.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/125.mp3"
     },
@@ -699,7 +699,7 @@
     },
     {
       "t": "narrate",
-      "text": "Diego, at the door, does not say anything. Diego, this summer, is the kind of worker on the team who does not, on his five-AM break, contribute to the inventory complaining. He knows he doesn't have to.",
+      "text": "Diego, by the door, doesn't say anything. This summer he's the one on the team who doesn't join the inventory complaining on the four a.m. break. He knows he doesn't have to.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/128.ogg"
     },
     {
@@ -724,7 +724,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "[shot:closeup person]I did one in — I did one a few years back. At a hardware store. It went late.",
+      "text": "[shot:closeup person]I did one — a few years back. At a hardware store. It went late.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/132.mp3"
     },
@@ -775,7 +775,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "[shot:closeup person_b]It went till noon. The hardware-store one.",
+      "text": "[shot:closeup person_b]It went till noon. The hardware store one.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/141.mp3"
     },
@@ -796,7 +796,7 @@
     },
     {
       "t": "narrate",
-      "text": "The break ends at four eighteen.",
+      "text": "The break ends.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/145.mp3"
     },
     {
@@ -868,12 +868,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup diego]His mind, at four thirty-one AM on this Tuesday, is on Sam.",
+      "text": "[shot:closeup diego]His mind, somewhere in the middle of the toilet paper, is on Sam.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/160.mp3"
     },
     {
       "t": "narrate",
-      "text": "Sam had texted him at eight forty-six PM, which was just before he had left for his shift. The text had read: hey. wanted to say hi. no need to reply. love u.",
+      "text": "Sam texted him just before he left for his shift: hey. wanted to say hi. no need to reply. love u.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/161.ogg"
     },
     {
@@ -974,7 +974,7 @@
     },
     {
       "t": "narrate",
-      "text": "He will check it at eight twenty AM, in his truck in the parking lot, with the morning light coming in low across the cedar scrub. The reply from Sam will read: ok. i'm here when u want. no pressure. drive safe. xo.",
+      "text": "He'll check it in the morning, in his truck in the lot, with the light coming in low across the cedar scrub. Sam's reply will say: ok. i'm here when u want. no pressure. drive safe. xo.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/181.ogg"
     },
     {
@@ -1008,12 +1008,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert dock]At five oh-six AM Diego goes out the dock door for his second break.",
+      "text": "[shot:insert dock]On his second break, Diego goes out the dock door.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/188.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]The dock is empty. The truck has not come yet. The trucks come at six on Tuesdays. He has fifty-four minutes before the day side starts arriving and the morning load starts being staged.",
+      "text": "[shot:establish]The dock's empty. The truck hasn't come yet — on Tuesdays it comes at six. He's got a while before the day side starts showing up and the morning load gets staged.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/189.mp3"
     },
     {
@@ -1023,7 +1023,7 @@
     },
     {
       "t": "narrate",
-      "text": "The cedar scrub is, at five oh-six, beginning to register as scrub rather than as dark.",
+      "text": "The cedar scrub is just starting to read as scrub instead of dark.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/191.ogg"
     },
     {
@@ -1140,7 +1140,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "What are you looking at.",
+      "text": "What are you looking at?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/214.mp3"
     },
@@ -1154,7 +1154,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "There's a — there's a haze on the horizon.",
+      "text": "There's a — there's a haze. On the horizon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/216.mp3"
     },
@@ -1183,7 +1183,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "Is that — that's not from here, right? That looks like something.",
+      "text": "That's not from here, right? That looks like something.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/221.mp3"
     },
@@ -1247,7 +1247,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "Yeah, I like it too. The team's — the team's good, mostly.",
+      "text": "Yeah, I like it too. The team's — the team's good. Mostly.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/231.mp3"
     },
@@ -1306,7 +1306,7 @@
     {
       "t": "say",
       "char": "BT",
-      "text": "[shot:closeup person_b]I'm gonna go in. The truck's coming up the road.",
+      "text": "[shot:closeup person_b]I'm gonna head in. Truck's coming up the road.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/242.mp3"
     },
@@ -1349,12 +1349,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert pallets]The truck comes at five fifty-eight. The morning load gets staged. The day side starts arriving at six fifteen. By six forty-five the night team is wrapping up, breaking down their pallets, checking their aisles, signing out.",
+      "text": "[shot:insert pallets]The truck comes. The morning load gets staged. The day side starts showing up. By the time the light's all the way up, the night team is wrapping — breaking down pallets, checking aisles, signing out.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/251.ogg"
     },
     {
       "t": "narrate",
-      "text": "By seven oh-six Diego is walking out the back door with his backpack and his thermos.",
+      "text": "Then Diego's walking out the back door with his backpack and his thermos.",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/252.ogg"
     },
     {
@@ -1406,7 +1406,7 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "Long shift?",
+      "text": "Long one?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/261.mp3"
     },
@@ -1427,7 +1427,7 @@
     {
       "t": "say",
       "char": "Diego",
-      "text": "Yeah.",
+      "text": "Carl.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/264.mp3"
     },
@@ -1439,7 +1439,7 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "BT was on the dock with you on second break.",
+      "text": "BT was out on the dock with you. Second break.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/266.mp3"
     },
@@ -1482,14 +1482,14 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "[shot:closeup person_b]Just — Diego. You don't have to be the one who lets him in. The team's going to do what the team's going to do. You don't have to be the one who pushes against it. You don't have to be the one who agrees with it either.",
+      "text": "[shot:closeup person_b]Just — Diego. You don't have to be the one who lets him in. The team's gonna do what the team does. You don't have to push against it. You don't have to sign on to it either.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/273.ogg"
     },
     {
       "t": "say",
       "char": "Doug",
-      "text": "You can — you can just let it happen. That's a thing you're allowed to do.",
+      "text": "You can just — let it happen. That's allowed. That's a thing you're allowed to do.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/274.ogg"
     },
@@ -1508,7 +1508,7 @@
     {
       "t": "say",
       "char": "Doug",
-      "text": "Alright. Go home. Sleep good.",
+      "text": "Alright. Go home. Sleep good, kid.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch10_night_shift/277.mp3"
     },

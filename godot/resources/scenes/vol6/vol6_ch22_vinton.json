@@ -24,12 +24,12 @@
   {
    "t": "interlude",
    "text": "Vinton",
-   "sub": "Saturday — 16:03 — School Field",
+   "sub": "Saturday — School Field",
    "duration": 2000
   },
   {
    "t": "narrate",
-   "text": "[mood:day_bright][shot:insert bus]The Vinton bus pulls into the lot at four oh-three.",
+   "text": "[mood:day_bright][shot:insert bus]The Vinton bus pulls into the lot just after four.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/005.mp3"
   },
   {
@@ -65,7 +65,7 @@
   },
   {
    "t": "narrate",
-   "text": "The Vinton kids start coming off at four oh-three. They are, by their bulk through the bus door, about the same size as the Texas team. Their pads are a different color.",
+   "text": "The Vinton kids start coming off. They are, by their bulk through the bus door, about the same size as the Texas team. Their pads are a different color.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/012.mp3"
   },
   {
@@ -195,7 +195,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup eileen]Eileen, at four oh-six, is in the parking lot.",
+   "text": "[shot:closeup eileen]Eileen is in the parking lot.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/035.mp3"
   },
   {
@@ -662,7 +662,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Halftime is at six fifty-six.",
+   "text": "[shot:establish]Then it's halftime.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/125.mp3"
   },
   {
@@ -732,7 +732,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup linda]Linda Guidry comes up the bleacher steps at seven oh-four.",
+   "text": "[shot:closeup linda]Linda Guidry comes up the bleacher steps.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/138.mp3"
   },
   {
@@ -809,7 +809,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "Yeah.",
+   "text": "Yeah. That's — yeah.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/150.mp3"
   },
@@ -823,7 +823,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "Yeah.",
+   "text": "Then you know.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/152.mp3"
   },
@@ -1124,7 +1124,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert booth]Coach K had emailed Coach Guidry on Wednesday to tell him about it. The Vinton team — twenty kids — pulls in at ten oh-six. Coach Guidry has the long booth at the back. The Vinton team takes the two tables in the corner.",
+   "text": "[shot:insert booth]Coach K had emailed Coach Guidry on Wednesday to tell him about it. The Vinton team — twenty kids — pulls in after ten. Coach Guidry has the long booth at the back. The Vinton team takes the two tables in the corner.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/203.mp3"
   },
   {
@@ -1134,7 +1134,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert register]Hugo at the window is, by ten oh-eight, running orders through faster than he has ever run orders through on a Saturday night.",
+   "text": "[shot:insert register]Hugo at the window is, two minutes later, running orders through faster than he has ever run orders through on a Saturday night.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/205.mp3"
   },
   {
@@ -1175,7 +1175,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "Yeah.",
+   "text": "Is that a prescription?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/212.mp3"
   },
@@ -1189,7 +1189,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Colorado.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/214.mp3"
   },
@@ -1217,7 +1217,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "All right, Linda.",
+   "text": "All right, Linda. You win.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/218.mp3"
   },
@@ -1231,7 +1231,7 @@
   {
    "t": "say",
    "char": "Eileen Kazantzakis",
-   "text": "It's all right.",
+   "text": "It's all right. I married the quiet kind. Bossy's a nice change.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch22_vinton/220.mp3"
   },
@@ -1262,7 +1262,7 @@
   },
   {
    "t": "narrate",
-   "text": "The two of them, across the table at the taqueria in mid-August in Texas at ten forty-two PM after their first game-day in five months together, look at each other without performing anything.",
+   "text": "The two of them, across the table at the taqueria in mid-August in Texas, late, after their first game day together in five months, look at each other without performing anything.",
    "voice": "assets/audio/voice/vol6_ch22_vinton/226.mp3"
   },
   {

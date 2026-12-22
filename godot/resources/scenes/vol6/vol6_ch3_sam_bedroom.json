@@ -35,47 +35,47 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:night][shot:closeup sam]Sam is in bed. Lamp off. She has not showered. She has not, in fact, done anything for the last hour except stare at the ceiling and think, in a measured orderly way, about what she has learned today.",
+      "text": "[trip:1.2][mood:night][shot:closeup sam]Sam's in bed. Lamp off. She hasn't showered. For an hour she hasn't done anything except stare at the ceiling and try — really try — to think about today in a calm, organized way, like a person in a movie who's good at this.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "The catalogue so far —",
+      "text": "It goes something like —",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "Her father is part of it, in a way she does not yet know the size of. Graciela is part of a network. Maya is part of the network, and was inserted by the network, and is not, herself, managing it.",
+      "text": "Dad's part of it. She doesn't know how big a part. Graciela's part of a network. Maya's part of the network — somebody put her there — and Maya isn't running it either. Nobody she's met is running it. That's the scary part.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "F.T. is running at least part of the network and is either in New Orleans or Graustark and has some connection to Jimmy Daigle that predates Jimmy Daigle's current condition.",
+      "text": "F.T. is running at least some of it, from New Orleans or Graustark, and knew Maya's dad, Jimmy Daigle, back before Jimmy Daigle was — whatever Jimmy Daigle is now.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/009.ogg"
     },
     {
       "t": "narrate",
-      "text": "Rick, Hal, the reporter in the sedan, the partner in the sedan, Miriam (whose name Sam has not yet been given but whose existence she has inferred from context), and at least one other adult Sam cannot yet place — these are nodes.",
+      "text": "Rick. Hal. The reporter and Sunburn Man. A Miriam, probably — nobody's said the name, but there's a Miriam-shaped hole in every story Maya tells. And at least one more grown-up she can't place. Nodes. Her life has nodes now.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "Ben has been doing the same work from a different entry point for three months, without knowing there was a network, and is about to discover that there is one.",
+      "text": "Ben's been doing the same thing from the other end for three months without knowing there was a network. He's about to find out. She almost feels bad for him.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/011.ogg"
     },
     {
       "t": "narrate",
-      "text": "Jesse's father is somehow involved but is probably, Sam now suspects, a victim of the apparatus rather than its agent.",
+      "text": "Jesse's dad is in it somehow — but more and more she thinks it's something happening TO him. Not something he's doing.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/012.ogg"
     },
     {
       "t": "narrate",
-      "text": "Diego is alive. Diego is being held. Diego is not okay, which Maya has told her to interpret as the worse meaning. Sunday is the hinge. She, Sam, has five days to practice.",
+      "text": "And Diego's alive. Diego's being held. Diego is not okay, and Maya said to take that the bad way. Sunday's the hinge. Five days to practice being somebody who can handle this. Five days. She can't even handle Tuesday.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "She sleeps badly. But she does sleep.",
+      "text": "She sleeps badly. But she sleeps.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/014.mp3"
     },
     {
@@ -86,7 +86,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:macro_haze][shot:insert door~]At 01:17 she is briefly awake, and she hears, from her parents' bedroom down the hall, her father's phone vibrate. She hears it through two walls. She hears him pick it up.",
+      "text": "[trip:1.2][mood:macro_haze][shot:insert door~]Sometime after one she's awake for a second, and she hears it — from her parents' room down the hall, through two walls — her father's phone buzzing. She hears him pick up.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/016.mp3"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "t": "narrate",
-      "text": "She files both words. She goes back to sleep.",
+      "text": "She keeps both words. It's a long time before she sleeps again.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/019.mp3"
     },
     {
@@ -138,7 +138,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:sam_bedroom_asleep_lamp][mood:dream_blur][shot:insert notebook]She wakes at 03:04. She writes the dream down. She goes back to sleep. She does not, this time, dream.",
+      "text": "[view:sam_bedroom_asleep_lamp][mood:dream_blur][shot:insert notebook]She wakes a minute later and writes it all down before it can get away, and goes back to sleep, and this time she doesn't dream at all.",
       "voice": "assets/audio/voice/vol6_ch3_sam_bedroom/025.mp3"
     },
     {

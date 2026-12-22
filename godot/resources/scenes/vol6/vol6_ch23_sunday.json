@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "Sunday",
-   "sub": "Sunday — 16:08 — Home",
+   "sub": "Sunday — Home",
    "duration": 2000
   },
   {
@@ -88,7 +88,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Thank you, abuela.",
+   "text": "You're the best, abuela.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/016.mp3"
   },
@@ -112,7 +112,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "[shot:closeup person]Yes.",
+   "text": "[shot:closeup person]Don't remind me.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/020.mp3"
   },
@@ -126,7 +126,7 @@
   {
    "t": "say",
    "char": "Diego",
-   "text": "Senior year.",
+   "text": "Senior year. Somehow.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/022.mp3"
   },
@@ -283,7 +283,7 @@
   },
   {
    "t": "narrate",
-   "text": "In the next cul-de-sac over, the Caldwell front yard at three forty-five PM has been arranged for the small specific event Anita has been organizing for two weeks.",
+   "text": "In the next cul-de-sac over, the Caldwell front yard has been arranged for the small specific event Anita has been organizing for two weeks.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/053.mp3"
   },
   {
@@ -370,7 +370,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert cake]The Hendersons arrive at three fifty-two. Eileen has the cinnamon coffee cake in the small white box from the bakery. Jim is beside her, in the careful clothes he has been wearing this summer for any public appearance.",
+   "text": "[shot:insert cake]The Hendersons arrive first. Eileen has the cinnamon coffee cake in the small white box from the bakery. Jim is beside her, in the careful clothes he has been wearing this summer for any public appearance.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/066.mp3"
   },
   {
@@ -395,7 +395,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben arrives at three fifty-six. He is in the same clothes he wore to the Caldwell porch on Friday night, plus a clean t-shirt and, by his own small Sunday concession to the occasion, a button-down over the t-shirt that he has not buttoned.",
+   "text": "Ben arrives right behind them. He is in the same clothes he wore to the Caldwell porch on Friday night, plus a clean t-shirt and, by his own small Sunday concession to the occasion, a button-down over the t-shirt that he has not buttoned.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/070.mp3"
   },
   {
@@ -415,7 +415,7 @@
   },
   {
    "t": "narrate",
-   "text": "The thing begins at four.",
+   "text": "The thing begins exactly on time, because Bill.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/073.mp3"
   },
   {
@@ -576,7 +576,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert photo]The picture, at four eleven, is taken by Maya with Anita's phone. The picture is Gracie in the center, holding the third sticker book up, with Bill at her left and Anita at her right, the cake in front of them on the table.",
+   "text": "[shot:insert photo]The picture is taken by Maya with Anita's phone. The picture is Gracie in the center, holding the third sticker book up, with Bill at her left and Anita at her right, the cake in front of them on the table.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/100.mp3"
   },
   {
@@ -606,7 +606,7 @@
   },
   {
    "t": "narrate",
-   "text": "The thing ends at four forty-three.",
+   "text": "The thing ends when the cake does.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/106.mp3"
   },
   {
@@ -686,7 +686,7 @@
   },
   {
    "t": "narrate",
-   "text": "The three of them sit on the porch in the quiet of Sunday at five-oh-eight PM.",
+   "text": "The three of them sit on the porch in the Sunday quiet.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/121.mp3"
   },
   {
@@ -699,14 +699,14 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "Yes ma'am.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/123.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "Yeah.",
+   "text": "Ugh. Yes.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/124.mp3"
   },
@@ -720,14 +720,14 @@
   {
    "t": "say",
    "char": "Ben",
-   "text": "Yeah.",
+   "text": "I'm not going far. Wherever it is. I'm not going far.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/126.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]He says that now.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/127.mp3"
   },
@@ -769,7 +769,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]You could've just said 'be nice to each other,' Grandma. But okay. That was better.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/133.mp3"
   },
@@ -780,7 +780,7 @@
   },
   {
    "t": "narrate",
-   "text": "Ben gets up at five twenty-three. He hugs Linda. He hugs Maya. He drives home.",
+   "text": "Eventually Ben gets up. He hugs Linda. He hugs Maya — awkwardly, the way you hug somebody you're going to see tomorrow. He drives home.",
    "voice": "assets/audio/voice/vol6_ch23_sunday/135.mp3"
   },
   {
@@ -809,7 +809,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Yeah.",
+   "text": "Yeah. If I can make my mouth do it.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/140.mp3"
   },
@@ -837,7 +837,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Two days a week. Saturdays plus one weeknight. Probably Wednesdays.",
+   "text": "Two days a week. Saturdays and one weeknight. Probably Wednesdays. I made a chart. Don't laugh.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/144.mp3"
   },
@@ -851,7 +851,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Yeah.",
+   "text": "Wednesday is the day the week settles. That's going on a T-shirt.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/146.mp3"
   },
@@ -902,14 +902,14 @@
   {
    "t": "say",
    "char": "Bianca",
-   "text": "Okay. You wanted to talk.",
+   "text": "Okay. You wanted to talk. You have the face.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/156.mp3"
   },
   {
    "t": "say",
    "char": "Sammy",
-   "text": "Yeah.",
+   "text": "I don't have a face. Okay. I have a face.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/157.mp3"
   },
@@ -921,7 +921,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "[shot:closeup sammy]Mom. I wanted to tell you that I am going to apply early to UT-Austin.",
+   "text": "[shot:closeup sammy]Mom. I'm applying early to UT-Austin. That's — that's the thing. That's the whole thing. I'm doing it.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/159.mp3"
   },
@@ -935,7 +935,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "I had been thinking about it all summer. I decided last week. I wanted to tell you on Sunday before school started so you would know going into the year.",
+   "text": "I've been thinking about it all summer. I decided last week. I wanted to tell you before school, so you'd know going in, and not, like, find the application on the printer.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/161.mp3"
   },
@@ -949,7 +949,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "Early decision is binding. If I get in, I'm going. There is no — there is no opt-out clause.",
+   "text": "And early decision is binding. If I get in, I go. There's no — there's no take-backs. No opt-out clause. I checked. Twice.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/163.mp3"
   },
@@ -1010,7 +1010,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "Okay.",
+   "text": "Okay. Wow. Okay. That was a lot of deciding.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/172.mp3"
   },
@@ -1024,7 +1024,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]Yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/174.mp3"
   },
@@ -1059,7 +1059,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "Okay, Mom.",
+   "text": "Mom. You're going to make me cry into my cereal.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/179.mp3"
   },
@@ -1073,7 +1073,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "Yeah.",
+   "text": "Okay. Early. I'm applying early.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/181.mp3"
   },
@@ -1104,7 +1104,7 @@
   {
    "t": "say",
    "char": "Sammy",
-   "text": "When I'm in Austin. I'm going to come home a lot. I'm — I'm not going to be the kind of college student who doesn't come home.",
+   "text": "When I'm in Austin — if — when — I'm going to come home a lot. I'm not going to be one of those college kids who just disappears.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch23_sunday/186.mp3"
   },

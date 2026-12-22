@@ -24,7 +24,7 @@
   {
    "t": "interlude",
    "text": "1:15 AM",
-   "sub": "Sunday — 01:15 — The Town",
+   "sub": "Sunday — The Town",
    "duration": 2000
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "t": "narrate",
-   "text": "Jim is, by one fifteen, asleep with the shirt on, which is the first time in four years Jim has, on a Saturday, fallen asleep in a shirt he means to wear in the morning.",
+   "text": "Jim is already asleep with the shirt on, which is the first time in four years Jim has, on a Saturday, fallen asleep in a shirt he means to wear in the morning.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/008.mp3"
   },
   {
@@ -103,7 +103,7 @@
   },
   {
    "t": "narrate",
-   "text": "Sammy had come home at four. They had eaten dinner together at six. Sammy had gone out at seven to a thing one of her friends was doing. Sammy had come back at ten.",
+   "text": "Sammy had come home from her shift smelling like hot dogs and glass cleaner, and they had eaten dinner together, and Sammy had gone out to some thing one of her friends was doing and come back by ten, talking a mile a minute about nothing in particular.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/020.mp3"
   },
   {
@@ -162,7 +162,7 @@
   },
   {
    "t": "narrate",
-   "text": "[sfx:vn_lock 0.45 @18%]She goes inside at one twenty. She locks the back door. She goes upstairs. She passes the door to Sammy's room — open about three inches, the way Sammy sleeps. She does not look in. She gets into bed.",
+   "text": "[sfx:vn_lock 0.45 @18%]She goes inside. She locks the back door. She goes upstairs. She passes the door to Sammy's room — open about three inches, the way Sammy sleeps. She does not look in. She gets into bed.",
    "voice": "assets/audio/voice/vol6_ch22_sunday/032.mp3"
   },
   {

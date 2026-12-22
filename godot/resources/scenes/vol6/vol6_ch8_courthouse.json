@@ -470,7 +470,7 @@
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "[shot:closeup person_b]Mary. They're suspending it. The inquiry. Everything Mike just said stays in the record. Sealed.",
+      "text": "[shot:closeup person_b]Bianca. They're suspending it. The inquiry. Everything Mike just said stays in the record. Sealed.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/087.ogg"
     },
@@ -503,7 +503,7 @@
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "[shot:closeup person_b]Yeah. Mary, I don't — I don't know what he is. Twenty-two years and I've never once been in a room with him. The folder's real. The federal docket's real. The investigation he's citing is real.",
+      "text": "[shot:closeup person_b]Yeah. Bianca, I don't — I don't know what he is. Twenty-two years and I've never once been in a room with him. The folder's real. The federal docket's real. The investigation he's citing is real.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/092.ogg"
     },
@@ -536,7 +536,7 @@
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "[shot:closeup person_b]Mary. I think — I think Dean might also be the man running that federal case. I think he's on every side of this at once. I think he has been for a long time.",
+      "text": "[shot:closeup person_b]Bianca. I think — I think Dean might also be the man running that federal case. I think he's on every side of this at once. I think he has been for a long time.",
       "expr": "thinking",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/097.mp3"
     },
@@ -798,7 +798,7 @@
     {
       "t": "say",
       "char": "Miriam",
-      "text": "Mary. Sam. I'm Miriam — a friend of friends. I won't keep you. I wanted to tell you in person: he's going to stay alive. Where they're taking him isn't pretty. It isn't a cell, either. Not yet.",
+      "text": "Bianca. Sam. I'm Miriam — a friend of friends. I won't keep you. I wanted to tell you in person: he's going to stay alive. Where they're taking him isn't pretty. It isn't a cell, either. Not yet.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/144.ogg"
     },
@@ -850,7 +850,7 @@
     {
       "t": "say",
       "char": "Ramirez",
-      "text": "I think that's right, Mary.",
+      "text": "I think that's right, Bianca.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch8_courthouse/152.mp3"
     },

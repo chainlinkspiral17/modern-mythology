@@ -35,12 +35,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert grill][mood:morning_bright]Ben is at the grill. The breakfast rush has just ended. He is wiping down the line. His phone, in the pocket of his apron, has not, this morning, buzzed.",
+      "text": "[shot:insert grill][mood:morning_bright]Ben's at the grill. The breakfast rush just ended. He's wiping down the line. His phone, in his apron pocket, hasn't buzzed all morning. He's checked it anyway. Eleven times.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/006.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][sfx:vn_phone_buzz]The phone, at 09:18, buzzes.",
+      "text": "[shot:insert phone][sfx:vn_phone_buzz]Then it does.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/007.mp3"
     },
     {
@@ -58,12 +58,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert phone][sfx:vn_door_open 0.4 @86%]H. Hal. The bookshop guy. Ben reads the message. He reads it again. He puts the phone back. He breathes for maybe four seconds. Then he opens the office door.",
+      "text": "[shot:insert phone][sfx:vn_door_open 0.4 @86%]H. Hal. The bookshop guy. Ben reads it. Reads it again. Puts the phone away. Breathes for about four seconds — in, out — and opens the office door.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/010.ogg"
     },
     {
       "t": "narrate",
-      "text": "The morning manager — a woman named Brenda who has been at the Pit Stop since 2008 and who has, since Wednesday, been treating Ben with a small careful deference that Ben has not, yet, asked her to explain — looks up.",
+      "text": "The morning manager, Brenda — here since 2008, and since Wednesday treating Ben with a careful little deference he hasn't asked her to explain — looks up.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/011.ogg"
     },
     {
@@ -75,14 +75,14 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "[shot:closeup person]Brenda. I need to take a forty-five at lunch. Walk over to the Kwik Stop. Personal.",
+      "text": "[shot:closeup person]Brenda. I need a forty-five at lunch. To walk over to the Kwik Stop. It's — personal.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/013.mp3"
     },
     {
       "t": "say",
       "char": "Brenda",
-      "text": "Take an hour. Take two if you need.",
+      "text": "Take an hour. Take two if you need, hon.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/014.mp3"
     },
@@ -103,7 +103,7 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/017.mp3"
     },
@@ -117,14 +117,14 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "I'm good.",
+      "text": "I'm — yeah. I'm good. I'm really good, actually.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/019.mp3"
     },
     {
       "t": "say",
       "char": "Brenda",
-      "text": "Okay.",
+      "text": "Okay. Go on, then.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/020.mp3"
     },
@@ -146,30 +146,30 @@
     {
       "t": "think",
       "char": "Ben",
-      "text": "[shot:closeup ben]Jesse needs to know. Maya knows. Sam doesn't yet. Diego is alive.",
+      "text": "[shot:closeup ben]Maya knows. Jesse needs to. Sam doesn't yet. Diego's alive.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/024.mp3"
     },
     {
       "t": "think",
       "char": "Ben",
-      "text": "I am going to tell Sam by walking up to the counter at noon and ordering a slushie I don't want. I am going to wait for the store to be empty. I am going to say his name.",
+      "text": "I'm going to tell Sam by walking up to the counter at noon and buying a slushie I don't want. I'm going to wait till the store's empty. And I'm going to say his name.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/025.mp3"
     },
     {
       "t": "think",
       "char": "Ben",
-      "text": "I am going to be the one who gets to say it to her.",
+      "text": "I get to be the one who says it to her.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/026.mp3"
     },
     {
       "t": "think",
       "char": "Ben",
-      "text": "I have been waiting, my whole life, for the day I get to be the one who says good news to a friend in a convenience store.",
+      "text": "My whole life I've been waiting to be the guy who walks into a convenience store with good news for a friend. I didn't know that's what I was waiting for. That's what I was waiting for.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/027.mp3"
     },
     {
       "t": "narrate",
-      "text": "He keeps wiping the line.",
+      "text": "He keeps wiping the line. He's smiling at it.",
       "voice": "assets/audio/voice/vol6_ch6_pit_stop/028.mp3"
     },
     {

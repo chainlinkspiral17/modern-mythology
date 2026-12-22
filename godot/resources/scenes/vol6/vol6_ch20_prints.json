@@ -29,12 +29,12 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night]He does not, on the drive home, take the back road past the strip mall again. He takes the front road, which is faster. The strip mall is not, this evening, in his route.",
+      "text": "[mood:night]He doesn't take the back road past the strip mall on the way home. He takes the front road, which is faster. He's done enough driving past things for one night.",
       "voice": "assets/audio/voice/vol6_ch20_prints/005.mp3"
     },
     {
       "t": "narrate",
-      "text": "[sfx:vn_pull_in 0.25]He pulls into his parents' driveway at ten thirty-eight. His mother's car is in the driveway. His father's truck is also in the driveway. The kitchen light is on.",
+      "text": "[sfx:vn_pull_in 0.25]He pulls into the driveway. His mom's car is there. His dad's truck is there too. The kitchen light's on.",
       "voice": "assets/audio/voice/vol6_ch20_prints/006.mp3"
     },
     {
@@ -129,7 +129,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "I — I drove past the venue. The DJ was in there programming her lights. I went in.",
+      "text": "I — I drove past the venue. The DJ was in there doing her lights. So I — I went in. Is that weird? I went in.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/020.mp3"
     },
@@ -143,7 +143,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "She used me. She had me at the back of the room listening to her cues. She wanted somebody whose ears weren't already used to the room.",
+      "text": "She used me. In a good way. She stuck me at the back of the room listening to her cues. She wanted somebody whose ears weren't already used to the room.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/022.mp3"
     },
@@ -157,7 +157,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "It was — it was generous of her in the way working people are generous. She got use out of me. I got — I got an hour and a half in the room with a working DJ.",
+      "text": "It was generous the way working people are generous. She got use out of me. I got an hour and a half in a room with a real working DJ. I would've paid.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/024.mp3"
     },
@@ -169,7 +169,7 @@
     {
       "t": "say",
       "char": "Jim",
-      "text": "Sit. You want coffee.",
+      "text": "Sit. You want coffee?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/026.mp3"
     },
@@ -195,7 +195,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "What's the assignment.",
+      "text": "What's the assignment?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/030.mp3"
     },
@@ -243,7 +243,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah. The pot is — the pot is the whole picture. The shadow makes it. I would not have thought a picture of the back of our shed would be a picture I would want to look at twice. I want to look at this one twice.",
+      "text": "Yeah. The pot's the whole picture. The shadow makes it. I wouldn't have thought a picture of the back of our shed would be one I'd want to look at twice. I want to look at this one twice.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/038.mp3"
     },
@@ -262,7 +262,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah, Dad.",
+      "text": "You're — yeah. I mean it, Dad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/041.mp3"
     },
@@ -274,21 +274,21 @@
     {
       "t": "say",
       "char": "Jim",
-      "text": "How was practice.",
+      "text": "How was practice?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/043.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person_b]We — we got the bridge. The new one. Substation Nine. The bridge is the song. We're playing it second tomorrow.",
+      "text": "[shot:closeup person_b]We — we got the bridge. The new one. Substation Nine. The bridge is the song. We're playing it second tomorrow. Em decided. Em decides things.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/044.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "What's the song about.",
+      "text": "What's the song about?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/045.mp3"
     },
@@ -334,14 +334,14 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "I — I should have told you that before now. I'm — I'm telling you now.",
+      "text": "I — I should've told you before now. I'm — I'm telling you now. That's — yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/053.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "Yeah.",
+      "text": "I know you are.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/054.mp3"
     },
@@ -353,14 +353,14 @@
     {
       "t": "say",
       "char": "Jim",
-      "text": "Are you in the parking lot in the song.",
+      "text": "Are you in the parking lot? In the song.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/056.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup jesse]I'm — yeah. The bridge is — the bridge is here we are anyway. The bridge is about the parking lot.",
+      "text": "[shot:closeup jesse]I'm — yeah. The bridge is — the bridge is 'here we are anyway.' The bridge is the parking lot.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/057.mp3"
     },
@@ -379,56 +379,56 @@
     {
       "t": "say",
       "char": "Jim",
-      "text": "[shot:closeup jim]The song is going to land tomorrow, son. The room is going to know what you are saying. The people who are in The Foxhole on a Saturday night in mid-August in this town are going to know what the substation is.",
+      "text": "[shot:closeup jim]The song's going to land tomorrow, son. The room is going to know what you're saying. Anybody in The Foxhole on a Saturday night in this town knows what the substation is.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/060.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "They are going to register what you are saying. Some of them are going to register what you are saying and they are going to be uncomfortable.",
+      "text": "Some of them are going to hear it and get uncomfortable.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/061.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "Some of them are going to register what you are saying and they are going to be — they are going to be glad somebody finally said it. The mix in the room is going to be — is going to be both of those things.",
+      "text": "Some of them are going to hear it and be — be glad somebody finally said it. The room is going to be both of those things at once.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/062.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "You are going to feel it from the stage. You are going to have to play through it.",
+      "text": "You'll feel it from the stage. You play through it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/063.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup jesse]Yeah, Dad.",
+      "text": "[shot:closeup jesse]Okay. Okay, Dad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/064.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "[shot:closeup jim]Don't apologize for the song. Don't introduce it with a small I want to dedicate this to. Just play it. The song does the work. Your introduction would only — your introduction would only undercut the song.",
+      "text": "[shot:closeup jim]Don't apologize for the song. Don't introduce it with some little I'd like to dedicate this to. Just play it. The song does the work. An introduction would only — it would only undercut it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/065.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup jesse]Yeah.",
+      "text": "[shot:closeup jesse]No dedication. Got it. I was — I was totally going to do a dedication.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/066.mp3"
     },
     {
       "t": "say",
       "char": "Jim",
-      "text": "[shot:closeup jim]I'm — I'm going to be glad about it, Jesse. I am going to be glad about it for the rest of my life. The song you wrote is — the song you wrote is the song this town did not know it needed to be written about it. You wrote it.",
+      "text": "[shot:closeup jim]I'm — I'm going to be glad about it, Jesse. For the rest of my life. That song is the one this town didn't know it needed somebody to write. You wrote it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/067.mp3"
     },
@@ -461,7 +461,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Are you going to come tomorrow.",
+      "text": "Are you — are you coming tomorrow?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/072.mp3"
     },
@@ -480,7 +480,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "...Yeah?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/075.mp3"
     },
@@ -501,7 +501,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Dad. You don't — you don't have to come.",
+      "text": "Dad. You don't — you don't have to come. Seriously. It's a bar. It's fine.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/078.mp3"
     },
@@ -529,7 +529,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Okay, Dad.",
+      "text": "Okay. Okay, Dad. That's — okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/082.mp3"
     },
@@ -548,7 +548,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Thank you, Dad.",
+      "text": "Thanks, Dad. For — for telling me the leaving part. Before.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/085.mp3"
     },
@@ -567,7 +567,7 @@
     },
     {
       "t": "narrate",
-      "text": "Eileen comes downstairs at eleven oh-six. She is in her robe.",
+      "text": "Eileen comes downstairs in her robe.",
       "voice": "assets/audio/voice/vol6_ch20_prints/088.mp3"
     },
     {
@@ -620,7 +620,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Mom. Yeah.",
+      "text": "Mom. Oh my God. Okay. Yeah.",
       "expr": "happy",
       "voice": "assets/audio/voice/vol6_ch20_prints/096.mp3"
     },
@@ -660,7 +660,7 @@
     {
       "t": "say",
       "char": "Jim",
-      "text": "Okay.",
+      "text": "...Okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/102.mp3"
     },
@@ -728,7 +728,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah, Dad.",
+      "text": "She really is.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/113.mp3"
     },
@@ -742,7 +742,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "Going. I'm going.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/115.mp3"
     },
@@ -768,7 +768,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "The print of the pot is — the print of the pot is good. I'm going to — I'm going to think about it.",
+      "text": "The print of the pot is — it's really good. I'm going to — I'm going to keep thinking about it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/119.mp3"
     },
@@ -782,7 +782,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "Yeah. Please. Yes.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_prints/121.mp3"
     },
@@ -830,7 +830,7 @@
     },
     {
       "t": "narrate",
-      "text": "He does not, this Friday at eleven-thirty PM, fully know what.",
+      "text": "Lying there, he doesn't know what. Not all of it.",
       "voice": "assets/audio/voice/vol6_ch20_prints/131.mp3"
     },
     {

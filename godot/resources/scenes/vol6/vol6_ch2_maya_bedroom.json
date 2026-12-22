@@ -40,7 +40,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert laptop]The shortwave downstairs has been silent since nine. Her grandmother went to bed at nine-thirty. The house has been quiet for an hour and seventeen minutes. Maya's ThinkPad is open on the desk. She has not opened the chat window.",
+      "text": "[shot:insert laptop]The shortwave downstairs went quiet at nine. Her grandmother went to bed at nine-thirty. The house has been silent so long Maya can hear the refrigerator thinking. Her ThinkPad's open on the desk. She hasn't opened the chat.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/007.mp3"
     },
     {
@@ -51,42 +51,42 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "Sam Miller is coming to the shop tomorrow.",
+      "text": "Sam Miller is coming to the shop tomorrow. Sam MILLER. Who has never once looked at me on purpose.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/009.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Rick told me to keep noticing. F.T. told me to keep noticing.",
+      "text": "Rick says keep noticing. F.T. says keep noticing. Everybody is very, very into me noticing.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/010.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "Graciela Ramos, who I have never met, is apparently in a parallel thread with a grown woman I have also never met, who is probably the reporter in the Houston Chronicle lanyard.",
+      "text": "Graciela Ramos, who I've never met, is apparently in some parallel thread with a grown woman I've also never met, who's probably the reporter with the Houston Chronicle lanyard.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/011.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "A man named Hal in New Auburn runs a bookshop and takes envelopes.",
+      "text": "A man named Hal in New Auburn runs a bookshop and hides envelopes in Borges. Which is honestly the coolest thing I've ever heard of.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/012.ogg"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "I am the youngest person in this network and the only one new to it. The network is not mine. But the network has decided that I am part of it. And the network is, as far as I can tell, running in my direction.",
+      "text": "I'm the youngest person in this network and the newest. It isn't mine. But it's decided I'm part of it. And as far as I can tell, it's running straight at me.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/013.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
-      "text": "I am going to be careful. I am going to be useful. I am not going to be a hero. I am going to be Maya.",
+      "text": "So: careful. Useful. Not a hero. Heroes in comics get their whole families killed by page twelve. I'm going to be Maya.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "She thinks this with a small steady clarity that surprises her, because she has not, in her life until this summer, known what she was like when she was alone with a plan. She now knows.",
+      "text": "She thinks it with a small steady clarity that surprises her, because until this summer she never knew what she was like alone with a plan. Now she does. She's kind of okay, actually.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/015.mp3"
     },
     {
@@ -158,7 +158,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Grandma.\"",
+      "text": "\"Grandma? You're up.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/026.mp3"
     },
     {
@@ -184,7 +184,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"Grandma. It's okay.\"",
+      "text": "[shot:closeup person]\"Grandma. It's okay. It's — really.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/030.mp3"
     },
     {
@@ -210,7 +210,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Yes.\"",
+      "text": "\"Yes. Okay. Yes.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/034.mp3"
     },
     {
@@ -224,7 +224,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"Grandma. Why is there a radio in your room on 1776 kHz.\"",
+      "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/036.mp3"
     },
     {
@@ -257,7 +257,7 @@
       "t": "say",
       "char": "Maya",
       "expr": "neutral",
-      "text": "\"What did he — what was he out of.\"",
+      "text": "\"What did he — what was he out OF?\"",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/041.mp3"
     },
     {
@@ -329,12 +329,12 @@
     {
       "t": "think",
       "char": "Maya",
-      "text": "I have a grandfather. He took a picture. This town has been coming for pictures for a long time.",
+      "text": "I have a grandfather. Had. He took a picture. This town has been coming for pictures for a long time.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/053.mp3"
     },
     {
       "t": "narrate",
-      "text": "She sleeps.",
+      "text": "Eventually, she sleeps.",
       "voice": "assets/audio/voice/vol6_ch2_maya_bedroom/054.mp3"
     },
     {

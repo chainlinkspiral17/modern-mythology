@@ -29,7 +29,7 @@
     },
     {
       "t": "narrate",
-      "text": "[trip:1.2][mood:dusk][shot:insert notebook]The bridge is on the small spiral notebook page Jesse has been carrying in his back pocket since Wednesday, and he has not, since Wednesday, set it to music until this afternoon at four-twelve PM in his bedroom with the unplugged Telecaster in his lap.",
+      "text": "[trip:1.2][mood:dusk][shot:insert notebook]The bridge lives on a spiral notebook page Jesse has been carrying in his back pocket since Wednesday, and he hasn't tried it with music until this afternoon, in his bedroom, with the unplugged Telecaster in his lap.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/005.mp3"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "t": "narrate",
-      "text": "The fourth chord is a small suspended thing he had not been intending and that had, on Thursday afternoon at four-something, simply happened under his fingers when he had been running the three through and had let the third chord hang for a beat too long.",
+      "text": "The fourth chord is a little suspended thing he never meant to play. It just happened under his fingers Thursday afternoon, running the three, when he let the third one hang a beat too long.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/007.mp3"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "t": "narrate",
-      "text": "The bridge, with the four chords, is — by his own internal sense which is, by August, becoming a thing he can trust — the bridge.",
+      "text": "The bridge, with four chords, is — by the gut sense he's only lately started to trust — the bridge.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/010.mp3"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "t": "narrate",
-      "text": "The eight lines are the lines that, when Em hears them at five-thirty this evening, are going to be the lines.",
+      "text": "They're the eight lines that, when Em hears them this evening, are going to be the lines. He's almost sure. He's maybe sure.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/012.mp3"
     },
     {
@@ -94,12 +94,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Practice today is at his garage. Carl pulled up with the snare at four-forty-eight. Nate came over with the bass at four-fifty-two.",
+      "text": "[shot:establish]Practice is at his garage today. Carl pulls up with the snare. Nate comes over with the bass.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/018.mp3"
     },
     {
       "t": "narrate",
-      "text": "Em arrived at five-oh-one with the small portable mic stand she has, since June, been bringing to every practice in the small soft case her mother had given her at her high school graduation.",
+      "text": "Em shows up last, with the little portable mic stand she's brought to every practice since June, in the soft case her mother gave her at her high school graduation.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/019.mp3"
     },
     {
@@ -123,14 +123,14 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "I — yeah. Maybe. I think so.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/023.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "Show me.",
+      "text": "Show me. Don't apologize first. Just show me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/024.mp3"
     },
@@ -180,21 +180,21 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "Is it — it's bad. It's bad, right? I can fix the—",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/033.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "Yeah.",
+      "text": "Shut up. It's not bad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/034.mp3"
     },
     {
       "t": "say",
       "char": "Carl",
-      "text": "Yeah.",
+      "text": "It's so not bad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/035.mp3"
     },
@@ -223,14 +223,14 @@
     {
       "t": "say",
       "char": "Nate",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Dude.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/039.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "Run it with the band. From the top of the song.",
+      "text": "Run it with the band. From the top of the song. Nobody noodle.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/040.mp3"
     },
@@ -274,21 +274,21 @@
     {
       "t": "say",
       "char": "Nate",
-      "text": "That's the song.",
+      "text": "That's — yeah. That's the song.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/048.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "That's the song.",
+      "text": "That's the song, Jess.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/049.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "...Oh. Okay. Oh.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/050.mp3"
     },
@@ -302,14 +302,14 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Second. Okay. Second.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/052.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "I want to run it three more times. Then Box Fan, then Blowback, then Here Comes Your Man. Then we run the whole set top to bottom in order, no stopping. Then we go home.",
+      "text": "Three more times. Then Box Fan, then Blowback, then Here Comes Your Man. Then the whole set top to bottom, in order, no stopping, no noodling, Nate. Then we go home.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/053.mp3"
     },
@@ -346,7 +346,7 @@
     },
     {
       "t": "narrate",
-      "text": "By seven-twenty practice is done.",
+      "text": "By the time the light through the garage vent goes orange, practice is done.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/059.mp3"
     },
     {
@@ -410,7 +410,7 @@
     {
       "t": "say",
       "char": "Em",
-      "text": "The bridge is yours. The bridge is the song. I told you on Wednesday what to write. You wrote it. The fact that I told you to does not — does not make it mine. I want you to take this one.",
+      "text": "The bridge is yours. I told you Wednesday what it needed. You wrote it. Me telling you doesn't make it mine. Take this one. I mean it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/071.mp3"
     },
@@ -422,28 +422,28 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Em.",
+      "text": "Em—",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/073.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/074.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Thanks.",
+      "text": "[shot:closeup person]Thanks. I — thanks. I had a whole thing to say. Thanks.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/075.mp3"
     },
     {
       "t": "say",
       "char": "Em",
-      "text": "Don't make it a thing. Get sleep. Tomorrow is — tomorrow is gonna be tomorrow.",
+      "text": "Don't make it a thing. Go to sleep. Tomorrow's — tomorrow's going to be tomorrow.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/076.mp3"
     },
@@ -458,7 +458,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]Jesse, at his garage, alone, stands in the driveway for a beat after the band has gone.",
+      "text": "[shot:establish]Jesse stands alone in his driveway for a while after the band's gone.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/079.mp3"
     },
     {
@@ -507,7 +507,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jesse, at the kitchen counter, eats the sandwich. He'll take the Civic past the strip mall on the way to nothing in particular. Just the drive-by. Eight-thirty PM Friday — the same hour he would otherwise be at home.",
+      "text": "Jesse eats the sandwich at the counter. He'll take the Civic past the strip mall on the way to nothing in particular. Just the drive-by. It's not a big deal. It's never a big deal. He's been doing it since June.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/088.mp3"
     },
     {
@@ -535,7 +535,7 @@
     },
     {
       "t": "narrate",
-      "text": "The unit, this Friday at eight-thirty-nine PM, is dark. The papered-over front window is — Jesse, slowing the Civic past the front of the strip mall to look — papered over.",
+      "text": "The unit is dark tonight. The papered-over front window is — Jesse slows the Civic to look — still papered over.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/094.mp3"
     },
     {
@@ -570,7 +570,7 @@
     },
     {
       "t": "narrate",
-      "text": "Jesse, in the Civic, in the lot, pulls into a parking spot. He sits. Somebody is in there. By the Tacoma and the lighting van, almost certainly DJ Chess. He is, at nine on a Saturday, opening for her. She is, this Friday at eight-forty PM, in the venue.",
+      "text": "Jesse pulls into a spot and sits. Somebody's in there. Going by the Tacoma and the lighting van, almost certainly DJ Chess. Tomorrow at nine he opens for her. Tonight she's right there, through that door.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/101.mp3"
     },
     {
@@ -644,7 +644,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah. Suburban Blight. I was — I was driving by. I saw the door open.",
+      "text": "Yeah. Suburban Blight. I was — I was driving by. The door was open. I'm not — I'm not a creep. I'm the opener.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/115.mp3"
     },
@@ -658,7 +658,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Okay. Yes. Okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/117.mp3"
     },
@@ -692,7 +692,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]It's — there's a specific bass thing on the back wall on every third beat. It's doubling. Not bad. Just — it's a thing.",
+      "text": "[shot:closeup person]There's a bass thing on the back wall. Every third beat. It's doubling. Not bad. It's just — it's a thing. You can feel it right here.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/123.mp3"
     },
@@ -706,7 +706,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "Yeah. I mean — yeah. Every third beat.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/125.mp3"
     },
@@ -730,7 +730,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Yeah. That's — that's clean now.",
+      "text": "[shot:closeup person]Yeah. That's — yeah. That's clean now.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/129.mp3"
     },
@@ -825,7 +825,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Hey, Ramón.",
+      "text": "Hey. Hi, Ramón.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/145.mp3"
     },
@@ -849,7 +849,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]I can stay for a while. I can't stay all night — I have an early thing tomorrow morning.",
+      "text": "[shot:closeup person]I can stay for a while. Not all night — I've got a thing early tomorrow. A morning thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/149.mp3"
     },
@@ -863,7 +863,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Okay.",
+      "text": "Cool. Okay. Cool.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/151.mp3"
     },
@@ -938,7 +938,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]I have no idea what to do with that one. I don't know what the song is doing.",
+      "text": "[shot:closeup person]I have no idea what to do with that one. I don't know what that song is doing. Is that bad to say?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/164.mp3"
     },
@@ -969,7 +969,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "When does that one go in your set.",
+      "text": "When does that one go in your set?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/169.mp3"
     },
@@ -983,7 +983,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Okay. The song is the bridge. Of the set.",
+      "text": "Okay. So it's the bridge. Of the set. Sorry — that's how my brain does it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/171.mp3"
     },
@@ -1014,7 +1014,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Yeah. I'm — I'm in a band. We — we've been working on set order this week.",
+      "text": "[shot:closeup person]Yeah. I'm — I'm in a band. We spent all week fighting about set order. Em won. Em always wins.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/176.mp3"
     },
@@ -1028,7 +1028,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "Yeah. That's us. That's — yeah.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/178.mp3"
     },
@@ -1042,7 +1042,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Five songs. Grid Failure opens. Then a new one we just put together this week. Then Box Fan, which is just a song about a box fan. Then Blowback. Then a Pixies cover, Here Comes Your Man, with our backing vocalist on lead.",
+      "text": "Five songs. Grid Failure opens. Then a new one — we only finished it, like, today. Then Box Fan, which is literally just a song about a box fan. Then Blowback. Then Here Comes Your Man, the Pixies one, with Em singing lead.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/180.mp3"
     },
@@ -1056,7 +1056,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Because — because it's the song. Em — our backing vocalist — said the room would still be warming up but already paying attention, and that the new one is the one we want them to remember.",
+      "text": "Because it's the — it's the song. Em says by the second song the room's still warming up but it's already paying attention, and the new one's the one we want them to remember.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/182.mp3"
     },
@@ -1070,14 +1070,14 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Yeah.",
+      "text": "She usually is. It's kind of annoying.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/184.mp3"
     },
     {
       "t": "say",
       "char": "Chess",
-      "text": "What's the new one about.",
+      "text": "What's the new one about?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/185.mp3"
     },
@@ -1089,7 +1089,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "It's — it's about the substation. The one that closed in April. It's about — it's about the people who are still here, who knew about the substation when it was running, and who are, this summer, still in the parking lot.",
+      "text": "It's — it's about the substation. The one that closed in April. It's about the people who are still here, who knew about it when it was running, and who are still — this summer — in the parking lot. It's better as a song. Everything I say is better as a song.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/187.mp3"
     },
@@ -1119,23 +1119,23 @@
     },
     {
       "t": "narrate",
-      "text": "At ten-eleven Jesse looks at his phone. He has been at the venue for about an hour and a half. He has, by the Chess-rate of one cue every twenty-some minutes, helped lock four cues. The fifth is in progress. He should go.",
+      "text": "When Jesse finally checks his phone, he's been in the venue about an hour and a half. At Chess's rate — a cue every twenty-some minutes — he's helped lock four. The fifth is in progress. He should go.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/192.mp3"
     },
     {
       "t": "narrate",
-      "text": "He has, this evening, met the person whose name is on the flyer next to his. She is not, by tomorrow, going to remember him as anything other than the kid who heard the bass on the back wall. That is fine.",
+      "text": "Tonight he met the person whose name is on the flyer next to his. Tomorrow she's going to remember him as the kid who heard the bass on the back wall, if she remembers him at all. That's fine.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/193.mp3"
     },
     {
       "t": "narrate",
-      "text": "That is the shape of how this works.",
+      "text": "That's how this works.",
       "voice": "assets/audio/voice/vol6_ch20_bridge/194.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Chess. I gotta head.",
+      "text": "Chess. I gotta — sorry. I gotta head.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/195.mp3"
     },
@@ -1159,7 +1159,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person]Thanks for letting me stay. Good to meet you. See you tomorrow.",
+      "text": "[shot:closeup person]Thanks for letting me stay. It was — good to meet you. See you tomorrow. Obviously. I'm the opener.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/199.mp3"
     },
@@ -1216,7 +1216,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "I'll — I'll be in the room.",
+      "text": "I'll — I'll be in the room. I mean I'll be there. In the room. Watching. Not watching. Listening.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch20_bridge/208.mp3"
     },

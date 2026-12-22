@@ -43,17 +43,17 @@
     },
     {
       "t": "narrate",
-      "text": "[view:darkroom][shot:insert tray]In the darkroom at 3017 Verbena, Mr. Henderson has taken three new photographs. He is developing them now.",
+      "text": "[view:darkroom][shot:insert tray]In the darkroom at the Henderson house, Mr. Henderson has three new photographs in the trays.",
       "voice": "assets/audio/voice/vol6_ch2_coda/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "[view:jesse_bedroom_late][shot:insert phone]In his bedroom, Jesse Henderson is not asleep. He is on his phone, reading, for the eleventh time, a text from Sam Miller that had come through at 21:44 reading only — you up.",
+      "text": "[view:jesse_bedroom_late][shot:insert phone]Upstairs, Jesse isn't asleep. He's on his phone, reading for the eleventh time a text from Sam Miller that came in hours ago and says only — you up.",
       "voice": "assets/audio/voice/vol6_ch2_coda/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "He has not, yet, replied. He will.",
+      "text": "He hasn't answered. He's written four answers. He'll send one.",
       "voice": "assets/audio/voice/vol6_ch2_coda/010.mp3"
     },
     {
@@ -68,17 +68,17 @@
     },
     {
       "t": "narrate",
-      "text": "[view:sam_bedroom_night][mood:night][shot:closeup sam]At Sam Miller's house, Sam is at her desk. Her bedroom door is closed. She is holding her phone in her lap. The text she sent Jesse at 21:44 is marked delivered, not read.",
+      "text": "[view:sam_bedroom_night][mood:night][shot:closeup sam]At the Millers', Sam is at her desk with the door shut and her phone in her lap. The text she sent Jesse says delivered. Not read.",
       "voice": "assets/audio/voice/vol6_ch2_coda/013.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is waiting.",
+      "text": "She's waiting.",
       "voice": "assets/audio/voice/vol6_ch2_coda/014.mp3"
     },
     {
       "t": "narrate",
-      "text": "She is learning, in the waiting, that she is going to be a person who can wait.",
+      "text": "She's learning, in the waiting, that she's going to have to become a person who can wait. She already hates it.",
       "voice": "assets/audio/voice/vol6_ch2_coda/015.mp3"
     },
     {

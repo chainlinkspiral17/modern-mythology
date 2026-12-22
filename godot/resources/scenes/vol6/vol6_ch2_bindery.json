@@ -128,7 +128,7 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"How much.\"",
+   "text": "\"How much? Sorry. How much is it?\"",
    "voice": "assets/audio/voice/vol6_ch2_bindery/022.mp3"
   },
   {
@@ -154,7 +154,7 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"I will.\"",
+   "text": "\"I will. Extra pickle. Mondays. Got it.\"",
    "voice": "assets/audio/voice/vol6_ch2_bindery/026.mp3"
   },
   {
@@ -173,7 +173,7 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"Yeah.\"",
+   "text": "\"...Yeah?\"",
    "voice": "assets/audio/voice/vol6_ch2_bindery/029.mp3"
   },
   {
@@ -187,7 +187,7 @@
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
-   "text": "\"I didn't.\"",
+   "text": "\"I — didn't. Was I supposed to?\"",
    "voice": "assets/audio/voice/vol6_ch2_bindery/031.mp3"
   },
   {
@@ -212,7 +212,7 @@
   },
   {
    "t": "narrate",
-   "text": "[view:bindery_lot]As she crosses the parking lot to her bike — she does not have a car; the Corolla is Sam's; Maya's bike has been, since her arrival, her full transportation stack — she glances back at the shop's front window.",
+   "text": "[view:bindery_lot]Crossing the lot to her bike — she doesn't have a car; the bike has been, since April, her entire transportation stack — she glances back at the shop window.",
    "voice": "assets/audio/voice/vol6_ch2_bindery/036.mp3"
   },
   {
@@ -247,7 +247,7 @@
   },
   {
    "t": "narrate",
-   "text": "But six days from now, at ten-oh-three PM on a Sunday, Maya will be sitting at her own desk in her bedroom at her grandmother's house, and Rick will text her — for the first time ever, from a number she has not, until that moment, had — a single photograph.",
+   "text": "But six days from now, late on a Sunday night, Maya will be at her own desk in her grandmother's house, and Rick will text her — for the first time ever, from a number she's never had — one photograph.",
    "voice": "assets/audio/voice/vol6_ch2_bindery/043.mp3"
   },
   {
@@ -267,7 +267,7 @@
   },
   {
    "t": "narrate",
-   "text": "But that is six days away, and tonight is only Monday, and the summer is only three days old, and Maya is on her bike riding the long slow arterial back into her subdivision under the flat Texas afternoon light with an envelope under her jacket that she has not, will not, has promised not to, open.",
+   "text": "But that's six days away. Tonight is only Monday, and the summer is only three days old, and Maya is pedaling the long slow arterial back into the subdivision under the flat Texas afternoon light with an envelope under her jacket that she hasn't, won't, promised not to, open. Probably.",
    "voice": "assets/audio/voice/vol6_ch2_bindery/047.mp3"
   },
   {

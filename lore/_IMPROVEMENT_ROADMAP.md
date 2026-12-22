@@ -3835,6 +3835,25 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 832: vol 6 voice pass, first draft of the whole book (drafts 11-20).**
+Andy: "Fix the names. Keep going with all of Planned Community." Names: the chief
+is Mike Miller (the prelude had Dale), Sam's mother Bianca (the courthouse had
+Mary). Then every remaining scene, Ch 1-23 (drafts 12-14 by hand; 15-20 drafted in
+parallel and checked line by line — node type, leading cues, quote style — before
+applying): banter for reports, the bare "Yeah."/"Okay." runs turned into real
+answers, the clock-time logging cut (times kept where they matter), Ben's "three
+things" as a tic Jesse calls out, Jesse saying it wrong and right when rehearsed,
+Maya unsure and funny; the second half keeps its own register (Bianca's, Eileen's,
+Anita's chapters). 2,782 lines logged for new takes (every vol 6 scene but the Ch 3
+coda). Slips fixed on the way, and the knots the pass found (Jesse twenty in the
+second half, Diego sixteen, "the Marin house on Elm", the Hendersons on Magnolia,
+Diego "Diaz"/"Garcia", Ben's Civic, Daisy, Linda's age …) listed with a proposed
+resolution each in `lore/_VOL6_KNOTS.md` for Andy.
+Draft N+1 targets: Andy's calls on the knots; a read-through of the whole book in
+order (one voice per character across chapters; the web tightening on screen — the
+chief's officers); the interlude cards' remaining clock times; then vol 7: the
+triumvirate's history (twelve to mid-twenties) first, then its dialogue pass.
+
 **2026-12-22 · pass 831: vol 6 voice drafts 9-10 (Ch 7-8 without Sam; the early scenes).**
 Draft 9: Ben and Eileen in the Pit Stop booth — the book's other recitation
 ("Three things. The first is the easiest. Your husband came in here on Wednesday at
@@ -3876,9 +3895,9 @@ suspends it and walks him out in "protective custody". His plea falls between th
 halves (Ch 11: the June night he called Hernando). No node moved; 957 lines are
 now logged for new takes. Also fixed: Ch 5 parked Ben's truck in the Henderson
 driveway though the garage scene has him at the curb on purpose.
-KNOTS for Andy (the text's own names, not fixed): the chief is "Dale" in the
-prelude and "Mike" everywhere after; Sam's mother is "Mary" in the courthouse and
-Bianca everywhere else; the van's NexCorp man is "F. Thomas Henderson".
+KNOTS: the chief's and Sam's mother's names RESOLVED by Andy ("Fix the names",
+draft 11): Mike Miller (the prelude had Dale) and Bianca (the courthouse had Mary).
+Still open: the van's NexCorp man is "F. Thomas Henderson", Jesse's family's surname.
 Draft N+1 targets: the rest of the first half's voices (Ch 6's Kwik Stop scenes
 and safehouse, Ch 7, Ch 9) in the new register; Maya, Jesse and Ben scenes that
 don't include Sam; a read-through of Ch 4-8 in order for the chief's arc; the

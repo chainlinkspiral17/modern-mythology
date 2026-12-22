@@ -3341,7 +3341,7 @@
    "plays_in_more": 6,
    "heard_in": "",
    "quote": {
-    "text": "\"Grandma. Why is there a radio in your room on 1776 kHz.\"",
+    "text": "\"Grandma. Why is there a radio in your room tuned to 1776 kHz? I looked it up. That isn't even a real station.\"",
     "who": "Maya",
     "scene": "vol6_ch2_maya_bedroom",
     "scene_title": "Ch 2 — Maya's Bedroom"
@@ -3785,10 +3785,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "she's been the band. the song is the song. she made me put it in the set saturday. second song. she said write the bridge about the people, not the substation. i'm — i'm going to.",
-    "who": "Jesse",
-    "scene": "vol6_ch14_live_oak",
-    "scene_title": "Ch 14 — Live Oak"
+    "text": "Coach Guidry's kid kicker misses the PAT. 0-7. The home crowd is quiet. The visiting bench is loud.",
+    "who": "",
+    "scene": "vol6_ch22_vinton",
+    "scene_title": "Ch 22 — Vinton"
    },
    "art": [
     "res://assets/cg/sleeve_vol6_live_oak_field.jpg",
@@ -7028,7 +7028,7 @@
    "plays_in_more": 30,
    "heard_in": "",
    "quote": {
-    "text": "The tape is — the tape is a thing I have stopped trying to argue with. It plays. I let it. It is not, today, the project. The project is the four-thirty hour.",
+    "text": "The tape — I've stopped arguing with the tape. It plays. I let it. It's not the project. The four-thirty hour is the project. That sounds insane out loud.",
     "who": "Bianca",
     "scene": "vol6_ch11_eileen",
     "scene_title": "Ch 11 — Tomorrow, Five AM"

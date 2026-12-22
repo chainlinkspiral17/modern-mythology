@@ -35,12 +35,12 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:dusk]Jesse is in the garage with the door open at five fifteen PM when the kid with the flyer comes up the driveway.",
+   "text": "[trip:1.2][mood:dusk]Jesse's in the garage with the door up, late in the afternoon, when the kid with the flyer comes up the driveway.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/006.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]The garage door is open because the temperature has dropped from the day's high of one hundred and three to the early-evening of ninety-six, and ninety-six is the threshold at which Jesse, in August, will leave the door up while he plays.",
+   "text": "[shot:insert door]The door's up because the day's high of a hundred and three has finally sagged to ninety-six, and ninety-six is Jesse's August rule: below it, the door stays open while he plays.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/007.ogg"
   },
   {
@@ -50,27 +50,27 @@
   },
   {
    "t": "narrate",
-   "text": "He is doing the small repeated work he has been doing every afternoon this week, which is the lead break on a song the band has been working on for a month called Substation Nine.",
+   "text": "He's doing the same thing he's done every afternoon this week: the lead break on a song the band has been chasing for a month, called Substation Nine.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/009.ogg"
   },
   {
    "t": "narrate",
-   "text": "The song is not, by Suburban Blight standards, finished.",
+   "text": "By Suburban Blight standards, it isn't finished.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/010.mp3"
   },
   {
    "t": "narrate",
-   "text": "The song is, by Jesse's private measure, the closest the band has come to writing the song he has been trying, all summer, to write.",
+   "text": "By Jesse's private standards, it's the closest the band has come all summer to the song he's been trying to write.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/011.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:insert driveway]The kid coming up the driveway is — Jesse, looking up from the strings — fourteen, maybe fifteen, on a skateboard, with a stack of paper flyers held against his chest under one elbow. Jesse knows the kid by face but not by name.",
+   "text": "[shot:insert driveway]The kid coming up the driveway is fourteen, maybe fifteen, on a skateboard, a stack of paper flyers pinned under one elbow. Jesse knows his face. Not his name.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/012.ogg"
   },
   {
    "t": "narrate",
-   "text": "He is one of the kids who has, in the past few weeks, started skating the cul-de-sacs in the late afternoons, in the small roving way kids on skateboards in Texas suburbs roam in late summer when school is about to start and there is, this week, nothing to do.",
+   "text": "He's one of the kids who've started skating the cul-de-sacs in the late afternoons the past few weeks — the way kids on skateboards roam Texas suburbs in the last week before school, when there's nothing to do and all day to do it.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/013.ogg"
   },
   {
@@ -93,14 +93,14 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Uh — yeah. Yes. Me. Why?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/017.mp3"
   },
   {
    "t": "say",
    "char": "Kid",
-   "text": "[shot:closeup person]Saturday at the Foxhole. Owner asked me to drop these. He said you'd want one.",
+   "text": "[shot:closeup person]Saturday at the Foxhole. The owner said drop these off. Said you'd want one.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/018.mp3"
   },
@@ -153,32 +153,32 @@
   },
   {
    "t": "narrate",
-   "text": "Suburban Blight is — NEW AUBURN'S OWN. Which is the venue's standard parenthetical for any local act, and which is, Jesse registers, the first time Suburban Blight has been called New Auburn's Own in print on a flyer for a venue in New Auburn.",
+   "text": "SUBURBAN BLIGHT (NEW AUBURN'S OWN). It's just what the Foxhole calls any local act. It's also the first time anybody has called Suburban Blight New Auburn's Own in print, on a flyer, for a venue in New Auburn. Jesse reads it again.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/028.mp3"
   },
   {
    "t": "narrate",
-   "text": "DJ Chess is — SAN ANTONIO. Which means The Foxhole has, for its Saturday slot, brought in a DJ from San Antonio.",
+   "text": "DJ CHESS (SAN ANTONIO). So the Foxhole is bringing a DJ up from San Antonio for the Saturday slot —",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/029.ogg"
   },
   {
    "t": "narrate",
-   "text": "Which means the venue is, for the first time since Suburban Blight has been booking small slots there, pairing the band with somebody from outside the immediate region.",
+   "text": "which means that for the first time since the band started picking up little slots there, they're sharing a bill with somebody from out of town.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/030.ogg"
   },
   {
    "t": "narrate",
-   "text": "Jesse has, this summer, been roughly aware of DJ Chess.",
+   "text": "Jesse's been vaguely aware of DJ Chess all summer.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/031.ogg"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The name has been on flyers at three or four other venues Suburban Blight has played in the past two months — not as the headliner of those nights, but as the headliner of the night before or the night after,",
+   "text": "[shot:establish]The name's been on flyers at three or four other places Suburban Blight has played the last two months — never the same night, always the night before or the night after,",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/032.ogg"
   },
   {
    "t": "narrate",
-   "text": "in the small overlapping booking patterns that small venues in this part of Texas use when they have, for the season, chosen to start running a regular DJ slot. Jesse has not, before this afternoon, paid attention.",
+   "text": "the way small venues around here overlap their bookings once they decide to run a regular DJ slot for the season. Jesse never paid attention.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/033.ogg"
   },
   {
@@ -198,7 +198,7 @@
   },
   {
    "t": "narrate",
-   "text": "He plays Substation Nine through twice. The lead break, on the second pass, is — by his own internal sense, which is, this summer, becoming a thing he has begun to trust — almost what he wants it to be. Not yet. By Saturday it will be.",
+   "text": "He plays Substation Nine through twice. On the second pass the lead break is almost — by his own gut, which he's started, this summer, to actually trust — what he wants it to be. Not yet. By Saturday it will be.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/037.mp3"
   },
   {
@@ -207,22 +207,22 @@
   },
   {
    "t": "narrate",
-   "text": "Practice that night is at seven in Nate's garage instead of Jesse's, because Nate's mother is having Jesse's parents over for dinner and the configuration of Wednesday evening has,",
+   "text": "Practice tonight is in Nate's garage instead of Jesse's, because Nate's mom is having Jesse's parents over for dinner, and the whole evening got negotiated sometime this morning",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/039.ogg"
   },
   {
    "t": "narrate",
-   "text": "at some point in the morning, been negotiated by the two mothers in the way the mothers of band members negotiate the small logistics of teenage boys having a band.",
+   "text": "by the two moms, the way band moms negotiate the logistics of teenage boys having a band.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/040.ogg"
   },
   {
    "t": "narrate",
-   "text": "Jesse drives to Nate's at six-forty. The route to Nate's is across town — twenty-two minutes, if he takes the back roads, which he does.",
+   "text": "Jesse heads over early. Nate's is across town — twenty-two minutes if he takes the back roads, which he does.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/041.ogg"
   },
   {
    "t": "narrate",
-   "text": "The back roads are the ones he has been taking, all summer, for the small eleven minutes of being in a moving vehicle with his attention to himself, and also for the small fact that the back roads go past two of the addresses he has been tracking on the map.",
+   "text": "He's taken the back roads all summer, for the eleven minutes of being in a moving car alone with his own head — and because the back roads go past two of the addresses on the map.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/042.ogg"
   },
   {
@@ -257,12 +257,12 @@
   },
   {
    "t": "narrate",
-   "text": "He had, in late July, registered that the unit at the rear of the strip mall — the one whose front-facing storefront window has been papered over since the previous tenant,",
+   "text": "He'd noticed it in late July: the unit at the rear of the strip mall, its front window papered over since the last tenant —",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/049.ogg"
   },
   {
    "t": "narrate",
-   "text": "a payday-loan operation, had closed in March — had begun, in the past three weeks, to be visited at night by a small white panel van. The van arrives between one and three AM. The van stays between forty and ninety minutes.",
+   "text": "a payday-loan place that closed in March — had started getting night visits from a small white panel van. Between one and three in the morning. Forty to ninety minutes at a time.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/050.ogg"
   },
   {
@@ -272,17 +272,17 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]The papered-over window has, by Jesse's three observations, been re-papered over twice since the original papering — once in early July, once in early August — in a way that suggests the paper has been lifted from the inside and then replaced.",
+   "text": "[shot:establish]And the paper on that window has been re-papered twice since — once in early July, once in early August — like somebody keeps lifting it from the inside and putting it back.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/052.ogg"
   },
   {
    "t": "narrate",
-   "text": "Jesse has not, for two weeks, been able to confirm what is in the unit. The blue annotation is the only blue annotation on his map. The Foxhole is across the parking lot.",
+   "text": "Two weeks, and he still can't say what's in there. It's the only blue mark on the map. And the Foxhole is right across the parking lot.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/053.ogg"
   },
   {
    "t": "narrate",
-   "text": "He has not, until this afternoon's flyer, registered that the geography of his map and the geography of his band were, this Saturday, going to converge.",
+   "text": "Until this afternoon's flyer, it hadn't occurred to him that the map and the band were about to end up in the same parking lot on the same Saturday.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/054.ogg"
   },
   {
@@ -295,7 +295,7 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:dusk][shot:establish][sfx:vn_pull_in 0.4]He pulls into Nate's driveway at seven oh-two.",
+   "text": "[mood:dusk][shot:establish][sfx:vn_pull_in 0.4]He pulls into Nate's driveway right at seven.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/056.mp3"
   },
   {
@@ -338,7 +338,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Hey, Walt. Thanks for the room.",
+   "text": "Hey, Walt. Thanks for the — for the room. Again. Always.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/064.mp3"
   },
@@ -362,26 +362,26 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "You knew about Saturday.",
+   "text": "Wait. You — you know about Saturday?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/068.mp3"
   },
   {
    "t": "say",
    "char": "Walt",
-   "text": "[shot:closeup walt]Carl told Nate. Nate told me at dinner Monday. The Foxhole is a real venue, Jess. You guys are — you guys are coming up. Don't make a big deal. But also — kid. That's a thing. I want you to know I know.",
+   "text": "[shot:closeup walt]Carl told Nate, Nate told me at dinner Monday. The Foxhole's a real venue, Jess. You guys are coming up. I'm not gonna make it a big deal. But also — kid. That's a thing. I want you to know I know.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/069.mp3"
   },
   {
    "t": "narrate",
-   "text": "Jesse, in the kitchen, does not, immediately, know what to do with this.",
+   "text": "Jesse, standing in Walt's kitchen, has no idea what to do with his face.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/070.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Thanks, Walt.",
+   "text": "Thanks, Walt. That's — thanks. I don't know what to — thanks.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/071.mp3"
   },
@@ -431,12 +431,12 @@
   },
   {
    "t": "narrate",
-   "text": "Em has the small careful look on her face that Jesse has been seeing on her face for about two weeks.",
+   "text": "Em has a careful look on her face that Jesse has been seeing there for about two weeks.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/079.ogg"
   },
   {
    "t": "narrate",
-   "text": "The look is the look of a person who has been deciding whether to say a thing and who has, on this particular Wednesday, decided.",
+   "text": "It's the look of somebody who's been deciding whether to say a thing, and who has, this particular Wednesday, decided.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/080.ogg"
   },
   {
@@ -456,24 +456,24 @@
   {
    "t": "say",
    "char": "Em",
-   "text": "Let's run Substation Nine first. I want to get it in our hands. Then Blowback, then Grid Failure, then the new one Carl wrote, then we work on the set order for Saturday.",
+   "text": "Let's run Substation Nine first, while it's fresh. Then Blowback, then Grid Failure, then Carl's new one, then we fight about the set order for Saturday.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/083.mp3"
   },
   {
    "t": "narrate",
-   "text": "She is, Jesse registers, running the practice. She has not, in the past four months, run a practice. She has, all summer, deferred to him. She is, this evening, deferring less.",
+   "text": "She's running practice, Jesse realizes. She hasn't run a practice in four months. All summer she's deferred to him. Tonight she's deferring a lot less.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/084.mp3"
   },
   {
    "t": "narrate",
-   "text": "He does not, in the moment, push back.",
+   "text": "He doesn't push back.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/085.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]Okay.",
+   "text": "[shot:closeup person]Okay. Yeah. Sure.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/086.mp3"
   },
@@ -529,21 +529,21 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah?",
+   "text": "Yeah? Really? You — yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/096.mp3"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "Yeah. The break's there. The lyrics need one more pass. The bridge — there's no bridge. We need a bridge before Saturday.",
+   "text": "Yeah. The break's there. The lyrics need one more pass. And there's no bridge. We need a bridge before Saturday.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/097.mp3"
   },
   {
    "t": "say",
    "char": "Nate",
-   "text": "We have three days.",
+   "text": "We have three days, Em.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/098.mp3"
   },
@@ -562,7 +562,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]Yeah. I can.",
+   "text": "[shot:closeup person]Yeah. I can. Probably. I — yes.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/101.mp3"
   },
@@ -581,7 +581,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "We've never played a song this new at a show, Em. The Foxhole — that's a paying audience. We could — we could play the older stuff. We don't have to put a brand-new song into the set.",
+   "text": "Em, we've never played anything this new at a show. The Foxhole's a paying — those are paying people. We could do the old stuff. We don't have to put a brand-new song in the — in the set.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/104.mp3"
   },
@@ -595,7 +595,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person_b]Why.",
+   "text": "[shot:closeup person_b]Why?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/106.mp3"
   },
@@ -607,34 +607,34 @@
   {
    "t": "say",
    "char": "Em",
-   "text": "[shot:closeup person_b]Because the song is the thing you have been writing all summer. Because the song is — Jess. The song is about the substation. The substation is the thing this town does not, by general agreement, talk about.",
+   "text": "[shot:closeup person_b]Because it's the thing you've been writing all summer. Because the song is about the substation, Jess. And the substation is the thing this whole town has agreed not to talk about.",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/108.ogg"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "The Foxhole is in New Auburn, twelve miles from the substation.",
+   "text": "The Foxhole's in New Auburn. Twelve miles from the substation.",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/109.ogg"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "The Foxhole's audience on Saturday is going to be — it's going to be people who live close enough to the substation that they will, when you sing the chorus, register what you are singing about. I want to play it for them.",
+   "text": "The people in that room Saturday live close enough to it that when you sing the chorus, they're going to know what you're singing about. I want to play it for them.",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/110.ogg"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "I want it to be the second song in the set. I want to see what the room does.",
+   "text": "Second song in the set. I want to see what the room does.",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/111.ogg"
   },
   {
    "t": "narrate",
-   "text": "Jesse, with the Telecaster in his hands, does not, for a long moment, respond.",
+   "text": "Jesse, with the Telecaster in his hands, doesn't answer for a long moment.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/112.mp3"
   },
   {
@@ -655,7 +655,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "[shot:closeup person]Okay, Em. Yeah. Second in the set.",
+   "text": "[shot:closeup person]Okay. Okay, Em. Second in the set.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/116.mp3"
   },
@@ -709,7 +709,7 @@
   },
   {
    "t": "narrate",
-   "text": "By nine the set is run twice through. By nine-fifteen they are negotiating the order.",
+   "text": "By nine they've run the set twice. By nine-fifteen they're fighting about the order.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/125.mp3"
   },
   {
@@ -738,23 +738,23 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert flyer]Jesse, in the garage, with the order written on the back of the flyer in Nate's handwriting, registers — with the small careful attention that he has, all summer, been giving to things that are not, technically,",
+   "text": "[shot:insert flyer]Jesse, holding the set list Nate scrawled on the back of the flyer, realizes — with the careful attention he's spent all summer on things that aren't, technically,",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/130.ogg"
   },
   {
    "t": "narrate",
-   "text": "the conspiracy — that the band has, this evening, made its first set list as a band that has been booked at a venue called The Foxhole on a Saturday night for which they will, at the end of the night, be paid actual money.",
+   "text": "the conspiracy — that this is the band's first real set list. For a venue called the Foxhole. On a Saturday night. Where, at the end, somebody is going to hand them actual money.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/131.ogg"
   },
   {
    "t": "narrate",
-   "text": "The fact lands on him. He does not, in the moment, perform the landing.",
+   "text": "It lands on him. He doesn't let it show.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/132.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Cool. I'll have the bridge by Friday. We run it Friday at five.",
+   "text": "Cool. Cool. Bridge by Friday. We run it Friday at five. It'll — it'll be there.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/133.mp3"
   },
@@ -765,7 +765,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:insert drum_kit]Practice ends at nine forty-six. Carl breaks down the kit. Nate unplugs. Em packs her own mic, which she has, since June, been bringing to every practice in a small soft case her mother had given her at her high school graduation.",
+   "text": "[shot:insert drum_kit]Practice ends a little before ten. Carl breaks down the kit. Nate unplugs. Em packs her own mic, which she's brought to every practice since June in the soft case her mom gave her at her graduation.",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/135.ogg"
   },
   {
@@ -816,7 +816,7 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah.",
+   "text": "Yeah?",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/144.mp3"
   },
@@ -835,14 +835,14 @@
   {
    "t": "say",
    "char": "Em",
-   "text": "Write the bridge about — write it about the people. Write the bridge about us. Write it about the people in this room and the people we know and the people we have, this summer, started — started taking care of, in our small ways.",
+   "text": "Write the bridge about — the people. About us. The people in that room, the people we know, the people we've started — I don't know — taking care of this summer, in our small dumb ways.",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/147.ogg"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "The verses are about the substation. The chorus is about the substation. The bridge needs to be the part where the song says — where the song says and here we are anyway. You know what I mean?",
+   "text": "The verses are about the substation. The chorus is about the substation. The bridge has to be the part where the song says — and here we are anyway. You know what I mean?",
    "expr": "serious",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/148.ogg"
   },
@@ -854,14 +854,14 @@
   {
    "t": "say",
    "char": "Jesse",
-   "text": "Yeah, Em. I know what you mean.",
+   "text": "Yeah. Yeah, Em. I know what you mean. I think I've known for a while.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/150.mp3"
   },
   {
    "t": "say",
    "char": "Em",
-   "text": "Okay. Good. Get sleep.",
+   "text": "Okay. Good. Get some sleep.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch14_substation_nine/151.mp3"
   },

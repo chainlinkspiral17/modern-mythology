@@ -116,7 +116,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "[shot:closeup person_b]This is Anita Kowalski. She's Ben's mother. They are taking care of me until you come home. This is Gracie. She is Ben's little sister. She has a dog named Daisy. She would like to tell you about Daisy.",
+   "text": "[shot:closeup person_b]Okay, um — this is Anita Kowalski, Ben's mom, she's taking care of me till you're home, she made me eggs, they were perfect. And this is Gracie, Ben's little sister. She has a dog named Daisy. She'd like to tell you about Daisy. At length. That's a warning.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch8_hospital_318/020.mp3"
   },
@@ -241,7 +241,7 @@
   {
    "t": "say",
    "char": "Linda Caldwell",
-   "text": "I've been thinking, since I woke up. I want to tell you some things while I have the strength to. I'm going to be okay. The doctor said three weeks. But I want to use the morning.",
+   "text": "I've been thinking since I woke up. I want to tell you some things while I've got the strength. I'm going to be fine — the doctor says three weeks — but I want to use this morning.",
    "expr": "neutral",
    "voice": "assets/audio/voice/vol6_ch8_hospital_318/041.mp3"
   },
@@ -326,7 +326,7 @@
   {
    "t": "think",
    "char": "Maya",
-   "text": "Maya's heart does the slow steady thing it has been doing this week."
+   "text": "My heart's doing the thing again. The slow, heavy thing. It's been doing it all week."
   },
   {
    "t": "say",
@@ -578,7 +578,7 @@
   },
   {
    "t": "narrate",
-   "text": "She is crying quietly, with the careful efficiency of a sixteen-year-old who has learned, in the past two weeks, that crying is something her body needs to do but that does not need, on every occasion, to be loud."
+   "text": "She cries quietly, with the careful efficiency of a sixteen-year-old who has learned these past two weeks that her body needs to cry and doesn't need to be loud about it."
   },
   {
    "t": "narrate",
@@ -593,7 +593,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Grandma. It's okay.",
+   "text": "Grandma. It's okay. It's — it's okay.",
    "expr": "sad"
   },
   {
@@ -617,7 +617,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Yes.",
+   "text": "...Yeah. I think I am. Kind of. Yes.",
    "expr": "neutral"
   },
   {
@@ -635,7 +635,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Grandma. There's a man in Graustark named Frasier Temple.",
+   "text": "Grandma. Um. There's a man in Graustark named Frasier Temple.",
    "expr": "neutral"
   },
   {
@@ -651,7 +651,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "You know him.",
+   "text": "You KNOW him?",
    "expr": "neutral"
   },
   {
@@ -703,7 +703,7 @@
   {
    "t": "say",
    "char": "Maya",
-   "text": "Grandma. He is — he is sad. I think he needs help.",
+   "text": "Grandma. He's — he's sad. Like, really sad. I think he needs help.",
    "expr": "sad"
   },
   {

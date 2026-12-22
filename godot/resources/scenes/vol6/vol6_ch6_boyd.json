@@ -35,26 +35,26 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:fluorescent_corridor]Boyd is, at this moment, on the toilet. Boyd is having the worst nine minutes of his professional life. He does not, yet, know this is the worst nine minutes of his professional life.",
+      "text": "[mood:fluorescent_corridor]Boyd is on the toilet, having the worst nine minutes of his professional life. He doesn't know that yet.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/006.ogg"
     },
     {
       "t": "narrate",
-      "text": "He thinks, instead, that he has the standard kind of stomach bug a man gets from drinking convenience-store coffee at four AM and eating a gas-station burrito at four-fifteen and that the bug will pass in a moment.",
+      "text": "He thinks it's the regular kind of stomach bug a man gets from gas-station coffee at four in the morning and a gas-station burrito at four-fifteen, and that it'll pass in a minute.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/007.ogg"
     },
     {
       "t": "narrate",
-      "text": "The bug does not, in fact, pass. The bug intensifies."
+      "text": "It does not pass. It gets worse."
     },
     {
       "t": "narrate",
-      "text": "[shot:insert tile]By 07:38 Boyd is leaning his forehead against the cool tile of the bathroom wall and praying — not in any organized way, more in the diffuse way men pray when they are between two acutely uncomfortable functions — for the bathroom to release him.",
+      "text": "[shot:insert tile]By minute four Boyd has his forehead against the cool tile and is praying — not in any organized way, more the way men pray when they're stuck between two acutely uncomfortable bodily functions — for the bathroom to let him go.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/009.mp3"
     },
     {
       "t": "narrate",
-      "text": "The bathroom does not release him.",
+      "text": "The bathroom does not let him go.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/010.mp3"
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "t": "narrate",
-      "text": "At 07:43 the Demon releases Boyd. By the time Boyd staggers out of the bathroom, washes his hands, buys a Gatorade for the rehydration, and stumbles back to pump six —",
+      "text": "At minute nine, the Demon lets him go. By the time Boyd staggers out, washes his hands, buys a Gatorade for the rehydration, and stumbles back out to pump six —",
       "voice": "assets/audio/voice/vol6_ch6_boyd/015.mp3"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "t": "narrate",
-      "text": "The handler will, when the handler eventually picks up at 09:14, tell Boyd that Boyd is no longer employed and that Boyd should consider relocating to a state Boyd has never lived in.",
+      "text": "When the handler finally picks up, an hour and a half later, he tells Boyd that Boyd is no longer employed and should think about relocating to a state he's never lived in.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/020.ogg"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "t": "narrate",
-      "text": "But that is a footnote. What matters, at 07:43 on a Friday morning at a NexCorp fueling station off FM-3411, is that the van is gone.",
+      "text": "But that's a footnote. What matters, right now, in the lot of a NexCorp fueling station off FM-3411, is that the van is gone.",
       "voice": "assets/audio/voice/vol6_ch6_boyd/023.mp3"
     },
     {
@@ -154,7 +154,7 @@
     {
       "t": "say",
       "char": "Doyle",
-      "text": "Diego. My name's Doyle. We have you. We're going to a safehouse. We're going to take care of you. You're okay.",
+      "text": "Diego. I'm Doyle. We've got you. We're going somewhere safe. Nobody's going to hurt you now. You're okay. You're okay.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_boyd/029.mp3"
     },
@@ -173,7 +173,7 @@
     {
       "t": "say",
       "char": "Doyle",
-      "text": "She's at work, Diego. She's fine. We're going to call her in an hour. You're going to talk to her. Just hold on.",
+      "text": "She's at work, kid. She's okay. You'll talk to her soon. Just hold on for me.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch6_boyd/032.mp3"
     },

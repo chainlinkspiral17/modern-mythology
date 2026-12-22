@@ -89,7 +89,7 @@ and this summer it starts to hurt. Fear lives in her body: cold spine, hands
 that won't stay still, the lie that comes out too smooth and scares her more
 than the truth.
 
-**Chief Dale Miller** (her father). First half: a threat. Warm in the way a
+**Chief Mike Miller** (her father). First half: a threat. Warm in the way a
 locked door is polite. He asks questions that are checks; he knows her schedule;
 he does not raise his voice and does not need to. "Don't get smart." "Where were
 you." Rules said once. The warmth is real and that is the frightening part —
@@ -182,6 +182,9 @@ arraignment Ch 8). Now (`godot/tools/vol6_voice/draft6_chief.py`):
 
 ## Status
 
+- Drafts 11-20 (2026-12-22): the names (Mike, Bianca), then every remaining scene
+  of the book, Ch 1-23 — the whole of vol 6 has had its first voice draft (the Ch 3
+  coda left as it was). Knots for Andy: `lore/_VOL6_KNOTS.md`.
 - Drafts 2-6 (2026-12-22): Ch 3-5 (Sam, Maya, Jesse, Ben, Ramirez, the chief);
   the prelude fixed (Mr. Henderson's darkroom, Ben seventeen, Maya's call); the
   chief's delayed turn through Ch 5, 6, 8 and Ch 11 (above).

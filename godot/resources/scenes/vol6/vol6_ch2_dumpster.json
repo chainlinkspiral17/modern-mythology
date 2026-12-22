@@ -41,7 +41,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:day_bright][shot:insert dumpster]Ben has been off shift for four minutes. He is at the dumpster. He has his work shirt off and his tank top on and his apron slung over his shoulder, and he is drinking the first Powerade. Jesse arrives at 14:17 carrying the second and a crumpled paper bag.",
+      "text": "[mood:day_bright][shot:insert dumpster]Ben's been off shift four minutes. He's at the dumpster with his work shirt off, tank top on, apron slung over his shoulder, drinking the first Powerade. Jesse shows up carrying the second one and a crumpled paper bag.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/007.mp3"
     },
     {
@@ -55,7 +55,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Hey.\"",
+      "text": "\"Hey. Hi. Hey.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/009.mp3"
     },
     {
@@ -77,7 +77,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse](without preamble) \"My dad took pictures.\"",
+      "text": "[shot:closeup jesse](no hello, no anything) \"My dad took pictures. Takes. He takes pictures.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/013.mp3"
     },
     {
@@ -91,14 +91,14 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Of the town. He does this. He's had the camera forever. But he's — the prints, Ben. The prints. I was in the garage this morning and I saw them on the line. They have — people in them. People that aren't in the actual pictures.",
+      "text": "\"Of the town. He does that. He's had the camera forever. But — the prints, Ben. The prints. I was in the garage this morning and they were on the line and they've got — people in them. People that aren't in the actual — that weren't there.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/015.ogg"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "He had the raw film still in a holder. I looked at the negatives. The negatives don't have the people. [shake rate=8 level=2]The prints do.[/shake]\"",
+      "text": "He still had the film in the holder. I looked at the negatives. The negatives don't have the people. [shake rate=8 level=2]The prints do.[/shake]\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/016.ogg"
     },
     {
@@ -110,7 +110,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"I'm not crazy.\"",
+      "text": "\"I'm not crazy. I'm — I'm not crazy, right?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/018.mp3"
     },
     {
@@ -138,42 +138,42 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Why do you —\"",
+      "text": "\"How do you —\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/022.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"Because Saturday night at the McClary place, when I was waiting for my ride after the match, I was standing by the fence at the back of the yard, and there was a kid — maybe eight, maybe nine — sitting on the curb across the street in a spot I know for a fact wasn't lit by the streetlight.",
+      "text": "\"Saturday night at the McClary place, waiting for my ride after the match, I was by the back fence. And there was a kid — eight, maybe nine — sitting on the curb across the street, in a spot I know for a fact the streetlight doesn't reach.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/023.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "[shot:closeup person]I could see him. I shouldn't have been able to. He waved at me. I waved back. When I looked again, two seconds later, he was gone.\"",
+      "text": "[shot:closeup person]I could see him. I shouldn't have been able to. He waved at me. I waved back. I looked again two seconds later and he was gone.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/024.ogg"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"I didn't think anything about it until I got home and realized the streetlight across from McClary's has been out since February. Whole block's dark. But the kid wasn't.\"",
+      "text": "\"Didn't think about it till I got home and remembered that streetlight's been out since February. Whole block's dark. The kid wasn't.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/025.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]\"You didn't mention this.\"",
+      "text": "[shot:closeup person_b]\"You didn't — you didn't say anything.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/026.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"I was going to put it in the pad. I hadn't, yet.\"",
+      "text": "\"Was going to put it in the pad. Hadn't yet.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/027.mp3"
     },
     {
@@ -222,14 +222,14 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"What are you putting in the legal pad.\"",
+      "text": "\"What are you putting in the legal pad, Ben.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/034.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "(carefully) \"License plates. Cars that idle in the lot too long. Officers who come off-duty and act on-duty. Which parents at McClary's are encouraging what. Which kids come back. Which don't. Things like that.\"",
+      "text": "(carefully) \"License plates. Cars that idle in the lot too long. Cops who come in off-duty and act on-duty. Which parents at McClary's push what. Which kids come back. Which kids don't.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/035.mp3"
     },
     {
@@ -250,7 +250,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"How long.\"",
+      "text": "\"How long?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/038.mp3"
     },
     {
@@ -283,28 +283,28 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Sam hasn't said anything.\"",
+      "text": "\"And Sam hasn't — she hasn't said anything. To anybody.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/043.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"Sam is, right now, learning how to say nothing. She is not going to say anything for a little while. That is correct.\"",
+      "text": "\"Sam's learning how to say nothing. She's not going to say anything for a while. That's — that's the right call.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/044.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Ben. How do you know that.\"",
+      "text": "\"Ben. How do you know that?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/045.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "[shot:closeup person]\"I don't. I'm guessing. Based on what I know about Sam and what I know about her dad.\"",
+      "text": "[shot:closeup person]\"I don't. I'm guessing. Based on Sam. And her dad.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/046.mp3"
     },
     {
@@ -325,7 +325,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Ben. Her dad is the chief.\"",
+      "text": "\"Ben. Her dad is the chief. Of — of police. Of us.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/049.mp3"
     },
     {
@@ -344,7 +344,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup person_b]\"I brought the prints.\"",
+      "text": "[shot:closeup person_b]\"I brought the prints. They're — they're in the bag.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/052.mp3"
     },
     {
@@ -421,21 +421,21 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"How does your dad feel about that.\"",
+      "text": "\"How's your dad feel about that.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/065.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Ben. I don't know. He hasn't said anything. He's been — since Saturday night, he's been really weird. Quieter than usual. Mom asked him at dinner if he felt okay. He said yes. He did not, Ben. He did not feel okay.",
+      "text": "\"Ben, I don't — I don't know. He hasn't said anything. Since Saturday night he's been really weird. Weirder. Quiet-weird. Mom asked him at dinner if he felt okay and he said yes and he did NOT, Ben. He did not feel okay.",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/066.ogg"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "I saw him in the kitchen at two in the morning just standing there looking at the microwave.\"",
+      "text": "I saw him in the kitchen at two in the morning just — standing there. Looking at the microwave.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/067.ogg"
     },
     {
@@ -449,7 +449,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Just looking at it.\"",
+      "text": "\"Just looking at it. Like it was going to say something.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/069.mp3"
     },
     {
@@ -461,28 +461,28 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "(eventually) \"Can I keep these.\"",
+      "text": "(eventually) \"Can I keep these?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/071.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse]\"Dad will notice.\"",
+      "text": "[shot:closeup jesse]\"Dad'll notice. He notices — he'll notice.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/072.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"Can I take pictures of them with my phone, then give them back to you, and you put them back on the line before your dad comes home.\"",
+      "text": "\"Can I take pictures of them with my phone, give them back, and you put them back on the line before he's home.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/073.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Yeah. Yeah, that works.\"",
+      "text": "\"Yeah. Yeah, that works. That's smart. You're smart.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/074.mp3"
     },
     {
@@ -501,7 +501,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Yeah.\"",
+      "text": "\"Yeah?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/077.mp3"
     },
     {
@@ -529,7 +529,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse](short laugh) \"Sam is going to have her hands full.\"",
+      "text": "[shot:closeup jesse](short laugh) \"Sam's going to have her hands full.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/081.mp3"
     },
     {
@@ -543,7 +543,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"You think she knows.\"",
+      "text": "\"You think she knows?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/083.mp3"
     },
     {
@@ -571,7 +571,7 @@
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "[shot:closeup jesse]\"What do we do.\"",
+      "text": "[shot:closeup jesse]\"So what do we — what do we do?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/087.mp3"
     },
     {
@@ -583,21 +583,21 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"We keep noticing. We keep the pad. We do not, yet, go to anyone. We wait for one more thing. One more thing we can all three point at and say — this one, this is the one that makes the rest real. Then we talk to Sam. Then, maybe, we do something.\"",
+      "text": "\"We keep noticing. We keep the pad. We don't go to anybody yet. We wait for one more thing — one thing all three of us can point at and say, that one, that's the one that makes the rest real. Then we talk to Sam. Then maybe we do something.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/089.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"How long until the one more thing.\"",
+      "text": "\"How long till the one more thing?\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/090.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"Jess. I don't know. Soon. I'm not — I'm not psychic. I'm just patient.\"",
+      "text": "\"I don't know, Jess. Soon. I'm not psychic. I'm just patient.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/091.mp3"
     },
     {
@@ -611,14 +611,14 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"I am not.\"",
+      "text": "\"I'm not.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/093.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"You called Saturday's thing. You knew they'd come for me next.\"",
+      "text": "\"You called Saturday. You knew they'd come for me next.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/094.mp3"
     },
     {
@@ -635,14 +635,14 @@
       "t": "say",
       "char": "Ben",
       "expr": "neutral",
-      "text": "\"I guessed. Different from psychic.\"",
+      "text": "\"I guessed. That's different from psychic.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/097.mp3"
     },
     {
       "t": "say",
       "char": "Jesse",
       "expr": "neutral",
-      "text": "\"Yeah, yeah. Whatever. Okay.\"",
+      "text": "\"Yeah, yeah. Whatever. Okay. Psychic.\"",
       "voice": "assets/audio/voice/vol6_ch2_dumpster/098.mp3"
     },
     {

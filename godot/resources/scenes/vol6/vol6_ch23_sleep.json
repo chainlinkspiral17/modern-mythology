@@ -80,7 +80,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Mom. The pot roast.",
+      "text": "Mom. Is this — this is the pot roast.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/014.mp3"
     },
@@ -94,7 +94,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "I — I have not had this pot roast since April.",
+      "text": "I haven't had this pot roast since — since April. I counted. I didn't mean to count.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/016.mp3"
     },
@@ -153,7 +153,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "[shot:closeup person_b]What piano.",
+      "text": "[shot:closeup person_b]What — what piano? We have a piano? Since when do we have a piano?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/025.mp3"
     },
@@ -167,7 +167,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "You're buying a piano.",
+      "text": "You're buying a piano. An actual piano. A piano.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/027.mp3"
     },
@@ -195,7 +195,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Where is it going to go.",
+      "text": "Where does a piano even go?",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/031.mp3"
     },
@@ -249,7 +249,7 @@
     {
       "t": "say",
       "char": "Jesse",
-      "text": "Mom. I'm — I'm really glad.",
+      "text": "Mom. Dad. I'm — this is — I'm really glad. That came out small. I'm really, really glad.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/039.mp3"
     },
@@ -291,7 +291,7 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:night][shot:insert notebook]At nine-thirty Jesse is in his bedroom. He has the small spiral notebook with the bridge lyric on the page. He has a different notebook open beside it — the one he uses for general song-writing, the one he has been using since 2023.",
+      "text": "[mood:night][shot:insert notebook]Later, Jesse is in his bedroom. He has the small spiral notebook with the bridge lyric on the page. He has a different notebook open beside it — the one he uses for general song-writing, the one he has been using since 2023.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/047.mp3"
     },
     {
@@ -362,7 +362,7 @@
     },
     {
       "t": "narrate",
-      "text": "Ben gets home at five forty-one.",
+      "text": "Ben gets home in time for dinner.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/061.mp3"
     },
     {
@@ -391,7 +391,7 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Yeah.",
+      "text": "Yep. Day one.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/066.mp3"
     },
@@ -412,7 +412,7 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Yeah.",
+      "text": "Senior year. Weird.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/069.mp3"
     },
@@ -461,7 +461,7 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "Thanks.",
+      "text": "...Thank you. Really.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/076.mp3"
     },
@@ -475,7 +475,7 @@
     {
       "t": "say",
       "char": "Ben",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Okay. No thing. Not making a thing.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch23_sleep/078.mp3"
     },
@@ -541,7 +541,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert backpack]After dinner Ben goes upstairs. He packs his backpack for the morning. He sets the alarm for six. He gets in bed at nine forty-eight.",
+      "text": "[shot:insert backpack]After dinner Ben goes upstairs. He packs his backpack for the morning. He sets the alarm for six. He's in bed before ten, like he told Linda he would be.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/090.mp3"
     },
     {
@@ -561,7 +561,7 @@
     },
     {
       "t": "narrate",
-      "text": "Tomorrow Ben is at school at seven-thirty for early bird. Tomorrow Ben is in homeroom at eight. Tomorrow Ben is at football practice at three-thirty. Tomorrow is the first day of his senior year. Tomorrow is the day after the day before.",
+      "text": "Tomorrow: early bird. Homeroom. Practice at three-thirty. Senior year. Ben runs the list twice, the way he runs every list, and then makes himself stop.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/094.mp3"
     },
     {
@@ -605,7 +605,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert bed]She gets in bed at ten oh-five.",
+      "text": "[shot:insert bed]She gets in bed.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/103.mp3"
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:maya_bedroom_asleep]She thinks, just before sleep: Rick will say yes.",
+      "text": "[view:maya_bedroom_asleep]She thinks, just before sleep: Rick will say yes. Probably. Rick will say yes.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/105.mp3"
     },
     {
@@ -639,7 +639,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup diego]Diego, in his room, is at the desk again at ten forty-five.",
+      "text": "[shot:closeup diego]Diego, in his room, is at the desk again.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/110.mp3"
     },
     {
@@ -687,12 +687,12 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:closeup bianca]Bianca is in her bed at eleven-oh-two.",
+      "text": "[shot:closeup bianca]Bianca is in bed.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/120.mp3"
     },
     {
       "t": "narrate",
-      "text": "[shot:insert book]The book — the one about the woman in her late forties and the bee balm — is on the nightstand. She had finished it on the porch at eight twenty this evening. The ending was — by her own internal sense — fine. Not the ending she would have written. Fine.",
+      "text": "[shot:insert book]The book — the one about the woman in her late forties and the bee balm — is on the nightstand. She had finished it on the porch this evening. The ending was — by her own internal sense — fine. Not the ending she would have written. Fine.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/121.mp3"
     },
     {
@@ -716,7 +716,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette, at eleven-thirty, is at the window.",
+      "text": "[shot:insert window~]The Geller porch light at the end of the Marin cul-de-sac is on. Don's silhouette is at the window.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/126.mp3"
     },
     {
@@ -752,7 +752,7 @@
     },
     {
       "t": "narrate",
-      "text": "In a different cul-de-sac, the Henderson living room light goes off at eleven-eighteen. Eileen and Jim climb the stairs together.",
+      "text": "In a different cul-de-sac, the Henderson living room light goes off. Eileen and Jim climb the stairs together.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/133.mp3"
     },
     {
@@ -798,7 +798,7 @@
     },
     {
       "t": "narrate",
-      "text": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed at eleven-oh-two, has gotten up at eleven-thirty for a glass of water, is downstairs, has not yet gone back up.",
+      "text": "[view:meadowlark_circle_night][shot:closeup bianca]In a different cul-de-sac, the Marin house has the kitchen light still on. Bianca, who had gone to bed, has gotten up again for a glass of water, is downstairs, has not yet gone back up.",
       "voice": "assets/audio/voice/vol6_ch23_sleep/142.mp3"
     },
     {
