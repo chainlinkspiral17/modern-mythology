@@ -3826,6 +3826,186 @@
    "take": "assets/audio/voice/vol6_ch5_truck/097.mp3",
    "at": "2026-12-22",
    "new": "...Thank you. You didn't have to."
+  },
+  "vol6_ch0_prelude#47": {
+   "old": "[trip:1.2]At 3017 Verbena Way, in a converted half-bath off the garage that still has the original avocado tile from 1974, Rick Salazar is developing photographs.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/047.mp3",
+   "at": "2026-12-22",
+   "new": "[trip:1.2]At the Henderson house on Meadowlark Circle, in the old half-bath off the garage — the 1974 avocado tile still on the walls — Jesse's father is developing photographs."
+  },
+  "vol6_ch0_prelude#48": {
+   "old": "Rick Salazar is seventeen. Rick Salazar is the editor of the Harmony Creek High School newspaper, The Meadowlark, a position he takes more seriously than anyone has taken it in the paper's thirty-year history,",
+   "take": "assets/audio/voice/vol6_ch0_prelude/048.ogg",
+   "at": "2026-12-22",
+   "new": "Mr. Henderson spends more and more of his time in here lately. His wife has stopped asking about it. His son has started listening for the door."
+  },
+  "vol6_ch0_prelude#49": {
+   "old": "and which has not yet caused him to make a single friend he did not already have, and which he would not trade for anything.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/049.ogg",
+   "at": "2026-12-22",
+   "new": "He'd tell you it's a hobby. He'd tell you it relaxes him. These days he doesn't tell anybody much of anything."
+  },
+  "vol6_ch0_prelude#50": {
+   "old": "[shot:insert photograph]The photographs he is developing are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He does not know yet what is on them. That is the thing about film. You have to wait.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/050.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert photograph]The photographs are from Thursday. He had his camera at the corner of Gallatin and Fifth, shooting the new construction on the NexCorp lot. He doesn't know yet what's on them. That's the thing about film. You have to wait."
+  },
+  "vol6_ch0_prelude#51": {
+   "old": "[shot:insert tray]He slides the paper into the developer tray. He uses the tongs. He watches.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/051.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert tray]He slides the paper into the developer tray. Tongs. He watches."
+  },
+  "vol6_ch0_prelude#52": {
+   "old": "[beat:chill][panel:vol6_first_print][mood:macro_haze][shot:insert photograph~]The image comes up slowly, the way they always do — a grey wash that becomes shapes that becomes a photograph. The NexCorp van is in the frame. Two men in navy polo shirts.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/052.ogg",
+   "at": "2026-12-22",
+   "new": "[beat:chill][panel:vol6_first_print][mood:macro_haze][shot:insert photograph~]The image comes up slow, the way they always do — a grey wash that turns into shapes that turns into a picture. The NexCorp van. Two men in navy polo shirts."
+  },
+  "vol6_ch0_prelude#53": {
+   "old": "And, at the edge of the frame, half-cut-off by the border, a black pickup truck with Louisiana plates.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/053.ogg",
+   "at": "2026-12-22",
+   "new": "And at the very edge of the frame, half cut off by the border, a black pickup with Louisiana plates."
+  },
+  "vol6_ch0_prelude#54": {
+   "old": "Huh.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/054.mp3",
+   "at": "2026-12-22",
+   "speaker": "Mr. Henderson"
+  },
+  "vol6_ch0_prelude#55": {
+   "old": "[panel:off]He pins it on the line. He makes a note in his notebook. He will look at it again when the light is better.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/055.mp3",
+   "at": "2026-12-22",
+   "new": "[panel:off]He pins it on the line and writes something in his notebook. Then he stands there in the red light for a long time, looking at the edge of the frame, and doesn't hear his son go down the hall past the door."
+  },
+  "vol6_ch0_prelude#59": {
+   "old": "[trip:1.2]Maya Daigle is awake because Maya Daigle is always awake at 6:16. Maya Daigle has been waking at 6:16 since she was nine years old and her mother told her that the first hour of the day belongs to you and no one can take it.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/059.ogg",
+   "at": "2026-12-22",
+   "new": "[trip:1.2]Maya Daigle is awake because Maya Daigle is always awake at 6:16. She has been since she was nine, when her mother told her the first hour of the day belongs to you and nobody can take it."
+  },
+  "vol6_ch0_prelude#60": {
+   "old": "Her mother was right about very little, but she was right about this.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/060.ogg",
+   "at": "2026-12-22",
+   "new": "Her mother was wrong about almost everything. She was right about this."
+  },
+  "vol6_ch0_prelude#61": {
+   "old": "[mood:dawn_warm][shot:insert notebook]Maya is sitting cross-legged on her bed with a spiral notebook open in her lap. She is writing in her rapid, cramped hand that no one else can fully read, which is by design.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/061.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:dawn_warm][shot:insert notebook]Maya is cross-legged on her bed with a spiral notebook in her lap, writing in the fast, cramped hand nobody else can read. On purpose. Mostly on purpose."
+  },
+  "vol6_ch0_prelude#62": {
+   "old": "Sam said Diego hadn't come home. Sam said she wasn't worried but she texted me at midnight which is how I know she is worried.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/062.ogg",
+   "at": "2026-12-22",
+   "new": "Somebody called the house at midnight. Grandma took it in the kitchen with the door shut, which she never does. This morning she said one thing: the Ramos boy didn't come home."
+  },
+  "vol6_ch0_prelude#63": {
+   "old": "Sam worries in straight lines — she goes from one point to another without acknowledging the distance between them. The distance is always where the thing is.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/063.ogg",
+   "at": "2026-12-22",
+   "new": "So Sam Miller finds out today. I sat next to Sam Miller in bio for a whole semester and she noticed every single thing in that room except me. Which is fine. Which is totally fine."
+  },
+  "vol6_ch0_prelude#64": {
+   "old": "Things I know: Diego was working on something. Diego stopped talking about what he was working on, which means it got to the part where it got serious.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/064.ogg",
+   "at": "2026-12-22",
+   "new": "Things I know (a list, because lists are the only way I can think; sorry, notebook): Diego was working on something. Diego stopped talking about it. In every story ever, that's the part where it got serious."
+  },
+  "vol6_ch0_prelude#65": {
+   "old": "Diego did not tell Sam it got serious, which means he was protecting her, which means he thought she would try to stop him. Sam would try to stop him if she thought it was dangerous. Diego thought it was dangerous.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/065.ogg",
+   "at": "2026-12-22",
+   "new": "He didn't tell Sam it got serious, which means he was protecting her, which means he figured she'd try to stop him. Which she would. Which means he knew it was dangerous."
+  },
+  "vol6_ch0_prelude#66": {
+   "old": "Diego left anyway.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/066.ogg",
+   "at": "2026-12-22",
+   "new": "And he went anyway. Classic idiot-hero move. I already hate it."
+  },
+  "vol6_ch0_prelude#74": {
+   "old": "[trip:1.2]Ben Kowalski is in the back office of the Pit Stop Diner at 06:17 on a Sunday morning because the Pit Stop Diner opens at seven and Ben Kowalski is the kind of person who arrives an hour early,",
+   "take": "assets/audio/voice/vol6_ch0_prelude/074.ogg",
+   "at": "2026-12-22",
+   "new": "[trip:1.2]Ben Kowalski is in the back office of the Pit Stop before anybody else, because the diner opens at seven and Ben, who works the grill on weekends, likes to get there an hour early —"
+  },
+  "vol6_ch0_prelude#75": {
+   "old": "not because he has to, but because the hour before the diner opens is the only hour in the day that belongs entirely to the diner and not to the people in it.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/075.ogg",
+   "at": "2026-12-22",
+   "new": "not because anyone asked him to, but because the hour before the doors open is the only quiet hour he gets. No customers. No coaches. No dad."
+  },
+  "vol6_ch0_prelude#76": {
+   "old": "[shot:insert desk]He is sitting at the desk that used to be Rick's father's desk, in the chair that has been reupholstered twice, looking at a legal pad.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/076.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert desk]He's at the old desk in the back — the one that used to be Rick's father's — in the chair that's been reupholstered twice, his knees too big for the kneehole, a legal pad in front of him."
+  },
+  "vol6_ch0_prelude#77": {
+   "old": "[shot:insert legal_pad]On the legal pad, he has written, in his careful block letters:",
+   "take": "assets/audio/voice/vol6_ch0_prelude/077.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert legal_pad]On the legal pad, in careful block letters:"
+  },
+  "vol6_ch0_prelude#82": {
+   "old": "He is fifty-four years old and has owned this diner for eleven years and before that worked in it for six, and in those seventeen years he has developed a very precise sense of when a situation is about to become a situation.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/082.mp3",
+   "at": "2026-12-22",
+   "new": "He's seventeen and six-foot-four, and most of this town decided a long time ago that he isn't much of a talker — which is fine, because it means they talk in front of him. He's been listening since March. He knows what it feels like when a situation is about to become a situation."
+  },
+  "vol6_ch0_prelude#89": {
+   "old": "[mood:macro_haze][shot:insert van]At 6:19, a white NexCorp Residential Solutions van is parked beside the fence. The engine is off. No one gets out. The van has been there since 6:04.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/089.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:macro_haze][shot:insert van]A white NexCorp Residential Solutions van is parked beside the fence, engine off. Nobody gets out. It's been there since before it got light."
+  },
+  "vol6_ch0_prelude#92": {
+   "old": "He sends a text. He waits. The reply comes in forty seconds.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/092.mp3",
+   "at": "2026-12-22",
+   "new": "He sends a text. The answer comes back fast."
+  },
+  "vol6_ch0_prelude#99": {
+   "old": "[trip:1.2]Chief Dale Miller — Police Chief of Harmony Creek, thirteen years in the role, former marine, father of one, a man whose defining characteristic is, according to his daughter,",
+   "take": "assets/audio/voice/vol6_ch0_prelude/099.ogg",
+   "at": "2026-12-22",
+   "new": "[trip:1.2]Chief Dale Miller — thirteen years running the Harmony Creek police, ex-Marine, father of one, a man who, according to his daughter, is always the last person in any room to say what he actually thinks —"
+  },
+  "vol6_ch0_prelude#100": {
+   "old": "[shot:insert coffee]that he is always the last person in any room to say what he actually thinks — is standing at his kitchen counter at 6:24, waiting for his coffee to finish, reading a text message.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/100.ogg",
+   "at": "2026-12-22",
+   "new": "[shot:insert coffee]is at his kitchen counter waiting on the coffee, reading a text."
+  },
+  "vol6_ch0_prelude#105": {
+   "old": "[shot:insert phone][sfx:vn_pour 0.35 @73%]He reads it twice. He puts the phone on the counter. He pours his coffee.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/105.mp3",
+   "at": "2026-12-22",
+   "new": "He reads it twice. Puts the phone down. Pours his coffee."
+  },
+  "vol6_ch0_prelude#106": {
+   "old": "[sfx:vn_text_send 0.3 @46%]He picks the phone back up. He does not call the number. He types, instead: Understood. Give me the week. He sends it. He does not know if she will give him the week. He is buying time, which is the thing he does when he does not yet know what he thinks.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/106.mp3",
+   "at": "2026-12-22",
+   "new": "Picks the phone back up. Doesn't call. Types instead: Understood. Give me the week. Sends it. He has no idea if she'll give him the week. He's buying time, which is what he does when he doesn't know yet what he thinks."
+  },
+  "vol6_ch0_prelude#114": {
+   "old": "[shot:insert sprinklers][trip:1.2][fx:sprinklers off]At 6:28, the sprinklers on Meadowlark Circle finish their cycle. The cracked head on the Miller lawn sputters once and goes still, leaving a last thin arc of water that catches the early light for a moment and then falls.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/114.mp3",
+   "at": "2026-12-22",
+   "new": "When the sprinklers on Meadowlark Circle finish their cycle, the cracked head on the Miller lawn sputters once and goes still, leaving one last thin arc of water that catches the early light and falls."
+  },
+  "vol6_ch4_speak_spell#8": {
+   "old": "[shot:insert speak_and_spell~]It is broadcasting now. Its red speaker grille is glowing faintly. Not the ordinary amber of its ordinary LED — a different red, more like the red of the darkroom safelight in Mr. Henderson's converted broom closet across town.",
+   "take": "assets/audio/voice/vol6_ch4_speak_spell/008.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert speak_and_spell~]It is broadcasting now. Its red speaker grille is glowing faintly. Not the ordinary amber of its ordinary LED — a different red, more like the red of the darkroom safelight in the half-bath Mr. Henderson turned into a darkroom, across town."
   }
  }
 }

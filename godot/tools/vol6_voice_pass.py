@@ -15,6 +15,8 @@ file per draft, each a dict of edits:
     OPTS    {(scene, node): ["option 1", ...]}        a choice's option texts, in order
     RETIRE  {(scene, node): "why"}                   a narration line that only logged
                                                      coordinates: kept in place as "retired"
+    CARD    {(scene, node): {"text": .., "sub": ..}} an interlude card's title / subtitle
+                                                     (its clock time is a coordinate too)
 
 Voiced chapters: no node is inserted or removed (takes, cues and choices point
 at node positions). Every changed line is recorded in
@@ -90,12 +92,12 @@ def load_spec(path):
     spec = importlib.util.spec_from_file_location("voice_draft", p)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return {k: getattr(mod, k, {}) for k in ("TEXT", "CHAR", "OPTS", "RETIRE")}
+    return {k: getattr(mod, k, {}) for k in ("TEXT", "CHAR", "OPTS", "RETIRE", "CARD")}
 
 
 def apply(spec, dry=False):
     by_scene = {}
-    for kind in ("TEXT", "CHAR", "OPTS", "RETIRE"):
+    for kind in ("TEXT", "CHAR", "OPTS", "RETIRE", "CARD"):
         for (sid, i), v in spec[kind].items():
             by_scene.setdefault(sid, []).append((i, kind, v))
     try:
@@ -150,6 +152,12 @@ def apply(spec, dry=False):
                                 break
                         else:
                             raise SystemExit(f"{sid} #{i} option {k}: cannot find its text")
+            elif kind == "CARD":
+                if node.get("t") != "interlude":
+                    raise SystemExit(f"{sid} #{i} is not an interlude card")
+                for k2, v2 in v.items():
+                    if node.get(k2) != v2:
+                        obj = _replace_value(obj, k2, node[k2], v2) if k2 in node else _insert_key(obj, k2, v2)
             elif kind == "RETIRE":
                 if node.get("t") == "retired":
                     continue

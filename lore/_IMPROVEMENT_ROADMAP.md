@@ -3856,9 +3856,19 @@ TWO KNOTS for Andy (not fixed: the text decides):
   threatening authority figure ... more conflict, more stakes". Ch 5's Meadowlark
   scene and the chief's later scenes wait on Andy's call: keep the plot and change
   only the telling, or move/complicate the turn.
-- BEN'S AGE. The prelude makes Ben Kowalski fifty-four, the Pit Stop's owner;
+- BEN'S AGE. The prelude made Ben Kowalski fifty-four, the Pit Stop's owner;
   every later scene makes him a six-foot-four seventeen-year-old on the football
-  team (two-a-days, his father Bill). Andy's "quiet giant" reads as the teenager.
+  team (two-a-days, his father Bill). RESOLVED by Andy ("ben should be a teen with
+  the rest of the kids"): draft 5 fixes the prelude (below).
+- DRAFT 5, THE PRELUDE (Andy: "fix the prologue, I think it's wrong about the kid
+  in the darkroom, that should be jesse's dad"): the darkroom is Mr. Henderson's,
+  in the half-bath off the Henderson garage (the set's avocado tile kept; Ch 4's
+  "broom closet" made the half-bath too; the builder's docstring corrected), and its
+  "Huh." is his; Ben is seventeen; Maya no longer gets a midnight text from a Sam
+  who, in Ch 2, hasn't texted her since bio lab — somebody called her
+  grandmother's house; the title cards lose their clock times and house numbers.
+  Still open: the NexCorp coordinator in the van is "F. Thomas Henderson" — the
+  same surname as Jesse's family, a different voice in the voice map.
 Draft N+1 targets: Andy's call on the chief; then Ch 6–9 (Kwik Stop open / text /
 slushie, the Miller kitchen, Sam's bedroom, the safehouse, the Miller truck, Lake
 Palestine, the courthouse), Ch 11's kitchen and Ch 15's Kwik Stop; the interlude
