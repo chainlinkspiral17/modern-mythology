@@ -3835,6 +3835,17 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 823: Faust's two windows trimmed.**
+make_frame_ring trim on Faust's east window over the radiator (the loose
+sill board is the stool now, as deep as it was and 8 cm higher on the ring's
+bottom bar; the sill plant moved up with it) and the north window over the
+desk. The ring frames sit in the wall's centre, so `face_off` is -0.10.
+Support, overlap, furniture and aim gates clean; the east window rendered.
+Left as they are, with reasons: Simon's front window runs wall to wall (no
+wall for a casing); the New Orleans French windows' shutters fold back
+exactly where a casing would lie. Remaining ring "windows" are doors, a
+drive-thru, office glass and neon/brass frames.
+
 **2026-12-22 · pass 822: the hospice and garage windows trimmed.**
 make_frame_ring trim on the hospice room's north window (its loose sill board
 is the stool now, 14 cm proud; the rose's votive moved up onto it, z 1.00;
