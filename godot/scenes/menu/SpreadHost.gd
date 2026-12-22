@@ -94,7 +94,8 @@ func _scan_setups() -> void:
 				while fn != "":
 					if fn.begins_with("setup_") and fn.ends_with(".json"):
 						var sd := _load_json(GAMES_ROOT + dn + "/" + fn)
-						if not sd.is_empty():
+						# "hidden": true keeps an unfinished scenario off the spread.
+						if not sd.is_empty() and not bool(sd.get("hidden", false)):
 							setups.append({
 								"id": String(sd.get("id", fn.trim_prefix("setup_").trim_suffix(".json"))),
 								"title": String(sd.get("title", "")),

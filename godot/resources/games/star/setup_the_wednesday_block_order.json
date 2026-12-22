@@ -24,7 +24,7 @@
   "sanity": 5,
   "sanity_max": 7,
   "tension_stat": "fog",
-  "tension_label": "RECEIVING THE CEREMONY",
+  "tension_label": "BEFORE EIGHT",
   "tension_max": 10,
   "starting_hand": [
    "walk",
@@ -73,19 +73,19 @@
  "inertia_thresholds": [
   {
    "level": 0,
-   "label": "the plant is full of people",
+   "label": "the board is blank · the freezer holds its note",
    "tick_per_turn": 1,
    "effects": []
   },
   {
    "level": 2,
-   "label": "the étouffée smell fills the retail floor",
+   "label": "the phone is ringing · the chalk stub is short",
    "tick_per_turn": 1,
    "effects": []
   },
   {
    "level": 4,
-   "label": "the fifth story · Mrs Fontenot's father at V-E day",
+   "label": "two orders in your head and one on the board",
    "tick_per_turn": 1,
    "effects": [
     "gravity_deck_plus_1"
@@ -93,7 +93,7 @@
   },
   {
    "level": 6,
-   "label": "5:00 · Mr Theriot has the shovel",
+   "label": "7:56 · Couvillon is watching the board fill",
    "tick_per_turn": 1,
    "effects": [
     "claim_closest_unconnected_visitor"
@@ -101,7 +101,7 @@
   },
   {
    "level": 8,
-   "label": "5:30 · the room is waiting for your one sentence",
+   "label": "7:58 · the next call comes before the last is written",
    "tick_per_turn": 1,
    "effects": [
     "action_card_cost_plus_1"
@@ -109,7 +109,7 @@
   },
   {
    "level": 10,
-   "label": "6:04 · you're still in the plant · people are still here",
+   "label": "8:00 · the trucks are loading off a half-written board",
    "tick_per_turn": 1,
    "effects": [
     "reveal_inertia_finale"
@@ -119,18 +119,18 @@
  "claim_turns_to_consume": 3,
  "thresholds": [
   {
-   "id": "parking_lot",
-   "label": "PARKING LOT",
-   "ending_lore_token": "delphine_planted_the_sapling",
+   "id": "dock_door",
+   "label": "DOCK DOOR",
+   "ending_lore_token": "delphine_sent_the_wednesday_trucks",
    "visible_from_start": true,
-   "flavor": "The parking-lot planter that has been empty since '78 · Delphine's father took out the previous magnolia when it died in the freeze. The sapling goes in this planter. Someone brought soil in a bag."
+   "flavor": "Roll-up, out to the alley. At eight the trucks load off what's on the board."
   },
   {
-   "id": "the_truck",
-   "label": "THE TRUCK",
-   "ending_lore_token": "delphine_drove_away_with_the_records",
+   "id": "storefront",
+   "label": "STOREFRONT",
+   "ending_lore_token": "delphine_opened_on_a_full_board",
    "visible_from_start": true,
-   "flavor": "Your truck. Parked on Calliope. Passenger seat has three cardboard boxes of your grandfather's records · ledgers, receipts, the 1949 building permit. You will drive them home. You will not, tonight, open the boxes."
+   "flavor": "Glass door onto Calliope. The board behind you has the week's shape on it."
   }
  ],
  "max_turns": 7,

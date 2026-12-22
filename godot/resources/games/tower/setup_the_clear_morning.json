@@ -69,7 +69,8 @@
   },
   "loss_conditions": {
     "inertia_max": 11,
-    "report_shortened_to_pass": true
+    "report_shortened_to_pass": true,
+    "signed_before_he_finished": true
   },
   "inertia_thresholds": [
     {
@@ -480,7 +481,7 @@
       "title": "SIGN LAST",
       "time_cost": 1,
       "starter": true,
-      "flavor": "The third signature line. Rashid and Carl have signed. Sign after the inspector has read all twelve pages and closed the report: the turn after the last page.",
+      "flavor": "The third signature line. Rashid and Carl have signed. Sign after the inspector has read all twelve pages and closed the report: the turn after the last page. Signing before he's done ends the run.",
       "requires": [
         {
           "kind": "at_pos",
@@ -497,8 +498,32 @@
               "card": "check_chart",
               "then": [
                 {
-                  "kind": "log",
-                  "text": "He's still on page twelve. Let him close it. Sign next turn."
+                  "kind": "choose",
+                  "options": [
+                    {
+                      "label": "Wait for the inspector to finish",
+                      "effects": [
+                        {
+                          "kind": "log",
+                          "text": "He's still on page twelve. Let him close it. Sign next turn."
+                        }
+                      ]
+                    },
+                    {
+                      "label": "Sign now, before he's done \u00b7 LOSES THE RUN: the inspector won't pass a report signed ahead of him",
+                      "effects": [
+                        {
+                          "kind": "set_flag",
+                          "key": "signed_before_he_finished",
+                          "value": true
+                        },
+                        {
+                          "kind": "log",
+                          "text": "You sign the third line before Holloway is done. He sets the pen down. He won't put his name under yours."
+                        }
+                      ]
+                    }
+                  ]
                 }
               ],
               "else": [
@@ -549,8 +574,32 @@
           ],
           "else": [
             {
-              "kind": "log",
-              "text": "Not yet. Sign last, after he's read all twelve pages."
+              "kind": "choose",
+              "options": [
+                {
+                  "label": "Wait for the inspector to finish",
+                  "effects": [
+                    {
+                      "kind": "log",
+                      "text": "Not yet. Sign last, after he's read all twelve pages."
+                    }
+                  ]
+                },
+                {
+                  "label": "Sign now, before he's done \u00b7 LOSES THE RUN: the inspector won't pass a report signed ahead of him",
+                  "effects": [
+                    {
+                      "kind": "set_flag",
+                      "key": "signed_before_he_finished",
+                      "value": true
+                    },
+                    {
+                      "kind": "log",
+                      "text": "You sign the third line before Holloway is done. He sets the pen down. He won't put his name under yours."
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }

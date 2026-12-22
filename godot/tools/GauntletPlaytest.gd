@@ -57,6 +57,8 @@ func _scenarios() -> Array:
 			if only != "" and not key.begins_with(only):
 				continue
 			var setup: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(DATA + arc + "/" + f))
+			if bool(setup.get("hidden", false)) and only != key:
+				continue
 			out.append({"arcana": arc, "id": sid, "key": key,
 				"location": String(setup.get("location", "")),
 				"hand": String(setup.get("hand", "")),
@@ -310,8 +312,11 @@ func _state_line(g: Control) -> String:
 		var st: Dictionary = g._visitors_state[vid]
 		if st.get("arrived", false) and not st.get("consumed", false):
 			vis.append("%s@%s:%s%s" % [vid, st.get("pos", "?"), int(st.get("progress", 0)), "✓" if st.get("connected", false) else ""])
-	return "T%d %s time=%d inertia=%d sanity=%d at=%s conn=%d bindle=%s inv=%s hand=%s | %s" % [
-		g._turn, ["ACTION", "PLANNING", "SHADOW", "DRIFT", "UPKEEP"][int(g._phase)], g._time, g._inertia, g._sanity,
+	var extra: String = ""
+	if int(g._stagnation_per_turn) > 0 or int(g._stagnation) > 0:
+		extra = " stagnation=%d/%d" % [g._stagnation, int(g._setup.get("loss_conditions", {}).get("stagnation_max", 12))]
+	return "T%d %s time=%d inertia=%d%s sanity=%d at=%s conn=%d bindle=%s inv=%s hand=%s | %s" % [
+		g._turn, ["ACTION", "PLANNING", "SHADOW", "DRIFT", "UPKEEP"][int(g._phase)], g._time, g._inertia, extra, g._sanity,
 		g._player_pos, (g._connections_made as Array).size(), g._bindle_assembled, str(g._inventory),
 		",".join(PackedStringArray(g._hand_cards)), " ".join(vis)]
 

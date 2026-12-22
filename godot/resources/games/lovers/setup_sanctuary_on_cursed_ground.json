@@ -33,5 +33,7 @@
     {"visitor": "the_first_arriving", "turn": 2},
     {"visitor": "the_second_arriving", "turn": 5},
     {"visitor": "the_one_who_stays_outside", "turn": 8}
-  ]
+  ],
+  "hidden": true,
+  "hidden_reason": "Visitors not written yet; Andy asked to hide it from the spread until they are (2026-12-22)."
 }

@@ -203,6 +203,12 @@ BBS thread IDs: schema before content.
   live in the project files under gauntlet-playtest/cameras/.
 - **`visitor_schedule` turn 1 shows on turn 2.** Put a visitor in
   `scenario_visitors` with a start space to have them present on turn 1.
+- **Andy's calls (2026-12-22, later):** signing early in THE CLEAR MORNING
+  is a red choice that ends the run; unfinished scenarios carry
+  `"hidden": true` and stay off the spread (old_lacombe,
+  sanctuary_on_cursed_ground); hard majors are "beatable but hard": the
+  route peaks at 8 to 9 of 10 Stagnation and doing nothing loses by
+  turn 4 to 6. The playtest state line now prints Stagnation.
 - **Open engine wishes from the pace pass:** a `turn_at_least`
   requirement, an "any of" requirement group, `advance_visitor_step`
   picking the visitor whose next step matches, and showing card-gating

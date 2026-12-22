@@ -24,7 +24,7 @@
     "inertia_per_turn": 0,
     "sanity": 3,
     "sanity_max": 5,
-    "stagnation": 4,
+    "stagnation": 5,
     "stagnation_per_turn": 1,
     "doubt": 3,
     "doubt_max": 7,
