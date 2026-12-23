@@ -36,14 +36,17 @@ end
 until action
 play read_it_out_loud
 play close_eyes
+play check_chart
 end
 until action
 play read_it_out_loud
 play close_eyes
+play check_chart
 end
 until action
 play read_it_out_loud
 pick 0
+play check_chart
 go ward_2
 go corridor_s
 play step_through

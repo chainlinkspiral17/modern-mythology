@@ -1,5 +1,6 @@
 # THE MATINEE TEST REEL by hand: keep the kid company, CALL FOCUS soft, better, SHARP, shut
 # the booth down with Theo, SEARCH the posts for the dead one, STEP THROUGH the lot porch.
+# The drift comes two a turn in the empty daylight: pour and pop between calls to keep it down.
 #   --script res://tools/gauntlet_routes/moon_the_matinee_test_reel.txt --only moon/the_matinee_test_reel --seed 1   (ends "RESULT · won" on turn 6)
 play keep_the_kid_company
 go soda_fountain
@@ -8,7 +9,7 @@ go popcorn
 play pop_corn
 end
 until action
-go picture_window
+play pop_corn
 go soda_fountain
 play pour_soda
 go picture_window
@@ -16,11 +17,13 @@ end
 until action
 play call_focus
 pick 0
+go soda_fountain
+play pour_soda
 go popcorn
 play pop_corn
-go picture_window
 end
 until action
+go picture_window
 play call_focus
 pick 0
 go soda_fountain
@@ -36,4 +39,7 @@ go lot_porch
 play search
 end
 until action
+go soda_fountain
+play pour_soda
+go lot_porch
 play step_through

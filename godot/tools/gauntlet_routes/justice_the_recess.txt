@@ -1,26 +1,37 @@
 # THE RECESS by hand: eat the sandwich (SHORT REST in chambers), talk with Erica about
-# anything but the case (FOCUS), agree with Dupre three times (STIPULATE); bag stays shut.
+# anything but the case (FOCUS), agree with Dupre three times (STIPULATE); bag stays shut,
+# and the weight comes two a turn, so leave it shut every turn (ENTER EVIDENCE, first option).
 #   --script res://tools/gauntlet_routes/justice_the_recess.txt --only justice/the_recess --seed 1
 # Ends "RESULT · won" on turn 6.
 play short_rest
+play enter_evidence
+pick 0
 end
 until action
 pick 1
 play focus
+play enter_evidence
+pick 0
 end
 until action
 pick 1
+play enter_evidence
+pick 0
 go plaintiff_table
 go corridor
 end
 until action
 pick 1
 play stipulate
+play enter_evidence
+pick 0
 go plaintiff_table
 end
 until action
 pick 1
 play stipulate
+play enter_evidence
+pick 0
 end
 until action
 pick 1

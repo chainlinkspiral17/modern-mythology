@@ -20,7 +20,7 @@
   "time": 6,
   "time_per_turn": 6,
   "inertia": 0,
-  "inertia_per_turn": 1,
+  "inertia_per_turn": 3,
   "sanity": 6,
   "sanity_max": 7,
   "tension_stat": "call",

@@ -8,8 +8,8 @@ import os, sys
 _BT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 if _BT not in sys.path: sys.path.insert(0, _BT)
 from _props import palette as P
-from _props.geometry import clear_scene, make_box, make_cyl, export_glb
-from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding
+from _props.geometry import clear_scene, make_box, make_cyl, make_taper_cyl, export_glb
+from _props.structure import make_floor, make_wall, make_ceiling, make_crown_molding, make_frame_ring
 from _props.decor import make_wall_clock, make_faded_poster, make_floor_plant
 from _props.safety import make_smoke_detector, make_sprinkler
 
@@ -22,6 +22,8 @@ COL_BOTTLE_GREEN = (0.20, 0.42, 0.30, 1.0); COL_NEON_OPEN = (0.96, 0.32, 0.42, 1
 COL_LAMP = (0.96, 0.74, 0.42, 1.0)
 
 ROOM_W = 5.0; ROOM_D = 8.5; CEIL = 2.90
+NEON_Z = 2.65                       # the neon's centre: above the mirror (top 2.50), under the crown
+SCONCE_S = (-1.35, 0.25, 2.15)      # the south sconce's shade (Wall_S_W's room face is y 0.10)
 
 
 def build_shell():
@@ -98,9 +100,41 @@ def build_booths():
 
 
 def build_neon_open():
-    # Single neon sign in N corner, low and warm
-    make_box("Neon_Open_BG", (-1.40, ROOM_D-0.10, 2.50), (0.80, 0.04, 0.30), COL_NEON_OPEN)
-    make_box("Neon_Open_Letters", (-1.40, ROOM_D-0.12, 2.50), (0.005, 0.60, 0.18), P.PAPER)
+    # Single neon sign in N corner, low and warm.
+    # (round 6) Flat on Wall_N's face (y ROOM_D-0.10), between the mirror's
+    # top (2.50) and the crown (2.80): the backing was half inside the wall
+    # and the letters were a plate 0.60 deep standing out of it edge-on.
+    face_y = ROOM_D - 0.10
+    make_box("Neon_Open_BG", (-1.40, face_y - 0.02, NEON_Z), (0.80, 0.04, 0.28), COL_NEON_OPEN)
+    make_box("Neon_Open_Letters", (-1.40, face_y - 0.04 - 0.003, NEON_Z), (0.60, 0.005, 0.18), P.PAPER)
+
+
+def build_south_end():
+    """(round 6) The south end — the front door and the alley corner — had
+    no fixture and no light: a black end of the room. A brass wall sconce
+    on Wall_S_W's room face lights both (its practical is
+    Sconce_S_Bulb_Practical in mixing_glass.tscn), and the front opening
+    gets its door."""
+    wy = 0.10                         # Wall_S_W's room face
+    sx, sz = SCONCE_S[0], SCONCE_S[2]
+    make_box("Sconce_S_Plate", (sx, wy + 0.01, sz), (0.12, 0.02, 0.20), COL_BAR_COPPER)
+    make_box("Sconce_S_Arm", (sx, wy + 0.08, sz - 0.04), (0.025, 0.12, 0.025), COL_BAR_COPPER)
+    make_taper_cyl("Sconce_S_Shade", (sx, SCONCE_S[1], sz - 0.01), 0.07, 0.04, 0.12,
+                   (0.92, 0.80, 0.58, 0.80), segments=10)
+    make_cyl("Sconce_S_Bulb", (sx, SCONCE_S[1], sz - 0.06), 0.03, 0.05, COL_LAMP, segments=8)
+    # The front door: the S opening (x -0.8 .. 0.8) closed by a header,
+    # a frame, a single leaf hinged on the W jamb and a glazed sidelight.
+    make_box("Wall_S_Header", (0.0, 0.0, (2.20 + CEIL) / 2.0), (1.60, 0.20, CEIL - 2.20), PAL["wall"])
+    make_frame_ring("FrontDoor_Frame", (0.0, 0.0, 1.10), (1.60, 0.20, 2.20), COL_BAR_WOOD)
+    lx0, lx1 = -0.74, 0.16
+    make_box("FrontDoor_Leaf", ((lx0 + lx1) / 2.0, 0.0, 1.10), (lx1 - lx0, 0.045, 2.08), COL_BACK_WOOD)
+    make_box("FrontDoor_Leaf_Glass", ((lx0 + lx1) / 2.0, 0.0255, 1.55), (0.40, 0.005, 0.56),
+             (0.42, 0.48, 0.52, 0.70))
+    make_box("FrontDoor_Handle", (lx1 - 0.10, 0.045, 1.05), (0.03, 0.05, 0.30), COL_BAR_COPPER)
+    make_box("FrontDoor_Mullion", (lx1 + 0.02, 0.0, 1.10), (0.04, 0.10, 2.08), COL_BAR_WOOD)
+    make_box("FrontDoor_Side_Kick", ((lx1 + 0.04 + 0.74) / 2.0, 0.0, 0.48), (0.74 - lx1 - 0.04, 0.06, 0.84), COL_BACK_WOOD)
+    make_box("FrontDoor_Side_Glass", ((lx1 + 0.04 + 0.74) / 2.0, 0.0, 1.52), (0.74 - lx1 - 0.04, 0.005, 1.24),
+             (0.42, 0.48, 0.52, 0.70))
 
 
 def build_ceiling_infra():
@@ -523,6 +557,7 @@ def main():
     build_backbar()
     build_booths()
     build_neon_open()
+    build_south_end()
     build_ceiling_infra()
     build_decor()
     build_bar_tools_and_glassware()

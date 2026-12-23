@@ -8,6 +8,7 @@ end
 until action
 go back_room_door
 play carry
+play settle_up
 end
 until action
 play carry

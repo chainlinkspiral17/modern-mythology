@@ -20,7 +20,7 @@
   "time": 5,
   "time_per_turn": 5,
   "inertia": 2,
-  "inertia_per_turn": 1,
+  "inertia_per_turn": 3,
   "sanity": 5,
   "sanity_max": 6,
   "tension_stat": "tilt",

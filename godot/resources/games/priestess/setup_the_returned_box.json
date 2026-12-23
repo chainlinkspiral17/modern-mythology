@@ -25,7 +25,7 @@
   "sanity_max": 6,
   "stagnation": 1,
   "stagnation_per_turn": 1,
-  "doubt": 1,
+  "doubt": 3,
   "doubt_max": 7,
   "insight": 1,
   "starting_master_reel": 2,

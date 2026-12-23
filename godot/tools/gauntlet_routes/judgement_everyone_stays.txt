@@ -1,21 +1,29 @@
 # EVERYONE STAYS by hand: a candle, the lamp bell for Sister Beatrice, a row walked with Decoteau, then
 # three names read all the way through once Beatrice calls them (turn 4 on, one a turn), a marigold beside Mrs Trahan's.
+# The call comes three a turn: a candle and a marigold every turn keep it down.
 #   --script res://tools/gauntlet_routes/judgement_everyone_stays.txt --only judgement/everyone_stays --seed 1
 # Ends "RESULT · won" on turn 7.
 play light_candle
+play leave_flower
 go lamp_central
 end
 until action
 play ring_lamp
 go central_mausoleum
 go vault_row_w
+play light_candle
+play leave_flower
 end
 until action
 play walk_row
+play light_candle
+play leave_flower
 end
 until action
 play read_name
 pick 0
+play light_candle
+play leave_flower
 end
 until action
 # A CANDLE BLEW OUT: re-light it
@@ -24,10 +32,12 @@ go central_mausoleum
 play read_name
 pick 0
 play leave_flower
+play light_candle
 end
 until action
 play read_name
 pick 0
+play light_candle
 end
 until action
 go gate

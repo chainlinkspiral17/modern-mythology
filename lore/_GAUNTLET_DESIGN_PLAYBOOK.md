@@ -174,6 +174,77 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-23 (later) · the rooms and faces come from the visual novel
+
+- **Andy's call:** "Use the most up to date versions of scenes and
+  backgrounds from the visual novel" and "Portraits should be the 3D,
+  using the style of the visual novel as well."
+- **Rooms load through the VN's Background3D.** Where the VN has a preset
+  for the place (`_LOCATION_VN_PRESET`: diner, cathedral_interior,
+  bungalow_interior, riverboat_interior, chapel_exterior, carnival_lot,
+  courthouse_chamber, parish_cemetery, simon_apartment), the gauntlet
+  loads that preset, with its env, lights and post stack. Other rooms go
+  through `Background3D.load_spec()` with their own scene, so they still
+  get the VN's passes. The per-space `fp_cameras` retarget the same
+  camera. Fix a room's look in its VN preset, not in the gauntlet.
+- **Faces are VN portraits.** `GauntletPortraits.gd` renders each model
+  once per session with the VN's Portrait3D (one alive at a time) and
+  paints it into the texture the 2D face already fills; headless runs
+  keep the 2D face. `GauntletCastSlots.gd` stands up to two people at your
+  space as live Portrait3D busts over the room, the way the VN stages a
+  scene. A visitor with no model keeps their 2D face.
+- **Medium is tightened a little (Andy's call):** the bot now peaks near
+  45% on medium, 31% on easy and 59% on hard.
+
+### 2026-12-23 · the bot plays to win, and "hard" gets measured
+
+- **The bot is the difficulty gauge.** `GauntletPlaytest --runs 3 --seed 1`
+  now values cards by what their effects do (win conditions, deadlines,
+  relief) and walks toward what's worth doing, so it wins most runs. Read
+  its per-scenario "peak %" (how close a loss stat came to its max):
+  under about 30% on a hard scenario means it's hard in name only. After
+  this pass, hard scenarios peak at 72 to 92%.
+- **`inertia_thresholds[].tick_per_turn` and `effects` do nothing.** Only
+  `starting_state.inertia_per_turn` ticks. When free (0 Time) relief cards
+  exist, the tick must roughly match the relief a turn can buy.
+- **Don't run the bot and a route for one scenario at once:** a route can
+  resume the bot's mid-run save from the shared user:// folder.
+- **Every space needs its own camera,** including setup-added spaces
+  (`scenario_spaces_additions`). The engine borrows a neighbour's and logs
+  "no camera for" when one is missing.
+- **Engine fixes this pass:** SIT WITH ends the phase through planning;
+  step cards land on the visitor whose next step matches; step chains
+  connect at 4/4; requirement kinds `turn_at_least` and `any_of`; the
+  CLOCK line shows beats a card in hand waits on; threats.json is optional.
+
+### 2026-12-23 · screen review · five routes played on screen, frame by frame
+
+Five hand routes (THE LEAP, THE TASTING, THE SUPPLY SKIFF, THE LAST
+SUNDAY, THE MATINEE SHIFT) replayed in the 3D view with a picture after
+every command, read the way a first-time player reads them.
+
+- **Take play-test pictures with a private user dir.** Godot's `user://`
+  is shared by every process on the machine; a helper's bot wrote a
+  mid-run save that a screenshot run resumed (THE TASTING started in
+  DRIFT). Run picture passes with `XDG_DATA_HOME` set to a temp copy.
+- **A RichTextLabel needs all four sizes.** Overriding only
+  `normal_font_size` left `[b]` and `[i]` at 16 px, so every bold card
+  name in VISITORS wrapped its row. `_rt_sizes(rt, n)` sets them together.
+- **The coach lives bottom-left, above the LOG.** Centred under the top
+  bar it hid the TURN / PLANNING banner and pushed toasts over the room.
+  Banners and toasts own the top centre; the coach follows the dock.
+- **Name things the way this run names them.** The goal said "inertia"
+  where the top bar said Tilt or Loneliness; toasts said "next:
+  DELIVER" on a riverboat with no DELIVER card; the Gravity popup said
+  `the_kid_at_the_glass`. Use `_inertia_name()`, `_step_card_title(i)`
+  and `_fx_visitor()` / `_fx_space()` in anything a player reads.
+- **The whole hand fits.** Tiles shrink (96 → 62 px) to show every card;
+  a long word drops the title's size instead of splitting mid-word.
+- **A space without a camera borrows its neighbour's.** A setup-added
+  space with no `fp_cameras` entry used to drop the run to the top-down
+  map for that step; it now looks from an adjacent space and logs
+  "no camera for X". Still give the space its own camera.
+
 ### 2026-12-22 (later) · middle pace, cameras per space, faces in the room
 
 - **Andy's pace call:** an average run should win near the middle of its
@@ -201,8 +272,8 @@ BBS thread IDs: schema before content.
   x≈900 and above y≈520 at 1280×720, clear of the HUD panels. Check with
   `GauntletPlaytest --camera-tour arcana/id --hud off`; contact sheets
   live in the project files under gauntlet-playtest/cameras/.
-- **`visitor_schedule` turn 1 shows on turn 2.** Put a visitor in
-  `scenario_visitors` with a start space to have them present on turn 1.
+- **`visitor_schedule` turn 1 means turn 1** (fixed 2026-12-23; before
+  that it showed on turn 2).
 - **Andy's calls (2026-12-22, later):** signing early in THE CLEAR MORNING
   is a red choice that ends the run; unfinished scenarios carry
   `"hidden": true` and stay off the spread (old_lacombe,

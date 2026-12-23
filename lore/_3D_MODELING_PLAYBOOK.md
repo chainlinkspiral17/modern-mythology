@@ -399,6 +399,44 @@ Louisville's hurricane-deck proportions"). Don't guess at numbers.
 
 ## Recent lessons
 
+### 2026-12-22 · a round wall is turned slabs, and a door is drawn on the faces people see (round 6 camera pass)
+
+- **A ring of axis-aligned boxes is not a wall.** bayou_lighthouse built its
+  round tower from 16 slabs placed round a circle but never turned: N and S
+  read as wall, E and W were 20 cm fins edge-on with sky between them, and
+  the window sat inside a slab. A curved wall is `make_rot_box` slabs at the
+  polygon's apothem, yawed to the tangent (`face_yaw`), each as long as the
+  OUTER face's side plus 1 cm, so neighbours overlap inside the wall and the
+  spare end hides behind the next slab's room face. Centre side k at
+  k * 360/N so the compass sides are flat: things hang on a FACE
+  (`on_face(deg, lat, out, z)`), never on an x/y guessed from the old boxes.
+- **Turning the wall moves everything hung on it.** The clock, calendar,
+  life ring and coats were all placed against the old slabs' faces; each was
+  re-seated on a named side. A prop placed against a wall must be re-derived
+  when the wall changes, and a closed ring exposes what stood outside it (the
+  kerosene heater was at r 2.8, outside the 2.4 m tower).
+- **A door inside the wall shows from neither side.** roberts_house's front
+  and back doors and ember_ash_office's alley door sat in the wall's
+  thickness (the room face coplanar with the wall's, the storm door and the
+  knob behind the siding). With no cut opening, a door is a leaf on EACH face
+  people see — room side proud of the wall face, street side on the siding's
+  outer face — with the storm/screen door, knob and mat outside that. Where
+  the wall is cut (lighthouse, mixing glass front), the frame lines the
+  reveal and the leaf sits a few cm back from the room face.
+- **A hatch painted on a ceiling hides what it opens onto.** The lens hatch
+  was a dark square under a solid slab, so the lens above could never be
+  seen, and a full-turn spiral stair put a tread right under it. The ceiling
+  is four slabs round a real hole, and the stair turns 240 deg so its top
+  tread stops beside the hatch with open air beneath it.
+- **A thin sign is thin in the axis of the wall's normal.** Neon_Open_Letters
+  was (0.005, 0.60, 0.18) on a north wall: a 60 cm plate standing out of
+  it. For an X-running wall the size is (width, depth, height).
+- **A dark end of a room needs a fixture first.** The mixing glass's south
+  end and the ember alley had no lit fixture in view; the light that existed
+  (the alley lamp) sat inside the brick. Each got a visible fixture (brass
+  sconce; gooseneck over the door) with its practical at the bulb, named
+  `<Fixture>_Practical` / `Prac_<Fixture>` so the pair greps together.
+
 ### 2026-12-22 · Godot 4.6 cannot read a JPEG with Blender's ICC profile (pass 825)
 
 - The Steam Machine's Blender writes an APP2 "ICC_PROFILE" segment into every

@@ -210,6 +210,11 @@ const BASIC_RESTING := ["walk", "focus", "search", "short_rest"]
 var _basic_played_on: Dictionary = {}
 # Set by connect_visitor_at_my_pos; read by end_action_phase.only_if_connected.
 var _sat_and_connected: bool = false
+var _end_action_pending: bool = false
+# The visitor the last GREET / LISTEN / DELIVER / SIT WITH step landed
+# on, so the card's follow-on effects (place the order, take it, sit)
+# act on the same person on a crowded space.
+var _last_step_vid: String = ""
 var _meta: Dictionary = {}
 # Every flag / meta key this run's cards and Gravity deck can set. A
 # NAMED win or loss condition (require_tab_settled, sat_on_the_stool)
@@ -540,15 +545,12 @@ func _ready() -> void:
 		_log_line("")
 		_log_line("[color=#6e6258][i]%s[/i][/color]" % hint)
 	_log_line("")
-	var hand_titles: PackedStringArray = []
-	for hc: String in _hand_cards:
-		hand_titles.append(String((_action_cards.get(hc, {}) as Dictionary).get("title", hc.to_upper())))
-	_log_line("[color=#7c8398]In hand: %s[/color]" % " · ".join(hand_titles))
+	# The hand is on screen under the log; listing it here as well
+	# only pushed the scene's opening lines out of the pane.
 	# Arcana bookend title card over the opening log — click to begin.
 	call_deferred("_show_arcana_title_card")
 	call_deferred("_coach_start_if_due")
-	_log_line("[color=#7c8398]Phase: %s — click cards to play, then End Action →[/color]" %
-		Phase.keys()[_phase])
+	_log_line("[color=#7c8398]Play cards from your hand, then End Action →[/color]")
 	_log_line("")
 	_render()
 	# The FULL LOG modal (title + scene + direction hint full-screen)
@@ -845,9 +847,9 @@ func _show_toast(text: String, accent_hex: String = "#c8a268") -> void:
 	await get_tree().process_frame
 	if not is_instance_valid(pop):
 		return
-	var top_y: float = 80.0
-	if _coach != null and is_instance_valid(_coach) and _coach.visible:
-		top_y = _coach.position.y + _coach.size.y + 8.0
+	# Under the phase banner (y 50); the coach lives bottom-left now,
+	# so the lane is always clear.
+	var top_y: float = 88.0
 	pop.position = Vector2((view.x - pop.size.x) * 0.5, top_y + float(slot % 4) * (pop.size.y + 6.0))
 	pop.modulate = Color(1, 1, 1, 0)
 	var t := create_tween()
@@ -922,13 +924,88 @@ func _art_path_visitor_face(vid: String) -> String:
 # Deterministic by vid → the same visitor always wears the same face.
 const _VISITOR_BUST := preload("res://scripts/vn/VnBustPortrait.gd")
 func _visitor_face_texture(vid: String) -> Texture2D:
+	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var png: Texture2D = _load_texture_silent(_art_path_visitor_face(vid))
 	if png != null:
+		# the VN's order: a character's 3D model comes before any 2D art
+		# (CharLayer PRIORITY 1); the painted face shows until it renders
+		if not bool(vdef.get("stationary", false)):
+			var p3png: Texture2D = _portraits().texture_for(vid, vdef, png)
+			if p3png != null:
+				return p3png
 		return png
-	var vdef: Dictionary = _visitors_def.get(vid, {})
 	var accent: Color = Color(String(vdef.get("accent", "#c8a268")))
+	# A thing (a letter, a dish, a phone on the bar) wears a card face,
+	# not a human bust.
+	if bool(vdef.get("stationary", false)):
+		return _object_card_icon(vid, accent)
 	var mood: String = String(vdef.get("mood", "neutral"))
-	return _VISITOR_BUST.texture(vid, mood, accent, "open", _derive_visitor_look(vid, vdef))
+	var bust: Texture2D = _VISITOR_BUST.texture(vid, mood, accent, "open", _derive_visitor_look(vid, vdef))
+	# (2026-12-23) the visual novel's 3D face when the character has a
+	# model: the VN's Portrait3D renders it once, into this same texture
+	var p3: Texture2D = _portraits().texture_for(vid, vdef, bust)
+	return p3 if p3 != null else bust
+
+
+const _PORTRAITS_SCRIPT := preload("res://scenes/games/GauntletPortraits.gd")
+const _SLOTS_SCRIPT := preload("res://scenes/games/GauntletCastSlots.gd")
+var _fp_slots: Control = null
+func _fp_slots_node() -> Control:
+	if _fp_slots == null or not is_instance_valid(_fp_slots) or _fp_slots.get_parent() != _board_content:
+		_fp_slots = _SLOTS_SCRIPT.new()
+		_fp_slots.name = "fp_cast_slots"
+		_board_content.add_child(_fp_slots)
+	return _fp_slots
+var _portraits_node: Node = null
+func _portraits() -> Node:
+	if _portraits_node == null or not is_instance_valid(_portraits_node):
+		_portraits_node = _PORTRAITS_SCRIPT.new()
+		_portraits_node.name = "gauntlet_portraits"
+		add_child(_portraits_node)
+	return _portraits_node
+
+
+# A small upright card in the visitor's accent colour with a diamond pip:
+# the icon for stationary visitors in the visitor list, the arrival
+# popup and the card view.
+var _object_icon_cache: Dictionary = {}
+func _object_card_icon(vid: String, accent: Color) -> Texture2D:
+	if _object_icon_cache.has(vid):
+		return _object_icon_cache[vid]
+	var n: int = 96
+	var img := Image.create(n, n, false, Image.FORMAT_RGBA8)
+	img.fill(Color(0, 0, 0, 0))
+	var w: int = 62
+	var h: int = 88
+	var x0: int = (n - w) / 2
+	var y0: int = (n - h) / 2
+	var face := Color(0.09, 0.08, 0.10)
+	var inner := accent.darkened(0.55)
+	for y in range(y0, y0 + h):
+		for x in range(x0, x0 + w):
+			var dx: int = mini(x - x0, x0 + w - 1 - x)
+			var dy: int = mini(y - y0, y0 + h - 1 - y)
+			# Rounded corners: skip the outer pixels of each corner.
+			if dx + dy < 3:
+				continue
+			var c: Color = face
+			if dx < 3 or dy < 3:
+				c = accent
+			elif dx == 6 or dy == 6:
+				c = inner
+			img.set_pixel(x, y, c)
+	# The pip: a filled diamond in the middle.
+	var cx: int = n / 2
+	var cy: int = n / 2
+	var r: int = 16
+	for y in range(cy - r, cy + r + 1):
+		for x in range(cx - r, cx + r + 1):
+			var d: int = absi(x - cx) + absi(y - cy)
+			if d <= r:
+				img.set_pixel(x, y, accent if d < r - 2 else accent.lightened(0.35))
+	var tex := ImageTexture.create_from_image(img)
+	_object_icon_cache[vid] = tex
+	return tex
 
 
 # Curated bespoke faces for the marquee RECURRING cast (the D'Ambrosio
@@ -1125,9 +1202,12 @@ func _art_path_meeple(id: String) -> String:
 
 # ── Data loading ─────────────────────────────────────────────────────
 
-func _load_json(path: String) -> Dictionary:
+func _load_json(path: String, optional: bool = false) -> Dictionary:
 	if not FileAccess.file_exists(path):
-		push_error("Gauntlet: missing data file: " + path)
+		# An optional file (threats.json: most arcana have none) is
+		# simply absent; only a required one is an error.
+		if not optional:
+			push_error("Gauntlet: missing data file: " + path)
 		return {}
 	var f := FileAccess.open(path, FileAccess.READ)
 	if f == null:
@@ -1228,7 +1308,7 @@ func _load_data() -> void:
 	_piles_def = i_def.get("piles", {})
 	_items_def = i_def.get("items", {})
 	# Threats (optional file)
-	var t_def := _load_json(arc_root + "threats.json")
+	var t_def := _load_json(arc_root + "threats.json", true)
 	_threats_def = t_def.get("threats", {})
 	# Location + hand
 	_location = _load_json(DATA_ROOT + "locations/" + _location_id + ".json")
@@ -1611,6 +1691,13 @@ func _init_run() -> void:
 			"claimed_turn": -1,
 			"progress": 0,
 		}
+		# Turn 1 means present on turn 1. Arrivals run at the start of
+		# each turn from turn 2 on, so before this a turn-1 entry walked
+		# in on turn 2, the same as a turn-2 one.
+		if int(_visitors_state[vid2]["scheduled_turn"]) <= 1:
+			_visitors_state[vid2]["arrived"] = true
+			_visitors_state[vid2]["arrived_turn"] = 1
+			_visitors_state[vid2]["pos"] = _visitors_state[vid2]["arrival_pos"]
 	# Conditional visitors — their arrival is triggered by an in-game
 	# event, not by scenario placement. Register them so the trigger
 	# can flip them to arrived later, but don't surface them yet.
@@ -1959,7 +2046,7 @@ func _build_ui() -> void:
 	_goal_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_goal_label.custom_minimum_size = Vector2(0, 18)
 	_goal_label.add_theme_color_override("default_color", C_TEXT)
-	_goal_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_goal_label, 12)
 	v_vb.add_child(_goal_label)
 	var v_scroll := ScrollContainer.new()
 	v_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -1989,7 +2076,7 @@ func _build_ui() -> void:
 	_gravity_card_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	_gravity_card_label.custom_minimum_size = Vector2(0, 20)
 	_gravity_card_label.add_theme_color_override("default_color", C_TEXT)
-	_gravity_card_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_gravity_card_label, 12)
 	_gravity_card_label.text = "[color=#7c8398]Deck — 12 remaining · click ⛶ for details[/color]"
 	grav_vb.add_child(_gravity_card_label)
 	right.add_child(grav_panel)
@@ -2011,7 +2098,7 @@ func _build_ui() -> void:
 	_inv_summary_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	_inv_summary_label.custom_minimum_size = Vector2(0, 20)
 	_inv_summary_label.add_theme_color_override("default_color", C_TEXT)
-	_inv_summary_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_inv_summary_label, 12)
 	_inv_summary_label.text = "[color=#7c8398](nothing yet — search a pile)[/color]"
 	inv_vb.add_child(_inv_summary_label)
 	right.add_child(inv_panel)
@@ -2157,6 +2244,18 @@ func _build_ui() -> void:
 	hand_scroll.add_child(_hand_box)
 	_apply_legible_theme()
 	_relayout_hud()
+
+
+# One type size for a HUD RichTextLabel. Overriding only
+# normal_font_size left [b] and [i] at the 16 px default, so every
+# bold card name ("through HEAR THE STORIES", "next GREET") and every
+# italic arrival hint in the VISITORS pane drew a third larger than
+# the line around it and wrapped the row (round 6 screen review).
+func _rt_sizes(rt: RichTextLabel, n: int) -> void:
+	rt.add_theme_font_size_override("normal_font_size", n)
+	rt.add_theme_font_size_override("bold_font_size", n)
+	rt.add_theme_font_size_override("italics_font_size", n)
+	rt.add_theme_font_size_override("bold_italics_font_size", n)
 
 
 func _make_panel_style() -> StyleBoxFlat:
@@ -2571,7 +2670,7 @@ func _show_next_visitor_arrival() -> void:
 		flavor_rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		flavor_rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		flavor_rt.add_theme_color_override("default_color", Color(0.86, 0.82, 0.74))
-		flavor_rt.add_theme_font_size_override("normal_font_size", 13)
+		_rt_sizes(flavor_rt, 15)
 		flavor_rt.text = "[i]" + flavor + "[/i]"
 		info.add_child(flavor_rt)
 	if v.has("mood"):
@@ -2650,20 +2749,25 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 	var view: Vector2 = get_viewport_rect().size
 	var pop := PanelContainer.new()
 	pop.add_theme_stylebox_override("panel", _make_panel_style())
-	pop.size = Vector2(min(view.x * 0.66, 820.0), min(view.y * 0.74, 560.0))
+	# Unpainted cards (most Gravity cards) get no art panel: it was half
+	# the popup, an empty box that read "(unpainted)" every turn.
+	var tex: Texture2D = _load_texture_silent(art_path)
+	if tex:
+		pop.size = Vector2(min(view.x * 0.66, 820.0), min(view.y * 0.74, 560.0))
+	else:
+		pop.size = Vector2(min(view.x * 0.5, 560.0), min(view.y * 0.5, 320.0))
 	pop.position = (view - pop.size) * 0.5
 	pop.mouse_filter = Control.MOUSE_FILTER_STOP
 	dim.add_child(pop)
 	var root := HBoxContainer.new()
 	root.add_theme_constant_override("separation", 16)
 	pop.add_child(root)
-	# Card art
-	var art_panel := PanelContainer.new()
-	art_panel.add_theme_stylebox_override("panel", _make_panel_style())
-	art_panel.custom_minimum_size = Vector2(320, 448)
-	root.add_child(art_panel)
-	var tex: Texture2D = _load_texture_silent(art_path)
 	if tex:
+		# Card art
+		var art_panel := PanelContainer.new()
+		art_panel.add_theme_stylebox_override("panel", _make_panel_style())
+		art_panel.custom_minimum_size = Vector2(320, 448)
+		root.add_child(art_panel)
 		var img := TextureRect.new()
 		img.texture = tex
 		img.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
@@ -2671,15 +2775,6 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 		img.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		img.size_flags_vertical = Control.SIZE_EXPAND_FILL
 		art_panel.add_child(img)
-	else:
-		var ph := Label.new()
-		ph.text = "(unpainted)"
-		ph.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		ph.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		ph.add_theme_color_override("font_color", Color(C_TEXT.r, C_TEXT.g, C_TEXT.b, 0.40))
-		ph.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		ph.size_flags_vertical = Control.SIZE_EXPAND_FILL
-		art_panel.add_child(ph)
 	# Info column
 	var info := VBoxContainer.new()
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -2710,7 +2805,7 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 		body_rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		body_rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		body_rt.add_theme_color_override("default_color", C_TEXT)
-		body_rt.add_theme_font_size_override("normal_font_size", 12)
+		_rt_sizes(body_rt, 13)
 		body_rt.text = body
 		info.add_child(body_rt)
 	var spacer := Control.new()
@@ -3657,13 +3752,26 @@ func _data_fp_camera(space_id: String) -> Dictionary:
 	return {"origin": origin, "rotation": Vector3(pitch, yaw, 0.0), "fov": float(c.get("fov", 62.0))}
 
 
-func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
+func _standalone_fp_camera_for_space(space_id: String, _borrow: bool = true) -> Dictionary:
 	var data_cam: Dictionary = _data_fp_camera(space_id)
 	if not data_cam.is_empty():
 		return data_cam
 	var loc_table: Dictionary = _STANDALONE_SPACE_VANTAGES.get(_location_id, {})
 	var entry: Variant = loc_table.get(space_id, null)
 	if entry == null:
+		# A space a setup added with no camera of its own (THE LAST
+		# SUNDAY's parking lot): look from the room space it joins
+		# instead of dropping the whole 3D room for the top-down map
+		# for that one step (round 6 screen review). Logged, so a
+		# camera tour still shows the gap.
+		if _borrow:
+			for nb in ((_location.get("adjacency", {}) as Dictionary).get(space_id, []) as Array):
+				var nb_cam: Dictionary = _standalone_fp_camera_for_space(String(nb), false)
+				if not nb_cam.is_empty():
+					if not _borrowed_cam_logged.has(space_id):
+						_borrowed_cam_logged[space_id] = true
+						print("[Gauntlet FP] no camera for %s · looking from %s" % [space_id, nb])
+					return nb_cam
 		return {}
 	if fp_vantage_style == "room":
 		var rv: Dictionary = _room_vantage(loc_table, entry)
@@ -3689,6 +3797,9 @@ func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
 		"fov":      62.0,
 		"floor_y":  floor_z,
 	}
+
+
+var _borrowed_cam_logged: Dictionary = {}
 
 
 func _room_vantage(loc_table: Dictionary, entry: Array) -> Dictionary:
@@ -3844,11 +3955,20 @@ func _ensure_subviewport_environment(vp: SubViewport, locale_root: Node) -> void
 
 
 const _BACKGROUND_3D_SCENE = preload("res://scenes/vn/Background3D.tscn")
-const _LOCATION_TO_BG_PRESET := {
+const _BG3D_SCENE := preload("res://scenes/vn/Background3D.tscn")
+# Gauntlet location → the visual novel's Background3D preset for the same
+# set (its env, lights and markers). A location not listed loads its own
+# scene through the same Background3D passes (load_spec).
+const _LOCATION_VN_PRESET := {
 	"dambrosios":         "diner_interior",
-	"cathedral_of_rust":  "diner_interior",       # TODO add cathedral preset
-	"bungalow":           "diner_interior",       # TODO add bungalow preset
-	"riverboat_interior": "diner_interior",       # TODO add riverboat preset
+	"cathedral":          "cathedral_interior",
+	"elicia_bungalow":    "bungalow_interior",
+	"riverboat_interior": "riverboat_interior",
+	"roadside_chapel":    "chapel_exterior",
+	"carnival_lot":       "carnival_lot",
+	"courthouse_chamber": "courthouse_chamber",
+	"parish_cemetery":    "parish_cemetery",
+	"simon_apartment":    "simon_apartment",
 }
 var _gauntlet_bg3d: Node = null   # cached Background3D instance
 
@@ -3897,7 +4017,7 @@ func _render_fp_3d(cam_spec: Dictionary, standalone_scene) -> void:
 			var cnm: String = c.name
 			if cnm == "player_meeple" or cnm.begins_with("visitor_") or cnm.begins_with("threat_"):
 				continue
-			if c == _cached_fp_vc:
+			if c == _cached_fp_vc or c == _fp_slots:
 				continue
 			c.queue_free()
 
@@ -3920,7 +4040,10 @@ func _render_fp_3d(cam_spec: Dictionary, standalone_scene) -> void:
 func _update_fp_cast(cam_spec: Dictionary) -> void:
 	if _fp_cast == null or not is_instance_valid(_fp_cast):
 		return
-	var entries: Array = []
+	# (2026-12-23) the visual novel's way: the room is the set, and the
+	# people stand over it as Portrait3D busts (GauntletCastSlots); no
+	# bodies in the 3D room. The cast node keeps only the held prop.
+	var slot_entries: Array = []
 	for vid: String in _visitors_state:
 		var st: Dictionary = _visitors_state[vid]
 		if not st.get("arrived", false) or st.get("consumed", false):
@@ -3932,18 +4055,21 @@ func _update_fp_cast(cam_spec: Dictionary) -> void:
 			continue
 		if not _fp_cast_faces.has(vid):
 			_fp_cast_faces[vid] = _visitor_face_texture(vid)
-		var remote: bool = _CAST_SCRIPT.is_remote(vid, vd)
-		entries.append({
+		slot_entries.append({
 			"vid": vid,
-			"hero": "" if remote else _fp_cast.hero_path_for(vid, vd),
+			"glb": _PORTRAITS_SCRIPT.glb_for(vid, vd),
 			"face": _fp_cast_faces[vid],
 			"connected": bool(st.get("connected", false)),
-			"remote": remote,
+			"remote": _CAST_SCRIPT.is_remote(vid, vd),
 		})
+	# unconnected first: the person the turn is about
+	slot_entries.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
+		return (not bool(a["connected"])) and bool(b["connected"]))
+	_fp_slots_node().sync(slot_entries)
 	var fh: float = NAN
 	if cam_spec.has("floor_y"):
 		fh = float(cam_spec["floor_y"])
-	_fp_cast.sync(_cached_fp_cam, entries, fh)
+	_fp_cast.sync(_cached_fp_cam, [], fh)
 	_fp_cast.sync_held_prop(_cached_fp_cam, _held_prop_path())
 
 
@@ -4072,57 +4198,70 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 	floor_rect.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	floor_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_board_content.add_child(floor_rect)
-	# SubViewportContainer + SubViewport
-	var vc := SubViewportContainer.new()
-	vc.name = "fp_3d_container"
-	vc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	vc.stretch = true
-	vc.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_board_content.add_child(vc)
-	var vp := SubViewport.new()
-	vp.name = "fp_viewport"
-	vp.own_world_3d = (standalone_scene != null)
-	# Fixed 1280×720 internal render size — matches Background3D.tscn
-	# exactly (the only proven-working SubViewport pipeline in this
-	# project). Letting stretch=true auto-size against the gauntlet
-	# panel's potentially-zero-initial layout was producing 0×0
-	# SubViewports → no first render, then gray cached texture
-	# committed BEFORE the panel laid out. Fixed size dodges that
-	# whole race.
-	vp.size = Vector2i(1280, 720)
-	vp.handle_input_locally = true
-	vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
-	vc.add_child(vp)
-	# stretch_shrink ensures the SubViewport texture scales down to
-	# the container size on display — combined with the fixed
-	# internal size, we always render at 1280×720 and downscale to
-	# whatever the panel ends up being.
-	vc.stretch_shrink = 1
-	# Standalone mode — load the locale into the SubViewport's own world
+	var vc: SubViewportContainer = null
+	var vp: SubViewport = null
+	var cam: Camera3D = null
+	# (2026-12-23, Andy: "Use the most up to date versions of scenes and
+	# backgrounds from the visual novel") STANDALONE rooms load through the
+	# VN's own Background3D: the VN's preset for the place where it has one
+	# (its env, lights, hero art, surface kit, glass, water, rain, the
+	# locale's PostProcess mood), else the room's scene through the same
+	# passes. One pipeline, one look.
 	if standalone_scene != null and standalone_scene != "":
-		var ps: PackedScene = load(standalone_scene) as PackedScene
-		if ps == null:
+		var bg: SubViewportContainer = _BG3D_SCENE.instantiate() as SubViewportContainer
+		bg.name = "fp_3d_container"
+		bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_board_content.add_child(bg)
+		bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		var ok: bool = false
+		var preset: String = String(_LOCATION_VN_PRESET.get(_location_id, ""))
+		if preset != "":
+			ok = bool(bg.call("load_location", preset))
+		if not ok:
+			ok = bool(bg.call("load_spec", "gauntlet_" + _location_id,
+				{"scene": standalone_scene, "suppress_input": true}))
+		if not ok:
 			push_warning("[Gauntlet FP] Failed to load %s — falling back to top-down map" % standalone_scene)
-			vc.queue_free()
+			bg.queue_free()
 			_render_topdown_map()
 			return
-		var inst: Node = ps.instantiate()
-		_strip_locale_runtime_nodes(inst)
-		vp.add_child(inst)
-		print("[Gauntlet FP] cache built — loaded %s, %d nodes" %
-			[standalone_scene, _count_descendants(inst)])
-		_ensure_subviewport_environment(vp, inst)
+		vc = bg
+		vp = bg.get_node("SubViewport") as SubViewport
+		cam = bg.call("get_camera") as Camera3D
+		bg.call("set_camera_vantage", cam_spec.get("origin", Vector3.ZERO),
+			cam_spec.get("rotation", Vector3.ZERO), float(cam_spec.get("fov", 62.0)))
+		cam.near = 0.05
+		_gauntlet_bg3d = bg
 		_cached_fp_standalone_loaded = true
-	# Camera
-	var cam := Camera3D.new()
-	cam.name = "fp_camera"
-	cam.position = cam_spec.get("origin", Vector3.ZERO)
-	cam.rotation = cam_spec.get("rotation", Vector3.ZERO)
-	cam.fov = float(cam_spec.get("fov", 62.0))
-	cam.near = 0.05
-	cam.far = 200.0
-	cam.current = true
-	vp.add_child(cam)
+		print("[Gauntlet FP] cache built — %s via the VN's Background3D (%s)" %
+			[standalone_scene, preset if preset != "" else "own scene"])
+	else:
+		# HOST mode: a SubViewport sharing the walkable locale's World3D.
+		vc = SubViewportContainer.new()
+		vc.name = "fp_3d_container"
+		vc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		vc.stretch = true
+		vc.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_board_content.add_child(vc)
+		vp = SubViewport.new()
+		vp.name = "fp_viewport"
+		vp.own_world_3d = false
+		# Fixed 1280×720 internal render size (a 0×0 first layout gave a
+		# grey first frame).
+		vp.size = Vector2i(1280, 720)
+		vp.handle_input_locally = true
+		vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+		vc.add_child(vp)
+		vc.stretch_shrink = 1
+		cam = Camera3D.new()
+		cam.name = "fp_camera"
+		cam.position = cam_spec.get("origin", Vector3.ZERO)
+		cam.rotation = cam_spec.get("rotation", Vector3.ZERO)
+		cam.fov = float(cam_spec.get("fov", 62.0))
+		cam.near = 0.05
+		cam.far = 200.0
+		cam.current = true
+		vp.add_child(cam)
 	# The cast — figures for the visitors at the player's space.
 	var cast: Node3D = _CAST_SCRIPT.new()
 	cast.name = "fp_cast"
@@ -4182,7 +4321,13 @@ func _build_fp_cache(cam_spec: Dictionary, standalone_scene) -> void:
 	var trip_l: Node = get_node_or_null("/root/TripSync")
 	if trip_l != null and trip_l.has_method("attach"):
 		add_to_group("trip_local")
-		trip_l.call("attach", vc)
+		var tm_v: Variant = trip_l.call("attach", vc)
+		# the VN's treatment of its 3D set: the trip paints under the
+		# painted pass and steps back over pictures (GameEngine._apply_bg_3d)
+		if tm_v is ShaderMaterial and "TRIP_PAINT_UNDER" in vc:
+			var tm: ShaderMaterial = tm_v as ShaderMaterial
+			tm.set_shader_parameter("paint_under", float(vc.get("TRIP_PAINT_UNDER")))
+			tm.set_shader_parameter("art_aware", true)
 	print("[Gauntlet FP] cache built — vp=%s container=%s" % [vp.size, vc.size])
 	# Warm the cache. First render after a cold build is reliably
 	# grey (locale _ready cascade still committing materials + light
@@ -5352,6 +5497,27 @@ func _render_hand() -> void:
 	var in_action: bool = _phase == Phase.ACTION and not _game_over
 	var next_cid: String = _next_goal_card() if in_action else ""
 	var any_playable: bool = false
+	# Fit the whole hand in the row. At 96 px a tile, the dock shows
+	# eight and a half cards; Empress deals twelve, so LEAP and the
+	# scenario cards sat past the edge behind a scrollbar nobody saw
+	# (round 6 screen review). Tiles shrink to fit, down to 66 px, and
+	# the title gets the height the art gives up.
+	var n_tiles: int = _hand_cards.size()
+	for rc0: String in _basic_played_on.keys():
+		if not (rc0 in _hand_cards):
+			n_tiles += 1
+	var avail: float = 0.0
+	var hs: Control = _hand_box.get_parent() as Control
+	if hs != null:
+		avail = hs.size.x
+	if avail < 200.0:
+		avail = get_viewport_rect().size.x - HUD_LOG_W - 60.0
+	var sep: int = 4 if n_tiles <= 10 else 2
+	_hand_box.add_theme_constant_override("separation", sep)
+	var tile_w: int = clampi(int((avail - float(sep) * float(n_tiles - 1)) / float(maxi(1, n_tiles))), 62, CARD_TILE + 8)
+	var art_px: int = tile_w - 8
+	var title_h: int = CARD_ROW_H - 10 - art_px
+	var title_fs: int = 12 if tile_w >= 90 else 11
 	for cid in _hand_cards:
 		var card: Dictionary = _action_cards.get(cid, {})
 		var time_cost: int = int(card.get("time_cost", 1))
@@ -5360,7 +5526,7 @@ func _render_hand() -> void:
 		var tile := VBoxContainer.new()
 		tile.add_theme_constant_override("separation", 2)
 		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
+		btn.custom_minimum_size = Vector2(art_px, art_px)
 		var playable: bool = _can_play_card(card)
 		var is_disabled: bool = (not playable) or (_phase != Phase.ACTION) or _game_over
 		# Tooltip leads with a "why not" line when the card is
@@ -5392,7 +5558,7 @@ func _render_hand() -> void:
 		tile.add_child(btn)
 		var title_lbl := Label.new()
 		title_lbl.text = "%s · %dt" % [card.get("title", cid), time_cost]
-		title_lbl.add_theme_font_size_override("font_size", 12)
+		title_lbl.add_theme_font_size_override("font_size", _fit_title_fs(title_lbl, title_lbl.text, tile_w, title_fs))
 		title_lbl.add_theme_color_override("font_color", C_TEXT)
 		if String(cid) == next_cid and not is_disabled:
 			title_lbl.text = "▸ " + title_lbl.text
@@ -5400,7 +5566,7 @@ func _render_hand() -> void:
 		title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		title_lbl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
+		title_lbl.custom_minimum_size = Vector2(tile_w, title_h)
 		title_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		# Grey title out if card isn't playable
 		if not playable or _phase != Phase.ACTION or _game_over:
@@ -5419,7 +5585,7 @@ func _render_hand() -> void:
 		rtile.tooltip_text = "%s is resting: you used it %s. It's back in your hand %s." % [
 			rcard.get("title", rcid), "last turn" if back_in == "next turn" else "this turn", back_in]
 		var rbtn := Button.new()
-		rbtn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
+		rbtn.custom_minimum_size = Vector2(art_px, art_px)
 		rbtn.disabled = true
 		rbtn.focus_mode = Control.FOCUS_NONE
 		rbtn.tooltip_text = rtile.tooltip_text
@@ -5432,15 +5598,31 @@ func _render_hand() -> void:
 		rtile.add_child(rbtn)
 		var rl := Label.new()
 		rl.text = "%s · back %s" % [rcard.get("title", rcid), back_in]
-		rl.add_theme_font_size_override("font_size", 11)
+		rl.add_theme_font_size_override("font_size", _fit_title_fs(rl, rl.text, tile_w, 11))
 		rl.add_theme_color_override("font_color", C_TEXT)
 		rl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		rl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
+		rl.custom_minimum_size = Vector2(tile_w, title_h)
 		rl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		rtile.add_child(rl)
 		_hand_box.add_child(rtile)
 	_nothing_to_play_nudge(in_action and not any_playable and not _hand_cards.is_empty())
+
+
+# The size at which a tile title's longest word fits the tile, so a
+# narrow tile doesn't split "INFURIATING" into "INFURIATIN / G".
+func _fit_title_fs(lbl: Label, text: String, width: int, fs: int) -> int:
+	var font: Font = lbl.get_theme_font("font")
+	if font == null:
+		return fs
+	var longest: String = ""
+	for w in text.split(" ", false):
+		if w.length() > longest.length():
+			longest = w
+	var f: int = fs
+	while f > 9 and font.get_string_size(longest, HORIZONTAL_ALIGNMENT_LEFT, -1, f).x > float(width - 4):
+		f -= 1
+	return f
 
 
 # The warm rim on a playable hand card; brighter (and thicker) on the
@@ -5731,20 +5913,62 @@ func _describe_requirement(r: Dictionary) -> String:
 		"flag_set": return String(r.get("key", "?")).replace("_", " ")
 		"has_item": return "carry %s" % String(r.get("item", "?")).replace("_", " ").to_upper()
 		"partner_at_my_pos": return "your partner on your space"
+		"visitor_at_pos":
+			var vap_name: String = String(_visitors_def.get(String(r.get("visitor", "")), {}).get("name", String(r.get("visitor", "someone")).replace("_", " ")))
+			if String(r.get("pos", "")) == "":
+				return "%s on your space" % vap_name
+			return "%s at %s" % [vap_name, _req_space_label(String(r.get("pos", "")))]
+		"flag_not_set": return "not after: %s" % String(r.get("key", "?")).replace("_", " ")
+		"any_flag_set":
+			var afs: PackedStringArray = []
+			for afk in (r.get("keys", []) as Array):
+				afs.append(String(afk).replace("_", " "))
+			return "one of: " + " / ".join(afs)
+		"meta_at_least": return "%s at least %d" % [String(r.get("key", "?")).replace("_", " "), int(r.get("value", r.get("n", 1)))]
+		"inventory_count_at_least": return "carry %d × %s" % [int(r.get("n", r.get("value", 1))), String(r.get("item", "?")).replace("_", " ").to_upper()]
+		"has_stagnation_below": return "Stagnation under %d" % int(r.get("n", 12))
+		"has_doubt_below": return "Doubt under %d" % int(r.get("n", 7))
+		"has_master_reel_below": return "master reel under %d" % int(r.get("n", 6))
+		"visitor_in_bright_space": return "someone in a lit space"
+		"turn_at_least": return "turn %d or later" % int(r.get("turn", r.get("n", 1)))
+		"any_of":
+			var aof: PackedStringArray = []
+			for sub in (r.get("of", []) as Array):
+				if sub is Dictionary:
+					aof.append(_describe_requirement(sub))
+			return "one of: " + " / ".join(aof)
 	if String(r.get("kind", "")).begins_with("has_") and String(r.get("kind", "")).ends_with("_at_least"):
 		return "%d %s" % [int(r.get("n", 1)), String(r.get("kind", "")).trim_prefix("has_").trim_suffix("_at_least").replace("_", " ")]
 	return String(r.get("kind", "?"))
 
 
+func _req_space_label(pos: String) -> String:
+	return String(_space_def(pos).get("label", pos.replace("_", " ").to_upper()))
+
+
 # Convert one effect dict into a one-line English phrase. Keeps card
 # tooltips legible instead of dumping raw {kind: foo, ...} syntax.
+# Names, not ids, in anything a player reads: the Gravity popup said
+# "the_kid_at_the_glass arrives 1 turn(s) sooner" (round 6 review).
+func _fx_visitor(v: Variant) -> String:
+	var vid: String = str(v)
+	var nm: Variant = (_visitors_def.get(vid, {}) as Dictionary).get("name", null)
+	return str(nm) if nm != null and str(nm) != "" else vid.replace("_", " ")
+
+
+func _fx_space(p: Variant) -> String:
+	var sid: String = str(p)
+	var lb: Variant = _space_def(sid).get("label", null)
+	return str(lb).to_upper() if lb != null and str(lb) != "" else sid.replace("_", " ").to_upper()
+
+
 func _describe_effect(e: Dictionary) -> String:
 	var kind: String = String(e.get("kind", ""))
 	match kind:
 		"gain_time":      return "+%d Time" % int(e.get("amount", 1))
 		"lose_time":      return "-%d Time" % int(e.get("amount", 1))
-		"gain_inertia":   return "+%d Inertia" % int(e.get("amount", 1))
-		"lose_inertia":   return "-%d Inertia" % int(e.get("amount", 1))
+		"gain_inertia":   return "+%d %s" % [int(e.get("amount", 1)), _inertia_name()]
+		"lose_inertia":   return "-%d %s" % [int(e.get("amount", 1)), _inertia_name()]
 		"recover_sanity": return "+%d Sanity" % int(e.get("amount", 1))
 		"lose_sanity":    return "-%d Sanity" % int(e.get("amount", 1))
 		"spawn_threat":
@@ -5782,9 +6006,9 @@ func _describe_effect(e: Dictionary) -> String:
 			var sub: PackedStringArray = []
 			for se: Dictionary in then_e:
 				sub.append(_describe_effect(se))
-			return "if you're at %s: %s" % [String(e.get("pos", "?")).to_upper(), " · ".join(sub)]
+			return "if you're at %s: %s" % [_fx_space(e.get("pos", "?")), " · ".join(sub)]
 		"else":           return "otherwise no effect"
-		"move_visitor":   return "%s moves to %s" % [String(e.get("visitor", "?")), String(e.get("to", "?"))]
+		"move_visitor":   return "%s moves to %s" % [_fx_visitor(e.get("visitor", "?")), _fx_space(e.get("to", "?"))]
 		"ring_bell_tone": return "ring the BELL"
 		"if_both_tones_rung":
 			var then_e2: Array = e.get("then", [])
@@ -5793,30 +6017,30 @@ func _describe_effect(e: Dictionary) -> String:
 				sub2.append(_describe_effect(se))
 			return "if both bell tones rung: %s" % " · ".join(sub2)
 		"advance_next_visitor_arrival": return "next visitor arrives %d turn(s) sooner" % int(e.get("by", 1))
-		"advance_visitor_arrival": return "%s arrives %d turn(s) sooner" % [String(e.get("visitor", "?")), int(e.get("by", 1))]
-		"increment_meta":   return "track meta:%s" % String(e.get("key", ""))
+		"advance_visitor_arrival": return "%s arrives %s sooner" % [_fx_visitor(e.get("visitor", "?")), "a turn" if int(e.get("by", 1)) == 1 else "%d turns" % int(e.get("by", 1))]
+		"increment_meta":   return "+1 %s" % String(e.get("key", "")).replace("_", " ")
 		"if_meta_at_least":
 			var then_e3: Array = e.get("then", [])
 			var sub3: PackedStringArray = []
 			for se: Dictionary in then_e3:
 				sub3.append(_describe_effect(se))
-			return "after %d %s: %s" % [int(e.get("value", 0)), String(e.get("key", "")), " · ".join(sub3)]
+			return "after %d %s: %s" % [int(e.get("value", 0)), String(e.get("key", "")).replace("_", " "), " · ".join(sub3)]
 		"end_action_phase": return "ends your action phase if they connect" if bool(e.get("only_if_connected", false)) else "ends your action phase"
 		"if_visitor_adjacent":
 			var then_e4: Array = e.get("then", [])
 			var sub4: PackedStringArray = []
 			for se: Dictionary in then_e4:
 				sub4.append(_describe_effect(se))
-			return "if %s is here: %s" % [String(e.get("visitor", "?")).to_upper(), " · ".join(sub4)]
+			return "if %s is here: %s" % [_fx_visitor(e.get("visitor", "?")), " · ".join(sub4)]
 		"if_visitor_present":
 			var then_e5: Array = e.get("then", [])
 			var sub5: PackedStringArray = []
 			for se: Dictionary in then_e5:
 				sub5.append(_describe_effect(se))
-			return "if %s has arrived: %s" % [String(e.get("visitor", "?")).to_upper(), " · ".join(sub5)]
+			return "if %s has arrived: %s" % [_fx_visitor(e.get("visitor", "?")), " · ".join(sub5)]
 		"if_at_pos_and_visitor_arrived_this_turn":
-			return "if you're at %s when %s arrives: connect" % [String(e.get("pos", "?")).to_upper(), String(e.get("visitor", "?")).to_upper()]
-		"mark_connection": return "connect with %s" % String(e.get("visitor", "?")).to_upper()
+			return "if you're at %s when %s arrives: connect" % [_fx_space(e.get("pos", "?")), _fx_visitor(e.get("visitor", "?"))]
+		"mark_connection": return "connect with %s" % _fx_visitor(e.get("visitor", "?"))
 		"connect_visitor_at_my_pos": return "connect with any visitor on your space"
 		"move_player_toward_threshold": return "pick a destination up to %d hop(s) away" % int(e.get("spaces", 1))
 		"take_item_at_pos": return "pick up the top item here"
@@ -5827,13 +6051,13 @@ func _describe_effect(e: Dictionary) -> String:
 			for se: Dictionary in then_e6:
 				sub6.append(_describe_effect(se))
 			return "if your contents is %s: %s" % [String(e.get("contents", "?")), " · ".join(sub6)]
-		"auto_connect_visitor": return "auto-connect %s" % String(e.get("visitor", "?")).to_upper()
+		"auto_connect_visitor": return "connect with %s" % _fx_visitor(e.get("visitor", "?"))
 		"trigger_win":     return "trigger the LEAP win"
 		"set_next_time_reset": return "next Time reset = %d" % int(e.get("value", 6))
 		"if_played_this_turn":
 			return "if you played %s this turn..." % String(e.get("card", "?")).to_upper()
 		"discard_hand":    return "discard %d card(s)" % int(e.get("amount", 1))
-		"reveal_lore_token": return "lore token: %s" % String(e.get("token", "?"))
+		"reveal_lore_token": return "lore token: %s" % String(e.get("token", "?")).replace("_", " ")
 		"play_jukebox_track": return "play %s" % String(e.get("label", "track"))
 		"advance_stranger_connection": return "advance Stranger connection"
 	# Default: humanise the kind (snake_case → space-case)
@@ -5964,6 +6188,22 @@ func _describe_connect_via_plain(cv: Dictionary) -> String:
 	return str(cv)
 
 
+# The GRAVITY bar is one clamped line. It used to be rewritten as
+# "GRAVITY\ntitle\nflavor" on every draw, so after the first Shadow
+# the bar read only "GRAVITY" for the rest of the run (round 6 screen
+# review); the opening "12 remaining" was a hard-coded number.
+func _render_gravity_summary() -> void:
+	if _gravity_card_label == null:
+		return
+	var left: int = _gravity_draw_pile.size()
+	var left_s: String = "%d card%s left" % [left, "" if left == 1 else "s"]
+	if _gravity_last_drawn.is_empty():
+		_gravity_card_label.text = "[color=#7c8398]%s · the room draws one each turn[/color]" % left_s
+	else:
+		_gravity_card_label.text = "[color=#ff8060]last:[/color] [b]%s[/b]  [color=#7c8398]· %s[/color]" % [
+			String(_gravity_last_drawn.get("title", "?")), left_s]
+
+
 func _render_inventory() -> void:
 	# Slim summary into the right-column bar. Full detail lives in the
 	# ⛶ modal (see _build_inventory_modal_body).
@@ -6049,7 +6289,15 @@ func _render_visitors() -> void:
 			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()) \
 					or not _action_cards.has("greet"):
 				var via: PackedStringArray = _connect_cards_for(String(vid))
-				if via.is_empty():
+				var vp_w: int = clampi(int(st.get("progress", 0)), 0, 4)
+				var step_c: String = _step_card_title(vp_w) if vp_w < 4 and _steps_connect(String(vid)) else ""
+				if via.is_empty() and step_c != "":
+					# A Wave-2 / major visitor who connects by this
+					# arcana's own step cards (Empress: GREET THE PARTY →
+					# SEAT → POUR WATER → STAND A BEAT): show the beats and
+					# the card that takes the next one, not "their own way".
+					status += "  [color=#7cffb0]%s[/color]  next [b]%s[/b]" % ["●".repeat(vp_w) + "○".repeat(4 - vp_w), step_c]
+				elif via.is_empty():
 					status += "  [color=#ffd07a]· their own way (click)[/color]"
 				else:
 					status += "  [color=#ffd07a]· through [b]%s[/b][/color]" % " / ".join(via)
@@ -6113,7 +6361,7 @@ func _render_visitors() -> void:
 		rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		rt.add_theme_color_override("default_color", C_TEXT)
-		rt.add_theme_font_size_override("normal_font_size", 12)
+		_rt_sizes(rt, 12)
 		rt.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		if hint_line != "" and not arrived:
 			rt.text = "[color=%s]●[/color] [i]%s[/i]%s\n[color=#7c8398][i]   %s[/i][/color]" % [accent, name_s, status, hint_line]
@@ -6691,6 +6939,7 @@ func _render() -> void:
 	_render_tableau()
 	_render_visitors()
 	_render_inventory()
+	_render_gravity_summary()
 	_update_advance_label()
 	if _coach != null and is_instance_valid(_coach):
 		_coach.refresh()
@@ -6746,7 +6995,69 @@ func _deadline_lines() -> PackedStringArray:
 			lines.append("[color=%s]○ %s · by the end of turn %d[/color]" % [col, unless.replace("_", " "), by_turn])
 		else:
 			lines.append("[color=%s]○ finish by the end of turn %d, or: %s[/color]" % [col, by_turn, key.replace("_", " ")])
+	lines.append_array(_waiting_beat_lines())
 	return lines
+
+
+# Story beats a card in hand is waiting on, so a gated card doesn't read
+# as broken: "○ Beatrice calls your names · turn 4". A beat is a
+# scenario_deadlines entry whose key isn't a loss; it sets its flag at
+# the start of the turn after by_turn. A turn_at_least gate shows too.
+func _waiting_beat_lines() -> PackedStringArray:
+	var out: PackedStringArray = []
+	var lc: Dictionary = _setup.get("loss_conditions", {})
+	var beats: Dictionary = {}
+	for d in (_setup.get("scenario_deadlines", []) as Array):
+		if d is Dictionary and not lc.has(String((d as Dictionary).get("key", ""))):
+			beats[String((d as Dictionary).get("key", ""))] = d
+	var seen: Dictionary = {}
+	for cid in _hand_cards:
+		var card: Dictionary = _action_cards.get(cid, {})
+		var flat: Array = []
+		_flatten_requirements(card.get("requires", []), flat)
+		for r: Dictionary in flat:
+			var rk: String = String(r.get("kind", ""))
+			if rk == "turn_at_least":
+				var tn: int = int(r.get("turn", r.get("n", 1)))
+				var tkey: String = "turn:%s" % cid
+				if _turn < tn and not seen.has(tkey):
+					seen[tkey] = true
+					out.append("[color=#c8a268]○ %s opens · turn %d[/color]" % [String(card.get("title", cid)), tn])
+				continue
+			if rk != "flag_set":
+				continue
+			var key: String = String(r.get("key", ""))
+			if key == "" or seen.has(key) or not beats.has(key) or _flag_or_meta_true(key):
+				continue
+			seen[key] = true
+			var bd: Dictionary = beats[key]
+			var words: String = key.replace("_", " ")
+			words = words[0].to_upper() + words.substr(1)
+			var when: String = ""
+			var af: String = String(bd.get("after_flag", ""))
+			if af != "":
+				var sk: String = "deadline_started:" + key
+				if _meta.has(sk):
+					when = "turn %d" % (int(_meta[sk]) + int(bd.get("turns", 1)))
+				else:
+					when = "after %s" % af.replace("_", " ")
+			elif int(bd.get("by_turn", 0)) > 0:
+				when = "turn %d" % (int(bd.get("by_turn", 0)) + 1)
+			if when == "":
+				continue
+			out.append("[color=#c8a268]○ %s · %s[/color]" % [words, when])
+	return out
+
+
+func _flatten_requirements(reqs: Variant, out: Array) -> void:
+	if not (reqs is Array):
+		return
+	for r in reqs:
+		if not (r is Dictionary):
+			continue
+		out.append(r)
+		if String((r as Dictionary).get("kind", "")) == "any_of":
+			_flatten_requirements((r as Dictionary).get("of", []), out)
 
 
 # The win as a checklist the player can read at a glance: each part
@@ -6774,7 +7085,7 @@ func _goal_items() -> Array:
 	if is_fool_schema or not (_arcana_id in majors):
 		var ib: int = int(wc.get("require_inertia_below", 7 if is_fool_schema else 99))
 		if ib < 99:
-			out.append({"label": "inertia < %d" % ib, "done": _inertia < ib})
+			out.append({"label": "%s < %d" % [_inertia_name().to_lower(), ib], "done": _inertia < ib})
 	for k in wc:
 		var nc: Array = _named_condition(String(k), wc[k])
 		if nc.is_empty():
@@ -6792,7 +7103,7 @@ func _goal_items() -> Array:
 	elif _arcana_id in majors:
 		if _inertia > 0:
 			var im: int = int((_setup.get("loss_conditions", {}) as Dictionary).get("inertia_max", 12))
-			out.append({"label": "inertia < %d" % im, "done": _inertia < im})
+			out.append({"label": "%s < %d" % [_inertia_name().to_lower(), im], "done": _inertia < im})
 		if bool(wc.get("require_threshold_space", true)):
 			out.append({"label": _door_goal_label("at a door"), "done": _is_threshold(_player_pos)})
 	else:
@@ -7006,6 +7317,15 @@ func _check_requirement(req: Dictionary) -> bool:
 				return false
 			var ps: Dictionary = _visitors_state.get(_lovers_partner_id, {})
 			return String(ps.get("pos", "")) == _player_pos
+		"turn_at_least":
+			# A card that opens on a turn (the clock reaching 8:00).
+			return _turn >= int(req.get("turn", req.get("n", 1)))
+		"any_of":
+			# Any one of the listed requirements holds.
+			for sub_r in (req.get("of", []) as Array):
+				if sub_r is Dictionary and _check_requirement(sub_r):
+					return true
+			return false
 		"visitor_in_bright_space":
 			# MOTH-style. True if any arrived, unconnected visitor is
 			# at one of the cathedral's "lit" stations. Bright = the
@@ -7156,17 +7476,121 @@ func _visitor_step_feedback(vid: String, step_idx: int, cur_prog: int, advanced:
 		_show_toast("%s connects another way · see VISITORS" % nm, "#ffd07a")
 		return
 	if advanced:
-		var nxt: String = _STEP_VERBS[step_idx] if step_idx < _STEP_VERBS.size() else ""
+		var nxt: String = _step_card_title(step_idx) if step_idx < _STEP_VERBS.size() else ""
 		_show_toast("%s · %d/4%s" % [nm, step_idx, (" · next: [b]%s[/b]" % nxt) if nxt != "" else ""], "#7cffb0")
 		return
 	if cur_prog >= step_idx:
-		var nx: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else "SIT WITH"
+		var nx: String = _step_card_title(cur_prog) if cur_prog < _STEP_VERBS.size() else _step_card_title(3)
 		_log_line("[color=#ffd07a][i]already done with %s · next is %s[/i][/color]" % [nm, nx])
 		_show_toast("Already done · next with %s: [b]%s[/b]" % [nm, nx], "#ffd07a")
 	else:
-		var need: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else ""
+		var need: String = _step_card_title(cur_prog) if cur_prog < _STEP_VERBS.size() else ""
 		_log_line("[color=#ffd07a][i]%s isn't ready for that yet · %s first[/i][/color]" % [nm, need])
 		_show_toast("Not yet · %s first with %s" % [need, nm], "#ffd07a")
+
+
+# The card that takes step i (0 = greet … 3 = sit with) in THIS run,
+# by title: "GREET" at the diner, "SEAT AT THE TABLE" on the riverboat.
+# The toasts said "next: DELIVER" in arcana that have no DELIVER card
+# (round 6 screen review). Falls back to the generic verb.
+var _step_card_cache: Dictionary = {}
+
+func _step_card_title(i: int) -> String:
+	if i < 0 or i >= _STEP_VERBS.size():
+		return ""
+	if _step_card_cache.has(i):
+		return _step_card_cache[i]
+	var want: String = _step_name_of(i + 1)
+	var out: String = String(_STEP_VERBS[i])
+	if not _action_cards.has(want):
+		var best: String = ""
+		for cid: String in _action_cards:
+			var c: Dictionary = _action_cards[cid]
+			# The last beat may be a card that connects whoever is on
+			# your space (Empress's STAND A BEAT) rather than a sit_with step.
+			# The lambda's answer is named first (lambda_capture_check reads a
+			# write on the line after a multi-line lambda as inside it).
+			var steps_it: bool = _effects_find(c.get("effects", []), func(e: Dictionary) -> bool:
+					var k: String = String(e.get("kind", ""))
+					return (k == "advance_visitor_step" and String(e.get("step", "")) == want and not e.has("target")) \
+						or (want == "sit_with" and k == "connect_visitor_at_my_pos"))
+			if steps_it:
+				var t: String = String(c.get("title", cid)).to_upper()
+				# Prefer a card that's in the starting hand.
+				if cid in _hand_cards or best == "":
+					best = t
+				if cid in _hand_cards:
+					break
+		if best != "":
+			out = best
+	_step_card_cache[i] = out
+	return out
+
+
+# Visitors whose four beats lead to a connection (no other path).
+func _steps_connect(vid: String) -> bool:
+	var vd: Dictionary = _visitors_def.get(vid, {})
+	if vid == "faith" or bool(vd.get("helper", false)):
+		return false
+	var cv: Variant = vd.get("connect_via", null)
+	return not (cv is Dictionary) or String((cv as Dictionary).get("kind", "")) in ["", "steps", "sit_with"]
+
+
+# The step a card names, for this visitor: the internal step names, or
+# the visitor's own verb_labels (Priestess's "remember" is her LISTEN).
+func _step_index_for(vid: String, step: String) -> int:
+	var idx: int = _step_index(step)
+	if idx > 0:
+		return idx
+	var vl: Dictionary = (_visitors_def.get(vid, {}) as Dictionary).get("verb_labels", {}) as Dictionary
+	for k in vl:
+		if String(vl[k]).replace(" ", "_") == step.replace(" ", "_"):
+			return _step_index(String(k))
+	return 0
+
+
+func _step_name_of(idx: int) -> String:
+	return ["", "greet", "listen", "deliver", "sit_with"][clampi(idx, 0, 4)]
+
+
+# Visitors that connect by the GREET → SIT WITH chain (no other path).
+func _connects_through_steps(vid: String) -> bool:
+	var cv: Variant = (_visitors_def.get(vid, {}) as Dictionary).get("connect_via", null)
+	return not (cv is Dictionary) or (cv as Dictionary).is_empty() \
+		or String((cv as Dictionary).get("kind", "")) in ["", "steps", "sit_with"]
+
+
+# The unconnected visitor on the player's space a step card lands on:
+# one whose next step is this card's (DELIVER prefers the one whose
+# order you're carrying), else the furthest along.
+func _step_target_at_my_pos(step_name: String) -> String:
+	var match_vid: String = ""
+	var match_rank: int = -1
+	var far_vid: String = ""
+	var far_prog: int = -1
+	for vid_s in _visitors_state:
+		var vst_s: Dictionary = _visitors_state[vid_s]
+		if not vst_s.get("arrived", false): continue
+		if vst_s.get("connected", false): continue
+		if vst_s.get("consumed", false): continue
+		if vst_s.get("pos", "") != _player_pos: continue
+		var p: int = int(vst_s.get("progress", 0))
+		if p > far_prog:
+			far_prog = p
+			far_vid = String(vid_s)
+		var si: int = _step_index_for(String(vid_s), step_name)
+		if si > 0 and si == p + 1:
+			var rank: int = 1
+			if _connects_through_steps(String(vid_s)):
+				rank += 1
+			if si == 3:
+				var ord: String = String(_visitors_def.get(vid_s, {}).get("order_item", ""))
+				if ord != "" and _inventory.has(ord):
+					rank += 2
+			if rank > match_rank:
+				match_rank = rank
+				match_vid = String(vid_s)
+	return match_vid if match_vid != "" else far_vid
 
 
 func _step_index(step: String) -> int:
@@ -7603,6 +8027,8 @@ func _on_play_card(cid: String) -> void:
 	if card_flavor != "":
 		_log_line("[color=#7c8398][i]   %s[/i][/color]" % card_flavor)
 	# Resolve effects
+	_sat_and_connected = false
+	_last_step_vid = ""
 	_resolve_effects(card.get("effects", []))
 	# Threat-clearing: any card whose id is named in an active threat's
 	# `cleared_by.card` clears that threat when played at the threat's
@@ -7626,6 +8052,40 @@ func _on_play_card(cid: String) -> void:
 		pass
 	_render()
 	_check_game_end()
+
+
+# end_action_phase (SIT WITH that connects, THE LONG NIGHT): runs the
+# same ACTION → PLANNING step as the End Action button.
+func _finish_end_action_phase() -> void:
+	if not _end_action_pending:
+		return
+	_end_action_pending = false
+	if _game_over or _phase != Phase.ACTION:
+		return
+	_on_advance()
+
+
+# The loss line when Stagnation or Doubt tops out, in this scenario's
+# own words: the label its <stat>_thresholds give the top level
+# ("the audience stopped waiting."), else a neutral line. Before this
+# every major arcana printed Magician's "The maker forgets the make."
+func _pressure_max_line(thresholds_key: String, at_max: int, fallback: String) -> String:
+	var best_lvl: int = -1
+	var label: String = ""
+	for t in (_setup.get(thresholds_key, []) as Array):
+		if not (t is Dictionary):
+			continue
+		var lvl: int = int((t as Dictionary).get("level", 0))
+		var lb: String = String((t as Dictionary).get("label", "")).strip_edges()
+		if lb != "" and lvl <= at_max and lvl > best_lvl:
+			best_lvl = lvl
+			label = lb
+	if label == "":
+		return fallback
+	label = label[0].to_upper() + label.substr(1)
+	if not (label.ends_with(".") or label.ends_with("!") or label.ends_with("?")):
+		label += "."
+	return label
 
 
 func _is_starter(cid: String) -> bool:
@@ -7663,13 +8123,13 @@ func _resolve_effect(e: Dictionary) -> void:
 			# next Gravity-card Inertia tick.
 			if _flags.get("guard_ignore_next_gravity_inertia", false):
 				_flags["guard_ignore_next_gravity_inertia"] = false
-				_log_line("[color=#7cffb0]GUARD absorbed +%d Inertia.[/color]" % e.get("amount", 0))
+				_log_line("[color=#7cffb0]GUARD absorbed +%d %s.[/color]" % [e.get("amount", 0), _inertia_name()])
 			else:
 				_inertia = min(_inertia_cap(), _inertia + int(e.get("amount", 0)))
-				_log_line("[color=#ff8060]+%d Inertia[/color] → %d" % [e.get("amount", 0), _inertia])
+				_log_line("[color=#ff8060]+%d %s[/color] → %d" % [e.get("amount", 0), _inertia_name(), _inertia])
 		"lose_inertia":
 			_inertia = max(0, _inertia - int(e.get("amount", 0)))
-			_log_line("[color=#7cffb0]-%d Inertia[/color] → %d" % [e.get("amount", 0), _inertia])
+			_log_line("[color=#7cffb0]-%d %s[/color] → %d" % [e.get("amount", 0), _inertia_name(), _inertia])
 		"recover_sanity":
 			var rec_amt: int = int(e.get("amount", 0))
 			_sanity = min(_sanity_max, _sanity + rec_amt)
@@ -7782,9 +8242,14 @@ func _resolve_effect(e: Dictionary) -> void:
 			# sitting closes a connection (Andy, 2026-12-22).
 			if bool(e.get("only_if_connected", false)) and not _sat_and_connected:
 				_log_line("[i]you stay a while. the phase goes on.[/i]")
-			else:
-				_phase = Phase.PLANNING
+			elif _phase == Phase.ACTION and not _end_action_pending:
+				# End the phase the normal way (planning refreshes Time
+				# and brings the starters back), once the card that
+				# asked has finished resolving. Setting _phase here
+				# skipped _phase_planning, so the next turn began short.
+				_end_action_pending = true
 				_log_line("[i]action phase ends.[/i]")
+				call_deferred("_finish_end_action_phase")
 		"if_visitor_adjacent":
 			var vid2: String = e.get("visitor", "")
 			var vst: Dictionary = _visitors_state.get(vid2, {})
@@ -7892,8 +8357,15 @@ func _resolve_effect(e: Dictionary) -> void:
 			# moment but doesn't artificially close the connection.
 			# Waiter visitors (no special connect_via) connect only
 			# after GREET → LISTEN → DELIVER (progress >= 3).
-			_sat_and_connected = false
-			for vid_p in _visitors_state:
+			# The step itself may already have closed it (4/4).
+			if _sat_and_connected:
+				return
+			# The visitor this card's SIT WITH step landed on goes first.
+			var sit_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and sit_order.has(_last_step_vid):
+				sit_order.erase(_last_step_vid)
+				sit_order.push_front(_last_step_vid)
+			for vid_p in sit_order:
 				var vst_p: Dictionary = _visitors_state[vid_p]
 				if not vst_p.get("arrived", false): continue
 				if vst_p.get("connected", false): continue
@@ -7915,7 +8387,11 @@ func _resolve_effect(e: Dictionary) -> void:
 			# whose progress was just bumped, look up their
 			# order_item, spawn it as pending in the order_window
 			# pile. Skip if they already have a pending order.
-			for vid_o in _visitors_state:
+			var order_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and order_order.has(_last_step_vid):
+				order_order.erase(_last_step_vid)
+				order_order.push_front(_last_step_vid)
+			for vid_o in order_order:
 				var vst_o: Dictionary = _visitors_state[vid_o]
 				if not vst_o.get("arrived", false): continue
 				if vst_o.get("connected", false): continue
@@ -7947,7 +8423,11 @@ func _resolve_effect(e: Dictionary) -> void:
 			# DELIVER follow-on. The visitor's order_item is consumed
 			# from inventory, and the delivered-order count ticks up
 			# so the lunch/evening win conditions can see it.
-			for vid_c in _visitors_state:
+			var take_order: Array = _visitors_state.keys()
+			if _last_step_vid != "" and take_order.has(_last_step_vid):
+				take_order.erase(_last_step_vid)
+				take_order.push_front(_last_step_vid)
+			for vid_c in take_order:
 				var vst_c: Dictionary = _visitors_state[vid_c]
 				if not vst_c.get("arrived", false): continue
 				if vst_c.get("connected", false): continue
@@ -8004,34 +8484,36 @@ func _resolve_effect(e: Dictionary) -> void:
 				else:
 					_show_toast("%s · %d/4" % [tname, np], "#7cffb0")
 				return
-			var target_vid: String = ""
-			var best_progress: int = -1
-			for vid_s in _visitors_state:
-				var vst_s: Dictionary = _visitors_state[vid_s]
-				if not vst_s.get("arrived", false): continue
-				if vst_s.get("connected", false): continue
-				if vst_s.get("pos", "") != _player_pos: continue
-				var p: int = int(vst_s.get("progress", 0))
-				if p > best_progress:
-					best_progress = p
-					target_vid = vid_s
+			# Who on this space does the step land on? The unconnected
+			# visitor whose NEXT step is this one (on a crowded space
+			# a second visitor could never be greeted while the first
+			# was further along); failing that, the furthest along.
+			var target_vid: String = _step_target_at_my_pos(step_name)
 			if target_vid == "":
 				_log_line("[i]nobody here to %s[/i]" % step_name)
 				return
+			_last_step_vid = target_vid
 			# Only advance progress if this is the *next* step for
 			# them. SIT WITH on a visitor still at 0 (the stranger,
 			# composite path) logs the moment but doesn't bump them
 			# to step 4. Out-of-order or repeat plays log the flavor
 			# line but leave progress alone.
-			var step_idx: int = _step_index(step_name)
+			var step_idx: int = _step_index_for(target_vid, step_name)
 			var cur_prog: int = int(_visitors_state[target_vid].get("progress", 0))
 			var advanced: bool = false
 			if step_idx > 0 and step_idx == cur_prog + 1:
 				_visitors_state[target_vid]["progress"] = step_idx
 				advanced = true
-			_log_visitor_step_line(target_vid, step_name)
+			_log_visitor_step_line(target_vid, _step_name_of(step_idx) if step_idx > 0 else step_name)
 			if advanced:
 				_inertia = max(0, _inertia - 1)
+			# The fourth step closes the chain, as the targeted form
+			# does at 4/4 (a SIT WITH-style card with no connect effect
+			# of its own, like WITNESS, left them at 4/4 forever).
+			if advanced and step_idx >= 4 and _connects_through_steps(target_vid):
+				_connect_visitor(target_vid)
+				_sat_and_connected = true
+				return
 			_visitor_step_feedback(target_vid, step_idx, cur_prog, advanced)
 
 		# ── Magician-arcana effects ──────────────────────────────
@@ -8047,7 +8529,7 @@ func _resolve_effect(e: Dictionary) -> void:
 			_doubt = min(_doubt_max, _doubt + da)
 			_log_line("[color=#ff8060]+%d Doubt[/color] → %d / %d" % [da, _doubt, _doubt_max])
 			if _doubt >= _doubt_max:
-				_log_line("[color=#ff5040][b]Doubt at max — the maker breaks.[/b][/color]")
+				_log_line("[color=#ff5040][b]Doubt at max. %s[/b][/color]" % _pressure_max_line("doubt_thresholds", _doubt_max, "You stop trusting your hands."))
 				_trigger_loss("doubt_max")
 		"lose_doubt":
 			_doubt = max(0, _doubt - int(e.get("amount", 1)))
@@ -8063,6 +8545,11 @@ func _resolve_effect(e: Dictionary) -> void:
 		"advance_piece_at_my_pos":
 			var amt: int = int(e.get("amount", 1))
 			var cur: int = int(_piece_progress.get(_player_pos, 0))
+			if cur >= _piece_threshold:
+				# Already finished here: drafting again doesn't make a
+				# second piece.
+				_log_line("[color=#7c8398][i]the piece at %s is already finished.[/i][/color]" % _player_pos.to_upper())
+				return
 			cur += amt
 			_piece_progress[_player_pos] = cur
 			_log_line("[color=#c8a268]piece at %s · %d / %d[/color]" % [_player_pos.to_upper(), cur, _piece_threshold])
@@ -9887,7 +10374,7 @@ func _phase_action() -> void:
 		_stagnation += _stagnation_per_turn
 		var s_max: int = int(_setup.get("loss_conditions", {}).get("stagnation_max", 12))
 		if _stagnation >= s_max:
-			_log_line("[color=#ff5040][b]Stagnation at max. The maker forgets the make.[/b][/color]")
+			_log_line("[color=#ff5040][b]Stagnation at max. %s[/b][/color]" % _pressure_max_line("stagnation_thresholds", s_max, "The work stops."))
 			_trigger_loss("stagnation_max")
 			return
 	# Active demons tick down their durations.
@@ -10018,7 +10505,7 @@ func _phase_planning() -> void:
 	if _bindle_assembled and not ("leap" in _hand_cards):
 		_hand_cards.append("leap")
 		_log_line("[color=#ffd07a][b]LEAP added to your hand.[/b][/color]")
-	_log_line("[color=#c8a268][i]planning. Time refreshed to %d. Click TABLEAU cards (above hand) to buy.[/i][/color]" % _time)
+	_log_line("[color=#c8a268][i]Time back to %d · buy from the TABLEAU, then End Planning →[/i][/color]" % _time)
 
 
 func _phase_shadow() -> void:
@@ -10038,7 +10525,7 @@ func _phase_shadow() -> void:
 	_gravity_last_drawn = card
 	_log_line("[color=#ff8060][b]GRAVITY:[/b] %s[/color]" % card.get("title", cid))
 	_log_line("[i]%s[/i]" % card.get("flavor", ""))
-	_gravity_card_label.text = "[color=#c8a268]GRAVITY[/color]\n[b]%s[/b]\n[i]%s[/i]" % [card.get("title", cid), card.get("flavor","")]
+	_render_gravity_summary()
 	# Big art popup — gives the destiny card cinematic weight before
 	# its effects resolve onto the player.
 	var grav_body: String = ""
@@ -10116,7 +10603,7 @@ func _reshuffle_gravity_discard() -> void:
 	# Inertia tick, telegraphed as "the room learns you."
 	_gravity_recycle_count += 1
 	_room_attention += 1
-	_log_line("[color=#ff8060][b]» the room learns you ·[/b][/color] [color=#ff8060]+1 Inertia/turn[/color] [color=#7c8398](attention = %d)[/color]" % _room_attention)
+	_log_line("[color=#ff8060][b]» the room learns you ·[/b][/color] [color=#ff8060]+1 %s/turn[/color] [color=#7c8398](attention = %d)[/color]" % [_inertia_name(), _room_attention])
 	_show_toast("The room is paying more attention", "#ff8060")
 
 
@@ -10907,7 +11394,9 @@ func _trigger_win(threshold: String) -> void:
 	var cg_path: String = _win_cg_path(threshold)
 	# Threshold-specific narrative
 	var narrative: String = _win_narrative(threshold, ending_token, contents)
-	_show_end_screen(true, "★  THE LEAP", narrative, cg_path)
+	# The scenario's own name: every win, a casino's or a lighthouse's,
+	# used to be headed "THE LEAP" (round 6 screen review).
+	_show_end_screen(true, "★  " + String(_setup.get("title", "THE LEAP")).to_upper(), narrative, cg_path)
 	# game_ended fires from _on_leave when the player dismisses the
 	# screen — emitting it now would tear the overlay down with the
 	# scene before they see the ending.
@@ -10971,8 +11460,12 @@ func _win_narrative(threshold: String, ending_token: String, contents: String) -
 			c_token.replace("_", " ") if c_token != "" else "the smallest weight that's still yours"]
 	var lore_line: String = ""
 	if not _lore_tokens_collected.is_empty():
-		lore_line = "\n\nLore tokens collected:\n  · " + "\n  · ".join(_lore_tokens_collected)
-	return head + contents_line + lore_line
+		var tok_words: PackedStringArray = []
+		for tk in _lore_tokens_collected:
+			tok_words.append(String(tk).replace("_", " "))
+		lore_line = "\n\nLore tokens collected:\n  · " + "\n  · ".join(tok_words)
+	# strip: with no threshold prose the screen opened on two blank lines.
+	return (head + contents_line + lore_line).strip_edges()
 
 
 func _trigger_loss(reason: String) -> void:
@@ -11443,7 +11936,9 @@ func _show_end_screen(won: bool, title: String, body: String, cg_path: String = 
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	actions.add_child(spacer)
 	var btn := Button.new()
-	btn.text = "Leave the Diner"
+	# Leave the room you're in: "Leave the Diner" closed the run on a
+	# riverboat, a casino and a lighthouse alike.
+	btn.text = "Leave the Diner" if _location_id == "dambrosios" else "Step outside"
 	btn.add_theme_font_size_override("font_size", 14)
 	btn.custom_minimum_size = Vector2(180, 36)
 	btn.pressed.connect(_on_leave)

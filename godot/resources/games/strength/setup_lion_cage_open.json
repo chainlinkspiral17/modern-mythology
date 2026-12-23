@@ -20,7 +20,7 @@
     "time": 6,
     "time_per_turn": 6,
     "inertia": 1,
-    "inertia_per_turn": 1,
+    "inertia_per_turn": 2,
     "sanity": 6,
     "sanity_max": 7,
     "tension_stat": "strain",
@@ -197,35 +197,52 @@
         {
           "kind": "if_meta_at_least",
           "key": "stand_ground_count",
-          "value": 2,
+          "value": 3,
           "then": [
-            {
-              "kind": "set_flag",
-              "key": "cage_addressed",
-              "value": true
-            },
-            {
-              "kind": "set_flag",
-              "key": "cage_consecrated",
-              "value": true
-            },
-            {
-              "kind": "lose_inertia",
-              "amount": 3
-            },
-            {
-              "kind": "log",
-              "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
-            }
-          ],
-          "else": [
             {
               "kind": "lose_inertia",
               "amount": 1
             },
             {
               "kind": "log",
-              "text": "You stand. The wagon knows."
+              "text": "You stand at the open door again. The cage stays what it became."
+            }
+          ],
+          "else": [
+            {
+              "kind": "if_meta_at_least",
+              "key": "stand_ground_count",
+              "value": 2,
+              "then": [
+                {
+                  "kind": "set_flag",
+                  "key": "cage_addressed",
+                  "value": true
+                },
+                {
+                  "kind": "set_flag",
+                  "key": "cage_consecrated",
+                  "value": true
+                },
+                {
+                  "kind": "lose_inertia",
+                  "amount": 3
+                },
+                {
+                  "kind": "log",
+                  "text": "Twice now you've stood. The cage is no longer the cage. It is the place where Lila used to wait."
+                }
+              ],
+              "else": [
+                {
+                  "kind": "lose_inertia",
+                  "amount": 1
+                },
+                {
+                  "kind": "log",
+                  "text": "You stand. The wagon knows."
+                }
+              ]
             }
           ]
         },

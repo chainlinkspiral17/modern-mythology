@@ -1,7 +1,7 @@
 extends PanelContainer
 ## THE COACH (2026-12-20) · the first-night tutorial for TAROT GAUNTLET.
 ##
-## A small panel under the top bar that walks a new player through the
+## A small panel above the LOG (bottom left) that walks a new player through the
 ## loop one tip at a time, watching the run rather than pausing it: each
 ## tip closes by itself when the player has done the thing it describes
 ## (walked, searched, greeted someone, ended the action phase …), or on
@@ -72,7 +72,7 @@ func _ready() -> void:
 	st.content_margin_top = 10
 	st.content_margin_bottom = 10
 	add_theme_stylebox_override("panel", st)
-	custom_minimum_size = Vector2(440, 0)
+	custom_minimum_size = Vector2(392, 0)
 	var vb := VBoxContainer.new()
 	vb.add_theme_constant_override("separation", 6)
 	add_child(vb)
@@ -91,7 +91,7 @@ func _ready() -> void:
 	_body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_body.add_theme_color_override("font_color", C_TEXT)
 	_body.add_theme_font_size_override("font_size", 14)
-	_body.custom_minimum_size = Vector2(412, 0)
+	_body.custom_minimum_size = Vector2(364, 0)
 	vb.add_child(_body)
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 10)
@@ -116,10 +116,18 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	# Keep it centred under the top bar whatever the window does.
+	# Round 6 (screen review): bottom-left, standing on the LOG column
+	# just above the dock, next to the hand and End Action it talks
+	# about. Centred under the top bar it hid the TURN / PLANNING
+	# banner, pushed the toasts down over the room, and sat across the
+	# middle of the picture where the visitors stand. It follows the
+	# dock when PLANNING raises it.
 	var view: Vector2 = get_viewport_rect().size
 	reset_size()
-	position = Vector2((view.x - size.x) * 0.5, 52.0)
+	var dock_top: float = view.y - 200.0
+	if game != null and game._bottom_strip != null and is_instance_valid(game._bottom_strip):
+		dock_top = (game._bottom_strip as Control).get_global_rect().position.y
+	global_position = Vector2(8.0, maxf(52.0, dock_top - size.y - 8.0))
 	_pulse_t += delta
 	var target: Control = _pointed_control()
 	if target != null:

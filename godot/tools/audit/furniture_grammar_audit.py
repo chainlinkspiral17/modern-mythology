@@ -257,7 +257,7 @@ def check_outside(boxes):
     return out
 
 
-def check_poke(boxes):
+def check_poke(boxes, imprecise=frozenset()):
     """POKE-THROUGH: a thin member of an assembly (a post, a pole, a leg,
     a spindle — min xy side ≤ POKE_THIN) that passes CLEAN THROUGH a solid
     part of the same assembly — its top above the part's top AND its
@@ -301,6 +301,12 @@ def check_poke(boxes):
                 # (the recorder keeps a part's bounds, not its turn): the
                 # vigil's crowd, each turned toward the face, "poked" 12 times
                 if part_class(a[0]) == "arm" and part_class(b[0]) in ("waist", "torso", "skirt"):
+                    continue
+                # (2026-12-23) a part turned off the axes (a spiral stair's
+                # yawed tread) is recorded as its fatter axis-aligned bounds,
+                # so a post beside it reads as through it: judge it by box
+                # only when its box is its shape
+                if b[0] in imprecise or a[0] in imprecise:
                     continue
                 if ahi[2] > bhi[2] + POKE_TOL and alo[2] < blo[2] - POKE_TOL:
                     out.append((pre, a[0], b[0], ahi[2] - bhi[2]))
@@ -578,7 +584,7 @@ def main():
         # clips and floats stay with prop_overlap_audit and support_audit
         boxes = [b for b in boxes if "_Stock_" not in b[0]]
         intra = check_intra(boxes)
-        poke = check_poke(boxes)
+        poke = check_poke(boxes, VO.imprecise_for(locale))
         outside = check_outside(boxes)
         beds = [] if locale in BED_FREESTANDING_LOCALES else check_beds(boxes)
         flt = check_float(boxes, terrain=locale in TERRAIN_LOCALES)

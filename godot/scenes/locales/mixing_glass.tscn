@@ -190,7 +190,7 @@ light_energy = 0.30
 shadow_enabled = false
 
 [node name="Prac_Neon_Open_BG" type="OmniLight3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40, 2.50, -8.40)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40, 2.65, -8.20)
 light_color = Color(0.55, 0.85, 0.8, 1)
 light_energy = 0.9
 omni_range = 5.0
@@ -338,3 +338,12 @@ light_color = Color(1.000, 0.720, 0.420, 1)
 light_energy = 0.55
 shadow_enabled = false
 omni_range = 0.96
+
+; (round 6) the south end's brass sconce (build_mixing_glass.py
+; Sconce_S_Bulb on Wall_S_W): lights the front door and the alley corner
+[node name="Sconce_S_Bulb_Practical" type="OmniLight3D" parent="."]
+position = Vector3(-1.350, 2.090, -0.250)
+light_color = Color(0.95, 0.78, 0.50, 1)
+light_energy = 3.4
+shadow_enabled = false
+omni_range = 5.5

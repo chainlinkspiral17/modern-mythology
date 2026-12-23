@@ -19,8 +19,8 @@
     "player_pos": "gate",
     "time": 7,
     "time_per_turn": 7,
-    "inertia": 2,
-    "inertia_per_turn": 1,
+    "inertia": 4,
+    "inertia_per_turn": 2,
     "sanity": 5,
     "sanity_max": 7,
     "tension_stat": "vigil",
@@ -284,8 +284,38 @@
                   ],
                   "else": [
                     {
-                      "kind": "log",
-                      "text": "A verse of the long rite, said at its own pace."
+                      "kind": "if_meta_at_least",
+                      "key": "graveside_verses",
+                      "value": 4,
+                      "then": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "graveside_verses",
+                          "value": 5,
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "A verse of the long rite, said at its own pace."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "gain_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The fourth verse. Father DeMornay reads his watch out loud. You say the verse at its own pace anyway."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "A verse of the long rite, said at its own pace."
+                        }
+                      ]
                     }
                   ]
                 }
@@ -372,8 +402,38 @@
                   ],
                   "else": [
                     {
-                      "kind": "log",
-                      "text": "A verse of the long rite, said at its own pace."
+                      "kind": "if_meta_at_least",
+                      "key": "graveside_verses",
+                      "value": 4,
+                      "then": [
+                        {
+                          "kind": "if_meta_at_least",
+                          "key": "graveside_verses",
+                          "value": 5,
+                          "then": [
+                            {
+                              "kind": "log",
+                              "text": "A verse of the long rite, said at its own pace."
+                            }
+                          ],
+                          "else": [
+                            {
+                              "kind": "gain_inertia",
+                              "amount": 2
+                            },
+                            {
+                              "kind": "log",
+                              "text": "The fourth verse. Father DeMornay reads his watch out loud. You say the verse at its own pace anyway."
+                            }
+                          ]
+                        }
+                      ],
+                      "else": [
+                        {
+                          "kind": "log",
+                          "text": "A verse of the long rite, said at its own pace."
+                        }
+                      ]
                     }
                   ]
                 }

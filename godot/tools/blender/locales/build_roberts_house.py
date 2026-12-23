@@ -310,37 +310,51 @@ def build_front_facade():
              (pw_w + 0.10, 0.12, 0.04),
              COL_TRIM_WHITE)
 
-    # Front door at the south wall — east of the picture window
+    # Front door at the south wall — east of the picture window.
+    # (round 6) The door was drawn INSIDE the wall: the body's room face
+    # coplanar with Wall_S's, the storm door and the knob behind Siding_S,
+    # so it showed from neither side. Now the door has a leaf on each
+    # face — the body on the room face, FrontDoor_Outer on the siding's
+    # street face — with the storm door, knob and mat outside it.
     fd_x = +1.5
     fd_y = H_Y_S
     fd_w, fd_h = 0.86, 2.00
-    # Door body (slightly inset)
+    out_y = H_Y_S - 0.40             # Siding_S's street face
+    # Door body: the room side, 2 cm proud of the wall's face
     make_box("FrontDoor_Body",
-             (fd_x, fd_y - 0.02, fd_h / 2.0),
+             (fd_x, fd_y + 0.02, fd_h / 2.0),
              (fd_w, 0.04, fd_h),
              COL_DOOR)
-    # Storm door (forward of the body, lighter wood)
+    make_sphere_low("FrontDoor_KnobIn",
+                    (fd_x + fd_w / 2.0 - 0.10, fd_y + 0.06, 1.00),
+                    0.030, COL_METAL_BRASS)
+    # the same door seen from the street, on the siding
+    make_box("FrontDoor_Outer",
+             (fd_x, out_y - 0.02, fd_h / 2.0),
+             (fd_w, 0.04, fd_h),
+             COL_DOOR)
+    # Storm door (forward of the door, lighter wood)
     make_box("FrontDoor_StormFrame",
-             (fd_x, fd_y - 0.10, fd_h / 2.0),
+             (fd_x, out_y - 0.05, fd_h / 2.0),
              (fd_w + 0.04, 0.02, fd_h),
              (0.62, 0.42, 0.26, 1.0))
     # Storm door glass
     make_box("FrontDoor_StormGlass",
-             (fd_x, fd_y - 0.105 - 0.0081, fd_h / 2.0 + 0.20),
+             (fd_x, out_y - 0.05 - 0.0131, fd_h / 2.0 + 0.20),
              (fd_w - 0.10, 0.005, fd_h - 0.50),
              COL_WINDOW_GLASS)
-    # Brass knob (the "sticky latch")
+    # Brass knob (the "sticky latch"), on the storm door's street face
     make_sphere_low("FrontDoor_Knob",
-                    (fd_x + fd_w / 2.0 - 0.10, fd_y - 0.04, 1.00),
+                    (fd_x + fd_w / 2.0 - 0.10, out_y - 0.09, 1.00),
                     0.030, COL_METAL_BRASS)
-    # Strike plate
+    # Strike plate (room side, by the inside knob)
     make_box("FrontDoor_Strike",
-             (fd_x + fd_w / 2.0 - 0.10, fd_y - 0.022 + 0.0241, 1.00),
+             (fd_x + fd_w / 2.0 - 0.10, fd_y + 0.0415, 1.10),
              (0.10, 0.003, 0.16),
              COL_METAL_BRASS)
-    # WELCOME mat
+    # WELCOME mat, on the porch in front of the storm door
     make_box("FrontDoor_Mat",
-             (fd_x, fd_y - 0.50, 0.113),          # (pass 386) on the porch slab (top 0.10), not inside it
+             (fd_x, out_y - 0.06 - 0.27, 0.113),          # (pass 386) on the porch slab (top 0.10), not inside it
              (fd_w + 0.20, 0.50, 0.025),
              (0.32, 0.26, 0.20, 1.0))
     # Two porch steps + porch slab
@@ -897,23 +911,33 @@ def build_back_porch():
     bd_x = -2.0
     bd_y = H_Y_N
     bd_w, bd_h = 0.86, 2.00
-    # Back door body
+    out_y = H_Y_N + 0.40             # Siding_N's yard face
+    # (round 6) the body stood inside Wall_N: a leaf on each face now
+    # Back door body (room side, 2 cm proud of the wall's face)
     make_box("BackDoor_Body",
-             (bd_x, bd_y + 0.02, bd_h / 2.0),
+             (bd_x, bd_y - 0.02, bd_h / 2.0),
+             (bd_w, 0.04, bd_h),
+             COL_DOOR)
+    make_sphere_low("BackDoor_KnobIn",
+                    (bd_x + bd_w / 2.0 - 0.10, bd_y - 0.06, 1.00),
+                    0.030, COL_METAL_BRASS)
+    # the yard side, on the siding
+    make_box("BackDoor_Outer",
+             (bd_x, out_y + 0.02, bd_h / 2.0),
              (bd_w, 0.04, bd_h),
              COL_DOOR)
     # Screen door (just outside)
     make_box("BackDoor_ScreenFrame",
-             (bd_x, bd_y + 0.10, bd_h / 2.0),
+             (bd_x, out_y + 0.05, bd_h / 2.0),
              (bd_w + 0.04, 0.02, bd_h),
              (0.62, 0.42, 0.26, 1.0))
     make_box("BackDoor_ScreenMesh",
-             (bd_x, bd_y + 0.105 + 0.0081, bd_h / 2.0),
+             (bd_x, out_y + 0.05 + 0.0131, bd_h / 2.0),
              (bd_w - 0.10, 0.005, bd_h - 0.20),
              COL_SCREEN_MESH)
-    # Knob
+    # Knob (on the screen door's yard face)
     make_sphere_low("BackDoor_Knob",
-                    (bd_x + bd_w / 2.0 - 0.10, bd_y + 0.04, 1.00),
+                    (bd_x + bd_w / 2.0 - 0.10, out_y + 0.09, 1.00),
                     0.030, COL_METAL_BRASS)
     # Back porch slab (small)
     make_box("BackPorch_Slab",

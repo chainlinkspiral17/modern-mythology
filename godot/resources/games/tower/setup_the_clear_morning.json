@@ -20,7 +20,7 @@
     "time": 6,
     "time_per_turn": 6,
     "inertia": 2,
-    "inertia_per_turn": 1,
+    "inertia_per_turn": 2,
     "sanity": 5,
     "sanity_max": 6,
     "tension_stat": "carrier",
@@ -317,10 +317,6 @@
                                   "by": 4
                                 },
                                 {
-                                  "kind": "lose_inertia",
-                                  "amount": 1
-                                },
-                                {
                                   "kind": "log",
                                   "text": "Pages 9 to 12. The timeline, then the personnel page, read aloud as written."
                                 },
@@ -364,8 +360,8 @@
                                           "by": 4
                                         },
                                         {
-                                          "kind": "lose_inertia",
-                                          "amount": 1
+                                          "kind": "gain_inertia",
+                                          "amount": 2
                                         },
                                         {
                                           "kind": "log",
@@ -423,10 +419,6 @@
                               "kind": "increment_meta",
                               "key": "report_pages_read",
                               "by": 4
-                            },
-                            {
-                              "kind": "lose_inertia",
-                              "amount": 1
                             },
                             {
                               "kind": "log",
@@ -683,7 +675,7 @@
       "effects": [
         {
           "kind": "lose_inertia",
-          "amount": 2
+          "amount": 1
         },
         {
           "kind": "log",
@@ -748,6 +740,71 @@
               "text": "Jules isn't here. He came in at the door; go to him."
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "kill_signal",
+      "title": "KILL SIGNAL",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "The trunk severed by hand. Not this morning: the carrier is clean and the inspector is here to watch it run.",
+      "requires": [
+        {
+          "kind": "at_or_adjacent_to_pos",
+          "pos": "patch_panel"
+        },
+        {
+          "kind": "flag_set",
+          "key": "bypass_routed"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "gain_inertia",
+          "amount": 1
+        },
+        {
+          "kind": "log",
+          "text": "You put a hand on the trunk. Holloway looks up from his clipboard. Cutting a clean carrier in front of him is one more thing he has to write down."
+        }
+      ]
+    },
+    {
+      "id": "patch_around",
+      "title": "PATCH AROUND",
+      "time_cost": 2,
+      "starter": true,
+      "available_in_locations": [
+        "wgur_transmitter_shack"
+      ],
+      "flavor": "Route the signal through the bypass jacks. Yellow patch from rack-A out to bypass-in. Blue patch from bypass-out to monitor. The carrier now has a route that doesn't go through the trunk. The trunk is now severable.",
+      "requires": [
+        {
+          "kind": "at_pos",
+          "pos": "patch_panel"
+        },
+        {
+          "kind": "flag_not_set",
+          "key": "bypass_routed"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "set_flag",
+          "key": "bypass_routed",
+          "value": true
+        },
+        {
+          "kind": "lose_inertia",
+          "amount": 2
+        },
+        {
+          "kind": "log",
+          "text": "Yellow up. Blue down. The bypass from the night still holds. Once is enough."
         }
       ]
     }

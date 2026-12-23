@@ -20,7 +20,7 @@
     "time": 6,
     "time_per_turn": 6,
     "inertia": 1,
-    "inertia_per_turn": 1,
+    "inertia_per_turn": 2,
     "sanity": 6,
     "sanity_max": 7,
     "tension_stat": "loneliness",
@@ -245,7 +245,7 @@
         },
         {
           "kind": "lose_inertia",
-          "amount": 2
+          "amount": 1
         },
         {
           "kind": "log",

@@ -1,25 +1,30 @@
 # THE STONE CLEANING by hand: the wire brush to Beatrice, one flagged stone a turn,
-# a true answer for the child, the sixth stone on the west row, the widow left her stone, out the gate.
+# a candle at each stone (the call comes three a turn), a true answer for the child, the sixth stone on
+# the west row, the widow left her stone, out the gate.
 #   --script res://tools/gauntlet_routes/judgement_the_stone_cleaning.txt --only judgement/the_stone_cleaning --seed 1
 # Ends "RESULT · won" on turn 6.
 play the_nephews_wire_brush
 pick 0
 go vault_row_n
 play clean_stone
+play light_candle
 end
 until action
 go path_spine_n
 play answer_the_child
 go vault_row_n
 play clean_stone
+play light_candle
 end
 until action
 play clean_stone
+play light_candle
 end
 until action
 go central_mausoleum
 go vault_row_w
 play clean_stone
+play light_candle
 end
 until action
 # A CANDLE BLEW OUT: re-light it
@@ -28,9 +33,11 @@ go central_mausoleum
 play leave_flower
 go vault_row_e
 play clean_stone
+play light_candle
 end
 until action
 play clean_stone
+play light_candle
 go central_mausoleum
 go gate
 play step_through

@@ -1,5 +1,6 @@
 # WATCH KEPT by hand: log the night, answer the radio, trim the lamp at three, the half-sleep at the bunk
-# with Captain Eaves and the entry the turn after, trim the lamp again at four, out the door.
+# with Captain Eaves and the entry the turn after, the radio and the wick between the hours (the quiet
+# adds up two a turn), trim the lamp again at four, out the door.
 #   --script res://tools/gauntlet_routes/hermit_watch_kept.txt --only hermit/watch_kept --seed 1
 # Ends "RESULT · won" on turn 7.
 play log
@@ -13,6 +14,8 @@ end
 buy withdraw
 until action
 play log
+play signal
+play tend_lamp
 end
 until action
 go bunk
@@ -22,9 +25,13 @@ play log
 end
 until action
 play log
+play signal
+play tend_lamp
 end
 until action
 play log
+play signal
+play tend_lamp
 end
 until action
 play tend_lamp

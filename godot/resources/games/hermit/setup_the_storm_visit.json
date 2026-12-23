@@ -20,7 +20,7 @@
     "time": 7,
     "time_per_turn": 7,
     "inertia": 2,
-    "inertia_per_turn": 1,
+    "inertia_per_turn": 3,
     "sanity": 5,
     "sanity_max": 7,
     "tension_stat": "loneliness",
@@ -315,7 +315,7 @@
         },
         {
           "kind": "lose_inertia",
-          "amount": 2
+          "amount": 1
         },
         {
           "kind": "if_visitor_present",
@@ -483,10 +483,6 @@
                   "kind": "set_flag",
                   "key": "signal_broadcast_this_turn",
                   "value": true
-                },
-                {
-                  "kind": "lose_inertia",
-                  "amount": 1
                 },
                 {
                   "kind": "log",
