@@ -340,6 +340,16 @@ def install_stubs():
                     dx, dy = dx * cy_ - dy * sy_, dx * sy_ + dy * cy_
                     ex, ey, ez = max(ex, abs(dx)), max(ey, abs(dy)), max(ez, abs(dz))
         BOXES.append((str(name), (cx, cy, cz), (ex, ey, ez)))
+        # (2026-12-23) A box turned off the axes is recorded as its
+        # axis-aligned bounds, which are fatter than the box: a wall slab
+        # yawed to a round tower's tangent "clips" every calendar and life
+        # ring hung on its face. Like a curved street piece (pass 421), its
+        # box is not its shape, so the box-vs-box overlap check skips it.
+        def _off_axis(a):
+            q = (float(a) / (_m.pi / 2.0)) % 1.0
+            return min(q, 1.0 - q) > 1e-3
+        if _off_axis(yaw) or _off_axis(pitch) or _off_axis(roll):
+            RAW_IMPRECISE.add(str(name))
         return _obj_stub(name)
 
     def _rec_rolling_heights(rows, cols, amp, seed=0, base=0.0, bumps=3, *a, **k):

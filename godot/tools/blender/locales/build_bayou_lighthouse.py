@@ -269,7 +269,7 @@ def build_lens_stage_above():
 
 
 def build_ceiling_infra():
-    make_smoke_detector("Smoke", (-0.90, -0.60, CEIL-0.05))   # (round 6) it was inside the stair pole
+    make_smoke_detector("Smoke", (-0.90, -0.60, CEIL))   # (round 6) it was inside the stair pole; on the ceiling, not 5 cm under it
     make_sprinkler("Spr", (1.40, -1.40, CEIL))   # the kit hangs from the anchor (2026-09-22: 5 cm short)
 
 

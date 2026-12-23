@@ -7508,10 +7508,13 @@ func _step_card_title(i: int) -> String:
 			var c: Dictionary = _action_cards[cid]
 			# The last beat may be a card that connects whoever is on
 			# your space (Empress's STAND A BEAT) rather than a sit_with step.
-			if _effects_find(c.get("effects", []), func(e: Dictionary) -> bool:
+			# The lambda's answer is named first (lambda_capture_check reads a
+			# write on the line after a multi-line lambda as inside it).
+			var steps_it: bool = _effects_find(c.get("effects", []), func(e: Dictionary) -> bool:
 					var k: String = String(e.get("kind", ""))
 					return (k == "advance_visitor_step" and String(e.get("step", "")) == want and not e.has("target")) \
-						or (want == "sit_with" and k == "connect_visitor_at_my_pos")):
+						or (want == "sit_with" and k == "connect_visitor_at_my_pos"))
+			if steps_it:
 				var t: String = String(c.get("title", cid)).to_upper()
 				# Prefer a card that's in the starting hand.
 				if cid in _hand_cards or best == "":
