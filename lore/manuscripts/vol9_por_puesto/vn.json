@@ -63,5 +63,24 @@
   "Por Puesto": "Por Puesto, a South American city of shared vans in a valley under a mountain (modern magical realism, inspired by Venezuela)"
  },
  "picture_subject": "crowd",
- "picture_language": "Spanish"
+ "picture_language": "Spanish",
+ "picture_progression": [
+  {
+   "from_chapter": 1,
+   "text": ""
+  },
+  {
+   "from_chapter": 21,
+   "text": "Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak."
+  },
+  {
+   "from_chapter": 41,
+   "text": "Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet."
+  },
+  {
+   "from_chapter": 56,
+   "text": "Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet."
+  }
+ ],
+ "_note_progression": "Andy, 2026-12-23: \"there's probably about 50 percent too many virgens in the Por Puesto shots, one is basically every scene. Perhaps if more of the Virgens looked like Aria, or did so as the narrative progressed, that'd be more interesting.\" The style asks for a Virgin only now and then; picture_progression turns the Virgins toward Aria's look (blue curls, purple-rimmed glasses, the yellow slicker) as the book goes on."
 }

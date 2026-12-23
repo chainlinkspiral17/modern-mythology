@@ -3835,6 +3835,15 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 848: Por Puesto's Virgins turn into Aria.** Andy: "about 50
+percent too many virgens … one is basically every scene. Perhaps if more of the
+Virgens looked like Aria, or did so as the narrative progressed, that'd be more
+interesting." The `porpuesto` style asks for a Virgin only now and then; vn.json
+`picture_progression` (read by manuscript_pictures.py, by each picture's first
+chapter) turns them toward Aria in three steps (ch 21, 41, 56). Draft 2 target: read
+Andy's re-run for the count and the turn; if the model still paints a Virgin per
+frame, drop the iconography list to masks and statues only.
+
 **2026-12-23 · pass 847: one map per world (SCUMM); the batch read.** Andy:
 "topology of small wood and various locales aren't consistent so far." Maps for
 Small Wood (the real town kept apart), Ravensway and Htown, read from the text on

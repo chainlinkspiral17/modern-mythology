@@ -119,6 +119,18 @@ vn.json `picture_language`, the entries' `words_language`), and nearly every pic
 carried the model's stock "A BRIGHTER TOMORROW" poster (named and refused, the one
 phrase). The van's route board carries La Colectora's stops.
 
+**The Virgins (same night):** "there's probably about 50 percent too many virgens in
+the Por Puesto shots, one is basically every scene. Perhaps if more of the Virgens
+looked like Aria, or did so as the narrative progressed, that'd be more
+interesting." The style asks for a Virgin only now and then (most pictures none,
+never more than one); vn.json `picture_progression` turns the Virgins toward Aria
+as the book goes on, by the chapter where a picture is first seen: from ch 21 a
+curl of blue at the temple and a yellow thread at the hem; from ch 41 blue curls,
+round purple-rimmed glasses, a cloak gone slicker-yellow; from ch 56 she IS that
+young woman (the open yellow rain slicker for a cloak, face a little turned away)
+— the girl in the yellow coat with blue hair who stands in SCUMM's chapel window.
+Pictures by step: 57 / 41 / 33 / 30.
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on

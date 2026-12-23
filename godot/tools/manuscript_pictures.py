@@ -82,6 +82,20 @@ def where_used(vol):
     return out
 
 
+def chapter_of(scene_id):
+    m = re.search(r"_ch(\d+)", scene_id or "")
+    return int(m.group(1)) if m else 0
+
+
+def step_for(progression, chapter):
+    """The progression line for a picture first seen in `chapter` ("" when none)."""
+    text = ""
+    for step in progression:
+        if chapter >= int(step.get("from_chapter", 0)):
+            text = step.get("text", "")
+    return (text.strip() + " ") if text.strip() else ""
+
+
 def unmarked(t):
     """The map's "(chosen)" marks are for the next reader, not the painter."""
     return re.sub(r"\s*\(chosen\)", "", t or "").strip()
@@ -103,6 +117,11 @@ def pictures(folder):
     style = cfg.get("picture_style", "")
     subject = cfg.get("picture_subject", "places")      # vol 9: "crowd" — life in motion, faceless
     language = cfg.get("picture_language", "")            # vol 9: "Spanish" — the city's own writing
+    # (2026-12-23, Andy on Por Puesto: "about 50 percent too many virgens ... if
+    # more of the Virgens looked like Aria, or did so as the narrative
+    # progressed, that'd be more interesting") a line that changes with the
+    # book: the entry takes the last step whose from_chapter it has reached
+    progression = sorted(cfg.get("picture_progression", []), key=lambda x: x.get("from_chapter", 0))
     # the personality pass (2026-12-23, Andy on SCUMM: "the prompter needs a
     # personality pass, the imagined small wood needs a boost, more detail and
     # history and life"): a written direction per place, beside the manuscript
@@ -153,6 +172,7 @@ def pictures(folder):
                               + unmarked(topology[slug]["where"]) + " What is seen from it: "
                               + unmarked(topology[slug]["sees"]) + " ")
                              if topology.get(slug) else "")
+                          + step_for(progression, chapter_of(scenes[0]))
                           + (TAIL_DIRECTED if directions.get(slug) else TAIL),
                 "prompt_name": p["name"],
                 "prompt_mode": "append",

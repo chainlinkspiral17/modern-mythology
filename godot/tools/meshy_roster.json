@@ -150,8 +150,8 @@
     "scene2d_sleeve": "This is a RECORD SLEEVE, not a scene from the story: no figure looks at the camera, and a person appears only if the description puts one there.",
     "scumm": "A single full-screen BACKGROUND for SCUMM, a visual novel that looks like a 256-colour LucasArts / Sierra graphic adventure of the early 1990s, set in {setting}: {name}. Hand-pixelled SVGA art: a limited 256-colour palette, ordered dithering in the skies, shadows and gradients, crisp dark outlines, painterly pixel shading, every object readable at a glance as in a point-and-click room, with a clear floor plane. Nights are deep indigo and violet lit by warm yellow practicals (a lamp, a lit window, a screen); dusks are coral and teal dithered cloud; the coast is fir, fog and weathered wood. A fever dream of that era — never clean, never normal: quirky, weird and lived-in, crowded with history and full of odd tics, uncanny and a little psychedelic at the edges, never a parody. Crisp square pixels, no blur, no smoothing, and no game interface: no verb bar, inventory, cursor, text box or score.",
     "scumm_short": "Full-screen 16:9 background, a 256-colour LucasArts/Sierra SVGA graphic adventure room of the early 1990s, set in {setting}: {name}. Dithered limited palette, crisp outlines, painterly pixel shading, warm practicals in indigo nights; never clean or normal: quirky, weird, full of tics, never a parody; no interface, no text box.",
-    "porpuesto": "A single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in {setting}: {name}. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) — seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples — the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) — with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography — saints, virgins, sacred hearts, ex-votos, candles, little shrines — watch from walls, niches, shelves and doorways wherever the place would hold them. Where the picture is a street, a market or a stair, the city is a maze and unreal — Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky — grill smoke, exhaust, incense and candle soot hanging in the light — humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.",
-    "porpuesto_short": "Full-screen 16:9 background, modern South American magical realism, set in {setting}: {name}. Today's city as a half-awake fever dream leaning to nightmare, with something lovely in it. Grungy and colourful: stained, peeling, wet surfaces in jungle greens, oranges, hot pinks, purples (poison-dart frog and macaw colours), never a yellow cast; creepy jungle masks and statues among saints and shrines; streets a maze, Las Ramblas on drugs; hazy, smoky air full of life in motion, interrupted; sharp painting, no nostalgic filter.",
+    "porpuesto": "A single full-screen BACKGROUND for POR PUESTO, a visual novel of modern South American magical realism, set in {setting}: {name}. Today's city, not a period piece: whatever the place holds is today's (its concrete, its wiring, its LED, neon, sodium or fluorescent light, where it has them) — seen as a half-awake fever dream that leans toward nightmare, with something lovely caught in it. Grungy and colourful: stained, peeling, rained-on, layered paint and rust and damp, in saturated jungle greens, oranges, hot pinks and purples — the colours of a poison-dart frog, a macaw, a toucan, a tanager (as colour only: no birds or frogs in the picture unless the description names them) — with wet black in the shadows. Never washed in yellow or amber; no overall warm cast. Creepy jungle masks and carved statues mixed with religious iconography — saints, sacred hearts, ex-votos, candles, little shrines — watch from walls, niches, shelves and doorways wherever the place would hold them; a Virgin only now and then (most pictures have none, never more than one). Where the picture is a street, a market or a stair, the city is a maze and unreal — Las Ramblas on drugs: a promenade that bends back on itself, stalls, kiosks and awnings crowding in, alleys and steps branching off that should not connect, colour and signs layered over each other. The air is hazy and smoky — grill smoke, exhaust, incense and candle soot hanging in the light — humid and close, everything glistening, and the place is full of life in motion and interrupted: caught mid-act, smeared with movement, cut off. Shadows pool and lean the wrong way, proportions slip a little. The strange things the description names are simply there, as plainly as a bus stop. Sharp, high-resolution contemporary painting with a dream's sheen; the 1960s survive only in the strength of the colour, never as a soft nostalgic filter, sepia or film grain: the haze is smoke in the air, not a blur on the picture. Not pleasant, not a postcard, never cosy: uncanny, feverish, and beautiful in places.",
+    "porpuesto_short": "Full-screen 16:9 background, modern South American magical realism, set in {setting}: {name}. Today's city as a half-awake fever dream leaning to nightmare, with something lovely in it. Grungy and colourful: stained, peeling, wet surfaces in jungle greens, oranges, hot pinks, purples (poison-dart frog and macaw colours), never a yellow cast; creepy jungle masks and statues among saints and shrines (a Virgin only now and then); streets a maze, Las Ramblas on drugs; hazy, smoky air full of life in motion, interrupted; sharp painting, no nostalgic filter.",
     "scene2d_words": "No captions or labels about the picture, no watermark, no border. Words that belong in the world — signs, papers, pages, screens, spines, labels, packaging, posters, calendars — are real, readable, sensible English, as much of it as the real thing carries: never gibberish, never fake letter-shapes, never one lonely word on an empty page. Every word has to make sense where it is. The place's own name is how the story files this picture, not a sign in it: a home, a room, a yard or a hallway never carries a sign naming itself, and a business shows its name only where a real one would — on its outside front, or a window sign that reads correctly from the street — never hung inside its own rooms or on a building that is not it. No real-world brand names or game titles: make up your own. And not the stock poster about a brighter, better or cleaner tomorrow: that line has turned up in nearly every picture and means nothing here.",
     "scene2d_words_short": "Words in the world are real readable English, as much as the real thing carries, and make sense where they are. No sign naming the place inside itself: homes and rooms carry none; a business's name only on its outside front. No real brands or game titles; no stock 'brighter tomorrow' poster.",
     "subject_crowd": "The story's people are drawn elsewhere and are not in this picture. But the place is alive: anonymous life passes through it in motion — passers-by blurred by their own movement, faceless and never in focus, never posed, never looking out, none of them anyone you could know — and is caught mid-act and interrupted. Only the things the description names say who lives here; add no stand-in props of your own."
@@ -74391,7 +74391,7 @@
         "vol9_ch26_east_wind_11",
         "vol9_ch33_tree_comes_down_3"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74421,7 +74421,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -74450,7 +74450,7 @@
         "vol9_ch33_tree_comes_down_6",
         "vol9_ch33_tree_comes_down_7"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74480,7 +74480,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "dbbf6077e54c",
       "words_language": "Spanish"
     },
     {
@@ -74505,7 +74505,7 @@
         "vol9_ch26_east_wind_12",
         "vol9_ch26_east_wind_13"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74535,7 +74535,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 20 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove of the Mother's Tree, behind the new fence",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -74743,7 +74743,7 @@
         "vol9_ch67_binding_c",
         "vol9_ch69_terminal_cielo"
       ],
-      "prompt": "By day. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "By day. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74773,7 +74773,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "8dc281fde50a",
+      "prompt_by_tool": "8347ad01d64d",
       "words_language": "Spanish"
     },
     {
@@ -74802,7 +74802,7 @@
         "vol9_ch62_morning_after_b",
         "vol9_ch62_morning_after_c"
       ],
-      "prompt": "At dawn. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "At dawn. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74832,7 +74832,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "15961513ac04",
+      "prompt_by_tool": "7896d59bea92",
       "words_language": "Spanish"
     },
     {
@@ -74857,7 +74857,7 @@
         "vol9_ch42_what_the_road_carries",
         "vol9_ch42_what_the_road_carries_b"
       ],
-      "prompt": "At night. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "At night. The van, white once, from the back seats. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Rows of worn seats, the sixth seat at the back left empty and still dented; the sliding door in the right-hand wall with its step, where the colectora sits. Three saints on the dashboard, San Cristóbal with the child on his shoulder worn to bare plastic at the knees. A towel left on the vinyl has made a puddle in the shape of a boy sitting down. Down one window pillar a board lists the stops in black on yellow, one after another, the ones La Colectora sings: POBLANO, MERCADO, PUENTE, ESCALONES, CIELO. The driver's seat is empty, its wheel waiting. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -74887,7 +74887,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 18 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van",
-      "prompt_by_tool": "61f66e733f63",
+      "prompt_by_tool": "ade891ec68cb",
       "words_language": "Spanish"
     },
     {
@@ -75204,7 +75204,7 @@
         "vol9_ch47_everybody_stays_awake_b",
         "vol9_ch55_la_tierra_de_leche_y"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -75234,7 +75234,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -75260,7 +75260,7 @@
         "vol9_ch55_la_tierra_de_leche_y",
         "vol9_ch55_la_tierra_de_leche_y_b"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -75290,7 +75290,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "476af71e64d9",
       "words_language": "Spanish"
     },
     {
@@ -75316,7 +75316,7 @@
         "vol9_ch47_everybody_stays_awake_b",
         "vol9_ch47_everybody_stays_awake_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -75346,7 +75346,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 13 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The highway deck at the broken end of La Costilla",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -76199,7 +76199,7 @@
         "vol9_ch61_ribbon",
         "vol9_ch62_morning_after"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76229,7 +76229,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue with no name, at the foot of the on-ramp",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "9052aaa79a12",
       "words_language": "Spanish"
     },
     {
@@ -76254,7 +76254,7 @@
         "vol9_ch64_fare_b",
         "vol9_ch65_back_row"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76284,7 +76284,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue with no name, at the foot of the on-ramp",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -76365,7 +76365,7 @@
         "vol9_ch51_cage_12",
         "vol9_ch51_cage_13"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76395,7 +76395,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 7 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long wall behind the butchers’ row",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "e7278c6b9256",
       "words_language": "Spanish"
     },
     {
@@ -76476,7 +76476,7 @@
         "vol9_ch25_route_b",
         "vol9_ch46_night_ward_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76506,7 +76506,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Avenida Sin Nombre, the parade route",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -76711,7 +76711,7 @@
         "vol9_ch68_east_6",
         "vol9_ch69_terminal_cielo"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76741,7 +76741,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — the top of the on-ramp and the empty deck",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -76766,7 +76766,7 @@
         "vol9_ch62_morning_after_c",
         "vol9_ch64_fare"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76796,7 +76796,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — the top of the on-ramp and the empty deck",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "79a26712d0b5",
       "words_language": "Spanish"
     },
     {
@@ -76877,7 +76877,7 @@
         "vol9_ch63_next_payday_b",
         "vol9_ch63_next_payday_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76907,7 +76907,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 6 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The stand on Avenida Sin Nombre",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -76935,7 +76935,7 @@
         "vol9_ch51_cage_14",
         "vol9_ch54_barrio_espejo_b"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -76965,7 +76965,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 5 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The pillars of La Costilla — the swept ground",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "e7278c6b9256",
       "words_language": "Spanish"
     },
     {
@@ -77049,7 +77049,7 @@
         "vol9_ch24_bar_with_no_name_b",
         "vol9_ch24_bar_with_no_name_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77079,7 +77079,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 5 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Los Caños — the street and the step outside the Bar With No Name",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -77221,7 +77221,7 @@
         "vol9_ch49_last_delivery",
         "vol9_ch49_last_delivery_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77251,7 +77251,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "His father's stall in the market",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -77496,7 +77496,7 @@
         "vol9_ch62_morning_after_b",
         "vol9_ch65_back_row_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77526,7 +77526,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The tomato women’s stall in the market",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -77554,7 +77554,7 @@
         "vol9_ch62_morning_after",
         "vol9_ch68_east_6"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77584,7 +77584,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The stump of the Mother’s Tree on the hill",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "e7278c6b9256",
       "words_language": "Spanish"
     },
     {
@@ -77611,7 +77611,7 @@
         "vol9_ch65_back_row",
         "vol9_ch65_back_row_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77641,7 +77641,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Papa’s stand — the sausage shop",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -77670,7 +77670,7 @@
         "vol9_ch70_seventh_fare",
         "vol9_ch70_seventh_fare_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77700,7 +77700,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The professor’s library — the workbench",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -77731,7 +77731,7 @@
         "vol9_ch58_what_a_bird_sees_8",
         "vol9_ch58_what_a_bird_sees_12"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77761,7 +77761,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Over the avenue — what a bird sees",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "9052aaa79a12",
       "words_language": "Spanish"
     },
     {
@@ -77787,7 +77787,7 @@
         "vol9_ch53_twenty_two",
         "vol9_ch53_twenty_two_b"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77817,7 +77817,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 4 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cellar under the cathedral — the van’s depot",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "f989ea8e7f0b",
       "words_language": "Spanish"
     },
     {
@@ -77842,7 +77842,7 @@
         "vol9_ch27_live_on_the_news",
         "vol9_ch27_live_on_the_news_b"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77872,7 +77872,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Her father's office, on the middle floor of the house of books",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "476af71e64d9",
       "words_language": "Spanish"
     },
     {
@@ -77898,7 +77898,7 @@
         "vol9_ch54_barrio_espejo_b",
         "vol9_ch54_barrio_espejo_c"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77928,7 +77928,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Barrio Espejo — the glass street",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "f989ea8e7f0b",
       "words_language": "Spanish"
     },
     {
@@ -77954,7 +77954,7 @@
         "vol9_ch53_twenty_two_b",
         "vol9_ch62_morning_after_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -77984,7 +77984,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The foot of Los Mil Escalones",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -78065,7 +78065,7 @@
         "vol9_ch31_small_print_b",
         "vol9_ch37_face_of_the_new_road"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78095,7 +78095,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's house of covered mirrors — the hall",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -78121,7 +78121,7 @@
         "vol9_ch66_two_seats_to_the_coast",
         "vol9_ch66_two_seats_to_the_coast_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78151,7 +78151,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's house — the kitchen table",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -78233,7 +78233,7 @@
         "vol9_ch59_open_b",
         "vol9_ch59_open_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78263,7 +78263,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roof of TropiArepa",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -78290,7 +78290,7 @@
         "vol9_ch68_east_3",
         "vol9_ch68_east_5"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78308,7 +78308,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 3 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The van’s roof rack",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -78333,7 +78333,7 @@
         "vol9_ch24_bar_with_no_name",
         "vol9_ch24_bar_with_no_name_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78359,7 +78359,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Bar With No Name, Los Caños",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -78431,7 +78431,7 @@
         "vol9_ch44_forty_c",
         "vol9_ch45_humboldt"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78461,7 +78461,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Calle Vidrio — the pavement opposite the laundromat",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -78485,7 +78485,7 @@
       "scenes": [
         "vol9_ch37_face_of_the_new_road_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78511,7 +78511,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The white room in the clinic where I can rest",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -78535,7 +78535,7 @@
       "scenes": [
         "vol9_ch34_cemetery_of_elevators_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78565,7 +78565,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The empty car at the bottom of the stack",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -78590,7 +78590,7 @@
         "vol9_ch33_tree_comes_down_10",
         "vol9_ch35_la_hondonada"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78620,7 +78620,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Hondonada — the sunken barrio and its lanes",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -78805,7 +78805,7 @@
       "scenes": [
         "vol9_ch52_last_doll"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78831,7 +78831,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market stop",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "e7278c6b9256",
       "words_language": "Spanish"
     },
     {
@@ -78856,7 +78856,7 @@
         "vol9_ch31_small_print_b",
         "vol9_ch37_face_of_the_new_road"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78874,7 +78874,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Miriam's room",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -78901,7 +78901,7 @@
         "vol9_ch68_east_9",
         "vol9_ch69_terminal_cielo_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78931,7 +78931,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The road up the mountain — the tunnel mouth",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -78956,7 +78956,7 @@
         "vol9_ch55_la_tierra_de_leche_y_b",
         "vol9_ch55_la_tierra_de_leche_y_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -78986,7 +78986,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new road — Section 14, Leche y Miel",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -79067,7 +79067,7 @@
         "vol9_ch48_receipts_b",
         "vol9_ch48_receipts_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79097,7 +79097,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Poblano — the street of candles and binderies",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -79122,7 +79122,7 @@
         "vol9_ch33_tree_comes_down_8",
         "vol9_ch33_tree_comes_down_9"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79148,7 +79148,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roads of the air, over the hill and the valley",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "dbbf6077e54c",
       "words_language": "Spanish"
     },
     {
@@ -79173,7 +79173,7 @@
         "vol9_ch40_high_place",
         "vol9_ch42_what_the_road_carries_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79191,7 +79191,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 2 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The VIALSOL fence along the bottom of the road",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -79265,7 +79265,7 @@
       "scenes": [
         "vol9_ch22_three_tellings_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79291,7 +79291,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The bottom of the avenue, along the works",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -79315,7 +79315,7 @@
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79333,7 +79333,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The barrios on carnival night — the walk back to Poblano",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "88f32c83b2e9",
       "words_language": "Spanish"
     },
     {
@@ -79357,7 +79357,7 @@
       "scenes": [
         "vol9_ch37_face_of_the_new_road"
       ],
-      "prompt": "By day. The back seat of a black car with dark windows, looking forward between the two front seats. Camera: inside, in the back seat, looking forward between the front seats. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Clean, cold leather; the tinted side glass turns to mirror; through the windshield the avenue runs down toward a white wall with a door that has no sign on it. The driver's seat is empty. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "By day. The back seat of a black car with dark windows, looking forward between the two front seats. Camera: inside, in the back seat, looking forward between the front seats. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Clean, cold leather; the tinted side glass turns to mirror; through the windshield the avenue runs down toward a white wall with a door that has no sign on it. The driver's seat is empty. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79383,7 +79383,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The black car with dark windows, down the avenue to the clinic",
-      "prompt_by_tool": "d07e492e7eed",
+      "prompt_by_tool": "4bc24b265053",
       "words_language": "Spanish"
     },
     {
@@ -79408,7 +79408,7 @@
         "vol9_ch36_first_parade_b",
         "vol9_ch36_first_parade_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79434,7 +79434,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The candle shop at the bottom of the bookbinders' street",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -79458,7 +79458,7 @@
       "scenes": [
         "vol9_ch54_barrio_espejo_b"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79480,7 +79480,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The streets on the eve of the parade",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "f989ea8e7f0b",
       "words_language": "Spanish"
     },
     {
@@ -79504,7 +79504,7 @@
       "scenes": [
         "vol9_ch58_what_a_bird_sees_5"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79522,7 +79522,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cathedral roof",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "9052aaa79a12",
       "words_language": "Spanish"
     },
     {
@@ -79546,7 +79546,7 @@
       "scenes": [
         "vol9_ch62_morning_after"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79576,7 +79576,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cathedral — the cellar mouth and the steps",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "79a26712d0b5",
       "words_language": "Spanish"
     },
     {
@@ -79600,7 +79600,7 @@
       "scenes": [
         "vol9_ch37_face_of_the_new_road"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79622,7 +79622,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Dr. Celestino's office in the clinic",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -79646,7 +79646,7 @@
       "scenes": [
         "vol9_ch34_cemetery_of_elevators_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79672,7 +79672,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "El Cementerio de Ascensores",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -79696,7 +79696,7 @@
       "scenes": [
         "vol9_ch54_barrio_espejo"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79722,7 +79722,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long way round Barrio Espejo",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "4e9fee16a45c",
       "words_language": "Spanish"
     },
     {
@@ -79788,7 +79788,7 @@
       "scenes": [
         "vol9_ch51_cage_4"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79814,7 +79814,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Por Puesto from the air — the rooftops",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "e7278c6b9256",
       "words_language": "Spanish"
     },
     {
@@ -79838,7 +79838,7 @@
       "scenes": [
         "vol9_ch33_tree_comes_down_12"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79864,7 +79864,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roofs of the city, across the valley",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -79888,7 +79888,7 @@
       "scenes": [
         "vol9_ch46_night_ward_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79906,7 +79906,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The clinic’s back stairs and back gate",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -79930,7 +79930,7 @@
       "scenes": [
         "vol9_ch46_night_ward_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -79956,7 +79956,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The children’s ward",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -79980,7 +79980,7 @@
       "scenes": [
         "vol9_ch37_face_of_the_new_road_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80010,7 +80010,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The long room of cots under the end of the overpass",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -80034,7 +80034,7 @@
       "scenes": [
         "vol9_ch50_who_paid_for_the_road_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80060,7 +80060,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The front steps of the Clínica del Puente",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -80084,7 +80084,7 @@
       "scenes": [
         "vol9_ch46_night_ward"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80114,7 +80114,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The clinic’s old house — the green corridor",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -80184,7 +80184,7 @@
       "scenes": [
         "vol9_ch46_night_ward"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80202,7 +80202,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The records room at the end of the green corridor",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -80226,7 +80226,7 @@
       "scenes": [
         "vol9_ch46_night_ward"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80244,7 +80244,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Chupa’s room at the clinic",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "4e9fee16a45c",
       "words_language": "Spanish"
     },
     {
@@ -80268,7 +80268,7 @@
       "scenes": [
         "vol9_ch66_two_seats_to_the_coast"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80286,7 +80286,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Chupa’s mother’s door on the coast",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "471a7519c577",
       "words_language": "Spanish"
     },
     {
@@ -80352,7 +80352,7 @@
       "scenes": [
         "vol9_ch40_high_place"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80378,7 +80378,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The fallen Mother’s Tree — the trunk",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -80402,7 +80402,7 @@
       "scenes": [
         "vol9_ch48_receipts_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80424,7 +80424,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Fermín’s back room at the stationer’s",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -80448,7 +80448,7 @@
       "scenes": [
         "vol9_ch36_first_parade"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80478,7 +80478,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The lake in the valley and the first tree, before the city",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "02e0289910b4",
       "words_language": "Spanish"
     },
     {
@@ -80502,7 +80502,7 @@
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
-      "prompt": "At night. A newer van at night, from the back seat. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Cleaner than the old vans but already taped and scuffed; the sliding door in the right-hand wall stands open with its step, the night city smeared past it; a footballer's picture on the back window behind the camera throws its colours, reversed, across the ceiling. The driver's seat is empty, its wheel waiting. The quoted words come first: the direction dresses the place and never contradicts them.",
+      "prompt": "At night. A newer van at night, from the back seat. Camera: inside, low at the back, looking straight forward down the length of the vehicle. Everything sits inside its body: the windshield across the far end, the dashboard spanning the full width beneath it, the steering wheel and the driver's seat at the front LEFT, the front passenger seat at the front right; the side walls are windows and door, never a dashboard. The dashboard is never on a side wall and never sticks out of the vehicle. Cleaner than the old vans but already taped and scuffed; the sliding door in the right-hand wall stands open with its step, the night city smeared past it; a footballer's picture on the back window behind the camera throws its colours, reversed, across the ceiling. The driver's seat is empty, its wheel waiting. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The quoted words come first: the direction dresses the place and never contradicts them.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80520,7 +80520,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The newer van with the footballer on the back window",
-      "prompt_by_tool": "25b9440e2ff6",
+      "prompt_by_tool": "87fe7dd6e26c",
       "words_language": "Spanish"
     },
     {
@@ -80544,7 +80544,7 @@
       "scenes": [
         "vol9_ch38_road_through_the_green_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80574,7 +80574,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The concrete bowls in the landslip",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -80598,7 +80598,7 @@
       "scenes": [
         "vol9_ch58_what_a_bird_sees_2"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80616,7 +80616,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The grove — the canopy of the Mother’s Tree",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "471a7519c577",
       "words_language": "Spanish"
     },
     {
@@ -80640,7 +80640,7 @@
       "scenes": [
         "vol9_ch62_morning_after_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80662,7 +80662,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The corner by the hat shop — the night of the old parade",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "88f32c83b2e9",
       "words_language": "Spanish"
     },
     {
@@ -80686,7 +80686,7 @@
       "scenes": [
         "vol9_ch38_road_through_the_green"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80704,7 +80704,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Doña Herminia's kitchen, Pie de Monte",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -80728,7 +80728,7 @@
       "scenes": [
         "vol9_ch69_terminal_cielo_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80758,7 +80758,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The new highway — the whole city seen from the road",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -80784,7 +80784,7 @@
         "vol9_ch60_hotel_on_the_mountain_b",
         "vol9_ch60_hotel_on_the_mountain_c"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80814,7 +80814,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Hotel Cumbre del Ojo — the lobby",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "88f32c83b2e9",
       "words_language": "Spanish"
     },
     {
@@ -80838,7 +80838,7 @@
       "scenes": [
         "vol9_ch39_second_doll_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80864,7 +80864,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Kalb's office, a cupboard behind the dispensary",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -80888,7 +80888,7 @@
       "scenes": [
         "vol9_ch62_morning_after_b"
       ],
-      "prompt": "At dawn. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dawn. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80910,7 +80910,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dawn. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The lip of La Hondonada",
-      "prompt_by_tool": "7f7b75edbe26",
+      "prompt_by_tool": "79a26712d0b5",
       "words_language": "Spanish"
     },
     {
@@ -80934,7 +80934,7 @@
       "scenes": [
         "vol9_ch35_la_hondonada_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -80964,7 +80964,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "La Hondonada — the square at the bottom, with the dry fountain",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -80988,7 +80988,7 @@
       "scenes": [
         "vol9_ch33_tree_comes_down_11"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81006,7 +81006,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roof of a laundromat",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "72e6d99839b9",
       "words_language": "Spanish"
     },
     {
@@ -81068,7 +81068,7 @@
       "scenes": [
         "vol9_ch24_bar_with_no_name"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81098,7 +81098,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road up to Los Caños, aboard La Tia",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81164,7 +81164,7 @@
       "scenes": [
         "vol9_ch49_last_delivery_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81186,7 +81186,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market alleys",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -81210,7 +81210,7 @@
       "scenes": [
         "vol9_ch49_last_delivery_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81224,7 +81224,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The avenue outside the market",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -81286,7 +81286,7 @@
       "scenes": [
         "vol9_ch40_high_place"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81300,7 +81300,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The kiosk at the corner of the market",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81324,7 +81324,7 @@
       "scenes": [
         "vol9_ch43_deepest_house_in_poblano"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81346,7 +81346,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The roofs of the old market quarter",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -81370,7 +81370,7 @@
       "scenes": [
         "vol9_ch68_east_2"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81396,7 +81396,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The market from the roof rack — a field of blue",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -81458,7 +81458,7 @@
       "scenes": [
         "vol9_ch49_last_delivery"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81476,7 +81476,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The Ministry of Roads",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -81501,7 +81501,7 @@
         "vol9_ch68_east_10",
         "vol9_ch68_east_11"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81523,7 +81523,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The shoulder of the mountain — into the cloud",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -81547,7 +81547,7 @@
       "scenes": [
         "vol9_ch69_terminal_cielo_c"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81565,7 +81565,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The tunnel through the mountain",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "471a7519c577",
       "words_language": "Spanish"
     },
     {
@@ -81635,7 +81635,7 @@
       "scenes": [
         "vol9_ch40_high_place"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81657,7 +81657,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Doña Ofelia’s cart",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81681,7 +81681,7 @@
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81703,7 +81703,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cable car up El Cerro del Ojo",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "88f32c83b2e9",
       "words_language": "Spanish"
     },
     {
@@ -81727,7 +81727,7 @@
       "scenes": [
         "vol9_ch60_hotel_on_the_mountain"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81753,7 +81753,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The cable car station at the foot of El Cerro del Ojo",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "88f32c83b2e9",
       "words_language": "Spanish"
     },
     {
@@ -81777,7 +81777,7 @@
       "scenes": [
         "vol9_ch38_road_through_the_green_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81795,7 +81795,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road down through the jungle",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81819,7 +81819,7 @@
       "scenes": [
         "vol9_ch38_road_through_the_green"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81849,7 +81849,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old road over the shoulder of the mountain, aboard La Tia",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81873,7 +81873,7 @@
       "scenes": [
         "vol9_ch23_reagent_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81895,7 +81895,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The old streets, the Calle de los Plateros",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     },
     {
@@ -81919,7 +81919,7 @@
       "scenes": [
         "vol9_ch65_back_row_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81933,7 +81933,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Papa’s room above the stand",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -81957,7 +81957,7 @@
       "scenes": [
         "vol9_ch55_la_tierra_de_leche_y"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -81979,7 +81979,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Plácido’s lean-to behind the fish market",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "4e9fee16a45c",
       "words_language": "Spanish"
     },
     {
@@ -82053,7 +82053,7 @@
       "scenes": [
         "vol9_ch45_humboldt"
       ],
-      "prompt": "The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82075,7 +82075,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at no particular hour. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The descent from Poblano to Calle Vidrio",
-      "prompt_by_tool": "e887ec85d102",
+      "prompt_by_tool": "4e9fee16a45c",
       "words_language": "Spanish"
     },
     {
@@ -82099,7 +82099,7 @@
       "scenes": [
         "vol9_ch43_deepest_house_in_poblano"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82121,7 +82121,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The courtyard behind the saint shop",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -82226,7 +82226,7 @@
         "vol9_ch68_east_11",
         "vol9_ch68_east_12"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82248,7 +82248,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The far side of the mountain — the sea",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -82272,7 +82272,7 @@
       "scenes": [
         "vol9_ch42_what_the_road_carries_b"
       ],
-      "prompt": "At night. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At night. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82294,7 +82294,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at night. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The red light at the foot of Avenida Sin Nombre",
-      "prompt_by_tool": "1b7e14280020",
+      "prompt_by_tool": "094d0cfa5ece",
       "words_language": "Spanish"
     },
     {
@@ -82318,7 +82318,7 @@
       "scenes": [
         "vol9_ch69_terminal_cielo_c"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82344,7 +82344,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Terminal Cielo — where the road stops at the edge of the blue",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -82368,7 +82368,7 @@
       "scenes": [
         "vol9_ch44_forty"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is plainly turning into one particular young woman: curly bright-blue hair spilling from the veil, round purple-rimmed glasses, a cloak gone yellow as a rain slicker — still a Virgin in her niche, candles at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82398,7 +82398,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Timtam’s walls through the market quarter",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "62bb29f61749",
       "words_language": "Spanish"
     },
     {
@@ -82472,7 +82472,7 @@
       "scenes": [
         "vol9_ch38_road_through_the_green_c"
       ],
-      "prompt": "At dusk. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "At dusk. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82486,7 +82486,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted at dusk. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The edge of the valley, coming down off the mountain",
-      "prompt_by_tool": "9f272a296302",
+      "prompt_by_tool": "476af71e64d9",
       "words_language": "Spanish"
     },
     {
@@ -82510,7 +82510,7 @@
       "scenes": [
         "vol9_ch63_next_payday_b"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she IS that young woman now: curly bright-blue hair, round purple-rimmed glasses, an open yellow rain slicker for a cloak, tall, still, a little apart, her face turned slightly away — painted plaster, candles and ex-votos at her feet. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82524,7 +82524,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "The widow’s blue door, Calle de los Plateros",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "51e6af6ef207",
       "words_language": "Spanish"
     },
     {
@@ -82548,7 +82548,7 @@
       "scenes": [
         "vol9_ch34_cemetery_of_elevators"
       ],
-      "prompt": "By day. The place itself, as the quoted words give it; nothing they do not.",
+      "prompt": "By day. Most pictures have no Virgin. Where one does appear, she is starting to look like one particular girl: a curl of bright blue at her temple under the veil, a thread of slicker-yellow at the hem of her cloak. The place itself, as the quoted words give it; nothing they do not.",
       "prompt_mode": "append",
       "canon": [
         {
@@ -82574,7 +82574,7 @@
       ],
       "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the manuscript (lore/manuscripts/vol9_por_puesto/places.json); `canon` is the manuscript's own words for it. The text visits it 1 time(s); this picture is painted by day. Generated by the user in Hero Studio (manuscript_pictures.py lists it).",
       "prompt_name": "Don Wilmer's scrap cart, Rosalía, crossing the city",
-      "prompt_by_tool": "c647fc10de07",
+      "prompt_by_tool": "9656fa7836bf",
       "words_language": "Spanish"
     }
   ]
