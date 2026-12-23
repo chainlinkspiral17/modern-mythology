@@ -92,7 +92,7 @@
       "char": "Tomé",
       "text": "Ma'am, I don't know what — ",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_tome/015.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_tome/016k.mp3"
     },
     {
       "t": "say",
@@ -111,7 +111,7 @@
     {
       "t": "narrate",
       "text": "Tomé stares at her.",
-      "voice": "assets/audio/voice/vol6_ch6_tome/018.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_tome/019k.mp3"
     },
     {
       "t": "say",

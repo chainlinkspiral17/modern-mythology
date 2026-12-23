@@ -303,7 +303,7 @@
       "char": "Jen",
       "text": "Yeah. Take it. I'm gonna run the deposit to the bank. Be back in twenty. You good?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/055.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/057k.mp3"
     },
     {
       "t": "say",
@@ -443,7 +443,7 @@
     {
       "t": "narrate",
       "text": "She rings up the water. She gives him a dollar fifty-eight back in change. She watches his face while she does it.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/079.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/081k.mp3"
     },
     {
       "t": "say",
@@ -490,7 +490,7 @@
       "char": "Mark",
       "text": "[shot:closeup person_b]Yeah. About halfway.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/086.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/088k.mp3"
     },
     {
       "t": "say",
@@ -617,7 +617,7 @@
       "char": "Mark",
       "text": "Lucy. My wife.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/107.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/109k.mp3"
     },
     {
       "t": "say",
@@ -636,7 +636,7 @@
       "char": "Mark",
       "text": "[shot:closeup person_b]Thank you. We'll — we'll come in.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/110.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/112.mp3"
     },
     {
       "t": "say",
@@ -652,7 +652,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish]He goes.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/113.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/115k.mp3"
     },
     {
       "t": "narrate",
@@ -914,7 +914,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_b]Mark and Lucy, at the table, register Stan's comment.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/160.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/162k.mp3"
     },
     {
       "t": "say",
@@ -1187,12 +1187,12 @@
     {
       "t": "narrate",
       "text": "She does not, on the speech, reach for her wallet.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/207.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/209k.mp3"
     },
     {
       "t": "narrate",
       "text": "She wants to give them the option of refusing without any physical pressure.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/208.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/210k.mp3"
     },
     {
       "t": "narrate",
@@ -1278,7 +1278,7 @@
     {
       "t": "narrate",
       "text": "Lucy looks at her for a long moment.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/222.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/224k.mp3"
     },
     {
       "t": "narrate",
@@ -1348,12 +1348,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert table]Lucy, at the table, has not picked up the money.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/234.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/236k.mp3"
     },
     {
       "t": "narrate",
       "text": "Mark, after a beat, picks it up.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/235.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/237k.mp3"
     },
     {
       "t": "say",
@@ -1379,7 +1379,7 @@
     {
       "t": "narrate",
       "text": "She returns to the counter.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/239.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/241k.mp3"
     },
     {
       "t": "narrate",
@@ -1404,7 +1404,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert table]Mark and Lucy, at the table, drink their water and talk in the small quiet way Sam can hear without being able to make out the words.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/244.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/246k.mp3"
     },
     {
       "t": "narrate",
@@ -1496,7 +1496,7 @@
       "char": "Mark",
       "text": "I'm going to remember this.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/258.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/260k.mp3"
     },
     {
       "t": "say",
@@ -1515,7 +1515,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup sam]Sam, behind the counter, does not, immediately, respond.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/261.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/263k.mp3"
     },
     {
       "t": "say",
@@ -1532,7 +1532,7 @@
     {
       "t": "narrate",
       "text": "He goes back to the table.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/264.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/266k.mp3"
     },
     {
       "t": "narrate",
@@ -1674,7 +1674,7 @@
       "char": "Jen",
       "text": "Sammy.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/289.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/294k.mp3"
     },
     {
       "t": "say",
@@ -1693,7 +1693,7 @@
     {
       "t": "narrate",
       "text": "Sam thinks about lying for a beat. She decides not to.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/292.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/297k.mp3"
     },
     {
       "t": "say",
@@ -1733,7 +1733,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_b]Jen looks at her for a long beat.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/298.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/303k.mp3"
     },
     {
       "t": "say",
@@ -1820,7 +1820,7 @@
     {
       "t": "narrate",
       "text": "Jen has, over two summers, also been training Sam.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/312.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/317k.mp3"
     },
     {
       "t": "narrate",
@@ -1860,7 +1860,7 @@
     {
       "t": "narrate",
       "text": "[mood:lunch][shot:closeup sam~][sfx:vn_paper 0.4]She unfolds it, slowly.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/320.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/325k.mp3"
     },
     {
       "t": "narrate",
@@ -2059,7 +2059,7 @@
     {
       "t": "narrate",
       "text": "She thinks: later might be tomorrow. Later might be Sunday. Later might be in October at the kitchen table when he has, by then, figured out how to be in a room with me again. The specific later does not, today, matter.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/355.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/360k.mp3"
     },
     {
       "t": "narrate",
@@ -2069,7 +2069,7 @@
     {
       "t": "narrate",
       "text": "She wipes the counter.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/357.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/362.mp3"
     },
     {
       "t": "show",
@@ -2107,7 +2107,7 @@
     {
       "t": "narrate",
       "text": "She walks out the back to the Corolla.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/364.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/369k.mp3"
     },
     {
       "t": "narrate",

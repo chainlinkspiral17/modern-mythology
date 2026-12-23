@@ -481,7 +481,7 @@
       "char": "Diego",
       "text": "Yes. I want to put it on a shelf for a while.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch9_safehouse/081.mp3"
+      "voice": "assets/audio/voice/vol6_ch9_safehouse/082k.mp3"
     },
     {
       "t": "say",
@@ -495,7 +495,7 @@
       "char": "Diego",
       "text": "[shot:closeup person_b]Yours. The blue bedroom. The shelf above the desk. Where the bayou photograph is.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch9_safehouse/083.mp3"
+      "voice": "assets/audio/voice/vol6_ch9_safehouse/084k.mp3"
     },
     {
       "t": "say",
@@ -507,7 +507,7 @@
     {
       "t": "narrate",
       "text": "[view:sam_bedroom_ch9][shot:insert shelf]She takes the notebook upstairs. She places it on the shelf above her desk, beside her grandmother's bayou photograph and the cracked mirror shard she had, in mid-July, found in the parking lot of the Kwik Stop and had, without quite knowing why, brought home.",
-      "voice": "assets/audio/voice/vol6_ch9_safehouse/085.mp3"
+      "voice": "assets/audio/voice/vol6_ch9_safehouse/086k.mp3"
     },
     {
       "t": "narrate",

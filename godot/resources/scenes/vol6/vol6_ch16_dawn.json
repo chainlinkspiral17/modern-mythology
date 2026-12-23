@@ -205,7 +205,7 @@
    "char": "Doug",
    "text": "Good night?",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/036.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/037k.mp3"
   },
   {
    "t": "say",
@@ -219,7 +219,7 @@
    "char": "Doug",
    "text": "Good.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/038.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/039k.mp3"
   },
   {
    "t": "narrate",
@@ -303,7 +303,7 @@
    "char": "Marisol",
    "text": "Good. Tell Hugo's mother the recipe is correct.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/053.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/054.mp3"
   },
   {
    "t": "hide",
@@ -351,7 +351,7 @@
   {
    "t": "narrate",
    "text": "[shot:establish]The dock is empty.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/063.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/064k.mp3"
   },
   {
    "t": "narrate",
@@ -361,7 +361,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert smear]The eastern horizon, above the cedar, has the rust-colored thermal smear at its standard intensity for a clear morning.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/065.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/066k.mp3"
   },
   {
    "t": "narrate",
@@ -465,7 +465,7 @@
   {
    "t": "narrate",
    "text": "[view:centro_lot_morning][shot:insert truck]Diego clocks out. He goes out the back door. His truck is in its usual spot. BT's Altima is — Diego registers, walking past — still in the lot. BT is at the Altima, in the driver's seat with the door open, looking at the seat.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/086.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/087.mp3"
   },
   {
    "t": "show",
@@ -573,7 +573,7 @@
    "char": "BT",
    "text": "Diego.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/103.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/104k.mp3"
   },
   {
    "t": "say",
@@ -587,7 +587,7 @@
    "char": "BT",
    "text": "[shot:closeup bt]Thanks. For coming.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/105.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/106k.mp3"
   },
   {
    "t": "say",
@@ -755,7 +755,7 @@
    "char": "Abuela",
    "text": "And.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/135.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/136k.mp3"
   },
   {
    "t": "narrate",
@@ -812,7 +812,7 @@
    "char": "Abuela",
    "text": "Eat. Sleep. Tonight is inventory. Tomorrow morning I will see you again.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/144.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/145k.mp3"
   },
   {
    "t": "narrate",
@@ -840,7 +840,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert fan][sfx:vn_fan_click 0.35 @36%]The blackout curtains are drawn. The room is dark. The fan, on the ceiling, clicks on the third rotation. He has, since June, stopped counting.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/150.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/151k.mp3"
   },
   {
    "t": "narrate",
@@ -860,7 +860,7 @@
   {
    "t": "narrate",
    "text": "In the dream, Diego — for the first time in five weeks of dreaming about the dock — turns and tells BT what the haze is.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/154.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/155k.mp3"
   },
   {
    "t": "narrate",
@@ -895,7 +895,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert curtains]He opens the blackout curtain.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/161.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/162k.mp3"
   },
   {
    "t": "narrate",
@@ -939,7 +939,7 @@
   {
    "t": "narrate",
    "text": "The shift starts at ten.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/170.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/171k.mp3"
   },
   {
    "t": "narrate",

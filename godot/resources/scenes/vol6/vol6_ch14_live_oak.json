@@ -729,7 +729,7 @@
     {
       "t": "narrate",
       "text": "[view:jesse_bedroom_late][sfx:vn_light_switch 0.5]He turns off the lamp.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/115.mp3"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/116.mp3"
     },
     {
       "t": "hide",
@@ -832,7 +832,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert laptop][sfx:vn_text_send 0.3]She sends it. She closes the laptop. She gets in bed.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/134.mp3"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/135k.mp3"
     },
     {
       "t": "narrate",

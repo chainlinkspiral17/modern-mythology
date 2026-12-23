@@ -377,7 +377,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert phone]The blackout curtains are doing their work. The room is dark. His phone, on the nightstand, has not vibrated.",
-   "voice": "assets/audio/voice/vol6_ch10_home/067.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/068.mp3"
   },
   {
    "t": "show",
@@ -411,7 +411,7 @@
   {
    "t": "narrate",
    "text": "He gets up.",
-   "voice": "assets/audio/voice/vol6_ch10_home/073.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/074k.mp3"
   },
   {
    "t": "narrate",
@@ -491,7 +491,7 @@
   {
    "t": "narrate",
    "text": "He eats slowly.",
-   "voice": "assets/audio/voice/vol6_ch10_home/089.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/090k.mp3"
   },
   {
    "t": "narrate",

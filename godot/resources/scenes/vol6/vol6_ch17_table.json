@@ -565,7 +565,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_c]Bianca sits.",
-      "voice": "assets/audio/voice/vol6_ch17_table/093.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/094k.mp3"
     },
     {
       "t": "narrate",
@@ -580,7 +580,7 @@
     {
       "t": "narrate",
       "text": "She exhales.",
-      "voice": "assets/audio/voice/vol6_ch17_table/096.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/097k.mp3"
     },
     {
       "t": "say",
@@ -597,7 +597,7 @@
     {
       "t": "narrate",
       "text": "She sits.",
-      "voice": "assets/audio/voice/vol6_ch17_table/099.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/100k.mp3"
     },
     {
       "t": "say",
@@ -639,7 +639,7 @@
       "char": "Anita",
       "text": "Fourteen.",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch17_table/105.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/106k.mp3"
     },
     {
       "t": "say",
@@ -658,7 +658,7 @@
     {
       "t": "narrate",
       "text": "She drinks the second half of the coffee.",
-      "voice": "assets/audio/voice/vol6_ch17_table/108.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/109k.mp3"
     },
     {
       "t": "say",
@@ -686,7 +686,7 @@
       "char": "Bianca",
       "text": "[shot:closeup person_b]From Peggy. Eileen brought it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/112.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/113k.mp3"
     },
     {
       "t": "say",
@@ -707,7 +707,7 @@
       "char": "Anita",
       "text": "Okay. I'll take mine home after.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/115.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/116k.mp3"
     },
     {
       "t": "narrate",
@@ -726,7 +726,7 @@
       "char": "Bianca",
       "text": "Take the sausage.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/118.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/119k.mp3"
     },
     {
       "t": "say",
@@ -765,7 +765,7 @@
     {
       "t": "narrate",
       "text": "She talks about the ER.",
-      "voice": "assets/audio/voice/vol6_ch17_table/125.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/126k.mp3"
     },
     {
       "t": "narrate",
@@ -797,7 +797,7 @@
       "char": "Eileen",
       "text": "Jim wants to take Ben to a game in the fall.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/131.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/132k.mp3"
     },
     {
       "t": "say",
@@ -818,7 +818,7 @@
       "char": "Eileen",
       "text": "He said: your friend Anita's boy. I said: you haven't met Ben. He said: Maya told me about him.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/134.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/135k.mp3"
     },
     {
       "t": "say",
@@ -832,7 +832,7 @@
       "char": "Anita",
       "text": "Maya comes by your basement?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/136.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/137k.mp3"
     },
     {
       "t": "say",
@@ -886,7 +886,7 @@
       "char": "Bianca",
       "text": "Eileen.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/144.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/145k.mp3"
     },
     {
       "t": "say",
@@ -900,7 +900,7 @@
       "char": "Bianca",
       "text": "That's lovely.",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch17_table/146.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/147k.mp3"
     },
     {
       "t": "say",
@@ -912,7 +912,7 @@
     {
       "t": "narrate",
       "text": "Anita laughs.",
-      "voice": "assets/audio/voice/vol6_ch17_table/148.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/149k.mp3"
     },
     {
       "t": "say",
@@ -929,7 +929,7 @@
     {
       "t": "narrate",
       "text": "Bianca looks up.",
-      "voice": "assets/audio/voice/vol6_ch17_table/151.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/152k.mp3"
     },
     {
       "t": "say",
@@ -964,7 +964,7 @@
       "char": "Anita",
       "text": "Six.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/156.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/157k.mp3"
     },
     {
       "t": "say",
@@ -1027,7 +1027,7 @@
       "char": "Bianca",
       "text": "Anita.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/165.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/166k.mp3"
     },
     {
       "t": "say",
@@ -1041,7 +1041,7 @@
       "char": "Bianca",
       "text": "Tell me.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/167.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/168k.mp3"
     },
     {
       "t": "say",
@@ -1074,7 +1074,7 @@
     {
       "t": "narrate",
       "text": "[beat:still][shot:establish~]The kitchen is, for a beat, very quiet.",
-      "voice": "assets/audio/voice/vol6_ch17_table/172.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/173k.mp3"
     },
     {
       "t": "say",
@@ -1130,7 +1130,7 @@
       "char": "Eileen",
       "text": "[shot:closeup person_b]Jesus, Anita.",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch17_table/180.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/181k.mp3"
     },
     {
       "t": "say",
@@ -1179,7 +1179,7 @@
       "char": "Bianca",
       "text": "Go in September.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/187.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/188k.mp3"
     },
     {
       "t": "say",
@@ -1193,7 +1193,7 @@
       "char": "Bianca",
       "text": "Take Gracie.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/189.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/190k.mp3"
     },
     {
       "t": "say",
@@ -1207,7 +1207,7 @@
       "char": "Eileen",
       "text": "That sounds right.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/191.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/192k.mp3"
     },
     {
       "t": "say",
@@ -1219,7 +1219,7 @@
     {
       "t": "narrate",
       "text": "The three of them sit for a beat.",
-      "voice": "assets/audio/voice/vol6_ch17_table/193.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/194k.mp3"
     },
     {
       "t": "say",
@@ -1231,7 +1231,7 @@
     {
       "t": "narrate",
       "text": "Eileen looks at her.",
-      "voice": "assets/audio/voice/vol6_ch17_table/195.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/196k.mp3"
     },
     {
       "t": "say",
@@ -1250,7 +1250,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup eileen]Eileen thinks for a moment.",
-      "voice": "assets/audio/voice/vol6_ch17_table/198.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/199k.mp3"
     },
     {
       "t": "say",
@@ -1278,7 +1278,7 @@
       "char": "Anita",
       "text": "Go.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/202.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/203k.mp3"
     },
     {
       "t": "narrate",
@@ -1374,7 +1374,7 @@
       "char": "Anita",
       "text": "Do it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/216.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/217k.mp3"
     },
     {
       "t": "say",
@@ -1402,7 +1402,7 @@
       "char": "Eileen",
       "text": "Thank you.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/220.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/221k.mp3"
     },
     {
       "t": "say",
@@ -1416,7 +1416,7 @@
       "char": "Eileen",
       "text": "Thanks.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/222.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/223k.mp3"
     },
     {
       "t": "narrate",
@@ -1442,7 +1442,7 @@
       "char": "Anita",
       "text": "The radio.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/226.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/227k.mp3"
     },
     {
       "t": "say",
@@ -1503,7 +1503,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup bianca]Bianca thinks.",
-      "voice": "assets/audio/voice/vol6_ch17_table/235.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/236k.mp3"
     },
     {
       "t": "say",
@@ -1524,7 +1524,7 @@
       "char": "Anita",
       "text": "Wait. Six.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/238.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/239k.mp3"
     },
     {
       "t": "say",
@@ -1580,7 +1580,7 @@
       "char": "Anita",
       "text": "Huh.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/246.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/247k.mp3"
     },
     {
       "t": "say",
@@ -1608,7 +1608,7 @@
       "char": "Anita",
       "text": "[shot:closeup person]Yeah. Okay. That's the answer.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/250.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/251k.mp3"
     },
     {
       "t": "say",
@@ -1622,7 +1622,7 @@
       "char": "Bianca",
       "text": "I told you I was from Lubbock.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/252.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/253k.mp3"
     },
     {
       "t": "say",
@@ -1648,7 +1648,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_b]Bianca laughs.",
-      "voice": "assets/audio/voice/vol6_ch17_table/256.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/257k.mp3"
     },
     {
       "t": "narrate",
@@ -1684,7 +1684,7 @@
     {
       "t": "narrate",
       "text": "She comes into the kitchen.",
-      "voice": "assets/audio/voice/vol6_ch17_table/263.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/264k.mp3"
     },
     {
       "t": "narrate",
@@ -1729,7 +1729,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_c]Sam, at the doorway, blinks.",
-      "voice": "assets/audio/voice/vol6_ch17_table/270.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/271k.mp3"
     },
     {
       "t": "say",
@@ -1793,7 +1793,7 @@
     {
       "t": "narrate",
       "text": "Sam looks at her mother.",
-      "voice": "assets/audio/voice/vol6_ch17_table/280.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/281k.mp3"
     },
     {
       "t": "narrate",
@@ -1852,7 +1852,7 @@
       "char": "Anita",
       "text": "[beat:still][shot:closeup anita~]She's going to leave.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/290.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/291k.mp3"
     },
     {
       "t": "narrate",
@@ -1883,7 +1883,7 @@
       "char": "Bianca",
       "text": "Yeah. I know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/295.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/296k.mp3"
     },
     {
       "t": "say",
@@ -1911,7 +1911,7 @@
       "char": "Anita",
       "text": "We are having a moment.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/299.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/300k.mp3"
     },
     {
       "t": "say",
@@ -1923,7 +1923,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish]Bianca laughs.",
-      "voice": "assets/audio/voice/vol6_ch17_table/301.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/302k.mp3"
     },
     {
       "t": "narrate",
@@ -1966,7 +1966,7 @@
     {
       "t": "narrate",
       "text": "Bianca stands.",
-      "voice": "assets/audio/voice/vol6_ch17_table/309.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/310k.mp3"
     },
     {
       "t": "narrate",
@@ -1976,7 +1976,7 @@
     {
       "t": "narrate",
       "text": "Anita hugs Eileen.",
-      "voice": "assets/audio/voice/vol6_ch17_table/311.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/312k.mp3"
     },
     {
       "t": "narrate",
@@ -1991,7 +1991,7 @@
     {
       "t": "narrate",
       "text": "[sfx:vn_door_close 0.45]The back door closes.",
-      "voice": "assets/audio/voice/vol6_ch17_table/314.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/315k.mp3"
     },
     {
       "t": "narrate",
@@ -2038,7 +2038,7 @@
       "char": "Bianca",
       "text": "[shot:closeup bianca]Eileen.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/321.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/322k.mp3"
     },
     {
       "t": "say",
@@ -2066,7 +2066,7 @@
       "char": "Bianca",
       "text": "Friday mornings.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/325.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/326k.mp3"
     },
     {
       "t": "say",
@@ -2110,7 +2110,7 @@
     {
       "t": "narrate",
       "text": "Bianca clears the cups.",
-      "voice": "assets/audio/voice/vol6_ch17_table/333.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/334k.mp3"
     },
     {
       "t": "narrate",
@@ -2125,7 +2125,7 @@
     {
       "t": "narrate",
       "text": "She cuts a slice of the coffee cake.",
-      "voice": "assets/audio/voice/vol6_ch17_table/336.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/337k.mp3"
     },
     {
       "t": "narrate",

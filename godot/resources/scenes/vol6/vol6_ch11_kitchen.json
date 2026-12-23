@@ -445,7 +445,7 @@
     {
       "t": "narrate",
       "text": "She is in the t-shirt and pajama pants she sleeps in. She is barefoot. Her hair is on one side of her head in the way it always is when she wakes — the small tilt that has been the same since she was three.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/087.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/088k.mp3"
     },
     {
       "t": "narrate",
@@ -475,7 +475,7 @@
       "char": "Bianca",
       "text": "Sit.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/092.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/093k.mp3"
     },
     {
       "t": "narrate",
@@ -509,7 +509,7 @@
       "char": "Bianca",
       "text": "I know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/098.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/099k.mp3"
     },
     {
       "t": "say",
@@ -523,7 +523,7 @@
       "char": "Bianca",
       "text": "[shot:closeup person]I know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/100.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/101k.mp3"
     },
     {
       "t": "say",
@@ -542,7 +542,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_b]Sam picks up the fork. She pours the syrup. She cuts a piece. She puts it in her mouth.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/103.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/104k.mp3"
     },
     {
       "t": "narrate",
@@ -585,7 +585,7 @@
       "char": "Bianca",
       "text": "I slept until four eleven, Sammy. I was up at four thirty. The coffee's strong. Eat.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/110.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/111k.mp3"
     },
     {
       "t": "narrate",
@@ -614,7 +614,7 @@
       "char": "Bianca",
       "text": "In a minute. I'm doing yours first.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/115.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/116k.mp3"
     },
     {
       "t": "say",
@@ -628,7 +628,7 @@
       "char": "Bianca",
       "text": "Sammy. Eat. It'll get cold.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/117.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/118k.mp3"
     },
     {
       "t": "say",
@@ -640,7 +640,7 @@
     {
       "t": "narrate",
       "text": "Bianca turns off the burner.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/119.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/120k.mp3"
     },
     {
       "t": "narrate",
@@ -691,7 +691,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup bianca~]Bianca looks at her plate.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/128.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/129k.mp3"
     },
     {
       "t": "say",
@@ -712,7 +712,7 @@
       "char": "Bianca",
       "text": "I know you noticed. I'm — I'm trying it. Today.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/131.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/132k.mp3"
     },
     {
       "t": "say",
@@ -724,7 +724,7 @@
     {
       "t": "narrate",
       "text": "A small silence.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/133.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/134k.mp3"
     },
     {
       "t": "narrate",
@@ -741,7 +741,7 @@
     {
       "t": "narrate",
       "text": "Bianca thinks for a long moment.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/136.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/137k.mp3"
     },
     {
       "t": "say",
@@ -767,7 +767,7 @@
     {
       "t": "narrate",
       "text": "Sam nods.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/140.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/141k.mp3"
     },
     {
       "t": "say",
@@ -781,7 +781,7 @@
       "char": "Bianca",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/142.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/143k.mp3"
     },
     {
       "t": "say",
@@ -793,7 +793,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert table]Bianca, at the table, sets down her fork.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/144.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/145k.mp3"
     },
     {
       "t": "say",
@@ -812,7 +812,7 @@
     {
       "t": "narrate",
       "text": "Bianca looks at her.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/147.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/148k.mp3"
     },
     {
       "t": "say",
@@ -833,7 +833,7 @@
       "char": "Bianca",
       "text": "[shot:closeup person][beat:still]Of course you should leave.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/150.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/151k.mp3"
     },
     {
       "t": "narrate",
@@ -871,7 +871,7 @@
     {
       "t": "narrate",
       "text": "Sam is quiet for a moment.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/156.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/157k.mp3"
     },
     {
       "t": "say",
@@ -897,7 +897,7 @@
     {
       "t": "narrate",
       "text": "Sam looks at her.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/160.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/161k.mp3"
     },
     {
       "t": "say",
@@ -921,7 +921,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish]She picks up her fork.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/164.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/165k.mp3"
     },
     {
       "t": "narrate",
@@ -940,7 +940,7 @@
       "char": "Bianca",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/167.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/168k.mp3"
     },
     {
       "t": "say",
@@ -968,7 +968,7 @@
       "char": "Bianca",
       "text": "I love you too, Sammy.",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/171.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/172k.mp3"
     },
     {
       "t": "narrate",
@@ -1022,7 +1022,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert coffee_maker]She makes the third cup of coffee.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/182.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/183k.mp3"
     },
     {
       "t": "narrate",
@@ -1101,7 +1101,7 @@
     {
       "t": "narrate",
       "text": "She closes her eyes.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/198.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/199k.mp3"
     },
     {
       "t": "narrate",
@@ -1219,7 +1219,7 @@
     {
       "t": "narrate",
       "text": "Bianca turns.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/221.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/222k.mp3"
     },
     {
       "t": "say",
@@ -1240,7 +1240,7 @@
       "char": "Bianca",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/224.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/225k.mp3"
     },
     {
       "t": "say",
@@ -1266,7 +1266,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish]Bianca smiles.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/228.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/229k.mp3"
     },
     {
       "t": "say",
@@ -1301,7 +1301,7 @@
     {
       "t": "narrate",
       "text": "Sam goes.",
-      "voice": "assets/audio/voice/vol6_ch11_kitchen/234.mp3"
+      "voice": "assets/audio/voice/vol6_ch11_kitchen/235.mp3"
     },
     {
       "t": "hide",
