@@ -84,9 +84,9 @@ touching code:
    (`--check` proves every word is in a node). SCUMM's look is Andy's
    deliberate exception to the no-retro rule: "256 color lucasarts/sierra
    graphic adventure video game from the 1990s." Por Puesto is "modern
-   south american magickal realism" — modern, the rule holds — with
-   "weird, magickal, 1960s inspired visuals" (its colour and light, not a
-   period filter). Where each passage happens is `places.json` beside the
+   south american magickal realism" — modern, the rule holds: "a half-awake
+   fever dream nightmare, with some pretty in it", never "a hazy pleasant
+   1950s dream of south america" (the 1960s only in the colour's strength). Where each passage happens is `places.json` beside the
    manuscript; `manuscript_pictures.py` lists the pictures as roster entries
    (styles `scumm` / `porpuesto`) for Andy to generate. Andy's own reference
    art is on the Drive (the 2024 `SCUMM` and `por puesto` folders; ids in

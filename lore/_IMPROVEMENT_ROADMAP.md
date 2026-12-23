@@ -3835,6 +3835,16 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 845c: Por Puesto's look, draft 2.** Andy, on the first
+pictures: "por puesto doesn't look modern enough, nor dreamlike, magickal enough.
+it looks like a hazy pleasant 1950s dream of south america, this is more a
+half-awake fever dream nightmare, with some pretty in it." The `porpuesto` style
+now paints today's city as a fever dream leaning to nightmare (wrong, over-rich
+light; shadows that lean wrong; slipping scale; humid air) with something lovely
+in it; no haze, grain or nostalgia. Draft 3 target: Andy's next batch read
+against it; a vol 9 post-process grade that carries the same fever (Draft 2
+target 6 in the vol 9 doc).
+
 **2026-12-23 · pass 845b: rich text back; only the senseless sign goes.** The
 stricter wording came back with no text at all — Andy: "it went too far, now no
 text. I was referring to signs inside a locale for a locale itself, when it was

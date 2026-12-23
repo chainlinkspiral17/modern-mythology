@@ -72,6 +72,18 @@ green with bird-beaked carnival masks. Weird and magickal, played straight. The
 light at full modern resolution, never a damaged-film filter (the story itself
 stays modern).
 
+**Then, the first pictures (2026-12-23):** "por puesto doesn't look modern
+enough, nor dreamlike, magickal enough. it looks like a hazy pleasant 1950s
+dream of south america, this is more a half-awake fever dream nightmare, with
+some pretty in it." The `porpuesto` style's first wording (Kodachrome warmth,
+soft grain, hazy mountain air, sun-faded pastel) painted exactly that pleasant
+haze. Draft 2 of the style: today's city (overpasses, LED and neon, sodium and
+fluorescent light, cables, phones) as a half-awake fever dream leaning to
+nightmare — wrong, over-rich light (sick green, arterial red, bruise violet, one
+tender patch of gold), shadows that lean wrong, slipping scale, humid glistening
+air — with something lovely caught in it; the 1960s only in the strength of the
+colour, never as haze, grain or nostalgia.
+
 ## Draft 3 — the places (2026-12-23)
 
 As SCUMM's draft 3 (`lore/_VOL8_SCUMM.md`): four readers on
