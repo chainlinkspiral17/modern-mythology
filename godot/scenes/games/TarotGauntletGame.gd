@@ -545,15 +545,12 @@ func _ready() -> void:
 		_log_line("")
 		_log_line("[color=#6e6258][i]%s[/i][/color]" % hint)
 	_log_line("")
-	var hand_titles: PackedStringArray = []
-	for hc: String in _hand_cards:
-		hand_titles.append(String((_action_cards.get(hc, {}) as Dictionary).get("title", hc.to_upper())))
-	_log_line("[color=#7c8398]In hand: %s[/color]" % " · ".join(hand_titles))
+	# The hand is on screen under the log; listing it here as well
+	# only pushed the scene's opening lines out of the pane.
 	# Arcana bookend title card over the opening log — click to begin.
 	call_deferred("_show_arcana_title_card")
 	call_deferred("_coach_start_if_due")
-	_log_line("[color=#7c8398]Phase: %s — click cards to play, then End Action →[/color]" %
-		Phase.keys()[_phase])
+	_log_line("[color=#7c8398]Play cards from your hand, then End Action →[/color]")
 	_log_line("")
 	_render()
 	# The FULL LOG modal (title + scene + direction hint full-screen)
@@ -850,9 +847,9 @@ func _show_toast(text: String, accent_hex: String = "#c8a268") -> void:
 	await get_tree().process_frame
 	if not is_instance_valid(pop):
 		return
-	var top_y: float = 80.0
-	if _coach != null and is_instance_valid(_coach) and _coach.visible:
-		top_y = _coach.position.y + _coach.size.y + 8.0
+	# Under the phase banner (y 50); the coach lives bottom-left now,
+	# so the lane is always clear.
+	var top_y: float = 88.0
 	pop.position = Vector2((view.x - pop.size.x) * 0.5, top_y + float(slot % 4) * (pop.size.y + 6.0))
 	pop.modulate = Color(1, 1, 1, 0)
 	var t := create_tween()
@@ -2021,7 +2018,7 @@ func _build_ui() -> void:
 	_goal_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_goal_label.custom_minimum_size = Vector2(0, 18)
 	_goal_label.add_theme_color_override("default_color", C_TEXT)
-	_goal_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_goal_label, 12)
 	v_vb.add_child(_goal_label)
 	var v_scroll := ScrollContainer.new()
 	v_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -2051,7 +2048,7 @@ func _build_ui() -> void:
 	_gravity_card_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	_gravity_card_label.custom_minimum_size = Vector2(0, 20)
 	_gravity_card_label.add_theme_color_override("default_color", C_TEXT)
-	_gravity_card_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_gravity_card_label, 12)
 	_gravity_card_label.text = "[color=#7c8398]Deck — 12 remaining · click ⛶ for details[/color]"
 	grav_vb.add_child(_gravity_card_label)
 	right.add_child(grav_panel)
@@ -2073,7 +2070,7 @@ func _build_ui() -> void:
 	_inv_summary_label.autowrap_mode = TextServer.AUTOWRAP_OFF
 	_inv_summary_label.custom_minimum_size = Vector2(0, 20)
 	_inv_summary_label.add_theme_color_override("default_color", C_TEXT)
-	_inv_summary_label.add_theme_font_size_override("normal_font_size", 12)
+	_rt_sizes(_inv_summary_label, 12)
 	_inv_summary_label.text = "[color=#7c8398](nothing yet — search a pile)[/color]"
 	inv_vb.add_child(_inv_summary_label)
 	right.add_child(inv_panel)
@@ -2219,6 +2216,18 @@ func _build_ui() -> void:
 	hand_scroll.add_child(_hand_box)
 	_apply_legible_theme()
 	_relayout_hud()
+
+
+# One type size for a HUD RichTextLabel. Overriding only
+# normal_font_size left [b] and [i] at the 16 px default, so every
+# bold card name ("through HEAR THE STORIES", "next GREET") and every
+# italic arrival hint in the VISITORS pane drew a third larger than
+# the line around it and wrapped the row (round 6 screen review).
+func _rt_sizes(rt: RichTextLabel, n: int) -> void:
+	rt.add_theme_font_size_override("normal_font_size", n)
+	rt.add_theme_font_size_override("bold_font_size", n)
+	rt.add_theme_font_size_override("italics_font_size", n)
+	rt.add_theme_font_size_override("bold_italics_font_size", n)
 
 
 func _make_panel_style() -> StyleBoxFlat:
@@ -2633,7 +2642,7 @@ func _show_next_visitor_arrival() -> void:
 		flavor_rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		flavor_rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		flavor_rt.add_theme_color_override("default_color", Color(0.86, 0.82, 0.74))
-		flavor_rt.add_theme_font_size_override("normal_font_size", 13)
+		_rt_sizes(flavor_rt, 15)
 		flavor_rt.text = "[i]" + flavor + "[/i]"
 		info.add_child(flavor_rt)
 	if v.has("mood"):
@@ -2712,20 +2721,25 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 	var view: Vector2 = get_viewport_rect().size
 	var pop := PanelContainer.new()
 	pop.add_theme_stylebox_override("panel", _make_panel_style())
-	pop.size = Vector2(min(view.x * 0.66, 820.0), min(view.y * 0.74, 560.0))
+	# Unpainted cards (most Gravity cards) get no art panel: it was half
+	# the popup, an empty box that read "(unpainted)" every turn.
+	var tex: Texture2D = _load_texture_silent(art_path)
+	if tex:
+		pop.size = Vector2(min(view.x * 0.66, 820.0), min(view.y * 0.74, 560.0))
+	else:
+		pop.size = Vector2(min(view.x * 0.5, 560.0), min(view.y * 0.5, 320.0))
 	pop.position = (view - pop.size) * 0.5
 	pop.mouse_filter = Control.MOUSE_FILTER_STOP
 	dim.add_child(pop)
 	var root := HBoxContainer.new()
 	root.add_theme_constant_override("separation", 16)
 	pop.add_child(root)
-	# Card art
-	var art_panel := PanelContainer.new()
-	art_panel.add_theme_stylebox_override("panel", _make_panel_style())
-	art_panel.custom_minimum_size = Vector2(320, 448)
-	root.add_child(art_panel)
-	var tex: Texture2D = _load_texture_silent(art_path)
 	if tex:
+		# Card art
+		var art_panel := PanelContainer.new()
+		art_panel.add_theme_stylebox_override("panel", _make_panel_style())
+		art_panel.custom_minimum_size = Vector2(320, 448)
+		root.add_child(art_panel)
 		var img := TextureRect.new()
 		img.texture = tex
 		img.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
@@ -2733,15 +2747,6 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 		img.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		img.size_flags_vertical = Control.SIZE_EXPAND_FILL
 		art_panel.add_child(img)
-	else:
-		var ph := Label.new()
-		ph.text = "(unpainted)"
-		ph.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		ph.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		ph.add_theme_color_override("font_color", Color(C_TEXT.r, C_TEXT.g, C_TEXT.b, 0.40))
-		ph.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		ph.size_flags_vertical = Control.SIZE_EXPAND_FILL
-		art_panel.add_child(ph)
 	# Info column
 	var info := VBoxContainer.new()
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -2772,7 +2777,7 @@ func _show_drawn_card_popup(art_path: String, title: String, flavor: String, bod
 		body_rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		body_rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		body_rt.add_theme_color_override("default_color", C_TEXT)
-		body_rt.add_theme_font_size_override("normal_font_size", 12)
+		_rt_sizes(body_rt, 13)
 		body_rt.text = body
 		info.add_child(body_rt)
 	var spacer := Control.new()
@@ -3719,13 +3724,26 @@ func _data_fp_camera(space_id: String) -> Dictionary:
 	return {"origin": origin, "rotation": Vector3(pitch, yaw, 0.0), "fov": float(c.get("fov", 62.0))}
 
 
-func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
+func _standalone_fp_camera_for_space(space_id: String, _borrow: bool = true) -> Dictionary:
 	var data_cam: Dictionary = _data_fp_camera(space_id)
 	if not data_cam.is_empty():
 		return data_cam
 	var loc_table: Dictionary = _STANDALONE_SPACE_VANTAGES.get(_location_id, {})
 	var entry: Variant = loc_table.get(space_id, null)
 	if entry == null:
+		# A space a setup added with no camera of its own (THE LAST
+		# SUNDAY's parking lot): look from the room space it joins
+		# instead of dropping the whole 3D room for the top-down map
+		# for that one step (round 6 screen review). Logged, so a
+		# camera tour still shows the gap.
+		if _borrow:
+			for nb in ((_location.get("adjacency", {}) as Dictionary).get(space_id, []) as Array):
+				var nb_cam: Dictionary = _standalone_fp_camera_for_space(String(nb), false)
+				if not nb_cam.is_empty():
+					if not _borrowed_cam_logged.has(space_id):
+						_borrowed_cam_logged[space_id] = true
+						print("[Gauntlet FP] no camera for %s · looking from %s" % [space_id, nb])
+					return nb_cam
 		return {}
 	if fp_vantage_style == "room":
 		var rv: Dictionary = _room_vantage(loc_table, entry)
@@ -3751,6 +3769,9 @@ func _standalone_fp_camera_for_space(space_id: String) -> Dictionary:
 		"fov":      62.0,
 		"floor_y":  floor_z,
 	}
+
+
+var _borrowed_cam_logged: Dictionary = {}
 
 
 func _room_vantage(loc_table: Dictionary, entry: Array) -> Dictionary:
@@ -5414,6 +5435,27 @@ func _render_hand() -> void:
 	var in_action: bool = _phase == Phase.ACTION and not _game_over
 	var next_cid: String = _next_goal_card() if in_action else ""
 	var any_playable: bool = false
+	# Fit the whole hand in the row. At 96 px a tile, the dock shows
+	# eight and a half cards; Empress deals twelve, so LEAP and the
+	# scenario cards sat past the edge behind a scrollbar nobody saw
+	# (round 6 screen review). Tiles shrink to fit, down to 66 px, and
+	# the title gets the height the art gives up.
+	var n_tiles: int = _hand_cards.size()
+	for rc0: String in _basic_played_on.keys():
+		if not (rc0 in _hand_cards):
+			n_tiles += 1
+	var avail: float = 0.0
+	var hs: Control = _hand_box.get_parent() as Control
+	if hs != null:
+		avail = hs.size.x
+	if avail < 200.0:
+		avail = get_viewport_rect().size.x - HUD_LOG_W - 60.0
+	var sep: int = 4 if n_tiles <= 10 else 2
+	_hand_box.add_theme_constant_override("separation", sep)
+	var tile_w: int = clampi(int((avail - float(sep) * float(n_tiles - 1)) / float(maxi(1, n_tiles))), 62, CARD_TILE + 8)
+	var art_px: int = tile_w - 8
+	var title_h: int = CARD_ROW_H - 10 - art_px
+	var title_fs: int = 12 if tile_w >= 90 else 11
 	for cid in _hand_cards:
 		var card: Dictionary = _action_cards.get(cid, {})
 		var time_cost: int = int(card.get("time_cost", 1))
@@ -5422,7 +5464,7 @@ func _render_hand() -> void:
 		var tile := VBoxContainer.new()
 		tile.add_theme_constant_override("separation", 2)
 		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
+		btn.custom_minimum_size = Vector2(art_px, art_px)
 		var playable: bool = _can_play_card(card)
 		var is_disabled: bool = (not playable) or (_phase != Phase.ACTION) or _game_over
 		# Tooltip leads with a "why not" line when the card is
@@ -5454,7 +5496,7 @@ func _render_hand() -> void:
 		tile.add_child(btn)
 		var title_lbl := Label.new()
 		title_lbl.text = "%s · %dt" % [card.get("title", cid), time_cost]
-		title_lbl.add_theme_font_size_override("font_size", 12)
+		title_lbl.add_theme_font_size_override("font_size", _fit_title_fs(title_lbl, title_lbl.text, tile_w, title_fs))
 		title_lbl.add_theme_color_override("font_color", C_TEXT)
 		if String(cid) == next_cid and not is_disabled:
 			title_lbl.text = "▸ " + title_lbl.text
@@ -5462,7 +5504,7 @@ func _render_hand() -> void:
 		title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		title_lbl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
+		title_lbl.custom_minimum_size = Vector2(tile_w, title_h)
 		title_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		# Grey title out if card isn't playable
 		if not playable or _phase != Phase.ACTION or _game_over:
@@ -5481,7 +5523,7 @@ func _render_hand() -> void:
 		rtile.tooltip_text = "%s is resting: you used it %s. It's back in your hand %s." % [
 			rcard.get("title", rcid), "last turn" if back_in == "next turn" else "this turn", back_in]
 		var rbtn := Button.new()
-		rbtn.custom_minimum_size = Vector2(CARD_TILE, CARD_TILE)
+		rbtn.custom_minimum_size = Vector2(art_px, art_px)
 		rbtn.disabled = true
 		rbtn.focus_mode = Control.FOCUS_NONE
 		rbtn.tooltip_text = rtile.tooltip_text
@@ -5494,15 +5536,31 @@ func _render_hand() -> void:
 		rtile.add_child(rbtn)
 		var rl := Label.new()
 		rl.text = "%s · back %s" % [rcard.get("title", rcid), back_in]
-		rl.add_theme_font_size_override("font_size", 11)
+		rl.add_theme_font_size_override("font_size", _fit_title_fs(rl, rl.text, tile_w, 11))
 		rl.add_theme_color_override("font_color", C_TEXT)
 		rl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		rl.custom_minimum_size = Vector2(CARD_TILE + 8, 30)
+		rl.custom_minimum_size = Vector2(tile_w, title_h)
 		rl.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		rtile.add_child(rl)
 		_hand_box.add_child(rtile)
 	_nothing_to_play_nudge(in_action and not any_playable and not _hand_cards.is_empty())
+
+
+# The size at which a tile title's longest word fits the tile, so a
+# narrow tile doesn't split "INFURIATING" into "INFURIATIN / G".
+func _fit_title_fs(lbl: Label, text: String, width: int, fs: int) -> int:
+	var font: Font = lbl.get_theme_font("font")
+	if font == null:
+		return fs
+	var longest: String = ""
+	for w in text.split(" ", false):
+		if w.length() > longest.length():
+			longest = w
+	var f: int = fs
+	while f > 9 and font.get_string_size(longest, HORIZONTAL_ALIGNMENT_LEFT, -1, f).x > float(width - 4):
+		f -= 1
+	return f
 
 
 # The warm rim on a playable hand card; brighter (and thicker) on the
@@ -5823,13 +5881,27 @@ func _req_space_label(pos: String) -> String:
 
 # Convert one effect dict into a one-line English phrase. Keeps card
 # tooltips legible instead of dumping raw {kind: foo, ...} syntax.
+# Names, not ids, in anything a player reads: the Gravity popup said
+# "the_kid_at_the_glass arrives 1 turn(s) sooner" (round 6 review).
+func _fx_visitor(v: Variant) -> String:
+	var vid: String = str(v)
+	var nm: Variant = (_visitors_def.get(vid, {}) as Dictionary).get("name", null)
+	return str(nm) if nm != null and str(nm) != "" else vid.replace("_", " ")
+
+
+func _fx_space(p: Variant) -> String:
+	var sid: String = str(p)
+	var lb: Variant = _space_def(sid).get("label", null)
+	return str(lb).to_upper() if lb != null and str(lb) != "" else sid.replace("_", " ").to_upper()
+
+
 func _describe_effect(e: Dictionary) -> String:
 	var kind: String = String(e.get("kind", ""))
 	match kind:
 		"gain_time":      return "+%d Time" % int(e.get("amount", 1))
 		"lose_time":      return "-%d Time" % int(e.get("amount", 1))
-		"gain_inertia":   return "+%d Inertia" % int(e.get("amount", 1))
-		"lose_inertia":   return "-%d Inertia" % int(e.get("amount", 1))
+		"gain_inertia":   return "+%d %s" % [int(e.get("amount", 1)), _inertia_name()]
+		"lose_inertia":   return "-%d %s" % [int(e.get("amount", 1)), _inertia_name()]
 		"recover_sanity": return "+%d Sanity" % int(e.get("amount", 1))
 		"lose_sanity":    return "-%d Sanity" % int(e.get("amount", 1))
 		"spawn_threat":
@@ -5867,9 +5939,9 @@ func _describe_effect(e: Dictionary) -> String:
 			var sub: PackedStringArray = []
 			for se: Dictionary in then_e:
 				sub.append(_describe_effect(se))
-			return "if you're at %s: %s" % [String(e.get("pos", "?")).to_upper(), " · ".join(sub)]
+			return "if you're at %s: %s" % [_fx_space(e.get("pos", "?")), " · ".join(sub)]
 		"else":           return "otherwise no effect"
-		"move_visitor":   return "%s moves to %s" % [String(e.get("visitor", "?")), String(e.get("to", "?"))]
+		"move_visitor":   return "%s moves to %s" % [_fx_visitor(e.get("visitor", "?")), _fx_space(e.get("to", "?"))]
 		"ring_bell_tone": return "ring the BELL"
 		"if_both_tones_rung":
 			var then_e2: Array = e.get("then", [])
@@ -5878,30 +5950,30 @@ func _describe_effect(e: Dictionary) -> String:
 				sub2.append(_describe_effect(se))
 			return "if both bell tones rung: %s" % " · ".join(sub2)
 		"advance_next_visitor_arrival": return "next visitor arrives %d turn(s) sooner" % int(e.get("by", 1))
-		"advance_visitor_arrival": return "%s arrives %d turn(s) sooner" % [String(e.get("visitor", "?")), int(e.get("by", 1))]
-		"increment_meta":   return "track meta:%s" % String(e.get("key", ""))
+		"advance_visitor_arrival": return "%s arrives %s sooner" % [_fx_visitor(e.get("visitor", "?")), "a turn" if int(e.get("by", 1)) == 1 else "%d turns" % int(e.get("by", 1))]
+		"increment_meta":   return "+1 %s" % String(e.get("key", "")).replace("_", " ")
 		"if_meta_at_least":
 			var then_e3: Array = e.get("then", [])
 			var sub3: PackedStringArray = []
 			for se: Dictionary in then_e3:
 				sub3.append(_describe_effect(se))
-			return "after %d %s: %s" % [int(e.get("value", 0)), String(e.get("key", "")), " · ".join(sub3)]
+			return "after %d %s: %s" % [int(e.get("value", 0)), String(e.get("key", "")).replace("_", " "), " · ".join(sub3)]
 		"end_action_phase": return "ends your action phase if they connect" if bool(e.get("only_if_connected", false)) else "ends your action phase"
 		"if_visitor_adjacent":
 			var then_e4: Array = e.get("then", [])
 			var sub4: PackedStringArray = []
 			for se: Dictionary in then_e4:
 				sub4.append(_describe_effect(se))
-			return "if %s is here: %s" % [String(e.get("visitor", "?")).to_upper(), " · ".join(sub4)]
+			return "if %s is here: %s" % [_fx_visitor(e.get("visitor", "?")), " · ".join(sub4)]
 		"if_visitor_present":
 			var then_e5: Array = e.get("then", [])
 			var sub5: PackedStringArray = []
 			for se: Dictionary in then_e5:
 				sub5.append(_describe_effect(se))
-			return "if %s has arrived: %s" % [String(e.get("visitor", "?")).to_upper(), " · ".join(sub5)]
+			return "if %s has arrived: %s" % [_fx_visitor(e.get("visitor", "?")), " · ".join(sub5)]
 		"if_at_pos_and_visitor_arrived_this_turn":
-			return "if you're at %s when %s arrives: connect" % [String(e.get("pos", "?")).to_upper(), String(e.get("visitor", "?")).to_upper()]
-		"mark_connection": return "connect with %s" % String(e.get("visitor", "?")).to_upper()
+			return "if you're at %s when %s arrives: connect" % [_fx_space(e.get("pos", "?")), _fx_visitor(e.get("visitor", "?"))]
+		"mark_connection": return "connect with %s" % _fx_visitor(e.get("visitor", "?"))
 		"connect_visitor_at_my_pos": return "connect with any visitor on your space"
 		"move_player_toward_threshold": return "pick a destination up to %d hop(s) away" % int(e.get("spaces", 1))
 		"take_item_at_pos": return "pick up the top item here"
@@ -5912,13 +5984,13 @@ func _describe_effect(e: Dictionary) -> String:
 			for se: Dictionary in then_e6:
 				sub6.append(_describe_effect(se))
 			return "if your contents is %s: %s" % [String(e.get("contents", "?")), " · ".join(sub6)]
-		"auto_connect_visitor": return "auto-connect %s" % String(e.get("visitor", "?")).to_upper()
+		"auto_connect_visitor": return "connect with %s" % _fx_visitor(e.get("visitor", "?"))
 		"trigger_win":     return "trigger the LEAP win"
 		"set_next_time_reset": return "next Time reset = %d" % int(e.get("value", 6))
 		"if_played_this_turn":
 			return "if you played %s this turn..." % String(e.get("card", "?")).to_upper()
 		"discard_hand":    return "discard %d card(s)" % int(e.get("amount", 1))
-		"reveal_lore_token": return "lore token: %s" % String(e.get("token", "?"))
+		"reveal_lore_token": return "lore token: %s" % String(e.get("token", "?")).replace("_", " ")
 		"play_jukebox_track": return "play %s" % String(e.get("label", "track"))
 		"advance_stranger_connection": return "advance Stranger connection"
 	# Default: humanise the kind (snake_case → space-case)
@@ -6049,6 +6121,22 @@ func _describe_connect_via_plain(cv: Dictionary) -> String:
 	return str(cv)
 
 
+# The GRAVITY bar is one clamped line. It used to be rewritten as
+# "GRAVITY\ntitle\nflavor" on every draw, so after the first Shadow
+# the bar read only "GRAVITY" for the rest of the run (round 6 screen
+# review); the opening "12 remaining" was a hard-coded number.
+func _render_gravity_summary() -> void:
+	if _gravity_card_label == null:
+		return
+	var left: int = _gravity_draw_pile.size()
+	var left_s: String = "%d card%s left" % [left, "" if left == 1 else "s"]
+	if _gravity_last_drawn.is_empty():
+		_gravity_card_label.text = "[color=#7c8398]%s · the room draws one each turn[/color]" % left_s
+	else:
+		_gravity_card_label.text = "[color=#ff8060]last:[/color] [b]%s[/b]  [color=#7c8398]· %s[/color]" % [
+			String(_gravity_last_drawn.get("title", "?")), left_s]
+
+
 func _render_inventory() -> void:
 	# Slim summary into the right-column bar. Full detail lives in the
 	# ⛶ modal (see _build_inventory_modal_body).
@@ -6134,7 +6222,15 @@ func _render_visitors() -> void:
 			if vid == "faith" or (vcv is Dictionary and not (vcv as Dictionary).is_empty()) \
 					or not _action_cards.has("greet"):
 				var via: PackedStringArray = _connect_cards_for(String(vid))
-				if via.is_empty():
+				var vp_w: int = clampi(int(st.get("progress", 0)), 0, 4)
+				var step_c: String = _step_card_title(vp_w) if vp_w < 4 and _steps_connect(String(vid)) else ""
+				if via.is_empty() and step_c != "":
+					# A Wave-2 / major visitor who connects by this
+					# arcana's own step cards (Empress: GREET THE PARTY →
+					# SEAT → POUR WATER → STAND A BEAT): show the beats and
+					# the card that takes the next one, not "their own way".
+					status += "  [color=#7cffb0]%s[/color]  next [b]%s[/b]" % ["●".repeat(vp_w) + "○".repeat(4 - vp_w), step_c]
+				elif via.is_empty():
 					status += "  [color=#ffd07a]· their own way (click)[/color]"
 				else:
 					status += "  [color=#ffd07a]· through [b]%s[/b][/color]" % " / ".join(via)
@@ -6198,7 +6294,7 @@ func _render_visitors() -> void:
 		rt.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		rt.add_theme_color_override("default_color", C_TEXT)
-		rt.add_theme_font_size_override("normal_font_size", 12)
+		_rt_sizes(rt, 12)
 		rt.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		if hint_line != "" and not arrived:
 			rt.text = "[color=%s]●[/color] [i]%s[/i]%s\n[color=#7c8398][i]   %s[/i][/color]" % [accent, name_s, status, hint_line]
@@ -6776,6 +6872,7 @@ func _render() -> void:
 	_render_tableau()
 	_render_visitors()
 	_render_inventory()
+	_render_gravity_summary()
 	_update_advance_label()
 	if _coach != null and is_instance_valid(_coach):
 		_coach.refresh()
@@ -6921,7 +7018,7 @@ func _goal_items() -> Array:
 	if is_fool_schema or not (_arcana_id in majors):
 		var ib: int = int(wc.get("require_inertia_below", 7 if is_fool_schema else 99))
 		if ib < 99:
-			out.append({"label": "inertia < %d" % ib, "done": _inertia < ib})
+			out.append({"label": "%s < %d" % [_inertia_name().to_lower(), ib], "done": _inertia < ib})
 	for k in wc:
 		var nc: Array = _named_condition(String(k), wc[k])
 		if nc.is_empty():
@@ -6939,7 +7036,7 @@ func _goal_items() -> Array:
 	elif _arcana_id in majors:
 		if _inertia > 0:
 			var im: int = int((_setup.get("loss_conditions", {}) as Dictionary).get("inertia_max", 12))
-			out.append({"label": "inertia < %d" % im, "done": _inertia < im})
+			out.append({"label": "%s < %d" % [_inertia_name().to_lower(), im], "done": _inertia < im})
 		if bool(wc.get("require_threshold_space", true)):
 			out.append({"label": _door_goal_label("at a door"), "done": _is_threshold(_player_pos)})
 	else:
@@ -7312,17 +7409,61 @@ func _visitor_step_feedback(vid: String, step_idx: int, cur_prog: int, advanced:
 		_show_toast("%s connects another way · see VISITORS" % nm, "#ffd07a")
 		return
 	if advanced:
-		var nxt: String = _STEP_VERBS[step_idx] if step_idx < _STEP_VERBS.size() else ""
+		var nxt: String = _step_card_title(step_idx) if step_idx < _STEP_VERBS.size() else ""
 		_show_toast("%s · %d/4%s" % [nm, step_idx, (" · next: [b]%s[/b]" % nxt) if nxt != "" else ""], "#7cffb0")
 		return
 	if cur_prog >= step_idx:
-		var nx: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else "SIT WITH"
+		var nx: String = _step_card_title(cur_prog) if cur_prog < _STEP_VERBS.size() else _step_card_title(3)
 		_log_line("[color=#ffd07a][i]already done with %s · next is %s[/i][/color]" % [nm, nx])
 		_show_toast("Already done · next with %s: [b]%s[/b]" % [nm, nx], "#ffd07a")
 	else:
-		var need: String = _STEP_VERBS[cur_prog] if cur_prog < _STEP_VERBS.size() else ""
+		var need: String = _step_card_title(cur_prog) if cur_prog < _STEP_VERBS.size() else ""
 		_log_line("[color=#ffd07a][i]%s isn't ready for that yet · %s first[/i][/color]" % [nm, need])
 		_show_toast("Not yet · %s first with %s" % [need, nm], "#ffd07a")
+
+
+# The card that takes step i (0 = greet … 3 = sit with) in THIS run,
+# by title: "GREET" at the diner, "SEAT AT THE TABLE" on the riverboat.
+# The toasts said "next: DELIVER" in arcana that have no DELIVER card
+# (round 6 screen review). Falls back to the generic verb.
+var _step_card_cache: Dictionary = {}
+
+func _step_card_title(i: int) -> String:
+	if i < 0 or i >= _STEP_VERBS.size():
+		return ""
+	if _step_card_cache.has(i):
+		return _step_card_cache[i]
+	var want: String = _step_name_of(i + 1)
+	var out: String = String(_STEP_VERBS[i])
+	if not _action_cards.has(want):
+		var best: String = ""
+		for cid: String in _action_cards:
+			var c: Dictionary = _action_cards[cid]
+			# The last beat may be a card that connects whoever is on
+			# your space (Empress's STAND A BEAT) rather than a sit_with step.
+			if _effects_find(c.get("effects", []), func(e: Dictionary) -> bool:
+					var k: String = String(e.get("kind", ""))
+					return (k == "advance_visitor_step" and String(e.get("step", "")) == want and not e.has("target")) \
+						or (want == "sit_with" and k == "connect_visitor_at_my_pos")):
+				var t: String = String(c.get("title", cid)).to_upper()
+				# Prefer a card that's in the starting hand.
+				if cid in _hand_cards or best == "":
+					best = t
+				if cid in _hand_cards:
+					break
+		if best != "":
+			out = best
+	_step_card_cache[i] = out
+	return out
+
+
+# Visitors whose four beats lead to a connection (no other path).
+func _steps_connect(vid: String) -> bool:
+	var vd: Dictionary = _visitors_def.get(vid, {})
+	if vid == "faith" or bool(vd.get("helper", false)):
+		return false
+	var cv: Variant = vd.get("connect_via", null)
+	return not (cv is Dictionary) or String((cv as Dictionary).get("kind", "")) in ["", "steps", "sit_with"]
 
 
 # The step a card names, for this visitor: the internal step names, or
@@ -7912,13 +8053,13 @@ func _resolve_effect(e: Dictionary) -> void:
 			# next Gravity-card Inertia tick.
 			if _flags.get("guard_ignore_next_gravity_inertia", false):
 				_flags["guard_ignore_next_gravity_inertia"] = false
-				_log_line("[color=#7cffb0]GUARD absorbed +%d Inertia.[/color]" % e.get("amount", 0))
+				_log_line("[color=#7cffb0]GUARD absorbed +%d %s.[/color]" % [e.get("amount", 0), _inertia_name()])
 			else:
 				_inertia = min(_inertia_cap(), _inertia + int(e.get("amount", 0)))
-				_log_line("[color=#ff8060]+%d Inertia[/color] → %d" % [e.get("amount", 0), _inertia])
+				_log_line("[color=#ff8060]+%d %s[/color] → %d" % [e.get("amount", 0), _inertia_name(), _inertia])
 		"lose_inertia":
 			_inertia = max(0, _inertia - int(e.get("amount", 0)))
-			_log_line("[color=#7cffb0]-%d Inertia[/color] → %d" % [e.get("amount", 0), _inertia])
+			_log_line("[color=#7cffb0]-%d %s[/color] → %d" % [e.get("amount", 0), _inertia_name(), _inertia])
 		"recover_sanity":
 			var rec_amt: int = int(e.get("amount", 0))
 			_sanity = min(_sanity_max, _sanity + rec_amt)
@@ -10294,7 +10435,7 @@ func _phase_planning() -> void:
 	if _bindle_assembled and not ("leap" in _hand_cards):
 		_hand_cards.append("leap")
 		_log_line("[color=#ffd07a][b]LEAP added to your hand.[/b][/color]")
-	_log_line("[color=#c8a268][i]planning. Time refreshed to %d. Click TABLEAU cards (above hand) to buy.[/i][/color]" % _time)
+	_log_line("[color=#c8a268][i]Time back to %d · buy from the TABLEAU, then End Planning →[/i][/color]" % _time)
 
 
 func _phase_shadow() -> void:
@@ -10314,7 +10455,7 @@ func _phase_shadow() -> void:
 	_gravity_last_drawn = card
 	_log_line("[color=#ff8060][b]GRAVITY:[/b] %s[/color]" % card.get("title", cid))
 	_log_line("[i]%s[/i]" % card.get("flavor", ""))
-	_gravity_card_label.text = "[color=#c8a268]GRAVITY[/color]\n[b]%s[/b]\n[i]%s[/i]" % [card.get("title", cid), card.get("flavor","")]
+	_render_gravity_summary()
 	# Big art popup — gives the destiny card cinematic weight before
 	# its effects resolve onto the player.
 	var grav_body: String = ""
@@ -10392,7 +10533,7 @@ func _reshuffle_gravity_discard() -> void:
 	# Inertia tick, telegraphed as "the room learns you."
 	_gravity_recycle_count += 1
 	_room_attention += 1
-	_log_line("[color=#ff8060][b]» the room learns you ·[/b][/color] [color=#ff8060]+1 Inertia/turn[/color] [color=#7c8398](attention = %d)[/color]" % _room_attention)
+	_log_line("[color=#ff8060][b]» the room learns you ·[/b][/color] [color=#ff8060]+1 %s/turn[/color] [color=#7c8398](attention = %d)[/color]" % [_inertia_name(), _room_attention])
 	_show_toast("The room is paying more attention", "#ff8060")
 
 
@@ -11183,7 +11324,9 @@ func _trigger_win(threshold: String) -> void:
 	var cg_path: String = _win_cg_path(threshold)
 	# Threshold-specific narrative
 	var narrative: String = _win_narrative(threshold, ending_token, contents)
-	_show_end_screen(true, "★  THE LEAP", narrative, cg_path)
+	# The scenario's own name: every win, a casino's or a lighthouse's,
+	# used to be headed "THE LEAP" (round 6 screen review).
+	_show_end_screen(true, "★  " + String(_setup.get("title", "THE LEAP")).to_upper(), narrative, cg_path)
 	# game_ended fires from _on_leave when the player dismisses the
 	# screen — emitting it now would tear the overlay down with the
 	# scene before they see the ending.
@@ -11247,8 +11390,12 @@ func _win_narrative(threshold: String, ending_token: String, contents: String) -
 			c_token.replace("_", " ") if c_token != "" else "the smallest weight that's still yours"]
 	var lore_line: String = ""
 	if not _lore_tokens_collected.is_empty():
-		lore_line = "\n\nLore tokens collected:\n  · " + "\n  · ".join(_lore_tokens_collected)
-	return head + contents_line + lore_line
+		var tok_words: PackedStringArray = []
+		for tk in _lore_tokens_collected:
+			tok_words.append(String(tk).replace("_", " "))
+		lore_line = "\n\nLore tokens collected:\n  · " + "\n  · ".join(tok_words)
+	# strip: with no threshold prose the screen opened on two blank lines.
+	return (head + contents_line + lore_line).strip_edges()
 
 
 func _trigger_loss(reason: String) -> void:
@@ -11719,7 +11866,9 @@ func _show_end_screen(won: bool, title: String, body: String, cg_path: String = 
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	actions.add_child(spacer)
 	var btn := Button.new()
-	btn.text = "Leave the Diner"
+	# Leave the room you're in: "Leave the Diner" closed the run on a
+	# riverboat, a casino and a lighthouse alike.
+	btn.text = "Leave the Diner" if _location_id == "dambrosios" else "Step outside"
 	btn.add_theme_font_size_override("font_size", 14)
 	btn.custom_minimum_size = Vector2(180, 36)
 	btn.pressed.connect(_on_leave)

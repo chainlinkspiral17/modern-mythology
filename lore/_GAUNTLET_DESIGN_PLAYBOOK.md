@@ -174,6 +174,34 @@ BBS thread IDs: schema before content.
 
 ## Recent lessons
 
+### 2026-12-23 · screen review · five routes played on screen, frame by frame
+
+Five hand routes (THE LEAP, THE TASTING, THE SUPPLY SKIFF, THE LAST
+SUNDAY, THE MATINEE SHIFT) replayed in the 3D view with a picture after
+every command, read the way a first-time player reads them.
+
+- **Take play-test pictures with a private user dir.** Godot's `user://`
+  is shared by every process on the machine; a helper's bot wrote a
+  mid-run save that a screenshot run resumed (THE TASTING started in
+  DRIFT). Run picture passes with `XDG_DATA_HOME` set to a temp copy.
+- **A RichTextLabel needs all four sizes.** Overriding only
+  `normal_font_size` left `[b]` and `[i]` at 16 px, so every bold card
+  name in VISITORS wrapped its row. `_rt_sizes(rt, n)` sets them together.
+- **The coach lives bottom-left, above the LOG.** Centred under the top
+  bar it hid the TURN / PLANNING banner and pushed toasts over the room.
+  Banners and toasts own the top centre; the coach follows the dock.
+- **Name things the way this run names them.** The goal said "inertia"
+  where the top bar said Tilt or Loneliness; toasts said "next:
+  DELIVER" on a riverboat with no DELIVER card; the Gravity popup said
+  `the_kid_at_the_glass`. Use `_inertia_name()`, `_step_card_title(i)`
+  and `_fx_visitor()` / `_fx_space()` in anything a player reads.
+- **The whole hand fits.** Tiles shrink (96 → 62 px) to show every card;
+  a long word drops the title's size instead of splitting mid-word.
+- **A space without a camera borrows its neighbour's.** A setup-added
+  space with no `fp_cameras` entry used to drop the run to the top-down
+  map for that step; it now looks from an adjacent space and logs
+  "no camera for X". Still give the space its own camera.
+
 ### 2026-12-22 (later) · middle pace, cameras per space, faces in the room
 
 - **Andy's pace call:** an average run should win near the middle of its

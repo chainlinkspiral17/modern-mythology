@@ -59,6 +59,10 @@ func _build_hero_index() -> void:
 			_hero_index[b] = gnm[b]
 
 
+static func _s(v: Variant) -> String:
+	return "" if v == null else str(v)
+
+
 static func _norm(s: String) -> String:
 	var out := ""
 	var last_us := false
@@ -82,7 +86,9 @@ func hero_path_for(vid: String, vdef: Dictionary) -> String:
 	if _hero_index.is_empty():
 		return ""
 	var cands: Array = []
-	var ah: String = String(vdef.get("as_hand_id", ""))
+	# JSON null (sun/star visitors carry "as_hand_id": null) is no id;
+	# String(null) is a SCRIPT ERROR that dropped the whole cast.
+	var ah: String = _s(vdef.get("as_hand_id", ""))
 	for key in [ah, vid]:
 		if key == "":
 			continue
@@ -94,7 +100,7 @@ func hero_path_for(vid: String, vdef: Dictionary) -> String:
 		if not cands.is_empty():
 			break
 	if cands.is_empty():
-		var nm: String = String(vdef.get("name", ""))
+		var nm: String = _s(vdef.get("name", ""))
 		var paren: int = nm.find("(")
 		if paren > 0:
 			nm = nm.substr(0, paren)
@@ -112,7 +118,7 @@ func hero_path_for(vid: String, vdef: Dictionary) -> String:
 
 
 static func is_remote(vid: String, vdef: Dictionary) -> bool:
-	var nm: String = String(vdef.get("name", "")).to_lower()
+	var nm: String = _s(vdef.get("name", "")).to_lower()
 	for w in ["(phone", "phone)", "(email", "email,", "comment)", "(call", "(text", "voicemail", "(letter"]:
 		if nm.find(w) >= 0:
 			return true
