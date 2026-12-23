@@ -612,21 +612,21 @@
       "char": "Sam",
       "text": "Dad. I have been angry at you all week. I am still angry. I am going to be angry for a long time. I want you to know that. But I also — I love you. I have loved you my whole life.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/098.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/098.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "I am not, this morning, going to pretend that the love stopped because the anger started. They are — they are doing two things, in two parts of me, at the same time. I am going to live with both of them for a while.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/099.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/099.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "text": "That is going to be the part where I am okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/100.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/100.mp3"
     },
     {
       "t": "narrate",

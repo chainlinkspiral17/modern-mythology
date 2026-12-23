@@ -195,19 +195,19 @@
    "t": "say",
    "char": "Sam",
    "text": "[shot:closeup sam]Detective Hernando Ramirez, NAPD. Came into the Kwik Stop Wednesday. Told me the PSA deleted my missing-persons report. Gave me a fake-name card. Told me to save him as Dr. Patel.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/030.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/030.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "Told me my dad is — and I am quoting — doing what he is told, and he is good at keeping the town quiet while he does it. He is not, as far as I can tell, the bad guy in this.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/031.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/031.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He is realizing that he may have to decide which side of the road he is standing on. Ramirez is — he's a good guy. He's off the books on this. He's outside the subdivision's PSA jurisdiction.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/032.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/032.mp3"
   },
   {
    "t": "narrate",
@@ -218,19 +218,19 @@
    "t": "say",
    "char": "Sam",
    "text": "And. Last night at dinner my dad — my dad told me about a safe deposit box at the Bank of New Auburn on Live Oak. Box number 287. The key is in his sock drawer.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/034.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/034.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He said if anything happens to him, what I need to know is in that box. He said he is choosing the accounting. He is not dying. He said I love you. He left at seven-thirty to handle something.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/035.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "text": "He came home at midnight and talked to my mom in the kitchen for four hours. I am going to be told in the morning — this morning, today — what he decided. I have not been told yet.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/036.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/036.mp3"
   },
   {
    "t": "say",

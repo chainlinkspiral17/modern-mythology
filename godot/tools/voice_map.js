@@ -571,7 +571,7 @@ window.MM_VOICE_MAP = {
    "voice_id": "K3Ks4ke16Al1uadpOim6"
   },
   "sam": {
-   "voice_id": "1f9RnWpv02KEl4foblDC"
+   "voice_id": "ogwqBH5bbF03DSbNiRNN"
   },
   "sams_mother": {
    "voice_id": "30Bu3NdpCkBMOF2yyBwC"

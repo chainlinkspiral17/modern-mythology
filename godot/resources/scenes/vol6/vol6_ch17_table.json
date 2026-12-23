@@ -1696,7 +1696,7 @@
       "char": "Sam",
       "text": "Hi.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/265.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/266.mp3"
     },
     {
       "t": "say",
@@ -1710,7 +1710,7 @@
       "char": "Sam",
       "text": "I see. Hi, Eileen. Hi, Anita.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/267.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/268.mp3"
     },
     {
       "t": "say",
@@ -1736,7 +1736,7 @@
       "char": "Sam",
       "text": "Ben knows about that?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/271.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/272.mp3"
     },
     {
       "t": "say",
@@ -1750,7 +1750,7 @@
       "char": "Sam",
       "text": "Yeah. I helped them a little. Gave them — gave them a twenty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/273.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/274.mp3"
     },
     {
       "t": "narrate",
@@ -1762,7 +1762,7 @@
       "char": "Sam",
       "text": "Okay, maybe more than a twenty.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/275.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/276.mp3"
     },
     {
       "t": "say",
@@ -1781,7 +1781,7 @@
       "char": "Sam",
       "text": "Thanks, Anita.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/278.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/279.mp3"
     },
     {
       "t": "say",
@@ -1805,7 +1805,7 @@
       "char": "Sam",
       "text": "Okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch17_table/282.mp3"
+      "voice": "assets/audio/voice/vol6_ch17_table/283.mp3"
     },
     {
       "t": "narrate",

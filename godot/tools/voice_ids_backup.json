@@ -1,6 +1,6 @@
 {
   "_comment": "voice_ids.py keeps this: the cast's ElevenLabs voice IDs, a flat copy of voice_map.json's voice_id fields. Do not hand-edit.",
-  "updated": "2026-12-14 21:09:44",
+  "updated": "2026-12-22 10:51:54",
   "source": "voice studio (saved from the page)",
   "ids": {
     "_chorus": "HK3xkNbHTfHbcqlp7mXo",
@@ -128,7 +128,7 @@
     "rick": "qiIL62sOWUkHwxfeC0u5",
     "ron": "hIru3zkEJ3dBYHTbMy2V",
     "russell": "GlLKN8gKPpScsRIImeN1",
-    "sam": "1f9RnWpv02KEl4foblDC",
+    "sam": "ogwqBH5bbF03DSbNiRNN",
     "sammy": "G0RZSqf0FzZfBKnZHkqH",
     "sams_mom": "30Bu3NdpCkBMOF2yyBwC",
     "sams_mother": "30Bu3NdpCkBMOF2yyBwC",

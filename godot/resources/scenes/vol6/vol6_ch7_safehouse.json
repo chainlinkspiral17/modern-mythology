@@ -123,7 +123,7 @@
       "char": "Sam",
       "text": "Graciela. Tell him. Tell him I love him. Tell him he should not have been carrying me. Tell him I have been carrying him too. Tell him — tell him Monday.",
       "expr": "sad",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/020.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/022.mp3"
     },
     {
       "via": "call",
@@ -152,7 +152,7 @@
       "char": "Sam",
       "text": "Graciela.",
       "expr": "sad",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/024.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/026.mp3"
     },
     {
       "via": "call",
@@ -167,7 +167,7 @@
       "char": "Sam",
       "text": "Thank you.",
       "expr": "sad",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/026.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/028.mp3"
     },
     {
       "via": "call",
