@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 842: the sound pass, draft 13 — the voice chain; KEEP was crossing lines.**
+The user: "do a sound engineer pass on the new audio tracks, cleaning them up and
+making them cohesive." Measured 20 new vol 6 takes from the Drive (loudness -21 to
+-6.5 LUFS, peaks -0.3, the narrator ~20 dB boomier under 100 Hz than the cast) and
+built the Voice bus chain the game plays every take through (high-pass 80 Hz, low
+shelf 150 Hz -2 dB, 2:1 compressor above -10 dB with +4.5 makeup, the limiter),
+tuned by measuring the bus itself (tools/VoiceChainProbe.gd): the average voice
+level holds, the line-to-line spread 3.6 -> 1.5 dB, the narrator's boom -10 dB.
+The recordings are untouched. And the bug the measuring found: 294 vol 6 lines in 12
+scenes played ANOTHER line's take, because KEEP saved a take as NNN = the line's
+index in scenes whose takes are numbered one off, and moved the next line's file
+aside. KEEP/RESTORE are fixed (voice_recast.py: a line's own file only, never a
+name another line uses, archives named by the line); voice_repair_shared.py puts
+the lost takes back on the machine that holds them (md5 against the pre-KEEP
+Drive manifest), and voice_in_game.py counts a shared take as broken. Next:
+sound_survey.py on the Machine for the new takes' levels; per-speaker tone matching
+(a narrator bus) if the chain's shelf is not enough by ear.
+
 **2026-12-23 · pass 841: vols 8–9 draft 2 — the speech to the speakers; the vol 6 audio checked.**
 Andy: "if a speaker is speaking, give it over to a character, talk out the he saids
 and such." Eight staging readers (four per book, the brief in

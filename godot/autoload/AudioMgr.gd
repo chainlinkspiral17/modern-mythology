@@ -216,9 +216,33 @@ func _setup_buses() -> void:
 		_weather_lp.cutoff_hz = WEATHER_OPEN_HZ
 		_weather_lp.resonance = 0.5
 		AudioServer.add_bus_effect(weather_idx, _weather_lp)
-	# a limiter on the Voice bus: a quiet line raised by THE LEVELS never clips
+	# THE VOICE CHAIN (2026-12-23, the sound pass draft 13). The user: "do a
+	# sound engineer pass on the new audio tracks, cleaning them up and making
+	# them cohesive." Measured on twenty of the new vol 6 takes: the narrator
+	# carries ~20 dB more energy under 100 Hz than the cast (a boom the
+	# character voices don't have), and a line's dynamics run up to 6 LU.
+	# One chain for every voice, the recordings never touched: a high-pass
+	# under the voice, a low shelf that takes the narrator's boom down (and
+	# barely touches the thinner cast voices), a gentle 2:1 compressor with
+	# its makeup, and the limiter that keeps a line raised by THE LEVELS from
+	# clipping. The numbers are the probe's (tools/VoiceChainProbe.gd).
 	var voice_idx := AudioServer.get_bus_index("Voice")
 	if voice_idx != -1 and AudioServer.get_bus_effect_count(voice_idx) == 0:
+		var vhp := AudioEffectHighPassFilter.new()
+		vhp.cutoff_hz = VOICE_HPF_HZ
+		vhp.db = AudioEffectFilter.FILTER_12DB
+		AudioServer.add_bus_effect(voice_idx, vhp)
+		var shelf := AudioEffectLowShelfFilter.new()
+		shelf.cutoff_hz = VOICE_SHELF_HZ
+		shelf.gain = db_to_linear(VOICE_SHELF_DB)
+		AudioServer.add_bus_effect(voice_idx, shelf)
+		var comp := AudioEffectCompressor.new()
+		comp.threshold = VOICE_COMP_THRESHOLD_DB
+		comp.ratio = VOICE_COMP_RATIO
+		comp.attack_us = VOICE_COMP_ATTACK_US
+		comp.release_ms = VOICE_COMP_RELEASE_MS
+		comp.gain = VOICE_COMP_MAKEUP_DB
+		AudioServer.add_bus_effect(voice_idx, comp)
 		var lim := AudioEffectHardLimiter.new()
 		lim.ceiling_db = -1.0
 		AudioServer.add_bus_effect(voice_idx, lim)
@@ -973,6 +997,15 @@ func set_sfx_pan(pan: float) -> void:
 
 
 const PHONE_BUS := "VoicePhone"
+# THE VOICE CHAIN (2026-12-23): see _setup_buses
+const VOICE_HPF_HZ := 80.0
+const VOICE_SHELF_HZ := 150.0
+const VOICE_SHELF_DB := -2.0
+const VOICE_COMP_THRESHOLD_DB := -10.0
+const VOICE_COMP_RATIO := 2.0
+const VOICE_COMP_ATTACK_US := 2000.0     # Godot's slowest; a voice's syllables pass under it
+const VOICE_COMP_RELEASE_MS := 150.0
+const VOICE_COMP_MAKEUP_DB := 4.5
 const PHONE_LOW_HZ := 320.0
 const PHONE_HIGH_HZ := 3300.0
 const PHONE_MAKEUP_DB := 4.0

@@ -427,6 +427,42 @@ game), `_AUDIO_PLAYBOOK.md` (authored SFX and beds).
   of the take's energy above 3.4 kHz went from -5.6 dB to -27.1 dB.
   69 voiced lines.
 
+### 2026-12-23 — draft 13: the voice chain, measured on the new takes; KEEP had been crossing lines
+
+The user: "do a sound engineer pass on the new audio tracks, cleaning them up
+and making them cohesive." Twenty of the 2,155 new vol 6 takes, pulled from the
+Drive and measured (ffmpeg ebur128 + band filters):
+- Loudness ran -21.3 to -6.5 LUFS (a shout at -6.5; most -15 to -19), peaks to
+  -0.3 dBFS. Head and tail silence were already short (under 0.12 s but one).
+- The narrator carries ~20 dB more energy under 100 Hz than the cast (-25 vs -48
+  dB) and more air at 5-10 kHz: a full-range voice against thinner ones.
+- THE VOICE CHAIN on the Voice bus, before the limiter (AudioMgr): high-pass
+  80 Hz 12 dB/oct, low shelf 150 Hz -2 dB, compressor 2:1 above -10 dB (attack
+  2 ms — Godot's slowest — release 150 ms, makeup +4.5 dB). Measured through the
+  game's own bus (`tools/VoiceChainProbe.gd`: each take played by AudioMgr and
+  recorded where the bus ends): the average voice level holds within ±1 dB (the
+  mix's calibration stands), the spread between ordinary lines went 3.6 -> 1.5
+  dB, the shout came down 6 dB, the narrator lost 10 dB under 100 Hz and 3 dB of
+  body (100-300 Hz), the cast 2-4 dB of rumble and nothing of their body.
+- Measure a chain with the probe, not with ffmpeg's look-alike filters: the
+  first numbers (threshold -12, makeup +2, shelf -3) took 3 dB off every voice in
+  the game, and Godot's shelf cut deeper than ffmpeg's.
+- THE LEVELS still do the main work: sound_survey.py on the machine with the
+  takes, after every batch of KEEPs (KEEP drops a re-taken line's entry; the
+  line plays raw until it is measured again).
+- KEEP HAD BEEN CROSSING LINES. Many vol 6 scenes number their takes one off the
+  line (a node was added above them after they were recorded). KEEP saved a new
+  take as NNN = the line's index and moved every NNN.* aside first, and NNN.mp3
+  was the next line's take, so the next line now spoke this one's new words.
+  294 lines in 12 scenes were affected; there were none before the first KEEP.
+  KEEP and RESTORE now touch only a line's own file and never a name another
+  line uses. `voice_repair_shared.py` puts the lost takes back from
+  voice_replaced/, matched by md5 against the Drive manifest from before the
+  KEEPs. `voice_in_game.py` counts a shared take as BROKEN.
+- An archive name must say whose take it is. The old KEEP filed the next line's
+  take under this line's number, so RESTORE would have brought back the wrong
+  words. Archives are now named by the line, and the repair renames the old ones.
+
 ## TEMPLATE
 
 ```

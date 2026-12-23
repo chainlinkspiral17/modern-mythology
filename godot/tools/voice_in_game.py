@@ -15,6 +15,8 @@ chapter by chapter:
                game says words the line no longer has
   no take    — the line has never been voiced
   BROKEN     — a key names a file that is not there (the line plays silent),
+               two lines name the same take (one plays the other's words —
+               godot/tools/voice_repair_shared.py puts it back),
                or a file with an older Godot import beside it (the game would
                play the old import until Godot re-imports: open the editor, or
                bash godot/tools/play.sh)
@@ -70,11 +72,21 @@ def main(argv):
             continue
         sid = data["id"]
         r = rows.setdefault(chn, {"lines": 0, "in": 0, "new": 0, "waiting": 0, "old": 0, "none": 0, "broken": 0})
+        users = {}
+        for j, m in enumerate(data["nodes"]):
+            if isinstance(m, dict) and m.get("voice"):
+                users.setdefault(m["voice"], []).append(j)
         for i, n in enumerate(data["nodes"]):
             if n.get("t") not in ("say", "think", "narrate") or not VC.speakable_text(n.get("text", "")):
                 continue
             r["lines"] += 1
             key = n.get("voice") or ""
+            if key and len(users.get(key, [])) > 1:
+                # (2026-12-23) two lines naming one take: one of them plays the
+                # other's words (the old KEEP; voice_repair_shared.py puts it back)
+                r["broken"] += 1
+                problems.append(("shared take", sid, i, f"{key} is also line #"
+                                 + ", #".join(str(j) for j in users[key] if j != i) + "'s take"))
             f = VC.REPO / key if key else None
             if VR._pending(sid, i):
                 r["waiting"] += 1
@@ -114,7 +126,8 @@ def main(argv):
           f"{tot['none']:>8} {tot['broken']:>7}")
     print()
     if tot["broken"]:
-        print(f"BROKEN: {tot['broken']} line(s) — see --list. A missing file plays silent; a stale import plays "
+        print(f"BROKEN: {tot['broken']} line(s) — see --list. A missing file plays silent; a shared take plays "
+              f"another line's words (python3 godot/tools/voice_repair_shared.py --apply); a stale import plays "
               f"the old take until Godot re-imports (bash godot/tools/play.sh, or open the editor).")
     if tot["waiting"]:
         print(f"NOT IN THE GAME YET: {tot['waiting']} new take(s) waiting — open the Voice Studio and KEEP them "

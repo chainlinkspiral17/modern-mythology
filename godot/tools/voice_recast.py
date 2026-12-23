@@ -365,9 +365,11 @@ def save_pending(scene_id, index, ext, data, text=None):
     return out.relative_to(TOOLS).as_posix()
 
 
-def _drop_levels(scene_id, index):
+def _drop_levels(scene_id, index, paths=None):
     """The levels table measured the old take: its entries go (no entry: the
-    line plays as recorded until sound_survey.py measures the new one)."""
+    line plays as recorded until sound_survey.py measures the new one).
+    `paths` (repo-relative takes) names the files exactly; without it, the
+    line's NNN.* (the old rule, right only when files are numbered by line)."""
     if not LEVELS.exists():
         return 0
     try:
@@ -376,11 +378,12 @@ def _drop_levels(scene_id, index):
     except (OSError, ValueError):
         return 0
     pre = f"{scene_id}/{index:03d}."
+    exact = {p.split("assets/audio/voice/", 1)[-1] for p in (paths or []) if p}
     n = 0
     for sec in ("lines", "tails"):
         d = table.get(sec)
         if isinstance(d, dict):
-            for k in [k for k in d if k.startswith(pre)]:
+            for k in [k for k in d if (k in exact if exact else k.startswith(pre))]:
                 del d[k]
                 n += 1
     if n:
@@ -396,27 +399,66 @@ def _set_voice_key(scene_file, data, index, rel):
     scene_file.write_text(IVD.patch_text(orig, data), encoding="utf-8")
 
 
-def _archive_current(scene_id, index):
-    """Every current take file of the line moved to voice_replaced/, stamped."""
+def _others_files(data, index):
+    """Every voice file another line of the scene names (repo-relative)."""
+    out = set()
+    for j, n in enumerate(data.get("nodes") or []):
+        if j != index and isinstance(n, dict) and n.get("voice"):
+            out.add(n["voice"])
+    return out
+
+
+def _own_take(data, index):
+    """The line's current take when it is ITS OWN: the file its key names, on
+    disk, that no other line of the scene also names. (2026-12-23) Many vol 6
+    scenes number their takes one off the line (a node was added above them
+    after they were recorded), so "NNN.mp3" is often ANOTHER line's take."""
+    n = (data.get("nodes") or [])[index]
+    v = (n or {}).get("voice") or ""
+    if v and (VC.REPO / v).is_file() and v not in _others_files(data, index):
+        return v
+    return ""
+
+
+def _archive_current(scene_id, index, data=None):
+    """The line's own current take moved to voice_replaced/, stamped and named
+    by the LINE (NNN = its index), so RESTORE finds it again. A file another
+    line still plays is never moved (2026-12-23: KEEP used to move every
+    NNN.* of the line's index — under one-off numbering that was the next
+    line's take, which then played this line's new one)."""
     moved = []
-    vd = VC.VOICE_ROOT / scene_id
-    if vd.is_dir():
-        stamp = time.strftime("%Y%m%d-%H%M%S")
-        for f in sorted(vd.glob(f"{index:03d}.*")):
-            if f.suffix.lower() == ".import":
-                f.unlink()                    # Godot's, made again on import
-                continue
-            if f.suffix.lower() not in VC.AUDIO_EXTS + tuple(CONVERT_EXTS):
-                continue
-            dst = REPLACED / scene_id / f"{f.name}.{stamp}"
-            k = 2
-            while dst.exists():
-                dst = REPLACED / scene_id / f"{f.name}.{stamp}-{k}"
-                k += 1
-            _gdignore(dst.parent)
-            shutil.move(str(f), str(dst))
-            moved.append(dst.relative_to(TOOLS).as_posix())
+    if data is None:
+        _f, data, _n = _node(scene_id, index)
+    own = _own_take(data, index)
+    if not own:
+        return moved
+    f = VC.REPO / own
+    imp = f.with_name(f.name + ".import")
+    if imp.is_file():
+        imp.unlink()                          # Godot's, made again on import
+    stamp = time.strftime("%Y%m%d-%H%M%S")
+    dst = REPLACED / scene_id / f"{index:03d}{f.suffix}.{stamp}"
+    k = 2
+    while dst.exists():
+        dst = REPLACED / scene_id / f"{index:03d}{f.suffix}.{stamp}-{k}"
+        k += 1
+    _gdignore(dst.parent)
+    shutil.move(str(f), str(dst))
+    moved.append(dst.relative_to(TOOLS).as_posix())
     return moved
+
+
+def _free_name(data, index, scene_id, ext, keep_stem=""):
+    """A file name for the line's new take that no other line names: its own
+    old take's name when it had one, else NNN (its index), else NNNk, NNNk2 …"""
+    others = _others_files(data, index)
+    vd = VC.VOICE_ROOT / scene_id
+    def taken(stem):
+        return any(o.split("/")[-1].rsplit(".", 1)[0] == stem and o.split("/")[-2] == scene_id for o in others)
+    for stem in ([keep_stem] if keep_stem else []) + [f"{index:03d}"] + [f"{index:03d}k" + (str(i) if i > 1 else "") for i in range(1, 50)]:
+        if stem and not taken(stem):
+            return vd / f"{stem}{ext}"
+    raise ValueError(f"{scene_id} #{index}: no free file name for the take")
 
 
 def _mark_changed():
@@ -435,19 +477,21 @@ def keep(scene_id, index):
         raise ValueError(f"{scene_id} #{index} has no new take waiting")
     src = TOOLS / pend
     ext = src.suffix.lower()
-    archived = _archive_current(scene_id, index)
+    own = _own_take(data, index)
+    keep_stem = Path(own).stem if own else ""
+    archived = _archive_current(scene_id, index, data)
     vd = VC.VOICE_ROOT / scene_id
     vd.mkdir(parents=True, exist_ok=True)
     if ext in CONVERT_EXTS:
-        dst = vd / f"{index:03d}.ogg"
+        dst = _free_name(data, index, scene_id, ".ogg", keep_stem)
         _to_ogg(src, dst)
         src.unlink()
     else:
-        dst = vd / f"{index:03d}{ext}"
+        dst = _free_name(data, index, scene_id, ext, keep_stem)
         shutil.move(str(src), str(dst))
     rel = dst.relative_to(VC.REPO).as_posix()
     _set_voice_key(scene_file, data, index, rel)
-    levels = _drop_levels(scene_id, index)
+    levels = _drop_levels(scene_id, index, [own, rel])
     _forget_rewrite(scene_id, index)
     _mark_changed()
     return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
@@ -461,14 +505,16 @@ def restore(scene_id, index):
         raise ValueError(f"{scene_id} #{index} has no earlier take kept")
     last = old[-1]
     name = last.name.rsplit(".", 1)[0]          # NNN.ext.<stamp>[-k] → NNN.ext
-    archived = _archive_current(scene_id, index)
+    own = _own_take(data, index)
+    keep_stem = Path(own).stem if own else ""
+    archived = _archive_current(scene_id, index, data)
     vd = VC.VOICE_ROOT / scene_id
     vd.mkdir(parents=True, exist_ok=True)
-    dst = vd / name
+    dst = _free_name(data, index, scene_id, Path(name).suffix, keep_stem)
     shutil.move(str(last), str(dst))
     rel = dst.relative_to(VC.REPO).as_posix()
     _set_voice_key(scene_file, data, index, rel)
-    levels = _drop_levels(scene_id, index)
+    levels = _drop_levels(scene_id, index, [own, rel])
     _mark_changed()
     return {"scene": scene_id, "index": index, "take": rel, "archived": archived, "levels_dropped": levels}
 
