@@ -998,10 +998,18 @@ def drive_pull(only=None):
         # (_full/ holds the untouched originals of slimmed models: kept on
         # the Drive, never needed by a checkout)
         # drive-read: Drive → this checkout (writes only local files)
-        r = subprocess.run([rc, "copy", f"{DRIVE_REMOTE}/{d}", str(dst), "--ignore-existing", "--transfers", "4", "--exclude", "_full/**"],
-                           capture_output=True, text=True, timeout=3600)
-        if r.returncode and "directory not found" not in (r.stderr or ""):
-            steps.append(f"pull failed for {d}: {(r.stderr or r.stdout)[-300:]}")
+        cmd = [rc, "copy", f"{DRIVE_REMOTE}/{d}", str(dst), "--ignore-existing", "--transfers", "4", "--exclude", "_full/**"]
+        if DRIVE_LIVE:
+            # (2026-12-23) from the terminal, show it working: comparing a
+            # folder of 9,000 takes with the Drive's takes minutes, silent
+            print(f"pulling {d} (only what this checkout lacks) …", flush=True)
+            r = subprocess.run(cmd + ["--progress", "--stats-one-line"], timeout=3600)  # drive-read
+            err = "see the lines above"
+        else:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=3600)  # drive-read
+            err = (r.stderr or r.stdout or "")[-300:]
+        if r.returncode and "directory not found" not in (err or ""):
+            steps.append(f"pull failed for {d}: {err}")
             return {"ok": False, "steps": steps}
     steps.append(f"pulled from {DRIVE_REMOTE}: every file this checkout lacked in " + ", ".join(dirs))
     return {"ok": True, "steps": steps}
