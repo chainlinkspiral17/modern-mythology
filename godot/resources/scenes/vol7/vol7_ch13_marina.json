@@ -45,7 +45,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:dusk][shot:establish]At seven they ate. Tem made eggs. Tem made toast on the wood stove. Lena cut cheese.",
+      "text": "[mood:dusk][shot:establish]At seven they ate. Tem did eggs, and toast on the wood stove. Lena cut cheese. Nobody said much. They were all saving it.",
       "t": "narrate"
     },
     {
@@ -58,19 +58,19 @@
     },
     {
       "char": "finn",
-      "text": "The hexagon.",
+      "text": "So. The hexagon.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Go ahead.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]I have been waiting to take it out. I wanted to wait until we had eaten. I am — I am ready.",
+      "text": "[shot:closeup person]I wanted to wait till we'd eaten. I didn't want her on the table with the eggs. I'm — okay. I'm ready.",
       "expr": "neutral",
       "t": "say"
     },
@@ -90,7 +90,7 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say"
     },
@@ -102,7 +102,7 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "serious",
       "t": "say"
     },
@@ -132,7 +132,7 @@
     },
     {
       "char": "cale",
-      "text": "When.",
+      "text": "When?",
       "expr": "serious",
       "t": "say"
     },
@@ -174,61 +174,61 @@
     },
     {
       "char": "per",
-      "text": "Yes.",
+      "text": "That is very like you, Tem.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]The cedar was probably carved in 2008 by your father and was probably put somewhere by your father for safekeeping and the substrate probably moved the cedar from where your father had put it to Finn's duffel overnight.",
+      "text": "[shot:closeup person]Your father probably carved it in 2008 and put it somewhere safe, and the substrate probably moved it from wherever he put it into Finn's duffel last night.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate did not carve the cedar. The substrate moved it.",
+      "text": "It didn't carve the cedar. It moved it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "per",
-      "text": "How.",
+      "text": "How?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I do not know. The same way the substrate carved my mother's bowl yesterday on the second station of Kestrel Mountain. The same way the substrate put the piece of cedar with my grandfather's hand on the porch rail this morning.",
+      "text": "I don't know. The same way it carved that bowl yesterday at the second station of Kestrel Mountain. The same way it put my grandfather's hand on the porch rail this morning.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate is — the substrate is making things move. The substrate is making things happen.",
+      "text": "It's making things move. It's making things happen.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]The substrate has — I do not have a clean account of what the substrate is doing, but the substrate is doing it at a scale that has my grandfather's hand on a porch rail today and your father's cedar in Finn's duffel today and my mother's —",
+      "text": "[shot:closeup person_b]I don't have a clean account of it. But it's doing it at a scale that puts my grandfather's hand on a porch rail today, and your father's cedar in Finn's duffel today, and your mother's —",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "and your mother's — bowl with the imagery your father did not put on it carved by your father in the basement of Kestrel Mountain yesterday.",
+      "text": "— your mother's bowl, carved with pictures your father never put on it, in the basement of Kestrel Mountain yesterday.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate is on. The substrate has been on since the second week of July. The substrate is doing what the substrate is doing because Aria is coming.",
+      "text": "It's on. It's been on since the second week of July. It's doing what it's doing because Aria is coming.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The substrate is — the substrate is the cosmic equivalent of a town that has been sleeping for one hundred and twenty years and has just woken up at five in the morning and is making breakfast and pulling the blinds and checking the mail and getting ready for the visitor.",
+      "text": "It's the cosmic version of a town that's been asleep for a hundred and twenty years and just woke up at five in the morning — making breakfast, pulling the blinds, checking the mail. Getting ready for the visitor.",
       "expr": "serious",
       "t": "say"
     },
@@ -240,25 +240,25 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "When does the visitor get here.",
+      "text": "When does the visitor get here? Ballpark. I have a shift.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I do not know. The imprint Kai met told him soon. The boy in the basement said weeks or months.",
+      "text": "I don't know. The imprint told Kai soon. The boy in the basement said weeks or months.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The imprint could not be — the imprint could not give a date because the substrate is the listening, and the listening cannot be the schedule. The schedule is — the schedule is on the side of the room the listening is not in.",
+      "text": "He couldn't give a date, because the substrate is the listening, and the listening can't be the schedule. The schedule's on the other side of the room.",
       "expr": "serious",
       "t": "say"
     },
@@ -270,13 +270,13 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Go on.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "I think the date is going to depend on us.",
+      "text": "I think the date depends on us.",
       "expr": "serious",
       "t": "say"
     },
@@ -288,37 +288,37 @@
     },
     {
       "char": "cale",
-      "text": "I think Aria is coming when the listening-room is ready for her. The room has been waiting since 1870 in some sense. The room has been waiting on this coast since 2008 in another. The room has been waiting on me since 1994.",
+      "text": "I think she comes when the room's ready for her. The room's been waiting since 1870, one way of looking at it. On this coast since 2008, another way. On me since 1994.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "The room has been waiting on Tem and Per since some time. The room has been waiting on you three — Kai, Lena, Finn — since 2049.",
+      "text": "On Tem and Per for a while. On you three — Kai, Lena, Finn — since 2049.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "[shot:closeup cale]The room is — the room is, by what we are doing tonight at this table, becoming the room it has been getting ready to be. I think Aria is going to come when the room is set. I do not think the room is set tonight.",
+      "text": "[shot:closeup cale]And what we're doing at this table tonight is the room becoming the room it's been getting ready to be. She comes when the room's set. It isn't set tonight.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "I think the room is going to be set sometime in the next — in the next some-number-of-weeks.",
+      "text": "Sometime in the next — some number of weeks.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "I think the substrate is helping us set it. The bowls warming, the imagery moving, my mother's — Per, your mother's — bowl carved with the cast of people on it.",
+      "text": "And it's helping us set it. The bowls warming, the pictures moving, Per's mother's bowl carved with all of us on it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "The substrate is — the substrate is doing the room-setting alongside us. We are not on our own. The room is being set by us and by the substrate together.",
+      "text": "It's setting the room alongside us. We're not doing it alone. Us and the substrate. Together.",
       "expr": "serious",
       "t": "say"
     },
@@ -330,12 +330,12 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "What.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]That is the cleanest reading anyone has put on this since Brandon.",
+      "text": "[shot:closeup person_b]That's the cleanest reading anybody's put on this since Brandon.",
       "expr": "serious",
       "t": "say"
     },
@@ -353,37 +353,37 @@
     },
     {
       "char": "cale",
-      "text": "Brandon told me, the third time he came to ChillWave in '50, that he thought the daughter was going to come in by being woken into. He used those words. Woken into.",
+      "text": "Brandon told me, the third time he came into ChillWave in '50, that he thought the daughter was going to come in by being woken into. His words. Woken into.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Brandon thought — Brandon thought she had been arriving since 1870, by being woken into by the network's listening across the decades.",
+      "text": "He thought she'd been arriving since 1870 — being woken into by the network listening, decade after decade.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "[shot:closeup person]He thought she was — Tem, he thought she was a thing being assembled by the listening itself. The listening was the maker. The listening was also the receiver. The listening was making her by listening for her.",
+      "text": "[shot:closeup person]He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "The act of listening was the act of bringing her into being.",
+      "text": "Listening for her is how she comes to be.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Brandon said — Brandon said this on the night he died. He died three nights after he came to ChillWave the third time.",
+      "text": "He said that the night he died. Three nights after he came in the third time.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "I have been carrying that account for two years and have not, until tonight, said it because I have not been sure I believed it. I am sure tonight.",
+      "text": "I've carried that two years and never said it, because I wasn't sure I believed it. Tonight I'm sure.",
       "expr": "serious",
       "t": "say"
     },
@@ -395,12 +395,12 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Mm.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Brandon said it to me, too. In May of '50. Five months before he died.",
+      "text": "[shot:closeup person_b]Brandon said it to me too. In May of '50. Five months before he died.",
       "expr": "serious",
       "t": "say"
     },
@@ -418,24 +418,24 @@
     },
     {
       "char": "cale",
-      "text": "That is — that is a thing to sit with.",
+      "text": "That's — that's a thing to sit with.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have been sitting with it for two and a half years.",
+      "text": "I've been sitting with it for two and a half years, Cale.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]Course you have.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:insert wagon]At nine fifty-two the wagon came up the road. Tem stood up from the table. She went to the door. She opened it. She stepped out onto the porch.",
+      "text": "[shot:insert wagon]Just before ten, the wagon came up the road. Tem got up from the table, went to the door, and stepped out onto the porch.",
       "t": "narrate"
     },
     {
@@ -467,19 +467,19 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup marina]A woman got out. She was Marina. She was forty-one. She was in a wax canvas coat that had been on her for some hours by the wet darkening of the canvas at the shoulders.",
+      "text": "[shot:closeup marina]A woman got out. Marina. Forty-one, in a wax canvas coat gone dark at the shoulders from hours of rain.",
       "t": "narrate"
     },
     {
-      "text": "She had hair the color of cedar bark and tied back in a way that suggested she had tied it back six hours ago in Eugene and had not, on the drive up, retied it.",
+      "text": "Hair the color of cedar bark, tied back the way a woman ties it back in Eugene six hours earlier and doesn't bother to fix on the drive.",
       "t": "narrate"
     },
     {
-      "text": "She was wearing the kind of boots a woman who had walked the foundation's beaches in winter for six years wore. She had a bag in her left hand. She had, in her right hand, a wooden box.",
+      "text": "Boots from six winters of walking the foundation's beaches. A bag in her left hand. In her right, a wooden box.",
       "t": "narrate"
     },
     {
-      "text": "The wooden box was the size of Per's wooden box.",
+      "text": "The box was the size of Per's.",
       "t": "narrate"
     },
     {
@@ -507,13 +507,13 @@
     },
     {
       "char": "marina",
-      "text": "I am — I have been ready to be here since 2050. I am — I am here. Thank you for calling.",
+      "text": "I've been ready to be here since 2050. And now I'm — I'm here. Thank you for calling. I almost turned around twice.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Come inside. Per is at the table. The bowls are on the table. Your bowl is — your grandfather's bowl is going to make three. We have been waiting for the third.",
+      "text": "[shot:closeup person]Come inside. Per's at the table. The bowls are out. Your grandfather's bowl makes three. We've been waiting for the third.",
       "expr": "serious",
       "t": "say"
     },
@@ -531,31 +531,31 @@
     },
     {
       "char": "marina",
-      "text": "I have been wanting to be in this room since June. I have been at this town three times. I have not, in those three times, come up to the cabin. The foundation has been — the foundation has been holding the orders.",
+      "text": "I've wanted to be in this room since June. I've been to this town three times and never once come up to the cabin. The foundation's been — holding the orders.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "The orders have been watch and do not approach.",
+      "text": "The orders were watch, and don't approach.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I have been the woman in the wagon down the road. I have been the woman at the bench at Ona Beach reading the foundation's quarterly report.",
+      "text": "I've been the woman in the wagon down the road. The woman on the bench at Ona Beach reading the foundation's quarterly report.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I have been the woman at the Daily Grind reading the foundation's quarterly report at the corner table while Lena pulled my coffee. I have not, in those three visits, met any of you.",
+      "text": "The woman at the corner table at the Daily Grind reading the quarterly report while Lena pulled my coffee. Three visits, and I never met one of you.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "[shot:closeup person_b]I am — I am sorry. The not-meeting was not mine. The not-meeting was the foundation.",
+      "text": "[shot:closeup person_b]I'm sorry. The not-meeting wasn't mine. It was the foundation's. I'm not sure that makes it better.",
       "expr": "serious",
       "t": "say"
     },
@@ -573,7 +573,7 @@
     },
     {
       "char": "tem",
-      "text": "Come inside. We have been waiting too.",
+      "text": "Come inside. We've been waiting too.",
       "expr": "happy",
       "t": "say"
     },
@@ -612,11 +612,11 @@
       "t": "narrate"
     },
     {
-      "text": "He had not, in the months he had been thinking about her since Tem had named her, decided what he was going to say to her when she came into the room.",
+      "text": "He hadn't decided, in all the months since Tem first named her, what he'd say to her when she walked in.",
       "t": "narrate"
     },
     {
-      "text": "He had not, until she came into the room, registered that he had been waiting for her. He had been waiting for her since '94 in some sense. He had not known her name. He stood.",
+      "text": "He hadn't known, until she walked in, that he'd been waiting for her. Since '94, in a way. Without a name. He stood.",
       "t": "narrate"
     },
     {
@@ -633,23 +633,23 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "That's me.",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "[shot:closeup person]I have read about you in Brandon's papers.",
+      "text": "[shot:closeup person]I've read about you. In Brandon's papers.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Good things, I hope. Or at least legible things.",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I — I am sorry about Brandon.",
+      "text": "I'm sorry about Brandon.",
       "expr": "serious",
       "t": "say"
     },
@@ -666,13 +666,13 @@
     },
     {
       "char": "cale",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]...Yeah. He would.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I — I just wanted you to know I knew.",
+      "text": "I just wanted you to know I knew.",
       "expr": "serious",
       "t": "say"
     },
@@ -698,7 +698,7 @@
     },
     {
       "char": "marina",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "neutral",
       "t": "say"
     },
@@ -716,13 +716,13 @@
     },
     {
       "char": "per",
-      "text": "May I.",
+      "text": "May I?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "Yes.",
+      "text": "Please.",
       "expr": "neutral",
       "t": "say"
     },
@@ -762,7 +762,7 @@
     },
     {
       "char": "marina",
-      "text": "Yeah.",
+      "text": "Mm?",
       "expr": "neutral",
       "t": "say"
     },
@@ -774,37 +774,37 @@
     },
     {
       "char": "marina",
-      "text": "My grandfather. Olaf carved him into the bowl as a gift. The bowl was — the bowl was both a network-bowl and a portrait of my grandfather. Olaf had been at my grandfather's house in San Francisco in the months before.",
+      "text": "My grandfather. Olaf carved him into the bowl as a gift — it's a network bowl and a portrait of my grandfather both. Olaf stayed at my grandfather's house in San Francisco in the months before.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "They had built a friendship. The bowl had been the bowl Olaf carved when he had decided to give my grandfather the bowl.",
+      "text": "They'd become friends. This was the bowl Olaf carved once he'd decided to give my grandfather one.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "The man on the base was Olaf saying, I have decided you are family enough to be on the bowl. My grandfather kept the bowl on his shelf until he died in 2018. The bowl went back to the foundation when he died.",
+      "text": "The man on the base is Olaf saying, you're family enough to be on the bowl. My grandfather kept it on his shelf until he died in 2018. Then it went back to the foundation.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "The foundation has been holding the bowl in its storage in Eugene since then. I — I asked the foundation to release the bowl to me this afternoon. I told the foundation I was coming to Smolvud tonight.",
+      "text": "It's been in the foundation's storage in Eugene ever since. This afternoon I asked them to release it to me. I told them I was coming to Smolvud tonight.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "I told the foundation I needed the bowl in the room with me when I got here. The foundation released the bowl at four-twelve PM. I left Eugene at four-thirty. I am here. The bowl is here. The bowl is — the bowl is the third bowl.",
+      "text": "I told them I needed it in the room with me. They released it at four-twelve. I left Eugene at four-thirty. I'm here. It's here. It's the third bowl.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "The bowl has not, until I picked it up to put it in the box this afternoon, ever been touched by a person who knew what the bowl was.",
+      "text": "Until I picked it up to put it in the box this afternoon, nobody who knew what it was had ever touched it.",
       "expr": "serious",
       "t": "say"
     },
@@ -816,7 +816,7 @@
     },
     {
       "char": "marina",
-      "text": "Yeah.",
+      "text": "Yes?",
       "expr": "neutral",
       "t": "say"
     },
@@ -898,18 +898,18 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Look.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]What did you say.",
+      "text": "[shot:closeup person_b]Say that again.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "cale",
-      "text": "The man on Marina's bowl. The man who is Marina's grandfather. He had his eyes on the wood when the bowl was carved. He has his eyes on the rim now. The figure has — the figure has moved his eyes up. The bowl is — the bowl is looking up.",
+      "text": "The man on Marina's bowl. Her grandfather. When it was carved his eyes were on the wood. Now they're on the rim. He's moved his eyes up. The bowl is — the bowl's looking up.",
       "expr": "serious",
       "t": "say"
     },
@@ -921,7 +921,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Per.",
       "expr": "serious",
       "t": "say"
     },
@@ -933,7 +933,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah.",
+      "text": "Go look.",
       "expr": "serious",
       "t": "say"
     },
@@ -955,7 +955,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Tell me.",
       "expr": "neutral",
       "t": "say"
     },
@@ -967,7 +967,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Okay.",
       "expr": "serious",
       "t": "say"
     },
@@ -985,7 +985,7 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "serious",
       "t": "say"
     },
@@ -997,7 +997,7 @@
     },
     {
       "char": "per",
-      "text": "Yeah.",
+      "text": "Yes. The road.",
       "expr": "serious",
       "t": "say"
     },
@@ -1009,36 +1009,36 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "The road.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "The road that I came up.",
+      "text": "The road I just came up.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]Yeah.",
+      "text": "[shot:closeup tem]Yes.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "marina",
-      "text": "[shot:closeup marina]The face is — the face is acknowledging that I am in the room.",
+      "text": "[shot:closeup marina]It's — it knows I'm in the room.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "I think it's saying hello.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:establish]The six of them sat with the three bowls on the table. The kerosene lamp burned the way it burned. The cabin was at sixty-three. The rain on the cedar roof was steady. Outside, in the wagon, no figure on the seat.",
+      "text": "[shot:establish]The six of them sat with the three bowls on the table. The kerosene lamp burned the way it burned. The rain on the cedar roof was steady. Outside, in the wagon, no figure on the seat.",
       "t": "narrate"
     },
     {
@@ -1053,13 +1053,13 @@
     },
     {
       "char": "marina",
-      "text": "Yeah.",
+      "text": "Yes?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Tonight you are sleeping at this cabin.",
+      "text": "You're sleeping here tonight.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1071,31 +1071,31 @@
     },
     {
       "char": "tem",
-      "text": "You can. You are not going to. You drove six hours from Eugene to be in the room. You are going to be in the room. We have the daybed. We have the spare quilt.",
+      "text": "You can. You won't. You drove six hours to be in the room. You're going to be in the room. We've got the daybed. We've got the spare quilt.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The cabin holds six people if four of them double up. Kai will take the daybed. Lena and I will take the bedroom.",
+      "text": "The cabin holds six if four of us double up. Kai takes the daybed. Lena and I take the bedroom.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Per and Cale will take the chairs by the stove, by their agreement at five forty-three this evening when I asked them.",
+      "text": "Per and Cale take the chairs by the stove — they agreed at five forty-three, when I asked. I wrote it down.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Finn will take the floor by the south window with the wool blanket he asked me about in the spring when he stayed over for the first time.",
+      "text": "Finn takes the floor by the south window with the wool blanket he asked me about in the spring, the first time he stayed over.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You will take the loft above the kitchen. The loft has Eddvard's old mattress. The loft is — the loft is the place at the cabin I keep for people I am letting in. You are in. The loft is yours tonight.",
+      "text": "You take the loft above the kitchen. It has Eddvard's old mattress. The loft is where I put people I'm letting in. You're in. It's yours tonight.",
       "expr": "happy",
       "t": "say"
     },
@@ -1111,7 +1111,7 @@
     },
     {
       "char": "tem",
-      "text": "You drove six hours. The cabin has had its arms open for you since June. The cabin is — the cabin is glad you are here. Stay.",
+      "text": "You drove six hours. The cabin's had its arms open for you since June. It's glad you're here. Stay.",
       "expr": "happy",
       "t": "say"
     },

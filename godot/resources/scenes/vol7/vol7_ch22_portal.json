@@ -66,7 +66,7 @@
       "caption": "The portal-room door. Cedar. Window at chest height, six inches by six."
     },
     {
-      "text": "[shot:insert door]Tem stood at the door. Kai and Finn behind her at the landing.",
+      "text": "[shot:insert door]Tem stood at the door. Kai and Finn behind her on the landing.",
       "t": "narrate"
     },
     {
@@ -154,7 +154,7 @@
       "t": "narrate"
     },
     {
-      "text": "[mood:arcana_warm][shot:closeup tem]Tem did not, for a count, do anything.",
+      "text": "[mood:arcana_warm][shot:closeup tem]For a moment Tem didn't do anything.",
       "t": "narrate"
     },
     {
@@ -186,7 +186,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:establish]Tem stepped back from the window. Kai and Finn at the landing looked at her.",
+      "text": "[shot:establish]Tem stepped back from the window. Kai and Finn were looking at her.",
       "t": "narrate"
     },
     {
@@ -211,7 +211,7 @@
     },
     {
       "char": "kai",
-      "text": "Did she \u2014 did she know us.",
+      "text": "Did she \u2014 did she know us?",
       "t": "say"
     },
     {
@@ -221,7 +221,7 @@
     },
     {
       "char": "finn",
-      "text": "Then we go.",
+      "text": "Then that's \u2014 then we go. That's enough. We go.",
       "t": "say"
     },
     {
@@ -252,7 +252,7 @@
     },
     {
       "char": "kai",
-      "text": "How do you know.",
+      "text": "How do you know?",
       "t": "say"
     },
     {
@@ -272,7 +272,7 @@
     },
     {
       "char": "kai",
-      "text": "He is still in the tower.",
+      "text": "He's still in the tower.",
       "t": "say"
     },
     {
@@ -314,12 +314,12 @@
     },
     {
       "char": "kai",
-      "text": "Reading. Or sitting.",
+      "text": "Reading. Or sitting. Or whatever a dead man does in a garden.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Doing what a man does in a garden he built when he is no longer alive.",
+      "text": "Doing what a man does in a garden he built, once he isn't alive anymore.",
       "t": "say"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "char": "finn",
-      "text": "She will come back.",
+      "text": "She'll come back.",
       "t": "say"
     },
     {
@@ -349,12 +349,12 @@
     },
     {
       "char": "kai",
-      "text": "We saw a traveling.",
+      "text": "So we watched her \u2014 travel. Commute. We watched a god commute.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "We saw a traveling.",
+      "text": "We watched her commute.",
       "t": "say"
     },
     {
@@ -378,11 +378,11 @@
       "t": "bg"
     },
     {
-      "text": "[mood:dusk]The September coastal afternoon had gone to early evening by the time they passed Yachats at four fifty-six. The light over the ocean was the long gray-gold of a Pacific Northwest September dusk. They drove south.",
+      "text": "[mood:dusk]By the time they passed Yachats again, the afternoon had gone to early evening \u2014 the long gray-gold of a Pacific Northwest September dusk. They drove south.",
       "t": "narrate"
     },
     {
-      "text": "[view:cabin_road_dusk]They reached Smolvud at six-fifteen. They drove up to the cabin. They got to the cabin at six-forty.",
+      "text": "[view:cabin_road_dusk]They were in Smolvud by a quarter past six and up at the cabin before seven.",
       "t": "narrate"
     },
     {
@@ -400,7 +400,7 @@
     },
     {
       "char": "kai",
-      "text": "Tomorrow.",
+      "text": "Tomorrow. Lena's back tomorrow.",
       "t": "say"
     },
     {
@@ -410,11 +410,11 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup person]Good. Sleep. All of us.",
       "t": "say"
     },
     {
-      "text": "The three of them ate the rye at six fifty-five. The two bowls were on the dining table. The cedar bell-piece was beside them. The disc-case was on the kitchen table. At nine they went to bed. Kai in the chair by the stove.",
+      "text": "They ate the rye. The two bowls on the dining table, the bell-piece beside them, the disc-case on the kitchen table. By nine they were in bed \u2014 Kai in the chair by the stove,",
       "t": "narrate"
     },
     {
@@ -422,7 +422,7 @@
       "t": "narrate"
     },
     {
-      "text": "[view:cedar_tower_portal]The substrate at the tower forty-three miles north was running in the portal room on the fourth floor without anyone in the room.",
+      "text": "[view:cedar_tower_portal]Forty-three miles north, the substrate ran in the empty portal room on the fourth floor.",
       "t": "narrate"
     },
     {

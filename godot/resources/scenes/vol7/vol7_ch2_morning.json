@@ -98,7 +98,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/018.mp3"
     },
     {
-      "text": "[shot:insert back_door][sfx:vn_lock 0.45]She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
+      "text": "[shot:insert back_door][sfx:vn_lock 0.45]Back door first. The back door was always first.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/019.mp3"
     },
@@ -133,7 +133,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/025.mp3"
     },
     {
-      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at six-eleven.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang a few minutes later.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/026.mp3"
     },
@@ -163,7 +163,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/031.mp3"
     },
     {
-      "text": "Wren did not, by Lena's reckoning, know Tem; the two of them had not, as far as Lena could tell, met.",
+      "text": "As far as Lena knew, Wren and Tem had never met.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/032.mp3"
     },
@@ -193,14 +193,14 @@
     },
     {
       "char": "wren",
-      "text": "Yeah. With the marshmallow.",
+      "text": "Yes. With the marshmallow. Obviously.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/037.mp3"
     },
     {
       "char": "lena",
-      "text": "Always with the marshmallow. I was about to do it before you asked.",
+      "text": "Always with the marshmallow. I had it in my hand before you walked in.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/038.mp3"
@@ -239,7 +239,7 @@
     },
     {
       "char": "lena",
-      "text": "What are you reading.",
+      "text": "What're you reading?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/045.mp3"
@@ -268,14 +268,14 @@
     },
     {
       "char": "lena",
-      "text": "No. A friend has been reading it. She has been talking about it. Where did you get it?",
+      "text": "No. A friend's been reading it. She won't stop talking about it. Where'd you get it?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/050.mp3"
     },
     {
       "char": "wren",
-      "text": "[shot:closeup person]Petra at the Salty Tome had a copy in the new arrivals last week. She said it had come in on the estate-sale haul from the family up at the Tideway. She said the book felt like it was for somebody. I asked her if it was for me.",
+      "text": "[shot:closeup person]Petra at the Salty Tome had a copy in the new arrivals last week. She said it came in on the estate-sale haul from the family up at the Tideway. She said the book felt like it was for somebody. I asked her if it was for me.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/051.mp3"
@@ -289,14 +289,14 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]How is it.",
+      "text": "[shot:closeup person]Is it good?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/053.mp3"
     },
     {
       "char": "wren",
-      "text": "I'm seventy-something pages in. So far it's mostly a guy who fixes radios in a town in eastern Oregon and his cousin who lives in the woods. The cousin keeps hearing voices on a radio that's not plugged in.",
+      "text": "I'm seventy-something pages in. So far it's mostly a guy who fixes radios in a town in eastern Oregon, and his cousin who lives in the woods. The cousin keeps hearing voices on a radio that isn't plugged in.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/054.mp3"
@@ -310,26 +310,26 @@
     },
     {
       "char": "lena",
-      "text": "Yeah. That's the part my friend talks about.",
+      "text": "Yeah. That's the part my friend can't shut up about.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/056.mp3"
     },
     {
       "char": "wren",
-      "text": "Is your friend named Tem.",
+      "text": "Is your friend named Tem?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/057.mp3"
     },
     {
-      "text": "Lena, at the corner table, did not, this time, hide the small reaction.",
+      "text": "This time Lena didn't manage to hide it.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/058.mp3"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]Yes. Why.",
+      "text": "[shot:closeup person_b]...Yes. Why?",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/059.mp3"
@@ -350,14 +350,14 @@
     },
     {
       "char": "wren",
-      "text": "I was playing on it on Tuesday. I was about forty minutes into a stick I had been working on for a couple of weeks. The AI said something to me that I didn't write down because I thought I was misreading.",
+      "text": "I was playing on it Tuesday. I was about forty minutes into a stick I've been working on for a couple of weeks. The AI said something to me that I didn't write down, because I thought I was reading it wrong.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/062.mp3"
     },
     {
       "char": "wren",
-      "text": "Then on Wednesday after school I went back and the AI said the same thing again. I wrote it down this time.",
+      "text": "Then Wednesday after school I went back and the AI said the same thing again. I wrote it down this time.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/063.mp3"
@@ -379,14 +379,14 @@
     },
     {
       "char": "wren",
-      "text": "I thought it was a glitch. I thought it was the machine. I went home and I asked my mom. My mom does not play. My mom does not know anybody named Tem. She told me to forget about it. I almost did.",
+      "text": "I thought it was a glitch. I thought it was the machine. I went home and asked my mom. My mom doesn't play. My mom doesn't know anybody named Tem. She told me to forget about it. I almost did.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/067.mp3"
     },
     {
       "char": "wren",
-      "text": "Then on Thursday after school I went back to Pizza Pirate and Sal had taken the machine off the floor for the day. He said it was acting up. He said he was going to put it back on Friday. I don't know if it's back on yet.",
+      "text": "Then Thursday after school I went back to Pizza Pirate and Sal had taken the machine off the floor. He said it was acting up. He said he'd put it back on Friday. I don't know if it's back yet.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/068.mp3"
@@ -400,35 +400,35 @@
     },
     {
       "char": "wren",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/070.mp3"
     },
     {
       "char": "lena",
-      "text": "Do not go back to that machine for the next several days. I am going to ask you not to. I am not going to tell you why right now. I will tell you when I can.",
+      "text": "Don't go back to that machine. Not for the next few days. I'm asking you not to, and I can't tell you why yet. I will when I can.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/071.mp3"
     },
     {
       "char": "lena",
-      "text": "Until then, do not play it. Do not put a stick in it. Do not stand near it. If somebody else is playing it, watch from far enough away that you cannot read the screen. Do you understand me.",
+      "text": "Until then: don't play it. Don't put a stick in it. Don't stand near it. If somebody else is playing it, stay far enough back that you can't read the screen. Do you understand me?",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/072.mp3"
     },
     {
       "char": "wren",
-      "text": "Yeah.",
+      "text": "...You're kind of scaring me.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/073.mp3"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]Promise.",
+      "text": "[shot:closeup person_b]I know. Promise me anyway.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/074.mp3"
@@ -449,14 +449,14 @@
     },
     {
       "char": "wren",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/077.mp3"
     },
     {
       "char": "lena",
-      "text": "I am going to tell Tem. I am going to tell her your name. She might want to talk to you. If she does, would that be okay.",
+      "text": "I'm going to tell Tem. I'm going to tell her your name. She might want to talk to you. Would that be okay?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/078.mp3"
@@ -482,14 +482,14 @@
     },
     {
       "char": "lena",
-      "text": "Wren. The book Petra gave you. Read it carefully. Don't skip pages. The book is going to do its own thing. Let it.",
+      "text": "Wren. The book Petra gave you — read it carefully. Don't skip pages. It's going to do its own thing. Let it.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/082.mp3"
     },
     {
       "char": "wren",
-      "text": "Yeah.",
+      "text": "Okay. No skipping. That's — okay.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/083.mp3"
@@ -500,7 +500,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/084.mp3"
     },
     {
-      "text": "Lena got up. She went back to the counter. She made the cortado man's cortado. She did not, for the rest of the morning, look at Wren in a way that would let Wren register that anything had happened.",
+      "text": "Lena got up. She went back to the counter. She made the cortado man's cortado. For the rest of the morning she made sure not to look at Wren in any way that would tell Wren anything had happened.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/085.mp3"
     },
@@ -549,7 +549,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/094.mp3"
     },
     {
-      "text": "[mood:day_bright][shot:closeup kai]He looked at his hands. The first customer of the morning came in at ten-eleven.",
+      "text": "[mood:day_bright][shot:closeup kai]He looked at his hands. The first customer came in a few minutes later.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/095.mp3"
     },
@@ -560,7 +560,7 @@
     },
     {
       "char": "kai",
-      "text": "Jameson.",
+      "text": "Jameson. Oh no. What did you do.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/097.mp3"
@@ -577,7 +577,7 @@
     },
     {
       "char": "kai",
-      "text": "How.",
+      "text": "How?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/100.mp3"
@@ -601,7 +601,7 @@
     },
     {
       "char": "kai",
-      "text": "I don't, Jameson. There were a hundred. They are all in the world. You have the only forty-one. You broke it. The world has ninety-nine forty-ones now.",
+      "text": "I don't, Jameson. There were a hundred. They're all out in the world. You had the only forty-one. You broke it. The world has ninety-nine forty-ones now.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/104.mp3"
@@ -623,7 +623,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:insert deck]She is the only person on this coast making decks that look like this. You are not going to find a better deck. I give you mate's rates because you have been coming in here since you were eleven.",
+      "text": "[shot:insert deck]She's the only person on this coast making decks that look like this. You're not going to find a better deck. I give you mate's rates because you've been coming in here since you were eleven.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/108.mp3"
@@ -663,7 +663,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/114.mp3"
     },
     {
-      "text": "[shot:insert window]He walked to the front of the shop and stood at the window looking out at the slate-gray light over Main. A drone passed overhead at eleven-oh-eight, headed north, low over the rooftops, slow. He watched it go.",
+      "text": "[shot:insert window]He walked to the front of the shop and stood at the window looking out at the slate-gray light over Main. A drone passed overhead, headed north, low over the rooftops, slow. He watched it go.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/115.mp3"
     },
@@ -701,7 +701,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/122.mp3"
     },
     {
-      "text": "[shot:insert patch][beat:chill]The patch was not a thing painted onto the wall. The patch was a hole in the wall that [wave amp=6 freq=2]opened onto nothing[/wave]. The eye registered it as an absence the wall was holding.",
+      "text": "[shot:insert patch][beat:chill]The patch wasn't a thing painted onto the wall. The patch was a hole in the wall that [wave amp=6 freq=2]opened onto nothing[/wave]. The eye read it as an absence the wall was holding.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/123.mp3"
     },
@@ -721,7 +721,7 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/126.mp3"
     },
     {
-      "text": "[shot:insert patch]The patch had, at its edges, a small shimmer that Kai registered as something he had felt with his hands when he had first put a SCUMM stick into a reader as a sixteen-year-old.",
+      "text": "[shot:insert patch]At its edges the patch had a small shimmer Kai knew from his hands — the feeling of the first time he slid a SCUMM stick into a reader, at sixteen.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/127.mp3"
     },
@@ -775,13 +775,13 @@
       "t": "bg"
     },
     {
-      "text": "[shot:insert crow]He went out to his truck at eleven oh-six. The crow was on the dashboard. The crow had not, since Wednesday afternoon when Finn had driven up, left the dashboard.",
+      "text": "[shot:insert crow]He went out to his truck a little after eleven. The crow was on the dashboard. It hadn't left the dashboard since he drove up.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/138.mp3"
     },
     {
       "char": "finn",
-      "text": "We are driving down.",
+      "text": "Okay. We're going down. You and me.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/139.mp3"
@@ -916,7 +916,7 @@
       "t": "show"
     },
     {
-      "text": "[air:rain_light]Lena came outside at eleven-eleven when Kai's text arrived. She crossed the four blocks to Board Lords at a pace that was faster than her normal pace. The rain had thinned briefly.",
+      "text": "[air:rain_light]Lena came out as soon as Kai's text came in. She crossed the four blocks to Board Lords faster than she ever walked anywhere. The rain had thinned for a minute.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/165.mp3"
     },
@@ -936,34 +936,34 @@
       "voice": "assets/audio/voice/vol7_ch2_morning/168.mp3"
     },
     {
-      "text": "Lena registered, with the same recognition her body had given her on the Starfish Nebula mural at five AM, that she was looking at the substrate. Kai came out of the shop and crossed to her.",
+      "text": "Her body knew it before she did — the same jolt it had given her at the Starfish Nebula at five that morning. She was looking at the substrate. Kai came out of the shop and crossed to her.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/169.mp3"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah. I know.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/170.mp3"
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "That's — yeah.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/171.mp3"
     },
     {
       "char": "kai",
-      "text": "I texted Tem. She just wrote back. She says she'll be down later. She says don't touch it.",
+      "text": "I texted Tem. She just wrote back. She'll be down later. She says don't touch it.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/172.mp3"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]I have not heard from Finn since the cabin.",
+      "text": "[shot:closeup person]I haven't heard from Finn since the cabin.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/173.mp3"
@@ -984,47 +984,47 @@
     },
     {
       "char": "kai",
-      "text": "What about Wren.",
+      "text": "Wren? Hot-chocolate Wren?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/176.mp3"
     },
     {
       "char": "lena",
-      "text": "Wren the kid who comes into the Daily Grind. The fifteen-year-old. The one with the blue hair.",
+      "text": "Yes. Hot-chocolate Wren. Fifteen. The blue hair.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/177.mp3"
     },
     {
       "char": "lena",
-      "text": "She came in this morning with a copy of the John Frank book and she told me the SCUMM machine at Pizza Pirate told her, two days ago, Wren, the substrate is leaking, tell Tem.",
+      "text": "She came in this morning with a copy of the John Frank book, and she told me the SCUMM machine at Pizza Pirate told her, two days ago, Wren, the substrate is leaking, tell Tem.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/178.mp3"
     },
     {
       "char": "lena",
-      "text": "She did not know who Tem was. She wrote it down. She showed me.",
+      "text": "She doesn't know who Tem is. She wrote it down. She showed me.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/179.mp3"
     },
     {
-      "text": "Kai, on the corner, did not, for a beat, respond.",
+      "text": "For a second Kai didn't say anything.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/180.mp3"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]The machine told her.",
+      "text": "[shot:closeup person_b]The machine told her. A machine told a fifteen-year-old.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/181.mp3"
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "Yep.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/182.mp3"
@@ -1038,7 +1038,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/184.mp3"
@@ -1059,32 +1059,32 @@
     },
     {
       "char": "kai",
-      "text": "What do we do.",
+      "text": "So what do we do?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/187.mp3"
     },
     {
       "char": "lena",
-      "text": "We do what Tem said. We document. We don't touch. We wait until Tem gets here. We bring everything to the table tonight.",
+      "text": "We do what Tem said. We document. We don't touch. We wait for Tem. We bring all of it to the table tonight.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/188.mp3"
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Second gate.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/189.mp3"
     },
     {
-      "text": "[shot:establish]They stood on the corner in the rain looking at the patch. A drone passed overhead at eleven-thirty, north-to-south this time, lower than the morning drone, slower.",
+      "text": "[shot:establish]They stood on the corner in the rain looking at the patch. Another drone came over, south this time, lower than the morning one, slower.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/190.mp3"
     },
     {
-      "text": "The drone passed over the sanderling mural without altering its course. The drone did not, by any visible measure, register the patch. The drone disappeared over the roofline to the south.",
+      "text": "It passed right over the sanderling mural without changing course. As far as they could tell, it didn't see the patch at all. It disappeared over the roofline to the south.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_morning/191.mp3"
     },
@@ -1097,7 +1097,7 @@
     },
     {
       "char": "kai",
-      "text": "What.",
+      "text": "What?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/193.mp3"
@@ -1118,7 +1118,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah. Maybe.",
+      "text": "Maybe. Or maybe they're not supposed to.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/196.mp3"
@@ -1137,28 +1137,28 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Yeah?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/199.mp3"
     },
     {
       "char": "lena",
-      "text": "What did you do this morning. Before the patch.",
+      "text": "What did you do this morning? Before the patch.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/200.mp3"
     },
     {
       "char": "kai",
-      "text": "Sold a deck to Jameson. He broke the seven behind the cannery. I gave him a Lena from the Tide Pool series for sixty tokens. He had forty. He'll bring twenty next week.",
+      "text": "Sold Jameson a deck. He broke the seven behind the cannery. I gave him a Lena from the Tide Pool series for sixty tokens. He had forty. He'll bring twenty next week.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/201.mp3"
     },
     {
       "char": "lena",
-      "text": "Which Tide Pool.",
+      "text": "Which Tide Pool?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/202.mp3"
@@ -1172,35 +1172,35 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Twenty-three's a good one.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/204.mp3"
     },
     {
       "char": "kai",
-      "text": "Why.",
+      "text": "Why?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/205.mp3"
     },
     {
       "char": "lena",
-      "text": "Just — I want to remember what the morning was like before the patch. I made thirty-two coffees. Wren told me what the machine said. Jameson got a deck. I want to keep that part of the morning. I don't know why.",
+      "text": "Just — I want to remember what the morning was like before the patch. I made thirty-two coffees. Wren told me what the machine said. Jameson got a deck. I want to keep that part. I don't know why.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/206.mp3"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Yeah. Okay. Keep it.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/207.mp3"
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "I'm keeping it.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_morning/208.mp3"

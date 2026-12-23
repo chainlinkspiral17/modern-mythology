@@ -37,7 +37,7 @@
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "\"And Roy is asking after me.\""
+   "text": "\"And Roy is asking about me.\""
   },
   {
    "t": "say",
@@ -61,7 +61,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "worried",
-   "text": "\"Are we in danger.\""
+   "text": "\"Are we in danger. Real question.\""
   },
   {
    "t": "say",
@@ -101,7 +101,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish_b]The three of them looked at him."
+   "text": "[shot:establish_b]Everybody turned."
   },
   {
    "t": "say",
@@ -135,13 +135,13 @@
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "\"Yeah.\""
+   "text": "\"What.\""
   },
   {
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "\"That was the most you have said in two days.\""
+   "text": "\"That's the most you've said since ninth grade.\""
   },
   {
    "t": "say",
@@ -153,13 +153,13 @@
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "[shot:closeup kai]\"Don't be sorry. It was good.\""
+   "text": "[shot:closeup kai]\"Don't be sorry. It was good. It was terrifying. But it was good.\""
   },
   {
    "t": "say",
    "char": "Finn",
    "expr": "neutral",
-   "text": "[shot:establish]\"All right.\""
+   "text": "[shot:establish]\"Okay. I'm going to go back to not talking now.\""
   },
   {
    "t": "flag",

@@ -67,5 +67,21 @@ draft draws on it.
 
 ## Status
 
-- Notes only. The vol 6 pass comes first (`_VOL6_VOICES.md`); the vol 7 pass
-  starts from these notes and the scene JSONs at `godot/resources/scenes/vol7/`.
+- **History, draft 1 (2026-12-22):** `lore/_VOL7_HISTORY.md` — the triumvirate
+  from twelve to twenty-four (the Tide Pool Society; Aud's booth; Brandon at the
+  tower fence; the drone at the second gate; the year Lena left) and the town that
+  watched them. A proposal for Andy, built on the scene text; the lines the
+  trio-since-middle-school past needed changed (Lena came up at twelve, left at
+  eighteen, came back at twenty; Kai has known Finn fifteen years) are applied and
+  listed in `lore/_VOL7_KNOTS.md`, with the volume's other contradictions.
+- **Dialogue, drafts 1-8 (2026-12-22):** every scene of the volume
+  (`godot/tools/vol7_voice/`, applied with `godot/tools/vol6_voice_pass.py`, which
+  works for any volume): the bare "Yeah."/"Okay." runs turned into answers, the
+  "registered" and stopwatch narration cut (times kept where they matter), banter
+  and shorthand from the history used sparingly, the three readings of Aria
+  (Lena: a face to make; Kai: a thing to keep; Finn: a thing to believe), Tem and
+  the older townspeople each in their own voice. Speaker slips fixed (Kai's "Hey,
+  Kai"; Finn answering his own question; Tem's "my mother's bowl").
+- Next: Andy's read of the history and the knots; a read-through in order for one
+  voice per character; the second draft of the townspeople (Andy: "worth second
+  drafting").

@@ -43,7 +43,7 @@
    "t": "narrate"
   },
   {
-   "text": "She had not, on the first night, slept much. She had lain in the loft and listened to the rain and to the six people below her sleeping in the various places Tem had set them, and she had counted, by some logic of her own, the breaths of the six.",
+   "text": "She hadn't slept much the first night. She'd lain in the loft listening to the rain and to the six people sleeping below her where Tem had put them, and counted — by some logic of her own — their breaths.",
    "t": "narrate"
   },
   {
@@ -98,13 +98,13 @@
   },
   {
    "char": "tem",
-   "text": "Coffee.",
+   "text": "Coffee?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "[shot:closeup person]Yes.",
+   "text": "[shot:closeup person]God, yes.",
    "expr": "neutral",
    "t": "say"
   },
@@ -118,7 +118,7 @@
   },
   {
    "char": "tem",
-   "text": "Did you sleep.",
+   "text": "Did you sleep?",
    "expr": "neutral",
    "t": "say"
   },
@@ -130,7 +130,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah. The cabin gets you on the second night.",
+   "text": "The cabin gets you on the second night. It's patient.",
    "expr": "happy",
    "t": "say"
   },
@@ -142,49 +142,49 @@
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Mm.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "The bakery at six.",
+   "text": "The bakery. Six.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Yeah. We're leaving here at five. Cale's already at his truck — he came down five minutes ago. Kai is awake. Lena is awake. Finn is up and at the truck with the crow. Per drove down last night to be at Hans's by five-thirty.",
+   "text": "We leave here at five. Cale's already at his truck — came down five minutes ago. Kai's up. Lena's up. Finn's out at the truck with the crow. Per drove down last night so he'd be at Hans's by five-thirty.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "The five of us in the cabin are going down in two trucks. Cale's and Kai's. The wagon stays here for me to come back up to after.",
+   "text": "Five of us, two trucks — Cale's and Kai's. The wagon stays here so I can come back up after.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "You are coming back up.",
+   "text": "You're coming back up?",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person_b]I am. The bowls are at the cabin. I am not — I am not leaving the bowls at the cabin all day with the cabin empty. I am coming back up after the bakery.",
+   "text": "[shot:closeup person_b]I am. The bowls are here. I'm not leaving them all day with the cabin empty. I'll come back up after the bakery.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "I will be down in town in the afternoon. The bakery is six to eight or maybe nine. I will be back at the cabin by ten and at the apartment in town by three.",
+   "text": "I'll be in town in the afternoon. The bakery's six to eight, maybe nine. Back here by ten, at the apartment in town by three.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "[shot:closeup person_b]I will ride with you.",
+   "text": "[shot:closeup person_b]I'll ride with you.",
    "expr": "neutral",
    "t": "say"
   },
@@ -218,13 +218,13 @@
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Hans does not know you yet.",
+   "text": "Hans doesn't know you yet.",
    "expr": "neutral",
    "t": "say"
   },
@@ -236,85 +236,85 @@
   },
   {
    "char": "tem",
-   "text": "I am going to introduce you when we get there. I am going to introduce you as the foundation's coast operative since 2046 and as the granddaughter of the man Olaf gave the second bowl to in 2008.",
+   "text": "I'm going to introduce you when we get there. As the foundation's coast operative since 2046, and as the granddaughter of the man Olaf gave the second bowl to in 2008.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "I am going to introduce you in that order because I want Hans to register the foundation piece first.",
+   "text": "In that order. I want Hans to hear the foundation part first.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "The foundation is — Hans has been at a distance from the foundation for fifty years. Hans has known about the foundation since his brother in Bern told him in 2001 that there was a foundation.",
+   "text": "Hans has kept his distance from the foundation for fifty years. He's known about it since his brother in Bern wrote him in 2001 that there was one.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Hans has not, in any of the years since, contacted them. He has been waiting for the foundation to come to him on a day the foundation would know was the day to come.",
+   "text": "He's never contacted them. He's been waiting for the foundation to come to him, on a day it would know was the day.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "This is the day. You are the foundation. I want you to come in as the foundation first.",
+   "text": "This is the day. You're the foundation. I want you to come in as the foundation first.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "[shot:closeup person_b]Tem. What if I am — what if I am also coming in as a person who is forty-one and tired and who has been at the cabin for two nights and is — by my own reading of myself at four-twenty this morning — slightly out of my depth.",
+   "text": "[shot:closeup person_b]Tem. What if I'm also coming in as somebody who's forty-one and tired and has been at this cabin two nights and is — by my own read of myself at four-twenty this morning — a little out of my depth?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Marina. The two are not — the two are not in conflict. You are the foundation and you are a person who is forty-one and tired. Come in as both.",
+   "text": "Marina. Those aren't in conflict. You're the foundation, and you're forty-one and tired. Come in as both. Most of us are going in as both.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "Okay. Both.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Hans is going to make you welcome. Hans's wife is going to be at the bakery. Hans's mother-in-law — no, Per's mother — is going to be there. Marit.",
+   "text": "Hans will make you welcome. His wife'll be there. His mother-in-law — no, Per's mother. Marit.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Marit is sixty-eight and has been carrying the bowl Olaf carved her for fifty-one years and has not, in those years, been in a room with any of the people who are going to be at this bakery this morning.",
+   "text": "Marit's sixty-eight and has carried the bowl Olaf carved her for fifty-one years, and in all those years she's never been in a room with any of the people who'll be at the bakery this morning.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person_b]She is going to be in the room with us at six. She is — Marit is the person who has been carrying the longest at the closest distance and who has been most alone. You and Marit are going to meet. The meeting is going to matter.",
+   "text": "[shot:closeup person_b]She'll be in the room with us at six. She's carried it the longest, the closest, and the most alone. You and Marit are going to meet. It's going to matter.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "I want you to know it is going to matter.",
+   "text": "I want you to know it's going to matter.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "...Okay.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "[shot:closeup person]Come. We have to leave in twenty minutes.",
+   "text": "[shot:closeup person]Come on. We leave in twenty minutes.",
    "expr": "neutral",
    "t": "say"
   },
@@ -335,11 +335,11 @@
    "t": "narrate"
   },
   {
-   "text": "Marina registered, from the passenger seat of Cale's truck, the crow walking.",
+   "text": "Marina saw it from the passenger seat of Cale's truck: the crow, walking.",
    "t": "narrate"
   },
   {
-   "text": "The crow walked the way a crow walked when the crow had been domesticated for nine months by being on a man's shoulder and a man's dashboard and a man's kitchen table. Marina had not, until this morning, seen the crow walk.",
+   "text": "It walked like a crow that's spent nine months on a man's shoulder and his dashboard and his kitchen table. She'd never seen it walk.",
    "t": "narrate"
   },
   {
@@ -348,7 +348,7 @@
   },
   {
    "char": "cale",
-   "text": "Marina. I am — Marina, I am glad you are here.",
+   "text": "Marina. I'm — I'm glad you're here.",
    "expr": "serious",
    "t": "say"
   },
@@ -360,13 +360,13 @@
   },
   {
    "char": "cale",
-   "text": "[shot:closeup person]I have been at this for thirty years from the wrong end. You have been at it from the other end. I am — I am glad you are here.",
+   "text": "[shot:closeup person]I've been at this thirty years from the wrong end. You've been at it from the other one. I'm glad you're here.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "Thank you, Cale.",
+   "text": "You said that already. I'm glad you said it twice.",
    "expr": "neutral",
    "t": "say"
   },
@@ -375,11 +375,11 @@
    "t": "narrate"
   },
   {
-   "text": "The road was the road. The first creek crossing came at twenty past five. The second at five-thirty. The Sitka stand opened into the alders. The alders opened onto the coast highway. The coast highway took them into Smolvud at five forty-six.",
+   "text": "The road was the road. Two creek crossings. The Sitka stand opened into the alders, the alders onto the coast highway, and the highway took them into Smolvud before six.",
    "t": "narrate"
   },
   {
-   "text": "[view:main_street_predawn]The town at five forty-six on a Saturday in late August was the kind of quiet that came before the bakery was open. The Daily Grind had a light on inside but had not yet flipped the CLOSED to OPEN.",
+   "text": "[view:main_street_predawn]Smolvud before six on a Saturday in late August had the quiet that comes before the bakery opens. The Daily Grind had a light on inside but hadn't flipped CLOSED to OPEN.",
    "t": "narrate"
   },
   {
@@ -403,7 +403,7 @@
    "t": "narrate"
   },
   {
-   "text": "She had not, in three years of working off that report, expected to be at the back door under that light at five forty-seven in the morning on the last Saturday of August in 2052.",
+   "text": "She hadn't expected, in three years of working off that report, to be standing at that back door under that light at a quarter to six in the morning on the last Saturday of August, 2052.",
    "t": "narrate"
   },
   {
@@ -415,7 +415,7 @@
    "t": "narrate"
   },
   {
-   "text": "[sfx:vn_door_open 0.4]Hans opened the back door at five forty-eight. Hans was sixty-eight.",
+   "text": "[sfx:vn_door_open 0.4]Hans opened the back door. Hans was sixty-eight.",
    "t": "narrate"
   },
   {
@@ -463,7 +463,7 @@
    "t": "say"
   },
   {
-   "text": "[shot:closeup hans~]The three of them said his name back. Hans's eye went to Marina last. He looked at her for a count.",
+   "text": "[shot:closeup hans~]The three of them said his name back, the way they'd said it back since they were twelve and he slipped them the broken croissants. Hans's eye went to Marina last. He looked at her a while.",
    "t": "narrate"
   },
   {
@@ -474,13 +474,13 @@
   },
   {
    "char": "tem",
-   "text": "Hans. This is Marina Lindholm. Foundation operative on this coast since 2046. Granddaughter of Henrik Lindholm in San Francisco, who got the second bowl from Olaf in 2008. She is — she came up to the cabin Thursday night.",
+   "text": "Hans, this is Marina Lindholm. The foundation's operative on this coast since 2046. Granddaughter of Henrik Lindholm in San Francisco, who got the second bowl from Olaf in 2008. She came up to the cabin Thursday night.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "She has been with us at the cabin for two days. She is — Hans, she is the foundation come to see us.",
+   "text": "She's been with us two days. Hans — she's the foundation, come to see us.",
    "expr": "serious",
    "t": "say"
   },
@@ -502,7 +502,7 @@
   },
   {
    "char": "marina",
-   "text": "[shot:closeup person_b]Yeah.",
+   "text": "[shot:closeup person_b]Yes.",
    "expr": "serious",
    "t": "say"
   },
@@ -538,13 +538,13 @@
   },
   {
    "char": "hans",
-   "text": "Yeah.",
+   "text": "Yes.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "I — I am — I am sorry I did not come sooner.",
+   "text": "I'm — I'm sorry I didn't come sooner.",
    "expr": "serious",
    "t": "say"
   },
@@ -566,7 +566,7 @@
   },
   {
    "char": "marina",
-   "text": "Hans. The foundation is — the foundation is here now.",
+   "text": "Hans. The foundation's here now.",
    "expr": "serious",
    "t": "say"
   },
@@ -587,7 +587,7 @@
    "t": "say"
   },
   {
-   "text": "The bakery's main room at five forty-nine was warm in a way the cabin had not been at five. Marina came in last. She closed the back door behind her.",
+   "text": "The bakery's main room was warm in a way the cabin hadn't been at five. Marina came in last and closed the back door behind her.",
    "t": "narrate"
   },
   {
@@ -664,7 +664,7 @@
   },
   {
    "char": "marina",
-   "text": "I am sorry it took me forty-one years.",
+   "text": "I'm sorry it took me forty-one years.",
    "expr": "serious",
    "t": "say"
   },
@@ -676,13 +676,13 @@
   },
   {
    "char": "marina",
-   "text": "I knew about the bowl since 2046. I knew about your family since 2050. I did not — I did not come because the foundation did not order me to come.",
+   "text": "I've known about the bowl since 2046. About your family since 2050. I didn't come because the foundation didn't order me to.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "I have been here three times in two years and I have not come to your son and I have not come to you. I am — I am sorry, Marit.",
+   "text": "Three times in two years I've been here, and I didn't come to your son and I didn't come to you. I'm — I'm sorry, Marit.",
    "expr": "serious",
    "t": "say"
   },

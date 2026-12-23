@@ -33,7 +33,7 @@
       "t": "show"
     },
     {
-      "text": "[trip:1.2][mood:candlelight_low]Tem woke at three forty-eight.",
+      "text": "[trip:1.2][mood:candlelight_low]Tem woke before four.",
       "t": "narrate"
     },
     {
@@ -41,11 +41,11 @@
       "t": "narrate"
     },
     {
-      "text": "She had been the last to bed — Marina at ten in the loft, Cale and Per in the chairs by the stove at ten-thirty, Finn on the floor by the south window at eleven, Kai on the daybed at eleven-fifteen, Lena beside her in the bedroom at eleven-twenty.",
+      "text": "She'd been the last to bed — Marina up in the loft first, then Cale and Per in the chairs by the stove, Finn on the floor by the south window, Kai on the daybed, and Lena, last, beside her.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]Tem had stayed at the table with the three bowls until twelve-twenty.",
+      "text": "[shot:insert bowls]Tem had stayed at the table with the three bowls until past midnight.",
       "t": "narrate"
     },
     {
@@ -57,11 +57,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]The three bowls were — Tem had registered at midnight — coordinating.",
+      "text": "[shot:insert bowl]The three bowls were — she had seen it at midnight — coordinating.",
       "t": "narrate"
     },
     {
-      "text": "[view:cabin_interior_bed_night]She had gone to bed. She had slept three hours and forty-two minutes.",
+      "text": "[view:cabin_interior_bed_night]She'd gone to bed. She had slept not quite four hours.",
       "t": "narrate"
     },
     {
@@ -69,7 +69,7 @@
       "t": "narrate"
     },
     {
-      "text": "The cabin at three forty-eight on the last Sunday morning of August in 2052 was the quiet of a cabin holding six sleepers and three bowls and the rain that had been coming down since Wednesday and had not, in five days, stopped.",
+      "text": "The cabin, on the last Sunday morning of August, was the quiet of six sleepers and three bowls and a rain that had been coming down since Wednesday and hadn't stopped once.",
       "t": "narrate"
     },
     {
@@ -122,11 +122,11 @@
       "t": "narrate"
     },
     {
-      "text": "By five-fifteen the cabin was up.",
+      "text": "By a little after five the cabin was up.",
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pour 0.35 @80%]Kai came off the daybed at four forty-five. He came to the table without speaking and Tem poured him a cup.",
+      "text": "[sfx:vn_pour 0.35 @80%]Kai came off the daybed first and came to the table without a word, and Tem poured him a cup.",
       "t": "narrate"
     },
     {
@@ -136,7 +136,7 @@
       "t": "show"
     },
     {
-      "text": "[sfx:vn_pour 0.35 @62%]Lena came out at four fifty-five. Tem poured her a cup.",
+      "text": "[sfx:vn_pour 0.35 @62%]Lena next. Tem poured her a cup.",
       "t": "narrate"
     },
     {
@@ -146,11 +146,11 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert ladder]Cale came out of the chair at five-oh-eight and went out to the porch to smoke. Per came out at five-fifteen. Marina came down the loft ladder at five-twenty.",
+      "text": "[shot:insert ladder]Cale went out to the porch to smoke. Per came out. Marina came down the loft ladder.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert window]Finn rolled off the floor at five twenty-two and went to the south window to look at his crow on Kai's truck.",
+      "text": "[shot:insert window]Finn rolled off the floor and went straight to the south window to check on his crow on Kai's truck.",
       "t": "narrate"
     },
     {
@@ -169,22 +169,22 @@
     },
     {
       "char": "finn",
-      "text": "The crow is fine.",
+      "text": "She's fine.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "I know.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]The crow has been on Kai's truck since I left her there last night.",
+      "text": "[shot:closeup person]She hasn't left the truck since I put her there last night.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "The crow has not — by the way the crow is standing on the dashboard — gone anywhere.",
+      "text": "The way she's standing on the dashboard — she hasn't gone anywhere. She isn't going anywhere.",
       "t": "say"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "Yeah. She's good at waiting. Better than me.",
       "t": "say"
     },
     {
@@ -212,7 +212,7 @@
       "t": "bg"
     },
     {
-      "text": "They left the cabin at five thirty-five.",
+      "text": "They left the cabin before six.",
       "t": "narrate"
     },
     {

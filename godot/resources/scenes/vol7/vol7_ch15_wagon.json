@@ -33,7 +33,7 @@
    "t": "show"
   },
   {
-   "text": "[mood:day_bright]The morning broke up at eight-twenty. Hans had to open the bakery at nine. Greta had to set up the front.",
+   "text": "[mood:day_bright]The morning broke up around eight-twenty. Hans had to open at nine. Greta had to set up the front.",
    "t": "narrate"
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "char": "marina",
-   "text": "Thank you for the morning.",
+   "text": "Thank you for the morning. And the rye. I'm going to think about that rye for a year.",
    "expr": "neutral",
    "t": "say"
   },
@@ -62,7 +62,7 @@
   },
   {
    "char": "marina",
-   "text": "I will come.",
+   "text": "I'll come. I mean it.",
    "expr": "neutral",
    "t": "say"
   },
@@ -81,7 +81,7 @@
    "t": "hide"
   },
   {
-   "text": "She rode with Tem in the wagon back up the cabin road. The road was the road. The first creek crossing came at nine-fifteen. The Sitka stand at the top of the switchbacks was the Sitka stand. The cabin in the clearing was the cabin.",
+   "text": "She rode back up the cabin road with Tem in the wagon. The road was the road. The creek. The Sitka stand at the top of the switchbacks. The cabin in its clearing.",
    "t": "narrate"
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "serious",
    "t": "say"
   },
@@ -120,13 +120,13 @@
   },
   {
    "char": "marina",
-   "text": "Roy is coming.",
+   "text": "Roy's coming.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Roy is coming.",
+   "text": "Roy's coming.",
    "expr": "serious",
    "t": "say"
   },
@@ -138,25 +138,25 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "I'm listening.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "[shot:closeup person_b]I have been at this for six years and the week has — the week has changed what I have been at. I am — I am going to write the foundation tonight. I am going to write the director. I am going to tell him what is happening here.",
+   "text": "[shot:closeup person_b]I've been doing this six years and this week has — changed what I've been doing. I'm going to write the foundation tonight. The director. I'm going to tell him what's happening here.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "I am going to tell him the foundation has been at this from too great a distance for too many decades.",
+   "text": "I'm going to tell him the foundation's been at this from too far away for too many decades.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "I am going to ask him to release the remaining bowls to the people who have been carrying their families' work. I am going to ask him to fund a — to fund a thing I do not yet have the name for, that is what this room is. I am — Tem, I am going to ask him.",
+   "text": "I'm going to ask him to release the rest of the bowls to the people who've been carrying their families' work. To fund — something I don't have a name for yet. Whatever this room is. I'm going to ask him, Tem. He's going to hate it.",
    "expr": "serious",
    "t": "say"
   },
@@ -168,19 +168,19 @@
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "What.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "tem",
-   "text": "Write the letter. Send it. What we have is what we have, with or without the foundation. We would prefer the foundation. It is going to be what it is either way.",
+   "text": "Write the letter. Send it. What we have is what we have, with or without the foundation. We'd prefer with. It's going to be what it is either way.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "That's very calming and also not at all calming.",
    "expr": "serious",
    "t": "say"
   },
@@ -196,7 +196,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "serious",
    "t": "say"
   },
@@ -208,7 +208,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "Yes.",
    "expr": "serious",
    "t": "say"
   },
@@ -226,7 +226,7 @@
   },
   {
    "char": "marina",
-   "text": "She is going to ring.",
+   "text": "She's going to ring.",
    "expr": "serious",
    "t": "say"
   },
@@ -245,7 +245,7 @@
    "t": "hide"
   },
   {
-   "text": "[shot:insert bowls][sfx:vn_car_door 0.45 @17%]They got out of the wagon. They went up the porch. Tem put the kettle on. The three bowls were on the table where Tem had left them at four-fifty.",
+   "text": "[shot:insert bowls][sfx:vn_car_door 0.45 @17%]They got out and went up onto the porch. Tem put the kettle on. The three bowls were on the table where she'd left them before five.",
    "t": "narrate"
   },
   {
@@ -261,12 +261,12 @@
    "t": "narrate"
   },
   {
-   "text": "Marina watched the crow watch the cedar. The crow tilted its head once, the way a crow tilts its head when the crow is registering something.",
+   "text": "Marina watched the crow watch the cedar. It tilted its head once, the way a crow does when it's noticed something.",
    "t": "narrate"
   },
   {
    "char": "marina",
-   "text": "Yeah.",
+   "text": "Me too, bird.",
    "expr": "neutral",
    "t": "say"
   },

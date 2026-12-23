@@ -49,7 +49,7 @@
       "t": "narrate"
     },
     {
-      "text": "The bowl was cedar. The bowl was the size of two cupped hands. The bowl had the spiral on the outside. The bowl was — Tem registered, watching Roy lift it — the hand. Olaf's hand.",
+      "text": "The bowl was cedar, the size of two cupped hands, the spiral on the outside. And it was — Tem saw it as Roy lifted it — the hand. Olaf's hand.",
       "t": "narrate"
     },
     {
@@ -95,7 +95,7 @@
       "t": "narrate"
     },
     {
-      "text": "[beat:chill][shot:insert bowls~]The figures on the four bowls — Tem registered, watching from above as she stood at the table — began to align.",
+      "text": "[beat:chill][shot:insert bowls~]The figures on the four bowls — Tem, standing over the table, watched it happen — began to align.",
       "t": "narrate"
     },
     {
@@ -115,7 +115,7 @@
       "t": "narrate"
     },
     {
-      "text": "The octopus on each of the four bowls — Tem registered, after the crows — began to rearrange.",
+      "text": "After the crows, the octopus on each of the four bowls began to rearrange.",
       "t": "narrate"
     },
     {
@@ -135,7 +135,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]The young woman on each of the bowls — Tem registered — was moving.",
+      "text": "[shot:insert bowl]The young woman on each of the bowls was moving.",
       "t": "narrate"
     },
     {
@@ -147,7 +147,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]The young woman on Marina's grandfather's bowl was — by Tem's read now — looking up from the wood at something above the rim.",
+      "text": "[shot:insert bowl]The young woman on Marina's grandfather's bowl was looking up now, out of the wood, at something above the rim.",
       "t": "narrate"
     },
     {
@@ -167,11 +167,11 @@
       "t": "narrate"
     },
     {
-      "text": "Marina's grandfather's bowl's young woman — by Tem's read in the moment — raised her face, which had been turned downward. Her eyes opened.",
+      "text": "Marina's grandfather's bowl's young woman raised her face, which had been turned down. Her eyes opened.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowl]The young woman on Marina's grandfather's bowl was the first of the four to have her eyes open. Tem registered the opening.",
+      "text": "[shot:insert bowl]She was the first of the four to open her eyes. Tem saw it happen.",
       "t": "narrate"
     },
     {
@@ -186,12 +186,12 @@
     },
     {
       "char": "marina",
-      "text": "The eyes.",
+      "text": "Her eyes.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I see them.",
       "t": "say"
     },
     {
@@ -205,7 +205,7 @@
       "t": "say"
     },
     {
-      "text": "Nobody, for a count, did anything. The eyes on the carved young woman on Marina's grandfather's bowl were open. They were looking up from the cedar at Marina. Marina was, by Tem's read, holding very still.",
+      "text": "Nobody moved. The carved eyes on Marina's grandfather's bowl were open, looking up out of the cedar at Marina, and Marina was holding very, very still.",
       "t": "narrate"
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "char": "cale",
-      "text": "Is she going to ring.",
+      "text": "Is she going to ring?",
       "t": "say"
     },
     {
@@ -295,7 +295,7 @@
     },
     {
       "char": "cale",
-      "text": "Yeah, Hans.",
+      "text": "Okay. So we sit here and find out. Great. Love that.",
       "t": "say"
     },
     {
@@ -303,7 +303,7 @@
       "t": "narrate"
     },
     {
-      "text": "Roy's bowl's young woman walked through her doorframe and was, by Tem's read after a count, walking toward the rim. Marit's bowl's young woman was at her rim. The substrate-bowl's young woman was continuing in the direction of the next bowl.",
+      "text": "Roy's woman came through her doorframe and started toward the rim. Marit's was at her rim already. The substrate-bowl's kept walking toward the next bowl.",
       "t": "narrate"
     },
     {
@@ -311,7 +311,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]The four young women on the four bowls — Tem registered — were now looking, with open eyes, in four directions. Marina's grandfather's woman was looking at Marina. Roy's woman was looking — by Tem's read — at Roy.",
+      "text": "[shot:insert bowls]The four carved women were looking now, eyes open, in four directions. Marina's grandfather's woman at Marina. Roy's at Roy.",
       "t": "narrate"
     },
     {
@@ -343,7 +343,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish_b]The four of them sat with the looking. The other six at the table watched.",
+      "text": "[shot:establish_b]The four of them sat in it — being looked at. The other six at the table watched.",
       "t": "narrate"
     },
     {
@@ -360,7 +360,7 @@
       "t": "say"
     },
     {
-      "text": "The young woman on the cedar — by Tem's read — smiled.",
+      "text": "The young woman on the cedar smiled.",
       "t": "narrate"
     },
     {
@@ -372,7 +372,7 @@
       "t": "narrate"
     },
     {
-      "text": "Then the eyes on each of the four bowls — Tem registered, after maybe two minutes of smiling and looking — closed.",
+      "text": "Then, after maybe two minutes of smiling and looking, the eyes on all four bowls closed.",
       "t": "narrate"
     },
     {
@@ -388,11 +388,11 @@
       "t": "narrate"
     },
     {
-      "text": "The figures on the bowls were now — by Tem's read at the table — in their pre-Sunday positions, except that the four young women, in their resting positions, were now standing slightly more upright than they had been before.",
+      "text": "The figures were back in their pre-Sunday positions — except that the four young women, at rest, were standing a little straighter than before.",
       "t": "narrate"
     },
     {
-      "text": "The four were, by Tem's count, ready.",
+      "text": "Ready, Tem thought. That's what that is. Ready.",
       "t": "narrate"
     },
     {
@@ -411,7 +411,7 @@
     },
     {
       "char": "kai",
-      "text": "She did not ring.",
+      "text": "She didn't ring.",
       "t": "say"
     },
     {
@@ -421,7 +421,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup kai]Was that — was that the room being ready and the ringing not happening, or was that not the room being ready.",
+      "text": "[shot:closeup kai]So was that — was that the room being ready and her just not ringing? Or was that us not being ready? Because I don't know how much more ready I can get, Hans.",
       "t": "say"
     },
     {
@@ -451,7 +451,7 @@
     },
     {
       "char": "kai",
-      "text": "When.",
+      "text": "When, then.",
       "t": "say"
     },
     {
@@ -471,16 +471,16 @@
     },
     {
       "char": "tem",
-      "text": "The bowls are warm in a way I have not — I have not registered this kind of warm.",
+      "text": "The bowls are warm in a way I haven't — I've never felt this kind of warm.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The bowls are — Hans, the bowls are at a temperature the cedar has not had in any of the days since the second week of July. Touch them.",
+      "text": "Hans, they're at a temperature the cedar hasn't had once since the second week of July. Touch them.",
       "t": "say"
     },
     {
-      "text": "[shot:insert bowl]Hans reached across to Roy's bowl. He put his palm on the side. He registered the warmth on his face.",
+      "text": "[shot:insert bowl]Hans reached across and put his palm against the side of Roy's bowl. The warmth showed on his face.",
       "t": "narrate"
     },
     {
@@ -493,7 +493,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bowls]The four palms came off the bowls after a count. The four people who had touched the bowls did not, for the count, say anything.",
+      "text": "[shot:insert bowls]After a count the four palms came off the bowls. None of the four said anything.",
       "t": "narrate"
     },
     {
@@ -599,7 +599,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Marit read the poem at seven oh-eight.",
+      "text": "[shot:establish]Marit read the poem a little after seven.",
       "t": "narrate"
     },
     {
@@ -674,7 +674,7 @@
     },
     {
       "char": "marit",
-      "text": "Yeah.",
+      "text": "Yes?",
       "t": "say"
     },
     {
@@ -733,7 +733,7 @@
       "t": "say"
     },
     {
-      "text": "[mood:day_bright][shot:establish]The morning broke up at eight-fifteen.",
+      "text": "[mood:day_bright][shot:establish]The morning broke up a little after eight.",
       "t": "narrate"
     },
     {
@@ -751,7 +751,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm?",
       "t": "say"
     },
     {
@@ -766,7 +766,7 @@
     },
     {
       "char": "finn",
-      "text": "Marina. Take the chair. I'll take the floor.",
+      "text": "Marina. Take the chair. I'll take the floor. I like the floor. It's honest.",
       "t": "say"
     },
     {
@@ -775,7 +775,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert table]The eleven at the table got up.",
+      "text": "[shot:insert table]The eleven of them got up.",
       "t": "narrate"
     },
     {

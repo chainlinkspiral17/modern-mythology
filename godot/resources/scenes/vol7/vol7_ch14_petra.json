@@ -49,11 +49,11 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert coffee]Lena sat at the table by the kitchenette window. Cale sat across from her. Kai stood by the door. Petra brought the coffee. She set the cups on the table. She sat down at the end.",
+   "text": "[shot:insert coffee]Lena sat at the table by the kitchenette window. Cale across from her. Kai stood by the door like he might need to leave. Petra brought the coffee, set the cups down, and sat at the end.",
    "t": "narrate"
   },
   {
-   "text": "[shot:closeup petra]She did not, for a count, say anything.",
+   "text": "[shot:closeup petra]For a while she didn't say anything.",
    "t": "narrate"
   },
   {
@@ -64,19 +64,19 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "I know.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "I have been in this town for forty-one years. I bought this building in '11. I have lived above the bookstore since '15. The mural on the wall outside my back door has been there since you painted it in '50.",
+   "text": "I've been in this town forty-one years. I bought this building in '11. I've lived over the store since '15. That mural's been outside my back door since you painted it in '50 — and you used to read on my floor when you were twelve, so I've known the painter longer than the wall.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "The face on the mural this morning is — Lena. The face is new.",
+   "text": "And the face on it this morning — Lena. That face is new.",
    "expr": "serious",
    "t": "say"
   },
@@ -88,13 +88,13 @@
   },
   {
    "char": "petra",
-   "text": "The face is — by my reading at the dumpster — the kind of face I have been seeing in this town in the last three years on people I do not, by my own ability to place them, recognize.",
+   "text": "It's — the way I read it at the dumpster — the kind of face I've been seeing in this town the last three years, on people I couldn't place.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "The face I have seen at the corner of Hemlock and Birch at six in the morning twice this summer. The face I saw at the Daily Grind in the corner table on a morning in May when I came in for the Tuesday meeting.",
+   "text": "The face I saw at the corner of Hemlock and Birch at six in the morning, twice this summer. The face at the corner table at the Daily Grind one morning in May, when I came in for the Tuesday meeting.",
    "expr": "serious",
    "t": "say"
   },
@@ -106,19 +106,19 @@
   },
   {
    "char": "petra",
-   "text": "The face is — Lena, the face has been at the edges of this town for some time. The face has not been a person I have been able to put a name to.",
+   "text": "That face has been at the edges of this town a while. Never a person I could put a name to.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "[shot:closeup person_b]The face has been the face of a young woman I have been seeing without registering until I am back at my apartment three hours later and have realized I have seen her. The face on the wall this morning — Lena.",
+   "text": "[shot:closeup person_b]A young woman I keep seeing without noticing — until I'm back in my apartment three hours later and realize I saw her. And the face on the wall this morning — Lena.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "The face on the wall this morning is that face.",
+   "text": "That's her. That's that face.",
    "expr": "serious",
    "t": "say"
   },
@@ -130,7 +130,7 @@
   },
   {
    "char": "petra",
-   "text": "Yeah.",
+   "text": "Yes, hon.",
    "expr": "serious",
    "t": "say"
   },
@@ -148,7 +148,7 @@
   },
   {
    "char": "cale",
-   "text": "[shot:closeup person]Yeah.",
+   "text": "[shot:closeup person]Aria.",
    "expr": "serious",
    "t": "say"
   },
@@ -160,13 +160,13 @@
   },
   {
    "char": "cale",
-   "text": "Yeah. The face — that's the daughter Nate Dean told me about in February of '94 in the basement on the Alsea River. That's who we've been at, for two years here at this table, with Brandon's papers.",
+   "text": "Yeah. That's the daughter Nate Dean told me about in February of '94, in the basement on the Alsea River. That's who we've been after, the two years at this table with Brandon's papers.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "That's the name I said out loud for the first time on Monday morning at Tem's cabin in front of Kai and Finn. I had a name. I didn't have a face. This morning I have the face. I — I am sitting with it.",
+   "text": "That's the name I said out loud for the first time Monday at Tem's cabin, in front of Kai and Finn. I had a name and no face. This morning I've got the face. I'm — I'm sitting with it.",
    "expr": "serious",
    "t": "say"
   },
@@ -182,19 +182,19 @@
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "Mm.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "She's been at the edges of this town. She's been here. I haven't, in the years I've been seeing her, been able to register that I was seeing her. I am registering this morning.",
+   "text": "She's been at the edges of this town. She's been here. All these years I've been seeing her and couldn't let myself know I was. This morning I know.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "She has been here for some years. And what's on the wall is — by your work, Lena — what she's now been given.",
+   "text": "She's been here a while. And what's on the wall — your work, Lena — is what she's been given now.",
    "expr": "serious",
    "t": "say"
   },
@@ -206,19 +206,19 @@
   },
   {
    "char": "petra",
-   "text": "Yeah.",
+   "text": "Mm?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Did she come at six.",
+   "text": "Did she come by at six?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "She didn't come at six. I would have seen. The bookstore opens onto the front and the alley both. She wasn't at the front when I went out at six twenty-three for the morning paper. She wasn't at the back. If she had been at either I would have known.",
+   "text": "She didn't come at six. I'd have seen. The store opens onto the front and the alley both. She wasn't out front when I went out at six twenty-three for the paper. She wasn't out back. If she'd been at either, I'd have known.",
    "expr": "serious",
    "t": "say"
   },
@@ -236,7 +236,7 @@
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "That one.",
    "expr": "serious",
    "t": "say"
   },
@@ -248,31 +248,31 @@
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "She did.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "[shot:closeup petra~]I have been seeing her walk into things in this town for three years. The first time was when I saw her walk into the door of the cheese-factory-town's old creamery, which had been closed since '49.",
+   "text": "[shot:closeup petra~]I've been seeing her walk into things in this town for three years. The first time, she walked into the door of the old creamery in the cheese-factory town — closed since '49.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "I had been driving back from a property thing in old-Waldport. I had pulled over at the creamery to take a phone call.",
+   "text": "I'd been driving back from a property thing in old-Waldport. I pulled over at the creamery to take a call.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "I had seen her — by what I have been figuring out in the years since — I had seen her cross the lot at the creamery and walk into the door. The door had not opened. She had walked into it.",
+   "text": "And I saw — the way I've figured it since — I saw her cross the creamery lot and walk into the door. The door didn't open. She walked into it.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "I had registered at the time that I had seen something I did not have a category for. I had not, until this morning at the back of the alley, had a category. The face on the wall is the category.",
+   "text": "I knew at the time I'd seen something I didn't have a category for. I didn't have one until this morning, at the back of the alley. The face on the wall is the category.",
    "expr": "serious",
    "t": "say"
   },
@@ -284,19 +284,19 @@
   },
   {
    "char": "petra",
-   "text": "Yeah.",
+   "text": "Yes.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup person]How long has she been here.",
+   "text": "[shot:closeup person]How long has she been here?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "petra",
-   "text": "Three years. By my account. Could be longer. I am sixty-one. My eyes do not catch the small movements they caught at forty. There could be ten years of her at the edges of my attention and I would have registered three of them. Tem may have more.",
+   "text": "Three years, by my count. Could be longer. I'm sixty-one. My eyes don't catch what they caught at forty. There could be ten years of her at the edge of my eye and I'd have caught three. Tem may have more.",
    "expr": "serious",
    "t": "say"
   },
@@ -308,7 +308,7 @@
   },
   {
    "char": "petra",
-   "text": "Yeah. I know.",
+   "text": "I know. Tem always has more.",
    "expr": "serious",
    "t": "say"
   },
@@ -317,7 +317,7 @@
    "t": "narrate"
   },
   {
-   "text": "They sat at the kitchenette table for an hour. Petra made a second pot of coffee.",
+   "text": "They sat at the kitchenette table for an hour. Petra made a second pot.",
    "t": "narrate"
   },
   {
@@ -329,7 +329,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:closeup lena]Lena did not, in the hour, drink much. She held the cup in both hands and looked at the cup.",
+   "text": "[shot:closeup lena]Lena barely drank. She held the cup in both hands and looked into it.",
    "t": "narrate"
   },
   {
@@ -341,12 +341,12 @@
    "t": "narrate"
   },
   {
-   "text": "She registered this at maybe nine-thirty.",
+   "text": "She noticed it around nine-thirty.",
    "t": "narrate"
   },
   {
    "char": "lena",
-   "text": "The count has stopped.",
+   "text": "The count's stopped.",
    "expr": "serious",
    "t": "say"
   },
@@ -358,13 +358,13 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "It stopped.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "When did it stop.",
+   "text": "When?",
    "expr": "serious",
    "t": "say"
   },
@@ -376,31 +376,31 @@
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "Of course.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup lena]The count was the count of the strokes. The strokes were done. The count is done.",
+   "text": "[shot:closeup lena]It was counting the strokes. The strokes are done. So the count's done.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "Yeah.",
+   "text": "Makes sense.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "I'm going to feel the absence for some hours. The count has been with me since Wednesday. It's been the leak, Cale — the leak that's been doing the listening to me. The listening is over. The face is on the wall.",
+   "text": "I'm going to feel it missing for a while. It's been with me since Wednesday. It's been the leak, Cale — the leak listening to me. The listening's over. The face is on the wall.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "The substrate is done with me. That's how I read it.",
+   "text": "It's done with me. That's how I read it. It used my hand and it's done.",
    "expr": "serious",
    "t": "say"
   },
@@ -412,49 +412,49 @@
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "What.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "[shot:closeup person]I do not think the substrate is done with you.",
+   "text": "[shot:closeup person]I don't think it's done with you.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Why.",
+   "text": "Why not?",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "Because the painting is one strand. That was your strand. The substrate cleared the wall for it. That strand is done. The others are still running.",
+   "text": "Because the painting's one strand. That was yours. It cleared the wall for it. That strand's done. The others are still running.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "The strand at the cabin with the bowls. The strand at Cape Perpetua with the crow. The strand at the bakery on Saturday morning. The strand with Roy. The substrate has finished one piece. It has many pieces.",
+   "text": "The bowls at the cabin. The crow at Cape Perpetua. The bakery Saturday morning. Roy. It's finished one piece. It's got a lot of pieces.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "Yeah.",
+   "text": "Great. Great.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "But I think — I think the count is done for now. I think the next thing the substrate is going to ask of you is going to be a different thing. I do not know what. I do not think it is — I do not think it is more count.",
+   "text": "But I think the count's done for now. I think the next thing it asks of you will be something else. I don't know what. I don't think it's more count.",
    "expr": "serious",
    "t": "say"
   },
   {
    "char": "lena",
-   "text": "[shot:closeup lena]Yeah.",
+   "text": "[shot:closeup lena]I don't know if that's better.",
    "expr": "serious",
    "t": "say"
   },
@@ -486,19 +486,19 @@
   },
   {
    "char": "lena",
-   "text": "I'll be up in two hours. Go up to the cabin if you need to. Come back at eight tonight, Kai.",
+   "text": "I'll be up in two hours. Go up to the cabin if you need to. Kai — eight tonight.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "kai",
-   "text": "[shot:closeup person_b]I'll come back.",
+   "text": "[shot:closeup person_b]Eight. I'll be here. Go sleep.",
    "expr": "neutral",
    "t": "say"
   },
   {
    "char": "cale",
-   "text": "I'll go up. I'll tell Tem the count has stopped. I'll tell her you painted. I'll tell her you painted what we — what you painted.",
+   "text": "I'll go up. I'll tell Tem the count's stopped. I'll tell her you painted. I'll tell her — what you painted.",
    "expr": "serious",
    "t": "say"
   },

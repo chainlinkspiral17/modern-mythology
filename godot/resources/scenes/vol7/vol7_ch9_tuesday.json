@@ -38,7 +38,7 @@
       "t": "narrate"
     },
     {
-      "text": "[view:main_street][shot:insert patch]The walk over from the apartment took eight minutes in the rain. The patch on the laundromat wall across Main from his front window was, he registered as he approached, bigger than it had been Monday morning. He did not stop.",
+      "text": "[view:main_street][shot:insert patch]Eight minutes' walk in the rain. The patch on the laundromat wall across from his front window was bigger than it had been Monday. He didn't stop to look. He'd stopped stopping.",
       "t": "narrate"
     },
     {
@@ -58,7 +58,7 @@
       "t": "narrate"
     },
     {
-      "text": "The first customer came in at ten-fourteen. It was Jameson.",
+      "text": "The first customer was Jameson.",
       "t": "narrate"
     },
     {
@@ -117,13 +117,13 @@
     },
     {
       "char": "mateo",
-      "text": "Yeah.",
+      "text": "Yeah?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "This is a 2034 Tess. You know that?",
+      "text": "This is a 2034 Tess. You know what you've got?",
       "expr": "neutral",
       "t": "say"
     },
@@ -147,13 +147,13 @@
     },
     {
       "char": "mateo",
-      "text": "Yeah.",
+      "text": "The bus broke it.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Sit down. The four of you. There's coffee. The repair is going to take me about an hour and I want to do it now while I'm thinking about it. Jameson, get them coffees. Cups are under the counter.",
+      "text": "Sit down. All three of you. There's coffee. This is going to take me about an hour and I want to do it now, while I'm still mad at the bus. Jameson, cups are under the counter. You know where.",
       "expr": "neutral",
       "t": "say"
     },
@@ -190,7 +190,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert deck]Kai brought the board back to the front at twelve-five. The clamp marks were still on it. The repair was visible if you looked. The board was sound.",
+      "text": "[shot:insert deck]Kai brought the board back out just after noon. The clamp marks were still on it. The repair was visible if you looked. The board was sound.",
       "t": "narrate"
     },
     {
@@ -206,12 +206,12 @@
       "t": "say"
     },
     {
-      "text": "Mateo did not, for a count, do anything with his face.",
+      "text": "Mateo's face did the thing a thirteen-year-old's face does when he's trying very hard not to have one. Kai knew it. He'd worn it at thirteen.",
       "t": "narrate"
     },
     {
       "char": "mateo",
-      "text": "Thank you.",
+      "text": "Thank you. Seriously. Thank you.",
       "expr": "neutral",
       "t": "say"
     },
@@ -250,7 +250,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:closeup hans]At twelve-thirty Hans came across from the bakery. Hans was sixty-eight. He had been the baker on Hemlock since 1991.",
+      "text": "[shot:closeup hans]Around half past twelve Hans came across from the bakery. Hans was sixty-eight. He'd been the baker on Hemlock since 1991.",
       "t": "narrate"
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "char": "kai",
-      "text": "No.",
+      "text": "No. God. No.",
       "expr": "neutral",
       "t": "say"
     },
@@ -372,7 +372,7 @@
     },
     {
       "char": "kai",
-      "text": "It's not any of the regular things. It's a town thing. It's older than I am. It's older than you, maybe. I don't know yet. We're figuring it out. I am — Hans, I am with people who are figuring it out with me. I'm not by myself.",
+      "text": "It's not any of the regular things. It's a town thing. It's older than me. Maybe older than you. I don't know yet. We're figuring it out. I'm — Hans, I'm with people who are figuring it out with me. I'm not by myself.",
       "expr": "neutral",
       "t": "say"
     },
@@ -440,7 +440,7 @@
     },
     {
       "char": "kai",
-      "text": "Yes.",
+      "text": "Of course she did.",
       "expr": "neutral",
       "t": "say"
     },
@@ -464,7 +464,7 @@
     },
     {
       "char": "kai",
-      "text": "Yes.",
+      "text": "Yeah. I think so.",
       "expr": "neutral",
       "t": "say"
     },
@@ -533,7 +533,7 @@
       "t": "say"
     },
     {
-      "text": "Kai did not, for a count, ask the follow-up.",
+      "text": "Kai didn't ask the follow-up. He knew Hans well enough to know there wasn't going to be one.",
       "t": "narrate"
     },
     {
@@ -573,7 +573,7 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert bread]Kai stood at the counter and looked at the bread. He had not, in the four years he had known Hans without his grandmother in the room as the bridge, registered that Hans had this kind of weight in him.",
+      "text": "[shot:insert bread]Kai stood at the counter looking at the bread. In the four years he'd known Hans without his grandmother in the room as the bridge, he had never once noticed that Hans had this kind of weight in him.",
       "t": "narrate"
     },
     {
@@ -581,7 +581,7 @@
       "t": "narrate"
     },
     {
-      "text": "Kai sat down on the stool behind the counter and let himself not know what to do with that for a minute.",
+      "text": "Kai sat down on the stool behind the counter and let himself not know what to do with that. Another grown-up who'd been holding a piece of this the whole time. He was getting tired of finding them.",
       "t": "narrate"
     },
     {
@@ -589,7 +589,7 @@
       "t": "narrate"
     },
     {
-      "text": "Lena replied in two minutes: \"Yeah. He told me yesterday afternoon. He came by the bookstore at five. He said the same thing.\"",
+      "text": "Lena replied in two minutes: \"I know. He told me yesterday afternoon — came by the bookstore at five and said the same thing. Everybody in this town got the memo but us.\"",
       "t": "narrate"
     },
     {
@@ -597,7 +597,7 @@
       "t": "narrate"
     },
     {
-      "text": "The Tidewater Creamery driver came in at one-forty-five. A man Kai knew by face and not name, in the brown jacket all the Tidewater drivers wore, with a small clipboard. Soren wasn't picking up.",
+      "text": "The Tidewater Creamery driver came in a little before two — a man Kai knew by face and not name, in the brown jacket all the Tidewater drivers wore, with a small clipboard. Soren wasn't picking up.",
       "t": "narrate"
     },
     {
@@ -656,7 +656,7 @@
     },
     {
       "char": "kai",
-      "text": "All right. Call if you need.",
+      "text": "Okay. Call if you need anything. Anything.",
       "expr": "neutral",
       "t": "say"
     },
@@ -703,7 +703,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert window~]At three-twelve Roy walked past the front window. He was on the opposite side of Main, on the sidewalk in front of the laundromat. He was in the wax canvas. He had a paper cup from the Charging Station in one hand.",
+      "text": "[shot:insert window~]Midafternoon, Roy walked past the front window. He was on the far side of Main, on the sidewalk in front of the laundromat, in the wax canvas, with a paper cup from the Charging Station in one hand.",
       "t": "narrate"
     },
     {

@@ -89,7 +89,7 @@
       "t": "say",
       "char": "Cale",
       "expr": "neutral",
-      "text": "\"It's not nine yet.\""
+      "text": "\"You're early. I said afternoon. It's barely afternoon.\""
     },
     {
       "t": "say",
@@ -115,7 +115,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:establish]She told him. The phone call. Roy at the shop. The materials question. Tem saying it might be that bad. Lena needing to be somewhere that was not her apartment, the studio, or the bookstore for the eight hours until they all met at six."
+      "text": "[shot:establish]She told him. The phone call. Roy at the shop. The materials question. Tem saying it might be that bad. Lena needing to be somewhere that wasn't her apartment, or the studio, or the bookstore, for the five hours until they all met at six."
     },
     {
       "t": "narrate",

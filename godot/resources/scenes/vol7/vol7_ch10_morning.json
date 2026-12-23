@@ -34,43 +34,43 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert couch][mood:morning_bright]Kai woke at five-forty on the floor of Lena's living room. He had not, in three years, slept on the floor of her apartment. The floor was new because the couch had Finn on it and the bed had Lena and Tem.",
+      "text": "[shot:insert couch][mood:morning_bright]Kai woke before six on the floor of Lena's living room. Three years of coming over and he had never once slept on her floor. The floor was new because the couch had Finn on it and the bed had Lena and Tem.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert floorbed]He had put the braided rag rug from in front of the sink under his hip and a rolled-up sweater under his neck and the wool blanket Lena had pulled from the closet over the rest of him. He had slept five hours.",
+      "text": "[shot:insert floorbed]He'd put the braided rag rug from in front of the sink under his hip, a rolled-up sweater under his neck, and the wool blanket Lena pulled from the closet over the rest of him. Five hours. He'd take it.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert stains]He lay on his back a minute and looked at the ceiling. The ceiling had three water stains in a configuration Lena had once explained was proof her upstairs neighbor's bathtub leaked at the back-right corner of its drain ring.",
+      "text": "[shot:insert stains]He lay on his back and looked at the ceiling. Three water stains, in a configuration Lena had once explained was proof that her upstairs neighbor's bathtub leaked at the back-right corner of its drain ring. She had explained it with diagrams.",
       "t": "narrate"
     },
     {
-      "text": "The stains had been there since 2050. The leak had been fixed in 2051. The stains had not been painted over because Lena had said, the night she told him, that painting them over would be a lie she did not want to live with.",
+      "text": "The stains had been there since 2050. The leak had been fixed in 2051. She'd never painted over them because, she said the night she told him, painting them over would be a lie she didn't want to live with. That was Lena. That had been Lena at twelve.",
       "t": "narrate"
     },
     {
-      "text": "He could hear, from the bedroom, Lena's breath and Tem's. The two of them had gone to bed at maybe eleven-thirty.",
+      "text": "From the bedroom he could hear Lena breathing, and Tem. They'd gone to bed around eleven-thirty.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bedroom_door]Lena had been at the bedroom door for a beat looking back at the three of them and had said: all right, we're going to sleep, knock if you need us.",
+      "text": "[shot:insert bedroom_door]Lena had stood at the bedroom door a beat, looking back at the three of them, and said: all right, we're going to sleep, knock if you need us.",
       "t": "narrate"
     },
     {
-      "text": "The we in we're going to sleep had been the we of a couple four days old, and Kai had heard it and not commented.",
+      "text": "The we in we're going to sleep had been the we of a couple four days old. Kai had heard it and not said anything. Twelve years of saying something about everything, and he'd let that one go by.",
       "t": "narrate"
     },
     {
-      "text": "Finn on the couch was, by what Kai could see, also awake. Finn was on his back with his hands folded across his chest. Finn's eyes were closed. Finn's breath was the breath of a person who was awake and pretending not to be.",
+      "text": "Finn, on the couch, was awake too. On his back, hands folded on his chest, eyes shut, breathing like a person who is awake and pretending not to be. He'd been doing that since they were nine. It had never once fooled anybody.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert mural]The patch on the Starfish Nebula mural was not visible from his position on the floor. At one in the morning before he had lain down he had gone to the window with a glass of water and looked. The fourth patch had grown overnight.",
+      "text": "[shot:insert mural]From the floor you couldn't see the patch on the Starfish Nebula. Around one, before he lay down, he'd gone to the window with a glass of water and looked. The fourth patch had grown.",
       "t": "narrate"
     },
     {
-      "text": "The octopus had been gone since Monday by Lena's account. The patch now was past where the octopus had been, into the section where Lena had painted a triangular kite of starfish over what was meant to be a tide pool.",
+      "text": "By Lena's account the octopus had been gone since Monday. The patch was past where the octopus had been now, into the section where she'd painted a triangular kite of starfish over what was meant to be a tide pool.",
       "t": "narrate"
     },
     {
@@ -78,11 +78,11 @@
       "t": "narrate"
     },
     {
-      "text": "He had stood at the window with the water for some minutes. He had drunk the water. He had gone back to the rug.",
+      "text": "He'd stood at the window with the water a long time. He drank it. He went back to the rug.",
       "t": "narrate"
     },
     {
-      "text": "[view:lena_apartment_night_ch10][shot:insert sink]He sat up. The light at five-forty through the kitchen window made the apartment look like the apartment of a person he did not know. He stood up. He folded the rug back to its place in front of the sink. He folded the blanket.",
+      "text": "[view:lena_apartment_night_ch10][shot:insert sink]He sat up. The early light through the kitchen window made the apartment look like the apartment of somebody he didn't know. He got up, put the rug back in front of the sink, folded the blanket.",
       "t": "narrate"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "char": "kai",
-      "text": "Hey, Kai.",
+      "text": "Hey yourself. You're still a terrible fake sleeper.",
       "expr": "neutral",
       "t": "say"
     },
@@ -131,25 +131,25 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]I'm okay. I was lying here listening to the rain.",
+      "text": "[shot:closeup person]I'm okay. I was lying here listening to the rain. It's got a lot to say this week.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]It always does.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "What time.",
+      "text": "What time is it.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Five-forty.",
+      "text": "Early. Before six.",
       "expr": "neutral",
       "t": "say"
     },
@@ -164,11 +164,11 @@
       "t": "narrate"
     },
     {
-      "text": "Kai went to the kitchen. He put the kettle on. The kettle was the steel one Lena had bought at Margit's two summers ago for nine tokens.",
+      "text": "Kai went to the kitchen and put the kettle on — the steel one Lena bought at Margit's two summers ago for nine tokens.",
       "t": "narrate"
     },
     {
-      "text": "She had told him once that it was the kettle her grandmother had used in Salem when Lena was a child. He pulled the cone filter down from the shelf above the stove and the bag of the dark French from the cabinet.",
+      "text": "She'd told him once it was the kettle her grandmother used in Salem when Lena was little. He pulled the cone filter down from the shelf over the stove and the bag of dark French from the cabinet.",
       "t": "narrate"
     },
     {
@@ -176,7 +176,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert grinder]He ground them in the hand grinder Lena kept on the counter — a thing he had never used and had to figure out by holding it briefly before he started — and his hands at the grinder were, this morning, steady in a way they had not been on Tuesday at the bench.",
+      "text": "[shot:insert grinder]He ground them in the hand grinder Lena kept on the counter — he'd never used it and had to hold it a second to work it out — and his hands, this morning, were steady in a way they hadn't been on Tuesday at the bench.",
       "t": "narrate"
     },
     {
@@ -187,19 +187,19 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "It's the one thing in this apartment that does.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "You want eggs.",
+      "text": "You want eggs?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I'll do them. You're doing coffee.",
+      "text": "You do them. I'm on coffee.",
       "expr": "neutral",
       "t": "say"
     },
@@ -210,19 +210,19 @@
       "t": "say"
     },
     {
-      "text": "Finn opened the fridge. There were four eggs in the carton on the second shelf and the small block of cheddar Lena bought from the cheese-factory truck on Wednesdays. He took the eggs. He took the cheese.",
+      "text": "Finn opened the fridge. Four eggs in the carton on the second shelf and the little block of cheddar Lena buys off the cheese-factory truck on Wednesdays. He took the eggs. He took the cheese.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bread]He took the heel of a loaf that had to be Hans's bread by the way it was wrapped. He put the cast iron on the stove. He turned the burner. The kettle came up at five fifty-eight.",
+      "text": "[shot:insert bread]And the heel of a loaf that had to be Hans's, by the way it was wrapped. He put the cast iron on the stove and turned the burner. The kettle came up.",
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_pour 0.35]Kai poured. He brought one cup to the bedroom door and stood there a beat without knocking and decided against. He set the cup on the side table outside the bedroom where Lena kept the lamp she did not use.",
+      "text": "[sfx:vn_pour 0.35]Kai poured. He carried one cup to the bedroom door and stood there a beat without knocking, and decided against it. He set the cup on the side table outside the bedroom, by the lamp Lena never used.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert lamp]The lamp had not been used since he had been coming over. He set the cup beside the lamp and went back to the kitchen.",
+      "text": "[shot:insert lamp]The lamp hadn't been on once in all the time he'd been coming over. He set the cup beside it and went back to the kitchen.",
       "t": "narrate"
     },
     {
@@ -233,19 +233,19 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]How can you tell.",
+      "text": "[shot:closeup person_b]How can you possibly tell.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Heard the bed when she rolled over a minute ago. She'll come out before the eggs are done.",
+      "text": "The bed, when she rolled over just now. She'll be out before the eggs are.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]You and your ears.",
       "expr": "neutral",
       "t": "say"
     },
@@ -256,18 +256,18 @@
       "t": "show"
     },
     {
-      "text": "[shot:insert window]She came out at six-oh-three. Lena was in the flannel she had been in last night and the wool socks. Her hair was pulled back. She came into the kitchen, saw the cup outside the bedroom door, picked it up, walked to the chair by the window, sat down, drank.",
+      "text": "[shot:insert window]She came out a few minutes later in last night's flannel and the wool socks, hair pulled back, saw the cup outside the bedroom door, picked it up, walked to the chair by the window, sat, and drank.",
       "t": "narrate"
     },
     {
       "char": "lena",
-      "text": "Thanks.",
+      "text": "Thank you. You're a saint. A tired, ugly saint.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "t": "say"
     },
@@ -296,7 +296,7 @@
       "t": "say"
     },
     {
-      "text": "The three of them did not, for a while, talk. The rain on the roof had thinned since two-something in the morning. The kitchen window was the same gray-blue as the ceiling stains. Kai could hear the early traffic on Hemlock.",
+      "text": "For a while the three of them didn't talk. The rain had thinned sometime in the night. The kitchen window was the same gray-blue as the ceiling stains. Kai could hear the early traffic on Hemlock.",
       "t": "narrate"
     },
     {
@@ -312,7 +312,7 @@
       "t": "narrate"
     },
     {
-      "text": "After the eggs Lena got up to make more coffee. She stood at the counter with her back to them and worked the cone and the kettle. She did not, for a long count, say anything.",
+      "text": "After the eggs Lena got up to make more coffee. She stood at the counter with her back to them, working the cone and the kettle, and didn't say anything for a long time.",
       "t": "narrate"
     },
     {
@@ -329,13 +329,13 @@
     },
     {
       "char": "lena",
-      "text": "Forty-three this time. From the moment I woke up until I sat up. It was just there.",
+      "text": "Forty-three this time. From the second I woke up until I sat up. It was just there.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I was not writing it down, but the count was — the count was just there in my head, the way a song is in your head when you wake up and you cannot make it stop. Forty-three by the time my feet were on the floor.",
+      "text": "I wasn't writing it. But the count was — it was just there in my head, the way a song's in your head when you wake up and you can't make it stop. Forty-three by the time my feet hit the floor.",
       "expr": "serious",
       "t": "say"
     },
@@ -351,25 +351,25 @@
     },
     {
       "char": "lena",
-      "text": "It used to be the word. Now it's the count. The number forty-three was the thing I woke up with. Not the word. Just the number that the word would have been if I had been writing it.",
+      "text": "It used to be the word. Now it's the count. I woke up with forty-three. Not the word. Just the number the word would've been if I'd been writing it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Have you been writing it.",
+      "text": "[shot:closeup person_b]Have you been writing it?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Not since the drive up. I have not written it once in the apartment in six days. I have been — I have been letting myself not. The count came anyway.",
+      "text": "Not since the drive up. Not once in the apartment in six days. I've been — letting myself not. The count came anyway.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "The count was the count of what I would have been writing if I had been doing the thing the substrate wanted me to do.",
+      "text": "It's the count of what I'd be writing if I was doing what the substrate wants me to do. It's keeping score, Kai. Something is keeping score of me.",
       "expr": "serious",
       "t": "say"
     },
@@ -379,7 +379,7 @@
     },
     {
       "char": "lena",
-      "text": "Tem said the leak takes the shape of the thing each of us already had inside. The thing I had inside was the count, apparently. Not the word. The word was the shape the count took the first time. Now the count is happening without the word.",
+      "text": "Tem says the leak takes the shape of whatever each of us already had inside. Apparently what I had inside was a count. The word was just the shape the count took the first time. Now it's the count with no word at all.",
       "expr": "serious",
       "t": "say"
     },
@@ -391,7 +391,7 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "You think?",
       "expr": "serious",
       "t": "say"
     },
@@ -403,18 +403,18 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]I'm going to tell Tem. I was telling you.",
+      "text": "[shot:closeup person]I'm going to tell Tem. I was telling you. You used to like being told first.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "...I still do.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:establish]The three of them were quiet again.",
+      "text": "[shot:establish]Quiet again, the three of them.",
       "t": "narrate"
     },
     {
@@ -431,49 +431,49 @@
     },
     {
       "char": "finn",
-      "text": "The crow was in a room I have not been in. The room was — it was the kind of room a person has been in but a person has not been in for a long time. The kind of room where the dust on the windowsill is older than the wallpaper.",
+      "text": "The crow was in a room I've never been in. The kind of room a person has been in, but not for a long time. Where the dust on the windowsill is older than the wallpaper.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "The crow was on a chair in the middle of the room and the crow was waiting. I came into the room. The crow looked at me. The crow said — the crow said a thing I cannot remember now. The thing was a word. The word was not English.",
+      "text": "The crow was on a chair in the middle of the room, waiting. I came in. It looked at me. It said — something. I can't remember it now. It was a word. It wasn't English.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "I do not — I do not speak the word. The crow said the word twice. Then the dream was over.",
+      "text": "I don't speak the word. It said it twice. Then the dream was over.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]The crow has been saying words to you.",
+      "text": "[shot:closeup person_b]So the crow talks to you now.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Not until last night. The crow at the apartment has not said anything in nine months. The dream was the first time.",
+      "text": "Not till last night. The crow at the apartment hasn't said anything in nine months. The dream was the first time.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "What are you going to do.",
+      "text": "So what are you going to do?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "I am going to drive to Cape Perpetua tomorrow. The crow's been on the dashboard since I got here. I'll bring the crow. I'll bring the wood. I'll walk the headland trail. If the crow says the word again, the crow says it.",
+      "text": "Drive out to Cape Perpetua tomorrow. The crow's been on the dashboard since I got here. I'll bring the crow. I'll bring the wood. I'll walk the headland trail. If the crow says the word again, it says it.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "If the crow does not say it, the crow does not. I am going to let the crow tell me what comes next.",
+      "text": "If it doesn't, it doesn't. I'm going to let the crow tell me what comes next.",
       "expr": "serious",
       "t": "say"
     },
@@ -491,13 +491,13 @@
     },
     {
       "char": "kai",
-      "text": "Why not today.",
+      "text": "Why not today?",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Because today the four of us need to be in a room together. I cannot drive out of town today and leave you to figure out the rest. Tomorrow.",
+      "text": "Because today the four of us need to be in one room. I'm not driving out of town and leaving you to figure out the rest. Tomorrow.",
       "expr": "serious",
       "t": "say"
     },
@@ -508,7 +508,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish]Finn said, \"Kai. What about you.\" Kai did not, for a beat, answer. He had been waiting for one of them to ask since he had come into the apartment at midnight and had not been able, when Tem had asked him at the door how he was, to say.",
+      "text": "[shot:establish]Then Finn said, \"Kai. What about you.\" And Kai didn't answer right away. He'd been waiting for one of them to ask since he came in at midnight and couldn't, when Tem asked him at the door how he was, say.",
       "t": "narrate"
     },
     {
@@ -518,24 +518,24 @@
       "t": "say"
     },
     {
-      "text": "The two of them looked at him.",
+      "text": "The two of them stared at him.",
       "t": "narrate"
     },
     {
       "char": "kai",
-      "text": "One of the sticks Tem brought to the cabin. I tried last Thursday and gave up at twenty minutes because my hands were not doing what I wanted them to. I want to try again.",
+      "text": "One of the sticks Tem brought up to the cabin. I tried last Thursday and quit at twenty minutes because my hands wouldn't do what I told them. I want to try again.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "The ferret in the dream is — the ferret is louder this week than last. The basement is louder. The talking is louder. I keep — I keep going to the dream and I keep not getting where the dream is taking me.",
+      "text": "The ferret's louder this week. The basement's louder. The talking's louder. I keep going into the dream and I keep not getting where it's taking me.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I want to take the dream as far as it goes. The stick is — the stick is the way.",
+      "text": "I want to take it as far as it goes. The stick's the way. I'm — pretty sure the stick's the way.",
       "expr": "neutral",
       "t": "say"
     },
@@ -547,13 +547,13 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Tem said the substrate is leaking. Tem said the leak is what's been doing this to us. Playing the stick is — playing the stick is putting yourself further into the substrate. Are you sure that is the right way.",
+      "text": "[shot:closeup person]Tem says the substrate's leaking. Tem says the leak is what's doing this to us. Playing the stick is climbing further into it. On purpose. Are you sure that's the way? Or is it just the way that's in front of you?",
       "expr": "neutral",
       "t": "say"
     },
@@ -571,37 +571,37 @@
     },
     {
       "char": "kai",
-      "text": "I am not sure. I am — I am not. I have been thinking about it since Saturday. The ferret is not stopping. The basement is not stopping. The talking is not stopping.",
+      "text": "I'm not sure. I'm not. I've been chewing on it since Saturday. The ferret isn't stopping. The basement isn't stopping. The talking isn't stopping.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "The substrate is doing what the substrate is doing whether I play the stick or not. The stick is the only thing I have not tried. I want to try.",
+      "text": "It's doing what it's doing whether I sit down with the stick or not. The stick's the only thing I haven't tried. Let me try, Lena.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "When.",
+      "text": "When?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]This afternoon. I want to go up to the cabin after the bakery is open. I want Tem to be there with me when I play. The reader is at the cabin. The sticks are at the cabin.",
+      "text": "[shot:closeup person_b]This afternoon. I want to go up to the cabin once the bakery's open. I want Tem there when I play. The reader's at the cabin. The sticks are at the cabin.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Tem and the cabin.",
+      "text": "Tem and the cabin. Of course.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "Tem and the cabin.",
       "expr": "neutral",
       "t": "say"
     },
@@ -619,18 +619,18 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person]Yeah, Kai.",
+      "text": "[shot:closeup person]What, Kai.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "You should come up. After the Grind closes. You and Finn. Be there for the after part. The way Tem was for me when she texted us on Saturday. Be there for the after.",
+      "text": "Come up after. After the Grind closes. You and Finn. Be there for the after part — the way Tem was there for me when she texted us Saturday. Just be there for the after.",
       "expr": "neutral",
       "t": "say"
     },
     {
-      "text": "[shot:establish_c]She did not, for a count, respond.",
+      "text": "[shot:establish_c]She didn't answer for a while.",
       "t": "narrate"
     },
     {
@@ -647,7 +647,7 @@
     },
     {
       "char": "finn",
-      "text": "Yeah.",
+      "text": "I know.",
       "expr": "neutral",
       "t": "say"
     },
@@ -659,13 +659,13 @@
     },
     {
       "char": "finn",
-      "text": "I'll come up.",
+      "text": "I'll come up. I always come up.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Okay.",
+      "text": "[shot:closeup person_b]Okay. Good.",
       "expr": "neutral",
       "t": "say"
     },
@@ -678,7 +678,7 @@
       "t": "hide"
     },
     {
-      "text": "[shot:establish]Tem came out at six-twenty-two. She was in the wool sweater she had been in yesterday and the jeans and the wool socks.",
+      "text": "[shot:establish]Tem came out a little after six, in yesterday's wool sweater, the jeans, the wool socks.",
       "t": "narrate"
     },
     {
@@ -686,7 +686,7 @@
       "t": "narrate"
     },
     {
-      "text": "She came into the kitchen and stopped at the doorway and looked at the three of them at the table.",
+      "text": "She stopped in the kitchen doorway and looked at the three of them at the table. The three of them looked back. For a second it felt like being caught.",
       "t": "narrate"
     },
     {
@@ -725,19 +725,19 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]Kai is going to play the stick.",
+      "text": "[shot:closeup tem]Kai's going to play the stick.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "How do you do that.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "You decided that on the drive down from Tuesday night, or this morning.",
+      "text": "You decided on the drive down last night, or this morning?",
       "expr": "neutral",
       "t": "say"
     },
@@ -753,7 +753,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]All right. Which stick.",
+      "text": "[shot:closeup tem]All right. Which stick?",
       "expr": "neutral",
       "t": "say"
     },
@@ -765,13 +765,13 @@
     },
     {
       "char": "tem",
-      "text": "I'll tell you when we get to the cabin. I want to think about it during the drive. It matters which one. The wrong one would be a waste of the playing.",
+      "text": "I'll tell you at the cabin. I want to think about it on the drive. It matters which one. The wrong one would waste the playing.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup kai]Okay.",
+      "text": "[shot:closeup kai]No pressure.",
       "expr": "neutral",
       "t": "say"
     },
@@ -783,7 +783,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "That's the plan.",
       "expr": "neutral",
       "t": "say"
     },
@@ -795,13 +795,13 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "They'll be there.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Okay.",
+      "text": "Good.",
       "expr": "neutral",
       "t": "say"
     },
@@ -811,25 +811,25 @@
     },
     {
       "char": "tem",
-      "text": "You all right with this.",
+      "text": "You all right with this?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Tem. I'm — I am scared for him. I am also — I am also at the place where what I think doesn't matter. The ferret is not stopping. The substrate is not stopping. Kai is going to do what Kai is going to do.",
+      "text": "Tem. I'm — I'm scared for him. And I'm at the place where what I think doesn't matter. The ferret isn't stopping. The substrate isn't stopping. Kai's going to do what Kai's going to do. He's been doing it since he was thirteen.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I am all right with it because there is not a version of this morning where I am not.",
+      "text": "I'm all right with it because there isn't a version of this morning where I'm not.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "That's honest.",
       "expr": "neutral",
       "t": "say"
     },
@@ -845,13 +845,13 @@
     },
     {
       "char": "lena",
-      "text": "The kite is half gone. The patch from the octopus is into the kite now. By tomorrow it'll be into the section with the radio tower.",
+      "text": "The kite's half gone. The patch from the octopus is into the kite now. By tomorrow it'll be into the radio tower.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say"
     },
@@ -863,19 +863,19 @@
     },
     {
       "char": "kai",
-      "text": "I haven't looked this morning. I'll look on the way to the shop.",
+      "text": "I haven't looked yet. I'll look on the way to the shop. I'm trying not to look at things before coffee.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Are you opening the shop.",
+      "text": "You're opening the shop?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "I'm opening it. Sunday and Monday closed was enough. Today I open. I'll do the morning and then I'll drive up at eleven. The shop closes at eleven on Wednesdays and I'm not staying past.",
+      "text": "I'm opening it. Sunday and Monday closed was enough. I'll do the morning and drive up at eleven. Wednesdays I close at eleven anyway, and I'm not staying a minute past.",
       "expr": "neutral",
       "t": "say"
     },
@@ -899,7 +899,7 @@
     },
     {
       "char": "kai",
-      "text": "What is the stick going to be like.",
+      "text": "What's the stick going to be like?",
       "expr": "neutral",
       "t": "say"
     },
@@ -909,37 +909,37 @@
     },
     {
       "char": "tem",
-      "text": "Kai. I am not going to be able to tell you. I have played a number of sticks for a number of years. They are different every time. The sticks I have played twice have been different the second time.",
+      "text": "Kai. I can't tell you. I've played a lot of sticks for a lot of years. They're different every time. The ones I've played twice were different the second time.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The sticks I have played five times have been different the fifth time than the second.",
+      "text": "The ones I've played five times were different the fifth time than the second.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The stick I have been playing for the past three weeks — Estuary 7 — has become a thing I do not have words for, partly because what is happening in it has been about me,",
+      "text": "The one I've been playing these three weeks — Estuary 7 — has turned into something I don't have words for. Partly because what's happening in it has been about me,",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "and the playing of a stick is one of the more private things a person can do, and partly because the substrate in it has been doing what it has been doing since the second week of July.",
+      "text": "and playing a stick is about the most private thing a person can do, and partly because the substrate in it has been doing what it does since the second week of July.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I am not the person to tell you what the stick is going to be like. I am going to tell you what I can. I am going to be in the room when you come out. I am going to ask you what you saw. I am going to listen.",
+      "text": "I'm not the person to tell you what it'll be like. I'll tell you what I can. I'll be in the room when you come out. I'll ask you what you saw. And I'll listen.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I am going to not, when you tell me what you saw, tell you what I have seen. We are going to do this one stick at a time. We are going to do it as carefully as I know how to do it.",
+      "text": "And when you tell me what you saw, I won't tell you what I've seen. One stick at a time. As carefully as I know how.",
       "expr": "serious",
       "t": "say"
     },
@@ -957,67 +957,67 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "...Here it comes.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[beat:chill][shot:closeup tem~]You should know that the sticks are not, in the place we are about to put you, safe.",
+      "text": "[beat:chill][shot:closeup tem~]You should know the sticks aren't safe. Not where we're about to put you.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "People who play sticks the way the people who really play them play them have come out of sticks — have come out of experiences — having lost time. Having lost weight.",
+      "text": "People who play them the way the people who really play them play them have come out having lost time. Having lost weight.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Having had relationships they were in dissolve over the next six months because the people they came out as were not, by every measure that mattered to the people who loved them, the same people who went in.",
+      "text": "Having the people they were with leave them in the next six months, because the person who came out wasn't — by every measure that mattered to the people who loved them — the person who went in.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The sticks are popular because the experiences in them are extraordinary. The experiences are extraordinary because the substrate gives them. The substrate [wave amp=6 freq=2]gives them by taking[/wave].",
+      "text": "The sticks are popular because what's in them is extraordinary. What's in them is extraordinary because the substrate gives it. The substrate [wave amp=6 freq=2]gives them by taking[/wave].",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:establish_c]The taking is what we are walking you into.",
+      "text": "[shot:establish_c]The taking is what we're walking you into.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I would not, if you were not already in the substrate up to your collar by virtue of the ferret in the dream, recommend the playing.",
+      "text": "If you weren't already in the substrate up to your collar because of the ferret, I wouldn't recommend this.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I am recommending the playing because the substrate has decided you are in this whether or not you sit down with the stick.",
+      "text": "I'm recommending it because the substrate's decided you're in this whether you sit down with the stick or not.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]The sitting down with the stick is — the sitting down is the version of being-in-this where you have a chair and a reader and a person in the room with you. I am the person in the room with you.",
+      "text": "[shot:closeup tem]Sitting down with the stick is the version of being in this where you get a chair and a reader and a person in the room with you. I'm the person in the room.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The chair is the chair at the cabin in front of the wood stove. The reader is the reader my grandfather kept at the cabin from 2042 until I inherited it in 2046. The reader is a good reader.",
+      "text": "The chair's the one by the wood stove. The reader's the one my grandfather kept at the cabin from 2042 until I inherited it in 2046. It's a good reader.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "The reader is not, by anything I know, the source of the trouble. The trouble is the substrate. The reader is just the door.",
+      "text": "The reader isn't the trouble. The trouble is the substrate. The reader's just the door.",
       "expr": "serious",
       "t": "say"
     },
@@ -1035,46 +1035,46 @@
     },
     {
       "char": "kai",
-      "text": "You have been thinking about this for some time.",
+      "text": "You've been thinking about this for a while.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]I have been thinking about you playing a stick since 2050.",
+      "text": "[shot:closeup tem]I've been thinking about you playing a stick since 2050.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Jesus.",
+      "text": "Jesus, Tem.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "I have not, in those two years, recommended it. I have been waiting for the moment you needed it. The moment is this Wednesday morning. I am — I am sorry it has been the moment for some time and I did not tell you.",
+      "text": "In two years I never recommended it. I was waiting for the moment you'd need it. It's this Wednesday morning. And I'm sorry — it's been the moment for a while, and I didn't tell you.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:establish_b]I did not know how to tell you. The not-knowing-how was my failure, and I am holding it, and I am going to tell you everything I should have told you over the past two years on the drive up. We have an hour. I will use the hour.",
+      "text": "[shot:establish_b]I didn't know how. Not knowing how was my failure, and I'm holding it. On the drive up I'll tell you everything I should've told you these two years. We've got an hour. I'll use the hour.",
       "expr": "serious",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "Use the whole hour.",
       "expr": "serious",
       "t": "say"
     },
     {
-      "text": "[shot:establish]Tem went into the bathroom at six-forty. The shower came on. The pipes did the low knocking that Lena had told him once was something to do with the water-pressure tank in the building's basement and was,",
+      "text": "[shot:establish]Tem went to shower. The pipes did their low knocking — something about the pressure tank in the building's basement, Lena had told him once,",
       "t": "narrate"
     },
     {
-      "text": "by the landlord's calculation, not worth fixing because the building was a hundred and four years old and there were eight other plumbing problems ahead of it on the list.",
+      "text": "which by the landlord's math wasn't worth fixing, because the building was a hundred and four years old and there were eight plumbing problems ahead of it on the list.",
       "t": "narrate"
     },
     {
@@ -1113,13 +1113,13 @@
     },
     {
       "char": "lena",
-      "text": "I know. The Grind. Soren is sick anyway. Wren comes in at six-eleven on Fridays and it's Wednesday.",
+      "text": "I know. The Grind. Soren's sick anyway. Wren comes in at six-eleven on Fridays and it's Wednesday.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "The morning rush is the cortado man and the woman with the syrup question and the brother-and-sister pair to the bus, and they can have their day at the Charging Station for once. I'll text Soren that I'm sick. I'll text Petra.",
+      "text": "The morning rush is the cortado man and the woman with the syrup question and the brother and sister catching the bus. They can have a day at the Charging Station for once. I'll text Soren I'm sick. I'll text Petra.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1149,7 +1149,7 @@
     },
     {
       "char": "lena",
-      "text": "I slept six. I'm fine. I want to come up.",
+      "text": "I slept six. I'm fine. I want to come up. Don't make me fight you for it. I'll win. I always win.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1165,13 +1165,13 @@
     },
     {
       "char": "kai",
-      "text": "Tem said you'll be at the cabin when I come out. She said you. You and Finn after work. That's what Tem said.",
+      "text": "Tem said you'll be at the cabin when I come out. You. You and Finn, after work. That's what Tem said.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Tem said that ten minutes ago when she did not know I had had the count for forty-three this morning. I want to come up. I am — I am asking. I am not asking you. I am telling you what I want, and I am asking myself, and I am deciding.",
+      "text": "Tem said that ten minutes ago, before she knew I woke up at forty-three. I want to come up. I'm not asking you. I'm telling you what I want, and I'm asking myself, and I'm deciding.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1183,24 +1183,24 @@
     },
     {
       "char": "lena",
-      "text": "Yeah.",
+      "text": "What.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "You should tell Tem.",
+      "text": "Tell Tem.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "I'll tell her when she's out of the shower.",
+      "text": "I'll tell her when she's out of the shower. God. You two.",
       "expr": "neutral",
       "t": "say"
     },
     {
-      "text": "[shot:establish]At six fifty-one Tem came out of the bathroom in the wool sweater and the jeans she had been in. Her hair was wet. The blue was bluer wet than it had been dry.",
+      "text": "[shot:establish]When Tem came out she was back in the sweater and jeans, hair wet. The blue was bluer wet.",
       "t": "narrate"
     },
     {
@@ -1221,7 +1221,7 @@
     },
     {
       "char": "lena",
-      "text": "You're not going to argue.",
+      "text": "You're not going to argue?",
       "expr": "neutral",
       "t": "say"
     },
@@ -1245,19 +1245,19 @@
     },
     {
       "char": "lena",
-      "text": "And.",
+      "text": "And?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "[shot:closeup tem]And I changed my mind. The count's at forty-three. You're not going to sit at this apartment all day waiting. Come up.",
+      "text": "[shot:closeup tem]And I changed my mind. The count's at forty-three. You're not sitting in this apartment all day waiting. Come up.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Okay.",
+      "text": "Okay. Good. Okay.",
       "expr": "neutral",
       "t": "say"
     },
@@ -1269,7 +1269,7 @@
     },
     {
       "char": "finn",
-      "text": "[shot:closeup finn]I'll be at the apartment. I'll drive up at three after I close out at the co-op. If the crow does anything I'll come up sooner.",
+      "text": "[shot:closeup finn]I'll be here. I'll drive up after I close out at the co-op, around three. If the crow does anything, sooner.",
       "expr": "neutral",
       "t": "say"
     },

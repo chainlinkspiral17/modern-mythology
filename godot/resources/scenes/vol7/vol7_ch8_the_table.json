@@ -11,7 +11,7 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert table][mood:lunch][air:rain]Kai brought the soup to the small kitchen table at six-twenty-something."
+      "text": "[shot:insert table][mood:lunch][air:rain]Kai brought the soup to the little kitchen table."
     },
     {
       "t": "narrate",
@@ -19,7 +19,7 @@
     },
     {
       "t": "narrate",
-      "text": "Lena watched him do it. She had not seen Kai cook for a group in maybe two years."
+      "text": "Lena watched him do it. She hadn't seen Kai cook for more than one person in maybe two years. She'd forgotten how he did it — like it was a job somebody had to do and it might as well be him."
     },
     {
       "t": "narrate",
@@ -31,7 +31,7 @@
     },
     {
       "t": "narrate",
-      "text": "The table was a small round oak from the seventies that had a wobble in one leg she had been meaning to shim for a year."
+      "text": "The table was a small round oak from the seventies with a wobble in one leg she'd been meaning to shim for a year."
     },
     {
       "t": "narrate",
@@ -59,7 +59,7 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"I know.\""
+      "text": "\"I know. I've known for a year. It's a whole thing.\""
     },
     {
       "t": "say",
@@ -71,13 +71,13 @@
       "t": "say",
       "char": "Lena",
       "expr": "neutral",
-      "text": "\"Thanks.\""
+      "text": "\"My hero.\""
     },
     {
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"Everybody eat.\""
+      "text": "\"Everybody eat. Talk after. House rule.\""
     },
     {
       "t": "narrate",
@@ -105,7 +105,7 @@
       "t": "say",
       "char": "Tem",
       "expr": "neutral",
-      "text": "\"I want to say it now while we have eaten and before we go any further. I have been sitting with it since this morning. I owe you all an apology and I want to give it before we figure out what we do next.\""
+      "text": "\"I want to say it now — after we've eaten, before we go any further. I've been sitting with it since this morning. I owe all of you an apology, and I want to give it before we decide what we do next.\""
     },
     {
       "t": "say",
@@ -123,7 +123,7 @@
       "t": "say",
       "char": "Kai",
       "expr": "neutral",
-      "text": "\"All right.\""
+      "text": "\"Okay. Floor's yours.\""
     },
     {
       "t": "narrate",

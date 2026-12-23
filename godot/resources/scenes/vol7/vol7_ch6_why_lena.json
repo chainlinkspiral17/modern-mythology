@@ -60,7 +60,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "warm",
-   "text": "[beat:still][shot:closeup lena]\"Are you all right.\""
+   "text": "[beat:still][shot:closeup lena]\"Cale. Are you okay?\""
   },
   {
    "t": "say",
@@ -72,7 +72,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"You don't have to be.\""
+   "text": "\"You don't have to be sorry.\""
   },
   {
    "t": "say",

@@ -34,23 +34,23 @@
       "t": "show"
     },
     {
-      "text": "[mood:morning_bright]Kai opened the shop at seven-twenty. He had walked over from Lena's in the rain that had picked up again after he left. The rain on Main was the same rain it had been since Tuesday afternoon.",
+      "text": "[mood:morning_bright]Kai opened the shop a little after seven. He'd walked over from Lena's in the rain, which picked up again the minute he left, because of course it did. The rain on Main was the same rain it had been since Tuesday afternoon. It was starting to feel personal.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert sanderling]The patch on the sanderling mural across from Board Lords was bigger than it had been yesterday morning. He stopped on the sidewalk in front of it and looked. The sanderling's body was now most of the way gone.",
+      "text": "[shot:insert sanderling]The patch on the sanderling mural across from Board Lords was bigger than yesterday. He stopped on the sidewalk and looked. The sanderling's body was most of the way gone.",
       "t": "narrate"
     },
     {
-      "text": "The patch had taken the head this week. The bird had been a sanderling on a wet beach at low tide and was now, by the substrate's quiet expansion, mostly a flat black shape with a beak and one foot.",
+      "text": "The patch had taken the head this week. It had been a sanderling on a wet beach at low tide; now, by the substrate's quiet expansion, it was mostly a flat black shape with a beak and one foot.",
       "t": "narrate"
     },
     {
-      "text": "[sfx:vn_light_switch 0.5 @69%]He did not, this morning, do anything about it. He went into the shop. He flipped the CLOSED to OPEN. He turned on the back light. He put the kettle out.",
+      "text": "[sfx:vn_light_switch 0.5 @69%]He didn't do anything about it. What was there to do. He went in, flipped CLOSED to OPEN, turned on the back light, put the kettle out.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert window]He stood at the front window for a count and drank coffee out of the chipped Tidewater mug Devon had left when he moved.",
+      "text": "[shot:insert window]He stood at the front window and drank coffee out of the chipped Tidewater mug Devon left when he moved.",
       "t": "narrate"
     },
     {
@@ -65,7 +65,7 @@
       "transition": "dissolve"
     },
     {
-      "text": "Hans came across from the bakery at seven-thirty-two. Hans was in the apron and the flour and the not-having-put-a-coat-on. He had bread in the cloth.",
+      "text": "Hans came across from the bakery at half past seven — apron, flour, no coat, as if rain were a rumor. He had bread in the cloth.",
       "t": "narrate"
     },
     {
@@ -100,7 +100,7 @@
     },
     {
       "char": "kai",
-      "text": "Yeah, Hans.",
+      "text": "Today's — yeah. Today's something, Hans.",
       "expr": "neutral",
       "t": "say"
     },
@@ -135,7 +135,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:insert door]He set it on the counter. Hans, who did not stay in conversation past the point his hands had something to be doing somewhere else, was about to turn for the door when he stopped.",
+      "text": "[shot:insert door]He set it on the counter. Hans, who never stayed in a conversation past the point his hands had somewhere else to be, was turning for the door when he stopped.",
       "t": "narrate"
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]Yeah.",
+      "text": "[shot:closeup person]What, Hans.",
       "expr": "neutral",
       "t": "say"
     },
@@ -158,7 +158,7 @@
     },
     {
       "char": "kai",
-      "text": "Per.",
+      "text": "Per?",
       "expr": "neutral",
       "t": "say"
     },
@@ -176,13 +176,13 @@
     },
     {
       "char": "hans",
-      "text": "[shot:closeup person_b]He was. He came home Tuesday. He has been at my house since Tuesday afternoon. He has been at the bakery this morning because he could not sleep and the only person up in this house at four was me. He has been at the back kitchen for three hours.",
+      "text": "[shot:closeup person_b]He was. He came home Tuesday. He has been at my house since Tuesday afternoon, and at the bakery since four this morning, because he could not sleep and the only other person awake at four was me. Three hours in my back kitchen. He kneads like he is angry at it.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Okay. Why.",
       "expr": "neutral",
       "t": "say"
     },
@@ -193,7 +193,7 @@
       "t": "say"
     },
     {
-      "text": "Kai did not, immediately, respond.",
+      "text": "Kai didn't say anything for a second.",
       "t": "narrate"
     },
     {
@@ -204,19 +204,19 @@
     },
     {
       "char": "hans",
-      "text": "Marit's bowl. My wife's. She has had a bowl from her own mother since 2003. The bowl has been warm since the second week of July. She called Per in Eugene three weeks ago and she has been calling him every Sunday since.",
+      "text": "Marit's bowl. Per's mother. She has had it since Olaf carved it for her, and it has been warm since the second week of July. She called Per in Eugene three weeks ago. She has called him every Sunday since.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "He came home on Tuesday because she called him on Sunday and she was crying.",
+      "text": "He came home Tuesday because she called him on Sunday and she was crying.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "He has been at the bakery this morning because his mother is at our house and is sleeping and Per could not be in the house with the bowl warm and his mother asleep and his thoughts.",
+      "text": "He is at the bakery this morning because his mother is at our house asleep, and Per could not be in that house with the bowl warm and his mother asleep and his own thoughts.",
       "expr": "neutral",
       "t": "say"
     },
@@ -228,25 +228,25 @@
     },
     {
       "char": "hans",
-      "text": "Yeah.",
+      "text": "Yes.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "You're telling me this now.",
+      "text": "You're telling me this now? Today?",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "I am telling you this now because Tem is at the cabin today and Tem has been carrying a warm bowl since the second week of July and Tem has been carrying it alone,",
+      "text": "I am telling you now because Tem is at the cabin today, and Tem has been carrying a warm bowl since the second week of July, and Tem has been carrying it alone,",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "and Per has been carrying his mother's warm bowl since Sunday, and the two of them are in the same town, and the two of them should be at the same table. Saturday at six was the table I had in mind. But Saturday is not today.",
+      "text": "and Per has been carrying his mother's warm bowl since Sunday, and they are in the same town, and they should be at the same table. Saturday at six was the table I had in mind. But Saturday is not today.",
       "expr": "neutral",
       "t": "say"
     },
@@ -258,7 +258,7 @@
     },
     {
       "char": "kai",
-      "text": "I'm going to the cabin at eleven.",
+      "text": "I'm going up to the cabin at eleven.",
       "expr": "neutral",
       "t": "say"
     },
@@ -270,19 +270,19 @@
     },
     {
       "char": "kai",
-      "text": "Hans.",
+      "text": "Hans —",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "hans",
-      "text": "Take him. He is going to want to come. He has been waiting for somebody to ask him.",
+      "text": "Take him. He will want to come. He has been waiting for somebody to ask him.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person_b]Okay.",
+      "text": "[shot:closeup person_b]Okay. Okay. I'll take him.",
       "expr": "neutral",
       "t": "say"
     },
@@ -294,7 +294,7 @@
     },
     {
       "char": "kai",
-      "text": "I'll come over at ten-fifty.",
+      "text": "I'll come over before eleven.",
       "expr": "neutral",
       "t": "say"
     },
@@ -305,7 +305,7 @@
       "t": "say"
     },
     {
-      "text": "[shot:establish][sfx:vn_shop_bell]He went. The bell rang. Hans walked back in the rain without a coat.",
+      "text": "[shot:establish][sfx:vn_shop_bell]He went. The bell rang. Hans walked back through the rain without a coat, like a man walking through a sprinkler he'd decided not to notice.",
       "t": "narrate"
     },
     {
@@ -315,23 +315,23 @@
       "t": "show"
     },
     {
-      "text": "Kai stood at the counter with the loaf in the cloth and looked at the door. Hans had told him, in the four years he had been the man who came over with bread, fewer things about his life than Kai could count on a hand.",
+      "text": "Kai stood at the counter with the loaf in its cloth and looked at the door. In four years of being the man who came over with bread, Hans had told him fewer things about his own life than Kai could count on one hand.",
       "t": "narrate"
     },
     {
-      "text": "Hans had not, in those four years, ever brought up Marit's bowl. Kai had not known Marit had a bowl. Kai had not known Per's mother was Hans's wife's family.",
+      "text": "Not once in four years had Hans mentioned Marit's bowl. Kai hadn't known Marit had a bowl. He hadn't known Per's mother had anything to do with any of this.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert shelf]The bowl had been on Hans's wife's mother's shelf since 2003 and Kai had not known.",
+      "text": "[shot:insert shelf]The bowl had been on Marit's kitchen shelf since 2006, and Kai hadn't known.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bread]He drank the coffee. He picked up the bread. He cut a piece and ate it standing at the counter. The bread was the bread Hans made on Wednesdays with the rye flour from the small mill up the river. The bread was good. The bread was always good.",
+      "text": "[shot:insert bread]He drank the coffee. He cut a piece of the bread and ate it standing at the counter — the Wednesday rye, with the flour from the little mill up the river. It was good. It was always good. That was the thing about Hans: he was always the same, and today Kai needed one thing to be.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert phone]At eight-fifteen Lena texted: \"picking up Tem from her place. We'll be there at 10:30.\" He texted back: \"Hans's son-in-law Per is coming up with me. His mother has a warm bowl. Hans told me ten minutes ago.\"",
+      "text": "[shot:insert phone]Lena texted: \"picking up Tem from her place. We'll be there at 10:30.\" He texted back: \"Hans's son-in-law Per is coming up with me. His mother has a warm bowl. Hans told me ten minutes ago.\"",
       "t": "narrate"
     },
     {
@@ -339,19 +339,19 @@
       "t": "narrate"
     },
     {
-      "text": "He sat with that. He did not, for a count, do anything. Then he texted: \"who else does Tem know about.\" Lena replied: \"we'll talk in the truck.\"",
+      "text": "He sat with that a while. We knew that one. Then he texted: \"who else does Tem know about.\" Lena replied: \"we'll talk in the truck.\"",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bearings]By nine-thirty the shop had been to one customer, a man named Eddie Roe who had bought a set of bearings and not stayed for conversation. Kai had cleaned the front glass. He had checked the deck wall.",
+      "text": "[shot:insert bearings]By half past nine the shop had seen exactly one customer, Eddie Roe, who bought a set of bearings and did not stay for conversation. Kai cleaned the front glass. He checked the deck wall. He checked it again.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert sanderling]He had stood at the front window twice looking at the sanderling mural and not gone outside.",
+      "text": "[shot:insert sanderling]Twice he stood at the front window looking at the sanderling and didn't go outside.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert door][sfx:vn_light_switch 0.5]At nine-fifty he turned off the back light. He pulled the kettle off the burner. He flipped the OPEN to CLOSED. He wrote a note on a piece of register paper and taped it to the inside of the door above the sign: \"Family thing.",
+      "text": "[shot:insert door][sfx:vn_light_switch 0.5]Before ten he turned off the back light, pulled the kettle, flipped OPEN back to CLOSED, and taped a note on register paper to the inside of the door above the sign: \"Family thing.",
       "t": "narrate"
     },
     {
@@ -360,7 +360,7 @@
       "transition": "dissolve"
     },
     {
-      "text": "[shot:insert note]Back Friday. — Kai.\" He locked the front. He went around to the back. He pulled the truck out of the alley and drove the three blocks to the bakery.",
+      "text": "[shot:insert note]Back Friday. — Kai.\" He locked the front, went around back, pulled the truck out of the alley, and drove the three blocks to the bakery.",
       "t": "narrate"
     },
     {

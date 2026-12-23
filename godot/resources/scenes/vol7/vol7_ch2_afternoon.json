@@ -76,13 +76,13 @@
       "t": "show"
     },
     {
-      "text": "Tem came in. Lena, at the counter, registered her arrival the way Lena had been registering Tem's arrivals for eighteen months — the small flash of the gravity she had now named. She did not, this afternoon, look away from the registering.",
+      "text": "Tem came in. Lena felt it the way she'd been feeling Tem's arrivals for eighteen months — the small flash of the gravity she'd finally named. This afternoon she didn't look away from it.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/014.mp3"
     },
     {
       "char": "tem",
-      "text": "Coffee.",
+      "text": "Coffee. Please. Lots.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/015.mp3"
@@ -124,7 +124,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]What does that mean.",
+      "text": "[shot:closeup person]What does 'yeah' mean, Tem?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/022.mp3"
@@ -159,21 +159,21 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Kai. I know. I'm — I'm tired. I have not slept properly in four days. I drove down because we said I would and because I knew the patches were going to be visible by today.",
+      "text": "[shot:closeup person_b]Kai. I know. I'm — I'm tired. I haven't slept properly in four days. I drove down because we said I would, and because I knew the patches were going to be visible by today.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/027.mp3"
     },
     {
       "char": "tem",
-      "text": "I have known the patches were coming for some time. I have not known what to do about them. I still don't. I'm asking you to give me a few days. I am not asking forever. I am asking a few days.",
+      "text": "I've known the patches were coming for a while. I haven't known what to do about them. I still don't. I'm asking you for a few days. Not forever. A few days.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/028.mp3"
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Fine. A few days.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/029.mp3"
@@ -196,12 +196,12 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/032.mp3"
     },
     {
-      "text": "[shot:establish]Lena said yeah. She went back to the counter.",
+      "text": "[shot:establish]Lena said sure, and went back to the counter.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/033.mp3"
     },
     {
-      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at five-thirty-something.",
+      "text": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang a while later.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/034.mp3"
     },
@@ -260,14 +260,14 @@
     },
     {
       "char": "tem",
-      "text": "What.",
+      "text": "What?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/044.mp3"
     },
     {
       "char": "finn",
-      "text": "The radio. The one in the duffel. The shortwave from my grandfather. It turned itself on about twenty minutes into the drive down. I had not turned it on. I was driving.",
+      "text": "The radio. The one in the duffel. The shortwave from my grandfather. It turned itself on about twenty minutes into the drive down. I didn't turn it on. I was driving.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/045.mp3"
@@ -308,7 +308,7 @@
       "voice": "assets/audio/voice/vol7_ch2_afternoon/050.mp3"
     },
     {
-      "text": "[beat:still][shot:closeup tem~]Tem went very still. Lena, behind the counter, registered Tem going still. Kai, at the table, registered it also.",
+      "text": "[beat:still][shot:closeup tem~]Tem went very still. Lena, behind the counter, saw it. So did Kai.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/051.mp3"
     },
@@ -321,7 +321,7 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/053.mp3"
@@ -384,7 +384,7 @@
     },
     {
       "char": "kai",
-      "text": "Okay.",
+      "text": "Okay. Fine.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/062.mp3"
@@ -396,21 +396,21 @@
     },
     {
       "char": "finn",
-      "text": "Tem. Are you — are you okay.",
+      "text": "Tem. Are you — are you okay?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/064.mp3"
     },
     {
       "char": "tem",
-      "text": "Yeah, Finn. I'm tired. The name landed harder than I was ready for it to land. I'm okay.",
+      "text": "I'm tired, Finn. The name landed harder than I was ready for. I'm okay.",
       "expr": "serious",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/065.mp3"
     },
     {
       "char": "finn",
-      "text": "[shot:closeup person]Okay.",
+      "text": "[shot:closeup person]Okay. If you say.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/066.mp3"
@@ -422,14 +422,14 @@
     },
     {
       "char": "finn",
-      "text": "I'm going home. I'm going to sleep. The crow has been on the dashboard for six days. The crow needs to be at my apartment. I'll text in the morning.",
+      "text": "I'm going home. I'm going to sleep. The crow's been on the dashboard for six days. The crow needs to be at my apartment. I'll text in the morning.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/068.mp3"
     },
     {
       "char": "tem",
-      "text": "Yeah, Finn.",
+      "text": "Go. Sleep.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/069.mp3"
@@ -452,7 +452,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Yeah.",
+      "text": "[shot:closeup person_b]Mm.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/073.mp3"
@@ -466,7 +466,7 @@
     },
     {
       "char": "tem",
-      "text": "Okay.",
+      "text": "Okay. Sleep, Kai.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/075.mp3"
@@ -526,13 +526,13 @@
     },
     {
       "char": "kai",
-      "text": "Yeah.",
+      "text": "I know. I'm just — offering.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/085.mp3"
     },
     {
-      "text": "He stood at the counter for a beat. Lena registered that he was about to say something else and then decided not to.",
+      "text": "He stood at the counter a beat too long. Lena watched him almost say something, and then not.",
       "t": "narrate",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/086.mp3"
     },
@@ -545,7 +545,7 @@
     },
     {
       "char": "lena",
-      "text": "[shot:closeup person_b]Yeah, Kai.",
+      "text": "[shot:closeup person_b]You too, Kai. Actually sleep.",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/088.mp3"
@@ -579,14 +579,14 @@
     },
     {
       "char": "tem",
-      "text": "Yeah.",
+      "text": "Mm?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/094.mp3"
     },
     {
       "char": "lena",
-      "text": "Do you want to come over.",
+      "text": "Do you want to come over?",
       "expr": "neutral",
       "t": "say",
       "voice": "assets/audio/voice/vol7_ch2_afternoon/095.mp3"

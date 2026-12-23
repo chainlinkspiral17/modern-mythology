@@ -876,10 +876,10 @@
      "title": "Ch 6 — The Call"
     }
    ],
-   "plays_in_more": 10,
+   "plays_in_more": 9,
    "heard_in": "",
    "quote": {
-    "text": "Until then, do not play it. Do not put a stick in it. Do not stand near it. If somebody else is playing it, watch from far enough away that you cannot read the screen. Do you understand me.",
+    "text": "Until then: don't play it. Don't put a stick in it. Don't stand near it. If somebody else is playing it, stay far enough back that you can't read the screen. Do you understand me?",
     "who": "lena",
     "scene": "vol7_ch2_morning",
     "scene_title": "Smolvud, Friday"
@@ -4191,7 +4191,7 @@
    "plays_in_more": 12,
    "heard_in": "",
    "quote": {
-    "text": "Today. After we — after the cabin tonight. I'll paint at night when the alley is quiet.",
+    "text": "I said I'd be there. I said I'd tell Kai. Kai's at the shop — he'll come up after he closes at four-thirty. He made a noise on the phone. You know the noise.",
     "who": "lena",
     "scene": "vol7_ch12_lena",
     "scene_title": ""
@@ -4540,6 +4540,11 @@
     },
     {
      "vol": 7,
+     "scene": "vol7_ch8_kitchen",
+     "title": "Ch 7 — The Kitchen"
+    },
+    {
+     "vol": 7,
      "scene": "vol7_ch8_the_apology",
      "title": "Ch 7 — The Apology"
     },
@@ -4547,17 +4552,12 @@
      "vol": 7,
      "scene": "vol7_ch8_the_table",
      "title": "Ch 7 — The Table"
-    },
-    {
-     "vol": 7,
-     "scene": "vol7_ch8_the_vessel",
-     "title": "Ch 7 — The Vessel"
     }
    ],
-   "plays_in_more": 19,
+   "plays_in_more": 20,
    "heard_in": "",
    "quote": {
-    "text": "or that the substrate I have been pushing into the AI by playing has been pushing back into me in ways I have not been registering.",
+    "text": "or that the substrate I've been pushing into it by playing has been pushing back into me, in ways I haven't noticed.",
     "who": "tem",
     "scene": "vol7_ch1_morning",
     "scene_title": "The Cabin, Morning"
@@ -4597,7 +4597,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She has been here for some years. And what's on the wall is — by your work, Lena — what she's now been given.",
+    "text": "I'd been driving back from a property thing in old-Waldport. I pulled over at the creamery to take a call.",
     "who": "petra",
     "scene": "vol7_ch14_petra",
     "scene_title": ""
@@ -4823,7 +4823,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "I'm calling because the piece in my hand has the bell. That is the bell from Werner's poem. The crow is going to ring it.",
+    "text": "I'm calling because the one in my hand has the bell on it. Werner's bell. And the crow's going to ring it.",
     "who": "finn",
     "scene": "vol7_ch18_home",
     "scene_title": ""
@@ -4930,9 +4930,9 @@
    "plays_in_more": 19,
    "heard_in": "",
    "quote": {
-    "text": "He held it up to the bedroom's ceiling light. The carved bell — by what Finn could read at this angle — the same bell as the bell at the bottom of the substrate's second pool.",
+    "text": "Outside, the rain on the cedar roof had thinned to a sound that was almost not a sound.",
     "who": "",
-    "scene": "vol7_ch18_home",
+    "scene": "vol7_ch11_bowl",
     "scene_title": ""
    },
    "art": [
@@ -5011,7 +5011,7 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "Brandon thought — Brandon thought she had been arriving since 1870, by being woken into by the network's listening across the decades.",
+    "text": "He thought she was being put together by the listening itself, Tem. The listening's the maker and the receiver both. It makes her by listening for her.",
     "who": "cale",
     "scene": "vol7_ch13_marina",
     "scene_title": ""
@@ -5074,10 +5074,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "She had made coffee in the cabin's cone and had taken a cup to the table where the three bowls were and had sat with them. The cabin had been quiet.",
-    "who": "",
-    "scene": "vol7_ch14_painting",
-    "scene_title": "Friday"
+    "text": "If something happens in the hour — you see something, you feel something, the face does something — tell us after. Not during. We're quiet.",
+    "who": "lena",
+    "scene": "vol7_ch16_eight",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_painting_room.jpg",
@@ -5177,10 +5177,10 @@
    "plays_in_more": 0,
    "heard_in": "",
    "quote": {
-    "text": "He went. The bell rang. Hans walked back in the rain without a coat.",
-    "who": "",
-    "scene": "vol7_ch10_per",
-    "scene_title": "Wednesday — The Shop"
+    "text": "I'm going to feel it missing for a while. It's been with me since Wednesday. It's been the leak, Cale — the leak listening to me. The listening's over. The face is on the wall.",
+    "who": "lena",
+    "scene": "vol7_ch14_petra",
+    "scene_title": ""
    },
    "art": [
     "res://assets/cg/sleeve_vol7_shop_signal_bell.jpg",

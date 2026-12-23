@@ -28,7 +28,7 @@
       "t": "interlude"
     },
     {
-      "text": "[trip:1.2][mood:dusk]He closed at six. He did not, this evening, walk home. He walked the four blocks south to where Finn's truck was usually parked and saw it was at the curb in front of the kayak-shop building. He went up.",
+      "text": "[trip:1.2][mood:dusk]He closed at six. He didn't walk home. He walked the four blocks south to where Finn's truck usually was, saw it at the curb in front of the kayak-shop building, and went up.",
       "t": "narrate"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "char": "kai",
-      "text": "[shot:closeup person]Hey.",
+      "text": "[shot:closeup person]Hey. You look like hell.",
       "expr": "neutral",
       "t": "say"
     },
@@ -119,7 +119,7 @@
     },
     {
       "char": "kai",
-      "text": "You forgot to eat for a day.",
+      "text": "You forgot. To eat. For a day.",
       "expr": "neutral",
       "t": "say"
     },
@@ -143,7 +143,7 @@
     },
     {
       "char": "kai",
-      "text": "All right. Get up. We're going to the Missing Link. Aud is open.",
+      "text": "Okay. Get up. Code Tuesday. Aud's open.",
       "expr": "neutral",
       "t": "say"
     },
@@ -204,7 +204,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:lunch][shot:closeup aud]The drive to the Missing Link took eleven minutes. Aud was at the counter. Aud was seventy-three. Aud knew them by name and had since they were teenagers.",
+      "text": "[mood:lunch][shot:closeup aud]Eleven minutes in the truck. Aud was at the counter. Aud was seventy-three. She had known them by name since they were teenagers, and by sight since before that — three kids with a map and three dollars between them.",
       "t": "narrate"
     },
     {
@@ -229,7 +229,7 @@
     },
     {
       "char": "aud",
-      "text": "The salmonberry is fresh today, you'll have it after.",
+      "text": "The salmonberry's fresh today. You'll have it after. And no maps on my table — I know that look.",
       "expr": "neutral",
       "t": "say"
     },
@@ -257,7 +257,7 @@
     },
     {
       "char": "finn",
-      "text": "I know.",
+      "text": "I know, Kai.",
       "expr": "neutral",
       "t": "say"
     },
@@ -285,13 +285,13 @@
     },
     {
       "char": "finn",
-      "text": "All right.",
+      "text": "You're right.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "I know I'm right. I'm always right about you. It's exhausting.",
       "expr": "neutral",
       "t": "say"
     },
@@ -309,13 +309,13 @@
     },
     {
       "char": "finn",
-      "text": "All right.",
+      "text": "Okay. Lena's.",
       "expr": "neutral",
       "t": "say"
     },
     {
       "char": "kai",
-      "text": "All right.",
+      "text": "Lena's.",
       "expr": "neutral",
       "t": "say"
     },
@@ -324,7 +324,7 @@
       "t": "narrate"
     },
     {
-      "text": "He ate slowly and then he ate faster and then he ate the way a person eats who had not registered until the second bite that he was very hungry. Kai ate at his own pace and did not, while Finn was eating, say anything else.",
+      "text": "He ate slowly, and then faster, and then like a man who'd only figured out on the second bite how hungry he was. Kai ate at his own pace and didn't say another word while Finn ate. That was the other half of making somebody eat.",
       "t": "narrate"
     },
     {
@@ -348,7 +348,7 @@
       "t": "show"
     },
     {
-      "text": "[mood:dusk][shot:establish]They went out into the rain at seven-forty-six. The truck was where they had left it. The crow was, when they got back to Finn's apartment, where they had left it. The five pieces of wood were where they had left them.",
+      "text": "[mood:dusk][shot:establish]They went out into the rain a little before eight. The truck was where they'd left it. The crow, when they got back to Finn's apartment, was where they'd left it. So were the five pieces of wood.",
       "t": "narrate"
     },
     {

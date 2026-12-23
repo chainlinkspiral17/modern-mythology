@@ -33,11 +33,11 @@
    "t": "show"
   },
   {
-   "text": "[trip:1.2][mood:candlelight_low]Hans was at the back door at five fifty-six.",
+   "text": "[trip:1.2][mood:candlelight_low]Hans was at the back door before six.",
    "t": "narrate"
   },
   {
-   "text": "[shot:insert table]He had been at the bakery since three thirty. He had set the long dining table for thirteen — twelve chairs at the table and one extra at the head for whoever needed it.",
+   "text": "[shot:insert table]He'd been at the bakery since half past three, and he'd set the long table for thirteen — twelve chairs and one extra at the head for whoever needed it.",
    "t": "narrate"
   },
   {
@@ -49,7 +49,7 @@
    "t": "narrate"
   },
   {
-   "text": "He had been at the brioche from four to six-thirty on Saturday afternoon at home. The brioche on the table at five fifty-six was a brioche the way Hans's grandmother had made on Sundays in Bern in 1962.",
+   "text": "He'd been at the brioche most of Saturday afternoon at home. The brioche on the table was a brioche the way Hans's grandmother made it on Sundays in Bern in 1962.",
    "t": "narrate"
   },
   {
@@ -108,12 +108,12 @@
   },
   {
    "char": "tem",
-   "text": "Is Roy coming.",
+   "text": "Is Roy actually coming?",
    "t": "say"
   },
   {
    "char": "hans",
-   "text": "[shot:closeup hans]I gave him the invitation at eleven last night. I walked to his apartment. I went up the stairs. I knocked. He came to the door.",
+   "text": "[shot:closeup hans]I gave him the invitation last night. I walked to his apartment. Up the stairs. I knocked. He came to the door.",
    "t": "say"
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "char": "tem",
-   "text": "I have been getting Roy wrong.",
+   "text": "I have been getting Roy wrong. For three years.",
    "t": "say"
   },
   {
@@ -168,7 +168,7 @@
   },
   {
    "char": "tem",
-   "text": "I am — I am scared.",
+   "text": "I'm scared, Hans.",
    "t": "say"
   },
   {
@@ -186,7 +186,7 @@
    "t": "narrate"
   },
   {
-   "text": "The bakery's main room at five fifty-eight was warm.",
+   "text": "The bakery's main room was warm.",
    "t": "narrate"
   },
   {
@@ -210,7 +210,7 @@
   },
   {
    "char": "tem",
-   "text": "Yeah.",
+   "text": "Today's the day.",
    "t": "say"
   },
   {
@@ -253,7 +253,7 @@
    "t": "narrate"
   },
   {
-   "text": "Cale and Per at five fifty-nine, with Lena and Finn behind them.",
+   "text": "Cale and Per first, Lena and Finn behind them.",
    "t": "narrate"
   },
   {
@@ -263,11 +263,11 @@
    "t": "show"
   },
   {
-   "text": "Marina at six oh-one — she had stopped at the wagon with Tem to help carry the wooden box, and Tem had told her to come in first. Tem would bring the box.",
+   "text": "Then Marina — she'd stopped at the wagon to help carry the wooden box, and Tem had told her to go in first. Tem would bring the box.",
    "t": "narrate"
   },
   {
-   "text": "Kai came in at six oh-two with the crow on his shoulder. The crow had walked from the dashboard to Kai's shoulder when Kai opened the door and Kai had not, for the moment, removed it.",
+   "text": "Then Kai, with the crow on his shoulder. She'd walked from the dashboard to his shoulder when he opened the door, and he hadn't had the heart to move her.",
    "t": "narrate"
   },
   {
@@ -293,7 +293,7 @@
   },
   {
    "char": "kai",
-   "text": "She wanted to come in.",
+   "text": "She insisted.",
    "t": "say"
   },
   {
@@ -318,7 +318,7 @@
   },
   {
    "char": "kai",
-   "text": "Brandon was here at the bakery.",
+   "text": "Brandon was here. At the bakery.",
    "t": "say"
   },
   {
@@ -352,7 +352,7 @@
   },
   {
    "char": "kai",
-   "text": "Why have you not told us.",
+   "text": "Why didn't you tell us? We've known you our whole lives, Hans.",
    "t": "say"
   },
   {
@@ -387,7 +387,7 @@
   },
   {
    "char": "kai",
-   "text": "Thank you for the carrying.",
+   "text": "Thank you. For the carrying. I'm still a little mad about it.",
    "t": "say"
   },
   {
@@ -400,7 +400,7 @@
    "t": "narrate"
   },
   {
-   "text": "[mood:dawn_warm][shot:establish]Aud came in at six oh-four.",
+   "text": "[mood:dawn_warm][shot:establish]Aud came in a few minutes after six.",
    "t": "narrate"
   },
   {
@@ -436,7 +436,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert table]Tem registered, from across the table: Marit and Aud had been in the same room exactly once before — in '46 at Per and Hans's-daughter's wedding, where Aud had been a guest because of Henrik.",
+   "text": "[shot:insert table]Tem understood, from across the table, that Marit and Aud had been in a room together exactly once before — in '46, at Per's wedding to Hans's daughter, where Aud had been a guest because of Henrik.",
    "t": "narrate"
   },
   {
@@ -452,7 +452,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert box]Tem brought the box in at six oh-six.",
+   "text": "[shot:insert box]Tem brought the box in.",
    "t": "narrate"
   },
   {
@@ -516,7 +516,7 @@
   },
   {
    "char": "cale",
-   "text": "[shot:closeup person]I am going to need to ask you to tell me what the brioche is for.",
+   "text": "[shot:closeup person]I'm going to need you to tell me what the brioche is for. Before I eat a religious bread by accident.",
    "t": "say"
   },
   {
@@ -546,7 +546,7 @@
   },
   {
    "char": "cale",
-   "text": "I am going to cut it.",
+   "text": "Okay. I'm cutting it.",
    "t": "say"
   },
   {
@@ -567,7 +567,7 @@
    "t": "narrate"
   },
   {
-   "text": "Tem ate her piece and registered, as she swallowed, that her body did something it had not done since the second week of July.",
+   "text": "Tem ate her piece, and as she swallowed she felt her body do something it hadn't done since the second week of July.",
    "t": "narrate"
   },
   {
@@ -575,7 +575,7 @@
    "t": "narrate"
   },
   {
-   "text": "[shot:insert brioche]The listening became a thing she was less aware of by being settled in a room where the listening was being honored. The brioche had done what Hans had said the brioche did. She registered the quieting.",
+   "text": "[shot:insert brioche]The listening became a thing she was less aware of, settled in a room where it was being honored. The brioche had done what Hans said it would. She felt the quieting.",
    "t": "narrate"
   },
   {

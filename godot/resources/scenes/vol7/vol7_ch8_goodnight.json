@@ -11,21 +11,21 @@
   },
   {
    "t": "narrate",
-   "text": "[mood:night][shot:establish][air:rain]It was past nine."
+   "text": "[mood:night][shot:establish][air:rain]It was after nine."
   },
   {
    "t": "narrate",
-   "text": "Lena looked at her phone on the side table and registered that they had been in the apartment for over three hours and that she was,"
+   "text": "Lena looked at her phone on the side table — three hours, the four of them, in this room — and knew she was,"
   },
   {
    "t": "narrate",
-   "text": "by the kind of exhaustion that hits at the end of a long day in which people have said true things to each other in a small room, not going to be useful for any more thinking tonight. She said so."
+   "text": "with the particular exhaustion of a long day of people saying true things to each other in a small room, done thinking for the night. She said so."
   },
   {
    "t": "say",
    "char": "Lena",
    "expr": "tired",
-   "text": "\"I am not going to be useful for any more thinking tonight.\""
+   "text": "\"I'm not going to be useful for any more thinking tonight. I'm out. I'm a closed shop.\""
   },
   {
    "t": "say",
@@ -37,7 +37,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "\"Same.\""
+   "text": "\"Seconded.\""
   },
   {
    "t": "show",
@@ -55,7 +55,7 @@
    "t": "say",
    "char": "Kai",
    "expr": "warm",
-   "text": "[shot:closeup person]\"Finn. You're not. You haven't slept since Friday. You're saying you're fine because you don't know how to say you're not.\""
+   "text": "[shot:closeup person]\"Finn. You're not. You haven't slept since Friday. You're saying you're fine because you never learned how to say you're not. You didn't know how at twelve either.\""
   },
   {
    "t": "narrate",
@@ -65,7 +65,7 @@
    "t": "say",
    "char": "Lena",
    "expr": "neutral",
-   "text": "\"We sleep. We meet at the cabin tomorrow. Cale comes up. Five of us. We figure out the next thing then.\""
+   "text": "\"We sleep. We meet at the cabin tomorrow. Cale comes up. Five of us. We figure out the next thing then. Not tonight. Tonight nobody figures anything out.\""
   },
   {
    "t": "say",
@@ -89,21 +89,21 @@
    "t": "say",
    "char": "Kai",
    "expr": "neutral",
-   "text": "\"I'm closing it. I closed it today. The shop will be closed tomorrow. The shop will be closed until we know what we're doing.\""
+   "text": "\"I'm closing it. I closed it today. It'll be closed tomorrow. It'll be closed until we know what we're doing. The town can talk.\""
   },
   {
    "t": "say",
    "char": "Tem",
    "expr": "neutral",
-   "text": "\"All right.\""
+   "text": "\"Okay, Kai.\""
   },
   {
    "t": "narrate",
-   "text": "[shot:insert door]There was a small shuffle at the door about who was driving back where. Kai said he would walk to the shop and pick up his truck and drive himself home."
+   "text": "[shot:insert door]There was a little shuffle at the door about who was driving where. Kai said he'd walk to the shop for his truck and drive himself home."
   },
   {
    "t": "narrate",
-   "text": "Finn said he would drop Tem at the cabin on his way to his apartment and come back down in the morning. Tem said she did not want to be at the cabin tonight."
+   "text": "Finn said he'd drop Tem at the cabin on his way and come back down in the morning. Tem said she didn't want to be at the cabin tonight."
   },
   {
    "t": "narrate",
@@ -166,7 +166,7 @@
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]He went down the stairwell. Kai followed. The door closed behind them. Lena turned the deadbolt. She had not, in three years in the apartment, locked the deadbolt at night. She locked it now."
+   "text": "[shot:establish]He went down the stairwell. Kai followed. The door closed behind them. Lena turned the deadbolt. She hadn't locked it at night once in three years in this apartment. She locked it now."
   },
   {
    "t": "flag",

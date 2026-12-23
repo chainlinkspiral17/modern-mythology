@@ -37,7 +37,7 @@
       "t": "narrate"
     },
     {
-      "text": "It began without anyone calling for it. The face on the wall had been closed-eyed since seven thirty-eight. Petra had brought out the coffee thermos and the four mugs. Greta had brought brioche and rye from Hans's van.",
+      "text": "It started without anybody calling for it. The face had been closed-eyed since just after seven-thirty. Petra had brought out coffee; Greta, brioche and rye from Hans's van.",
       "t": "narrate"
     },
     {
@@ -49,11 +49,11 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup margaret]She crossed from the wall to Tem at the entrance of the alley. She had been at the wall since six-thirty when she had walked over from her apartment above the co-op. She had a thermos of her own in her hand, empty.",
+      "text": "[shot:closeup margaret]She crossed from the wall to Tem at the mouth of the alley. She'd walked over from her apartment above the co-op at dawn. She had a thermos of her own in her hand, empty.",
       "t": "narrate"
     },
     {
-      "text": "Her face was the face of a woman who had been awake longer than usual on a Monday and who was, by what Tem could see of her, holding herself together by familiar means.",
+      "text": "She had the face of a woman who'd been up longer than usual on a Monday and was holding herself together the usual ways.",
       "t": "narrate"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yes.",
+      "text": "[shot:closeup person]Go. Open.",
       "t": "say"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yes, Margaret.",
+      "text": "[shot:closeup person]Tomorrow, Margaret.",
       "t": "say"
     },
     {
@@ -95,15 +95,15 @@
       "t": "narrate"
     },
     {
-      "text": "Per went to Marit at the milk crate at ten-fifty.",
+      "text": "Per went to Marit at the milk crate a little before eleven.",
       "t": "narrate"
     },
     {
-      "text": "[shot:closeup marit]Marit was seated on the milk crate with her bowl in her lap. She had been seated since seven-fifty when Lena had brought her the crate from inside the bookstore. Per had not asked her to sit.",
+      "text": "[shot:closeup marit]Marit was sitting on the crate with her bowl in her lap. She'd been sitting since just before eight, when Lena brought a crate out from inside the bookstore. Per hadn't asked her to sit.",
       "t": "narrate"
     },
     {
-      "text": "[shot:insert crate]He had registered, at the wall at seven forty-five, that his sixty-eight-year-old mother was at the end of what her body could give, and Lena had brought the crate before Per had finished registering.",
+      "text": "[shot:insert crate]He'd seen, at the wall, that his sixty-eight-year-old mother was at the end of what her body had to give — and Lena had brought the crate before he'd finished seeing it.",
       "t": "narrate"
     },
     {
@@ -131,11 +131,11 @@
     },
     {
       "char": "marit",
-      "text": "Yes.",
+      "text": "All right.",
       "t": "say"
     },
     {
-      "text": "She did not, by Per's read, have the strength to argue. She did not want to argue.",
+      "text": "She didn't have the strength to argue. She didn't want to.",
       "t": "narrate"
     },
     {
@@ -179,7 +179,7 @@
       "t": "bg"
     },
     {
-      "text": "Marina came to Tem at the alley's entrance at eleven. She was in her foundation coat. Her wagon was parked at the head of Hemlock where she had left it last night.",
+      "text": "Marina found Tem at the mouth of the alley at eleven, in her foundation coat. Her wagon was parked at the head of Hemlock where she'd left it.",
       "t": "narrate"
     },
     {
@@ -189,7 +189,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "I know.",
       "t": "say"
     },
     {
@@ -204,7 +204,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person]Yes, Marina.",
+      "text": "[shot:closeup person]Go brief your director, Marina.",
       "t": "say"
     },
     {
@@ -214,7 +214,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Wednesday.",
       "t": "say"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "char": "tem",
-      "text": "Marina. Yes.",
+      "text": "Anytime.",
       "t": "say"
     },
     {
@@ -260,7 +260,7 @@
       "t": "narrate"
     },
     {
-      "text": "[shot:insert bag]Roy had been at Aud's side since the face had closed its eyes. He had Olaus's bowl in the canvas bag at his feet at the wall. He had not, by Tem's read, let his hand off the canvas bag's strap.",
+      "text": "[shot:insert bag]Roy had been at Aud's side since the face closed its eyes, with Olaus's bowl in the canvas bag at his feet. He hadn't let go of the strap once.",
       "t": "narrate"
     },
     {
@@ -321,7 +321,7 @@
       "t": "narrate"
     },
     {
-      "text": "Petra closed the back door of the bookstore at eleven-fifteen. She had been at the bookstore since four AM. She was sixty-one. She had reached the end of her capacity for a Monday. She walked over to Tem at the alley's entrance.",
+      "text": "Petra closed the bookstore's back door a little after eleven. She'd been there since four in the morning. She was sixty-one. She was done for a Monday. She walked over to Tem.",
       "t": "narrate"
     },
     {
@@ -341,7 +341,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes, Petra.",
+      "text": "Sleep, Petra.",
       "t": "say"
     },
     {
@@ -361,7 +361,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Bring the rye.",
       "t": "say"
     },
     {
@@ -369,7 +369,7 @@
       "t": "narrate"
     },
     {
-      "text": "Cale came to Tem at the alley's entrance at eleven-eighteen. He had Brandon's notebook in the inside pocket of his coat. He had been carrying the notebook since Sunday night when Finn had handed it to him at the cabin for the drive down.",
+      "text": "Cale came over a few minutes later with Brandon's notebook in his inside coat pocket. He'd been carrying it since Sunday night, when Finn handed it to him at the cabin for the drive down.",
       "t": "narrate"
     },
     {
@@ -389,7 +389,7 @@
     },
     {
       "char": "tem",
-      "text": "Yes.",
+      "text": "Go.",
       "t": "say"
     },
     {
@@ -399,7 +399,7 @@
     },
     {
       "char": "tem",
-      "text": "[shot:closeup person_b]Cale. Yes.",
+      "text": "[shot:closeup person_b]Call me if anything moves.",
       "t": "say"
     },
     {
@@ -418,7 +418,7 @@
     },
     {
       "char": "cale",
-      "text": "Yes.",
+      "text": "Safe it is.",
       "t": "say"
     },
     {
@@ -480,11 +480,11 @@
     },
     {
       "char": "cale",
-      "text": "Yes.",
+      "text": "Yeah, yeah.",
       "t": "say"
     },
     {
-      "text": "[shot:establish c][sfx:vn_lock 0.45 @59%]He walked to his F-150. He drove down Main to ChillWave Video. He unlocked the front door at twelve forty-eight.",
+      "text": "[shot:establish c][sfx:vn_lock 0.45 @59%]He walked to his F-150, drove down Main to ChillWave Video, and unlocked the front door.",
       "t": "narrate"
     },
     {
@@ -526,7 +526,7 @@
       "t": "bg"
     },
     {
-      "text": "Lena, Finn, Kai were at the wall with Tem at eleven-thirty. The four of them were the only members of the cast still at the alley.",
+      "text": "Lena, Finn and Kai were at the wall with Tem. The four of them were the last of the cast left in the alley.",
       "t": "narrate"
     },
     {
@@ -539,17 +539,17 @@
     },
     {
       "char": "lena",
-      "text": "I'm going to take the crow to my apartment. Wren texted at ten and asked if she could come over and see the crow. I said one o'clock. I want her to have her time with it.",
+      "text": "I'm taking the crow to my place. Wren texted at ten asking if she could come see it. I said one. I want her to have her time with it.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "Yes, Lena.",
+      "text": "Good.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Will the crow stay with me tonight, do you think.",
+      "text": "Will it stay with me tonight, do you think? Or will it — do the thing.",
       "t": "say"
     },
     {
@@ -582,7 +582,7 @@
     },
     {
       "char": "lena",
-      "text": "Come.",
+      "text": "Come here. Come on.",
       "t": "say"
     },
     {
@@ -596,22 +596,22 @@
     },
     {
       "char": "finn",
-      "text": "Yes.",
+      "text": "Take her. She likes you better anyway.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Wren will be at my apartment at one. I want the crow with her at one. I will bring the crow back up to the cabin tomorrow or whenever you tell me.",
+      "text": "Wren's at my place at one. I want the crow with her. I'll bring it back up to the cabin tomorrow, or whenever you say.",
       "t": "say"
     },
     {
       "char": "finn",
-      "text": "Tomorrow. After Wren has had her count with it.",
+      "text": "Tomorrow. After Wren's had her time with her.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "Yes.",
+      "text": "Deal.",
       "t": "say"
     },
     {
@@ -630,17 +630,17 @@
     },
     {
       "char": "lena",
-      "text": "I'm going to be at my apartment with Wren and the crow for the afternoon. I'll come up to the cabin tomorrow with the crow. Is that all right.",
+      "text": "I'm going to be at my place with Wren and the crow all afternoon. I'll come up to the cabin tomorrow with the crow. Is that all right? Is that the right — I don't know what the right shape is anymore. For anything. For September.",
       "t": "say"
     },
     {
       "char": "tem",
-      "text": "That is the right shape.",
+      "text": "That's exactly the right shape.",
       "t": "say"
     },
     {
       "char": "lena",
-      "text": "All right.",
+      "text": "Okay. Okay. I'm going.",
       "t": "say"
     },
     {

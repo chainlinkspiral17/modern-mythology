@@ -3835,6 +3835,22 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-22 · pass 833: vol 7, Land of Milk and Honey — the history and the whole dialogue pass.**
+Andy: "then Land of Milk and Honey once it's all done", after his vol 7 notes
+(`lore/_VOL7_VOICES.md`). First the history he asked for — `lore/_VOL7_HISTORY.md`,
+the triumvirate from twelve to twenty-four and the town that watched them, built on
+a full read of the scene text (a proposal until Andy approves). Then every scene:
+2,353 edits in `godot/tools/vol7_voice/` drafts 1-8 (drafted in parallel by chapter,
+checked line by line — node type, leading cues, over-cut lines restored, two
+morning/noon anchors the mood/clock gate needed put back). The history's three
+needed changes applied (Lena came up at twelve and came back at twenty; Kai has
+known Finn fifteen years). The volume's other contradictions — two apartments for
+Lena and for Finn, Brandon's four death dates, Tem 26 with a grandmother gone since
+2019, Eddvard Lindgren/Halvorsen, Olaf drowned before he built the cabin … — are in
+`lore/_VOL7_KNOTS.md` for Andy.
+Draft N+1 targets: Andy's read of the history; the townspeople's second draft; a
+read-through of vol 7 in order; then a second read of vol 6 with the knots resolved.
+
 **2026-12-22 · pass 832: vol 6 voice pass, first draft of the whole book (drafts 11-20).**
 Andy: "Fix the names. Keep going with all of Planned Community." Names: the chief
 is Mike Miller (the prelude had Dale), Sam's mother Bianca (the courthouse had

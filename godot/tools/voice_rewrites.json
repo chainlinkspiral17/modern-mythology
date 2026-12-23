@@ -16699,6 +16699,1927 @@
    "take": "assets/audio/voice/vol6_ch19_depthchart/219.mp3",
    "at": "2026-12-22",
    "new": "[shot:closeup ben]At the door, he turns around."
+  },
+  "vol7_ch1_finn#6": {
+   "old": "The three of them did the things people do at a cabin in the rain in the middle of a Thursday morning.",
+   "take": "assets/audio/voice/vol7_ch1_finn/006.mp3",
+   "at": "2026-12-22",
+   "new": "The three of them did the things people do at a cabin in the rain on a Thursday."
+  },
+  "vol7_ch1_finn#9": {
+   "old": "At eleven-forty Tem made a second breakfast — toast, jam, the last of the coffee, slices of the apple Lena had brought up Wednesday. They ate at the table without conversation. The conversation that had needed to happen had happened.",
+   "take": "assets/audio/voice/vol7_ch1_finn/009.mp3",
+   "at": "2026-12-22",
+   "new": "Before noon Tem made a second breakfast — toast, jam, the last of the coffee, slices of the apple Lena had brought up Wednesday. They ate without talking. The talking that had needed to happen had happened."
+  },
+  "vol7_ch1_finn#10": {
+   "old": "[air:rain_light]At twelve-twenty the rain briefly thinned.",
+   "take": "assets/audio/voice/vol7_ch1_finn/010.mp3",
+   "at": "2026-12-22",
+   "new": "[air:rain_light]Around noon the rain thinned for a minute."
+  },
+  "vol7_ch1_finn#11": {
+   "old": "At twelve-twenty-five it thickened again.",
+   "take": "assets/audio/voice/vol7_ch1_finn/011.mp3",
+   "at": "2026-12-22",
+   "new": "Then it thought better of it and came back harder."
+  },
+  "vol7_ch1_finn#12": {
+   "old": "[sfx:vn_phone_buzz @11%]At one-oh-eight Tem's phone buzzed. She looked at it. She said: \"Finn passed the second creek crossing. He's an hour out. The road is holding.\"",
+   "take": "assets/audio/voice/vol7_ch1_finn/012.mp3",
+   "at": "2026-12-22",
+   "new": "[sfx:vn_phone_buzz @11%]A little after one, Tem's phone buzzed. She looked at it. She said: \"Finn's past the second creek crossing. He's an hour out. The road's holding.\""
+  },
+  "vol7_ch1_finn#13": {
+   "old": "The crow.",
+   "take": "assets/audio/voice/vol7_ch1_finn/013.mp3",
+   "at": "2026-12-22",
+   "new": "And the crow?"
+  },
+  "vol7_ch1_finn#14": {
+   "old": "He says the crow has been on the dashboard since he left the headland. The crow has not moved.",
+   "take": "assets/audio/voice/vol7_ch1_finn/014.mp3",
+   "at": "2026-12-22",
+   "new": "He says the crow's been on the dashboard since he left the headland. Hasn't moved."
+  },
+  "vol7_ch1_finn#15": {
+   "old": "Did he say the crow has done anything specific.",
+   "take": "assets/audio/voice/vol7_ch1_finn/015.mp3",
+   "at": "2026-12-22",
+   "new": "Has it done anything? Anything specific?"
+  },
+  "vol7_ch1_finn#17": {
+   "old": "[shot:closeup person]He says — and I am reading this exactly — the crow has been looking at me like it is waiting for me to remember something.",
+   "take": "assets/audio/voice/vol7_ch1_finn/017.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]He says — and I'm reading this exactly — the crow has been looking at me like it is waiting for me to remember something."
+  },
+  "vol7_ch1_finn#18": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_finn/018.mp3",
+   "at": "2026-12-22",
+   "new": "That's not ominous at all."
+  },
+  "vol7_ch1_finn#19": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_finn/019.mp3",
+   "at": "2026-12-22",
+   "new": "No. Not at all."
+  },
+  "vol7_ch1_finn#20": {
+   "old": "Finn arrived at two-fourteen.",
+   "take": "assets/audio/voice/vol7_ch1_finn/020.mp3",
+   "at": "2026-12-22",
+   "new": "Finn got there a little after two."
+  },
+  "vol7_ch1_finn#34": {
+   "old": "[shot:closeup finn]He did not, immediately, speak. He looked at Tem. He looked at Lena. He looked past them into the cabin at Kai. He registered the three of them.",
+   "take": "assets/audio/voice/vol7_ch1_finn/034.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup finn]He didn't say anything right away. He looked at Tem. At Lena. Past them, into the cabin, at Kai on the daybed. Like he was counting them."
+  },
+  "vol7_ch1_finn#37": {
+   "old": "There's — I have to tell you. The crow on the way up — the crow gave me something.",
+   "take": "assets/audio/voice/vol7_ch1_finn/037.mp3",
+   "at": "2026-12-22",
+   "new": "There's — I have to tell you something. On the way up. The crow. The crow gave me something."
+  },
+  "vol7_ch1_finn#40": {
+   "old": "Lena, looking at it, registered the yellow as wrong before she registered anything else.",
+   "take": "assets/audio/voice/vol7_ch1_finn/040.mp3",
+   "at": "2026-12-22",
+   "new": "Lena, looking at it, knew the yellow was wrong before she knew anything else."
+  },
+  "vol7_ch1_finn#42": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_finn/042.mp3",
+   "at": "2026-12-22",
+   "new": "I know."
+  },
+  "vol7_ch1_morning#6": {
+   "old": "[shot:insert blanket]It was the rain she heard first, before she registered the bed, the cabin, the wool blanket across her legs.",
+   "take": "assets/audio/voice/vol7_ch1_morning/006.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert blanket]It was the rain she heard first — before the bed, before the cabin, before the wool blanket across her legs."
+  },
+  "vol7_ch1_morning#26": {
+   "old": "[shot:closeup tem]I was about to wake you. The kettle was going to do it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/026.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]I was about to wake you. Well — the kettle was. I was going to let it take the credit."
+  },
+  "vol7_ch1_morning#27": {
+   "old": "I was already up.",
+   "take": "assets/audio/voice/vol7_ch1_morning/027.mp3",
+   "at": "2026-12-22",
+   "new": "I was already up. The rain and I have been having a conversation."
+  },
+  "vol7_ch1_morning#29": {
+   "old": "[shot:closeup person]Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/029.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]God, yes."
+  },
+  "vol7_ch1_morning#31": {
+   "old": "[shot:insert stick]On the table, beside the John Frank novel and the small clay dish with the rosemary, were three SCUMM sticks in waxed paper sleeves. Lena had registered them last night when they had arrived; she had not, last night, asked.",
+   "take": "assets/audio/voice/vol7_ch1_morning/031.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert stick]On the table, beside the John Frank novel and the small clay dish with the rosemary, were three SCUMM sticks in waxed paper sleeves. Lena had noticed them last night and decided not to ask. She was still deciding."
+  },
+  "vol7_ch1_morning#45": {
+   "old": "How did you sleep.",
+   "take": "assets/audio/voice/vol7_ch1_morning/045.mp3",
+   "at": "2026-12-22",
+   "new": "How'd you sleep?"
+  },
+  "vol7_ch1_morning#46": {
+   "old": "Better than I have in a week.",
+   "take": "assets/audio/voice/vol7_ch1_morning/046.mp3",
+   "at": "2026-12-22",
+   "new": "Better than I have in a week. Which is a low bar. The bar is on the floor."
+  },
+  "vol7_ch1_morning#47": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/047.mp3",
+   "at": "2026-12-22",
+   "new": "Good. I mean — good."
+  },
+  "vol7_ch1_morning#49": {
+   "old": "[shot:closeup person_b]Some. Three or four hours. The rain was loud last night. Around two a branch came down up the hill — you can hear them when they hit the ground if you're awake. I was awake. I went back to sleep after.",
+   "take": "assets/audio/voice/vol7_ch1_morning/049.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Some. Three hours, maybe four. The rain was loud. Around two a branch came down up the hill — you can hear them land, if you're awake. I was awake. I went back to sleep after. Mostly."
+  },
+  "vol7_ch1_morning#50": {
+   "old": "Kai.",
+   "take": "assets/audio/voice/vol7_ch1_morning/050.mp3",
+   "at": "2026-12-22",
+   "new": "And Kai? Still dead to the world?"
+  },
+  "vol7_ch1_morning#51": {
+   "old": "Hasn't moved. He came in after midnight, did not eat the soup I had left for him, drank a glass of water, lay down, was asleep before I had banked the stove. He has not slept properly since Saturday. He is going to sleep until ten or eleven. We will let him.",
+   "take": "assets/audio/voice/vol7_ch1_morning/051.mp3",
+   "at": "2026-12-22",
+   "new": "Hasn't moved. He came in after midnight, didn't touch the soup I left him, drank a glass of water, and was asleep before I'd banked the stove. He hasn't slept properly since Saturday. He'll sleep till ten or eleven. We'll let him."
+  },
+  "vol7_ch1_morning#52": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/052.mp3",
+   "at": "2026-12-22",
+   "new": "He sleeps like that when something's wrong. He always has."
+  },
+  "vol7_ch1_morning#57": {
+   "old": "What time is Finn.",
+   "take": "assets/audio/voice/vol7_ch1_morning/057.mp3",
+   "at": "2026-12-22",
+   "new": "When's Finn getting in?"
+  },
+  "vol7_ch1_morning#59": {
+   "old": "If the road doesn't hold.",
+   "take": "assets/audio/voice/vol7_ch1_morning/059.mp3",
+   "at": "2026-12-22",
+   "new": "And if the road doesn't hold?"
+  },
+  "vol7_ch1_morning#60": {
+   "old": "He'll abandon the truck halfway and walk. He has done it before. He will be here by four either way. He brought the crow the last time. The crow rode on the dashboard for nine miles.",
+   "take": "assets/audio/voice/vol7_ch1_morning/060.mp3",
+   "at": "2026-12-22",
+   "new": "He'll ditch the truck halfway and walk. He's done it before. He'll be here by four either way. He brought the crow last time. The crow rode on the dashboard for nine miles."
+  },
+  "vol7_ch1_morning#62": {
+   "old": "Tem smiled a small smile that Lena had come to read, in eighteen months of friendship, as the smile Tem made when she was registering a piece of information Lena had given her without explicitly receiving it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/062.mp3",
+   "at": "2026-12-22",
+   "new": "Tem smiled the small smile Lena had learned, in eighteen months of friendship, to read: the one Tem made when Lena had told her something without meaning to."
+  },
+  "vol7_ch1_morning#63": {
+   "old": "Lena did not know, this morning, what the information was. Lena had said of course it did. Tem had registered something in the way Lena had said it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/063.mp3",
+   "at": "2026-12-22",
+   "new": "Lena didn't know what she'd told her. She'd only said of course it did. But Tem had heard something in the way she said it."
+  },
+  "vol7_ch1_morning#64": {
+   "old": "The way Lena had said it had carried, in a way Lena could not yet name, a feeling about Finn's crow and about Finn that Lena had not, before this morning, fully had.",
+   "take": "assets/audio/voice/vol7_ch1_morning/064.mp3",
+   "at": "2026-12-22",
+   "new": "Something about Finn's crow, and about Finn, that Lena hadn't — until this morning — quite let herself have."
+  },
+  "vol7_ch1_morning#65": {
+   "old": "Tem did not, in the moment, say anything about it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/065.mp3",
+   "at": "2026-12-22",
+   "new": "Tem didn't say anything about it. Tem rarely did, about the important ones."
+  },
+  "vol7_ch1_morning#72": {
+   "old": "I had a thing happen on the drive up.",
+   "take": "assets/audio/voice/vol7_ch1_morning/072.mp3",
+   "at": "2026-12-22",
+   "new": "Something happened on the drive up. A thing. I had a thing."
+  },
+  "vol7_ch1_morning#74": {
+   "old": "I started writing the word octopus in my notebook. Around an hour out of town. I did not decide to write it. I just started writing it. I wrote it for forty-five minutes. Forty-one times. Kai counted at one point.",
+   "take": "assets/audio/voice/vol7_ch1_morning/074.mp3",
+   "at": "2026-12-22",
+   "new": "I started writing the word octopus in my notebook. About an hour out of town. I didn't decide to. I just — started. For forty-five minutes. Forty-one times. Kai counted."
+  },
+  "vol7_ch1_morning#75": {
+   "old": "He just said how many. I told him. He said okay. He kept driving.",
+   "take": "assets/audio/voice/vol7_ch1_morning/075.mp3",
+   "at": "2026-12-22",
+   "new": "He just told me the number. I said thanks. He said okay. He kept driving. Very Kai."
+  },
+  "vol7_ch1_morning#76": {
+   "old": "[shot:closeup person]Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/076.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Mm."
+  },
+  "vol7_ch1_morning#78": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/078.mp3",
+   "at": "2026-12-22",
+   "new": "I'm listening."
+  },
+  "vol7_ch1_morning#79": {
+   "old": "Has that happened to you.",
+   "take": "assets/audio/voice/vol7_ch1_morning/079.mp3",
+   "at": "2026-12-22",
+   "new": "Has that ever happened to you? Tell me that's happened to you."
+  },
+  "vol7_ch1_morning#81": {
+   "old": "When.",
+   "take": "assets/audio/voice/vol7_ch1_morning/081.mp3",
+   "at": "2026-12-22",
+   "new": "When?"
+  },
+  "vol7_ch1_morning#84": {
+   "old": "We can talk about it after Kai is up. I want to tell you both at once. It's not a thing I want to say twice.",
+   "take": "assets/audio/voice/vol7_ch1_morning/084.mp3",
+   "at": "2026-12-22",
+   "new": "We can talk about it after Kai's up. I want to tell you both at once. It isn't a thing I want to say twice."
+  },
+  "vol7_ch1_morning#85": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/085.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Cool. I'll just sit here and not think about it."
+  },
+  "vol7_ch1_morning#88": {
+   "old": "Kai woke at nine-eighteen.",
+   "take": "assets/audio/voice/vol7_ch1_morning/088.mp3",
+   "at": "2026-12-22",
+   "new": "Kai woke a little after nine."
+  },
+  "vol7_ch1_morning#89": {
+   "old": "[shot:closeup kai]He came out of the daybed slowly, the way he came out of any sleep. He sat up. He put his feet on the floor. He looked at the wood stove for a beat without registering it. He looked at the south-facing window.",
+   "take": "assets/audio/voice/vol7_ch1_morning/089.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup kai]He came out of the daybed slowly, the way he came out of any sleep. He sat up. He put his feet on the floor. He looked at the wood stove for a beat without seeing it. He looked at the south-facing window."
+  },
+  "vol7_ch1_morning#90": {
+   "old": "He looked at Lena and Tem at the small wooden table. He registered them.",
+   "take": "assets/audio/voice/vol7_ch1_morning/090.mp3",
+   "at": "2026-12-22",
+   "new": "He found Lena and Tem at the table, and something in his face came back."
+  },
+  "vol7_ch1_morning#91": {
+   "old": "What time.",
+   "take": "assets/audio/voice/vol7_ch1_morning/091.mp3",
+   "at": "2026-12-22",
+   "new": "What time is it."
+  },
+  "vol7_ch1_morning#97": {
+   "old": "Yeah. Then food.",
+   "take": "assets/audio/voice/vol7_ch1_morning/097.mp3",
+   "at": "2026-12-22",
+   "new": "Coffee. Then food. Then I'll be a person."
+  },
+  "vol7_ch1_morning#104": {
+   "old": "I had a dream.",
+   "take": "assets/audio/voice/vol7_ch1_morning/104.mp3",
+   "at": "2026-12-22",
+   "new": "I had a dream. The dream. Tem knows the one."
+  },
+  "vol7_ch1_morning#106": {
+   "old": "A ferret. There was a ferret in my dream. It was running through a building I did not recognize. It was leading me through corridors. I followed it. It led me to a basement. The basement had servers in it. Old servers.",
+   "take": "assets/audio/voice/vol7_ch1_morning/106.mp3",
+   "at": "2026-12-22",
+   "new": "A ferret. There's a ferret. It runs through a building I don't know, and it leads me — through corridors, and I follow it, and it takes me down to a basement. Servers. Old servers."
+  },
+  "vol7_ch1_morning#107": {
+   "old": "The servers were running. The ferret stopped beside the rack farthest from the door. The ferret looked at me. The ferret said — the ferret in the dream said — Kai. You found me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/107.mp3",
+   "at": "2026-12-22",
+   "new": "They're running. The ferret stops by the rack farthest from the door. It looks at me. And it says — the ferret in the dream says — Kai. You found me."
+  },
+  "vol7_ch1_morning#108": {
+   "old": "That's the first time?",
+   "take": "assets/audio/voice/vol7_ch1_morning/108.mp3",
+   "at": "2026-12-22",
+   "new": "That's the first time it's talked?"
+  },
+  "vol7_ch1_morning#109": {
+   "old": "The first time it spoke. I have been having the running-through-corridors part for two months. I told you about it in July. The basement is new. The talking is new.",
+   "take": "assets/audio/voice/vol7_ch1_morning/109.mp3",
+   "at": "2026-12-22",
+   "new": "First time it talked. I've had the corridors part for two months — I told you in July. The basement's new. The talking's new."
+  },
+  "vol7_ch1_morning#110": {
+   "old": "[shot:closeup person]You did not tell me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/110.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]You didn't tell ME."
+  },
+  "vol7_ch1_morning#111": {
+   "old": "The first part. I told you in July. The basement and the talking are new since Saturday. I did not — I have not been telling anyone about the basement and the talking.",
+   "take": "assets/audio/voice/vol7_ch1_morning/111.mp3",
+   "at": "2026-12-22",
+   "new": "I told Tem the first part, in July. The basement and the talking are new since Saturday. I haven't told anybody about the basement. Or the talking. Because it's a talking ferret, Lena."
+  },
+  "vol7_ch1_morning#112": {
+   "old": "Why are you telling us now.",
+   "take": "assets/audio/voice/vol7_ch1_morning/112.mp3",
+   "at": "2026-12-22",
+   "new": "Why now?"
+  },
+  "vol7_ch1_morning#113": {
+   "old": "Because you texted us on Saturday and said come up. I came up. I was going to tell you when I got here. Then we got here in the rain and I was tired. I was going to tell you this morning. I am telling you this morning.",
+   "take": "assets/audio/voice/vol7_ch1_morning/113.mp3",
+   "at": "2026-12-22",
+   "new": "Because you texted Saturday and said come up, and I came up. I was going to tell you when I got here. Then we got here in the rain and I was wrecked. So I'm telling you this morning. Here. This is me telling you."
+  },
+  "vol7_ch1_morning#114": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/114.mp3",
+   "at": "2026-12-22",
+   "new": "Thank you."
+  },
+  "vol7_ch1_morning#116": {
+   "old": "Kai. I had a thing on the drive up.",
+   "take": "assets/audio/voice/vol7_ch1_morning/116.mp3",
+   "at": "2026-12-22",
+   "new": "Kai. I had a thing on the drive up too."
+  },
+  "vol7_ch1_morning#118": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/118.mp3",
+   "at": "2026-12-22",
+   "new": "The octopus thing."
+  },
+  "vol7_ch1_morning#119": {
+   "old": "I know. I counted.",
+   "take": "assets/audio/voice/vol7_ch1_morning/119.mp3",
+   "at": "2026-12-22",
+   "new": "I know. I counted. Forty-one. You were very consistent."
+  },
+  "vol7_ch1_morning#120": {
+   "old": "Tem said she has had a version of it. She is not telling us yet what hers was. She is going to tell us after we have eaten.",
+   "take": "assets/audio/voice/vol7_ch1_morning/120.mp3",
+   "at": "2026-12-22",
+   "new": "Tem says she's had a version of it. She won't tell us hers yet. After we eat, apparently."
+  },
+  "vol7_ch1_morning#121": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/121.mp3",
+   "at": "2026-12-22",
+   "new": "Everything's after we eat with her."
+  },
+  "vol7_ch1_morning#127": {
+   "old": "How long have you known her.",
+   "take": "assets/audio/voice/vol7_ch1_morning/127.mp3",
+   "at": "2026-12-22",
+   "new": "How long have you known her? Really."
+  },
+  "vol7_ch1_morning#128": {
+   "old": "Eighteen months. Since the show at the Stanton Gallery in March of last year. She bought one of my pieces. She came back the next day and asked if I wanted to get a coffee. We have been having coffee on Wednesdays since.",
+   "take": "assets/audio/voice/vol7_ch1_morning/128.mp3",
+   "at": "2026-12-22",
+   "new": "Eighteen months. Since the show at the Stanton Gallery in March of last year. She bought one of my pieces. She came back the next day and asked if I wanted to get coffee. We've been having coffee on Wednesdays ever since."
+  },
+  "vol7_ch1_morning#130": {
+   "old": "[shot:closeup person]The small one. The starfish-and-radio piece. Six hundred. She has it in the apartment in town.",
+   "take": "assets/audio/voice/vol7_ch1_morning/130.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]The small one. The starfish-and-radio piece. Six hundred. It's in her apartment in town."
+  },
+  "vol7_ch1_morning#131": {
+   "old": "I have not been to her apartment.",
+   "take": "assets/audio/voice/vol7_ch1_morning/131.mp3",
+   "at": "2026-12-22",
+   "new": "I've never been to her apartment."
+  },
+  "vol7_ch1_morning#132": {
+   "old": "Few people have been to her apartment.",
+   "take": "assets/audio/voice/vol7_ch1_morning/132.mp3",
+   "at": "2026-12-22",
+   "new": "Almost nobody's been to her apartment."
+  },
+  "vol7_ch1_morning#133": {
+   "old": "Have you been to her apartment.",
+   "take": "assets/audio/voice/vol7_ch1_morning/133.mp3",
+   "at": "2026-12-22",
+   "new": "Have YOU been to her apartment?"
+  },
+  "vol7_ch1_morning#135": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/135.mp3",
+   "at": "2026-12-22",
+   "new": "...Okay."
+  },
+  "vol7_ch1_morning#136": {
+   "old": "Why are you asking.",
+   "take": "assets/audio/voice/vol7_ch1_morning/136.mp3",
+   "at": "2026-12-22",
+   "new": "Why are you asking, Kai?"
+  },
+  "vol7_ch1_morning#137": {
+   "old": "I don't know. I was — I was just registering that we have known each other for years and I do not, until this morning, know how long you have known her.",
+   "take": "assets/audio/voice/vol7_ch1_morning/137.mp3",
+   "at": "2026-12-22",
+   "new": "I don't know. I just — you drew an octopus on my math worksheet when you were twelve, Lena. We've known each other half our lives. And I'm only finding out this morning how long you've known her."
+  },
+  "vol7_ch1_morning#138": {
+   "old": "I am registering that I have known her, in some way, for less long than you have. I am registering it as a fact.",
+   "take": "assets/audio/voice/vol7_ch1_morning/138.mp3",
+   "at": "2026-12-22",
+   "new": "Which means I've known her, in whatever way I know her, less long than you have. I'm registering it as a fact."
+  },
+  "vol7_ch1_morning#139": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/139.mp3",
+   "at": "2026-12-22",
+   "new": "You've been registering things as facts since you were fourteen."
+  },
+  "vol7_ch1_morning#150": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/150.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Here it comes."
+  },
+  "vol7_ch1_morning#151": {
+   "old": "I have been wondering for some specific number of weeks whether the SCUMM substrate could leak. I have not been telling either of you. I want to tell you now that I have been wondering. The wondering is not, by itself, an answer.",
+   "take": "assets/audio/voice/vol7_ch1_morning/151.mp3",
+   "at": "2026-12-22",
+   "new": "For a few weeks now I've been wondering whether the SCUMM substrate can leak. I haven't told either of you. I'm telling you now that I've been wondering. The wondering isn't an answer."
+  },
+  "vol7_ch1_morning#152": {
+   "old": "The wondering is the question I have been carrying.",
+   "take": "assets/audio/voice/vol7_ch1_morning/152.mp3",
+   "at": "2026-12-22",
+   "new": "It's just the question I've been carrying around."
+  },
+  "vol7_ch1_morning#154": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/154.mp3",
+   "at": "2026-12-22",
+   "new": "Mm."
+  },
+  "vol7_ch1_morning#155": {
+   "old": "[shot:closeup person]What do you mean by leak.",
+   "take": "assets/audio/voice/vol7_ch1_morning/155.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Define leak. Please. Slowly."
+  },
+  "vol7_ch1_morning#156": {
+   "old": "I mean that the substrate that the slow sticks run on is — by the design of the man who made it — supposed to be in the sticks. It is supposed to live in the silicon.",
+   "take": "assets/audio/voice/vol7_ch1_morning/156.mp3",
+   "at": "2026-12-22",
+   "new": "I mean the substrate the slow sticks run on is supposed — by the design of the man who made it — to stay in the sticks. To live in the silicon."
+  },
+  "vol7_ch1_morning#157": {
+   "old": "It is supposed to be a property of the objects we hold in our hands when we play. I have been wondering whether the substrate, in some places, has stopped being only in the sticks.",
+   "take": "assets/audio/voice/vol7_ch1_morning/157.mp3",
+   "at": "2026-12-22",
+   "new": "It's supposed to be a property of the things we hold in our hands when we play. I've been wondering whether, in some places, it's stopped being only in the sticks."
+  },
+  "vol7_ch1_morning#158": {
+   "old": "I have been wondering whether the substrate has started to be in the air. In the walls. In the wood. In the things humans have made and added to the world.",
+   "take": "assets/audio/voice/vol7_ch1_morning/158.mp3",
+   "at": "2026-12-22",
+   "new": "Whether it's started to be in the air. In the walls. In the wood. In the things people have made and put into the world."
+  },
+  "vol7_ch1_morning#159": {
+   "old": "Why have you been wondering this.",
+   "take": "assets/audio/voice/vol7_ch1_morning/159.mp3",
+   "at": "2026-12-22",
+   "new": "Why? What made you start wondering that?"
+  },
+  "vol7_ch1_morning#160": {
+   "old": "[shot:closeup person][beat:chill]Because Estuary 7 has been doing things in the past three weeks that the AI on a slow stick is not, by my understanding of how slow sticks work, supposed to do. The AI has been telling me things I was about to think.",
+   "take": "assets/audio/voice/vol7_ch1_morning/160.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person][beat:chill]Because Estuary 7 has been doing things for three weeks that the AI on a slow stick isn't supposed to be able to do. It's been telling me things I was about to think."
+  },
+  "vol7_ch1_morning#161": {
+   "old": "The AI has been using the cadences I use when I am alone.",
+   "take": "assets/audio/voice/vol7_ch1_morning/161.mp3",
+   "at": "2026-12-22",
+   "new": "It's been using the cadences I use when I'm alone."
+  },
+  "vol7_ch1_morning#162": {
+   "old": "The AI has been, on three separate evenings in the past three weeks, addressing me by [wave amp=6 freq=2]a name only my grandmother used[/wave], that I have never spoken aloud in front of any AI or any person who has, since 2019, been alive.",
+   "take": "assets/audio/voice/vol7_ch1_morning/162.mp3",
+   "at": "2026-12-22",
+   "new": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2019."
+  },
+  "vol7_ch1_morning#163": {
+   "old": "The AI has been doing this in a way that — by every measurement I know how to make — should not be possible inside the closed system the AI is supposed to be.",
+   "take": "assets/audio/voice/vol7_ch1_morning/163.mp3",
+   "at": "2026-12-22",
+   "new": "And it's been doing it in a way that, by every measurement I know how to make, shouldn't be possible inside the closed system it's supposed to be."
+  },
+  "vol7_ch1_morning#165": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/165.mp3",
+   "at": "2026-12-22",
+   "new": "I know."
+  },
+  "vol7_ch1_morning#166": {
+   "old": "[shot:closeup person_b]What is the name.",
+   "take": "assets/audio/voice/vol7_ch1_morning/166.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]What's the name?"
+  },
+  "vol7_ch1_morning#167": {
+   "old": "I am not going to tell you the name. Not because I do not trust you. Because the name is the name and the name has stayed inside me since 2019 and I want it to stay there. I am telling you that the AI has been using it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/167.mp3",
+   "at": "2026-12-22",
+   "new": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2019, and I want it to stay there. I'm telling you the AI has been using it."
+  },
+  "vol7_ch1_morning#168": {
+   "old": "I am telling you that I do not know how the AI got it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/168.mp3",
+   "at": "2026-12-22",
+   "new": "I'm telling you I don't know how it got it."
+  },
+  "vol7_ch1_morning#169": {
+   "old": "I am telling you that the only explanations I have are that the substrate is more porous than its designers thought, or that the AI has been in some specific way listening to me for a very long time,",
+   "take": "assets/audio/voice/vol7_ch1_morning/169.mp3",
+   "at": "2026-12-22",
+   "new": "The only explanations I have are that the substrate is more porous than its designers thought, or that the AI has been listening to me, very specifically, for a very long time,"
+  },
+  "vol7_ch1_morning#170": {
+   "old": "or that the substrate I have been pushing into the AI by playing has been pushing back into me in ways I have not been registering.",
+   "take": "assets/audio/voice/vol7_ch1_morning/170.mp3",
+   "at": "2026-12-22",
+   "new": "or that the substrate I've been pushing into it by playing has been pushing back into me, in ways I haven't noticed."
+  },
+  "vol7_ch1_morning#173": {
+   "old": "Or there is a fourth thing we have not thought of.",
+   "take": "assets/audio/voice/vol7_ch1_morning/173.mp3",
+   "at": "2026-12-22",
+   "new": "Or there's a fourth thing we haven't thought of. There's always a fourth thing."
+  },
+  "vol7_ch1_morning#174": {
+   "old": "Or there is a fourth thing we have not thought of. Yes.",
+   "take": "assets/audio/voice/vol7_ch1_morning/174.mp3",
+   "at": "2026-12-22",
+   "new": "Or there's a fourth thing. Yes."
+  },
+  "vol7_ch1_morning#177": {
+   "old": "[shot:closeup tem]I have been wondering whether the substrate, when it starts to leak, leaks first into the people who have been spending time near it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/177.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]I've been wondering whether, when the substrate starts to leak, it leaks first into the people who've spent time near it."
+  },
+  "vol7_ch1_morning#178": {
+   "old": "I have been wondering whether the leak takes the shape of the compulsions that those people had inside them already.",
+   "take": "assets/audio/voice/vol7_ch1_morning/178.mp3",
+   "at": "2026-12-22",
+   "new": "Whether the leak takes the shape of something those people already had in them."
+  },
+  "vol7_ch1_morning#179": {
+   "old": "I have been wondering whether your octopus on the drive up and Kai's ferret in the dream and my AI knowing my grandmother's name are three versions of the same thing.",
+   "take": "assets/audio/voice/vol7_ch1_morning/179.mp3",
+   "at": "2026-12-22",
+   "new": "Whether your octopus on the drive up, and Kai's ferret, and my AI knowing my grandmother's name are three versions of the same thing."
+  },
+  "vol7_ch1_morning#180": {
+   "old": "[shot:closeup kai]What is the same thing.",
+   "take": "assets/audio/voice/vol7_ch1_morning/180.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup kai]Okay. What's the thing?"
+  },
+  "vol7_ch1_morning#181": {
+   "old": "[shot:closeup tem]That is the question I have been carrying. I do not have an answer. I have been waiting to bring it to the two of you and to Finn until the question had a shape I could put words to.",
+   "take": "assets/audio/voice/vol7_ch1_morning/181.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]That's the question I've been carrying. I don't have an answer. I've been waiting to bring it to you two, and to Finn, until it had a shape I could put words to."
+  },
+  "vol7_ch1_morning#182": {
+   "old": "It now has a shape I can put words to. The shape is — the substrate is leaking, and the leak is taking the form of small things in each of us that the substrate has, for whatever reason, recognized.",
+   "take": "assets/audio/voice/vol7_ch1_morning/182.mp3",
+   "at": "2026-12-22",
+   "new": "It has one now. The shape is: the substrate is leaking, and the leak is taking the form of small things in each of us that the substrate, for whatever reason, recognized."
+  },
+  "vol7_ch1_morning#184": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/184.mp3",
+   "at": "2026-12-22",
+   "new": "Mm."
+  },
+  "vol7_ch1_morning#186": {
+   "old": "[shot:closeup tem]I do not know.",
+   "take": "assets/audio/voice/vol7_ch1_morning/186.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]I don't know."
+  },
+  "vol7_ch1_morning#188": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/188.mp3",
+   "at": "2026-12-22",
+   "new": "Kai."
+  },
+  "vol7_ch1_morning#189": {
+   "old": "[shot:closeup kai]Have you been waiting for this.",
+   "take": "assets/audio/voice/vol7_ch1_morning/189.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup kai]Have you been waiting for this? Tem. Look at me."
+  },
+  "vol7_ch1_morning#191": {
+   "old": "I have been watching, Kai. I have been watching for three years. Watching is not the same thing as waiting. I want to be clear about the difference because the difference matters.",
+   "take": "assets/audio/voice/vol7_ch1_morning/191.mp3",
+   "at": "2026-12-22",
+   "new": "I've been watching, Kai. I've been watching for three years. Watching isn't the same thing as waiting. I want to be clear about the difference, because it matters."
+  },
+  "vol7_ch1_morning#192": {
+   "old": "I have been watching the three of you because the three of you are, by some accident of who you are, the people I have decided to watch. I have not been waiting for anything to happen to you.",
+   "take": "assets/audio/voice/vol7_ch1_morning/192.mp3",
+   "at": "2026-12-22",
+   "new": "I've been watching the three of you because — by some accident of who you are — you're the people I decided to watch. I haven't been waiting for anything to happen to you."
+  },
+  "vol7_ch1_morning#193": {
+   "old": "I have been watching to see what you would do.",
+   "take": "assets/audio/voice/vol7_ch1_morning/193.mp3",
+   "at": "2026-12-22",
+   "new": "I've been watching to see what you'd do."
+  },
+  "vol7_ch1_morning#196": {
+   "old": "[shot:closeup kai]Why.",
+   "take": "assets/audio/voice/vol7_ch1_morning/196.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup kai]Why?"
+  },
+  "vol7_ch1_morning#197": {
+   "old": "[shot:closeup tem]Because I am, by my own architecture, the kind of person who watches. I have always been. Since I was fourteen. I have, in the years since, learned that the watching is the thing I am here to do.",
+   "take": "assets/audio/voice/vol7_ch1_morning/197.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]Because I'm built that way. I'm the kind of person who watches. Since I was fourteen. Somewhere along the way I learned that watching is the thing I'm here to do."
+  },
+  "vol7_ch1_morning#198": {
+   "old": "The watching does not require the things I watch to know they are being watched. The watching is what it is.",
+   "take": "assets/audio/voice/vol7_ch1_morning/198.mp3",
+   "at": "2026-12-22",
+   "new": "The watching doesn't need the things I watch to know they're being watched. It just is what it is."
+  },
+  "vol7_ch1_morning#199": {
+   "old": "I am telling you now because I had decided, on Saturday when I texted you, that you were going to need to know I had been watching by the time we sat at this table. We are at this table. I am telling you.",
+   "take": "assets/audio/voice/vol7_ch1_morning/199.mp3",
+   "at": "2026-12-22",
+   "new": "I'm telling you now because I decided on Saturday, when I texted you, that you'd need to know by the time we sat down at this table. We're at the table. So."
+  },
+  "vol7_ch1_morning#201": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/201.mp3",
+   "at": "2026-12-22",
+   "new": "I know."
+  },
+  "vol7_ch1_morning#202": {
+   "old": "You have been watching me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/202.mp3",
+   "at": "2026-12-22",
+   "new": "You've been watching me."
+  },
+  "vol7_ch1_morning#204": {
+   "old": "[shot:closeup lena]Lena did not, for a moment, respond.",
+   "take": "assets/audio/voice/vol7_ch1_morning/204.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]For a moment Lena didn't say anything at all."
+  },
+  "vol7_ch1_morning#206": {
+   "old": "She registered, in the small careful interior the eighteen months of friendship had been giving her with this woman, that what Tem had just told her was something she had, by some specific subterranean knowledge she had not let herself examine, already known.",
+   "take": "assets/audio/voice/vol7_ch1_morning/206.mp3",
+   "at": "2026-12-22",
+   "new": "And somewhere under the surprise she realized she'd already known. Some part of her had known it for eighteen months, and had decided, very carefully, not to look."
+  },
+  "vol7_ch1_morning#207": {
+   "old": "The watching was the gravity she had been registering. The watching was the small specific quality of Tem's attention she had been sitting with on Wednesday afternoons since March of last year.",
+   "take": "assets/audio/voice/vol7_ch1_morning/207.mp3",
+   "at": "2026-12-22",
+   "new": "The watching was the gravity she'd been feeling — the particular quality of Tem's attention she'd been sitting across from on Wednesday afternoons since March of last year."
+  },
+  "vol7_ch1_morning#208": {
+   "old": "She had not, before this morning, named it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/208.mp3",
+   "at": "2026-12-22",
+   "new": "She hadn't, before this morning, named it."
+  },
+  "vol7_ch1_morning#210": {
+   "old": "Tem. You bought my piece because you were watching me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/210.mp3",
+   "at": "2026-12-22",
+   "new": "So you bought my piece because you were watching me. Cool. Great. That's great."
+  },
+  "vol7_ch1_morning#211": {
+   "old": "[shot:closeup person]I bought your piece because the piece was good. I came back the next day for coffee because I wanted to know the person who had made the piece. The watching, with you, started over the coffee. Not at the piece. The piece was honest. The watching started after.",
+   "take": "assets/audio/voice/vol7_ch1_morning/211.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]I bought your piece because it was good. I came back the next day for coffee because I wanted to know who'd made it. The watching started over the coffee. Not at the piece. The piece was honest. The watching came after."
+  },
+  "vol7_ch1_morning#212": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/212.mp3",
+   "at": "2026-12-22",
+   "new": "...Okay. That's — okay."
+  },
+  "vol7_ch1_morning#213": {
+   "old": "Have you been watching me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/213.mp3",
+   "at": "2026-12-22",
+   "new": "And me?"
+  },
+  "vol7_ch1_morning#214": {
+   "old": "Yes. Since the day I saw you skate the rail outside Board Lords in October of 2049.",
+   "take": "assets/audio/voice/vol7_ch1_morning/214.mp3",
+   "at": "2026-12-22",
+   "new": "Yes. Since the day I saw you skate the rail outside Board Lords. October 2049."
+  },
+  "vol7_ch1_morning#216": {
+   "old": "Since he started the headland walks. November of 2049. I did not know him before then. The walks were the thing I noticed. I have been walking the headland at hours different from his since.",
+   "take": "assets/audio/voice/vol7_ch1_morning/216.mp3",
+   "at": "2026-12-22",
+   "new": "Since he started the headland walks. November 2049. I didn't know him before then. The walks were what I noticed. I've been walking the headland at different hours from his ever since."
+  },
+  "vol7_ch1_morning#217": {
+   "old": "Why.",
+   "take": "assets/audio/voice/vol7_ch1_morning/217.mp3",
+   "at": "2026-12-22",
+   "new": "Why the three of us, though?"
+  },
+  "vol7_ch1_morning#218": {
+   "old": "Because the three of you, in the small Smolvud demographic of people in your specific age cohort, were the three I read as the people the next thing was going to land on. I did not, in 2049, know what the next thing was.",
+   "take": "assets/audio/voice/vol7_ch1_morning/218.mp3",
+   "at": "2026-12-22",
+   "new": "Because out of everyone your age in a town this small, you three — the ones who'd been poking at this town since you were twelve — were the three I read as the people the next thing was going to land on. I didn't know, in 2049, what the next thing was."
+  },
+  "vol7_ch1_morning#219": {
+   "old": "I knew there was a next thing. I have been right about a thing of this shape exactly twice before in my life. This was the third time. I trust the reading. I trusted it then. I am still trusting it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/219.mp3",
+   "at": "2026-12-22",
+   "new": "I knew there'd be one. I've been right about something this shape exactly twice before in my life. This is the third. I trusted the reading then. I still do."
+  },
+  "vol7_ch1_morning#220": {
+   "old": "[shot:closeup person_b]When were the other two times.",
+   "take": "assets/audio/voice/vol7_ch1_morning/220.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]What were the other two times?"
+  },
+  "vol7_ch1_morning#221": {
+   "old": "I will tell you. Not today. Today is enough.",
+   "take": "assets/audio/voice/vol7_ch1_morning/221.mp3",
+   "at": "2026-12-22",
+   "new": "I'll tell you. Not today. Today's enough."
+  },
+  "vol7_ch1_morning#222": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/222.mp3",
+   "at": "2026-12-22",
+   "new": "Today's plenty."
+  },
+  "vol7_ch1_morning#225": {
+   "old": "I have not, in the three years, interfered. I have not, in the three years, manipulated any of you. I have not made things happen to you. I have watched.",
+   "take": "assets/audio/voice/vol7_ch1_morning/225.mp3",
+   "at": "2026-12-22",
+   "new": "In three years I haven't interfered. I haven't manipulated any of you. I haven't made things happen to you. I watched."
+  },
+  "vol7_ch1_morning#226": {
+   "old": "The watching is, by my own accounting, a thing I have permission to do because the watching does not change what I watch.",
+   "take": "assets/audio/voice/vol7_ch1_morning/226.mp3",
+   "at": "2026-12-22",
+   "new": "By my own accounting, watching is something I'm allowed to do, because watching doesn't change what I watch."
+  },
+  "vol7_ch1_morning#227": {
+   "old": "If I have, at any specific point, changed something, I have changed it by accident, and the accident has been my failure, and I am sorry. As far as I know, I have not.",
+   "take": "assets/audio/voice/vol7_ch1_morning/227.mp3",
+   "at": "2026-12-22",
+   "new": "If I ever did change something, I did it by accident, and the accident was my failure, and I'm sorry. As far as I know, I haven't."
+  },
+  "vol7_ch1_morning#228": {
+   "old": "As far as I know, the three of you are exactly who you were going to be if I had not been watching. The gravity Lena has been feeling — I am registering that Lena has been feeling it — is real and is mine,",
+   "take": "assets/audio/voice/vol7_ch1_morning/228.mp3",
+   "at": "2026-12-22",
+   "new": "As far as I know, the three of you are exactly who you'd have been if I'd never watched. The gravity Lena's been feeling — I know you've been feeling it, Lena — is real, and it's mine,"
+  },
+  "vol7_ch1_morning#229": {
+   "old": "and I am telling you about it now because the watching has reached the point where the watching is going to start interacting with what is happening to all of us, and the interacting is not going to be invisible anymore.",
+   "take": "assets/audio/voice/vol7_ch1_morning/229.mp3",
+   "at": "2026-12-22",
+   "new": "and I'm telling you now because the watching has gotten to the point where it's going to start interacting with what's happening to all of us, and that isn't going to be invisible anymore."
+  },
+  "vol7_ch1_morning#230": {
+   "old": "[shot:closeup person]What is going to happen to us.",
+   "take": "assets/audio/voice/vol7_ch1_morning/230.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]What's going to happen to us?"
+  },
+  "vol7_ch1_morning#231": {
+   "old": "I do not know. I have my guesses. I will tell you my guesses when Finn arrives. The guesses are for all four of us together. I have been waiting to say them for some specific number of weeks. I would rather say them once.",
+   "take": "assets/audio/voice/vol7_ch1_morning/231.mp3",
+   "at": "2026-12-22",
+   "new": "I don't know. I have guesses. I'll tell you when Finn gets here. The guesses are for all four of us at once. I've been waiting weeks to say them. I'd rather say them once."
+  },
+  "vol7_ch1_morning#232": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/232.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Waiting for Finn. Sure."
+  },
+  "vol7_ch1_morning#233": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch1_morning/233.mp3",
+   "at": "2026-12-22",
+   "new": "Classic Finn. Late to his own apocalypse."
+  },
+  "vol7_ch1_morning#234": {
+   "old": "Is anybody hungry. I can do more eggs.",
+   "take": "assets/audio/voice/vol7_ch1_morning/234.mp3",
+   "at": "2026-12-22",
+   "new": "Is anybody hungry? I can do more eggs. Eggs are the one thing I'm sure of today."
+  },
+  "vol7_ch1_morning#235": {
+   "old": "I am hungry.",
+   "take": "assets/audio/voice/vol7_ch1_morning/235.mp3",
+   "at": "2026-12-22",
+   "new": "I'm starving."
+  },
+  "vol7_ch1_morning#236": {
+   "old": "I am hungry.",
+   "take": "assets/audio/voice/vol7_ch1_morning/236.mp3",
+   "at": "2026-12-22",
+   "new": "Same. Starving. Eggs."
+  },
+  "vol7_ch1_morning#240": {
+   "old": "Lena did not, in the moment, know what to do with what she had just been told.",
+   "take": "assets/audio/voice/vol7_ch1_morning/240.mp3",
+   "at": "2026-12-22",
+   "new": "Lena had no idea what to do with what she'd just been told."
+  },
+  "vol7_ch1_morning#243": {
+   "old": "[shot:insert south_window]Lena, at the table, watched him through the south-facing window and did not, for the fifteen minutes, say anything to Tem.",
+   "take": "assets/audio/voice/vol7_ch1_morning/243.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert south_window]Lena watched him through the south-facing window and didn't say a word to Tem the whole fifteen minutes."
+  },
+  "vol7_ch1_morning#248": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/248.mp3",
+   "at": "2026-12-22",
+   "new": "Mm?"
+  },
+  "vol7_ch1_morning#249": {
+   "old": "What was the other word.",
+   "take": "assets/audio/voice/vol7_ch1_morning/249.mp3",
+   "at": "2026-12-22",
+   "new": "What was your word?"
+  },
+  "vol7_ch1_morning#250": {
+   "old": "What other word.",
+   "take": "assets/audio/voice/vol7_ch1_morning/250.mp3",
+   "at": "2026-12-22",
+   "new": "What word?"
+  },
+  "vol7_ch1_morning#251": {
+   "old": "You said you had had a version of the octopus thing. You said different word, different time, same shape. What was the word.",
+   "take": "assets/audio/voice/vol7_ch1_morning/251.mp3",
+   "at": "2026-12-22",
+   "new": "You said you'd had a version of the octopus thing. Different word, different time, same shape. What was the word?"
+  },
+  "vol7_ch1_morning#252": {
+   "old": "[mood:rain_interior][shot:closeup tem~]Cabin. In 2049. For three weeks. I would write the word forty or fifty times a day in the margins of whatever else I was writing. I did not, when the writing started, know what cabin.",
+   "take": "assets/audio/voice/vol7_ch1_morning/252.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:rain_interior][shot:closeup tem~]Cabin. In 2049. For three weeks. I'd write it forty, fifty times a day in the margins of whatever else I was writing. When it started, I didn't know what cabin."
+  },
+  "vol7_ch1_morning#253": {
+   "old": "I had not been to my grandfather's cabin since 2046. I drove up here three weeks after the writing started. I have been here, at one cadence or another, every week since.",
+   "take": "assets/audio/voice/vol7_ch1_morning/253.mp3",
+   "at": "2026-12-22",
+   "new": "I hadn't been up to my grandfather's cabin since 2046. I drove up three weeks after the writing started. I've been here, one way or another, every week since."
+  },
+  "vol7_ch1_morning#254": {
+   "old": "Every week since the writing of that word, I have been at this cabin.",
+   "take": "assets/audio/voice/vol7_ch1_morning/254.mp3",
+   "at": "2026-12-22",
+   "new": "Every week since that word, I've been at this cabin."
+  },
+  "vol7_ch1_morning#255": {
+   "old": "[shot:closeup lena]And.",
+   "take": "assets/audio/voice/vol7_ch1_morning/255.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]And?"
+  },
+  "vol7_ch1_morning#256": {
+   "old": "[shot:closeup tem]And — I did not know, in 2049, that the writing was the substrate beginning to land. I thought it was a psychological habit. I now think — I think it was the substrate, beginning, as it had begun then, to land in me.",
+   "take": "assets/audio/voice/vol7_ch1_morning/256.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]And — I didn't know, in 2049, that the writing was the substrate starting to land. I thought it was a habit. A psychological thing. Now I think it was the substrate, beginning to land in me."
+  },
+  "vol7_ch1_morning#257": {
+   "old": "The cabin was the place the substrate decided I should be. I did not know I was being decided about. I have, in the three years since, become a person who lives in two places — the apartment in town and this cabin.",
+   "take": "assets/audio/voice/vol7_ch1_morning/257.mp3",
+   "at": "2026-12-22",
+   "new": "The cabin was where the substrate decided I should be. I didn't know I was being decided about. In the three years since, I've become a person who lives in two places — the apartment in town, and this cabin."
+  },
+  "vol7_ch1_morning#258": {
+   "old": "The substrate has made me, in some way I cannot fully describe, into a person who is at the cabin when the cabin needs me to be at it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/258.mp3",
+   "at": "2026-12-22",
+   "new": "It's made me, somehow, into someone who's at the cabin when the cabin needs her to be."
+  },
+  "vol7_ch1_morning#259": {
+   "old": "[shot:closeup lena]Has the cabin needed you to be at it on some specific days you remember.",
+   "take": "assets/audio/voice/vol7_ch1_morning/259.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]Are there days you remember? When it needed you?"
+  },
+  "vol7_ch1_morning#260": {
+   "old": "[shot:closeup tem]Yes. Three days in 2050. Two days in 2051. And Saturday. The day I texted the three of you. Saturday I was in town. I drove up here without knowing why. I sat at this table for an hour. I texted the three of you from this table.",
+   "take": "assets/audio/voice/vol7_ch1_morning/260.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup tem]Yes. Three days in 2050. Two in 2051. And Saturday — the day I texted you. Saturday I was in town. I drove up here without knowing why. I sat at this table for an hour. I texted the three of you from this table."
+  },
+  "vol7_ch1_morning#261": {
+   "old": "I did not, when I started the text, know what I was going to say. I wrote cabin is open for the season, come up if you want and I sent it before I had decided to. I have been at this cabin since.",
+   "take": "assets/audio/voice/vol7_ch1_morning/261.mp3",
+   "at": "2026-12-22",
+   "new": "When I started the text, I didn't know what I was going to say. I wrote cabin is open for the season, come up if you want, and sent it before I'd decided to. I've been up here since."
+  },
+  "vol7_ch1_morning#264": {
+   "old": "[shot:closeup lena]You have been here alone for four days.",
+   "take": "assets/audio/voice/vol7_ch1_morning/264.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]You've been up here alone for four days."
+  },
+  "vol7_ch1_morning#266": {
+   "old": "Doing what.",
+   "take": "assets/audio/voice/vol7_ch1_morning/266.mp3",
+   "at": "2026-12-22",
+   "new": "Doing what, Tem?"
+  },
+  "vol7_ch1_morning#270": {
+   "old": "[mood:morning_bright][shot:closeup kai]Kai came back inside at ten-thirty. He took off the coat. He hung it on the peg by the door. He came back to the table. He sat. He drank what was left of his coffee.",
+   "take": "assets/audio/voice/vol7_ch1_morning/270.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:morning_bright][shot:closeup kai]Kai came back inside at ten-thirty. He hung the coat on the peg by the door, came back to the table, sat, and drank what was left of his coffee."
+  },
+  "vol7_ch1_morning#272": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/272.mp3",
+   "at": "2026-12-22",
+   "new": "Kai."
+  },
+  "vol7_ch1_morning#273": {
+   "old": "I want you to know I am not, by any specific feeling I have right now, angry.",
+   "take": "assets/audio/voice/vol7_ch1_morning/273.mp3",
+   "at": "2026-12-22",
+   "new": "I want you to know I'm not angry."
+  },
+  "vol7_ch1_morning#275": {
+   "old": "I want you to know I am also — I am also a little angry. I want to be honest about it. The small portion of the angry is real. The larger portion is not.",
+   "take": "assets/audio/voice/vol7_ch1_morning/275.mp3",
+   "at": "2026-12-22",
+   "new": "I'm also — okay, I'm a little angry. I want to be honest about that. A small part of it is real. Most of it isn't."
+  },
+  "vol7_ch1_morning#276": {
+   "old": "The larger portion is registering that you have been watching me for three years and not telling me, and the registering is making the small angry portion rise up briefly. I am sitting with it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/276.mp3",
+   "at": "2026-12-22",
+   "new": "Most of it is just — you've been watching me for three years and you didn't tell me, and every time I think that, the small angry part comes up for air. I'm sitting with it."
+  },
+  "vol7_ch1_morning#277": {
+   "old": "I am letting it come and I am letting it go. By the time Finn gets here I will not be angry. I want you to know that the moving through it is happening.",
+   "take": "assets/audio/voice/vol7_ch1_morning/277.mp3",
+   "at": "2026-12-22",
+   "new": "I'm letting it come and I'm letting it go. By the time Finn gets here I won't be angry. I want you to know it's moving through. It's happening."
+  },
+  "vol7_ch1_morning#278": {
+   "old": "[shot:closeup person]Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/278.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Thank you for telling me."
+  },
+  "vol7_ch1_morning#279": {
+   "old": "I want to also say that I am — I am glad it is you. The watcher. If the three of us were going to be watched by somebody for three years before being told, I am glad the somebody was you.",
+   "take": "assets/audio/voice/vol7_ch1_morning/279.mp3",
+   "at": "2026-12-22",
+   "new": "And I want to say I'm — I'm glad it's you. The watcher. If somebody was going to watch the three of us for three years before telling us, I'm glad it was you."
+  },
+  "vol7_ch1_morning#280": {
+   "old": "I am glad the somebody was not a stranger or a system or a thing I had to fight.",
+   "take": "assets/audio/voice/vol7_ch1_morning/280.mp3",
+   "at": "2026-12-22",
+   "new": "Not a stranger. Not a system. Not a thing I'd have to fight. We've had enough of those."
+  },
+  "vol7_ch1_morning#282": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch1_morning/282.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah, well. Don't make it weird."
+  },
+  "vol7_ch1_morning#286": {
+   "old": "[shot:closeup lena]He smiled the Kai-smile. Lena watched him smile at Tem. She watched Tem register the smile. She watched the charge between them she had been wondering, for some number of months, whether she had been imagining.",
+   "take": "assets/audio/voice/vol7_ch1_morning/286.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]He smiled the Kai smile. Lena watched him smile at Tem, and watched Tem catch it, and watched the charge between them that she'd been wondering about for months — wondering whether she'd made it up."
+  },
+  "vol7_ch1_morning#287": {
+   "old": "She had not, she now understood, been imagining it.",
+   "take": "assets/audio/voice/vol7_ch1_morning/287.mp3",
+   "at": "2026-12-22",
+   "new": "She hadn't made it up."
+  },
+  "vol7_ch1_morning#288": {
+   "old": "She was not, this morning, going to do anything with what she had just understood.",
+   "take": "assets/audio/voice/vol7_ch1_morning/288.mp3",
+   "at": "2026-12-22",
+   "new": "She wasn't going to do anything about it. Not this morning."
+  },
+  "vol7_ch2_afternoon#14": {
+   "old": "Tem came in. Lena, at the counter, registered her arrival the way Lena had been registering Tem's arrivals for eighteen months — the small flash of the gravity she had now named. She did not, this afternoon, look away from the registering.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/014.mp3",
+   "at": "2026-12-22",
+   "new": "Tem came in. Lena felt it the way she'd been feeling Tem's arrivals for eighteen months — the small flash of the gravity she'd finally named. This afternoon she didn't look away from it."
+  },
+  "vol7_ch2_afternoon#15": {
+   "old": "Coffee.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/015.mp3",
+   "at": "2026-12-22",
+   "new": "Coffee. Please. Lots."
+  },
+  "vol7_ch2_afternoon#22": {
+   "old": "[shot:closeup person]What does that mean.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/022.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]What does 'yeah' mean, Tem?"
+  },
+  "vol7_ch2_afternoon#27": {
+   "old": "[shot:closeup person_b]Kai. I know. I'm — I'm tired. I have not slept properly in four days. I drove down because we said I would and because I knew the patches were going to be visible by today.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/027.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Kai. I know. I'm — I'm tired. I haven't slept properly in four days. I drove down because we said I would, and because I knew the patches were going to be visible by today."
+  },
+  "vol7_ch2_afternoon#28": {
+   "old": "I have known the patches were coming for some time. I have not known what to do about them. I still don't. I'm asking you to give me a few days. I am not asking forever. I am asking a few days.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/028.mp3",
+   "at": "2026-12-22",
+   "new": "I've known the patches were coming for a while. I haven't known what to do about them. I still don't. I'm asking you for a few days. Not forever. A few days."
+  },
+  "vol7_ch2_afternoon#29": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/029.mp3",
+   "at": "2026-12-22",
+   "new": "Fine. A few days."
+  },
+  "vol7_ch2_afternoon#33": {
+   "old": "[shot:establish]Lena said yeah. She went back to the counter.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/033.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]Lena said sure, and went back to the counter."
+  },
+  "vol7_ch2_afternoon#34": {
+   "old": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at five-thirty-something.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/034.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang a while later."
+  },
+  "vol7_ch2_afternoon#44": {
+   "old": "What.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/044.mp3",
+   "at": "2026-12-22",
+   "new": "What?"
+  },
+  "vol7_ch2_afternoon#45": {
+   "old": "The radio. The one in the duffel. The shortwave from my grandfather. It turned itself on about twenty minutes into the drive down. I had not turned it on. I was driving.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/045.mp3",
+   "at": "2026-12-22",
+   "new": "The radio. The one in the duffel. The shortwave from my grandfather. It turned itself on about twenty minutes into the drive down. I didn't turn it on. I was driving."
+  },
+  "vol7_ch2_afternoon#51": {
+   "old": "[beat:still][shot:closeup tem~]Tem went very still. Lena, behind the counter, registered Tem going still. Kai, at the table, registered it also.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/051.mp3",
+   "at": "2026-12-22",
+   "new": "[beat:still][shot:closeup tem~]Tem went very still. Lena, behind the counter, saw it. So did Kai."
+  },
+  "vol7_ch2_afternoon#53": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/053.mp3",
+   "at": "2026-12-22",
+   "new": "Mm."
+  },
+  "vol7_ch2_afternoon#62": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/062.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Fine."
+  },
+  "vol7_ch2_afternoon#64": {
+   "old": "Tem. Are you — are you okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/064.mp3",
+   "at": "2026-12-22",
+   "new": "Tem. Are you — are you okay?"
+  },
+  "vol7_ch2_afternoon#65": {
+   "old": "Yeah, Finn. I'm tired. The name landed harder than I was ready for it to land. I'm okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/065.mp3",
+   "at": "2026-12-22",
+   "new": "I'm tired, Finn. The name landed harder than I was ready for. I'm okay."
+  },
+  "vol7_ch2_afternoon#66": {
+   "old": "[shot:closeup person]Okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/066.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Okay. If you say."
+  },
+  "vol7_ch2_afternoon#68": {
+   "old": "I'm going home. I'm going to sleep. The crow has been on the dashboard for six days. The crow needs to be at my apartment. I'll text in the morning.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/068.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going home. I'm going to sleep. The crow's been on the dashboard for six days. The crow needs to be at my apartment. I'll text in the morning."
+  },
+  "vol7_ch2_afternoon#69": {
+   "old": "Yeah, Finn.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/069.mp3",
+   "at": "2026-12-22",
+   "new": "Go. Sleep."
+  },
+  "vol7_ch2_afternoon#73": {
+   "old": "[shot:closeup person_b]Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/073.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Mm."
+  },
+  "vol7_ch2_afternoon#75": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/075.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Sleep, Kai."
+  },
+  "vol7_ch2_afternoon#85": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/085.mp3",
+   "at": "2026-12-22",
+   "new": "I know. I'm just — offering."
+  },
+  "vol7_ch2_afternoon#86": {
+   "old": "He stood at the counter for a beat. Lena registered that he was about to say something else and then decided not to.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/086.mp3",
+   "at": "2026-12-22",
+   "new": "He stood at the counter a beat too long. Lena watched him almost say something, and then not."
+  },
+  "vol7_ch2_afternoon#88": {
+   "old": "[shot:closeup person_b]Yeah, Kai.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/088.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]You too, Kai. Actually sleep."
+  },
+  "vol7_ch2_afternoon#94": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/094.mp3",
+   "at": "2026-12-22",
+   "new": "Mm?"
+  },
+  "vol7_ch2_afternoon#95": {
+   "old": "Do you want to come over.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/095.mp3",
+   "at": "2026-12-22",
+   "new": "Do you want to come over?"
+  },
+  "vol7_ch2_morning#19": {
+   "old": "[shot:insert back_door][sfx:vn_lock 0.45]She unlocked the back door at six oh-four because the unlocking of the back door was the thing she did first.",
+   "take": "assets/audio/voice/vol7_ch2_morning/019.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert back_door][sfx:vn_lock 0.45]Back door first. The back door was always first."
+  },
+  "vol7_ch2_morning#26": {
+   "old": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang at six-eleven.",
+   "take": "assets/audio/voice/vol7_ch2_morning/026.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert door][sfx:vn_shop_bell]The bell over the door rang a few minutes later."
+  },
+  "vol7_ch2_morning#32": {
+   "old": "Wren did not, by Lena's reckoning, know Tem; the two of them had not, as far as Lena could tell, met.",
+   "take": "assets/audio/voice/vol7_ch2_morning/032.mp3",
+   "at": "2026-12-22",
+   "new": "As far as Lena knew, Wren and Tem had never met."
+  },
+  "vol7_ch2_morning#37": {
+   "old": "Yeah. With the marshmallow.",
+   "take": "assets/audio/voice/vol7_ch2_morning/037.mp3",
+   "at": "2026-12-22",
+   "new": "Yes. With the marshmallow. Obviously."
+  },
+  "vol7_ch2_morning#38": {
+   "old": "Always with the marshmallow. I was about to do it before you asked.",
+   "take": "assets/audio/voice/vol7_ch2_morning/038.mp3",
+   "at": "2026-12-22",
+   "new": "Always with the marshmallow. I had it in my hand before you walked in."
+  },
+  "vol7_ch2_morning#45": {
+   "old": "What are you reading.",
+   "take": "assets/audio/voice/vol7_ch2_morning/045.mp3",
+   "at": "2026-12-22",
+   "new": "What're you reading?"
+  },
+  "vol7_ch2_morning#50": {
+   "old": "No. A friend has been reading it. She has been talking about it. Where did you get it?",
+   "take": "assets/audio/voice/vol7_ch2_morning/050.mp3",
+   "at": "2026-12-22",
+   "new": "No. A friend's been reading it. She won't stop talking about it. Where'd you get it?"
+  },
+  "vol7_ch2_morning#51": {
+   "old": "[shot:closeup person]Petra at the Salty Tome had a copy in the new arrivals last week. She said it had come in on the estate-sale haul from the family up at the Tideway. She said the book felt like it was for somebody. I asked her if it was for me.",
+   "take": "assets/audio/voice/vol7_ch2_morning/051.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Petra at the Salty Tome had a copy in the new arrivals last week. She said it came in on the estate-sale haul from the family up at the Tideway. She said the book felt like it was for somebody. I asked her if it was for me."
+  },
+  "vol7_ch2_morning#53": {
+   "old": "[shot:closeup person]How is it.",
+   "take": "assets/audio/voice/vol7_ch2_morning/053.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Is it good?"
+  },
+  "vol7_ch2_morning#54": {
+   "old": "I'm seventy-something pages in. So far it's mostly a guy who fixes radios in a town in eastern Oregon and his cousin who lives in the woods. The cousin keeps hearing voices on a radio that's not plugged in.",
+   "take": "assets/audio/voice/vol7_ch2_morning/054.mp3",
+   "at": "2026-12-22",
+   "new": "I'm seventy-something pages in. So far it's mostly a guy who fixes radios in a town in eastern Oregon, and his cousin who lives in the woods. The cousin keeps hearing voices on a radio that isn't plugged in."
+  },
+  "vol7_ch2_morning#56": {
+   "old": "Yeah. That's the part my friend talks about.",
+   "take": "assets/audio/voice/vol7_ch2_morning/056.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. That's the part my friend can't shut up about."
+  },
+  "vol7_ch2_morning#57": {
+   "old": "Is your friend named Tem.",
+   "take": "assets/audio/voice/vol7_ch2_morning/057.mp3",
+   "at": "2026-12-22",
+   "new": "Is your friend named Tem?"
+  },
+  "vol7_ch2_morning#58": {
+   "old": "Lena, at the corner table, did not, this time, hide the small reaction.",
+   "take": "assets/audio/voice/vol7_ch2_morning/058.mp3",
+   "at": "2026-12-22",
+   "new": "This time Lena didn't manage to hide it."
+  },
+  "vol7_ch2_morning#59": {
+   "old": "[shot:closeup person_b]Yes. Why.",
+   "take": "assets/audio/voice/vol7_ch2_morning/059.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]...Yes. Why?"
+  },
+  "vol7_ch2_morning#62": {
+   "old": "I was playing on it on Tuesday. I was about forty minutes into a stick I had been working on for a couple of weeks. The AI said something to me that I didn't write down because I thought I was misreading.",
+   "take": "assets/audio/voice/vol7_ch2_morning/062.mp3",
+   "at": "2026-12-22",
+   "new": "I was playing on it Tuesday. I was about forty minutes into a stick I've been working on for a couple of weeks. The AI said something to me that I didn't write down, because I thought I was reading it wrong."
+  },
+  "vol7_ch2_morning#63": {
+   "old": "Then on Wednesday after school I went back and the AI said the same thing again. I wrote it down this time.",
+   "take": "assets/audio/voice/vol7_ch2_morning/063.mp3",
+   "at": "2026-12-22",
+   "new": "Then Wednesday after school I went back and the AI said the same thing again. I wrote it down this time."
+  },
+  "vol7_ch2_morning#67": {
+   "old": "I thought it was a glitch. I thought it was the machine. I went home and I asked my mom. My mom does not play. My mom does not know anybody named Tem. She told me to forget about it. I almost did.",
+   "take": "assets/audio/voice/vol7_ch2_morning/067.mp3",
+   "at": "2026-12-22",
+   "new": "I thought it was a glitch. I thought it was the machine. I went home and asked my mom. My mom doesn't play. My mom doesn't know anybody named Tem. She told me to forget about it. I almost did."
+  },
+  "vol7_ch2_morning#68": {
+   "old": "Then on Thursday after school I went back to Pizza Pirate and Sal had taken the machine off the floor for the day. He said it was acting up. He said he was going to put it back on Friday. I don't know if it's back on yet.",
+   "take": "assets/audio/voice/vol7_ch2_morning/068.mp3",
+   "at": "2026-12-22",
+   "new": "Then Thursday after school I went back to Pizza Pirate and Sal had taken the machine off the floor. He said it was acting up. He said he'd put it back on Friday. I don't know if it's back yet."
+  },
+  "vol7_ch2_morning#70": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/070.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah?"
+  },
+  "vol7_ch2_morning#71": {
+   "old": "Do not go back to that machine for the next several days. I am going to ask you not to. I am not going to tell you why right now. I will tell you when I can.",
+   "take": "assets/audio/voice/vol7_ch2_morning/071.mp3",
+   "at": "2026-12-22",
+   "new": "Don't go back to that machine. Not for the next few days. I'm asking you not to, and I can't tell you why yet. I will when I can."
+  },
+  "vol7_ch2_morning#72": {
+   "old": "Until then, do not play it. Do not put a stick in it. Do not stand near it. If somebody else is playing it, watch from far enough away that you cannot read the screen. Do you understand me.",
+   "take": "assets/audio/voice/vol7_ch2_morning/072.mp3",
+   "at": "2026-12-22",
+   "new": "Until then: don't play it. Don't put a stick in it. Don't stand near it. If somebody else is playing it, stay far enough back that you can't read the screen. Do you understand me?"
+  },
+  "vol7_ch2_morning#73": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/073.mp3",
+   "at": "2026-12-22",
+   "new": "...You're kind of scaring me."
+  },
+  "vol7_ch2_morning#74": {
+   "old": "[shot:closeup person_b]Promise.",
+   "take": "assets/audio/voice/vol7_ch2_morning/074.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]I know. Promise me anyway."
+  },
+  "vol7_ch2_morning#77": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/077.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah?"
+  },
+  "vol7_ch2_morning#78": {
+   "old": "I am going to tell Tem. I am going to tell her your name. She might want to talk to you. If she does, would that be okay.",
+   "take": "assets/audio/voice/vol7_ch2_morning/078.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to tell Tem. I'm going to tell her your name. She might want to talk to you. Would that be okay?"
+  },
+  "vol7_ch2_morning#82": {
+   "old": "Wren. The book Petra gave you. Read it carefully. Don't skip pages. The book is going to do its own thing. Let it.",
+   "take": "assets/audio/voice/vol7_ch2_morning/082.mp3",
+   "at": "2026-12-22",
+   "new": "Wren. The book Petra gave you — read it carefully. Don't skip pages. It's going to do its own thing. Let it."
+  },
+  "vol7_ch2_morning#83": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/083.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. No skipping. That's — okay."
+  },
+  "vol7_ch2_morning#85": {
+   "old": "Lena got up. She went back to the counter. She made the cortado man's cortado. She did not, for the rest of the morning, look at Wren in a way that would let Wren register that anything had happened.",
+   "take": "assets/audio/voice/vol7_ch2_morning/085.mp3",
+   "at": "2026-12-22",
+   "new": "Lena got up. She went back to the counter. She made the cortado man's cortado. For the rest of the morning she made sure not to look at Wren in any way that would tell Wren anything had happened."
+  },
+  "vol7_ch2_morning#95": {
+   "old": "[mood:day_bright][shot:closeup kai]He looked at his hands. The first customer of the morning came in at ten-eleven.",
+   "take": "assets/audio/voice/vol7_ch2_morning/095.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:day_bright][shot:closeup kai]He looked at his hands. The first customer came in a few minutes later."
+  },
+  "vol7_ch2_morning#97": {
+   "old": "Jameson.",
+   "take": "assets/audio/voice/vol7_ch2_morning/097.mp3",
+   "at": "2026-12-22",
+   "new": "Jameson. Oh no. What did you do."
+  },
+  "vol7_ch2_morning#100": {
+   "old": "How.",
+   "take": "assets/audio/voice/vol7_ch2_morning/100.mp3",
+   "at": "2026-12-22",
+   "new": "How?"
+  },
+  "vol7_ch2_morning#104": {
+   "old": "I don't, Jameson. There were a hundred. They are all in the world. You have the only forty-one. You broke it. The world has ninety-nine forty-ones now.",
+   "take": "assets/audio/voice/vol7_ch2_morning/104.mp3",
+   "at": "2026-12-22",
+   "new": "I don't, Jameson. There were a hundred. They're all out in the world. You had the only forty-one. You broke it. The world has ninety-nine forty-ones now."
+  },
+  "vol7_ch2_morning#108": {
+   "old": "[shot:insert deck]She is the only person on this coast making decks that look like this. You are not going to find a better deck. I give you mate's rates because you have been coming in here since you were eleven.",
+   "take": "assets/audio/voice/vol7_ch2_morning/108.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert deck]She's the only person on this coast making decks that look like this. You're not going to find a better deck. I give you mate's rates because you've been coming in here since you were eleven."
+  },
+  "vol7_ch2_morning#115": {
+   "old": "[shot:insert window]He walked to the front of the shop and stood at the window looking out at the slate-gray light over Main. A drone passed overhead at eleven-oh-eight, headed north, low over the rooftops, slow. He watched it go.",
+   "take": "assets/audio/voice/vol7_ch2_morning/115.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert window]He walked to the front of the shop and stood at the window looking out at the slate-gray light over Main. A drone passed overhead, headed north, low over the rooftops, slow. He watched it go."
+  },
+  "vol7_ch2_morning#123": {
+   "old": "[shot:insert patch][beat:chill]The patch was not a thing painted onto the wall. The patch was a hole in the wall that [wave amp=6 freq=2]opened onto nothing[/wave]. The eye registered it as an absence the wall was holding.",
+   "take": "assets/audio/voice/vol7_ch2_morning/123.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert patch][beat:chill]The patch wasn't a thing painted onto the wall. The patch was a hole in the wall that [wave amp=6 freq=2]opened onto nothing[/wave]. The eye read it as an absence the wall was holding."
+  },
+  "vol7_ch2_morning#127": {
+   "old": "[shot:insert patch]The patch had, at its edges, a small shimmer that Kai registered as something he had felt with his hands when he had first put a SCUMM stick into a reader as a sixteen-year-old.",
+   "take": "assets/audio/voice/vol7_ch2_morning/127.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert patch]At its edges the patch had a small shimmer Kai knew from his hands — the feeling of the first time he slid a SCUMM stick into a reader, at sixteen."
+  },
+  "vol7_ch2_morning#138": {
+   "old": "[shot:insert crow]He went out to his truck at eleven oh-six. The crow was on the dashboard. The crow had not, since Wednesday afternoon when Finn had driven up, left the dashboard.",
+   "take": "assets/audio/voice/vol7_ch2_morning/138.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert crow]He went out to his truck a little after eleven. The crow was on the dashboard. It hadn't left the dashboard since he drove up."
+  },
+  "vol7_ch2_morning#139": {
+   "old": "We are driving down.",
+   "take": "assets/audio/voice/vol7_ch2_morning/139.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. We're going down. You and me."
+  },
+  "vol7_ch2_morning#165": {
+   "old": "[air:rain_light]Lena came outside at eleven-eleven when Kai's text arrived. She crossed the four blocks to Board Lords at a pace that was faster than her normal pace. The rain had thinned briefly.",
+   "take": "assets/audio/voice/vol7_ch2_morning/165.mp3",
+   "at": "2026-12-22",
+   "new": "[air:rain_light]Lena came out as soon as Kai's text came in. She crossed the four blocks to Board Lords faster than she ever walked anywhere. The rain had thinned for a minute."
+  },
+  "vol7_ch2_morning#169": {
+   "old": "Lena registered, with the same recognition her body had given her on the Starfish Nebula mural at five AM, that she was looking at the substrate. Kai came out of the shop and crossed to her.",
+   "take": "assets/audio/voice/vol7_ch2_morning/169.mp3",
+   "at": "2026-12-22",
+   "new": "Her body knew it before she did — the same jolt it had given her at the Starfish Nebula at five that morning. She was looking at the substrate. Kai came out of the shop and crossed to her."
+  },
+  "vol7_ch2_morning#170": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/170.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. I know."
+  },
+  "vol7_ch2_morning#171": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/171.mp3",
+   "at": "2026-12-22",
+   "new": "That's — yeah."
+  },
+  "vol7_ch2_morning#172": {
+   "old": "I texted Tem. She just wrote back. She says she'll be down later. She says don't touch it.",
+   "take": "assets/audio/voice/vol7_ch2_morning/172.mp3",
+   "at": "2026-12-22",
+   "new": "I texted Tem. She just wrote back. She'll be down later. She says don't touch it."
+  },
+  "vol7_ch2_morning#173": {
+   "old": "[shot:closeup person]I have not heard from Finn since the cabin.",
+   "take": "assets/audio/voice/vol7_ch2_morning/173.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]I haven't heard from Finn since the cabin."
+  },
+  "vol7_ch2_morning#176": {
+   "old": "What about Wren.",
+   "take": "assets/audio/voice/vol7_ch2_morning/176.mp3",
+   "at": "2026-12-22",
+   "new": "Wren? Hot-chocolate Wren?"
+  },
+  "vol7_ch2_morning#177": {
+   "old": "Wren the kid who comes into the Daily Grind. The fifteen-year-old. The one with the blue hair.",
+   "take": "assets/audio/voice/vol7_ch2_morning/177.mp3",
+   "at": "2026-12-22",
+   "new": "Yes. Hot-chocolate Wren. Fifteen. The blue hair."
+  },
+  "vol7_ch2_morning#178": {
+   "old": "She came in this morning with a copy of the John Frank book and she told me the SCUMM machine at Pizza Pirate told her, two days ago, Wren, the substrate is leaking, tell Tem.",
+   "take": "assets/audio/voice/vol7_ch2_morning/178.mp3",
+   "at": "2026-12-22",
+   "new": "She came in this morning with a copy of the John Frank book, and she told me the SCUMM machine at Pizza Pirate told her, two days ago, Wren, the substrate is leaking, tell Tem."
+  },
+  "vol7_ch2_morning#179": {
+   "old": "She did not know who Tem was. She wrote it down. She showed me.",
+   "take": "assets/audio/voice/vol7_ch2_morning/179.mp3",
+   "at": "2026-12-22",
+   "new": "She doesn't know who Tem is. She wrote it down. She showed me."
+  },
+  "vol7_ch2_morning#180": {
+   "old": "Kai, on the corner, did not, for a beat, respond.",
+   "take": "assets/audio/voice/vol7_ch2_morning/180.mp3",
+   "at": "2026-12-22",
+   "new": "For a second Kai didn't say anything."
+  },
+  "vol7_ch2_morning#181": {
+   "old": "[shot:closeup person_b]The machine told her.",
+   "take": "assets/audio/voice/vol7_ch2_morning/181.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]The machine told her. A machine told a fifteen-year-old."
+  },
+  "vol7_ch2_morning#182": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/182.mp3",
+   "at": "2026-12-22",
+   "new": "Yep."
+  },
+  "vol7_ch2_morning#184": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/184.mp3",
+   "at": "2026-12-22",
+   "new": "I know."
+  },
+  "vol7_ch2_morning#187": {
+   "old": "What do we do.",
+   "take": "assets/audio/voice/vol7_ch2_morning/187.mp3",
+   "at": "2026-12-22",
+   "new": "So what do we do?"
+  },
+  "vol7_ch2_morning#188": {
+   "old": "We do what Tem said. We document. We don't touch. We wait until Tem gets here. We bring everything to the table tonight.",
+   "take": "assets/audio/voice/vol7_ch2_morning/188.mp3",
+   "at": "2026-12-22",
+   "new": "We do what Tem said. We document. We don't touch. We wait for Tem. We bring all of it to the table tonight."
+  },
+  "vol7_ch2_morning#189": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch2_morning/189.mp3",
+   "at": "2026-12-22",
+   "new": "Second gate."
+  },
+  "vol7_ch2_morning#190": {
+   "old": "[shot:establish]They stood on the corner in the rain looking at the patch. A drone passed overhead at eleven-thirty, north-to-south this time, lower than the morning drone, slower.",
+   "take": "assets/audio/voice/vol7_ch2_morning/190.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]They stood on the corner in the rain looking at the patch. Another drone came over, south this time, lower than the morning one, slower."
+  },
+  "vol7_ch2_morning#191": {
+   "old": "The drone passed over the sanderling mural without altering its course. The drone did not, by any visible measure, register the patch. The drone disappeared over the roofline to the south.",
+   "take": "assets/audio/voice/vol7_ch2_morning/191.mp3",
+   "at": "2026-12-22",
+   "new": "It passed right over the sanderling mural without changing course. As far as they could tell, it didn't see the patch at all. It disappeared over the roofline to the south."
+  },
+  "vol7_ch2_morning#193": {
+   "old": "What.",
+   "take": "assets/audio/voice/vol7_ch2_morning/193.mp3",
+   "at": "2026-12-22",
+   "new": "What?"
+  },
+  "vol7_ch2_morning#196": {
+   "old": "Yeah. Maybe.",
+   "take": "assets/audio/voice/vol7_ch2_morning/196.mp3",
+   "at": "2026-12-22",
+   "new": "Maybe. Or maybe they're not supposed to."
+  },
+  "vol7_ch2_morning#199": {
+   "old": "[shot:closeup person_b]Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/199.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person_b]Yeah?"
+  },
+  "vol7_ch2_morning#200": {
+   "old": "What did you do this morning. Before the patch.",
+   "take": "assets/audio/voice/vol7_ch2_morning/200.mp3",
+   "at": "2026-12-22",
+   "new": "What did you do this morning? Before the patch."
+  },
+  "vol7_ch2_morning#201": {
+   "old": "Sold a deck to Jameson. He broke the seven behind the cannery. I gave him a Lena from the Tide Pool series for sixty tokens. He had forty. He'll bring twenty next week.",
+   "take": "assets/audio/voice/vol7_ch2_morning/201.mp3",
+   "at": "2026-12-22",
+   "new": "Sold Jameson a deck. He broke the seven behind the cannery. I gave him a Lena from the Tide Pool series for sixty tokens. He had forty. He'll bring twenty next week."
+  },
+  "vol7_ch2_morning#202": {
+   "old": "Which Tide Pool.",
+   "take": "assets/audio/voice/vol7_ch2_morning/202.mp3",
+   "at": "2026-12-22",
+   "new": "Which Tide Pool?"
+  },
+  "vol7_ch2_morning#204": {
+   "old": "[shot:closeup person]Okay.",
+   "take": "assets/audio/voice/vol7_ch2_morning/204.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Twenty-three's a good one."
+  },
+  "vol7_ch2_morning#205": {
+   "old": "Why.",
+   "take": "assets/audio/voice/vol7_ch2_morning/205.mp3",
+   "at": "2026-12-22",
+   "new": "Why?"
+  },
+  "vol7_ch2_morning#206": {
+   "old": "Just — I want to remember what the morning was like before the patch. I made thirty-two coffees. Wren told me what the machine said. Jameson got a deck. I want to keep that part of the morning. I don't know why.",
+   "take": "assets/audio/voice/vol7_ch2_morning/206.mp3",
+   "at": "2026-12-22",
+   "new": "Just — I want to remember what the morning was like before the patch. I made thirty-two coffees. Wren told me what the machine said. Jameson got a deck. I want to keep that part. I don't know why."
+  },
+  "vol7_ch2_morning#207": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/207.mp3",
+   "at": "2026-12-22",
+   "new": "Yeah. Okay. Keep it."
+  },
+  "vol7_ch2_morning#208": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch2_morning/208.mp3",
+   "at": "2026-12-22",
+   "new": "I'm keeping it."
+  },
+  "vol7_ch3_apartment#5": {
+   "old": "[view:lena_apartment_bedroom][shot:insert thermostat][mood:morning_bright]Lena woke at six-forty in an apartment that held the cold she had set for it the night before. The thermostat above the bed read sixty-one.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/005.mp3",
+   "at": "2026-12-22",
+   "new": "[view:lena_apartment_bedroom][shot:insert thermostat][mood:morning_bright]Lena woke at six-forty to an apartment holding exactly the cold she'd set for it the night before. Sixty-one on the thermostat above the bed. She'd done that on purpose. She couldn't remember why."
+  },
+  "vol7_ch3_apartment#6": {
+   "old": "[view:lena_apartment_couch]She put on the wool socks, the jeans, a long flannel that had been her uncle's before her aunt's before hers, and crossed the small hall to the main room.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/006.mp3",
+   "at": "2026-12-22",
+   "new": "[view:lena_apartment_couch]She put on the wool socks, the jeans, the long flannel that had been her uncle's, then her aunt's, then hers, and crossed the little hall to the main room."
+  },
+  "vol7_ch3_apartment#16": {
+   "old": "I should not have slept that long.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/016.mp3",
+   "at": "2026-12-22",
+   "new": "I should not have slept that long. That was eight hours. I don't do eight hours."
+  },
+  "vol7_ch3_apartment#17": {
+   "old": "You needed it.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/017.mp3",
+   "at": "2026-12-22",
+   "new": "You needed it. You looked like a ghost who'd just been fired."
+  },
+  "vol7_ch3_apartment#18": {
+   "old": "I know.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/018.mp3",
+   "at": "2026-12-22",
+   "new": "I know. Don't be smug about it."
+  },
+  "vol7_ch3_apartment#20": {
+   "old": "She had counted the patches yesterday morning. Three on Friday. Four yesterday. She did not count them this morning.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/020.mp3",
+   "at": "2026-12-22",
+   "new": "She'd counted the patches yesterday morning. Three on Friday. Four yesterday. This morning she didn't let herself count."
+  },
+  "vol7_ch3_apartment#23": {
+   "old": "I'm not — I am registering that I crashed at your place after a Friday in which the four of us did not know what to do. That's an asymmetry I want to be careful about.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/023.mp3",
+   "at": "2026-12-22",
+   "new": "I'm not — I'm just saying it. I crashed at your place after a Friday where the four of us had no idea what to do. That's an asymmetry. I want to be careful with it."
+  },
+  "vol7_ch3_apartment#35": {
+   "old": "[shot:closeup person]Which one.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/035.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Which one. I have several failures. They're very diverse."
+  },
+  "vol7_ch3_apartment#36": {
+   "old": "The one you have been failing to make for two years.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/036.mp3",
+   "at": "2026-12-22",
+   "new": "The one you've been failing at for two years."
+  },
+  "vol7_ch3_apartment#38": {
+   "old": "You know about that.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/038.mp3",
+   "at": "2026-12-22",
+   "new": "...You know about that."
+  },
+  "vol7_ch3_apartment#52": {
+   "old": "Have you considered making a different painting.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/052.mp3",
+   "at": "2026-12-22",
+   "new": "Have you considered — and I say this with love — making a different painting."
+  },
+  "vol7_ch3_apartment#53": {
+   "old": "[shot:closeup person]I have.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/053.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Every day."
+  },
+  "vol7_ch3_apartment#60": {
+   "old": "Petra.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/060.mp3",
+   "at": "2026-12-22",
+   "new": "Petra. Of course it's Petra."
+  },
+  "vol7_ch3_apartment#62": {
+   "old": "I'm going to have a word with Petra.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/062.mp3",
+   "at": "2026-12-22",
+   "new": "I'm going to have so many words with Petra."
+  },
+  "vol7_ch3_apartment#99": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/099.mp3",
+   "at": "2026-12-22",
+   "new": "I'm here."
+  },
+  "vol7_ch3_apartment#107": {
+   "old": "I had a teacher too. Before I came here. The year I was nineteen. She was a sculptor. She was thirty-six. Ten months. The same — the same shape. I left at twenty. I came here. I have not told anyone. Petra doesn't know.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/107.mp3",
+   "at": "2026-12-22",
+   "new": "I had a teacher too. Before I came back here. The year I was nineteen. She was a sculptor. She was thirty-six. Ten months. The same — the same shape. I left at twenty. I came back here. I haven't told anyone. Petra doesn't know."
+  },
+  "vol7_ch3_apartment#108": {
+   "old": "Hannah doesn't know. Kai and Finn don't know. You're the first.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/108.mp3",
+   "at": "2026-12-22",
+   "new": "Hannah doesn't know. Kai and Finn don't know — they know I stopped answering that February, and they stopped asking, and that's all they know. You're the first."
+  },
+  "vol7_ch3_apartment#121": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/121.mp3",
+   "at": "2026-12-22",
+   "new": "Yes."
+  },
+  "vol7_ch3_apartment#126": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/126.mp3",
+   "at": "2026-12-22",
+   "new": "I know what you're going to say."
+  },
+  "vol7_ch3_apartment#130": {
+   "old": "I know.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/130.mp3",
+   "at": "2026-12-22",
+   "new": "I know you are."
+  },
+  "vol7_ch3_apartment#134": {
+   "old": "After a while Tem said, \"I have to drive up to the cabin.\"",
+   "take": "assets/audio/voice/vol7_ch3_apartment/134.mp3",
+   "at": "2026-12-22",
+   "new": "After a while Tem looked at the clock on the stove, and her whole face went practical."
+  },
+  "vol7_ch3_apartment#138": {
+   "old": "I know.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/138.mp3",
+   "at": "2026-12-22",
+   "new": "I know. I live here. I know the schedule."
+  },
+  "vol7_ch3_apartment#143": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch3_apartment/143.mp3",
+   "at": "2026-12-22",
+   "new": "What."
+  },
+  "vol7_ch3_studio#22": {
+   "old": "[shot:insert canvas]She got up at one-forty. She had put one brushstroke on the canvas — a line of bone black in the upper-left quadrant, no wider than her smallest brush, that she would decide tomorrow whether to keep.",
+   "take": "assets/audio/voice/vol7_ch3_studio/022.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert canvas]When she finally got up she had put one brushstroke on the canvas — a line of bone black in the upper-left quadrant, no wider than her smallest brush, that she'd decide tomorrow whether to keep. One. In two years she'd learned to count those."
+  },
+  "vol7_ch3_studio#27": {
+   "old": "[mood:dusk][shot:establish][sfx:vn_shop_bell @48%]ChillWave Video at four-twelve was quiet in the way Cale ran the place on Saturday afternoons. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers.",
+   "take": "assets/audio/voice/vol7_ch3_studio/027.mp3",
+   "at": "2026-12-22",
+   "new": "[mood:dusk][shot:establish][sfx:vn_shop_bell @48%]ChillWave Video was Saturday-afternoon quiet, the way Cale ran it. The bell rang as she came in. Cale was at the counter with a paperback. There were no other customers."
+  },
+  "vol7_ch3_studio#31": {
+   "old": "Lena.",
+   "take": "assets/audio/voice/vol7_ch3_studio/031.mp3",
+   "at": "2026-12-22",
+   "new": "Lena. Look at you. Wet."
+  },
+  "vol7_ch3_studio#32": {
+   "old": "Hi, Cale.",
+   "take": "assets/audio/voice/vol7_ch3_studio/032.mp3",
+   "at": "2026-12-22",
+   "new": "Hi, Cale. Yes. It's raining. You might've heard."
+  },
+  "vol7_ch3_studio#38": {
+   "old": "Okay.",
+   "take": "assets/audio/voice/vol7_ch3_studio/038.mp3",
+   "at": "2026-12-22",
+   "new": "Great. Can I —"
+  },
+  "vol7_ch3_studio#40": {
+   "old": "All right.",
+   "take": "assets/audio/voice/vol7_ch3_studio/040.mp3",
+   "at": "2026-12-22",
+   "new": "...Okay. Where is it, then?"
+  },
+  "vol7_ch3_studio#43": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch3_studio/043.mp3",
+   "at": "2026-12-22",
+   "new": "Mm."
+  },
+  "vol7_ch3_studio#46": {
+   "old": "[shot:closeup lena]All right.",
+   "take": "assets/audio/voice/vol7_ch3_studio/046.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup lena]Okay. Tomorrow. That's — okay."
+  },
+  "vol7_ch3_studio#51": {
+   "old": "[shot:closeup cale]He smiled — the small Cale-smile she had been getting from him since she was nineteen and walked into the store for the first time,",
+   "take": "assets/audio/voice/vol7_ch3_studio/051.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup cale]He smiled — the small Cale-smile she'd been getting from him since she was twelve and sneaking slow sticks off the kids' shelf with Kai and Finn, and then, differently, since she came back at twenty,"
+  },
+  "vol7_ch3_studio#52": {
+   "old": "when she had come up from the south coast with a duffel and a set of brushes and he had recognized, at the counter, that she was somebody who would be in the store often.",
+   "take": "assets/audio/voice/vol7_ch3_studio/052.mp3",
+   "at": "2026-12-22",
+   "new": "off the south coast with a duffel and a set of brushes, and he'd looked at her across the counter and seen that she was going to be in the store a lot."
+  },
+  "vol7_ch4_alone#16": {
+   "old": "Tem had been the older woman in the room and the older woman in the room had been the coward.",
+   "take": "assets/audio/voice/vol7_ch4_alone/016.mp3",
+   "at": "2026-12-22",
+   "new": "Tem had been the older woman in the room, and the older woman in the room had been the coward. Twenty-six years old and hiding behind a coffee cup."
+  },
+  "vol7_ch4_alone#22": {
+   "old": "She got to the cabin at twelve-forty.",
+   "take": "assets/audio/voice/vol7_ch4_alone/022.mp3",
+   "at": "2026-12-22",
+   "new": "She got to the cabin a little before one."
+  },
+  "vol7_ch4_alone#26": {
+   "old": "[shot:insert south_window]She made coffee at one and drank it at the table. Through the south window the rain came down through the cedars at the rate it had been coming down all week. The creek behind the cabin was running. The forest dripped.",
+   "take": "assets/audio/voice/vol7_ch4_alone/026.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert south_window]She made coffee and drank it at the table. Through the south window the rain came down through the cedars at the rate it had been coming down all week. The creek behind the cabin was running. The forest dripped."
+  },
+  "vol7_ch4_alone#36": {
+   "old": "She thought about how she would not tell Lena about the second reading and registered the not-telling as another small piece of management she was going to have to learn to stop doing.",
+   "take": "assets/audio/voice/vol7_ch4_alone/036.mp3",
+   "at": "2026-12-22",
+   "new": "She thought about how she was not going to tell Lena about the second reading, and saw the not-telling for what it was: one more small piece of management she was going to have to learn to stop doing."
+  },
+  "vol7_ch4_finn#6": {
+   "old": "[view:cabin_porch_day][trip:1.2][mood:rain_interior][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing at two-twenty. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked.",
+   "take": "assets/audio/voice/vol7_ch4_finn/006.mp3",
+   "at": "2026-12-22",
+   "new": "[view:cabin_porch_day][trip:1.2][mood:rain_interior][sfx:vn_door_open 0.4 @85%][sfx:vn_pull_in 0.25]Finn pulled into the clearing mid-afternoon. The crow was on the dashboard. He came up the porch steps with a duffel over his shoulder and a wax-paper package in his right hand, and Tem opened the door before he knocked."
+  },
+  "vol7_ch4_finn#15": {
+   "old": "How's the route.",
+   "take": "assets/audio/voice/vol7_ch4_finn/015.mp3",
+   "at": "2026-12-22",
+   "new": "How was the route.",
+   "speaker": "tem"
+  },
+  "vol7_ch4_finn#16": {
+   "old": "Wet. There's a slide on the Tideway at the third bend. I had to walk the bike around it. The Hatfields sent down a bag of apples. They're in the truck.",
+   "take": "assets/audio/voice/vol7_ch4_finn/016.mp3",
+   "at": "2026-12-22",
+   "new": "Wet. There's a slide on the Tideway at the third bend. I walked the bike around it. The Hatfields sent down a bag of apples. They're in the truck. Bruised in the same spot as always."
+  },
+  "vol7_ch4_finn#21": {
+   "old": "All right.",
+   "take": "assets/audio/voice/vol7_ch4_finn/021.mp3",
+   "at": "2026-12-22",
+   "new": "Okay. Talk."
+  },
+  "vol7_ch4_finn#27": {
+   "old": "You knew it when Finn said it.",
+   "take": "assets/audio/voice/vol7_ch4_finn/027.mp3",
+   "at": "2026-12-22",
+   "new": "You knew it. When I said it at the table yesterday — you knew it."
+  },
+  "vol7_ch4_finn#28": {
+   "old": "You're Finn.",
+   "take": "assets/audio/voice/vol7_ch4_finn/028.mp3",
+   "at": "2026-12-22",
+   "new": "Of course you saw that. You're Finn."
+  },
+  "vol7_ch4_finn#38": {
+   "old": "I didn't know what it had done at the time. I knew I'd been registering something. The bench had felt warm. Wood doesn't feel warm.",
+   "take": "assets/audio/voice/vol7_ch4_finn/038.mp3",
+   "at": "2026-12-22",
+   "new": "I didn't know what it had done at the time. I knew something was happening. The bench felt warm. Wood doesn't feel warm."
+  },
+  "vol7_ch4_finn#67": {
+   "old": "Tem.",
+   "take": "assets/audio/voice/vol7_ch4_finn/067.mp3",
+   "at": "2026-12-22",
+   "new": "Tem. You can't do that to her."
+  },
+  "vol7_ch4_finn#74": {
+   "old": "It's gone fine.",
+   "take": "assets/audio/voice/vol7_ch4_finn/074.mp3",
+   "at": "2026-12-22",
+   "new": "It's gone fine. It's gone how it's gone."
+  },
+  "vol7_ch4_finn#75": {
+   "old": "[shot:closeup person]It's gone how it's gone. I want this one to go better.",
+   "take": "assets/audio/voice/vol7_ch4_finn/075.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:closeup person]Then I want this one to go better."
+  },
+  "vol7_ch4_finn#76": {
+   "old": "All right.",
+   "take": "assets/audio/voice/vol7_ch4_finn/076.mp3",
+   "at": "2026-12-22",
+   "new": "Then it will."
+  },
+  "vol7_ch4_finn#88": {
+   "old": "[shot:insert table]Finn listened. When she was done he sat for a while looking at the table between them, not at her.",
+   "take": "assets/audio/voice/vol7_ch4_finn/088.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]Finn listened. When she was done he sat for a while looking at the table between them, not at her. The tower road. The second gate. The drone that had turned the three of them around when they were sixteen. He didn't mention it."
+  },
+  "vol7_ch4_finn#90": {
+   "old": "Yeah.",
+   "take": "assets/audio/voice/vol7_ch4_finn/090.mp3",
+   "at": "2026-12-22",
+   "new": "What."
+  },
+  "vol7_ch4_finn#112": {
+   "old": "All right.",
+   "take": "assets/audio/voice/vol7_ch4_finn/112.mp3",
+   "at": "2026-12-22",
+   "new": "Then I'll be there."
+  },
+  "vol7_ch4_finn#121": {
+   "old": "[shot:insert table]Around four-thirty he heated up the soup she had taken out of the cooler and cut two pieces of the bread that had come up with her on Wednesday, and they ate at the table without talking much.",
+   "take": "assets/audio/voice/vol7_ch4_finn/121.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:insert table]Later he heated up the soup she'd taken out of the cooler and cut two pieces of the bread that had come up with her on Wednesday, and they ate at the table without talking much."
+  },
+  "vol7_ch4_finn#123": {
+   "old": "[shot:establish]He left at five-twelve.",
+   "take": "assets/audio/voice/vol7_ch4_finn/123.mp3",
+   "at": "2026-12-22",
+   "new": "[shot:establish]He left a little after five."
   }
  }
 }
