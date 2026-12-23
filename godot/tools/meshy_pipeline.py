@@ -2510,6 +2510,17 @@ def art_suffix(roster, entry, short=False):
     lettering = (entry.get("lettering") or "").strip()
     body = (entry.get("text_body") or "").strip()
     plate = entry["kind"] == "scene2d" and entry.get("role") == "plate"
+    # (2026-12-23, the user: "image generations are doing a lot of the thing
+    # where a sign is generated within or in the wrong spot a locale with it's
+    # name") A background or CG with no writing of its own named: the names in
+    # the prompt (the picture's, the town's) are labels, never signs, and no
+    # slogan or motto is made up — the first vol 8 batch hung "ARCADEUM — A
+    # LIBRARY OF GAMES" over the hall and "RAVENSWAY IRON WORKS / STRENGTH
+    # BUILDS TOMORROW" over the pit, both lifted from the {setting} line.
+    if (entry["kind"] == "scene2d" and entry.get("role") in ("bg", "cg")
+            and not lettering and not body):
+        words = (style.get("scene2d_words_short") if short else "") or style.get("scene2d_words", "")
+        suffix = words.strip() or suffix
     if short and len(body) > 380:
         cut = max(body.rfind("\n", 0, 380), body.rfind(". ", 0, 380))
         body = body[:cut + 1 if cut > 120 else 380].rstrip() + " …"

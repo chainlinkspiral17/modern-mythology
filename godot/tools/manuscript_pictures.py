@@ -40,6 +40,13 @@ import manuscript_vn as MV  # noqa: E402
 
 HOUR = {"day": "by day", "night": "at night", "dusk": "at dusk", "dawn": "at dawn", "": ""}
 CANON_MAX = 6
+TAIL = "The place itself, as the quoted words give it; nothing they do not."
+# a prompt this tool wrote (either form), which --refresh may rewrite; a prompt
+# the user has changed is theirs and is left alone
+TOOL_PROMPT = re.compile(r"^(.+?(, (by day|at night|at dusk|at dawn))?\. |(By day|At night|At dusk|At dawn)\. )?"
+                         + re.escape(TAIL) + "$")
+# the fields --refresh rewrites
+OWNED = ("name", "tag", "style", "setting", "subject", "scenes", "prompt", "prompt_name", "prompt_mode", "canon", "notes")
 
 
 def where_used(vol):
@@ -98,8 +105,11 @@ def pictures(folder):
             e.update({
                 "subject": "places",
                 "scenes": scenes,
-                "prompt": f"{p['name']}" + (f", {HOUR[hour]}" if hour else "") + ". The place itself, as the "
-                          "quoted words give it; nothing they do not.",
+                # (2026-12-23) the name rides once, in the description's head, and
+                # the prompt does not repeat it: a name said three times came back
+                # painted on a sign ("ARCADEUM — A LIBRARY OF GAMES")
+                "prompt": (HOUR[hour].capitalize() + ". " if hour else "") + TAIL,
+                "prompt_name": p["name"],
                 "prompt_mode": "append",
                 "canon": canon,
                 "notes": "PLACES PASS (draft 3, 2026-12-23): a place the reader arrives in, read from the "
@@ -120,11 +130,14 @@ def main(argv):
     ap.add_argument("folder", nargs="+", help="lore/manuscripts/<volume>")
     ap.add_argument("--list", action="store_true", help="print the list; write nothing")
     ap.add_argument("--top", type=int, default=0, help="print only the first N per volume")
+    ap.add_argument("--refresh", action="store_true",
+                    help="rewrite this tool's fields on entries already in the roster whose prompt it wrote")
     a = ap.parse_args(argv)
     text = ROSTER.read_text(encoding="utf-8")
     roster = json.loads(text)
     have = {e["slug"] for e in roster["entries"]}
-    added = 0
+    by_slug = {e["slug"]: e for e in roster["entries"]}
+    added = refreshed = 0
     for f in a.folder:
         vol, entries = pictures(Path(f).resolve())
         new = [e for e in entries if e["slug"] not in have]
@@ -137,9 +150,20 @@ def main(argv):
             roster["entries"].append(e)
             have.add(e["slug"])
             added += 1
-    if added and not a.list:
+        if a.refresh:
+            for e in entries:
+                old = by_slug.get(e["slug"])
+                if old is None or old is e or not TOOL_PROMPT.match(old.get("prompt") or ""):
+                    continue
+                for k in OWNED:
+                    if k in e:
+                        old[k] = e[k]
+                refreshed += 1
+    if a.refresh:
+        print(f"refreshed {refreshed} entr{'y' if refreshed == 1 else 'ies'} this tool wrote")
+    if (added or refreshed) and not a.list:
         ROSTER.write_text(json.dumps(roster, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"added {added} entr{'y' if added == 1 else 'ies'} to {ROSTER.relative_to(ROOT)}")
+        print(f"wrote {ROSTER.relative_to(ROOT)}: {added} added, {refreshed} refreshed")
     return 0
 
 

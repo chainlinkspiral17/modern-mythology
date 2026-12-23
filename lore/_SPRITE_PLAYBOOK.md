@@ -103,6 +103,28 @@ chunky, era-appropriate.
 
 ## Recent lessons
 
+### 2026-12-23 · a name in the prompt comes back as a sign (pass 845)
+
+The user: "image generations are doing a lot of the thing where a sign is
+generated within or in the wrong spot a locale with it's name." The first vol 8
+batch (gpt-image) hung "ARCADEUM — A LIBRARY OF GAMES" across the hall, lifted
+from the `{setting}` line, with invented banners ("PLAY MORE BE KIND") and real
+game marquees (SPACE QUEST, DOOM) around it. (The user passed the casting-house
+floor, the church nave and the pit, whose "RAVENSWAY IRON WORKS" sits on the
+works' own wall: a name on the thing it names, where it would hang, is fine.) The closing line ("words that belong in the
+world … as much of it as the real thing carries") read as an invitation to
+letter the place's name. Every picture also carried the coat on a hook and the
+mug the `subject_places` line gave as examples.
+- An example in a prompt is an order: `subject_places` names no props now.
+- A background or CG with no `lettering`/`text_body` closes with
+  `style.scene2d_words`: every name in the prompt is a label, never a sign; no
+  slogan or motto; writing only where the description names it, where it puts
+  it; no real brands or game titles. Inserts with lettering keep the full
+  meta-text closing line (the 2026-10-27 lesson below still holds for them).
+- Say the name once. manuscript_pictures.py's prompt no longer repeats it, and
+  `prompt_name` drops the "(night)" tag.
+- Re-run a batch made under the old wording rather than patching it by hand.
+
 ### 2026-10-27 · words in the world are written out in full (pass 190)
 
 **Context:** the user: "getting upset with the 'no words legible' in prompts,

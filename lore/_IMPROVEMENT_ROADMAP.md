@@ -3835,6 +3835,21 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 845: the picture's name is not a sign.**
+The user: "image generations are doing a lot of the thing where a sign is
+generated within or in the wrong spot a locale with it's name." The first 35
+vol 8 pictures showed it: "ARCADEUM — A LIBRARY OF GAMES" across the hall (from
+the setting line), invented banners, real game marquees, and a coat and a mug in
+every frame (the subject line's own examples). The user passed the casting-house
+floor, the church nave and the pit ("those three are fine"). Draft 2 of the background prompt:
+a background or CG with no writing of its own closes with `style.scene2d_words`
+(names are labels, never signs; writing only where the description names it; no
+real brands or game titles); `subject_places` names no props; the vol 8–9
+entries say their name once (`manuscript_pictures.py --refresh` rewrote the 298
+it had written). Draft 3 targets: re-run the ones with a name sign (the
+Arcadeum's halls first), read the rest against their passages; curate each place's quotes so none describes a person (the pit's gray
+men, the Arcadeum's readers) when the picture is people-free.
+
 **2026-12-23 · pass 844: vols 8–9 draft 3 — the places; the reference art on the Drive.**
 Andy asked whether the text versions of vols 8 and 9 were progressing; then:
 "there is south american dreamlink magical realism art inspired by venezuela on
