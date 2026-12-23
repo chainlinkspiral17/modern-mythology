@@ -36,7 +36,7 @@
   {
    "t": "narrate",
    "text": "[mood:kitchen_practical][shot:closeup ben]Ben Kowalski is on the grill. He's been on the grill since eleven, working the lunch rush.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/006.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/006.mp3"
   },
   {
    "t": "narrate",
@@ -61,7 +61,7 @@
   {
    "t": "narrate",
    "text": "Ben has been telling himself — just a scene, just kids letting off steam — and because Ben has been watching, without ever putting it in those words, for a pattern.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/011.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/011.mp3"
   },
   {
    "t": "narrate",
@@ -131,7 +131,7 @@
   {
    "t": "narrate",
    "text": "Ben doesn't, he realized this morning, really know Diego. They're not friends, exactly.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/025.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/025.mp3"
   },
   {
    "t": "narrate",
@@ -177,13 +177,13 @@
    "t": "think",
    "char": "Ben",
    "text": "Ramos kid: red dots escalating March through May. His own system. Red dots flag something he noticed at the Gas & Go on specific shifts. Ramos kid disappears Saturday night, after a Saturday shift.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/034.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/034.mp3"
   },
   {
    "t": "think",
    "char": "Ben",
    "text": "Saturday's shift would have had a red dot. I'd bet the Powerade I'm not buying today that Saturday's red dot is why he's gone.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/035.mp3"
   },
   {
    "t": "narrate",
@@ -239,17 +239,17 @@
   {
    "t": "narrate",
    "text": "Ben looks at him. Jesse is seventeen, almost as tall as Ben and about half as wide, all knees and elbows, with the kind of hair that was a choice in eighth grade and has since become a habit.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/044.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/044.mp3"
   },
   {
    "t": "narrate",
    "text": "He's wearing his Pit Stop shirt untucked over a band tee — Suburban Blight, which is Jesse's own band. He looks tired.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/045.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/045.mp3"
   },
   {
    "t": "narrate",
    "text": "He looks, specifically, like a kid who didn't sleep because of something he saw.",
-   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/046.ogg"
+   "voice": "assets/audio/voice/vol6_ch2_pit_stop_kitchen/046.mp3"
   },
   {
    "t": "say",

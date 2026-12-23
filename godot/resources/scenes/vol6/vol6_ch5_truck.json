@@ -109,25 +109,25 @@
    "t": "say",
    "char": "Maya",
    "text": "[shot:closeup maya]Okay. Rick told me yesterday. F.T. is Frasier Temple. He lives in a warehouse in Graustark, and he was friends with my dad, which — I'm still processing that, so nobody look at me.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/017.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/017.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "He runs these things he calls imps. Software, kind of? Through basically every electronic system in the subdivision. That's how he knows things. He's like the Oracle, if the Oracle lived in a warehouse and didn't return calls.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/018.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/018.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "He told Rick the imps are 'fond of me.' Which is the strangest compliment I've ever gotten, and once a substitute teacher complimented my handwriting while crying.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/019.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/019.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "And — they're moving Diego tomorrow morning. From the east-side building to someplace called Zone-G. The intercept's Friday morning. The sedan people are doing the — the actual part.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/020.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/020.mp3"
   },
   {
    "t": "say",
@@ -260,19 +260,19 @@
    "t": "say",
    "char": "Jesse",
    "text": "[shot:closeup jesse]Okay. So. My dad — Wednesday. He came to the Pit Stop. He sat in the back booth for — a long time. Forty minutes? And didn't order anything. Who goes to a diner and doesn't — sorry. He left a ten on the table. With a note. In pencil.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/041.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/041.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
    "text": "It said The red light lies. I am sorry. I will come back when I can. Ben has it. And I think — I think something's using his camera. Using his eyes. And he's fighting it. And he came to the diner to be — near me. That's the — sorry. I'm saying it wrong.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/042.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/042.mp3"
   },
   {
    "t": "say",
    "char": "Jesse",
    "text": "He couldn't come in. So he sat as close as he could. That's — that's where we are. That's my thing.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/043.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/043.mp3"
   },
   {
    "t": "say",
@@ -308,25 +308,25 @@
    "t": "say",
    "char": "Ben",
    "text": "[mood:macro_haze][shot:closeup ben]My turn. Legal pad. Three months. You can all read it. Short version: the backyard wrestling at the McClary place isn't wrestling. It's a filter.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/049.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/049.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "Off-duty cops show up. Some parents push it. Some kids get looked at. They looked at me Saturday. The wrist brace is fake. I hurt myself on purpose so I'd sit out the next one. Jesse's next.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/050.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/050.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "Diego got looked at this spring. And flagged. Those red dots on his phone, Jess — they lined up with shifts at the Gas & Go when the NexCorp handoffs happened. He saw something.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/051.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/051.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "And somebody saw him see it. That's why he's gone. I think McClary's is how they quietly pick out kids who can be — (he stops) — I hate the word. Processed.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/052.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/052.mp3"
   },
   {
    "t": "narrate",
@@ -337,13 +337,13 @@
    "t": "say",
    "char": "Ben",
    "text": "The building on the east side, the one that's not on the map — holding, or processing. Maybe both. Frasier's imps are watching it, through Rick.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/054.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/054.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "And the reporter's story would blow NexCorp open in this town. But it can't run till Diego's out. If it runs before, he doesn't get out. That's the clock.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/055.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/055.mp3"
   },
   {
    "t": "say",
@@ -384,13 +384,13 @@
    "t": "say",
    "char": "Ben",
    "text": "[shot:closeup ben]Tomorrow's the rescue. Tomorrow's the grown-ups. Tomorrow's not us. Tomorrow we stay where people can see us, doing normal stuff, and we stay away from anything weird.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/062.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/062.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "If it works, Diego's in a safe house by Friday afternoon. If it doesn't — Plan B. The map, the five of us, and one hell of a Saturday.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/063.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/063.mp3"
   },
   {
    "t": "say",
@@ -414,13 +414,13 @@
    "t": "say",
    "char": "Ben",
    "text": "Saturday's also breakfast with Jesse's mom. She has to know. About the bill. About Mr.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/067.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/067.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "Henderson. Whatever's using his camera, he's not getting loose of it without her. We need Eileen on our side before it gets worse.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/068.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/068.mp3"
   },
   {
    "t": "narrate",
@@ -537,13 +537,13 @@
    "t": "say",
    "char": "Ben",
    "text": "Home. Sleep. Text the group when you're inside, before midnight. Saturday morning we regroup — I'll text Maya the time. Jess, breakfast with your mom. Sam, text me Friday when you're behind the counter.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/088.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/088.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "If I don't hear from you by seven-thirty, I call Ramirez. I'm not kidding.",
-   "voice": "assets/audio/voice/vol6_ch5_truck/089.ogg"
+   "voice": "assets/audio/voice/vol6_ch5_truck/089.mp3"
   },
   {
    "t": "say",

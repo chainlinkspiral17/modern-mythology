@@ -53,7 +53,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert pickup][sfx:vn_pull_in 0.25]Midafternoon, a black pickup with Louisiana plates pulls into the lot. It doesn't pull up to a pump.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/009.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/009.mp3"
     },
     {
       "t": "narrate",
@@ -72,7 +72,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert van]A few minutes later a white NexCorp Residential Solutions van comes in and parks beside the pickup. Two men get out — navy polos with the NexCorp logo on the chest, khakis, work boots.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/013.mp3"
     },
     {
       "t": "narrate",
@@ -87,12 +87,12 @@
     {
       "t": "narrate",
       "text": "Words get exchanged that Skip can't hear. It takes a couple of minutes. Skip looks up from his phone once, sees nothing through the window that needs him, and looks back down.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/015.mp3"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/016.mp3"
     },
     {
       "t": "narrate",
       "text": "[mood:fluorescent_corridor][shot:insert envelope~]The pickup's driver hands one of the NexCorp men a small manila envelope. Not sealed. The man opens it, looks inside, folds it once, and puts it in his back pocket. He nods.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/016.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/017.mp3"
     },
     {
       "t": "narrate",
@@ -111,7 +111,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert pickup]When Skip finally looks up again, he can just see the back corner of the pickup — the tailgate, the Louisiana plate — parked behind the car wash, engine off, the driver presumably still in it.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/021.mp3"
     },
     {
       "t": "narrate",
@@ -131,7 +131,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert pickup]The driver reaches into the glovebox and takes out a little stack of index cards held together with a rubber band. Every card has a handwritten address on it.",
-      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/023.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_gas_and_go/025.mp3"
     },
     {
       "t": "narrate",

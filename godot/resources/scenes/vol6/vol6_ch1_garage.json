@@ -30,12 +30,12 @@
     {
       "t": "narrate",
       "text": "[trip:1.2][mood:dusk][shot:closeup miller][sfx:vn_pull_in 0.35 @36%]Her dad's in the garage on the phone, talking low. When the Corolla pulls in he looks up and says into the phone, \"Gotta go. She's back,\" and the phone disappears into his chest pocket like a magic trick.",
-      "voice": "assets/audio/voice/vol6_ch1_garage/004.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_garage/004.mp3"
     },
     {
       "t": "narrate",
       "text": "Then the smile. The big easy Dad smile she's been getting her whole life. She has never once, until right now, wondered what's behind it.",
-      "voice": "assets/audio/voice/vol6_ch1_garage/005.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_garage/005.mp3"
     },
     {
       "t": "say",

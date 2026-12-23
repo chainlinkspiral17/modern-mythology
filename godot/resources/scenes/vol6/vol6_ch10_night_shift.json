@@ -107,7 +107,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert pallet]Diego parks the hand truck and starts pulling cases of stewed tomatoes onto the bottom shelf. At three in the morning the store has the particular quiet of a building that hasn't seen a customer since eleven.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/018.mp3"
     },
     {
       "t": "narrate",
@@ -117,7 +117,7 @@
     {
       "t": "narrate",
       "text": "by the cover, identify — has been looping since he clocked in at ten. Somewhere around midnight he stopped hearing it.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/020.mp3"
     },
     {
       "t": "narrate",
@@ -137,7 +137,7 @@
     {
       "t": "narrate",
       "text": "He's been making that distinction since his first shift here, five weeks ago. Five weeks in, he doesn't have to make it anymore. The fluorescent is a fluorescent. The hum is a hum.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/024.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/024.mp3"
     },
     {
       "t": "narrate",
@@ -198,7 +198,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup jessa]Jessa comes through Aisle Seven on her walk-through. She doesn't stop. She does the walk-through every shift, sometime between midnight and four,",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/036.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/036.mp3"
     },
     {
       "t": "narrate",
@@ -278,7 +278,7 @@
     {
       "t": "narrate",
       "text": "He's thought about this at home. At four-thirty in the afternoon, waking up to the smell of his grandmother starting his breakfast downstairs — which is, for him, dinner.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/051.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/051.mp3"
     },
     {
       "t": "narrate",
@@ -700,7 +700,7 @@
     {
       "t": "narrate",
       "text": "Diego, by the door, doesn't say anything. This summer he's the one on the team who doesn't join the inventory complaining on the four a.m. break. He knows he doesn't have to.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/128.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/128.mp3"
     },
     {
       "t": "narrate",
@@ -874,7 +874,7 @@
     {
       "t": "narrate",
       "text": "Sam texted him just before he left for his shift: hey. wanted to say hi. no need to reply. love u.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/161.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/161.mp3"
     },
     {
       "t": "narrate",
@@ -975,7 +975,7 @@
     {
       "t": "narrate",
       "text": "He'll check it in the morning, in his truck in the lot, with the light coming in low across the cedar scrub. Sam's reply will say: ok. i'm here when u want. no pressure. drive safe. xo.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/181.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/181.mp3"
     },
     {
       "t": "narrate",
@@ -1024,7 +1024,7 @@
     {
       "t": "narrate",
       "text": "The cedar scrub is just starting to read as scrub instead of dark.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/191.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/191.mp3"
     },
     {
       "t": "narrate",
@@ -1350,12 +1350,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert pallets]The truck comes. The morning load gets staged. The day side starts showing up. By the time the light's all the way up, the night team is wrapping — breaking down pallets, checking aisles, signing out.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/251.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/251.mp3"
     },
     {
       "t": "narrate",
       "text": "Then Diego's walking out the back door with his backpack and his thermos.",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/252.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/252.mp3"
     },
     {
       "t": "narrate",
@@ -1484,14 +1484,14 @@
       "char": "Doug",
       "text": "[shot:closeup person_b]Just — Diego. You don't have to be the one who lets him in. The team's gonna do what the team does. You don't have to push against it. You don't have to sign on to it either.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/273.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/273.mp3"
     },
     {
       "t": "say",
       "char": "Doug",
       "text": "You can just — let it happen. That's allowed. That's a thing you're allowed to do.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch10_night_shift/274.ogg"
+      "voice": "assets/audio/voice/vol6_ch10_night_shift/274.mp3"
     },
     {
       "t": "say",

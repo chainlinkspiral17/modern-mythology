@@ -491,7 +491,8 @@
     },
     {
       "t": "narrate",
-      "text": "It is in the corner above the door."
+      "text": "It is in the corner above the door.",
+      "voice": "assets/audio/voice/vol6_ch9_room/090.mp3"
     },
     {
       "t": "narrate",

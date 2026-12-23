@@ -56,12 +56,12 @@
   {
    "t": "narrate",
    "text": "[shot:closeup eileen]He stands up when she comes through the door. He doesn't do the overfamiliar diner hello Brenda trains the front-of-house to do.",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/010.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/010.mp3"
   },
   {
    "t": "narrate",
    "text": "He just waits at the booth until she gets there, and then says, in the steady voice he's been practicing in the walk-in since six:",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/011.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/011.mp3"
   },
   {
    "t": "say",
@@ -120,12 +120,12 @@
   {
    "t": "narrate",
    "text": "He also agreed because, in the eight days since Diego went missing, he's found a small, specific peace in being told what to do by somebody he's started to trust.",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/021.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/021.mp3"
   },
   {
    "t": "narrate",
    "text": "He's in the kitchen now, doing the eggs, and burning one.",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/022.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/022.mp3"
   },
   {
    "t": "show",
@@ -195,14 +195,14 @@
    "char": "Ben",
    "text": "Three things. The first one's the easiest. Wednesday your husband came in and sat in this booth for forty-one minutes. Didn't order. Lydia tried twice. He said no thank you both times.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/034.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/034.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "He looked like a man trying to decide whether to come back to the kitchen and say something to me. He didn't. When he left, he left a ten on the table.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/035.mp3"
   },
   {
    "t": "narrate",
@@ -272,14 +272,14 @@
    "char": "Ben",
    "text": "Second. Since Sunday, Jesse's been finding prints in your husband's darkroom. Eight-by-tens. The Gas & Go. Meadowlark. The front gate.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/047.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/047.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "[shot:closeup person]There are people in them. Specific people. Jesse checked the negatives. The people aren't on the negatives. Just the prints.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/048.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/048.mp3"
   },
   {
    "t": "narrate",
@@ -296,14 +296,14 @@
    "char": "Ben",
    "text": "[shot:closeup person]We've figured out two of them. One's a man in a charcoal suit, looking straight at the camera. We don't know who he is.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/051.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/051.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "The other one's about four feet tall, in a wide hat, holding a hand-rolled cigarette. I can't ask you to take that seriously. I'm asking you to anyway.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/052.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/052.mp3"
   },
   {
    "t": "say",
@@ -317,21 +317,21 @@
    "char": "Ben",
    "text": "Third. He's fighting it. Whatever it is. I don't know what it is. I don't know how it works.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/054.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/054.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "But Jesse and I think the note was him telling us he's trying to come back from wherever it's put him. He came in here because he was trying.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/055.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/055.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "He wrote it knowing one of us would read it. I think — Eileen, I think it's what he could get out before it made him stop.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/056.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/056.mp3"
   },
   {
    "t": "show",
@@ -412,21 +412,21 @@
    "char": "Ben",
    "text": "Because — this isn't the only thing happening in town this week. A kid got taken. Diego Ramos. As of last night, he's safe.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/069.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/069.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "Jesse, me, Sam Miller, Maya Daigle — we've been on it. The grown-ups did the rescue. We've been holding the information. We couldn't tell anybody anything new until it was done.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/070.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/070.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "I'm sorry. Friday had to happen first.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/071.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/071.mp3"
   },
   {
    "t": "narrate",
@@ -523,7 +523,7 @@
    "char": "Eileen",
    "text": "I've known something was wrong with Jim for fourteen months. I didn't have a name for it. I started keeping a list right about when you started yours.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/086.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/086.mp3"
   },
   {
    "t": "say",
@@ -618,21 +618,21 @@
    "char": "Ben",
    "text": "[shot:closeup ben]Step one — you and Jesse and me sit down with Mr. Henderson when he comes out of the darkroom. We don't confront him. We don't push. We just sit in the kitchen with him. We eat.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/101.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/101.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "If he wants to write things down, we give him a pen. If he wants the lights off, we turn them off. If he wants quiet, we're quiet. I will come back when I can — that means sometimes he does.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/102.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/102.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "So we're there when he does.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/103.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/103.mp3"
   },
   {
    "t": "say",
@@ -646,14 +646,14 @@
    "char": "Ben",
    "text": "[shot:closeup ben]Step two — there's a man in Graustark named Frasier Temple. He runs — digital things. Imps. He's been watching this town through them. He's who's been telling us things.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/105.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/105.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "He might know what's using your husband. I can ask Maya to ask him. If he knows, we'll know.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch7_pit_stop/106.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_pit_stop/106.mp3"
   },
   {
    "t": "say",

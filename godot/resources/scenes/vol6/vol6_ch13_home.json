@@ -71,7 +71,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert daisy]Daisy, the family's twelve-year-old golden mutt, is at Bill's feet.",
-   "voice": "assets/audio/voice/vol6_ch13_home/013.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_home/013.mp3"
   },
   {
    "t": "show",
@@ -212,12 +212,12 @@
   {
    "t": "narrate",
    "text": "[view:kowalski_kitchen_friday][shot:insert daisy]He eats the sandwich. He drinks two glasses of water. He sits on the couch with Daisy, which is the only thing that helps.",
-   "voice": "assets/audio/voice/vol6_ch13_home/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_home/035.mp3"
   },
   {
    "t": "narrate",
    "text": "[shot:insert tv]He watches the noon news with the sound off — the same story about the heat that's been on every noon broadcast for three weeks, which says, today, that the heat breaks by Tuesday.",
-   "voice": "assets/audio/voice/vol6_ch13_home/036.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_home/036.mp3"
   },
   {
    "t": "narrate",

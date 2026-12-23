@@ -30,12 +30,12 @@
     {
       "t": "narrate",
       "text": "[view:miller_kitchen_night][trip:1.2][mood:candlelight_low]Sam comes home to a house that's completely dark except the little under-cabinet light her mom leaves on when she's awake upstairs. Sam goes up.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/005.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/005.mp3"
     },
     {
       "t": "narrate",
       "text": "[view:sam_bedroom_night]Her bedroom door is open. Her mom is sitting on her bed.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/006.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/006.mp3"
     },
     {
       "t": "show",
@@ -105,19 +105,19 @@
       "t": "say",
       "char": "Mrs. Miller",
       "text": "[beat:hit][shot:closeup mrs_miller]Your father went to see them tonight. The people he works for. He's not going to Hernando Ramirez, baby. He's not going to anybody. He's going to keep doing what they ask.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/018.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "He thinks that's how he keeps you safe. He thinks if he keeps the town quiet, they'll keep their hands off his daughter.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/019.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "And he knows about Friday. The — the rescue thing, which I'm not supposed to know about, and do. He knows, Sam. I don't know what he's going to do about it. I don't think he knows either.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/020.mp3"
     },
     {
       "t": "narrate",
@@ -128,25 +128,25 @@
       "t": "say",
       "char": "Mrs. Miller",
       "text": "He wanted me to tell you three things, so I'm going to tell you them. One: he loves you. He has loved you every second of your life, including the seconds he was doing the bad things.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/022.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "He wants you to understand those two don't cancel out. Two: he's asking you to stop. Whatever you're doing with those kids. Stop, and he says he can make all of it go away. Like it never happened.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/023.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/023.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "And if you don't stop, he can't protect you. I don't know if that's a threat or a — I don't think he knows the difference anymore. Three: the blue tin in his sock drawer has a letter in it. For you. He's been writing it for years. Manila envelope.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/024.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/024.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "You don't read it unless something happens to him. Something real. Not a bad day at work. That's the deal.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/025.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/025.mp3"
     },
     {
       "t": "narrate",
@@ -195,17 +195,17 @@
     {
       "t": "narrate",
       "text": "[mood:night][shot:establish]Sam sits on her bed. Outside, the rain has stopped completely.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/034.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/034.mp3"
     },
     {
       "t": "narrate",
       "text": "The Texas night is doing its after-a-storm thing — the cicadas tuning up, the mockingbirds confused by the pressure change, and under it the faint hum of the substation, which Sam has never once heard in her life and has been hearing all week.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/035.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/035.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert phone]She texts Ben: home. Maya: home. Jesse: home. Inside four minutes she has three answers: home, home, home. She puts the phone down and lies flat on her back.",
-      "voice": "assets/audio/voice/vol6_ch5_meadowlark/036.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_meadowlark/036.mp3"
     },
     {
       "t": "narrate",

@@ -40,12 +40,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert workbench]He swept it once because his mom asked. He swept it again, without being asked, because the first time he missed a little drift of paint chips by the workbench,",
-      "voice": "assets/audio/voice/vol6_ch5_garage/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/007.mp3"
     },
     {
       "t": "narrate",
       "text": "and because he's decided — he couldn't tell you why — that tonight has to happen in a garage that's been swept twice.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/008.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/008.mp3"
     },
     {
       "t": "narrate",
@@ -71,22 +71,22 @@
     {
       "t": "narrate",
       "text": "The bill is at the Pit Stop, folded in Ben's apron pocket. Ben texted last night: bill is safe. Jesse texted back: thanks. He didn't ask for more. Ben didn't offer more.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/013.mp3"
     },
     {
       "t": "narrate",
       "text": "What Ben offered instead: do you want me at practice thursday. Jesse said yes. Then sorry. Then yes again. Ben's coming.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/014.mp3"
     },
     {
       "t": "narrate",
       "text": "Ben's bringing Sam and Maya too, because last night Jesse sent all three of them the same text, rewritten eleven times: practice thurs 7. suburban blight. come if u want. or not. no pressure. Sam answered in four minutes: i'm there.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/015.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/015.mp3"
     },
     {
       "t": "narrate",
       "text": "Maya answered in seven: I don't know anything about music. Is that okay. Jesse wrote back: maya it's a garage band. nobody knows anything about music. Maya wrote: Okay. Then: Should I bring anything. Then: Sorry.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/016.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/016.mp3"
     },
     {
       "t": "narrate",
@@ -101,7 +101,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert workbench]Jesse sits on the workbench and drinks his Mountain Dew and listens to the rain thin out on the roof, and tries, for the first time all day, not to think about his father. It doesn't work. It never works.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/019.mp3"
     },
     {
       "t": "hide",
@@ -120,32 +120,32 @@
     {
       "t": "narrate",
       "text": "[trip:1.2][shot:insert truck]Ben gets there first, in his truck, and parks at the curb.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/023.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/023.mp3"
     },
     {
       "t": "narrate",
       "text": "Not the driveway. The driveway is where Jesse's dad parks — and Ben, who has never been inside this house but has spent two days building a careful map of it in his head,",
-      "voice": "assets/audio/voice/vol6_ch5_garage/024.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/024.mp3"
     },
     {
       "t": "narrate",
       "text": "does not want to be the first thing Mr. Henderson sees if Mr. Henderson comes home early.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/025.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/025.mp3"
     },
     {
       "t": "narrate",
       "text": "[view:meadowlark_circle_henderson][shot:insert bike]Sam pulls the Corolla in behind him. Maya comes last, on her bike, in the rain, backpack on, hair plastered flat, and locks the bike to the light post at the end of the driveway like this is a normal amount of rain to bike in.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/026.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/026.mp3"
     },
     {
       "t": "narrate",
       "text": "Ben, watching through the windshield, winces. Maya's been on that bike in every kind of weather since April,",
-      "voice": "assets/audio/voice/vol6_ch5_garage/027.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/027.mp3"
     },
     {
       "t": "narrate",
       "text": "and she's the only one of them without a car, and somehow none of the rest of them has thought about that once until right now.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/028.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/028.mp3"
     },
     {
       "t": "think",
@@ -209,13 +209,13 @@
       "t": "say",
       "char": "Ben",
       "text": "Rules. We go in. We don't talk about any of it in there. The band doesn't know. The band doesn't find out.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/039.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/039.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "text": "We sit. We watch. We eat whatever pizza Jesse's mom sends down. Nine-thirty, we go. After, ten minutes in my truck. Then home. Nobody does anything else tonight.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/040.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/040.mp3"
     },
     {
       "t": "say",
@@ -311,22 +311,22 @@
     {
       "t": "narrate",
       "text": "Sam hugs him. Sam doesn't, as a rule, hug Jesse.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/058.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/058.mp3"
     },
     {
       "t": "narrate",
       "text": "They've been in the same orbit since ninth grade — same lunch table for two years, same couch for a few bad movies — but they have never been huggers. Not with each other.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/059.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/059.mp3"
     },
     {
       "t": "narrate",
       "text": "She hugs him anyway. Jesse hugs back, quick and hard, surprised and grateful, like the whole friend group just unlocked a feature it's been refusing to use.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/060.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/060.mp3"
     },
     {
       "t": "narrate",
       "text": "Ben shakes Jesse's hand, very formally, like they're closing on a house. And Maya — to everyone's surprise, including possibly Maya's — hugs Jesse too. Maya is not a hugger. Maya is here to announce that she's a member.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/061.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/061.mp3"
     },
     {
       "t": "show",
@@ -373,7 +373,7 @@
     {
       "t": "narrate",
       "text": "The band shows up in a staggered burst. Nate — bass, seventeen, skateboarder, hair dyed this month the exact green of a traffic light that says go.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/069.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/069.mp3"
     },
     {
       "t": "narrate",
@@ -388,7 +388,7 @@
     {
       "t": "narrate",
       "text": "They set up. They tune. They bicker.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/072.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/072.mp3"
     },
     {
       "t": "narrate",
@@ -398,7 +398,7 @@
     {
       "t": "narrate",
       "text": "Sam and Maya and Ben sit on the workbench, then on the camping chairs Jesse drags out from under it, and drink warm Mountain Dew out of the cooler Nate brought, and watch.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/074.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/074.mp3"
     },
     {
       "t": "narrate",
@@ -428,12 +428,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert workbench]It's loud. It's exactly, completely what the three on the workbench need. Sam feels her shoulders come down two inches. Maya closes her eyes.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/080.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/080.mp3"
     },
     {
       "t": "narrate",
       "text": "And Ben leans back against the garage wall and, for the first time in two days, doesn't think about cars.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/081.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/081.mp3"
     },
     {
       "t": "interlude",
@@ -477,22 +477,22 @@
     {
       "t": "narrate",
       "text": "Ben's been keeping a ledger in his head of how everybody's doing. He hasn't put any of it on the legal pad. He's not sure it belongs there.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/089.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/089.mp3"
     },
     {
       "t": "narrate",
       "text": "He's starting to think it doesn't — that it's just his. That this is what he does with all that attention he's been building up for three months, now that it's finally about people instead of cars.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/090.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/090.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert door]Then the garage door rumbles. Sam, Maya and Ben all go rigid at once. The band doesn't even hear it over Grid Failure.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/091.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/091.mp3"
     },
     {
       "t": "narrate",
       "text": "It lifts two feet and stops. It's not Chief Miller. It's not Mr. Henderson.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/092.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/092.mp3"
     },
     {
       "t": "show",
@@ -575,7 +575,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert bass]The band eats. Seven kids and a pizza. The Telecaster goes on its stand. Nate takes his bass off. Carl comes out from behind the kit and sits on the floor with his back against the amp.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/107.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/107.mp3"
     },
     {
       "t": "narrate",
@@ -688,17 +688,17 @@
     {
       "t": "narrate",
       "text": "[shot:closeup sam~]Sam, in the camping chair, doesn't cry. She doesn't need to, it turns out.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/127.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/127.mp3"
     },
     {
       "t": "narrate",
       "text": "The four lines just drop into her chest, the way the right song does when you hear it at the one moment in your life it was written for.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/128.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/128.mp3"
     },
     {
       "t": "narrate",
       "text": "She mouths the last line under her breath. Ben sees her do it. Maya has her head tipped back against the workbench, eyes shut.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/129.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/129.mp3"
     },
     {
       "t": "narrate",
@@ -720,12 +720,12 @@
     {
       "t": "narrate",
       "text": "The band takes a break, and then they come back.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/133.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/133.mp3"
     },
     {
       "t": "narrate",
       "text": "One more — a Pixies cover, Here Comes Your Man, which Jesse's version gets a little wrong and which is, in this garage on this Thursday, exactly right. Then the band packs up.",
-      "voice": "assets/audio/voice/vol6_ch5_garage/134.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_garage/134.mp3"
     },
     {
       "t": "narrate",

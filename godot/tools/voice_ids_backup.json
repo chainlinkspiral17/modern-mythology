@@ -1,7 +1,7 @@
 {
   "_comment": "voice_ids.py keeps this: the cast's ElevenLabs voice IDs, a flat copy of voice_map.json's voice_id fields. Do not hand-edit.",
-  "updated": "2026-12-22 19:41:32",
-  "source": "merge: the user's voice IDs with the branch's",
+  "updated": "2026-12-22 20:13:46",
+  "source": "voice studio (saved from the page)",
   "ids": {
     "_chorus": "HK3xkNbHTfHbcqlp7mXo",
     "_narrator": "t7JYIPCZ9tqGj3BqKOaA",

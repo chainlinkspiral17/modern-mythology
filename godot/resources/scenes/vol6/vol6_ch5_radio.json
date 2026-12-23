@@ -71,13 +71,13 @@
       "t": "say",
       "char": "Ben",
       "text": "[shot:closeup ben]Dad's at the water plant in New Auburn. Twenty-two years. Comes home smelling like a swimming pool. Mom's a nurse. Nights. My little sister's Gracie. She's eleven.",
-      "voice": "assets/audio/voice/vol6_ch5_radio/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_radio/012.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "text": "She thinks I'm the funniest person she knows. I'm not. I'm the opposite. But she laughs, so I keep telling them. Small house. Back yard. A dog named Daisy. Daisy's a mutt.",
-      "voice": "assets/audio/voice/vol6_ch5_radio/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch5_radio/013.mp3"
     },
     {
       "t": "say",

@@ -35,7 +35,8 @@
   },
   {
    "t": "narrate",
-   "text": "[trip:1.2][mood:night]Jesse has been in his room since dinner."
+   "text": "[trip:1.2][mood:night]Jesse has been in his room since dinner.",
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/006.mp3"
   },
   {
    "t": "narrate",
@@ -182,12 +183,12 @@
   {
    "t": "narrate",
    "text": "[shot:insert guitar]He puts the phone face-down on the carpet and picks up the Telecaster and plays one unplugged chord — E minor. The first chord he ever learned. The one he plays when he doesn't know what else to play. The strings hum.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/025.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/025.mp3"
   },
   {
    "t": "narrate",
    "text": "The hum goes nowhere, because the amp is off. But against his chest the guitar shakes a little, the way it always does.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/026.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/026.mp3"
   },
   {
    "t": "narrate",
@@ -197,12 +198,12 @@
   {
    "t": "narrate",
    "text": "He thinks about the photograph of the man in the charcoal suit. He thinks about the kid under the streetlight across from McClary's — the one Ben saw, who shouldn't have been there, who waved.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/028.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/028.mp3"
   },
   {
    "t": "narrate",
    "text": "He thinks about his father, alone down there in the red light, bent over prints with people in them who were never in the frame.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/029.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/029.mp3"
   },
   {
    "t": "think",
@@ -270,17 +271,17 @@
   {
    "t": "narrate",
    "text": "[shot:closeup jesse~]Jesse puts the phone down. He doesn't cry. Not tonight.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/039.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/039.mp3"
   },
   {
    "t": "narrate",
    "text": "But his eyes fill up, and he lets them, and he doesn't wipe them — just sits there on the floor with the Telecaster beside him and his mom running the dishwasher downstairs and his father in the red light under everything,",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/040.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/040.mp3"
   },
   {
    "t": "narrate",
    "text": "and he thinks, in a voice that's only lately started to sound like his own:",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/041.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/041.mp3"
   },
   {
    "t": "think",
@@ -335,12 +336,12 @@
   {
    "t": "narrate",
    "text": "He hugs her. She goes stiff with surprise for half a second, then pats his back the way moms pat teenage boys who hug them for no reason —",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/051.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/051.mp3"
   },
   {
    "t": "narrate",
    "text": "gently, carefully, like she's afraid that if she makes a big deal of it, he'll stop.",
-   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/052.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_jesse_bedroom/052.mp3"
   },
   {
    "t": "say",

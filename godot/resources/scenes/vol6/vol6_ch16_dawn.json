@@ -84,7 +84,7 @@
   {
    "t": "narrate",
    "text": "The Altima pulls back into the Centro lot with minutes to spare.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/015.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/016.mp3"
   },
   {
    "t": "bg",
@@ -198,7 +198,7 @@
    "char": "Diego",
    "text": "[shot:closeup person_b]Yeah, Doug?",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/035.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/036.mp3"
   },
   {
    "t": "say",
@@ -212,7 +212,7 @@
    "char": "Diego",
    "text": "Yeah, Doug. It was — it was actually fine. Good, even.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/037.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/038.mp3"
   },
   {
    "t": "say",
@@ -247,7 +247,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert pallets]Toward dawn the team is on the floor finishing the prep for tomorrow night. Marisol is at the deli case. Russell is at receiving, breaking down the empty pallets from the first half.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/044.ogg"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/045.mp3"
   },
   {
    "t": "narrate",
@@ -296,7 +296,7 @@
    "char": "Diego",
    "text": "With the potatoes. Yeah.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/052.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/053.mp3"
   },
   {
    "t": "say",
@@ -346,7 +346,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert dock]On his second break, Diego goes out the dock door.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/062.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/063.mp3"
   },
   {
    "t": "narrate",
@@ -356,7 +356,7 @@
   {
    "t": "narrate",
    "text": "The cedar scrub is starting to do what it does in the hour before sunrise — the slow change from dark to scrub, the first cicadas warming up in the trees beyond the fence.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/064.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/065.mp3"
   },
   {
    "t": "narrate",
@@ -451,7 +451,7 @@
   {
    "t": "narrate",
    "text": "He goes back inside.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/083.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/084.mp3"
   },
   {
    "t": "bg",
@@ -460,7 +460,7 @@
   {
    "t": "narrate",
    "text": "The shift ends a little after eight.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/085.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/086.mp3"
   },
   {
    "t": "narrate",
@@ -566,7 +566,7 @@
    "char": "Diego",
    "text": "Yeah. Inventory. Pray for us.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/102.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/103.mp3"
   },
   {
    "t": "say",
@@ -580,7 +580,7 @@
    "char": "Diego",
    "text": "Yeah?",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/104.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/105.mp3"
   },
   {
    "t": "say",
@@ -748,7 +748,7 @@
    "char": "Diego",
    "text": "[shot:closeup person]Yeah. That one.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/134.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/135.mp3"
   },
   {
    "t": "say",
@@ -805,7 +805,7 @@
    "char": "Diego",
    "text": "[shot:closeup person_b]Okay, abuela. Yeah.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/143.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/144.mp3"
   },
   {
    "t": "say",
@@ -835,7 +835,7 @@
   {
    "t": "narrate",
    "text": "He sleeps through the whole hot middle of the day.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/149.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/150.mp3"
   },
   {
    "t": "narrate",
@@ -855,7 +855,7 @@
   {
    "t": "narrate",
    "text": "He dreams of the dock.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/153.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/154.mp3"
   },
   {
    "t": "narrate",
@@ -890,7 +890,7 @@
   {
    "t": "narrate",
    "text": "[view:diego_bedroom_blackout]Diego wakes up in the late afternoon.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/160.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/161.mp3"
   },
   {
    "t": "narrate",
@@ -929,12 +929,12 @@
   {
    "t": "narrate",
    "text": "He eats the sopa de pollo before the drive.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/168.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/169.mp3"
   },
   {
    "t": "narrate",
    "text": "[view:vehicle_cab_night][mood:night]He drives to Centro in the dark.",
-   "voice": "assets/audio/voice/vol6_ch16_dawn/169.mp3"
+   "voice": "assets/audio/voice/vol6_ch16_dawn/170.mp3"
   },
   {
    "t": "narrate",

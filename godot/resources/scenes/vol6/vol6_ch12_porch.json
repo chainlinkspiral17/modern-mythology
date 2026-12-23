@@ -300,7 +300,7 @@
    "char": "Linda",
    "text": "By the time he was twenty he had decided not to be an accountant. By the time he was twenty-five he had bought the comic shop with the money his uncle left him. I have known Rick Pelfrey for forty-nine years, sweetheart.",
    "expr": "happy",
-   "voice": "assets/audio/voice/vol6_ch12_porch/050.ogg"
+   "voice": "assets/audio/voice/vol6_ch12_porch/050.mp3"
   },
   {
    "t": "say",
@@ -407,14 +407,14 @@
    "char": "Maya",
    "text": "I'm carrying it. I haven't done anything with it. I don't think I'll do anything with it tomorrow, either. Maybe the doing comes next week. Or it doesn't.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch12_porch/067.ogg"
+   "voice": "assets/audio/voice/vol6_ch12_porch/067.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "Maybe it's just a thing I hold for her until she figures out the next part.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch12_porch/068.ogg"
+   "voice": "assets/audio/voice/vol6_ch12_porch/068.mp3"
   },
   {
    "t": "narrate",
@@ -605,7 +605,7 @@
   {
    "t": "narrate",
    "text": "[view:caldwell_porch_night_blanket_off][shot:insert blanket]Outside, on the porch, Linda Caldwell wakes up a while later, briefly confused.",
-   "voice": "assets/audio/voice/vol6_ch12_porch/105.ogg"
+   "voice": "assets/audio/voice/vol6_ch12_porch/106.mp3"
   },
   {
    "t": "narrate",

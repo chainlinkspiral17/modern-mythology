@@ -36,7 +36,7 @@
   {
    "t": "narrate",
    "text": "[mood:morning_bright][shot:closeup graciela][sfx:vn_pull_in 0.25 @25%]His grandmother is at the kitchen window when he pulls into the driveway. She's been at that window every morning since June. She has a cup of espresso.",
-   "voice": "assets/audio/voice/vol6_ch10_home/006.ogg"
+   "voice": "assets/audio/voice/vol6_ch10_home/006.mp3"
   },
   {
    "t": "narrate",
@@ -165,14 +165,14 @@
    "char": "Diego",
    "text": "I don't know, abuela. I don't know if he's lying. I don't know if he's not. The team closed up around me and not him.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch10_home/028.ogg"
+   "voice": "assets/audio/voice/vol6_ch10_home/028.mp3"
   },
   {
    "t": "say",
    "char": "Diego",
    "text": "[shot:closeup person]And he came out on the dock with me tonight and tried to get me on his side about something. And I did what the team would do. I closed it. The conversation. I just — closed it.",
    "expr": "neutral",
-   "voice": "assets/audio/voice/vol6_ch10_home/029.ogg"
+   "voice": "assets/audio/voice/vol6_ch10_home/029.mp3"
   },
   {
    "t": "narrate",
@@ -372,7 +372,7 @@
   {
    "t": "narrate",
    "text": "[view:diego_bedroom_blackout]He wakes, in his bedroom, in the late afternoon.",
-   "voice": "assets/audio/voice/vol6_ch10_home/066.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/067.mp3"
   },
   {
    "t": "narrate",
@@ -400,13 +400,13 @@
    "t": "think",
    "char": "Diego",
    "text": "I didn't deny it. On the dock. In the dream, I didn't deny it.",
-   "voice": "assets/audio/voice/vol6_ch10_home/071.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/072.mp3"
   },
   {
    "t": "think",
    "char": "Diego",
    "text": "I'm going to have to figure out what I'm doing about BT. This week.",
-   "voice": "assets/audio/voice/vol6_ch10_home/072.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/073.mp3"
   },
   {
    "t": "narrate",
@@ -481,12 +481,12 @@
   {
    "t": "narrate",
    "text": "[shot:insert clock]The clock above the stove says he's got about five hours before his next shift.",
-   "voice": "assets/audio/voice/vol6_ch10_home/087.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/088.mp3"
   },
   {
    "t": "narrate",
    "text": "For once, he doesn't count them.",
-   "voice": "assets/audio/voice/vol6_ch10_home/088.mp3"
+   "voice": "assets/audio/voice/vol6_ch10_home/089.mp3"
   },
   {
    "t": "narrate",

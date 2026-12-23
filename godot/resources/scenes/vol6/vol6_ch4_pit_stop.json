@@ -183,13 +183,13 @@
    "t": "say",
    "char": "Ben",
    "text": "[shot:closeup ben]Breakfast with your mom Saturday, like we planned. Friday's match — I'll go, but I might not get in the ring this time. Depends how it's shaping up.",
-   "voice": "assets/audio/voice/vol6_ch4_pit_stop/031.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_pit_stop/031.mp3"
   },
   {
    "t": "say",
    "char": "Ben",
    "text": "And if your dad shows up in the booth again, we let him sit.",
-   "voice": "assets/audio/voice/vol6_ch4_pit_stop/032.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_pit_stop/032.mp3"
   },
   {
    "t": "say",

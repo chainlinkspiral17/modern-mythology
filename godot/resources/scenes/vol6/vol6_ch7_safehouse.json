@@ -87,14 +87,14 @@
       "char": "Graciela Ramos",
       "text": "He asked about you again this morning. Twice. He asked when he can see you. The doctor says Monday, maybe Tuesday. Diego says Monday. The doctor says we will see how Diego feels.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/015.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/016.mp3"
     },
     {
       "t": "say",
       "char": "Graciela Ramos",
       "text": "[shot:closeup person]He asked about your father, mija. Whether your father knew where he was, all those days. I did not answer him. He cried. He cried because he had been afraid your father would — I will not say it.",
       "expr": "sad",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/016.ogg"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/017.mp3"
     },
     {
       "t": "say",
@@ -185,17 +185,17 @@
     {
       "t": "narrate",
       "text": "[shot:establish]Sam sits in the car another five minutes.",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/029.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/031.mp3"
     },
     {
       "t": "narrate",
       "text": "Then she goes back in, finishes her break, and works her shift.",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/030.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/032.mp3"
     },
     {
       "t": "narrate",
       "text": "And the shift is easy. It's just a shift. She'd forgotten a shift could be just a shift.",
-      "voice": "assets/audio/voice/vol6_ch7_safehouse/031.mp3"
+      "voice": "assets/audio/voice/vol6_ch7_safehouse/033.mp3"
     },
     {
       "t": "hide",

@@ -29,12 +29,12 @@
     {
       "t": "narrate",
       "text": "[shot:closeup graciela]Graciela Ramos is at the little round table under the window.",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/004.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/004.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert phone]A rosary she isn't using. Coffee she isn't drinking. And the old cordless phone nobody has touched in years — plugged in now, charging, face-up, like she's waiting for it to ring.",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/005.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/005.mp3"
     },
     {
       "t": "show",
@@ -82,28 +82,28 @@
       "char": "Sam",
       "expr": "neutral",
       "text": "\"What? No. No, he — he probably just left, he does that, he goes driving when he's in his head—\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/012.mp3"
     },
     {
       "t": "say",
       "char": "Graciela",
       "expr": "cold",
       "text": "\"He kissed me goodnight. On a Saturday. He told me he loved me — Diego, out loud, without me making him. Like a boy saying goodbye who didn't know yet that's what he was doing.\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/013.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
       "text": "\"Okay, but that's not — people say I love you, that doesn't mean — how do you know somebody took him?\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/014.mp3"
     },
     {
       "t": "say",
       "char": "Graciela",
       "expr": "cold",
       "text": "\"Because I have listened to that boy back out of this driveway a thousand times. Slow, slow, like an old man. And then fourth gear the whole street, because he's lazy. Last night it went into third at the corner. Diego never takes third. That was not Diego driving.\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/015.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/015.mp3"
     },
     {
       "t": "say",
@@ -115,40 +115,40 @@
     {
       "t": "narrate",
       "text": "[shot:closeup sam]Sam can't feel her hands. All day the cold has been following her around — the store, the cooler, her bedroom in the dark — and now it stops moving, and settles, right in the middle of her chest.",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/017.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/017.mp3"
     },
     {
       "t": "narrate",
       "text": "From there, very calmly, from very far away, she watches herself understand what Graciela is saying.",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/018.mp3"
     },
     {
       "t": "say",
       "char": "Graciela",
       "expr": "neutral",
       "text": "[shot:closeup graciela]\"I think Diego saw something at the Gas & Go he was not supposed to see. I think he told somebody. And I think somebody told somebody else.\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/019.mp3"
     },
     {
       "t": "say",
       "char": "Sam",
       "expr": "neutral",
       "text": "\"You think my dad — you think he—\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/020.mp3"
     },
     {
       "t": "say",
       "char": "Graciela",
       "expr": "neutral",
       "text": "\"I don't know what your father did, mija. Maybe nothing. Maybe he only knows. I've been on my knees since before the sun came up, and God keeps giving me the same answer, and I don't like it either.\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/021.mp3"
     },
     {
       "t": "say",
       "char": "Graciela",
       "expr": "neutral",
       "text": "\"You live in that house. You eat at that table. You hear things I will never hear.\"",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/022.mp3"
     },
     {
       "t": "say",
@@ -226,12 +226,12 @@
     {
       "t": "narrate",
       "text": "[mood:kitchen_practical][shot:insert phone]Graciela puts her hand over Sam's, and they sit like that, and the kitchen is very quiet, and the cordless phone blinks its little green light at nobody,",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/032.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/032.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert window]and outside, Ashberry Drive goes right on being a nice street on a nice Sunday, like nothing ever happened on it at all.",
-      "voice": "assets/audio/voice/vol6_ch1_graciela/033.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_graciela/033.mp3"
     },
     {
       "t": "say",

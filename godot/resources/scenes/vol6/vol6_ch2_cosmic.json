@@ -41,16 +41,17 @@
     {
       "t": "narrate",
       "text": "[shot:insert rack]She's been re-alphabetizing the indie rack since ten. Nobody asked her to. It's what she does with her hands when her head won't stop.",
-      "voice": "assets/audio/voice/vol6_ch2_cosmic/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_cosmic/007.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:establish]Rick was asleep in the back office when she came in with two iced coffees from the Kwik Stop — one for him, one for her. She put his on the counter and went to the rack without a word.",
-      "voice": "assets/audio/voice/vol6_ch2_cosmic/008.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_cosmic/008.mp3"
     },
     {
       "t": "narrate",
-      "text": "Rick didn't wake up for another forty minutes."
+      "text": "Rick didn't wake up for another forty minutes.",
+      "voice": "assets/audio/voice/vol6_ch2_cosmic/009.mp3"
     },
     {
       "t": "narrate",
@@ -414,7 +415,7 @@
       "char": "Rick",
       "expr": "neutral",
       "text": "Inside there'll be an envelope. Bring the envelope back. Don't open it. And bring me my sandwich from the deli across the street. Turkey, no mayo, extra pickle. Here's twenty for the sandwich and a Gatorade, because you're biking.\"",
-      "voice": "assets/audio/voice/vol6_ch2_cosmic/067.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_cosmic/067.mp3"
     },
     {
       "t": "narrate",

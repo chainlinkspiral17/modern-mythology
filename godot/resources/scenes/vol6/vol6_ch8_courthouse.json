@@ -35,12 +35,12 @@
     {
       "t": "narrate",
       "text": "It doesn't start at two. Nothing in a courthouse starts when it says. The judge is finishing lunch. The clerk is hunting for a binder.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/006.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/006.mp3"
     },
     {
       "t": "narrate",
       "text": "The lawyers at the front are working through a stack of folders that showed up at eleven this morning — bigger, from their faces, than anybody told them they'd be.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/007.mp3"
     },
     {
       "t": "show",
@@ -68,12 +68,12 @@
     {
       "t": "narrate",
       "text": "A court of inquiry — Sam looked it up at one in the morning — is a Texas thing: a judge asks the questions, under oath, before anybody's been charged with anything. Ramirez asked for this one. He took Diego's statement and the photo of Sam's deleted report to the county on Saturday, and the county took them to a judge.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/012.mp3"
     },
     {
       "t": "narrate",
       "text": "He's sitting with them because Sam's mother asked him to — Sam's mother, who met him for the first time at six this morning, when he came to the door to tell her Mike would be called at two, and to say he was sorry.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/013.mp3"
     },
     {
       "t": "narrate",
@@ -83,12 +83,12 @@
     {
       "t": "narrate",
       "text": "He sits, Sam notices, like a man who's spent twenty years in courtroom chairs — no slumping,",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/015.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/015.mp3"
     },
     {
       "t": "narrate",
       "text": "no performing how alert he is, just the patience of somebody who knows the room's center of gravity is about to move and plans to be standing where it lands.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/016.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/016.mp3"
     },
     {
       "t": "narrate",
@@ -108,17 +108,17 @@
     {
       "t": "narrate",
       "text": "The room is bigger than she expected. Higher ceilings. Darker wood. Like a church that's mad at you.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/020.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:establish_b]It smells like old varnish and the carpet shampoo every municipal building in Texas has used since the eighties. Sam counts twelve other people in the gallery besides them.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/021.mp3"
     },
     {
       "t": "narrate",
       "text": "Three of them look like reporters. Two are definitely NexCorp lawyers — she couldn't prove it, but they're wearing the same tie, and they keep glancing at the empty chair up front with her father's name card on it. The rest she can't place.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/022.mp3"
     },
     {
       "t": "narrate",
@@ -201,12 +201,12 @@
     {
       "t": "narrate",
       "text": "Judge Patricia Halverson — sixty-something, on the bench since 2006, a name Sam's never heard — with the patient face of a judge who learned, over twenty years,",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/037.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/037.mp3"
     },
     {
       "t": "narrate",
       "text": "that the best thing she can do for the dignity of her courtroom is to be equally unimpressed by everyone in it.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/038.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/038.mp3"
     },
     {
       "t": "narrate",
@@ -227,17 +227,17 @@
     {
       "t": "narrate",
       "text": "He's in his dress uniform — the one he wears to funerals and the Fourth of July. Pressed. Every pin. Nobody's cuffed him. Nobody's going to. A court of inquiry doesn't charge anybody. Not yet.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/042.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/042.mp3"
     },
     {
       "t": "narrate",
       "text": "He left right after dinner last night — the chicken, the best one she ever made — and slept at the station. Her mother told her. He looks like he slept fine.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/043.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/043.mp3"
     },
     {
       "t": "narrate",
       "text": "In the courtroom light he looks bigger than she's ever seen him. Like the room was built around him.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/044.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/044.mp3"
     },
     {
       "t": "narrate",
@@ -252,12 +252,12 @@
     {
       "t": "narrate",
       "text": "Somebody told him not to. Sam watched one of the lawyers lean in and say it in the hallway: Chief, the press in the back row will see the look. The look will be the photograph.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/047.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/047.mp3"
     },
     {
       "t": "narrate",
       "text": "You don't want her face to be the photograph.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/048.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/048.mp3"
     },
     {
       "t": "narrate",
@@ -277,12 +277,12 @@
     {
       "t": "narrate",
       "text": "[shot:establish]Her father takes the stand. He raises his right hand and swears to tell the truth, the whole truth, and nothing but the truth, so help him God — in the voice he uses at HOA meetings.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/052.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/052.mp3"
     },
     {
       "t": "narrate",
       "text": "The county's attorney asks him the questions Sam has been asking herself for a week. Was a missing-persons report on Diego Ramos filed with the PSA last Wednesday? Did the PSA, or anyone working with it, hold a minor at the facility on the east side? Where were you Wednesday night, Chief?",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/053.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/053.mp3"
     },
     {
       "t": "narrate",
@@ -384,12 +384,12 @@
     {
       "t": "narrate",
       "text": "He doesn't, Sam notices, walk like the men around him.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/071.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/071.mp3"
     },
     {
       "t": "narrate",
       "text": "He walks the way the man in her dream walked — no hurry, no showy patience, the economy of somebody who has, in some sense, already arrived everywhere he's going.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/072.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/072.mp3"
     },
     {
       "t": "narrate",
@@ -450,12 +450,12 @@
     {
       "t": "narrate",
       "text": "He goes to the front. He talks to the county's attorney. He talks to the clerk.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/083.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/083.mp3"
     },
     {
       "t": "narrate",
       "text": "Then, after a long moment, he talks to the man in the charcoal suit, who answers with a small, calm courtesy that — Sam can see it from the third row — never changes.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/084.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/084.mp3"
     },
     {
       "t": "narrate",
@@ -472,21 +472,21 @@
       "char": "Ramirez",
       "text": "[shot:closeup person_b]Bianca. They're suspending it. The inquiry. Everything Mike just said stays in the record. Sealed.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/087.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/087.mp3"
     },
     {
       "t": "say",
       "char": "Ramirez",
       "text": "Dean's filed a federal hold. He says the east-side building is part of a federal investigation — bigger than this one — and that Mike's a material witness in it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/088.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/088.mp3"
     },
     {
       "t": "say",
       "char": "Ramirez",
       "text": "And he's asking the court to release Mike into his office's custody. Today. Protective custody, he's calling it. For Mike's own safety.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/089.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/089.mp3"
     },
     {
       "t": "narrate",
@@ -505,21 +505,21 @@
       "char": "Ramirez",
       "text": "[shot:closeup person_b]Yeah. Bianca, I don't — I don't know what he is. Twenty-two years and I've never once been in a room with him. The folder's real. The federal docket's real. The investigation he's citing is real.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/092.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/092.mp3"
     },
     {
       "t": "say",
       "char": "Ramirez",
       "text": "I called a friend in the marshals during the recess. There's an open federal case, and it names Mike. A protective hold on a material witness — that's standard, in those cases.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/093.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/093.mp3"
     },
     {
       "t": "say",
       "char": "Ramirez",
       "text": "It's not a trick. On its face. That's what scares me.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/094.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/094.mp3"
     },
     {
       "t": "say",
@@ -559,7 +559,7 @@
       "t": "narrate",
       "when_flag": "sam_dream_charcoal_suit",
       "text": "She's seen him before. Not in a hallway.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/101.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/101.mp3"
     },
     {
       "t": "narrate",
@@ -661,21 +661,21 @@
       "char": "Judge",
       "text": "This court has received and reviewed an emergency federal motion filed by an interested party. This inquiry is suspended pending the federal proceeding it cites. Today's testimony is sealed.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/119.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/119.mp3"
     },
     {
       "t": "say",
       "char": "Judge",
       "text": "And I'll say this, Chief, since it's sealed anyway. I've been on this bench twenty years, and I know what a man sounds like when he's reading. This court will see you again.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/120.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/120.mp3"
     },
     {
       "t": "say",
       "char": "Judge",
       "text": "In the meantime, you're released to the custody of the federal investigation, as a material witness. Do you understand?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/121.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/121.mp3"
     },
     {
       "t": "say",
@@ -699,12 +699,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert door]Sam's father is walked out the side door — not by deputies, not by marshals. By two men in charcoal suits who came in during the recess, whom nobody introduces. He doesn't look at the gallery.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/125.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/125.mp3"
     },
     {
       "t": "narrate",
       "text": "But just before the door closes behind him, he lifts his right hand to the back of his neck — the little gesture Sam knows from when she was small, when he was leaving for a long shift.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/126.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/126.mp3"
     },
     {
       "t": "narrate",
@@ -800,21 +800,21 @@
       "char": "Miriam",
       "text": "Bianca. Sam. I'm Miriam — a friend of friends. I won't keep you. I wanted to tell you in person: he's going to stay alive. Where they're taking him isn't pretty. It isn't a cell, either. Not yet.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/144.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/144.mp3"
     },
     {
       "t": "say",
       "char": "Miriam",
       "text": "He'll write. Within a month, from a routed address. You won't be able to write back at first.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/145.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/145.mp3"
     },
     {
       "t": "say",
       "char": "Miriam",
       "text": "And Sam — what he said up there today won't be the last thing he ever says under oath. Men like your father get one more chance. Most of them don't take it. Some do.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/146.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/146.mp3"
     },
     {
       "t": "say",
@@ -1073,7 +1073,7 @@
     {
       "t": "narrate",
       "text": "The town will, in its small ways, start to learn what it is, after a Saturday that didn't kill any of them and a Monday that took her father from her after all — just not the way anybody in the gallery expected.",
-      "voice": "assets/audio/voice/vol6_ch8_courthouse/194.mp3"
+      "voice": "assets/audio/voice/vol6_ch8_courthouse/197.mp3"
     },
     {
       "t": "narrate",

@@ -86,14 +86,14 @@
       "char": "Ben",
       "text": "He's out. He's alive. Concussion, dehydrated. But alive. They got him out of the subdivision Wednesday night, and this morning they got him off the van.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/015.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/015.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "text": "Boyd — the one who hurt him — is headed for Nevada. Vince walked. Tomé took the money. And Sam. When Doyle put him in the car, the first thing he said was your name. First word.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/016.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/016.mp3"
     },
     {
       "t": "narrate",
@@ -167,12 +167,12 @@
     {
       "t": "narrate",
       "text": "[shot:establish]Sam stands behind the counter for a minute. Two. Then she goes in the back, to the tiny employee bathroom, turns the tap on so nobody can hear, leans her forehead against the cold sink, and cries —",
-      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/029.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/029.mp3"
     },
     {
       "t": "narrate",
       "text": "quietly, with the efficient relief of somebody who's been carrying five days of grief and has just been told she can start setting it down.",
-      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/030.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_kwik_stop_slushie/030.mp3"
     },
     {
       "t": "narrate",

@@ -47,17 +47,17 @@
   {
    "t": "narrate",
    "text": "[shot:establish]Sam slips in and immediately knocks over a stack of something.",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/008.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/008.mp3"
   },
   {
    "t": "narrate",
    "text": "The back room of Cosmic Comics is smaller than she pictured — an L of storage and office under one bare bulb with a pull chain, stacked with long boxes and cartons of new releases still in their shrink-wrap.",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/009.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/009.mp3"
   },
   {
    "t": "narrate",
    "text": "A little desk in the corner, a mini-fridge, and a calendar of cats from 2022 that nobody has had the heart to take down.",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/010.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/010.mp3"
   },
   {
    "t": "narrate",
@@ -166,14 +166,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "\"I get nervous! There's three things. One: Diego's alive. He's not home — he's being kept somewhere on the east side of the subdivision. I don't know where yet. I think I can know by next Sunday. The person who told me signs things F.T.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/027.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/027.mp3"
   },
   {
    "t": "say",
    "char": "Sam",
    "expr": "neutral",
    "text": "\"Alive. He's alive. Okay — wait. Who's F.T.? What is F.T.? Is that a person, is that a code, is that—\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/028.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/028.mp3"
   },
   {
    "t": "narrate",
@@ -185,14 +185,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "\"I don't know who F.T. is! Rick knows. Rick, up front, the ponytail. He won't tell me. He says there are things about our dads I'm 'not ready for.' Which, rude. My grandmother knows some other things about some other people. Nobody tells me the whole thing. It's like reading a crossover event out of order.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/030.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/030.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "\"Two's the bad one.\" She looks at the card instead of at Sam. \"Your dad knows. About Diego. I don't know if he did anything. But he knows, and he hasn't told you. He went to Graciela's on Sunday morning, and sat in his truck at the end of her driveway for a long time, and didn't knock.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/031.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/031.mp3"
   },
   {
    "t": "narrate",
@@ -218,14 +218,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "[shot:closeup person_b]\"Three's the good one. There are grown-ups on our side. Actual ones. My grandmother. Rick, even though he's annoying. A guy who runs a bookshop in New Auburn named Hal, who I've never met but who sounds like the side character who turns out to matter. Graciela.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/035.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/035.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "\"There's a reporter — a real one, a newspaper one — working on something. And the two people in the white sedan at the Kwik Stop—\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/036.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/036.mp3"
   },
   {
    "t": "say",
@@ -277,14 +277,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "[shot:closeup person_b]\"Because my dad was in something like this. Not this. Somewhere else, a long time ago. He sent me up here to get me out of it. My grandmother's been waiting ever since for — I don't know. A phone call. A sign. Somebody.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/044.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/044.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "\"Last week somebody called. They told her I was ready. Which — I'm not. Obviously. Look at me. I made a card.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/045.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/045.mp3"
   },
   {
    "t": "say",
@@ -343,14 +343,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "\"Today? Nothing. Which I know is the worst answer. Today we just — meet. I make my map. You go home and act like a normal teenager in front of your normal dad for five days.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/054.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/054.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "\"F.T. says you're going to be fast when you decide to move. Like, scary fast. He also says we're not supposed to move yet. I think he's right? He's right about most things, which is annoying.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/055.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/055.mp3"
   },
   {
    "t": "say",
@@ -435,14 +435,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "\"I don't really know you yet. But my grandmother said something to me last night and it helped, so I'm going to say it, probably badly: you're allowed to be this scared. You're allowed to be this angry.",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/068.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/068.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "What you're not allowed to be is alone in it. I'm here. I either got sent or I volunteered, I honestly can't tell anymore. But I'm in it with you till we find him. That's — that's the end of the card.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/069.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/069.mp3"
   },
   {
    "t": "narrate",
@@ -557,14 +557,14 @@
    "char": "Maya",
    "expr": "neutral",
    "text": "[shot:closeup person]\"He's been keeping a legal pad since March. Cars. Off-duty cops. The backyard wrestling at the McClary place. He's one of us — he just doesn't know it yet. And Jesse Henderson found out yesterday.",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/086.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/086.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "expr": "neutral",
    "text": "Jesse's dad's been taking pictures, and the pictures — Sam, there are people in them who weren't there. One of them's looking at him. At Jesse's dad. Out of the photo.\"",
-   "voice": "assets/audio/voice/vol6_ch3_back_room/087.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_back_room/087.mp3"
   },
   {
    "t": "say",

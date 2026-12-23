@@ -117,14 +117,14 @@
       "char": "Doyle",
       "text": "Vince. I don't have time to negotiate. Your buddy Boyd's got nine minutes in that bathroom because somebody made sure of it. Your relief's two minutes out. Keys are in the ignition. I'm getting in. I'm driving.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_fueling_station/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_fueling_station/020.mp3"
     },
     {
       "t": "say",
       "char": "Doyle",
       "text": "The kid in the back stays alive. So do you, if you walk now. Sixty seconds. Fifty-nine.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_fueling_station/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_fueling_station/021.mp3"
     },
     {
       "t": "narrate",

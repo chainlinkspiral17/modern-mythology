@@ -36,7 +36,7 @@
     {
       "t": "narrate",
       "text": "[mood:day_bright][shot:insert laptop]Maya's been at her ThinkPad since one, doing nothing productive. Scroll. Refresh. Scroll. Refresh. If anxiety burned calories she'd be an Olympian.",
-      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/006.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/006.mp3"
     },
     {
       "t": "narrate",
@@ -67,7 +67,7 @@
       "char": "F.T.",
       "text": "[shot:closeup person]for me. i have been in this warehouse for almost thirty years and the warehouse and i have, in some ways, become the same thing. i don't know if i can leave. i don't know if i want to. i don't know if i should. but you asked. nobody has, in some time, asked. it meant something to me. i wanted you to know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/011.mp3"
     },
     {
       "t": "narrate",
@@ -147,13 +147,13 @@
       "t": "think",
       "char": "Maya",
       "text": "Which adults are in my life right now. My grandmother. Rick. Hal. Claire. Doyle. Detective Ramirez. Eileen Henderson. Chief Miller, who is either the worst person on this list or the most scared, and I genuinely can't tell which. Frasier himself, by extension. Mr. Henderson, who is fighting whatever's using him.",
-      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/023.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/023.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
       "text": "And the people I haven't met — somewhere there's a Miriam I keep hearing about, and somewhere there's, presumably, my father, whose status this week nobody has told me. Cool. Normal.",
-      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/024.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_maya_bedroom/024.mp3"
     },
     {
       "t": "think",

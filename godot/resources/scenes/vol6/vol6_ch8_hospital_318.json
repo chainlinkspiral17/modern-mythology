@@ -303,456 +303,537 @@
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]He took the photographs. He developed them in his home darkroom in Beaumont. One of the photographs — one — showed something the company had not, in his briefing, told him about.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/050.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "A small structure inside the dump perimeter that was not on the site map. A — a building, Maya.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/051.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "A building roughly the size of a single-wide trailer, with a single door, no windows, and three trucks parked outside it, and a man standing at the door of the building who was looking,",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/052.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "in the photograph, directly into Thomas's camera even though Thomas had not — Thomas was certain he had not — been close enough for the man to see him. The man in the photograph was wearing a charcoal suit.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/053.mp3"
   },
   {
    "t": "think",
    "char": "Maya",
-   "text": "My heart's doing the thing again. The slow, heavy thing. It's been doing it all week."
+   "text": "My heart's doing the thing again. The slow, heavy thing. It's been doing it all week.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/054.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "[shot:closeup person_b]Grandma.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/055.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Yes, baby.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/056.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "The man in the suit.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/057.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Yes.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/058.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "[shot:closeup person_b]He's still — ",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/059.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Yes, sweetheart. [wave amp=6 freq=2]He is still.[/wave]",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/060.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Thomas — Thomas knew, the second he saw the print, that he had photographed something he should not have. He developed only the one print of that frame. He destroyed the negative. He hid the print in a book in our apartment.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/061.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He went back to Ardent the next day and turned in the other photographs and told them the assignment was done.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/062.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "For three weeks, nothing happened. Then one morning Thomas went to the parking lot of his studio and his car was gone. Not stolen — moved.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/063.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]It had been parked four blocks away, in front of a fire hydrant, where the police would, in the natural course of their morning, have to ticket it. The ticket arrived. With it, two days later, came a — visit.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/064.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "From a man in a charcoal suit. The man in the photograph. He came to our apartment. I was twenty-one, Maya. We had been married six months. He came to our door. He sat in our kitchen. He drank a cup of coffee I made him.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/065.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He was — I want you to understand — he was very polite. He did not threaten Thomas.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/066.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He told Thomas, simply, that there was a photograph in our apartment that did not belong to us, and that he would be coming back the following day to collect it,",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/067.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "and that if the photograph was not, in his estimation, all of the photograph, he would have to come back a third time, and the third time would not be a coffee.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/068.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He left.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/069.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]Thomas spent the night looking for the print. He had hidden it so well — he had hidden it inside a copy of Moby-Dick in the back of the closet — that even he, by the morning, was not sure he could find it again.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/070.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He did, finally, just before noon, find it. He looked at it for a long time. He copied it — three copies, on cheap film, the best he could do with the small Polaroid we had in the apartment.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/071.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He hid the copies in three different places. Then he gave the original to the man in the suit, when the man came back at three.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/072.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "The man took the original. He did not, that day, ask if there were copies. He left.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/073.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Thomas went to the police that afternoon — to the New Auburn city police, not the Beaumont police, because he did not trust the Beaumont police. He told them what he had photographed. He showed them one of the copies.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/074.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "The police — they were polite. They took notes. They said they would be in touch. They were never in touch.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/075.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Three days later Thomas was arrested at our apartment, at three AM, on charges of trafficking unlicensed photographic chemicals. Which was — Maya, it was nonsense. He had a darkroom in our apartment.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/076.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "The chemicals were the same chemicals every photographer in 1976 had.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/077.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "But the charges were the charges, and the charges led to a search of the darkroom, which led to a discovery of additional chemicals he had not, in fact, owned, and which led to a prosecution that took six months and a sentence, in 1977, of fifteen years.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/078.mp3"
   },
   {
    "t": "narrate",
-   "text": "[mood:fluorescent_corridor][shot:closeup maya]Maya is silent."
+   "text": "[mood:fluorescent_corridor][shot:closeup maya]Maya is silent.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/079.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I waited. I worked. I — I kept the apartment. I learned the radio. The radio was your grandfather's. He had built it himself.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/080.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He had told me, before he was arrested, that if anything ever happened to him, the radio was the way I would, eventually, hear from his — his friends. He did not, at the time, tell me what he meant by friends.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/081.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I learned, over the years, what he meant. They were people who had — who had, in different ways, also crossed the man in the suit.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/082.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "They were people who had been — who had been quietly looking out for each other, at a distance, since at least 1968. The radio was their network.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/083.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]Your grandfather served twelve of his fifteen years. He came home in 1989. He was — Maya. He was not the man who had gone in. He was thinner. He was quieter.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/084.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He had been, in prison, beaten on three separate occasions by men who were not, exactly, prisoners.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/085.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Each beating had been preceded by a small calling card slipped under his cell door — a card with no writing, just a small embossed D. He understood. He told me, when he came home, that the D was a reminder, not a threat.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/086.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "The reminder was: we have not forgotten you, and we will not, ever, forget you.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/087.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:establish]He lived eleven more years. He died in 2000 of complications from a kidney condition the prison doctors had, for nine years, declined to treat. He never took another photograph. He kept the radio. He taught me how to listen.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/088.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He taught me the cadence — the Morse he had learned in the navy in 1968, the Morse the friends used.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/089.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]He told me, on his last night, that someone — someone — would, eventually, ask me to be ready, and that when they asked, I would know.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/090.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "In April this year, your father called me. He said — he said Linda, my daughter needs to come live with you for a while. Will you take her. And I said — Maya. I said yes immediately. I said yes before he had finished asking.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/091.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "And after he hung up I went upstairs, and I plugged the radio in for the first time in eleven years, and I put it on 1776 kilohertz, and I waited.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/092.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]I have been waiting for you, sweetheart. Your whole life. I have been waiting for you to be the person you are now. And the past six weeks have been — they have been the happiest six weeks of my life since 1976.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/093.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I want you to know that. I want you to know that, Maya. The fall on the stairs was not — it was not unhappiness. It was — it was relief. My body finally letting itself rest. Because you are here.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/094.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Because the person I have been waiting for has come.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/095.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup maya]Maya is crying."
+   "text": "[shot:closeup maya]Maya is crying.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/096.mp3"
   },
   {
    "t": "narrate",
-   "text": "She cries quietly, with the careful efficiency of a sixteen-year-old who has learned these past two weeks that her body needs to cry and doesn't need to be loud about it."
+   "text": "She cries quietly, with the careful efficiency of a sixteen-year-old who has learned these past two weeks that her body needs to cry and doesn't need to be loud about it.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/097.mp3"
   },
   {
    "t": "narrate",
-   "text": "Linda strokes her hair with the IV hand."
+   "text": "Linda strokes her hair with the IV hand.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/098.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I'm sorry I waited so long to tell you the whole thing.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/099.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "Grandma. It's okay. It's — it's okay.",
-   "expr": "sad"
+   "expr": "sad",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/100.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]I was — I was waiting until you were ready.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/101.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "I know.",
-   "expr": "sad"
+   "expr": "sad",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/102.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[beat:still]You're ready.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/103.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "...Yeah. I think I am. Kind of. Yes.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/104.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I'm going to be home in three weeks. We are going to sit at the radio together. I am going to teach you the Morse. I am going to teach you what your grandfather taught me. You are — Maya, you are going to be one of the friends.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/105.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "You already are. The radio knows you.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/106.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "Grandma. Um. There's a man in Graustark named Frasier Temple.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/107.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:closeup linda]Linda's face changes."
+   "text": "[shot:closeup linda]Linda's face changes.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/108.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Of course there is.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/109.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "You KNOW him?",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/110.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I know of him. Your grandfather mentioned him once, in 1999.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/111.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "He said there is a young man working in a warehouse in Graustark who is going to be one of us, and we are going to know him, in time, by his fondness for jokes that nobody else thinks are funny.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/112.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I have not, until this minute, heard the name. But I know him. Tell me about him.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/113.mp3"
   },
   {
    "t": "narrate",
-   "text": "Maya tells her."
+   "text": "Maya tells her.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/114.mp3"
   },
   {
    "t": "narrate",
-   "text": "Maya tells her about the Demons. About the Speak & Spell. About the warehouse."
+   "text": "Maya tells her about the Demons. About the Speak & Spell. About the warehouse.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/115.mp3"
   },
   {
    "t": "narrate",
-   "text": "About Frasier's attachment to it, his reluctance to leave, the Beaumont rescue of Rick in 2002, the imps now active in Harmony Creek, the rescue of Diego, the giving-of-the-stomach-bug to Boyd."
+   "text": "About Frasier's attachment to it, his reluctance to leave, the Beaumont rescue of Rick in 2002, the imps now active in Harmony Creek, the rescue of Diego, the giving-of-the-stomach-bug to Boyd.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/116.mp3"
   },
   {
    "t": "narrate",
-   "text": "Linda listens with a small bright attention. She does not, at any point, interrupt. When Maya is done, she nods once."
+   "text": "Linda listens with a small bright attention. She does not, at any point, interrupt. When Maya is done, she nods once.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/117.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "[shot:closeup person]Sweetheart. He is one of the friends. He is, in fact, by your description, the most active of the friends in some time. You are going to meet him. Not soon. But you are going to meet him.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/118.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "And when you do, you are going to tell him your grandfather knew his name in 1999, and that we have been, in our small way, watching for him.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/119.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "Grandma. He's — he's sad. Like, really sad. I think he needs help.",
-   "expr": "sad"
+   "expr": "sad",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/120.mp3"
   },
   {
    "t": "narrate",
-   "text": "Linda smiles, faintly."
+   "text": "Linda smiles, faintly.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/121.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "Of course he does, baby. They all do. We all do. That is what the friends are for. We help each other. None of us is going to be — cured — of the thing the man in the suit started.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/122.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "But we sit at the radio, and we tell each other we are still here, and that is — that is most of what help is.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/123.mp3"
   },
   {
    "t": "narrate",
-   "text": "Maya nods."
+   "text": "Maya nods.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/124.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "[shot:closeup person_b]Grandma. I love you.",
-   "expr": "neutral"
+   "expr": "neutral",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/125.mp3"
   },
   {
    "t": "say",
    "char": "Linda Caldwell",
    "text": "I love you too, sweetheart. Now. Go get the eleven-year-old back. I want to hear more about Daisy.",
-   "expr": "happy"
+   "expr": "happy",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/126.mp3"
   },
   {
    "t": "narrate",
-   "text": "Maya laughs."
+   "text": "Maya laughs.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/127.mp3"
   },
   {
    "t": "narrate",
-   "text": "She laughs the small clean laugh of a person whose grandmother has, within the same hour, told her the worst story in her family's history and has then asked to hear about a dog."
+   "text": "She laughs the small clean laugh of a person whose grandmother has, within the same hour, told her the worst story in her family's history and has then asked to hear about a dog.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/128.mp3"
   },
   {
    "t": "narrate",
-   "text": "She goes to the door."
+   "text": "She goes to the door.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/129.mp3"
   },
   {
    "t": "narrate",
-   "text": "She gets Anita and Gracie."
+   "text": "She gets Anita and Gracie.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/130.mp3"
   },
   {
    "t": "show",
@@ -768,15 +849,18 @@
   },
   {
    "t": "narrate",
-   "text": "They come back in. Gracie tells Linda, at length, about Daisy. Linda listens. Linda asks, occasionally, the kind of question that confirms she is paying attention. Anita stands by the window with her hand on Maya's shoulder."
+   "text": "They come back in. Gracie tells Linda, at length, about Daisy. Linda listens. Linda asks, occasionally, the kind of question that confirms she is paying attention. Anita stands by the window with her hand on Maya's shoulder.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/133.mp3"
   },
   {
    "t": "narrate",
-   "text": "[shot:establish]Maya stands beside her grandmother's bed."
+   "text": "[shot:establish]Maya stands beside her grandmother's bed.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/134.mp3"
   },
   {
    "t": "narrate",
-   "text": "The morning, in Room 318 of New Auburn General, is — for the first time in some weeks — tender."
+   "text": "The morning, in Room 318 of New Auburn General, is — for the first time in some weeks — tender.",
+   "voice": "assets/audio/voice/vol6_ch8_hospital_318/135.mp3"
   },
   {
    "t": "jump",

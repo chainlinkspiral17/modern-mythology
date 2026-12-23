@@ -272,21 +272,21 @@
    "char": "Maya",
    "text": "[shot:closeup maya~]I sat with my grandmother at the radio last night for an hour. She sent Morse to my grandfather. She's done it every night since Thursday — since you and me in the truck.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_ben_room/043.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_ben_room/043.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "She's happier than I've ever seen her. She's also tired in a way I've never seen. I think — I think it might be her, Ben.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_ben_room/044.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_ben_room/044.mp3"
   },
   {
    "t": "say",
    "char": "Maya",
    "text": "I think the waiting's been costing her for years, and now that I'm here she's finally letting herself feel the bill.",
    "expr": "thinking",
-   "voice": "assets/audio/voice/vol6_ch7_ben_room/045.ogg"
+   "voice": "assets/audio/voice/vol6_ch7_ben_room/045.mp3"
   },
   {
    "t": "say",

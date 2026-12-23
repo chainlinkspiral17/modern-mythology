@@ -71,12 +71,12 @@
     {
       "t": "narrate",
       "text": "She's on the eight-to-four. Jen's in the back office doing yesterday's deposit paperwork.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/013.mp3"
     },
     {
       "t": "narrate",
       "text": "Skip Donnelly's replacement at the Gas & Go across the intersection has been a guy named Rory since June, and Rory — by Sam's count of the cars in his lot this morning — is doing the job exactly the way Skip used to: badly.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/014.mp3"
     },
     {
       "t": "narrate",
@@ -91,17 +91,17 @@
     {
       "t": "narrate",
       "text": "A construction guy for a breakfast burrito and a coffee. A woman Sam has never seen for a pack of Marlboro Lights.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/017.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/017.mp3"
     },
     {
       "t": "narrate",
       "text": "A kid she sort of knows from school for a Red Bull and a bag of jerky.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/018.mp3"
     },
     {
       "t": "narrate",
       "text": "By nine she's had eleven customers, the standard Thursday-morning rate, and between rings she's restocked the front cooler from the walk-in —",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/019.mp3"
     },
     {
       "t": "narrate",
@@ -204,7 +204,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert car][sfx:vn_pull_in 0.25]Then the red car pulls in.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/037.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/038.mp3"
     },
     {
       "t": "narrate",
@@ -356,7 +356,7 @@
     {
       "t": "narrate",
       "text": "Mark — she'll learn his name in about fourteen minutes — comes in alone.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/064.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/066.mp3"
     },
     {
       "t": "narrate",
@@ -693,7 +693,7 @@
     {
       "t": "narrate",
       "text": "Lucy comes in a few minutes later.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/121.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/123.mp3"
     },
     {
       "t": "narrate",
@@ -904,7 +904,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert lottery]A regular comes in — Stan, retired, in for the same five lottery tickets he buys every morning. Sam rings him up. On his way out Stan says: that's a hell of a Peugeot out there.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/158.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/160.mp3"
     },
     {
       "t": "narrate",
@@ -1389,12 +1389,12 @@
     {
       "t": "narrate",
       "text": "[sfx:vn_shop_bell]The bell chimes.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/241.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/243.mp3"
     },
     {
       "t": "narrate",
       "text": "A construction guy for a Powerade. Sam rings him up. Then Stan's wife — Sam knows her from Stan's stories — for a single can of Diet Coke and a copy of the New Auburn Sentinel. Sam rings her up.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/242.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/244.mp3"
     },
     {
       "t": "narrate",
@@ -1409,7 +1409,7 @@
     {
       "t": "narrate",
       "text": "Not long after, Mark gets up and comes to the counter.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/245.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/247.mp3"
     },
     {
       "t": "say",
@@ -1537,7 +1537,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert lot][sfx:vn_pull_in 0.25 @37%]Around eleven, the tow truck pulls into the lot.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/265.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/267.mp3"
     },
     {
       "t": "bg",
@@ -1560,7 +1560,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert lot]Twenty minutes later the Peugeot is up on the truck.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/268.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/272.mp3"
     },
     {
       "t": "narrate",
@@ -1643,7 +1643,7 @@
     {
       "t": "narrate",
       "text": "Jen comes back from the bank before noon.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/284.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/289.mp3"
     },
     {
       "t": "narrate",
@@ -1835,7 +1835,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert table]At noon she takes her lunch at the table by the window.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/315.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/320.mp3"
     },
     {
       "t": "narrate",
@@ -1960,7 +1960,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert phone][sfx:vn_phone_buzz @33%]Late in the afternoon her phone buzzes on the counter.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/340.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/345.mp3"
     },
     {
       "t": "narrate",
@@ -2080,7 +2080,7 @@
     {
       "t": "narrate",
       "text": "[shot:establish_b]She clocks out a little after four.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/359.mp3"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/364.mp3"
     },
     {
       "t": "say",
@@ -2117,7 +2117,7 @@
     {
       "t": "narrate",
       "text": "The actual temperature is one hundred and six, which is — by Sam's count — the highest the thermometer's actual-vs-displayed gap has gotten this summer.",
-      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/366.ogg"
+      "voice": "assets/audio/voice/vol6_ch15_kwik_stop/371.mp3"
     },
     {
       "t": "narrate",

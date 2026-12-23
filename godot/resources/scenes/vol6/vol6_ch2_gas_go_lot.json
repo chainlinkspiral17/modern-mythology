@@ -51,12 +51,12 @@
     {
       "t": "narrate",
       "text": "She is not going over there. She just had a whole argument with herself about it, and lost.",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/009.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/009.mp3"
     },
     {
       "t": "narrate",
       "text": "Or won. Depends which Sam is keeping score.",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/010.mp3"
     },
     {
       "t": "narrate",
@@ -65,7 +65,8 @@
     },
     {
       "t": "narrate",
-      "text": "It is not a different thing."
+      "text": "It is not a different thing.",
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/012.mp3"
     },
     {
       "t": "narrate",
@@ -181,7 +182,7 @@
     {
       "t": "narrate",
       "text": "[trip:1.2][shot:establish]Dinner. Meatloaf. Her mom's at the stove fussing over green beans and her dad's already at the table, and the kitchen smells like every Monday night of her entire life.",
-      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/030.ogg"
+      "voice": "assets/audio/voice/vol6_ch2_gas_go_lot/030.mp3"
     },
     {
       "t": "narrate",

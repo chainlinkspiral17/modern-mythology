@@ -46,7 +46,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert basement]For four hours the smell has been rising through the house — past the laundry room, down the basement stairs, into the darkroom, where Mr.",
-      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/008.ogg"
+      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/008.mp3"
     },
     {
       "t": "narrate",
@@ -555,14 +555,14 @@
       "char": "Ben",
       "text": "Mr. Henderson. There's a man in Graustark named Frasier Temple. He runs the kind of system that probably knows what got put in your camera.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/096.ogg"
+      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/096.mp3"
     },
     {
       "t": "say",
       "char": "Ben",
       "text": "Maya — Maya Daigle, she's one of our friends — has a way to ask him. We can find out what it is. And whether it can come out.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/097.ogg"
+      "voice": "assets/audio/voice/vol6_ch7_henderson_kitchen/097.mp3"
     },
     {
       "t": "narrate",

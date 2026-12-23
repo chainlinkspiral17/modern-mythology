@@ -155,7 +155,8 @@
     },
     {
       "t": "narrate",
-      "text": "She turns. She goes to the kitchen."
+      "text": "She turns. She goes to the kitchen.",
+      "voice": "assets/audio/voice/vol6_ch6_jesse_bedroom/028.mp3"
     },
     {
       "t": "narrate",

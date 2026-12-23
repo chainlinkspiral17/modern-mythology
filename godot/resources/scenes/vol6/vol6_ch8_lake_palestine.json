@@ -74,14 +74,14 @@
       "char": "Chief Miller",
       "text": "Five years old. First place I ever took you outside the subdivision. Your mother had the flu and you were being a terror, so I took the day and brought you up here.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/013.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "We didn't fish. We sat on that dock and ate Cheez-Its out of the box, and you told me that when you grew up you were going to be, quote, a librarian or a hawk.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/014.mp3"
     },
     {
       "t": "narrate",
@@ -112,14 +112,14 @@
       "char": "Chief Miller",
       "text": "Tomorrow at two, Hernando Ramirez puts me under oath in a New Auburn courtroom. A court of inquiry. The judge asks the questions. I answer them.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/019.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "You're not going to be there. And before you hear any of it from a lawyer, or a reporter, or a man in a suit, you're going to hear some of it from me. Some. Not all. Understood?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/020.mp3"
     },
     {
       "t": "say",
@@ -146,12 +146,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert dock]They walk out to the dock — the same dock, she realizes, twelve years on. Same wood, a little more weathered. Same metal cleat at the far end that she decided, at six, was boring, so she went back to the Cheez-Its.",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/025.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/025.mp3"
     },
     {
       "t": "narrate",
       "text": "[view:lake_palestine_dock]They sit at the end with their feet hanging over the water, the way you sit on a dock when nobody's planning to fish.",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/026.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/026.mp3"
     },
     {
       "t": "bg",
@@ -194,42 +194,42 @@
       "char": "Chief Miller",
       "text": "The year I made Chief. October. Before that I was a deputy, and the PSA was six guys and a radio. The Chief was a man named Ken Brower.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/034.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/034.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Ken had been Chief since the subdivision opened. And Ken had an understanding. With NexCorp Residential Solutions.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/035.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/035.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "[shot:closeup person]The understanding was: the PSA doesn't see certain things that happen inside the walls. In exchange, two things.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/036.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/036.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "One. NexCorp makes the PSA's payroll. New Auburn had been threatening to cut us every two years. NexCorp made that go away.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/037.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/037.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Two. People who were a problem stopped being a problem. Not like the movies — nobody got buried in a field. They moved. They lost jobs. Their kids got scholarships somewhere far away. I'm simplifying.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/038.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/038.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "There were forms. Other agencies. Other names on the forms. But that's what it was.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/039.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/039.mp3"
     },
     {
       "t": "narrate",
@@ -241,35 +241,35 @@
       "char": "Chief Miller",
       "text": "[shot:closeup person]Ken died September of 2016. Heart attack at sixty-one. A week after the funeral, a man in a suit — not the one I deal with now, an earlier one — offered me Chief. Three things.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/041.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/041.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Forty percent raise. NexCorp keeps covering the books.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/042.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/042.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "And favors. From time to time. I'd be told what they were when they came up. I'd be told I had a choice. He made very sure I understood the choice wasn't a choice.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/043.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/043.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "He told me that in the substation lot on Gallatin. Eleven at night, a Thursday. I drove home and sat in the driveway two hours. Your mother came out and asked me what was wrong.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/044.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/044.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I told her about the raise. I didn't tell her about the favors. I took the job. The first favor came that March.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/045.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/045.mp3"
     },
     {
       "t": "say",
@@ -283,21 +283,21 @@
       "char": "Chief Miller",
       "text": "Small. A man named Kowalski — not Ben's people, a different Kowalski, an old guy. He kept standing up at HOA meetings about the substation. They asked me to handle it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/047.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/047.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Handle meant his rental property started failing inspections. Every inspection. He couldn't renew the lease. He was gone in six weeks.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/048.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/048.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I told myself he was a difficult man. I told myself it was paperwork. I'm good at telling myself things, Sammy. You get that from me.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/049.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/049.mp3"
     },
     {
       "t": "narrate",
@@ -309,42 +309,42 @@
       "char": "Chief Miller",
       "text": "[shot:closeup person]By 2019 they weren't small. By 2021 I was deciding which kids got to stay in this town. Kids who'd drawn the wrong attention. Kids whose parents had.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/051.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/051.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "By 2023 I was doing what I did last week. Or near enough.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/052.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/052.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "The Ramos boy — I got told about him the same way Ken got told about people in 2007. Same parking lot. By the man I've dealt with since 2018. And I'll tell you something for free: I didn't fight it. I didn't like that boy. He was taking you somewhere I couldn't follow.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/053.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/053.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "His name is Dean. D. Dean. I don't know what the D stands for. I asked once. Once. Sammy — listen to me. He is not a normal man.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/054.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/054.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "You walk out of a room with him and you can't say what he looked like. He was older than me when I met him, and he hasn't gotten one day older since. Not one.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/055.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/055.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I don't know what to do with that. So for nine years I haven't thought about it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/056.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/056.mp3"
     },
     {
       "t": "narrate",
@@ -418,28 +418,28 @@
       "char": "Chief Miller",
       "text": "I was going to spend twenty minutes trying to explain the man I work for without sounding crazy. You already know. So I'll skip it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/068.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/068.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "[shot:closeup person]Here's the part that's harder. I knew. I knew he was strange. I knew the favors were wrong. I did them anyway.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/069.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/069.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Every year I told myself I was doing it for you. For the mortgage. For the things you had. I told myself I was managing.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/070.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/070.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I wasn't managing anything, Sammy. I was being managed. And you need to hear this part: nobody stops being managed. Ken didn't. You don't walk away from that man with a lawyer and a fresh start. You get a code violation. A scholarship. A ride somewhere.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/071.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/071.mp3"
     },
     {
       "t": "narrate",
@@ -458,28 +458,28 @@
       "char": "Chief Miller",
       "text": "Wednesday night. After the van left the east side. I sat in my truck in our driveway with the phone in my hand. That man had just moved the Ramos boy on my say-so.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/074.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/074.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I thought about what kind of man I'd be in five years if I kept doing what he wanted. I thought about your mother.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/075.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/075.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I thought about you. I thought about Ken Brower, and how by the end Ken was a man I wouldn't have recognized at twenty. I had Hernando's number up on the screen.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/076.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/076.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "And I put it down. I went inside and told your mother everything. Thursday I told them we're fine. Friday I drove out to Hernando's to make him stop, and he didn't, and the boy's out anyway. And tomorrow, under oath, I'm going to say whatever keeps you alive.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/077.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/077.mp3"
     },
     {
       "t": "narrate",
@@ -522,21 +522,21 @@
       "char": "Chief Miller",
       "text": "Some. Not all. She knew the favors were there. She asked enough over the years to learn the shape of it, even when I wouldn't tell her what was inside. She's known longer than she's let on.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/084.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/084.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Wednesday night I told her all of it. The long version. She listened. She didn't tell me what to do. She told me one thing: she won't lie for me. Not to you.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/085.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/085.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "That's the hardest thing anybody's ever said to me, Sammy. And she's the only person alive who could've said it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/086.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/086.mp3"
     },
     {
       "t": "narrate",
@@ -581,21 +581,21 @@
       "char": "Chief Miller",
       "text": "Stop. That's what I want. The Kowalski boy, the Daigle girl, Henderson's kid, the legal pad, the comic shop. Stop. Diego Ramos is out. Let that be the end of it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/093.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/093.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Because if you keep going, I can't keep you on the right side of the line. I can keep you off a list. I can't keep you off a list and keep that man happy, both. Not anymore.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/094.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/094.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "I'm not asking you to forgive me. I'm telling you to stop.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/095.ogg"
+      "voice": "assets/audio/voice/vol6_ch8_lake_palestine/095.mp3"
     },
     {
       "t": "narrate",

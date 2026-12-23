@@ -39,7 +39,8 @@
     },
     {
       "t": "narrate",
-      "text": "They drink cold coffee from the same thermos."
+      "text": "They drink cold coffee from the same thermos.",
+      "voice": "assets/audio/voice/vol6_ch2_coda/007.mp3"
     },
     {
       "t": "narrate",

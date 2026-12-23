@@ -107,7 +107,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert truck]This is a Coach K thing. Coach K does not do mornings out loud. He is getting the cart stocked,",
-   "voice": "assets/audio/voice/vol6_ch13_two_a_days/020.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_two_a_days/020.mp3"
   },
   {
    "t": "narrate",
@@ -148,7 +148,7 @@
   {
    "t": "narrate",
    "text": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Novak's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
-   "voice": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_two_a_days/028.mp3"
   },
   {
    "t": "narrate",
@@ -169,7 +169,7 @@
   {
    "t": "narrate",
    "text": "[sfx:vn_pull_in 0.3]Tucker Mitchell pulls in third, in the Tacoma his father gave him in May. Tucker is six-foot-five and weighs two-sixty and has, over the past year, been the team's left tackle.",
-   "voice": "assets/audio/voice/vol6_ch13_two_a_days/032.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_two_a_days/032.mp3"
   },
   {
    "t": "narrate",
@@ -910,7 +910,7 @@
   {
    "t": "narrate",
    "text": "[shot:insert truck]His truck is parked four spaces down from Coach K's. Coach K's is still there.",
-   "voice": "assets/audio/voice/vol6_ch13_two_a_days/168.ogg"
+   "voice": "assets/audio/voice/vol6_ch13_two_a_days/168.mp3"
   },
   {
    "t": "narrate",

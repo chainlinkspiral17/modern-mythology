@@ -91,14 +91,14 @@
       "char": "Jen",
       "expr": "neutral",
       "text": "\"His grandma was here. Around two, before you clocked in. Sammy, she was in her church clothes. Didn't come inside. Just stood out there looking in the window like she was checking the aisles for him.",
-      "voice": "assets/audio/voice/vol6_ch1_shift_change/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_shift_change/013.mp3"
     },
     {
       "t": "say",
       "char": "Jen",
       "expr": "neutral",
       "text": "Then she walked the whole building. Stood on the curb and stared at the Gas & Go for, like, two minutes. Then she got in her car and left. By herself.\"",
-      "voice": "assets/audio/voice/vol6_ch1_shift_change/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_shift_change/014.mp3"
     },
     {
       "t": "say",

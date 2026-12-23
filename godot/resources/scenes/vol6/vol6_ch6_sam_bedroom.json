@@ -64,12 +64,12 @@
     {
       "t": "narrate",
       "text": "Below her, in the kitchen, her parents are doing the dishes together. Her mom washes. Her dad dries. They aren't talking.",
-      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/011.mp3"
     },
     {
       "t": "narrate",
       "text": "They're doing the dishes together because they've run out of words, and the dishes are the only conversation left in the house.",
-      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/012.mp3"
     },
     {
       "t": "think",
@@ -123,7 +123,7 @@
     {
       "t": "narrate",
       "text": "Her father, at the sink, turns around. He smiles — the Dad smile. The automatic one.",
-      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/021.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_sam_bedroom/022.mp3"
     },
     {
       "t": "say",

@@ -36,16 +36,17 @@
     {
       "t": "narrate",
       "text": "[mood:fluorescent_corridor]Boyd is on the toilet, having the worst nine minutes of his professional life. He doesn't know that yet.",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/006.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/006.mp3"
     },
     {
       "t": "narrate",
       "text": "He thinks it's the regular kind of stomach bug a man gets from gas-station coffee at four in the morning and a gas-station burrito at four-fifteen, and that it'll pass in a minute.",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/007.mp3"
     },
     {
       "t": "narrate",
-      "text": "It does not pass. It gets worse."
+      "text": "It does not pass. It gets worse.",
+      "voice": "assets/audio/voice/vol6_ch6_boyd/008.mp3"
     },
     {
       "t": "narrate",
@@ -109,7 +110,7 @@
     {
       "t": "narrate",
       "text": "When the handler finally picks up, an hour and a half later, he tells Boyd that Boyd is no longer employed and should think about relocating to a state he's never lived in.",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/021.mp3"
     },
     {
       "t": "narrate",
@@ -124,7 +125,7 @@
     {
       "t": "narrate",
       "text": "But that's a footnote. What matters, right now, in the lot of a NexCorp fueling station off FM-3411, is that the van is gone.",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/023.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/024.mp3"
     },
     {
       "t": "hide",
@@ -156,7 +157,7 @@
       "char": "Doyle",
       "text": "Diego. I'm Doyle. We've got you. We're going somewhere safe. Nobody's going to hurt you now. You're okay. You're okay.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/029.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/030.mp3"
     },
     {
       "t": "narrate",
@@ -175,7 +176,7 @@
       "char": "Doyle",
       "text": "She's at work, kid. She's okay. You'll talk to her soon. Just hold on for me.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_boyd/032.mp3"
+      "voice": "assets/audio/voice/vol6_ch6_boyd/033.mp3"
     },
     {
       "t": "narrate",

@@ -24,12 +24,12 @@
     {
       "t": "narrate",
       "text": "[mood:dusk][air:rain_light]By the time Sam gets home the rain has gone soft and steady, the evening kind. The driveway's one big puddle.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/004.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/004.mp3"
     },
     {
       "t": "narrate",
       "text": "She sprints from the Corolla to the front door anyway and comes in dripping.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/005.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/005.mp3"
     },
     {
       "t": "show",
@@ -80,12 +80,12 @@
     {
       "t": "narrate",
       "text": "[shot:closeup miller]Her father's at the table. Not in uniform. Jeans, a short-sleeve shirt — the weekend-dad shirt she hasn't seen on a weekday in years. A glass of red wine he hasn't touched.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/014.mp3"
     },
     {
       "t": "narrate",
       "text": "He's looking at the window. At the dark cul-de-sac full of rain. At nothing.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/015.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/015.mp3"
     },
     {
       "t": "say",
@@ -119,12 +119,12 @@
     {
       "t": "narrate",
       "text": "Her father doesn't say a word. Sam doesn't either. Her mom talks for all three of them — the bright, light, too-fast chatter she does when a room is tense in a way Sam can't name yet.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/021.mp3"
     },
     {
       "t": "narrate",
       "text": "The chatter covers the rain on the windows. It covers the hole where her father's voice should be.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/022.mp3"
     },
     {
       "t": "show",
@@ -233,13 +233,13 @@
       "t": "say",
       "char": "Chief Miller",
       "text": "[shot:closeup person]If anything ever happens to me — anything — there's a safe deposit box at the Bank of New Auburn on Live Oak Street. Box 287. The key's in the blue tin in my sock drawer.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/041.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/041.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "Everything you'd need to know about me is in that box. Not the house stuff. The other stuff. The things I've never told you. I put it there three years ago. Your mother knows. I'm telling you tonight because—",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/042.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/042.mp3"
     },
     {
       "t": "narrate",
@@ -279,23 +279,23 @@
       "t": "say",
       "char": "Chief Miller",
       "text": "I haven't been the man I wanted to be. Not all the way. I've done some things I'm going to have to answer for. And there are people above me, Sam — people you've never heard of. Pray you never do.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/049.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/049.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "If — when — I answer for it, you remember that I chose to. Nobody made me. You hear me? That part was mine.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/050.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/050.mp3"
     },
     {
       "t": "narrate",
       "text": "Sam looks at him, and for the first time in her whole life she sees him — not her dad, not the chief. A man.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/051.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/051.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert table]A tired, scared, careful man at his own kitchen table, eating his wife's cacciatore, drinking too fast, saying the only thing he's figured out how to say since whatever happened to him on Monday happened.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/052.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/052.mp3"
     },
     {
       "t": "say",
@@ -413,13 +413,13 @@
       "t": "say",
       "char": "Mrs. Miller",
       "text": "I don't know everything. I know enough to know I don't. He's decided something. I don't know what. He's scared — I've been married to him twenty years and I've never seen him scared. He's going to tell me tonight when he gets back.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/073.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/073.mp3"
     },
     {
       "t": "say",
       "char": "Mrs. Miller",
       "text": "And whatever it is, you'll hear it first thing in the morning. That's the one thing your father and I agree on. And until then you stay in this house. Do you understand me? You stay in this house.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/074.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/074.mp3"
     },
     {
       "t": "say",
@@ -466,12 +466,12 @@
     {
       "t": "narrate",
       "text": "[sfx:vn_pull_away 0.35 @9%]Later still, it pulls out with its lights off and creeps to a spot three blocks from the building on the east side of the subdivision — the one that isn't on any map.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/083.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/083.mp3"
     },
     {
       "t": "narrate",
       "text": "[view:kwik_stop_lot_night_gone][shot:establish]A white unmarked van pulls into that building's lot. Not long after, it pulls out again.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/084.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/084.mp3"
     },
     {
       "t": "narrate",
@@ -481,12 +481,12 @@
     {
       "t": "narrate",
       "text": "[view:meadowlark_circle_night]Close to midnight, Chief Miller — who has spent the evening at the east-side building — pulls into his own driveway and doesn't get out. He's on the phone. Then he isn't.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/086.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/086.mp3"
     },
     {
       "t": "narrate",
       "text": "He sits there in the dark truck a long time anyway.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/087.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/087.mp3"
     },
     {
       "t": "narrate",
@@ -504,7 +504,8 @@
     },
     {
       "t": "narrate",
-      "text": "She keeps every sound. She waits for morning like it owes her money."
+      "text": "She keeps every sound. She waits for morning like it owes her money.",
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/091.mp3"
     },
     {
       "t": "bg",
@@ -513,22 +514,22 @@
     {
       "t": "narrate",
       "text": "[air:rain][sfx:vn_thunder_far 0.4]Somewhere on a two-lane highway eighty miles west, the Houston Chronicle sedan is tailing a white unmarked van through a thunderstorm that's finally starting to ease.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/093.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/093.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert sedan]In the sedan's back seat, unseen, a small black cat is asleep — nobody's cat, the one from Gallatin Avenue, the one that walked north into the cedar scrub on Sunday and just kept going west.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/094.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/094.mp3"
     },
     {
       "t": "narrate",
       "text": "At some point in the night it chose to be there. Nobody, as far as the reporter can tell, ever invited it.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/095.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/095.mp3"
     },
     {
       "t": "narrate",
       "text": "The cat is going to matter on Friday morning, in a way Claire and her partner haven't been told about yet.",
-      "voice": "assets/audio/voice/vol6_ch4_kitchen/096.ogg"
+      "voice": "assets/audio/voice/vol6_ch4_kitchen/096.mp3"
     },
     {
       "t": "narrate",

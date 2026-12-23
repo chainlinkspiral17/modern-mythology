@@ -30,7 +30,7 @@
     {
       "t": "narrate",
       "text": "[trip:1.2][mood:dawn_warm]He hasn't set foot at the New Auburn Police Department substation in nine years.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_truck/005.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/005.mp3"
     },
     {
       "t": "narrate",
@@ -50,22 +50,22 @@
     {
       "t": "narrate",
       "text": "Detective Ramirez's car is already here. Ramirez is at the side door with a coffee in each hand, waiting. He doesn't wave.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_truck/009.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/009.mp3"
     },
     {
       "t": "narrate",
       "text": "Ramirez has, Miller notes, the stillness of a man who's had this conversation before — with other men, in other lots — and who has decided, every time, to let them say it out loud first.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_truck/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/010.mp3"
     },
     {
       "t": "narrate",
       "text": "Miller sits. He thinks: Sammy's at the Kwik Stop by now. Behind the counter. In public. On camera. Where I can't touch her, and neither can they.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_truck/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/011.mp3"
     },
     {
       "t": "narrate",
       "text": "Somewhere west of here, right now, somebody's driving the Ramos boy toward a stretch of highway Hernando picked out. Hernando thinks I don't know which stretch. I know which stretch.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_truck/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/012.mp3"
     },
     {
       "t": "think",
@@ -146,7 +146,8 @@
       "t": "say",
       "char": "Chief Miller",
       "text": "Because if you don't, I can't stop what comes after. Not for you. Not for the boy. Not for mine.",
-      "expr": "neutral"
+      "expr": "neutral",
+      "voice": "assets/audio/voice/vol6_ch6_miller_truck/025.mp3"
     },
     {
       "t": "say",

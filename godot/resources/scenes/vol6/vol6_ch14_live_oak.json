@@ -41,7 +41,7 @@
     {
       "t": "narrate",
       "text": "[sfx:vn_pull_in 0.4]He pulls into the lot a little after ten. On a Wednesday at this hour it's mostly empty. The Coin Wash next door is dark. The Bindery is dark. All the little storefronts are dark.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/007.mp3"
     },
     {
       "t": "narrate",
@@ -279,7 +279,7 @@
     {
       "t": "narrate",
       "text": "Jesse slides down in his seat. The man's backlit by the faint light inside; Jesse can't see his face. Medium build. What looks, in the sodium light, like a polo shirt and slacks.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/047.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/047.mp3"
     },
     {
       "t": "narrate",
@@ -298,7 +298,8 @@
     },
     {
       "t": "narrate",
-      "text": "The man gets in. The man starts the engine."
+      "text": "The man gets in. The man starts the engine.",
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/051.mp3"
     },
     {
       "t": "narrate",
@@ -367,7 +368,7 @@
     {
       "t": "narrate",
       "text": "[shot:wide driveway][sfx:vn_pull_in 0.4]He pulls into the driveway. The house is mostly dark. The kitchen light's on \u2014 his mom has left it on for him every practice night all summer.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/062.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/062.mp3"
     },
     {
       "t": "narrate",
@@ -437,7 +438,7 @@
       "char": "Maya",
       "text": "f.t. has sent me exactly two messages all summer. one in june, one in july. the imps are quiet. frasier's quiet. the substation's been an empty building since june. and the apparatus has been doing \u2014",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/072.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/072.mp3"
     },
     {
       "via": "text",
@@ -445,7 +446,7 @@
       "char": "Maya",
       "text": "basically nothing. since the summer started. and the nothing is the scary part, not the loud part. it's like when the villain stops monologuing. so if you, personally,",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/073.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/073.mp3"
     },
     {
       "via": "text",
@@ -453,7 +454,7 @@
       "char": "Maya",
       "text": "found a unit at the back of a strip mall with lights on at one in the morning and a white van that visits and a guy in a polo who locks up behind himself at ten-thirty on a wednesday \u2014",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/074.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/074.mp3"
     },
     {
       "via": "text",
@@ -506,7 +507,7 @@
       "char": "Maya",
       "text": "okay. one week. but jesse \u2014 if anything changes \u2014 if the door's open during your gig, if polo guy shows up at the gig, if the sedan parks in the foxhole lot \u2014",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/081.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/081.mp3"
     },
     {
       "via": "text",
@@ -514,7 +515,7 @@
       "char": "Maya",
       "text": "you tell me right away. and you do NOT, under any circumstances, walk over there. you stay in the foxhole. you finish your set. you come find me after. okay?",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/082.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/082.mp3"
     },
     {
       "via": "text",
@@ -567,7 +568,7 @@
       "char": "Jesse",
       "text": "practice was good. really good. em's running the band. i didn't even know until tonight. she's been running it for months. i've been the lead singer and",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/089.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/089.mp3"
     },
     {
       "via": "text",
@@ -575,7 +576,7 @@
       "char": "Jesse",
       "text": "she's been the band. the song is the song. she's making me put it second in the set saturday. and she said write the bridge about the people, not the substation. so i'm going to. i'm going to try",
       "expr": "happy",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/090.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/090.mp3"
     },
     {
       "via": "text",
@@ -723,7 +724,7 @@
     {
       "t": "narrate",
       "text": "[shot:insert desk]He puts the notebook back in the desk drawer. Gets undressed. Gets in bed. Sets the alarm for nine, because tomorrow is his Pit Stop shift, eleven to seven, and he wants the morning to write.",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/114.mp3"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/115.mp3"
     },
     {
       "t": "narrate",
@@ -818,7 +819,7 @@
       "char": "Maya",
       "text": "Jesse Henderson has been mapping NexCorp stuff around town since June. Tonight he found what looks like an active site at the back of the strip mall on Live Oak in New Auburn. Small commercial unit. Lights at night. White panel van.",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/132.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/133.mp3"
     },
     {
       "t": "say",
@@ -826,7 +827,7 @@
       "char": "Maya",
       "text": "[shot:closeup person]A man in a polo shirt who locked up at 10:30 tonight. I told Jesse to watch it for a week, no getting closer. But I'm telling you because it seems like exactly the kind of thing you'd want to know. Sorry if it's nothing. \u2014 M.",
       "expr": "serious",
-      "voice": "assets/audio/voice/vol6_ch14_live_oak/133.ogg"
+      "voice": "assets/audio/voice/vol6_ch14_live_oak/134.mp3"
     },
     {
       "t": "narrate",

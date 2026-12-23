@@ -35,27 +35,27 @@
     {
       "t": "narrate",
       "text": "The unmarked van — the one with Diego Ramos in it, the one that's been driving slow loops through southwest Texas since Wednesday night, the one Claire Moyer and her partner have been tailing three cars back in shifts,",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/006.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/006.mp3"
     },
     {
       "t": "narrate",
       "text": "six hours on, six off — is twelve miles west of them right now, parked behind a NexCorp fueling station off the FM-3411 exit, doing what Claire's notes call a high-probability scheduled stop: fuel, driver swap, a seven-minute window.",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/007.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/007.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert phone]Claire's on the phone, earpiece in. The voice on the other end belongs to a man she's never heard in person — a man who, until last night, she only ever called F. when she talked about him to her partner.",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/008.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/008.mp3"
     },
     {
       "t": "narrate",
       "text": "She isn't sure, even now, that F. is Frasier Temple. Maya got the name through Rick; Claire never did. All week her instructions came through a channel that didn't use names.",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/009.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/009.mp3"
     },
     {
       "t": "narrate",
       "text": "This morning, it does.",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/010.mp3"
     },
     {
       "t": "show",
@@ -119,7 +119,7 @@
       "via": "call",
       "text": "FM-3411 exit, the NexCorp station. The van's at pump six, on the back side. Two operatives in the van. Driver and passenger.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/019.mp3"
     },
     {
       "t": "say",
@@ -127,7 +127,7 @@
       "via": "call",
       "text": "The driver's a contractor named Vince Kane — clean on paper, dirty everywhere paper isn't, you don't need the long version. In the back: Diego Ramos, and a second contractor. Boyd.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/020.mp3"
     },
     {
       "t": "say",
@@ -135,7 +135,7 @@
       "via": "call",
       "text": "[shot:closeup person_b]Boyd's the one you watch. Boyd's the one who, historically, hurts the kids.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/021.mp3"
     },
     {
       "t": "narrate",
@@ -155,7 +155,7 @@
       "via": "call",
       "text": "Yes. Less than he could have. The Demons have been messing with Boyd's chain of command all week. We couldn't make him a coward. We made him hesitate. That's — that's what we could do.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/024.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/024.mp3"
     },
     {
       "t": "say",
@@ -163,7 +163,7 @@
       "via": "call",
       "text": "As of Wednesday: beat up, not broken. Bruises, dehydration, a moderate concussion. Nothing broken. And Claire — nothing sexual. I wanted you to know that before you got there.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/025.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/025.mp3"
     },
     {
       "t": "narrate",
@@ -183,7 +183,7 @@
       "via": "call",
       "text": "[shot:establish]Your window is the driver swap. Seven-thirty. Vince hands off to a third contractor, Tomé, who comes in from the south in his own car.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/028.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/028.mp3"
     },
     {
       "t": "say",
@@ -191,7 +191,7 @@
       "via": "call",
       "text": "During the swap, Boyd goes inside to use the restroom. Every single time. It's the only reliable gap we've found in the whole chain.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/029.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/029.mp3"
     },
     {
       "t": "say",
@@ -221,7 +221,7 @@
       "via": "call",
       "text": "[shot:closeup person_b]Your partner walks up to Vince during the swap, badge out — NAPD courtesy badge. Ramirez says you can flash it.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/033.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/033.mp3"
     },
     {
       "t": "say",
@@ -229,7 +229,7 @@
       "via": "call",
       "text": "He tells Vince there's a federal task force forty-five minutes out, and Vince can walk away from that van right now and never come back, or he can be standing next to it when the feds pull in.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/034.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/034.mp3"
     },
     {
       "t": "say",
@@ -237,7 +237,7 @@
       "via": "call",
       "text": "Vince walks. Vince has done this before. He'll be a free man inside an hour and a hundred miles away by noon.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/035.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/035.mp3"
     },
     {
       "t": "say",
@@ -252,7 +252,7 @@
       "via": "call",
       "text": "[shot:closeup person_b]Tomé shows up at seven thirty-three. By then the van's yours. He'll see the van, no Vince, some stranger at the wheel. He'll hesitate.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/037.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/037.mp3"
     },
     {
       "t": "say",
@@ -260,7 +260,7 @@
       "via": "call",
       "text": "Here's the part I need from you. You walk up to Tomé. You get in his car. You ask him to drive you to the truck stop at the next exit. You pay him two hundred, cash, for the ride.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/038.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/038.mp3"
     },
     {
       "t": "say",
@@ -268,7 +268,7 @@
       "via": "call",
       "text": "You tell him plans changed and he's not needed today. You ride to the next exit, you get out, you walk away. You tip him another hundred. He isn't, in any real sense, your enemy.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/039.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/039.mp3"
     },
     {
       "t": "say",
@@ -276,7 +276,7 @@
       "via": "call",
       "text": "He just doesn't want to be standing next to a van full of trouble. Pay him to leave. He'll leave.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/040.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/040.mp3"
     },
     {
       "t": "say",
@@ -306,7 +306,7 @@
       "via": "call",
       "text": "Boyd's in the station bathroom for nine minutes. When he comes out, the van's gone — your partner and Diego heading north on FM-3411, with Hal's green pickup leading them to the safehouse.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/044.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/044.mp3"
     },
     {
       "t": "say",
@@ -314,7 +314,7 @@
       "via": "call",
       "text": "Boyd walks out, sees no van, has a very bad day. He calls his handlers. By the time they answer it's five after eight and the van's inside the safehouse perimeter.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/045.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/045.mp3"
     },
     {
       "t": "say",
@@ -369,7 +369,7 @@
       "via": "call",
       "text": "Because the Demon attached to that station's plumbing is going to give him gastrointestinal distress consistent with a moderate stomach bug. Uncomfortable. Not dangerous.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/053.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/053.mp3"
     },
     {
       "t": "say",
@@ -377,7 +377,7 @@
       "via": "call",
       "text": "He won't be able to leave the bathroom for the whole operation. We've, ah, been working on the technique for a while. This is the first field test. I'm a little nervous, honestly.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_interstate/054.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_interstate/054.mp3"
     },
     {
       "t": "narrate",

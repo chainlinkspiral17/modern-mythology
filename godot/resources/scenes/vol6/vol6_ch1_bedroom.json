@@ -75,12 +75,12 @@
     {
       "t": "narrate",
       "text": "Then she turns away from the window and goes downstairs to practice having an ordinary day in front of her father.",
-      "voice": "assets/audio/voice/vol6_ch1_bedroom/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_bedroom/013.mp3"
     },
     {
       "t": "narrate",
       "text": "She is going to be terrible at it. At first.",
-      "voice": "assets/audio/voice/vol6_ch1_bedroom/014.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_bedroom/014.mp3"
     },
     {
       "t": "flag",

@@ -45,17 +45,17 @@
   {
    "t": "narrate",
    "text": "Sleep was not happening. She gave up on it somewhere in the fours.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/007.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/007.mp3"
   },
   {
    "t": "narrate",
    "text": "[shot:insert paper]She's at the kitchen table with a bowl of cereal going soggy and the sports page of the New Auburn Sentinel — which her father reads every morning and which she has never once in her life cared about — because it's the kind of thing a person reads who definitely slept fine.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/008.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/008.mp3"
   },
   {
    "t": "narrate",
    "text": "She has read it twice. She now knows more about a Little League game in a town she's never heard of than any human should, in case he asks.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/009.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/009.mp3"
   },
   {
    "t": "narrate",
@@ -71,12 +71,12 @@
   {
    "t": "narrate",
    "text": "[shot:closeup miller]He comes down already in uniform and stops in the doorway.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/012.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/012.mp3"
   },
   {
    "t": "narrate",
    "text": "His face does a tiny recalculation — a man who walks into his own kitchen and finds the furniture moved.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/013.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/013.mp3"
   },
   {
    "t": "say",
@@ -140,12 +140,12 @@
   {
    "t": "narrate",
    "text": "Somewhere around three a.m. she decided step one is learning her father's mornings. She's sat across from this man at breakfast her whole life.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/023.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/023.mp3"
   },
   {
    "t": "narrate",
    "text": "She has never once paid attention. She pays attention now.",
-   "voice": "assets/audio/voice/vol6_ch3_circle_k/024.ogg"
+   "voice": "assets/audio/voice/vol6_ch3_circle_k/024.mp3"
   },
   {
    "t": "think",

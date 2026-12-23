@@ -55,12 +55,12 @@
     {
       "t": "narrate",
       "text": "She's doing the thing she does every time somebody trusts her with something this summer — hesitating at the edge of it a little too long,",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/010.mp3"
     },
     {
       "t": "narrate",
       "text": "because every single time she has to actually decide the trust is real, and not a clerical error she's being allowed to get away with.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/011.mp3"
     },
     {
       "t": "narrate",
@@ -90,12 +90,12 @@
     {
       "t": "narrate",
       "text": "The shop is doing the quiet a comic shop does in the hour before it opens on a Tuesday in August.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/017.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/017.mp3"
     },
     {
       "t": "narrate",
       "text": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one Rick bought at a 1994 estate sale because, he says, he heard something in it — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/018.mp3"
     },
     {
       "t": "narrate",
@@ -456,12 +456,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert phone]In the last two hours she has fielded a delivery call from a thirty-year veteran of comics distribution who treated her like an adult.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/085.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/085.mp3"
     },
     {
       "t": "narrate",
       "text": "She's inside the invisible network of comic-shop logistics that runs underneath every shop in the country. Not because of Frasier. Not because of any of that.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/086.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/086.mp3"
     },
     {
       "t": "narrate",
@@ -506,7 +506,7 @@
     {
       "t": "narrate",
       "text": "[shot:closeup wren]Wren is twenty-eight, and overnight the front of her hair has gone pale lavender.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/095.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/095.mp3"
     },
     {
       "t": "narrate",
@@ -779,14 +779,14 @@
       "char": "Wren",
       "text": "I'm about to tell you something I haven't told anybody else who works here. I'm telling you because I think you need to know it this week.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/139.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/139.mp3"
     },
     {
       "t": "say",
       "char": "Wren",
       "text": "Also because since June you've turned into the kind of kid I tell things to. But after I tell you, you can't do anything with it. Okay?",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/140.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/140.mp3"
     },
     {
       "t": "say",
@@ -843,14 +843,14 @@
       "char": "Wren",
       "text": "[shot:closeup person_b]I'm okay. Liz is okay. The thing is — it's in motion. It's going to be in motion for a while. By the time Rick's back I'll know more than I do today.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/149.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/149.mp3"
     },
     {
       "t": "say",
       "char": "Wren",
       "text": "I'm telling you because today's the day I needed to tell somebody, and you're the one who's here. Sorry. That's not a great reason.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/150.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/150.mp3"
     },
     {
       "t": "say",
@@ -926,7 +926,7 @@
     {
       "t": "narrate",
       "text": "Maya stays in the back office a minute. She doesn't do anything with what Wren told her. She files it.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/162.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/162.mp3"
     },
     {
       "t": "narrate",
@@ -936,7 +936,7 @@
     {
       "t": "narrate",
       "text": "The first filing happens right here, in the back office, door open, Curtis at the register thirty feet away.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/164.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/164.mp3"
     },
     {
       "t": "narrate",
@@ -960,7 +960,7 @@
     {
       "t": "narrate",
       "text": "By six, twenty-one customers. Maya stops counting. Then counts again.",
-      "voice": "assets/audio/voice/vol6_ch12_cosmic/169.ogg"
+      "voice": "assets/audio/voice/vol6_ch12_cosmic/169.mp3"
     },
     {
       "t": "narrate",

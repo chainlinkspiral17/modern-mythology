@@ -93,12 +93,12 @@
     {
       "t": "narrate",
       "text": "[mood:dream_blur][shot:closeup maya~]Maya reads it. Reads it again. Reads it a third time, slower, like the words might rearrange themselves if she gives them a chance.",
-      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/012.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/012.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:closeup maya]Then she closes the lid very slowly and sits with both hands flat on it, like it might open by itself. She doesn't cry. Maya doesn't, generally, cry. But her breath does the small hitching thing it did six weeks ago, the Tuesday her father called and said please.",
-      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/013.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/013.mp3"
     },
     {
       "t": "think",
@@ -125,7 +125,7 @@
     {
       "t": "narrate",
       "text": "She hears it now. She lets it go through her anyway. And somehow, she sleeps.",
-      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/018.ogg"
+      "voice": "assets/audio/voice/vol6_ch1_maya_bedroom/018.mp3"
     },
     {
       "t": "jump",

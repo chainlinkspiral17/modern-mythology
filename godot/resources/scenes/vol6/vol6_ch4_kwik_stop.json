@@ -24,12 +24,12 @@
   {
    "t": "narrate",
    "text": "[mood:rain_interior][air:rain]The rain hasn't stopped. It's settled into that steady, stubborn Texas rain that shows up about once a season — enough to turn the low corner of the lot by the dumpster into a lake,",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/004.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/004.mp3"
   },
   {
    "t": "narrate",
    "text": "not enough for a flash-flood warning, and long enough that the TV weather guy has started calling it a \"spring-into-summer transition event\" like it's a sale.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/005.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/005.mp3"
   },
   {
    "t": "narrate",
@@ -39,27 +39,27 @@
   {
    "t": "narrate",
    "text": "All morning, exactly four customers: a retiree with scratch-offs, a construction guy who bought the breakfast burrito Jen left in the warmer,",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/007.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/007.mp3"
   },
   {
    "t": "narrate",
    "text": "[shot:establish]a woman Sam had never seen who wanted one single cigarette and did not explain why (the Kwik Stop does not legally sell single cigarettes;",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/008.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/008.mp3"
   },
   {
    "t": "narrate",
    "text": "Sam sold her one out of her own pack for fifty cents, because the woman looked like she needed it, and Sam has never once said no to that particular face) — and then a man she did recognize.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/009.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/009.mp3"
   },
   {
    "t": "narrate",
    "text": "[shot:closeup customer]Detective Ramirez. New Auburn PD. Out of uniform — jeans, a dark polo, a rain jacket slung over his arm, dripping on the floor she just mopped.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/010.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/010.mp3"
   },
   {
    "t": "narrate",
    "text": "He came straight to the counter. He didn't even pretend to shop.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/011.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/011.mp3"
   },
   {
    "t": "show",
@@ -136,13 +136,13 @@
    "t": "say",
    "char": "Ramirez",
    "text": "[mood:macro_haze][shot:closeup customer~]It got logged. Forty minutes later, somebody deleted it. As far as the server's concerned, it never existed.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/024.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/024.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
    "text": "I know it existed because I've got a keyword alert I run on my own time. Your report tripped it. By the time I went to look, it was gone.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/025.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/025.mp3"
   },
   {
    "t": "show",
@@ -184,13 +184,13 @@
    "t": "say",
    "char": "Ramirez",
    "text": "I'm not here to accuse your father of anything. I'm here to tell you you're not crazy. The report existed. I have a picture of it on my own phone.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/032.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/032.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
    "text": "And you can't use the system for this. Not now. Get that through your head before you try it again.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/033.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/033.mp3"
   },
   {
    "t": "narrate",
@@ -218,25 +218,25 @@
    "t": "say",
    "char": "Ramirez",
    "text": "One more thing. Your dad's good at his job in one narrow way. He does what he's told, and he keeps the town quiet while he does it.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/038.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/038.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
    "text": "He's not the top of this. He's the middle. And the middle's the worst place to stand when things start moving — he's just now figuring out which side of the road he's on.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/039.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/039.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
    "text": "He loves you. I've known him a long time. He does. I'm telling you because the next couple of weeks are going to get ugly, and somewhere in there you're going to have to decide how much of him is the bad guy.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/040.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/040.mp3"
   },
   {
    "t": "say",
    "char": "Ramirez",
    "text": "My advice? Not all of him. Not yet. Leave him some room. Room's the only thing that'll save him.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/041.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/041.mp3"
   },
   {
    "t": "say",
@@ -273,12 +273,12 @@
   {
    "t": "narrate",
    "text": "[shot:insert phone]She takes the card out and saves the number under Dr. Nakamura. Dr. Nakamura isn't her pediatrician. Dr. Nakamura is a character from a book she read in ninth grade.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/048.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/048.mp3"
   },
   {
    "t": "narrate",
    "text": "She picks the name because the doctor in that book was trustworthy in exactly the way you need a book doctor to be: she noticed the thing, she said the thing, and she didn't need a thank-you for it.",
-   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/049.ogg"
+   "voice": "assets/audio/voice/vol6_ch4_kwik_stop/049.mp3"
   },
   {
    "t": "narrate",

@@ -59,12 +59,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert phone][sfx:vn_door_open 0.4 @86%]H. Hal. The bookshop guy. Ben reads it. Reads it again. Puts the phone away. Breathes for about four seconds — in, out — and opens the office door.",
-      "voice": "assets/audio/voice/vol6_ch6_pit_stop/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_pit_stop/010.mp3"
     },
     {
       "t": "narrate",
       "text": "The morning manager, Brenda — here since 2008, and since Wednesday treating Ben with a careful little deference he hasn't asked her to explain — looks up.",
-      "voice": "assets/audio/voice/vol6_ch6_pit_stop/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_pit_stop/011.mp3"
     },
     {
       "t": "show",

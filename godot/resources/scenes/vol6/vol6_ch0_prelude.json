@@ -98,7 +98,8 @@
     },
     {
       "t": "narrate",
-      "text": "[shot:insert fan]She lies on her back. The ceiling fan turns."
+      "text": "[shot:insert fan]She lies on her back. The ceiling fan turns.",
+      "voice": "assets/audio/voice/vol6_ch0_prelude/018.mp3"
     },
     {
       "t": "narrate",
@@ -114,12 +115,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert phone]She checks anyway. Two texts, both delivered, neither read: you alive? and then, later, because she has no pride, DIEGO. Which is not weird. Not by itself.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/021.mp3"
     },
     {
       "t": "narrate",
       "text": "Diego Ramos once took sixteen hours to answer a text and then answered it with k. She has it screenshotted. It's evidence.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/022.mp3"
     },
     {
       "t": "think",
@@ -251,12 +252,12 @@
     {
       "t": "narrate",
       "text": "Mr. Henderson spends more and more of his time in here lately. His wife has stopped asking about it. His son has started listening for the door.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/048.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/048.mp3"
     },
     {
       "t": "narrate",
       "text": "He'd tell you it's a hobby. He'd tell you it relaxes him. These days he doesn't tell anybody much of anything.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/049.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/049.mp3"
     },
     {
       "t": "narrate",
@@ -271,12 +272,12 @@
     {
       "t": "narrate",
       "text": "[beat:chill][panel:vol6_first_print][mood:macro_haze][shot:insert photograph~]The image comes up slow, the way they always do — a grey wash that turns into shapes that turns into a picture. The NexCorp van. Two men in navy polo shirts.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/052.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/052.mp3"
     },
     {
       "t": "narrate",
       "text": "And at the very edge of the frame, half cut off by the border, a black pickup with Louisiana plates.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/053.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/053.mp3"
     },
     {
       "t": "think",
@@ -308,12 +309,12 @@
     {
       "t": "narrate",
       "text": "[trip:1.2]Maya Daigle is awake because Maya Daigle is always awake at 6:16. She has been since she was nine, when her mother told her the first hour of the day belongs to you and nobody can take it.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/059.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/059.mp3"
     },
     {
       "t": "narrate",
       "text": "Her mother was wrong about almost everything. She was right about this.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/060.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/060.mp3"
     },
     {
       "t": "narrate",
@@ -324,31 +325,31 @@
       "t": "think",
       "char": "Maya",
       "text": "Somebody called the house at midnight. Grandma took it in the kitchen with the door shut, which she never does. This morning she said one thing: the Ramos boy didn't come home.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/062.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/062.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
       "text": "So Sam Miller finds out today. I sat next to Sam Miller in bio for a whole semester and she noticed every single thing in that room except me. Which is fine. Which is totally fine.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/063.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/063.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
       "text": "Things I know (a list, because lists are the only way I can think; sorry, notebook): Diego was working on something. Diego stopped talking about it. In every story ever, that's the part where it got serious.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/064.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/064.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
       "text": "He didn't tell Sam it got serious, which means he was protecting her, which means he figured she'd try to stop him. Which she would. Which means he knew it was dangerous.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/065.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/065.mp3"
     },
     {
       "t": "think",
       "char": "Maya",
       "text": "And he went anyway. Classic idiot-hero move. I already hate it.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/066.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/066.mp3"
     },
     {
       "t": "narrate",
@@ -388,12 +389,12 @@
     {
       "t": "narrate",
       "text": "[trip:1.2]Ben Kowalski is in the back office of the Pit Stop before anybody else, because the diner opens at seven and Ben, who works the grill on weekends, likes to get there an hour early —",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/074.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/074.mp3"
     },
     {
       "t": "narrate",
       "text": "not because anyone asked him to, but because the hour before the doors open is the only quiet hour he gets. No customers. No coaches. No dad.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/075.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/075.mp3"
     },
     {
       "t": "narrate",
@@ -424,7 +425,8 @@
     },
     {
       "t": "narrate",
-      "text": "He puts the pen down. He picks it back up."
+      "text": "He puts the pen down. He picks it back up.",
+      "voice": "assets/audio/voice/vol6_ch0_prelude/081.mp3"
     },
     {
       "t": "narrate",
@@ -516,12 +518,12 @@
     {
       "t": "narrate",
       "text": "[trip:1.2]Chief Mike Miller — thirteen years running the Harmony Creek police, ex-Marine, father of one, a man who, according to his daughter, is always the last person in any room to say what he actually thinks —",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/099.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/099.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert coffee]is at his kitchen counter waiting on the coffee, reading a text.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/100.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/100.mp3"
     },
     {
       "t": "narrate",
@@ -560,13 +562,13 @@
       "t": "think",
       "char": "Chief Miller",
       "text": "Sammy's been chewing on NexCorp since March. I told her it was nothing. She looked at me like she was taking notes. She was always going to be a better cop than me. That's the problem.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/107.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/107.mp3"
     },
     {
       "t": "think",
       "char": "Chief Miller",
       "text": "I looked. I found exactly what I expected: nothing on paper that shouldn't be there. Which means there's nothing. Or the paper is very, very clean.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/108.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/108.mp3"
     },
     {
       "t": "think",
@@ -605,7 +607,8 @@
     },
     {
       "t": "narrate",
-      "text": "The town of Harmony Creek, Texas, is waking up."
+      "text": "The town of Harmony Creek, Texas, is waking up.",
+      "voice": "assets/audio/voice/vol6_ch0_prelude/116.mp3"
     },
     {
       "t": "narrate",
@@ -658,12 +661,12 @@
     {
       "t": "narrate",
       "text": "He doesn't answer. Which is an answer.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/126.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/126.mp3"
     },
     {
       "t": "narrate",
       "text": "She stands at the top of the stairs a second longer than she has to, with the bad feeling sitting on her chest like a cat, waiting — the way she has been waiting since the dark — for somebody to finally say it out loud.",
-      "voice": "assets/audio/voice/vol6_ch0_prelude/127.ogg"
+      "voice": "assets/audio/voice/vol6_ch0_prelude/127.mp3"
     },
     {
       "t": "jump",

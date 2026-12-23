@@ -29,7 +29,8 @@
     },
     {
       "t": "narrate",
-      "text": "[mood:kitchen_practical]Sam is home. Her father is home. Her mother is at the stove. Everybody is home by five, like he said."
+      "text": "[mood:kitchen_practical]Sam is home. Her father is home. Her mother is at the stove. Everybody is home by five, like he said.",
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/005.mp3"
     },
     {
       "t": "narrate",
@@ -56,12 +57,12 @@
     {
       "t": "narrate",
       "text": "[shot:closeup miller]When Sam comes in, he stands up and hugs her — the way he hasn't hugged her since she was twelve. Too long. Like he's checking she's real. Like somebody told him today she might not be. She hugs him back. Nobody cries.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/010.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/010.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert oven]Her mother, at the stove, doesn't cry either, though her shoulders shake a little, and she doesn't turn around from the cast-iron, and the chicken keeps roasting.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/011.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/011.mp3"
     },
     {
       "t": "say",
@@ -115,27 +116,27 @@
     {
       "t": "narrate",
       "text": "[shot:establish]They sit. The chicken comes to the table. They eat. For the first ten minutes nobody talks about any of it, like they all agreed to that in a meeting Sam wasn't invited to.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/019.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/019.mp3"
     },
     {
       "t": "narrate",
       "text": "They talk instead about the cat her mom's been thinking about adopting, which Sam, tonight, decides she's strongly in favor of. Very pro-cat. Extremely pro-cat.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/020.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/020.mp3"
     },
     {
       "t": "narrate",
       "text": "[shot:insert fridge]They talk about the pickle jar in the fridge that her mom swears has been in there since 2022 and that they should, finally, throw out. Nobody gets up to throw it out.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/021.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/021.mp3"
     },
     {
       "t": "narrate",
       "text": "They talk about a movie her dad wants to watch with her tomorrow night — an eighties movie she's never seen, one he's been quietly recommending for three years, which she has, until tonight, refused on principle.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/022.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/022.mp3"
     },
     {
       "t": "narrate",
       "text": "Tonight she says yes.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/023.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/023.mp3"
     },
     {
       "t": "narrate",
@@ -145,12 +146,12 @@
     {
       "t": "narrate",
       "text": "[shot:insert landline][sfx:vn_landline_ring 0.45 @19%]Then the kitchen phone rings. The landline. The landline never rings.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/025.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/025.mp3"
     },
     {
       "t": "narrate",
       "text": "Her dad kept it in 2014 because of a column in the New Auburn Sentinel about landlines being good in emergencies. He liked the column. It was cheap. It has rung maybe four times since.",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/026.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/026.mp3"
     },
     {
       "t": "show",
@@ -216,14 +217,14 @@
       "char": "Chief Miller",
       "text": "Sammy. Look at me. I had nothing to do with that. Nothing. If anybody ever asks you — anybody — I was in this house all day with your mother.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/037.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/037.mp3"
     },
     {
       "t": "say",
       "char": "Chief Miller",
       "text": "And from now on the Corolla goes to the Kwik Stop and back. That's it. Not the comic shop. Not the Kowalski boy's. Nowhere. I'll know.",
       "expr": "neutral",
-      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/038.ogg"
+      "voice": "assets/audio/voice/vol6_ch6_miller_kitchen/038.mp3"
     },
     {
       "t": "say",
