@@ -490,7 +490,7 @@
     },
     {
       "t": "narrate",
-      "text": "Underneath his name: (LeBlanc). Which is Diaz — first name Marcus, but he goes by his last name because the team already has a Marcus.",
+      "text": "Underneath his name: (Diaz). First name Marcus, but he goes by his last name because the team already has a Marcus.",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/089.mp3"
     },
     {
@@ -1280,7 +1280,7 @@
     {
       "t": "say",
       "char": "Coach Dale",
-      "text": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four. Game's at six. Be ready.",
+      "text": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four-thirty. Game's at six. Be ready.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol6_ch19_depthchart/216.mp3"
     },

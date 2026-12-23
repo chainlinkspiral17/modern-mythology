@@ -7,21 +7,31 @@
 
 ## Open
 
-1. **Names used twice.** Two Eileens (Henderson; Kazantzakis, Coach K's wife — the
-    text makes a point of it, ch13 #93/#96), two Dons (Geller the neighbor; Centro's
-    day manager), and the football captain is "Brent Kowalski", Ben's surname, no
-    relation stated. PROPOSED: leave (Andy's call if intended).
-2. **The van's NexCorp man** is "F. Thomas Henderson" (the prelude) — Jesse's family's
-    surname, a different person and voice. PROPOSED: leave unless Andy wants a new
-    surname.
-3. Small ones, PROPOSED leave: Maya bikes home in ch12 though Miriam loaned the
-    Subaru; the Friday practice plays the Tuesday/Thursday song (ch13); the Foxhole
-    hour count (63 minutes vs an hour and a half, ch20); the radio's provenance in
-    Bianca's letter (ch23_sunday #204) vs her father's radio (ch22_bianca); Frasier's
-    "ten years in the warehouse" vs Thomas mentioning him in 1999; the two Dr. Patels
-    (Ramirez's saved name and the real safehouse doctor — maybe a wink).
+Nothing open (2026-12-23). The three Eileens (Henderson; Kazantzakis, Coach K's
+wife; Eileen Murchison, Don Murchison's daughter) are deliberate — the story notes
+it (Bill, ch19_chains #144).
 
 ## Resolved by Andy
+
+- **2026-12-23, "Change a Don. Fix the extra Kowalski and Henderson to unused
+  names. Settle the other dates and names so it's logical."**
+  - Names (vol 6 draft 23): the NexCorp field coordinator is F. Thomas Ackerly
+    (voice key `ackerly`, the same voice ID `henderson` had — his takes stand);
+    the football captain is Brent Novak; Centro's day-side manager is Merle (Don
+    Geller the neighbor and Don Murchison keep theirs); Centro's Carl is Vernon
+    (Carl is Jesse's drummer); Sam saves Ramirez as "Dr. Nakamura" (Dr. Patel is the
+    real safehouse doctor).
+  - Dates and small knots (vol 6 draft 24): the Subaru is loaned to Maya's
+    grandmother (Maya bikes to work); two-a-days is Thursday, Ch 17-20 Friday Aug 21
+    2026, Vinton and the Foxhole Saturday Aug 22; the Foxhole: 63 minutes for three
+    cues, an hour and a half in the venue; Carlos sends Bianca her father's radio;
+    Frasier almost thirty years in the warehouse; the Alabama routing line written
+    down in June; Jesse asleep by half past one; the backup tight end is Marcus Diaz;
+    the walk-through at four-thirty; the coffee cake "this morning"; twenty-two
+    minutes to Nate's; Rick BOUGHT the shop in 1990 (the box came with it; he bought
+    the bell himself in 1994); the Millers nineteen years in the house; Bianca
+    fifty-four years from six; Grid Failure's bass "since the spring"; Sam's car
+    bought in 2025.
 
 - **2026-12-23, "Go ahead with your fixes" — the proposals, applied in
   `godot/tools/vol6_voice/draft22_knots.py`:** Jesse is seventeen everywhere (the

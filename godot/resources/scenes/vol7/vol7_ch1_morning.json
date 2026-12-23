@@ -1073,7 +1073,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2019.",
+      "text": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2039.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_morning/162.mp3"
     },
@@ -1113,7 +1113,7 @@
       "t": "say",
       "char": "tem",
       "name": "Tem",
-      "text": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2019, and I want it to stay there. I'm telling you the AI has been using it.",
+      "text": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2039, and I want it to stay there. I'm telling you the AI has been using it.",
       "expr": "neutral",
       "voice": "assets/audio/voice/vol7_ch1_morning/167.mp3"
     },

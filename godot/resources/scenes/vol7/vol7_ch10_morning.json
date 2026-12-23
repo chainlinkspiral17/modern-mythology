@@ -455,7 +455,7 @@
     },
     {
       "char": "finn",
-      "text": "Not till last night. The crow at the apartment hasn't said anything in nine months. The dream was the first time.",
+      "text": "Not till last night. The crow at the apartment hasn't said anything in almost two years. The dream was the first time.",
       "expr": "serious",
       "t": "say"
     },
@@ -1011,7 +1011,7 @@
     },
     {
       "char": "tem",
-      "text": "The chair's the one by the wood stove. The reader's the one my grandfather kept at the cabin from 2042 until I inherited it in 2046. It's a good reader.",
+      "text": "The chair's the one by the wood stove. The reader's the one my grandfather kept at the cabin till he died in '42. It sat on the shelf till I inherited it in 2046. It's a good reader.",
       "expr": "serious",
       "t": "say"
     },

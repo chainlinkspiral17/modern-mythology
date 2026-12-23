@@ -2757,7 +2757,7 @@
    "old": "[shot:insert phone]She took the card out of her apron. She saved the number under Dr. Patel. Dr. Patel was not her pediatrician. Dr. Patel was, in fact, a character in a book she had been assigned in ninth grade.",
    "take": "assets/audio/voice/vol6_ch4_kwik_stop/048.ogg",
    "at": "2026-12-22",
-   "new": "[shot:insert phone]She takes the card out and saves the number under Dr. Patel. Dr. Patel isn't her pediatrician. Dr. Patel is a character from a book she read in ninth grade."
+   "new": "[shot:insert phone]She takes the card out and saves the number under Dr. Nakamura. Dr. Nakamura isn't her pediatrician. Dr. Nakamura is a character from a book she read in ninth grade."
   },
   "vol6_ch4_kwik_stop#49": {
    "old": "She had chosen the name because the character had, in the book, been trustworthy in the specific way you needed a doctor in a book to be trustworthy: she had noticed a thing and said the thing and not, in saying it, needed to be thanked.",
@@ -3477,7 +3477,7 @@
    "old": "[shot:closeup sam]Detective Hernando Ramirez, NAPD. Came into the Kwik Stop Wednesday. Told me the PSA deleted my missing-persons report. Gave me a fake-name card. Told me to save him as Dr. Patel.",
    "take": "assets/audio/voice/vol6_ch5_truck/030.ogg",
    "at": "2026-12-22",
-   "new": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Patel. It's a whole thing."
+   "new": "[shot:closeup sam]Okay. Okay. A detective came into the Kwik Stop. Ramirez, New Auburn PD, off the books. Somebody deleted my missing-persons report, like, forty minutes after I filed it. He gave me a fake roofing card. I saved him as Dr. Nakamura. It's a whole thing."
   },
   "vol6_ch5_truck#31": {
    "old": "Told me my dad is — and I am quoting — doing what he is told, and he is good at keeping the town quiet while he does it. He is not, as far as I can tell, the bad guy in this.",
@@ -7860,13 +7860,13 @@
    "old": "Carl again, probably. Carl has been stacking like that since June.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/014.mp3",
    "at": "2026-12-22",
-   "new": "Carl again. Carl's been stacking like that since June. Carl stacks like he's mad at the cans."
+   "new": "Vernon again. Vernon's been stacking like that since June. Vernon stacks like he's mad at the cans."
   },
   "vol6_ch10_night_shift#16": {
    "old": "I've told Jessa. Jessa has told Don. Don has told Carl. Carl will, by September, learn. Carl is fifty-eight years old, Diego. Don't hold your breath.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/016.mp3",
    "at": "2026-12-22",
-   "new": "I told Jessa. Jessa told Don. Don told Carl. Carl will learn by September. Carl is fifty-eight years old, Diego. Don't hold your breath, baby."
+   "new": "I told Jessa. Jessa told Merle. Merle told Vernon. Vernon will learn by September. Vernon is fifty-eight years old, Diego. Don't hold your breath, baby."
   },
   "vol6_ch10_night_shift#18": {
    "old": "[shot:insert pallet]Diego parks the hand truck. He starts pulling cases of stewed tomatoes off the pallet and onto the lower shelf. The store is, at three-fourteen AM, doing the quiet of a building that has not had a customer since eleven.",
@@ -7896,7 +7896,7 @@
    "old": "[shot:closeup person]Yeah.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/042.mp3",
    "at": "2026-12-22",
-   "new": "[shot:closeup person]Carl."
+   "new": "[shot:closeup person]Vernon."
   },
   "vol6_ch10_night_shift#43": {
    "old": "You had the corner wide. Good.",
@@ -7986,7 +7986,7 @@
    "old": "Friday is going to be a bigger thing. Day side is sending Carl and Don and Patty. Patty is good. Carl and Don are not. We're going to be carrying.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/125.mp3",
    "at": "2026-12-22",
-   "new": "Friday's gonna be a BIGGER thing. Day side's sending Carl and Don and Patty. Patty's good. Carl and Don are not. We're gonna be carrying."
+   "new": "Friday's gonna be a BIGGER thing. Day side's sending Vernon and Merle and Patty. Patty's good. Vernon and Merle are not. We're gonna be carrying."
   },
   "vol6_ch10_night_shift#128": {
    "old": "Diego, at the door, does not say anything. Diego, this summer, is the kind of worker on the team who does not, on his five-AM break, contribute to the inventory complaining. He knows he doesn't have to.",
@@ -8100,7 +8100,7 @@
    "old": "Yeah.",
    "take": "assets/audio/voice/vol6_ch10_night_shift/264.mp3",
    "at": "2026-12-22",
-   "new": "Carl."
+   "new": "Vernon."
   },
   "vol6_ch10_night_shift#266": {
    "old": "BT was on the dock with you on second break.",
@@ -9174,7 +9174,7 @@
    "old": "She has thought, for sixteen years, that she would, eventually, repaint that ceiling. She has not. She is, she suspects, not going to.",
    "take": "assets/audio/voice/vol6_ch11_kitchen/013.ogg",
    "at": "2026-12-22",
-   "new": "For sixteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine."
+   "new": "For nineteen years she has meant to repaint that ceiling. She hasn't. She's starting to suspect she never will, and that it's fine."
   },
   "vol6_ch11_kitchen#15": {
    "old": "She does not, in the getting up, make the bed. The bed is a queen. There is a side that is hers and a side that has, since June, not been used. She has, for sixteen weeks, been sleeping on her side and not on his.",
@@ -10716,7 +10716,7 @@
    "old": "The back roads are the ones he has been taking, all summer, for the small eleven minutes of being in a moving vehicle with his attention to himself, and also for the small fact that the back roads go past two of the addresses he has been tracking on the map.",
    "take": "assets/audio/voice/vol6_ch14_substation_nine/042.ogg",
    "at": "2026-12-22",
-   "new": "He's taken the back roads all summer, for the eleven minutes of being in a moving car alone with his own head — and because the back roads go past two of the addresses on the map."
+   "new": "He's taken the back roads all summer, for the twenty-two minutes of being in a moving car alone with his own head — and because the back roads go past two of the addresses on the map."
   },
   "vol6_ch14_substation_nine#49": {
    "old": "He had, in late July, registered that the unit at the rear of the strip mall — the one whose front-facing storefront window has been papered over since the previous tenant,",
@@ -14364,7 +14364,7 @@
    "old": "No. I knew, at six, the names of the parts. I have not — I have not done anything with that in forty-two years.",
    "take": "assets/audio/voice/vol6_ch17_table/233.mp3",
    "at": "2026-12-22",
-   "new": "No. At six I knew the names of the parts. I haven't done anything with that in forty-two years."
+   "new": "No. At six I knew the names of the parts. I haven't done anything with that in fifty-four years."
   },
   "vol6_ch17_table#235": {
    "old": "Why is the radio the thing.",
@@ -15738,7 +15738,7 @@
    "old": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. The dinner Anita has made is — Bianca had, by the four-thirty-table arrangement, sent over a cinnamon coffee cake that Eileen had brought yesterday and that the Kowalskis are, this evening, having for dessert.",
    "take": "assets/audio/voice/vol6_ch19_chains/129.mp3",
    "at": "2026-12-22",
-   "new": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. For dessert there's a cinnamon coffee cake — Eileen brought it to Bianca's four-thirty table yesterday, and Bianca sent it over."
+   "new": "[view:kowalski_kitchen_dinner][shot:establish_b]He eats. For dessert there's a cinnamon coffee cake — Eileen brought it to Bianca's four-thirty table this morning, and Bianca sent it over."
   },
   "vol6_ch19_chains#131": {
    "old": "[shot:insert dinner]Anita has made enchiladas for the main. The enchiladas are — Anita's enchiladas, the recipe she does it with. Ben eats two. Gracie eats one. Bill, who has come in from the weeds, eats three.",
@@ -16200,7 +16200,7 @@
    "old": "In parentheses below his name: (LeBlanc). Which is Diaz, whose first name is Marcus but who goes by his surname because the team already has a Marcus.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/089.mp3",
    "at": "2026-12-22",
-   "new": "Underneath his name: (LeBlanc). Which is Diaz — first name Marcus, but he goes by his last name because the team already has a Marcus."
+   "new": "Underneath his name: (Diaz). First name Marcus, but he goes by his last name because the team already has a Marcus."
   },
   "vol6_ch19_depthchart#90": {
    "old": "He registers his name. He registers the parentheses. He does not, in registering, do anything externally.",
@@ -16680,7 +16680,7 @@
    "old": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through is at four. Game is at six. Be ready.",
    "take": "assets/audio/voice/vol6_ch19_depthchart/216.mp3",
    "at": "2026-12-22",
-   "new": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four. Game's at six. Be ready."
+   "new": "Go home. Sleep. Eat. Be at the field at three tomorrow. Walk-through's at four-thirty. Game's at six. Be ready."
   },
   "vol6_ch19_depthchart#217": {
    "old": "Yeah.",
@@ -17220,7 +17220,7 @@
    "old": "The AI has been, on three separate evenings in the past three weeks, addressing me by [wave amp=6 freq=2]a name only my grandmother used[/wave], that I have never spoken aloud in front of any AI or any person who has, since 2019, been alive.",
    "take": "assets/audio/voice/vol7_ch1_morning/162.mp3",
    "at": "2026-12-22",
-   "new": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2019."
+   "new": "On three separate evenings it has called me by [wave amp=6 freq=2]a name only my grandmother used[/wave] — a name I have never said aloud in front of any machine, or any living person, since 2039."
   },
   "vol7_ch1_morning#163": {
    "old": "The AI has been doing this in a way that — by every measurement I know how to make — should not be possible inside the closed system the AI is supposed to be.",
@@ -17244,7 +17244,7 @@
    "old": "I am not going to tell you the name. Not because I do not trust you. Because the name is the name and the name has stayed inside me since 2019 and I want it to stay there. I am telling you that the AI has been using it.",
    "take": "assets/audio/voice/vol7_ch1_morning/167.mp3",
    "at": "2026-12-22",
-   "new": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2019, and I want it to stay there. I'm telling you the AI has been using it."
+   "new": "I'm not going to tell you the name. Not because I don't trust you. Because the name is the name, and it's stayed inside me since 2039, and I want it to stay there. I'm telling you the AI has been using it."
   },
   "vol7_ch1_morning#168": {
    "old": "I am telling you that I do not know how the AI got it.",
@@ -18733,7 +18733,7 @@
    "old": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house on Magnolia, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed.",
    "take": "assets/audio/voice/vol6_ch22_sunday/006.mp3",
    "at": "2026-12-23",
-   "new": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house, two doors down on Meadowlark, Jesse is at the kitchen table eating enchiladas his mother heated for him before going up to bed."
+   "new": "[view:henderson_kitchen_night_late][mood:night][shot:insert plate]At the Henderson house, two doors down on Meadowlark, Jesse is at the kitchen table finishing Thursday's enchiladas, heated up, at the table where his father was sitting."
   },
   "vol6_ch22_sunday#11": {
    "old": "[view:diego_bedroom_night][shot:insert phone]At the Diaz house at the end of Magnolia loop, Diego has been awake since three forty-two. He is in the dark in his bedroom with the curtains pulled. He has not turned on the light. He has not picked up his phone.",
@@ -18776,6 +18776,126 @@
    "take": "assets/audio/voice/vol7_ch3_apartment/082.mp3",
    "at": "2026-12-23",
    "new": "Because the painting isn't coming. Because I've been at the Daily Grind for three years and I'm very good at it and it isn't what I'm doing."
+  },
+  "vol6_ch0_prelude#90": {
+   "old": "[panel:off]A man named Henderson — F. Thomas Henderson, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
+   "take": "assets/audio/voice/vol6_ch0_prelude/090.mp3",
+   "at": "2026-12-23",
+   "new": "[panel:off]A man named Ackerly — F. Thomas Ackerly, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone."
+  },
+  "vol6_ch10_night_shift#263": {
+   "old": "Yeah. Carl.",
+   "take": "assets/audio/voice/vol6_ch10_night_shift/263.mp3",
+   "at": "2026-12-23",
+   "new": "Yeah. Vernon."
+  },
+  "vol6_ch13_two_a_days#28": {
+   "old": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Kowalski's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out.",
+   "take": "assets/audio/voice/vol6_ch13_two_a_days/028.ogg",
+   "at": "2026-12-23",
+   "new": "[view:school_field_lot_arrivals cut][sfx:vn_pull_in 0.35]Brent Novak's truck is the second to pull in — Brent the senior captain, the team's center, in a black F-150 that is, like Coach K's, immaculate. Brent gets out."
+  },
+  "vol6_ch22_inventory#32": {
+   "old": "Carl from day side has already mis-stacked, by Marisol's count, eleven cases on cereal — Marisol counted them when she walked past at five —",
+   "take": "assets/audio/voice/vol6_ch22_inventory/032.mp3",
+   "at": "2026-12-23",
+   "new": "Vernon from day side has already mis-stacked, by Marisol's count, eleven cases on cereal — Marisol counted them when she walked past at five —"
+  },
+  "vol6_ch22_inventory#33": {
+   "old": "and this is going to be a Monday-morning conversation between Jessa and Don the day-side manager that has, by Diego's understanding of the long arc, happened before and will happen again. Jessa runs the night. Don runs the day.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/033.mp3",
+   "at": "2026-12-23",
+   "new": "and this is going to be a Monday-morning conversation between Jessa and Merle the day-side manager that has, by Diego's understanding of the long arc, happened before and will happen again. Jessa runs the night. Merle runs the day."
+  },
+  "vol6_ch22_inventory#34": {
+   "old": "Jessa has been losing the argument about Carl in a slow careful way for four months. Diego is sixteen and has not been here long enough to know how it ends.",
+   "take": "assets/audio/voice/vol6_ch22_inventory/034.mp3",
+   "at": "2026-12-23",
+   "new": "Jessa has been losing the argument about Vernon in a slow careful way for four months. Diego is sixteen and has not been here long enough to know how it ends."
+  },
+  "vol6_ch11_kitchen#11": {
+   "old": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for sixteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,",
+   "take": "assets/audio/voice/vol6_ch11_kitchen/011.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:insert stain]The ceiling above her is the ceiling she has been looking at for nineteen years — the same texture, the same small water-stain in the corner above the closet that has been the same small water-stain since the spring of 2014,"
+  },
+  "vol6_ch12_cosmic#18": {
+   "old": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had, Rick says, heard something in — chimes in its small dry way. The fluorescent tubes overhead are not yet on.",
+   "take": "assets/audio/voice/vol6_ch12_cosmic/018.ogg",
+   "at": "2026-12-23",
+   "new": "[view:cosmic_comics_interior_morning][shot:insert door][sfx:vn_shop_bell 0.5 @63%]The brass bell above the door — the one Rick bought at a 1994 estate sale because, he says, he heard something in it — chimes in its small dry way. The fluorescent tubes overhead are not yet on."
+  },
+  "vol6_ch12_porch#50": {
+   "old": "By the time he was twenty he had decided not to be an accountant. By the time he was twenty-five he had opened the comic shop with the money his uncle left him. I have known Rick Pelfrey for forty-nine years, sweetheart.",
+   "take": "assets/audio/voice/vol6_ch12_porch/050.ogg",
+   "at": "2026-12-23",
+   "new": "By the time he was twenty he had decided not to be an accountant. By the time he was twenty-five he had bought the comic shop with the money his uncle left him. I have known Rick Pelfrey for forty-nine years, sweetheart."
+  },
+  "vol6_ch20_bridge#219": {
+   "old": "He just had a sixty-three-minute conversation with a working DJ. The conversation was about lighting cues and bass on the back wall and the song that goes forty minutes into her set. The conversation was not friendly.",
+   "take": "assets/audio/voice/vol6_ch20_bridge/218.mp3",
+   "at": "2026-12-23",
+   "new": "He just spent an hour and a half in a conversation with a working DJ. The conversation was about lighting cues and bass on the back wall and the song that goes forty minutes into her set. The conversation was not friendly."
+  },
+  "vol6_ch21_cosmic#10": {
+   "old": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one from the 1994 estate sale that the previous owner had heard something in — chimes its small dry chime.",
+   "take": "assets/audio/voice/vol6_ch21_cosmic/010.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert bell][sfx:vn_shop_bell 0.5 @81%]The brass bell above the door — the one Rick bought at a 1994 estate sale because he heard something in it — chimes its small dry chime."
+  },
+  "vol6_ch22_foxhole#104": {
+   "old": "Grid Failure opens with the bass figure Nate has been playing since 2024. The bass figure goes for four bars. Then Carl comes in on the kick. Then Jesse comes in with the rhythm guitar — open chords, downstroke, the way the song wants. Then Em.",
+   "take": "assets/audio/voice/vol6_ch22_foxhole/104.mp3",
+   "at": "2026-12-23",
+   "new": "Grid Failure opens with the bass figure Nate has been playing since the spring. The bass figure goes for four bars. Then Carl comes in on the kick. Then Jesse comes in with the rhythm guitar — open chords, downstroke, the way the song wants. Then Em."
+  },
+  "vol6_ch22_foxhole#229": {
+   "old": "He sleeps at one fifteen.",
+   "take": "assets/audio/voice/vol6_ch22_foxhole/227.mp3",
+   "at": "2026-12-23",
+   "new": "He's asleep by half past one."
+  },
+  "vol6_ch23_sunday#204": {
+   "old": "[shot:insert porch_light]Carlos sent me the radio you used to listen to on the porch in the early years. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/204.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert porch_light]Carlos sent me my father's radio — the one he was working on when he died, the one Carlos finished. It will be at the house Wednesday. I do not know what I am going to do with it. I will figure it out."
+  },
+  "vol6_ch23_sunday#207": {
+   "old": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2023. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/207.mp3",
+   "at": "2026-12-23",
+   "new": "Tomorrow Sammy starts senior year. I will be at the kitchen window watching her drive away in the car you bought her in 2025. I will, after she is gone, sit with my coffee for a long time. The sitting is what I do."
+  },
+  "vol6_ch23_sunday#211": {
+   "old": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in May and that she has been using since.",
+   "take": "assets/audio/voice/vol6_ch23_sunday/211.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert table]She folds the letter. She puts it in an envelope. She addresses the envelope to the facility in Alabama, with the small specific routing line Carlos had written down for her in June and that she has been using since."
+  },
+  "vol6_ch3_coda#21": {
+   "old": "[shot:insert envelope]Rick reads the note twice. He folds it. He puts it back in the envelope. He puts the envelope in the small fireproof box under the desk — the one the store was sold with in 1984 and that Rick has never, in forty-two years, opened for its official purpose.",
+   "take": "assets/audio/voice/vol6_ch3_coda/021.mp3",
+   "at": "2026-12-23",
+   "new": "[shot:insert envelope]Rick reads the note twice. He folds it. He puts it back in the envelope. He puts the envelope in the small fireproof box under the desk — the one the store came with when Rick bought it in 1990 and that he has never, in thirty-six years, opened for its official purpose."
+  },
+  "vol6_ch6_maya_bedroom#11": {
+   "old": "[shot:closeup person]for me. i have been in this warehouse for ten years and the warehouse and i have, in some ways, become the same thing. i don't know if i can leave. i don't know if i want to. i don't know if i should. but you asked. nobody has, in some time, asked. it meant something to me. i wanted you to know.",
+   "take": "assets/audio/voice/vol6_ch6_maya_bedroom/011.ogg",
+   "at": "2026-12-23",
+   "new": "[shot:closeup person]for me. i have been in this warehouse for almost thirty years and the warehouse and i have, in some ways, become the same thing. i don't know if i can leave. i don't know if i want to. i don't know if i should. but you asked. nobody has, in some time, asked. it meant something to me. i wanted you to know."
+  },
+  "vol6_ch9_safehouse#63": {
+   "old": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned them indefinitely — tells him about the imps.",
+   "take": "assets/audio/voice/vol6_ch9_safehouse/062.mp3",
+   "at": "2026-12-23",
+   "new": "He writes it because Maya, when she finally visits — three days after Sam, on a Friday in early June, with her grandmother out of the hospital and Maya driving the Subaru Miriam has loaned her grandmother indefinitely — tells him about the imps."
+  },
+  "vol7_ch2_afternoon#97": {
+   "old": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is a block. Come over. Eat soup. Sleep on the couch. Drive up tomorrow.",
+   "take": "assets/audio/voice/vol7_ch2_afternoon/097.mp3",
+   "at": "2026-12-23",
+   "new": "Not — Tem. Not for that. I have soup. I have leftover bread. I have a couch. You haven't slept properly in four days. The cabin is forty minutes up the road. My apartment is four blocks. Come over. Eat soup. Sleep on the couch. Drive up tomorrow."
   }
  }
 }

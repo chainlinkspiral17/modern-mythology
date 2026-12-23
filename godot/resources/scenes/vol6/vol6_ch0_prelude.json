@@ -467,12 +467,12 @@
     },
     {
       "t": "narrate",
-      "text": "[panel:off]A man named Henderson — F. Thomas Henderson, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
+      "text": "[panel:off]A man named Ackerly — F. Thomas Ackerly, thirty-eight, NexCorp field coordinator, a person who has worked for NexCorp for nine years and for the six years before that worked for a company that NexCorp acquired — is in the passenger seat, on his phone.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/090.mp3"
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "The Ramos kid is gone. Good. That's one thing. The Miller girl is a different problem. Chief Miller's daughter, that's — that's a different problem. Need to know if she's talked to anyone. Need to know what the kid told her before he left.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/091.mp3"
     },
@@ -488,7 +488,7 @@
     },
     {
       "t": "think",
-      "char": "Henderson",
+      "char": "Ackerly",
       "text": "It'll be fine. It's always fine. These towns always end up fine.",
       "voice": "assets/audio/voice/vol6_ch0_prelude/094.mp3"
     },

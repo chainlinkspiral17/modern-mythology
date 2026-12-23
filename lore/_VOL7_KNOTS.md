@@ -11,7 +11,25 @@ Applied: the HISTORY lines below (vol 7 drafts 2 and 7), and in
 `godot/tools/vol7_voice/draft9_knots.py` knot 3 (Lena first came up to the cabin
 this summer), knot 4 (Lena lives over The Salty Tome on Hemlock and walks —
 Cedar Place is Roy's street), knot 5 (three years at the Daily Grind) and knot 18
-(four years of Board Lords). The rest below have no proposal yet: Andy's call.
+(four years of Board Lords).
+
+**2026-12-23, Andy: "Settle the other dates and names so it's logical."** Every
+knot below is settled in `godot/tools/vol7_voice/draft10_knots.py` (90 lines): Finn
+over the closed kayak shop; the crow Finn's since November 2050 ("almost two
+years"; the wood for nine months); Brandon died October 8, 2050; Tem's grandmother
+last said the name in November 2039; Eddvard Halvorsen, born 1959, died 2042 (Tem
+inherited at twenty, in 2046); Olaf drowned November 2010 — he and Eddvard started
+the cabin in '10, Eddvard finished it in '11; Marit eighty; Roy forty-seven; Hans
+on Hemlock since 2019; Aud out of the foundation in 2030 and running the diner
+since '31 (the history doc follows); Kestrel Mountain is an early-'90s original
+(Nate played it in '93) and Diego's 2034 build a rebuild; Cale eighteen when Nate
+was sixteen in February '94; the fourth bowl at the wall is the substrate-bowl,
+Roy's bowl cedar; Marina meets Tem for the first time this week; Kai carries the
+sixteen-year-old Nate's signature (not "Dean's son"); Aria "grown up in the tower"
+is a rumor; Mateo's dad's Tess 2034 to 2048; Wren "after lunch" on a Saturday;
+Cale in one vehicle; Lena's walk four blocks. Kept on purpose: the two Estuary 7
+copies (Cale's and Tem's), Cale's "didn't name her" (it's Brandon's daughter), the
+book's weekdays (its Monday, Sep 1, 2052, is really a Sunday).
 
 ## The trio's past (HISTORY needs these)
 

@@ -47,11 +47,11 @@ the Tide Pool Society. Nobody else ever calls them that. Kai still uses it when 
 wants to annoy her, and the Tide Pool Geometries decks (ch2_morning:105) are the
 joke grown up.
 
-**2041–42 — the booth.** Aud, then the Missing Link's night waitress, gives them
+**2041–42 — the booth.** Aud, who has run the Missing Link since 2031, gives them
 the back booth on Tuesday nights because they keep showing up with a map and three
-dollars between them. When she buys the diner in 2046 she keeps the arrangement she
-still has "for the kids" (ch9_evening:37,60). House rules, Aud's: one order of fries
-per mystery; no maps on the syrup.
+dollars between them. It is the arrangement she still has "for the kids"
+(ch9_evening:37,60). House rules, Aud's: one order of fries per mystery; no maps on
+the syrup.
 
 **2042 — the winter Nate Dean died; the crow.** Nate Dean is dead "since 2042".
 The town stops talking about the radio tower on the hill; the three of them start.
@@ -155,8 +155,7 @@ years, is in one cabin in the rain.
 
 ## The town that watched them
 
-- **Aud** (73, the Missing Link) — gave them the booth at twelve, as the night
-  waitress, and kept it when she bought the place in 2046; knows all three
+- **Aud** (73, the Missing Link since 2031) — gave them the booth at twelve; knows all three
   orders by heart; "the third watcher" (ch16_aud:21). She has known them "since they
   were teenagers" (ch9_evening:37) — since before, by this history.
 - **Hans** (68, the bakery on Hemlock) — Kai's grandmother's friend from the move up

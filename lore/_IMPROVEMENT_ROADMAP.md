@@ -3835,6 +3835,24 @@ dish rack with one plate and one mug), a rug under the table. Deck must
 REBUILD henderson_garage, centro_stockroom, hospital_room,
 pit_stop_office, ben_bedroom, coach_k_bedroom, kai_apartment.
 
+**2026-12-23 · pass 836: names made unique, dates settled (vol 6 drafts 23-24, vol 7 draft 10).**
+Andy: "There are three Eileens and the story notes that. Change a Don. Fix the
+extra Kowalski and Henderson to unused names. Settle the other dates and names so
+it's logical." The Eileens stay. Renamed: the NexCorp coordinator F. Thomas Ackerly
+(voice key `ackerly`, the same voice ID — his takes stand, so they are not queued
+for re-takes), Brent Novak, Centro's Merle (was Don) and Vernon (was Carl, Jesse's
+drummer's name), Sam's fake contact Dr. Nakamura (Dr. Patel is the real doctor).
+Settled (drafted in parallel, each decision recorded in the knots files): vol 6 —
+two-a-days Thursday and Ch 17-20 Friday Aug 21 2026 on the real calendar, the
+Foxhole hours, Bianca's father's radio, Frasier's thirty years, the June routing
+line, Marcus Diaz, Rick bought the shop in 1990, Sam's car 2025 …; vol 7 — Finn's
+apartment, the crow's two years, Brandon's October 8 2050, Eddvard Halvorsen
+1959-2042, Olaf's cabin begun 2010, Marit 80, Roy 47, Hans since 2019, Aud's diner
+since 2031 (the history doc follows), Kestrel Mountain's 1990s original and 2034
+rebuild, Marina meeting Tem this week, Kai and Nate's signature. Both knots files
+now have nothing open; kept on purpose: the Eileens, the two Estuary 7 copies, the
+book's weekdays in 2052.
+
 **2026-12-23 · pass 835: the knots, resolved (vol 6 draft 22, vol 7 draft 9).**
 Andy: "Go ahead with your fixes." Every proposal in `lore/_VOL6_KNOTS.md` and the
 proposed vol 7 knots, applied: Jesse seventeen; Diego sixteen (junior year); the
